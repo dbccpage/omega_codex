@@ -1,11 +1,11 @@
-import number_theory.cubic_moment.angular.AngularStoppedCharacterRows
-import number_theory.cubic_moment.angular.AngularStoppedCoefficient
-import number_theory.cubic_moment.angular.AngularStoppedCubeError
-import number_theory.cubic_moment.angular.AngularStoppedModelOverlap
-import number_theory.cubic_moment.decomposition.StoppedCubeModel
-import number_theory.cubic_moment.decomposition.StoppedCubeError
-import number_theory.cubic_moment.decomposition.StoppedCubeScale
-import number_theory.cubic_moment.decomposition.StoppedModelOverlap
+import NumberTheory.CubicMoment.Angular.AngularStoppedCharacterRows
+import NumberTheory.CubicMoment.Angular.AngularStoppedCoefficient
+import NumberTheory.CubicMoment.Angular.AngularStoppedCubeError
+import NumberTheory.CubicMoment.Angular.AngularStoppedModelOverlap
+import NumberTheory.CubicMoment.Decomposition.StoppedCubeModel
+import NumberTheory.CubicMoment.Decomposition.StoppedCubeError
+import NumberTheory.CubicMoment.Decomposition.StoppedCubeScale
+import NumberTheory.CubicMoment.Decomposition.StoppedModelOverlap
 
 namespace OAI
 

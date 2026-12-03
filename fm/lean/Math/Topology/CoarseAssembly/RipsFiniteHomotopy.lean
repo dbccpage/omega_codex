@@ -1,5 +1,5 @@
-import topology.coarse_assembly.LocalizationContinuity
-import topology.coarse_assembly.SeparatedFamilyHomotopy
+import Topology.CoarseAssembly.LocalizationContinuity
+import Topology.CoarseAssembly.SeparatedFamilyHomotopy
 
 namespace OAI
 

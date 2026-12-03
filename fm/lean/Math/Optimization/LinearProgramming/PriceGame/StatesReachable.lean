@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.Experts
-import optimization.linear_programming.price_game.StatesFeedback
-import optimization.linear_programming.price_game.ChargingActualProbe
-import optimization.linear_programming.price_game.ChargingTransfer
+import Optimization.LinearProgramming.PriceGame.Experts
+import Optimization.LinearProgramming.PriceGame.StatesFeedback
+import Optimization.LinearProgramming.PriceGame.ChargingActualProbe
+import Optimization.LinearProgramming.PriceGame.ChargingTransfer
 
 /-! Possible states of the duplicated-coordinate game, with finite active sets and
 actual ancestral pivot descriptors. -/

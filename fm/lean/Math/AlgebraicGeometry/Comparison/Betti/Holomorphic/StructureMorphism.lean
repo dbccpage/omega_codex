@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.holomorphic.RegularSections
-import algebraic_geometry.comparison.betti.ManifoldHolomorphicModuleSheaf
-import algebraic_geometry.comparison.betti.smooth.SheafMap
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.RegularSections
+import AlgebraicGeometry.Comparison.Betti.ManifoldHolomorphicModuleSheaf
+import AlgebraicGeometry.Comparison.Betti.Smooth.SheafMap
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackContinuous
 
 /-! # Structure Morphism -/

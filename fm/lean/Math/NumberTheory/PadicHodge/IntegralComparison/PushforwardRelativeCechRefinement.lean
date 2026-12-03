@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.relative.BaseCechRefinement
-import number_theory.padic_hodge.integral_comparison.cech.RefinementProductReflect
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechPushforward
+import NumberTheory.PadicHodge.IntegralComparison.Relative.BaseCechRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Cech.RefinementProductReflect
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechPushforward
 
 /-! # Pushforward Relative Cech Refinement -/
 

@@ -1,4 +1,4 @@
-import analysis.naimark.Amalgamation
+import Analysis.Naimark.Amalgamation
 
 namespace OAI
 

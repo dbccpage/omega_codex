@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameLifts
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Lifts
-import number_theory.padic_hodge.geometric_comparison.SmallCrystallineDpow
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameLifts
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Lifts
+import NumberTheory.PadicHodge.GeometricComparison.SmallCrystallineDpow
 
 /-! # Intrinsic Lifts -/
 

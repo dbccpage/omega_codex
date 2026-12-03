@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.BaseZeroSections
-import algebraic_geometry.sheaf_cohomology.projective.AffineSectionExact
+import AlgebraicGeometry.SheafCohomology.Projective.BaseZeroSections
+import AlgebraicGeometry.SheafCohomology.Projective.AffineSectionExact
 
 /-! # Base Global Sections Exact -/
 

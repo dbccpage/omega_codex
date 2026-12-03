@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTypedVertexJobs
+import Computability.VPVNP.PairTypedVertexJobs
 
 /-!
 # Exact private-bit decoding through the selected term tree

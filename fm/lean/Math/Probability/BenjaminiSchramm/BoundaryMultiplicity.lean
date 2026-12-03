@@ -1,5 +1,5 @@
-import probability.unimodular_percolation.escape.CollisionTails
-import probability.unimodular_percolation.clusters.KernelMoments
+import Probability.UnimodularPercolation.Escape.CollisionTails
+import Probability.UnimodularPercolation.Clusters.KernelMoments
 
 namespace OAI
 

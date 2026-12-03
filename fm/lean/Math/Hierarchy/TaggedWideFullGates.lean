@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideAppendedGates
-import hierarchy.TaggedWideInstalledLayout
-import hierarchy.ProbeFixedWideCorrectedSpill
+import Hierarchy.TaggedWideAppendedGates
+import Hierarchy.TaggedWideInstalledLayout
+import Hierarchy.ProbeFixedWideCorrectedSpill
 
 namespace OAI
 /-! # The two native parent gates, including the final dated spill turn controls -/

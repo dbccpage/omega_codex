@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.bracket.PolarDecomposition
-import number_theory.arithmetic_groups.lattices.positive.BracketLogarithm
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.PolarDecomposition
+import NumberTheory.ArithmeticGroups.Lattices.Positive.BracketLogarithm
 
 /-! # Cartan Decomposition -/
 

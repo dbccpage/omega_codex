@@ -1,4 +1,4 @@
-import algebraic_topology.integral_homology.Connected
+import AlgebraicTopology.IntegralHomology.Connected
 import Mathlib.Analysis.Normed.Module.Ball.RadialEquiv
 import Mathlib.Analysis.Normed.Module.Connected
 import Mathlib.Geometry.Manifold.Instances.Sphere

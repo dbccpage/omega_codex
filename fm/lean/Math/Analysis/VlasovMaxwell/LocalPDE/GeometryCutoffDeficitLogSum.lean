@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.PhysicalProjectedRemainderSourceTruncate
+import Analysis.VlasovMaxwell.Retarded.PhysicalProjectedRemainderSourceTruncate
 
 namespace OAI
 

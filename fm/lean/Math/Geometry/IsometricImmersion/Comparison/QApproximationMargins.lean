@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.comparison.QMetricApproximationInputs
-import geometry.isometric_immersion.pulses.PulseEdgeReferenceDistance
+import Geometry.IsometricImmersion.Comparison.QMetricApproximationInputs
+import Geometry.IsometricImmersion.Pulses.PulseEdgeReferenceDistance
 
 namespace OAI
 

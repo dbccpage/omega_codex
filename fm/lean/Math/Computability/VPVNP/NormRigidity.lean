@@ -1,5 +1,5 @@
-import computability.vpvnp.CrossingSpectralBound
-import computability.vpvnp.SpectralRealizable
+import Computability.VPVNP.CrossingSpectralBound
+import Computability.VPVNP.SpectralRealizable
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.Analysis.Calculus.FDeriv.Norm
 import Mathlib.Analysis.Calculus.Rademacher

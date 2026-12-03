@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveOutsidePairStages
-import computability.vpvnp.LiveProgramPairPreparation
+import Computability.VPVNP.LiveOutsidePairStages
+import Computability.VPVNP.LiveProgramPairPreparation
 
 /-! # Outside resource bounds of a physically prepared first-half group -/
 

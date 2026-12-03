@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.BasicCube
-import number_theory.totient_asymptotic.BandGrid
-import number_theory.totient_asymptotic.GridApproximation
+import NumberTheory.TotientAsymptotic.BasicCube
+import NumberTheory.TotientAsymptotic.BandGrid
+import NumberTheory.TotientAsymptotic.GridApproximation
 
 namespace OAI
 

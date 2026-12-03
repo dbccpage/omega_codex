@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedRegisterLayout
-import hierarchy.DescentSeedSiteOrdinals
-import hierarchy.DescentStaticWordColumn
-import hierarchy.DescentSignedCableFields
+import Hierarchy.DescentSeedRegisterLayout
+import Hierarchy.DescentSeedSiteOrdinals
+import Hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentSignedCableFields
 
 namespace OAI
 /-! Both signed three-socket stencils, mounted once per original seed vertex. -/

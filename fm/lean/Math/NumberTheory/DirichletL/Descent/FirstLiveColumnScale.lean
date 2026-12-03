@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.FirstDyadicLiveRadius
-import number_theory.dirichlet_l.descent.FirstOriginalProfileScales
-import number_theory.dirichlet_l.descent.FirstLiveCaps
+import NumberTheory.DirichletL.Descent.FirstDyadicLiveRadius
+import NumberTheory.DirichletL.Descent.FirstOriginalProfileScales
+import NumberTheory.DirichletL.Descent.FirstLiveCaps
 
 namespace OAI
 

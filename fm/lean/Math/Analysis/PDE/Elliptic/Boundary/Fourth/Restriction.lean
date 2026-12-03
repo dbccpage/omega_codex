@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.fourth.Germ
-import analysis.pde.schauder.calculus.schauder.HolderPullback
+import Analysis.PDE.Elliptic.Boundary.Fourth.Germ
+import Analysis.PDE.Schauder.Calculus.Schauder.HolderPullback
 
 noncomputable section
 open Set

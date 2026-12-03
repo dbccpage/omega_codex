@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryActualNumerators
-import number_theory.ostmann.arithmetic.HistoryPairPattern
-import number_theory.ostmann.arithmetic.HistoryPrimeRows
+import NumberTheory.Ostmann.Arithmetic.HistoryActualNumerators
+import NumberTheory.Ostmann.Arithmetic.HistoryPairPattern
+import NumberTheory.Ostmann.Arithmetic.HistoryPrimeRows
 
 namespace OAI
 

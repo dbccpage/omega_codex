@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarPhysicalLookup
-import computability.border_vnp.DiagonalRecordedPlacementTerm
-import computability.border_vnp.DiagonalIssuedEnumerations
-import computability.border_vnp.DiagonalSelectedLookupProjections
+import Computability.BorderVNP.DiagonalCalendarPhysicalLookup
+import Computability.BorderVNP.DiagonalRecordedPlacementTerm
+import Computability.BorderVNP.DiagonalIssuedEnumerations
+import Computability.BorderVNP.DiagonalSelectedLookupProjections
 
 /-! # Private placement at all sites of the common physical lookup frame -/
 

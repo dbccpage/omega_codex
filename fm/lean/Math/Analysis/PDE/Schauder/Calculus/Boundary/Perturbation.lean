@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.MatrixFunctional
-import analysis.pde.schauder.calculus.boundary.SupportBounds
+import Analysis.PDE.Schauder.Calculus.Schauder.MatrixFunctional
+import Analysis.PDE.Schauder.Calculus.Boundary.SupportBounds
 
 /-! The coefficient error on a halfspace is controlled by the genuine Hessian. -/
 

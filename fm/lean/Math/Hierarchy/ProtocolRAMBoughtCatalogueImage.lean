@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMBoughtCatalogueArena
-import hierarchy.ProtocolRAMColumnDirectory
+import Hierarchy.ProtocolRAMBoughtCatalogueArena
+import Hierarchy.ProtocolRAMColumnDirectory
 
 namespace OAI
 /-! # The column ID and two bought ordinal directories on one public tape -/

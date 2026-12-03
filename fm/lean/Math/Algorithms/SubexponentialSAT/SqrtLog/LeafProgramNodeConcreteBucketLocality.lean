@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcreteSourceJet
-import algorithms.subexponential_sat.sqrt_log.BucketTupleProgramConcreteMerge
-import algorithms.subexponential_sat.sqrt_log.LeafProgramAssignmentConcrete
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcreteSourceJet
+import Algorithms.SubexponentialSAT.SqrtLog.BucketTupleProgramConcreteMerge
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramAssignmentConcrete
 
 namespace OAI.Algorithms
 

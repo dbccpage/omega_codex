@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.AllocatedFittingCoverFamily
-import combinatorics.progressions.estimates.AllocatedFlexibleOriginalMesh
-import combinatorics.progressions.estimates.AllocatedOriginalExponentialCover
-import combinatorics.progressions.geometry.AllocatedIdealRowTransport
+import Combinatorics.Progressions.Estimates.AllocatedFittingCoverFamily
+import Combinatorics.Progressions.Estimates.AllocatedFlexibleOriginalMesh
+import Combinatorics.Progressions.Estimates.AllocatedOriginalExponentialCover
+import Combinatorics.Progressions.Geometry.AllocatedIdealRowTransport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeGroupWeightCheckedSchedule
-import computability.border_vnp.CubeMeanClock
+import Computability.BorderVNP.CubeGroupWeightCheckedSchedule
+import Computability.BorderVNP.CubeMeanClock
 
 /-! # The sparse public clock for the actual group scheduler -/
 

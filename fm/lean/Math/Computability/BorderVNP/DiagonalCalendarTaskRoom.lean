@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarDeployment
+import Computability.BorderVNP.DiagonalCalendarDeployment
 
 /-! # Memory bounds on the installed signed task -/
 

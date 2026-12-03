@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.Tent
-import number_theory.ordinary_correlations.absolute_defect.HasDerivAtLogPrimitive
-import number_theory.ordinary_correlations.absolute_defect.SumIntegralErrorLipschitz
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Tent
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.HasDerivAtLogPrimitive
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SumIntegralErrorLipschitz
 
 namespace OAI
 

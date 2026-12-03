@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalBookRadices
-import hierarchy.DescentTerminalLocalPortBook
+import Hierarchy.DescentTerminalBookRadices
+import Hierarchy.DescentTerminalLocalPortBook
 
 namespace OAI
 /-! # Literal bounded radices for the common terminal incidence book -/

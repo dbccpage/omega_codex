@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousOutgoingRobin
-import mathematical_physics.defocusing_nls.linear.HomogeneousOutgoingDefectZero
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousOutgoingRobin
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousOutgoingDefectZero
 
 namespace OAI
 

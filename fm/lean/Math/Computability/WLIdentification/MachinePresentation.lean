@@ -1,4 +1,4 @@
-import computability.wl_identification.SeedLetter
+import Computability.WLIdentification.SeedLetter
 
 namespace OAI
 

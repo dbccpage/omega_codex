@@ -1,8 +1,8 @@
-import number_theory.ostmann.characters.OneSidedScaleGapAsymptotics
-import number_theory.ostmann.characters.TemplateOneSidedBudgetDegree
-import number_theory.ostmann.characters.TemplateOneSidedBudgetHistoryCount
-import number_theory.ostmann.characters.TemplateOneSidedBudgetResidues
-import number_theory.ostmann.characters.TemplateOneSidedBudgetWindows
+import NumberTheory.Ostmann.Characters.OneSidedScaleGapAsymptotics
+import NumberTheory.Ostmann.Characters.TemplateOneSidedBudgetDegree
+import NumberTheory.Ostmann.Characters.TemplateOneSidedBudgetHistoryCount
+import NumberTheory.Ostmann.Characters.TemplateOneSidedBudgetResidues
+import NumberTheory.Ostmann.Characters.TemplateOneSidedBudgetWindows
 
 namespace OAI
 

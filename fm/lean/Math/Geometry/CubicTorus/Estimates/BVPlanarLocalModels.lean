@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.BVPlanarAngularChart
+import Geometry.CubicTorus.Regularity.BVPlanarAngularChart
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.amplification.Amplifier
-import combinatorics.k_median.machines.CardBounds
+import Combinatorics.KMedian.Amplification.Amplifier
+import Combinatorics.KMedian.Machines.CardBounds
 
 namespace OAI
 

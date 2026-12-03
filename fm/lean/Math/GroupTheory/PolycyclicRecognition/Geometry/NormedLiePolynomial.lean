@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.LieWordDerivative
+import GroupTheory.PolycyclicRecognition.Geometry.LieWordDerivative
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 namespace OAI

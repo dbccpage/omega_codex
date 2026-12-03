@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_added.Relabel
-import algebraic_geometry.pel_moduli.integral_model.integral_added.Reconstruction
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.Relabel
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.Reconstruction
 
 /-! # Label Transitivity -/
 

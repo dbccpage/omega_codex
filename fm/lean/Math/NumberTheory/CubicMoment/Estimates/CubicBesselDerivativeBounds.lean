@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubicBesselDerivative
-import number_theory.cubic_moment.estimates.CubicBesselPowerDecay
+import NumberTheory.CubicMoment.Estimates.CubicBesselDerivative
+import NumberTheory.CubicMoment.Estimates.CubicBesselPowerDecay
 
 namespace OAI
 

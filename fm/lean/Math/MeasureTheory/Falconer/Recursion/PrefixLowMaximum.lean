@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.ActualDistanceLowBand
-import measure_theory.falconer.graphs.ProductEnergyMaximum
+import MeasureTheory.Falconer.Fourier.ActualDistanceLowBand
+import MeasureTheory.Falconer.Graphs.ProductEnergyMaximum
 
 namespace OAI
 

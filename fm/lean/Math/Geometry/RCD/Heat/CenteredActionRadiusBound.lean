@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatActionBasepoint
+import Geometry.RCD.Heat.HeatActionBasepoint
 
 namespace OAI
 

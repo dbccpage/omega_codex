@@ -1,6 +1,6 @@
-import computability.vpvnp.PairNodeArguments
-import computability.vpvnp.PairSimulationPrivateSlices
-import computability.vpvnp.PairSimulationDFSDecode
+import Computability.VPVNP.PairNodeArguments
+import Computability.VPVNP.PairSimulationPrivateSlices
+import Computability.VPVNP.PairSimulationDFSDecode
 
 /-!
 # Native width lookup and independent child-slot guesses

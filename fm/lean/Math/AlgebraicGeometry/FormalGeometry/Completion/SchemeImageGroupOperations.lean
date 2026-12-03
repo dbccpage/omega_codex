@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.OverSchemeImage
-import algebraic_geometry.formal_geometry.completion.product.SchemeDominance
-import algebraic_geometry.formal_geometry.completion.OverDominantClosedFactorization
+import AlgebraicGeometry.FormalGeometry.Completion.OverSchemeImage
+import AlgebraicGeometry.FormalGeometry.Completion.Product.SchemeDominance
+import AlgebraicGeometry.FormalGeometry.Completion.OverDominantClosedFactorization
 import Mathlib.CategoryTheory.Monoidal.Grp
 
 /-! # Scheme Image Group Operations -/

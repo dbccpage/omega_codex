@@ -1,4 +1,4 @@
-import probability.radial_transition.IdealSupports
+import Probability.RadialTransition.IdealSupports
 
 namespace OAI
 

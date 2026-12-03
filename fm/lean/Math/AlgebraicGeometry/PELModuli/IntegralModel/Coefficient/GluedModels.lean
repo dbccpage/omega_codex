@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.OpenImmersionStages
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Isomorphisms
-import arithmetic_geometry.models.GluingFiniteness
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.OpenImmersionStages
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Isomorphisms
+import ArithmeticGeometry.Models.GluingFiniteness
 
 /-! # Glued Models -/
 

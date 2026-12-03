@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularMassMatrices
-import geometry.rcd.coordinates.RegularFrameGeometry
+import Geometry.RCD.Coordinates.RegularMassMatrices
+import Geometry.RCD.Coordinates.RegularFrameGeometry
 
 namespace OAI
 

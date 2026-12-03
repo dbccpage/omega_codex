@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PeriodicHeatModes
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PeriodicHeatModes
 
 namespace OAI
 

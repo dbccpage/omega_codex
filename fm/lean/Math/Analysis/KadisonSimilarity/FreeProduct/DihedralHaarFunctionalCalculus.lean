@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.DihedralContinuousMoments
-import analysis.kadison_similarity.free_product.AngularIntegralBounds
+import Analysis.KadisonSimilarity.FreeProduct.DihedralContinuousMoments
+import Analysis.KadisonSimilarity.FreeProduct.AngularIntegralBounds
 
 namespace OAI
 

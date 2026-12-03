@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.hom_complex.FiniteFullHomExt
-import algebra.auslander_reiten.hom_complex.TensorFullHomZero
-import algebra.auslander_reiten.ext.NativeExtZero
+import Algebra.AuslanderReiten.HomComplex.FiniteFullHomExt
+import Algebra.AuslanderReiten.HomComplex.TensorFullHomZero
+import Algebra.AuslanderReiten.Ext.NativeExtZero
 
 namespace OAI
 

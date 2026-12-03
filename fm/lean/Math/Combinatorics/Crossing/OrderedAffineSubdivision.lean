@@ -1,7 +1,7 @@
-import combinatorics.crossing.AffineIntervalRestriction
-import combinatorics.crossing.SortedMarkedParameters
-import combinatorics.crossing.IntervalSegmentStrict
-import combinatorics.crossing.PolygonalParametrization
+import Combinatorics.Crossing.AffineIntervalRestriction
+import Combinatorics.Crossing.SortedMarkedParameters
+import Combinatorics.Crossing.IntervalSegmentStrict
+import Combinatorics.Crossing.PolygonalParametrization
 
 namespace OAI
 

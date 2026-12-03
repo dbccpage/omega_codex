@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalFundedOwnerReindex
+import Computability.BorderVNP.DiagonalFundedOwnerReindex
 
 /-! # The original and funded ownership reads on a single routed assignment -/
 

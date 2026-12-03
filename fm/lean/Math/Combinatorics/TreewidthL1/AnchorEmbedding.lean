@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.AnchorGeometry
+import Combinatorics.TreewidthL1.AnchorGeometry
 
 namespace OAI
 

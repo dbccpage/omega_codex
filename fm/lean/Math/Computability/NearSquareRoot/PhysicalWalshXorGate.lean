@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshXorOpcode
-import computability.near_square_root.PhysicalWalshXorForest
+import Computability.NearSquareRoot.PhysicalWalshXorOpcode
+import Computability.NearSquareRoot.PhysicalWalshXorForest
 
 /-! # Uniform physical program for an entire slot-to-slot XOR -/
 

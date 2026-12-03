@@ -1,4 +1,4 @@
-import dynamics.standard_map.GraphFamilySmooth
+import Dynamics.StandardMap.GraphFamilySmooth
 
 namespace OAI
 

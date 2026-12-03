@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.fixed_fiber.IntrinsicChartTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.fixed_fiber.IntrinsicChartCoefficient
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FixedFiber.IntrinsicChartTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FixedFiber.IntrinsicChartCoefficient
 
 /-! # Intrinsic Pair -/
 

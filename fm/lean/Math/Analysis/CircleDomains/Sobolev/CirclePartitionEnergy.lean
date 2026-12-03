@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CirclePartitionError
-import analysis.circle_domains.sobolev.PartitionGradientBound
+import Analysis.CircleDomains.Topology.CirclePartitionError
+import Analysis.CircleDomains.Sobolev.PartitionGradientBound
 
 namespace OAI
 

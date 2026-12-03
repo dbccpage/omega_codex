@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.OverMorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.OverMorphisms
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 
 /-! # Coordinate Finite Type -/

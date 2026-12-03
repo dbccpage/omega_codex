@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.DerivationKaplansky
-import analysis.commutator.DerivationMatrixColumns
-import analysis.commutator.MatrixReindexBound
+import Analysis.Commutator.DerivationKaplansky
+import Analysis.Commutator.DerivationMatrixColumns
+import Analysis.Commutator.MatrixReindexBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PrimeSubsetLogMeasure
-import number_theory.ostmann.arithmetic.BulkCellMixtures
+import NumberTheory.Ostmann.Construction.PrimeSubsetLogMeasure
+import NumberTheory.Ostmann.Arithmetic.BulkCellMixtures
 
 namespace OAI
 

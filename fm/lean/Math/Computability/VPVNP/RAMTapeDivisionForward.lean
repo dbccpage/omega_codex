@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeDivisionCore
+import Computability.VPVNP.RAMTapeDivisionCore
 
 /-!
 # Forward scan of a restoring division step

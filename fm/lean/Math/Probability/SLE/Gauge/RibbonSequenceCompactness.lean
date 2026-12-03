@@ -1,5 +1,5 @@
-import probability.sle.geometry.ActualGuideCompactness
-import probability.sle.gauge.RibbonCoordinateLimit
+import Probability.SLE.Geometry.ActualGuideCompactness
+import Probability.SLE.Gauge.RibbonCoordinateLimit
 
 namespace OAI
 

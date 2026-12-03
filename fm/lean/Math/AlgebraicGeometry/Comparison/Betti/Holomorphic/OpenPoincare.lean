@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.pure.LocalPoincare
-import algebraic_geometry.comparison.betti.open.ManifoldPurity
-import algebraic_geometry.comparison.betti.open.ManifoldRestriction
-import algebraic_geometry.comparison.betti.holomorphic.HolomorphicPullback
+import AlgebraicGeometry.Comparison.Betti.Pure.LocalPoincare
+import AlgebraicGeometry.Comparison.Betti.Open.ManifoldPurity
+import AlgebraicGeometry.Comparison.Betti.Open.ManifoldRestriction
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.HolomorphicPullback
 
 /-! # Open Poincare -/
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.CallableBootOps
+import Optimization.LinearProgramming.RAM.CallableBootOps
 import Mathlib.Tactic.IntervalCases
 
 /-! Restore the six borrowed odd address registers from their staged values and reset

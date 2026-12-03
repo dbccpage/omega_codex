@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.ManifoldCorrectionLimit
+import Geometry.SurfaceImmersion.Correction.ManifoldCorrectionLimit
 
 namespace OAI
 

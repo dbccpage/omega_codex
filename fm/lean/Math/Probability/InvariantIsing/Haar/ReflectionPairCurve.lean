@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.ReflectionSegmentDerivative
+import Probability.InvariantIsing.Haar.ReflectionSegmentDerivative
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.SelectorCountingWordsTransport
+import Combinatorics.ExpectationThreshold.SelectorCountingWordsTransport
 import Mathlib.Data.Fintype.Powerset
 import Mathlib.Data.Fintype.BigOperators
 

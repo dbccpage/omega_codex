@@ -1,8 +1,8 @@
-import hierarchy.DescentRecordedOrdinaryVenue
-import hierarchy.DescentDatedOrdinaryCountRoof
-import hierarchy.DescentDatedOrdinarySignedPhase
-import hierarchy.DescentPaidSweepHeldTariff
-import hierarchy.DescentDatedOrdinaryFundedRaster
+import Hierarchy.DescentRecordedOrdinaryVenue
+import Hierarchy.DescentDatedOrdinaryCountRoof
+import Hierarchy.DescentDatedOrdinarySignedPhase
+import Hierarchy.DescentPaidSweepHeldTariff
+import Hierarchy.DescentDatedOrdinaryFundedRaster
 
 namespace OAI
 /-! # The clipped ordinary reached raster at the actual addresses of its date -/

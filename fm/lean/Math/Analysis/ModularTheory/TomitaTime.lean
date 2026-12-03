@@ -1,5 +1,5 @@
-import analysis.modular_theory.TomitaLp
-import analysis.operator_algebra.LpFourierIntegralAE
+import Analysis.ModularTheory.TomitaLp
+import Analysis.OperatorAlgebra.LpFourierIntegralAE
 
 namespace OAI
 

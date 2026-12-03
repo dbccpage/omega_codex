@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.TemplateExpressions
+import Computability.MinUncut.Estimates.TemplateExpressions
 
 namespace OAI
 

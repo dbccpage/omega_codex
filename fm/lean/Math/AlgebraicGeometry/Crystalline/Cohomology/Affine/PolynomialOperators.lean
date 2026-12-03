@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.affine.PolynomialFrameTower
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.PolynomialFrameTower
 
 /-! # Polynomial Operators -/
 

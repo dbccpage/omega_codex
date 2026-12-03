@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundStoredPreparedFamilyActions
+import SetTheory.PartitionPrinciple.Forcing.GroundStoredPreparedFamilyActions
 
 namespace OAI
 

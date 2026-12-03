@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxROM
-import computability.near_square_root.ScheduleGeneratorSyntaxPublic
-import computability.near_square_root.CommonAlphabetInterpreter
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxROM
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxPublic
+import Computability.NearSquareRoot.CommonAlphabetInterpreter
 
 /-! # Running a structured program from its generated ROM on a fixed tape bank -/
 

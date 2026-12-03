@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.PointedSectionCuts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.PointedSectionCuts
 
 /-! # Hyperplane Torsion Finite Cuts -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentSIMDLookup
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentSIMDLookup
+import Hierarchy.ProtocolRAMGeneratedWrite
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

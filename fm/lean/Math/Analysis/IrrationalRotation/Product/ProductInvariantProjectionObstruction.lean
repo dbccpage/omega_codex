@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.product.SourceProductTailRealization
-import analysis.irrational_rotation.couplings.ProductSourceConditionalData
-import analysis.irrational_rotation.product.ProductPositiveDiagonal
-import analysis.irrational_rotation.couplings.ProductPairIdentity
-import analysis.irrational_rotation.couplings.ProductBiasedIdentityFromTriangular
+import Analysis.IrrationalRotation.Product.SourceProductTailRealization
+import Analysis.IrrationalRotation.Couplings.ProductSourceConditionalData
+import Analysis.IrrationalRotation.Product.ProductPositiveDiagonal
+import Analysis.IrrationalRotation.Couplings.ProductPairIdentity
+import Analysis.IrrationalRotation.Couplings.ProductBiasedIdentityFromTriangular
 
 namespace OAI
 

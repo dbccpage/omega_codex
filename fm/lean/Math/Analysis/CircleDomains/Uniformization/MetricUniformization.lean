@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.MetricComposition
-import analysis.circle_domains.uniformization.FiniteCompletionUniformization
-import analysis.circle_domains.transfer.CoreGeometry
+import Analysis.CircleDomains.Sobolev.MetricComposition
+import Analysis.CircleDomains.Uniformization.FiniteCompletionUniformization
+import Analysis.CircleDomains.Transfer.CoreGeometry
 
 namespace OAI
 

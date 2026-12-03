@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.RAM.PhysicalPinsNat
 
 namespace OAI
 /-! # Fixed native code for the four metadata words of an initial relay row -/

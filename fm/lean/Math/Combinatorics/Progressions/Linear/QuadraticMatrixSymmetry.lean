@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CommonWeightedExchange
-import combinatorics.progressions.estimates.QuadraticWeightedSymmetry
+import Combinatorics.Progressions.Estimates.CommonWeightedExchange
+import Combinatorics.Progressions.Estimates.QuadraticWeightedSymmetry
 
 namespace OAI
 

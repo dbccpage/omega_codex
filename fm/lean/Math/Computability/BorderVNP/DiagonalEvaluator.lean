@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalEntry
-import computability.border_vnp.DiagonalTallies
-import computability.border_vnp.DiagonalPins
+import Computability.BorderVNP.DiagonalEntry
+import Computability.BorderVNP.DiagonalTallies
+import Computability.BorderVNP.DiagonalPins
 
 /-!
 # The evaluator with independent substituted and live indices

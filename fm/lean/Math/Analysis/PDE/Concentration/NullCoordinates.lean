@@ -1,5 +1,5 @@
-import analysis.pde.concentration.NullRotation
-import analysis.calculus.current.Coordinates
+import Analysis.PDE.Concentration.NullRotation
+import Analysis.Calculus.Current.Coordinates
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme.CodimensionTwoPurity
-import algebraic_topology.de_rham.comparison.RegularAmbientCohomology
+import AlgebraicGeometry.CycleClass.Thom.Scheme.CodimensionTwoPurity
+import AlgebraicTopology.DeRham.Comparison.RegularAmbientCohomology
 
 /-! # Codimension Two Removal -/
 

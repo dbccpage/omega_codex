@@ -1,7 +1,7 @@
-import combinatorics.ryser.selection.Parameters
-import combinatorics.ryser.selection.SmallRange
-import combinatorics.ryser.selection.LargeCertificates
-import combinatorics.ryser.selection.UniformDensity
+import Combinatorics.Ryser.Selection.Parameters
+import Combinatorics.Ryser.Selection.SmallRange
+import Combinatorics.Ryser.Selection.LargeCertificates
+import Combinatorics.Ryser.Selection.UniformDensity
 
 namespace OAI
 

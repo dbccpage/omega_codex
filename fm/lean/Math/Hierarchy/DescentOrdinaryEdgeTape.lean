@@ -1,5 +1,5 @@
-import hierarchy.DescentSubroundNormalize
-import hierarchy.ProtocolRAMPortRanks
+import Hierarchy.DescentSubroundNormalize
+import Hierarchy.ProtocolRAMPortRanks
 
 namespace OAI
 /-! # Chronological ordinals of genuine surviving ordinary and motif cables -/

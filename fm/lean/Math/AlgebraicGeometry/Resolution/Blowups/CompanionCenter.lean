@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.MarkedIdealIntersection
-import algebraic_geometry.resolution.blowups.coordinate.CenterPermissibility
-import algebraic_geometry.resolution.blowups.ResidualCoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.MarkedIdealIntersection
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.CenterPermissibility
+import AlgebraicGeometry.Resolution.Blowups.ResidualCoefficientTransform
 
 /-! # Companion Center -/
 

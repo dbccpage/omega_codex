@@ -1,4 +1,4 @@
-import algebraic_geometry.cartier_sections.IsolatedJets
+import AlgebraicGeometry.CartierSections.IsolatedJets
 import Mathlib.RingTheory.MvPowerSeries.Equiv
 
 namespace OAI

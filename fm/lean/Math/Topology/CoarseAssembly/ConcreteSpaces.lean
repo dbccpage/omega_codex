@@ -1,8 +1,8 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.GraphMetric
-import topology.coarse_assembly.SeparatedGeometry
-import topology.coarse_assembly.FiberDegree
-import topology.coarse_assembly.FiberConnected
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.GraphMetric
+import Topology.CoarseAssembly.SeparatedGeometry
+import Topology.CoarseAssembly.FiberDegree
+import Topology.CoarseAssembly.FiberConnected
 import Mathlib.Topology.MetricSpace.TransferInstance
 
 namespace OAI

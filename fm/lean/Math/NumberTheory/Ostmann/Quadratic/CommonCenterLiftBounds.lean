@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.CommonCenterTupleCounts
-import number_theory.ostmann.zero_density.ProgressionLiftCount
+import NumberTheory.Ostmann.Quadratic.CommonCenterTupleCounts
+import NumberTheory.Ostmann.ZeroDensity.ProgressionLiftCount
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.taylor.ActualTaylorFiniteJets
+import Geometry.IsometricImmersion.Taylor.ActualTaylorFiniteJets
 
 namespace OAI
 

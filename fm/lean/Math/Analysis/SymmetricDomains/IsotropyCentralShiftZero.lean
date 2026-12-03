@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.IsotropyCompleteGeneratorsTotally
+import Analysis.SymmetricDomains.IsotropyCompleteGeneratorsTotally
 
 namespace OAI
 

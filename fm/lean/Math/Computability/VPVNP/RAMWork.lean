@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMLoggedSite
+import Computability.VPVNP.RAMLoggedSite
 import Mathlib.Tactic.Ring
 
 /-!

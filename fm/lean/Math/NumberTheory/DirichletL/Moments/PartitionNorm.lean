@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.Partition
+import NumberTheory.DirichletL.Moments.Partition
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 namespace OAI

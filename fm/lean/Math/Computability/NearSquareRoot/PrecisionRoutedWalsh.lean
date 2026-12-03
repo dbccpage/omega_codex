@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionSlotTable
-import computability.near_square_root.PrecisionPreparedGrid
-import computability.near_square_root.SynchronizedRoutedWalsh
+import Computability.NearSquareRoot.PrecisionSlotTable
+import Computability.NearSquareRoot.PrecisionPreparedGrid
+import Computability.NearSquareRoot.SynchronizedRoutedWalsh
 
 /-! # Finite phase records for a routed batch Walsh
 

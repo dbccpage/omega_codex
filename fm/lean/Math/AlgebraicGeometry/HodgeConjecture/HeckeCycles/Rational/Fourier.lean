@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.rational.Split
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.ScalarComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Rational.Split
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.ScalarComparison
 
 /-! # Fourier -/
 

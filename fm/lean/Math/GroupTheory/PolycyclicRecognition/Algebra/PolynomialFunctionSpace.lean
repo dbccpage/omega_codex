@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.FiniteCoordinateSmoothness
+import GroupTheory.PolycyclicRecognition.Geometry.FiniteCoordinateSmoothness
 import Mathlib.Algebra.Polynomial.Eval.SMul
 
 namespace OAI

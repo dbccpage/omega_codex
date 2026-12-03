@@ -1,4 +1,4 @@
-import dynamics.standard_map.TorusDynamics
+import Dynamics.StandardMap.TorusDynamics
 
 namespace OAI
 

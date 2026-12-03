@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaFrequencyRemovable
+import NumberTheory.CubicMoment.Theta.CubicThetaFrequencyRemovable
 
 namespace OAI
 

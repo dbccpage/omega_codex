@@ -1,4 +1,4 @@
-import analysis.laughlin.fock.Coordinates
+import Analysis.Laughlin.Fock.Coordinates
 
 namespace OAI
 

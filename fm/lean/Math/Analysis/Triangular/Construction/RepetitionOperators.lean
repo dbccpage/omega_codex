@@ -1,5 +1,5 @@
-import analysis.triangular.construction.BlockOperators
-import analysis.triangular.construction.RepetitionBound
+import Analysis.Triangular.Construction.BlockOperators
+import Analysis.Triangular.Construction.RepetitionBound
 
 namespace OAI
 

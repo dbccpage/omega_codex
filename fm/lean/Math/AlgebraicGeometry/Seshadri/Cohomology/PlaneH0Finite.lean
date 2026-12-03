@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.PlaneVertex
-import algebraic_geometry.seshadri.cohomology.ToricH0
+import AlgebraicGeometry.Seshadri.Cohomology.PlaneVertex
+import AlgebraicGeometry.Seshadri.Cohomology.ToricH0
 
 namespace OAI
 

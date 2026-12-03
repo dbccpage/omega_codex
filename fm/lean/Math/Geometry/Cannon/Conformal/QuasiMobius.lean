@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.uniformization.ProductFactorSmall
+import Geometry.Cannon.Uniformization.ProductFactorSmall
 
 namespace OAI
 

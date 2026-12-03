@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationDegree
-import number_theory.ostmann.characters.TemplateOneSidedCancellationRatioData
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationDegree
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationRatioData
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.projection_bodies.NormRigidity
+import Geometry.ProjectionBodies.NormRigidity
 
 namespace OAI
 

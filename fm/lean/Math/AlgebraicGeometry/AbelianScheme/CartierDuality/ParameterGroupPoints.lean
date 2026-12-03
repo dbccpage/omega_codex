@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterKernelPoints
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterKernelPoints
 
 /-! # Parameter Group Points -/
 

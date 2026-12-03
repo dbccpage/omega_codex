@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.RadialTimeCapacity
+import Geometry.RCD.Harmonic.RadialTimeCapacity
 
 namespace OAI
 

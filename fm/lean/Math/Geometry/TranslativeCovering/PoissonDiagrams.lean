@@ -1,4 +1,4 @@
-import geometry.translative_covering.PoissonMeasureCells
+import Geometry.TranslativeCovering.PoissonMeasureCells
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialMainConstant
-import number_theory.cubic_moment.transform.MetaplecticCompletedPoleBound
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialMainConstant
+import NumberTheory.CubicMoment.Transform.MetaplecticCompletedPoleBound
 
 namespace OAI
 

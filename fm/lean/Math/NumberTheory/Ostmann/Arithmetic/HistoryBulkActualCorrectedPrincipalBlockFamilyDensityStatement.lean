@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualCorrectedPrincipalBlockFamilyDensity
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualCorrectedPrincipalBlockFamilyDensity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.LatticePeriodicity
+import Geometry.PeriodicTiling.LatticePeriodicity
 import Mathlib.MeasureTheory.Constructions.Pi
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Tactic.Abel

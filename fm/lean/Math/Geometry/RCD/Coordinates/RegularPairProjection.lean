@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularSharpSources
+import Geometry.RCD.Coordinates.RegularSharpSources
 
 namespace OAI
 

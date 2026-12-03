@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.RescaledChildChartGluing
+import Analysis.RieszRectifiability.Surfaces.RescaledChildChartGluing
 
 namespace OAI
 

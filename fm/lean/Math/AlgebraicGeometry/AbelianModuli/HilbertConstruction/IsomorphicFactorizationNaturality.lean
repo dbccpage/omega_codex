@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.IsomorphicFactorizationPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IsomorphicFactorizationPoints
 
 /-! # Isomorphic Factorization Naturality -/
 

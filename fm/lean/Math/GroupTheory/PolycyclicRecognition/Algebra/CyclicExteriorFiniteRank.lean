@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FiniteCyclicOrbit
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteCyclicOrbit
 
 namespace OAI
 

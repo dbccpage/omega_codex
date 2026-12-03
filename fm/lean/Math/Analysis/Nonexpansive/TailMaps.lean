@@ -1,4 +1,4 @@
-import analysis.nonexpansive.GeneratedMaps
+import Analysis.Nonexpansive.GeneratedMaps
 
 namespace OAI
 

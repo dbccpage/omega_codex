@@ -1,10 +1,10 @@
-import algebraic_geometry.resolution.blowups.modeled.LogarithmicHypersurface
-import algebraic_geometry.resolution.blowups.boundary_model.Operations
-import algebraic_geometry.resolution.blowups.boundary_model.ModelRestriction
-import algebraic_geometry.resolution.blowups.relative.Logarithmic
-import algebraic_geometry.resolution.blowups.relative.LogarithmicBoundary
-import algebraic_geometry.resolution.blowups.etale.RefinementHelpers
-import algebraic_geometry.resolution.blowups.etale.PrimeOrderNaturality
+import AlgebraicGeometry.Resolution.Blowups.Modeled.LogarithmicHypersurface
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.Operations
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.ModelRestriction
+import AlgebraicGeometry.Resolution.Blowups.Relative.Logarithmic
+import AlgebraicGeometry.Resolution.Blowups.Relative.LogarithmicBoundary
+import AlgebraicGeometry.Resolution.Blowups.Etale.RefinementHelpers
+import AlgebraicGeometry.Resolution.Blowups.Etale.PrimeOrderNaturality
 
 /-! # Active Modeled Boundary Chart -/
 

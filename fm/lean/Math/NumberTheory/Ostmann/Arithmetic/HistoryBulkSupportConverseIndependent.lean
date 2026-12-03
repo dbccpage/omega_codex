@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseCanonical
-import number_theory.ostmann.arithmetic.HistorySignedFrequencyIndependentPair
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseCanonical
+import NumberTheory.Ostmann.Arithmetic.HistorySignedFrequencyIndependentPair
 
 namespace OAI
 

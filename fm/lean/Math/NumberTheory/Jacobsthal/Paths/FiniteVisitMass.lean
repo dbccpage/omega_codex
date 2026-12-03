@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.RawSuppliedPast
+import NumberTheory.Jacobsthal.Estimates.RawSuppliedPast
 
 namespace OAI
 

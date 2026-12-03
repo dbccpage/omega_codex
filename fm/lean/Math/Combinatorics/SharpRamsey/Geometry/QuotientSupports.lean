@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.ProjectionCenterBounds
-import combinatorics.sharp_ramsey.geometry.ProjectionCapture
+import Combinatorics.SharpRamsey.Geometry.ProjectionCenterBounds
+import Combinatorics.SharpRamsey.Geometry.ProjectionCapture
 
 namespace OAI
 

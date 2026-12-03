@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryBornInventory
-import hierarchy.DescentOrdinaryBornChip
-import hierarchy.DescentOrdinaryBornOperands
-import hierarchy.DescentDonorWindow
+import Hierarchy.DescentOrdinaryBornInventory
+import Hierarchy.DescentOrdinaryBornChip
+import Hierarchy.DescentOrdinaryBornOperands
+import Hierarchy.DescentDonorWindow
 
 namespace OAI
 /-! # Reading newborn operands from the native donor chip -/

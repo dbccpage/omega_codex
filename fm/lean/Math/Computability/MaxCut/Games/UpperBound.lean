@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.AnswerBridge
+import Computability.MaxCut.Games.AnswerBridge
 
 namespace OAI
 

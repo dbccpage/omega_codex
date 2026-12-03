@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.StalkProjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.FirstCyclesBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.FiberResidueModelExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.StalkProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.FirstCyclesBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiberResidueModelExactness
 
 /-! # Fiber Model Projectivity -/
 

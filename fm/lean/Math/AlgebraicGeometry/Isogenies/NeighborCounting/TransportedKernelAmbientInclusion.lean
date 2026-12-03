@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.TransportedGenericKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.TransportedGenericKernel
 
 /-! # Transported Kernel Ambient Inclusion -/
 

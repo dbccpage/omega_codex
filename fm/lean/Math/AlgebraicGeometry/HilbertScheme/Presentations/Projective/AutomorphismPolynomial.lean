@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.AutomorphismTwists
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.PolynomialTwistComparison
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.AutomorphismTwists
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.PolynomialTwistComparison
 
 /-! # Automorphism Polynomial -/
 

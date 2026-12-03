@@ -1,4 +1,4 @@
-import information_theory.entanglement.TraceStateBounds
+import InformationTheory.Entanglement.TraceStateBounds
 
 namespace OAI
 

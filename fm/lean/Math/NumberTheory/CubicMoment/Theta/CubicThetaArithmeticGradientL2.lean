@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaArithmeticGradientMass
-import number_theory.cubic_moment.theta.CubicThetaArithmeticL2
-import number_theory.cubic_moment.theta.CubicThetaGlobalGradient
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticGradientMass
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticL2
+import NumberTheory.CubicMoment.Theta.CubicThetaGlobalGradient
 
 namespace OAI
 

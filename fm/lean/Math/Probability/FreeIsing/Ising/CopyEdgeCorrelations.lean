@@ -1,4 +1,4 @@
-import probability.free_ising.ising.CopyObservables
+import Probability.FreeIsing.Ising.CopyObservables
 
 namespace OAI
 

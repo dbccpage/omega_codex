@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.DescentSquareIsomorphisms
-import algebraic_geometry.picard.poincare_bundle.DescentComponentIsomorphisms
-import algebraic_geometry.picard.poincare_bundle.PullbackFiberComposition
+import AlgebraicGeometry.Picard.PoincareBundle.DescentSquareIsomorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.DescentComponentIsomorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.PullbackFiberComposition
 
 /-! # Descent Square Components -/
 

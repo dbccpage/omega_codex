@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.Analysis.Complex.ExponentialBounds
-import number_theory.ostmann.construction.PrimeHarmonicWeightBounds
+import NumberTheory.Ostmann.Construction.PrimeHarmonicWeightBounds
 
 namespace OAI
 

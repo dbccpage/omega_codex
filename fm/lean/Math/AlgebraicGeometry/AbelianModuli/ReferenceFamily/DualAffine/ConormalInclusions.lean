@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.AffineDerivationPresheaf
-import algebraic_geometry.abelian_moduli.reference_family.affine.OpenConormalCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.AffineDerivationPresheaf
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.OpenConormalCoordinates
 
 /-! # Conormal Inclusions -/
 

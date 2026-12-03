@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.SuffixCollision
-import measure_theory.falconer.geometry.FiniteBinComparison
+import MeasureTheory.Falconer.Estimates.SuffixCollision
+import MeasureTheory.Falconer.Geometry.FiniteBinComparison
 
 namespace OAI
 

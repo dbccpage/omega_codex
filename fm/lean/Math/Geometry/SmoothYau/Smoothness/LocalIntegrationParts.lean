@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.estimates.ScalarPredPowerWeightBound
-import geometry.smooth_yau.geometry.MetricDetChange
-import geometry.smooth_yau.smoothness.FlowInitialFderiv
+import Geometry.SmoothYau.Estimates.ScalarPredPowerWeightBound
+import Geometry.SmoothYau.Geometry.MetricDetChange
+import Geometry.SmoothYau.Smoothness.FlowInitialFderiv
 
 namespace OAI
 

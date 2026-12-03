@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.OperatorCartanInvolution
-import number_theory.arithmetic_groups.lattices.bilinear.DiagonalCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.OperatorCartanInvolution
+import NumberTheory.ArithmeticGroups.Lattices.Bilinear.DiagonalCoordinates
 
 /-! # Volume Matrix Operator Lift -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.DualProjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded_moduli.IsomorphismRepresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.UniversalLevelRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.DualProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BoundedModuli.IsomorphismRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.UniversalLevelRigidity
 
 /-! # Affine Iso Representation -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.CartierAnnihilatorComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingRestriction
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PairedKernels
+import AlgebraicGeometry.Isogenies.NeighborCounting.CartierAnnihilatorComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingRestriction
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PairedKernels
 
 /-! # Opposite Cartier Comparison -/
 

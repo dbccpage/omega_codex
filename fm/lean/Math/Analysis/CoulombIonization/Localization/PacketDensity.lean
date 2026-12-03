@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.Radial
-import analysis.coulomb_ionization.ionization.InsertionTermsDisjointSet
-import analysis.coulomb_ionization.localization.RadialPacketBase
+import Analysis.CoulombIonization.RadialBounds.Radial
+import Analysis.CoulombIonization.Ionization.InsertionTermsDisjointSet
+import Analysis.CoulombIonization.Localization.RadialPacketBase
 
 namespace OAI
 

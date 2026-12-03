@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierProducts
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EtaleOpen
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FiniteFlatCoverRetract
-import algebraic_geometry.picard.homomorphisms.KernelGroup
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierProducts
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EtaleOpen
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FiniteFlatCoverRetract
+import AlgebraicGeometry.Picard.Homomorphisms.KernelGroup
 
 /-! # Product Projection -/
 

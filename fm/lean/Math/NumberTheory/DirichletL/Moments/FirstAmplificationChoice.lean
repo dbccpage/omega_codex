@@ -1,9 +1,9 @@
-import number_theory.dirichlet_l.moments.FirstExtractedLedger
-import number_theory.dirichlet_l.moments.FirstScale
-import number_theory.dirichlet_l.moments.SectorLocalization
-import number_theory.dirichlet_l.moments.AmplificationSlotGap
-import number_theory.dirichlet_l.moments.AmplificationOriginalErrors
-import number_theory.dirichlet_l.moments.AmplificationAllocationScale
+import NumberTheory.DirichletL.Moments.FirstExtractedLedger
+import NumberTheory.DirichletL.Moments.FirstScale
+import NumberTheory.DirichletL.Moments.SectorLocalization
+import NumberTheory.DirichletL.Moments.AmplificationSlotGap
+import NumberTheory.DirichletL.Moments.AmplificationOriginalErrors
+import NumberTheory.DirichletL.Moments.AmplificationAllocationScale
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

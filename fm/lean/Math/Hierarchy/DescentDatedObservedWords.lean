@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedPhysicalObservation
-import hierarchy.DescentDatedOrdinaryPhase
-import hierarchy.DescentOrdinaryFinalCount
+import Hierarchy.DescentDatedPhysicalObservation
+import Hierarchy.DescentDatedOrdinaryPhase
+import Hierarchy.DescentOrdinaryFinalCount
 
 namespace OAI
 /-! # The retained matrix and pair count of the numbered public ordinary matcher -/

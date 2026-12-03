@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.IntrinsicAffineTangentComparison
-import algebraic_geometry.resolution.blowups.TangentCarrierBoundaryReindex
-import algebraic_geometry.resolution.blowups.ComplexAffineDifferentialIdeal
-import algebraic_geometry.resolution.blowups.HomogenizationTangent
+import AlgebraicGeometry.Resolution.Blowups.IntrinsicAffineTangentComparison
+import AlgebraicGeometry.Resolution.Blowups.TangentCarrierBoundaryReindex
+import AlgebraicGeometry.Resolution.Blowups.ComplexAffineDifferentialIdeal
+import AlgebraicGeometry.Resolution.Blowups.HomogenizationTangent
 
 /-! # Tangent Carrier Comparison -/
 

@@ -1,4 +1,4 @@
-import probability.radial_transition.ProductFock
+import Probability.RadialTransition.ProductFock
 
 namespace OAI
 

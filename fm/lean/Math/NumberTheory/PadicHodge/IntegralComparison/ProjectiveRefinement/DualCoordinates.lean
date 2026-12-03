@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.projective_refinement.DualMap
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.DualMap
 
 /-! # Dual Coordinates -/
 

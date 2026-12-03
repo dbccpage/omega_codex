@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.ActualAmplitudeNorm
-import number_theory.ostmann.conclusion.SourcePermutation
+import NumberTheory.Ostmann.Conclusion.ActualAmplitudeNorm
+import NumberTheory.Ostmann.Conclusion.SourcePermutation
 
 namespace OAI
 

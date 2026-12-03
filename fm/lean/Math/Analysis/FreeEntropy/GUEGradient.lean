@@ -1,4 +1,4 @@
-import analysis.free_entropy.GUEDerivative
+import Analysis.FreeEntropy.GUEDerivative
 
 namespace OAI
 

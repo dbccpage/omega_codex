@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.PeriodicCoefficientLaw
-import number_theory.joint_dickman.amplification.ScaledOscillatoryTests
-import number_theory.joint_dickman.amplification.OscillatoryError
+import NumberTheory.JointDickman.Counting.PeriodicCoefficientLaw
+import NumberTheory.JointDickman.Amplification.ScaledOscillatoryTests
+import NumberTheory.JointDickman.Amplification.OscillatoryError
 
 namespace OAI
 

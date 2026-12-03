@@ -1,6 +1,6 @@
-import representation_theory.weil.local.GeneralGaussianCutoff
-import representation_theory.weil.local.FresnelLimit
-import representation_theory.weil.local.RealDiagonalFresnel
+import RepresentationTheory.Weil.Local.GeneralGaussianCutoff
+import RepresentationTheory.Weil.Local.FresnelLimit
+import RepresentationTheory.Weil.Local.RealDiagonalFresnel
 
 /-! # Diagonal Quadratic -/
 

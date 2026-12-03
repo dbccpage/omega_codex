@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageFallback
+import Hierarchy.ProbeStageFallback
 
 namespace OAI
 /-! # The native fallback returns the least jointly unsaturated color -/

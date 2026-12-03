@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.SeparationTileCodes
+import SetTheory.PartitionPrinciple.Geometry.SeparationTileCodes
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentNamedPublicActor
+import Hierarchy.DescentNamedPublicActor
 
 namespace OAI
 /-! The native public menu reads follow from the two original operand packets at a fixed actor memory. -/

@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.RepeatedTrackRouting
-import group_theory.simple_amenable.simplicial.SmallEvenRouting
+import GroupTheory.SimpleAmenable.Configurations.RepeatedTrackRouting
+import GroupTheory.SimpleAmenable.Simplicial.SmallEvenRouting
 
 namespace OAI
 

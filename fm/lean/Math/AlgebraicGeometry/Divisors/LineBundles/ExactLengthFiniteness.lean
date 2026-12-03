@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.periodic.PeriodicComplex
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.PeriodicComplex
 
 /-! # Exact Length Finiteness -/
 

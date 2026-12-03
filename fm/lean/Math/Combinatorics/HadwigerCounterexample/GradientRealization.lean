@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ChannelFactorization
+import Combinatorics.HadwigerCounterexample.ChannelFactorization
 
 namespace OAI
 

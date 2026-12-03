@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.RepresentedRelations
-import algebraic_geometry.pel_moduli.integral_model.finite.EtaleReduced
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RepresentedRelations
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.EtaleReduced
 
 /-! # Represented Relations -/
 

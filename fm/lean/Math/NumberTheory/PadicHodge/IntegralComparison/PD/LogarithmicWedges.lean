@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.pd.LogarithmicForms
-import number_theory.padic_hodge.integral_comparison.pd.DeRhamWedgeAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.PD.LogarithmicForms
+import NumberTheory.PadicHodge.IntegralComparison.PD.DeRhamWedgeAlgebra
 
 /-! # Logarithmic Wedges -/
 

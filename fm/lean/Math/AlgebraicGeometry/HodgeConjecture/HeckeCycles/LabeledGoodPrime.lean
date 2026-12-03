@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.local.Completion
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.PELSource
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsCoefficientSplitting
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Local.Completion
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.PELSource
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsCoefficientSplitting
 
 /-! # Labeled Good Prime -/
 

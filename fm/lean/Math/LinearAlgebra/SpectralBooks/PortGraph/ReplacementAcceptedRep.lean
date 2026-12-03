@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.ReplacementUniform
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementUniform
 
 /-! # An accepted replacement on its finite representative -/
 

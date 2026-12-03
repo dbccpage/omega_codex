@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedStackRAMCode
+import Computability.VPVNP.PrimedStackRAMCode
 
 namespace OAI
 /-! # Embedding ordered native operations at given program counters -/

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.StoppedOuterEnergy
-import number_theory.cubic_moment.angular.AngularAlgebra
-import number_theory.cubic_moment.estimates.CenteredProductMellin
+import NumberTheory.CubicMoment.Decomposition.StoppedOuterEnergy
+import NumberTheory.CubicMoment.Angular.AngularAlgebra
+import NumberTheory.CubicMoment.Estimates.CenteredProductMellin
 
 namespace OAI
 

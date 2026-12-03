@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankCompiledScalars
-import computability.border_vnp.PackedBankFullHistory
+import Computability.BorderVNP.PackedBankCompiledScalars
+import Computability.BorderVNP.PackedBankFullHistory
 
 /-! # The three terminal compiler bounds from a selected machine's bottom programs -/
 

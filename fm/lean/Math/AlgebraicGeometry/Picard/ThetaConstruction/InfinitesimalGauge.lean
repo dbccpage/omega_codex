@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.IntegralDualLe
-import representation_theory.theta.geometric.InfinitesimalPolarizationGauge
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualLe
+import RepresentationTheory.Theta.Geometric.InfinitesimalPolarizationGauge
 import Mathlib.RingTheory.DualNumber
 
 /-! # Infinitesimal Gauge -/

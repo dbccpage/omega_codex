@@ -1,6 +1,6 @@
-import probability.sle.gauge.PrescribedEntryKernel
-import probability.sle.gauge.PrescribedAdaptedBatch
-import probability.sle.geometry.CanonicalInteriorBound
+import Probability.SLE.Gauge.PrescribedEntryKernel
+import Probability.SLE.Gauge.PrescribedAdaptedBatch
+import Probability.SLE.Geometry.CanonicalInteriorBound
 
 namespace OAI
 

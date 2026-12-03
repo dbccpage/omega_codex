@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.GraphRealizationSpace
-import topology.artin_groups.parabolic_intersections.MetricUnitCurves
+import Topology.ArtinGroups.ParabolicIntersections.GraphRealizationSpace
+import Topology.ArtinGroups.ParabolicIntersections.MetricUnitCurves
 import Mathlib.Topology.MetricSpace.Lipschitz
 
 namespace OAI

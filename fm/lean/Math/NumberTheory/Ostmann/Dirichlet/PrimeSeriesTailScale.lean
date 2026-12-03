@@ -1,4 +1,4 @@
-import number_theory.ostmann.dirichlet.PrimeSeriesTailBound
+import NumberTheory.Ostmann.Dirichlet.PrimeSeriesTailBound
 
 namespace OAI
 

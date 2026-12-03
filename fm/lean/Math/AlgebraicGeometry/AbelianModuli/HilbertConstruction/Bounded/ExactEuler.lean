@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ExactKernelPair
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.QuasicoherentKernels
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.CohomologyEulerAdditivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.Additivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ExactKernelPair
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.QuasicoherentKernels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.CohomologyEulerAdditivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.Additivity
 
 /-! # Exact Euler -/
 

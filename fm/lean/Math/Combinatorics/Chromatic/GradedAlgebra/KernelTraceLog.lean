@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.QuantumTorusSignFactors
-import combinatorics.chromatic.graded_algebra.QuantumTorusAlgebra
-import combinatorics.chromatic.shuffle.QuantumTorusTrace
-import combinatorics.chromatic.graded_algebra.TraceLogDerivative
+import Combinatorics.Chromatic.GradedAlgebra.QuantumTorusSignFactors
+import Combinatorics.Chromatic.GradedAlgebra.QuantumTorusAlgebra
+import Combinatorics.Chromatic.Shuffle.QuantumTorusTrace
+import Combinatorics.Chromatic.GradedAlgebra.TraceLogDerivative
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanCharacters
-import representation_theory.weil.unitary_splitting.Weak
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanCharacters
+import RepresentationTheory.Weil.UnitarySplitting.Weak
 import Mathlib.Analysis.Normed.Operator.Extend
 
 /-! # Archimedean Space -/

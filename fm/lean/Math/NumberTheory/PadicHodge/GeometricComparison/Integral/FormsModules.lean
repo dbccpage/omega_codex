@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.DeRhamGlobalId
-import number_theory.padic_hodge.integral_comparison.AlgebraSheafificationScalars
-import number_theory.padic_hodge.integral_comparison.OrdinaryFormScalars
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamGlobalId
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraSheafificationScalars
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryFormScalars
 
 /-! # Forms Modules -/
 

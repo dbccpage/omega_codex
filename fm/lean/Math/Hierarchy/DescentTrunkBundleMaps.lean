@@ -1,6 +1,6 @@
-import hierarchy.DescentAlignedTrunkRefs
-import hierarchy.DescentTrunkBitHistory
-import hierarchy.DescentBundleHistory
+import Hierarchy.DescentAlignedTrunkRefs
+import Hierarchy.DescentTrunkBitHistory
+import Hierarchy.DescentBundleHistory
 
 namespace OAI
 /-! # Retaining whole payload references through the ordered physical reset -/

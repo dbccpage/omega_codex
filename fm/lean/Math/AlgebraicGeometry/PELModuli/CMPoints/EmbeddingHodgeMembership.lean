@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddingHodgeCriterion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddingHodgeCriterion
 
 /-! # Embedding Hodge Membership -/
 

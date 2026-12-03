@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.ParameterPoints
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.ParameterPoints
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 
 /-! # Split Point Surjectivity -/

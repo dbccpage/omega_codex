@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.NeutralHaarProduct
+import NumberTheory.DukePrimeDegree.Geometry.NeutralHaarProduct
 
 namespace OAI
 

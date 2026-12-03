@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FiniteCancellation
-import algebraic_geometry.picard.poincare_bundle.field.Extension
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
-import arithmetic_geometry.ordinary_locus.openness.SmoothReduced
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FiniteCancellation
+import AlgebraicGeometry.Picard.PoincareBundle.Field.Extension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
+import ArithmeticGeometry.OrdinaryLocus.Openness.SmoothReduced
 
 /-! # Finite Kernel Cancellation -/
 

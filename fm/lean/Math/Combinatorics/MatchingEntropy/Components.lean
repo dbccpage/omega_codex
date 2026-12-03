@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.FractionalReduction
+import Combinatorics.MatchingEntropy.FractionalReduction
 
 namespace OAI
 

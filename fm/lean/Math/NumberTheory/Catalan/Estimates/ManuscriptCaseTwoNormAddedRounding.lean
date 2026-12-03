@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Linarith
-import number_theory.catalan.estimates.ManuscriptCaseTwoNormSubstitutionError
+import NumberTheory.Catalan.Estimates.ManuscriptCaseTwoNormSubstitutionError
 
 namespace OAI
 

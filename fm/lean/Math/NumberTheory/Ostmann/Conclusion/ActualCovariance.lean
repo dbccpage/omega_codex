@@ -1,4 +1,4 @@
-import number_theory.ostmann.conclusion.ActualSymmetrization
+import NumberTheory.Ostmann.Conclusion.ActualSymmetrization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedFreePencilChainLift
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakChainExclusion
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedFreePencilChainLift
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakChainExclusion
 
 namespace OAI
 

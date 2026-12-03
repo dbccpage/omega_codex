@@ -1,4 +1,4 @@
-import probability.sle.geometry.ComplexDirichletSlices
+import Probability.SLE.Geometry.ComplexDirichletSlices
 
 namespace OAI
 

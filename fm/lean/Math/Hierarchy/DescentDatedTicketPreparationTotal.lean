@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedTicketSourceRoom
-import hierarchy.DescentDatedOriginalHeaderRoom
+import Hierarchy.DescentDatedTicketSourceRoom
+import Hierarchy.DescentDatedOriginalHeaderRoom
 
 namespace OAI
 /-! # Total native execution of an ordinary ticket preparation on every input memory -/

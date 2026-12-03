@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.ShiftedLogarithmRegularData
-import geometry.rcd.coordinates.HeatRegularSourceGram
-import geometry.rcd.heat.BoundedHeatOrder
-import geometry.rcd.sobolev.BoundedGlobalBochner
+import Geometry.RCD.Coordinates.ShiftedLogarithmRegularData
+import Geometry.RCD.Coordinates.HeatRegularSourceGram
+import Geometry.RCD.Heat.BoundedHeatOrder
+import Geometry.RCD.Sobolev.BoundedGlobalBochner
 
 namespace OAI
 

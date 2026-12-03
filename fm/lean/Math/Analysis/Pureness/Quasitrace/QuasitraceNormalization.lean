@@ -1,5 +1,5 @@
-import analysis.pureness.states.RegularizedStateQuasitrace
-import analysis.pureness.quasitrace.QuasitraceNormBounds
+import Analysis.Pureness.States.RegularizedStateQuasitrace
+import Analysis.Pureness.Quasitrace.QuasitraceNormBounds
 
 namespace OAI
 noncomputable section

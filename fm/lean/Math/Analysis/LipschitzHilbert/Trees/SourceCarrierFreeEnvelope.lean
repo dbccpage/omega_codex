@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceReferenceLattice
-import analysis.lipschitz_hilbert.fourier.TileEnvelopeKernel
+import Analysis.LipschitzHilbert.Trees.SourceReferenceLattice
+import Analysis.LipschitzHilbert.Fourier.TileEnvelopeKernel
 
 namespace OAI
 

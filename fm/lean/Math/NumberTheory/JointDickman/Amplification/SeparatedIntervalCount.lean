@@ -1,1 +1,1 @@
-import number_theory.egyptian_fractions.SeparatedIntervalCount
+import NumberTheory.EgyptianFractions.SeparatedIntervalCount

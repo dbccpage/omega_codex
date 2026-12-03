@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSelectedCases
-import computability.near_square_root.InterchangeROMRepairPhysicalSelectedRelease
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSelectedCases
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSelectedRelease
 
 /-! # Native repair release from four typed physical passes -/
 

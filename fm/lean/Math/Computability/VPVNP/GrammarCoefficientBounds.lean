@@ -1,5 +1,5 @@
-import computability.vpvnp.GrammarSize
-import computability.vpvnp.ParseHistogram
+import Computability.VPVNP.GrammarSize
+import Computability.VPVNP.ParseHistogram
 
 /-!
 # Bounds for the coefficients of the label equations

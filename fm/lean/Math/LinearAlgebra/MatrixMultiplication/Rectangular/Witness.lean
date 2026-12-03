@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.tensor.ComplexWitness
-import linear_algebra.matrix_multiplication.numerical.ComplexCertificates
-import linear_algebra.matrix_multiplication.rectangular.ASI
-import linear_algebra.matrix_multiplication.rectangular.RateLimit
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexWitness
+import LinearAlgebra.MatrixMultiplication.Numerical.ComplexCertificates
+import LinearAlgebra.MatrixMultiplication.Rectangular.ASI
+import LinearAlgebra.MatrixMultiplication.Rectangular.RateLimit
 
 namespace OAI
 

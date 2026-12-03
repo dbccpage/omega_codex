@@ -1,4 +1,4 @@
-import group_theory.artin_cat0.Centralizer
+import GroupTheory.ArtinCAT0.Centralizer
 
 namespace OAI
 

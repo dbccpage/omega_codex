@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCheckedReturnedSitesTerm
-import computability.border_vnp.DiagonalCalendarRoutedInputs
-import computability.border_vnp.DiagonalCalendarBuilderAtReplay
-import computability.border_vnp.DiagonalCalendarCheckedBroadcast
+import Computability.BorderVNP.DiagonalCheckedReturnedSitesTerm
+import Computability.BorderVNP.DiagonalCalendarRoutedInputs
+import Computability.BorderVNP.DiagonalCalendarBuilderAtReplay
+import Computability.BorderVNP.DiagonalCalendarCheckedBroadcast
 
 /-! # Native route inputs from the original report family
 

@@ -1,7 +1,7 @@
 import Mathlib.Tactic
-import combinatorics.progressions.geometry.BoxBlockBudget
-import combinatorics.progressions.polynomial.PolynomialPatchProductBudget
-import combinatorics.progressions.sampling.NormalizedRealBoxHalfGrid
+import Combinatorics.Progressions.Geometry.BoxBlockBudget
+import Combinatorics.Progressions.Polynomial.PolynomialPatchProductBudget
+import Combinatorics.Progressions.Sampling.NormalizedRealBoxHalfGrid
 
 namespace OAI
 

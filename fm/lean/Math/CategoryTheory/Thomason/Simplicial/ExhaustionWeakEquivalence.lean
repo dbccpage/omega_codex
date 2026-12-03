@@ -1,7 +1,7 @@
-import category_theory.thomason.chains.BarycentricSupportPositive
-import category_theory.thomason.gray.GrayMappingInterchangeEvaluation
-import category_theory.thomason.simplicial.LoopDimensionShift
-import category_theory.thomason.simplicial.RealizationCellClosure
+import CategoryTheory.Thomason.Chains.BarycentricSupportPositive
+import CategoryTheory.Thomason.Gray.GrayMappingInterchangeEvaluation
+import CategoryTheory.Thomason.Simplicial.LoopDimensionShift
+import CategoryTheory.Thomason.Simplicial.RealizationCellClosure
 import Mathlib.AlgebraicTopology.SimplicialSet.Boundary
 import Mathlib.AlgebraicTopology.SimplicialSet.TopAdj
 import Mathlib.CategoryTheory.LiftingProperties.Adjunction

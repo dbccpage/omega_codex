@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.DifferenceBundleNormalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionScheme
-import algebraic_geometry.foundations.scheme.ProjectiveSpace
+import RepresentationTheory.Theta.Geometric.DifferenceBundleNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionScheme
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveSpace
 
 /-! # Abelian Difference Bundle -/
 

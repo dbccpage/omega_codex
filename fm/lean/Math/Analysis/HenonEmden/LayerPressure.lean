@@ -1,4 +1,4 @@
-import analysis.henon_emden.Intervals
+import Analysis.HenonEmden.Intervals
 
 namespace OAI
 

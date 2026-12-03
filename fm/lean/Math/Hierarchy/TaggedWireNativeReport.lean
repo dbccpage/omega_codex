@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFundedReport
-import hierarchy.ProbeFixedWideFundedAlignment
+import Hierarchy.TaggedWireFundedReport
+import Hierarchy.ProbeFixedWideFundedAlignment
 
 namespace OAI
 /-! # Recover the physical terminal report from the original funded CPU output -/

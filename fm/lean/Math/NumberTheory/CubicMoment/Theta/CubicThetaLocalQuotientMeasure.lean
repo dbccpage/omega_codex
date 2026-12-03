@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaQuotientMeasure
-import number_theory.cubic_moment.theta.CubicThetaFundamentalExtension
+import NumberTheory.CubicMoment.Theta.CubicThetaQuotientMeasure
+import NumberTheory.CubicMoment.Theta.CubicThetaFundamentalExtension
 
 namespace OAI
 

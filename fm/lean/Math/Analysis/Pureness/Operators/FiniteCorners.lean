@@ -1,4 +1,4 @@
-import analysis.pureness.cuntz.MatrixTraces
+import Analysis.Pureness.Cuntz.MatrixTraces
 import Mathlib.Analysis.CStarAlgebra.Hom
 
 namespace OAI

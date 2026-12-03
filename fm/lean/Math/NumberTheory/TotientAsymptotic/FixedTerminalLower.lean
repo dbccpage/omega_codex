@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.PrefixTerminalLower
-import number_theory.totient_asymptotic.UniformPrefactor
-import number_theory.totient_asymptotic.RenewalInput
+import NumberTheory.TotientAsymptotic.PrefixTerminalLower
+import NumberTheory.TotientAsymptotic.UniformPrefactor
+import NumberTheory.TotientAsymptotic.RenewalInput
 
 namespace OAI
 

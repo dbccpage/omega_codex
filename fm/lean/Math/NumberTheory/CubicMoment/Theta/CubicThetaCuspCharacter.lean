@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspStep
-import number_theory.cubic_moment.theta.CubicThetaInvertedFiniteFourier
-import number_theory.cubic_moment.theta.CubicThetaUnitCharacterFourier
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspStep
+import NumberTheory.CubicMoment.Theta.CubicThetaInvertedFiniteFourier
+import NumberTheory.CubicMoment.Theta.CubicThetaUnitCharacterFourier
 
 namespace OAI
 

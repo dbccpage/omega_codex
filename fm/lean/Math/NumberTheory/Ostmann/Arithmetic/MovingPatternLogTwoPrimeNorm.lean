@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternLogTwoPrimeBulk
-import number_theory.ostmann.arithmetic.MovingPatternTwoPrimeNorm
-import number_theory.ostmann.arithmetic.MovingPrimePointwiseNorm
+import NumberTheory.Ostmann.Arithmetic.MovingPatternLogTwoPrimeBulk
+import NumberTheory.Ostmann.Arithmetic.MovingPatternTwoPrimeNorm
+import NumberTheory.Ostmann.Arithmetic.MovingPrimePointwiseNorm
 
 namespace OAI
 

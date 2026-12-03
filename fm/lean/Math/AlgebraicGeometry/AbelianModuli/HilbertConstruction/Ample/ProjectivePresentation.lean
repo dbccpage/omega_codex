@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GeneratingPowerFamily
-import algebraic_geometry.abelian_moduli.hilbert_construction.SelectedSectionEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.FiniteMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GeneratingPowerFamily
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SelectedSectionEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.FiniteMorphism
 
 /-! # Projective Presentation -/
 

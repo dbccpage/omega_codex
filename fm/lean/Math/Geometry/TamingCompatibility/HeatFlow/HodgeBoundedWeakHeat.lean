@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.heat_flow.HodgeHeatIdentification
-import geometry.taming_compatibility.hodge.HodgeWeakCompact
+import Geometry.TamingCompatibility.HeatFlow.HodgeHeatIdentification
+import Geometry.TamingCompatibility.Hodge.HodgeWeakCompact
 
 namespace OAI
 

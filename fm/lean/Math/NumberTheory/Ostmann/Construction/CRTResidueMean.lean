@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.CRTCancellation
+import NumberTheory.Ostmann.Construction.CRTCancellation
 
 namespace OAI
 

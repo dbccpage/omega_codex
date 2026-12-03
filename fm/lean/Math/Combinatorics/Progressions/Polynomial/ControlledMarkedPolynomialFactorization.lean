@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.FilteredSectionSingleDenominatorBudget
-import combinatorics.progressions.estimates.NativeFrozenMarkedLocalMark
+import Combinatorics.Progressions.Dynamics.FilteredSectionSingleDenominatorBudget
+import Combinatorics.Progressions.Estimates.NativeFrozenMarkedLocalMark
 
 namespace OAI
 

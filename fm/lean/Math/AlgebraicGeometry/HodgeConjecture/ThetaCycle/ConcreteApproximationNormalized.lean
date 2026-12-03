@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationComparison
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationFrameDeterminant
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationComparison
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationFrameDeterminant
 
 /-! # Concrete Approximation Normalized -/
 

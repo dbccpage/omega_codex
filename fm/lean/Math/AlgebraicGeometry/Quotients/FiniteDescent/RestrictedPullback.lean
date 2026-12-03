@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.PullbackSectionComposition
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackSectionComposition
 
 /-! # Restricted Pullback -/
 

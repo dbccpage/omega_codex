@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ProEtale
+import NumberTheory.PadicHodge.IntegralComparison.ProEtale
 
 /-! # Pro Etale Coherence -/
 

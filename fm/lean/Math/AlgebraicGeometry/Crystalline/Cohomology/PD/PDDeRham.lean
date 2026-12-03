@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.pd.InverseLimit
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamGlobal
-import algebraic_geometry.crystalline.cohomology.pd.OneForms
+import AlgebraicGeometry.Crystalline.Cohomology.PD.InverseLimit
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamGlobal
+import AlgebraicGeometry.Crystalline.Cohomology.PD.OneForms
 
 /-! # PD De Rham -/
 

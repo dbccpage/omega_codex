@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.PhasePrimitiveSupport
+import Geometry.SurfaceImmersion.Primitive.PhasePrimitiveSupport
 
 namespace OAI
 

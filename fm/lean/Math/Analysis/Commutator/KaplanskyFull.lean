@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.KaplanskyDensity
-import analysis.commutator.MatrixAlgebraDensity
+import Analysis.Commutator.KaplanskyDensity
+import Analysis.Commutator.MatrixAlgebraDensity
 
 namespace OAI
 

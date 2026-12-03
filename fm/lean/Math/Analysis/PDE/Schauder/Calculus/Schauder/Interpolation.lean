@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.MollificationDerivatives
+import Analysis.PDE.Schauder.Calculus.Schauder.MollificationDerivatives
 
 /-! Lower-order interpolation obtained by differentiating a positive mollifier. -/
 

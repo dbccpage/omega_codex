@@ -1,10 +1,10 @@
-import hierarchy.DescentDatedOrdinaryRasterNumbers
-import hierarchy.DescentReachedCountRepackTariff
-import hierarchy.DescentOrdinaryRasterReturn
-import hierarchy.DescentPaidSweepLayout
-import hierarchy.DescentOrdinaryVenueMachine
-import hierarchy.DescentDatedOrdinaryArea
-import hierarchy.DescentStageVenueChange
+import Hierarchy.DescentDatedOrdinaryRasterNumbers
+import Hierarchy.DescentReachedCountRepackTariff
+import Hierarchy.DescentOrdinaryRasterReturn
+import Hierarchy.DescentPaidSweepLayout
+import Hierarchy.DescentOrdinaryVenueMachine
+import Hierarchy.DescentDatedOrdinaryArea
+import Hierarchy.DescentStageVenueChange
 
 namespace OAI
 /-! # Native area and execution sources for the ordinary return raster -/

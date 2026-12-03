@@ -1,12 +1,12 @@
-import linear_algebra.matrix_exponent.coloring.Add
-import linear_algebra.matrix_exponent.coloring.Shift
-import linear_algebra.matrix_exponent.coloring.Matching
-import linear_algebra.matrix_exponent.coloring.VectorSort
-import linear_algebra.matrix_exponent.assembly.Compute
-import linear_algebra.matrix_exponent.packing.FieldLift
-import linear_algebra.matrix_exponent.assembly.Select
-import linear_algebra.matrix_exponent.assembly.Neighborhood
-import linear_algebra.matrix_exponent.transcript.route.Packets
+import LinearAlgebra.MatrixExponent.Coloring.Add
+import LinearAlgebra.MatrixExponent.Coloring.Shift
+import LinearAlgebra.MatrixExponent.Coloring.Matching
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
+import LinearAlgebra.MatrixExponent.Assembly.Compute
+import LinearAlgebra.MatrixExponent.Packing.FieldLift
+import LinearAlgebra.MatrixExponent.Assembly.Select
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.Transcript.Route.Packets
 
 section
 /-! # An exact binary reduction with one additional carry bit per level -/

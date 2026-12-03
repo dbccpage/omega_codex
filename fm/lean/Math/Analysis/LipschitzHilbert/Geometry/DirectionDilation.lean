@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.ChartPullback
+import Analysis.LipschitzHilbert.Estimates.ChartPullback
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 
 namespace OAI

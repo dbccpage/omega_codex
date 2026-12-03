@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarSiteReportCapacity
+import Computability.BorderVNP.DiagonalCalendarSiteReportCapacity
 
 /-! # Applying the calendar’s physical capacity bounds to an issued report -/
 

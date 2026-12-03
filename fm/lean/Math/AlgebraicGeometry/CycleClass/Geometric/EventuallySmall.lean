@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.EvaluationNaturality
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
 import Mathlib.Algebra.Homology.QuasiIso
 import Mathlib.Algebra.Homology.Homotopy
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ConcentrationHom
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ConcentrationHom
 
 /-! # Cohomology Map -/
 

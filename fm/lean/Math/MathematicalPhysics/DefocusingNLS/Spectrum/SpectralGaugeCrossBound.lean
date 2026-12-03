@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialGaugeCrossPairing
+import MathematicalPhysics.DefocusingNLS.Profile.RadialGaugeCrossPairing
 
 namespace OAI
 

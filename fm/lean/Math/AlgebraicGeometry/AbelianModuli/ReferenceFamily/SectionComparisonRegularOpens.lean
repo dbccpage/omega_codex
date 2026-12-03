@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.SectionComparisonVectors
-import representation_theory.theta.geometric.PowerGauge
-import representation_theory.theta.geometric.complex.PointsDetectSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SectionComparisonVectors
+import RepresentationTheory.Theta.Geometric.PowerGauge
+import RepresentationTheory.Theta.Geometric.Complex.PointsDetectSections
 
 /-! # Section Comparison Regular Opens -/
 

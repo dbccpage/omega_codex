@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.clusters.Uniqueness
+import Probability.UnimodularPercolation.Clusters.Uniqueness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.MaskJetAlgebra
-import measure_theory.falconer.estimates.SeparatedInverse
+import MeasureTheory.Falconer.Fourier.MaskJetAlgebra
+import MeasureTheory.Falconer.Estimates.SeparatedInverse
 
 namespace OAI
 

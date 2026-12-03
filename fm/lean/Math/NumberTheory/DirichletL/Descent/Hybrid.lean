@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.IdealMasks
-import number_theory.dirichlet_l.descent.Fibers
-import number_theory.dirichlet_l.cubic_sieve.Ideal
+import NumberTheory.DirichletL.Descent.IdealMasks
+import NumberTheory.DirichletL.Descent.Fibers
+import NumberTheory.DirichletL.CubicSieve.Ideal
 
 namespace OAI
 

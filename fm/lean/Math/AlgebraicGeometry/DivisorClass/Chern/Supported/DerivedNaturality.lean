@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.supported.DerivedComparison
-import algebraic_geometry.hodge_conjecture.degree_two.FlasqueDerivedNaturality
+import AlgebraicGeometry.DivisorClass.Chern.Supported.DerivedComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.FlasqueDerivedNaturality
 
 /-! # Derived Naturality -/
 

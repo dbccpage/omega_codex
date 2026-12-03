@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.packing.ResetLocation
-import linear_algebra.matrix_exponent.packing.HostReset
+import LinearAlgebra.MatrixExponent.Packing.ResetLocation
+import LinearAlgebra.MatrixExponent.Packing.HostReset
 
 /-!
 # Reset splits depend on one group and a bounded neighborhood

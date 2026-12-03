@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.ConstantConormalNaturality
-import algebraic_geometry.abelian_moduli.reference_family.dual.DifferenceOpenFrames
-import algebraic_geometry.abelian_moduli.reference_family.dual.AffineDiagonal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ConstantConormalNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.DifferenceOpenFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.AffineDiagonal
 
 /-! # Infinitesimal Translation -/
 

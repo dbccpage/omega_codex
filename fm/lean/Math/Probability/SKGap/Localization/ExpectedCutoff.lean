@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.RealSymmetricResolventUnit
-import probability.sk_gap.brownian.PathDiagonal
+import Probability.SKGap.Matrix.RealSymmetricResolventUnit
+import Probability.SKGap.Brownian.PathDiagonal
 
 namespace OAI
 

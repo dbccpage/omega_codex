@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.derivation.CStarRowSquare
-import analysis.kadison_similarity.representation.RegularizedPolarFactor
+import Analysis.KadisonSimilarity.Derivation.CStarRowSquare
+import Analysis.KadisonSimilarity.Representation.RegularizedPolarFactor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPrepWriterFrame
-import computability.border_vnp.DiagonalSignedCalibratedWriters
+import Computability.BorderVNP.RoutingISASignedPrepWriterFrame
+import Computability.BorderVNP.DiagonalSignedCalibratedWriters
 
 /-! # A single calibrated route layout for every exterior at the chosen declaration -/
 

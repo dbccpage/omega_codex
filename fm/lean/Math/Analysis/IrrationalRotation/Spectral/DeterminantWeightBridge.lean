@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.spectral.ScalarDeterminantZero
-import analysis.irrational_rotation.rotation.AnalyticWeightBridge
-import analysis.irrational_rotation.spectral.SpectralNaturality
+import Analysis.IrrationalRotation.Spectral.ScalarDeterminantZero
+import Analysis.IrrationalRotation.Rotation.AnalyticWeightBridge
+import Analysis.IrrationalRotation.Spectral.SpectralNaturality
 
 namespace OAI
 

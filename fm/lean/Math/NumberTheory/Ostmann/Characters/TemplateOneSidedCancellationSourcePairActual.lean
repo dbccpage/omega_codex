@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateOneSidedBudgetFrequency
-import number_theory.ostmann.characters.TemplateOneSidedCancellationSourcePairData
-import number_theory.ostmann.characters.TemplateOneSidedCancellationSourceRowsPair
+import NumberTheory.Ostmann.Characters.TemplateOneSidedBudgetFrequency
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationSourcePairData
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationSourceRowsPair
 
 namespace OAI
 

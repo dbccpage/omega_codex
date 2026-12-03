@@ -1,10 +1,10 @@
-import algebraic_geometry.complex_points.analytic.NormalPairRecenter
-import algebraic_geometry.complex_points.analytic.IntrinsicImmersionNormalPair
-import algebraic_geometry.cycle_class.geometric.NormalProductPair
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologyExcision
-import algebraic_geometry.cycle_class.geometric.NormalNeighborhoodRestriction
-import algebraic_geometry.cycle_class.geometric.FiniteComplexLocalPurity
-import algebraic_topology.cohomology.singular.RelativeOpenSupport
+import AlgebraicGeometry.ComplexPoints.Analytic.NormalPairRecenter
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicImmersionNormalPair
+import AlgebraicGeometry.CycleClass.Geometric.NormalProductPair
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologyExcision
+import AlgebraicGeometry.CycleClass.Geometric.NormalNeighborhoodRestriction
+import AlgebraicGeometry.CycleClass.Geometric.FiniteComplexLocalPurity
+import AlgebraicTopology.Cohomology.Singular.RelativeOpenSupport
 
 /-! # Immersion Local Purity -/
 

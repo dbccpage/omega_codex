@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantUncorrectedOriginalMeanChoicesDefs
-import number_theory.ostmann.construction.SelectedCovarianceHistoryXi
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantUncorrectedOriginalMeanChoicesDefs
+import NumberTheory.Ostmann.Construction.SelectedCovarianceHistoryXi
 
 namespace OAI
 

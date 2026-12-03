@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CyclicFactorModules
-import analysis.kadison_kastler.WeakRowFactorization
+import Analysis.KadisonKastler.CyclicFactorModules
+import Analysis.KadisonKastler.WeakRowFactorization
 
 namespace OAI
 

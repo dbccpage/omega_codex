@@ -1,4 +1,4 @@
-import geometry.plane_coloring.FiveSupport
+import Geometry.PlaneColoring.FiveSupport
 
 namespace OAI
 

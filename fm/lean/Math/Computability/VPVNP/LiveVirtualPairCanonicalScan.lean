@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveVirtualPairOrdinalData
-import computability.vpvnp.LiveVirtualPairJobCounters
+import Computability.VPVNP.LiveVirtualPairOrdinalData
+import Computability.VPVNP.LiveVirtualPairJobCounters
 
 /-!
 # Payload coordinates and vertex counters of a virtual pair

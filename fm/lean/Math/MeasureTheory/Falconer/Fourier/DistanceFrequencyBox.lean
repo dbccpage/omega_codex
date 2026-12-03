@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.DistanceSincKernel
-import measure_theory.falconer.fourier.DistanceFourierDifference
+import MeasureTheory.Falconer.Fourier.DistanceSincKernel
+import MeasureTheory.Falconer.Fourier.DistanceFourierDifference
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.AmbientContainmentLocus
-import algebraic_geometry.hilbert_scheme.presentations.WholeFamily
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.AmbientContainmentLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.WholeFamily
 
 /-! # Family Ideal Vanishing -/
 

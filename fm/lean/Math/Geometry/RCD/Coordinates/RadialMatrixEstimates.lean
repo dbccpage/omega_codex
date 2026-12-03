@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.UniformRadialMatrices
+import Geometry.RCD.Harmonic.UniformRadialMatrices
 
 namespace OAI
 

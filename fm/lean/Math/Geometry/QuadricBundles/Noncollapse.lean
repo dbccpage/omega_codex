@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.DualForms
+import Geometry.QuadricBundles.DualForms
 
 namespace OAI
 

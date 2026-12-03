@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.joint_extraction.CompatibilityIncidence
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CompatibilityIncidence
 
 namespace OAI
 

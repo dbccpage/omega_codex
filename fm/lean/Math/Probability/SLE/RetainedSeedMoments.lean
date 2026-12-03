@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.FiniteMass
-import probability.sle.WindowPropagation
+import Probability.SLE.FiniteMass
+import Probability.SLE.WindowPropagation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.ChowZero
-import algebraic_geometry.intersection_theory.projection_formula.PrimeFiltrationEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ChowZero
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PrimeFiltrationEuler
 
 /-! # Right Zero -/
 

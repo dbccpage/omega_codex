@@ -1,4 +1,4 @@
-import dynamics.standard_map.WeightBalance
+import Dynamics.StandardMap.WeightBalance
 
 namespace OAI
 

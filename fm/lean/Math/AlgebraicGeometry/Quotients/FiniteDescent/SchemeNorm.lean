@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.NormOpenIs
+import AlgebraicGeometry.Quotients.FiniteDescent.NormOpenIs
 import Mathlib.AlgebraicGeometry.AffineScheme
 
 /-! # Scheme Norm -/

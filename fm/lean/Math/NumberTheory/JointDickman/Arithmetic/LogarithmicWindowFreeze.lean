@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.MellinLogWindows
-import number_theory.joint_dickman.counting.ShortLengthComparison
+import NumberTheory.JointDickman.Analysis.MellinLogWindows
+import NumberTheory.JointDickman.Counting.ShortLengthComparison
 
 namespace OAI
 

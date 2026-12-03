@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TupleMatrices
+import Analysis.KadisonKastler.TupleMatrices
 import Mathlib.Data.List.OfFn
 
 namespace OAI

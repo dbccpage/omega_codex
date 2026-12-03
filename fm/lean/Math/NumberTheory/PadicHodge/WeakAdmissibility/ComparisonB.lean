@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.ValuationStructure
-import number_theory.padic_hodge.weak_admissibility.CrystallineEmbedding
+import NumberTheory.PadicHodge.WeakAdmissibility.ValuationStructure
+import NumberTheory.PadicHodge.WeakAdmissibility.CrystallineEmbedding
 
 /-! # Comparison B -/
 

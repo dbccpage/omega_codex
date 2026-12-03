@@ -1,5 +1,5 @@
-import hierarchy.DescentMaterialProgram
-import hierarchy.DescentDatedPriorHeaderInvoice
+import Hierarchy.DescentMaterialProgram
+import Hierarchy.DescentDatedPriorHeaderInvoice
 
 namespace OAI
 /-! # Literal instruction and word counts for the material charts, joins, and receiver maps -/

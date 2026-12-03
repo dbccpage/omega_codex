@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.couplings.ConditionalEventBridge
-import analysis.irrational_rotation.couplings.ProductConditionalCrossing
-import analysis.irrational_rotation.couplings.FiniteConditionalAttenuation
+import Analysis.IrrationalRotation.Couplings.ConditionalEventBridge
+import Analysis.IrrationalRotation.Couplings.ProductConditionalCrossing
+import Analysis.IrrationalRotation.Couplings.FiniteConditionalAttenuation
 
 namespace OAI
 

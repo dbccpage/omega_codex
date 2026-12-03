@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.CornerPath
-import topology.artin_groups.complexes.CoefficientTopDual
-import topology.artin_groups.diagrams.SupportedKernel
+import Topology.ArtinGroups.Complexes.CornerPath
+import Topology.ArtinGroups.Complexes.CoefficientTopDual
+import Topology.ArtinGroups.Diagrams.SupportedKernel
 
 namespace OAI
 

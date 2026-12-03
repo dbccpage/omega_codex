@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.IntegralResidueEvaluation
+import AlgebraicGeometry.DivisorClass.Chern.IntegralResidueEvaluation
 import Mathlib.Algebra.Group.Int.Units
 
 /-! # Primitive Normal Winding -/

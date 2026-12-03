@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.CircleParameters
-import analysis.irrational_rotation.model.ScalarSampling
+import Analysis.IrrationalRotation.Model.CircleParameters
+import Analysis.IrrationalRotation.Model.ScalarSampling
 import Mathlib.MeasureTheory.Function.Floor
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import Mathlib.Tactic

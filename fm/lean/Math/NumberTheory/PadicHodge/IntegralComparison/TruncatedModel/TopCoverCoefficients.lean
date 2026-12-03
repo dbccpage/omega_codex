@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.ModelAdditiveTop
-import number_theory.padic_hodge.integral_comparison.module_cech.LinearCover
-import number_theory.padic_hodge.integral_comparison.ordered.SingleGlobalSourceCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ModelAdditiveTop
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.LinearCover
+import NumberTheory.PadicHodge.IntegralComparison.Ordered.SingleGlobalSourceCoefficients
 
 /-! # Top Cover Coefficients -/
 

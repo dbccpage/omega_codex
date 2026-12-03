@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AllocatedProductBoxAffine
-import combinatorics.progressions.linear.AllocatedProductCoarseNormalizedKernel
+import Combinatorics.Progressions.Lattices.AllocatedProductBoxAffine
+import Combinatorics.Progressions.Linear.AllocatedProductCoarseNormalizedKernel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.punctured.DeformationCharts
-import algebraic_geometry.divisors.line_bundles.laurent.FiberGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.Punctured.DeformationCharts
+import AlgebraicGeometry.Divisors.LineBundles.Laurent.FiberGenericPoint
 
 /-! # Deformation Flat -/
 

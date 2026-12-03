@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.BlockProducts
-import linear_algebra.matrix_exponent.CircuitCost
+import LinearAlgebra.MatrixExponent.BlockProducts
+import LinearAlgebra.MatrixExponent.CircuitCost
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.Ring
 

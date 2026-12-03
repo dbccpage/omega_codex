@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.SmoothAffineCharts
-import algebraic_geometry.foundations.scheme.PresentationDimension
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothAffineCharts
+import AlgebraicGeometry.Foundations.Scheme.PresentationDimension
 import Mathlib.Topology.Algebra.Module.PerfectSpace
 import Mathlib.RingTheory.Etale.Field
 import Mathlib.RingTheory.Spectrum.Prime.Noetherian

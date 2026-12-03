@@ -1,4 +1,4 @@
-import combinatorics.crossing.BalancedAxisCrossingCount
+import Combinatorics.Crossing.BalancedAxisCrossingCount
 
 namespace OAI
 

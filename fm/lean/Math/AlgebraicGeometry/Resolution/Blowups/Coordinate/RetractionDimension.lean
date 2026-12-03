@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.MvPolynomialRetraction
-import algebraic_geometry.resolution.blowups.coordinate.HypersurfaceDimension
+import AlgebraicGeometry.Resolution.Blowups.MvPolynomialRetraction
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.HypersurfaceDimension
 
 /-! # Retraction Dimension -/
 

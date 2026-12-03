@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianMeanInterpolation
+import Probability.InvariantIsing.Gaussian.GaussianMeanInterpolation
 
 namespace OAI
 

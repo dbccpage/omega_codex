@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.ShrinkingWeightContinuity
-import geometry.immersion.closed_surface.AtlasPartition
+import Geometry.SurfaceImmersion.Atlas.ShrinkingWeightContinuity
+import Geometry.Immersion.ClosedSurface.AtlasPartition
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.TM0TableSimulation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.TM0TableSimulation
 
 namespace OAI
 

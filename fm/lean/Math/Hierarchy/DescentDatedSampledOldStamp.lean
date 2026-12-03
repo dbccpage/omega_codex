@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSampledOldSocketCore
-import hierarchy.DescentDatedBroadcastWalkNumber
+import Hierarchy.DescentDatedSampledOldSocketCore
+import Hierarchy.DescentDatedBroadcastWalkNumber
 
 namespace OAI
 /-! # A retained raw socket read from the original W stamp and sorted-path broadcast -/

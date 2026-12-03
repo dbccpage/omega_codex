@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.NSpinTensorFlatLaw
-import probability.invariant_ising.pressure.PressureDifferenceConcentration
+import Probability.InvariantIsing.Arrays.NSpinTensorFlatLaw
+import Probability.InvariantIsing.Pressure.PressureDifferenceConcentration
 
 namespace OAI
 

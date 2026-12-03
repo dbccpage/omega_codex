@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.collision.AnalyticRankAlmostEverywhere
-import mathematical_physics.boltzmann.collision.MityaginPublished
+import MathematicalPhysics.Boltzmann.Collision.AnalyticRankAlmostEverywhere
+import MathematicalPhysics.Boltzmann.Collision.MityaginPublished
 import Mathlib.MeasureTheory.Constructions.Pi
 
 namespace OAI

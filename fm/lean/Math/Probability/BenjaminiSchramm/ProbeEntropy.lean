@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.EntropyEvent
-import probability.unimodular_percolation.exploration.Marked
+import Probability.BenjaminiSchramm.EntropyEvent
+import Probability.UnimodularPercolation.Exploration.Marked
 
 namespace OAI
 

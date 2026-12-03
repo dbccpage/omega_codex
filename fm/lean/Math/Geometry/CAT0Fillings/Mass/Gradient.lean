@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.slicing.NormalRestriction
-import geometry.cat0_fillings.gradient.HilbertAtlas
-import geometry.cat0_fillings.mass.Convolution
+import Geometry.CAT0Fillings.Slicing.NormalRestriction
+import Geometry.CAT0Fillings.Gradient.HilbertAtlas
+import Geometry.CAT0Fillings.Mass.Convolution
 
 namespace OAI
 

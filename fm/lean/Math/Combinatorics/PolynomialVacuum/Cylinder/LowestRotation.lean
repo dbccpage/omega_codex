@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.TurnMin
+import Combinatorics.PolynomialVacuum.Cylinder.TurnMin
 
 namespace OAI
 

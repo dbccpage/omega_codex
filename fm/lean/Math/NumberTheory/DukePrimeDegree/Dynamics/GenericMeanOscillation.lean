@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.UnitFlowSmoothing
-import number_theory.duke_prime_degree.dynamics.InvariantMeanGenericSet
+import NumberTheory.DukePrimeDegree.Dynamics.UnitFlowSmoothing
+import NumberTheory.DukePrimeDegree.Dynamics.InvariantMeanGenericSet
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

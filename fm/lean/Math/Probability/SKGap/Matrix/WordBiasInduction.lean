@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.entropy.WordUniformCost
-import probability.sk_gap.stability.WordPredictionStability
+import Probability.SKGap.Entropy.WordUniformCost
+import Probability.SKGap.Stability.WordPredictionStability
 
 namespace OAI
 

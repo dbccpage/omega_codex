@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Blocks
-import combinatorics.k_median_recovery.branching.BlueChoice
+import Combinatorics.KMedianRecovery.Recovery.Blocks
+import Combinatorics.KMedianRecovery.Branching.BlueChoice
 
 namespace OAI
 

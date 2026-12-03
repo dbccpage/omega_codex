@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TypeIIIMatrixCorner
-import analysis.kadison_kastler.CornerFactorStructure
-import analysis.factor_generation.FiniteComparison
+import Analysis.KadisonKastler.TypeIIIMatrixCorner
+import Analysis.KadisonKastler.CornerFactorStructure
+import Analysis.FactorGeneration.FiniteComparison
 
 namespace OAI
 

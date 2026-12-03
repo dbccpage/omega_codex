@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyCellOperands
+import Computability.BorderVNP.DiagonalTallyCellOperands
 
 /-! # The fixed gadget count fields in a cell's supplemental input -/
 

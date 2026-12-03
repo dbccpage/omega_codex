@@ -1,4 +1,4 @@
-import analysis.separable_quotients.PrefixNormers
+import Analysis.SeparableQuotients.PrefixNormers
 
 namespace OAI
 

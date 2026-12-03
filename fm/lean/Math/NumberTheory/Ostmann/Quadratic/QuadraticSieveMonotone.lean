@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticSieveFinite
+import NumberTheory.Ostmann.Quadratic.QuadraticSieveFinite
 
 namespace OAI
 

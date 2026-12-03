@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.SourceStokesExclusion
+import Analysis.CircleDomains.Transfer.SourceStokesExclusion
 
 namespace OAI
 

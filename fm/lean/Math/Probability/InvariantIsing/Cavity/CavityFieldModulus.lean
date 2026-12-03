@@ -1,7 +1,7 @@
-import probability.invariant_ising.fields.FieldMagnetizationModulus
-import probability.invariant_ising.cavity.CavityStrictFiniteSpin
-import probability.invariant_ising.cavity.CavityAsymptoticSelfConsistency
-import probability.invariant_ising.cavity.CavityRoundedSelfConsistency
+import Probability.InvariantIsing.Fields.FieldMagnetizationModulus
+import Probability.InvariantIsing.Cavity.CavityStrictFiniteSpin
+import Probability.InvariantIsing.Cavity.CavityAsymptoticSelfConsistency
+import Probability.InvariantIsing.Cavity.CavityRoundedSelfConsistency
 
 namespace OAI
 

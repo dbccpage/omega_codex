@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.TwoStepExt
-import algebraic_geometry.divisor_class.chern.sheaf.ResolutionClasses
+import AlgebraicGeometry.DivisorClass.Chern.TwoStepExt
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.ResolutionClasses
 
 /-! # Two Step Boundary -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.HomologySupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.ModelAllDegreeVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.FieldSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.HomologySupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.ModelAllDegreeVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.FieldSupport
 
 /-! # Field Support -/
 

@@ -1,6 +1,6 @@
-import geometry.einstein_four.MetricHessian
-import geometry.einstein_four.GradientProjection
-import geometry.einstein_four.GradientPairing
+import Geometry.EinsteinFour.MetricHessian
+import Geometry.EinsteinFour.GradientProjection
+import Geometry.EinsteinFour.GradientPairing
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.Calculus.Deriv.Comp
 

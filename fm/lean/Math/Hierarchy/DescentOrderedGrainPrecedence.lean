@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPortRanks
+import Hierarchy.ProtocolRAMPortRanks
 
 namespace OAI
 /-! # Earlier installed parents from physical grain addresses -/

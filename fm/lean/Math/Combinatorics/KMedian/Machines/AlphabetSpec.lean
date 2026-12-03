@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.machines.AlphabetTable
+import Combinatorics.KMedian.Machines.AlphabetTable
 
 namespace OAI
 

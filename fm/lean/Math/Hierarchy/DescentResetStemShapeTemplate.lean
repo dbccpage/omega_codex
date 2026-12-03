@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemDecoder
-import hierarchy.DescentInstalledPublicHeader
+import Hierarchy.DescentResetStemDecoder
+import Hierarchy.DescentInstalledPublicHeader
 
 namespace OAI
 /-! # Fixed local endpoint shapes for both signed stem tickets -/

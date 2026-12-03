@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.ExcludedSeparation
+import Combinatorics.FiniteCircle.ExcludedSeparation
 
 namespace OAI
 

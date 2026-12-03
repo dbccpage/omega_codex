@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProductInvariantL2
+import Analysis.KadisonKastler.ProductInvariantL2
 import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 
 namespace OAI

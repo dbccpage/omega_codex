@@ -1,6 +1,6 @@
-import representation_theory.vertex_algebra.BicommutantSelfAdjoint
-import representation_theory.vertex_algebra.ResolventSubalgebra
-import representation_theory.vertex_algebra.ModuleIntegrationTarget
+import RepresentationTheory.VertexAlgebra.BicommutantSelfAdjoint
+import RepresentationTheory.VertexAlgebra.ResolventSubalgebra
+import RepresentationTheory.VertexAlgebra.ModuleIntegrationTarget
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedLate
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedAggregation
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedReduction
-import number_theory.cubic_moment.estimates.LogPowerSaving
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedLate
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedAggregation
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedReduction
+import NumberTheory.CubicMoment.Estimates.LogPowerSaving
 
 namespace OAI
 

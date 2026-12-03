@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.RationalFieldDifferences
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalFieldDifferences
 
 namespace OAI
 

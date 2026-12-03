@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryPrivateSites
-import computability.border_vnp.PackedHistoryCorrect
+import Computability.BorderVNP.PackedHistoryPrivateSites
+import Computability.BorderVNP.PackedHistoryCorrect
 
 /-! # Propagating the installed private programs along the actual encoded tree
 

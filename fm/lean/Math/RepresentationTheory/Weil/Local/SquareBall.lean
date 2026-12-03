@@ -1,4 +1,4 @@
-import representation_theory.weil.local.BallImage
+import RepresentationTheory.Weil.Local.BallImage
 import Mathlib.Analysis.Normed.Field.Ultra
 
 /-! # Square Ball -/

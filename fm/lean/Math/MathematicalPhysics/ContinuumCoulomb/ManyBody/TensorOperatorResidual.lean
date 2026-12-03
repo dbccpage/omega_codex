@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.TensorDifferential
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.TensorDifferential
 
 namespace OAI
 

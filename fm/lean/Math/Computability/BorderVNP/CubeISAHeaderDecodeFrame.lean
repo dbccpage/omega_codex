@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAHeaderDecodeStep
+import Computability.BorderVNP.CubeISAHeaderDecodeStep
 
 /-! # Installing the compact decoder from the actual primary and secondary frames -/
 

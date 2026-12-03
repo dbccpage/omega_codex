@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.matrix_signing.optimization.NegativeWitness
-import analysis.matrix_signing.encoding.WireProgramPrimitives
-import analysis.matrix_signing.matrices.RowDotModel
-import analysis.matrix_signing.machines.TerminalZeroVector
-import analysis.matrix_signing.encoding.FramedArrayReplacementPorts
+import Analysis.MatrixSigning.Optimization.NegativeWitness
+import Analysis.MatrixSigning.Encoding.WireProgramPrimitives
+import Analysis.MatrixSigning.Matrices.RowDotModel
+import Analysis.MatrixSigning.Machines.TerminalZeroVector
+import Analysis.MatrixSigning.Encoding.FramedArrayReplacementPorts
 
 namespace OAI
 

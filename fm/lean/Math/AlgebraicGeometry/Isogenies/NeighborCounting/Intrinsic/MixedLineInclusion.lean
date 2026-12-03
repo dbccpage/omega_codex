@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ActiveChart
-import algebraic_geometry.isogenies.neighbor_counting.AmbientKernelFactors
-import algebraic_geometry.isogenies.neighbor_counting.MixedLineAmbientKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ActiveChart
+import AlgebraicGeometry.Isogenies.NeighborCounting.AmbientKernelFactors
+import AlgebraicGeometry.Isogenies.NeighborCounting.MixedLineAmbientKernel
 
 /-! # Mixed Line Inclusion -/
 

@@ -1,7 +1,7 @@
-import combinatorics.discrete_convexity.Basic
-import combinatorics.discrete_convexity.FourierWeights
-import combinatorics.discrete_convexity.ColumnExpansion
-import combinatorics.discrete_convexity.ExceptionalWeightBound
+import Combinatorics.DiscreteConvexity.Basic
+import Combinatorics.DiscreteConvexity.FourierWeights
+import Combinatorics.DiscreteConvexity.ColumnExpansion
+import Combinatorics.DiscreteConvexity.ExceptionalWeightBound
 
 namespace OAI
 

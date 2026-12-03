@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.boundary.CoordinateSeparation
-import algebraic_geometry.resolution.blowups.etale.HypersurfaceBoundaryFiber
-import algebraic_geometry.resolution.blowups.MvPolynomialRetraction
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CoordinateSeparation
+import AlgebraicGeometry.Resolution.Blowups.Etale.HypersurfaceBoundaryFiber
+import AlgebraicGeometry.Resolution.Blowups.MvPolynomialRetraction
 
 /-! # Coordinate Line Fiber -/
 

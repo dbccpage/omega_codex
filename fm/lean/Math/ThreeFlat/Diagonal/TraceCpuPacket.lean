@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceRowPackets
-import three_flat.diagonal.TracePairRead
+import ThreeFlat.Diagonal.TraceRowPackets
+import ThreeFlat.Diagonal.TracePairRead
 
 namespace OAI
 /-! # Raw CPU pins seen by a physical row verifier -/

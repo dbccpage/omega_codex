@@ -1,4 +1,4 @@
-import probability.lattice_passage.FiniteVariance
+import Probability.LatticePassage.FiniteVariance
 
 namespace OAI
 

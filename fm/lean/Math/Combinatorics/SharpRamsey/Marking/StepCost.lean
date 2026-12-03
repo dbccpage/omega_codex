@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.windows.WindowChoices
-import combinatorics.sharp_ramsey.windows.LogWindow
+import Combinatorics.SharpRamsey.Windows.WindowChoices
+import Combinatorics.SharpRamsey.Windows.LogWindow
 
 namespace OAI
 

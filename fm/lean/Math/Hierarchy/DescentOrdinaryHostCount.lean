@@ -1,6 +1,6 @@
-import hierarchy.DescentRawFieldOps
-import hierarchy.DescentHostCountMask
-import hierarchy.DescentIssuedChronology
+import Hierarchy.DescentRawFieldOps
+import Hierarchy.DescentHostCountMask
+import Hierarchy.DescentIssuedChronology
 
 namespace OAI
 /-! # The physical next host-count header in an ordinary dictionary update -/

@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.model.ProductPairIdentity
-import analysis.irrational_rotation.product.ProductCocycle
-import analysis.irrational_rotation.analysis.TriangularLawProperties
-import analysis.irrational_rotation.sampling.ProductSamplingAbsoluteContinuity
-import analysis.irrational_rotation.rotation.UnrestrictedDiagonal
+import Analysis.IrrationalRotation.Model.ProductPairIdentity
+import Analysis.IrrationalRotation.Product.ProductCocycle
+import Analysis.IrrationalRotation.Analysis.TriangularLawProperties
+import Analysis.IrrationalRotation.Sampling.ProductSamplingAbsoluteContinuity
+import Analysis.IrrationalRotation.Rotation.UnrestrictedDiagonal
 
 namespace OAI
 

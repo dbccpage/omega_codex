@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.compact.PermutedMixedProduct
-import number_theory.arithmetic_groups.lattices.IntrinsicIwasawaQRUnits
-import number_theory.arithmetic_groups.lattices.compact.IntrinsicUnipotentExtraction
+import NumberTheory.ArithmeticGroups.Lattices.Compact.PermutedMixedProduct
+import NumberTheory.ArithmeticGroups.Lattices.IntrinsicIwasawaQRUnits
+import NumberTheory.ArithmeticGroups.Lattices.Compact.IntrinsicUnipotentExtraction
 
 /-! # Intrinsic Conjugated Unipotent Bound -/
 

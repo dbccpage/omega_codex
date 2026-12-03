@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTFrequencyTail
-import number_theory.two_point.short_intervals.MRTDyadicMeanSquare
+import NumberTheory.TwoPoint.ShortIntervals.MRTFrequencyTail
+import NumberTheory.TwoPoint.ShortIntervals.MRTDyadicMeanSquare
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 
 namespace OAI

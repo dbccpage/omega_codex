@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.scalar.RawDerivatives
-import probability.sk_barriers.gaussian.GaussianLogStep
-import probability.sk_barriers.gaussian.LogIntegralConvexity
-import probability.sk_barriers.gaussian.ExponentialDerivatives
+import Probability.SKBarriers.Scalar.RawDerivatives
+import Probability.SKBarriers.Gaussian.GaussianLogStep
+import Probability.SKBarriers.Gaussian.LogIntegralConvexity
+import Probability.SKBarriers.Gaussian.ExponentialDerivatives
 
 namespace OAI
 

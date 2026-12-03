@@ -1,6 +1,6 @@
-import analysis.planar_packing.NodeIntervals
-import analysis.planar_packing.TableDensityBase
-import analysis.planar_packing.MomentRecurrence
+import Analysis.PlanarPacking.NodeIntervals
+import Analysis.PlanarPacking.TableDensityBase
+import Analysis.PlanarPacking.MomentRecurrence
 
 namespace OAI
 

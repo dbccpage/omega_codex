@@ -16,11 +16,11 @@ This file has been modified.
 -/
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.Basic.Complex.Basic
-import algebraic_geometry.cycle.ComponentDimension
-import algebraic_geometry.complex_point.SmoothCoordinates
-import algebraic_geometry.smooth.DimensionFormula
-import algebraic_geometry.foundations.GenericPoint
-import category_theory.concrete_category.Notation
+import AlgebraicGeometry.Cycle.ComponentDimension
+import AlgebraicGeometry.ComplexPoint.SmoothCoordinates
+import AlgebraicGeometry.Smooth.DimensionFormula
+import AlgebraicGeometry.Foundations.GenericPoint
+import CategoryTheory.ConcreteCategory.Notation
 import Mathlib.RingTheory.Unramified.LocalStructure
 
 /-! # Pointwise Dimension -/

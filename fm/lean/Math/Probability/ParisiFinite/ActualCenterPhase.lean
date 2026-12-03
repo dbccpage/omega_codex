@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.IdentityErrorFinSumTendsto
+import Probability.ParisiFinite.IdentityErrorFinSumTendsto
 
 namespace OAI
 

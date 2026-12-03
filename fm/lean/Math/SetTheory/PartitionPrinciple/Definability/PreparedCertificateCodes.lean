@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundVisibilitySupportIncidence
+import SetTheory.PartitionPrinciple.Geometry.GroundVisibilitySupportIncidence
 
 namespace OAI
 

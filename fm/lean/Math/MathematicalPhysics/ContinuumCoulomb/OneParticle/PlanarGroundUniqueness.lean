@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarSobolevDuality
-import mathematical_physics.continuum_coulomb.one_particle.PlanarDistributionAxes
-import mathematical_physics.continuum_coulomb.one_particle.PlanarGapFromUniqueness
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarSobolevDuality
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarDistributionAxes
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarGapFromUniqueness
 
 namespace OAI
 

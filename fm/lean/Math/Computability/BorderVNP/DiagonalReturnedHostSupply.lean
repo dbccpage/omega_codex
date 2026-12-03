@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalReportSupplyPreserved
-import computability.border_vnp.FiniteEvaluatorCubeOpenReadback
-import computability.border_vnp.CubeHostScatterPhysicalReadback
-import computability.border_vnp.RoutingISASignedPrepCoupling
+import Computability.BorderVNP.DiagonalReportSupplyPreserved
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenReadback
+import Computability.BorderVNP.CubeHostScatterPhysicalReadback
+import Computability.BorderVNP.RoutingISASignedPrepCoupling
 
 /-! # The scattered endpoint and free-literal words after the signed report scan -/
 

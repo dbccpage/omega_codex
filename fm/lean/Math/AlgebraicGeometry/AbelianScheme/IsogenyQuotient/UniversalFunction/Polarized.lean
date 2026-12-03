@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.IsotropicDual
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.PositivePolarization
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ScalarComplement
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.IsotropicDual
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.PositivePolarization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ScalarComplement
 
 /-! # Polarized -/
 

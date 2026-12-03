@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaShiftedFrequencyBounds
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedFrequencyBounds
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 import Mathlib.Data.Finset.Max
-import combinatorics.progressions.polynomial.RestrictedDegreeSupports
-import combinatorics.progressions.probability.ObservedProductDensity
+import Combinatorics.Progressions.Polynomial.RestrictedDegreeSupports
+import Combinatorics.Progressions.Probability.ObservedProductDensity
 
 namespace OAI
 

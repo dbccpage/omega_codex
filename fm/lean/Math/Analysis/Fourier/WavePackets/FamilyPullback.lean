@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.dirichlet.FamilyTheorem
+import Analysis.Fourier.WavePackets.Dirichlet.FamilyTheorem
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

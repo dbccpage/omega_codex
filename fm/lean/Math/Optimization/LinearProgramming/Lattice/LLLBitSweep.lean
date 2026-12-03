@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitGuarded
-import optimization.linear_programming.oracle_spec.Arithmetic
+import Optimization.LinearProgramming.Lattice.BitGuarded
+import Optimization.LinearProgramming.OracleSpec.Arithmetic
 
 /-! A fixed descending column controller. Its row and column counters are binary. The
 unary execution and width budgets can be supplied by the outer reducer. -/

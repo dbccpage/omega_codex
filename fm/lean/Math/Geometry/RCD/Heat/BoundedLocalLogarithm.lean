@@ -1,4 +1,4 @@
-import geometry.rcd.heat.LocalLogarithmicLaplacian
+import Geometry.RCD.Heat.LocalLogarithmicLaplacian
 
 namespace OAI
 

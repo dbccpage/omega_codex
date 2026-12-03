@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.ProjectedPair
-import measure_theory.falconer.angular.PublishedIntegerCaps
-import measure_theory.falconer.angular.CapTransport
+import MeasureTheory.Falconer.Estimates.ProjectedPair
+import MeasureTheory.Falconer.Angular.PublishedIntegerCaps
+import MeasureTheory.Falconer.Angular.CapTransport
 
 namespace OAI
 

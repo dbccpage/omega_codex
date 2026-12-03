@@ -1,5 +1,5 @@
-import hierarchy.DescentWholePackHistoryRAM
-import hierarchy.DescentMatchedPairOrdinal
+import Hierarchy.DescentWholePackHistoryRAM
+import Hierarchy.DescentMatchedPairOrdinal
 
 namespace OAI
 /-! # Reading the consumed capacity of every bin just before each physical first-fit decision -/

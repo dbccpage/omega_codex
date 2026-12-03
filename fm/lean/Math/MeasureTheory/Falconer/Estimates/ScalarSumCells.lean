@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ProjectionCells
+import MeasureTheory.Falconer.Geometry.ProjectionCells
 import Mathlib.Combinatorics.Additive.Energy
 
 namespace OAI

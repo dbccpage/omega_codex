@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.MonoidHomUniversalMorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.MonoidHomParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.MonoidHomUniversalMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.MonoidHomParameters
 
 /-! # Monoid Hom Parameters -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.GraphHighCutInverse
-import analysis.kadison_kastler.GraphLowCutScalars
+import Analysis.KadisonKastler.GraphHighCutInverse
+import Analysis.KadisonKastler.GraphLowCutScalars
 
 namespace OAI
 

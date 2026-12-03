@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.Product
-import combinatorics.chromatic.quantum_torus.ProductUnitFiltration
-import combinatorics.chromatic.shuffle.ClearedSeparationB
+import Combinatorics.Chromatic.GradedAlgebra.Product
+import Combinatorics.Chromatic.QuantumTorus.ProductUnitFiltration
+import Combinatorics.Chromatic.Shuffle.ClearedSeparationB
 
 namespace OAI
 

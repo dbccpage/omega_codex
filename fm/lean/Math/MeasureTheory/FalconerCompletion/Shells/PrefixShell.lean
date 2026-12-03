@@ -1,9 +1,9 @@
 import Mathlib
-import measure_theory.falconer.fourier.DistanceSincSpectralIdentity
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.measures.CharFunSqIntervalIntegrable
-import measure_theory.falconer_completion.shells.WeightedDistanceCollisionLower
-import measure_theory.falconer_completion.shells.WidthKernel
+import MeasureTheory.Falconer.Fourier.DistanceSincSpectralIdentity
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Measures.CharFunSqIntervalIntegrable
+import MeasureTheory.FalconerCompletion.Shells.WeightedDistanceCollisionLower
+import MeasureTheory.FalconerCompletion.Shells.WidthKernel
 
 namespace OAI
 

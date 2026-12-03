@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.Model
+import Probability.SKValue.Model
 
 namespace OAI
 

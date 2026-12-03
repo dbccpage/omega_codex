@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.TailPower
+import NumberTheory.TotientAsymptotic.TailPower
 
 namespace OAI
 

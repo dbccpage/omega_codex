@@ -1,5 +1,5 @@
-import probability.free_ising.ising.GaussianPosterior
-import probability.free_ising.spins.Flip
+import Probability.FreeIsing.Ising.GaussianPosterior
+import Probability.FreeIsing.Spins.Flip
 
 namespace OAI
 

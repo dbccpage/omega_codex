@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.SheafSectionMap
-import number_theory.padic_hodge.integral_comparison.constant_section.SectionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.SheafSectionMap
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.SectionRestriction
 
 /-! # Constant Restriction -/
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RescaledPivotLegs
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledPivotLegs
 
 namespace OAI
 

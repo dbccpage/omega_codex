@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.SmallRepairListProgram
-import combinatorics.contingency_tables.sampling.ProfileCodeEquality
+import Combinatorics.ContingencyTables.Sampling.SmallRepairListProgram
+import Combinatorics.ContingencyTables.Sampling.ProfileCodeEquality
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.AmenableEmbedding
-import analysis.kadison_kastler.Algebra
-import analysis.factor_generation.TraceTransport
+import Analysis.KadisonKastler.AmenableEmbedding
+import Analysis.KadisonKastler.Algebra
+import Analysis.FactorGeneration.TraceTransport
 
 namespace OAI
 

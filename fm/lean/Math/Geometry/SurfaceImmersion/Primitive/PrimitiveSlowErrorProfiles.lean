@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.PrimitiveSlowScales
+import Geometry.SurfaceImmersion.Primitive.PrimitiveSlowScales
 
 namespace OAI
 

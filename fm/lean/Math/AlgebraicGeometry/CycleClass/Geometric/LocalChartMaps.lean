@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.LocalHomologyCharts
-import algebraic_geometry.cycle_class.geometric.LocalHomology
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomologyCharts
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomology
 
 /-! # Local Chart Maps -/
 

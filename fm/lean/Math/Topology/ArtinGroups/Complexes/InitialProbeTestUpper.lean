@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.OutsideCap
-import topology.artin_groups.quivers.ProbeVertex
-import topology.artin_groups.complexes.ScalarExactNotZero
+import Topology.ArtinGroups.Complexes.OutsideCap
+import Topology.ArtinGroups.Quivers.ProbeVertex
+import Topology.ArtinGroups.Complexes.ScalarExactNotZero
 
 namespace OAI
 

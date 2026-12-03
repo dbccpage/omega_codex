@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.UnboundedMultiplier
-import analysis.irrational_rotation.rotation.WeightedShiftPowers
+import Analysis.IrrationalRotation.Model.UnboundedMultiplier
+import Analysis.IrrationalRotation.Rotation.WeightedShiftPowers
 import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.Analysis.InnerProductSpace.LinearPMap
 import Mathlib.Tactic

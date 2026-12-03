@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.SelectedLayerVertex
-import probability.unimodular_percolation.deformation.ClusterProducts
+import Probability.BenjaminiSchramm.SelectedLayerVertex
+import Probability.UnimodularPercolation.Deformation.ClusterProducts
 
 namespace OAI
 

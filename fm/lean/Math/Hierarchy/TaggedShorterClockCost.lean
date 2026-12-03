@@ -1,7 +1,7 @@
-import hierarchy.TaggedShorterPullCost
-import hierarchy.TaggedShorterClock
-import hierarchy.TaggedShorterCPUCost
-import three_flat.diagonal.TraceRowCostLemmas
+import Hierarchy.TaggedShorterPullCost
+import Hierarchy.TaggedShorterClock
+import Hierarchy.TaggedShorterCPUCost
+import ThreeFlat.Diagonal.TraceRowCostLemmas
 
 namespace OAI
 /-! # Gate count of the physical clock array -/

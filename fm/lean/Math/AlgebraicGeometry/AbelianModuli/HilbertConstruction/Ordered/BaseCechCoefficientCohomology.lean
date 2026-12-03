@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechAllDegrees
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.CohomologyFunctor
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechAllDegrees
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.CohomologyFunctor
 
 /-! # Base Cech Coefficient Cohomology -/
 

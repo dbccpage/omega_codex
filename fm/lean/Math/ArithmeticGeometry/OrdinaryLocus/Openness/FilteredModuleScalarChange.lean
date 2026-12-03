@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.FilteredModuleFg
+import ArithmeticGeometry.OrdinaryLocus.Openness.FilteredModuleFg
 
 /-! # Filtered Module Scalar Change -/
 

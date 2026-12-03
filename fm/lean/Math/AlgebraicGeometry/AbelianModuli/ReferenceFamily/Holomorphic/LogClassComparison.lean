@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.LogUnitClass
-import algebraic_geometry.abelian_moduli.reference_family.cech.Add
-import algebraic_geometry.divisor_class.chern.ContinuousGauge
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.LogUnitClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.Add
+import AlgebraicGeometry.DivisorClass.Chern.ContinuousGauge
 
 /-! # Log Class Comparison -/
 

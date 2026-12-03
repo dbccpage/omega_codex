@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.DyadicCuts
-import analysis.commutator.EqualProjectionPartition
+import Analysis.Commutator.DyadicCuts
+import Analysis.Commutator.EqualProjectionPartition
 
 namespace OAI
 

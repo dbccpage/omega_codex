@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.CochainTransportFaces
+import Analysis.BoundedHochschild.CochainTransportFaces
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.ArbitraryCutExcess
+import Analysis.CoulombIonization.RadialBounds.ArbitraryCutExcess
 
 namespace OAI
 

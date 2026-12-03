@@ -1,5 +1,5 @@
-import analysis.pureness.group_algebra.FreeGroupFirstLetter
-import analysis.pureness.group_algebra.GroupCoordinateProjection
+import Analysis.Pureness.GroupAlgebra.FreeGroupFirstLetter
+import Analysis.Pureness.GroupAlgebra.GroupCoordinateProjection
 import Mathlib.Analysis.CStarAlgebra.Projection
 import Mathlib.Tactic.NoncommRing
 

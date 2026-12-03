@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceVectorSchwartz
-import analysis.lipschitz_hilbert.estimates.PolynomialLocalization
+import Analysis.LipschitzHilbert.Trees.SourceVectorSchwartz
+import Analysis.LipschitzHilbert.Estimates.PolynomialLocalization
 
 namespace OAI
 

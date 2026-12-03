@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.MixerConditions
+import Combinatorics.HadwigerCounterexample.MixerConditions
 
 namespace OAI
 

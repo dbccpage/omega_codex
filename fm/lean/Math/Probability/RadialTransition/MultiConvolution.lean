@@ -1,4 +1,4 @@
-import probability.radial_transition.ClusterWeights
+import Probability.RadialTransition.ClusterWeights
 
 namespace OAI
 

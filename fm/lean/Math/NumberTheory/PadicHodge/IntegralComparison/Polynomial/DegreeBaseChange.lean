@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.DegreeNatural
-import number_theory.padic_hodge.integral_comparison.finite.PolynomialCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.DegreeNatural
+import NumberTheory.PadicHodge.IntegralComparison.Finite.PolynomialCoordinates
 
 /-! # Degree Base Change -/
 

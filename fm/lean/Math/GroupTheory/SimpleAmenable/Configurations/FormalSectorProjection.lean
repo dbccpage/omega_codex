@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.PairControl
-import group_theory.simple_amenable.central_covers.FormalSectorSubfamily
-import group_theory.simple_amenable.central_covers.FormalStarTables
+import GroupTheory.SimpleAmenable.CentralCovers.PairControl
+import GroupTheory.SimpleAmenable.CentralCovers.FormalSectorSubfamily
+import GroupTheory.SimpleAmenable.CentralCovers.FormalStarTables
 
 namespace OAI
 

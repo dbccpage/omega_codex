@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.BoundedHomUnramified
-import algebraic_geometry.abelian_moduli.hilbert_construction.UnramifiedFieldPointDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.BoundedHomUnramified
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.UnramifiedFieldPointDetection
 
 /-! # Hom Field Pullback Detection -/
 

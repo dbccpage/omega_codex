@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticBlockError
+import Probability.InvariantIsing.Magnetic.MagneticBlockError
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.TraceReceiverMaskBanks
-import hierarchy.TraceReceiverMaskExpr
-import hierarchy.TraceReceiverMaskOrdinal
-import three_flat.ram.EffectStencils
-import three_flat.ram.EffectSeedProcedure
+import Hierarchy.TraceReceiverMaskBanks
+import Hierarchy.TraceReceiverMaskExpr
+import Hierarchy.TraceReceiverMaskOrdinal
+import ThreeFlat.RAM.EffectStencils
+import ThreeFlat.RAM.EffectSeedProcedure
 
 namespace OAI
 /-! # Constant-text publication of the public first-leaf mask dictionary -/

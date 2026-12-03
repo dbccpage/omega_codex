@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPaidHeaderEvents
-import hierarchy.DescentTerminalEmittedShelfReads
+import Hierarchy.DescentTerminalPaidHeaderEvents
+import Hierarchy.DescentTerminalEmittedShelfReads
 
 namespace OAI
 /-! # Three paid scans issue physical live, mode and source-index words for both scatters -/

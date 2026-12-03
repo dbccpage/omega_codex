@@ -1,4 +1,4 @@
-import probability.ballisticity.PositiveEscape
+import Probability.Ballisticity.PositiveEscape
 
 namespace OAI
 

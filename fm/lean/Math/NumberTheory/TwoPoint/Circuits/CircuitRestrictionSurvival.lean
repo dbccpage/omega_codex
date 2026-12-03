@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitRestrictionProbability
-import number_theory.two_point.circuits.CircuitGateFailure
+import NumberTheory.TwoPoint.Circuits.CircuitRestrictionProbability
+import NumberTheory.TwoPoint.Circuits.CircuitGateFailure
 
 namespace OAI
 

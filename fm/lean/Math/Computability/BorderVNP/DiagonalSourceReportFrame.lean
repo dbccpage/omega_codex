@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeReportReconstruction
-import computability.border_vnp.DiagonalSourceOwnedVisit
+import Computability.BorderVNP.DiagonalNativeReportReconstruction
+import Computability.BorderVNP.DiagonalSourceOwnedVisit
 
 namespace OAI
 namespace Computability

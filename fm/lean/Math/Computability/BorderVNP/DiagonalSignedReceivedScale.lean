@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedReportRoom
-import computability.border_vnp.PackedFrozenSeedExecute
-import computability.border_vnp.PackedBankCompiledScalars
+import Computability.BorderVNP.DiagonalSignedReportRoom
+import Computability.BorderVNP.PackedFrozenSeedExecute
+import Computability.BorderVNP.PackedBankCompiledScalars
 
 /-! # Joint size of signed reports, compact compiler operands and actual sewn rows -/
 

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.sampling.MixedRadix
+import Analysis.IrrationalRotation.Sampling.MixedRadix
 import Mathlib.Probability.ProductMeasure
 import Mathlib.Probability.Distributions.Uniform
 import Mathlib.Analysis.SpecificLimits.Basic

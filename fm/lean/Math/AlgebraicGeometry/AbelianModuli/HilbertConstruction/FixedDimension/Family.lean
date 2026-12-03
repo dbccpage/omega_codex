@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed_dimension.Representation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FixedDimension.Representation
 
 /-! # Family -/
 

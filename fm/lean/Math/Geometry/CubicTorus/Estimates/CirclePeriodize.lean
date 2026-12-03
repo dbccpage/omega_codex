@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.LatticeHeightHom
+import Geometry.CubicTorus.Estimates.LatticeHeightHom
 
 namespace OAI
 

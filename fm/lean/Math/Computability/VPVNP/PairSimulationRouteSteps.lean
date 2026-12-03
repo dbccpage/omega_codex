@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationRouteTiming
+import Computability.VPVNP.PairSimulationRouteTiming
 
 /-!
 # Checking the sorting fields of one cursor-routing phase

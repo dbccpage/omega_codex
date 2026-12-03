@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedInheritedRoles
-import hierarchy.DescentTerminalResetNodeCells
-import hierarchy.DescentOriginalResetMeasures
+import Hierarchy.DescentNamedInheritedRoles
+import Hierarchy.DescentTerminalResetNodeCells
+import Hierarchy.DescentOriginalResetMeasures
 
 namespace OAI
 /-! # Inherited role sources on the registered board and slot order -/

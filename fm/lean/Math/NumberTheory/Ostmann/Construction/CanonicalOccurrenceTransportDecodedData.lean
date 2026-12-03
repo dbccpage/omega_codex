@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairRows
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportPairMaps
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportRowsDecoded
+import NumberTheory.Ostmann.Arithmetic.HistoryPairRows
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportPairMaps
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportRowsDecoded
 
 namespace OAI
 

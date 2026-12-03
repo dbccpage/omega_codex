@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRoute
-import computability.near_square_root.InterchangeROMEffectiveCell
+import Computability.NearSquareRoot.InterchangeROMRoute
+import Computability.NearSquareRoot.InterchangeROMEffectiveCell
 
 /-! # Parking ground repair rows on the P192 deck
 

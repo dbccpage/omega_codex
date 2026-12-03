@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.FramePositivity
+import RepresentationTheory.Hecke.RadialDilation.FramePositivity
 
 /-! # Period Frame Families -/
 

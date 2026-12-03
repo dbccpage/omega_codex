@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.GeometricHolder
-import geometry.perimeter.regularity.EllipticSecantBounds
+import Geometry.Perimeter.Regularity.GeometricHolder
+import Geometry.Perimeter.Regularity.EllipticSecantBounds
 
 namespace OAI
 

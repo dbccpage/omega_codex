@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.AccurateScales
+import NumberTheory.GaussianMoat.AccurateScales
 
 namespace OAI
 

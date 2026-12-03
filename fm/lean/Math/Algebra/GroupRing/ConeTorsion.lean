@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.ConeArea
-import algebra.group_ring.RelationTorsion
+import Algebra.GroupRing.ConeArea
+import Algebra.GroupRing.RelationTorsion
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.ProductBound
-import algebraic_geometry.divisor_class.chern.projective.CutoffSymbolMetric
-import algebraic_geometry.divisor_class.chern.holomorphic.CutoffOne
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.ProductBound
+import AlgebraicGeometry.DivisorClass.Chern.Projective.CutoffSymbolMetric
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CutoffOne
 
 /-! # Cutoff Integral Bounds -/
 

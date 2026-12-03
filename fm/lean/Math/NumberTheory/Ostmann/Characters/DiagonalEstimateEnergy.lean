@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.DiagonalEstimateMass
+import NumberTheory.Ostmann.Characters.DiagonalEstimateMass
 
 namespace OAI
 

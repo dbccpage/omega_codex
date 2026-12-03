@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.FlatTubePositive
-import analysis.affine_bernstein.FlatInverseMetric
-import analysis.affine_bernstein.ActualConormalScale
+import Analysis.AffineBernstein.FlatTubePositive
+import Analysis.AffineBernstein.FlatInverseMetric
+import Analysis.AffineBernstein.ActualConormalScale
 
 namespace OAI
 

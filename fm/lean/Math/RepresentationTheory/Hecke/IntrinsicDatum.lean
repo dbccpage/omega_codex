@@ -1,6 +1,6 @@
-import representation_theory.hecke.BlockResidual
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.CotangentCovariance
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FiniteDilation
+import RepresentationTheory.Hecke.BlockResidual
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.CotangentCovariance
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FiniteDilation
 
 /-! # Intrinsic Datum -/
 

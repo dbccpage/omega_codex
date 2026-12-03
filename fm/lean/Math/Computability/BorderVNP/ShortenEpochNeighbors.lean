@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverSiteRounding
-import computability.border_vnp.CoverLorentzProduct
-import computability.border_vnp.ShortenAddressCost
+import Computability.BorderVNP.CoverSiteRounding
+import Computability.BorderVNP.CoverLorentzProduct
+import Computability.BorderVNP.ShortenAddressCost
 
 /-!
 # Uniformly bounded neighborhoods for the concrete output midpoints

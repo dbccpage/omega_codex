@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMFrozenAnchors
-import hierarchy.ProtocolRAMPackedRanked
-import hierarchy.TaggedShorterSlotWidthPublish
+import Hierarchy.ProtocolRAMFrozenAnchors
+import Hierarchy.ProtocolRAMPackedRanked
+import Hierarchy.TaggedShorterSlotWidthPublish
 
 namespace OAI
 /-! # One format of the physical board, recomputed after supergroup remapping -/

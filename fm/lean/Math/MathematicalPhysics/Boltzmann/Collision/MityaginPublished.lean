@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.FiveGainRank
+import MathematicalPhysics.Boltzmann.Branching.FiveGainRank
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 namespace OAI

@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.PolicyCommonBudgets
-import measure_theory.falconer.estimates.PolicyFarRecurrence
-import measure_theory.falconer.estimates.PolicySuffixRecurrence
+import MeasureTheory.Falconer.Estimates.PolicyCommonBudgets
+import MeasureTheory.Falconer.Estimates.PolicyFarRecurrence
+import MeasureTheory.Falconer.Estimates.PolicySuffixRecurrence
 
 namespace OAI
 

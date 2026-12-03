@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.ExpectedCutoff
-import probability.sk_gap.brownian.PathBiasBase
+import Probability.SKGap.Localization.ExpectedCutoff
+import Probability.SKGap.Brownian.PathBiasBase
 
 namespace OAI
 

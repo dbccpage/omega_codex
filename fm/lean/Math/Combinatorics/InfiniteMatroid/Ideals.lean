@@ -1,4 +1,4 @@
-import combinatorics.infinite_matroid.Cardinality
+import Combinatorics.InfiniteMatroid.Cardinality
 
 namespace OAI
 

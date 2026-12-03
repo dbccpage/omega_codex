@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.Closed
-import algebraic_geometry.divisor_class.chern.cech.SheafBoundaries
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.Closed
+import AlgebraicGeometry.DivisorClass.Chern.Cech.SheafBoundaries
 
 /-! # Class Zero Criterion -/
 

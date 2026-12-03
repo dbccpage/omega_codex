@@ -1,15 +1,15 @@
-import three_flat.ram.HistoryGatherGeometry
-import three_flat.ram.HistoryPartyCatalogueData
-import three_flat.ram.HistoryPartyTileTable
-import three_flat.diagonal.FixedTileCapacity
-import three_flat.diagonal.HistogramAdmissionNet
-import three_flat.diagonal.HistogramTileNetwork
-import three_flat.ram.HistoryCompactorCounts
-import three_flat.diagonal.PhysicalBlockSchedule
-import three_flat.diagonal.PhysicalShrink
-import three_flat.diagonal.RefreshPartyPorts
-import three_flat.diagonal.ShrinkTableOrdinal
-import three_flat.diagonal.CompressorNodeIncident
+import ThreeFlat.RAM.HistoryGatherGeometry
+import ThreeFlat.RAM.HistoryPartyCatalogueData
+import ThreeFlat.RAM.HistoryPartyTileTable
+import ThreeFlat.Diagonal.FixedTileCapacity
+import ThreeFlat.Diagonal.HistogramAdmissionNet
+import ThreeFlat.Diagonal.HistogramTileNetwork
+import ThreeFlat.RAM.HistoryCompactorCounts
+import ThreeFlat.Diagonal.PhysicalBlockSchedule
+import ThreeFlat.Diagonal.PhysicalShrink
+import ThreeFlat.Diagonal.RefreshPartyPorts
+import ThreeFlat.Diagonal.ShrinkTableOrdinal
+import ThreeFlat.Diagonal.CompressorNodeIncident
 
 namespace OAI
 /-! # The public word image of a physical shrink and refresh program -/

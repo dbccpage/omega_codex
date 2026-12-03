@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.SheafificationCoherence
+import NumberTheory.PadicHodge.PeriodInvariants.SheafificationCoherence
 import Mathlib.Algebra.Category.ModuleCat.Basic
 
 /-! # Sheafification Restriction -/

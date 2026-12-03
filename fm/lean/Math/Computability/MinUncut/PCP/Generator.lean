@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.TupleBound
-import computability.min_uncut.machines.RuntimeSpace
+import Computability.MinUncut.PCP.TupleBound
+import Computability.MinUncut.Machines.RuntimeSpace
 
 namespace OAI
 

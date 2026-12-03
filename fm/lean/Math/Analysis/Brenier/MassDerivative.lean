@@ -1,5 +1,5 @@
-import analysis.brenier.CanonicalLaplacian
-import analysis.brenier.LineDerivative
+import Analysis.Brenier.CanonicalLaplacian
+import Analysis.Brenier.LineDerivative
 
 namespace OAI
 

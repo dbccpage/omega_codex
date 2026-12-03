@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.EndpointSpectrumBound
+import Analysis.BiholderTransport.LinearAlgebra.EndpointSpectrumBound
 
 namespace OAI
 

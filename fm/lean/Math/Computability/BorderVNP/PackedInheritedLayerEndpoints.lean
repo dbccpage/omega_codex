@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedEndpointViews
-import computability.border_vnp.PackedInheritedLayerInputs
+import Computability.BorderVNP.PackedInheritedEndpointViews
+import Computability.BorderVNP.PackedInheritedLayerInputs
 
 /-! # Physical endpoint chosen for each inherited interval -/
 

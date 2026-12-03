@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.UpperMonomialElimination
+import NumberTheory.ArithmeticGroups.Lattices.UpperMonomialElimination
 import Mathlib.LinearAlgebra.Matrix.Permutation
 
 /-! # Matrix Bruhat Decomposition -/

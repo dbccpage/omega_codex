@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.IsomorphismBaseEquality
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterPullbackIsoComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.IsomorphismBaseEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterPullbackIsoComparison
 
 /-! # Isomorphism Normalization -/
 

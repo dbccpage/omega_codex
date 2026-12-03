@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PairingNondegeneracy
-import algebraic_geometry.abelian_scheme.tate_comparison.TorsionPairingCoordinates
-import algebraic_geometry.abelian_scheme.cartier_duality.UnitValueDetection
+import AlgebraicGeometry.AbelianScheme.TateComparison.PairingNondegeneracy
+import AlgebraicGeometry.AbelianScheme.TateComparison.TorsionPairingCoordinates
+import AlgebraicGeometry.AbelianScheme.CartierDuality.UnitValueDetection
 
 /-! # Finite Residue Nondegeneracy -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.normal.Product
+import AlgebraicGeometry.CycleClass.Thom.Normal.Product
 
 /-! # Exterior Image Cup -/
 

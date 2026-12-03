@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMStripSlabData
-import hierarchy.ProtocolRAMCalendarStripChart
-import hierarchy.ProtocolRAMCalendarBoot
-import hierarchy.ProtocolRAMPurchaseMarketCost
+import Hierarchy.ProtocolRAMStripSlabData
+import Hierarchy.ProtocolRAMCalendarStripChart
+import Hierarchy.ProtocolRAMCalendarBoot
+import Hierarchy.ProtocolRAMPurchaseMarketCost
 
 namespace OAI
 /-! # Height-linear chronological slabs containing private histograms, advice, and outputs -/

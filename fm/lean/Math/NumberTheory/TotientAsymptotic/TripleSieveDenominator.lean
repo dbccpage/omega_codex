@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.TripleSieveModel
-import number_theory.totient_asymptotic.FiniteSieveMass
-import number_theory.totient_asymptotic.MertensLogMass
+import NumberTheory.TotientAsymptotic.TripleSieveModel
+import NumberTheory.TotientAsymptotic.FiniteSieveMass
+import NumberTheory.TotientAsymptotic.MertensLogMass
 
 namespace OAI
 

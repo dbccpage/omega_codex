@@ -1,5 +1,5 @@
-import analysis.pde.green.FiberCutoff
-import analysis.pde.green.physical.CellGeometry
+import Analysis.PDE.Green.FiberCutoff
+import Analysis.PDE.Green.Physical.CellGeometry
 
 /-! Only fibers reached by the time test need a cutoff-mass bound. -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.analysis.GaussianQuadrature
+import Computability.MinUncut.Analysis.GaussianQuadrature
 
 namespace OAI
 

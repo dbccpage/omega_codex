@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.SerreVanishing
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechVanishingTransfer
-import algebraic_geometry.sheaf_cohomology.projective.BaseGlobalSectionsExact
+import AlgebraicGeometry.SheafCohomology.Projective.SerreVanishing
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechVanishingTransfer
+import AlgebraicGeometry.SheafCohomology.Projective.BaseGlobalSectionsExact
 
 /-! # Global Sections Surjective -/
 

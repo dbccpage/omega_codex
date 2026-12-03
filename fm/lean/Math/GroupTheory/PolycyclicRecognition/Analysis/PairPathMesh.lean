@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.PairHeightCocycle
-import group_theory.polycyclic_recognition.analysis.StationaryMesh
+import GroupTheory.PolycyclicRecognition.Geometry.PairHeightCocycle
+import GroupTheory.PolycyclicRecognition.Analysis.StationaryMesh
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.LinearRankCoordinates
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.LinearRankCoordinates
 import Mathlib.Data.Nat.Find
 
 /-! # Maximal Rank -/

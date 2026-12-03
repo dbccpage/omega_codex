@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousWeakSubsequence
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalInjective
-import mathematical_physics.defocusing_nls.linear.HomogeneousEvaluationContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousWeakSubsequence
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalInjective
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousEvaluationContinuity
 import Mathlib.Topology.Sequences
 
 namespace OAI

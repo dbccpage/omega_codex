@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAOwnedDigits
-import computability.border_vnp.CubeISAOwnedSingletons
-import computability.border_vnp.RoutingISATableState
+import Computability.BorderVNP.CubeISAOwnedDigits
+import Computability.BorderVNP.CubeISAOwnedSingletons
+import Computability.BorderVNP.RoutingISATableState
 
 /-! # Native endpoint addresses of a singleton trial
 

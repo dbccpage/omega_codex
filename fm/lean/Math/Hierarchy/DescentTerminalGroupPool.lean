@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalBoard
+import Hierarchy.DescentTerminalBoard
 
 namespace OAI
 /-! # Indexing branch-dependent terminal cables in a single fixed host pool -/

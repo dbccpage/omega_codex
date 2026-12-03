@@ -1,9 +1,9 @@
-import algebraic_geometry.picard.theta_construction.IntegralDualRigidity
-import algebraic_geometry.picard.theta_construction.IntegralDualDifferenceDescent
-import representation_theory.theta.geometric.PointDifferenceHomomorphism
-import representation_theory.theta.geometric.cubical.ClassPullback
-import representation_theory.theta.geometric.PointPicardClassInjectivity
-import representation_theory.theta.geometric.ReducedPicardParameterInjectivity
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualRigidity
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualDifferenceDescent
+import RepresentationTheory.Theta.Geometric.PointDifferenceHomomorphism
+import RepresentationTheory.Theta.Geometric.Cubical.ClassPullback
+import RepresentationTheory.Theta.Geometric.PointPicardClassInjectivity
+import RepresentationTheory.Theta.Geometric.ReducedPicardParameterInjectivity
 
 /-! # Integral Dual Point Separation -/
 

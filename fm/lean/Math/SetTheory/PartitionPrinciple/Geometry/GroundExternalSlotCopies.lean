@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.ExternalSlotCopyGraphs
-import set_theory.partition_principle.transfinite.GroundExternalBirthLayers
+import SetTheory.PartitionPrinciple.Definability.ExternalSlotCopyGraphs
+import SetTheory.PartitionPrinciple.Transfinite.GroundExternalBirthLayers
 
 namespace OAI
 

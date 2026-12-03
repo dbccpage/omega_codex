@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.HomologyWithSupports
-import algebraic_geometry.cycle_class.geometric.RationalRelativeHomology
+import AlgebraicGeometry.CycleClass.Geometric.HomologyWithSupports
+import AlgebraicGeometry.CycleClass.Geometric.RationalRelativeHomology
 
 /-! # Rational Small Descent -/
 

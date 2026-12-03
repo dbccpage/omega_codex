@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.SelectorOutput
-import algorithms.subexponential_sat.SubexpScanPrimitives
-import algorithms.subexponential_sat.ListRegisterProgram
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.RegisterResetProgram
-import algorithms.subexponential_sat.BitProgramSpace
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.SelectorOutput
+import Algorithms.SubexponentialSAT.SubexpScanPrimitives
+import Algorithms.SubexponentialSAT.ListRegisterProgram
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.RegisterResetProgram
+import Algorithms.SubexponentialSAT.BitProgramSpace
 
 namespace OAI.Algorithms
 

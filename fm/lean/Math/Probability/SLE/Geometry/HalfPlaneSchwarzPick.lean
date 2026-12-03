@@ -1,4 +1,4 @@
-import probability.sle.KernelConsistency
+import Probability.SLE.KernelConsistency
 import Mathlib.Analysis.Complex.Schwarz
 
 namespace OAI

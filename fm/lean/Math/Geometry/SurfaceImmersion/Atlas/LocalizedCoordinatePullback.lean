@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ScalarJetTransport
-import geometry.surface_immersion.atlas.CoordinateTaylorIdentity
+import Geometry.SurfaceImmersion.Geometry.ScalarJetTransport
+import Geometry.SurfaceImmersion.Atlas.CoordinateTaylorIdentity
 
 namespace OAI
 

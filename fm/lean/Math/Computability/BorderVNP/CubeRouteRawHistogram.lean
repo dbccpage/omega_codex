@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeRouteNativeGuardInput
-import computability.border_vnp.CubeISALocalRowGroupRawRoom
-import computability.border_vnp.CubeLabelProducerVolumes
+import Computability.BorderVNP.CubeRouteNativeGuardInput
+import Computability.BorderVNP.CubeISALocalRowGroupRawRoom
+import Computability.BorderVNP.CubeLabelProducerVolumes
 
 /-! # Every in-range raw candidate has a fitted weight accumulator before its capacity check -/
 

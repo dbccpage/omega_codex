@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.FarKernelDataEstimates
-import measure_theory.falconer.fourier.FarIntegralAssembly
+import MeasureTheory.Falconer.Estimates.FarKernelDataEstimates
+import MeasureTheory.Falconer.Fourier.FarIntegralAssembly
 
 namespace OAI
 

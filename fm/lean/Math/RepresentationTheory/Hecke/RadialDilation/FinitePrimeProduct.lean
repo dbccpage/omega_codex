@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.FiniteMaskCoordinates
+import RepresentationTheory.Hecke.RadialDilation.FiniteMaskCoordinates
 import Mathlib.Data.Finset.NoncommProd
 
 /-! # Finite Prime Product -/

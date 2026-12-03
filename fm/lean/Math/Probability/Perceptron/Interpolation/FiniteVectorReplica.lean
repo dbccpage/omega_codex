@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.IntegratedConvex
+import Probability.Perceptron.Variational.IntegratedConvex
 
 namespace OAI
 

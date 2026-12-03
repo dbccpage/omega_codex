@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.PresentationConormalLinearity
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.AffineDiagram
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.DerivationPresheaf
-import algebraic_geometry.abelian_moduli.reference_family.TangentBasePoint
-import algebraic_geometry.abelian_moduli.reference_family.affine.ChartConormalRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.PresentationConormalLinearity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.AffineDiagram
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.DerivationPresheaf
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TangentBasePoint
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ChartConormalRestriction
 
 /-! # Affine Coefficient -/
 

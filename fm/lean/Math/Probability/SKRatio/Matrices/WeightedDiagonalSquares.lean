@@ -1,9 +1,9 @@
 import Mathlib
-import probability.sk_ratio.matrices.WeightedSquares
-import probability.sk_ratio.matrices.RowGeometry
-import probability.sk_ratio.gaussian.ExponentialProducts
-import probability.sk_ratio.gaussian.PlantedEntries
-import probability.sk_ratio.matrices.ConditionalAffineSquares
+import Probability.SKRatio.Matrices.WeightedSquares
+import Probability.SKRatio.Matrices.RowGeometry
+import Probability.SKRatio.Gaussian.ExponentialProducts
+import Probability.SKRatio.Gaussian.PlantedEntries
+import Probability.SKRatio.Matrices.ConditionalAffineSquares
 
 namespace OAI
 

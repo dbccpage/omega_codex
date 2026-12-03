@@ -1,5 +1,5 @@
-import analysis.pde.schauder.dirichlet.EuclideanCoefficient
-import analysis.pde.elliptic.DirichletChartHolderFields
+import Analysis.PDE.Schauder.Dirichlet.EuclideanCoefficient
+import Analysis.PDE.Elliptic.DirichletChartHolderFields
 
 open InnerProductSpace Set
 open scoped Matrix.Norms.Elementwise

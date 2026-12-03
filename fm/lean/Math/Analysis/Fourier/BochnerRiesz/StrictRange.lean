@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.UnitBound
-import analysis.fourier.bochner_riesz.RadiusDilation
+import Analysis.Fourier.BochnerRiesz.UnitBound
+import Analysis.Fourier.BochnerRiesz.RadiusDilation
 
 open OAI.Analysis.Fourier.Wave
 

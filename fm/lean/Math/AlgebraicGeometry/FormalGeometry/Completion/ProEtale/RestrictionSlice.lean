@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.pro_etale.EtaleRestriction
-import algebraic_geometry.formal_geometry.completion.finite_torsor.Local
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.EtaleRestriction
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.Local
 
 /-! # Restriction Slice -/
 

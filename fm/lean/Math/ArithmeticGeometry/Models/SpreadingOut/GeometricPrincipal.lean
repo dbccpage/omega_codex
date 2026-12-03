@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.HypersurfaceGeometric
-import arithmetic_geometry.models.spreading_out.NoetherHypersurface
+import ArithmeticGeometry.Models.SpreadingOut.HypersurfaceGeometric
+import ArithmeticGeometry.Models.SpreadingOut.NoetherHypersurface
 
 /-! # Geometric Principal -/
 

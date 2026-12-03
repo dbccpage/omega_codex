@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.DyadicTime
+import Analysis.Fourier.BochnerRiesz.DyadicTime
 
 open OAI.Analysis.Fourier.Wave
 

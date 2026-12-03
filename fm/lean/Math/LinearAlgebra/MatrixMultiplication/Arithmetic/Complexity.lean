@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.Model
-import linear_algebra.matrix_multiplication.complex_arithmetic.Complexity
+import LinearAlgebra.MatrixMultiplication.Model
+import LinearAlgebra.MatrixMultiplication.ComplexArithmetic.Complexity
 import Mathlib.Algebra.Order.Floor.Semiring
 
 namespace OAI

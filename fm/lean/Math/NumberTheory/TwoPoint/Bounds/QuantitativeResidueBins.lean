@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.QuantitativeRoughBins
+import NumberTheory.TwoPoint.Bounds.QuantitativeRoughBins
 
 namespace OAI
 

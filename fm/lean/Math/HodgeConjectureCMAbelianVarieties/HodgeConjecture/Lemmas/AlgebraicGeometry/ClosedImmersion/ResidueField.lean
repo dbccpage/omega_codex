@@ -18,7 +18,7 @@ This file has been modified.
 
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.concrete_category.Notation
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Mathlib.CategoryTheory.ConcreteCategory.Notation
 
 namespace OAI.AlgebraicGeometry.ClosedImmersion.ResidueField
 

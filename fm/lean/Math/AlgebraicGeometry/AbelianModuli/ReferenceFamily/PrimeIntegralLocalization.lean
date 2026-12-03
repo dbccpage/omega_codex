@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddedLocalizedVectors
-import algebraic_geometry.abelian_moduli.reference_family.ReflectionCongruenceCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddedLocalizedVectors
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReflectionCongruenceCoefficients
 import Mathlib.NumberTheory.NumberField.CMField
 import Mathlib.RingTheory.Localization.AsSubring
 import Mathlib.RingTheory.Localization.AtPrime.Basic

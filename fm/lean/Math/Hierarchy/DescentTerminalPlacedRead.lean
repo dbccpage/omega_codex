@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPlacedAdmission
+import Hierarchy.DescentTerminalPlacedAdmission
 
 namespace OAI
 /-! # Admission from the original incoming history at its two physical address bands -/

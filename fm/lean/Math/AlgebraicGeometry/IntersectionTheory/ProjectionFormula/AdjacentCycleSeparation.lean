@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.SingularOrderApproximation
-import algebraic_geometry.intersection_theory.projection_formula.AdjacentSupportStalk
-import algebraic_geometry.intersection_theory.projection_formula.principal.ClosedSectionCycle
-import algebraic_geometry.intersection_theory.projection_formula.CycleSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SingularOrderApproximation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.AdjacentSupportStalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ClosedSectionCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CycleSupport
 
 /-! # Adjacent Cycle Separation -/
 

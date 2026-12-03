@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.boundary.continuity.Closed
-import analysis.pde.dirichlet.fourth.UniformLimit
+import Analysis.PDE.Dirichlet.Boundary.Continuity.Closed
+import Analysis.PDE.Dirichlet.Fourth.UniformLimit
 
 noncomputable section
 open Set Module

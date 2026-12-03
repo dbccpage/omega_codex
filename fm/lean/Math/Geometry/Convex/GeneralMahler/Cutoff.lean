@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.ShiftBound
+import Geometry.Convex.GeneralMahler.ShiftBound
 
 namespace OAI
 /-! Uniform cutoffs for the biased projections.

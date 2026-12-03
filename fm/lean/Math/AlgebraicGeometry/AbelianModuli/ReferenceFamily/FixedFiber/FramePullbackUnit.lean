@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.SectionPullback
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.LineLogCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.SectionPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.LineLogCocycle
 
 /-! # Frame Pullback Unit -/
 

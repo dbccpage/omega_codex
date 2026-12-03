@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.FiniteParity
+import Analysis.LiebThirring.FiniteParity
 
 namespace OAI
 

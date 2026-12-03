@@ -1,8 +1,8 @@
-import hierarchy.DescentOrdinaryOriginInvoice
-import hierarchy.DescentFundedClipChoice
-import hierarchy.DescentOrdinaryReferenceInputs
-import hierarchy.DescentOrdinaryRoleControlPrice
-import hierarchy.DescentOrdinaryOriginScaledInvoice
+import Hierarchy.DescentOrdinaryOriginInvoice
+import Hierarchy.DescentFundedClipChoice
+import Hierarchy.DescentOrdinaryReferenceInputs
+import Hierarchy.DescentOrdinaryRoleControlPrice
+import Hierarchy.DescentOrdinaryOriginScaledInvoice
 
 namespace OAI
 /-! # Origin publication at the working and output pitches of the funded ordinary date -/

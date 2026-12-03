@@ -1,4 +1,4 @@
-import computability.border_vnp.ModelInterpretedGate
+import Computability.BorderVNP.ModelInterpretedGate
 
 /-! # Extending a circuit while retaining its available operands -/
 

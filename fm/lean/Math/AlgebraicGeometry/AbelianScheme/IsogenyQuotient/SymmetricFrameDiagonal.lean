@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.DiagonalLineSymmetry
-import algebraic_geometry.picard.poincare_bundle.symmetric.MultiplicativeFrames
-import algebraic_geometry.picard.poincare_bundle.ConcreteKernelPairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.DiagonalLineSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.Symmetric.MultiplicativeFrames
+import AlgebraicGeometry.Picard.PoincareBundle.ConcreteKernelPairing
 
 /-! # Symmetric Frame Diagonal -/
 

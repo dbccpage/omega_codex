@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.affine.SchemeStalkCenters
-import algebraic_geometry.comparison.betti.holomorphic.SchemeStalkPullback
-import algebraic_geometry.comparison.betti.closed_immersion.AffineCharts
-import algebraic_geometry.comparison.betti.affine.ClosedGermQuotient
+import AlgebraicGeometry.Comparison.Betti.Affine.SchemeStalkCenters
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.SchemeStalkPullback
+import AlgebraicGeometry.Comparison.Betti.ClosedImmersion.AffineCharts
+import AlgebraicGeometry.Comparison.Betti.Affine.ClosedGermQuotient
 
 /-! # Scheme Stalk Pullback Normalization -/
 

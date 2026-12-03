@@ -1,7 +1,7 @@
-import computability.vpvnp.ShrinkProcedureHistory
-import computability.vpvnp.RefreshProcedureRecords
-import computability.vpvnp.CompressionBlockHistory
-import computability.vpvnp.CompressionPowerHistory
+import Computability.VPVNP.ShrinkProcedureHistory
+import Computability.VPVNP.RefreshProcedureRecords
+import Computability.VPVNP.CompressionBlockHistory
+import Computability.VPVNP.CompressionPowerHistory
 
 /-!
 # Iterated compression with a fixed system of wire identities

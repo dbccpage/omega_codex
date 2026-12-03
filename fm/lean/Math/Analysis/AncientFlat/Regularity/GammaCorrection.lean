@@ -1,4 +1,4 @@
-import analysis.ancient_flat.evolution.ClassicalSpatial
+import Analysis.AncientFlat.Evolution.ClassicalSpatial
 
 namespace OAI
 noncomputable section

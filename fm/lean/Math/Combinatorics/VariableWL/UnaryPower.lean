@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.Decision
+import Combinatorics.VariableWL.Decision
 
 namespace OAI
 

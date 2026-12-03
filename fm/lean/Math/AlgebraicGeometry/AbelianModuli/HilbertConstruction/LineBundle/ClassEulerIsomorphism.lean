@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.EulerShifts
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.ClassGroup
-import algebraic_geometry.abelian_moduli.hilbert_construction.EulerPullbackIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.EulerShifts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.ClassGroup
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EulerPullbackIso
 
 /-! # Class Euler Isomorphism -/
 

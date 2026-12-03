@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.AffinePhysicalTimeMeasure
+import Analysis.CircleDomains.Probability.AffinePhysicalTimeMeasure
 
 namespace OAI
 

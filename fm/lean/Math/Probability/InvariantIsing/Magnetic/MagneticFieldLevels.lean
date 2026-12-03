@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticFieldSymmetry
-import probability.invariant_ising.fields.FieldHeightChart
+import Probability.InvariantIsing.Magnetic.MagneticFieldSymmetry
+import Probability.InvariantIsing.Fields.FieldHeightChart
 
 namespace OAI
 

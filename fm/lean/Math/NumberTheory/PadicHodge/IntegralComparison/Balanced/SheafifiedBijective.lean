@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.balanced.SheafifiedCone
-import number_theory.padic_hodge.integral_comparison.lifted.SectionCompositeBijective
-import number_theory.padic_hodge.integral_comparison.balanced.SheafifiedCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.SheafifiedCone
+import NumberTheory.PadicHodge.IntegralComparison.Lifted.SectionCompositeBijective
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.SheafifiedCoordinates
 
 /-! # Sheafified Bijective -/
 

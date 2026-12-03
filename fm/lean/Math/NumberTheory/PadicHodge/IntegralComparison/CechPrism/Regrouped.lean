@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.cech_prism.ModuleTotal
-import number_theory.padic_hodge.integral_comparison.cech_prism.DiagonalTotalNormalization
-import number_theory.padic_hodge.integral_comparison.DoubleCechGlobalAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.ModuleTotal
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.DiagonalTotalNormalization
+import NumberTheory.PadicHodge.IntegralComparison.DoubleCechGlobalAugmentation
 
 /-! # Regrouped -/
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.EndpointSelectionLift
-import measure_theory.falconer.estimates.ParentPrefixRetention
-import measure_theory.falconer.estimates.PlanarTreeUniformization
+import MeasureTheory.Falconer.Estimates.EndpointSelectionLift
+import MeasureTheory.Falconer.Estimates.ParentPrefixRetention
+import MeasureTheory.Falconer.Estimates.PlanarTreeUniformization
 
 namespace OAI
 

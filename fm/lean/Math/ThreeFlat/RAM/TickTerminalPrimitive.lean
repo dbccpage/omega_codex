@@ -1,7 +1,7 @@
-import three_flat.ram.HistoryCommandParameter
-import three_flat.ram.HistoryJoinScan
-import three_flat.ram.HistoryReadyTape
-import three_flat.ram.HistoryTerminalTape
+import ThreeFlat.RAM.HistoryCommandParameter
+import ThreeFlat.RAM.HistoryJoinScan
+import ThreeFlat.RAM.HistoryReadyTape
+import ThreeFlat.RAM.HistoryTerminalTape
 
 namespace OAI
 /-! # Three fixed terminal opcodes, addressing genuine endpoint, wire, and metadata words -/

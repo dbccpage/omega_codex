@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamBurstProbeControl
-import computability.vpvnp.LiveHeaderBits
+import Computability.BorderVNP.TeamBurstProbeControl
+import Computability.VPVNP.LiveHeaderBits
 
 /-! # The consecutive memory and private-input fields of a team burst
 

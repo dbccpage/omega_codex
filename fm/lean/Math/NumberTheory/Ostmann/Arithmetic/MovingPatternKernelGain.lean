@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternKernelCost
-import number_theory.ostmann.construction.SignedBulkGain
+import NumberTheory.Ostmann.Arithmetic.MovingPatternKernelCost
+import NumberTheory.Ostmann.Construction.SignedBulkGain
 
 namespace OAI
 

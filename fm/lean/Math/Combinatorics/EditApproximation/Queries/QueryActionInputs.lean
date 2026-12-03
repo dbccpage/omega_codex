@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryInputCodes
-import combinatorics.edit_approximation.binary.BinaryBellmanKernel
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryInputCodes
+import Combinatorics.EditApproximation.Binary.BinaryBellmanKernel
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

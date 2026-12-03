@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.UniversalRowFactorLoop
-import algorithms.subexponential_sat.subexp.UniversalRowTermFraming
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.UniversalRowFactorLoop
+import Algorithms.SubexponentialSAT.Subexp.UniversalRowTermFraming
 
 namespace OAI.Algorithms
 

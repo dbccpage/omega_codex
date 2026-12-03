@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.Cube
+import Combinatorics.IndependentSets.Reduction.Cube
 
 namespace OAI
 

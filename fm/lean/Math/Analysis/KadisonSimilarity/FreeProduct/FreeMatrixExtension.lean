@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.FreeMatrixConjugationUnitary
-import analysis.kadison_similarity.free_product.FreeMatrixBaseAction
-import analysis.kadison_similarity.representation.NormalFactorGeneration
+import Analysis.KadisonSimilarity.FreeProduct.FreeMatrixConjugationUnitary
+import Analysis.KadisonSimilarity.FreeProduct.FreeMatrixBaseAction
+import Analysis.KadisonSimilarity.Representation.NormalFactorGeneration
 
 namespace OAI
 

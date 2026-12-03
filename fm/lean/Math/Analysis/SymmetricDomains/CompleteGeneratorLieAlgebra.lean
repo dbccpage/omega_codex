@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.PushForwardGeneratorDeriv
+import Analysis.SymmetricDomains.PushForwardGeneratorDeriv
 
 namespace OAI
 

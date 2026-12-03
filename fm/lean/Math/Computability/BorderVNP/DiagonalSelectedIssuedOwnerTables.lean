@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPinnedRouteObservation
-import computability.border_vnp.DiagonalSelectedPreCallSources
-import computability.border_vnp.DiagonalDecodedOwnerTables
+import Computability.BorderVNP.DiagonalPinnedRouteObservation
+import Computability.BorderVNP.DiagonalSelectedPreCallSources
+import Computability.BorderVNP.DiagonalDecodedOwnerTables
 
 /-! # Actual report owners and owner tables in the frozen all-team prefix decoder -/
 

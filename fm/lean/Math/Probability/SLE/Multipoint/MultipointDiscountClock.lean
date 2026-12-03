@@ -1,4 +1,4 @@
-import probability.sle.OptionalStopping
+import Probability.SLE.OptionalStopping
 
 namespace OAI
 

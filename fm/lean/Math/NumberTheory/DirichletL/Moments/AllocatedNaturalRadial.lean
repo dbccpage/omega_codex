@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.AllocatedNaturalSource
-import number_theory.dirichlet_l.moments.CommonMaskRadialEnergy
-import number_theory.dirichlet_l.moments.SecondOriginalChildren
+import NumberTheory.DirichletL.Moments.AllocatedNaturalSource
+import NumberTheory.DirichletL.Moments.CommonMaskRadialEnergy
+import NumberTheory.DirichletL.Moments.SecondOriginalChildren
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import three_flat.diagonal.PhysicalWordAssembly
-import three_flat.diagonal.PhysicalStageBinary
-import three_flat.diagonal.ShrinkAssemblyOrder
-import three_flat.diagonal.ShrinkStageAssembly
-import three_flat.diagonal.CompressorChildOrder
+import ThreeFlat.Diagonal.PhysicalWordAssembly
+import ThreeFlat.Diagonal.PhysicalStageBinary
+import ThreeFlat.Diagonal.ShrinkAssemblyOrder
+import ThreeFlat.Diagonal.ShrinkStageAssembly
+import ThreeFlat.Diagonal.CompressorChildOrder
 
 namespace OAI
 /-! # The actual packed-site assembly for each term of physical shrinking -/

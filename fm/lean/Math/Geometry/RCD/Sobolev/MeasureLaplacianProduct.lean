@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.MeasureProductEnergy
-import geometry.rcd.metric.SignedSourceWeight
+import Geometry.RCD.Sobolev.MeasureProductEnergy
+import Geometry.RCD.Metric.SignedSourceWeight
 
 namespace OAI
 

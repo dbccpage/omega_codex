@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGiantPrincipalTransportBudget
-import number_theory.ostmann.arithmetic.HistoryBulkGiantPrincipalTransportSamples
-import number_theory.ostmann.arithmetic.HistoryPrincipalIntegralAverage
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantPrincipalTransportBudget
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantPrincipalTransportSamples
+import NumberTheory.Ostmann.Arithmetic.HistoryPrincipalIntegralAverage
 
 namespace OAI
 

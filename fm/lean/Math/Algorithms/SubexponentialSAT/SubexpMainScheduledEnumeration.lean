@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainScheduledReconstruction
-import algorithms.subexponential_sat.SubexpMainPhysicalLayoutFields
-import algorithms.subexponential_sat.SubexpMainLayoutEnumeration
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainScheduledReconstruction
+import Algorithms.SubexponentialSAT.SubexpMainPhysicalLayoutFields
+import Algorithms.SubexponentialSAT.SubexpMainLayoutEnumeration
 
 namespace OAI.Algorithms
 

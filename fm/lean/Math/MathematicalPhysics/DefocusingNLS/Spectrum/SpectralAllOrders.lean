@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralExpansionUniqueness
-import mathematical_physics.defocusing_nls.spectrum.SpectralOutgoingExistence
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralExpansionUniqueness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralOutgoingExistence
 
 namespace OAI
 

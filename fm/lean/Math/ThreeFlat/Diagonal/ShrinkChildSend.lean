@@ -1,5 +1,5 @@
-import three_flat.diagonal.ShrinkOldBitHalf
-import three_flat.diagonal.ShrinkHistoryWires
+import ThreeFlat.Diagonal.ShrinkOldBitHalf
+import ThreeFlat.Diagonal.ShrinkHistoryWires
 
 namespace OAI
 /-! # The occupied party's old pin in child and physical half coordinates -/

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.CommonIdealSearch
-import computability.degree_rigidity.representation.CommonIdealBorel
+import Computability.DegreeRigidity.Representation.CommonIdealSearch
+import Computability.DegreeRigidity.Representation.CommonIdealBorel
 
 namespace OAI
 

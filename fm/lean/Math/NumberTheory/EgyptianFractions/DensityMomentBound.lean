@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.DensityMomentBridge
-import number_theory.egyptian_fractions.UniformDivisorMoment
+import NumberTheory.EgyptianFractions.DensityMomentBridge
+import NumberTheory.EgyptianFractions.UniformDivisorMoment
 
 namespace OAI
 noncomputable section

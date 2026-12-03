@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.UniformAnalyzedLine
-import analysis.lipschitz_hilbert.packets.LinePacketReplacement
+import Analysis.LipschitzHilbert.Packets.UniformAnalyzedLine
+import Analysis.LipschitzHilbert.Packets.LinePacketReplacement
 
 namespace OAI
 

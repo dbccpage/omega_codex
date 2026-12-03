@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.pel.Has
-import algebraic_geometry.pel_moduli.integral_model.Components
-import algebraic_geometry.betti.Scheme
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Has
+import AlgebraicGeometry.PELModuli.IntegralModel.Components
+import AlgebraicGeometry.Betti.Scheme
 
 /-! # Definitions -/
 

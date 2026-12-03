@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.Geometry
+import Combinatorics.HoneycombChords.Geometry
 
 namespace OAI
 

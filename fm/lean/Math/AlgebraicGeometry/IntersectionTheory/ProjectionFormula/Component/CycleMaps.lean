@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.component.Image
-import algebraic_geometry.intersection_theory.projection_formula.ChowPushforwardMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.Image
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ChowPushforwardMap
 
 /-! # Cycle Maps -/
 

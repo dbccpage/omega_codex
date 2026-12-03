@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.realization.ScalarRealization
-import analysis.matrix_signing.realization.BinaryNaturalRealization
-import analysis.matrix_signing.machines.DenseFieldCounter
-import analysis.matrix_signing.machines.UnaryLengthMachine
+import Analysis.MatrixSigning.Realization.ScalarRealization
+import Analysis.MatrixSigning.Realization.BinaryNaturalRealization
+import Analysis.MatrixSigning.Machines.DenseFieldCounter
+import Analysis.MatrixSigning.Machines.UnaryLengthMachine
 
 namespace OAI
 

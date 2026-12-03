@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.PullbackGeneratorOpen
-import algebraic_geometry.divisors.line_bundles.module.PullbackOpenIso
-import algebraic_geometry.divisors.line_bundles.line_bundle.RationalCoefficient
-import algebraic_geometry.divisors.line_bundles.line_bundle.OpenRestriction
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.PullbackGeneratorOpen
+import AlgebraicGeometry.Divisors.LineBundles.Module.PullbackOpenIso
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.RationalCoefficient
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.OpenRestriction
 
 /-! # Local Generator Pullback -/
 

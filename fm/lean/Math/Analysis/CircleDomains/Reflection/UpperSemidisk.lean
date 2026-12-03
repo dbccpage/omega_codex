@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.SemidiskBarrier
+import Analysis.CircleDomains.Reflection.SemidiskBarrier
 import Mathlib.Analysis.Complex.Convex
 
 namespace OAI

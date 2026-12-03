@@ -1,6 +1,6 @@
-import hierarchy.DescentProfiledOrdinaryUniformSpan
-import hierarchy.DescentUniformOperandRoofs
-import hierarchy.DescentProfiledUniformReference
+import Hierarchy.DescentProfiledOrdinaryUniformSpan
+import Hierarchy.DescentUniformOperandRoofs
+import Hierarchy.DescentProfiledUniformReference
 
 namespace OAI
 /-! A common exponent for the actual public ordinary pointer and signed tests

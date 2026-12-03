@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.SamplerParameterLog
+import Combinatorics.Progressions.Sampling.SamplerParameterLog
 
 namespace OAI
 

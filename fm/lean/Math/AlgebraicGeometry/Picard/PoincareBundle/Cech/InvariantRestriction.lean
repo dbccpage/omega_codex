@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.cech.RestrictionArrows
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.RestrictionArrows
 import Mathlib.CategoryTheory.Limits.Preserves.Finite
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Equalizers
 

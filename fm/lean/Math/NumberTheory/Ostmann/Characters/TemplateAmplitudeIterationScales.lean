@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateAmplitudeIteration
-import number_theory.ostmann.characters.TemplateNormAsymptoticPrecision
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeIteration
+import NumberTheory.Ostmann.Characters.TemplateNormAsymptoticPrecision
 
 namespace OAI
 

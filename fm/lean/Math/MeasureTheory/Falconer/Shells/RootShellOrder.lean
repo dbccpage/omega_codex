@@ -1,6 +1,6 @@
-import measure_theory.falconer.shells.RootShellMixture
-import measure_theory.falconer.estimates.ListBoundedFunctions
-import measure_theory.falconer.shells.ListWeightedShell
+import MeasureTheory.Falconer.Shells.RootShellMixture
+import MeasureTheory.Falconer.Estimates.ListBoundedFunctions
+import MeasureTheory.Falconer.Shells.ListWeightedShell
 
 namespace OAI
 

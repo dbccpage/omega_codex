@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PacketRepresentativeBand
-import measure_theory.falconer.estimates.FinePacketCounts
+import MeasureTheory.Falconer.Estimates.PacketRepresentativeBand
+import MeasureTheory.Falconer.Estimates.FinePacketCounts
 
 namespace OAI
 

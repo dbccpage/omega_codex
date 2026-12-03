@@ -1,5 +1,5 @@
-import computability.vpvnp.VerifierMachineDecodeMatch
-import computability.vpvnp.VerifierMachineRowCount
+import Computability.VPVNP.VerifierMachineDecodeMatch
+import Computability.VPVNP.VerifierMachineRowCount
 import Mathlib.Tactic.Ring
 
 /-!

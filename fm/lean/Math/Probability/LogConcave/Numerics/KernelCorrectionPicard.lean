@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.complexity.ProbabilityRmsBudget
+import Probability.LogConcave.Complexity.ProbabilityRmsBudget
 
 namespace OAI
 

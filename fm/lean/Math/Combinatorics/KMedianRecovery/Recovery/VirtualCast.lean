@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.BranchWeights
+import Combinatorics.KMedianRecovery.Branching.BranchWeights
 
 namespace OAI
 

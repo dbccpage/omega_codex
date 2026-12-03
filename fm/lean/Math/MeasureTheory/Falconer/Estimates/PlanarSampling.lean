@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.IncidenceSamples
-import measure_theory.falconer.incidence.SampledFurstenberg
+import MeasureTheory.Falconer.Incidence.IncidenceSamples
+import MeasureTheory.Falconer.Incidence.SampledFurstenberg
 
 namespace OAI
 

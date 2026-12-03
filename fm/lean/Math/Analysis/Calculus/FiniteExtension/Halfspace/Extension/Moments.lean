@@ -1,4 +1,4 @@
-import analysis.normed.function.sobolev.reflection.Coefficients
+import Analysis.Normed.Function.Sobolev.Reflection.Coefficients
 
 /-! The reflection moments match arbitrary multilinear jets, not only
 pure normal derivatives. -/

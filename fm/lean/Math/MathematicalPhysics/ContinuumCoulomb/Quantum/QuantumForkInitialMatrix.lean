@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkInitial
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkIteration
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathsGraph
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkInitial
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkIteration
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathsGraph
 
 namespace OAI
 

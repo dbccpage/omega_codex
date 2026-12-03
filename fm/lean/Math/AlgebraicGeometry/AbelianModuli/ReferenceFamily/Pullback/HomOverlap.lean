@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.CompositePullback
-import algebraic_geometry.abelian_moduli.reference_family.EtaleDescentLocal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CompositePullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EtaleDescentLocal
 
 /-! # Hom Overlap -/
 

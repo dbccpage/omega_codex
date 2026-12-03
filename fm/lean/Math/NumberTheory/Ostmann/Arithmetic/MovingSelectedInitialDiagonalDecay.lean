@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSelectedInitialDiagonal
-import number_theory.ostmann.construction.SelectedDiagonalBudget
+import NumberTheory.Ostmann.Arithmetic.MovingSelectedInitialDiagonal
+import NumberTheory.Ostmann.Construction.SelectedDiagonalBudget
 
 namespace OAI
 

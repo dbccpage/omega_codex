@@ -1,7 +1,7 @@
-import algebraic_geometry.sheaf_cohomology.projective.FactoredModuleFiltration
-import algebraic_geometry.sheaf_cohomology.projective.FreeFilteredRankBounds
-import algebraic_geometry.sheaf_cohomology.projective.NormalAffineGenericRank
-import algebraic_geometry.sheaf_cohomology.projective.PushforwardCoefficientInjective
+import AlgebraicGeometry.SheafCohomology.Projective.FactoredModuleFiltration
+import AlgebraicGeometry.SheafCohomology.Projective.FreeFilteredRankBounds
+import AlgebraicGeometry.SheafCohomology.Projective.NormalAffineGenericRank
+import AlgebraicGeometry.SheafCohomology.Projective.PushforwardCoefficientInjective
 
 /-! # Finite Normal Rank Bounds -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.FinalCNFPattern
-import computability.max_cut.pcp.GraphTableComplexity
+import Computability.MaxCut.Games.FinalCNFPattern
+import Computability.MaxCut.PCP.GraphTableComplexity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.MatrixK0
+import RingTheory.BassTrace.MatrixK0
 
 namespace OAI
 

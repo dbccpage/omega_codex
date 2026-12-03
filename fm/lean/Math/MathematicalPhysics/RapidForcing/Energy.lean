@@ -1,4 +1,4 @@
-import mathematical_physics.rapid_forcing.Flow
+import MathematicalPhysics.RapidForcing.Flow
 
 namespace OAI
 

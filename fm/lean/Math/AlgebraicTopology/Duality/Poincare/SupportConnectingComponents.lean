@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.SupportCohomologyMayerVietoris
-import algebraic_topology.duality.poincare.AdditiveConnectingLifts
+import AlgebraicTopology.Duality.Poincare.SupportCohomologyMayerVietoris
+import AlgebraicTopology.Duality.Poincare.AdditiveConnectingLifts
 
 /-! # Support Connecting Components -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.ProEtaleCoherence
-import number_theory.padic_hodge.integral_comparison.etale.Frobenius
+import NumberTheory.PadicHodge.PeriodInvariants.ProEtaleCoherence
+import NumberTheory.PadicHodge.IntegralComparison.Etale.Frobenius
 
 /-! # Coefficient Coherence -/
 

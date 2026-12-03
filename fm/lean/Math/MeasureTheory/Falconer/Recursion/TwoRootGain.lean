@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PolicyRootCoefficient
-import measure_theory.falconer.recursion.Entry
+import MeasureTheory.Falconer.Estimates.PolicyRootCoefficient
+import MeasureTheory.Falconer.Recursion.Entry
 
 namespace OAI
 

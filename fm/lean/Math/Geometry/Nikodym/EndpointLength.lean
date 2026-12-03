@@ -1,5 +1,5 @@
-import geometry.nikodym.beltrami.Length
-import geometry.nikodym.EndpointFamily
+import Geometry.Nikodym.Beltrami.Length
+import Geometry.Nikodym.EndpointFamily
 
 noncomputable section
 open Set Metric _root_.MeasureTheory

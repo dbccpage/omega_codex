@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.LocalFieldScalarBoundBarrier
+import Analysis.CoulombIonization.FieldAnalysis.LocalFieldScalarBoundBarrier
 
 namespace OAI
 

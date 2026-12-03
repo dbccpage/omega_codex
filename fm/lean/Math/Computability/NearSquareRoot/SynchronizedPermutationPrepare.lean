@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationPrepared
-import computability.near_square_root.SynchronizedPermutationActivePorts
+import Computability.NearSquareRoot.SynchronizedPermutationPrepared
+import Computability.NearSquareRoot.SynchronizedPermutationActivePorts
 
 /-! # Generate both physical address permutations and every switch query from one batch -/
 

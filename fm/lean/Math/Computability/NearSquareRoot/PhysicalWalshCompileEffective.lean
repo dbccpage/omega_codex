@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshCompile
-import computability.near_square_root.PhysicalWalshCompileFold
-import computability.near_square_root.ScheduleGeneratorSyntax
-import computability.integer_multiplication.Interface
+import Computability.NearSquareRoot.PhysicalWalshCompile
+import Computability.NearSquareRoot.PhysicalWalshCompileFold
+import Computability.NearSquareRoot.ScheduleGeneratorSyntax
+import Computability.IntegerMultiplication.Interface
 
 /-! # Total computability of the physical template's exact P192 program file
 

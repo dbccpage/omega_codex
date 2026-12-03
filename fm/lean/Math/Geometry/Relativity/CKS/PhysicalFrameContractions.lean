@@ -1,5 +1,5 @@
-import geometry.relativity.cks.PhysicalFrameTensor
-import geometry.relativity.cks.PhysicalFrameBasis
+import Geometry.Relativity.CKS.PhysicalFrameTensor
+import Geometry.Relativity.CKS.PhysicalFrameBasis
 
 namespace OAI
 

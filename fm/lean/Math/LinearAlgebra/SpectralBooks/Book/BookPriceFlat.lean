@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.book.BookMarginal
+import LinearAlgebra.SpectralBooks.Book.BookMarginal
 import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 
 /-! # The increment on the old page

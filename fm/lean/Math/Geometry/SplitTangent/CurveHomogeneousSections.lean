@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.split_tangent.AmbientLeafSections
-import geometry.split_tangent.TensorVanishing
-import geometry.split_tangent.Basic
-import geometry.split_tangent.ProjectiveLineFrame
-import geometry.split_tangent.RationalCurveFrames
+import Geometry.SplitTangent.AmbientLeafSections
+import Geometry.SplitTangent.TensorVanishing
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.ProjectiveLineFrame
+import Geometry.SplitTangent.RationalCurveFrames
 
 namespace OAI
 

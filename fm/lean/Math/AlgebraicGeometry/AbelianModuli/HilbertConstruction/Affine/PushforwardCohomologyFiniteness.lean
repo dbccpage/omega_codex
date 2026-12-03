@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PushforwardZariskiComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.BaseCongruence
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.FinitenessProperty
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PushforwardZariskiComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.BaseCongruence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.FinitenessProperty
 import Mathlib.SetTheory.Cardinal.Order
 
 /-! # Pushforward Cohomology Finiteness -/

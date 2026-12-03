@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.UniformPhysicalFrameConstruction
+import Combinatorics.Progressions.Linear.UniformPhysicalFrameConstruction
 
 namespace OAI
 

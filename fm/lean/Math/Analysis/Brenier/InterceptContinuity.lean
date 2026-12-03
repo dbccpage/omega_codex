@@ -1,4 +1,4 @@
-import analysis.brenier.FixedMass
+import Analysis.Brenier.FixedMass
 
 namespace OAI
 

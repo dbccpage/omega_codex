@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.PhysicalBlockEnergy
-import analysis.conductivity.branching.PhysicalChildAttachedCorrection
+import Analysis.Conductivity.Branching.PhysicalBlockEnergy
+import Analysis.Conductivity.Branching.PhysicalChildAttachedCorrection
 
 namespace OAI
 

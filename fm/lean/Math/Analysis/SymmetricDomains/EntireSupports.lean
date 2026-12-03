@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.IndependentChartConormals
+import Analysis.SymmetricDomains.IndependentChartConormals
 
 namespace OAI
 

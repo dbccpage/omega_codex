@@ -1,8 +1,8 @@
-import computability.near_square_root.SynchronizedTensor
-import computability.near_square_root.SynchronizedNorm
-import computability.near_square_root.Precision
-import computability.near_square_root.PrecisionCarryConvolution
-import computability.near_square_root.PrecisionDigitBounds
+import Computability.NearSquareRoot.SynchronizedTensor
+import Computability.NearSquareRoot.SynchronizedNorm
+import Computability.NearSquareRoot.Precision
+import Computability.NearSquareRoot.PrecisionCarryConvolution
+import Computability.NearSquareRoot.PrecisionDigitBounds
 
 /-! # Recovery on the padded product of cyclic axes
 

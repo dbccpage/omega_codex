@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticFrequencyTwist
+import NumberTheory.Ostmann.Quadratic.QuadraticFrequencyTwist
 
 namespace OAI
 

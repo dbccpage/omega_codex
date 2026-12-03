@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.LocalFourEvents
-import combinatorics.balanced_ryser.local.LocalUnusedOffsetProbability
+import Combinatorics.BalancedRyser.Local.LocalFourEvents
+import Combinatorics.BalancedRyser.Local.LocalUnusedOffsetProbability
 
 namespace OAI
 

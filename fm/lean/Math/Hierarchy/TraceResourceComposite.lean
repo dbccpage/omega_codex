@@ -1,7 +1,7 @@
-import hierarchy.TraceRegisteredRows
-import hierarchy.TraceResourceRegistration
-import hierarchy.TraceResourceHeaders
-import hierarchy.TraceResourceClock
+import Hierarchy.TraceRegisteredRows
+import Hierarchy.TraceResourceRegistration
+import Hierarchy.TraceResourceHeaders
+import Hierarchy.TraceResourceClock
 
 namespace OAI
 /-! # Registering the selected archive with all original input and direction counts -/

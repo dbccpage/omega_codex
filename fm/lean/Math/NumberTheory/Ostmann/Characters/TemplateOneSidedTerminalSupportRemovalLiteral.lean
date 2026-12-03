@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedTerminalSupportRemovalDefs
+import NumberTheory.Ostmann.Characters.TemplateOneSidedTerminalSupportRemovalDefs
 
 namespace OAI
 

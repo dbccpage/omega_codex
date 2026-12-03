@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.EuclideanPairDirection
-import measure_theory.falconer_completion.sphere.SpherePlaneWave3
+import MeasureTheory.FalconerCompletion.Graphs.EuclideanPairDirection
+import MeasureTheory.FalconerCompletion.Sphere.SpherePlaneWave3
 
 namespace OAI
 

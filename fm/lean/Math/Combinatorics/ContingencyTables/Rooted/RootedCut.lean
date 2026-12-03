@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedCompletion
-import combinatorics.contingency_tables.transport.GraphCompletionCounts
+import Combinatorics.ContingencyTables.Rooted.RootedCompletion
+import Combinatorics.ContingencyTables.Transport.GraphCompletionCounts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.MetricConnectionReality
-import algebraic_geometry.divisor_class.chern.AntiOneFormCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.MetricConnectionReality
+import AlgebraicGeometry.DivisorClass.Chern.AntiOneFormCoordinates
 
 /-! # Metric Connection Coordinates -/
 

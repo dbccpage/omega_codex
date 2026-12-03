@@ -1,9 +1,9 @@
-import hierarchy.DescentTerminalFixedISAHost
-import hierarchy.DescentTerminalChipPins
-import hierarchy.DescentTerminalSeedChip
-import hierarchy.DescentSeedInitialWorldCodes
-import hierarchy.DescentNativeInput
-import hierarchy.DescentEpochHistory
+import Hierarchy.DescentTerminalFixedISAHost
+import Hierarchy.DescentTerminalChipPins
+import Hierarchy.DescentTerminalSeedChip
+import Hierarchy.DescentSeedInitialWorldCodes
+import Hierarchy.DescentNativeInput
+import Hierarchy.DescentEpochHistory
 
 namespace OAI
 /-! # The actual fixed-ISA host at the independent-copy coefficient boundary -/

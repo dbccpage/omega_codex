@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sobolev.WallParticular
+import Analysis.Conductivity.Sobolev.WallParticular
 
 namespace OAI
 

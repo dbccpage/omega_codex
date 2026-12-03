@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.NegativeFlip
+import Probability.ParisiFinite.NegativeFlip
 
 namespace OAI
 

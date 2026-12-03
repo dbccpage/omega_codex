@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.BulkAbsoluteIntegral
-import number_theory.ostmann.arithmetic.RestoredBulkSignedBound
-import number_theory.ostmann.construction.PrimeRestorationDifference
+import NumberTheory.Ostmann.Arithmetic.BulkAbsoluteIntegral
+import NumberTheory.Ostmann.Arithmetic.RestoredBulkSignedBound
+import NumberTheory.Ostmann.Construction.PrimeRestorationDifference
 
 namespace OAI
 

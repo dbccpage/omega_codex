@@ -1,5 +1,5 @@
-import geometry.einstein_four.CurvatureFirstBianchi
-import geometry.einstein_four.CurvatureMetricSkew
+import Geometry.EinsteinFour.CurvatureFirstBianchi
+import Geometry.EinsteinFour.CurvatureMetricSkew
 
 namespace OAI
 

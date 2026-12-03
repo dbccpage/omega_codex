@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PrincipalJointL1Comparison
-import combinatorics.progressions.sampling.PrincipalGridMixture
+import Combinatorics.Progressions.Estimates.PrincipalJointL1Comparison
+import Combinatorics.Progressions.Sampling.PrincipalGridMixture
 
 namespace OAI
 

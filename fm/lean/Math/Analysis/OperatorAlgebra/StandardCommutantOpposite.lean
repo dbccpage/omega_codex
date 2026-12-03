@@ -1,6 +1,6 @@
-import analysis.operator_algebra.AntiunitaryOperatorIdentities
-import analysis.modular_recovery.ModularCovariance
-import analysis.weak_infiniteness.TensorSubalgebras
+import Analysis.OperatorAlgebra.AntiunitaryOperatorIdentities
+import Analysis.ModularRecovery.ModularCovariance
+import Analysis.WeakInfiniteness.TensorSubalgebras
 
 namespace OAI
 

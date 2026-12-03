@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.Pointwise
+import Combinatorics.MatchingEntropy.Pointwise
 
 namespace OAI
 

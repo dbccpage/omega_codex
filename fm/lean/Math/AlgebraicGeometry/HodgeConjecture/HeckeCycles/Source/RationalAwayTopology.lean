@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.FactorTheta
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.Projection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.FactorTheta
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.Projection
 
 /-! # Rational Away Topology -/
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ExhaustionIndexBound
-import group_theory.polycyclic_recognition.algebra.TorsionFreeCyclicExtension
+import GroupTheory.PolycyclicRecognition.Algebra.ExhaustionIndexBound
+import GroupTheory.PolycyclicRecognition.Algebra.TorsionFreeCyclicExtension
 
 namespace OAI
 

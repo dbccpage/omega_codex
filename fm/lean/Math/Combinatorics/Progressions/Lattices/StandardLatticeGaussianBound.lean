@@ -1,6 +1,6 @@
-import combinatorics.progressions.fourier.LatticeGaussianMeanFourier
-import combinatorics.progressions.lattices.IntegerGaussianGeometric
-import combinatorics.progressions.probability.FiniteProductMassBound
+import Combinatorics.Progressions.Fourier.LatticeGaussianMeanFourier
+import Combinatorics.Progressions.Lattices.IntegerGaussianGeometric
+import Combinatorics.Progressions.Probability.FiniteProductMassBound
 
 namespace OAI
 

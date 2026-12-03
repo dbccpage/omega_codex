@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Pool
-import combinatorics.k_median_recovery.recovery.PhasesBounded
+import Combinatorics.KMedianRecovery.Recovery.Pool
+import Combinatorics.KMedianRecovery.Recovery.PhasesBounded
 
 namespace OAI
 

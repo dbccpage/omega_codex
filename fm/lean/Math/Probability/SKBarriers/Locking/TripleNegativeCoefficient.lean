@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.replicas.TripleCDFTrial
-import probability.sk_barriers.parisi.CommonMinimizer
+import Probability.SKBarriers.Replicas.TripleCDFTrial
+import Probability.SKBarriers.Parisi.CommonMinimizer
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.WeightedOrder
+import Analysis.LipschitzHilbert.Estimates.WeightedOrder
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryRepeatedSmoothPullback
+import NumberTheory.Ostmann.Arithmetic.HistoryRepeatedSmoothPullback
 
 namespace OAI
 

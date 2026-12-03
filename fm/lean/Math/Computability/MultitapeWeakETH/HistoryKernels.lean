@@ -1,7 +1,7 @@
-import computability.multitape_weak_eth.HistoryKernelLevel
-import computability.multitape_weak_eth.HistoryShrinkReader
-import computability.multitape_weak_eth.HistoryRefresh
-import computability.multitape_weak_eth.ResidentHistory
+import Computability.MultitapeWeakETH.HistoryKernelLevel
+import Computability.MultitapeWeakETH.HistoryShrinkReader
+import Computability.MultitapeWeakETH.HistoryRefresh
+import Computability.MultitapeWeakETH.ResidentHistory
 
 /-! # Uniform kernel dispatch on an entire retained branch -/
 

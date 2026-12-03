@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.PhysicalFiniteRawCover
+import Probability.SKFluctuations.PhysicalFiniteRawCover
 
 namespace OAI
 

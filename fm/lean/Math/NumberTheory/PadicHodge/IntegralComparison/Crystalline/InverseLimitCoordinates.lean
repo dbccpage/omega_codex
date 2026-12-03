@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.FiniteInverseLimit
-import number_theory.padic_hodge.integral_comparison.crystalline.RestrictionJointKernel
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.FiniteInverseLimit
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.RestrictionJointKernel
 
 /-! # Inverse Limit Coordinates -/
 

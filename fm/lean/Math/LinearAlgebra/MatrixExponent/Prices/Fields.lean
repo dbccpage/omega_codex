@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.prices.Space
-import linear_algebra.matrix_exponent.spectral.Placements
-import linear_algebra.matrix_exponent.spectrum.Extension
-import linear_algebra.tensor_spectrum.TagGrowth
-import linear_algebra.matrix_exponent.routing.GeometrySector
-import linear_algebra.matrix_exponent.spectral.Transport
+import LinearAlgebra.MatrixExponent.Prices.Space
+import LinearAlgebra.MatrixExponent.Spectral.Placements
+import LinearAlgebra.MatrixExponent.Spectrum.Extension
+import LinearAlgebra.TensorSpectrum.TagGrowth
+import LinearAlgebra.MatrixExponent.Routing.GeometrySector
+import LinearAlgebra.MatrixExponent.Spectral.Transport
 
 /-!
 # Normalization after changing the marked sites

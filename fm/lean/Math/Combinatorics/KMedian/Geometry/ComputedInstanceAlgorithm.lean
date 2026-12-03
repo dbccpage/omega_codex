@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.geometry.RationalAllParameters
-import combinatorics.k_median.reduction.ReductionClosure
-import combinatorics.k_median.optimization.ApproximationSlack
-import combinatorics.k_median.programs.InstanceComputedPseudo
+import Combinatorics.KMedian.Geometry.RationalAllParameters
+import Combinatorics.KMedian.Reduction.ReductionClosure
+import Combinatorics.KMedian.Optimization.ApproximationSlack
+import Combinatorics.KMedian.Programs.InstanceComputedPseudo
 
 namespace OAI
 

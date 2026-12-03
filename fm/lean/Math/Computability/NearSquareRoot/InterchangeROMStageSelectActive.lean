@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageTablePhysical
-import computability.near_square_root.InterchangeROMStageVerifyTemplate
+import Computability.NearSquareRoot.InterchangeROMStageTablePhysical
+import Computability.NearSquareRoot.InterchangeROMStageVerifyTemplate
 
 /-! # Positive active width for each gate of a verified rectangle stage -/
 

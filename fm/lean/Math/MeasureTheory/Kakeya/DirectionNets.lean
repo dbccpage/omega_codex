@@ -1,4 +1,4 @@
-import measure_theory.kakeya.Measurability
+import MeasureTheory.Kakeya.Measurability
 import Mathlib.Topology.MetricSpace.CoveringNumbers
 
 open OAI.Analysis.Fourier.Wave

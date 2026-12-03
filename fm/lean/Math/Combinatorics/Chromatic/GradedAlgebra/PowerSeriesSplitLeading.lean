@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.PowerSeriesThreeFactors
+import Combinatorics.Chromatic.Walls.PowerSeriesThreeFactors
 
 namespace OAI
 

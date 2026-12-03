@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalResidueRAMPhysical
-import computability.border_vnp.DiagonalResidueRAMStagedCount
-import computability.border_vnp.RoutingISAAdviceProof
+import Computability.BorderVNP.DiagonalResidueRAMPhysical
+import Computability.BorderVNP.DiagonalResidueRAMStagedCount
+import Computability.BorderVNP.RoutingISAAdviceProof
 
 /-!
 # Addressing actual literal and tally inputs of the native reader

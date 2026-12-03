@@ -1,6 +1,6 @@
-import probability.diluted_spin.ActualCharging
-import probability.diluted_spin.ColorSymmetry
-import probability.diluted_spin.TreeSampleProjection
+import Probability.DilutedSpin.ActualCharging
+import Probability.DilutedSpin.ColorSymmetry
+import Probability.DilutedSpin.TreeSampleProjection
 
 namespace OAI
 

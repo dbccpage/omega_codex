@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.StepToCut
+import Combinatorics.StripMass.StepToCut
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.TubeCoverChoice
-import measure_theory.falconer.geometry.TubeAnchorNet
+import MeasureTheory.Falconer.Radial.TubeCoverChoice
+import MeasureTheory.Falconer.Geometry.TubeAnchorNet
 
 namespace OAI
 

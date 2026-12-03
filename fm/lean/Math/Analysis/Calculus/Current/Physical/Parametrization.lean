@@ -1,4 +1,4 @@
-import analysis.calculus.current.physical.Parameters
+import Analysis.Calculus.Current.Physical.Parameters
 
 /-! Uniform first-derivative bounds for the genuine physical fiber parametrization. -/
 

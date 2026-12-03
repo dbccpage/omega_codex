@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite.GlobalSectionFormula
-import algebraic_geometry.divisors.line_bundles.scheme_normalization.SectionGerm
-import algebraic_geometry.divisors.line_bundles.scheme.OpenSupportedCycle
+import AlgebraicGeometry.Divisors.LineBundles.Finite.GlobalSectionFormula
+import AlgebraicGeometry.Divisors.LineBundles.SchemeNormalization.SectionGerm
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.OpenSupportedCycle
 
 /-! # Section Formula -/
 

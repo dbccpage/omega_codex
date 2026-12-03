@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.rational.PositiveComplexSphere
-import algebraic_geometry.cycle_class.geometric.RelativeScalarChains
+import AlgebraicGeometry.DivisorClass.Chern.Rational.PositiveComplexSphere
+import AlgebraicGeometry.CycleClass.Geometric.RelativeScalarChains
 
 /-! # Scalar Relative Boundary Naturality -/
 

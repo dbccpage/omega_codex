@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingStableSequence
-import mathematical_physics.defocusing_nls.nonlinear.CutoffProfilePhysicalLimit
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingStableSequence
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffProfilePhysicalLimit
 
 namespace OAI
 

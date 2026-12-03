@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceOrdinaryTreeEstimate
-import analysis.lipschitz_hilbert.phase.SourceAngularFrozenEstimate
-import analysis.lipschitz_hilbert.phase.SourceAngularTreeSplit
+import Analysis.LipschitzHilbert.Trees.SourceOrdinaryTreeEstimate
+import Analysis.LipschitzHilbert.Phase.SourceAngularFrozenEstimate
+import Analysis.LipschitzHilbert.Phase.SourceAngularTreeSplit
 
 namespace OAI
 

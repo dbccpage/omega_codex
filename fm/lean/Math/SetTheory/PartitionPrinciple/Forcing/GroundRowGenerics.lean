@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundRowDistinguishing
+import SetTheory.PartitionPrinciple.Geometry.GroundRowDistinguishing
 
 namespace OAI
 

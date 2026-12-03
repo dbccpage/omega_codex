@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.parameter.Resolution
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.Resolution
 
 /-! # Tensor Regular -/
 

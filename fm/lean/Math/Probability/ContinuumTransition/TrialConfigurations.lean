@@ -1,4 +1,4 @@
-import probability.continuum_transition.GeneralLabels
+import Probability.ContinuumTransition.GeneralLabels
 
 namespace OAI
 

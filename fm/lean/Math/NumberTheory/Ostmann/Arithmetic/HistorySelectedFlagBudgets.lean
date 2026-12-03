@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySelectedFlagBudgetsActual
-import number_theory.ostmann.arithmetic.HistorySelectedFlagBudgetsCountsExponential
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedFlagBudgetsActual
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedFlagBudgetsCountsExponential
 
 namespace OAI
 

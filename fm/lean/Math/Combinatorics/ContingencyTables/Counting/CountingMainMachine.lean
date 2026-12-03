@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CountingHistoryApplication
-import combinatorics.contingency_tables.counting.CountingConditionalAssembly
+import Combinatorics.ContingencyTables.Counting.CountingHistoryApplication
+import Combinatorics.ContingencyTables.Counting.CountingConditionalAssembly
 
 namespace OAI
 

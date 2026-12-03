@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.WeakCompact
+import Analysis.FreeWords.WeakCompact
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPrivateTranslateBudget
-import computability.border_vnp.CellTypedDirectorySize
+import Computability.BorderVNP.CellPrivateTranslateBudget
+import Computability.BorderVNP.CellTypedDirectorySize
 
 /-! # Combining source-scale bounds for the private translator -/
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedActualRange
+import NumberTheory.CubicMoment.Decomposition.StoppedActualRange
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.PairPhase
+import NumberTheory.DirichletL.Detector.PairPhase
 
 namespace OAI
 

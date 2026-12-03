@@ -1,6 +1,6 @@
-import probability.diluted_spin.CavityPack
-import probability.diluted_spin.InsertionPoint
-import probability.diluted_spin.OldEnergyEmbedding
+import Probability.DilutedSpin.CavityPack
+import Probability.DilutedSpin.InsertionPoint
+import Probability.DilutedSpin.OldEnergyEmbedding
 
 namespace OAI
 

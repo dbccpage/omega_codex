@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.FlatFirstHolder
+import Geometry.SurfaceImmersion.Geometry.FlatFirstHolder
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 namespace OAI

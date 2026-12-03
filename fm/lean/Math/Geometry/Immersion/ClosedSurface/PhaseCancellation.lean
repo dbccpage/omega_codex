@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.DoubleModes
-import geometry.immersion.closed_surface.ComplexPullback
+import Geometry.Immersion.ClosedSurface.DoubleModes
+import Geometry.Immersion.ClosedSurface.ComplexPullback
 
 namespace OAI
 

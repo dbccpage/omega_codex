@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.modules.TwistedModuleEvaluation
-import algebra.auslander_reiten.tensor.TwistedTensorFunctor
+import Algebra.AuslanderReiten.Modules.TwistedModuleEvaluation
+import Algebra.AuslanderReiten.Tensor.TwistedTensorFunctor
 
 namespace OAI
 

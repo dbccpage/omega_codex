@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.compression.BudgetedCompressionSchedule
-import combinatorics.low_space_subset_sum.compression.CompressionPassLedger
+import Combinatorics.LowSpaceSubsetSum.Compression.BudgetedCompressionSchedule
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionPassLedger
 
 namespace OAI
 

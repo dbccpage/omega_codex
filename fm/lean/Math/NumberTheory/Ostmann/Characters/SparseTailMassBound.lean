@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.SparseTailSieveContradiction
-import number_theory.ostmann.characters.SparseTailCoverage
-import number_theory.ostmann.preliminaries.SqrtSieveGeometry
-import number_theory.ostmann.characters.SparseSubsetParameters
+import NumberTheory.Ostmann.Characters.SparseTailSieveContradiction
+import NumberTheory.Ostmann.Characters.SparseTailCoverage
+import NumberTheory.Ostmann.Preliminaries.SqrtSieveGeometry
+import NumberTheory.Ostmann.Characters.SparseSubsetParameters
 
 namespace OAI
 

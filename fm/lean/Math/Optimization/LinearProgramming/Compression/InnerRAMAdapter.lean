@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.InnerNative
-import optimization.linear_programming.compression.SignWireProtocol
-import optimization.linear_programming.compression.ProxyHomogeneousFuel
+import Optimization.LinearProgramming.Compression.InnerNative
+import Optimization.LinearProgramming.Compression.SignWireProtocol
+import Optimization.LinearProgramming.Compression.ProxyHomogeneousFuel
 
 /-! Specialize the finite bit service to the real physical sign comparator and its
 fixed-size exponent arena. Every reachable ask obeys the checked callback contract. -/

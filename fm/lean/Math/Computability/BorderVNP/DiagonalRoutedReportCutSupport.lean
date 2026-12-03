@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSupportedParsedFields
-import computability.border_vnp.DiagonalNativeOwnerBankObserved
-import computability.border_vnp.DiagonalSourceReturnedInputs
+import Computability.BorderVNP.DiagonalSupportedParsedFields
+import Computability.BorderVNP.DiagonalNativeOwnerBankObserved
+import Computability.BorderVNP.DiagonalSourceReturnedInputs
 
 /-! # Restoring the whole indexed prefix on joint pre-call support -/
 

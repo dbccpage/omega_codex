@@ -1,4 +1,4 @@
-import analysis.quantum.dimension_ten.BorderRelations
+import Analysis.Quantum.DimensionTen.BorderRelations
 
 namespace OAI
 

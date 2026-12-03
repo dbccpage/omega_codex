@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.transport.TrajectoryMass
+import Probability.UnimodularPercolation.Transport.TrajectoryMass
 
 namespace OAI
 

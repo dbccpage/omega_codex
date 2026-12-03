@@ -1,4 +1,4 @@
-import combinatorics.perfect_matching.MatchingCovariance
+import Combinatorics.PerfectMatching.MatchingCovariance
 
 namespace OAI
 

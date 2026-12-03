@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative_picard.ImageFromDuals
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ZeroCanonicalPicardImage
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ParameterKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RelativePicard.ImageFromDuals
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ZeroCanonicalPicardImage
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ParameterKernel
 
 /-! # Picard Representation -/
 

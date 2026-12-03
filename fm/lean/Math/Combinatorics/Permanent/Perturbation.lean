@@ -1,4 +1,4 @@
-import combinatorics.permanent.Norm
+import Combinatorics.Permanent.Norm
 
 namespace OAI
 

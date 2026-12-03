@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatInterpolationLaws
-import geometry.rcd.heat.CompactHeatScalingCoupling
-import geometry.rcd.metric.WithDensityMarginals
+import Geometry.RCD.Heat.CompactHeatInterpolationLaws
+import Geometry.RCD.Heat.CompactHeatScalingCoupling
+import Geometry.RCD.Metric.WithDensityMarginals
 
 namespace OAI
 

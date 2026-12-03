@@ -1,5 +1,5 @@
-import analysis.kls.spectral.BrascampLieb
-import analysis.kls.regularization.RegularPotential
+import Analysis.KLS.Spectral.BrascampLieb
+import Analysis.KLS.Regularization.RegularPotential
 
 namespace OAI
 

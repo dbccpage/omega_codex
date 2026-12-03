@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Group.Pi.Lemmas
 import Mathlib.Algebra.Group.Subgroup.Finite
-import number_theory.ostmann.construction.ArrangementBoundary
+import NumberTheory.Ostmann.Construction.ArrangementBoundary
 
 namespace OAI
 

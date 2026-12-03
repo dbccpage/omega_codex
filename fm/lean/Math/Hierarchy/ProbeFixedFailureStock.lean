@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedFailureWords
-import hierarchy.ProtocolRAMCommittedPortLayout
+import Hierarchy.ProbeFixedFailureWords
+import Hierarchy.ProtocolRAMCommittedPortLayout
 
 namespace OAI
 /-! # Input and output ledger indices of the native paid repair -/

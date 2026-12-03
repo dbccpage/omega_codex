@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationMapScratchOutside
-import computability.vpvnp.PairShrinkUpdatedBelow
-import computability.vpvnp.PairSimulationShrinkGatherMatrix
+import Computability.VPVNP.PairSimulationMapScratchOutside
+import Computability.VPVNP.PairShrinkUpdatedBelow
+import Computability.VPVNP.PairSimulationShrinkGatherMatrix
 
 /-!
 # Exterior cells in the pure gather and grouped map

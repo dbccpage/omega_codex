@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.BiextensionPairFormula
-import algebraic_geometry.quotients.finite_descent.LineBundleDual
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.BiextensionPairFormula
+import AlgebraicGeometry.Quotients.FiniteDescent.LineBundleDual
 
 /-! # Pair Symmetry -/
 

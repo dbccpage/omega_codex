@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTeamOwnedArenaSetup
-import computability.border_vnp.CubeTeamRawStrictReturn
-import computability.border_vnp.CubeTeamOwnedDiagonalSound
+import Computability.BorderVNP.CubeTeamOwnedArenaSetup
+import Computability.BorderVNP.CubeTeamRawStrictReturn
+import Computability.BorderVNP.CubeTeamOwnedDiagonalSound
 
 /-! # Arena inputs for native row scans before the payload is validated -/
 

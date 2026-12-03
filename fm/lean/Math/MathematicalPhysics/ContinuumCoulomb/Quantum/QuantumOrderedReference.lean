@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSortedTime
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSortedTime
 
 namespace OAI
 

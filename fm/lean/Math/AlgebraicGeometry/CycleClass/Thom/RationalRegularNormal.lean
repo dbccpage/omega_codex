@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.RationalBoundary
-import algebraic_geometry.hodge_conjecture.degree_two.SupportedCycleNormalRestriction
+import AlgebraicGeometry.CycleClass.Thom.RationalBoundary
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportedCycleNormalRestriction
 
 /-! # Rational Regular Normal -/
 

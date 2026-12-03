@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousCompactObservation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousCompactObservation
 import Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions
 
 namespace OAI

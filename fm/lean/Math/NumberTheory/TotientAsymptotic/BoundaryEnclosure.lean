@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.PerturbationEnclosure
-import number_theory.totient_asymptotic.PointEnclosure
-import number_theory.totient_asymptotic.FullBoxConcentration
+import NumberTheory.TotientAsymptotic.PerturbationEnclosure
+import NumberTheory.TotientAsymptotic.PointEnclosure
+import NumberTheory.TotientAsymptotic.FullBoxConcentration
 
 namespace OAI
 

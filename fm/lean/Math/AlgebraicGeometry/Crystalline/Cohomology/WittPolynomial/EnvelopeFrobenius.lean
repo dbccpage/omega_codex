@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.Residue
-import algebraic_geometry.crystalline.cohomology.affine.EnvelopeFrames
-import algebraic_geometry.crystalline.cohomology.TorsionFreeDP
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.Residue
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.EnvelopeFrames
+import AlgebraicGeometry.Crystalline.Cohomology.TorsionFreeDP
 import Mathlib.Algebra.CharP.Algebra
 
 /-! # Envelope Frobenius -/

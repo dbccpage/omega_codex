@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.CovectorPurePolynomial
+import AlgebraicGeometry.Comparison.Betti.CovectorPurePolynomial
 import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
 
 /-! # Covector Complex Projection -/

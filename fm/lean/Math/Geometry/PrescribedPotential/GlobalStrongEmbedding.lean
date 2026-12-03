@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.CircleRadialCalculus
-import geometry.prescribed_potential.SobolevProduct
+import Geometry.PrescribedPotential.CircleRadialCalculus
+import Geometry.PrescribedPotential.SobolevProduct
 
 namespace OAI
 

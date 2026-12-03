@@ -1,9 +1,9 @@
-import probability.free_ising.estimates.ConstructedArtanhFormula
-import probability.free_ising.estimates.IntegrableTimePrimitive
-import probability.free_ising.martingales.DominatedMartingaleRightContinuation
-import probability.free_ising.martingales.StoppedTimePrimitive
-import probability.free_ising.posterior.CompensatorStopping
-import probability.free_ising.trees.InnovationPathMap
+import Probability.FreeIsing.Estimates.ConstructedArtanhFormula
+import Probability.FreeIsing.Estimates.IntegrableTimePrimitive
+import Probability.FreeIsing.Martingales.DominatedMartingaleRightContinuation
+import Probability.FreeIsing.Martingales.StoppedTimePrimitive
+import Probability.FreeIsing.Posterior.CompensatorStopping
+import Probability.FreeIsing.Trees.InnovationPathMap
 
 namespace OAI
 

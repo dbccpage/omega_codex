@@ -1,11 +1,11 @@
-import number_theory.padic_hodge.integral_comparison.principal_reference.Concentration
-import number_theory.padic_hodge.integral_comparison.principal.AdditiveSectionsNaturality
-import number_theory.padic_hodge.integral_comparison.principal.AmbientProducts
-import number_theory.padic_hodge.integral_comparison.principal.TerminalScalars
-import number_theory.padic_hodge.integral_comparison.relative.AdditiveCechConcentration
-import number_theory.padic_hodge.integral_comparison.augmented_cech.AmbientTotal
-import number_theory.padic_hodge.integral_comparison.functor.ConcentrationMap
-import number_theory.padic_hodge.integral_comparison.ConcentrationLocalRecovery
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.Concentration
+import NumberTheory.PadicHodge.IntegralComparison.Principal.AdditiveSectionsNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Principal.AmbientProducts
+import NumberTheory.PadicHodge.IntegralComparison.Principal.TerminalScalars
+import NumberTheory.PadicHodge.IntegralComparison.Relative.AdditiveCechConcentration
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.AmbientTotal
+import NumberTheory.PadicHodge.IntegralComparison.Functor.ConcentrationMap
+import NumberTheory.PadicHodge.IntegralComparison.ConcentrationLocalRecovery
 
 /-! # Relative Concentration -/
 

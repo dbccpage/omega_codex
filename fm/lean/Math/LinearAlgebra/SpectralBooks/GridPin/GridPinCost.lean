@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.grid_pin.GridPinTables
-import linear_algebra.spectral_books.grid_pin.GridPinFaces
-import linear_algebra.spectral_books.uniform_decorations.UniformDecorations
+import LinearAlgebra.SpectralBooks.GridPin.GridPinTables
+import LinearAlgebra.SpectralBooks.GridPin.GridPinFaces
+import LinearAlgebra.SpectralBooks.UniformDecorations.UniformDecorations
 
 /-! # One-bit variable tables and the polynomial cost of initial pinning -/
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ModularPairingComplexification
+import Analysis.KadisonKastler.ModularPairingComplexification
 
 namespace OAI
 

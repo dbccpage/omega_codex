@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.LocalShiftFiber
+import Combinatorics.Progressions.Estimates.LocalShiftFiber
 
 namespace OAI
 

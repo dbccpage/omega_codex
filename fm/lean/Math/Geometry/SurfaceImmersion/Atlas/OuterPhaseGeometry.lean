@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.CoordinateIsometryMetric
-import geometry.surface_immersion.atlas.PreferredNormalPhasePullback
+import Geometry.SurfaceImmersion.Atlas.CoordinateIsometryMetric
+import Geometry.SurfaceImmersion.Atlas.PreferredNormalPhasePullback
 
 namespace OAI
 

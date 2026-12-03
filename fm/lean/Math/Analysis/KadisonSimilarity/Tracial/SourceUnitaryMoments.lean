@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.SourceMomentConstruction
+import Analysis.KadisonSimilarity.Tracial.SourceMomentConstruction
 
 namespace OAI
 

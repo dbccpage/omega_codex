@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_support.regularity.RightRegularity
-import probability.sk_support.support.FiniteCDF
-import probability.sk_support.support.Closure
+import Probability.SKSupport.Regularity.RightRegularity
+import Probability.SKSupport.Support.FiniteCDF
+import Probability.SKSupport.Support.Closure
 
 namespace OAI
 

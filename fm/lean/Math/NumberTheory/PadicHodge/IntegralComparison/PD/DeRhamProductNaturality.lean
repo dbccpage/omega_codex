@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.pd.DeRhamWedge
-import number_theory.padic_hodge.integral_comparison.integral_de_rham.SemilinearProduct
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamSemilinearMap
+import NumberTheory.PadicHodge.IntegralComparison.PD.DeRhamWedge
+import NumberTheory.PadicHodge.IntegralComparison.IntegralDeRham.SemilinearProduct
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamSemilinearMap
 
 /-! # De Rham Product Naturality -/
 

@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.HeatCost
+import Analysis.TriangularHilbert.HeatCost
 
 namespace OAI
 

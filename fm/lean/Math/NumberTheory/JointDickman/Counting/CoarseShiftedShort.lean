@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CoarseDiscreteShort
+import NumberTheory.JointDickman.Counting.CoarseDiscreteShort
 import Mathlib.Algebra.BigOperators.Intervals
 
 namespace OAI

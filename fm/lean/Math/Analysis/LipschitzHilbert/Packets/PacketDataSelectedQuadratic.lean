@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataSelectedGram
-import analysis.lipschitz_hilbert.geometry.SourceFarLinear
+import Analysis.LipschitzHilbert.Packets.PacketDataSelectedGram
+import Analysis.LipschitzHilbert.Geometry.SourceFarLinear
 
 namespace OAI
 

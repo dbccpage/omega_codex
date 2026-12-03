@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.DenseFiber
-import geometry.complex_torus.riemann_projectivity.CoefficientRoot
+import Geometry.ComplexTorus.RiemannProjectivity.DenseFiber
+import Geometry.ComplexTorus.RiemannProjectivity.CoefficientRoot
 
 /-! # Parameter Equations On -/
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.PairedEligibleEnergy
+import NumberTheory.DirichletL.Moments.PairedEligibleEnergy
 
 namespace OAI
 

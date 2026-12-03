@@ -1,8 +1,8 @@
-import probability.sle.loewner.CanonicalApproach
-import probability.sle.geometry.RestartSectionUpper
-import probability.sle.loewner.RestartDomainEquality
-import probability.sle.geometry.FiniteDensityAtRadiusState
-import probability.sle.geometry.StoppedMarkedStateMeasurability
+import Probability.SLE.Loewner.CanonicalApproach
+import Probability.SLE.Geometry.RestartSectionUpper
+import Probability.SLE.Loewner.RestartDomainEquality
+import Probability.SLE.Geometry.FiniteDensityAtRadiusState
+import Probability.SLE.Geometry.StoppedMarkedStateMeasurability
 
 namespace OAI
 

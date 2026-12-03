@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceMotionBudget
-import analysis.lipschitz_hilbert.trees.SourceAveraging
+import Analysis.LipschitzHilbert.Trees.SourceMotionBudget
+import Analysis.LipschitzHilbert.Trees.SourceAveraging
 
 namespace OAI
 

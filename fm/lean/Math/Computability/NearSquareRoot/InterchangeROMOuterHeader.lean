@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMExpose
+import Computability.NearSquareRoot.InterchangeROMExpose
 import Mathlib.Computability.Partrec
 
 /-! # Size of the header for the center field interchange -/

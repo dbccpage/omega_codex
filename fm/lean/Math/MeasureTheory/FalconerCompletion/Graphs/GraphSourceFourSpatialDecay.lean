@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.GraphSourceFixedGeometry
-import measure_theory.falconer_completion.graphs.SpherePlaneWaveSub
+import MeasureTheory.FalconerCompletion.Graphs.GraphSourceFixedGeometry
+import MeasureTheory.FalconerCompletion.Graphs.SpherePlaneWaveSub
 
 namespace OAI
 

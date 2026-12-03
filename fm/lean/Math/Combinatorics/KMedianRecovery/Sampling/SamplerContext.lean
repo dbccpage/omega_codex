@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.RawCount
-import combinatorics.k_median_recovery.sampling.SamplingStateMachine
+import Combinatorics.KMedianRecovery.Recovery.RawCount
+import Combinatorics.KMedianRecovery.Sampling.SamplingStateMachine
 
 namespace OAI
 

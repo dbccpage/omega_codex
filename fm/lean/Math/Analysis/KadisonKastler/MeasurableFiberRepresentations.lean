@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ProjectionStratumOperators
-import analysis.kadison_similarity.representation.NonunitalRangeRepresentation
+import Analysis.KadisonKastler.ProjectionStratumOperators
+import Analysis.KadisonSimilarity.Representation.NonunitalRangeRepresentation
 
 namespace OAI
 

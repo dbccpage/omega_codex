@@ -1,6 +1,6 @@
 import Mathlib
-import set_theory.partition_consistency.forcing.ForcingNames
-import set_theory.partition_consistency.logic.GroundModels
+import SetTheory.PartitionConsistency.Forcing.ForcingNames
+import SetTheory.PartitionConsistency.Logic.GroundModels
 
 namespace OAI
 

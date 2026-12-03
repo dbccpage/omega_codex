@@ -1,4 +1,4 @@
-import probability.continuum_transition.ConvolutionLimit
+import Probability.ContinuumTransition.ConvolutionLimit
 
 namespace OAI
 

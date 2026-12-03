@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeLogReplacement
-import number_theory.cubic_moment.estimates.PrimaryConvolutionEnergy
+import NumberTheory.CubicMoment.Estimates.PrimeLogReplacement
+import NumberTheory.CubicMoment.Estimates.PrimaryConvolutionEnergy
 
 namespace OAI
 

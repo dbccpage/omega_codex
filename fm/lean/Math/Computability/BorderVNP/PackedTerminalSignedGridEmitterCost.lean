@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedTerminalSignedGridSourceCost
-import computability.border_vnp.PackedTerminalSignedEmitterCost
+import Computability.BorderVNP.PackedTerminalSignedGridSourceCost
+import Computability.BorderVNP.PackedTerminalSignedEmitterCost
 
 /-! # The complete widened signed packet emitter on its actual frozen grid -/
 

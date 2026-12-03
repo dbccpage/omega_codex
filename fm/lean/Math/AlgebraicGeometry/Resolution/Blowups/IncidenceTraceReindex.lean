@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.boundary.IncidenceTrace
-import algebraic_geometry.resolution.blowups.global_boundary.Labels
+import AlgebraicGeometry.Resolution.Blowups.Boundary.IncidenceTrace
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.Labels
 
 /-! # Incidence Trace Reindex -/
 

@@ -1,10 +1,10 @@
 import Mathlib
-import probability.sk_barriers.scalar.PositiveTimeChain
-import probability.sk_barriers.replicas.TripleScaleStats
-import probability.sk_barriers.hierarchy.TimeIncrementBridge
-import probability.sk_barriers.parisi.CDFCramer
-import probability.sk_barriers.parisi.CDFSquareSusceptibility
-import probability.sk_barriers.scalar.ScalarConditionalStability
+import Probability.SKBarriers.Scalar.PositiveTimeChain
+import Probability.SKBarriers.Replicas.TripleScaleStats
+import Probability.SKBarriers.Hierarchy.TimeIncrementBridge
+import Probability.SKBarriers.Parisi.CDFCramer
+import Probability.SKBarriers.Parisi.CDFSquareSusceptibility
+import Probability.SKBarriers.Scalar.ScalarConditionalStability
 
 namespace OAI
 

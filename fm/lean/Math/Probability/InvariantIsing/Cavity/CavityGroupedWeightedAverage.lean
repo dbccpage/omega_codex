@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityGroupedCutoffAverage
-import probability.invariant_ising.cavity.CavityRotationCutoffWeight
+import Probability.InvariantIsing.Cavity.CavityGroupedCutoffAverage
+import Probability.InvariantIsing.Cavity.CavityRotationCutoffWeight
 
 namespace OAI
 

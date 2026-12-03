@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimePairSieveCount
-import number_theory.joint_dickman.arithmetic.PrimeNormalizerUpper
+import NumberTheory.JointDickman.Arithmetic.PrimePairSieveCount
+import NumberTheory.JointDickman.Arithmetic.PrimeNormalizerUpper
 
 namespace OAI
 

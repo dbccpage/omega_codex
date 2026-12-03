@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.CyclicAlternativePathRecovery
-import combinatorics.progressions.lattices.NativeIntervalResiduePartition
+import Combinatorics.Progressions.Dynamics.CyclicAlternativePathRecovery
+import Combinatorics.Progressions.Lattices.NativeIntervalResiduePartition
 
 namespace OAI
 

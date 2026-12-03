@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.replicas.VectorBranch
+import Probability.SKBarriers.Replicas.VectorBranch
 
 namespace OAI
 

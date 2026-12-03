@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.foulkes_sixth.PolynomialSpan
-import representation_theory.foulkes_sixth.SymDual
+import RepresentationTheory.FoulkesSixth.PolynomialSpan
+import RepresentationTheory.FoulkesSixth.SymDual
 
 namespace OAI
 

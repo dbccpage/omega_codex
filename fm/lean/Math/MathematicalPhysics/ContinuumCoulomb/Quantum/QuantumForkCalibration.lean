@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkBounds
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkParallel
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingScale
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkParallel
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingScale
 
 namespace OAI
 

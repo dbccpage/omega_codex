@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.Sum
-import analysis.coulomb_ionization.variational.ComplexRealWeightPairing
+import Analysis.CoulombIonization.Fermionic.Sum
+import Analysis.CoulombIonization.Variational.ComplexRealWeightPairing
 
 namespace OAI
 

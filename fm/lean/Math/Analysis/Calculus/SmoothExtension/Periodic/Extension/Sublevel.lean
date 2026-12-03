@@ -1,4 +1,4 @@
-import analysis.calculus.smooth_extension.periodic.extension.Lattice
+import Analysis.Calculus.SmoothExtension.Periodic.Extension.Lattice
 
 open Set Filter Module
 open scoped Topology ContDiff

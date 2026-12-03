@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeRepairVandermonde
+import LinearAlgebra.FiniteFourier.PrimeRepairVandermonde
 import Mathlib.Algebra.Polynomial.Derivative
 import Mathlib.Algebra.Polynomial.Div
 import Mathlib.LinearAlgebra.Matrix.ToLin

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ModelsExistence
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ReferenceComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ModelsExistence
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ReferenceComparison
 
 /-! # Models Arithmetic Compared Existence -/
 

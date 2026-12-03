@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
-import combinatorics.balanced_ryser.profiles.ProfileCompactness
+import Combinatorics.BalancedRyser.Profiles.ProfileCompactness
 
 namespace OAI
 

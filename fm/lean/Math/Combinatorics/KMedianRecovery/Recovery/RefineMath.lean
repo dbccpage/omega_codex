@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.CrossCount
+import Combinatorics.KMedianRecovery.Recovery.CrossCount
 
 namespace OAI
 

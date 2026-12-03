@@ -1,8 +1,8 @@
-import algebra.finitistic.ordinary.OrdinaryXDerivedTensor
-import algebra.finitistic.ordinary.OrdinaryFirstBlockTotal
-import algebra.finitistic.ordinary.OrdinarySecondBlockTotal
-import algebra.finitistic.ordinary.OrdinarySingleTensorTotal
-import algebra.finitistic.ordinary.OrdinarySourceBimoduleTotal
+import Algebra.Finitistic.Ordinary.OrdinaryXDerivedTensor
+import Algebra.Finitistic.Ordinary.OrdinaryFirstBlockTotal
+import Algebra.Finitistic.Ordinary.OrdinarySecondBlockTotal
+import Algebra.Finitistic.Ordinary.OrdinarySingleTensorTotal
+import Algebra.Finitistic.Ordinary.OrdinarySourceBimoduleTotal
 
 namespace OAI
 noncomputable section

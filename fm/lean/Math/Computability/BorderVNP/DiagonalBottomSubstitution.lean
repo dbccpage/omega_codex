@@ -1,6 +1,6 @@
-import computability.border_vnp.ParseBatchWiredWitnessValue
-import computability.border_vnp.DiagonalGroupedCopies
-import computability.border_vnp.DiagonalExternalGridHosts
+import Computability.BorderVNP.ParseBatchWiredWitnessValue
+import Computability.BorderVNP.DiagonalGroupedCopies
+import Computability.BorderVNP.DiagonalExternalGridHosts
 
 /-! # Named, physically grouped bottom bundles of the substituted row -/
 

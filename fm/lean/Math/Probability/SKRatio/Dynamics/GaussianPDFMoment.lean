@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.dynamics.GaussMoment
+import Probability.SKRatio.Dynamics.GaussMoment
 
 namespace OAI
 

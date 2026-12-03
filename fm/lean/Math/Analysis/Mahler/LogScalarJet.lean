@@ -1,4 +1,4 @@
-import analysis.mahler.LogUniform
+import Analysis.Mahler.LogUniform
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.Analysis.Calculus.FDeriv.Congr
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv

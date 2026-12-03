@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.Counting
+import NumberTheory.Ostmann.Preliminaries.Counting
 
 namespace OAI
 

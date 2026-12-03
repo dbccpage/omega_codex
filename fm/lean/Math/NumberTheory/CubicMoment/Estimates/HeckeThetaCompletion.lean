@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HeckeCompletedOrder
+import NumberTheory.CubicMoment.Estimates.HeckeCompletedOrder
 import Mathlib.NumberTheory.LSeries.AbstractFuncEq
 
 namespace OAI

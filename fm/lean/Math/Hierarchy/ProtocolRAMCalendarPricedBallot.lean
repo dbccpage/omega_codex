@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarStockStepBound
-import hierarchy.ProtocolRAMStockPortPlan
+import Hierarchy.ProtocolRAMCalendarStockStepBound
+import Hierarchy.ProtocolRAMStockPortPlan
 
 namespace OAI
 /-! # The elected row set survives the physical audit, label and stock preambles -/

@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.PeriodCoarseVanishing
-import number_theory.joint_dickman.amplification.GeometricArithmeticIdentity
-import number_theory.joint_dickman.probability.GroupedKernelFeatures
+import NumberTheory.JointDickman.Amplification.PeriodCoarseVanishing
+import NumberTheory.JointDickman.Amplification.GeometricArithmeticIdentity
+import NumberTheory.JointDickman.Probability.GroupedKernelFeatures
 
 namespace OAI
 

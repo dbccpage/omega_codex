@@ -1,10 +1,10 @@
 import Mathlib
-import measure_theory.falconer.estimates.ActualOuterMasks
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.measures.AssemblyTestFailures
-import measure_theory.falconer_completion.measures.MaskedPushforwardDeficit
-import measure_theory.falconer_completion.recursion.AssemblyDescriptorListCard
+import MeasureTheory.Falconer.Estimates.ActualOuterMasks
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Measures.AssemblyTestFailures
+import MeasureTheory.FalconerCompletion.Measures.MaskedPushforwardDeficit
+import MeasureTheory.FalconerCompletion.Recursion.AssemblyDescriptorListCard
 
 namespace OAI
 

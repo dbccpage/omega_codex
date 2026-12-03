@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.rigidity.TwoBallBound
-import geometry.ball_packing.packings.ComplementPacking
+import Geometry.BallPacking.Rigidity.TwoBallBound
+import Geometry.BallPacking.Packings.ComplementPacking
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CartesianProductTrivial
-import algebraic_geometry.quotients.finite_descent.BaseChanged
+import AlgebraicGeometry.Quotients.FiniteDescent.CartesianProductTrivial
+import AlgebraicGeometry.Quotients.FiniteDescent.BaseChanged
 
 /-! # Open Cartesian -/
 

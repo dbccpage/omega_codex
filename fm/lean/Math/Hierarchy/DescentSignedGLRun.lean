@@ -1,6 +1,6 @@
-import hierarchy.DescentSignedGLIngress
-import hierarchy.DescentDatedSignedArea
-import hierarchy.DescentZipBook
+import Hierarchy.DescentSignedGLIngress
+import Hierarchy.DescentDatedSignedArea
+import Hierarchy.DescentZipBook
 
 namespace OAI
 /-! # One physical run from separated previous port banks to the remixed signed cube -/

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.BoxVariationWeights
+import Analysis.LipschitzHilbert.Estimates.BoxVariationWeights
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedActorPath
-import hierarchy.DescentParallelBaseLUT
-import hierarchy.DescentNamedGeometry
-import hierarchy.DescentPackedTrimOwner
+import Hierarchy.DescentPackedActorPath
+import Hierarchy.DescentParallelBaseLUT
+import Hierarchy.DescentNamedGeometry
+import Hierarchy.DescentPackedTrimOwner
 
 namespace OAI
 /-! # True source direction for an undirected pair from its two short rooted endpoint walks -/

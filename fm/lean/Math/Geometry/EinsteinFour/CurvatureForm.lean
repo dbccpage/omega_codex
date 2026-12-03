@@ -1,4 +1,4 @@
-import geometry.einstein_four.FrameCurvature
+import Geometry.EinsteinFour.FrameCurvature
 import Mathlib.LinearAlgebra.Multilinear.Basic
 
 namespace OAI

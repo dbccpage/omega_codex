@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 import Mathlib.MeasureTheory.Integral.Prod
-import number_theory.ostmann.quadratic.QuadraticSquareCompose
+import NumberTheory.Ostmann.Quadratic.QuadraticSquareCompose
 
 namespace OAI
 

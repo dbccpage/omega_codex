@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.OperatorRows
-import analysis.free_words.TupleCombinatorics
+import Analysis.FreeWords.OperatorRows
+import Analysis.FreeWords.TupleCombinatorics
 
 namespace OAI
 

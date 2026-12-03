@@ -1,6 +1,6 @@
-import mathematical_physics.alternating_flow.DerivativeBounds
-import mathematical_physics.alternating_flow.Effective
-import mathematical_physics.alternating_flow.Quantitative
+import MathematicalPhysics.AlternatingFlow.DerivativeBounds
+import MathematicalPhysics.AlternatingFlow.Effective
+import MathematicalPhysics.AlternatingFlow.Quantitative
 
 namespace OAI
 

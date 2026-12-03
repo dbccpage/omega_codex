@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle.InverseMoments
-import probability.sle.SausagePointBound
-import probability.sle.SpatialMeans
+import Probability.SLE.InverseMoments
+import Probability.SLE.SausagePointBound
+import Probability.SLE.SpatialMeans
 
 namespace OAI
 

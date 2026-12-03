@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingPatternKernelGain
+import NumberTheory.Ostmann.Arithmetic.MovingPatternKernelGain
 
 namespace OAI
 

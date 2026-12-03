@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCoreDenominator
-import number_theory.cubic_moment.theta.CubicThetaC1Division
-import number_theory.cubic_moment.theta.CubicThetaC1Localization
+import NumberTheory.CubicMoment.Theta.CubicThetaCoreDenominator
+import NumberTheory.CubicMoment.Theta.CubicThetaC1Division
+import NumberTheory.CubicMoment.Theta.CubicThetaC1Localization
 
 namespace OAI
 

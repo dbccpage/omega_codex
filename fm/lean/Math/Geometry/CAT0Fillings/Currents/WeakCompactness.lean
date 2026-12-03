@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.currents.WeakClosure
+import Geometry.CAT0Fillings.Currents.WeakClosure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSignedStack
-import computability.vpvnp.RAMTapeNamed
+import Computability.BorderVNP.TeamSignedStack
+import Computability.VPVNP.RAMTapeNamed
 
 /-! # A total signed validator with a unary stack clock
 

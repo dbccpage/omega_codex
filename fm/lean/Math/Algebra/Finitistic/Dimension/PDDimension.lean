@@ -1,4 +1,4 @@
-import algebra.finitistic.dimension.PDMinimalResolution
+import Algebra.Finitistic.Dimension.PDMinimalResolution
 import Mathlib.Algebra.Category.ModuleCat.ProjectiveDimension
 
 namespace OAI

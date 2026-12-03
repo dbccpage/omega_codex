@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DualityIntrinsicPointValues
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Prescription
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafEvaluation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DualityIntrinsicPointValues
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Prescription
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafEvaluation
 
 /-! # Canonical Pairing Test Naturality -/
 

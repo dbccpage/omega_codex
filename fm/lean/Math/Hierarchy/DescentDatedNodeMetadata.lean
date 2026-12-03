@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedNodeMetadataChart
-import hierarchy.DescentResetNodeBooks
-import hierarchy.ProbeStageProgramSize
+import Hierarchy.DescentDatedNodeMetadataChart
+import Hierarchy.DescentResetNodeBooks
+import Hierarchy.ProbeStageProgramSize
 
 namespace OAI
 /-! # Checkpoint every occupied-node flag and flattened arity in the successor input layout -/

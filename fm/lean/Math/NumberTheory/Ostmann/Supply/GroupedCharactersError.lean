@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.GroupedCharactersReindex
-import number_theory.ostmann.zero_density.Target
+import NumberTheory.Ostmann.Supply.GroupedCharactersReindex
+import NumberTheory.Ostmann.ZeroDensity.Target
 
 namespace OAI
 

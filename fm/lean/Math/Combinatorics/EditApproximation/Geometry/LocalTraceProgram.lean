@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.LocalSeedSchedule
-import combinatorics.edit_approximation.probability.AdaptiveSeedTrace
-import combinatorics.edit_approximation.geometry.LocalSeedSequence
+import Combinatorics.EditApproximation.Geometry.LocalSeedSchedule
+import Combinatorics.EditApproximation.Probability.AdaptiveSeedTrace
+import Combinatorics.EditApproximation.Geometry.LocalSeedSequence
 
 namespace OAI
 

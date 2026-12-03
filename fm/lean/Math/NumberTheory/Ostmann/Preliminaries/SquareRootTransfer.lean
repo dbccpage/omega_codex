@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.HRefinement
+import NumberTheory.Ostmann.Preliminaries.HRefinement
 
 namespace OAI
 

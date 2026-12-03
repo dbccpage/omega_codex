@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkDiagramFrequencyAverageCRT
-import number_theory.ostmann.arithmetic.HistoryBulkResidueNormSumActual
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkDiagramFrequencyAverageCRT
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkResidueNormSumActual
 
 namespace OAI
 

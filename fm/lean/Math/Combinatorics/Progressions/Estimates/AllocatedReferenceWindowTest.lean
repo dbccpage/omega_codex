@@ -1,7 +1,7 @@
-import combinatorics.progressions.geometry.SpatialShiftedWindowError
-import combinatorics.progressions.lattices.AllocatedTrimmedResidueTest
-import combinatorics.progressions.lattices.AllocatedWholeResidueShift
-import combinatorics.progressions.lattices.ShiftedResidueSiteComparison
+import Combinatorics.Progressions.Geometry.SpatialShiftedWindowError
+import Combinatorics.Progressions.Lattices.AllocatedTrimmedResidueTest
+import Combinatorics.Progressions.Lattices.AllocatedWholeResidueShift
+import Combinatorics.Progressions.Lattices.ShiftedResidueSiteComparison
 
 namespace OAI
 

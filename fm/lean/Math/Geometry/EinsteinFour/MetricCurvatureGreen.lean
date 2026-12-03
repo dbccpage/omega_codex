@@ -1,5 +1,5 @@
-import geometry.einstein_four.CurvatureGreen
-import geometry.einstein_four.MetricHessian
+import Geometry.EinsteinFour.CurvatureGreen
+import Geometry.EinsteinFour.MetricHessian
 
 namespace OAI
 

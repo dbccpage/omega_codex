@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.KMSUniqueness
-import analysis.kadison_kastler.ConstructedCoreStateIndependence
+import Analysis.KadisonKastler.KMSUniqueness
+import Analysis.KadisonKastler.ConstructedCoreStateIndependence
 
 namespace OAI
 

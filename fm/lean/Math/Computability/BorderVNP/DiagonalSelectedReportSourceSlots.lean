@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSelectedIssuedOwnerTables
-import computability.border_vnp.DiagonalSelectedIssuedSaved
-import computability.border_vnp.DiagonalNativeReportSlot
-import computability.border_vnp.DiagonalCanonicalFragmentPlacements
+import Computability.BorderVNP.DiagonalSelectedIssuedOwnerTables
+import Computability.BorderVNP.DiagonalSelectedIssuedSaved
+import Computability.BorderVNP.DiagonalNativeReportSlot
+import Computability.BorderVNP.DiagonalCanonicalFragmentPlacements
 
 /-! # The selected wired witness and the true source RAM of its signed report prefix -/
 

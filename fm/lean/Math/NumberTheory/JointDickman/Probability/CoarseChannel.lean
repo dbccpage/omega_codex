@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.CenteredKernelRows
+import NumberTheory.JointDickman.Probability.CenteredKernelRows
 import Mathlib.Topology.MetricSpace.Lipschitz
 
 namespace OAI

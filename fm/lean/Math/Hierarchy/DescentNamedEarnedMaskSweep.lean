@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedEarnedShellChipBill
-import hierarchy.DescentTerminalMaskSetup
-import hierarchy.DescentPreflightHostUnits
+import Hierarchy.DescentNamedEarnedShellChipBill
+import Hierarchy.DescentTerminalMaskSetup
+import Hierarchy.DescentPreflightHostUnits
 
 namespace OAI
 /-! # The authentic private mask and host sweep at the chosen terminal address -/

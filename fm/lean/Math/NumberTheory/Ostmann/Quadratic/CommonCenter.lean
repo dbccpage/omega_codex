@@ -1,7 +1,7 @@
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Finset.Card
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
-import number_theory.ostmann.preliminaries.Collision
+import NumberTheory.Ostmann.Preliminaries.Collision
 
 namespace OAI
 

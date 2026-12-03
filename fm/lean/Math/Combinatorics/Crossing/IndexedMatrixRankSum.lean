@@ -1,4 +1,4 @@
-import combinatorics.crossing.MatrixRankSum
+import Combinatorics.Crossing.MatrixRankSum
 import Mathlib.LinearAlgebra.Matrix.Reindex
 
 namespace OAI

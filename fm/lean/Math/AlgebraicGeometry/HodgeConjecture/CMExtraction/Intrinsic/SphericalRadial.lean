@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.CoordinateDualHecke
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Spectrum
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CoordinateDualHecke
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Spectrum
 
 /-! # Spherical Radial -/
 

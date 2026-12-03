@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.DiagonalTMemLp
+import Probability.SKGap.Localization.DiagonalTMemLp
 
 namespace OAI
 

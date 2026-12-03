@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleGeneratorSequenceRows
-import computability.near_square_root.ScheduleGeneratorStackRows
-import computability.near_square_root.ScheduleStagingPublish
-import computability.near_square_root.ScheduleChunkWholeOutput
+import Computability.NearSquareRoot.ScheduleGeneratorSequenceRows
+import Computability.NearSquareRoot.ScheduleGeneratorStackRows
+import Computability.NearSquareRoot.ScheduleStagingPublish
+import Computability.NearSquareRoot.ScheduleChunkWholeOutput
 
 /-! # Effective transition tables for publication, fencing and output mirroring
 

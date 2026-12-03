@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.TreeParameters
-import combinatorics.edit_approximation.geometry.StateGeometry
+import Combinatorics.EditApproximation.Geometry.TreeParameters
+import Combinatorics.EditApproximation.Geometry.StateGeometry
 
 namespace OAI
 

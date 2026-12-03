@@ -1,5 +1,5 @@
-import three_flat.ExpanderBasic
-import three_flat.PortPoincare
+import ThreeFlat.ExpanderBasic
+import ThreeFlat.PortPoincare
 
 namespace OAI
 /-! # Port-price bounds for the arcs of a regular multigraph -/

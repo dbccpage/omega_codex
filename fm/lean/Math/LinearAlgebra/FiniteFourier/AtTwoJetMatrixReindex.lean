@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.JetOpenAssemblyMatrix
+import LinearAlgebra.FiniteFourier.JetOpenAssemblyMatrix
 import Mathlib.Data.Matrix.Block
 
 /-! # Reindexing jet circuits and discarding borrowed workspace -/

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.CoverEssentialBoundary
+import Geometry.CubicTorus.Regularity.CoverEssentialBoundary
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedCensusRAM
-import hierarchy.DescentPackedSchedulePins
+import Hierarchy.DescentPackedCensusRAM
+import Hierarchy.DescentPackedSchedulePins
 
 namespace OAI
 /-! # Uniform literal census programs and masks in the original phase header -/

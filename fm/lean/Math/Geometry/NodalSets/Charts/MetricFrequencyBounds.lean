@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.MetricCoercivity
-import geometry.nodal_sets.elliptic.FirstJetNonvanishing
+import Geometry.NodalSets.Charts.MetricCoercivity
+import Geometry.NodalSets.Elliptic.FirstJetNonvanishing
 
 namespace OAI
 

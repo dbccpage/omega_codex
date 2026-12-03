@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamTapeInputRouteBank
+import Computability.BorderVNP.TeamTapeInputRouteBank
 
 /-! # Physical preparation of each virtual sorting site's public data
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.CompactFixedJet
+import Geometry.SurfaceImmersion.Geometry.CompactFixedJet
 
 namespace OAI
 

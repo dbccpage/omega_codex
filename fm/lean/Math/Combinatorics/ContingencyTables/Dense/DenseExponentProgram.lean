@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseExponentArithmetic
-import combinatorics.contingency_tables.sampling.FirstPaperPreparedProposal
+import Combinatorics.ContingencyTables.Dense.DenseExponentArithmetic
+import Combinatorics.ContingencyTables.Sampling.FirstPaperPreparedProposal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.PartnerFullSampling
+import Computability.MaxCut.Games.PartnerFullSampling
 
 namespace OAI
 

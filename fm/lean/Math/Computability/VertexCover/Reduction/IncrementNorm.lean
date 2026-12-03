@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.reduction.HonestSelectionCompatible
-import computability.vertex_cover.reduction.NormAttainedSupport
+import Computability.VertexCover.Reduction.HonestSelectionCompatible
+import Computability.VertexCover.Reduction.NormAttainedSupport
 
 namespace OAI
 

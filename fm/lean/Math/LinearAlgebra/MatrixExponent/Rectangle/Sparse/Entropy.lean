@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.UpperBound
-import linear_algebra.matrix_exponent.rectangle.sparse.Law
-import linear_algebra.matrix_exponent.rectangle.Dual
-import linear_algebra.matrix_exponent.rectangle.border.Surplus
+import LinearAlgebra.MatrixExponent.UpperBound
+import LinearAlgebra.MatrixExponent.Rectangle.Sparse.Law
+import LinearAlgebra.MatrixExponent.Rectangle.Dual
+import LinearAlgebra.MatrixExponent.Rectangle.Border.Surplus
 
 section
 /-!

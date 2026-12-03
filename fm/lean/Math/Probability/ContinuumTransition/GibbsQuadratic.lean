@@ -1,4 +1,4 @@
-import probability.continuum_transition.FiniteBlocks
+import Probability.ContinuumTransition.FiniteBlocks
 
 namespace OAI
 

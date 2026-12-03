@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.gaussian.LogDerivatives
+import Probability.SKBarriers.Gaussian.LogDerivatives
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.elasticity.CommonExterior
-import mathematical_physics.elasticity.BoundaryValues
+import MathematicalPhysics.Elasticity.CommonExterior
+import MathematicalPhysics.Elasticity.BoundaryValues
 
 namespace OAI
 

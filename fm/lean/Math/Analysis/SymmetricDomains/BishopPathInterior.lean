@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.LocalBishopData
+import Analysis.SymmetricDomains.LocalBishopData
 
 namespace OAI
 

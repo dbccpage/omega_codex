@@ -1,9 +1,9 @@
-import analysis.nuclearity.NuclearCoefficientApproximation
-import analysis.pure_infiniteness.RelativeOneStepContraction
-import analysis.pure_infiniteness.SupportedTwoCopyMap
-import analysis.pure_infiniteness.UltrapowerCopiesExact
-import analysis.pure_infiniteness.NonunitalContractionLift
-import analysis.pure_infiniteness.RelativeCentralCuntz
+import Analysis.Nuclearity.NuclearCoefficientApproximation
+import Analysis.PureInfiniteness.RelativeOneStepContraction
+import Analysis.PureInfiniteness.SupportedTwoCopyMap
+import Analysis.PureInfiniteness.UltrapowerCopiesExact
+import Analysis.PureInfiniteness.NonunitalContractionLift
+import Analysis.PureInfiniteness.RelativeCentralCuntz
 
 namespace OAI
 

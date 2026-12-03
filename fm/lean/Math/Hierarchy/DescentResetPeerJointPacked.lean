@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPeerJointBroadcast
-import hierarchy.DescentResetPeerJointRead
+import Hierarchy.DescentResetPeerJointBroadcast
+import Hierarchy.DescentResetPeerJointRead
 
 namespace OAI
 /-! # From the prior roster and current compact ports to all four packed peer coordinates -/

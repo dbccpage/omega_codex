@@ -1,4 +1,4 @@
-import combinatorics.square_difference.DualCoordinates
+import Combinatorics.SquareDifference.DualCoordinates
 
 namespace OAI
 

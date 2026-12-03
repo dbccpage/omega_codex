@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.RectangularReturnDefect
+import Analysis.PureInfiniteness.RectangularReturnDefect
 
 namespace OAI
 

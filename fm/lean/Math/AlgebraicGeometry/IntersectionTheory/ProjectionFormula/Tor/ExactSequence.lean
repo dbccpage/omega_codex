@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.tor.Flat
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Flat
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import Mathlib.Algebra.Homology.HomologySequence
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian

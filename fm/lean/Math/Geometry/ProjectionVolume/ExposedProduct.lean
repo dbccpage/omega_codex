@@ -1,4 +1,4 @@
-import geometry.projection_volume.ProductPolytope
+import Geometry.ProjectionVolume.ProductPolytope
 import Mathlib.Analysis.Convex.Exposed
 import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
 

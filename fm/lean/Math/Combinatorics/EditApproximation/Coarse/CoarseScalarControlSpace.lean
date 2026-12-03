@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.numerics.ScalarControlSpace
-import combinatorics.edit_approximation.coarse.CoarseThresholdStep
+import Combinatorics.EditApproximation.Numerics.ScalarControlSpace
+import Combinatorics.EditApproximation.Coarse.CoarseThresholdStep
 
 namespace OAI
 

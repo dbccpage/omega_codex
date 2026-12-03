@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.PlacedSmoothRepresentatives
-import geometry.nodal_sets.waves.LatticeGoodEvent
+import Geometry.NodalSets.Elliptic.PlacedSmoothRepresentatives
+import Geometry.NodalSets.Waves.LatticeGoodEvent
 
 namespace OAI
 

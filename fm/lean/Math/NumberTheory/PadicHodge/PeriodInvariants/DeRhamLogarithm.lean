@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.FiniteComparison
-import number_theory.padic_hodge.period_invariants.DeRhamStructure
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteComparison
+import NumberTheory.PadicHodge.PeriodInvariants.DeRhamStructure
 
 /-! # De Rham Logarithm -/
 

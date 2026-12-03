@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.GaussianClippedWeak
-import probability.invariant_ising.spectral.EmpiricalClippingDistance
+import Probability.InvariantIsing.Gaussian.GaussianClippedWeak
+import Probability.InvariantIsing.Spectral.EmpiricalClippingDistance
 
 namespace OAI
 

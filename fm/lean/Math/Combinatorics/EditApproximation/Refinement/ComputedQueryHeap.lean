@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryFamilyMemoSpace
-import combinatorics.edit_approximation.refinement.ComputedQueryMemo
+import Combinatorics.EditApproximation.Queries.QueryFamilyMemoSpace
+import Combinatorics.EditApproximation.Refinement.ComputedQueryMemo
 
 namespace OAI
 

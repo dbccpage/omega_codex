@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOriginMouth
-import hierarchy.DescentOrdinaryOriginPersistence
+import Hierarchy.DescentDatedOriginMouth
+import Hierarchy.DescentOrdinaryOriginPersistence
 
 namespace OAI
 /-! The three newborn mouth fields are gathered from precisely the W clock that ran before

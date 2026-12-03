@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.IrreducibleSearchProgramScalar
-import algorithms.subexponential_sat.ArrayUpdatePrograms
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.IrreducibleSearchProgramScalar
+import Algorithms.SubexponentialSAT.ArrayUpdatePrograms
 
 namespace OAI.Algorithms
 

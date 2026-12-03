@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularField
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularField
 
 namespace OAI
 

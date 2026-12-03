@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.ChartPeriodSmoothness
-import algebraic_geometry.foundations.scheme.AffineSchemeComplexPoints
-import algebraic_geometry.foundations.scheme.AffineClosedImmersion
+import Geometry.ComplexTorus.RiemannProjectivity.ChartPeriodSmoothness
+import AlgebraicGeometry.Foundations.Scheme.AffineSchemeComplexPoints
+import AlgebraicGeometry.Foundations.Scheme.AffineClosedImmersion
 
 /-! # Affine Image Algebra Eq -/
 

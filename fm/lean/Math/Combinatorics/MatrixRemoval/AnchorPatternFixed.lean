@@ -1,5 +1,5 @@
-import combinatorics.matrix_removal.AnchorPatternBridge
-import combinatorics.matrix_removal.AnchorProperties
+import Combinatorics.MatrixRemoval.AnchorPatternBridge
+import Combinatorics.MatrixRemoval.AnchorProperties
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.FieldLineSections
-import algebraic_geometry.pel_moduli.integral_model.projective.SectionPushforward
-import algebraic_geometry.picard.poincare_bundle.IsoDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.FieldLineSections
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.SectionPushforward
+import AlgebraicGeometry.Picard.PoincareBundle.IsoDescent
 
 /-! # Field Line Sections -/
 

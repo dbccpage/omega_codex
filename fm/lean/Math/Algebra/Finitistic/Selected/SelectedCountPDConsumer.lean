@@ -1,6 +1,6 @@
-import algebra.finitistic.selected.SelectedPDBarConsumer
-import algebra.finitistic.selected.SelectedPDResidueProjection
-import algebra.finitistic.selected.SelectedCountCohomology
+import Algebra.Finitistic.Selected.SelectedPDBarConsumer
+import Algebra.Finitistic.Selected.SelectedPDResidueProjection
+import Algebra.Finitistic.Selected.SelectedCountCohomology
 
 namespace OAI
 noncomputable section

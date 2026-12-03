@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialCoefficientStability
-import group_theory.polycyclic_recognition.algebra.LogarithmCoefficientStability
-import group_theory.polycyclic_recognition.geometry.BoundedAssociativeBCH
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialCoefficientStability
+import GroupTheory.PolycyclicRecognition.Algebra.LogarithmCoefficientStability
+import GroupTheory.PolycyclicRecognition.Geometry.BoundedAssociativeBCH
 
 namespace OAI
 

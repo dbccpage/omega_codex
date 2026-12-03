@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.DyadicHarmonic01
-import combinatorics.sum_product.alignment.MicrocellScale01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.DyadicHarmonic01
+import Combinatorics.SumProduct.Alignment.MicrocellScale01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

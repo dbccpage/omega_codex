@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.StationaryDifferentialExpr
-import measure_theory.falconer.angular.AngularDifferentialBounds
+import MeasureTheory.Falconer.Angular.StationaryDifferentialExpr
+import MeasureTheory.Falconer.Angular.AngularDifferentialBounds
 
 namespace OAI
 

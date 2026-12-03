@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.NormalGNS
-import analysis.commutator.NormalizedTrace
-import analysis.commutator.OrbitFixedTrace
-import analysis.commutator.ProjectionNormalBridge
+import Analysis.Commutator.NormalGNS
+import Analysis.Commutator.NormalizedTrace
+import Analysis.Commutator.OrbitFixedTrace
+import Analysis.Commutator.ProjectionNormalBridge
 
 namespace OAI
 

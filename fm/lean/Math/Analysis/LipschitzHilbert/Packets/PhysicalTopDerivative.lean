@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.SelectedCoefficientDerivative
-import analysis.lipschitz_hilbert.estimates.TopPolynomialDecay
-import analysis.lipschitz_hilbert.packets.TopRawPacketData
+import Analysis.LipschitzHilbert.Estimates.SelectedCoefficientDerivative
+import Analysis.LipschitzHilbert.Estimates.TopPolynomialDecay
+import Analysis.LipschitzHilbert.Packets.TopRawPacketData
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Potential
+import Analysis.PDE.Schauder.Calculus.Schauder.Potential
 
 /-! Differentiation of the Newtonian convolution on the compact smooth data. -/
 

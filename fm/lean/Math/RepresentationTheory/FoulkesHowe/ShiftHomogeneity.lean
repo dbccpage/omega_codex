@@ -1,4 +1,4 @@
-import representation_theory.foulkes_howe.BlockDerivation
+import RepresentationTheory.FoulkesHowe.BlockDerivation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import measure_theory.dyadic_avoidance.FiniteLocalPredicate
-import measure_theory.dyadic_avoidance.WindowTableModel
-import measure_theory.dyadic_avoidance.MonotoneRepresentatives
+import MeasureTheory.DyadicAvoidance.FiniteLocalPredicate
+import MeasureTheory.DyadicAvoidance.WindowTableModel
+import MeasureTheory.DyadicAvoidance.MonotoneRepresentatives
 
 namespace OAI
 

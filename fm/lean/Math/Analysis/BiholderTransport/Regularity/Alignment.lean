@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.PoleCoordinates
-import analysis.biholder_transport.regularity.HopfApproximation
+import Analysis.BiholderTransport.Coordinates.PoleCoordinates
+import Analysis.BiholderTransport.Regularity.HopfApproximation
 
 namespace OAI
 

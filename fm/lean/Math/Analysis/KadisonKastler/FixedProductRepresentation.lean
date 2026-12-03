@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.FixedProductFactor
-import analysis.kadison_kastler.PublishedStandardRepresentation
-import analysis.kadison_kastler.NormalTypeIII1Transport
-import analysis.kadison_kastler.NormalFaithfulTensor
-import analysis.kadison_kastler.FaithfulTensorRange
+import Analysis.KadisonKastler.FixedProductFactor
+import Analysis.KadisonKastler.PublishedStandardRepresentation
+import Analysis.KadisonKastler.NormalTypeIII1Transport
+import Analysis.KadisonKastler.NormalFaithfulTensor
+import Analysis.KadisonKastler.FaithfulTensorRange
 
 namespace OAI
 

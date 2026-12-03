@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.weak_admissibility.FiniteSeriesComparison
-import number_theory.padic_hodge.weak_admissibility.CrystallineRelation
-import number_theory.padic_hodge.weak_admissibility.DividedPowerRecurrence
+import NumberTheory.PadicHodge.WeakAdmissibility.FiniteSeriesComparison
+import NumberTheory.PadicHodge.WeakAdmissibility.CrystallineRelation
+import NumberTheory.PadicHodge.WeakAdmissibility.DividedPowerRecurrence
 
 /-! # Comparison Kernel -/
 

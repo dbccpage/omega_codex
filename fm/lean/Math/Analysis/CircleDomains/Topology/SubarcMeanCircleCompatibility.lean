@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.MeanCircleCompatibility
-import analysis.circle_domains.topology.SubarcGenericLevels
+import Analysis.CircleDomains.Topology.MeanCircleCompatibility
+import Analysis.CircleDomains.Topology.SubarcGenericLevels
 
 namespace OAI
 

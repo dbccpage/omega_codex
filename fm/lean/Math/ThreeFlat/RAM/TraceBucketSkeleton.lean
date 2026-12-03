@@ -1,5 +1,5 @@
-import three_flat.ram.ExpressionShapeOps
-import three_flat.ram.TraceBucketAtom
+import ThreeFlat.RAM.ExpressionShapeOps
+import ThreeFlat.RAM.TraceBucketAtom
 
 namespace OAI
 /-! # All ages of the initial atom share one literal-free instruction stream -/

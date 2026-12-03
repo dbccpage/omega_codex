@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.EvalRealCoe
-import geometry.weak_hessian.local_bounds.ClampTimeVal
-import geometry.weak_hessian.transport.KineticAction
-import geometry.weak_hessian.transport.MapCompProdComap
+import Geometry.WeakHessian.LocalBounds.EvalRealCoe
+import Geometry.WeakHessian.LocalBounds.ClampTimeVal
+import Geometry.WeakHessian.Transport.KineticAction
+import Geometry.WeakHessian.Transport.MapCompProdComap
 
 namespace OAI
 

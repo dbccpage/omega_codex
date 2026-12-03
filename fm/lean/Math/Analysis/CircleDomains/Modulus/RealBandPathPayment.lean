@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.RealBandPaidValues
-import analysis.circle_domains.modulus.ThresholdImagePayment
+import Analysis.CircleDomains.Selection.RealBandPaidValues
+import Analysis.CircleDomains.Modulus.ThresholdImagePayment
 
 namespace OAI
 

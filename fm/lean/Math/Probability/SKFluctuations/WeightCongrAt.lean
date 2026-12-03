@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.FeatureClockResponse
+import Probability.SKFluctuations.FeatureClockResponse
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import combinatorics.progressions.dynamics.FiniteProductBudget
-import combinatorics.progressions.dynamics.ImageCoverBudget
-import combinatorics.progressions.dynamics.ImageReconstructionLogBudget
-import combinatorics.progressions.dynamics.NativeHorizontalLiftBudget
-import combinatorics.progressions.dynamics.ReconstructionConstantBudget
-import combinatorics.progressions.nilpotent.FactorwiseBCHCovers
+import Combinatorics.Progressions.Dynamics.FiniteProductBudget
+import Combinatorics.Progressions.Dynamics.ImageCoverBudget
+import Combinatorics.Progressions.Dynamics.ImageReconstructionLogBudget
+import Combinatorics.Progressions.Dynamics.NativeHorizontalLiftBudget
+import Combinatorics.Progressions.Dynamics.ReconstructionConstantBudget
+import Combinatorics.Progressions.Nilpotent.FactorwiseBCHCovers
 
 namespace OAI
 

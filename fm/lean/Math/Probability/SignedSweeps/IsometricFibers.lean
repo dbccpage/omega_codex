@@ -1,4 +1,4 @@
-import probability.signed_sweeps.EmbeddedImprimitivity
+import Probability.SignedSweeps.EmbeddedImprimitivity
 
 namespace OAI
 

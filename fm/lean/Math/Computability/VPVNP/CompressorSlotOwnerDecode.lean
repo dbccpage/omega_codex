@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorSlotNetwork
+import Computability.VPVNP.CompressorSlotNetwork
 
 /-!
 # Numeric decoding of shrinking endpoint owners

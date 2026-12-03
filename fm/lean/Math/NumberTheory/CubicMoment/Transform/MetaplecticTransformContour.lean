@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticGammaRecurrence
+import NumberTheory.CubicMoment.Transform.MetaplecticGammaRecurrence
 
 namespace OAI
 

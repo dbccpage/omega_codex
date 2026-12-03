@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.JetTrim
+import Geometry.PrescribedRicci.JetTrim
 
 namespace OAI
 

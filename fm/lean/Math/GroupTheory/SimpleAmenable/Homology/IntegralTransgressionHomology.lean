@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.homology.VerticalStringResolution
+import GroupTheory.SimpleAmenable.Homology.VerticalStringResolution
 
 namespace OAI
 

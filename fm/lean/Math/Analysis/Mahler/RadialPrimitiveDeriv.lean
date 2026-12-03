@@ -1,5 +1,5 @@
-import analysis.mahler.FiberHeight
-import analysis.mahler.FiberPrimitive
+import Analysis.Mahler.FiberHeight
+import Analysis.Mahler.FiberPrimitive
 import Mathlib.Analysis.Calculus.Deriv.Inverse
 
 namespace OAI

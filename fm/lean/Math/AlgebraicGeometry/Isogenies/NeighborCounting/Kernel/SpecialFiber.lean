@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ComponentLift
-import algebraic_geometry.picard.poincare_bundle.kernel.Scheme
-import algebraic_geometry.abelian_scheme.frobenius_kernel.RepresentedGroups
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ComponentLift
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Scheme
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.RepresentedGroups
 
 /-! # Special Fiber -/
 

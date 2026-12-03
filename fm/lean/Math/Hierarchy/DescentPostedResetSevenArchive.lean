@@ -1,4 +1,4 @@
-import hierarchy.DescentRegisteredResetArchive
+import Hierarchy.DescentRegisteredResetArchive
 
 namespace OAI
 /-! # The genuine reset return archive -/

@@ -1,4 +1,4 @@
-import combinatorics.crossing.PolynomialMinors
+import Combinatorics.Crossing.PolynomialMinors
 import Mathlib.LinearAlgebra.Matrix.Rank
 
 namespace OAI

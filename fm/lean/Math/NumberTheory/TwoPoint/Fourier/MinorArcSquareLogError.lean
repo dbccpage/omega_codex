@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MinorArcPrimeRanges
+import NumberTheory.TwoPoint.Fourier.MinorArcPrimeRanges
 
 namespace OAI
 

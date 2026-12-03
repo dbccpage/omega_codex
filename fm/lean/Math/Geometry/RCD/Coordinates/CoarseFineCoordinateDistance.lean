@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.FullScaleCoordinateDistance
+import Geometry.RCD.Coordinates.FullScaleCoordinateDistance
 
 namespace OAI
 

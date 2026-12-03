@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.jets.FormalEtale
+import AlgebraicGeometry.Seshadri.Jets.FormalEtale
 
 namespace OAI
 

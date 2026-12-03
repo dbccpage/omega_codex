@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.CommonPointNullSet
-import analysis.circle_domains.rigidity.MaskedLineNullImage
+import Analysis.CircleDomains.Probability.CommonPointNullSet
+import Analysis.CircleDomains.Rigidity.MaskedLineNullImage
 
 namespace OAI
 

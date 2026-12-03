@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Integral.Prod
-import combinatorics.progressions.estimates.FiniteProductWeightL1
-import combinatorics.progressions.geometry.PrincipalCoefficientPositiveSupport
-import combinatorics.progressions.linear.KernelProductFiber
+import Combinatorics.Progressions.Estimates.FiniteProductWeightL1
+import Combinatorics.Progressions.Geometry.PrincipalCoefficientPositiveSupport
+import Combinatorics.Progressions.Linear.KernelProductFiber
 
 namespace OAI
 

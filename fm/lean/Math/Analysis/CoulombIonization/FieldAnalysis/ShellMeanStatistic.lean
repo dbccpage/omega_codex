@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.ObservedInnerCap
-import analysis.coulomb_ionization.variational.ClosedInnerStatistic
+import Analysis.CoulombIonization.Localization.ObservedInnerCap
+import Analysis.CoulombIonization.Variational.ClosedInnerStatistic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.AttachTail
-import number_theory.totient_asymptotic.TailVolume
+import NumberTheory.TotientAsymptotic.AttachTail
+import NumberTheory.TotientAsymptotic.TailVolume
 
 namespace OAI
 

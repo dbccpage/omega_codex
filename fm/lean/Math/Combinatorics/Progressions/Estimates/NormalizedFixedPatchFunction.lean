@@ -1,5 +1,5 @@
-import combinatorics.progressions.nilpotent.PolynomialPatchWeightedChartNiltest
-import combinatorics.progressions.polynomial.PatchTopNetPolynomialBudget
+import Combinatorics.Progressions.Nilpotent.PolynomialPatchWeightedChartNiltest
+import Combinatorics.Progressions.Polynomial.PatchTopNetPolynomialBudget
 
 namespace OAI
 

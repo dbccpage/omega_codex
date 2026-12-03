@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatParabolicSmall
+import Geometry.RCD.Heat.HeatParabolicSmall
 
 namespace OAI
 

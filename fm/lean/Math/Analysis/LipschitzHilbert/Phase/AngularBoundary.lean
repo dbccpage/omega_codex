@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.AngularGeometry
-import analysis.lipschitz_hilbert.phase.AngularConservation
+import Analysis.LipschitzHilbert.Phase.AngularGeometry
+import Analysis.LipschitzHilbert.Phase.AngularConservation
 
 namespace OAI
 

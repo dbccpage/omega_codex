@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.ReesPrincipalLift
-import number_theory.pi_exponent.ampleness.ReesUniversalUniqueness
-import number_theory.pi_exponent.local_algebra.InvertibleIdealLocal
+import NumberTheory.PiExponent.Ampleness.ReesPrincipalLift
+import NumberTheory.PiExponent.Ampleness.ReesUniversalUniqueness
+import NumberTheory.PiExponent.LocalAlgebra.InvertibleIdealLocal
 
 namespace OAI
 

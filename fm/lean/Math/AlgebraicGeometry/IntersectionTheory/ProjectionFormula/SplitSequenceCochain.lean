@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.tensor.SplitSequence
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.SplitSequence
 import Mathlib.Algebra.Homology.HomotopyCategory.DegreewiseSplit
 
 /-! # Split Sequence Cochain -/

@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTMissingBandSieve
-import number_theory.two_point_correlations.SieveBoundaryScale
+import NumberTheory.TwoPointCorrelations.MRTMissingBandSieve
+import NumberTheory.TwoPointCorrelations.SieveBoundaryScale
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMProcessorChoices
-import computability.vpvnp.RAMGuessBudget
+import Computability.VPVNP.RAMProcessorChoices
+import Computability.VPVNP.RAMGuessBudget
 
 /-!
 # The finite choice generator counts private validator paths

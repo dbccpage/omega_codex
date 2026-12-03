@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.potentials.ChartLocalLipschitz
-import geometry.weak_mtw.potentials.IntermediateGrowthLocal
+import Geometry.WeakMTW.Potentials.ChartLocalLipschitz
+import Geometry.WeakMTW.Potentials.IntermediateGrowthLocal
 
 namespace OAI
 

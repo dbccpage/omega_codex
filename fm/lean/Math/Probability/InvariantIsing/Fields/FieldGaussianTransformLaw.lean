@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldGaussianOrder
-import probability.invariant_ising.fields.CascadeMarking
+import Probability.InvariantIsing.Fields.FieldGaussianOrder
+import Probability.InvariantIsing.Fields.CascadeMarking
 
 namespace OAI
 

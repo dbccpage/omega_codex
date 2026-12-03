@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedActualHaarComparison
-import combinatorics.progressions.lattices.AllocatedCoveredResidueComparison
-import combinatorics.progressions.linear.AllocatedKernelIdealError
+import Combinatorics.Progressions.Estimates.AllocatedActualHaarComparison
+import Combinatorics.Progressions.Lattices.AllocatedCoveredResidueComparison
+import Combinatorics.Progressions.Linear.AllocatedKernelIdealError
 
 namespace OAI
 

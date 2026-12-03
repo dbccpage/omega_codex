@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.SelectorDefinitions
+import Combinatorics.ExpectationThreshold.SelectorDefinitions
 
 namespace OAI
 

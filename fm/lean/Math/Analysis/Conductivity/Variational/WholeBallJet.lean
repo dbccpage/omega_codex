@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.SobolevSmoothTests
-import analysis.conductivity.sobolev.LpExtension
+import Analysis.Conductivity.Sobolev.SobolevSmoothTests
+import Analysis.Conductivity.Sobolev.LpExtension
 
 namespace OAI
 

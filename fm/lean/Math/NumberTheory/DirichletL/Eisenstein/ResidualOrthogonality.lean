@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.CubeEigenrelation
+import NumberTheory.DirichletL.Eisenstein.CubeEigenrelation
 
 namespace OAI
 

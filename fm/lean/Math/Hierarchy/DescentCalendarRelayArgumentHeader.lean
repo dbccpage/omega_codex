@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredSocketKeys
-import hierarchy.DescentResetOriginalOperandSite
-import hierarchy.DescentMeasuredRelayLookup
+import Hierarchy.DescentRegisteredSocketKeys
+import Hierarchy.DescentResetOriginalOperandSite
+import Hierarchy.DescentMeasuredRelayLookup
 
 namespace OAI
 /-! # The issued lookup and signed candidate recover the archived relay argument -/

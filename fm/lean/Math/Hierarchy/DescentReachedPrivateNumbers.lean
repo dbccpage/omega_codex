@@ -1,10 +1,10 @@
-import hierarchy.DescentOriginalPrivateEmitter
-import hierarchy.DescentOriginalBoardGeometry
-import hierarchy.DescentReachedMixedHeaders
-import hierarchy.DescentOriginalSectorRetention
-import hierarchy.DescentResetStemOriginalSlots
-import hierarchy.DescentResetPublicParentPosted
-import hierarchy.DescentPhysicalRankSheetIntake
+import Hierarchy.DescentOriginalPrivateEmitter
+import Hierarchy.DescentOriginalBoardGeometry
+import Hierarchy.DescentReachedMixedHeaders
+import Hierarchy.DescentOriginalSectorRetention
+import Hierarchy.DescentResetStemOriginalSlots
+import Hierarchy.DescentResetPublicParentPosted
+import Hierarchy.DescentPhysicalRankSheetIntake
 
 namespace OAI
 /-! # The true private chronology words on the named original-number table -/

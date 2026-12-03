@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.DegreeTwoFixedScalars
-import algebraic_geometry.abelian_moduli.reference_family.QuaternionNormUniversality
-import geometry.complex_ball.Archimedean
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DegreeTwoFixedScalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.QuaternionNormUniversality
+import Geometry.ComplexBall.Archimedean
 
 /-! # Degree Two Exclusion -/
 

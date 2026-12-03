@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.algebra.AnalyticNormalization
-import combinatorics.polynomial_vacuum.algebra.Existence
-import combinatorics.polynomial_vacuum.pairing.RowTranspose
+import Combinatorics.PolynomialVacuum.Algebra.AnalyticNormalization
+import Combinatorics.PolynomialVacuum.Algebra.Existence
+import Combinatorics.PolynomialVacuum.Pairing.RowTranspose
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.posterior_replicas.gaussian.GaussianRowMix
+import Probability.PosteriorReplicas.Gaussian.GaussianRowMix
 
 namespace OAI
 

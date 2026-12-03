@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.ComplexEstimate
-import ring_theory.multiplicity.LocalContractibility
+import RingTheory.Multiplicity.ComplexEstimate
+import RingTheory.Multiplicity.LocalContractibility
 
 namespace OAI
 

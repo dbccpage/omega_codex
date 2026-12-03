@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteCovariancePath
-import probability.invariant_ising.magnetic.RestrictedFullSpinTest
+import Probability.InvariantIsing.Cavity.CavityFiniteCovariancePath
+import Probability.InvariantIsing.Magnetic.RestrictedFullSpinTest
 
 namespace OAI
 

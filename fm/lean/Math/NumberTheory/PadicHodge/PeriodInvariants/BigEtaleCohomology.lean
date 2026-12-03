@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.BigProEtaleSite
-import number_theory.padic_hodge.integral_comparison.etale.Frobenius
+import NumberTheory.PadicHodge.PeriodInvariants.BigProEtaleSite
+import NumberTheory.PadicHodge.IntegralComparison.Etale.Frobenius
 
 /-! # Big Etale Cohomology -/
 

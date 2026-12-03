@@ -1,4 +1,4 @@
-import probability.gaussian_regression.Blocks
+import Probability.GaussianRegression.Blocks
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.NonzeroGermDiffeomorphism
-import geometry.surface_immersion.geometry.CommonSurfaceCurveGraphs
+import Geometry.SurfaceImmersion.Geometry.NonzeroGermDiffeomorphism
+import Geometry.SurfaceImmersion.Geometry.CommonSurfaceCurveGraphs
 
 namespace OAI
 

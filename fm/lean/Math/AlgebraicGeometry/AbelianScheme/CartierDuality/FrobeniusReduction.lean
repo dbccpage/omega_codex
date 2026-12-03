@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.MultiplicationReduction
-import algebraic_geometry.picard.homomorphisms.DualGroupComparison
-import algebraic_geometry.picard.homomorphisms.FiniteGroupMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.Isogenies
+import AlgebraicGeometry.AbelianScheme.CartierDuality.MultiplicationReduction
+import AlgebraicGeometry.Picard.Homomorphisms.DualGroupComparison
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteGroupMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogenies
 
 /-! # Frobenius Reduction -/
 

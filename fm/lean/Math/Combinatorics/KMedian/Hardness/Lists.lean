@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.hardness.Projection
-import combinatorics.k_median.hardness.TwoChoices
+import Combinatorics.KMedian.Hardness.Projection
+import Combinatorics.KMedian.Hardness.TwoChoices
 
 namespace OAI
 

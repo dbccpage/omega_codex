@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.ShortBoxEstimate
-import analysis.lipschitz_hilbert.estimates.BoxVariationWeights
-import analysis.lipschitz_hilbert.packets.HilbertPacketLinearity
+import Analysis.LipschitzHilbert.Estimates.ShortBoxEstimate
+import Analysis.LipschitzHilbert.Estimates.BoxVariationWeights
+import Analysis.LipschitzHilbert.Packets.HilbertPacketLinearity
 
 namespace OAI
 

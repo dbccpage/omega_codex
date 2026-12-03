@@ -1,8 +1,8 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.LiftConstruction
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.ChoiceEnumeration
-import algebraic_geometry.isogenies.neighbor_counting.ActionFamilyComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ReducedPolarizationAdapter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsPerfectKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.LiftConstruction
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.ChoiceEnumeration
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActionFamilyComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ReducedPolarizationAdapter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsPerfectKernel
 
 /-! # Reduction Specification -/
 

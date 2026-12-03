@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingWireReads
-import computability.border_vnp.TransmissionAcross
-import computability.border_vnp.RoutingISABroadcastProof
+import Computability.BorderVNP.RoutingWireReads
+import Computability.BorderVNP.TransmissionAcross
+import Computability.BorderVNP.RoutingISABroadcastProof
 
 /-! # Equivalence of the physical broadcast comparison and the message check -/
 

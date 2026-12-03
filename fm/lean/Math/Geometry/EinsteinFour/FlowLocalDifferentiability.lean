@@ -1,5 +1,5 @@
-import geometry.einstein_four.FlowVariationalExistence
-import geometry.einstein_four.FlowTimeReversal
+import Geometry.EinsteinFour.FlowVariationalExistence
+import Geometry.EinsteinFour.FlowTimeReversal
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.HilbertPolynomialBounds
-import algebraic_geometry.hilbert_scheme.presentations.graded.ModuleGenerators
-import algebraic_geometry.hilbert_scheme.presentations.graded.BaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.HilbertPolynomialBounds
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.ModuleGenerators
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.BaseChange
 import Mathlib.RingTheory.Polynomial.Basic
 
 /-! # Noetherian Hilbert Polynomial Bounds -/

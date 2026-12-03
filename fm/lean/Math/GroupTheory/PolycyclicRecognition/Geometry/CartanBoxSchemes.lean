@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.RescaledSubmersiveScheme
-import group_theory.polycyclic_recognition.geometry.CartanGeneratorSchemes
-import group_theory.polycyclic_recognition.geometry.CartanBoxExponents
-import group_theory.polycyclic_recognition.analysis.CoordinateChartSampling
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledSubmersiveScheme
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGeneratorSchemes
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxExponents
+import GroupTheory.PolycyclicRecognition.Analysis.CoordinateChartSampling
 
 namespace OAI
 

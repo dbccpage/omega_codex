@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.WeilReindexCovers
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReindexMatrix
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.WeilReindexCovers
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReindexMatrix
 
 /-! # Weil Reindex Linear -/
 

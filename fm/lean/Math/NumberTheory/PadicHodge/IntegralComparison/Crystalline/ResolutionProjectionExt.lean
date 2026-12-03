@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded.ResolutionProjectionCoordinates
-import number_theory.padic_hodge.integral_comparison.crystalline.BoundedResolutionLevels
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.ResolutionProjectionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.BoundedResolutionLevels
 
 /-! # Resolution Projection Ext -/
 

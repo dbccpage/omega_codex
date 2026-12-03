@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.potential.StateIA
-import analysis.matrix_signing.potential.EndpointCandidates
-import analysis.matrix_signing.potential.FaceEndpointFeasible
-import analysis.matrix_signing.potential.MovementBudget
+import Analysis.MatrixSigning.Potential.StateIA
+import Analysis.MatrixSigning.Potential.EndpointCandidates
+import Analysis.MatrixSigning.Potential.FaceEndpointFeasible
+import Analysis.MatrixSigning.Potential.MovementBudget
 
 namespace OAI
 

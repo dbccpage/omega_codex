@@ -1,6 +1,6 @@
-import algebra.finitistic.bar.GlobalIndexedComparison
-import algebra.finitistic.bar.IntegerDerivedMultibar
-import algebra.finitistic.bar.StrictSupportExtension
+import Algebra.Finitistic.Bar.GlobalIndexedComparison
+import Algebra.Finitistic.Bar.IntegerDerivedMultibar
+import Algebra.Finitistic.Bar.StrictSupportExtension
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits TensorProduct TrivSqZeroExt HomologicalComplex

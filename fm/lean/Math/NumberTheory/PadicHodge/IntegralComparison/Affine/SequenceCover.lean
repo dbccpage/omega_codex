@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.RingSequenceCoverColimit
-import number_theory.padic_hodge.period_invariants.WeaklyEtaleAffineIff
+import NumberTheory.PadicHodge.PeriodInvariants.RingSequenceCoverColimit
+import NumberTheory.PadicHodge.PeriodInvariants.WeaklyEtaleAffineIff
 import Mathlib.AlgebraicGeometry.AffineScheme
 
 /-! # Sequence Cover -/

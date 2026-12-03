@@ -1,6 +1,6 @@
-import analysis.brenier.AffineCertificate
-import analysis.brenier.Argmax
-import analysis.brenier.SharpTargets
+import Analysis.Brenier.AffineCertificate
+import Analysis.Brenier.Argmax
+import Analysis.Brenier.SharpTargets
 
 namespace OAI
 

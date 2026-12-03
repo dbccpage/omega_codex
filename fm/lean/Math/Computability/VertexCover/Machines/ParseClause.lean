@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.machines.Lists
-import computability.vertex_cover.machines.ParseName
+import Computability.VertexCover.Machines.Lists
+import Computability.VertexCover.Machines.ParseName
 
 namespace OAI
 

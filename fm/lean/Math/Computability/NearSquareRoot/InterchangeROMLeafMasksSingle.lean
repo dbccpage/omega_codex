@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeSpectralTile
-import computability.near_square_root.InterchangeSpectralRuns
-import computability.integer_multiplication.carry.Small
+import Computability.NearSquareRoot.InterchangeSpectralTile
+import Computability.NearSquareRoot.InterchangeSpectralRuns
+import Computability.IntegerMultiplication.Carry.Small
 
 /-! # One variable leaf class in native rectangular row order -/
 

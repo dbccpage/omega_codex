@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.CommonOpenTangentDifferences
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CommonOpenTangentDifferences
 
 /-! # Coefficient Unit Logarithms -/
 

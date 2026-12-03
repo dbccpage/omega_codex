@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.NormalRepresentationRange
-import analysis.kadison_kastler.IncreasingMatrixPreparation
-import analysis.kadison_kastler.OriginalIrreducibleSubfactor
+import Analysis.KadisonKastler.NormalRepresentationRange
+import Analysis.KadisonKastler.IncreasingMatrixPreparation
+import Analysis.KadisonKastler.OriginalIrreducibleSubfactor
 
 namespace OAI
 

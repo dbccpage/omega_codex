@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.ConstructedCover
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.ConstructedCover
 
 /-! # Cover Fields -/
 

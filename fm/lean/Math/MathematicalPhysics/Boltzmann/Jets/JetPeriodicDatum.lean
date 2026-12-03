@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.jets.JetBarrierKinetic
-import mathematical_physics.boltzmann.jets.JetBarriers
-import mathematical_physics.boltzmann.jets.JetProfiles
-import mathematical_physics.boltzmann.jets.TorusChart
+import MathematicalPhysics.Boltzmann.Jets.JetBarrierKinetic
+import MathematicalPhysics.Boltzmann.Jets.JetBarriers
+import MathematicalPhysics.Boltzmann.Jets.JetProfiles
+import MathematicalPhysics.Boltzmann.Jets.TorusChart
 
 namespace OAI
 

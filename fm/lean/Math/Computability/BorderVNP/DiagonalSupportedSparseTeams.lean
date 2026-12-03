@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointBootedSupport
-import computability.border_vnp.DiagonalJointSparseReadback
+import Computability.BorderVNP.DiagonalJointBootedSupport
+import Computability.BorderVNP.DiagonalJointSparseReadback
 
 /-! # The supported signed teams read the exact sparse cells of every complete tuple -/
 

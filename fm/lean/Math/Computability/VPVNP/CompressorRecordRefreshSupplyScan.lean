@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordRefreshNewSlots
-import computability.vpvnp.DegreeRefreshPass
-import computability.vpvnp.CompressorTermRecord
+import Computability.VPVNP.CompressorRecordRefreshNewSlots
+import Computability.VPVNP.DegreeRefreshPass
+import Computability.VPVNP.CompressorTermRecord
 
 /-!
 # Reading the chosen supply widths of every refresh block

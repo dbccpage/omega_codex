@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.HighRowsCentralCancellation
-import number_theory.dirichlet_l.detector.HighRowsSelectedUnramified
+import NumberTheory.DirichletL.Detector.HighRowsCentralCancellation
+import NumberTheory.DirichletL.Detector.HighRowsSelectedUnramified
 
 namespace OAI
 

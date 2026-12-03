@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.IndependentWeightedMatrix
+import Geometry.NodalSets.Elliptic.IndependentWeightedMatrix
 
 namespace OAI
 

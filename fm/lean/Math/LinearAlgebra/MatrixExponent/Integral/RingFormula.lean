@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.FieldFormula
-import linear_algebra.matrix_exponent.integral.UpperBound
+import LinearAlgebra.MatrixExponent.FieldFormula
+import LinearAlgebra.MatrixExponent.Integral.UpperBound
 
 /-! # The division-free exponent over nonzero commutative rings -/
 

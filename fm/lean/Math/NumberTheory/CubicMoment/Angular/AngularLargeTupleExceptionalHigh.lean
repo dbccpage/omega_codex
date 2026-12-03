@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularLargeTupleNonflatHigh
-import number_theory.cubic_moment.angular.AngularLargeTupleSelectedFlat
-import number_theory.cubic_moment.estimates.LargeTupleResidualPartition
+import NumberTheory.CubicMoment.Angular.AngularLargeTupleNonflatHigh
+import NumberTheory.CubicMoment.Angular.AngularLargeTupleSelectedFlat
+import NumberTheory.CubicMoment.Estimates.LargeTupleResidualPartition
 
 namespace OAI
 

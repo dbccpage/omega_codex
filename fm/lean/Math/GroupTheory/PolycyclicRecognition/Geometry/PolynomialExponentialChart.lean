@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialMatrixFunctions
-import group_theory.polycyclic_recognition.algebra.BasisPolynomialMaps
-import group_theory.polycyclic_recognition.geometry.AnalyticNilpotentLogarithm
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialMatrixFunctions
+import GroupTheory.PolycyclicRecognition.Algebra.BasisPolynomialMaps
+import GroupTheory.PolycyclicRecognition.Geometry.AnalyticNilpotentLogarithm
 
 namespace OAI
 

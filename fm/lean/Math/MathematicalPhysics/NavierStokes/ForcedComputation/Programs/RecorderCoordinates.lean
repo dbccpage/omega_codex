@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.Branches
-import mathematical_physics.navier_stokes.forced_computation.programs.ConfigurationTapes
-import mathematical_physics.navier_stokes.forced_computation.programs.InstructionRectangles
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.Branches
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ConfigurationTapes
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.InstructionRectangles
 
 namespace OAI
 

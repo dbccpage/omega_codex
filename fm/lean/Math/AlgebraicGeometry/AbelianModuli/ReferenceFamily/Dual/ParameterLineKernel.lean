@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.ClassKernel
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.Lifts
-import representation_theory.theta.geometric.ParameterizedPicardClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.ClassKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.Lifts
+import RepresentationTheory.Theta.Geometric.ParameterizedPicardClass
 
 /-! # Parameter Line Kernel -/
 

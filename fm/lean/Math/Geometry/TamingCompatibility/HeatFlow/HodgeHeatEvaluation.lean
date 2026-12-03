@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.SmoothingKernel
-import geometry.taming_compatibility.heat_flow.HodgeHeatSmoothing
+import Geometry.TamingCompatibility.DifferentialForms.SmoothingKernel
+import Geometry.TamingCompatibility.HeatFlow.HodgeHeatSmoothing
 
 namespace OAI
 

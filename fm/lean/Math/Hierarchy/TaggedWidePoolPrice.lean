@@ -1,6 +1,6 @@
-import hierarchy.TaggedShorterPacking
-import hierarchy.TaggedShorterBudget
-import hierarchy.TaggedGapScale
+import Hierarchy.TaggedShorterPacking
+import Hierarchy.TaggedShorterBudget
+import Hierarchy.TaggedGapScale
 
 namespace OAI
 /-! # The full hardwired candidate bank has linear word volume -/

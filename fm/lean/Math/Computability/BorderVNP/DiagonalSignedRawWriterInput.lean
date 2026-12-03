@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSignedProfilePublication
-import computability.border_vnp.DiagonalSignedPublicationPins
-import computability.border_vnp.FiniteEvaluatorPinnedRawInput
-import computability.border_vnp.DiagonalSelectedRouteTable
+import Computability.BorderVNP.DiagonalSignedProfilePublication
+import Computability.BorderVNP.DiagonalSignedPublicationPins
+import Computability.BorderVNP.FiniteEvaluatorPinnedRawInput
+import Computability.BorderVNP.DiagonalSelectedRouteTable
 
 /-! # The raw schedule input of the signed seven-word publisher -/
 

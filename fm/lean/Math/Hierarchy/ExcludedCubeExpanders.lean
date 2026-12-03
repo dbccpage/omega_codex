@@ -1,5 +1,5 @@
-import hierarchy.GrassmannGap
-import hierarchy.GrassmannExpanders
+import Hierarchy.GrassmannGap
+import Hierarchy.GrassmannExpanders
 
 namespace OAI
 /-! # The nonlinear expander theorem for a uniformly excluded cube -/

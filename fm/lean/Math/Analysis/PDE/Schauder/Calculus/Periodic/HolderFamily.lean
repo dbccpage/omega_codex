@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.periodic.HolderContinuity
-import analysis.pde.schauder.calculus.parameter.Derivative
+import Analysis.PDE.Schauder.Calculus.Periodic.HolderContinuity
+import Analysis.PDE.Schauder.Calculus.Parameter.Derivative
 
 open Set Filter Metric Module
 open scoped Topology ContDiff

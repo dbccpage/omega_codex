@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.StationarySlope
-import group_theory.polycyclic_recognition.algebra.CountableInvariantRepresentative
-import group_theory.polycyclic_recognition.algebra.HilbertOrbitAverage
+import GroupTheory.PolycyclicRecognition.Analysis.StationarySlope
+import GroupTheory.PolycyclicRecognition.Algebra.CountableInvariantRepresentative
+import GroupTheory.PolycyclicRecognition.Algebra.HilbertOrbitAverage
 
 namespace OAI
 

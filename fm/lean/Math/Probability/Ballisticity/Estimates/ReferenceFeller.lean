@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.ReferenceContinuity
-import probability.ballisticity.geometry.FiniteCoordinateApproximation
+import Probability.Ballisticity.Estimates.ReferenceContinuity
+import Probability.Ballisticity.Geometry.FiniteCoordinateApproximation
 
 namespace OAI
 

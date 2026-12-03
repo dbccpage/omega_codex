@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.CubicalDegenerateQ
-import algebraic_topology.de_rham.comparison.NormalizedMap
-import analysis.differential_forms.manifold.DeRhamPullback
+import AlgebraicTopology.DeRham.Comparison.CubicalDegenerateQ
+import AlgebraicTopology.DeRham.Comparison.NormalizedMap
+import Analysis.DifferentialForms.Manifold.DeRhamPullback
 
 /-! # Normalized Integration Naturality -/
 

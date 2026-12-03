@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.PublishedInputs
-import analysis.lipschitz_hilbert.estimates.MixedNorms
+import Analysis.LipschitzHilbert.Estimates.PublishedInputs
+import Analysis.LipschitzHilbert.Estimates.MixedNorms
 
 namespace OAI
 

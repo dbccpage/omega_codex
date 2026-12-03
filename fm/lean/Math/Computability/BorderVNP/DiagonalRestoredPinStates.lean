@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalBootedProfilePublication
-import computability.border_vnp.DiagonalFrozenReturnInputs
-import computability.border_vnp.DiagonalSignedCandidateSiteSelection
+import Computability.BorderVNP.DiagonalBootedProfilePublication
+import Computability.BorderVNP.DiagonalFrozenReturnInputs
+import Computability.BorderVNP.DiagonalSignedCandidateSiteSelection
 
 /-! # The native state shared by a published pin and its returning site -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.BaireRightInverse
+import Analysis.CircleDomains.Selection.BaireRightInverse
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.TracialProjectionLifting
+import Analysis.KadisonSimilarity.Tracial.TracialProjectionLifting
 
 namespace OAI
 

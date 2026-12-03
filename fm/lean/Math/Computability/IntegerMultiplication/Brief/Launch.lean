@@ -1,5 +1,5 @@
-import computability.integer_multiplication.brief.News
-import computability.integer_multiplication.Interface
+import Computability.IntegerMultiplication.Brief.News
+import Computability.IntegerMultiplication.Interface
 
 namespace OAI
 namespace Computability

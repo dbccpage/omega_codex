@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SemiprimeNegligible
-import number_theory.cubic_moment.theta.CubicThetaCentralSemiprimeLowKernel
+import NumberTheory.CubicMoment.Estimates.SemiprimeNegligible
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralSemiprimeLowKernel
 
 namespace OAI
 

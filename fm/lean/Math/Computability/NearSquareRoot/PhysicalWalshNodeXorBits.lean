@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshNodeRouteIO
-import computability.near_square_root.PrecisionFlatWalshChildKernel
-import computability.near_square_root.CRTControlledPositions
+import Computability.NearSquareRoot.PhysicalWalshNodeRouteIO
+import Computability.NearSquareRoot.PrecisionFlatWalshChildKernel
+import Computability.NearSquareRoot.CRTControlledPositions
 
 /-! # Address bits of an aligned column XOR
 

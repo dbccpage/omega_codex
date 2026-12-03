@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalOwnedReportSourceWords
-import computability.border_vnp.DiagonalExternalFragmentNativeWords
-import computability.border_vnp.RoutingISASignedPrepOwned
-import computability.border_vnp.DiagonalPrivatePathRead
+import Computability.BorderVNP.DiagonalOwnedReportSourceWords
+import Computability.BorderVNP.DiagonalExternalFragmentNativeWords
+import Computability.BorderVNP.RoutingISASignedPrepOwned
+import Computability.BorderVNP.DiagonalPrivatePathRead
 
 /-! # The actual recovered routed assignment in all signed report memories -/
 

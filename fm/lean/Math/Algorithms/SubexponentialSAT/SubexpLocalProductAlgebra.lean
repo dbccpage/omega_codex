@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpNodeScanControl
-import algorithms.subexponential_sat.SubexpLocalCorrectionAlgebra
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpNodeScanControl
+import Algorithms.SubexponentialSAT.SubexpLocalCorrectionAlgebra
 
 namespace OAI.Algorithms
 

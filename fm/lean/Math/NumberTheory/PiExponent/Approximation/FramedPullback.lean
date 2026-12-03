@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.approximation.SectionPullback
+import NumberTheory.PiExponent.Approximation.SectionPullback
 
 namespace OAI
 

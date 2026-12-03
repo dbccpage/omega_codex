@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.NextRowJoin
+import Probability.IsingPerceptron.NextRowJoin
 
 namespace OAI
 

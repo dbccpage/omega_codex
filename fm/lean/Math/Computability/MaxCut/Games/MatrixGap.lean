@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.games.ProductSoundness
-import computability.max_cut.encoding.BinaryParityReduction
-import computability.max_cut.machines.AddressMachineLoop
+import Computability.MaxCut.Games.ProductSoundness
+import Computability.MaxCut.Encoding.BinaryParityReduction
+import Computability.MaxCut.Machines.AddressMachineLoop
 
 namespace OAI
 

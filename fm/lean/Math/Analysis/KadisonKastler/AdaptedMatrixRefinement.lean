@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.OrthonormalMatrixUnits
-import analysis.kadison_kastler.SignedMatrixRefinement
+import Analysis.KadisonKastler.OrthonormalMatrixUnits
+import Analysis.KadisonKastler.SignedMatrixRefinement
 
 namespace OAI
 

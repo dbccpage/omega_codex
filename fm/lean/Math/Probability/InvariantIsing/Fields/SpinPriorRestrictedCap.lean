@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.SpinPriorRestrictedBoundary
-import probability.invariant_ising.arrays.TensorContactCap
+import Probability.InvariantIsing.Fields.SpinPriorRestrictedBoundary
+import Probability.InvariantIsing.Arrays.TensorContactCap
 
 namespace OAI
 

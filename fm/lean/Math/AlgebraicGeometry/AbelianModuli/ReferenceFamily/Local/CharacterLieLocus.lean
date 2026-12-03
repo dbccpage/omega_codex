@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.integral.ChartCharacterQuotient
-import algebraic_geometry.abelian_moduli.reference_family.affine.FlatRankLocus
-import algebraic_geometry.pel_moduli.integral_model.LieRankConormalCriterion
-import algebraic_geometry.pel_moduli.integral_model.LieRankCharacter
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.ChartCharacterQuotient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.FlatRankLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.LieRankConormalCriterion
+import AlgebraicGeometry.PELModuli.IntegralModel.LieRankCharacter
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Character Lie Locus -/

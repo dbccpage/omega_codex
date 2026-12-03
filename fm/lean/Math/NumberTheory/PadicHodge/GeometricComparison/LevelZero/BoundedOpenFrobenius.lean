@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.level_zero.FrobeniusOpenMap
-import number_theory.padic_hodge.geometric_comparison.bounded.InjectivePullbackCoordinates
-import number_theory.padic_hodge.geometric_comparison.section.CochainPullback
-import number_theory.padic_hodge.integral_comparison.bounded_open.FlasqueComplex
+import NumberTheory.PadicHodge.GeometricComparison.LevelZero.FrobeniusOpenMap
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.InjectivePullbackCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.Section.CochainPullback
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.FlasqueComplex
 
 /-! # Bounded Open Frobenius -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparsePreparedProbability
-import combinatorics.k_median.sparse.SparseRealExpectation
+import Combinatorics.KMedian.Sparse.SparsePreparedProbability
+import Combinatorics.KMedian.Sparse.SparseRealExpectation
 
 namespace OAI
 

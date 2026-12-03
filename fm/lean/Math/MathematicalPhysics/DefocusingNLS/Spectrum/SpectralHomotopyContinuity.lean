@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralHomotopyHolomorphy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHomotopyHolomorphy
 
 namespace OAI
 

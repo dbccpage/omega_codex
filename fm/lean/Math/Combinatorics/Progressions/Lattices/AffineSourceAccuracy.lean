@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SlicedSourceAccuracy
+import Combinatorics.Progressions.Estimates.SlicedSourceAccuracy
 
 namespace OAI
 

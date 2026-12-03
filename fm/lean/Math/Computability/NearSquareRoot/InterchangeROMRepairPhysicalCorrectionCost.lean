@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalCorrectionLeaf
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalCorrectionLeaf
 
 /-! # Linear local volume and clocks for the packed correction leaf -/
 

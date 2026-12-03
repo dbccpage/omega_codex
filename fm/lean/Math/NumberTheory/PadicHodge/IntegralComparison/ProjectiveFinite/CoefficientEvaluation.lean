@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_coefficient.HomDegreeCoordinates
-import number_theory.padic_hodge.integral_comparison.finite_coefficient.VectorCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveCoefficient.HomDegreeCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.FiniteCoefficient.VectorCoordinates
 
 /-! # Coefficient Evaluation -/
 

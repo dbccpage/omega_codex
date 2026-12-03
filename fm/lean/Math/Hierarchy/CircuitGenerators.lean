@@ -1,4 +1,4 @@
-import computability.vpvnp.CircuitSize
+import Computability.VPVNP.CircuitSize
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.RingTheory.Ideal.Operations

@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityFiniteLabeledMoment
-import probability.invariant_ising.cavity.CavityTiltedTail
-import probability.invariant_ising.cavity.CavityStrictUniformPath
+import Probability.InvariantIsing.Cavity.CavityFiniteLabeledMoment
+import Probability.InvariantIsing.Cavity.CavityTiltedTail
+import Probability.InvariantIsing.Cavity.CavityStrictUniformPath
 
 namespace OAI
 

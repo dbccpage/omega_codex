@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.cubic_sieve.B2Growth
-import number_theory.dirichlet_l.cubic_sieve.DescendantBounds
-import number_theory.dirichlet_l.CubicDyadicDecay
+import NumberTheory.DirichletL.CubicSieve.B2Growth
+import NumberTheory.DirichletL.CubicSieve.DescendantBounds
+import NumberTheory.DirichletL.CubicDyadicDecay
 
 namespace OAI
 

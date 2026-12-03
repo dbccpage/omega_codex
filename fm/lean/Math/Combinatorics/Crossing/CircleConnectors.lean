@@ -1,6 +1,6 @@
-import combinatorics.crossing.CircleOffset
-import combinatorics.crossing.CircleOffsetParameter
-import combinatorics.crossing.MovingSegmentStability
+import Combinatorics.Crossing.CircleOffset
+import Combinatorics.Crossing.CircleOffsetParameter
+import Combinatorics.Crossing.MovingSegmentStability
 
 namespace OAI
 

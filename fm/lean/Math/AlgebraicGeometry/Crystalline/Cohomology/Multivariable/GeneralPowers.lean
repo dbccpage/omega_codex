@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.multivariable.DividedPowers
-import algebraic_geometry.crystalline.cohomology.pd.InjectiveTransfer
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.DividedPowers
+import AlgebraicGeometry.Crystalline.Cohomology.PD.InjectiveTransfer
 
 /-! # General Powers -/
 

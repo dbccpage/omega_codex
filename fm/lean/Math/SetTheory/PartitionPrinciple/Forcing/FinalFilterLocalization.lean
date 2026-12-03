@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.MainStageFilterBases
+import SetTheory.PartitionPrinciple.Transfinite.MainStageFilterBases
 
 namespace OAI
 

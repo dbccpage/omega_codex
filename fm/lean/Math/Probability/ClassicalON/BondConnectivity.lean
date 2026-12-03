@@ -1,4 +1,4 @@
-import probability.classical_on.PinnedSigns
+import Probability.ClassicalON.PinnedSigns
 
 namespace OAI
 

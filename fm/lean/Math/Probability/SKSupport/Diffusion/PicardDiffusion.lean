@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.diffusion.ProgressiveIntegralMeasurable
-import probability.sk_support.foundations.ElementaryControl
+import Probability.SKSupport.Diffusion.ProgressiveIntegralMeasurable
+import Probability.SKSupport.Foundations.ElementaryControl
 
 namespace OAI
 

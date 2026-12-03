@@ -1,5 +1,5 @@
-import computability.integer_multiplication.toom.Recursive
-import computability.integer_multiplication.code.CodePolyBasic
+import Computability.IntegerMultiplication.Toom.Recursive
+import Computability.IntegerMultiplication.Code.CodePolyBasic
 
 namespace OAI
 namespace Computability

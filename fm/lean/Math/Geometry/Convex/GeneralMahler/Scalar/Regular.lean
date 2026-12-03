@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.scalar.Grid
+import Geometry.Convex.GeneralMahler.Scalar.Grid
 
 namespace OAI
 /-! Smooth growth and reflection for all profiles. -/

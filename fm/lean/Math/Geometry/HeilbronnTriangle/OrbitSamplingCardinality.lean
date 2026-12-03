@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.OrbitSampling
-import geometry.heilbronn_triangle.PrimePowerData
+import Geometry.HeilbronnTriangle.OrbitSampling
+import Geometry.HeilbronnTriangle.PrimePowerData
 
 namespace OAI
 

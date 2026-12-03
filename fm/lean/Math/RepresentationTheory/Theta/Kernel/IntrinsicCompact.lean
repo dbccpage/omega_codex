@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicCompactShear
-import representation_theory.theta.kernel.IntrinsicCompactZero
-import representation_theory.theta.kernel.IntrinsicComparison
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactShear
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactZero
+import RepresentationTheory.Theta.Kernel.IntrinsicComparison
 
 /-! # Intrinsic Compact -/
 

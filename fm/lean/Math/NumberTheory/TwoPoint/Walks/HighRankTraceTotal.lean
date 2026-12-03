@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.HighRankTraceSlices
-import number_theory.two_point.walks.RankSliceCost
+import NumberTheory.TwoPoint.Walks.HighRankTraceSlices
+import NumberTheory.TwoPoint.Walks.RankSliceCost
 
 namespace OAI
 

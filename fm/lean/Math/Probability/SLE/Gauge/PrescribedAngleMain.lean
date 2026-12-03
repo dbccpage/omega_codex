@@ -1,7 +1,7 @@
-import probability.sle.gauge.PrescribedLowerAngle
-import probability.sle.gauge.PrescribedUpperAngle
-import probability.sle.mass.RawScaledMassPaths
-import probability.sle.MainReduction
+import Probability.SLE.Gauge.PrescribedLowerAngle
+import Probability.SLE.Gauge.PrescribedUpperAngle
+import Probability.SLE.Mass.RawScaledMassPaths
+import Probability.SLE.MainReduction
 
 namespace OAI
 

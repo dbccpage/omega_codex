@@ -1,8 +1,8 @@
-import algebraic_geometry.isogenies.neighbor_counting.reference.GenericActiveKernels
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.CoordinateSubspaces
-import algebraic_geometry.isogenies.neighbor_counting.SplitKernelParameterComparison
-import algebraic_geometry.isogenies.neighbor_counting.PrimeBlockSplitting
-import algebraic_geometry.isogenies.neighbor_counting.CoordinateKernelDetection
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.GenericActiveKernels
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.CoordinateSubspaces
+import AlgebraicGeometry.Isogenies.NeighborCounting.SplitKernelParameterComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.PrimeBlockSplitting
+import AlgebraicGeometry.Isogenies.NeighborCounting.CoordinateKernelDetection
 
 /-! # Active Kernel Comparison -/
 

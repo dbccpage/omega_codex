@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.ShiftedSmoothingBounds
+import Geometry.SurfaceImmersion.Correction.ShiftedSmoothingBounds
 
 namespace OAI
 

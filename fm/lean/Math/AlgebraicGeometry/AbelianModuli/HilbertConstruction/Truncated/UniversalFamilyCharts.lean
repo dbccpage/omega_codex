@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.UniversalIdeal
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.IdealChartPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.UniversalIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.IdealChartPullback
 
 /-! # Universal Family Charts -/
 

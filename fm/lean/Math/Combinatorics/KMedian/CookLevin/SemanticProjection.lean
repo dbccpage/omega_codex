@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.cook_levin.CookBox
-import combinatorics.k_median.projection.Seed
-import combinatorics.k_median.projection.ToInput
+import Combinatorics.KMedian.CookLevin.CookBox
+import Combinatorics.KMedian.Projection.Seed
+import Combinatorics.KMedian.Projection.ToInput
 
 namespace OAI
 

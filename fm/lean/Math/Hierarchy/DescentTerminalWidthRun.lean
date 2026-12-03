@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalVertexFields
-import hierarchy.DescentTerminalPointerFrame
+import Hierarchy.DescentTerminalVertexFields
+import Hierarchy.DescentTerminalPointerFrame
 
 namespace OAI
 /-! # A literal scan supplies the widths of the live private terminal words -/

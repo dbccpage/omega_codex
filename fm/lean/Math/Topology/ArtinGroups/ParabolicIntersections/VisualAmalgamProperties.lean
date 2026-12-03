@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.VisualNonVirtuallyCyclic
+import Topology.ArtinGroups.ParabolicIntersections.VisualNonVirtuallyCyclic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.operator_algebra.TracialSpatialMultiplication
-import analysis.nuclearity.MinimalTensorExtension
+import Analysis.OperatorAlgebra.TracialSpatialMultiplication
+import Analysis.Nuclearity.MinimalTensorExtension
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import computability.finite_compiler.Effectivity
-import computability.finite_compiler.Quotients
-import computability.finite_compiler.SelfReference
-import group_theory.boone_higman.Basic
-import group_theory.simple_overgroups.ContextualTables
+import Computability.FiniteCompiler.Effectivity
+import Computability.FiniteCompiler.Quotients
+import Computability.FiniteCompiler.SelfReference
+import GroupTheory.BooneHigman.Basic
+import GroupTheory.SimpleOvergroups.ContextualTables
 
 namespace OAI
 

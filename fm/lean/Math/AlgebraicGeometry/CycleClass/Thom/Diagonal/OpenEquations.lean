@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.diagonal.OpenNeighborhood
-import algebraic_geometry.cycle_class.thom.open.RangeSectionPullback
-import algebraic_geometry.cycle_class.thom.section.StalkMap
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.OpenNeighborhood
+import AlgebraicGeometry.CycleClass.Thom.Open.RangeSectionPullback
+import AlgebraicGeometry.CycleClass.Thom.Section.StalkMap
 
 /-! # Open Equations -/
 

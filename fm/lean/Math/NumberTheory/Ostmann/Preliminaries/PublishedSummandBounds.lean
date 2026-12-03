@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import number_theory.ostmann.preliminaries.SummandTails
+import NumberTheory.Ostmann.Preliminaries.SummandTails
 
 namespace OAI
 

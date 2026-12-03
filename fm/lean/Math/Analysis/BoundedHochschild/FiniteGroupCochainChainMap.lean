@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.CochainTransportMiddle
-import analysis.bounded_hochschild.FiniteFunctionAverages
+import Analysis.BoundedHochschild.CochainTransportMiddle
+import Analysis.BoundedHochschild.FiniteFunctionAverages
 
 namespace OAI
 

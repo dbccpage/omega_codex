@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialComplexAverage
+import MathematicalPhysics.DefocusingNLS.Profile.RadialComplexAverage
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Analysis.Calculus.FDeriv.Extend
 import Mathlib.Analysis.Calculus.ContDiff.Deriv

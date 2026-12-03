@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticSpectralContinuity
-import probability.invariant_ising.spectral.MeasureVariationalContinuity
+import Probability.InvariantIsing.Magnetic.MagneticSpectralContinuity
+import Probability.InvariantIsing.Spectral.MeasureVariationalContinuity
 
 namespace OAI
 

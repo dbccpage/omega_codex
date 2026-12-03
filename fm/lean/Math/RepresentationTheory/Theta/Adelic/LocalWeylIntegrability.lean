@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.FieldWeylTransport
-import representation_theory.weil.adelic_splitting.CorrectedWeakAnalysis
-import representation_theory.weil.local.ArchimedeanClassification
-import representation_theory.weil.local.Analytic
+import RepresentationTheory.Theta.Adelic.FieldWeylTransport
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedWeakAnalysis
+import RepresentationTheory.Weil.Local.ArchimedeanClassification
+import RepresentationTheory.Weil.Local.Analytic
 
 /-! # Local Weyl Integrability -/
 

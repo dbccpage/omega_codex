@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavitySpectralTransform
-import probability.invariant_ising.cavity.CavityCovariancePartitionBound
-import probability.invariant_ising.cavity.CavityQuadraticCovariance
+import Probability.InvariantIsing.Cavity.CavitySpectralTransform
+import Probability.InvariantIsing.Cavity.CavityCovariancePartitionBound
+import Probability.InvariantIsing.Cavity.CavityQuadraticCovariance
 
 namespace OAI
 

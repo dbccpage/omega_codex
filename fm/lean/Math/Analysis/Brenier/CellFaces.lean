@@ -1,5 +1,5 @@
-import analysis.brenier.CellDerivative
-import analysis.brenier.SurfaceMeasure
+import Analysis.Brenier.CellDerivative
+import Analysis.Brenier.SurfaceMeasure
 
 namespace OAI
 

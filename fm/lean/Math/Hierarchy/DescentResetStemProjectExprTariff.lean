@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemProjectExpr
-import hierarchy.DescentResetStemProjectTariff
+import Hierarchy.DescentResetStemProjectExpr
+import Hierarchy.DescentResetStemProjectTariff
 
 namespace OAI
 /-! # Paying for projection when its first scan computes the signed operands -/

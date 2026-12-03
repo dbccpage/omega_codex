@@ -1,6 +1,6 @@
-import hierarchy.DescentProfiledOuterSource
-import hierarchy.DescentChosenRegisteredDate
-import hierarchy.DescentRegisteredInputHalfPage
+import Hierarchy.DescentProfiledOuterSource
+import Hierarchy.DescentChosenRegisteredDate
+import Hierarchy.DescentRegisteredInputHalfPage
 
 namespace OAI
 /-! # The two original register input scans on a concrete ordinary offer -/

@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarPrimarySpans
-import hierarchy.DescentRetainedResetRangeOrigin
-import hierarchy.DescentCalendarPrimaryDonorWords
+import Hierarchy.DescentCalendarPrimarySpans
+import Hierarchy.DescentRetainedResetRangeOrigin
+import Hierarchy.DescentCalendarPrimaryDonorWords
 
 namespace OAI
 /-! # The inherited three range fields on the true returned primary shelf -/

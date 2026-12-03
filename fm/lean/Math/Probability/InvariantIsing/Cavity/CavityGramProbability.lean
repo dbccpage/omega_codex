@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGram
+import Probability.InvariantIsing.Cavity.CavityGram
 
 namespace OAI
 

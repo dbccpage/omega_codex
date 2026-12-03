@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.AffineCoefficientProperty
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.AffineCoefficientProperty
 
 /-! # Zero Base Coefficients -/
 

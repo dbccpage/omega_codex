@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.DualProjectivity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.countable.Models
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.DualProjectivity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Countable.Models
 
 /-! # Polarized Pair -/
 

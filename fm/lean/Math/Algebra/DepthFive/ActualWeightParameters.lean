@@ -1,6 +1,6 @@
-import algebra.depth_five.ParameterBounds
-import algebra.depth_five.CircuitWeightBound
-import algebra.depth_five.OddDegreeThreshold
+import Algebra.DepthFive.ParameterBounds
+import Algebra.DepthFive.CircuitWeightBound
+import Algebra.DepthFive.OddDegreeThreshold
 
 namespace OAI
 

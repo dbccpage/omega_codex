@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.Algebra
+import ArithmeticGeometry.Models.Algebra
 import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 import Mathlib.AlgebraicGeometry.Pullbacks

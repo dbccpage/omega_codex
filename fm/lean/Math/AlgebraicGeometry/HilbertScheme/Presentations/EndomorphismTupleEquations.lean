@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.GroupLawMorphismEquation
-import algebraic_geometry.hilbert_scheme.presentations.FamilyEquationOperations
+import AlgebraicGeometry.HilbertScheme.Presentations.GroupLawMorphismEquation
+import AlgebraicGeometry.HilbertScheme.Presentations.FamilyEquationOperations
 
 /-! # Endomorphism Tuple Equations -/
 

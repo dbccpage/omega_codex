@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.finite_laws.OccurrenceMoment
+import Probability.BinarySweep.FiniteLaws.OccurrenceMoment
 
 namespace OAI
 

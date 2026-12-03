@@ -1,6 +1,6 @@
-import measure_theory.falconer.recursion.RetainedProfileBounds
-import measure_theory.falconer.geometry.HalfSlopeGrid
-import measure_theory.falconer.estimates.PlanarQuarter
+import MeasureTheory.Falconer.Recursion.RetainedProfileBounds
+import MeasureTheory.Falconer.Geometry.HalfSlopeGrid
+import MeasureTheory.Falconer.Estimates.PlanarQuarter
 
 namespace OAI
 

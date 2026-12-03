@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.GrowthFraction
-import analysis.pde.elliptic.RescaleMeasure
+import Analysis.PDE.Elliptic.GrowthFraction
+import Analysis.PDE.Elliptic.RescaleMeasure
 
 open Set _root_.MeasureTheory _root_.MeasureTheory.Measure
 noncomputable section

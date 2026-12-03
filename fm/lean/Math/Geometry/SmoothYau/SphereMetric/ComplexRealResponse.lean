@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.estimates.ComplexGaussianRealValue
+import Geometry.SmoothYau.Estimates.ComplexGaussianRealValue
 
 namespace OAI
 

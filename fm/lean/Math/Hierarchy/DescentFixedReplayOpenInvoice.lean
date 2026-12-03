@@ -1,6 +1,6 @@
-import hierarchy.DescentEarlyReelFlight
-import hierarchy.DescentPreflightOpenPrice
-import hierarchy.DescentTerminalFixedReplay
+import Hierarchy.DescentEarlyReelFlight
+import Hierarchy.DescentPreflightOpenPrice
+import Hierarchy.DescentTerminalFixedReplay
 
 namespace OAI
 /-! # The literal frozen replay, census and public packet-home program in the original host budget -/

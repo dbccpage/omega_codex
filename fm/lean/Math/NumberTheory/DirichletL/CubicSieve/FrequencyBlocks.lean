@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.PrimePools
+import NumberTheory.DirichletL.QuadraticSieve.PrimePools
 
 namespace OAI
 

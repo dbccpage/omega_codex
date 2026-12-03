@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.ComplexManifoldCap
-import algebraic_geometry.cycle_class.geometric.OpenFundamental
+import AlgebraicTopology.Duality.Poincare.ComplexManifoldCap
+import AlgebraicGeometry.CycleClass.Geometric.OpenFundamental
 
 /-! # Canonical Cap Naturality -/
 

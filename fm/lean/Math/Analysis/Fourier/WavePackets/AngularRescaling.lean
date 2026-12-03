@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.AngularGrid
-import analysis.fourier.wave_packets.UniformSectorKernel
+import Analysis.Fourier.WavePackets.AngularGrid
+import Analysis.Fourier.WavePackets.UniformSectorKernel
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.spectrum.ProductFrequencyTop
+import Geometry.SmoothYau.Spectrum.ProductFrequencyTop
 
 namespace OAI
 

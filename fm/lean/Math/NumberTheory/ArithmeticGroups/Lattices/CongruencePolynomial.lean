@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.MatrixDerivation
-import number_theory.arithmetic_groups.lattices.compact.RationalForm
+import NumberTheory.ArithmeticGroups.Lattices.MatrixDerivation
+import NumberTheory.ArithmeticGroups.Lattices.Compact.RationalForm
 
 /-! # Congruence Polynomial -/
 

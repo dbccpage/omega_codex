@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.FiniteGroupBarOperators
+import Analysis.BoundedHochschild.FiniteGroupBarOperators
 
 namespace OAI
 

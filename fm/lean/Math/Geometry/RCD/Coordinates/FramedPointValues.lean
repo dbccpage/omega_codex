@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.CenteredSplitting
-import geometry.rcd.sobolev.CenteredAffineSobolev
+import Geometry.RCD.Coordinates.CenteredSplitting
+import Geometry.RCD.Sobolev.CenteredAffineSobolev
 
 namespace OAI
 

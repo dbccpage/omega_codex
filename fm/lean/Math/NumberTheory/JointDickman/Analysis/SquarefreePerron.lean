@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.SquarefreeDirichletSeries
+import NumberTheory.JointDickman.Analysis.SquarefreeDirichletSeries
 import PrimeNumberTheoremAnd.PerronFormula
 
 namespace OAI

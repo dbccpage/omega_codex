@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.crossings.NearCrossEstimates
+import Probability.Ballisticity.Crossings.NearCrossEstimates
 
 namespace OAI
 

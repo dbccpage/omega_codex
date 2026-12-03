@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.ScaledCompactFactorGradient
-import geometry.rcd.heat.ScaledLogarithmSelfGamma
-import geometry.rcd.heat.BoundedHeatMixedGramBounds
-import geometry.rcd.metric.CompactFactorL2
+import Geometry.RCD.Sobolev.ScaledCompactFactorGradient
+import Geometry.RCD.Heat.ScaledLogarithmSelfGamma
+import Geometry.RCD.Heat.BoundedHeatMixedGramBounds
+import Geometry.RCD.Metric.CompactFactorL2
 
 namespace OAI
 

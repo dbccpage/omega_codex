@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubeScalar
+import NumberTheory.CubicMoment.Estimates.CubeScalar
 
 namespace OAI
 

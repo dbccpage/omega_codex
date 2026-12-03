@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.koszul.TopBoundary
-import number_theory.padic_hodge.integral_comparison.exterior.KoszulHomotopy
-import number_theory.padic_hodge.integral_comparison.DualComplexHomology
-import number_theory.padic_hodge.integral_comparison.TopHomologyCokernel
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.TopBoundary
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.KoszulHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.DualComplexHomology
+import NumberTheory.PadicHodge.IntegralComparison.TopHomologyCokernel
 
 /-! # Oriented Top Cohomology -/
 

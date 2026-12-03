@@ -1,6 +1,6 @@
-import computability.vpvnp.complexity_lib.ToUpstream
+import Computability.VPVNP.ComplexityLib.ToUpstream
 import Complexity.Computability.Circuit.Arithmetic.VP
-import computability.vpvnp.CircuitSize
+import Computability.VPVNP.CircuitSize
 
 /-! # Simulation of complexitylib arithmetic circuits
 

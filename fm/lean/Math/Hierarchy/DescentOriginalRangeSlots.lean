@@ -1,4 +1,4 @@
-import hierarchy.DescentBundleTerminal
+import Hierarchy.DescentBundleTerminal
 
 namespace OAI
 /-! # The three interval digits at each original argument ordinal -/

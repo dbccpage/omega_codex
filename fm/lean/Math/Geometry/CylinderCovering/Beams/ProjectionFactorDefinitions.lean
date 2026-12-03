@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.angular.GeneralDefinitions
-import geometry.ruled_covering.Model
-import geometry.cylinder_covering.beams.sDefinitions
+import Geometry.CylinderCovering.Angular.GeneralDefinitions
+import Geometry.RuledCovering.Model
+import Geometry.CylinderCovering.Beams.sDefinitions
 
 namespace OAI
 

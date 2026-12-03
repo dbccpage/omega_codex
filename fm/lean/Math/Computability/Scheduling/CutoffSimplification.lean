@@ -1,4 +1,4 @@
-import computability.scheduling.GlobalBoundaries
+import Computability.Scheduling.GlobalBoundaries
 
 namespace OAI
 

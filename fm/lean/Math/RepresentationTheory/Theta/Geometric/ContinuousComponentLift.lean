@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.ProjectiveComponent
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveComponent
 
 /-! # Continuous Component Lift -/
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.CoordinatePushforward
-import geometry.surface_immersion.whitney.SourceMapRepresentative
+import Geometry.SurfaceImmersion.Atlas.CoordinatePushforward
+import Geometry.SurfaceImmersion.Whitney.SourceMapRepresentative
 
 namespace OAI
 

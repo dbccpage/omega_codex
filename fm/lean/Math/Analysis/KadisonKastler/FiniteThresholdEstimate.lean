@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteThresholdProjection
+import Analysis.KadisonKastler.FiniteThresholdProjection
 
 namespace OAI
 

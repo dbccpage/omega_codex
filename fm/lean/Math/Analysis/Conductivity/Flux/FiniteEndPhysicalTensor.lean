@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.branching.AttachedFlatTransport
+import Analysis.Conductivity.Branching.AttachedFlatTransport
 
 namespace OAI
 

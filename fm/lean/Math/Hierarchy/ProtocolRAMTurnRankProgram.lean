@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMRouteSettlement
-import hierarchy.ProtocolRAMRowChoice
-import hierarchy.ProtocolRAMPackedCommon
-import hierarchy.ProtocolRAMPackedBias
+import Hierarchy.ProtocolRAMRouteSettlement
+import Hierarchy.ProtocolRAMRowChoice
+import Hierarchy.ProtocolRAMPackedCommon
+import Hierarchy.ProtocolRAMPackedBias
 
 namespace OAI
 /-! # Native per-edge prefix programs and their replay memory banks -/

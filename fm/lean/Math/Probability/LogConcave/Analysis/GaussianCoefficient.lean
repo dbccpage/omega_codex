@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.Model
-import probability.log_concave.sampling.LintegralFinNatProd
+import Probability.LogConcave.Model
+import Probability.LogConcave.Sampling.LintegralFinNatProd
 
 namespace OAI
 

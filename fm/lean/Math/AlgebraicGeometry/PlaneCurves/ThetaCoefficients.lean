@@ -1,5 +1,5 @@
-import algebraic_geometry.plane_curves.LaurentCoefficients
-import algebraic_geometry.plane_curves.ThetaSections
+import AlgebraicGeometry.PlaneCurves.LaurentCoefficients
+import AlgebraicGeometry.PlaneCurves.ThetaSections
 
 namespace OAI
 

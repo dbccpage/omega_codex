@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarLpVariation
+import Geometry.EinsteinFour.ScalarLpVariation
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 
 namespace OAI

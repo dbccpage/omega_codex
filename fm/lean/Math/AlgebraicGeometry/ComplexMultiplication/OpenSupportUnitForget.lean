@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.OpenSupportedCohomologyNormalization
-import algebraic_geometry.complex_multiplication.SupportedToGlobalHom
+import AlgebraicGeometry.ComplexMultiplication.OpenSupportedCohomologyNormalization
+import AlgebraicGeometry.ComplexMultiplication.SupportedToGlobalHom
 
 /-! # Open Support Unit Forget -/
 

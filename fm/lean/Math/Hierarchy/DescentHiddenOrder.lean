@@ -1,7 +1,7 @@
-import hierarchy.DescentArchiveRankData
-import hierarchy.DescentBoundedWorldHistory
-import hierarchy.DescentOrdinaryEdgeTape
-import hierarchy.DescentBundleSeed
+import Hierarchy.DescentArchiveRankData
+import Hierarchy.DescentBoundedWorldHistory
+import Hierarchy.DescentOrdinaryEdgeTape
+import Hierarchy.DescentBundleSeed
 
 namespace OAI
 /-! # Stable private-word numbers across the two physical site quotients -/

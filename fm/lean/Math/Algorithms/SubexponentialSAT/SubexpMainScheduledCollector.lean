@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainNodeExecution
-import algorithms.subexponential_sat.SubexpMainScheduledJet
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainNodeExecution
+import Algorithms.SubexponentialSAT.SubexpMainScheduledJet
 
 namespace OAI.Algorithms
 

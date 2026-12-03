@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourcePhysicalPropagatedTail
-import analysis.lipschitz_hilbert.trees.SourceStoppedRecurrence
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalPropagatedTail
+import Analysis.LipschitzHilbert.Trees.SourceStoppedRecurrence
 
 namespace OAI
 

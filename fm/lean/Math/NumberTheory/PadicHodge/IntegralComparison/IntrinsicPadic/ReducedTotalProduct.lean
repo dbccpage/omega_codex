@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.ReducedProduct
-import number_theory.padic_hodge.integral_comparison.OrdinaryQuotientDiagramProduct
-import number_theory.padic_hodge.integral_comparison.cech.ComplexDiagramIso
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ReducedDeRhamIso
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechSliceResolution
-import algebraic_geometry.crystalline.cohomology.cech.TotalQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.ReducedProduct
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryQuotientDiagramProduct
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ComplexDiagramIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ReducedDeRhamIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechSliceResolution
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.TotalQuasiIso
 
 /-! # Reduced Total Product -/
 

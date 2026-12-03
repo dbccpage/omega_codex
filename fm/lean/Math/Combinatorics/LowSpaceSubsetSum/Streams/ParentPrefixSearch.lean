@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationParentComplete
-import combinatorics.low_space_subset_sum.streams.DictionaryCompleted
-import combinatorics.low_space_subset_sum.separators.SeparatorEncodedCheck
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationParentComplete
+import Combinatorics.LowSpaceSubsetSum.Streams.DictionaryCompleted
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorEncodedCheck
 
 namespace OAI
 

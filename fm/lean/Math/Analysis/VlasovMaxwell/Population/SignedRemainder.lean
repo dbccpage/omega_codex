@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.ConeMotion
+import Analysis.VlasovMaxwell.Retarded.ConeMotion
 
 namespace OAI
 

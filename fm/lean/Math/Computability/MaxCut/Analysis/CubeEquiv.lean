@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.estimates.Dictator
+import Computability.MaxCut.Estimates.Dictator
 
 namespace OAI
 

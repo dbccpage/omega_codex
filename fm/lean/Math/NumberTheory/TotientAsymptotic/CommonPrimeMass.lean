@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CollisionSieveTails
-import number_theory.totient_asymptotic.PairedFactorizationMass
+import NumberTheory.TotientAsymptotic.CollisionSieveTails
+import NumberTheory.TotientAsymptotic.PairedFactorizationMass
 
 namespace OAI
 

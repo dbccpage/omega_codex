@@ -1,6 +1,6 @@
-import set_theory.partition_principle.geometry.GroundNaturalFamilyShift
-import set_theory.partition_principle.models.GroundChoiceEnumerationSteps
-import set_theory.partition_principle.models.GroundOrdinalPartitionInjectionAssembly
+import SetTheory.PartitionPrinciple.Geometry.GroundNaturalFamilyShift
+import SetTheory.PartitionPrinciple.Models.GroundChoiceEnumerationSteps
+import SetTheory.PartitionPrinciple.Models.GroundOrdinalPartitionInjectionAssembly
 
 namespace OAI
 

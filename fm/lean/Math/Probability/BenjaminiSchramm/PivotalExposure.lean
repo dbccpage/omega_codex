@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.ClusterExposure
-import probability.benjamini_schramm.EdgeClosing
+import Probability.BenjaminiSchramm.ClusterExposure
+import Probability.BenjaminiSchramm.EdgeClosing
 
 namespace OAI
 

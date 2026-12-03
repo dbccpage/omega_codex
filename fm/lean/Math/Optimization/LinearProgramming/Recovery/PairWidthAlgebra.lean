@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.GramAlgorithm
-import optimization.linear_programming.compression.DetRamBits
+import Optimization.LinearProgramming.Geometry.GramAlgorithm
+import Optimization.LinearProgramming.Compression.DetRamBits
 
 /-! Separate the linear dependence on the input coefficient width from the
 dimension powers in the row-basis and projector routines. -/

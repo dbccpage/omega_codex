@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.MutatedEndpoint
+import Combinatorics.Chromatic.GradedAlgebra.MutatedEndpoint
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.profile.PhysicalWindow
-import mathematical_physics.transonic.shooting.ExteriorSegment
+import MathematicalPhysics.Transonic.Profile.PhysicalWindow
+import MathematicalPhysics.Transonic.Shooting.ExteriorSegment
 
 namespace OAI
 

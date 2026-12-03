@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryPhysicalReaders
-import combinatorics.edit_approximation.geometry.LocalSeedSequence
+import Combinatorics.EditApproximation.Queries.QueryPhysicalReaders
+import Combinatorics.EditApproximation.Geometry.LocalSeedSequence
 
 namespace OAI
 

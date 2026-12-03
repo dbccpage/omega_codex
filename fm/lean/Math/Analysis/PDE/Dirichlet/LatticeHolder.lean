@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.periodic.Calculus
+import Analysis.PDE.Dirichlet.Periodic.Calculus
 import Mathlib.Topology.MetricSpace.Thickening
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 

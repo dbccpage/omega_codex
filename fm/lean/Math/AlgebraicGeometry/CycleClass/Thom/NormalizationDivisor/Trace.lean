@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.normalization_divisor.Range
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.Range
 
 /-! # Trace -/
 

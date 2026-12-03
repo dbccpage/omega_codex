@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.InnerCoordinateSequence
+import Geometry.RCD.Coordinates.InnerCoordinateSequence
 
 namespace OAI
 

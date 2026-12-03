@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.BoundedBilinearCompletion
-import geometry.prescribed_potential.SobolevReconstruction
+import Geometry.PrescribedPotential.BoundedBilinearCompletion
+import Geometry.PrescribedPotential.SobolevReconstruction
 
 namespace OAI
 

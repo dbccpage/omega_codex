@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.rooted.RootedOracleWalkProgram
-import combinatorics.contingency_tables.rooted.RootedCatalogWalk
-import combinatorics.contingency_tables.machines.BooleanChunkProgram
-import combinatorics.contingency_tables.dense.DenseBooleanWalk
+import Combinatorics.ContingencyTables.Rooted.RootedOracleWalkProgram
+import Combinatorics.ContingencyTables.Rooted.RootedCatalogWalk
+import Combinatorics.ContingencyTables.Machines.BooleanChunkProgram
+import Combinatorics.ContingencyTables.Dense.DenseBooleanWalk
 
 namespace OAI
 

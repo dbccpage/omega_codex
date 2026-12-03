@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.HomogeneousFamilyModels
-import algebraic_geometry.hilbert_scheme.presentations.SingleDegreeProjectiveEquations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.HomogeneousFamilyModels
+import AlgebraicGeometry.HilbertScheme.Presentations.SingleDegreeProjectiveEquations
 
 /-! # Degree Family Models -/
 

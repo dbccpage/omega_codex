@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.Parameters
-import combinatorics.progression_coloring.GenericAsymptotics
+import Combinatorics.ProgressionColoring.Parameters
+import Combinatorics.ProgressionColoring.GenericAsymptotics
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Tactic.FieldSimp
 

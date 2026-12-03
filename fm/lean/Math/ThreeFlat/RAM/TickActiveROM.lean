@@ -1,9 +1,9 @@
-import three_flat.ram.TickMemoryLayout
-import three_flat.ram.TickClockWriter
-import three_flat.ram.TickPairHeader
-import three_flat.ram.TickHistoryCore
-import three_flat.ram.TickGroupScanROM
-import three_flat.ram.TickWeightedROM
+import ThreeFlat.RAM.TickMemoryLayout
+import ThreeFlat.RAM.TickClockWriter
+import ThreeFlat.RAM.TickPairHeader
+import ThreeFlat.RAM.TickHistoryCore
+import ThreeFlat.RAM.TickGroupScanROM
+import ThreeFlat.RAM.TickWeightedROM
 
 namespace OAI
 /-! # Linking the shared physical guards, group scan and weighted slot evaluator -/

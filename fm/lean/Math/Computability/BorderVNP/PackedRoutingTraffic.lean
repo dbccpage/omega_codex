@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedRoutingPrefix
-import computability.border_vnp.PackedCableMeans
+import Computability.BorderVNP.PackedRoutingPrefix
+import Computability.BorderVNP.PackedCableMeans
 
 /-! # Traffic of the native geometry, private-prefix, and demand-table stages
 

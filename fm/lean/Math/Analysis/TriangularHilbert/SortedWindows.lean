@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.MaskedDissipation
+import Analysis.TriangularHilbert.MaskedDissipation
 
 namespace OAI
 

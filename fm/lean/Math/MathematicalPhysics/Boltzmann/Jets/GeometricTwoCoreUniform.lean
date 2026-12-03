@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.branching.DilatedTwoCoreLimit
-import mathematical_physics.boltzmann.branching.TwoCoreLimit
-import mathematical_physics.boltzmann.compactness.FiniteThermalLimit
-import mathematical_physics.boltzmann.jets.GeometricMesh
-import mathematical_physics.boltzmann.jets.JetCoreMomentBound
+import MathematicalPhysics.Boltzmann.Branching.DilatedTwoCoreLimit
+import MathematicalPhysics.Boltzmann.Branching.TwoCoreLimit
+import MathematicalPhysics.Boltzmann.Compactness.FiniteThermalLimit
+import MathematicalPhysics.Boltzmann.Jets.GeometricMesh
+import MathematicalPhysics.Boltzmann.Jets.JetCoreMomentBound
 
 namespace OAI
 

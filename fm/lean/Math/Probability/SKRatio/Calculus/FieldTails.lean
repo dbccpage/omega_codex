@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.dynamics.PositiveLag
+import Probability.SKRatio.Dynamics.PositiveLag
 
 namespace OAI
 

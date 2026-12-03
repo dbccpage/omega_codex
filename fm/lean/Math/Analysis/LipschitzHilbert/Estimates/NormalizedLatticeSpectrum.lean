@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.NormalizedPacketLattice
-import analysis.lipschitz_hilbert.packets.PacketBinAnnulus
-import analysis.lipschitz_hilbert.packets.PacketLatticeRestriction
+import Analysis.LipschitzHilbert.Packets.NormalizedPacketLattice
+import Analysis.LipschitzHilbert.Packets.PacketBinAnnulus
+import Analysis.LipschitzHilbert.Packets.PacketLatticeRestriction
 
 namespace OAI
 

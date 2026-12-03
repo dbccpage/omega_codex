@@ -1,11 +1,11 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.BirthGraph
-import combinatorics.triangle_removal.embeddings.RestrictLabel
-import combinatorics.triangle_removal.embeddings.SuffixTemplate
-import combinatorics.triangle_removal.process.InitialAssignmentSet
-import combinatorics.triangle_removal.process.RootClosers
-import combinatorics.triangle_removal.tracking.PrefixEmbeddingsAfterRoots
-import combinatorics.triangle_removal.process.LookupGraphDegree
+import Combinatorics.TriangleRemoval.Embeddings.BirthGraph
+import Combinatorics.TriangleRemoval.Embeddings.RestrictLabel
+import Combinatorics.TriangleRemoval.Embeddings.SuffixTemplate
+import Combinatorics.TriangleRemoval.Process.InitialAssignmentSet
+import Combinatorics.TriangleRemoval.Process.RootClosers
+import Combinatorics.TriangleRemoval.Tracking.PrefixEmbeddingsAfterRoots
+import Combinatorics.TriangleRemoval.Process.LookupGraphDegree
 
 namespace OAI
 

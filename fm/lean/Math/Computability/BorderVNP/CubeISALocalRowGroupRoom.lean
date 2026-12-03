@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISALocalRowGroupLayout
+import Computability.BorderVNP.CubeISALocalRowGroupLayout
 
 /-! # Address and word bounds of the native histogram and team assignment
 

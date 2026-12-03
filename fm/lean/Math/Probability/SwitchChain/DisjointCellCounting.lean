@@ -1,5 +1,5 @@
-import probability.switch_chain.DisjointCoordinateFeasibility
-import probability.switch_chain.CrossCovariance
+import Probability.SwitchChain.DisjointCoordinateFeasibility
+import Probability.SwitchChain.CrossCovariance
 
 namespace OAI
 

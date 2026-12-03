@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SupportVisitImage
-import group_theory.polycyclic_recognition.analysis.CenteredProfilePaths
+import GroupTheory.PolycyclicRecognition.Analysis.SupportVisitImage
+import GroupTheory.PolycyclicRecognition.Analysis.CenteredProfilePaths
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityGaussianTiltLaw
-import probability.invariant_ising.cavity.CavityGaussianRecursion
-import probability.invariant_ising.cavity.CavityQuadraticCovariance
+import Probability.InvariantIsing.Cavity.CavityGaussianTiltLaw
+import Probability.InvariantIsing.Cavity.CavityGaussianRecursion
+import Probability.InvariantIsing.Cavity.CavityQuadraticCovariance
 
 namespace OAI
 

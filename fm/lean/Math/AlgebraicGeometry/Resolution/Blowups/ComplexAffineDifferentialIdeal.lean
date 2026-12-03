@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.DifferentialIdealSheaf
-import algebraic_geometry.resolution.blowups.smooth.DifferentialEquiv
-import algebraic_geometry.resolution.blowups.affine.QuotientKernel
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialIdealSheaf
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialEquiv
+import AlgebraicGeometry.Resolution.Blowups.Affine.QuotientKernel
 
 /-! # Complex Affine Differential Ideal -/
 

@@ -1,5 +1,5 @@
-import probability.first_passage.ActualWitnessScale
-import probability.first_passage.SimplePathApproximation
+import Probability.FirstPassage.ActualWitnessScale
+import Probability.FirstPassage.SimplePathApproximation
 
 namespace OAI
 

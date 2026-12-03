@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverLorentzHopCatalog
-import computability.border_vnp.ShortenEpochLocalRecords
+import Computability.BorderVNP.CoverLorentzHopCatalog
+import Computability.BorderVNP.ShortenEpochLocalRecords
 
 /-!
 # The exact record accounting of wire subdivision

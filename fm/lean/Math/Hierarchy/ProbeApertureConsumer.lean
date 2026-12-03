@@ -1,4 +1,4 @@
-import hierarchy.ProbeApertureCanonical
+import Hierarchy.ProbeApertureCanonical
 
 namespace OAI
 /-! # Wiring every compacted chord directly into a signed terminal circuit -/

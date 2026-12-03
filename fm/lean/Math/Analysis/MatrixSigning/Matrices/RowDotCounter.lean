@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.machines.MachineTransport
-import analysis.matrix_signing.machines.StackTransfer
-import analysis.matrix_signing.arithmetic.RationalAddPrimitives
-import analysis.matrix_signing.matrices.RowDotRegisters
+import Analysis.MatrixSigning.Machines.MachineTransport
+import Analysis.MatrixSigning.Machines.StackTransfer
+import Analysis.MatrixSigning.Arithmetic.RationalAddPrimitives
+import Analysis.MatrixSigning.Matrices.RowDotRegisters
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.UpperCutTriangle
-import computability.perfect_completeness.foundations.ProjectedCallRestriction
+import Computability.PerfectCompleteness.Decoding.UpperCutTriangle
+import Computability.PerfectCompleteness.Foundations.ProjectedCallRestriction
 
 namespace OAI
 

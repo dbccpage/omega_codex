@@ -1,5 +1,5 @@
-import probability.free_ising.ising.CopyGeodesicCorrelations
-import probability.free_ising.trees.CoupledPathVariance
+import Probability.FreeIsing.Ising.CopyGeodesicCorrelations
+import Probability.FreeIsing.Trees.CoupledPathVariance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.infinitesimal.CompatibleCycles
-import algebraic_geometry.formal_geometry.completion.FunctionsComparison
+import AlgebraicGeometry.FormalGeometry.Completion.Infinitesimal.CompatibleCycles
+import AlgebraicGeometry.FormalGeometry.Completion.FunctionsComparison
 
 /-! # Base Cech Cycles -/
 

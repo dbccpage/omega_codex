@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorOwnerRows
-import three_flat.diagonal.CompressorMotifLanes
+import ThreeFlat.Diagonal.CompressorOwnerRows
+import ThreeFlat.Diagonal.CompressorMotifLanes
 
 namespace OAI
 /-! # Bounded local enumeration of the actual rooted motifs at a new site

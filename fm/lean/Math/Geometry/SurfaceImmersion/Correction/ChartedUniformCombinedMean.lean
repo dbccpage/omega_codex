@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.ChartedUniformPolynomialMean
-import geometry.surface_immersion.correction.ChartedCombinedMeanBounds
+import Geometry.SurfaceImmersion.Correction.ChartedUniformPolynomialMean
+import Geometry.SurfaceImmersion.Correction.ChartedCombinedMeanBounds
 
 namespace OAI
 

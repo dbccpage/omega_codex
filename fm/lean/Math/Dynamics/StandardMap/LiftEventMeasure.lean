@@ -1,4 +1,4 @@
-import dynamics.standard_map.SweepSlice
+import Dynamics.StandardMap.SweepSlice
 
 namespace OAI
 

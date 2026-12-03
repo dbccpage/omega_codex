@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SplitGroupRelative
-import combinatorics.progressions.polynomial.SquarePolynomialCoordinates
+import Combinatorics.Progressions.Estimates.SplitGroupRelative
+import Combinatorics.Progressions.Polynomial.SquarePolynomialCoordinates
 
 namespace OAI
 

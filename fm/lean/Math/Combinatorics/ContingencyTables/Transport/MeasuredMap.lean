@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.MeasuredFold
+import Combinatorics.ContingencyTables.Transport.MeasuredFold
 
 namespace OAI
 

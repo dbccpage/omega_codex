@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedSheetReturnBill
-import hierarchy.DescentResetPrimitiveReceivedVolume
+import Hierarchy.DescentNamedSheetReturnBill
+import Hierarchy.DescentResetPrimitiveReceivedVolume
 
 namespace OAI
 /-! The shared operand dictionaries and per-row lookups in the reset sheet return. -/

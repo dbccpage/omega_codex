@@ -1,5 +1,5 @@
-import analysis.operator_algebra.ScalarVectorDensity
-import analysis.modular_theory.CommutantExpectation
+import Analysis.OperatorAlgebra.ScalarVectorDensity
+import Analysis.ModularTheory.CommutantExpectation
 
 namespace OAI
 

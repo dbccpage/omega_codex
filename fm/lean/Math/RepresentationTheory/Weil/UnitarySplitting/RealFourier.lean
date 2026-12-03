@@ -1,7 +1,7 @@
-import representation_theory.weil.unitary_splitting.RealCharacter
-import representation_theory.weil.unitary_splitting.RealChartTestSpace
-import representation_theory.weil.unitary_splitting.CoordinateChange
-import representation_theory.weil.unitary_splitting.FourierCovariance
+import RepresentationTheory.Weil.UnitarySplitting.RealCharacter
+import RepresentationTheory.Weil.UnitarySplitting.RealChartTestSpace
+import RepresentationTheory.Weil.UnitarySplitting.CoordinateChange
+import RepresentationTheory.Weil.UnitarySplitting.FourierCovariance
 
 /-! # Real Fourier -/
 

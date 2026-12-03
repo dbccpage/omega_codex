@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedRelabelTemplate
-import number_theory.ostmann.characters.TemplateOneSidedSupportSurviving
+import NumberTheory.Ostmann.Characters.TemplateOneSidedRelabelTemplate
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSupportSurviving
 
 namespace OAI
 

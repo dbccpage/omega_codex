@@ -1,4 +1,4 @@
-import hierarchy.DescentResetIngressPublishedPrice
+import Hierarchy.DescentResetIngressPublishedPrice
 
 namespace OAI
 namespace Hierarchy.DescentDatedAddressBook.PhysicalReset

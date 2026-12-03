@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedInputRAMOpcodeExecutionTable
-import computability.vpvnp.PrimedInputRAMOpcodeParameters
-import computability.vpvnp.PrimedInputRAMOpcodePaths
+import Computability.VPVNP.PrimedInputRAMOpcodeExecutionTable
+import Computability.VPVNP.PrimedInputRAMOpcodeParameters
+import Computability.VPVNP.PrimedInputRAMOpcodePaths
 
 /-!
 # The physical primed input program refines the two-pass schedule

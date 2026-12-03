@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.ExactInvariantSets
-import number_theory.prime_packets.KernelEntropy
+import NumberTheory.DukePrimeDegree.Dynamics.ExactInvariantSets
+import NumberTheory.PrimePackets.KernelEntropy
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

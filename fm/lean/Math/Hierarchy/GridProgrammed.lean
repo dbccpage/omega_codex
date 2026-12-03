@@ -1,8 +1,8 @@
-import hierarchy.GridThroughPlacement
-import hierarchy.GridLensCalibrated
-import hierarchy.CatalystExpose
-import hierarchy.UniversalTick
-import hierarchy.GridDescription
+import Hierarchy.GridThroughPlacement
+import Hierarchy.GridLensCalibrated
+import Hierarchy.CatalystExpose
+import Hierarchy.UniversalTick
+import Hierarchy.GridDescription
 
 namespace OAI
 /-! # Selecting the actual universal tick, approximation and checked grid

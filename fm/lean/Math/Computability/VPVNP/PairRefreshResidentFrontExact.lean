@@ -1,6 +1,6 @@
-import computability.vpvnp.PairRefreshResidentKernel
-import computability.vpvnp.CompressorRegisterSetupClock
-import computability.vpvnp.CompressorRegisterSetupTrace
+import Computability.VPVNP.PairRefreshResidentKernel
+import Computability.VPVNP.CompressorRegisterSetupClock
+import Computability.VPVNP.CompressorRegisterSetupTrace
 
 /-! # Exact traces of the refresh diagonal and grid/port dispatcher
 

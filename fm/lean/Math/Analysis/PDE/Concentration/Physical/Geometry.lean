@@ -1,5 +1,5 @@
-import analysis.pde.concentration.NullGradient
-import analysis.pde.green.physical.BoundaryTransfer
+import Analysis.PDE.Concentration.NullGradient
+import Analysis.PDE.Green.Physical.BoundaryTransfer
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

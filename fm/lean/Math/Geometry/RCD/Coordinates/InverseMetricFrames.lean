@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.LinearNormalization
-import geometry.rcd.coordinates.WeightedInverse
+import Geometry.RCD.Coordinates.LinearNormalization
+import Geometry.RCD.Coordinates.WeightedInverse
 
 namespace OAI
 

@@ -1,13 +1,13 @@
 import Mathlib
-import algebraic_geometry.seshadri.divisors.IntegralCurveCartier
-import algebraic_geometry.seshadri.intersection.BivariateSurfaceEuler
-import algebraic_geometry.seshadri.geometry.CurveMultiplicity
-import algebraic_geometry.seshadri.sheaves.AffineOrderRestriction
-import algebraic_geometry.seshadri.sheaves.EtaleLineFrame
-import algebraic_geometry.seshadri.local_algebra.TwistedIdealPower
-import algebraic_geometry.seshadri.interpolation.VeryGeneralInterpolation
-import algebraic_geometry.seshadri.jets.EffectiveJetFrames
-import algebraic_geometry.seshadri.blowup.UnequalNefNumerics
+import AlgebraicGeometry.Seshadri.Divisors.IntegralCurveCartier
+import AlgebraicGeometry.Seshadri.Intersection.BivariateSurfaceEuler
+import AlgebraicGeometry.Seshadri.Geometry.CurveMultiplicity
+import AlgebraicGeometry.Seshadri.Sheaves.AffineOrderRestriction
+import AlgebraicGeometry.Seshadri.Sheaves.EtaleLineFrame
+import AlgebraicGeometry.Seshadri.LocalAlgebra.TwistedIdealPower
+import AlgebraicGeometry.Seshadri.Interpolation.VeryGeneralInterpolation
+import AlgebraicGeometry.Seshadri.Jets.EffectiveJetFrames
+import AlgebraicGeometry.Seshadri.Blowup.UnequalNefNumerics
 
 namespace OAI
 

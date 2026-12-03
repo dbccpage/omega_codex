@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialMinor
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialMinor
 import Mathlib.Topology.Algebra.Module.Determinant
 
 namespace OAI

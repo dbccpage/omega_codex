@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMPaidCheckoutEvent
-import hierarchy.ProbeFixedWidePaidRun
-import hierarchy.ProbeFixedWideSpillCases
-import hierarchy.ProbeFixedBroadcastCap
+import Hierarchy.ProtocolRAMPaidCheckoutEvent
+import Hierarchy.ProbeFixedWidePaidRun
+import Hierarchy.ProbeFixedWideSpillCases
+import Hierarchy.ProbeFixedBroadcastCap
 
 namespace OAI
 /-! # The verdict write preserves every actual original paid-width load -/

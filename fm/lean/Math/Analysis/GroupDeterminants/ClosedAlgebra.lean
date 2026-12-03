@@ -1,4 +1,4 @@
-import analysis.group_determinants.ProjectionLog
+import Analysis.GroupDeterminants.ProjectionLog
 
 namespace OAI
 

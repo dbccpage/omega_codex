@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.absolute_defect.CompactDerivativeSmall
-import number_theory.ordinary_correlations.absolute_defect.ContinuousDerivativeVertical
-import number_theory.ordinary_correlations.absolute_defect.DerivativeVerticalBounded
-import number_theory.ordinary_correlations.absolute_defect.Box
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CompactDerivativeSmall
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ContinuousDerivativeVertical
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DerivativeVerticalBounded
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Box
 
 namespace OAI
 

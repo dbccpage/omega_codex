@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PointedPowerCyclicity
+import Analysis.KadisonKastler.PointedPowerCyclicity
 
 namespace OAI
 

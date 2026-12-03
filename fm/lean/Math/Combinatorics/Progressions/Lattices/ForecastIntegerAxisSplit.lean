@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
 import Mathlib.MeasureTheory.Integral.Prod
-import combinatorics.progressions.estimates.AllocatedOriginalSampleQuadratureUniformBounds
+import Combinatorics.Progressions.Estimates.AllocatedOriginalSampleQuadratureUniformBounds
 
 namespace OAI
 

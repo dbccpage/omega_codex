@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTSparsePolynomial
-import number_theory.two_point.fourier.MinorArcPacking
+import NumberTheory.TwoPoint.ShortIntervals.MRTSparsePolynomial
+import NumberTheory.TwoPoint.Fourier.MinorArcPacking
 
 namespace OAI
 

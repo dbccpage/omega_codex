@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ReducedFrame
-import algebraic_geometry.abelian_moduli.reference_family.LineFrameIsoTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReducedFrame
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineFrameIsoTransport
 
 /-! # Frame Iso Transitions -/
 

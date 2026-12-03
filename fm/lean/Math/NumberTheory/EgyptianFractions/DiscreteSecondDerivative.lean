@@ -1,7 +1,7 @@
-import number_theory.egyptian_fractions.DiscreteFirstDerivative
-import number_theory.egyptian_fractions.SeparatedIntervalCount
-import number_theory.egyptian_fractions.MonotoneBlocks
-import number_theory.egyptian_fractions.SecondDerivativeBudget
+import NumberTheory.EgyptianFractions.DiscreteFirstDerivative
+import NumberTheory.EgyptianFractions.SeparatedIntervalCount
+import NumberTheory.EgyptianFractions.MonotoneBlocks
+import NumberTheory.EgyptianFractions.SecondDerivativeBudget
 
 namespace OAI
 open scoped BigOperators

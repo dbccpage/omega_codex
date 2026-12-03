@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.IntersectionModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.OverFunctoriality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.IntersectionModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.OverFunctoriality
 
 /-! # Model Arrows -/
 

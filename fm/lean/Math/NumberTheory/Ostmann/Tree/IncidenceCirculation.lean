@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Group.List.Basic
-import number_theory.ostmann.tree.IncidenceCycle
-import number_theory.ostmann.characters.CycleAction
+import NumberTheory.Ostmann.Tree.IncidenceCycle
+import NumberTheory.Ostmann.Characters.CycleAction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.FormsEquivalenceD
+import AlgebraicGeometry.Crystalline.Cohomology.FormsEquivalenceD
 import Mathlib.CategoryTheory.Sites.SheafCohomology.Cech
 import Mathlib.Algebra.Homology.TotalComplex
 

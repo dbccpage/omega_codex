@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairLevelSections
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairIntrinsicComparison
-import algebraic_geometry.pel_moduli.integral_model.relative.ScalarSectionComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairLevelSections
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairIntrinsicComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.ScalarSectionComparison
 
 /-! # Pair Local Level -/
 

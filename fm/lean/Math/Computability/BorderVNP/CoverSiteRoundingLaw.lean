@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverSiteRounding
-import computability.border_vnp.CoverFramePositionLaw
+import Computability.BorderVNP.CoverSiteRounding
+import Computability.BorderVNP.CoverFramePositionLaw
 import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!

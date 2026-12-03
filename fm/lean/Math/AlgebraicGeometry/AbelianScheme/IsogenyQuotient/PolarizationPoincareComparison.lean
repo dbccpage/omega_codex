@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.Polarizations
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.Picard.Homomorphisms.Polarizations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Polarization Poincare Comparison -/
 

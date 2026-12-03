@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.graph_normal.ComponentGradedClass
-import algebraic_geometry.divisors.line_bundles.affine_bundle.ChowClass
+import AlgebraicGeometry.Divisors.LineBundles.GraphNormal.ComponentGradedClass
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.ChowClass
 
 /-! # Component Chow Class -/
 

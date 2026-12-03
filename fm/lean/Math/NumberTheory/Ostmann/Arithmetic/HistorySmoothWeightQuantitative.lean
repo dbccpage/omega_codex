@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightActualDeriv
-import number_theory.ostmann.arithmetic.HistorySmoothWeightCounts
-import number_theory.ostmann.arithmetic.HistorySmoothWeightRelativeInduction
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightActualDeriv
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightCounts
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightRelativeInduction
 
 namespace OAI
 

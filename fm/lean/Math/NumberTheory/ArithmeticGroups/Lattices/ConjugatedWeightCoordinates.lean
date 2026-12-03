@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.DiagonalWeightIntegration
-import number_theory.arithmetic_groups.lattices.PolynomialConjugation
+import NumberTheory.ArithmeticGroups.Lattices.DiagonalWeightIntegration
+import NumberTheory.ArithmeticGroups.Lattices.PolynomialConjugation
 
 /-! # Conjugated Weight Coordinates -/
 

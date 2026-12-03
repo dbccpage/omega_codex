@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.ResolutionFunctor
-import number_theory.padic_hodge.integral_comparison.cech.PresheafDiagramProduct
-import number_theory.padic_hodge.integral_comparison.relative.DiagramProduct
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.ResolutionFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresheafDiagramProduct
+import NumberTheory.PadicHodge.IntegralComparison.Relative.DiagramProduct
 
 /-! # Diagram Cech Product -/
 

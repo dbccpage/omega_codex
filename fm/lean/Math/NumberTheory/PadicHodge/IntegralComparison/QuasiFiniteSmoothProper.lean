@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine.SmoothProper
+import NumberTheory.PadicHodge.IntegralComparison.Affine.SmoothProper
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 
 /-! # Quasi Finite Smooth Proper -/

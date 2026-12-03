@@ -1,4 +1,4 @@
-import analysis.o_infinity.ZeroUnitComparison
+import Analysis.OInfinity.ZeroUnitComparison
 
 namespace OAI
 

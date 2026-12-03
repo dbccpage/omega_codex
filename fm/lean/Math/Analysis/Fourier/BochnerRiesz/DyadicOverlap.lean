@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.LittlewoodPaleyL2
+import Analysis.Fourier.BochnerRiesz.LittlewoodPaleyL2
 import Mathlib.Data.Int.Interval
 
 open OAI.Analysis.Fourier.Wave

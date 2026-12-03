@@ -1,6 +1,6 @@
-import probability.switch_chain.SliceGeneratorSampling
-import probability.switch_chain.SliceEquality
-import probability.switch_chain.SliceMoments
+import Probability.SwitchChain.SliceGeneratorSampling
+import Probability.SwitchChain.SliceEquality
+import Probability.SwitchChain.SliceMoments
 
 namespace OAI
 

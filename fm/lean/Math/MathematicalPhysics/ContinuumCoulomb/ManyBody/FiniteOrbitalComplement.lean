@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.TensorComplementBound
-import mathematical_physics.continuum_coulomb.one_particle.OrbitalBasisExtension
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.TensorComplementBound
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.OrbitalBasisExtension
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.HomogenizationTangent
-import algebraic_geometry.resolution.blowups.WeightedDifferentialStability
+import AlgebraicGeometry.Resolution.Blowups.HomogenizationTangent
+import AlgebraicGeometry.Resolution.Blowups.WeightedDifferentialStability
 
 /-! # Homogenization Idempotence -/
 

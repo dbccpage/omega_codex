@@ -1,6 +1,6 @@
-import probability.sle.multipoint.MultipointFactorBranches
-import probability.sle.multipoint.MultipointDiscountedField
-import probability.sle.multipoint.MultipointSuccess
+import Probability.SLE.Multipoint.MultipointFactorBranches
+import Probability.SLE.Multipoint.MultipointDiscountedField
+import Probability.SLE.Multipoint.MultipointSuccess
 
 namespace OAI
 

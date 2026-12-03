@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.QuadraticAntisymmetricOrbit
+import Combinatorics.Progressions.Estimates.QuadraticAntisymmetricOrbit
 
 namespace OAI
 

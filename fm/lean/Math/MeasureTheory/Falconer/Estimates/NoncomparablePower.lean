@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.StationaryPowerRate
+import MeasureTheory.Falconer.Angular.StationaryPowerRate
 
 namespace OAI
 

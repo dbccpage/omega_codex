@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedFiberCap
-import combinatorics.progressions.estimates.OneSiteCoefficientFactorization
+import Combinatorics.Progressions.Estimates.AllocatedFiberCap
+import Combinatorics.Progressions.Estimates.OneSiteCoefficientFactorization
 
 namespace OAI
 

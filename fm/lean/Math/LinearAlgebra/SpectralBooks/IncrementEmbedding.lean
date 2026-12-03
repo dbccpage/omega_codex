@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.IncrementMasks
+import LinearAlgebra.SpectralBooks.IncrementMasks
 
 /-! # Enumerating the sites in a one-site increment -/
 

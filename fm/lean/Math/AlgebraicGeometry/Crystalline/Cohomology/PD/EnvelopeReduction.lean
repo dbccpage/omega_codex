@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.pd.EnvelopeDp
+import AlgebraicGeometry.Crystalline.Cohomology.PD.EnvelopeDp
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Envelope Reduction -/

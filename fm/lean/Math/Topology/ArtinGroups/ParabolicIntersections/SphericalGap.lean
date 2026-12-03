@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.EmptyPlacement
-import topology.artin_groups.parabolic_intersections.SphericalCochain
-import topology.artin_groups.parabolic_intersections.ConnectedSupport
+import Topology.ArtinGroups.ParabolicIntersections.EmptyPlacement
+import Topology.ArtinGroups.ParabolicIntersections.SphericalCochain
+import Topology.ArtinGroups.ParabolicIntersections.ConnectedSupport
 
 namespace OAI
 

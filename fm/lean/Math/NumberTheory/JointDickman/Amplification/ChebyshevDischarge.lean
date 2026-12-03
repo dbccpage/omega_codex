@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeIntervalSums
+import NumberTheory.JointDickman.Arithmetic.PrimeIntervalSums
 import Mathlib.NumberTheory.Chebyshev
 
 namespace OAI

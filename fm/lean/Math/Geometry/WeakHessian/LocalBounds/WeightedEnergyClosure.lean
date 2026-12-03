@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.GradientProbes
-import geometry.weak_hessian.calculus.CompactSlopeApprox
+import Geometry.WeakHessian.Sobolev.GradientProbes
+import Geometry.WeakHessian.Calculus.CompactSlopeApprox
 
 namespace OAI
 

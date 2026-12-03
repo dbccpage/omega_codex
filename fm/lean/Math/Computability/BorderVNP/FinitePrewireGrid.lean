@@ -1,8 +1,8 @@
-import computability.border_vnp.FinitePrewireNetwork
-import computability.border_vnp.DiagonalInitialGridRouted
-import computability.border_vnp.PackedGridSlots
-import computability.border_vnp.FiniteTeamContraction
-import computability.border_vnp.FiniteLocalCellScan
+import Computability.BorderVNP.FinitePrewireNetwork
+import Computability.BorderVNP.DiagonalInitialGridRouted
+import Computability.BorderVNP.PackedGridSlots
+import Computability.BorderVNP.FiniteTeamContraction
+import Computability.BorderVNP.FiniteLocalCellScan
 
 /-! # Public deck-grid placement of an arbitrary proposed finite-field batch
 

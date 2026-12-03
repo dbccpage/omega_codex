@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.ChartedForcedMode
-import geometry.surface_immersion.correction.ChartResidualBounds
-import geometry.surface_immersion.correction.CoordinateLinearizedSupport
+import Geometry.SurfaceImmersion.Correction.ChartedForcedMode
+import Geometry.SurfaceImmersion.Correction.ChartResidualBounds
+import Geometry.SurfaceImmersion.Correction.CoordinateLinearizedSupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.ChartMatrixRecovery
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.ChartMatrixRecovery
 
 /-! # Point Principal Charts -/
 

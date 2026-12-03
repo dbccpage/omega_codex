@@ -1,4 +1,4 @@
-import hierarchy.Models
+import Hierarchy.Models
 
 namespace OAI
 /-! # The four classes as sets of formal polynomial families -/

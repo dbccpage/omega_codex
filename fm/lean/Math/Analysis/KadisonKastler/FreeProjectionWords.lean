@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.ModelWordExpansion
-import analysis.kadison_kastler.FreeModelCutBounds
-import analysis.kadison_kastler.FactorialCuts
-import analysis.kadison_kastler.FreeWordConstants
-import analysis.kadison_kastler.ModelScalarRestoration
+import Analysis.KadisonKastler.ModelWordExpansion
+import Analysis.KadisonKastler.FreeModelCutBounds
+import Analysis.KadisonKastler.FactorialCuts
+import Analysis.KadisonKastler.FreeWordConstants
+import Analysis.KadisonKastler.ModelScalarRestoration
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.SquareExponent
-import linear_algebra.spectral_books.DivisionExponent
+import Hierarchy.SquareExponent
+import LinearAlgebra.SpectralBooks.DivisionExponent
 
 namespace OAI
 /-! # The same square bound for formal programs with division -/

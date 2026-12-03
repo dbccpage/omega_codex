@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.FactorQuotientChainDecay
-import group_theory.polycyclic_recognition.algebra.CocycleGrowth
+import GroupTheory.PolycyclicRecognition.Analysis.FactorQuotientChainDecay
+import GroupTheory.PolycyclicRecognition.Algebra.CocycleGrowth
 import Mathlib.Topology.MetricSpace.IsometricSMul
 
 namespace OAI

@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PrimeWindowPencil
-import linear_algebra.finite_fourier.PrimeRepairProgram
-import linear_algebra.finite_fourier.PrimeWindowWidth
+import LinearAlgebra.FiniteFourier.PrimeWindowPencil
+import LinearAlgebra.FiniteFourier.PrimeRepairProgram
+import LinearAlgebra.FiniteFourier.PrimeWindowWidth
 
 /-! # Spectral repair for the shifted-count predictors
 

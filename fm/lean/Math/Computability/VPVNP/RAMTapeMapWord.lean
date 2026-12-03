@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeRoutinePorts
-import computability.vpvnp.StructuredStackLoop
+import Computability.VPVNP.RAMTapeRoutinePorts
+import Computability.VPVNP.StructuredStackLoop
 
 /-!
 # Emitting the bits of a record word without consuming its register

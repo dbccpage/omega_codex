@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialFibers
-import number_theory.dirichlet_l.descent.Fibers
-import number_theory.dirichlet_l.descent.Sharp
+import NumberTheory.DirichletL.Inversion.InitialFibers
+import NumberTheory.DirichletL.Descent.Fibers
+import NumberTheory.DirichletL.Descent.Sharp
 
 namespace OAI
 

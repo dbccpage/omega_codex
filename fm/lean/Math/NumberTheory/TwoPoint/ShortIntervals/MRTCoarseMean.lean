@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTCoarseBins
-import number_theory.two_point.short_intervals.MRTRamareMeanError
+import NumberTheory.TwoPoint.ShortIntervals.MRTCoarseBins
+import NumberTheory.TwoPoint.ShortIntervals.MRTRamareMeanError
 
 namespace OAI
 

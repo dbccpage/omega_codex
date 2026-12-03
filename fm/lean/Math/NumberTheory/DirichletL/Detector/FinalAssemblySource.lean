@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.LowNormalized
-import number_theory.dirichlet_l.hecke.CommonProbe
-import number_theory.dirichlet_l.hecke.ModulusRefinement
+import NumberTheory.DirichletL.Detector.LowNormalized
+import NumberTheory.DirichletL.Hecke.CommonProbe
+import NumberTheory.DirichletL.Hecke.ModulusRefinement
 
 namespace OAI
 

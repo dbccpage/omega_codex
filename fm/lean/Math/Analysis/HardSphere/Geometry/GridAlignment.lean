@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.orbitals.CenteredCell
-import analysis.hard_sphere.geometry.SiteCube
-import analysis.hard_sphere.path_bounds.ShiftInteracting
+import Analysis.HardSphere.Orbitals.CenteredCell
+import Analysis.HardSphere.Geometry.SiteCube
+import Analysis.HardSphere.PathBounds.ShiftInteracting
 
 namespace OAI
 

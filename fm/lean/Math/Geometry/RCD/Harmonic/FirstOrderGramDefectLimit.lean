@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.FirstOrderVelocityErrorLimit
+import Geometry.RCD.Harmonic.FirstOrderVelocityErrorLimit
 
 namespace OAI
 

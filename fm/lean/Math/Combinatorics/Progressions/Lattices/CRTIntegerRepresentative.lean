@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.CRTConfigurationTorus
-import combinatorics.progressions.polynomial.PolynomialPatchProductBudget
+import Combinatorics.Progressions.Fourier.CRTConfigurationTorus
+import Combinatorics.Progressions.Polynomial.PolynomialPatchProductBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.square_difference.TensorPair
+import Combinatorics.SquareDifference.TensorPair
 
 namespace OAI
 

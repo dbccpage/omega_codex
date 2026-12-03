@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.regularity.PositiveExtension
-import analysis.vlasov_maxwell.retarded.SourceWaveSpatialIbp
+import Analysis.VlasovMaxwell.Regularity.PositiveExtension
+import Analysis.VlasovMaxwell.Retarded.SourceWaveSpatialIbp
 
 namespace OAI
 

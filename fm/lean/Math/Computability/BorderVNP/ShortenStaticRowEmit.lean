@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenStaticRowCircuit
-import computability.border_vnp.ShortenStaticTerminalCircuit
+import Computability.BorderVNP.ShortenStaticRowCircuit
+import Computability.BorderVNP.ShortenStaticTerminalCircuit
 
 /-!
 # Full old-cable row circuit after bin-directory lookup

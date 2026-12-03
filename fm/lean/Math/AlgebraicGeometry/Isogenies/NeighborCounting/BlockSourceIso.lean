@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.OppositeKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GroupMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.OppositeKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GroupMaps
 
 /-! # Block Source Iso -/
 

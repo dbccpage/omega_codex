@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular.CupCechClass
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.CupPrimitives
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.ClassDifference
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.CupCechClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.CupPrimitives
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.ClassDifference
 
 /-! # Cup Class Addition -/
 

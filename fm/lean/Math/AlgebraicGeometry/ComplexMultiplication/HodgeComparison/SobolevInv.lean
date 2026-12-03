@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.FourierEnergy
-import algebraic_geometry.complex_multiplication.hodge_comparison.CompactEnergy
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.FourierEnergy
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CompactEnergy
 
 /-! # Sobolev Inv -/
 

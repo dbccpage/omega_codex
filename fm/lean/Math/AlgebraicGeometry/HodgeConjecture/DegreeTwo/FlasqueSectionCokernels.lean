@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ThomGoodShiftFlasque
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ThomGoodShiftFlasque
 
 /-! # Flasque Section Cokernels -/
 

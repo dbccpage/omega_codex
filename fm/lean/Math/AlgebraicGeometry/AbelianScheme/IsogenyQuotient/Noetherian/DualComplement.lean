@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.MapDetection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.DualMaps
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.DualScalar
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DualMapBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.MapDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.DualMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.DualScalar
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DualMapBaseChange
 
 /-! # Dual Complement -/
 

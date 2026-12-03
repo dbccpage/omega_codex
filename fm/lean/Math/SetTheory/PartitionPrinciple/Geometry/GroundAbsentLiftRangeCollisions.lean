@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundRefinementCollisionSymmetry
-import set_theory.partition_principle.forcing.StageOneEvaluatedAssignments
+import SetTheory.PartitionPrinciple.Forcing.GroundRefinementCollisionSymmetry
+import SetTheory.PartitionPrinciple.Forcing.StageOneEvaluatedAssignments
 
 namespace OAI
 

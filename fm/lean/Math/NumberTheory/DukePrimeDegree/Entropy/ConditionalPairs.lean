@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.HopfPairs
+import NumberTheory.DukePrimeDegree.Dynamics.HopfPairs
 import Mathlib.Probability.Kernel.Disintegration.StandardBorel
 
 namespace OAI

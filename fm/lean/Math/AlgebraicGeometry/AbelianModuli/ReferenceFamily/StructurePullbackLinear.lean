@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.StructureSheafScalarPullback
-import algebraic_geometry.abelian_moduli.reference_family.PushforwardCohomologyNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StructureSheafScalarPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PushforwardCohomologyNaturality
 
 /-! # Structure Pullback Linear -/
 

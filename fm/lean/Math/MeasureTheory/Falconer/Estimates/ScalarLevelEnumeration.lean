@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarNonporousDoubling
+import MeasureTheory.Falconer.Estimates.ScalarNonporousDoubling
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

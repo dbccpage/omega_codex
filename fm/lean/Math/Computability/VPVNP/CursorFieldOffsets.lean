@@ -1,5 +1,5 @@
-import computability.vpvnp.CursorRouting
-import computability.vpvnp.RAMSortAddressBounds
+import Computability.VPVNP.CursorRouting
+import Computability.VPVNP.RAMSortAddressBounds
 
 /-!
 # Contiguous field offsets on a cursor arc

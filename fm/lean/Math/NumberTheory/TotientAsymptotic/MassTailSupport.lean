@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.ExtractTail
-import number_theory.totient_asymptotic.FiniteCoefficient
-import number_theory.totient_asymptotic.PrimeGrid
+import NumberTheory.TotientAsymptotic.ExtractTail
+import NumberTheory.TotientAsymptotic.FiniteCoefficient
+import NumberTheory.TotientAsymptotic.PrimeGrid
 
 namespace OAI
 

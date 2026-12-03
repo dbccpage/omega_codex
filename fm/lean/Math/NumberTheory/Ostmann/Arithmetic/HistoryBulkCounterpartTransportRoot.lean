@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkCounterpartTransportBasic
-import number_theory.ostmann.arithmetic.HistoryPairBulkTransportAssigned
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkCounterpartTransportBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkTransportAssigned
 
 namespace OAI
 

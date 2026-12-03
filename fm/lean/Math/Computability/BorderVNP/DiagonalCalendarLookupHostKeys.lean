@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarSelectedHostPublication
-import computability.border_vnp.DiagonalCalendarPacketHostEntry
-import computability.border_vnp.DiagonalIssuedHostProgramTerm
-import computability.border_vnp.DiagonalIssuedEnumerations
-import computability.border_vnp.DiagonalSelectedLookupProjections
+import Computability.BorderVNP.DiagonalCalendarSelectedHostPublication
+import Computability.BorderVNP.DiagonalCalendarPacketHostEntry
+import Computability.BorderVNP.DiagonalIssuedHostProgramTerm
+import Computability.BorderVNP.DiagonalIssuedEnumerations
+import Computability.BorderVNP.DiagonalSelectedLookupProjections
 
 /-! # Reading the occupied private and live placements on a selected report -/
 

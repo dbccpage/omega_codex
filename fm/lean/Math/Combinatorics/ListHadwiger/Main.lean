@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.WeightedBound
+import Combinatorics.ListHadwiger.WeightedBound
 
 namespace OAI
 

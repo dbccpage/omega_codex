@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PivotIntegerTransfer
-import number_theory.ostmann.construction.DiagonalTransfer
+import NumberTheory.Ostmann.Characters.PivotIntegerTransfer
+import NumberTheory.Ostmann.Construction.DiagonalTransfer
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.FramedLen
-import computability.max_cut.estimates.ListSum
+import Computability.MaxCut.Machines.FramedLen
+import Computability.MaxCut.Estimates.ListSum
 
 namespace OAI
 

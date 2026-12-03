@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.ArithmeticHierarchy
-import computability.degree_rigidity.syntax.BoundedRecursive
+import Computability.DegreeRigidity.Computability.ArithmeticHierarchy
+import Computability.DegreeRigidity.Syntax.BoundedRecursive
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealCoordinateDerivativeNorm
+import Geometry.NodalSets.Elliptic.RealCoordinateDerivativeNorm
 
 namespace OAI
 

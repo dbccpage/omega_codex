@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryFrequencyRealizationUnitsSources
-import number_theory.ostmann.construction.ActualAmplitude
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyRealizationUnitsSources
+import NumberTheory.Ostmann.Construction.ActualAmplitude
 
 namespace OAI
 

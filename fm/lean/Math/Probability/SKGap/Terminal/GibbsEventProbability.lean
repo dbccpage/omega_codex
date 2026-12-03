@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.terminal.GibbsLExpectation
+import Probability.SKGap.Terminal.GibbsLExpectation
 
 namespace OAI
 

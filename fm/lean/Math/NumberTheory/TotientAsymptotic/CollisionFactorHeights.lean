@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.NormalFactorBands
-import number_theory.totient_asymptotic.NormalHeadBand
-import number_theory.totient_asymptotic.ComparisonErrorBudget
+import NumberTheory.TotientAsymptotic.NormalFactorBands
+import NumberTheory.TotientAsymptotic.NormalHeadBand
+import NumberTheory.TotientAsymptotic.ComparisonErrorBudget
 
 namespace OAI
 

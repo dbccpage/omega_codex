@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryPairSourceFlagEnvelope
-import number_theory.ostmann.arithmetic.HistoryPairSourceFlagPruning
-import number_theory.ostmann.arithmetic.HistoryPairSourceFlagReplacementExpectation
-import number_theory.ostmann.arithmetic.HistoryUnnormalizedFlagErrorBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceFlagEnvelope
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceFlagPruning
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceFlagReplacementExpectation
+import NumberTheory.Ostmann.Arithmetic.HistoryUnnormalizedFlagErrorBasic
 
 namespace OAI
 

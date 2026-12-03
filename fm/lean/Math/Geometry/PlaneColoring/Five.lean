@@ -1,5 +1,5 @@
-import geometry.plane_coloring.BorelTransfer
-import geometry.plane_coloring.Mesh
+import Geometry.PlaneColoring.BorelTransfer
+import Geometry.PlaneColoring.Mesh
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryComplexTensorMaps
-import algebra.finitistic.ordinary.OrdinarySignedExactness
+import Algebra.Finitistic.Ordinary.OrdinaryComplexTensorMaps
+import Algebra.Finitistic.Ordinary.OrdinarySignedExactness
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import topology.coarse_assembly.SeparatedUnion
-import topology.coarse_assembly.TransferCriterion
+import Topology.CoarseAssembly.SeparatedUnion
+import Topology.CoarseAssembly.TransferCriterion
 import Mathlib.Data.Finset.Sigma
 
 namespace OAI

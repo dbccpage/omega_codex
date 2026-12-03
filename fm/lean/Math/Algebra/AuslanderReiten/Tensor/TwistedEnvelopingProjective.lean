@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.TwistedEnvelopingFunctor
+import Algebra.AuslanderReiten.Tensor.TwistedEnvelopingFunctor
 
 namespace OAI
 

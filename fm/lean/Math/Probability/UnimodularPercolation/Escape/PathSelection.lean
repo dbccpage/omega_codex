@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.escape.SelectionBounds
+import Probability.UnimodularPercolation.Escape.SelectionBounds
 
 namespace OAI
 

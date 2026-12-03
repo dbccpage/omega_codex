@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.EtaleCancellationOf
-import algebraic_geometry.abelian_scheme.torsion_quotient.Quasi
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.EtaleCancellationOf
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Quasi
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 

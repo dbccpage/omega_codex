@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.Targets
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.Targets
 
 /-! # Reduction -/
 

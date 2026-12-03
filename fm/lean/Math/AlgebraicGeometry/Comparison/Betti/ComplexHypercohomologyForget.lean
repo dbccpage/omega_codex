@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.ConstantCoefficients
-import algebraic_geometry.comparison.betti.ExactDerivedAdjunction
+import AlgebraicGeometry.SheafCohomology.ConstantCoefficients
+import AlgebraicGeometry.Comparison.Betti.ExactDerivedAdjunction
 import Mathlib.CategoryTheory.Abelian.Exact
 import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
 

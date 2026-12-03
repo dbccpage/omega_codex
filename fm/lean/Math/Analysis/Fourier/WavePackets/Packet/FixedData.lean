@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.PhysicalFixedGeometry
-import analysis.pde.concentration.packet.Solution
+import Analysis.Fourier.WavePackets.PhysicalFixedGeometry
+import Analysis.PDE.Concentration.Packet.Solution
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

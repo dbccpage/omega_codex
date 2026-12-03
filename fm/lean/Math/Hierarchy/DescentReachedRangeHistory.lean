@@ -1,6 +1,6 @@
-import hierarchy.DescentRangeRegisterType
-import hierarchy.DescentRetainedResetRangeOrigin
-import hierarchy.DescentRetainedRangeCopies
+import Hierarchy.DescentRangeRegisterType
+import Hierarchy.DescentRetainedResetRangeOrigin
+import Hierarchy.DescentRetainedRangeCopies
 
 namespace OAI
 /-! # Lifetimes of the three physical rotor range words along a selected chronology -/

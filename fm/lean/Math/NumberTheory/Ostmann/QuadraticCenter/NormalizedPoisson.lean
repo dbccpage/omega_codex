@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.FrequencySymmetry
-import number_theory.ostmann.quadratic_center.GaussNormalization
+import NumberTheory.Ostmann.QuadraticCenter.FrequencySymmetry
+import NumberTheory.Ostmann.QuadraticCenter.GaussNormalization
 
 namespace OAI
 

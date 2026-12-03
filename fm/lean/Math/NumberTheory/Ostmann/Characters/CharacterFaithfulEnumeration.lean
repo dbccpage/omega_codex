@@ -1,6 +1,6 @@
 import Mathlib.Basic.Denumerable
-import number_theory.ostmann.zero_density.CharacterZerosInfinite
-import number_theory.ostmann.zero_density.CharacterZeroCopies
+import NumberTheory.Ostmann.ZeroDensity.CharacterZerosInfinite
+import NumberTheory.Ostmann.ZeroDensity.CharacterZeroCopies
 
 namespace OAI
 

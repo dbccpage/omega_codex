@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.tapes.RandomWord
+import Combinatorics.MatchingCount.Tapes.RandomWord
 
 namespace OAI
 

@@ -16,7 +16,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_geometry.complex_point.AnalyticSheaf
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Definitions.AlgebraicGeometry.ComplexPoint.AnalyticSheaf
 
 namespace OAI.AlgebraicGeometry.ComplexPoint.AnalyticSheafOn
 

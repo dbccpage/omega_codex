@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryPhysicalProgram
-import combinatorics.edit_approximation.queries.QueryFamilyScalarReads
+import Combinatorics.EditApproximation.Queries.QueryPhysicalProgram
+import Combinatorics.EditApproximation.Queries.QueryFamilyScalarReads
 
 namespace OAI
 

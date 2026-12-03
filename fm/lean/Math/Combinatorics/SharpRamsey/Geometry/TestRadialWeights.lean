@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.StrongDegreeBudget
-import combinatorics.sharp_ramsey.geometry.PencilGeometry
+import Combinatorics.SharpRamsey.Entropy.StrongDegreeBudget
+import Combinatorics.SharpRamsey.Geometry.PencilGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.parisi.QuantileWeakIntegral
+import Probability.SKBarriers.Parisi.QuantileWeakIntegral
 
 namespace OAI
 

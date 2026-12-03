@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.LocallyComparedDescent
-import algebraic_geometry.abelian_scheme.central_action.PullHomRebase
+import AlgebraicGeometry.AbelianScheme.CentralAction.LocallyComparedDescent
+import AlgebraicGeometry.AbelianScheme.CentralAction.PullHomRebase
 
 /-! # Comparison Restriction -/
 

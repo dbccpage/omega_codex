@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.AssociatedGradedBasisIndependence
+import Combinatorics.Progressions.Linear.AssociatedGradedBasisIndependence
 
 namespace OAI
 

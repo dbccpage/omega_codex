@@ -1,4 +1,4 @@
-import geometry.rcd.metric.PointedMetricLimitSegments
+import Geometry.RCD.Metric.PointedMetricLimitSegments
 import Mathlib.Analysis.Convex.StrictConvexBetween
 
 namespace OAI

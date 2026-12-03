@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedWorkSchedule
-import computability.border_vnp.PackedHistoryPrivateNamedRows
-import computability.border_vnp.PackedNamedPortHeaders
+import Computability.BorderVNP.PackedInheritedWorkSchedule
+import Computability.BorderVNP.PackedHistoryPrivateNamedRows
+import Computability.BorderVNP.PackedNamedPortHeaders
 
 /-! # The two assigned private widths at a named geometry state
 

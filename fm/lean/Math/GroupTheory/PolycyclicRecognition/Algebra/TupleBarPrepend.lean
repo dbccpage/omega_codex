@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ListBarCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.ListBarCoordinates
 import Mathlib.Data.Fin.Tuple.Basic
 
 namespace OAI

@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorChoiceGridStage
-import computability.vpvnp.CompressorSourceTransport
-import computability.vpvnp.PrimedInputRAMFlowComplete
-import computability.vpvnp.CompressorFlowFootprint
+import Computability.VPVNP.CompressorChoiceGridStage
+import Computability.VPVNP.CompressorSourceTransport
+import Computability.VPVNP.PrimedInputRAMFlowComplete
+import Computability.VPVNP.CompressorFlowFootprint
 
 /-!
 # External addresses read by the motif preparation calls

@@ -1,9 +1,9 @@
-import computability.near_square_root.PrecisionProductHeader
-import computability.near_square_root.PrecisionGridTask
-import computability.near_square_root.PrecisionGrid
-import computability.near_square_root.PrecisionBoundedMap
-import computability.near_square_root.PrecisionProductRelease
-import computability.near_square_root.PhysicalWalshRelease
+import Computability.NearSquareRoot.PrecisionProductHeader
+import Computability.NearSquareRoot.PrecisionGridTask
+import Computability.NearSquareRoot.PrecisionGrid
+import Computability.NearSquareRoot.PrecisionBoundedMap
+import Computability.NearSquareRoot.PrecisionProductRelease
+import Computability.NearSquareRoot.PhysicalWalshRelease
 
 /-! # Physical pointwise multiplication of two encoded complex arrays
 

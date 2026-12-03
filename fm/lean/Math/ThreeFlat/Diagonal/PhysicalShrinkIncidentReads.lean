@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalShrinkOutputData
+import ThreeFlat.Diagonal.PhysicalShrinkOutputData
 
 namespace OAI
 /-! # Reading the histogram address, copy count and tile from shrink incident records -/

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpPolynomialConstructor
-import algorithms.subexponential_sat.SubexpFlatAddCall
-import algorithms.subexponential_sat.SubexpQuarticFlatNeg
-import algorithms.subexponential_sat.SubexpLinearFactorEncoding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpPolynomialConstructor
+import Algorithms.SubexponentialSAT.SubexpFlatAddCall
+import Algorithms.SubexponentialSAT.SubexpQuarticFlatNeg
+import Algorithms.SubexponentialSAT.SubexpLinearFactorEncoding
 
 namespace OAI.Algorithms
 

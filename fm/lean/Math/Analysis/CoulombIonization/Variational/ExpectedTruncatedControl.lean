@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.MasterPotential
-import analysis.coulomb_ionization.variational.PotentialRecovery
+import Analysis.CoulombIonization.Localization.MasterPotential
+import Analysis.CoulombIonization.Variational.PotentialRecovery
 
 namespace OAI
 

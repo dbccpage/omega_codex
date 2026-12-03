@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.sieve.RealCoprimeResidueCount
+import NumberTheory.Jacobsthal.Sieve.RealCoprimeResidueCount
 
 namespace OAI
 

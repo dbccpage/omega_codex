@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedInternal
-import hierarchy.DescentTerminalPackedHost
+import Hierarchy.DescentSeedInternal
+import Hierarchy.DescentTerminalPackedHost
 
 namespace OAI
 /-! # Merging original input-site scalar powers and shared terminal row requests -/

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCandidateAfterOwned
+import Computability.BorderVNP.DiagonalCandidateAfterOwned
 
 /-! # Selecting the report at an original ownership return
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.balanced.PositiveCup
-import number_theory.padic_hodge.integral_comparison.balanced.RationalCupUnit
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CrystallineFiniteness
-import number_theory.padic_hodge.integral_comparison.witt.RationalTorsionUniform
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.PositiveCup
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.RationalCupUnit
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CrystallineFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.Witt.RationalTorsionUniform
 
 /-! # Positive Product Rational Zero -/
 

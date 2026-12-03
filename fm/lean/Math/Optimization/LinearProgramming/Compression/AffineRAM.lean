@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Execution
+import Optimization.LinearProgramming.RAM.Execution
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Tactic
 

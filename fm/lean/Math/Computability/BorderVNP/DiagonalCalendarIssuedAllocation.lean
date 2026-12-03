@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarCommonFrame
-import computability.border_vnp.DiagonalCalendarFrozenRealization
-import computability.border_vnp.DiagonalCalendarIssuedPlacement
-import computability.border_vnp.DiagonalFrozenReceivedAllocation
-import computability.border_vnp.DiagonalFrozenSignedScalarNumbers
+import Computability.BorderVNP.DiagonalCalendarCommonFrame
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.DiagonalCalendarIssuedPlacement
+import Computability.BorderVNP.DiagonalFrozenReceivedAllocation
+import Computability.BorderVNP.DiagonalFrozenSignedScalarNumbers
 
 /-! # Actual report banks on the original issued calendar prefix -/
 

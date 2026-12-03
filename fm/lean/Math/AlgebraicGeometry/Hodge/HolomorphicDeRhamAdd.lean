@@ -14,19 +14,19 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_geometry.hodge.HolomorphicDeRham
-import algebraic_geometry.hodge.HolomorphicPoincare
+import AlgebraicGeometry.Hodge.HolomorphicDeRham
+import AlgebraicGeometry.Hodge.HolomorphicPoincare
 import Mathlib.Algebra.Category.Grp.Zero
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 import Mathlib.Topology.Sheaves.Sheafify
-import topology.sheaves.StalkExact
-import algebraic_geometry.hodge.AnalyticDifferentialLt
-import algebraic_geometry.smooth.Equidimensional
+import Topology.Sheaves.StalkExact
+import AlgebraicGeometry.Hodge.AnalyticDifferentialLt
+import AlgebraicGeometry.Smooth.Equidimensional
 import Mathlib.Algebra.Homology.Embedding.CochainComplex
 import Mathlib.Algebra.Homology.Embedding.Extend
 import Mathlib.Algebra.Homology.SingleHomology
 import Mathlib.Topology.Sheaves.Abelian
-import category_theory.concrete_category.Notation
+import CategoryTheory.ConcreteCategory.Notation
 
 /-! # Holomorphic De Rham Add -/
 

@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.NonlinearParameterJetReindex
+import Analysis.PDE.Dirichlet.NonlinearParameterJetReindex
 
 noncomputable section
 open Set Filter

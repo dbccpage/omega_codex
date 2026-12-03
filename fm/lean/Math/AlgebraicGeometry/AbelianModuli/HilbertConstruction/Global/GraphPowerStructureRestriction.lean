@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.StructureOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.StructureOpen
 
 /-! # Graph Power Structure Restriction -/
 

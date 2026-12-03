@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.ClopenPointChow
-import algebraic_geometry.divisors.line_bundles.open.ImmersionNoetherian
+import AlgebraicGeometry.Divisors.LineBundles.ClopenPointChow
+import AlgebraicGeometry.Divisors.LineBundles.Open.ImmersionNoetherian
 import Mathlib.Topology.LocallyConstant.Basic
 
 /-! # Locally Constant Dimension -/

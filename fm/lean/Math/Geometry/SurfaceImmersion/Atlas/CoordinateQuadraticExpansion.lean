@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialQuadraticFamily
-import geometry.surface_immersion.correction.CoordinateLinearizedResidual
+import Geometry.SurfaceImmersion.Correction.PolynomialQuadraticFamily
+import Geometry.SurfaceImmersion.Correction.CoordinateLinearizedResidual
 
 namespace OAI
 

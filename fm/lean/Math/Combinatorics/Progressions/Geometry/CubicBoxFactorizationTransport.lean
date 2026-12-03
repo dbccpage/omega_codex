@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.CubicBoxPolynomial
+import Combinatorics.Progressions.Polynomial.CubicBoxPolynomial
 
 namespace OAI
 

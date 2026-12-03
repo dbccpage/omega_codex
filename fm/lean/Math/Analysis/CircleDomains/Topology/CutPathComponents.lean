@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.RaySideConnectivity
+import Analysis.CircleDomains.Selection.RaySideConnectivity
 import Mathlib.Topology.Connected.LocallyPathConnected
 
 namespace OAI

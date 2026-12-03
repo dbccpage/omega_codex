@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CutoffProductEnergy
-import geometry.rcd.metric.L2LevelMeasure
+import Geometry.RCD.Sobolev.CutoffProductEnergy
+import Geometry.RCD.Metric.L2LevelMeasure
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.unit_distances.Cutting
+import Geometry.UnitDistances.Cutting
 
 namespace OAI
 

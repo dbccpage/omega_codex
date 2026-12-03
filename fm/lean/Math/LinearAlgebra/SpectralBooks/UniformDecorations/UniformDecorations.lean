@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.port_graph.RootedMapRelabel
-import linear_algebra.spectral_books.PortNetwork
-import linear_algebra.spectral_books.planar_patch.PlanarPatchFormula
-import linear_algebra.spectral_books.FormalBlockFamily
+import LinearAlgebra.SpectralBooks.PortGraph.RootedMapRelabel
+import LinearAlgebra.SpectralBooks.PortNetwork
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchFormula
+import LinearAlgebra.SpectralBooks.FormalBlockFamily
 import Mathlib.Data.Nat.Log
 
 /-!

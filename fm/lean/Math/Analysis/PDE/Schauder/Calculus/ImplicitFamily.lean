@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.ImplicitCurve
+import Analysis.PDE.Schauder.Calculus.ImplicitCurve
 
 open Set Filter
 open scoped Topology ContDiff

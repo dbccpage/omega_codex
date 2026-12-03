@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.plateau.Output
+import Analysis.FourierLLogL.Plateau.Output
 
 /-! # Local costs and projected edge bounds -/
 open Function Set Filter

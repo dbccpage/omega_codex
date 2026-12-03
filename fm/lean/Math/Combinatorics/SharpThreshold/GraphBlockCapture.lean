@@ -1,8 +1,8 @@
-import combinatorics.sharp_threshold.SupportDegreeGraph
-import combinatorics.sharp_threshold.BlockIncidence
-import combinatorics.sharp_threshold.BlockCapture
-import combinatorics.sharp_threshold.BlockSize
-import combinatorics.sharp_threshold.BlockCounting
+import Combinatorics.SharpThreshold.SupportDegreeGraph
+import Combinatorics.SharpThreshold.BlockIncidence
+import Combinatorics.SharpThreshold.BlockCapture
+import Combinatorics.SharpThreshold.BlockSize
+import Combinatorics.SharpThreshold.BlockCounting
 
 namespace OAI
 

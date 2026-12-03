@@ -1,4 +1,4 @@
-import information_theory.entanglement.DensityChange
+import InformationTheory.Entanglement.DensityChange
 
 namespace OAI
 

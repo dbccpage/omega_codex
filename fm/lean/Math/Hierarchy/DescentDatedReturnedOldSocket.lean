@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedPhysicalWalkValue
-import hierarchy.DescentDatedSortedBroadcast
-import hierarchy.DescentDatedSortedOperandAdapter
-import hierarchy.DescentDatedSampledParentNumbers
-import hierarchy.DescentDatedSampledOldSocketCore
+import Hierarchy.DescentDatedPhysicalWalkValue
+import Hierarchy.DescentDatedSortedBroadcast
+import Hierarchy.DescentDatedSortedOperandAdapter
+import Hierarchy.DescentDatedSampledParentNumbers
+import Hierarchy.DescentDatedSampledOldSocketCore
 
 namespace OAI
 /-! # Selection of a retained cable by the physical ordinary ticket reader -/

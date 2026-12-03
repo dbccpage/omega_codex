@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedCellAddressPhysical
-import computability.border_vnp.PackedProfileCounts
-import computability.border_vnp.DiagonalExternalSewFieldFrame
+import Computability.BorderVNP.PackedCellAddressPhysical
+import Computability.BorderVNP.PackedProfileCounts
+import Computability.BorderVNP.DiagonalExternalSewFieldFrame
 
 /-! # Publishing narrow history widths alongside wider geometry controls
 

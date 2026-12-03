@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverRootBounds
-import hierarchy.TraceReceiverRootRetain
+import Hierarchy.TraceReceiverRootBounds
+import Hierarchy.TraceReceiverRootRetain
 
 namespace OAI
 /-! # Selected-root bounds in the actual evolving terminal memory -/

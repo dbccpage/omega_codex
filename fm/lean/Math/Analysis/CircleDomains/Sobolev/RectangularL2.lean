@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.ComplexRectangleLimit
+import Analysis.CircleDomains.Uniformization.ComplexRectangleLimit
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Integral.Prod

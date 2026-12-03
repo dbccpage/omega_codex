@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.DyerPaths
+import RepresentationTheory.KazhdanLusztig.DyerPaths
 
 namespace OAI
 

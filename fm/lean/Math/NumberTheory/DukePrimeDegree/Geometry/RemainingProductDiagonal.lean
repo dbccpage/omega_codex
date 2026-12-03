@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RootProductCovariance
-import number_theory.duke_prime_degree.geometry.RemainingProductSupport
+import NumberTheory.DukePrimeDegree.Geometry.RootProductCovariance
+import NumberTheory.DukePrimeDegree.Geometry.RemainingProductSupport
 
 namespace OAI
 

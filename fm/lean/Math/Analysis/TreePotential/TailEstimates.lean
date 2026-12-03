@@ -1,4 +1,4 @@
-import analysis.tree_potential.Clipping
+import Analysis.TreePotential.Clipping
 
 namespace OAI
 

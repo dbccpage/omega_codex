@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.crouzeix.CauchyProjection
-import analysis.crouzeix.HilbertExtension
+import Analysis.Crouzeix.CauchyProjection
+import Analysis.Crouzeix.HilbertExtension
 
 namespace OAI
 

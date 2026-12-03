@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.CommonReductionPrincipalNeighborhood
+import NumberTheory.PadicHodge.IntegralComparison.CommonReductionPrincipalNeighborhood
 
 /-! # Common Section Principal Neighborhood -/
 

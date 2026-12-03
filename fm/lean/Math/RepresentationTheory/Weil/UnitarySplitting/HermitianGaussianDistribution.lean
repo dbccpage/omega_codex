@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.GaussianCutoffHaar
-import representation_theory.weil.unitary_splitting.MatrixUnitTopology
-import representation_theory.weil.unitary_splitting.HermitianGaussianDiscriminant
+import RepresentationTheory.Weil.UnitarySplitting.GaussianCutoffHaar
+import RepresentationTheory.Weil.UnitarySplitting.MatrixUnitTopology
+import RepresentationTheory.Weil.UnitarySplitting.HermitianGaussianDiscriminant
 
 /-! # Hermitian Gaussian Distribution -/
 

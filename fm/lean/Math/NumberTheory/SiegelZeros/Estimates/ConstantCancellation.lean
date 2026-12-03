@@ -1,4 +1,4 @@
-import number_theory.siegel_zeros.entire_functions.ReflectionZeros
+import NumberTheory.SiegelZeros.EntireFunctions.ReflectionZeros
 
 namespace OAI
 

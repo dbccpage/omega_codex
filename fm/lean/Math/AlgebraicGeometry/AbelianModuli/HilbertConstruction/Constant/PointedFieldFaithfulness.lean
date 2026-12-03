@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.PointedMapRigidity
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.HomFiberDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.PointedMapRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.HomFiberDetection
 
 /-! # Pointed Field Faithfulness -/
 

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_history.Schedule
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Schedule
 
 namespace OAI
 

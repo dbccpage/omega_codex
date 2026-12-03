@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.HistoryVisitBounds
-import computability.multitape_weak_eth.ResidentForest
+import Computability.MultitapeWeakETH.HistoryVisitBounds
+import Computability.MultitapeWeakETH.ResidentForest
 
 /-! # Preserving all valid private codes under a uniform local size cutoff -/
 

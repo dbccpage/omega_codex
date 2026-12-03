@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.StructuredSpace
-import algorithms.subexponential_sat.sqrt_log_space.TruncatedRingProgram
-import algorithms.subexponential_sat.SubexpScanPrimitives
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StructuredSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.TruncatedRingProgram
+import Algorithms.SubexponentialSAT.SubexpScanPrimitives
 import Mathlib.Tactic.FinCases
 
 /-! Concrete bit primitives for streamed finite-difference queries. -/

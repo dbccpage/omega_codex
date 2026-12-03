@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.uniform.FamilyGeneration
-import algebraic_geometry.hilbert_scheme.presentations.QuotientFreeBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.FamilyGeneration
+import AlgebraicGeometry.HilbertScheme.Presentations.QuotientFreeBaseChange
 
 /-! # Local Function -/
 

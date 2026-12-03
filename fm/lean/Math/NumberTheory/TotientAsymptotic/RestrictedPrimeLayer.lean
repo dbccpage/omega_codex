@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.NormalRemainderLayer
+import NumberTheory.TotientAsymptotic.NormalRemainderLayer
 
 namespace OAI
 

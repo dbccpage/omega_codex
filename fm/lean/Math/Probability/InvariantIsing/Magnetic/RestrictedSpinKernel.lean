@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedSpinLaw
-import probability.invariant_ising.fields.FieldVectorSampling
+import Probability.InvariantIsing.Magnetic.RestrictedSpinLaw
+import Probability.InvariantIsing.Fields.FieldVectorSampling
 
 namespace OAI
 

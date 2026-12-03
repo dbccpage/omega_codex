@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressionLocalDegree
-import computability.vpvnp.CompressedRAMMonomials
+import Computability.VPVNP.CompressionLocalDegree
+import Computability.VPVNP.CompressedRAMMonomials
 
 /-!
 # Degree coverage for the fixed iterated compressor

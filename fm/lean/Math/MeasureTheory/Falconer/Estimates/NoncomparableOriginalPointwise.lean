@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.NoncomparableOriginalIntegral
+import MeasureTheory.Falconer.Fourier.NoncomparableOriginalIntegral
 
 namespace OAI
 

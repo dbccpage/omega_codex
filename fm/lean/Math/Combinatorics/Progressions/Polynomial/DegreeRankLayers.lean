@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FilteredLieTree
+import Combinatorics.Progressions.Estimates.FilteredLieTree
 
 namespace OAI
 

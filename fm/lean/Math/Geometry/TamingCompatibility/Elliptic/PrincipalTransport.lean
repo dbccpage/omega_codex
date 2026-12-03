@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.FrozenCoefficient
-import geometry.taming_compatibility.charts.LinearTransport
-import geometry.taming_compatibility.elliptic.DirectionalPrincipal
-import geometry.taming_compatibility.charts.AffineBase
+import Geometry.TamingCompatibility.Elliptic.FrozenCoefficient
+import Geometry.TamingCompatibility.Charts.LinearTransport
+import Geometry.TamingCompatibility.Elliptic.DirectionalPrincipal
+import Geometry.TamingCompatibility.Charts.AffineBase
 
 namespace OAI
 

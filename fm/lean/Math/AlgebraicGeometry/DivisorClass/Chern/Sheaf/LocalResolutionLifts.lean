@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.sheaf.BoundaryResolution
-import algebraic_geometry.divisor_class.chern.sheaf.TransitionCocycle
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.BoundaryResolution
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.TransitionCocycle
 
 /-! # Local Resolution Lifts -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.evolution.GridProfile
-import probability.sk_value.coercivity.FiniteCoercivity
+import Probability.SKValue.Evolution.GridProfile
+import Probability.SKValue.Coercivity.FiniteCoercivity
 
 namespace OAI
 

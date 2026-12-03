@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.RetainedEnergy
-import measure_theory.falconer.angular.CapEnergyExpansion
-import measure_theory.falconer.angular.DyadicCapTerms
+import MeasureTheory.Falconer.Estimates.RetainedEnergy
+import MeasureTheory.Falconer.Angular.CapEnergyExpansion
+import MeasureTheory.Falconer.Angular.DyadicCapTerms
 
 namespace OAI
 

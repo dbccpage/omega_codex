@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationResidentMapDispatch
-import computability.vpvnp.PairSimulationMapDriverCode
+import Computability.VPVNP.PairSimulationResidentMapDispatch
+import Computability.VPVNP.PairSimulationMapDriverCode
 
 /-!
 # Fixed code for the demand and party dispatch

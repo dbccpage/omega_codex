@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.intrinsic.Naturality
-import representation_theory.theta.geometric.TangentScalars
-import algebraic_geometry.albanese.construction.Smooth
+import RepresentationTheory.Theta.Geometric.Intrinsic.Naturality
+import RepresentationTheory.Theta.Geometric.TangentScalars
+import AlgebraicGeometry.Albanese.Construction.Smooth
 
 /-! # Tangent Addition -/
 

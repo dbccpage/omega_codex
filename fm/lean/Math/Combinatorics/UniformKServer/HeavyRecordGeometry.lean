@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.HeavySchedule
-import combinatorics.uniform_k_server.HeavyRecords
+import Combinatorics.UniformKServer.HeavySchedule
+import Combinatorics.UniformKServer.HeavyRecords
 
 namespace OAI
 

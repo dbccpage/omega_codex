@@ -1,5 +1,5 @@
-import algebraic_topology.products.Cup
-import algebraic_topology.cohomology.singular.Representatives
+import AlgebraicTopology.Products.Cup
+import AlgebraicTopology.Cohomology.Singular.Representatives
 
 /-! # Cup Boundaries -/
 

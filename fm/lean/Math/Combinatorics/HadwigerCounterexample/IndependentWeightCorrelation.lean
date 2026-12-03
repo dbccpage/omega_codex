@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.RepeatedQueryBounds
+import Combinatorics.HadwigerCounterexample.RepeatedQueryBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.terminal.PairBoltzmann
+import Probability.SKGap.Terminal.PairBoltzmann
 
 namespace OAI
 

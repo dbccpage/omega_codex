@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Totient
-import number_theory.jacobsthal.harmonic.CharacterReduction
+import NumberTheory.Jacobsthal.Harmonic.CharacterReduction
 
 namespace OAI
 

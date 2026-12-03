@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSignedFits
-import hierarchy.ProbeStripSizeAge
-import hierarchy.ProbePublicStageCount
+import Hierarchy.ProbeFixedWideSignedFits
+import Hierarchy.ProbeStripSizeAge
+import Hierarchy.ProbePublicStageCount
 
 namespace OAI
 /-! # Word sizes for all original paid operands -/

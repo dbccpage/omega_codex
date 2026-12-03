@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CodeSetupOuterCostOrdinary
-import algorithms.subexponential_sat.sqrt_log.LeafOuterProgramConstruct
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSetupOuterCostOrdinary
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterProgramConstruct
 
 namespace OAI.Algorithms
 

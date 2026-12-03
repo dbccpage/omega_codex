@@ -1,6 +1,6 @@
-import hierarchy.DescentSignedPrefix
-import hierarchy.DescentStaticTablePages
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentSignedPrefix
+import Hierarchy.DescentStaticTablePages
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! Static public rows and dyadic bank shapes used by the original ordinary compiler. -/

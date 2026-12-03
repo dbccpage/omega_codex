@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedDeckCandidateMoments
-import computability.border_vnp.PackedDeckCandidateCompare
+import Computability.BorderVNP.PackedDeckCandidateMoments
+import Computability.BorderVNP.PackedDeckCandidateCompare
 
 /-! # Computing the entire score of each finite candidate before any digit is chosen -/
 

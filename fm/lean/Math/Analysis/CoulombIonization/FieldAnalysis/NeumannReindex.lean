@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.NeumannGradient
+import Analysis.CoulombIonization.FieldAnalysis.NeumannGradient
 
 namespace OAI
 

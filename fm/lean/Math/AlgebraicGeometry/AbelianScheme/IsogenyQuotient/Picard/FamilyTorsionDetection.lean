@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledGroup
-import algebraic_geometry.picard.homomorphisms.RelativeGroup
-import algebraic_geometry.picard.homomorphisms.UnbundledPoincareDetection
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledGroup
+import AlgebraicGeometry.Picard.Homomorphisms.RelativeGroup
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledPoincareDetection
 
 /-! # Family Torsion Detection -/
 

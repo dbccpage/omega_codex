@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.QuartetProductCoordinates
-import number_theory.ostmann.characters.QuartetCycleCoordinates
-import number_theory.ostmann.characters.QuartetProductProjection
+import NumberTheory.Ostmann.Characters.QuartetProductCoordinates
+import NumberTheory.Ostmann.Characters.QuartetCycleCoordinates
+import NumberTheory.Ostmann.Characters.QuartetProductProjection
 
 namespace OAI
 

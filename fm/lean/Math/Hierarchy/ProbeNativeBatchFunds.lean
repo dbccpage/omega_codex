@@ -1,5 +1,5 @@
-import hierarchy.ProbeNativeDemandFunds
-import hierarchy.ProbeStripFormat
+import Hierarchy.ProbeNativeDemandFunds
+import Hierarchy.ProbeStripFormat
 
 namespace OAI
 /-! # Stock sufficiency on the actual native strip query and histogram admission test -/

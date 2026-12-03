@@ -1,7 +1,7 @@
-import computability.vpvnp.PrimedCounterItemAgreementCore
-import computability.vpvnp.PrimedCounterKernel
-import computability.vpvnp.PrimedStackRAMVisit
-import computability.vpvnp.PrimedStackRAMFootprint
+import Computability.VPVNP.PrimedCounterItemAgreementCore
+import Computability.VPVNP.PrimedCounterKernel
+import Computability.VPVNP.PrimedStackRAMVisit
+import Computability.VPVNP.PrimedStackRAMFootprint
 
 /-!
 # Agreement of the four parser routines

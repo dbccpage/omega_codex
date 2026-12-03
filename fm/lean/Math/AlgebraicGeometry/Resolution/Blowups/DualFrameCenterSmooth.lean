@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.smooth.ExtendedQuotient
-import algebraic_geometry.resolution.blowups.smooth.CoordinateFrame
-import algebraic_geometry.resolution.blowups.smooth.SubsetCenter
-import algebraic_geometry.resolution.blowups.smooth.AlgebraReduced
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ExtendedQuotient
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CoordinateFrame
+import AlgebraicGeometry.Resolution.Blowups.Smooth.SubsetCenter
+import AlgebraicGeometry.Resolution.Blowups.Smooth.AlgebraReduced
 
 /-! # Dual Frame Center Smooth -/
 

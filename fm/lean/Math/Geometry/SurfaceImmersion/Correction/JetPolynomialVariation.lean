@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.JetVariations
-import geometry.surface_immersion.correction.JetPolynomialAlgebra
+import Geometry.SurfaceImmersion.Geometry.JetVariations
+import Geometry.SurfaceImmersion.Correction.JetPolynomialAlgebra
 
 namespace OAI
 

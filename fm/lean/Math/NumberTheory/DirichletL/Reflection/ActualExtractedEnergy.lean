@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.ExtractedEnergy
+import NumberTheory.DirichletL.Reflection.ExtractedEnergy
 
 namespace OAI
 

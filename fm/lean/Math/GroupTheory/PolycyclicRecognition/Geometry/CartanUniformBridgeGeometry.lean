@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanUniformMetricFactorBounds
-import group_theory.polycyclic_recognition.geometry.CartanUniformBridgeAbsorption
-import group_theory.polycyclic_recognition.geometry.CartanBridgeGeometry
+import GroupTheory.PolycyclicRecognition.Geometry.CartanUniformMetricFactorBounds
+import GroupTheory.PolycyclicRecognition.Geometry.CartanUniformBridgeAbsorption
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBridgeGeometry
 
 namespace OAI
 

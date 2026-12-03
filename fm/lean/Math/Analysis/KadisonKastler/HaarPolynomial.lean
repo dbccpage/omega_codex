@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FreeHaar
-import analysis.kadison_kastler.HaarTail
+import Analysis.KadisonKastler.FreeHaar
+import Analysis.KadisonKastler.HaarTail
 
 namespace OAI
 

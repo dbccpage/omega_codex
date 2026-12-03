@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarLookupHostWords
-import computability.border_vnp.DiagonalCalendarLookupHostAddressBounds
-import computability.border_vnp.DiagonalCalendarLookupHostCapacity
+import Computability.BorderVNP.DiagonalCalendarLookupHostWords
+import Computability.BorderVNP.DiagonalCalendarLookupHostAddressBounds
+import Computability.BorderVNP.DiagonalCalendarLookupHostCapacity
 
 /-! # Numerical inputs of the attained host writer on the original calendar -/
 

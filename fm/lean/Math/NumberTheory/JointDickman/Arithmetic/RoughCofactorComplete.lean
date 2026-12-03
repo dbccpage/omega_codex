@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.RoughCofactorWindow
+import NumberTheory.JointDickman.Arithmetic.RoughCofactorWindow
 
 namespace OAI
 

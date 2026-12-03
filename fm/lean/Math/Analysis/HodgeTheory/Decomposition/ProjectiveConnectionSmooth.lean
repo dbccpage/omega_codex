@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.ProjectiveConnection
-import analysis.hodge_theory.decomposition.KoszulSmooth
+import Analysis.HodgeTheory.Decomposition.ProjectiveConnection
+import Analysis.HodgeTheory.Decomposition.KoszulSmooth
 
 /-! # Projective Connection Smooth -/
 

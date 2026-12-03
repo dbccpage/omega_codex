@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenNetworkHistory
+import Computability.BorderVNP.ShortenNetworkHistory
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-!

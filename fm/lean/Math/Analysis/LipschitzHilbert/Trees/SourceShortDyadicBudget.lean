@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.GeometricScaleWeights
-import analysis.lipschitz_hilbert.trees.DyadicLineGrid
+import Analysis.LipschitzHilbert.Estimates.GeometricScaleWeights
+import Analysis.LipschitzHilbert.Trees.DyadicLineGrid
 import Mathlib.Data.Finset.Max
 
 namespace OAI

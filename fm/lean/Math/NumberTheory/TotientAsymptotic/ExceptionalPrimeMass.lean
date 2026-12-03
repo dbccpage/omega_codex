@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PrimeMassSplit
+import NumberTheory.TotientAsymptotic.PrimeMassSplit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.RelativeDefectFilling
+import Geometry.SurfaceImmersion.Geometry.RelativeDefectFilling
 
 namespace OAI
 

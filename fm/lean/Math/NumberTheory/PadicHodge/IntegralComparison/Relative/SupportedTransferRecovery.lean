@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.relative_cech.RefinementTransfer
-import number_theory.padic_hodge.integral_comparison.relative_cech.CommonRefinement
-import number_theory.padic_hodge.integral_comparison.ForwardRefinementClass
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.RefinementTransfer
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.CommonRefinement
+import NumberTheory.PadicHodge.IntegralComparison.ForwardRefinementClass
 
 /-! # Supported Transfer Recovery -/
 

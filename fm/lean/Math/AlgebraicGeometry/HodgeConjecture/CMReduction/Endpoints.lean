@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.PairProducts
-import algebraic_geometry.hodge_conjecture.cm_reduction.OppositePairs
-import algebraic_geometry.hodge_conjecture.cm_reduction.CupPullback
+import AlgebraicGeometry.HodgeConjecture.CMReduction.PairProducts
+import AlgebraicGeometry.HodgeConjecture.CMReduction.OppositePairs
+import AlgebraicGeometry.HodgeConjecture.CMReduction.CupPullback
 
 /-! # Endpoints -/
 

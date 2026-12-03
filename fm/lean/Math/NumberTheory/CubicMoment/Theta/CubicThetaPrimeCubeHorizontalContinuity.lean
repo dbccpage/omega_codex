@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeBottomMean
-import number_theory.cubic_moment.theta.CubicThetaComplexPointMeasure
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeBottomMean
+import NumberTheory.CubicMoment.Theta.CubicThetaComplexPointMeasure
 
 namespace OAI
 

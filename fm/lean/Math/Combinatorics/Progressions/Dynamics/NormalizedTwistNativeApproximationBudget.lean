@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedApproximationError
-import combinatorics.progressions.estimates.NormalizedTwistNativeApproximation
+import Combinatorics.Progressions.Estimates.AllocatedApproximationError
+import Combinatorics.Progressions.Estimates.NormalizedTwistNativeApproximation
 
 namespace OAI
 

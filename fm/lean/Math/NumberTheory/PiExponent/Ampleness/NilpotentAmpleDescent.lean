@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.AmpleCommonDegree
-import number_theory.pi_exponent.approximation.ClosedPowerSectionLifting
-import number_theory.pi_exponent.cohomology.NilpotentIdealVanishing
+import NumberTheory.PiExponent.Ampleness.AmpleCommonDegree
+import NumberTheory.PiExponent.Approximation.ClosedPowerSectionLifting
+import NumberTheory.PiExponent.Cohomology.NilpotentIdealVanishing
 
 namespace OAI
 

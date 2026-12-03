@@ -1,7 +1,7 @@
-import number_theory.ostmann.zero_density.OneZeroBoundaryCut
-import number_theory.ostmann.zero_density.CharacterNearZeroSimple
-import number_theory.ostmann.characters.CharacterLogarithmicSeparation
-import number_theory.ostmann.zero_density.ActualLocalZeros
+import NumberTheory.Ostmann.ZeroDensity.OneZeroBoundaryCut
+import NumberTheory.Ostmann.ZeroDensity.CharacterNearZeroSimple
+import NumberTheory.Ostmann.Characters.CharacterLogarithmicSeparation
+import NumberTheory.Ostmann.ZeroDensity.ActualLocalZeros
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAOwnedVertexModel
-import computability.border_vnp.DiagonalTallyPacketBank
-import computability.border_vnp.RoutingISATableState
+import Computability.BorderVNP.CubeISAOwnedVertexModel
+import Computability.BorderVNP.DiagonalTallyPacketBank
+import Computability.BorderVNP.RoutingISATableState
 
 /-! # Writing the local packet-vertex reference directory
 

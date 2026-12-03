@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ResidueCounts
-import number_theory.two_point.Basic
+import NumberTheory.TwoPoint.Bounds.ResidueCounts
+import NumberTheory.TwoPoint.Basic
 import Mathlib.Algebra.BigOperators.Field
 
 namespace OAI

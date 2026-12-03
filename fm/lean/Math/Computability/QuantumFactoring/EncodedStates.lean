@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.BooleanCircuit
+import Computability.QuantumFactoring.BooleanCircuit
 
 namespace OAI
 

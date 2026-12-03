@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ShiftedDensityPullback
-import geometry.surface_immersion.primitive.SmallTurnFunction
+import Geometry.SurfaceImmersion.Geometry.ShiftedDensityPullback
+import Geometry.SurfaceImmersion.Primitive.SmallTurnFunction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.TensorProjectionNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.TensorProjectionNaturality
 import Mathlib.CategoryTheory.Comma.Over.Pullback
 
 /-! # Tensor Over Iso -/

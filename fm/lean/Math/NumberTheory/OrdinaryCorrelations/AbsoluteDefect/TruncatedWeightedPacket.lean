@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.PhaseAdd
-import number_theory.ordinary_correlations.absolute_defect.SumRangeCut
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PhaseAdd
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SumRangeCut
 
 namespace OAI
 

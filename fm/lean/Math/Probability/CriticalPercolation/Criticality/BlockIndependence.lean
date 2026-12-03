@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.criticality.FiniteEnergy
+import Probability.CriticalPercolation.Criticality.FiniteEnergy
 
 namespace OAI
 

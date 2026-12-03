@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.geometry.StrictLinearBoundInterior
-import topology.artin_groups.realizations.LiftedFaceChart
+import Topology.ArtinGroups.Geometry.StrictLinearBoundInterior
+import Topology.ArtinGroups.Realizations.LiftedFaceChart
 
 namespace OAI
 

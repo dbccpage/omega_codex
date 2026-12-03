@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.VectorChartRead
+import Geometry.SurfaceImmersion.Atlas.VectorChartRead
 
 namespace OAI
 

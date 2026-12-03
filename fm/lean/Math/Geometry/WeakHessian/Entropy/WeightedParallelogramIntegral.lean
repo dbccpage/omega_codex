@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.calculus.NormLpSqIntegral
-import geometry.weak_hessian.sobolev.GradientPairSum
-import geometry.weak_hessian.calculus.TriangularFoldNorm
+import Geometry.WeakHessian.Calculus.NormLpSqIntegral
+import Geometry.WeakHessian.Sobolev.GradientPairSum
+import Geometry.WeakHessian.Calculus.TriangularFoldNorm
 
 namespace OAI
 

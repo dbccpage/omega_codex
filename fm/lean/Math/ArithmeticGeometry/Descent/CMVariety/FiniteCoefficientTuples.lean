@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.OverEndomorphism
+import ArithmeticGeometry.Descent.CMVariety.OverEndomorphism
 
 /-! # Finite Coefficient Tuples -/
 

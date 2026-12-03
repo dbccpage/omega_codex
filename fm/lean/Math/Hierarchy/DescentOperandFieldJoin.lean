@@ -1,4 +1,4 @@
-import hierarchy.DescentOperandCandidateLookup
+import Hierarchy.DescentOperandCandidateLookup
 
 namespace OAI
 /-! # A reached signed candidate and a retained operand may use different digit widths -/

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.AdaptiveSmallArrayEnergy
-import number_theory.ostmann.quadratic_center.AdaptiveSmallArrayGrid
+import NumberTheory.Ostmann.QuadraticCenter.AdaptiveSmallArrayEnergy
+import NumberTheory.Ostmann.QuadraticCenter.AdaptiveSmallArrayGrid
 
 namespace OAI
 

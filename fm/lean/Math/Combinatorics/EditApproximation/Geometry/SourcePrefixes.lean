@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.BalancedIntervals
+import Combinatorics.EditApproximation.Geometry.BalancedIntervals
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CalibratedEvaluationError
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CalibratedEvaluationError
 
 namespace OAI
 

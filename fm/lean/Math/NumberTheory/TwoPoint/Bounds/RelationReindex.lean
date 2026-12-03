@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.WordRelations
+import NumberTheory.TwoPoint.Walks.WordRelations
 
 namespace OAI
 

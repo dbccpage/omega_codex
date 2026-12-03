@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedOriginalRawWalk
+import Hierarchy.DescentDatedOriginalRawWalk
 
 namespace OAI
 /-! # Actual old donors in the four-hop source chart of captured ordinary edges -/

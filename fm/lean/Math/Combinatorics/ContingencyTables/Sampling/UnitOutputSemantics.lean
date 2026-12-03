@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.ListedOutputSemantics
-import combinatorics.contingency_tables.sampling.AllSmallInitialization
+import Combinatorics.ContingencyTables.Transport.ListedOutputSemantics
+import Combinatorics.ContingencyTables.Sampling.AllSmallInitialization
 
 namespace OAI
 

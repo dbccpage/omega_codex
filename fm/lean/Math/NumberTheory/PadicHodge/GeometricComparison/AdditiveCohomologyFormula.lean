@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.AdditiveSheaf
-import number_theory.padic_hodge.period_invariants.ExtFunctoriality
+import NumberTheory.PadicHodge.GeometricComparison.AdditiveSheaf
+import NumberTheory.PadicHodge.PeriodInvariants.ExtFunctoriality
 
 /-! # Additive Cohomology Formula -/
 

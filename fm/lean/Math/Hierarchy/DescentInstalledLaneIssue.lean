@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPointerFields
-import hierarchy.DescentBundleBank
-import hierarchy.DescentResetLaneScan
+import Hierarchy.DescentResetPointerFields
+import Hierarchy.DescentBundleBank
+import Hierarchy.DescentResetLaneScan
 
 namespace OAI
 /-! # Actual installed gate reads from the issued block pointers and residual digit fields -/

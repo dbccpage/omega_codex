@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.CutoffPoisson
+import NumberTheory.Ostmann.Construction.CutoffPoisson
 
 namespace OAI
 

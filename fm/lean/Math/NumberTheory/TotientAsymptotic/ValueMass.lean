@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.ValueComparison
-import number_theory.totient_asymptotic.Scaling
+import NumberTheory.TotientAsymptotic.ValueComparison
+import NumberTheory.TotientAsymptotic.Scaling
 
 namespace OAI
 

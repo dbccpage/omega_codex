@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.NearGrid
-import measure_theory.falconer_completion.graphs.ScalarPairSymbol
-import measure_theory.falconer_completion.recursion.FarOriginalSet
+import MeasureTheory.FalconerCompletion.Graphs.NearGrid
+import MeasureTheory.FalconerCompletion.Graphs.ScalarPairSymbol
+import MeasureTheory.FalconerCompletion.Recursion.FarOriginalSet
 
 namespace OAI
 

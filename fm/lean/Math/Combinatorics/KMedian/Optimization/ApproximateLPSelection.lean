@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.optimization.IntegralFractionalComparison
-import combinatorics.k_median.optimization.MatrixNormalization
-import combinatorics.k_median.optimization.RationalArgmin
+import Combinatorics.KMedian.Optimization.IntegralFractionalComparison
+import Combinatorics.KMedian.Optimization.MatrixNormalization
+import Combinatorics.KMedian.Optimization.RationalArgmin
 
 namespace OAI
 

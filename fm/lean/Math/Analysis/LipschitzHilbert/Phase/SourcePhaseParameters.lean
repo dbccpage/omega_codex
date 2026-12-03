@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.PhaseSelection
-import analysis.lipschitz_hilbert.trees.SourceParameters
+import Analysis.LipschitzHilbert.Phase.PhaseSelection
+import Analysis.LipschitzHilbert.Trees.SourceParameters
 
 namespace OAI
 

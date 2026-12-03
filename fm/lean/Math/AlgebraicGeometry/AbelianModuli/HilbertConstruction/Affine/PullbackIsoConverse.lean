@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PullbackIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PullbackIso
 
 /-! # Pullback Iso Converse -/
 

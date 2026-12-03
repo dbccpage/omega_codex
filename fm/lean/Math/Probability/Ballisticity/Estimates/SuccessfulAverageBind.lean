@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.BindIntegral
-import probability.ballisticity.coupling.QuenchedSuccessComparison
+import Probability.Ballisticity.Estimates.BindIntegral
+import Probability.Ballisticity.Coupling.QuenchedSuccessComparison
 
 namespace OAI
 

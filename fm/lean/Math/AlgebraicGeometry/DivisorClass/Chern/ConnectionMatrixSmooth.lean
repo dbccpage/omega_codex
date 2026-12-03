@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.ConnectionEnergyMatrix
+import AlgebraicGeometry.DivisorClass.Chern.ConnectionEnergyMatrix
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 /-! # Connection Matrix Smooth -/

@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.counting.MatchPotential
+import Combinatorics.LowSpaceSubsetSum.Counting.MatchPotential
 
 namespace OAI
 

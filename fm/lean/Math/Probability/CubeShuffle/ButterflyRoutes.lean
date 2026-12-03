@@ -1,4 +1,4 @@
-import probability.cube_shuffle.Coin
+import Probability.CubeShuffle.Coin
 
 namespace OAI
 

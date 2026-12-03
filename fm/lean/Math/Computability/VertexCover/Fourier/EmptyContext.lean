@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.fourier.FoldedEquation
+import Computability.VertexCover.Fourier.FoldedEquation
 
 namespace OAI
 

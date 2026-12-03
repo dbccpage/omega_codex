@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSlotLevelRun
-import computability.vpvnp.CompressorRefreshStageFrame
+import Computability.VPVNP.CompressorSlotLevelRun
+import Computability.VPVNP.CompressorRefreshStageFrame
 
 /-!
 # External addresses of the lane-zero base matching scan

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationRouteValidator
-import computability.vpvnp.PairSimulationLeafHandler
+import Computability.VPVNP.PairSimulationRouteValidator
+import Computability.VPVNP.PairSimulationLeafHandler
 
 /-! # Returning from the route scan or entering the private stack verifier -/
 

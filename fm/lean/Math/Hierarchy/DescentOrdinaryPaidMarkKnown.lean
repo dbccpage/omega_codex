@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryPaidMark
-import hierarchy.DescentOrdinaryMarkPhase
+import Hierarchy.DescentOrdinaryPaidMark
+import Hierarchy.DescentOrdinaryMarkPhase
 
 namespace OAI
 /-! # The regrouped mark of an occupied ordinary parent row -/

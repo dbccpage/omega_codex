@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchSort
-import computability.border_vnp.CrossingParallelFrame
+import Computability.BorderVNP.ParseBatchSort
+import Computability.BorderVNP.CrossingParallelFrame
 import Mathlib.Data.List.Sort
 
 /-!

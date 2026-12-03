@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.reduction.IncrementNorm
+import Computability.VertexCover.Reduction.IncrementNorm
 
 namespace OAI
 

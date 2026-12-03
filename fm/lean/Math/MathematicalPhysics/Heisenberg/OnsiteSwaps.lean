@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.CompletedSurface
+import MathematicalPhysics.Heisenberg.CompletedSurface
 
 namespace OAI
 

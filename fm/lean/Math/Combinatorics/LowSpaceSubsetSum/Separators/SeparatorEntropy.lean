@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.counting.Entropy
+import Combinatorics.LowSpaceSubsetSum.Counting.Entropy
 import Mathlib.Analysis.Convex.Deriv
 
 namespace OAI

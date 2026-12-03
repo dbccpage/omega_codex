@@ -1,5 +1,5 @@
-import analysis.modular_theory.LpRepresentation
-import analysis.operator_algebra.AntiunitaryCPConjugation
+import Analysis.ModularTheory.LpRepresentation
+import Analysis.OperatorAlgebra.AntiunitaryCPConjugation
 
 namespace OAI
 

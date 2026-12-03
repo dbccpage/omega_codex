@@ -1,7 +1,7 @@
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineUnaryEqualityBit
-import computability.unique_games.machines.PoweringMachineLoop
-import computability.unique_games.machines.PoweringMachineRow
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineUnaryEqualityBit
+import Computability.UniqueGames.Machines.PoweringMachineLoop
+import Computability.UniqueGames.Machines.PoweringMachineRow
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.operator_algebra.TracialRepresentedBound
-import analysis.nuclearity.MinimalCornerCompression
+import Analysis.OperatorAlgebra.TracialRepresentedBound
+import Analysis.Nuclearity.MinimalCornerCompression
 
 namespace OAI
 

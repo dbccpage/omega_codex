@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.BilinearSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PullbackSectionValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.TensorComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.BilinearSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PullbackSectionValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.TensorComplex
 
 /-! # Section Tensor Map -/
 

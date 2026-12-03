@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.calculus.QuotientLowBounds
+import Geometry.IsometricImmersion.Calculus.QuotientLowBounds
 
 namespace OAI
 

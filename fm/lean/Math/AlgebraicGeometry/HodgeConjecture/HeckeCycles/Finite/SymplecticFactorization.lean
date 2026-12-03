@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.SymplecticBigCell
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.IntegralVacuum
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.SymplecticBigCell
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.IntegralVacuum
 
 /-! # Symplectic Factorization -/
 

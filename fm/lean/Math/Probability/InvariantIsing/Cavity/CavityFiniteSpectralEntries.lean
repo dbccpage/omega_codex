@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteCovariancePath
-import probability.invariant_ising.cavity.CavityFiniteSpectralIntegral
+import Probability.InvariantIsing.Cavity.CavityFiniteCovariancePath
+import Probability.InvariantIsing.Cavity.CavityFiniteSpectralIntegral
 
 namespace OAI
 

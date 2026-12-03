@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.FiniteTorsionFreeSandwich
-import algebraic_geometry.sheaf_cohomology.projective.WeightedSectionRankBounds
+import AlgebraicGeometry.SheafCohomology.Projective.FiniteTorsionFreeSandwich
+import AlgebraicGeometry.SheafCohomology.Projective.WeightedSectionRankBounds
 
 /-! # Free Filtered Rank Bounds -/
 

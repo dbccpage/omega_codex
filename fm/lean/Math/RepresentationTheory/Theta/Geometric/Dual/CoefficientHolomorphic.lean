@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ScalarFirstJet
-import representation_theory.theta.geometric.holomorphic.Gluing
+import RepresentationTheory.Theta.Geometric.ScalarFirstJet
+import RepresentationTheory.Theta.Geometric.Holomorphic.Gluing
 
 /-! # Coefficient Holomorphic -/
 

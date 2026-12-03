@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.CompressionTheorem
+import SetTheory.PartitionPrinciple.Geometry.CompressionTheorem
 
 namespace OAI
 

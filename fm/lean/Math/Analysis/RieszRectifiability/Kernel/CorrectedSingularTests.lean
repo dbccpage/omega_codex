@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.CappedBilinearError
-import analysis.riesz_rectifiability.limits.CappedWeakConvergence
+import Analysis.RieszRectifiability.Kernel.CappedBilinearError
+import Analysis.RieszRectifiability.Limits.CappedWeakConvergence
 
 namespace OAI
 

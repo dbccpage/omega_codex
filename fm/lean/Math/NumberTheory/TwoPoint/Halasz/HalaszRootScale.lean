@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszScaleFactor
+import NumberTheory.TwoPoint.Halasz.HalaszScaleFactor
 
 namespace OAI
 

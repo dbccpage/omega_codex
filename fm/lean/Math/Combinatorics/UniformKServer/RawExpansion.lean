@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.RawTyped
-import combinatorics.uniform_k_server.PathExpansion
+import Combinatorics.UniformKServer.RawTyped
+import Combinatorics.UniformKServer.PathExpansion
 
 namespace OAI
 

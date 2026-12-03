@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.ConstantDeRhamNaturality
-import algebraic_geometry.complex_multiplication.CMComparisonTo
+import AlgebraicGeometry.ComplexMultiplication.Reference.ConstantDeRhamNaturality
+import AlgebraicGeometry.ComplexMultiplication.CMComparisonTo
 
 /-! # Coefficient Naturality -/
 

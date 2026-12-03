@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.KernelEntropy
+import NumberTheory.PrimePackets.KernelEntropy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.RegularizationSelection
-import measure_theory.falconer.estimates.RegularizationQuantifiers
+import MeasureTheory.Falconer.Estimates.RegularizationSelection
+import MeasureTheory.Falconer.Estimates.RegularizationQuantifiers
 
 namespace OAI
 

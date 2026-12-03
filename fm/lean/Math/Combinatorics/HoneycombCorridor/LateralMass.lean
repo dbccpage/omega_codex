@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.StripDecay
-import combinatorics.honeycomb_corridor.Reflection
+import Combinatorics.HoneycombCorridor.StripDecay
+import Combinatorics.HoneycombCorridor.Reflection
 
 namespace OAI
 

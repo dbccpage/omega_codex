@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralAiryMomentum
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralAiryMomentum
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 namespace OAI

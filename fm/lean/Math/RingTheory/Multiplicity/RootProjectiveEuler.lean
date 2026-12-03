@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.RootCoefficientEuler
+import RingTheory.Multiplicity.RootCoefficientEuler
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.SectionPolynomialMap
+import AlgebraicGeometry.SheafCohomology.Projective.SectionPolynomialMap
 
 /-! # Sections Hilbert Polynomial -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.proper.ProductRigidity
-import algebraic_geometry.formal_geometry.completion.proper.ProperProductOpenGeometry
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.ProductRigidity
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.ProperProductOpenGeometry
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-! # Product Constancy -/

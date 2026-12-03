@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.ConsecutiveGroupProfile
-import probability.invariant_ising.magnetic.MagneticGroupInterior
+import Probability.InvariantIsing.Cavity.ConsecutiveGroupProfile
+import Probability.InvariantIsing.Magnetic.MagneticGroupInterior
 
 namespace OAI
 

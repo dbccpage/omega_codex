@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedChirp
-import computability.near_square_root.SynchronizedTensor
+import Computability.NearSquareRoot.SynchronizedChirp
+import Computability.NearSquareRoot.SynchronizedTensor
 import Mathlib.LinearAlgebra.Matrix.Circulant
 import Mathlib.LinearAlgebra.UnitaryGroup
 

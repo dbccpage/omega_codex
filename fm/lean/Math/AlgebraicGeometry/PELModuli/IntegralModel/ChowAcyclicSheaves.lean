@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.ChowLinePushforward
-import algebraic_geometry.pel_moduli.integral_model.relative.FiniteCoverAmpleVanishing
-import algebraic_geometry.pel_moduli.integral_model.AcyclicPushforwardComparison
-import algebraic_geometry.pel_moduli.integral_model.CohomologyExactFiniteness
+import AlgebraicGeometry.PELModuli.IntegralModel.ChowLinePushforward
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.FiniteCoverAmpleVanishing
+import AlgebraicGeometry.PELModuli.IntegralModel.AcyclicPushforwardComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.CohomologyExactFiniteness
 
 /-! # Chow Acyclic Sheaves -/
 

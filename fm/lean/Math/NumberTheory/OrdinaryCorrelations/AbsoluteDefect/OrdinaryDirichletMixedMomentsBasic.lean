@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.TupleProduct
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.TupleProduct
 
 namespace OAI
 

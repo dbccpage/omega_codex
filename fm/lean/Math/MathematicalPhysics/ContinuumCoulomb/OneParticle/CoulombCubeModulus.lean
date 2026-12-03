@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoulombCubeCoordinates
-import mathematical_physics.continuum_coulomb.one_particle.CappedRawModulus
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombCubeCoordinates
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CappedRawModulus
 
 namespace OAI
 

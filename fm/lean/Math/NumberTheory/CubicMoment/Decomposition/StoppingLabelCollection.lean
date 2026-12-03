@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppingTwoStage
-import number_theory.cubic_moment.estimates.GeometricStoppingCollection
+import NumberTheory.CubicMoment.Decomposition.StoppingTwoStage
+import NumberTheory.CubicMoment.Estimates.GeometricStoppingCollection
 
 namespace OAI
 

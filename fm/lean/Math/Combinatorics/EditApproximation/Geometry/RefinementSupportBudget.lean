@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.RefinementBandSupport
-import combinatorics.edit_approximation.geometry.InitialInputBudget
+import Combinatorics.EditApproximation.Geometry.RefinementBandSupport
+import Combinatorics.EditApproximation.Geometry.InitialInputBudget
 
 namespace OAI
 

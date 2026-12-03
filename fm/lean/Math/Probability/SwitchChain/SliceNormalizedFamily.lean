@@ -1,5 +1,5 @@
-import probability.switch_chain.SliceMoments
-import probability.switch_chain.SliceEquality
+import Probability.SwitchChain.SliceMoments
+import Probability.SwitchChain.SliceEquality
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideFundedSelectedOutput
-import hierarchy.TaggedWideCalendarIndexedStep
+import Hierarchy.TaggedWideFundedSelectedOutput
+import Hierarchy.TaggedWideCalendarIndexedStep
 
 namespace OAI
 /-! # Reading the signed step at every date of the selected paid run -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.operators.FreeTransition
-import analysis.hard_sphere.bridges.NormalizedPrefix
+import Analysis.HardSphere.Operators.FreeTransition
+import Analysis.HardSphere.Bridges.NormalizedPrefix
 
 namespace OAI
 

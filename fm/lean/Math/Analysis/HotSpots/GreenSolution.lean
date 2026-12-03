@@ -1,5 +1,5 @@
-import analysis.hot_spots.BoundaryEnergy
-import analysis.hot_spots.ClosedChart
+import Analysis.HotSpots.BoundaryEnergy
+import Analysis.HotSpots.ClosedChart
 
 namespace OAI
 

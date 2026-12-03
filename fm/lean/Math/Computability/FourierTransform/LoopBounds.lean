@@ -1,4 +1,4 @@
-import computability.fourier_transform.ProgramBounds
+import Computability.FourierTransform.ProgramBounds
 
 namespace OAI
 

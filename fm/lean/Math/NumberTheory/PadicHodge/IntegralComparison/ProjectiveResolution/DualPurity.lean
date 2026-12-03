@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.ProjectiveResolution
-import number_theory.padic_hodge.integral_comparison.koszul.DualCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.ProjectiveResolution
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.DualCohomology
 
 /-! # Dual Purity -/
 

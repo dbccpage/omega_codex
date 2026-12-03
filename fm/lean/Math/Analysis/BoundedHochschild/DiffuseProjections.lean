@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.bounded_hochschild.Dixmier
-import analysis.bounded_hochschild.FiniteConstraints
-import analysis.bounded_hochschild.RareScales
+import Analysis.BoundedHochschild.Dixmier
+import Analysis.BoundedHochschild.FiniteConstraints
+import Analysis.BoundedHochschild.RareScales
 
 namespace OAI
 

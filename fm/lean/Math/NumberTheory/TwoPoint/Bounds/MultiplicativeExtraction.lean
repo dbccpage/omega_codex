@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.CoprimeExceptionDensity
-import number_theory.two_point.bounds.RoughShiftBoundary
+import NumberTheory.TwoPoint.Bounds.CoprimeExceptionDensity
+import NumberTheory.TwoPoint.Bounds.RoughShiftBoundary
 
 namespace OAI
 

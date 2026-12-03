@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.ActualBlockCount
+import NumberTheory.TotientAsymptotic.ActualBlockCount
 
 namespace OAI
 

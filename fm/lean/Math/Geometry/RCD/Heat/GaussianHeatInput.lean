@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatGramComparison
-import geometry.rcd.heat.ActualHeatMass
+import Geometry.RCD.Heat.HeatGramComparison
+import Geometry.RCD.Heat.ActualHeatMass
 
 namespace OAI
 

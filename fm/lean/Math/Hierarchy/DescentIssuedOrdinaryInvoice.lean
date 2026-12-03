@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinarySuccessorInvoice
-import hierarchy.DescentOrdinaryResultSteps
-import hierarchy.DescentOrdinaryArgumentBill
+import Hierarchy.DescentOrdinarySuccessorInvoice
+import Hierarchy.DescentOrdinaryResultSteps
+import Hierarchy.DescentOrdinaryArgumentBill
 
 namespace OAI
 /-! # The selected ordinary successor, including the twelve physical operand-entry stages -/

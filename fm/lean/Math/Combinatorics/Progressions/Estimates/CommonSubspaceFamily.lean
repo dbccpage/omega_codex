@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.RationalConstraintCountBudget
+import Combinatorics.Progressions.Dynamics.RationalConstraintCountBudget
 
 namespace OAI
 

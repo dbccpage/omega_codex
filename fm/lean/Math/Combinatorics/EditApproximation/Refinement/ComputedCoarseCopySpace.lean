@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.coarse.CoarseInputStorage
-import combinatorics.edit_approximation.coarse.CoarseInitialStorage
-import combinatorics.edit_approximation.refinement.ComputedFreshWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Coarse.CoarseInputStorage
+import Combinatorics.EditApproximation.Coarse.CoarseInitialStorage
+import Combinatorics.EditApproximation.Refinement.ComputedFreshWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

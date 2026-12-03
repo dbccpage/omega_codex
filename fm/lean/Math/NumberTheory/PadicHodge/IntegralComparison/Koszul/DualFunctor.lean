@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.RegularSequenceKoszul
-import number_theory.padic_hodge.integral_comparison.DualComplexHomology
+import NumberTheory.PadicHodge.IntegralComparison.RegularSequenceKoszul
+import NumberTheory.PadicHodge.IntegralComparison.DualComplexHomology
 import Mathlib.Algebra.Homology.Linear
 
 /-! # Dual Functor -/

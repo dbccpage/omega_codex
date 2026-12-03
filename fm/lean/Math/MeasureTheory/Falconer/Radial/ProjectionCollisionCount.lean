@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.ProjectionCellPartition
+import MeasureTheory.Falconer.Radial.ProjectionCellPartition
 
 namespace OAI
 

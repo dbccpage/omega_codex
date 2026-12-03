@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.QuadraticRadialError
+import Geometry.RCD.Harmonic.QuadraticRadialError
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Tactic.FinCases
-import three_flat.ram.TickBitRelation
-import three_flat.ram.LiteralTable
+import ThreeFlat.RAM.TickBitRelation
+import ThreeFlat.RAM.LiteralTable
 import Mathlib.Data.Fin.VecNotation
 
 namespace OAI

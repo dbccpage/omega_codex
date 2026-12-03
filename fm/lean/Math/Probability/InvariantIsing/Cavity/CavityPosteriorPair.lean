@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityResidualIntegrability
-import probability.invariant_ising.cavity.CavityContinuousReplicaTilt
+import Probability.InvariantIsing.Cavity.CavityResidualIntegrability
+import Probability.InvariantIsing.Cavity.CavityContinuousReplicaTilt
 
 namespace OAI
 

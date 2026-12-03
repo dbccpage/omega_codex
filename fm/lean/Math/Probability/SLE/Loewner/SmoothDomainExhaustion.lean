@@ -1,4 +1,4 @@
-import probability.sle.geometry.CompactSmoothExtension
+import Probability.SLE.Geometry.CompactSmoothExtension
 
 namespace OAI
 

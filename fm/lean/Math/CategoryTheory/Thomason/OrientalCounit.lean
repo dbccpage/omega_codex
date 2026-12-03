@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.SimplexRanks
+import CategoryTheory.Thomason.SimplexRanks
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.AnnularCellGeometryBarrier
+import Analysis.CoulombIonization.RadialBounds.AnnularCellGeometryBarrier
 
 namespace OAI
 

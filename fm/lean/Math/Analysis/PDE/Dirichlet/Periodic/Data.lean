@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.periodic.Calculus
+import Analysis.PDE.Dirichlet.Periodic.Calculus
 
 open Set Module
 noncomputable section

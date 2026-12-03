@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProcessorSiteLoop
+import Computability.VPVNP.RAMProcessorSiteLoop
 
 /-! # Native bucket entry and physical execution up to the final checks -/
 

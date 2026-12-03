@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveMetric
-import analysis.differential_forms.manifold.OpenPullback
-import algebraic_topology.de_rham.comparison.BidegreeRestriction
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveMetric
+import Analysis.DifferentialForms.Manifold.OpenPullback
+import AlgebraicTopology.DeRham.Comparison.BidegreeRestriction
 
 /-! # Homogeneous Metric -/
 

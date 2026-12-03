@@ -1,8 +1,8 @@
 import Mathlib
-import number_theory.jacobsthal.paths.TagIntersectionError
-import number_theory.jacobsthal.paths.TagRelativeAlgebra
-import number_theory.jacobsthal.primes.TagSubbinPrimeLower
-import number_theory.jacobsthal.sieve.EulerProductRatio
+import NumberTheory.Jacobsthal.Paths.TagIntersectionError
+import NumberTheory.Jacobsthal.Paths.TagRelativeAlgebra
+import NumberTheory.Jacobsthal.Primes.TagSubbinPrimeLower
+import NumberTheory.Jacobsthal.Sieve.EulerProductRatio
 
 namespace OAI
 

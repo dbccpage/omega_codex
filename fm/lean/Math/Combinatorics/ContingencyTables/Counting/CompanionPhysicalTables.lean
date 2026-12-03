@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.TreeFeasibleMass
-import combinatorics.contingency_tables.counting.CompanionPhysicalNormalizer
-import combinatorics.contingency_tables.Model
+import Combinatorics.ContingencyTables.Rooted.TreeFeasibleMass
+import Combinatorics.ContingencyTables.Counting.CompanionPhysicalNormalizer
+import Combinatorics.ContingencyTables.Model
 
 namespace OAI
 

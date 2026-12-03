@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.StructureUnitGluing
-import algebraic_geometry.picard.poincare_bundle.bilinear.ContractionPullback
+import AlgebraicGeometry.Picard.PoincareBundle.StructureUnitGluing
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.ContractionPullback
 
 /-! # Section Descent Compatibility -/
 

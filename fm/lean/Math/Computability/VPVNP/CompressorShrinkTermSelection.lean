@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorShrinkTermInputs
-import computability.vpvnp.CompressorTermWorkerScan
-import computability.vpvnp.CompressorShrinkKernelSlices
-import computability.vpvnp.ShrinkFieldBounds
-import computability.vpvnp.StatePassHistory
+import Computability.VPVNP.CompressorShrinkTermInputs
+import Computability.VPVNP.CompressorTermWorkerScan
+import Computability.VPVNP.CompressorShrinkKernelSlices
+import Computability.VPVNP.ShrinkFieldBounds
+import Computability.VPVNP.StatePassHistory
 
 /-!
 # Shrinking choices from the physical balanced and original wire widths

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SmoothCofactorMoment
+import NumberTheory.TotientAsymptotic.SmoothCofactorMoment
 
 namespace OAI
 

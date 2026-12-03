@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ExpandedPrimeReplay
-import number_theory.ostmann.construction.WordPrimeBounds
+import NumberTheory.Ostmann.Construction.ExpandedPrimeReplay
+import NumberTheory.Ostmann.Construction.WordPrimeBounds
 
 namespace OAI
 

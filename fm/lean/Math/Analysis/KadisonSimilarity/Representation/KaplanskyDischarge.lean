@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.representation.KaplanskyGeneral
-import analysis.kadison_similarity.tracial.MatrixVonNeumannRange
-import analysis.kadison_similarity.representation.ScalarKaplansky
+import Analysis.KadisonSimilarity.Representation.KaplanskyGeneral
+import Analysis.KadisonSimilarity.Tracial.MatrixVonNeumannRange
+import Analysis.KadisonSimilarity.Representation.ScalarKaplansky
 
 namespace OAI
 

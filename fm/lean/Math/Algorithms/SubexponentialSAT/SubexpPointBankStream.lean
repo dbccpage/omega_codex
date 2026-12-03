@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.DensePolynomialLoop
-import algorithms.subexponential_sat.SubexpFlatAdd
-import algorithms.subexponential_sat.SubexpNormalizeProgram
-import algorithms.subexponential_sat.ProgramStateFrames
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.DensePolynomialLoop
+import Algorithms.SubexponentialSAT.SubexpFlatAdd
+import Algorithms.SubexponentialSAT.SubexpNormalizeProgram
+import Algorithms.SubexponentialSAT.ProgramStateFrames
 
 namespace OAI.Algorithms
 

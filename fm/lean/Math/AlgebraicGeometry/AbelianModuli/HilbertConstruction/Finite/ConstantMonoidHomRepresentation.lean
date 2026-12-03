@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ConstantMonoidHomParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ConstantMonoidHomParameters
 
 /-! # Constant Monoid Hom Representation -/
 

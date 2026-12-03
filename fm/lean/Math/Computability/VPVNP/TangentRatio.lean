@@ -1,4 +1,4 @@
-import computability.vpvnp.SpectralTangentRay
+import Computability.VPVNP.SpectralTangentRay
 import Mathlib.Topology.Order.Monotone
 
 /-! # The radial slope and its equality case

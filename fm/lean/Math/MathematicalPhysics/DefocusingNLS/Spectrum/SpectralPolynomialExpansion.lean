@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPolynomialResidual
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPolynomialResidual
 
 namespace OAI
 

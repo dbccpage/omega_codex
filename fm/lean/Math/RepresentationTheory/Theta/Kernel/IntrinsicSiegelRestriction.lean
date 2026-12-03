@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.complex_multiplication.CMSiegelMatrix
+import AlgebraicGeometry.ComplexMultiplication.CMSiegelMatrix
 
 /-! # Intrinsic Siegel Restriction -/
 

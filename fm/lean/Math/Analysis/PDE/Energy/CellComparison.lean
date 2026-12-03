@@ -1,4 +1,4 @@
-import analysis.pde.green.CellCofactor
+import Analysis.PDE.Green.CellCofactor
 
 /-! The determinant-energy comparison on periodic spatial cells. -/
 

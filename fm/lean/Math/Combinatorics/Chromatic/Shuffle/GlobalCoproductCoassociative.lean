@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.GlobalCoproductCocommutative
-import combinatorics.chromatic.shuffle.GlobalTripleGradeInclusion
-import combinatorics.chromatic.shuffle.GlobalCoproductIteration
+import Combinatorics.Chromatic.Shuffle.GlobalCoproductCocommutative
+import Combinatorics.Chromatic.Shuffle.GlobalTripleGradeInclusion
+import Combinatorics.Chromatic.Shuffle.GlobalCoproductIteration
 
 namespace OAI
 

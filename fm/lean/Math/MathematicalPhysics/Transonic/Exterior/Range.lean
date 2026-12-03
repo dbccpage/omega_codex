@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.exterior.Trace
+import MathematicalPhysics.Transonic.Exterior.Trace
 
 namespace OAI
 

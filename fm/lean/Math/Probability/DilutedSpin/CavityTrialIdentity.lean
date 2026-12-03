@@ -1,7 +1,7 @@
-import probability.diluted_spin.CavityInsertionAlgebra
-import probability.diluted_spin.FunctionalContinuity
-import probability.diluted_spin.PhysicalInsertionIdentity
-import probability.diluted_spin.SpinMarginal
+import Probability.DilutedSpin.CavityInsertionAlgebra
+import Probability.DilutedSpin.FunctionalContinuity
+import Probability.DilutedSpin.PhysicalInsertionIdentity
+import Probability.DilutedSpin.SpinMarginal
 
 namespace OAI
 

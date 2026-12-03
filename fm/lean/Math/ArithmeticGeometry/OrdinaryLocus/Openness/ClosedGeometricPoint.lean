@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.GenericPointCount
+import ArithmeticGeometry.OrdinaryLocus.Openness.GenericPointCount
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 
 /-! # Closed Geometric Point -/

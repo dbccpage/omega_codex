@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.AdjacentCutoff
-import number_theory.ordinary_correlations.absolute_defect.Threshold
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.AdjacentCutoff
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Threshold
 
 namespace OAI
 

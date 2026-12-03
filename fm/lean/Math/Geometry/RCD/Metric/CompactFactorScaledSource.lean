@@ -1,8 +1,8 @@
-import geometry.rcd.transport.CompactFactorMidpoint
-import geometry.rcd.heat.KernelHeatLogarithmicLiYau
-import geometry.rcd.heat.HeatLogarithmicSlopeBound
-import geometry.rcd.heat.ScaledHamiltonBound
-import geometry.rcd.heat.ScaledLiYauSource
+import Geometry.RCD.Transport.CompactFactorMidpoint
+import Geometry.RCD.Heat.KernelHeatLogarithmicLiYau
+import Geometry.RCD.Heat.HeatLogarithmicSlopeBound
+import Geometry.RCD.Heat.ScaledHamiltonBound
+import Geometry.RCD.Heat.ScaledLiYauSource
 
 namespace OAI
 

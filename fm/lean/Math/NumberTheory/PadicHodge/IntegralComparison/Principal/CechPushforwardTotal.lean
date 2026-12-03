@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.CechPushforwardCoordinates
-import number_theory.padic_hodge.integral_comparison.relative_cech.ReindexTotal
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CechPushforwardCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.ReindexTotal
 
 /-! # Cech Pushforward Total -/
 

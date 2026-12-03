@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.PrimitiveResidueConductorKernel
-import number_theory.cubic_moment.estimates.ResidueFourierBridge
-import number_theory.cubic_moment.estimates.ResidueHeckeFromFourier
-import number_theory.cubic_moment.angular.AngularHeckeFromFourier
+import NumberTheory.CubicMoment.Estimates.PrimitiveResidueConductorKernel
+import NumberTheory.CubicMoment.Estimates.ResidueFourierBridge
+import NumberTheory.CubicMoment.Estimates.ResidueHeckeFromFourier
+import NumberTheory.CubicMoment.Angular.AngularHeckeFromFourier
 
 namespace OAI
 

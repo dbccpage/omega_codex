@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NormalizedMeshLengths
+import Combinatorics.Progressions.Estimates.NormalizedMeshLengths
 
 namespace OAI
 

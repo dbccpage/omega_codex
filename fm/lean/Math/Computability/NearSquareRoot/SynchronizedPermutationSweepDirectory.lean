@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationSweepFFT
-import computability.near_square_root.SynchronizedPermutationDirectoryCorrect
+import Computability.NearSquareRoot.SynchronizedPermutationSweepFFT
+import Computability.NearSquareRoot.SynchronizedPermutationDirectoryCorrect
 
 /-! # Permutation of the generated Fourier row in physical tape order -/
 

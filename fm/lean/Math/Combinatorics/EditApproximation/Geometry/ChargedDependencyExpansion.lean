@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.ComputedChargedQueryBudget
-import combinatorics.edit_approximation.queries.QueryDependencyCosts
-import combinatorics.edit_approximation.geometry.DependencyWeightedWork
+import Combinatorics.EditApproximation.Refinement.ComputedChargedQueryBudget
+import Combinatorics.EditApproximation.Queries.QueryDependencyCosts
+import Combinatorics.EditApproximation.Geometry.DependencyWeightedWork
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.MinimizerOuterVariation
+import Analysis.BernoulliCone.MinimizerOuterVariation
 
 namespace OAI
 

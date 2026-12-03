@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.SquareFiniteMorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.FiberSectionGeneration
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.ResidueCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.SquareFiniteMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.FiberSectionGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.ResidueCohomology
 
 /-! # Graph Square Generation -/
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.PairedComplement
+import Combinatorics.ContingencyTables.Transport.PairedComplement
 
 namespace OAI
 

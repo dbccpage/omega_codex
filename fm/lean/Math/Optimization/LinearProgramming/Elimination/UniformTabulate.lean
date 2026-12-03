@@ -1,4 +1,4 @@
-import optimization.linear_programming.elimination.UniformAccess
+import Optimization.LinearProgramming.Elimination.UniformAccess
 
 /-! A fixed row-major table writer. The callback may inspect the original input registers
 outside the output interval and the cells in the prefix already written. -/

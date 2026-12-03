@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.AffineSectionOf
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.ProjectivePresentation
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineSectionOf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.ProjectivePresentation
 
 /-! # Section Cover Projective -/
 

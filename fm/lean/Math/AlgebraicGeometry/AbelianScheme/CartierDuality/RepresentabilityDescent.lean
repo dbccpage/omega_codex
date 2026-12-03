@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.LocalRepresentatives
-import algebraic_geometry.abelian_scheme.cartier_duality.SmallCharacters
+import AlgebraicGeometry.AbelianScheme.CartierDuality.LocalRepresentatives
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SmallCharacters
 
 /-! # Representability Descent -/
 

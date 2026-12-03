@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.TensorRealVariationBounds
-import geometry.surface_immersion.geometry.LocalIsometryBounds
-import geometry.surface_immersion.geometry.QuadraticInteraction
+import Geometry.SurfaceImmersion.Geometry.TensorRealVariationBounds
+import Geometry.SurfaceImmersion.Geometry.LocalIsometryBounds
+import Geometry.SurfaceImmersion.Geometry.QuadraticInteraction
 
 namespace OAI
 

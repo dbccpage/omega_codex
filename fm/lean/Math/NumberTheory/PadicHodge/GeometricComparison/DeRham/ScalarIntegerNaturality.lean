@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.de_rham.ScalarNaturality
-import number_theory.padic_hodge.geometric_comparison.ExtensionComposition
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.ScalarNaturality
+import NumberTheory.PadicHodge.GeometricComparison.ExtensionComposition
 
 /-! # Scalar Integer Naturality -/
 

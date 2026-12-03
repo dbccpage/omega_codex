@@ -1,4 +1,4 @@
-import computability.integer_multiplication.loom.Rotor
+import Computability.IntegerMultiplication.Loom.Rotor
 
 namespace OAI
 namespace Computability

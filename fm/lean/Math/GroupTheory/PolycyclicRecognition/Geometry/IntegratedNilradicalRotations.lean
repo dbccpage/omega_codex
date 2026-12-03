@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.NilradicalRotationAction
-import group_theory.polycyclic_recognition.algebra.NilpotentAutomorphismAction
+import GroupTheory.PolycyclicRecognition.Geometry.NilradicalRotationAction
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentAutomorphismAction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.Basic
-import optimization.linear_programming.geometry.Circuits
+import Optimization.LinearProgramming.Compression.Basic
+import Optimization.LinearProgramming.Geometry.Circuits
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Basic.Sign.Basic
 import Mathlib.Analysis.Convex.SpecificFunctions.Basic

@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.ExchangeOnMesh
+import MathematicalPhysics.Heisenberg.ExchangeOnMesh
 
 namespace OAI
 

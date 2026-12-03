@@ -1,8 +1,8 @@
-import hierarchy.DescentProfiledPreviousArchive
-import hierarchy.DescentProfiledResetArgumentGeometry
-import hierarchy.DescentProfiledMathematicalReset
-import hierarchy.DescentScheduledSelectedReady
-import hierarchy.DescentMatchedSevenSpans
+import Hierarchy.DescentProfiledPreviousArchive
+import Hierarchy.DescentProfiledResetArgumentGeometry
+import Hierarchy.DescentProfiledMathematicalReset
+import Hierarchy.DescentScheduledSelectedReady
+import Hierarchy.DescentMatchedSevenSpans
 
 namespace OAI
 /-! # The three original range fields on occupied and vacant reset slots -/

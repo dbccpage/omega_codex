@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.CheckedDefSuccessor
+import Computability.DegreeRigidity.Syntax.CheckedDefSuccessor
 
 namespace OAI
 

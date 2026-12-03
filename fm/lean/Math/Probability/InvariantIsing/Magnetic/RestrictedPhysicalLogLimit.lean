@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityPhysicalSpinCutoff
-import probability.invariant_ising.magnetic.RestrictedRotationArray
-import probability.invariant_ising.cavity.CavityHaarGibbsCappedLog
+import Probability.InvariantIsing.Cavity.CavityPhysicalSpinCutoff
+import Probability.InvariantIsing.Magnetic.RestrictedRotationArray
+import Probability.InvariantIsing.Cavity.CavityHaarGibbsCappedLog
 
 namespace OAI
 

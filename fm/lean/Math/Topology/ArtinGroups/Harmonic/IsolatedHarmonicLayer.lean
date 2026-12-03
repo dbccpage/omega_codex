@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.CosetOrbitCap
-import topology.artin_groups.harmonic.Contradiction
+import Topology.ArtinGroups.Harmonic.CosetOrbitCap
+import Topology.ArtinGroups.Harmonic.Contradiction
 
 namespace OAI
 

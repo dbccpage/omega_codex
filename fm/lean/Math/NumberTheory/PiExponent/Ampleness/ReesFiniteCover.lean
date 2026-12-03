@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.ReesExceptional
-import number_theory.pi_exponent.ampleness.ReesPolynomialPresentation
+import NumberTheory.PiExponent.Ampleness.ReesExceptional
+import NumberTheory.PiExponent.Ampleness.ReesPolynomialPresentation
 
 namespace OAI
 

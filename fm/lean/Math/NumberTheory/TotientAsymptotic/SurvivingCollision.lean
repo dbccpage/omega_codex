@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FordCollisionCutoffs
+import NumberTheory.TotientAsymptotic.FordCollisionCutoffs
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

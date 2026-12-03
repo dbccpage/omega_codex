@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.FiberTrivialityBaseChange
-import algebraic_geometry.quotients.finite_descent.CartesianBundle
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiberTrivialityBaseChange
+import AlgebraicGeometry.Quotients.FiniteDescent.CartesianBundle
 
 /-! # Cartesian Trivialization Comparison -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.Cech
-import algebraic_geometry.sheaf_cohomology.cech.ComparisonNaturality
+import AlgebraicGeometry.SheafCohomology.Cech
+import AlgebraicGeometry.SheafCohomology.Cech.ComparisonNaturality
 
 /-! # Cech Scalars -/
 

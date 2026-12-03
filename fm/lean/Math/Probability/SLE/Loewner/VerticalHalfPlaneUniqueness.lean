@@ -1,4 +1,4 @@
-import probability.sle.geometry.HalfPlaneNormalizedUniqueness
+import Probability.SLE.Geometry.HalfPlaneNormalizedUniqueness
 
 namespace OAI
 

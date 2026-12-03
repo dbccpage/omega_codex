@@ -1,5 +1,5 @@
-import probability.matroid_prophet.Main
-import probability.matroid_secretary.accounting.WeightedRewardModel
+import Probability.MatroidProphet.Main
+import Probability.MatroidSecretary.Accounting.WeightedRewardModel
 
 namespace OAI
 

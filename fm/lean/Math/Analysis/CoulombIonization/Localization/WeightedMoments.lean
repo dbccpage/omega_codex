@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.SubGaussianMoments
+import Analysis.CoulombIonization.Localization.SubGaussianMoments
 
 namespace OAI
 

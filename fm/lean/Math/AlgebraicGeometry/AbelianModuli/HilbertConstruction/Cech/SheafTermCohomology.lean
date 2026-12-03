@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.FirstCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic_cech.Differential
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CechFunctorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.FirstCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntrinsicCech.Differential
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CechFunctorComparison
 
 /-! # Sheaf Term Cohomology -/
 

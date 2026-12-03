@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalInputGuard
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalInputGuard
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

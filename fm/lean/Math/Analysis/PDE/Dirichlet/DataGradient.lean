@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.CoerciveData
-import analysis.pde.dirichlet.boundary.Gradient
+import Analysis.PDE.Dirichlet.CoerciveData
+import Analysis.PDE.Dirichlet.Boundary.Gradient
 
 open Set Filter
 open scoped Topology Matrix ComplexOrder

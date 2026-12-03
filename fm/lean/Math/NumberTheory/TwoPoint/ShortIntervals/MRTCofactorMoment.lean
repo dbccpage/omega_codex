@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTMixedPolynomial
-import number_theory.two_point.short_intervals.MRTShortEuler
-import number_theory.two_point.short_intervals.MRTCofactorMean
+import NumberTheory.TwoPoint.ShortIntervals.MRTMixedPolynomial
+import NumberTheory.TwoPoint.ShortIntervals.MRTShortEuler
+import NumberTheory.TwoPoint.ShortIntervals.MRTCofactorMean
 
 namespace OAI
 

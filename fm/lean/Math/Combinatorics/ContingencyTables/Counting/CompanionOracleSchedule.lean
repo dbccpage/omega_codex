@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionCorrectionSamples
-import combinatorics.contingency_tables.counting.CompanionRatioSamples
+import Combinatorics.ContingencyTables.Counting.CompanionCorrectionSamples
+import Combinatorics.ContingencyTables.Counting.CompanionRatioSamples
 
 namespace OAI
 

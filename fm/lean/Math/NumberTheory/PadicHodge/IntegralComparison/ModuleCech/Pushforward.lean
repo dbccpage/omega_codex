@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.module_cech.DimensionBound
-import algebraic_geometry.crystalline.cohomology.cech.BaseChange
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechForget
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechHomotopyEquiv
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.DimensionBound
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.BaseChange
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechForget
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechHomotopyEquiv
 
 /-! # Pushforward -/
 

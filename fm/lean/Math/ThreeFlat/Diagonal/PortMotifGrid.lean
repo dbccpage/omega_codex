@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.WireIdentity
-import linear_algebra.spectral_books.port_graph.PortChordWidths
-import computability.vpvnp.MotifGrid
+import LinearAlgebra.SpectralBooks.WireIdentity
+import LinearAlgebra.SpectralBooks.PortGraph.PortChordWidths
+import Computability.VPVNP.MotifGrid
 
 namespace OAI
 /-! # Finite width-grid identities in site-tensor port coordinates

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.geometric.AbelianModel
-import algebraic_geometry.abelian_moduli.reference_family.AmpleAffinePullback
-import algebraic_geometry.pel_moduli.integral_model.IsogenyComplementGeometry
-import algebraic_geometry.abelian_scheme.central_action.PolarizationEtale
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Geometric.AbelianModel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AmpleAffinePullback
+import AlgebraicGeometry.PELModuli.IntegralModel.IsogenyComplementGeometry
+import AlgebraicGeometry.AbelianScheme.CentralAction.PolarizationEtale
 
 /-! # Dual Projectivity -/
 

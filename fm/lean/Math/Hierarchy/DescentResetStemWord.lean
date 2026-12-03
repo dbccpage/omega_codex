@@ -1,6 +1,6 @@
-import hierarchy.DescentResetCompactSourceTicket
-import hierarchy.DescentResetStemGroupPlane
-import hierarchy.DescentIssuedGoodHeaders
+import Hierarchy.DescentResetCompactSourceTicket
+import Hierarchy.DescentResetStemGroupPlane
+import Hierarchy.DescentIssuedGoodHeaders
 
 namespace OAI
 /-! # Producing the stem's compact parent code from the previous signed cable word -/

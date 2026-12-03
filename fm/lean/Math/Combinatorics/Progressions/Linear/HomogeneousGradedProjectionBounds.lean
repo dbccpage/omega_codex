@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ProjectedPointwiseCoefficient
-import combinatorics.progressions.estimates.WeightedTranslationAssociatedGraded
+import Combinatorics.Progressions.Estimates.ProjectedPointwiseCoefficient
+import Combinatorics.Progressions.Estimates.WeightedTranslationAssociatedGraded
 
 namespace OAI
 

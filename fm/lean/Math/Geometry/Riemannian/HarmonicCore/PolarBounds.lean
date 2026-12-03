@@ -1,5 +1,5 @@
-import geometry.riemannian.harmonic_core.PolarMetric
-import geometry.riemannian.harmonic_core.Completeness
+import Geometry.Riemannian.HarmonicCore.PolarMetric
+import Geometry.Riemannian.HarmonicCore.Completeness
 
 namespace OAI
 

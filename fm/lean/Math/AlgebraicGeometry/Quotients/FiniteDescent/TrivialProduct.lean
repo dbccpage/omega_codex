@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.ProductAxis
-import algebraic_geometry.quotients.finite_descent.ModuleCechAxis
-import algebraic_geometry.quotients.finite_descent.CechBoundary
+import AlgebraicGeometry.Quotients.FiniteDescent.ProductAxis
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleCechAxis
+import AlgebraicGeometry.Quotients.FiniteDescent.CechBoundary
 
 /-! # Trivial Product -/
 

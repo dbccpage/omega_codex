@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.Catalan
-import analysis.bounded_hochschild.CollisionBounds
+import Analysis.BoundedHochschild.Catalan
+import Analysis.BoundedHochschild.CollisionBounds
 
 namespace OAI
 

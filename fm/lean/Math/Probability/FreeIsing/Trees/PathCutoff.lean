@@ -1,4 +1,4 @@
-import probability.free_ising.trees.PathSums
+import Probability.FreeIsing.Trees.PathSums
 
 namespace OAI
 

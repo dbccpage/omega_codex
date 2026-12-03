@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.DivisorMomentAbsorption
+import NumberTheory.EgyptianFractions.DivisorMomentAbsorption
 
 namespace OAI
 open Filter

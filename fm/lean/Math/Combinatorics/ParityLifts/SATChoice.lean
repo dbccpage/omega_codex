@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.LeafCounts
+import Combinatorics.ParityLifts.LeafCounts
 
 namespace OAI
 

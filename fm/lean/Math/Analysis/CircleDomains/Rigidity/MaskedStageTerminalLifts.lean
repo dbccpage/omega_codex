@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MaskedCoordinateStage
-import analysis.circle_domains.transfer.TransportedTerminalBranches
+import Analysis.CircleDomains.Rigidity.MaskedCoordinateStage
+import Analysis.CircleDomains.Transfer.TransportedTerminalBranches
 
 namespace OAI
 

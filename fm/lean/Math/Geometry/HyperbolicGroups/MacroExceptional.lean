@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConeMappedWalk
-import geometry.hyperbolic_groups.WalkRawPosition
-import geometry.hyperbolic_groups.ConeFanCorner
-import geometry.hyperbolic_groups.WalkFacePosition
+import Geometry.HyperbolicGroups.ConeMappedWalk
+import Geometry.HyperbolicGroups.WalkRawPosition
+import Geometry.HyperbolicGroups.ConeFanCorner
+import Geometry.HyperbolicGroups.WalkFacePosition
 
 namespace OAI
 

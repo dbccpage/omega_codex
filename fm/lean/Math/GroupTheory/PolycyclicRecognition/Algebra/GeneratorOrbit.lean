@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.BracketWords
+import GroupTheory.PolycyclicRecognition.Algebra.BracketWords
 import Mathlib.Analysis.SpecialFunctions.Exponential
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.Analysis.Calculus.Deriv.Mul

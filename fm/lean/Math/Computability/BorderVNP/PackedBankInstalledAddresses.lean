@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankInstall
-import computability.border_vnp.PackedCellAddressOutputs
+import Computability.BorderVNP.PackedBankInstall
+import Computability.BorderVNP.PackedCellAddressOutputs
 
 /-! # Certified physical addresses in the installed packet program
 

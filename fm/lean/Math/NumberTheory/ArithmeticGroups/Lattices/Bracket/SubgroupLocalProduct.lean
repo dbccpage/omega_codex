@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.OrthogonalBracketUnitCompactness
-import number_theory.arithmetic_groups.lattices.compact.SubgroupProduct
+import NumberTheory.ArithmeticGroups.Lattices.OrthogonalBracketUnitCompactness
+import NumberTheory.ArithmeticGroups.Lattices.Compact.SubgroupProduct
 
 /-! # Subgroup Local Product -/
 

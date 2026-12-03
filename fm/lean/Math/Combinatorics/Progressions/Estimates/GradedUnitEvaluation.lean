@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.StrongRefiltrationReconstruction
-import combinatorics.progressions.polynomial.FirstCoefficientPolynomialDerivative
+import Combinatorics.Progressions.Estimates.StrongRefiltrationReconstruction
+import Combinatorics.Progressions.Polynomial.FirstCoefficientPolynomialDerivative
 
 namespace OAI
 

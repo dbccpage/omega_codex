@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.ScalarAlgebra
+import Algebra.OddKaplansky.ScalarAlgebra
 
 namespace OAI
 

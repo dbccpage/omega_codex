@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceFiber
-import number_theory.dirichlet_l.detector.FinalAssemblyData
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceFiber
+import NumberTheory.DirichletL.Detector.FinalAssemblyData
 
 namespace OAI
 

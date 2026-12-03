@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.cutting.RefinedDiagram
+import AlgebraicGeometry.CharacterVarieties.Cutting.RefinedDiagram
 
 namespace OAI
 

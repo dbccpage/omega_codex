@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

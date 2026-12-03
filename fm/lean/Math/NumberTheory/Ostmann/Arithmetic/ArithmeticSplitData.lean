@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.SignedSplitSupport
-import number_theory.ostmann.arithmetic.SequentialProductSupport
-import number_theory.ostmann.characters.TreeSplitCoordinates
+import NumberTheory.Ostmann.Arithmetic.SignedSplitSupport
+import NumberTheory.Ostmann.Arithmetic.SequentialProductSupport
+import NumberTheory.Ostmann.Characters.TreeSplitCoordinates
 
 namespace OAI
 

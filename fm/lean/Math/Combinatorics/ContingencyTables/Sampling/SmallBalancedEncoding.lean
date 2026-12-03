@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.SmallRepairWords
-import combinatorics.contingency_tables.transport.RawSmallChoiceProperties
+import Combinatorics.ContingencyTables.Sampling.SmallRepairWords
+import Combinatorics.ContingencyTables.Transport.RawSmallChoiceProperties
 
 namespace OAI
 

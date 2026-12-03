@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.NormalOperators
+import Analysis.BoundedHochschild.NormalOperators
 import Mathlib.Analysis.InnerProductSpace.l2Space
 
 namespace OAI

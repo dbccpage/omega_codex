@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledPrimeRanges
-import number_theory.ostmann.arithmetic.MovingLivePrimeDivisors
+import NumberTheory.Ostmann.Construction.ScheduledPrimeRanges
+import NumberTheory.Ostmann.Arithmetic.MovingLivePrimeDivisors
 
 namespace OAI
 

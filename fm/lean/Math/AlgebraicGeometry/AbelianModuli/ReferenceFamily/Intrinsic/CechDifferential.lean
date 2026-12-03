@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.cech.PairCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.cech.Add
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.PairCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.Add
 
 /-! # Cech Differential -/
 

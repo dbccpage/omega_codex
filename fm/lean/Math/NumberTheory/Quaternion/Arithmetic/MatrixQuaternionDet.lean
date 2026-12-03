@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.ConjugationQuaternion
-import number_theory.quaternion.arithmetic.MatrixDetFour
+import NumberTheory.Quaternion.Arithmetic.ConjugationQuaternion
+import NumberTheory.Quaternion.Arithmetic.MatrixDetFour
 
 /-! # Matrix Quaternion Det -/
 

@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatPowerTailDomination
+import Geometry.RCD.Heat.HeatPowerTailDomination
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.GlobalDetRatio
+import Analysis.AffineBernstein.GlobalDetRatio
 
 namespace OAI
 

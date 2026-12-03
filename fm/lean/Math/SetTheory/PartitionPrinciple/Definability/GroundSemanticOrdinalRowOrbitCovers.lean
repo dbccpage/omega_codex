@@ -1,7 +1,7 @@
-import set_theory.partition_principle.definability.GroundSemanticStructuralDataSupport
-import set_theory.partition_principle.forcing.GroundRowTupleEvaluation
-import set_theory.partition_principle.forcing.GroundSelectedOrbitNameFamilies
-import set_theory.partition_principle.transfinite.GroundOrdinalPartialMapCovers
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticStructuralDataSupport
+import SetTheory.PartitionPrinciple.Forcing.GroundRowTupleEvaluation
+import SetTheory.PartitionPrinciple.Forcing.GroundSelectedOrbitNameFamilies
+import SetTheory.PartitionPrinciple.Transfinite.GroundOrdinalPartialMapCovers
 
 namespace OAI
 

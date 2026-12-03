@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nearby_lagrangian.CotangentModel
+import Geometry.NearbyLagrangian.CotangentModel
 
 namespace OAI
 

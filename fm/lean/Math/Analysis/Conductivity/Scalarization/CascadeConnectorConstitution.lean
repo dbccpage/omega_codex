@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.scalarization.LocalConstitution
-import analysis.conductivity.fourier.PureMode
+import Analysis.Conductivity.Scalarization.LocalConstitution
+import Analysis.Conductivity.Fourier.PureMode
 
 namespace OAI
 

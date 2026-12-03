@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ScaleFirstArity
-import number_theory.cubic_moment.estimates.ScaleFirstHighSum
+import NumberTheory.CubicMoment.Estimates.ScaleFirstArity
+import NumberTheory.CubicMoment.Estimates.ScaleFirstHighSum
 
 namespace OAI
 

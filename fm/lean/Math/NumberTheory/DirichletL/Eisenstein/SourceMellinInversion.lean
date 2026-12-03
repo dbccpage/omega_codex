@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.SquarefreeCoefficients
+import NumberTheory.DirichletL.Eisenstein.SquarefreeCoefficients
 
 namespace OAI
 

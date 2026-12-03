@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.CrossForms
-import combinatorics.hadwiger_counterexample.ImagePartitions
+import Combinatorics.HadwigerCounterexample.CrossForms
+import Combinatorics.HadwigerCounterexample.ImagePartitions
 
 namespace OAI
 

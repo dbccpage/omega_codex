@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.SobolevDensityInput
-import analysis.coulomb_radii.form_domain.HardyMollifier
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.SobolevDensityInput
+import Analysis.CoulombRadii.FormDomain.HardyMollifier
 
 namespace OAI
 

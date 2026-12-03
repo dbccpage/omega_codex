@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.CorrespondencePointBaseChange
-import algebraic_geometry.abelian_scheme.tate_comparison.TraceAllTests
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricExt
+import AlgebraicGeometry.AbelianScheme.TateComparison.CorrespondencePointBaseChange
+import AlgebraicGeometry.AbelianScheme.TateComparison.TraceAllTests
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricExt
 
 /-! # Trace Base Change -/
 

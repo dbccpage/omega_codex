@@ -1,5 +1,5 @@
-import analysis.o_infinity.BufferAbsorption
-import analysis.o_infinity.ZeroCorner
+import Analysis.OInfinity.BufferAbsorption
+import Analysis.OInfinity.ZeroCorner
 
 namespace OAI
 

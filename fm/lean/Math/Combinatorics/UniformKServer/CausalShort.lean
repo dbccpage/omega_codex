@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.CausalRosters
-import combinatorics.uniform_k_server.TierShortSchedule
+import Combinatorics.UniformKServer.CausalRosters
+import Combinatorics.UniformKServer.TierShortSchedule
 
 namespace OAI
 

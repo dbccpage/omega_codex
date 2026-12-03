@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.Deletion
-import computability.max_cut.games.HarmonicLoss
+import Computability.MaxCut.Games.Deletion
+import Computability.MaxCut.Games.HarmonicLoss
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.SechTransform
+import Combinatorics.HoneycombChords.SechTransform
 
 namespace OAI
 

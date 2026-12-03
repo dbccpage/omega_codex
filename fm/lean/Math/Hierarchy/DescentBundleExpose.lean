@@ -1,4 +1,4 @@
-import hierarchy.DescentBundleHistory
+import Hierarchy.DescentBundleHistory
 
 namespace OAI
 /-! # Full operand words of a scalar table split into aligned payload arguments -/

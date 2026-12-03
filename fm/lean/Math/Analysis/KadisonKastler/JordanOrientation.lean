@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.Jordan
-import analysis.kadison_kastler.Multiplication
+import Analysis.KadisonKastler.Jordan
+import Analysis.KadisonKastler.Multiplication
 import Mathlib.Analysis.CStarAlgebra.Basic
 import Mathlib.Analysis.Normed.Algebra.Basic
 import Mathlib.Tactic.Ring

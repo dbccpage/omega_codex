@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRefreshSelectorLogs
-import computability.vpvnp.CompressorDeterministicGroup
-import computability.vpvnp.CompressorSourceGroupSplit
+import Computability.VPVNP.CompressorRefreshSelectorLogs
+import Computability.VPVNP.CompressorDeterministicGroup
+import Computability.VPVNP.CompressorSourceGroupSplit
 
 /-! # Three consecutive online windows around the refresh selector
 

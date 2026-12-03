@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamPrivateCleanup
-import computability.border_vnp.TeamPrivateRepresentation
+import Computability.BorderVNP.TeamPrivateCleanup
+import Computability.BorderVNP.TeamPrivateRepresentation
 
 /-!
 # Linking a private multitape call to the processor validator

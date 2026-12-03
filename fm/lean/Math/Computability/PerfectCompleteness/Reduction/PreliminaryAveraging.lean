@@ -1,4 +1,4 @@
-import computability.perfect_completeness.sampling.PreliminarySampler
+import Computability.PerfectCompleteness.Sampling.PreliminarySampler
 
 namespace OAI
 

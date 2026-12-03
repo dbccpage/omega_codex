@@ -1,4 +1,4 @@
-import combinatorics.crossing.PlanarSegments
+import Combinatorics.Crossing.PlanarSegments
 
 namespace OAI
 

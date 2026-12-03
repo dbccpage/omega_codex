@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.lattices.SolvableLatticeModel
-import group_theory.polycyclic_recognition.algebra.PolycyclicFiniteGeneration
-import group_theory.polycyclic_recognition.finiteness.VirtualPolycyclicDuality
+import GroupTheory.PolycyclicRecognition.Lattices.SolvableLatticeModel
+import GroupTheory.PolycyclicRecognition.Algebra.PolycyclicFiniteGeneration
+import GroupTheory.PolycyclicRecognition.Finiteness.VirtualPolycyclicDuality
 
 namespace OAI
 

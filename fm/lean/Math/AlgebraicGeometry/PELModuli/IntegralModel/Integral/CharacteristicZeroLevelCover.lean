@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral.FrameFactorization
-import algebraic_geometry.abelian_moduli.reference_family.geometric.GeometricLevel
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.FrameFactorization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Geometric.GeometricLevel
 import Mathlib.Algebra.CharZero.AddMonoidHom
 
 /-! # Characteristic Zero Level Cover -/

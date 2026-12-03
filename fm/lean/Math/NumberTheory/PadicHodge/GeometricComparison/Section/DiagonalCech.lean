@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.section.DiagonalCone
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalAugmentationNaturality
-import number_theory.padic_hodge.geometric_comparison.semilattice.SubchartModuleCechTotal
+import NumberTheory.PadicHodge.GeometricComparison.Section.DiagonalCone
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalAugmentationNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.SubchartModuleCechTotal
 
 /-! # Diagonal Cech -/
 

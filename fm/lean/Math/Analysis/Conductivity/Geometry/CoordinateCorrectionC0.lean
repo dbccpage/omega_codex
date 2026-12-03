@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.geometry.CoordinateWeakCorrection
-import analysis.conductivity.variational.CompactRegularC0
+import Analysis.Conductivity.Geometry.CoordinateWeakCorrection
+import Analysis.Conductivity.Variational.CompactRegularC0
 
 namespace OAI
 

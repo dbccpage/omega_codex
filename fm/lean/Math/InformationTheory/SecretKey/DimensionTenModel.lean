@@ -1,5 +1,5 @@
-import information_theory.secret_key.Model
-import information_theory.dimension_ten.StateDensity
+import InformationTheory.SecretKey.Model
+import InformationTheory.DimensionTen.StateDensity
 
 namespace OAI
 

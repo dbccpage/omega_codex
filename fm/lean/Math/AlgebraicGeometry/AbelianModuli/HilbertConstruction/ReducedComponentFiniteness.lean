@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReducedClosedSubschemes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReducedClosedSubschemes
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Reduced Component Finiteness -/

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.LocalRegularity
-import geometry.prescribed_potential.LocalizedPullback
+import Geometry.PrescribedPotential.LocalRegularity
+import Geometry.PrescribedPotential.LocalizedPullback
 
 namespace OAI
 

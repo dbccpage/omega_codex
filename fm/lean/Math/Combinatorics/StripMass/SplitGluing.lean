@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.ProjectionInjection
+import Combinatorics.StripMass.ProjectionInjection
 
 namespace OAI
 

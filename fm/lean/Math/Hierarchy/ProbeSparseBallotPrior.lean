@@ -1,7 +1,7 @@
-import hierarchy.ProbeSparsePrintedRows
-import hierarchy.TaggedWideSpillAfterRoles
-import hierarchy.TaggedWideVacantBallot
-import hierarchy.ProbeSparseParticipantROM
+import Hierarchy.ProbeSparsePrintedRows
+import Hierarchy.TaggedWideSpillAfterRoles
+import Hierarchy.TaggedWideVacantBallot
+import Hierarchy.ProbeSparseParticipantROM
 
 namespace OAI
 /-! # Keep the actual incoming auxiliary role-sheet observations of a ballot -/

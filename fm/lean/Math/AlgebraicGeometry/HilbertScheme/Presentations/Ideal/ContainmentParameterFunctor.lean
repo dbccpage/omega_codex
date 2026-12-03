@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.AmbientCover
-import algebraic_geometry.hilbert_scheme.presentations.ideal.ContainmentOpenLocality
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.AmbientCover
+import AlgebraicGeometry.HilbertScheme.Presentations.Ideal.ContainmentOpenLocality
 import Mathlib.CategoryTheory.Subfunctor.Basic
 
 /-! # Containment Parameter Functor -/

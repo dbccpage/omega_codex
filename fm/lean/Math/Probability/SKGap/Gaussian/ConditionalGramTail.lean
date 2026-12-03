@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.GramColumnBounds
+import Probability.SKGap.Localization.GramColumnBounds
 
 namespace OAI
 

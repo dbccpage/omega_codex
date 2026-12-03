@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.relative_frame.ChangeNaturality
+import NumberTheory.PadicHodge.IntegralComparison.RelativeFrame.ChangeNaturality
 
 /-! # Diagram Change -/
 

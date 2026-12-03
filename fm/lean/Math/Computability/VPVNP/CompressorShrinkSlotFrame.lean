@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkBlockInputs
-import computability.vpvnp.CompressorShrinkOutputAllocation
+import Computability.VPVNP.CompressorShrinkBlockInputs
+import Computability.VPVNP.CompressorShrinkOutputAllocation
 
 /-!
 # Reading the fixed shrinking block's live slot operands

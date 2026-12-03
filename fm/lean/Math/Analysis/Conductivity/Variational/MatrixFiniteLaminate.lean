@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.sobolev.BoundedMultiplier
-import analysis.conductivity.branching.RecoverJoinChild
-import analysis.conductivity.variational.PreliminaryQ
+import Analysis.Conductivity.Sobolev.BoundedMultiplier
+import Analysis.Conductivity.Branching.RecoverJoinChild
+import Analysis.Conductivity.Variational.PreliminaryQ
 
 namespace OAI
 

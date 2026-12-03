@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.PointDustContourSelection
-import analysis.circle_domains.topology.PlanarPairCalculus
+import Analysis.CircleDomains.Selection.PointDustContourSelection
+import Analysis.CircleDomains.Topology.PlanarPairCalculus
 
 namespace OAI
 

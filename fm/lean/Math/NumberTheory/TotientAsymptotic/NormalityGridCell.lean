@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.NormalityGrid
-import number_theory.totient_asymptotic.NormalityIntervalTail
-import number_theory.totient_asymptotic.NormalInternalDiscard
+import NumberTheory.TotientAsymptotic.NormalityGrid
+import NumberTheory.TotientAsymptotic.NormalityIntervalTail
+import NumberTheory.TotientAsymptotic.NormalInternalDiscard
 
 namespace OAI
 

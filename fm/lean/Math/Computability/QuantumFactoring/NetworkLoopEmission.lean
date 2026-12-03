@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.BooleanFold
-import computability.quantum_factoring.NetworkEmissionCombinators
+import Computability.QuantumFactoring.BooleanFold
+import Computability.QuantumFactoring.NetworkEmissionCombinators
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.CorrugationFrameBounds
-import geometry.nodal_sets.elliptic.CorrugationGlobalJets
+import Geometry.NodalSets.Charts.CorrugationFrameBounds
+import Geometry.NodalSets.Elliptic.CorrugationGlobalJets
 
 namespace OAI
 

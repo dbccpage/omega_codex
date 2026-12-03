@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.IncreasingGroupEmbedding
-import analysis.kadison_kastler.AbelianInvariantMean
-import analysis.kadison_kastler.InjectiveStability
+import Analysis.KadisonKastler.IncreasingGroupEmbedding
+import Analysis.KadisonKastler.AbelianInvariantMean
+import Analysis.KadisonKastler.InjectiveStability
 import Mathlib.Analysis.CStarAlgebra.Unitary.Span
 
 namespace OAI

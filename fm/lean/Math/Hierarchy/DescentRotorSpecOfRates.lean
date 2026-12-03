@@ -1,5 +1,5 @@
-import hierarchy.DescentRotorAlphabet
-import hierarchy.DescentResetRateData
+import Hierarchy.DescentRotorAlphabet
+import Hierarchy.DescentResetRateData
 
 namespace OAI
 /-! # The literal rotor specification belonging to a genuine reset rate -/

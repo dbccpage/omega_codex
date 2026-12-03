@@ -1,5 +1,5 @@
-import analysis.cotype.MainConstruction
-import analysis.cotype.TypeUniformL1
+import Analysis.Cotype.MainConstruction
+import Analysis.Cotype.TypeUniformL1
 
 namespace OAI
 

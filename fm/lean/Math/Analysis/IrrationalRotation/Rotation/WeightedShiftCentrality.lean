@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.FieldCentrality
-import analysis.irrational_rotation.rotation.WeightedShiftPowers
+import Analysis.IrrationalRotation.Analysis.FieldCentrality
+import Analysis.IrrationalRotation.Rotation.WeightedShiftPowers
 
 namespace OAI
 

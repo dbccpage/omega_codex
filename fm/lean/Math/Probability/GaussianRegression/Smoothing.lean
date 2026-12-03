@@ -1,5 +1,5 @@
-import probability.gaussian_regression.ReplicaMoments
-import probability.gaussian_regression.GaussianKernel
+import Probability.GaussianRegression.ReplicaMoments
+import Probability.GaussianRegression.GaussianKernel
 
 namespace OAI
 

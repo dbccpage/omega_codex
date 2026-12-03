@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.dual.UnitEvaluation
-import representation_theory.theta.geometric.QuotientIndexedFrames
+import RepresentationTheory.Theta.Geometric.Dual.UnitEvaluation
+import RepresentationTheory.Theta.Geometric.QuotientIndexedFrames
 
 /-! # Dual Transition Comparison -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_blowup.MapControlledIdeal
-import algebraic_geometry.resolution.blowups.affine.KernelSums
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.MapControlledIdeal
+import AlgebraicGeometry.Resolution.Blowups.Affine.KernelSums
 
 /-! # Sums -/
 

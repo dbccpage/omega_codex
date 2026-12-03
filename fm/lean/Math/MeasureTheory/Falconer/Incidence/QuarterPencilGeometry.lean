@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PlanarQuarter
-import measure_theory.falconer.estimates.LocalCellLines
+import MeasureTheory.Falconer.Estimates.PlanarQuarter
+import MeasureTheory.Falconer.Estimates.LocalCellLines
 
 namespace OAI
 

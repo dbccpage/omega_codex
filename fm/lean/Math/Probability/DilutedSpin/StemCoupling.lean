@@ -1,6 +1,6 @@
-import probability.diluted_spin.ScheduledTopology
-import probability.diluted_spin.ShiftedTree
-import probability.diluted_spin.StemTwoSideProjection
+import Probability.DilutedSpin.ScheduledTopology
+import Probability.DilutedSpin.ShiftedTree
+import Probability.DilutedSpin.StemTwoSideProjection
 
 namespace OAI
 

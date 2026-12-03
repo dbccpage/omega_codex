@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.geometry.WeylRootLeaves
-import number_theory.duke_prime_degree.geometry.WeylDiagonalAction
-import number_theory.duke_prime_degree.geometry.CanonicalRootBasic
-import number_theory.duke_prime_degree.entropy.DiagonalEntropy
+import NumberTheory.DukePrimeDegree.Geometry.WeylRootLeaves
+import NumberTheory.DukePrimeDegree.Geometry.WeylDiagonalAction
+import NumberTheory.DukePrimeDegree.Geometry.CanonicalRootBasic
+import NumberTheory.DukePrimeDegree.Entropy.DiagonalEntropy
 
 namespace OAI
 

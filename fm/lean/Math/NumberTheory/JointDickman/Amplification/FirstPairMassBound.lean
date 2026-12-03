@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.FirstPairMass
+import NumberTheory.JointDickman.Amplification.FirstPairMass
 
 namespace OAI
 

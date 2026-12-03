@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.control.BucketNet
-import linear_algebra.matrix_exponent.install.Products
+import LinearAlgebra.MatrixExponent.Control.BucketNet
+import LinearAlgebra.MatrixExponent.Install.Products
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Data.Nat.Choose.Bounds
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Finset.Powerset
-import linear_algebra.matrix_exponent.install.Weight
-import linear_algebra.matrix_exponent.radix.Protocol
+import LinearAlgebra.MatrixExponent.Install.Weight
+import LinearAlgebra.MatrixExponent.Radix.Protocol
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import linear_algebra.matrix_exponent.control.Address
+import LinearAlgebra.MatrixExponent.Control.Address
 import Mathlib.Logic.Equiv.Fin.Basic
 
 section

@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedGuardPages
-import hierarchy.ProbeFixedFailurePopulation
+import Hierarchy.ProbeFixedGuardPages
+import Hierarchy.ProbeFixedFailurePopulation
 
 namespace OAI
 /-! # Original calendar resources at a dated paid-repair slot -/

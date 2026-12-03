@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.pressure.PatternMatrices
+import Probability.Perceptron.Pressure.PatternMatrices
 
 namespace OAI
 

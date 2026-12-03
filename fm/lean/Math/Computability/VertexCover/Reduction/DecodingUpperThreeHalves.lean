@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.reduction.HighVectorsSeparated
-import computability.vertex_cover.reduction.GridBudget
+import Computability.VertexCover.Reduction.HighVectorsSeparated
+import Computability.VertexCover.Reduction.GridBudget
 
 namespace OAI
 

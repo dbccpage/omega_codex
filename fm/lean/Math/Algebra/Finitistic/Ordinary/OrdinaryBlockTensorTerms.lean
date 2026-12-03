@@ -1,8 +1,8 @@
-import algebra.finitistic.ordinary.OrdinaryBlockComplexes
-import algebra.finitistic.ordinary.OrdinaryFirstBlockTensor
-import algebra.finitistic.ordinary.OrdinarySecondBlockTensor
-import algebra.finitistic.ordinary.OrdinaryLeftTensorCongruence
-import algebra.finitistic.ordinary.OrdinaryBimoduleTensorTerms
+import Algebra.Finitistic.Ordinary.OrdinaryBlockComplexes
+import Algebra.Finitistic.Ordinary.OrdinaryFirstBlockTensor
+import Algebra.Finitistic.Ordinary.OrdinarySecondBlockTensor
+import Algebra.Finitistic.Ordinary.OrdinaryLeftTensorCongruence
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleTensorTerms
 
 namespace OAI
 noncomputable section

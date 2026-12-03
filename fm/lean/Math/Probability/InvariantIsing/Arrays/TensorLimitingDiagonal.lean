@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorLimitingGG
-import probability.invariant_ising.arrays.TensorMinimizerDiagonal
-import probability.invariant_ising.spectral.SpectralArrayDiagonalLimit
+import Probability.InvariantIsing.Arrays.TensorLimitingGG
+import Probability.InvariantIsing.Arrays.TensorMinimizerDiagonal
+import Probability.InvariantIsing.Spectral.SpectralArrayDiagonalLimit
 
 namespace OAI
 

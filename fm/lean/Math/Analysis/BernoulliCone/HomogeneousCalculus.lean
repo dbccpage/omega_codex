@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.PositiveQuotient
+import Analysis.BernoulliCone.PositiveQuotient
 
 namespace OAI
 

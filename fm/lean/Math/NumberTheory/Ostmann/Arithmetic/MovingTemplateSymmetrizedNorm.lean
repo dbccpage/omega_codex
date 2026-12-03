@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingTemplateMaskedSymmetrization
-import number_theory.ostmann.characters.MixedExternalMass
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateMaskedSymmetrization
+import NumberTheory.Ostmann.Characters.MixedExternalMass
 
 namespace OAI
 

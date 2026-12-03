@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.GenerationCharts
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ChartRelations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.GenerationCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ChartRelations
 
 /-! # Generation Coordinates -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SourceGysinTrace
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicGysinAdjunction
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SourceGysinTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicGysinAdjunction
 
 /-! # Source Gysin Intrinsic Adjunction -/
 

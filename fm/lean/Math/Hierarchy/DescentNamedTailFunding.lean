@@ -1,6 +1,6 @@
-import hierarchy.DescentReturnTailCharge
-import hierarchy.DescentOrdinaryTailShapeRate
-import hierarchy.DescentNamedSignedReturn
+import Hierarchy.DescentReturnTailCharge
+import Hierarchy.DescentOrdinaryTailShapeRate
+import Hierarchy.DescentNamedSignedReturn
 
 namespace OAI
 /-! # The named ordinary date pays its three successor publishers and the final count -/

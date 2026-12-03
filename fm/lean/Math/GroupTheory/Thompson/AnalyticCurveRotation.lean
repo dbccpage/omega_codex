@@ -1,5 +1,5 @@
-import group_theory.thompson.AnalyticCurveBounds
-import group_theory.thompson.AnalyticRotation
+import GroupTheory.Thompson.AnalyticCurveBounds
+import GroupTheory.Thompson.AnalyticRotation
 
 namespace OAI
 

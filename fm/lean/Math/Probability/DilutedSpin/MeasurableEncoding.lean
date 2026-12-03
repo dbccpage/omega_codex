@@ -1,4 +1,4 @@
-import probability.diluted_spin.FiniteEncoding
+import Probability.DilutedSpin.FiniteEncoding
 
 namespace OAI
 

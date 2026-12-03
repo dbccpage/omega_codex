@@ -1,4 +1,4 @@
-import analysis.recursive_potentials.Model
+import Analysis.RecursivePotentials.Model
 
 namespace OAI
 

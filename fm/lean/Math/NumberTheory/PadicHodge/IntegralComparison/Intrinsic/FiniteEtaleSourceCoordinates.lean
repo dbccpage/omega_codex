@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.EtaleProperTraceBase
-import number_theory.padic_hodge.integral_comparison.intrinsic.ModuleOrderedPushforward
-import number_theory.padic_hodge.integral_comparison.module_cech.PushforwardCoordinateIso
-import number_theory.padic_hodge.integral_comparison.SchemeOrderedReindexComposition
-import number_theory.padic_hodge.integral_comparison.principal_reference.Source
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.EtaleProperTraceBase
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.ModuleOrderedPushforward
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.PushforwardCoordinateIso
+import NumberTheory.PadicHodge.IntegralComparison.SchemeOrderedReindexComposition
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.Source
 
 /-! # Finite Etale Source Coordinates -/
 

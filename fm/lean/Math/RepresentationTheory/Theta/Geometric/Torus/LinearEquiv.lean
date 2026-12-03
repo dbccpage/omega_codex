@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.torus.Hom
+import RepresentationTheory.Theta.Geometric.Torus.Hom
 
 /-! # Linear Equiv -/
 

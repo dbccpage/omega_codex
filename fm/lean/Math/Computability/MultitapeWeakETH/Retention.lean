@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.Payload
+import Computability.MultitapeWeakETH.Payload
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-! # Retained payload length after shift and valuation losses -/

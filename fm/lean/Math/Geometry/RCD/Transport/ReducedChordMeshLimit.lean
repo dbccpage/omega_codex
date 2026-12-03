@@ -1,5 +1,5 @@
-import geometry.rcd.transport.ReducedDistanceLimit
-import geometry.rcd.transport.WeightedChordBins
+import Geometry.RCD.Transport.ReducedDistanceLimit
+import Geometry.RCD.Transport.WeightedChordBins
 
 namespace OAI
 

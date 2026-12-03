@@ -1,4 +1,4 @@
-import combinatorics.graph_threshold.Basic
+import Combinatorics.GraphThreshold.Basic
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Data.Nat.Choose.Sum

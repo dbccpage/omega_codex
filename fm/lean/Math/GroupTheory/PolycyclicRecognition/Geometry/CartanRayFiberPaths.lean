@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.RayIdealTemplates
-import group_theory.polycyclic_recognition.geometry.CartanBoxPaths
-import group_theory.polycyclic_recognition.analysis.NegativePathWords
+import GroupTheory.PolycyclicRecognition.Algebra.RayIdealTemplates
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxPaths
+import GroupTheory.PolycyclicRecognition.Analysis.NegativePathWords
 
 namespace OAI
 

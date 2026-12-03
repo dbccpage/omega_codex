@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.ampleness.ExceptionalAffineChartRestriction
+import NumberTheory.PiExponent.Ampleness.ExceptionalAffineChartRestriction
 
 namespace OAI
 

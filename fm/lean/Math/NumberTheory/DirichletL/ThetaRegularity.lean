@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.GaussianTheta
+import NumberTheory.DirichletL.GaussianTheta
 import Mathlib.Analysis.Normed.Group.FunctionSeries
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.MeasureTheory.Function.LocallyIntegrable

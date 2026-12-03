@@ -1,4 +1,4 @@
-import analysis.pureness.operators.UnitaryAverages
+import Analysis.Pureness.Operators.UnitaryAverages
 
 namespace OAI
 noncomputable section

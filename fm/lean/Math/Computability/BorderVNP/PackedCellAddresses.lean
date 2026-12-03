@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedCellSlabs
+import Computability.BorderVNP.PackedCellSlabs
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! # Internal wire and supplied argument addresses of a contracted cell

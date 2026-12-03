@@ -1,4 +1,4 @@
-import analysis.littlewood.SamplingTail
+import Analysis.Littlewood.SamplingTail
 
 namespace OAI
 

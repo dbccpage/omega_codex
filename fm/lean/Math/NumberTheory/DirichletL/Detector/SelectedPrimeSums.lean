@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.HighRowsSelectedActual
-import number_theory.dirichlet_l.hecke.DeletionBounds
+import NumberTheory.DirichletL.Detector.HighRowsSelectedActual
+import NumberTheory.DirichletL.Hecke.DeletionBounds
 
 namespace OAI
 

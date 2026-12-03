@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingFirstProductBound
-import number_theory.ostmann.arithmetic.MovingCompensationProductBounds
+import NumberTheory.Ostmann.Arithmetic.MovingFirstProductBound
+import NumberTheory.Ostmann.Arithmetic.MovingCompensationProductBounds
 
 namespace OAI
 

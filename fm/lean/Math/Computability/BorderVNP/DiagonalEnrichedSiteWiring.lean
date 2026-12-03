@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalEnrichedTape
-import computability.border_vnp.TransmissionChosenStartup
+import Computability.BorderVNP.DiagonalEnrichedTape
+import Computability.BorderVNP.TransmissionChosenStartup
 
 /-! # The true processor literal used by the enriched parse network -/
 

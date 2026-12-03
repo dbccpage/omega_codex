@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMLocalCharge
-import hierarchy.ProtocolRAMFeed
+import Hierarchy.ProtocolRAMLocalCharge
+import Hierarchy.ProtocolRAMFeed
 
 namespace OAI
 /-! # Physical packet debits, unconditional reserve feeds and capped stock columns

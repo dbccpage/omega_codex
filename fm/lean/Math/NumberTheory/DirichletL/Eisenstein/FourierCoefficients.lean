@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.eisenstein.HyperbolicSpace
-import number_theory.dirichlet_l.cubic_sieve.RowMajorants
+import NumberTheory.DirichletL.Eisenstein.HyperbolicSpace
+import NumberTheory.DirichletL.CubicSieve.RowMajorants
 
 namespace OAI
 

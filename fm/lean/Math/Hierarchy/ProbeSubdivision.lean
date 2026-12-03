@@ -1,5 +1,5 @@
-import hierarchy.ProbeMaskedRoute
-import hierarchy.ProbeStageTemplateSize
+import Hierarchy.ProbeMaskedRoute
+import Hierarchy.ProbeStageTemplateSize
 
 namespace OAI
 /-! # Subdivision of a permutation into advised, injectively routed tiles -/

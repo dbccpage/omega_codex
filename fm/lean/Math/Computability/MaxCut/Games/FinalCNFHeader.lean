@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.FinalCNFPattern
-import computability.max_cut.machines.RawInitialMachineCleanup
+import Computability.MaxCut.Games.FinalCNFPattern
+import Computability.MaxCut.Machines.RawInitialMachineCleanup
 
 namespace OAI
 

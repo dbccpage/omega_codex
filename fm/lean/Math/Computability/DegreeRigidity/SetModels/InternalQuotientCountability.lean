@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalQuotientExtension
-import computability.degree_rigidity.set_models.InternalCountableClosure
+import Computability.DegreeRigidity.SetModels.InternalQuotientExtension
+import Computability.DegreeRigidity.SetModels.InternalCountableClosure
 
 namespace OAI
 

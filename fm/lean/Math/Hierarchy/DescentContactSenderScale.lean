@@ -1,5 +1,5 @@
-import hierarchy.DescentContactCostUnit
-import hierarchy.DescentContactSenderPrice
+import Hierarchy.DescentContactCostUnit
+import Hierarchy.DescentContactSenderPrice
 
 namespace OAI
 /-! # Local coefficients for the four original sender scans -/

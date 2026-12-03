@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.transform.MetaplecticMellinMean
-import number_theory.cubic_moment.transform.MetaplecticPoleContour
-import number_theory.cubic_moment.estimates.MellinHeckeContour
+import NumberTheory.CubicMoment.Transform.MetaplecticMellinMean
+import NumberTheory.CubicMoment.Transform.MetaplecticPoleContour
+import NumberTheory.CubicMoment.Estimates.MellinHeckeContour
 
 namespace OAI
 

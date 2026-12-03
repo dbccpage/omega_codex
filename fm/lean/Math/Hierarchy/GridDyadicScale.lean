@@ -1,4 +1,4 @@
-import hierarchy.GridScaleEnvelope
+import Hierarchy.GridScaleEnvelope
 import Mathlib.Algebra.Order.Floor.Div
 import Mathlib.Tactic.GCongr
 

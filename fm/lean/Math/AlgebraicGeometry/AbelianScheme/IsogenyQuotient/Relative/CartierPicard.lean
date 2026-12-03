@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.CartierClosedImmersion
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.EtaleGroup
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.CartierClosedImmersion
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.EtaleGroup
 
 /-! # Cartier Picard -/
 

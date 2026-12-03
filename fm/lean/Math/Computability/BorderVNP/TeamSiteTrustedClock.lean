@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteProcessor
-import computability.border_vnp.TeamLink
+import Computability.BorderVNP.TeamSiteProcessor
+import Computability.BorderVNP.TeamLink
 
 /-! # Measuring the private call deadline on the real processor input
 

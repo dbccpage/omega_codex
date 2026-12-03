@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMStripNativeCost
+import Hierarchy.ProtocolRAMStripNativeCost
 
 namespace OAI
 /-! # Address safety of the complete native mixed-role edge reader -/

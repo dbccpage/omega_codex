@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.modules.SplitModules
-import algebra.auslander_reiten.modules.ModuleRestriction
+import Algebra.AuslanderReiten.Modules.SplitModules
+import Algebra.AuslanderReiten.Modules.ModuleRestriction
 
 namespace OAI
 

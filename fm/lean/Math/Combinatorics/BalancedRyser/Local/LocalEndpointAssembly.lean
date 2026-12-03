@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.LocalFailureSummation
-import combinatorics.balanced_ryser.local.LocalSummationArithmetic
+import Combinatorics.BalancedRyser.Local.LocalFailureSummation
+import Combinatorics.BalancedRyser.Local.LocalSummationArithmetic
 
 namespace OAI
 

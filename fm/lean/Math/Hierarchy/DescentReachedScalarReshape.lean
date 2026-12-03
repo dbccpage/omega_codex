@@ -1,7 +1,7 @@
-import hierarchy.DescentReachedScalarDonor
-import hierarchy.DescentScalarBookReshape
-import hierarchy.DescentReachedActorLocation
-import hierarchy.DescentPackedChildNeighborIssued
+import Hierarchy.DescentReachedScalarDonor
+import Hierarchy.DescentScalarBookReshape
+import Hierarchy.DescentReachedActorLocation
+import Hierarchy.DescentPackedChildNeighborIssued
 
 namespace OAI
 /-! # A reached vertex reads its actual compacted donor book after regrouping -/

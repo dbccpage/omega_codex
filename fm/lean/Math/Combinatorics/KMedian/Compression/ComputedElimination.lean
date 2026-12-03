@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.compression.AffineKernel
-import combinatorics.k_median.compression.ComputedPivot
+import Combinatorics.KMedian.Compression.AffineKernel
+import Combinatorics.KMedian.Compression.ComputedPivot
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.BicomplexFiniteElimination
+import GroupTheory.PolycyclicRecognition.Finiteness.BicomplexFiniteElimination
 
 namespace OAI
 

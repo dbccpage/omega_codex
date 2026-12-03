@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.FactorialEstimate
-import linear_algebra.spectral_books.WordPermutations
+import LinearAlgebra.SpectralBooks.FactorialEstimate
+import LinearAlgebra.SpectralBooks.WordPermutations
 import Mathlib.Data.Fintype.Perm
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Logic.Equiv.Fin.Basic

@@ -1,6 +1,6 @@
-import analysis.calculus.smooth_extension.periodic.TangentChartDerivatives
-import analysis.pde.dirichlet.periodic.chart.LocalizationJets
-import analysis.normed.function.holder.boundary.LowerJetHolder
+import Analysis.Calculus.SmoothExtension.Periodic.TangentChartDerivatives
+import Analysis.PDE.Dirichlet.Periodic.Chart.LocalizationJets
+import Analysis.Normed.Function.Holder.Boundary.LowerJetHolder
 
 noncomputable section
 open Set Filter

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.PreparedGroupPolynomial
-import combinatorics.edit_approximation.binary.BinaryPreparedLocalGroupWork
+import Combinatorics.EditApproximation.Geometry.PreparedGroupPolynomial
+import Combinatorics.EditApproximation.Binary.BinaryPreparedLocalGroupWork
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.RatioCocycle
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.HomogeneousRestrictions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.RatioCocycle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.HomogeneousRestrictions
 
 /-! # Ratio Restrictions -/
 

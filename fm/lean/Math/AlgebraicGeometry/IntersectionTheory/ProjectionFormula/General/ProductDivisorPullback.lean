@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.DivisorComponents
-import algebraic_geometry.intersection_theory.projection_formula.DegreeCast
-import algebraic_geometry.intersection_theory.projection_formula.ProductDimension
-import algebraic_geometry.intersection_theory.projection_formula.ProductDivisorPullback
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.DivisorComponents
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DegreeCast
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProductDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProductDivisorPullback
 
 /-! # Product Divisor Pullback -/
 

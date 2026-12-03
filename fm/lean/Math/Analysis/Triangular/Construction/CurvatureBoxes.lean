@@ -1,6 +1,6 @@
-import analysis.triangular.envelope.EnvelopeBoxes
-import analysis.triangular.envelope.EnvelopeWaves
-import analysis.triangular.taylor.TaylorPhase
+import Analysis.Triangular.Envelope.EnvelopeBoxes
+import Analysis.Triangular.Envelope.EnvelopeWaves
+import Analysis.Triangular.Taylor.TaylorPhase
 
 namespace OAI
 

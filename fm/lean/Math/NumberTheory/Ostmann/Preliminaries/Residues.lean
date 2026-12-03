@@ -1,5 +1,5 @@
 import Mathlib.Data.ZMod.Basic
-import number_theory.ostmann.Basic
+import NumberTheory.Ostmann.Basic
 
 namespace OAI
 

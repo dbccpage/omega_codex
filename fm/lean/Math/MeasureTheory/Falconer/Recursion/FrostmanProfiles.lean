@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProfileEnvelopes
-import measure_theory.falconer.estimates.RegularizationSelection
+import MeasureTheory.Falconer.Recursion.ProfileEnvelopes
+import MeasureTheory.Falconer.Estimates.RegularizationSelection
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

@@ -1,4 +1,4 @@
-import hierarchy.TaggedSortLiftStage
+import Hierarchy.TaggedSortLiftStage
 import Mathlib.Data.Finset.Sort
 import Mathlib.Order.Interval.Finset.Fin
 

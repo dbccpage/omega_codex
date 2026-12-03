@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMRowChoice
+import Hierarchy.ProtocolRAMRowChoice
 
 namespace OAI
 /-! # Instruction count of a selector among finitely many expression fields -/

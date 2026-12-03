@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.LatticeLowerProduct
-import geometry.heilbronn_triangle.SuccessiveTransport
-import geometry.heilbronn_triangle.SuccessiveVectors
+import Geometry.HeilbronnTriangle.LatticeLowerProduct
+import Geometry.HeilbronnTriangle.SuccessiveTransport
+import Geometry.HeilbronnTriangle.SuccessiveVectors
 
 namespace OAI
 

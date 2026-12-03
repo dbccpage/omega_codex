@@ -1,4 +1,4 @@
-import representation_theory.saxl.PathAlternation
+import RepresentationTheory.Saxl.PathAlternation
 
 namespace OAI
 

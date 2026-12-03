@@ -3,13 +3,13 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebra.homology.Notation
-import algebraic_topology.singular.SheafCochainTop
-import algebra.homology.MappingConeQuasiIso
-import algebraic_topology.singular.RelativeCochainG
-import algebraic_topology.singular.RelativeCochainIntMap
-import algebraic_geometry.cohomology.SupportSingularGlobal
-import algebra.homology.MapExtendNaturality
+import Algebra.Homology.Notation
+import AlgebraicTopology.Singular.SheafCochainTop
+import Algebra.Homology.MappingConeQuasiIso
+import AlgebraicTopology.Singular.RelativeCochainG
+import AlgebraicTopology.Singular.RelativeCochainIntMap
+import AlgebraicGeometry.Cohomology.SupportSingularGlobal
+import Algebra.Homology.MapExtendNaturality
 
 /-! # Sheaf Cochain Open Cone -/
 

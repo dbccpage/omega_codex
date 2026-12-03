@@ -1,4 +1,4 @@
-import probability.free_ising.trees.SubcriticalClusters
+import Probability.FreeIsing.Trees.SubcriticalClusters
 
 namespace OAI
 

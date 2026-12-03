@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.AllMixed
-import analysis.pde.dirichlet.FullNormal
+import Analysis.PDE.Dirichlet.AllMixed
+import Analysis.PDE.Dirichlet.FullNormal
 
 open Set Filter
 open scoped Topology InnerProductSpace ComplexOrder MatrixOrder

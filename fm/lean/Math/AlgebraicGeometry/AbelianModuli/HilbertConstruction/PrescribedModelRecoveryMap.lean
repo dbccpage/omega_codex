@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RecoveredIsoLiftCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.FactoredBaseRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.ModelProjectiveEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RecoveredIsoLiftCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FactoredBaseRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.ModelProjectiveEmbedding
 
 /-! # Prescribed Model Recovery Map -/
 

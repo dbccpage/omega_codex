@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.stable.SourceStableCoordinates
-import algebra.auslander_reiten.complete.CompleteStableDualityAt
+import Algebra.AuslanderReiten.Stable.SourceStableCoordinates
+import Algebra.AuslanderReiten.Complete.CompleteStableDualityAt
 
 namespace OAI
 

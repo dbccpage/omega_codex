@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.FixedJoinSpectrum
-import analysis.biholder_transport.calculus.ScalarInverseJet
-import analysis.biholder_transport.linear_algebra.QuadraticTest
-import analysis.biholder_transport.linear_algebra.BranchDividedBaseline
-import analysis.biholder_transport.linear_algebra.Aggregate
-import analysis.biholder_transport.regularity.IntrinsicTestDet
+import Analysis.BiholderTransport.LinearAlgebra.FixedJoinSpectrum
+import Analysis.BiholderTransport.Calculus.ScalarInverseJet
+import Analysis.BiholderTransport.LinearAlgebra.QuadraticTest
+import Analysis.BiholderTransport.LinearAlgebra.BranchDividedBaseline
+import Analysis.BiholderTransport.LinearAlgebra.Aggregate
+import Analysis.BiholderTransport.Regularity.IntrinsicTestDet
 
 namespace OAI
 

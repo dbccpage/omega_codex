@@ -1,4 +1,4 @@
-import probability.sle.mass.MassCompensatorSelection
+import Probability.SLE.Mass.MassCompensatorSelection
 
 namespace OAI
 

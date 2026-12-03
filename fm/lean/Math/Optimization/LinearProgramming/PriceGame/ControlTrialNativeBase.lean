@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlTrialStepMachine
-import optimization.linear_programming.price_game.ControlTrialFinishMachine
-import optimization.linear_programming.price_game.ControlLeafMachine
-import optimization.linear_programming.price_game.ControlAssemblyMachine
+import Optimization.LinearProgramming.PriceGame.ControlTrialStepMachine
+import Optimization.LinearProgramming.PriceGame.ControlTrialFinishMachine
+import Optimization.LinearProgramming.PriceGame.ControlLeafMachine
+import Optimization.LinearProgramming.PriceGame.ControlAssemblyMachine
 
 /-! A complete, uniform, finite bit-stack instruction for the recursive trial.
 The run-time input contains only finite words describing public and saved data. -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.Models
-import algebraic_geometry.pel_moduli.cm_points.BlockRetraction
-import algebraic_geometry.pel_moduli.cm_points.DualityPairing
+import AlgebraicGeometry.PELModuli.CMPoints.Models
+import AlgebraicGeometry.PELModuli.CMPoints.BlockRetraction
+import AlgebraicGeometry.PELModuli.CMPoints.DualityPairing
 
 /-! # Conjugate Projectors -/
 

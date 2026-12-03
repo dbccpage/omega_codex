@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.RealGradientNorm
-import analysis.circle_domains.selection.PhysicalRealCoordinate
+import Analysis.CircleDomains.Sobolev.RealGradientNorm
+import Analysis.CircleDomains.Selection.PhysicalRealCoordinate
 
 namespace OAI
 

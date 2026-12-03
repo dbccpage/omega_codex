@@ -1,4 +1,4 @@
-import geometry.rcd.transport.DimensionalSubgradient
+import Geometry.RCD.Transport.DimensionalSubgradient
 
 namespace OAI
 

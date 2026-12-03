@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.cuntz_semigroup.CuntzPeakSupport
-import analysis.jiang_su.traceless.TracelessStabilizedPure
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CuntzSemigroup.CuntzPeakSupport
+import Analysis.JiangSu.Traceless.TracelessStabilizedPure
 
 namespace OAI
 

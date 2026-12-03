@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.DensityPath
-import analysis.pde.dirichlet.periodic.SmoothJetBounds
+import Analysis.PDE.Dirichlet.DensityPath
+import Analysis.PDE.Dirichlet.Periodic.SmoothJetBounds
 
 noncomputable section
 open Set Module

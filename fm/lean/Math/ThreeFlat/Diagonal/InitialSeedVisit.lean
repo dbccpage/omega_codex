@@ -1,14 +1,14 @@
-import three_flat.diagonal.TraceTerminalEdges
-import three_flat.diagonal.NavigationTerminalWindow
-import three_flat.diagonal.NativeTickParameterSpace
-import three_flat.ram.TraceMountedSeed
-import three_flat.ram.TickNavigationRaw
-import three_flat.ram.TickBoundaryFields
-import three_flat.diagonal.InitialSeedContinuation
-import three_flat.diagonal.InitialSeedBounds
-import three_flat.diagonal.NavigationTraversalCore
-import three_flat.ram.AdmissionPost
-import three_flat.ram.TickProcedureContracts
+import ThreeFlat.Diagonal.TraceTerminalEdges
+import ThreeFlat.Diagonal.NavigationTerminalWindow
+import ThreeFlat.Diagonal.NativeTickParameterSpace
+import ThreeFlat.RAM.TraceMountedSeed
+import ThreeFlat.RAM.TickNavigationRaw
+import ThreeFlat.RAM.TickBoundaryFields
+import ThreeFlat.Diagonal.InitialSeedContinuation
+import ThreeFlat.Diagonal.InitialSeedBounds
+import ThreeFlat.Diagonal.NavigationTraversalCore
+import ThreeFlat.RAM.AdmissionPost
+import ThreeFlat.RAM.TickProcedureContracts
 
 namespace OAI
 /-! # Opening the traversal on the initialized cursor and reading its persistent public library -/

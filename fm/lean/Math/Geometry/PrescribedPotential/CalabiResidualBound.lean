@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.CalabiNormAlgebra
-import geometry.prescribed_potential.CompactHomogeneousBounds
+import Geometry.PrescribedPotential.CalabiNormAlgebra
+import Geometry.PrescribedPotential.CompactHomogeneousBounds
 
 namespace OAI
 

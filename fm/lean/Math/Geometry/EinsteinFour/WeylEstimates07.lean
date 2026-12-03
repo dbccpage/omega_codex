@@ -1,5 +1,5 @@
-import geometry.einstein_four.GeodesicGeometry04
-import geometry.einstein_four.ScalarRegularity07
+import Geometry.EinsteinFour.GeodesicGeometry04
+import Geometry.EinsteinFour.ScalarRegularity07
 
 namespace OAI
 

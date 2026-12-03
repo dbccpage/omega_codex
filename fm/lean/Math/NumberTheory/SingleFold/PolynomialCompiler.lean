@@ -1,4 +1,4 @@
-import number_theory.single_fold.Model
+import NumberTheory.SingleFold.Model
 
 namespace OAI
 

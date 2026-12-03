@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.FusionOrbitModel
-import topology.artin_groups.complexes.HomDimensionRetract
+import Topology.ArtinGroups.Harmonic.FusionOrbitModel
+import Topology.ArtinGroups.Complexes.HomDimensionRetract
 
 namespace OAI
 

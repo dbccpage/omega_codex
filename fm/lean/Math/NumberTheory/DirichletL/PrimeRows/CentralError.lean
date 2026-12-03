@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.CentralIntegral
+import NumberTheory.DirichletL.PrimeRows.CentralIntegral
 
 namespace OAI
 

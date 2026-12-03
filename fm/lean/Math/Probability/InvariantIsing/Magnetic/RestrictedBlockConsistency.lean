@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedPairTies
-import probability.invariant_ising.cavity.CavityFieldSelfConsistency
+import Probability.InvariantIsing.Magnetic.RestrictedPairTies
+import Probability.InvariantIsing.Cavity.CavityFieldSelfConsistency
 
 namespace OAI
 

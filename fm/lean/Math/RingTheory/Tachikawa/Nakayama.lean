@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.OuterExt
+import RingTheory.Tachikawa.OuterExt
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ActionWordFiltration
+import GroupTheory.PolycyclicRecognition.Algebra.ActionWordFiltration
 import Mathlib.Algebra.BigOperators.Group.List.Lemmas
 import Mathlib.RingTheory.Nilpotent.Basic
 import Lean.Elab.Tactic.Omega

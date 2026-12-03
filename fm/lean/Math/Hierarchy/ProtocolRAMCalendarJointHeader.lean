@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarGlobalHeader
-import hierarchy.ProtocolRAMCalendarHalfROM
+import Hierarchy.ProtocolRAMCalendarGlobalHeader
+import Hierarchy.ProtocolRAMCalendarHalfROM
 
 namespace OAI
 /-! # A single finite input tape for permutation, initial stock, reserve and scores -/

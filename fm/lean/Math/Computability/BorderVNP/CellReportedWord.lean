@@ -1,4 +1,4 @@
-import computability.border_vnp.CellSparseFactorCode
+import Computability.BorderVNP.CellSparseFactorCode
 import Mathlib.Data.Nat.BinaryRec
 
 /-! # Verifying a binary subtotal against the final one-hot prefix row -/

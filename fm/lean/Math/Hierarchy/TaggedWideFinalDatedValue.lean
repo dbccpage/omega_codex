@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireNativeReportStock
-import hierarchy.ProbeFixedWideDatedAmounts
-import hierarchy.TaggedWireSettledLayout
+import Hierarchy.TaggedWireNativeReportStock
+import Hierarchy.ProbeFixedWideDatedAmounts
+import Hierarchy.TaggedWireSettledLayout
 
 namespace OAI
 /-! # The last chronological named amounts of the actual funded terminal report -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.module.PushforwardResolution
-import algebraic_geometry.crystalline.cohomology.ConstantSheaf
-import algebraic_geometry.crystalline.cohomology.SheafGlobal
+import AlgebraicGeometry.Crystalline.Cohomology.Module.PushforwardResolution
+import AlgebraicGeometry.Crystalline.Cohomology.ConstantSheaf
+import AlgebraicGeometry.Crystalline.Cohomology.SheafGlobal
 
 /-! # Pushforward Ext Vanishing -/
 

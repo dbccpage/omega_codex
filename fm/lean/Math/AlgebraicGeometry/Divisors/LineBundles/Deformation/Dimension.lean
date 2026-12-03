@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine.DimensionBridge
-import algebraic_geometry.divisors.line_bundles.support.Integrality
+import AlgebraicGeometry.Divisors.LineBundles.Affine.DimensionBridge
+import AlgebraicGeometry.Divisors.LineBundles.Support.Integrality
 
 /-! # Dimension -/
 

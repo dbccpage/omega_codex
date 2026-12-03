@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.physical.PhysicalFootprintsDefinitions
-import geometry.ruled_covering.Main
-import geometry.cylinder_covering.footprints.Shapes
+import Geometry.CylinderCovering.Physical.PhysicalFootprintsDefinitions
+import Geometry.RuledCovering.Main
+import Geometry.CylinderCovering.Footprints.Shapes
 
 namespace OAI
 

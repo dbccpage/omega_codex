@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.PrincipalCubeSupportedCell
-import combinatorics.progressions.sampling.AllocatedSupportedSlicedInactiveGridSite
+import Combinatorics.Progressions.Geometry.PrincipalCubeSupportedCell
+import Combinatorics.Progressions.Sampling.AllocatedSupportedSlicedInactiveGridSite
 
 namespace OAI
 

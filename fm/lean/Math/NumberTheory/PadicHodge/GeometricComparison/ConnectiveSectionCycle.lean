@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.ConnectiveDerivedEquiv
-import number_theory.padic_hodge.geometric_comparison.SingleMap
-import number_theory.padic_hodge.geometric_comparison.ConstantSheaf
+import NumberTheory.PadicHodge.GeometricComparison.ConnectiveDerivedEquiv
+import NumberTheory.PadicHodge.GeometricComparison.SingleMap
+import NumberTheory.PadicHodge.GeometricComparison.ConstantSheaf
 
 /-! # Connective Section Cycle -/
 

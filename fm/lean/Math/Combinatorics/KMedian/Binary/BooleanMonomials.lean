@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseBernoulliFeatures
+import Combinatorics.KMedian.Sparse.SparseBernoulliFeatures
 
 namespace OAI
 

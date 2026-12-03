@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.IntrinsicDivisorEuler
-import algebraic_geometry.intersection_theory.projection_formula.principal.DivisorInverse
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IntrinsicDivisorEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.DivisorInverse
 
 /-! # Intrinsic Divisor Ratio -/
 

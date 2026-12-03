@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.DiagonalRecurrence
+import NumberTheory.DukePrimeDegree.Dynamics.DiagonalRecurrence
 
 namespace OAI
 

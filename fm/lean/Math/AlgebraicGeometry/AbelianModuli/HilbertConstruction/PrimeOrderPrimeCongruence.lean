@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PrimeOrderCongruenceInflation
-import algebraic_geometry.abelian_moduli.hilbert_construction.CoprimeFiniteOrderCongruence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PrimeOrderCongruenceInflation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoprimeFiniteOrderCongruence
 
 /-! # Prime Order Prime Congruence -/
 

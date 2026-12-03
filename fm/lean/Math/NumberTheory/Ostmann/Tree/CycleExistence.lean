@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.CycleSelection
+import NumberTheory.Ostmann.Tree.CycleSelection
 
 namespace OAI
 

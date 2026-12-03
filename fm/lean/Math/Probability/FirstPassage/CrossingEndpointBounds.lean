@@ -1,5 +1,5 @@
-import probability.first_passage.CrossingChain
-import probability.first_passage.RareFastGeometry
+import Probability.FirstPassage.CrossingChain
+import Probability.FirstPassage.RareFastGeometry
 
 namespace OAI
 

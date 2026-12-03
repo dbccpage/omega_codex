@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.balanced.ReferenceUnitNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.ReferenceUnitNaturality
 
 /-! # Scalar Cup Compatibility -/
 

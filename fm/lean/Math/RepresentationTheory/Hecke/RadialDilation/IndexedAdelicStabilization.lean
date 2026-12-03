@@ -1,8 +1,8 @@
-import representation_theory.hecke.radial_dilation.IndexedPrimeBoundedMatrix
-import representation_theory.hecke.radial_dilation.FinitePrimePadic
-import representation_theory.hecke.radial_dilation.FinitePhaseImage
-import representation_theory.hecke.radial_dilation.FinitePrimeAssembly
-import representation_theory.hecke.radial_dilation.RationalAgreementTail
+import RepresentationTheory.Hecke.RadialDilation.IndexedPrimeBoundedMatrix
+import RepresentationTheory.Hecke.RadialDilation.FinitePrimePadic
+import RepresentationTheory.Hecke.RadialDilation.FinitePhaseImage
+import RepresentationTheory.Hecke.RadialDilation.FinitePrimeAssembly
+import RepresentationTheory.Hecke.RadialDilation.RationalAgreementTail
 
 /-! # Indexed Adelic Stabilization -/
 

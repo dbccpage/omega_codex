@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshCompileChildRun
+import Computability.NearSquareRoot.PhysicalWalshCompileChildRun
 
 /-! # Effective choice of the five physical passes for a directed column XOR -/
 

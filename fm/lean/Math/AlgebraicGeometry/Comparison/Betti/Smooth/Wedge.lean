@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.smooth.FormRealization
-import algebraic_topology.kunneth.WedgeAlgebra
-import algebraic_topology.kunneth.ClosedManifoldWedge
+import AlgebraicGeometry.Comparison.Betti.Smooth.FormRealization
+import AlgebraicTopology.Kunneth.WedgeAlgebra
+import AlgebraicTopology.Kunneth.ClosedManifoldWedge
 
 /-! # Wedge -/
 

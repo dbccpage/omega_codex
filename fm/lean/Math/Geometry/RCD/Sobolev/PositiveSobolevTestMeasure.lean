@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CompactSobolevTests
-import geometry.rcd.sobolev.NestedPositiveTestMeasure
+import Geometry.RCD.Sobolev.CompactSobolevTests
+import Geometry.RCD.Sobolev.NestedPositiveTestMeasure
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.Row
+import NumberTheory.DirichletL.Detector.Row
 import Mathlib.Analysis.Normed.Group.FunctionSeries
 import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 

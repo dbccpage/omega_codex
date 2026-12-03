@@ -1,5 +1,5 @@
-import computability.space_simulation.evaluation.Circuit
-import computability.space_simulation.register.Static
+import Computability.SpaceSimulation.Evaluation.Circuit
+import Computability.SpaceSimulation.Register.Static
 
 namespace OAI
 

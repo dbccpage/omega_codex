@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.SlaterPairAlgebra
+import Analysis.CoulombIonization.Fermionic.SlaterPairAlgebra
 
 namespace OAI
 

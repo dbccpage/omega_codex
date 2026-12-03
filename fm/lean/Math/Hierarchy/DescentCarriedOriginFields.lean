@@ -1,6 +1,6 @@
-import hierarchy.DescentRetainedMovedHeaders
-import hierarchy.DescentPhysicalRetainedCableRows
-import hierarchy.DescentResetRetainedNames
+import Hierarchy.DescentRetainedMovedHeaders
+import Hierarchy.DescentPhysicalRetainedCableRows
+import Hierarchy.DescentResetRetainedNames
 
 namespace OAI
 /-! # The original node, donor and signed slot observed by the native retained operand -/

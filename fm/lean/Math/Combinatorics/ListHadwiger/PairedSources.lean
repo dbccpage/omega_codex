@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.Separability
+import Combinatorics.ListHadwiger.Separability
 
 namespace OAI
 

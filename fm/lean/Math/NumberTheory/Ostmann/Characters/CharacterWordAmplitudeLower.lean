@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterOriginalProductWindow
-import number_theory.ostmann.construction.PrimeWordInitialAmplitude
+import NumberTheory.Ostmann.Characters.CharacterOriginalProductWindow
+import NumberTheory.Ostmann.Construction.PrimeWordInitialAmplitude
 
 namespace OAI
 

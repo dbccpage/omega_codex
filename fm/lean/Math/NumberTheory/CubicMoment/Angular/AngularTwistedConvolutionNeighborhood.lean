@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularComplexWeightedConvolution
-import number_theory.cubic_moment.angular.AngularFirstUnsplitNeighborhood
-import number_theory.cubic_moment.angular.AngularBalancedUnsplitNeighborhood
+import NumberTheory.CubicMoment.Angular.AngularComplexWeightedConvolution
+import NumberTheory.CubicMoment.Angular.AngularFirstUnsplitNeighborhood
+import NumberTheory.CubicMoment.Angular.AngularBalancedUnsplitNeighborhood
 
 namespace OAI
 

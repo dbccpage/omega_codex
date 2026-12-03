@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.TightApproximation
-import mathematical_physics.boltzmann.branching.DensityCompactness
+import MathematicalPhysics.Boltzmann.Branching.TightApproximation
+import MathematicalPhysics.Boltzmann.Branching.DensityCompactness
 
 namespace OAI
 

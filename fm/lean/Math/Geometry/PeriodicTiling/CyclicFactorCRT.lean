@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.CyclicTypes
+import Geometry.PeriodicTiling.CyclicTypes
 import Mathlib.Data.ZMod.QuotientRing
 import Mathlib.Algebra.Group.Prod
 import Mathlib.Algebra.Group.Equiv.Basic

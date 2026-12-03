@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.Smooth
+import NumberTheory.DirichletL.Moments.Smooth
 
 namespace OAI
 

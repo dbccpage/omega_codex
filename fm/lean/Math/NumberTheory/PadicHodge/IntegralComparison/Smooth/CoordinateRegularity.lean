@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.smooth.CoordinateMap
-import algebraic_geometry.resolution.blowups.smooth.CoordinateFrame
-import algebraic_geometry.resolution.blowups.smooth.SubsetCenter
-import algebraic_geometry.resolution.blowups.FlatQuotientRegularity
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CoordinateMap
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CoordinateFrame
+import AlgebraicGeometry.Resolution.Blowups.Smooth.SubsetCenter
+import AlgebraicGeometry.Resolution.Blowups.FlatQuotientRegularity
 import Mathlib.RingTheory.Smooth.Flat
 
 /-! # Coordinate Regularity -/

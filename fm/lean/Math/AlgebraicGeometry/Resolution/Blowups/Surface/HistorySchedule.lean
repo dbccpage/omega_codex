@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.surface.AuxiliaryProgram
-import algebraic_geometry.resolution.blowups.FixedLengthBoundaryHistory
+import AlgebraicGeometry.Resolution.Blowups.Surface.AuxiliaryProgram
+import AlgebraicGeometry.Resolution.Blowups.FixedLengthBoundaryHistory
 
 /-! # History Schedule -/
 

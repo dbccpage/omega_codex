@@ -1,7 +1,7 @@
-import representation_theory.weil.local.DensityMeasure
-import representation_theory.weil.local.RealWeyl
-import representation_theory.weil.local.ComplexWeyl
-import representation_theory.weil.local.SchurIndicators
+import RepresentationTheory.Weil.Local.DensityMeasure
+import RepresentationTheory.Weil.Local.RealWeyl
+import RepresentationTheory.Weil.Local.ComplexWeyl
+import RepresentationTheory.Weil.Local.SchurIndicators
 
 /-! # Oscillator Schur -/
 

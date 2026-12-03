@@ -1,6 +1,6 @@
 import Mathlib.Topology.Instances.ENNReal.Lemmas
 import Mathlib.Topology.Order.Real
-import geometry.nodal_sets.elliptic.SphericalSeed
+import Geometry.NodalSets.Elliptic.SphericalSeed
 
 namespace OAI
 

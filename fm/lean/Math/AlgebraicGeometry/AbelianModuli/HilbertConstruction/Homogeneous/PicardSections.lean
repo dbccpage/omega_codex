@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.PicardMonoid
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.PicardMonoid
 
 /-! # Picard Sections -/
 

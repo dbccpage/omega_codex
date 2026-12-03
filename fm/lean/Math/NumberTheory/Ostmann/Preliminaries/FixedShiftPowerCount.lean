@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.FixedShiftSieveBound
-import number_theory.ostmann.preliminaries.FixedShiftMertensWeights
+import NumberTheory.Ostmann.Preliminaries.FixedShiftSieveBound
+import NumberTheory.Ostmann.Preliminaries.FixedShiftMertensWeights
 
 namespace OAI
 

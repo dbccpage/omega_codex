@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.SplitSmoothProductProfile
-import combinatorics.progressions.geometry.BoxDifferenceHom
-import combinatorics.progressions.probability.ScaledCubeProductMeasure
+import Combinatorics.Progressions.Estimates.SplitSmoothProductProfile
+import Combinatorics.Progressions.Geometry.BoxDifferenceHom
+import Combinatorics.Progressions.Probability.ScaledCubeProductMeasure
 
 namespace OAI
 

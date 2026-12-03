@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.OrdinaryCharacters
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.PELSource
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OrdinaryCharacters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.PELSource
 
 /-! # Ordinary Hecke Model -/
 

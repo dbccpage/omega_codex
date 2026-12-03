@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometrySignedReports
-import computability.border_vnp.PackedFinalTieCost
+import Computability.BorderVNP.CellPacketGeometrySignedReports
+import Computability.BorderVNP.PackedFinalTieCost
 
 /-! # Gate counts of the genuine signed terminal packet producers -/
 

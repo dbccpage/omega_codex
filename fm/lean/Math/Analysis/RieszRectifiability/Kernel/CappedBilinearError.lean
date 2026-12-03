@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CappedBilinearConvergence
-import analysis.riesz_rectifiability.kernel.UniformNearBilinear
+import Analysis.RieszRectifiability.Limits.CappedBilinearConvergence
+import Analysis.RieszRectifiability.Kernel.UniformNearBilinear
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.analysis.MellinProfileBlock
-import number_theory.joint_dickman.analysis.MellinSieveGrid
-import number_theory.joint_dickman.arithmetic.DyadicPrimePartition
-import number_theory.joint_dickman.analysis.CharacterLFunctionCutoff
+import NumberTheory.JointDickman.Analysis.MellinProfileBlock
+import NumberTheory.JointDickman.Analysis.MellinSieveGrid
+import NumberTheory.JointDickman.Arithmetic.DyadicPrimePartition
+import NumberTheory.JointDickman.Analysis.CharacterLFunctionCutoff
 
 namespace OAI
 

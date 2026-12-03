@@ -1,5 +1,5 @@
-import analysis.pde.green.CellFiber
-import analysis.pde.energy.CurrentInequality
+import Analysis.PDE.Green.CellFiber
+import Analysis.PDE.Energy.CurrentInequality
 
 /-! The combined determinant/current fiber energy and its elementary regularity. -/
 

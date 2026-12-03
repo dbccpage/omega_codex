@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralOscillatoryData
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBSquareRootJet
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralOscillatoryData
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBSquareRootJet
 
 namespace OAI
 

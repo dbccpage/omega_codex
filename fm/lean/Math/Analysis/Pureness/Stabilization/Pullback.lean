@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.ZeroIdeal
+import Analysis.Pureness.Stabilization.ZeroIdeal
 import Mathlib.Analysis.CStarAlgebra.Hom
 
 namespace OAI

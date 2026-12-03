@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.SegreClosed
-import algebraic_geometry.cycle_class.thom.scheme.ProductDimension
-import algebraic_geometry.cycle_class.thom.closed.Image
-import algebraic_geometry.cycle_class.thom.integral.ProductSupport
+import AlgebraicGeometry.CycleClass.Thom.SegreClosed
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ProductDimension
+import AlgebraicGeometry.CycleClass.Thom.Closed.Image
+import AlgebraicGeometry.CycleClass.Thom.Integral.ProductSupport
 
 /-! # Ambient -/
 

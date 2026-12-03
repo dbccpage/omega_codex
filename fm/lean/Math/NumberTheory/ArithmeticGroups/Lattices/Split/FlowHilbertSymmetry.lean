@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.weight.RaisingSplitFlow
+import NumberTheory.ArithmeticGroups.Lattices.Weight.RaisingSplitFlow
 
 /-! # Flow Hilbert Symmetry -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedTraceScan
-import computability.border_vnp.CubeScatterDigits
+import Computability.BorderVNP.CubeISAOwnedTraceScan
+import Computability.BorderVNP.CubeScatterDigits
 
 /-! # Slicing one chronological guess tape into the private fields of an owned row -/
 

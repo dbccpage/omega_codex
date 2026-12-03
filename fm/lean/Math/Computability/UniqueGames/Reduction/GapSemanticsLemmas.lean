@@ -5,7 +5,7 @@ import Mathlib.Data.Rat.Lemmas
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
-import computability.unique_games.foundations.PinskerLemmas
+import Computability.UniqueGames.Foundations.PinskerLemmas
 
 namespace OAI
 

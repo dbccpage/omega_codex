@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.ComplexMetric
+import Analysis.HodgeTheory.Decomposition.ComplexMetric
 
 /-! # Derivative Complex Linearity -/
 

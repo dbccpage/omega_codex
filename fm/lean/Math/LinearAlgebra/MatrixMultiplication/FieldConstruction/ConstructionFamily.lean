@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_construction.ConstructionData
-import linear_algebra.matrix_multiplication.field_groups.Selection
-import linear_algebra.matrix_multiplication.field_construction.RateLimit
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ConstructionData
+import LinearAlgebra.MatrixMultiplication.FieldGroups.Selection
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.RateLimit
 
 namespace OAI
 

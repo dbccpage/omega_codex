@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.SignedCechBicRow
+import RingTheory.Multiplicity.SignedCechBicRow
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import combinatorics.balanced_ryser.construction.ConstructionRepresentationLemmas
-import combinatorics.balanced_ryser.construction.PartitionHypergraph
-import combinatorics.balanced_ryser.probability.BlockIntersection
-import combinatorics.balanced_ryser.probability.ConfigurationBlockCardinality
-import combinatorics.balanced_ryser.probability.PointLabelInjective
+import Combinatorics.BalancedRyser.Construction.ConstructionRepresentationLemmas
+import Combinatorics.BalancedRyser.Construction.PartitionHypergraph
+import Combinatorics.BalancedRyser.Probability.BlockIntersection
+import Combinatorics.BalancedRyser.Probability.ConfigurationBlockCardinality
+import Combinatorics.BalancedRyser.Probability.PointLabelInjective
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetOriginHaloRAM
-import hierarchy.DescentResetParentOriginHosts
-import hierarchy.DescentIssuedHostRoster
+import Hierarchy.DescentResetOriginHaloRAM
+import Hierarchy.DescentResetParentOriginHosts
+import Hierarchy.DescentIssuedHostRoster
 
 namespace OAI
 /-! # The old host ranking scan reads the same closed halo in both reset charts -/

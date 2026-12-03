@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.FrozenInverseCosts
-import geometry.rcd.coordinates.NormalizedJetStep
-import geometry.rcd.coordinates.PointwiseMetricIteration
+import Geometry.RCD.Coordinates.FrozenInverseCosts
+import Geometry.RCD.Coordinates.NormalizedJetStep
+import Geometry.RCD.Coordinates.PointwiseMetricIteration
 
 namespace OAI
 

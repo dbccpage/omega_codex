@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ThreeTubePullback
-import measure_theory.falconer.slicing.SliceTripleStability
+import MeasureTheory.Falconer.Estimates.ThreeTubePullback
+import MeasureTheory.Falconer.Slicing.SliceTripleStability
 
 namespace OAI
 

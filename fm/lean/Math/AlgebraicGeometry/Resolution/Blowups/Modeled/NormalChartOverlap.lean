@@ -1,9 +1,9 @@
-import algebraic_geometry.resolution.blowups.pointed.GlobalOpenComparison
-import algebraic_geometry.resolution.blowups.affine.IdealOverlapEquality
-import algebraic_geometry.resolution.blowups.ExplicitLogarithmicDerivationPullback
-import algebraic_geometry.resolution.blowups.modeled.CarrierOverlapData
-import algebraic_geometry.resolution.blowups.boundary_model.Operations
-import algebraic_geometry.resolution.blowups.coefficient.ComponentBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Pointed.GlobalOpenComparison
+import AlgebraicGeometry.Resolution.Blowups.Affine.IdealOverlapEquality
+import AlgebraicGeometry.Resolution.Blowups.ExplicitLogarithmicDerivationPullback
+import AlgebraicGeometry.Resolution.Blowups.Modeled.CarrierOverlapData
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.Operations
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ComponentBaseChange
 
 /-! # Normal Chart Overlap -/
 

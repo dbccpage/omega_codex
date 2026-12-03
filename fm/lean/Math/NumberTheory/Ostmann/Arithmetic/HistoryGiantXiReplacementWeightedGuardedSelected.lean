@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryGiantXiReplacementActualGuardedBudget
-import number_theory.ostmann.arithmetic.HistoryGiantXiReplacementWeightedGuardedCore
-import number_theory.ostmann.arithmetic.HistoryGiantXiReplacementWeightedSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiReplacementActualGuardedBudget
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiReplacementWeightedGuardedCore
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiReplacementWeightedSelected
 
 namespace OAI
 

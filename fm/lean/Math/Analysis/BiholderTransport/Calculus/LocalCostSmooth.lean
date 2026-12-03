@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.JointNormalChart
+import Analysis.BiholderTransport.Coordinates.JointNormalChart
 
 namespace OAI
 

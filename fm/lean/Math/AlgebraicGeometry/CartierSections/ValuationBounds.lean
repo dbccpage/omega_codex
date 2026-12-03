@@ -1,4 +1,4 @@
-import algebraic_geometry.cartier_sections.RegularJets
+import AlgebraicGeometry.CartierSections.RegularJets
 import Mathlib.RingTheory.Valuation.Basic
 
 namespace OAI

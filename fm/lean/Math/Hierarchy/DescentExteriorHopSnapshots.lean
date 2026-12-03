@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorHopPages
-import hierarchy.DescentExteriorCalendar
+import Hierarchy.DescentExteriorHopPages
+import Hierarchy.DescentExteriorCalendar
 
 namespace OAI
 /-! # The literal pages and writable rows for a complete dated ancestry replay -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryQuotients
-import algebraic_geometry.abelian_scheme.cartier_duality.Torsion
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryQuotients
+import AlgebraicGeometry.AbelianScheme.CartierDuality.Torsion
 
 /-! # Polarized Isogeny Ordinary -/
 

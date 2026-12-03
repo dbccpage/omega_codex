@@ -1,9 +1,9 @@
-import hierarchy.DescentResetGroupingBounds
-import hierarchy.DescentResetRateNumbers
-import hierarchy.DescentInstalledNames
-import hierarchy.DescentResetPlacementPrice
-import hierarchy.DescentContactCodes
-import hierarchy.DescentContactNumbers
+import Hierarchy.DescentResetGroupingBounds
+import Hierarchy.DescentResetRateNumbers
+import Hierarchy.DescentInstalledNames
+import Hierarchy.DescentResetPlacementPrice
+import Hierarchy.DescentContactCodes
+import Hierarchy.DescentContactNumbers
 
 namespace OAI
 /-! # The reset invoice with the actual dyadic good-base selection -/

@@ -1,4 +1,4 @@
-import computability.perfect_completeness.construction.SourceQuestionOrderLemmas
+import Computability.PerfectCompleteness.Construction.SourceQuestionOrderLemmas
 
 namespace OAI
 

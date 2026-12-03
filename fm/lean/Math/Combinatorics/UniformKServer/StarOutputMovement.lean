@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.CrossRule
-import combinatorics.uniform_k_server.StarMovementData
+import Combinatorics.UniformKServer.CrossRule
+import Combinatorics.UniformKServer.StarMovementData
 
 namespace OAI
 

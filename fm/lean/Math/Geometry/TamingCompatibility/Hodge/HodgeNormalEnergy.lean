@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeFrameTest
+import Geometry.TamingCompatibility.Hodge.HodgeFrameTest
 
 namespace OAI
 

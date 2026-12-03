@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.PeriodRealization
-import algebraic_geometry.pel_moduli.cm_points.Iso
+import AlgebraicGeometry.PELModuli.CMPoints.PeriodRealization
+import AlgebraicGeometry.PELModuli.CMPoints.Iso
 
 /-! # Coordinate Realization -/
 

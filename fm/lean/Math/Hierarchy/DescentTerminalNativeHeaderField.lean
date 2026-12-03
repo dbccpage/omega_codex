@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalHeaderSourceWords
+import Hierarchy.DescentTerminalHeaderSourceWords
 
 namespace OAI
 /-! # The paid header event scatter from original Book, peer, width-prefix and decoded source data -/

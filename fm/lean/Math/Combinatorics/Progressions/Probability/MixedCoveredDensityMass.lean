@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.MixedCoveredRowReindex
-import combinatorics.progressions.geometry.FiniteGoodSupport
+import Combinatorics.Progressions.Estimates.MixedCoveredRowReindex
+import Combinatorics.Progressions.Geometry.FiniteGoodSupport
 
 namespace OAI
 

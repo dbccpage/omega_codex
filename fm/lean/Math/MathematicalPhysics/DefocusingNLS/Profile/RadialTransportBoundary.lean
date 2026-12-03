@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialWeightedTransport
+import MathematicalPhysics.DefocusingNLS.Profile.RadialWeightedTransport
 
 namespace OAI
 

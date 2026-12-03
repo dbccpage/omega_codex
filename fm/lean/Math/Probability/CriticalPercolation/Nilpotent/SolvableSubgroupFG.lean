@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.nilpotent.FGExtensions
-import probability.critical_percolation.linear_groups.SolvableGrowth
+import Probability.CriticalPercolation.Nilpotent.FGExtensions
+import Probability.CriticalPercolation.LinearGroups.SolvableGrowth
 
 namespace OAI
 

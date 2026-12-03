@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideCalendarSigned
-import hierarchy.TaggedWideChordAperture
-import hierarchy.TaggedWirePacketGatheredBit
-import hierarchy.TaggedWideActiveBits
-import hierarchy.TaggedWidePassSites
+import Hierarchy.TaggedWideCalendarSigned
+import Hierarchy.TaggedWideChordAperture
+import Hierarchy.TaggedWirePacketGatheredBit
+import Hierarchy.TaggedWideActiveBits
+import Hierarchy.TaggedWidePassSites
 
 namespace OAI
 /-! # Reading the actual signed input on the selected before-state chord -/

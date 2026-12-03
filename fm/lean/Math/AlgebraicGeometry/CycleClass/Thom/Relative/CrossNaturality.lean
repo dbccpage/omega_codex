@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.relative.CrossAssociateForward
-import algebraic_geometry.cycle_class.thom.HomologyProductNaturality
+import AlgebraicGeometry.CycleClass.Thom.Relative.CrossAssociateForward
+import AlgebraicGeometry.CycleClass.Thom.HomologyProductNaturality
 
 /-! # Cross Naturality -/
 

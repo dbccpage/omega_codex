@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.AffineSourceCoefficients
-import algebraic_geometry.hilbert_scheme.presentations.CoefficientSourceTransport
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.AffineSourceCoefficients
+import AlgebraicGeometry.HilbertScheme.Presentations.CoefficientSourceTransport
 import Mathlib.AlgebraicGeometry.Pullbacks
 import Mathlib.Algebra.Category.Ring.Constructions
 

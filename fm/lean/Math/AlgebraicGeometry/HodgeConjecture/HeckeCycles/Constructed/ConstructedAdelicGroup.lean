@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.PairDecomposition
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.RealCover
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.ConstructedCover
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.PairDecomposition
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.RealCover
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.ConstructedCover
 
 /-! # Constructed Adelic Group -/
 

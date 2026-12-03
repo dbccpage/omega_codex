@@ -1,8 +1,8 @@
-import measure_theory.falconer.geometry.EndpointChartObstruction
-import measure_theory.falconer.geometry.EndpointChartSelection
-import measure_theory.falconer.geometry.SelectedChartRelation
-import measure_theory.falconer.slicing.UnnormalizedSliceBalls
-import measure_theory.falconer.geometry.SelectedChartGeometry
+import MeasureTheory.Falconer.Geometry.EndpointChartObstruction
+import MeasureTheory.Falconer.Geometry.EndpointChartSelection
+import MeasureTheory.Falconer.Geometry.SelectedChartRelation
+import MeasureTheory.Falconer.Slicing.UnnormalizedSliceBalls
+import MeasureTheory.Falconer.Geometry.SelectedChartGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.intrinsic.SectionNaturality
-import algebraic_geometry.divisor_class.chern.AugmentedCochainZeroIso
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.SectionNaturality
+import AlgebraicGeometry.DivisorClass.Chern.AugmentedCochainZeroIso
 
 /-! # Augmentation Naturality -/
 

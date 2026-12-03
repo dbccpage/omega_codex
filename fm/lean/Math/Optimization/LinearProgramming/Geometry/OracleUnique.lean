@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.OracleSegments
+import Optimization.LinearProgramming.Geometry.OracleSegments
 
 /-! Determinacy of terminal scalar-oracle executions and of relocatable subroutine runs. -/
 namespace OAI

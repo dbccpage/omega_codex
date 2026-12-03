@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.general.family.Extensions
-import analysis.fourier.wave_packets.general.FlowGeometry
-import analysis.fourier.wave_packets.FlowParameterFields
+import Analysis.Fourier.WavePackets.General.Family.Extensions
+import Analysis.Fourier.WavePackets.General.FlowGeometry
+import Analysis.Fourier.WavePackets.FlowParameterFields
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

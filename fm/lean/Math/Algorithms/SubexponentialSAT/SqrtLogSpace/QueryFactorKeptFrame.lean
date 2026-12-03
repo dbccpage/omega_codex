@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.FactorQueryReplay
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorQueryReplay
 
 /-! Actual factor and source instructions preserve caller bank744–767.
 The certificate inspects the 340-stack source embedding and every staging,

@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.NodeReadoutSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NodeReadoutSpace
 
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.NodeAppendSpace
 open OAI BitProgram StructuredCalls SqrtLog SubexpLiftRing SubexpQuarticRing

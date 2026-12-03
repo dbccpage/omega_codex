@@ -1,4 +1,4 @@
-import geometry.hirsch.Resampling
+import Geometry.Hirsch.Resampling
 
 noncomputable section
 

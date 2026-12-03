@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.cech.Descent
-import algebraic_geometry.divisor_class.chern.cech.IntegralRefinement
-import algebraic_geometry.divisor_class.chern.singular.Refinement
+import AlgebraicGeometry.DivisorClass.Chern.Cech.Descent
+import AlgebraicGeometry.DivisorClass.Chern.Cech.IntegralRefinement
+import AlgebraicGeometry.DivisorClass.Chern.Singular.Refinement
 
 /-! # Integral Cech Representative -/
 

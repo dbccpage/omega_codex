@@ -1,5 +1,5 @@
-import hierarchy.DescentHaloWalkRAM
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentHaloWalkRAM
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! # Native numerical extents and rates for the old material archive -/

@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedLeafConditioning
-import probability.invariant_ising.magnetic.RestrictedRootEvaluation
-import probability.invariant_ising.fields.FieldSpinMeasurability
+import Probability.InvariantIsing.Magnetic.RestrictedLeafConditioning
+import Probability.InvariantIsing.Magnetic.RestrictedRootEvaluation
+import Probability.InvariantIsing.Fields.FieldSpinMeasurability
 
 namespace OAI
 

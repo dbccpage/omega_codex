@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarCompressedLevels
+import MeasureTheory.Falconer.Estimates.ScalarCompressedLevels
 
 namespace OAI
 

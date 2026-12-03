@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.InfinityPath
+import Combinatorics.Chromatic.Walls.InfinityPath
 
 namespace OAI
 

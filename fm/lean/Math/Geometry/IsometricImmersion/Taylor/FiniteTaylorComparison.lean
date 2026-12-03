@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.taylor.TaylorResidual
+import Geometry.IsometricImmersion.Taylor.TaylorResidual
 import Mathlib.Algebra.Polynomial.BigOperators
 import Mathlib.Algebra.Polynomial.Degree.Lemmas
 import Mathlib.Algebra.Polynomial.Eval.Defs

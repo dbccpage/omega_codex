@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.EtaleAlgebraReduced
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.EtaleAlgebraReduced
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 

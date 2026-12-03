@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationStackMemory
-import computability.vpvnp.PairSimulationLeafCount
-import computability.vpvnp.RAMProcessorPhysicalClock
+import Computability.VPVNP.PairSimulationStackMemory
+import Computability.VPVNP.PairSimulationLeafCount
+import Computability.VPVNP.RAMProcessorPhysicalClock
 
 /-!
 # Space and instruction bounds for private simulation of a virtual cursor leaf

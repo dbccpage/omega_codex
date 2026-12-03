@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme.SectionEvaluation
-import algebraic_geometry.complex_points.analytic.SchemeAffineCover
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SectionEvaluation
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeAffineCover
 
 /-! # Section Coordinates -/
 

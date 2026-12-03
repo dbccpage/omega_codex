@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ScheduledPrimeRanges
-import number_theory.ostmann.construction.ScheduledPageAvoidance
-import number_theory.ostmann.construction.WholeShellRetainedLinearMass
+import NumberTheory.Ostmann.Construction.ScheduledPrimeRanges
+import NumberTheory.Ostmann.Construction.ScheduledPageAvoidance
+import NumberTheory.Ostmann.Construction.WholeShellRetainedLinearMass
 
 namespace OAI
 

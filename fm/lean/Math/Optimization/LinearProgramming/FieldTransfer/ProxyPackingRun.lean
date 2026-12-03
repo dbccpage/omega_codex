@@ -1,5 +1,5 @@
-import optimization.linear_programming.field_transfer.ProxyPackingPrimitives
-import optimization.linear_programming.field_transfer.ProxyPackingLayout
+import Optimization.LinearProgramming.FieldTransfer.ProxyPackingPrimitives
+import Optimization.LinearProgramming.FieldTransfer.ProxyPackingLayout
 import Mathlib.Data.Nat.Size
 import Mathlib.Tactic.Positivity.Basic
 

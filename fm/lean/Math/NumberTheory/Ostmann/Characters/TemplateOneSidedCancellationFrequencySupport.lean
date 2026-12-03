@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationFrequencyGuards
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationFrequencyGuards
 
 namespace OAI
 

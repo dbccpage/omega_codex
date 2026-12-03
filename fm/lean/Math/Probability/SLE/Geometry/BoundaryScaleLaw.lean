@@ -1,6 +1,6 @@
-import probability.sle.geometry.PublishedFiniteBoundaryExtension
-import probability.sle.geometry.FrontClockChange
-import probability.sle.loewner.ScaleTraceLaw
+import Probability.SLE.Geometry.PublishedFiniteBoundaryExtension
+import Probability.SLE.Geometry.FrontClockChange
+import Probability.SLE.Loewner.ScaleTraceLaw
 
 namespace OAI
 

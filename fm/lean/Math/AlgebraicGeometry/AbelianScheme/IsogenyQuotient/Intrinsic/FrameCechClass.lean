@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.DualOpenChartCoefficients
-import algebraic_geometry.abelian_moduli.reference_family.dual.DifferenceOpenFrames
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.DualOpenChartCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.DifferenceOpenFrames
 
 /-! # Frame Cech Class -/
 

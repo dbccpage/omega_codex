@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.JointComparisonTolerance
+import Combinatorics.Progressions.Estimates.JointComparisonTolerance
 
 namespace OAI
 

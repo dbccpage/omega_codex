@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.duality.GeometricEnvelope
+import Analysis.BiholderTransport.Duality.GeometricEnvelope
 
 namespace OAI
 

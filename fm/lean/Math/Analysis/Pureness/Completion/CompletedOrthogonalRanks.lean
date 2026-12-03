@@ -1,5 +1,5 @@
-import analysis.pureness.completion.CompletedRankExhaustion
-import analysis.pureness.operators.OrthogonalRanks
+import Analysis.Pureness.Completion.CompletedRankExhaustion
+import Analysis.Pureness.Operators.OrthogonalRanks
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PrimeSubsetSplitting
+import NumberTheory.TwoPoint.Bounds.PrimeSubsetSplitting
 
 namespace OAI
 

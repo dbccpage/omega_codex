@@ -1,5 +1,5 @@
-import algebraic_topology.products.Cap
-import algebraic_topology.products.Cup
+import AlgebraicTopology.Products.Cap
+import AlgebraicTopology.Products.Cup
 
 /-! # Cap Boundary -/
 

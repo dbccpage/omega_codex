@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.MinimalPairSymbol
-import measure_theory.falconer.estimates.ActualOuterMasks
-import measure_theory.falconer.recursion.MinimalDescriptorLength
+import MeasureTheory.Falconer.Fourier.MinimalPairSymbol
+import MeasureTheory.Falconer.Estimates.ActualOuterMasks
+import MeasureTheory.Falconer.Recursion.MinimalDescriptorLength
 
 namespace OAI
 

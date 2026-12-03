@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.MetricQuadraticError
-import geometry.rcd.coordinates.NormalizedPairing
+import Geometry.RCD.Harmonic.MetricQuadraticError
+import Geometry.RCD.Coordinates.NormalizedPairing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.TaylorRAM
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.Geometry.TaylorRAM
+import Optimization.LinearProgramming.RAM.Loops
 
 /-! Composable logarithm and exponential blocks for the approximation routine. -/
 namespace OAI

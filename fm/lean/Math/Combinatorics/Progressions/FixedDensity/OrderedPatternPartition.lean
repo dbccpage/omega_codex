@@ -1,5 +1,5 @@
-import combinatorics.progressions.fixed_density.BoundaryBernoulli
-import combinatorics.progressions.fixed_density.OrderedGoodAtoms
+import Combinatorics.Progressions.FixedDensity.BoundaryBernoulli
+import Combinatorics.Progressions.FixedDensity.OrderedGoodAtoms
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.pi_exponent.ampleness.NumericalAmpleness
-import number_theory.pi_exponent.geometry.CurveFunctionFieldCompatibility
+import NumberTheory.PiExponent.Ampleness.NumericalAmpleness
+import NumberTheory.PiExponent.Geometry.CurveFunctionFieldCompatibility
 
 namespace OAI
 

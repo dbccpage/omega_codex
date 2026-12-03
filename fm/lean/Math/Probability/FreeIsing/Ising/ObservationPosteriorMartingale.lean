@@ -1,7 +1,7 @@
-import probability.free_ising.conditioning.Pullback
-import probability.free_ising.ising.ObservationPosteriorTransport
-import probability.free_ising.ising.ObservationRecovery
-import probability.free_ising.martingales.TransformL2
+import Probability.FreeIsing.Conditioning.Pullback
+import Probability.FreeIsing.Ising.ObservationPosteriorTransport
+import Probability.FreeIsing.Ising.ObservationRecovery
+import Probability.FreeIsing.Martingales.TransformL2
 
 namespace OAI
 

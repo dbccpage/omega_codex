@@ -1,8 +1,8 @@
-import analysis.fourier.wave_packets.packet.FlowFields
-import analysis.fourier.wave_packets.dirichlet.ParameterFamily
-import analysis.fourier.wave_packets.rough.packet.FlowIdentification
-import analysis.pde.dirichlet.rough.joint.GeometricFamilies
-import analysis.pde.schauder.calculus.LatticeJets
+import Analysis.Fourier.WavePackets.Packet.FlowFields
+import Analysis.Fourier.WavePackets.Dirichlet.ParameterFamily
+import Analysis.Fourier.WavePackets.Rough.Packet.FlowIdentification
+import Analysis.PDE.Dirichlet.Rough.Joint.GeometricFamilies
+import Analysis.PDE.Schauder.Calculus.LatticeJets
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

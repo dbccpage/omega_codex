@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.AdmissibleWeakLimit
-import analysis.circle_domains.sobolev.HilbertWeakSubsequence
+import Analysis.CircleDomains.Sobolev.AdmissibleWeakLimit
+import Analysis.CircleDomains.Sobolev.HilbertWeakSubsequence
 import Mathlib.MeasureTheory.Measure.SeparableMeasure
 
 namespace OAI

@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistoryRegister
-import three_flat.diagonal.RotatedChunkGuards
+import ThreeFlat.Diagonal.HistoryRegister
+import ThreeFlat.Diagonal.RotatedChunkGuards
 
 namespace OAI
 /-! # Chronological composition through canonical physical register states -/

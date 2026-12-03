@@ -1,5 +1,5 @@
-import hierarchy.DescentResetReceiverRead
-import hierarchy.DescentResetPrefixRoom
+import Hierarchy.DescentResetReceiverRead
+import Hierarchy.DescentResetPrefixRoom
 
 namespace OAI
 /-! # The original packed signed-arrival sheet seen by the paid reset census -/

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.ComponentPhiCircuit
-import computability.quantum_factoring.CanonicalTableEmission
+import Computability.QuantumFactoring.ComponentPhiCircuit
+import Computability.QuantumFactoring.CanonicalTableEmission
 
 namespace OAI
 

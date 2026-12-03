@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.period_invariants.CrystallineBaseTwist
-import number_theory.padic_hodge.period_invariants.EquivalenceSites
-import number_theory.padic_hodge.integral_comparison.crystalline.ExactRestriction
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallineBaseTwist
+import NumberTheory.PadicHodge.PeriodInvariants.EquivalenceSites
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ExactRestriction
 
 /-! # Crystalline Twist Restriction -/
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.SynchronizedPermutationActiveIDs
-import computability.near_square_root.SynchronizedPermutationBatchSemantics
-import computability.near_square_root.SynchronizedPermutationBudgetPhysical
-import computability.near_square_root.FixedLayerTickets
+import Computability.NearSquareRoot.SynchronizedPermutationActiveIDs
+import Computability.NearSquareRoot.SynchronizedPermutationBatchSemantics
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetPhysical
+import Computability.NearSquareRoot.FixedLayerTickets
 
 /-! # Emitting the chronological sequence of batched half-stage descriptors -/
 

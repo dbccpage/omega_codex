@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.UniformProjectionCollision
-import measure_theory.falconer.recursion.SuffixDirectionGeometry
-import measure_theory.falconer.angular.SuffixAngularRadius
+import MeasureTheory.Falconer.Radial.UniformProjectionCollision
+import MeasureTheory.Falconer.Recursion.SuffixDirectionGeometry
+import MeasureTheory.Falconer.Angular.SuffixAngularRadius
 
 namespace OAI
 

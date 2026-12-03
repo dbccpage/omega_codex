@@ -1,11 +1,11 @@
-import computability.vpvnp.PairShrinkPackedRows
-import computability.vpvnp.PairShrinkOldHalfAddresses
-import computability.vpvnp.PairShrinkRoleChildDescriptor
-import computability.vpvnp.PairSimulationMapResidentRows
-import computability.vpvnp.PairTerminalSiteDirectories
-import computability.vpvnp.PairVertexCompiledPayload
-import computability.vpvnp.PairShrinkRolePackedRow
-import computability.vpvnp.PairShrinkRolePackedNumeric
+import Computability.VPVNP.PairShrinkPackedRows
+import Computability.VPVNP.PairShrinkOldHalfAddresses
+import Computability.VPVNP.PairShrinkRoleChildDescriptor
+import Computability.VPVNP.PairSimulationMapResidentRows
+import Computability.VPVNP.PairTerminalSiteDirectories
+import Computability.VPVNP.PairVertexCompiledPayload
+import Computability.VPVNP.PairShrinkRolePackedRow
+import Computability.VPVNP.PairShrinkRolePackedNumeric
 
 /-!
 # The child directory of a packed shrinking visit

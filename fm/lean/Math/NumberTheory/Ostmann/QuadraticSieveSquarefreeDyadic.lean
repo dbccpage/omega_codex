@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Base
-import number_theory.ostmann.QuadraticSieve
-import number_theory.ostmann.QuadraticSievePoissonWindows
+import NumberTheory.Ostmann.QuadraticSieve
+import NumberTheory.Ostmann.QuadraticSievePoissonWindows
 
 namespace OAI
 

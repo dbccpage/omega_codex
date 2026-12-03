@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.CoordinateCharacters
+import RingTheory.DirectFiniteness.CoordinateCharacters
 
 namespace OAI
 

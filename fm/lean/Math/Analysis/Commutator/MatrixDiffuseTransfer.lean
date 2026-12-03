@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.MatrixNormalTrace
-import analysis.commutator.MatrixTowerDiffuse
+import Analysis.Commutator.MatrixNormalTrace
+import Analysis.Commutator.MatrixTowerDiffuse
 
 namespace OAI
 

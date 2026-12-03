@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.GaussianCovarianceDerivative
+import Probability.Perceptron.Variational.GaussianCovarianceDerivative
 
 namespace OAI
 

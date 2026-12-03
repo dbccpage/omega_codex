@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.CircleNullImage
+import Analysis.CircleDomains.Probability.CircleNullImage
 import Mathlib.MeasureTheory.Measure.Prod
 
 namespace OAI

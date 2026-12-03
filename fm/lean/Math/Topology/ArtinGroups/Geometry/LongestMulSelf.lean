@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.geometry.RootNonposDescent
+import Topology.ArtinGroups.Geometry.RootNonposDescent
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.LocalBadCover
-import number_theory.totient_asymptotic.LocalSuffixBounds
+import NumberTheory.TotientAsymptotic.LocalBadCover
+import NumberTheory.TotientAsymptotic.LocalSuffixBounds
 
 namespace OAI
 

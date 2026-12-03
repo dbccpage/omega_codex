@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.component.ChoiceBoundNaturality
+import AlgebraicGeometry.Resolution.Blowups.Component.ChoiceBoundNaturality
 
 /-! # Choice Bound Overlap -/
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryFrequencyRealization
-import number_theory.ostmann.arithmetic.HistorySignedFrequencyNode
-import number_theory.ostmann.arithmetic.HistorySignedFrequencyStep
-import number_theory.ostmann.arithmetic.HistorySignedFrequencyUnits
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyRealization
+import NumberTheory.Ostmann.Arithmetic.HistorySignedFrequencyNode
+import NumberTheory.Ostmann.Arithmetic.HistorySignedFrequencyStep
+import NumberTheory.Ostmann.Arithmetic.HistorySignedFrequencyUnits
 
 namespace OAI
 

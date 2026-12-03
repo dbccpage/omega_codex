@@ -1,8 +1,8 @@
 import Mathlib
-import probability.binary_sweep.tensor_bounds.SignedBlock
-import probability.binary_sweep.representations.IsotypicDensity
-import probability.binary_sweep.tensor_bounds.PiTensorMatrices
-import probability.binary_sweep.young_theory.KoszulBlocks
+import Probability.BinarySweep.TensorBounds.SignedBlock
+import Probability.BinarySweep.Representations.IsotypicDensity
+import Probability.BinarySweep.TensorBounds.PiTensorMatrices
+import Probability.BinarySweep.YoungTheory.KoszulBlocks
 
 namespace OAI
 

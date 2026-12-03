@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.encoding.AffineWitnessFirstBit
+import Computability.MaxCut.Encoding.AffineWitnessFirstBit
 
 namespace OAI
 

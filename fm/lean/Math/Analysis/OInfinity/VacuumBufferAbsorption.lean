@@ -1,5 +1,5 @@
-import analysis.o_infinity.ProperBufferAbsorption
-import analysis.o_infinity.FiniteRowCompletion
+import Analysis.OInfinity.ProperBufferAbsorption
+import Analysis.OInfinity.FiniteRowCompletion
 
 namespace OAI
 

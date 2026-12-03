@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.FiniteCone
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.LinearAnalyticImage
+import Geometry.ComplexTorus.RiemannProjectivity.FiniteCone
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.LinearAnalyticImage
 import Mathlib.Analysis.Normed.Module.Complemented
 
 /-! # Analytic Cone -/

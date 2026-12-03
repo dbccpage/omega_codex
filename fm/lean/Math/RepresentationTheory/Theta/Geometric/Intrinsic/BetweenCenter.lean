@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic.BetweenMaps
-import representation_theory.theta.geometric.EquivalenceSquares
+import RepresentationTheory.Theta.Geometric.Intrinsic.BetweenMaps
+import RepresentationTheory.Theta.Geometric.EquivalenceSquares
 
 /-! # Between Center -/
 

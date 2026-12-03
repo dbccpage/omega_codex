@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.BaseTangentTensorLifts
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorReductionEquiv
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.BaseTangentTensorLifts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorReductionEquiv
 
 /-! # Tangent Dual Scalar Towers -/
 

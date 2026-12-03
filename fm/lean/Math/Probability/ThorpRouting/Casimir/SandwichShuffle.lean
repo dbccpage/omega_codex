@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.casimir.AlternatingPerm
+import Probability.ThorpRouting.Casimir.AlternatingPerm
 
 namespace OAI
 

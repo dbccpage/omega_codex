@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.InnerBallMeasuredTests
-import geometry.rcd.sobolev.InteriorLipschitzTestProduct
+import Geometry.RCD.Sobolev.InnerBallMeasuredTests
+import Geometry.RCD.Sobolev.InteriorLipschitzTestProduct
 
 namespace OAI
 

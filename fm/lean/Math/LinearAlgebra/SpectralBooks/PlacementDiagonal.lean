@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.MaskDiagonal
-import linear_algebra.spectral_books.SpectralDiagonal
+import LinearAlgebra.SpectralBooks.MaskDiagonal
+import LinearAlgebra.SpectralBooks.SpectralDiagonal
 import Mathlib.Data.Finset.Image
 
 /-! # Partial diagonals at a finite placement

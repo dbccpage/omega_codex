@@ -1,9 +1,9 @@
-import combinatorics.complete_crossing.Hill
-import combinatorics.complete_crossing.Plane
-import combinatorics.crossing.CircleChords
-import combinatorics.crossing.ProperCrossingLocality
-import combinatorics.crossing.ProperSegmentCrossing
-import combinatorics.crossing.RoundCircleChords
+import Combinatorics.CompleteCrossing.Hill
+import Combinatorics.CompleteCrossing.Plane
+import Combinatorics.Crossing.CircleChords
+import Combinatorics.Crossing.ProperCrossingLocality
+import Combinatorics.Crossing.ProperSegmentCrossing
+import Combinatorics.Crossing.RoundCircleChords
 import Mathlib.Data.Set.Finite.Lattice
 import Mathlib.LinearAlgebra.AffineSpace.AffineMap
 import Mathlib.Topology.OpenPartialHomeomorph.Composition

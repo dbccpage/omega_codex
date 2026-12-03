@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.CavityLabelMoment
-import probability.perceptron.cascade.CavityCappedRPC
+import Probability.Perceptron.Cavity.CavityLabelMoment
+import Probability.Perceptron.Cascade.CavityCappedRPC
 
 namespace OAI
 

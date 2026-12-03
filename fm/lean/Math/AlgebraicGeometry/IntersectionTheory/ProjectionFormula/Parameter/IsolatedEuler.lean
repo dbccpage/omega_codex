@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.parameter.EulerSpecialization
-import algebraic_geometry.intersection_theory.projection_formula.parameter.FiberFiniteness
-import algebraic_geometry.intersection_theory.projection_formula.parameter.PrimeEuler
-import algebraic_geometry.intersection_theory.projection_formula.tor.EulerTransport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.EulerSpecialization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.FiberFiniteness
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.PrimeEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.EulerTransport
 
 /-! # Isolated Euler -/
 

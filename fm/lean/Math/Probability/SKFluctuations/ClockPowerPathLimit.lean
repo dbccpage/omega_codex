@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.FiniteRetainedGridReady
+import Probability.SKFluctuations.FiniteRetainedGridReady
 
 namespace OAI
 

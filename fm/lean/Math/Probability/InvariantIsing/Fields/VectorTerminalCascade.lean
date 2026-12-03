@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.NSpinFactorization
-import probability.invariant_ising.fields.VectorGaussianTransition
+import Probability.InvariantIsing.Arrays.NSpinFactorization
+import Probability.InvariantIsing.Fields.VectorGaussianTransition
 import Mathlib.Probability.Kernel.Representation
 
 namespace OAI

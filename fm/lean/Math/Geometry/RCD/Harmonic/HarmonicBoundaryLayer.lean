@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BoundaryDirichletLayer
-import geometry.rcd.sobolev.HarmonicReplacementEnergy
+import Geometry.RCD.Sobolev.BoundaryDirichletLayer
+import Geometry.RCD.Sobolev.HarmonicReplacementEnergy
 
 namespace OAI
 

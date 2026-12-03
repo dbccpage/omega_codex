@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.PoincareLine
-import algebraic_geometry.formal_geometry.completion.rigidified.ProductLine
-import algebraic_geometry.picard.poincare_bundle.GlobalFrameNaturality
-import algebraic_geometry.picard.poincare_bundle.line.Comparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.PoincareLine
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.ProductLine
+import AlgebraicGeometry.Picard.PoincareBundle.GlobalFrameNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Comparison
 
 /-! # Rigidified Point Frames -/
 

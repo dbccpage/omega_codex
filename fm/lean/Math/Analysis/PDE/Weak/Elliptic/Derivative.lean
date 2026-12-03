@@ -1,6 +1,6 @@
-import analysis.pde.weak.elliptic.Adjoint
-import analysis.pde.weak.elliptic.TestLimit
-import analysis.pde.weak.elliptic.WeakCompactness
+import Analysis.PDE.Weak.Elliptic.Adjoint
+import Analysis.PDE.Weak.Elliptic.TestLimit
+import Analysis.PDE.Weak.Elliptic.WeakCompactness
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.LinearDescent
-import algebraic_geometry.abelian_moduli.reference_family.ActionData
-import representation_theory.theta.geometric.AbelianScheme
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.LinearDescent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ActionData
+import RepresentationTheory.Theta.Geometric.AbelianScheme
 
 /-! # Linear Integral Action -/
 

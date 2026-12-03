@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PartialSupportSpan
+import Analysis.KadisonKastler.PartialSupportSpan
 
 namespace OAI
 

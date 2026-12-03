@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.IntrinsicPureComparison
-import algebraic_geometry.complex_multiplication.CMKnownResults
+import Geometry.ComplexTorus.RiemannProjectivity.IntrinsicPureComparison
+import AlgebraicGeometry.ComplexMultiplication.CMKnownResults
 
 /-! # Intrinsic Comparison -/
 

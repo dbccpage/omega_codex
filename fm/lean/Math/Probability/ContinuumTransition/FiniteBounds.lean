@@ -1,4 +1,4 @@
-import probability.continuum_transition.GrandPartition
+import Probability.ContinuumTransition.GrandPartition
 
 namespace OAI
 

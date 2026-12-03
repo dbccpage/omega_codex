@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterLineFaithfulness
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterLineFaithfulness
 
 /-! # Proper Group Parameter Functions -/
 

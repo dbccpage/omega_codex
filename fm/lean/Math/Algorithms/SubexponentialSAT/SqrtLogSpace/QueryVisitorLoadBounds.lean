@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureHeadLoaderCore
-import algorithms.subexponential_sat.sqrt_log_space.AttainedSignatureProgram
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramNativeInputs
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureHeadLoaderCore
+import Algorithms.SubexponentialSAT.SqrtLogSpace.AttainedSignatureProgram
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramNativeInputs
 
 /-! Source-parameter bounds for the full key produced from an actual shifted
 incidence matrix. Every incidence row and every retained coefficient is charged. -/

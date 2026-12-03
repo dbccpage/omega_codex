@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ActualWeightedAngularFurther
-import analysis.affine_bernstein.TubeCompactIntegral
+import Analysis.AffineBernstein.ActualWeightedAngularFurther
+import Analysis.AffineBernstein.TubeCompactIntegral
 
 namespace OAI
 

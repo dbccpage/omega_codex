@@ -1,4 +1,4 @@
-import three_flat.BitNetwork
+import ThreeFlat.BitNetwork
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 import Mathlib.Logic.Equiv.Prod

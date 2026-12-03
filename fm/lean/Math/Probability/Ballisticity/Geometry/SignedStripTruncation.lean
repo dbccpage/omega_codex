@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.OutwardCanonical
+import Probability.Ballisticity.Estimates.OutwardCanonical
 
 namespace OAI
 

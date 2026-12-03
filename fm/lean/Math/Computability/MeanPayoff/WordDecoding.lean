@@ -1,4 +1,4 @@
-import computability.mean_payoff.OperatorCosts
+import Computability.MeanPayoff.OperatorCosts
 
 namespace OAI
 

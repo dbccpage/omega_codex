@@ -1,7 +1,7 @@
-import hierarchy.DescentResetPublicDepth
-import hierarchy.DescentResetSuccessor
-import hierarchy.DescentResetDigits
-import hierarchy.DescentFixedMenu
+import Hierarchy.DescentResetPublicDepth
+import Hierarchy.DescentResetSuccessor
+import Hierarchy.DescentResetDigits
+import Hierarchy.DescentFixedMenu
 
 namespace OAI
 /-! # An actual reset and ordinal for every reached group state -/

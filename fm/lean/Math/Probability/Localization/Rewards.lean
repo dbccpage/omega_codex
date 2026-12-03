@@ -1,4 +1,4 @@
-import probability.localization.ConditionalLaws
+import Probability.Localization.ConditionalLaws
 
 namespace OAI
 

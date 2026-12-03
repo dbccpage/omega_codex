@@ -1,5 +1,5 @@
-import analysis.pde.wave_equation.PrimitiveFormula
-import analysis.pde.wave_equation.LowWeighted
+import Analysis.PDE.WaveEquation.PrimitiveFormula
+import Analysis.PDE.WaveEquation.LowWeighted
 
 open OAI.Analysis.Fourier.Wave
 

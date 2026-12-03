@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.HeaderCounts
+import Computability.MinUncut.PCP.HeaderCounts
 
 namespace OAI
 

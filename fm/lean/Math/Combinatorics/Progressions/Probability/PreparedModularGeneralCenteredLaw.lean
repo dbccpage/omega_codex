@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedCenteredJointSource
-import combinatorics.progressions.estimates.PhysicalCubeNativeDetection
-import combinatorics.progressions.linear.JointFrameCoefficientCoverSample
+import Combinatorics.Progressions.Estimates.AllocatedCenteredJointSource
+import Combinatorics.Progressions.Estimates.PhysicalCubeNativeDetection
+import Combinatorics.Progressions.Linear.JointFrameCoefficientCoverSample
 
 namespace OAI
 

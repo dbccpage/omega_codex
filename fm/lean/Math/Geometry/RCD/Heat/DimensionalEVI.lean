@@ -1,4 +1,4 @@
-import geometry.rcd.transport.DimensionalSlope
+import Geometry.RCD.Transport.DimensionalSlope
 
 namespace OAI
 

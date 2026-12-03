@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSiteEpochs
-import computability.border_vnp.PackedPotential
+import Computability.BorderVNP.PackedSiteEpochs
+import Computability.BorderVNP.PackedPotential
 
 /-!
 # Physical cable width at the last epoch

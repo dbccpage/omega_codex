@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideReadoutPurchases
-import hierarchy.TaggedWideNativeReadout
+import Hierarchy.TaggedWideReadoutPurchases
+import Hierarchy.TaggedWideNativeReadout
 
 namespace OAI
 /-! # Installing the two purchased compactors on the main native readout -/

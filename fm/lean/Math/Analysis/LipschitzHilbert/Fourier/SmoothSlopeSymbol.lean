@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.NormalizedSymbolFamily
+import Analysis.LipschitzHilbert.Fourier.NormalizedSymbolFamily
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 
 namespace OAI

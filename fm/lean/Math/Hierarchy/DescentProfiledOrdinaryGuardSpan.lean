@@ -1,5 +1,5 @@
-import hierarchy.DescentProfiledOrdinarySignedGuard
-import hierarchy.DescentRegisteredSignedBeforeFull
+import Hierarchy.DescentProfiledOrdinarySignedGuard
+import Hierarchy.DescentRegisteredSignedBeforeFull
 
 namespace OAI
 /-! # The signed program's public address limit on the selected ordinary offers -/

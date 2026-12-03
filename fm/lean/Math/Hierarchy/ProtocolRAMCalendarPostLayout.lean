@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPurchaseStage
+import Hierarchy.ProtocolRAMPurchaseStage
 
 namespace OAI
 /-! # Physical word and column addresses after a frozen calendar purchase -/

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.lattices.JointFixedFactorSystem
-import group_theory.polycyclic_recognition.lattices.FiniteFixedCocycleSection
-import group_theory.polycyclic_recognition.algebra.PolynomialSubalgebraNilpotence
+import GroupTheory.PolycyclicRecognition.Lattices.JointFixedFactorSystem
+import GroupTheory.PolycyclicRecognition.Lattices.FiniteFixedCocycleSection
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialSubalgebraNilpotence
 
 namespace OAI
 

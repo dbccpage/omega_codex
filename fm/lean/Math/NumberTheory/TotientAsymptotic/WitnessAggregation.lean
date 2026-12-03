@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.TailEncoding
-import number_theory.totient_asymptotic.TailBoxCoordinates
+import NumberTheory.TotientAsymptotic.TailEncoding
+import NumberTheory.TotientAsymptotic.TailBoxCoordinates
 
 namespace OAI
 

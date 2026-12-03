@@ -1,8 +1,8 @@
 import Mathlib.Algebra.Module.TransferInstance
 import Std
-import computability.unique_games.gadgets.AdaptivePathsLemmas
-import computability.unique_games.reduction.BinaryLinear
-import computability.unique_games.soundness.LinearMapDensityLemmas
+import Computability.UniqueGames.Gadgets.AdaptivePathsLemmas
+import Computability.UniqueGames.Reduction.BinaryLinear
+import Computability.UniqueGames.Soundness.LinearMapDensityLemmas
 
 namespace OAI
 

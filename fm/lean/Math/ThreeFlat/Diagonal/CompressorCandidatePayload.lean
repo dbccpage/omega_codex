@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorCandidateMatch
-import three_flat.diagonal.CompressorLaneSplit
+import ThreeFlat.Diagonal.CompressorCandidateMatch
+import ThreeFlat.Diagonal.CompressorLaneSplit
 
 namespace OAI
 /-! # The neighbor and XOR shift carried by each candidate with a nonzero key -/

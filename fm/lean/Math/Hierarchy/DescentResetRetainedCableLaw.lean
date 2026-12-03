@@ -1,5 +1,5 @@
-import hierarchy.DescentOperandPriorTicket
-import hierarchy.DescentOperandFamilyBook
+import Hierarchy.DescentOperandPriorTicket
+import Hierarchy.DescentOperandFamilyBook
 
 namespace OAI
 /-! # Native retained-operand selection on the remixed signed panel and chronological incoming tickets -/

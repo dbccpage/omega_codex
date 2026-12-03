@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.SmoothingKernel
+import Geometry.SurfaceImmersion.Correction.SmoothingKernel
 import Mathlib.Analysis.Calculus.ContDiff.Convolution
 
 namespace OAI

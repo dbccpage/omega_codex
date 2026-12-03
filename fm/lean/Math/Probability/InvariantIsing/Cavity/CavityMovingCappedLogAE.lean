@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityMovingCappedReplica
-import probability.invariant_ising.cavity.CavityMovingLog
+import Probability.InvariantIsing.Cavity.CavityMovingCappedReplica
+import Probability.InvariantIsing.Cavity.CavityMovingLog
 
 namespace OAI
 

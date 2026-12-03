@@ -1,6 +1,6 @@
-import probability.sle.loewner.RawLifetimeTrace
-import probability.sle.loewner.TargetSurvivalLifetime
-import probability.sle.loewner.SmoothRawGeometry
+import Probability.SLE.Loewner.RawLifetimeTrace
+import Probability.SLE.Loewner.TargetSurvivalLifetime
+import Probability.SLE.Loewner.SmoothRawGeometry
 
 namespace OAI
 

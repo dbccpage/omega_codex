@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointSourceData
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PolarizedComponents
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointSourceData
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PolarizedComponents
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsTransport
 
 /-! # Ordinary Comparison -/
 

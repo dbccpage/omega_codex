@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.QuotientManifold
-import analysis.differential_forms.manifold.Derivative
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.QuotientManifold
+import Analysis.DifferentialForms.Manifold.Derivative
 
 /-! # Quotient Tangent Coordinates -/
 

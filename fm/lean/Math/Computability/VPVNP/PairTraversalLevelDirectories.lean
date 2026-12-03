@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTraversalDirectories
+import Computability.VPVNP.PairTraversalDirectories
 
 /-!
 # Transferring physical preimage directories to the selected term chain

@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.SpatialMatrixBlockWideProbability
+import Combinatorics.Progressions.Linear.SpatialMatrixBlockWideProbability
 
 namespace OAI
 

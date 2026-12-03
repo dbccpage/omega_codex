@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFOverlapConvergence
-import probability.sk_barriers.parisi.CDFMetric
+import Probability.SKBarriers.Parisi.CDFOverlapConvergence
+import Probability.SKBarriers.Parisi.CDFMetric
 
 namespace OAI
 

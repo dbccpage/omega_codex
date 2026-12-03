@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PrescribedRanks
-import algebraic_geometry.abelian_scheme.tate_comparison.PELAdapters
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PrescribedRanks
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELAdapters
 
 /-! # Lie Signature -/
 

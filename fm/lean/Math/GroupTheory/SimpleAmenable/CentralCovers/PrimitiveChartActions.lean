@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.RectangularAtlas
-import group_theory.simple_amenable.central_covers.GridFormalPatching
+import GroupTheory.SimpleAmenable.CentralCovers.RectangularAtlas
+import GroupTheory.SimpleAmenable.CentralCovers.GridFormalPatching
 
 namespace OAI
 

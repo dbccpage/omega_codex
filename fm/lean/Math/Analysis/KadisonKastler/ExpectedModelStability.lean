@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ExpectedMatrixStability
-import analysis.kadison_kastler.PublishedExpectedMatrixSubfactor
+import Analysis.KadisonKastler.ExpectedMatrixStability
+import Analysis.KadisonKastler.PublishedExpectedMatrixSubfactor
 
 namespace OAI
 

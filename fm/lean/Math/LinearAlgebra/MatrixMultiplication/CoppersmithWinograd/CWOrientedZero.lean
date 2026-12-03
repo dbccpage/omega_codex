@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWWindowedLeaves
-import linear_algebra.matrix_multiplication.field_construction.FiniteFamily
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWWindowedLeaves
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.FiniteFamily
 
 namespace OAI
 

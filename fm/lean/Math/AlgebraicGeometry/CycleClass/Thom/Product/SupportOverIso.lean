@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.product.SupportPoints
-import algebraic_geometry.cycle_class.thom.product.SupportTo
+import AlgebraicGeometry.CycleClass.Thom.Product.SupportPoints
+import AlgebraicGeometry.CycleClass.Thom.Product.SupportTo
 
 /-! # Support Over Iso -/
 

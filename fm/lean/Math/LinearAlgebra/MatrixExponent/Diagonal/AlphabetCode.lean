@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.diagonal.Cuts
-import linear_algebra.matrix_exponent.spectral.Packets
+import LinearAlgebra.MatrixExponent.Diagonal.Cuts
+import LinearAlgebra.MatrixExponent.Spectral.Packets
 import Mathlib.Data.Sigma.Order
 
 section

@@ -1,8 +1,8 @@
-import analysis.pde.concentration.IntegratedDensity
-import analysis.pde.concentration.FiberVolume
-import analysis.pde.concentration.input.Geometry
-import analysis.pde.concentration.input.Scale
-import analysis.pde.green.physical.Fubini
+import Analysis.PDE.Concentration.IntegratedDensity
+import Analysis.PDE.Concentration.FiberVolume
+import Analysis.PDE.Concentration.Input.Geometry
+import Analysis.PDE.Concentration.Input.Scale
+import Analysis.PDE.Green.Physical.Fubini
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

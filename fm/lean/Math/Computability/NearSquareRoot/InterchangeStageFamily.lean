@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeStageLayouts
-import computability.near_square_root.InterchangeStageRoute
-import computability.near_square_root.InterchangeLabelRectangles
+import Computability.NearSquareRoot.InterchangeStageLayouts
+import Computability.NearSquareRoot.InterchangeStageRoute
+import Computability.NearSquareRoot.InterchangeLabelRectangles
 
 /-! # One family of rational address maps for the complete Hamming partition -/
 

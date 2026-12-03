@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedCompleteImage
-import hierarchy.DescentSeedTokenRun
-import hierarchy.DescentSeedNodeHostCount
+import Hierarchy.DescentSeedCompleteImage
+import Hierarchy.DescentSeedTokenRun
+import Hierarchy.DescentSeedNodeHostCount
 
 namespace OAI
 /-! # The public host count survives the complete seed loader -/

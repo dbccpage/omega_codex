@@ -1,4 +1,4 @@
-import algebraic_topology.integral_homology.Relative
+import AlgebraicTopology.IntegralHomology.Relative
 import Mathlib.Analysis.Convex.Contractible
 
 namespace OAI

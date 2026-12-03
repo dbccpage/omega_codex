@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.AffineDiagramMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlgebraTensorFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.AffineDiagramMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlgebraTensorFunctor
 
 /-! # Algebra Diagram Descent -/
 

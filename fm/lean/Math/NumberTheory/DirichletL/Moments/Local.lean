@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.Unequal
+import NumberTheory.DirichletL.Moments.Unequal
 
 namespace OAI
 

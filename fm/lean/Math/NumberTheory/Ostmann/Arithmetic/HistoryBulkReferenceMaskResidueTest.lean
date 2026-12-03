@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGiantPrincipalTransportValues
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceMaskActual
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantPrincipalTransportValues
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceMaskActual
 
 namespace OAI
 

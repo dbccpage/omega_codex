@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedPhysicalPinJob
-import hierarchy.DescentDatedOperandTagRead
+import Hierarchy.DescentReachedPhysicalPinJob
+import Hierarchy.DescentDatedOperandTagRead
 
 namespace OAI
 /-! The four emitted digits identify an exterior pointer at its occupied

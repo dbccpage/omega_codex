@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.machines.ProjectionMachine
-import combinatorics.k_median_recovery.recovery.InitialCorrect
+import Combinatorics.KMedianRecovery.Machines.ProjectionMachine
+import Combinatorics.KMedianRecovery.Recovery.InitialCorrect
 
 namespace OAI
 

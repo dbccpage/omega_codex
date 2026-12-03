@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.CohomologyComparison
-import algebraic_geometry.sheaf_cohomology.projective.AdditiveCoproductSections
+import AlgebraicGeometry.PELModuli.IntegralModel.CohomologyComparison
+import AlgebraicGeometry.SheafCohomology.Projective.AdditiveCoproductSections
 import Mathlib.CategoryTheory.ObjectProperty.Extensions
 
 /-! # Cohomology Finite Coproducts -/

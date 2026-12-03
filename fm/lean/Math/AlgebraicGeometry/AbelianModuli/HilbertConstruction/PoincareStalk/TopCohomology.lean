@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.FieldSupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.RegularParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.LocalCochainAcyclicity
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.ModelCohomologyBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.FieldSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.RegularParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.LocalCochainAcyclicity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.ModelCohomologyBound
 
 /-! # Top Cohomology -/
 

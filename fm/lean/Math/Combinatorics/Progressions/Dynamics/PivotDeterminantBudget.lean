@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.ResidueRefinedPeriod
-import combinatorics.progressions.linear.MatrixSupInverse
+import Combinatorics.Progressions.Lattices.ResidueRefinedPeriod
+import Combinatorics.Progressions.Linear.MatrixSupInverse
 
 namespace OAI
 

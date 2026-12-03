@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameMap
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameLocalSquare
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameLocalSquare
 
 /-! # Frame Ring Square -/
 

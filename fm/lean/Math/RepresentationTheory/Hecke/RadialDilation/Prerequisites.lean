@@ -1,9 +1,9 @@
 import Mathlib
-import algebraic_geometry.complex_multiplication.GaloisCMType
-import algebraic_geometry.complex_multiplication.WeightedTheta
-import algebraic_geometry.complex_multiplication.SymplecticThetaCompletion
-import representation_theory.weil.local.Generators
-import representation_theory.theta.PoissonAutomorphyNormalizationData
+import AlgebraicGeometry.ComplexMultiplication.GaloisCMType
+import AlgebraicGeometry.ComplexMultiplication.WeightedTheta
+import AlgebraicGeometry.ComplexMultiplication.SymplecticThetaCompletion
+import RepresentationTheory.Weil.Local.Generators
+import RepresentationTheory.Theta.PoissonAutomorphyNormalizationData
 
 /-! # Prerequisites -/
 

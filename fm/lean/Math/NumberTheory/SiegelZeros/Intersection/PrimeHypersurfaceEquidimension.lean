@@ -5,9 +5,9 @@ import Mathlib.RingTheory.KrullDimension.NonZeroDivisors
 import Mathlib.RingTheory.Polynomial.RationalRoot
 import Mathlib.RingTheory.Polynomial.UniqueFactorization
 import Mathlib.Tactic
-import number_theory.siegel_zeros.local_algebra.AffineResidueTranscendence
-import number_theory.siegel_zeros.local_algebra.PolynomialLocalRegularParameters
-import number_theory.siegel_zeros.local_algebra.QuotientPrimeResidueBasis
+import NumberTheory.SiegelZeros.LocalAlgebra.AffineResidueTranscendence
+import NumberTheory.SiegelZeros.LocalAlgebra.PolynomialLocalRegularParameters
+import NumberTheory.SiegelZeros.LocalAlgebra.QuotientPrimeResidueBasis
 
 namespace OAI
 

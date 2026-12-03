@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageProgramSize
+import Hierarchy.ProbeStageProgramSize
 
 namespace OAI
 /-! # Exact native code size for a scan and a list of scanned columns -/

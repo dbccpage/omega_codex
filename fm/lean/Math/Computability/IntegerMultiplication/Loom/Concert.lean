@@ -1,4 +1,4 @@
-import computability.integer_multiplication.loom.Graduate
+import Computability.IntegerMultiplication.Loom.Graduate
 
 namespace OAI
 namespace Computability

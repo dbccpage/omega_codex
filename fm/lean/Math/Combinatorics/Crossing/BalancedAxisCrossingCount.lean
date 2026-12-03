@@ -1,5 +1,5 @@
-import combinatorics.crossing.AxisCrossingOrder
-import combinatorics.crossing.EvenCrossingLowerBound
+import Combinatorics.Crossing.AxisCrossingOrder
+import Combinatorics.Crossing.EvenCrossingLowerBound
 
 namespace OAI
 

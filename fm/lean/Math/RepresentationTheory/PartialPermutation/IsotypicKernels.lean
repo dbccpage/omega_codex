@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.partial_permutation.Characters
-import representation_theory.partial_permutation.IsotypicMatrices
+import RepresentationTheory.PartialPermutation.Characters
+import RepresentationTheory.PartialPermutation.IsotypicMatrices
 
 namespace OAI
 

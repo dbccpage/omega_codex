@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.HomPath
-import topology.artin_groups.complexes.HomInternalSupport
+import Topology.ArtinGroups.Complexes.HomPath
+import Topology.ArtinGroups.Complexes.HomInternalSupport
 
 namespace OAI
 

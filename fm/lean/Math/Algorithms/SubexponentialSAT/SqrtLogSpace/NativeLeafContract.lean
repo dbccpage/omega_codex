@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeafProgram
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeafInput
-import algorithms.subexponential_sat.sqrt_log_space.LeafPreparationBudgets
-import algorithms.subexponential_sat.sqrt_log_space.QueryStreamBudgets
-import algorithms.subexponential_sat.sqrt_log_space.NativeHashQueries
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeafProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeafInput
+import Algorithms.SubexponentialSAT.SqrtLogSpace.LeafPreparationBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryStreamBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeHashQueries
 
 /-! Uniform correctness and resources for the fixed native leaf. The final
 contract instantiates the actual preparation, marked rounds and accepted

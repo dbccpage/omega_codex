@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityPhysicalVariationalLower
-import probability.invariant_ising.cavity.CavityWindowInputs
+import Probability.InvariantIsing.Cavity.CavityPhysicalVariationalLower
+import Probability.InvariantIsing.Cavity.CavityWindowInputs
 
 namespace OAI
 

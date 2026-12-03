@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.LocalInteriorRepresentative
-import analysis.riesz_rectifiability.kernel.FarRieszTransform
+import Analysis.RieszRectifiability.Foundations.LocalInteriorRepresentative
+import Analysis.RieszRectifiability.Kernel.FarRieszTransform
 
 namespace OAI
 

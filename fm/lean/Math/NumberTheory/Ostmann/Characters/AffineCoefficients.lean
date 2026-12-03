@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Field.ZMod
-import number_theory.ostmann.characters.AffineFibers
-import number_theory.ostmann.preliminaries.TestFunctions
+import NumberTheory.Ostmann.Characters.AffineFibers
+import NumberTheory.Ostmann.Preliminaries.TestFunctions
 
 namespace OAI
 

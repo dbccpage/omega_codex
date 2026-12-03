@@ -1,7 +1,7 @@
-import number_theory.quaternion.arithmetic.AdelicCompact
-import number_theory.quaternion.arithmetic.AmbientProjection
-import number_theory.quaternion.arithmetic.StrongApproximationReduction
-import number_theory.quaternion.arithmetic.SplitAdeles
+import NumberTheory.Quaternion.Arithmetic.AdelicCompact
+import NumberTheory.Quaternion.Arithmetic.AmbientProjection
+import NumberTheory.Quaternion.Arithmetic.StrongApproximationReduction
+import NumberTheory.Quaternion.Arithmetic.SplitAdeles
 
 /-! # Strong Approximation -/
 

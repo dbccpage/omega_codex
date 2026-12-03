@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstAnnularAmplification
-import number_theory.dirichlet_l.moments.AmplificationChildInput
+import NumberTheory.DirichletL.Moments.FirstAnnularAmplification
+import NumberTheory.DirichletL.Moments.AmplificationChildInput
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPressureOperator
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPressureOperator
 
 namespace OAI
 

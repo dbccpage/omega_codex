@@ -1,5 +1,5 @@
-import hierarchy.DescentReentryCommonBlocks
-import hierarchy.DescentCommonGroups
+import Hierarchy.DescentReentryCommonBlocks
+import Hierarchy.DescentCommonGroups
 
 namespace OAI
 /-! # High and low surviving digits as the next group and physical block -/

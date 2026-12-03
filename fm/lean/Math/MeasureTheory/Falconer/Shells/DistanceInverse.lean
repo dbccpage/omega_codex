@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.SphereInverse
+import MeasureTheory.Falconer.Angular.SphereInverse
 import Mathlib.Analysis.Normed.Module.Normalize
 
 namespace OAI

@@ -1,5 +1,5 @@
-import combinatorics.ryser.line_cover.MeanCounts
-import combinatorics.ryser.line_cover.CountConcentration
+import Combinatorics.Ryser.LineCover.MeanCounts
+import Combinatorics.Ryser.LineCover.CountConcentration
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
 

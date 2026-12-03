@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorReferenceRawSamples
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagPrincipalBulk
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorReferenceRawSamples
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagPrincipalBulk
 
 namespace OAI
 

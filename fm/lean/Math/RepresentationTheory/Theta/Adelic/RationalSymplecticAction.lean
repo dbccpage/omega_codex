@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.BilinearCoordinates
-import representation_theory.theta.adelic.PhaseCoordinates
+import RepresentationTheory.Theta.Adelic.BilinearCoordinates
+import RepresentationTheory.Theta.Adelic.PhaseCoordinates
 
 /-! # Rational Symplectic Action -/
 

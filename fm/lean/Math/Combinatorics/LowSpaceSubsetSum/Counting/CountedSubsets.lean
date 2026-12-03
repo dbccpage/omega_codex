@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.storage.LeafEnumeration
+import Combinatorics.LowSpaceSubsetSum.Storage.LeafEnumeration
 
 namespace OAI
 

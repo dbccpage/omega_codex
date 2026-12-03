@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.locally_noetherian.PointedDualHom
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.ChangedPolarizedPoincareCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Isomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocallyNoetherian.PointedDualHom
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.ChangedPolarizedPoincareCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Isomorphisms
 
 /-! # Canonical Dual -/
 

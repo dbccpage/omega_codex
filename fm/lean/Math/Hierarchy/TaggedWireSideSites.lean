@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireTurnBoundaries
+import Hierarchy.TaggedWireTurnBoundaries
 
 namespace OAI
 /-! # Each itinerary sign is the actual side incident to the boundary site -/

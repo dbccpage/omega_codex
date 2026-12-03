@@ -2,7 +2,7 @@ import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Probability.Distributions.Uniform
 import Mathlib.Topology.Instances.ENNReal.Lemmas
-import combinatorics.balanced_ryser.construction.Construction
+import Combinatorics.BalancedRyser.Construction.Construction
 
 namespace OAI
 

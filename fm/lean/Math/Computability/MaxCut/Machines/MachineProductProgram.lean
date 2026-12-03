@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.machines.MachineProductGatherBounds
-import computability.max_cut.machines.MachineInitialHeaders
-import computability.max_cut.pcp.LoopOrder
+import Computability.MaxCut.Machines.MachineProductGatherBounds
+import Computability.MaxCut.Machines.MachineInitialHeaders
+import Computability.MaxCut.PCP.LoopOrder
 
 namespace OAI
 

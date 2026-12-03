@@ -1,6 +1,6 @@
-import hierarchy.DescentAtomBookCompactor
-import hierarchy.DescentHaloWalkRAM
-import hierarchy.DescentSortedRoster
+import Hierarchy.DescentAtomBookCompactor
+import Hierarchy.DescentHaloWalkRAM
+import Hierarchy.DescentSortedRoster
 
 namespace OAI
 /-! # Compact the scalar fields fetched through the actual sorted donor ports -/

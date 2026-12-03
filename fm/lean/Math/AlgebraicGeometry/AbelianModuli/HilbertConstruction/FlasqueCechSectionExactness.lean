@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.SheafCycleSequences
-import algebraic_geometry.abelian_moduli.hilbert_construction.FlasqueCechSheafTerms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.SheafCycleSequences
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FlasqueCechSheafTerms
 
 /-! # Flasque Cech Section Exactness -/
 

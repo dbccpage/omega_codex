@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.CellHaarOrthogonality
-import analysis.riesz_rectifiability.packing.CoarseLevelPacking
+import Analysis.RieszRectifiability.Packing.CellHaarOrthogonality
+import Analysis.RieszRectifiability.Packing.CoarseLevelPacking
 
 namespace OAI
 

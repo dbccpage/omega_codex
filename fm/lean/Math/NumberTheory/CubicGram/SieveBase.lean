@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gram.SieveMajorant
+import NumberTheory.CubicGram.SieveMajorant
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlReplaySource
-import optimization.linear_programming.price_game.ControlReplayWidth
-import optimization.linear_programming.price_game.ControlGuardDeterminism
+import Optimization.LinearProgramming.PriceGame.ControlReplaySource
+import Optimization.LinearProgramming.PriceGame.ControlReplayWidth
+import Optimization.LinearProgramming.PriceGame.ControlGuardDeterminism
 
 /-! Finite-tape memory bound for every physical replay iteration. -/
 namespace OAI

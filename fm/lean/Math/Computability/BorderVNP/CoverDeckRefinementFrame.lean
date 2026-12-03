@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverDeckDigitFrames
-import computability.border_vnp.CoverDeckDigitCost
+import Computability.BorderVNP.CoverDeckDigitFrames
+import Computability.BorderVNP.CoverDeckDigitCost
 
 /-! # A near-linear circuit for the complete deck refinement
 

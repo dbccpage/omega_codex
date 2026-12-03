@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.ImageExteriorNormalRestriction
-import algebraic_geometry.cycle_class.thom.Degree
-import algebraic_geometry.cycle_class.thom.product.Immersion
-import algebraic_geometry.cycle_class.thom.ExteriorCupForget
+import AlgebraicGeometry.CycleClass.Thom.ImageExteriorNormalRestriction
+import AlgebraicGeometry.CycleClass.Thom.Degree
+import AlgebraicGeometry.CycleClass.Thom.Product.Immersion
+import AlgebraicGeometry.CycleClass.Thom.ExteriorCupForget
 
 /-! # Exterior Product -/
 

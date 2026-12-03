@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.Basic
+import Analysis.LaughlinGap.Basic
 
 namespace OAI
 

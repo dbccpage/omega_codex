@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.NonvanishingMonomialCompletion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NonvanishingMonomialCompletion
 
 /-! # Support Monomial Completion -/
 

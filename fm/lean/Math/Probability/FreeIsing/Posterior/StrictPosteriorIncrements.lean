@@ -1,6 +1,6 @@
-import probability.free_ising.conditioning.StrictPosteriorInformation
-import probability.free_ising.gibbs.CovarianceWindowEnergy
-import probability.free_ising.martingales.TransformL2
+import Probability.FreeIsing.Conditioning.StrictPosteriorInformation
+import Probability.FreeIsing.Gibbs.CovarianceWindowEnergy
+import Probability.FreeIsing.Martingales.TransformL2
 
 namespace OAI
 

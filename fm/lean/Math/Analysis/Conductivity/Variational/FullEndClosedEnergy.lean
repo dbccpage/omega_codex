@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.FullWeakEndEnergy
+import Analysis.Conductivity.Variational.FullWeakEndEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.AllLargeLowVanishing
-import number_theory.joint_dickman.amplification.MultiplicityMargins
+import NumberTheory.JointDickman.Amplification.AllLargeLowVanishing
+import NumberTheory.JointDickman.Amplification.MultiplicityMargins
 
 namespace OAI
 

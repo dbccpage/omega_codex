@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.PublishedInputs
+import Combinatorics.ContingencyTables.PublishedInputs
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Analysis.Convex.Function
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity

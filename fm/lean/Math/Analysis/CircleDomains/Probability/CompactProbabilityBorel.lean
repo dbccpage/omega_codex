@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.WeakProbabilityMeasurability
+import Analysis.CircleDomains.Sobolev.WeakProbabilityMeasurability
 import Mathlib.Topology.ContinuousMap.Compact
 import Mathlib.Topology.ContinuousMap.SecondCountableSpace
 

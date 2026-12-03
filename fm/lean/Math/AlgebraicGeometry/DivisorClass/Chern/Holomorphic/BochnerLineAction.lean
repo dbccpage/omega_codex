@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.BochnerFormula
-import algebraic_geometry.divisor_class.chern.projective_line.CurvatureBound
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.BochnerFormula
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.CurvatureBound
 
 /-! # Bochner Line Action -/
 

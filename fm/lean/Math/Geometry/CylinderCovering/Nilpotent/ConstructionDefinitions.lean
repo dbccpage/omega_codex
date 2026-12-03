@@ -1,9 +1,9 @@
-import geometry.cylinder_covering.convexity.GlobalDefinitions
-import geometry.cylinder_covering.nilpotent.CostDefinitions
-import geometry.cylinder_covering.nilpotent.FieldDefinitions
-import geometry.cylinder_covering.nilpotent.SimilarityDefinitions
-import geometry.cylinder_covering.nilpotent.ShadowSimilarityDefinitions
-import geometry.cylinder_covering.nilpotent.ApexPhysicalDefinitions
+import Geometry.CylinderCovering.Convexity.GlobalDefinitions
+import Geometry.CylinderCovering.Nilpotent.CostDefinitions
+import Geometry.CylinderCovering.Nilpotent.FieldDefinitions
+import Geometry.CylinderCovering.Nilpotent.SimilarityDefinitions
+import Geometry.CylinderCovering.Nilpotent.ShadowSimilarityDefinitions
+import Geometry.CylinderCovering.Nilpotent.ApexPhysicalDefinitions
 
 namespace OAI
 

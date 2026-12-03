@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.PointRetraction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ConstantGroupMap
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.PointRetraction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ConstantGroupMap
 
 /-! # Group Retraction -/
 

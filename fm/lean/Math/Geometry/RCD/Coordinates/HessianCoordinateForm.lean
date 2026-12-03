@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.GammaCoordinateForm
-import geometry.rcd.sobolev.HessianActionLocality
+import Geometry.RCD.Coordinates.GammaCoordinateForm
+import Geometry.RCD.Sobolev.HessianActionLocality
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.realizations.CellDeligne
-import topology.artin_groups.geometry.LongestMulSelf
-import topology.artin_groups.harmonic.PositiveDegreeHom
+import Topology.ArtinGroups.Realizations.CellDeligne
+import Topology.ArtinGroups.Geometry.LongestMulSelf
+import Topology.ArtinGroups.Harmonic.PositiveDegreeHom
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedCompactPeerTables
+import Hierarchy.DescentDatedCompactPeerTables
 
 namespace OAI
 /-! The signed tail preserves the compact peer lookup from the common installed prefix. -/

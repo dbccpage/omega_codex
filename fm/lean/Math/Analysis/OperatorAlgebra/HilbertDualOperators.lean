@@ -1,4 +1,4 @@
-import analysis.nuclear_ultrapower.HilbertSchmidt
+import Analysis.NuclearUltrapower.HilbertSchmidt
 
 namespace OAI
 

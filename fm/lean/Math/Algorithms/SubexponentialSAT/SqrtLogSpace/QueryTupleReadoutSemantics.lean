@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleTraversal
-import algorithms.subexponential_sat.sqrt_log_space.QueryJetSelected
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleTraversal
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryJetSelected
 
 /-! Exact readout of the emitted first-occurrence tuples. The equivalences
 below preserve the numeric representative at every head. They are proof-level

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.AlgebraDiagramModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.DiagramEquifiberedDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.AlgebraDiagramModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.DiagramEquifiberedDescent
 
 /-! # Diagram Scheme Models -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.TopCoverCoefficientCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalSheafValue
-import number_theory.padic_hodge.integral_comparison.truncated_model.ModelTopCoverComparison
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.TopCoverCoefficientCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalSheafValue
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ModelTopCoverComparison
 
 /-! # Source Global -/
 

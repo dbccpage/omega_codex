@@ -1,7 +1,7 @@
-import three_flat.ram.TickGenerateTable
-import three_flat.ram.TickCheckSetup
-import three_flat.ram.TickRequestStream
-import three_flat.ram.TickBitContinue
+import ThreeFlat.RAM.TickGenerateTable
+import ThreeFlat.RAM.TickCheckSetup
+import ThreeFlat.RAM.TickRequestStream
+import ThreeFlat.RAM.TickBitContinue
 
 namespace OAI
 /-! # Generating and checking the native records for a physical bit vector -/

@@ -1,5 +1,5 @@
-import three_flat.diagonal.TickChronology
-import three_flat.diagonal.TickBitRule
+import ThreeFlat.Diagonal.TickChronology
+import ThreeFlat.Diagonal.TickBitRule
 
 namespace OAI
 /-! # Bitwise guards on the diagonal tick's shared auxiliary register

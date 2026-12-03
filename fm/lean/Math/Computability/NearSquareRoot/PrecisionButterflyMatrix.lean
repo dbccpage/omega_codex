@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionButterflyLayer
-import computability.near_square_root.SynchronizedNorm
+import Computability.NearSquareRoot.PrecisionButterflyLayer
+import Computability.NearSquareRoot.SynchronizedNorm
 
 /-! # Matrix specification of the two-point Walsh tape pass -/
 

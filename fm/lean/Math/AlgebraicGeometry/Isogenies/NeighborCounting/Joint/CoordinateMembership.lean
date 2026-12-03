@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.joint.CoordinateSubspaces
-import algebraic_geometry.isogenies.neighbor_counting.CoordinateEnumeration
-import algebraic_geometry.isogenies.neighbor_counting.joint.SubspaceMembership
+import AlgebraicGeometry.Isogenies.NeighborCounting.Joint.CoordinateSubspaces
+import AlgebraicGeometry.Isogenies.NeighborCounting.CoordinateEnumeration
+import AlgebraicGeometry.Isogenies.NeighborCounting.Joint.SubspaceMembership
 
 /-! # Coordinate Membership -/
 

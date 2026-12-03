@@ -6,8 +6,8 @@ import Mathlib.Order.Filter.AtTopBot.Field
 import Mathlib.Order.Filter.AtTopBot.Group
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
-import number_theory.catalan.energy.BarrierFinitePotentialDerivatives
-import number_theory.catalan.estimates.RealEnergySupDual
+import NumberTheory.Catalan.Energy.BarrierFinitePotentialDerivatives
+import NumberTheory.Catalan.Estimates.RealEnergySupDual
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.IntrinsicTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.ClassifyingMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.FamilyPullbackComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.RelativeCoordinateTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.AbelianLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntrinsicTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.ClassifyingMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.FamilyPullbackComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.RelativeCoordinateTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.AbelianLift
 
 /-! # Affine Projective Embedding -/
 

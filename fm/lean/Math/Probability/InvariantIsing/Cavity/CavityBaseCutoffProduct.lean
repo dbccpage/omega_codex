@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityBaseRestrictedLaw
-import probability.invariant_ising.cavity.CavityOriginalCutoff
+import Probability.InvariantIsing.Cavity.CavityBaseRestrictedLaw
+import Probability.InvariantIsing.Cavity.CavityOriginalCutoff
 
 namespace OAI
 

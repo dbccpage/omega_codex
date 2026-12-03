@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryWordTariff
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentOrdinaryWordTariff
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology

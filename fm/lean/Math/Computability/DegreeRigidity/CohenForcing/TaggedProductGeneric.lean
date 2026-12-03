@@ -1,7 +1,7 @@
-import computability.degree_rigidity.cohen_forcing.CohenProductSplitting
-import computability.degree_rigidity.set_models.RegularTreeExtension
-import computability.degree_rigidity.representation.SourceEquationTail
-import computability.degree_rigidity.representation.AutomorphismName
+import Computability.DegreeRigidity.CohenForcing.CohenProductSplitting
+import Computability.DegreeRigidity.SetModels.RegularTreeExtension
+import Computability.DegreeRigidity.Representation.SourceEquationTail
+import Computability.DegreeRigidity.Representation.AutomorphismName
 
 namespace OAI
 

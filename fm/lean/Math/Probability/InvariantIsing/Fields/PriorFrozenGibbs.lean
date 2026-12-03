@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.PriorFrozenReference
+import Probability.InvariantIsing.Fields.PriorFrozenReference
 
 namespace OAI
 

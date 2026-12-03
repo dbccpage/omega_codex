@@ -1,5 +1,5 @@
-import algebraic_geometry.stable_coordinate.Definitions
-import algebraic_geometry.stable_coordinate.AffineGeometry
+import AlgebraicGeometry.StableCoordinate.Definitions
+import AlgebraicGeometry.StableCoordinate.AffineGeometry
 import Mathlib.Algebra.MvPolynomial.Division
 
 namespace OAI

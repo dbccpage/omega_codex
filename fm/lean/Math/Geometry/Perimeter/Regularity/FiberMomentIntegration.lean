@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.MollifiedFiberMoment
+import Geometry.Perimeter.Regularity.MollifiedFiberMoment
 
 namespace OAI
 

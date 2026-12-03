@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticCoprimeEnergy
-import number_theory.ostmann.quadratic.QuadraticDivisorBound
+import NumberTheory.Ostmann.Quadratic.QuadraticCoprimeEnergy
+import NumberTheory.Ostmann.Quadratic.QuadraticDivisorBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.blowup.Complement
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Complement
 import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 

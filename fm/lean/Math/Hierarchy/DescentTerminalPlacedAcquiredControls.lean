@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalAcquiredControls
-import hierarchy.DescentTerminalPlacedRead
+import Hierarchy.DescentTerminalAcquiredControls
+import Hierarchy.DescentTerminalPlacedRead
 
 namespace OAI
 /-! # The original control acquisition remains readable after the fixed terminal startup -/

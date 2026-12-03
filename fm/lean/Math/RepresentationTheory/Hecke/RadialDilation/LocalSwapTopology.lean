@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.SymplecticSwap
-import representation_theory.hecke.radial_dilation.LocalBigCellStabilization
+import RepresentationTheory.Hecke.RadialDilation.SymplecticSwap
+import RepresentationTheory.Hecke.RadialDilation.LocalBigCellStabilization
 
 /-! # Local Swap Topology -/
 

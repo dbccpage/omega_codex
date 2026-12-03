@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularDifferentialExpr
-import measure_theory.falconer.angular.StationaryJetOperators
+import MeasureTheory.Falconer.Angular.AngularDifferentialExpr
+import MeasureTheory.Falconer.Angular.StationaryJetOperators
 
 namespace OAI
 

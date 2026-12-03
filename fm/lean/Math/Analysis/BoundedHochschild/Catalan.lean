@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.Haagerup
-import analysis.bounded_hochschild.HarmonicSums
+import Analysis.BoundedHochschild.Haagerup
+import Analysis.BoundedHochschild.HarmonicSums
 
 namespace OAI
 

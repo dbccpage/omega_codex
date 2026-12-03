@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.Asymptotics
-import linear_algebra.finite_fourier.CircuitToFeedback
-import linear_algebra.finite_fourier.DenseLower
-import linear_algebra.finite_fourier.TransferParameters
+import LinearAlgebra.FiniteFourier.Asymptotics
+import LinearAlgebra.FiniteFourier.CircuitToFeedback
+import LinearAlgebra.FiniteFourier.DenseLower
+import LinearAlgebra.FiniteFourier.TransferParameters
 
 /-! # The two uniform estimates in the Fourier complexity theorem
 

@@ -1,7 +1,7 @@
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import linear_algebra.matrix_exponent.coloring.VectorSort
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
 import Mathlib.Order.Preorder.Finite
 
 section

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalWarmupQuery
-import combinatorics.edit_approximation.geometry.DyadicQueryWindow
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalWarmupQuery
+import Combinatorics.EditApproximation.Geometry.DyadicQueryWindow
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

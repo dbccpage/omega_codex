@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.MatrixWriter
+import Computability.WeisfeilerLeman.MatrixWriter
 
 namespace OAI
 

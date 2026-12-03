@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.PartitionActions
-import algebraic_geometry.pel_moduli.integral_model.finite.PartitionBaseMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ConstantScheme
-import arithmetic_geometry.models.spreading_out.ProperCoproducts
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.PartitionActions
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.PartitionBaseMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ConstantScheme
+import ArithmeticGeometry.Models.SpreadingOut.ProperCoproducts
 
 /-! # Parameter Sum -/
 

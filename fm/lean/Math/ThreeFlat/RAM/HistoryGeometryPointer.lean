@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorSupplyOrigins
-import three_flat.diagonal.RefreshPartyAddress
-import three_flat.ram.HistoryScopeAddress
+import ThreeFlat.Diagonal.CompressorSupplyOrigins
+import ThreeFlat.Diagonal.RefreshPartyAddress
+import ThreeFlat.RAM.HistoryScopeAddress
 
 namespace OAI
 /-! # Native bitwise pointer production on actual shrink and refresh stages -/

@@ -1,7 +1,7 @@
-import hierarchy.DescentResetFieldAssembler
-import hierarchy.DescentResetNativeWindows
-import hierarchy.DescentResetWindowEmittedSources
-import hierarchy.DescentPackedMatchRoster
+import Hierarchy.DescentResetFieldAssembler
+import Hierarchy.DescentResetNativeWindows
+import Hierarchy.DescentResetWindowEmittedSources
+import Hierarchy.DescentPackedMatchRoster
 
 namespace OAI
 /-! # The two endpoint classes, self and real cable flags on the mixed reset candidate mesh -/

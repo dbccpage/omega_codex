@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CollarSplicingFromFragments
+import Analysis.CircleDomains.Topology.CollarSplicingFromFragments
 
 namespace OAI
 

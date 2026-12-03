@@ -1,5 +1,5 @@
-import combinatorics.infinite_matroid.BlockDensity
-import combinatorics.infinite_matroid.Cesaro
+import Combinatorics.InfiniteMatroid.BlockDensity
+import Combinatorics.InfiniteMatroid.Cesaro
 
 namespace OAI
 

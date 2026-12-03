@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.CochainHeadOne
-import algebraic_geometry.quotients.finite_descent.CompletionTensor
-import algebraic_geometry.quotients.finite_descent.ModuleTensor
+import AlgebraicGeometry.Quotients.FiniteDescent.CochainHeadOne
+import AlgebraicGeometry.Quotients.FiniteDescent.CompletionTensor
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleTensor
 
 /-! # Cochain Completion -/
 

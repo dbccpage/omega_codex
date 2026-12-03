@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ActualLocalIntegrability
-import analysis.circle_domains.transfer.FiniteChartConnectivity
+import Analysis.CircleDomains.Sobolev.ActualLocalIntegrability
+import Analysis.CircleDomains.Transfer.FiniteChartConnectivity
 
 namespace OAI
 

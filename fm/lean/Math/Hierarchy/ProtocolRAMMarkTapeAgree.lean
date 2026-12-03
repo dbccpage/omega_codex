@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMMarkLoad
-import hierarchy.ProtocolRAMBelow
+import Hierarchy.ProtocolRAMMarkLoad
+import Hierarchy.ProtocolRAMBelow
 
 namespace OAI
 /-! # Agreement of the full native mark-tape output below a cutoff -/

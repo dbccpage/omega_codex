@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightState
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportCode
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportSources
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightState
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportCode
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportSources
 
 namespace OAI
 

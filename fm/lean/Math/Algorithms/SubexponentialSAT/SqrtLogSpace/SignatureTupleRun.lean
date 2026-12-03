@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleComplete
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleWords
-import algorithms.subexponential_sat.sqrt_log_space.QueryVisitorSemantics
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleComplete
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleWords
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryVisitorSemantics
 
 /-! Complete runs of the fixed attained-signature controller. The retained
 boundary cap is separate from transient prefix storage and measured time. -/

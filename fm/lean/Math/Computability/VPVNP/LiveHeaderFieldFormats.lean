@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveHeaderFieldUnitPadding
+import Computability.VPVNP.LiveHeaderFieldUnitPadding
 
 /-!
 # Decoding both incident fields from a completed live header

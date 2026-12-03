@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeLabelDirectoryProgram
+import Computability.BorderVNP.CubeLabelDirectoryProgram
 
 /-! # Sparse end-to-end cost of constructing and traversing the label directory -/
 

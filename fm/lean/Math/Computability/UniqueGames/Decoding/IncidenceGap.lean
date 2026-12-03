@@ -3,10 +3,10 @@ import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
-import computability.unique_games.foundations.SamplingLemmas
-import computability.unique_games.foundations.ValueLemmas
-import computability.unique_games.repetition.AnalyticRateLemmas
-import computability.unique_games.soundness.ExpectationComparisonLemmas
+import Computability.UniqueGames.Foundations.SamplingLemmas
+import Computability.UniqueGames.Foundations.ValueLemmas
+import Computability.UniqueGames.Repetition.AnalyticRateLemmas
+import Computability.UniqueGames.Soundness.ExpectationComparisonLemmas
 
 namespace OAI
 

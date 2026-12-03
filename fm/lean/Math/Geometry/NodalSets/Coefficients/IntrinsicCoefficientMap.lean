@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.IntrinsicLiftGeometry
-import geometry.nodal_sets.coefficients.MatrixCoefficientMap
+import Geometry.NodalSets.Charts.IntrinsicLiftGeometry
+import Geometry.NodalSets.Coefficients.MatrixCoefficientMap
 
 namespace OAI
 

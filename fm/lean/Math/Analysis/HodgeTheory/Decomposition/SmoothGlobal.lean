@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.GraphMultiplier
-import analysis.hodge_theory.decomposition.RellichCover
-import analysis.hodge_theory.decomposition.Multiplier
+import Analysis.HodgeTheory.Decomposition.GraphMultiplier
+import Analysis.HodgeTheory.Decomposition.RellichCover
+import Analysis.HodgeTheory.Decomposition.Multiplier
 
 /-! # Smooth Global -/
 

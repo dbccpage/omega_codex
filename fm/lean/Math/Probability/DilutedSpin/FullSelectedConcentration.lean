@@ -1,5 +1,5 @@
-import probability.diluted_spin.ActualRootVariance
-import probability.diluted_spin.FullSelectedRegularity
+import Probability.DilutedSpin.ActualRootVariance
+import Probability.DilutedSpin.FullSelectedRegularity
 
 namespace OAI
 

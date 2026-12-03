@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.open.CrystallineDiagram
-import number_theory.padic_hodge.integral_comparison.small.PDIntrinsicCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Open.CrystallineDiagram
+import NumberTheory.PadicHodge.IntegralComparison.Small.PDIntrinsicCoordinates
 
 /-! # Crystalline PD Coordinates -/
 

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.SpectralOperatorExponential
-import number_theory.arithmetic_groups.lattices.OrthogonalBracketUnitCompactness
+import NumberTheory.ArithmeticGroups.Lattices.SpectralOperatorExponential
+import NumberTheory.ArithmeticGroups.Lattices.OrthogonalBracketUnitCompactness
 
 /-! # Orthogonal Symmetric Exponential -/
 

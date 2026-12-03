@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.compression.CompressionListStep
-import combinatorics.k_median.binary.BinaryMatrix
+import Combinatorics.KMedian.Compression.CompressionListStep
+import Combinatorics.KMedian.Binary.BinaryMatrix
 
 namespace OAI
 

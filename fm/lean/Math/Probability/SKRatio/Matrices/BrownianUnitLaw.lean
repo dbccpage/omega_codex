@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.matrices.PathEvaluations
-import probability.sk_ratio.matrices.PathEnergy
+import Probability.SKRatio.Matrices.PathEvaluations
+import Probability.SKRatio.Matrices.PathEnergy
 
 namespace OAI
 

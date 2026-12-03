@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.AddedParameterClassification
-import algebraic_geometry.pel_moduli.integral_model.integral.PureAddedLevelRigidity
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.AddedParameterClassification
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.PureAddedLevelRigidity
 
 /-! # Two Level Fine Away -/
 

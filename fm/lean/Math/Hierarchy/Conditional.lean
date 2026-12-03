@@ -1,7 +1,7 @@
-import hierarchy.Inclusions
-import hierarchy.GraphWitnessSeparation
-import hierarchy.Homogenization
-import hierarchy.SquareExponent
+import Hierarchy.Inclusions
+import Hierarchy.GraphWitnessSeparation
+import Hierarchy.Homogenization
+import Hierarchy.SquareExponent
 
 namespace OAI
 /-! # Strict inclusions and the square exponent from the geometric and literature results

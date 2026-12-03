@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatPointEvaluation
-import geometry.rcd.harmonic.CappedPairingL2
+import Geometry.RCD.Heat.HeatPointEvaluation
+import Geometry.RCD.Harmonic.CappedPairingL2
 
 namespace OAI
 

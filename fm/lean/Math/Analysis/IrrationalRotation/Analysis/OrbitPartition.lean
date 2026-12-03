@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.irrational_rotation.sampling.PrescribedPhaseRealization
+import Analysis.IrrationalRotation.Sampling.PrescribedPhaseRealization
 
 namespace OAI
 

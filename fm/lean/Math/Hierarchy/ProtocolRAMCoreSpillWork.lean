@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCoreSpillRoom
-import hierarchy.ProtocolRAMCoreRouteCost
+import Hierarchy.ProtocolRAMCoreSpillRoom
+import Hierarchy.ProtocolRAMCoreRouteCost
 
 namespace OAI
 /-! # Uniform original spills and boundary-feed operand charges -/

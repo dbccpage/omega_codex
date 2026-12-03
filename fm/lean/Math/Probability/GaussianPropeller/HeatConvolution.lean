@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.Stein
+import Probability.GaussianPropeller.Stein
 
 namespace OAI
 

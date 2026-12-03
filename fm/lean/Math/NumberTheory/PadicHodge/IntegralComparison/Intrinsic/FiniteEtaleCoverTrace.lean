@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.EtaleCoverTraceBase
-import number_theory.padic_hodge.integral_comparison.intrinsic.FiniteEtaleProperTrace
-import number_theory.padic_hodge.integral_comparison.intrinsic.FiniteEtaleTraceRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.EtaleCoverTraceBase
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.FiniteEtaleProperTrace
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.FiniteEtaleTraceRefinement
 
 /-! # Finite Etale Cover Trace -/
 

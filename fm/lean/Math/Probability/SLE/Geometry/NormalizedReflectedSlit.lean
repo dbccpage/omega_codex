@@ -1,5 +1,5 @@
-import probability.sle.geometry.ReflectedInvertedUpperConnected
-import probability.sle.geometry.SymmetricChartUpperBijective
+import Probability.SLE.Geometry.ReflectedInvertedUpperConnected
+import Probability.SLE.Geometry.SymmetricChartUpperBijective
 
 namespace OAI
 

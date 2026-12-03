@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.ConnectionLogs
-import algebraic_geometry.divisor_class.chern.holomorphic.ChernSheaf
-import algebraic_geometry.divisor_class.chern.holomorphic.GlobalCurvature
-import algebraic_geometry.complex_multiplication.hodge_comparison.ConnectionTransgression
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ConnectionLogs
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ChernSheaf
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.GlobalCurvature
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ConnectionTransgression
 
 /-! # Curvature D -/
 

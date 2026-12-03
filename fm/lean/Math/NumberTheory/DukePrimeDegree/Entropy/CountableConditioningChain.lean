@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.CountableBoundaryEntropy
+import NumberTheory.DukePrimeDegree.Entropy.CountableBoundaryEntropy
 
 namespace OAI
 

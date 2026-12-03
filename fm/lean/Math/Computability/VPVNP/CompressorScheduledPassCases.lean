@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorScheduledExecution
+import Computability.VPVNP.CompressorScheduledExecution
 
 /-! # The two concrete source constructors of the descriptor calendar
 

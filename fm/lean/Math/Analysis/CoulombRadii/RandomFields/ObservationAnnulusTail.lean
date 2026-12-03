@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ObservationSmallScale
-import analysis.coulomb_radii.random_fields.PhysicalLikelihoodBridge
+import Analysis.CoulombRadii.RandomFields.ObservationSmallScale
+import Analysis.CoulombRadii.RandomFields.PhysicalLikelihoodBridge
 
 namespace OAI
 

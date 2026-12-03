@@ -1,6 +1,6 @@
 import Mathlib.Tactic.IntervalCases
-import optimization.linear_programming.compression.ProxyResidentCode
-import optimization.linear_programming.compression.ProxyEvenDoubles
+import Optimization.LinearProgramming.Compression.ProxyResidentCode
+import Optimization.LinearProgramming.Compression.ProxyEvenDoubles
 
 /-! ## Control registers for scattering the resident numerical minor cache -/
 namespace OAI

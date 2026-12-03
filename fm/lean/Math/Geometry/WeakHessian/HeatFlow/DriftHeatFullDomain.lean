@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.DriftHeatGenerator
-import geometry.weak_hessian.local_bounds.BoundedGraphCore
+import Geometry.WeakHessian.HeatFlow.DriftHeatGenerator
+import Geometry.WeakHessian.LocalBounds.BoundedGraphCore
 
 namespace OAI
 

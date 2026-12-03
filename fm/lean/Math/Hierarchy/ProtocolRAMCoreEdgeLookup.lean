@@ -1,6 +1,6 @@
-import hierarchy.ProbeCoreBoard
-import hierarchy.ProtocolRAMBinarySpan
-import hierarchy.ProtocolRAMRowChoice
+import Hierarchy.ProbeCoreBoard
+import Hierarchy.ProtocolRAMBinarySpan
+import Hierarchy.ProtocolRAMRowChoice
 
 namespace OAI
 /-! # A format-only inverse directory for the physical core catalogue -/

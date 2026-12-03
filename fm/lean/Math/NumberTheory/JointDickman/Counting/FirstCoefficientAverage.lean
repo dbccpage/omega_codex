@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.OrientedProbabilityBound
-import number_theory.joint_dickman.arithmetic.PrimePairPushforward
+import NumberTheory.JointDickman.Amplification.OrientedProbabilityBound
+import NumberTheory.JointDickman.Arithmetic.PrimePairPushforward
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.LocalDynamics
+import MathematicalPhysics.Heisenberg.LocalDynamics
 
 namespace OAI
 

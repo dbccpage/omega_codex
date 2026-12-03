@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BochnerCutoffFlux
-import geometry.rcd.sobolev.WeightedGammaJointLimit
+import Geometry.RCD.Sobolev.BochnerCutoffFlux
+import Geometry.RCD.Sobolev.WeightedGammaJointLimit
 
 namespace OAI
 

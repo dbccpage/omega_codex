@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.UniformHistory
-import combinatorics.ramsey_five.trees.Windows
-import combinatorics.ramsey_five.entropy.CollisionSampling
+import Combinatorics.RamseyFive.Entropy.UniformHistory
+import Combinatorics.RamseyFive.Trees.Windows
+import Combinatorics.RamseyFive.Entropy.CollisionSampling
 
 namespace OAI
 

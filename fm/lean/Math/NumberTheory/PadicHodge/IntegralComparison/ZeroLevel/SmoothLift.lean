@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded.WittBase
-import number_theory.padic_hodge.integral_comparison.BigCrystallineCover
-import algebraic_geometry.crystalline.cohomology.SmoothNil
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.WittBase
+import NumberTheory.PadicHodge.IntegralComparison.BigCrystallineCover
+import AlgebraicGeometry.Crystalline.Cohomology.SmoothNil
 
 /-! # Smooth Lift -/
 

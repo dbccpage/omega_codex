@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.RulingHomotopy
-import geometry.surface_immersion.geometry.CompactFamilyRegularLocus
-import geometry.surface_immersion.whitney.CrosscapCoordinateRegularity
+import Geometry.SurfaceImmersion.Whitney.RulingHomotopy
+import Geometry.SurfaceImmersion.Geometry.CompactFamilyRegularLocus
+import Geometry.SurfaceImmersion.Whitney.CrosscapCoordinateRegularity
 
 namespace OAI
 

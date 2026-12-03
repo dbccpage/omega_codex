@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.LocalPoissonMeasureLaplacian
-import geometry.rcd.sobolev.LocalGradientBoundedness
+import Geometry.RCD.Sobolev.LocalPoissonMeasureLaplacian
+import Geometry.RCD.Sobolev.LocalGradientBoundedness
 
 namespace OAI
 

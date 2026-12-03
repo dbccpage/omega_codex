@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.TensorSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.SectionRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.TensorSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.SectionRestriction
 
 /-! # Twist Coordinates -/
 

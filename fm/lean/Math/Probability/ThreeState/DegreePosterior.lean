@@ -1,5 +1,5 @@
 import Mathlib
-import probability.three_state.PairCorrelation
+import Probability.ThreeState.PairCorrelation
 
 namespace OAI
 

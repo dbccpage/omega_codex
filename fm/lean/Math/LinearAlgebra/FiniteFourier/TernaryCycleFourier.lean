@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.RingTernaryWord
+import LinearAlgebra.FiniteFourier.RingTernaryWord
 import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Tactic
 

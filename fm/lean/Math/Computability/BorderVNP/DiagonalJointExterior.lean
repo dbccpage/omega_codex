@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointAcceptedTerms
-import computability.border_vnp.DiagonalNativeTimedModes
+import Computability.BorderVNP.DiagonalJointAcceptedTerms
+import Computability.BorderVNP.DiagonalNativeTimedModes
 
 /-! # Joint signed preparations on the full physical shared exterior -/
 

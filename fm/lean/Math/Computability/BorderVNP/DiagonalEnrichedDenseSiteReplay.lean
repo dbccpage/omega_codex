@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSpecializedDenseSiteEpoch
-import computability.border_vnp.PackedHistoryNormalizedEnriched
+import Computability.BorderVNP.DiagonalSpecializedDenseSiteEpoch
+import Computability.BorderVNP.PackedHistoryNormalizedEnriched
 
 /-! # Field-specialized replay on the enriched public site machine
 

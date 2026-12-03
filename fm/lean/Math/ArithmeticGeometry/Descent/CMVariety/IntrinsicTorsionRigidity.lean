@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.IntrinsicFamilyLogarithm
-import arithmetic_geometry.descent.cm_variety.FiberChartProjection
-import arithmetic_geometry.descent.cm_variety.LogarithmicTorsionRigidity
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicFamilyLogarithm
+import ArithmeticGeometry.Descent.CMVariety.FiberChartProjection
+import ArithmeticGeometry.Descent.CMVariety.LogarithmicTorsionRigidity
 
 /-! # Intrinsic Torsion Rigidity -/
 

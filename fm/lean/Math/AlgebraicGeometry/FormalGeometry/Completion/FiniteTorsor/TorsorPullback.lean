@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.finite.CoefficientPullbackIso
-import algebraic_geometry.formal_geometry.completion.finite_torsor.GlobalSections
-import algebraic_geometry.formal_geometry.completion.ShortExactTransport
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CoefficientPullbackIso
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.GlobalSections
+import AlgebraicGeometry.FormalGeometry.Completion.ShortExactTransport
 
 /-! # Torsor Pullback -/
 

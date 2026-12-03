@@ -1,5 +1,5 @@
 import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Invertible
-import combinatorics.progressions.geometry.SigmaAxisCoordinates
+import Combinatorics.Progressions.Geometry.SigmaAxisCoordinates
 
 namespace OAI
 

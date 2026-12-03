@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.NormalizedTwistExtractionBudget
-import combinatorics.progressions.nilpotent.MajorTranslationPartnerNiltest
-import combinatorics.progressions.polynomial.LowTaggedPolynomialCoordinates
-import combinatorics.progressions.polynomial.OrdinaryPolynomialPhaseAffineInverse
+import Combinatorics.Progressions.Dynamics.NormalizedTwistExtractionBudget
+import Combinatorics.Progressions.Nilpotent.MajorTranslationPartnerNiltest
+import Combinatorics.Progressions.Polynomial.LowTaggedPolynomialCoordinates
+import Combinatorics.Progressions.Polynomial.OrdinaryPolynomialPhaseAffineInverse
 
 namespace OAI
 

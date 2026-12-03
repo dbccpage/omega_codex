@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.SectionRestriction
-import arithmetic_geometry.ordinary_locus.openness.UnitEndIso
-import arithmetic_geometry.ordinary_locus.openness.TensorRestriction
+import ArithmeticGeometry.OrdinaryLocus.Openness.SectionRestriction
+import ArithmeticGeometry.OrdinaryLocus.Openness.UnitEndIso
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorRestriction
 
 /-! # Reflects Line Bundle Iso -/
 

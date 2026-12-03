@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.book.BookNormal
-import linear_algebra.spectral_books.Facet
+import LinearAlgebra.SpectralBooks.Book.BookNormal
+import LinearAlgebra.SpectralBooks.Facet
 
 /-! # The cross-distance lower bound from the outward width increment
 

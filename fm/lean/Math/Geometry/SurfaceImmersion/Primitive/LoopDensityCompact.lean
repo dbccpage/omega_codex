@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.LoopDensityPatching
+import Geometry.SurfaceImmersion.Primitive.LoopDensityPatching
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 
 namespace OAI

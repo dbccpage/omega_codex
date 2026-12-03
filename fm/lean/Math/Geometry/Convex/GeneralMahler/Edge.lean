@@ -1,6 +1,6 @@
-import geometry.convex.general_mahler.TraceOrder
-import geometry.convex.general_mahler.MixedField
-import geometry.convex.general_mahler.MillsLog
+import Geometry.Convex.GeneralMahler.TraceOrder
+import Geometry.Convex.GeneralMahler.MixedField
+import Geometry.Convex.GeneralMahler.MillsLog
 
 namespace OAI
 /-! Deterministic-endcut layer of PSD contractions. Carries the

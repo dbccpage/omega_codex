@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.coarse.CoarseInitialExecution
+import Combinatorics.EditApproximation.Coarse.CoarseInitialExecution
 
 namespace OAI
 

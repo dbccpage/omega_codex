@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryPeerChart
+import Hierarchy.DescentOrdinaryPeerChart
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

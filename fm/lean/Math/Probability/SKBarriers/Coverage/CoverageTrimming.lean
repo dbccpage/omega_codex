@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.coverage.EnergyTail
-import probability.sk_barriers.coverage.FiniteCoverage
-import probability.sk_barriers.coverage.WeightedCoverage
+import Probability.SKBarriers.Coverage.EnergyTail
+import Probability.SKBarriers.Coverage.FiniteCoverage
+import Probability.SKBarriers.Coverage.WeightedCoverage
 
 namespace OAI
 

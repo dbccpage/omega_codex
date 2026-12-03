@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.complexity.KernelAnalyticNormalizedBudget
+import Probability.LogConcave.Complexity.KernelAnalyticNormalizedBudget
 
 namespace OAI
 

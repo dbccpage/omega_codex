@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HeatLevelIntegral
-import geometry.rcd.sobolev.LocalizedCutoffNorms
-import geometry.rcd.sobolev.NestedBallCutoff
+import Geometry.RCD.Heat.HeatLevelIntegral
+import Geometry.RCD.Sobolev.LocalizedCutoffNorms
+import Geometry.RCD.Sobolev.NestedBallCutoff
 
 namespace OAI
 

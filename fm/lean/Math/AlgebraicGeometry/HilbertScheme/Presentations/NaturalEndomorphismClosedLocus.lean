@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.EndomorphismEquations
-import algebraic_geometry.hilbert_scheme.presentations.RepresentedIntersectionTransfer
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.EndomorphismEquations
+import AlgebraicGeometry.HilbertScheme.Presentations.RepresentedIntersectionTransfer
 import Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono
 
 /-! # Natural Endomorphism Closed Locus -/

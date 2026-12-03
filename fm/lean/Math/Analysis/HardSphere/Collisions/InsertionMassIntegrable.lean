@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.form_domain.EnergyInsertionJet
-import analysis.hard_sphere.path_bounds.FiberDerivativeMulTailLocal
+import Analysis.HardSphere.FormDomain.EnergyInsertionJet
+import Analysis.HardSphere.PathBounds.FiberDerivativeMulTailLocal
 
 namespace OAI
 

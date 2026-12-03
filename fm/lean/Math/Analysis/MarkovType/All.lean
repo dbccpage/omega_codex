@@ -1,5 +1,5 @@
-import analysis.markov_type.Main
-import analysis.markov_type.ClassicalRenorming
-import analysis.markov_type.CoefficientUpperBlocking
-import analysis.markov_type.FailureJCounterexample
-import analysis.markov_type.RepresentationDistortion
+import Analysis.MarkovType.Main
+import Analysis.MarkovType.ClassicalRenorming
+import Analysis.MarkovType.CoefficientUpperBlocking
+import Analysis.MarkovType.FailureJCounterexample
+import Analysis.MarkovType.RepresentationDistortion

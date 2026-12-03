@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.SmallDyad
+import NumberTheory.DirichletL.PrimeRows.SmallDyad
 
 namespace OAI
 

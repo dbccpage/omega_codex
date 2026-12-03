@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspIntegratedHardy
-import number_theory.cubic_moment.theta.CubicThetaCuspScalarIntegrals
-import number_theory.cubic_moment.theta.CubicThetaCuspNeighborhoodCover
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspIntegratedHardy
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspScalarIntegrals
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspNeighborhoodCover
 
 namespace OAI
 

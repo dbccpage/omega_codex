@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SpatialClocks
+import MathematicalPhysics.Heisenberg.SpatialClocks
 
 namespace OAI
 

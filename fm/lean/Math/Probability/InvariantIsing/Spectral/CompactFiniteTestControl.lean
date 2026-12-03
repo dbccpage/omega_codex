@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.ResolventMeasureUniqueness
+import Probability.InvariantIsing.Spectral.ResolventMeasureUniqueness
 import Mathlib.MeasureTheory.Measure.Prokhorov
 
 namespace OAI

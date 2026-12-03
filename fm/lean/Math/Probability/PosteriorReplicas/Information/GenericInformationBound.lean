@@ -1,7 +1,7 @@
-import probability.posterior_replicas.information.BinCutoff
-import probability.posterior_replicas.information.FiniteEntropyBounds
-import probability.posterior_replicas.information.ReplicaCost
-import probability.posterior_replicas.information.ReplicaInformationBound
+import Probability.PosteriorReplicas.Information.BinCutoff
+import Probability.PosteriorReplicas.Information.FiniteEntropyBounds
+import Probability.PosteriorReplicas.Information.ReplicaCost
+import Probability.PosteriorReplicas.Information.ReplicaInformationBound
 
 namespace OAI
 

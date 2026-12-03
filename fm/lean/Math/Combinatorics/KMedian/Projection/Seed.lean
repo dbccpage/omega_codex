@@ -1,11 +1,11 @@
 import Mathlib
-import combinatorics.k_median.machines.Box
-import combinatorics.k_median.machines.FixedImpossible
-import combinatorics.k_median.machines.Iteration
-import combinatorics.k_median.projection.CSPProjection
-import combinatorics.k_median.projection.Product
-import combinatorics.k_median.projection.Promises
-import combinatorics.k_median.projection.Tensor
+import Combinatorics.KMedian.Machines.Box
+import Combinatorics.KMedian.Machines.FixedImpossible
+import Combinatorics.KMedian.Machines.Iteration
+import Combinatorics.KMedian.Projection.CSPProjection
+import Combinatorics.KMedian.Projection.Product
+import Combinatorics.KMedian.Projection.Promises
+import Combinatorics.KMedian.Projection.Tensor
 
 namespace OAI
 

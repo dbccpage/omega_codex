@@ -1,5 +1,5 @@
-import topology.euclidean.CompactMapExtension
-import analysis.differential_forms.manifold.FinitePartition
+import Topology.Euclidean.CompactMapExtension
+import Analysis.DifferentialForms.Manifold.FinitePartition
 
 /-! # Relative Smooth Partition -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedFanout
-import mathematical_physics.continuum_coulomb.quantum.QuantumRouteLanes
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedFanout
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRouteLanes
 
 namespace OAI
 

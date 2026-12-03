@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.EtaComplex
+import NumberTheory.PadicHodge.PeriodInvariants.EtaComplex
 
 /-! # Eta Cycles -/
 

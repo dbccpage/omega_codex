@@ -1,5 +1,5 @@
-import topology.coarse_assembly.DiagonalSpatialFamily
-import topology.coarse_assembly.FiniteCompactRoe
+import Topology.CoarseAssembly.DiagonalSpatialFamily
+import Topology.CoarseAssembly.FiniteCompactRoe
 
 namespace OAI
 

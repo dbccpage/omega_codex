@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CompactCupAssociativity
-import algebraic_geometry.hodge_conjecture.degree_two.CompactCupTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactCupAssociativity
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactCupTrace
 
 /-! # Compact Cup Evaluation -/
 

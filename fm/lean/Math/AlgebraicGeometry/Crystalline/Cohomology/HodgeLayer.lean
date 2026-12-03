@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.HodgeTruncationIs
-import number_theory.padic_hodge.geometric_comparison.TruncationBoundsGE
+import AlgebraicGeometry.Crystalline.Cohomology.HodgeTruncationIs
+import NumberTheory.PadicHodge.GeometricComparison.TruncationBoundsGE
 import Mathlib.Algebra.Homology.Embedding.Extend
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 

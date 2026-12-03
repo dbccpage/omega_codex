@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTraversalNativeLayer
-import computability.vpvnp.PairTraversalSiteWorker
+import Computability.VPVNP.PairTraversalNativeLayer
+import Computability.VPVNP.PairTraversalSiteWorker
 
 /-!
 # Consecutive reset-entry calls for one traversal layer

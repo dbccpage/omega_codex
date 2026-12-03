@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.TranslationQuotient
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.TranslationQuotient
 
 /-! # Killed Translation Kernel Quotient -/
 

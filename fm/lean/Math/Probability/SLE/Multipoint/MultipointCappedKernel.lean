@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointKernelGraph
-import probability.sle.multipoint.MultipointTupleNull
+import Probability.SLE.Multipoint.MultipointKernelGraph
+import Probability.SLE.Multipoint.MultipointTupleNull
 
 namespace OAI
 

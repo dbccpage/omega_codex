@@ -1,4 +1,4 @@
-import representation_theory.theta.PoissonAutomorphyGaussianPoisson
+import RepresentationTheory.Theta.PoissonAutomorphyGaussianPoisson
 
 /-! # Real Generators -/
 

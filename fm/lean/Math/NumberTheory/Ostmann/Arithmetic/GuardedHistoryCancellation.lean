@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.SupportedHistoryCancellation
+import NumberTheory.Ostmann.Arithmetic.SupportedHistoryCancellation
 
 namespace OAI
 

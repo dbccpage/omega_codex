@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.UnperturbedSolverScale
-import geometry.surface_immersion.correction.ChartedCombinedMean
+import Geometry.SurfaceImmersion.Geometry.UnperturbedSolverScale
+import Geometry.SurfaceImmersion.Correction.ChartedCombinedMean
 
 namespace OAI
 

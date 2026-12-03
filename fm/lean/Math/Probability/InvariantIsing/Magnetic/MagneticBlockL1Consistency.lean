@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.OverlapTestTransport
-import probability.invariant_ising.magnetic.MagneticBlockPathConvergence
+import Probability.InvariantIsing.Arrays.OverlapTestTransport
+import Probability.InvariantIsing.Magnetic.MagneticBlockPathConvergence
 
 namespace OAI
 

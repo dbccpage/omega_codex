@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyExponentialMoment
-import probability.sk_barriers.gaussian.GaussianStepSandwich
+import Probability.SKBarriers.Hierarchy.HierarchyExponentialMoment
+import Probability.SKBarriers.Gaussian.GaussianStepSandwich
 
 namespace OAI
 

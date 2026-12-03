@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.Finite
+import ArithmeticGeometry.Models.SpreadingOut.Finite
 
 /-! # Diagram -/
 

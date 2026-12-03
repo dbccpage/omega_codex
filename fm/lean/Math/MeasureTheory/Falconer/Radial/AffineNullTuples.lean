@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.RectangularGramSchmidt
-import measure_theory.falconer.geometry.PiCoordinateSections
+import MeasureTheory.Falconer.Slicing.RectangularGramSchmidt
+import MeasureTheory.Falconer.Geometry.PiCoordinateSections
 
 namespace OAI
 

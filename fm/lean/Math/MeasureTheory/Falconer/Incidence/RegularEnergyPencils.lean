@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.PencilEnergyPruning
-import measure_theory.falconer.incidence.PencilSecondMoment
+import MeasureTheory.Falconer.Incidence.PencilEnergyPruning
+import MeasureTheory.Falconer.Incidence.PencilSecondMoment
 
 namespace OAI
 

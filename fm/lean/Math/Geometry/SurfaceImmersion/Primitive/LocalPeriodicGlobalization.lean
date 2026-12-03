@@ -1,7 +1,7 @@
-import geometry.surface_immersion.primitive.LocalPeriodicFamilies
-import geometry.surface_immersion.primitive.PeriodicFamilies
-import geometry.surface_immersion.primitive.LocalPeriodicTriangularRecursion
-import geometry.surface_immersion.primitive.LocalPeriodicFiniteAnsatz
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicFamilies
+import Geometry.SurfaceImmersion.Primitive.PeriodicFamilies
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicTriangularRecursion
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicFiniteAnsatz
 
 namespace OAI
 

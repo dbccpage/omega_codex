@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.Entry
+import MeasureTheory.Falconer.Recursion.Entry
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 namespace OAI

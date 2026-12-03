@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.LinearExact
-import number_theory.padic_hodge.geometric_comparison.QuasiIsoExactFunctor
+import NumberTheory.PadicHodge.GeometricComparison.LinearExact
+import NumberTheory.PadicHodge.GeometricComparison.QuasiIsoExactFunctor
 
 /-! # Resolved Exact Functor -/
 

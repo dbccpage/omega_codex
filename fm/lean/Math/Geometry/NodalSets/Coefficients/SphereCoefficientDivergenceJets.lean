@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereChartDivergenceData
-import geometry.nodal_sets.coefficients.SphereWeightedCoefficientJets
+import Geometry.NodalSets.Charts.SphereChartDivergenceData
+import Geometry.NodalSets.Coefficients.SphereWeightedCoefficientJets
 
 namespace OAI
 

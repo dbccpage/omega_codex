@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.preparation.CoupledGeometry
-import combinatorics.k_median.preparation.CoupledNoise
+import Combinatorics.KMedian.Preparation.CoupledGeometry
+import Combinatorics.KMedian.Preparation.CoupledNoise
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme_divisor.IntersectionGlobalGysin
-import algebraic_geometry.cycle_class.thom.ImageIntersectionTo
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.IntersectionGlobalGysin
+import AlgebraicGeometry.CycleClass.Thom.ImageIntersectionTo
 
 /-! # Intersection Pullback -/
 

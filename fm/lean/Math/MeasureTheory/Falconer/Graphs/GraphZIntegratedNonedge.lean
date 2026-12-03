@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphZNonedgeScale
+import MeasureTheory.Falconer.Graphs.GraphZNonedgeScale
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

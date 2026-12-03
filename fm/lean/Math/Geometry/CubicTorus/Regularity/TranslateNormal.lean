@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.curvature.TorusC2CMCAt
+import Geometry.CubicTorus.Curvature.TorusC2CMCAt
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ComplexNilradical
-import group_theory.polycyclic_recognition.algebra.RealTorusContinuity
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexNilradical
+import GroupTheory.PolycyclicRecognition.Algebra.RealTorusContinuity
 
 namespace OAI
 

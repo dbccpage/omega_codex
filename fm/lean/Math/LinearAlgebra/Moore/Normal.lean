@@ -1,4 +1,4 @@
-import linear_algebra.moore.Adjugate
+import LinearAlgebra.Moore.Adjugate
 
 /-! Vanishing of the normal cofactor from a singular tangential restriction.
 The full Hermitian matrix is allowed to be indefinite. -/

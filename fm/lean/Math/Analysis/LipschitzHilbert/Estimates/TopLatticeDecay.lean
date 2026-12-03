@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.TopWeight
-import analysis.lipschitz_hilbert.estimates.BoxVariationWeights
-import analysis.lipschitz_hilbert.packets.PacketBoxes
+import Analysis.LipschitzHilbert.Estimates.TopWeight
+import Analysis.LipschitzHilbert.Estimates.BoxVariationWeights
+import Analysis.LipschitzHilbert.Packets.PacketBoxes
 
 namespace OAI
 

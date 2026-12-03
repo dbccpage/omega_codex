@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.approximation.DormantConstruction
-import mathematical_physics.boltzmann.branching.SmallDilationGeometry
-import mathematical_physics.boltzmann.compactness.UniformIntegrableCoordinates
+import MathematicalPhysics.Boltzmann.Approximation.DormantConstruction
+import MathematicalPhysics.Boltzmann.Branching.SmallDilationGeometry
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrableCoordinates
 
 namespace OAI
 

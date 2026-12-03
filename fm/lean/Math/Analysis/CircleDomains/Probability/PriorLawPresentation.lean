@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.DustPriorContacts
-import analysis.circle_domains.selection.CountableDeletions
+import Analysis.CircleDomains.Selection.DustPriorContacts
+import Analysis.CircleDomains.Selection.CountableDeletions
 
 namespace OAI
 

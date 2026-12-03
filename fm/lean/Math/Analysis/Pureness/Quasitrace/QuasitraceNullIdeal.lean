@@ -1,4 +1,4 @@
-import analysis.pureness.quasitrace.QuasitraceCauchyAlgebra
+import Analysis.Pureness.Quasitrace.QuasitraceCauchyAlgebra
 import Mathlib.RingTheory.TwoSidedIdeal.Basic
 import Mathlib.RingTheory.Congruence.Basic
 

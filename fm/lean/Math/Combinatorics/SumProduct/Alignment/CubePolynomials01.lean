@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.CubeFaces01
-import combinatorics.sum_product.alignment.LeibmanSquare01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.CubeFaces01
+import Combinatorics.SumProduct.Alignment.LeibmanSquare01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

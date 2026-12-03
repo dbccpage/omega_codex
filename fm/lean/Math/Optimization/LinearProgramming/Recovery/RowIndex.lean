@@ -1,5 +1,5 @@
-import optimization.linear_programming.bit_ram.IndexScript
-import optimization.linear_programming.recovery.SupportRAM
+import Optimization.LinearProgramming.BitRAM.IndexScript
+import Optimization.LinearProgramming.Recovery.SupportRAM
 
 /-! Compact the actual 0/1 independent-row mask into an array of row addresses.
 The count is an address, so later code can allocate and traverse the packed matrix. -/

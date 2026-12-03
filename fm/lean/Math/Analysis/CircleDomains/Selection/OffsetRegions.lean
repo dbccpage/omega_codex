@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.FinitePeriodStokes
+import Analysis.CircleDomains.Sobolev.FinitePeriodStokes
 
 namespace OAI
 

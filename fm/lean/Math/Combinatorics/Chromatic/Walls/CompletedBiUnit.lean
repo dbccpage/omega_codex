@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.CompletedInverse
-import combinatorics.chromatic.walls.LaurentCompletion
+import Combinatorics.Chromatic.Walls.CompletedInverse
+import Combinatorics.Chromatic.Walls.LaurentCompletion
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.port_graph.ReplacementChoicePartition
-import linear_algebra.spectral_books.port_graph.ReplacementOldRoot
-import linear_algebra.spectral_books.port_graph.ReplacementRecoverChoices
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoicePartition
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementOldRoot
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecoverChoices
 
 /-! # Forward occurrence tags and their boundary pairing -/
 

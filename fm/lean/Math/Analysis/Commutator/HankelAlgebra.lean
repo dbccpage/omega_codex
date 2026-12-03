@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CornerAlgebra
-import analysis.commutator.FreeMoments
+import Analysis.Commutator.CornerAlgebra
+import Analysis.Commutator.FreeMoments
 
 namespace OAI
 

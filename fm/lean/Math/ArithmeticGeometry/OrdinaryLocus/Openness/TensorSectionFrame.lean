@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.SectionFrameApps
-import algebraic_geometry.sheaf_cohomology.projective.TensorSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.SectionFrameApps
+import AlgebraicGeometry.SheafCohomology.Projective.TensorSections
 import Mathlib.CategoryTheory.Monoidal.CoherenceLemmas
 
 /-! # Tensor Section Frame -/

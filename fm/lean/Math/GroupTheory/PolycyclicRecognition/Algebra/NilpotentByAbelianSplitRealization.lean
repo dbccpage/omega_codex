@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.lattices.NilpotentLatticeAbelianExtension
-import group_theory.polycyclic_recognition.lattices.NilpotentFiniteIndexLattice
-import group_theory.polycyclic_recognition.geometry.CharacteristicSemidirectSubgroup
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentLatticeAbelianExtension
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentFiniteIndexLattice
+import GroupTheory.PolycyclicRecognition.Geometry.CharacteristicSemidirectSubgroup
 
 namespace OAI
 

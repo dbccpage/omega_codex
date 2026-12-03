@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimaryProductCoefficients
-import number_theory.cubic_moment.estimates.IdealMoebiusBounds
+import NumberTheory.CubicMoment.Estimates.PrimaryProductCoefficients
+import NumberTheory.CubicMoment.Estimates.IdealMoebiusBounds
 
 namespace OAI
 

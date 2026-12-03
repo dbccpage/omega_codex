@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRowMellin
-import number_theory.cubic_moment.theta.CubicThetaDualHeatSummability
+import NumberTheory.CubicMoment.Theta.CubicThetaRowMellin
+import NumberTheory.CubicMoment.Theta.CubicThetaDualHeatSummability
 
 namespace OAI
 

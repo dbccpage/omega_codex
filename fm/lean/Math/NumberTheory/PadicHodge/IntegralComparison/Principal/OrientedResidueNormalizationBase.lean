@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.OrientedResidue
-import number_theory.padic_hodge.integral_comparison.principal.AtOne
-import number_theory.padic_hodge.integral_comparison.koszul.ResidueHomology
+import NumberTheory.PadicHodge.IntegralComparison.Principal.OrientedResidue
+import NumberTheory.PadicHodge.IntegralComparison.Principal.AtOne
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.ResidueHomology
 
 /-! # Oriented Residue Normalization Base -/
 

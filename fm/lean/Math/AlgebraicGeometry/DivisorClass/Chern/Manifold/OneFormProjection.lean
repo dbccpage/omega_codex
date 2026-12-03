@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.open.ManifoldDolbeault
+import AlgebraicGeometry.DivisorClass.Chern.Open.ManifoldDolbeault
 
 /-! # One Form Projection -/
 

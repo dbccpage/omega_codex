@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.port_graph.RecordReplacementList
-import linear_algebra.spectral_books.port_graph.RecordReplacementCoefficient
-import linear_algebra.spectral_books.port_graph.ReplacementRecoverChoices
-import linear_algebra.spectral_books.port_graph.ReplacementUniform
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementList
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementCoefficient
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecoverChoices
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementUniform
 
 /-! # Shared template catalogue, root flags and table entries of one round -/
 

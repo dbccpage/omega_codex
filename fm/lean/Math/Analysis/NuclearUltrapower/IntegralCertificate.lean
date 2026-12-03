@@ -1,5 +1,5 @@
-import analysis.nuclear_ultrapower.SOSGap
-import analysis.nuclear_ultrapower.SOSCertificate
+import Analysis.NuclearUltrapower.SOSGap
+import Analysis.NuclearUltrapower.SOSCertificate
 
 namespace OAI
 

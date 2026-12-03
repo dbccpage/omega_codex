@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.IntegerMatrixIndex
+import Geometry.PeriodicTiling.IntegerMatrixIndex
 import Mathlib.MeasureTheory.Group.Measure
 import Mathlib.Tactic.Abel
 

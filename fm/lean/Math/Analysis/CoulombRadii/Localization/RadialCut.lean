@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.localization.CutCombinatorics
+import Analysis.CoulombRadii.Localization.CutCombinatorics
 
 namespace OAI
 

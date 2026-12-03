@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.DifferenceCalculus
-import analysis.pde.schauder.calculus.schauder.CompactLimit
+import Analysis.PDE.Schauder.Calculus.Schauder.DifferenceCalculus
+import Analysis.PDE.Schauder.Calculus.Schauder.CompactLimit
 
 /-! Uniform Schauder bounds identify an actual C² directional derivative. -/
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.ChartPushforward
-import geometry.surface_immersion.geometry.GenericProjectionParameter
+import Geometry.SurfaceImmersion.Atlas.ChartPushforward
+import Geometry.SurfaceImmersion.Geometry.GenericProjectionParameter
 
 namespace OAI
 

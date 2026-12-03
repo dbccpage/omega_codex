@@ -1,4 +1,4 @@
-import analysis.segment_lenses.ForestDual
+import Analysis.SegmentLenses.ForestDual
 
 namespace OAI
 

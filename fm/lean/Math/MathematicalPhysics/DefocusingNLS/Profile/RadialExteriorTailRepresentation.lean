@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorTailOperator
-import mathematical_physics.defocusing_nls.profile.RadialTailCalculus
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorTailOperator
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTailCalculus
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 namespace OAI

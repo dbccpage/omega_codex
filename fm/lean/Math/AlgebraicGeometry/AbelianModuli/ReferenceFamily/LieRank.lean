@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.TangentAddition
-import representation_theory.theta.geometric.LieFieldTests
-import algebraic_geometry.abelian_moduli.reference_family.abelian.IntrinsicAdapter
+import RepresentationTheory.Theta.Geometric.TangentAddition
+import RepresentationTheory.Theta.Geometric.LieFieldTests
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.IntrinsicAdapter
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 /-! # Lie Rank -/

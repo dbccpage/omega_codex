@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.boundary.C2Reflection
+import Analysis.PDE.Schauder.Calculus.Boundary.C2Reflection
 
 /-! The actual reflected Poisson equation at a flat zero-Dirichlet boundary. -/
 

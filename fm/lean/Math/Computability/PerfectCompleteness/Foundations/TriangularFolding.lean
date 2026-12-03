@@ -1,7 +1,7 @@
 import Mathlib.Algebra.BigOperators.Module
-import computability.perfect_completeness.construction.DescendantSpacesLemmas
-import computability.perfect_completeness.foundations.LinearEvaluationLemmas
-import computability.perfect_completeness.foundations.QuotientTableAgreementLemmas
+import Computability.PerfectCompleteness.Construction.DescendantSpacesLemmas
+import Computability.PerfectCompleteness.Foundations.LinearEvaluationLemmas
+import Computability.PerfectCompleteness.Foundations.QuotientTableAgreementLemmas
 
 namespace OAI
 

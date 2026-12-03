@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAOwnedRows
-import computability.border_vnp.CubeISARowAccumSingleton
-import computability.border_vnp.RoutingISARegisterFrame
+import Computability.BorderVNP.CubeISAOwnedRows
+import Computability.BorderVNP.CubeISARowAccumSingleton
+import Computability.BorderVNP.RoutingISARegisterFrame
 
 /-! # Native local tallies for a whole accepted singleton interval
 

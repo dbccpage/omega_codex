@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedProfileLimit
-import mathematical_physics.defocusing_nls.profile.RadialFreeSubunit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedProfileLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeSubunit
 
 namespace OAI
 

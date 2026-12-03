@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.Assembly
-import arithmetic_geometry.ordinary_locus.openness.FieldMultiplicationFlat
-import arithmetic_geometry.ordinary_locus.openness.FiberwiseFlatness
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.Assembly
+import ArithmeticGeometry.OrdinaryLocus.Openness.FieldMultiplicationFlat
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiberwiseFlatness
 
 /-! # Multiplication -/
 

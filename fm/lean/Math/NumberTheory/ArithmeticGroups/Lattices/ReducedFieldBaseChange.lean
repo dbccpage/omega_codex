@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.TensorDomainSpecialization
-import number_theory.arithmetic_groups.lattices.GeometricIrreducibility
+import NumberTheory.ArithmeticGroups.Lattices.TensorDomainSpecialization
+import NumberTheory.ArithmeticGroups.Lattices.GeometricIrreducibility
 
 /-! # Reduced Field Base Change -/
 

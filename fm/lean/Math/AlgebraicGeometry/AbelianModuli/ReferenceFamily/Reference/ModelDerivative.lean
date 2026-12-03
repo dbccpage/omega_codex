@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.MarkedLevel
-import representation_theory.theta.geometric.torus.Derivative
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.MarkedLevel
+import RepresentationTheory.Theta.Geometric.Torus.Derivative
 
 /-! # Model Derivative -/
 

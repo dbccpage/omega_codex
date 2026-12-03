@@ -1,7 +1,7 @@
-import hierarchy.DescentResetOriginalNumberRoom
-import hierarchy.DescentResetOriginalDonorTariff
-import hierarchy.DescentResetOriginalPageTariff
-import hierarchy.DescentResetNumberStemTariff
+import Hierarchy.DescentResetOriginalNumberRoom
+import Hierarchy.DescentResetOriginalDonorTariff
+import Hierarchy.DescentResetOriginalPageTariff
+import Hierarchy.DescentResetNumberStemTariff
 
 namespace OAI
 /-! Exact composition of the native source, public, stem and private original-number bills. -/

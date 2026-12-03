@@ -1,4 +1,4 @@
-import analysis.finite_factor.orbit_sampling.Cube
+import Analysis.FiniteFactor.OrbitSampling.Cube
 import Mathlib.Topology.Instances.Rat
 
 namespace OAI

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.PrefixCosts
-import combinatorics.edit_approximation.numerics.RationalRefinement
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.PrefixCosts
+import Combinatorics.EditApproximation.Numerics.RationalRefinement
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.ActualProfiledSurfaceLoop
-import geometry.surface_immersion.primitive.RestrictedSurfaceLoop
+import Geometry.SurfaceImmersion.Primitive.ActualProfiledSurfaceLoop
+import Geometry.SurfaceImmersion.Primitive.RestrictedSurfaceLoop
 
 namespace OAI
 

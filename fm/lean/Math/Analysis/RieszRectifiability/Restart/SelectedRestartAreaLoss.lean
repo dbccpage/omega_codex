@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.SelectedRestartAssembly
+import Analysis.RieszRectifiability.Restart.SelectedRestartAssembly
 
 namespace OAI
 

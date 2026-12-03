@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.LittlewoodPaleyL2
-import analysis.fourier.bochner_riesz.MultiplierCompatibility
+import Analysis.Fourier.BochnerRiesz.LittlewoodPaleyL2
+import Analysis.Fourier.BochnerRiesz.MultiplierCompatibility
 
 open OAI.Analysis.Fourier.Wave
 

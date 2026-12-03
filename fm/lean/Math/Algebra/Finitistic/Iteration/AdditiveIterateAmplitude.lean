@@ -1,4 +1,4 @@
-import algebra.finitistic.iteration.IntegerIterateAmplitude
+import Algebra.Finitistic.Iteration.IntegerIterateAmplitude
 
 namespace OAI
 noncomputable section

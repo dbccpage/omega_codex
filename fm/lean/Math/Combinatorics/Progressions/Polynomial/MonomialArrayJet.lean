@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CoefficientNormalization
-import combinatorics.progressions.polynomial.VectorPolynomialReconstruction
+import Combinatorics.Progressions.Estimates.CoefficientNormalization
+import Combinatorics.Progressions.Polynomial.VectorPolynomialReconstruction
 
 namespace OAI
 

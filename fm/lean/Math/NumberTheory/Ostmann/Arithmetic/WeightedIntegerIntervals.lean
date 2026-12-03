@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.IntegerIntervalDistribution
-import number_theory.ostmann.arithmetic.WeightedPrimeIntervals
+import NumberTheory.Ostmann.Construction.IntegerIntervalDistribution
+import NumberTheory.Ostmann.Arithmetic.WeightedPrimeIntervals
 
 namespace OAI
 

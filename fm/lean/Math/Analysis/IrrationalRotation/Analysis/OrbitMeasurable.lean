@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.OrbitMeasurable
-import analysis.irrational_rotation.model.Analytic
-import analysis.irrational_rotation.analysis.ErgodicAtoms
+import Analysis.IrrationalRotation.Model.OrbitMeasurable
+import Analysis.IrrationalRotation.Model.Analytic
+import Analysis.IrrationalRotation.Analysis.ErgodicAtoms
 import Mathlib.Dynamics.Ergodic.Function
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.MeasureTheory.Integral.Lebesgue.Basic

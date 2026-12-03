@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.ExteriorPolynomial
-import mathematical_physics.defocusing_nls.certificates.BoundaryFormEvaluation
+import MathematicalPhysics.DefocusingNLS.Certificates.ExteriorPolynomial
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryFormEvaluation
 
 namespace OAI
 

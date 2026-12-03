@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.CandidateFiniteCutoff
-import number_theory.joint_dickman.amplification.CandidatePairSum
+import NumberTheory.JointDickman.Amplification.CandidateFiniteCutoff
+import NumberTheory.JointDickman.Amplification.CandidatePairSum
 
 namespace OAI
 

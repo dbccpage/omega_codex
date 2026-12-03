@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.independent_set_grid.IndependentSetGrid
+import LinearAlgebra.SpectralBooks.IndependentSetGrid.IndependentSetGrid
 import Mathlib.Algebra.MvPolynomial.Eval
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.Data.Fintype.EquivFin

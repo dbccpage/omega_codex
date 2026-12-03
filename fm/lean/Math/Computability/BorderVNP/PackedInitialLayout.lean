@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedCongestion
+import Computability.BorderVNP.PackedCongestion
 import Mathlib.Algebra.Order.Floor.Div
 import Mathlib.Data.Fin.Embedding
 

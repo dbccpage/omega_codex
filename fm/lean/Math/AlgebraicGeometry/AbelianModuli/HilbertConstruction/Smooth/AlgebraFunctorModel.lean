@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.DiagramFaithfulness
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlgebraTensorFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.DiagramFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlgebraTensorFunctor
 
 /-! # Algebra Functor Model -/
 

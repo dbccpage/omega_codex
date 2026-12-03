@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterFourthMoment
+import NumberTheory.Ostmann.Characters.CharacterFourthMoment
 
 namespace OAI
 

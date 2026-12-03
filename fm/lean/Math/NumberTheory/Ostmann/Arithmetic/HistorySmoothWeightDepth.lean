@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightRegular
-import number_theory.ostmann.arithmetic.HistorySymbolicCost
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightRegular
+import NumberTheory.Ostmann.Arithmetic.HistorySymbolicCost
 
 namespace OAI
 

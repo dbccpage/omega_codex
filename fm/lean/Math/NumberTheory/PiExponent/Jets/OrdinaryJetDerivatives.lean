@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.jets.FormalLogJet
-import number_theory.pi_exponent.jets.OrdinaryAuxiliaryJet
-import number_theory.pi_exponent.jets.OrdinaryDerivativeIdeals
+import NumberTheory.PiExponent.Jets.FormalLogJet
+import NumberTheory.PiExponent.Jets.OrdinaryAuxiliaryJet
+import NumberTheory.PiExponent.Jets.OrdinaryDerivativeIdeals
 
 namespace OAI
 

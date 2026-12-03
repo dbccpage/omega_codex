@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredOrdinaryStep
-import hierarchy.DescentPublicSignedProgram
+import Hierarchy.DescentRegisteredOrdinaryStep
+import Hierarchy.DescentPublicSignedProgram
 
 namespace OAI
 /-! # Public geometric observations used when erasing a named ordinary ticket -/

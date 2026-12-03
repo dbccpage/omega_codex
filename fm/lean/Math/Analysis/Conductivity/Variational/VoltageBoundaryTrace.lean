@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.PhysicalOpenVoltage
+import Analysis.Conductivity.Variational.PhysicalOpenVoltage
 
 namespace OAI
 

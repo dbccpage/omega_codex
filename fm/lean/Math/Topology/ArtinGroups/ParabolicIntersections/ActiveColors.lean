@@ -1,4 +1,4 @@
-import topology.artin_groups.harmonic.PositiveSupportComponent
+import Topology.ArtinGroups.Harmonic.PositiveSupportComponent
 
 namespace OAI
 

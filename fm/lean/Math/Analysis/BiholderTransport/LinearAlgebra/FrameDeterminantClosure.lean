@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.ThreeDeterminantsClose
-import analysis.biholder_transport.regularity.FrameDet
+import Analysis.BiholderTransport.LinearAlgebra.ThreeDeterminantsClose
+import Analysis.BiholderTransport.Regularity.FrameDet
 
 namespace OAI
 

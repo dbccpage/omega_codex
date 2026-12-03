@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMProcessorPrelude
-import computability.vpvnp.StructuredStackTotal
-import computability.vpvnp.StructuredStackCount
+import Computability.VPVNP.RAMProcessorPrelude
+import Computability.VPVNP.StructuredStackTotal
+import Computability.VPVNP.StructuredStackCount
 
 /-!
 # Rejecting halts in the compiled site processor

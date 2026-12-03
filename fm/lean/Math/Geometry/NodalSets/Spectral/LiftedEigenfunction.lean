@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.WeightedLift
+import Geometry.NodalSets.Elliptic.WeightedLift
 
 namespace OAI
 

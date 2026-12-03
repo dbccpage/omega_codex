@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.global.LogarithmicAffineBounds
-import algebraic_geometry.resolution.blowups.LogarithmicFiltration
-import algebraic_geometry.resolution.blowups.smooth.DifferentialSheafRestriction
-import algebraic_geometry.resolution.blowups.DifferentialUnitGluing
-import algebraic_geometry.resolution.blowups.boundary_model.ModelRestriction
+import AlgebraicGeometry.Resolution.Blowups.Global.LogarithmicAffineBounds
+import AlgebraicGeometry.Resolution.Blowups.LogarithmicFiltration
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialSheafRestriction
+import AlgebraicGeometry.Resolution.Blowups.DifferentialUnitGluing
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.ModelRestriction
 
 /-! # Logarithmic Le -/
 

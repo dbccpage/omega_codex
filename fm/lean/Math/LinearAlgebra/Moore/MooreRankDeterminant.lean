@@ -1,6 +1,6 @@
-import linear_algebra.moore.MooreRank
-import linear_algebra.moore.MooreRankSpectrum
-import analysis.pde.dirichlet.PositiveDeterminant
+import LinearAlgebra.Moore.MooreRank
+import LinearAlgebra.Moore.MooreRankSpectrum
+import Analysis.PDE.Dirichlet.PositiveDeterminant
 
 noncomputable section
 open scoped Matrix ComplexOrder

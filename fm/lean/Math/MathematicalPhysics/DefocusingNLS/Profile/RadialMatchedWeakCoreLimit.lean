@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakCore
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakExterior
-import mathematical_physics.defocusing_nls.spectrum.SpectralGaugeCoreLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakCore
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakExterior
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGaugeCoreLimit
 
 namespace OAI
 

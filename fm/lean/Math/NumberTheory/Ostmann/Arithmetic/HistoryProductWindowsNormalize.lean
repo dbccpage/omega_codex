@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryProductWindowsNominal
-import number_theory.ostmann.construction.NominalTotals
+import NumberTheory.Ostmann.Arithmetic.HistoryProductWindowsNominal
+import NumberTheory.Ostmann.Construction.NominalTotals
 
 namespace OAI
 

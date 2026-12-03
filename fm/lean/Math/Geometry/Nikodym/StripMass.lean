@@ -1,5 +1,5 @@
-import geometry.nikodym.ProjectiveIntegral
-import geometry.nikodym.ProjectiveKakeya
+import Geometry.Nikodym.ProjectiveIntegral
+import Geometry.Nikodym.ProjectiveKakeya
 
 open OAI.Analysis.Fourier.Wave
 

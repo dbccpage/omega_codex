@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.TrialPathGrid
-import optimization.linear_programming.price_game.TrialExecutionComplexity
-import optimization.linear_programming.price_game.StatesCommunication
-import optimization.linear_programming.price_game.CatalogueGrid
+import Optimization.LinearProgramming.PriceGame.TrialPathGrid
+import Optimization.LinearProgramming.PriceGame.TrialExecutionComplexity
+import Optimization.LinearProgramming.PriceGame.StatesCommunication
+import Optimization.LinearProgramming.PriceGame.CatalogueGrid
 
 /-! The full wire-cost bound instantiated with the actual catalogue, clearing markets and
 self-delimiting rational query format. It holds on inconsistent transcripts as well. -/

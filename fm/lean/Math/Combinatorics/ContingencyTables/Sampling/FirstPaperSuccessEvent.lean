@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.FirstPaperJointLaw
-import combinatorics.contingency_tables.transport.CompletionFibreTransport
-import combinatorics.contingency_tables.transport.SuccessfulJointBijection
+import Combinatorics.ContingencyTables.Sampling.FirstPaperJointLaw
+import Combinatorics.ContingencyTables.Transport.CompletionFibreTransport
+import Combinatorics.ContingencyTables.Transport.SuccessfulJointBijection
 
 namespace OAI
 

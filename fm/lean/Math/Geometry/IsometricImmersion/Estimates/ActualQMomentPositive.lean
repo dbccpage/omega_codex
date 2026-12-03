@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.darboux.QMomentAbsorption
+import Geometry.IsometricImmersion.Darboux.QMomentAbsorption
 
 namespace OAI
 

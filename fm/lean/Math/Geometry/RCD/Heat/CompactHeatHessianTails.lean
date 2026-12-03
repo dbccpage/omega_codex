@@ -1,7 +1,7 @@
-import geometry.rcd.heat.CompactHeatScaledHessianBound
-import geometry.rcd.heat.GaussianBochnerTail
-import geometry.rcd.heat.CompactHeatDensityGaussianTail
-import geometry.rcd.heat.CompactHeatUniformDensity
+import Geometry.RCD.Heat.CompactHeatScaledHessianBound
+import Geometry.RCD.Heat.GaussianBochnerTail
+import Geometry.RCD.Heat.CompactHeatDensityGaussianTail
+import Geometry.RCD.Heat.CompactHeatUniformDensity
 
 namespace OAI
 

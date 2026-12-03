@@ -1,4 +1,4 @@
-import category_theory.globular.FullCylinder
+import CategoryTheory.Globular.FullCylinder
 
 namespace OAI
 

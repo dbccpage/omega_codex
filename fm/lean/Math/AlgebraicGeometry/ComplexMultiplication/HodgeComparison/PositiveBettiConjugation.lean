@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.PositiveCohomologyConjugation
-import algebraic_geometry.complex_multiplication.hodge_comparison.BettiConjugation
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PositiveCohomologyConjugation
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.BettiConjugation
 
 /-! # Positive Betti Conjugation -/
 

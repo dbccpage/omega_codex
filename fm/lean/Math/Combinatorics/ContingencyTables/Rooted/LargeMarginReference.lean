@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.LargeMarginSemantics
-import combinatorics.contingency_tables.dense.DenseCanonicalSemantics
+import Combinatorics.ContingencyTables.Rooted.LargeMarginSemantics
+import Combinatorics.ContingencyTables.Dense.DenseCanonicalSemantics
 
 namespace OAI
 

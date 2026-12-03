@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.UnaryPower
+import Combinatorics.VariableWL.UnaryPower
 
 namespace OAI
 

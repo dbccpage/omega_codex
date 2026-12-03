@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.Canonical
-import number_theory.dirichlet_l.moments.FullCorrelation
-import number_theory.dirichlet_l.moments.Fourier
+import NumberTheory.DirichletL.Moments.Canonical
+import NumberTheory.DirichletL.Moments.FullCorrelation
+import NumberTheory.DirichletL.Moments.Fourier
 
 namespace OAI
 

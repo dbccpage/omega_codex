@@ -1,10 +1,10 @@
-import computability.vpvnp.PairVirtualShrinkRowBounds
-import computability.vpvnp.PairVirtualShrinkHiddenSpace
-import computability.vpvnp.PairShrinkSelectedOccurrence
-import computability.vpvnp.PairShrinkCanonicalWorkspaceFit
-import computability.vpvnp.PairShrinkRoleHiddenCapacity
-import computability.vpvnp.PairShrinkPackedPackets
-import computability.vpvnp.PairSimulationMapConstants
+import Computability.VPVNP.PairVirtualShrinkRowBounds
+import Computability.VPVNP.PairVirtualShrinkHiddenSpace
+import Computability.VPVNP.PairShrinkSelectedOccurrence
+import Computability.VPVNP.PairShrinkCanonicalWorkspaceFit
+import Computability.VPVNP.PairShrinkRoleHiddenCapacity
+import Computability.VPVNP.PairShrinkPackedPackets
+import Computability.VPVNP.PairSimulationMapConstants
 
 /-!
 # Capacity of a physical shrinking site in the virtual pair

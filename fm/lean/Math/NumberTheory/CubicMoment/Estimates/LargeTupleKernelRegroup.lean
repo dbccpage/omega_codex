@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LargeTupleFullSupport
-import number_theory.cubic_moment.estimates.PrimeTupleKernelCollection
+import NumberTheory.CubicMoment.Estimates.LargeTupleFullSupport
+import NumberTheory.CubicMoment.Estimates.PrimeTupleKernelCollection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentReachedResetHeaderRoom
-import hierarchy.DescentNamedResetOutput
-import hierarchy.DescentClosedReset
+import Hierarchy.DescentReachedResetHeaderRoom
+import Hierarchy.DescentNamedResetOutput
+import Hierarchy.DescentClosedReset
 
 namespace OAI
 /-! A true successor cable fits the actual issued reset operand word at every field. -/

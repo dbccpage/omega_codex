@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.ExternalTensorBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.product.ParameterProjections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.ExternalTensorBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Product.ParameterProjections
 
 /-! # Tensor Base Change -/
 

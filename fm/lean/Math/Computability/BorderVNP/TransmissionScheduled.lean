@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISATableIntervalImage
-import computability.border_vnp.TransmissionLegTable
-import computability.border_vnp.TransmissionSafe
+import Computability.BorderVNP.RoutingISATableIntervalImage
+import Computability.BorderVNP.TransmissionLegTable
+import Computability.BorderVNP.TransmissionSafe
 
 /-! # The scheduled transmission ranges read from the native table image -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ProductIsomorphisms
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ProductIsomorphisms
 
 /-! # Line End Rigidity -/
 

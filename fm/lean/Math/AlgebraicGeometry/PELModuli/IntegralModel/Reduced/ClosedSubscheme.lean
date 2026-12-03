@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.Reduction
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduction
 
 /-! # Closed Subscheme -/
 

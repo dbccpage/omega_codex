@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.augmented.SymmetricChartScalar
-import algebraic_geometry.divisors.line_bundles.augmented.SymmetricChartDegreeOne
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.SymmetricChartScalar
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.SymmetricChartDegreeOne
 
 /-! # Symmetric Chart Equiv -/
 

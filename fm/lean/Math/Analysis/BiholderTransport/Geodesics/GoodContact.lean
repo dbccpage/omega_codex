@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.OriginalMass
-import analysis.biholder_transport.volume.MeasurableFullSubset
+import Analysis.BiholderTransport.Geodesics.OriginalMass
+import Analysis.BiholderTransport.Volume.MeasurableFullSubset
 
 namespace OAI
 

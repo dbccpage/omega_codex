@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.BooleanSamplerMeasurability
+import Combinatorics.Progressions.Sampling.BooleanSamplerMeasurability
 
 namespace OAI
 

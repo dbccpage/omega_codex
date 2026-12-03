@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.projective.Numerics
-import algebraic_geometry.sheaf_cohomology.projective.TwistShiftIso
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.Numerics
+import AlgebraicGeometry.SheafCohomology.Projective.TwistShiftIso
 import Mathlib.Algebra.Polynomial.Taylor
 
 /-! # Hilbert Twist -/

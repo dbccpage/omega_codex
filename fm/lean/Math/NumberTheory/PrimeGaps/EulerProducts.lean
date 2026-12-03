@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.EulerFactors
+import NumberTheory.PrimeGaps.EulerFactors
 
 namespace OAI
 

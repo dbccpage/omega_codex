@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarBootChoices
-import hierarchy.TaggedWireHeaderLocal
+import Hierarchy.ProtocolRAMCalendarBootChoices
+import Hierarchy.TaggedWireHeaderLocal
 
 namespace OAI
 /-! # The exposed tag rows and the private counters in the actual CPU header -/

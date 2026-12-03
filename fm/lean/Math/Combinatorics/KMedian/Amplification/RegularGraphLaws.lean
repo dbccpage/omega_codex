@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.amplification.FlexibleRegularization
-import combinatorics.k_median.machines.BlendSpec
+import Combinatorics.KMedian.Amplification.FlexibleRegularization
+import Combinatorics.KMedian.Machines.BlendSpec
 
 namespace OAI
 

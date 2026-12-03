@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.LocalSectionDegree
-import algebraic_geometry.seshadri.cohomology.ClosedPushforwardCohomology
+import AlgebraicGeometry.Seshadri.Intersection.LocalSectionDegree
+import AlgebraicGeometry.Seshadri.Cohomology.ClosedPushforwardCohomology
 
 namespace OAI
 

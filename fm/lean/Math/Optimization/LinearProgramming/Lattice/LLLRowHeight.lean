@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.LLL
-import optimization.linear_programming.lattice.SizeReduction
+import Optimization.LinearProgramming.Lattice.LLL
+import Optimization.LinearProgramming.Lattice.SizeReduction
 
 /-! Uniform row heights from the bounded Gram determinants inside LLL. -/
 

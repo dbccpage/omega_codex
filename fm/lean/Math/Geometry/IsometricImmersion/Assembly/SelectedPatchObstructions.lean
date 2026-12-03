@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.coordinates.PatchAddressModel
-import geometry.isometric_immersion.obstructions.SmallPatchObstruction
-import geometry.isometric_immersion.metrics.PatchTensorPositivity
+import Geometry.IsometricImmersion.Coordinates.PatchAddressModel
+import Geometry.IsometricImmersion.Obstructions.SmallPatchObstruction
+import Geometry.IsometricImmersion.Metrics.PatchTensorPositivity
 
 namespace OAI
 

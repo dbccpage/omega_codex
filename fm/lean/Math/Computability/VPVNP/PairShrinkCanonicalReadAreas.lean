@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkCanonicalJob
-import computability.vpvnp.PairShrinkPartyReadAreas
-import computability.vpvnp.PairShrinkPartyReadBounds
-import computability.vpvnp.PairShrinkCallABIReads
+import Computability.VPVNP.PairShrinkCanonicalJob
+import Computability.VPVNP.PairShrinkPartyReadAreas
+import Computability.VPVNP.PairShrinkPartyReadBounds
+import Computability.VPVNP.PairShrinkCallABIReads
 
 /-!
 # Read bounds of the canonical shrinking job

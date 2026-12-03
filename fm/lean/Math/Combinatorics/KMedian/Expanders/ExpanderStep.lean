@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.expanders.ExpanderIndex
-import combinatorics.k_median.machines.BlockRotation
+import Combinatorics.KMedian.Expanders.ExpanderIndex
+import Combinatorics.KMedian.Machines.BlockRotation
 
 namespace OAI
 

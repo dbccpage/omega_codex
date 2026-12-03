@@ -1,7 +1,7 @@
 import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
 import Mathlib.Analysis.InnerProductSpace.Laplacian
 import Mathlib.Tactic.FinCases
-import geometry.nodal_sets.elliptic.SeedPolynomialDerivatives
+import Geometry.NodalSets.Elliptic.SeedPolynomialDerivatives
 
 namespace OAI
 

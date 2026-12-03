@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticTailCongruence
+import Probability.InvariantIsing.Magnetic.MagneticTailCongruence
 
 namespace OAI
 

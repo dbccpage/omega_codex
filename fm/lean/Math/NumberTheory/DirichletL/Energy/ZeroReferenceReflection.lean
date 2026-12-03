@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.ZeroReferenceMoments
-import number_theory.dirichlet_l.energy.ReferenceLowWindow
-import number_theory.dirichlet_l.energy.ReferenceHomogeneous
+import NumberTheory.DirichletL.Energy.ZeroReferenceMoments
+import NumberTheory.DirichletL.Energy.ReferenceLowWindow
+import NumberTheory.DirichletL.Energy.ReferenceHomogeneous
 
 namespace OAI
 

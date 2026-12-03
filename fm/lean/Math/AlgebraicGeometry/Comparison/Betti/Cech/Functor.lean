@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.FormalCechFunctor
-import algebraic_geometry.comparison.betti.CofaceFunctor
+import AlgebraicGeometry.Comparison.Betti.FormalCechFunctor
+import AlgebraicGeometry.Comparison.Betti.CofaceFunctor
 import Mathlib.CategoryTheory.Sites.SheafCohomology.Cech
 
 /-! # Functor -/

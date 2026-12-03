@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedOrdinaryPublishedHeaders
-import hierarchy.DescentDatedIssuedPointerInputs
+import Hierarchy.DescentNamedOrdinaryPublishedHeaders
+import Hierarchy.DescentDatedIssuedPointerInputs
 
 namespace OAI
 /-! # Type preservation of the seven operand pages at an ordinary date of the registered machine -/

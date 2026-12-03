@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityFiniteSpinTest
-import probability.invariant_ising.cavity.CavityFiniteOriginalIntegrability
-import probability.invariant_ising.cavity.CavityLabeledModelSpinMean
+import Probability.InvariantIsing.Cavity.CavityFiniteSpinTest
+import Probability.InvariantIsing.Cavity.CavityFiniteOriginalIntegrability
+import Probability.InvariantIsing.Cavity.CavityLabeledModelSpinMean
 
 namespace OAI
 

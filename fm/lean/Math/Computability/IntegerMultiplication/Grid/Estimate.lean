@@ -1,4 +1,4 @@
-import computability.integer_multiplication.grid.Stage
+import Computability.IntegerMultiplication.Grid.Stage
 
 namespace OAI
 namespace Computability

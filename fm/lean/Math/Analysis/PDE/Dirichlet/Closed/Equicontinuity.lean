@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.boundary.Lipschitz
-import analysis.pde.dirichlet.JetCompactness
+import Analysis.PDE.Dirichlet.Boundary.Lipschitz
+import Analysis.PDE.Dirichlet.JetCompactness
 
 open Set Metric
 open scoped Topology

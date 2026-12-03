@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedResetOutput
-import hierarchy.DescentPhysicalMixedCapture
-import hierarchy.DescentPrivatePanelProjection
-import hierarchy.DescentCalendarPrivatePages
-import hierarchy.DescentContactSelectedJoint
+import Hierarchy.DescentNamedResetOutput
+import Hierarchy.DescentPhysicalMixedCapture
+import Hierarchy.DescentPrivatePanelProjection
+import Hierarchy.DescentCalendarPrivatePages
+import Hierarchy.DescentContactSelectedJoint
 
 namespace OAI
 /-! # Numerical identification of every source dimension on the actual dated reset menu -/

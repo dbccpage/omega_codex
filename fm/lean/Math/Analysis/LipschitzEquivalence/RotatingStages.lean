@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.SlowAngles
+import Analysis.LipschitzEquivalence.SlowAngles
 
 namespace OAI
 

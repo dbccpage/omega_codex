@@ -1,6 +1,6 @@
-import analysis.integral_means.AffineArea
-import analysis.integral_means.KoebePolar
-import analysis.integral_means.SectorDivergence
+import Analysis.IntegralMeans.AffineArea
+import Analysis.IntegralMeans.KoebePolar
+import Analysis.IntegralMeans.SectorDivergence
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.jet_estimates.WireStep
-import probability.log_concave.tensor_graphs.Live
-import probability.log_concave.tensor_graphs.AdjointMatrix
+import Probability.LogConcave.JetEstimates.WireStep
+import Probability.LogConcave.TensorGraphs.Live
+import Probability.LogConcave.TensorGraphs.AdjointMatrix
 
 namespace OAI
 

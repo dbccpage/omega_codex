@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.Conditional2
-import analysis.coulomb_ionization.radial_bounds.BarrierForgottenInvariantBarrier
-import analysis.coulomb_ionization.radial_bounds.BarrierInitialInvariantBarrier
+import Analysis.CoulombIonization.FieldAnalysis.Conditional2
+import Analysis.CoulombIonization.RadialBounds.BarrierForgottenInvariantBarrier
+import Analysis.CoulombIonization.RadialBounds.BarrierInitialInvariantBarrier
 
 namespace OAI
 

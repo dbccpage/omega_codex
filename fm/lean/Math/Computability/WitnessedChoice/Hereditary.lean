@@ -1,4 +1,4 @@
-import computability.witnessed_choice.Model
+import Computability.WitnessedChoice.Model
 
 namespace OAI
 

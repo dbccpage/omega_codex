@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.LLLSwap
+import Optimization.LinearProgramming.Lattice.LLLSwap
 import HexLLL.Native
 
 /-! The three-quarter decrease for the executable integer LLL pivot at `δ=3/4`.

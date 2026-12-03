@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.angular.SymbolMulDerivativeBound
-import measure_theory.falconer_completion.recursion.PolicyAngular
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Angular.SymbolMulDerivativeBound
+import MeasureTheory.FalconerCompletion.Recursion.PolicyAngular
 
 namespace OAI
 

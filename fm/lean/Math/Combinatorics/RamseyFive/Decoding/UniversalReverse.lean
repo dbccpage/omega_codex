@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.TwoPublicCaps
-import combinatorics.ramsey_five.decoding.UniversalFresh
-import combinatorics.ramsey_five.entropy.PublicComposition
+import Combinatorics.RamseyFive.Geometry.TwoPublicCaps
+import Combinatorics.RamseyFive.Decoding.UniversalFresh
+import Combinatorics.RamseyFive.Entropy.PublicComposition
 
 namespace OAI
 

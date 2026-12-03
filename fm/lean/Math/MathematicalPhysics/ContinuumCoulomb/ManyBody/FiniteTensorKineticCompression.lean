@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.many_body.FockResidualIntegral
-import mathematical_physics.continuum_coulomb.nuclei.NuclearTensorCompression
-import mathematical_physics.continuum_coulomb.many_body.FiniteTensorDiagonal
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockResidualIntegral
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearTensorCompression
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteTensorDiagonal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.integral_cech.QuotientTotal
-import number_theory.padic_hodge.geometric_comparison.first_three.MappedTotalOne
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.QuotientTotal
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.MappedTotalOne
 
 /-! # Cech Quotient Total -/
 

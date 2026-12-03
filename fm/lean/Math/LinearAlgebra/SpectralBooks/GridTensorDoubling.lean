@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.DoubledGridPrices
-import linear_algebra.spectral_books.DiagonalProduct
-import linear_algebra.spectral_books.SpectralDiagonal
+import LinearAlgebra.SpectralBooks.DoubledGridPrices
+import LinearAlgebra.SpectralBooks.DiagonalProduct
+import LinearAlgebra.SpectralBooks.SpectralDiagonal
 
 /-! # From the tensor evaluations in the doubling theorem to the finite grids
 

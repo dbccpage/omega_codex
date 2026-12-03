@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.Definitions
-import algebraic_geometry.hodge_conjecture.cm_variety.IntegralPieces
-import algebraic_geometry.hodge_conjecture.cm_variety.Pairing
+import Analysis.HodgeTheory.Decomposition.Definitions
+import AlgebraicGeometry.HodgeConjecture.CMVariety.IntegralPieces
+import AlgebraicGeometry.HodgeConjecture.CMVariety.Pairing
 
 /-! # Decomposition -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.Fourier
+import Analysis.Crouzeix.Fourier
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.intrinsic_frame.TorusMap
-import representation_theory.theta.geometric.ChartEndomorphismExponential
-import arithmetic_geometry.descent.cm_variety.FamilyEndomorphismCharts
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.TorusMap
+import RepresentationTheory.Theta.Geometric.ChartEndomorphismExponential
+import ArithmeticGeometry.Descent.CMVariety.FamilyEndomorphismCharts
 
 /-! # Central Torus Endomorphism -/
 

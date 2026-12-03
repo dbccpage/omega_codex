@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.lattices.CartanNilshadow
+import GroupTheory.PolycyclicRecognition.Lattices.CartanNilshadow
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import three_flat.diagonal.PhysicalProgramRecords
-import three_flat.diagonal.PhysicalIndividualCharge
-import three_flat.diagonal.RefreshCursorTime
-import three_flat.diagonal.HistorySelectedChronology
-import three_flat.diagonal.PhysicalRefreshAssembly
-import three_flat.diagonal.PhysicalRefreshOutput
-import three_flat.ram.AdmissionSandwich
+import ThreeFlat.Diagonal.PhysicalProgramRecords
+import ThreeFlat.Diagonal.PhysicalIndividualCharge
+import ThreeFlat.Diagonal.RefreshCursorTime
+import ThreeFlat.Diagonal.HistorySelectedChronology
+import ThreeFlat.Diagonal.PhysicalRefreshAssembly
+import ThreeFlat.Diagonal.PhysicalRefreshOutput
+import ThreeFlat.RAM.AdmissionSandwich
 
 namespace OAI
 /-! # End-to-end native admission of one chronological physical refresh -/

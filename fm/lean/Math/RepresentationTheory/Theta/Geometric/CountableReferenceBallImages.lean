@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.CountableUniversalReferenceImages
-import representation_theory.theta.geometric.ComponentFormFaithfulness
-import representation_theory.theta.geometric.ComponentVarieties
+import RepresentationTheory.Theta.Geometric.CountableUniversalReferenceImages
+import RepresentationTheory.Theta.Geometric.ComponentFormFaithfulness
+import RepresentationTheory.Theta.Geometric.ComponentVarieties
 
 /-! # Countable Reference Ball Images -/
 

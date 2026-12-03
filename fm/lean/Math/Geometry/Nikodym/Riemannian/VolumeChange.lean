@@ -1,4 +1,4 @@
-import geometry.nikodym.riemannian.Volume
+import Geometry.Nikodym.Riemannian.Volume
 import Mathlib.MeasureTheory.Function.Jacobian
 
 open Set _root_.MeasureTheory

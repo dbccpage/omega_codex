@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.DefinablePower
-import computability.degree_rigidity.set_models.InternalInfinity
+import Computability.DegreeRigidity.Syntax.DefinablePower
+import Computability.DegreeRigidity.SetModels.InternalInfinity
 
 namespace OAI
 

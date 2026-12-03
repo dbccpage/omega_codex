@@ -29,8 +29,8 @@
     Quot.sound / propext, if reported, are Lean L1.
 -/
 
-import projection_obstruction.factorization.projection_factor.fibers.Core
-import projection_obstruction.factorization.projection_factor.fibers.ProjectionFiberPrimitiveDifference
+import ProjectionObstruction.Factorization.ProjectionFactor.Fibers.Core
+import ProjectionObstruction.Factorization.ProjectionFactor.Fibers.ProjectionFiberPrimitiveDifference
 
 namespace ProjectionFiber.E005
 

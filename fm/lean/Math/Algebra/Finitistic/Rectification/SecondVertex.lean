@@ -1,5 +1,5 @@
-import algebra.finitistic.rectification.GradedVertexAcyclic
-import algebra.finitistic.rectification.FirstVertex
+import Algebra.Finitistic.Rectification.GradedVertexAcyclic
+import Algebra.Finitistic.Rectification.FirstVertex
 
 namespace OAI
 noncomputable section

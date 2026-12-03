@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.ComplexChoices
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.ChosenPEL
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.PELClassifyingTarget
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.ComplexChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.ChosenPEL
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.PELClassifyingTarget
 
 /-! # Complex Target -/
 

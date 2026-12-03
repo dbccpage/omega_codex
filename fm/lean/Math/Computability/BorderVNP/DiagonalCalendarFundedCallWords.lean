@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarFundedOriginalPublication
+import Computability.BorderVNP.DiagonalCalendarFundedOriginalPublication
 
 /-! # Native argument words and their original published input slots -/
 

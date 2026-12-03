@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.PositiveSpectralPartition
-import probability.invariant_ising.spectral.SpectralBallQuantizer
+import Probability.InvariantIsing.Spectral.PositiveSpectralPartition
+import Probability.InvariantIsing.Spectral.SpectralBallQuantizer
 
 namespace OAI
 

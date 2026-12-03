@@ -1,6 +1,6 @@
-import hierarchy.DescentResetFundedNodeCard
-import hierarchy.DescentReachedNodeCells
-import hierarchy.DescentFundedCompactReturn
+import Hierarchy.DescentResetFundedNodeCard
+import Hierarchy.DescentReachedNodeCells
+import Hierarchy.DescentFundedCompactReturn
 
 namespace OAI
 /-! # The physically funded count and the exact local recipe cursor at every padded slot -/

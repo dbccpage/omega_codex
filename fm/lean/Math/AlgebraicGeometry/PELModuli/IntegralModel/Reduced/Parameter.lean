@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.Reduction
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduction
 import Mathlib.AlgebraicGeometry.Noetherian
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 

@@ -1,6 +1,6 @@
-import topology.coarse_assembly.DiagonalBoundaryCoordinates
-import topology.coarse_assembly.SeparatedFamilyPerturbation
-import topology.coarse_assembly.OperatorNormalization
+import Topology.CoarseAssembly.DiagonalBoundaryCoordinates
+import Topology.CoarseAssembly.SeparatedFamilyPerturbation
+import Topology.CoarseAssembly.OperatorNormalization
 
 namespace OAI
 

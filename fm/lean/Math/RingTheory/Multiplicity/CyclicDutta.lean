@@ -1,9 +1,9 @@
 import Mathlib
-import ring_theory.multiplicity.DuttaBaseChange
-import ring_theory.multiplicity.DuttaDimensionZero
-import ring_theory.multiplicity.DuttaInfinitePerfect
-import ring_theory.multiplicity.PrimeQuotientParameters
-import ring_theory.multiplicity.QuotientShort
+import RingTheory.Multiplicity.DuttaBaseChange
+import RingTheory.Multiplicity.DuttaDimensionZero
+import RingTheory.Multiplicity.DuttaInfinitePerfect
+import RingTheory.Multiplicity.PrimeQuotientParameters
+import RingTheory.Multiplicity.QuotientShort
 
 namespace OAI
 

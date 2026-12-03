@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PolarizedReverse
+import AlgebraicGeometry.AbelianScheme.TateComparison.PolarizedReverse
 
 /-! # Reverse Sides -/
 

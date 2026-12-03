@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedCandidateCommonFastGeometry
+import Combinatorics.Progressions.Estimates.AllocatedCandidateCommonFastGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.QResidualL2
-import geometry.isometric_immersion.energy.MovingSlabEnergy
+import Geometry.IsometricImmersion.Darboux.QResidualL2
+import Geometry.IsometricImmersion.Energy.MovingSlabEnergy
 
 namespace OAI
 

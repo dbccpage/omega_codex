@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.Ledger
-import measure_theory.falconer_completion.estimates.RetainedCardLeft
-import measure_theory.falconer_completion.sphere.SphereMeasureAeNorm
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.Ledger
+import MeasureTheory.FalconerCompletion.Estimates.RetainedCardLeft
+import MeasureTheory.FalconerCompletion.Sphere.SphereMeasureAeNorm
 
 namespace OAI
 

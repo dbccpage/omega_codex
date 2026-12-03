@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientWitnessConstruction
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PolarizationUniqueness
-import algebraic_geometry.abelian_scheme.frobenius_kernel.HomomorphismsScaling
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientWitnessConstruction
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PolarizationUniqueness
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.HomomorphismsScaling
 
 /-! # Quotient Witness -/
 

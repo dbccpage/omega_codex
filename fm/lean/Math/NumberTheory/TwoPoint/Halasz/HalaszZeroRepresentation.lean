@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszVinogradovRealMoment
+import NumberTheory.TwoPoint.Halasz.HalaszVinogradovRealMoment
 
 namespace OAI
 

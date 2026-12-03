@@ -1,5 +1,5 @@
-import analysis.calculus.coefficients.Potential
-import analysis.normed.function.holder.C2HolderIsometry
+import Analysis.Calculus.Coefficients.Potential
+import Analysis.Normed.Function.Holder.C2HolderIsometry
 
 open Set Filter _root_.MeasureTheory Module
 open scoped Topology ContDiff

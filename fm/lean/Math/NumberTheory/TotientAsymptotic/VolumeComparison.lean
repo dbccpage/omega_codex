@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.UnionPerturbation
-import number_theory.totient_asymptotic.GridApproximation
+import NumberTheory.TotientAsymptotic.UnionPerturbation
+import NumberTheory.TotientAsymptotic.GridApproximation
 
 namespace OAI
 

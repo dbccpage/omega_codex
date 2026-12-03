@@ -1,5 +1,5 @@
-import probability.signed_sweeps.HookDimension
-import probability.signed_sweeps.HookArms
+import Probability.SignedSweeps.HookDimension
+import Probability.SignedSweeps.HookArms
 
 namespace OAI
 

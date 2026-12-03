@@ -1,5 +1,5 @@
-import hierarchy.DescentRowScore
-import hierarchy.DescentWalshTables
+import Hierarchy.DescentRowScore
+import Hierarchy.DescentWalshTables
 import Mathlib.Algebra.CharP.Two
 import Mathlib.LinearAlgebra.Pi
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarPricedWhole
-import hierarchy.ProtocolRAMCalendarPaidReporter
+import Hierarchy.ProtocolRAMCalendarPricedWhole
+import Hierarchy.ProtocolRAMCalendarPaidReporter
 
 namespace OAI
 /-! # The original finite header and the actual earned terminal link widths -/

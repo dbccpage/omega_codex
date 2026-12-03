@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.EnsembleBounds
+import InformationTheory.AmplitudeDamping.EnsembleBounds
 
 namespace OAI
 

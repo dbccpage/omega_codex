@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.TraceNormalization
+import Analysis.TracialSplitting.TraceNormalization
 
 namespace OAI
 

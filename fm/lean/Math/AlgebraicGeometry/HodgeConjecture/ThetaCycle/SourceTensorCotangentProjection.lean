@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationFrameAction
-import algebraic_geometry.hodge_conjecture.theta_cycle.TotalSourceCotangentAction
-import algebraic_geometry.hodge_conjecture.theta_cycle.DoubleAltBasis
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationFrameAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.TotalSourceCotangentAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.DoubleAltBasis
 
 /-! # Source Tensor Cotangent Projection -/
 

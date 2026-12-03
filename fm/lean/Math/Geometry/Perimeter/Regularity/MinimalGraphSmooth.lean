@@ -1,7 +1,7 @@
-import geometry.perimeter.regularity.NonlinearSmooth
-import geometry.perimeter.regularity.MinimalFlux
-import geometry.perimeter.regularity.NormalAdjustment
-import geometry.perimeter.regularity.GraphGeoCoordinates
+import Geometry.Perimeter.Regularity.NonlinearSmooth
+import Geometry.Perimeter.Regularity.MinimalFlux
+import Geometry.Perimeter.Regularity.NormalAdjustment
+import Geometry.Perimeter.Regularity.GraphGeoCoordinates
 
 namespace OAI
 

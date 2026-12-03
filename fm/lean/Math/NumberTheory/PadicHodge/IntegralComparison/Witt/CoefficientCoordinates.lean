@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_witt.DeRham
-import algebraic_geometry.crystalline.cohomology.mapped.ComplexHomology
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.DeRham
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.ComplexHomology
 import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology
 
 /-! # Coefficient Coordinates -/

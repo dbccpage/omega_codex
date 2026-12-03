@@ -1,5 +1,5 @@
-import geometry.rcd.transport.OptimalInitialLength
-import geometry.rcd.transport.OptimalSubmeasureLength
+import Geometry.RCD.Transport.OptimalInitialLength
+import Geometry.RCD.Transport.OptimalSubmeasureLength
 
 namespace OAI
 

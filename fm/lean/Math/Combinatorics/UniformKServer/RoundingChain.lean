@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.TreeDistribution
+import Combinatorics.UniformKServer.TreeDistribution
 
 namespace OAI
 

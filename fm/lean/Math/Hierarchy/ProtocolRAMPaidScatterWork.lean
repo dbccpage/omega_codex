@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMHistogram
-import hierarchy.ProtocolRAMPaidWidthCore
-import hierarchy.ProtocolRAMCatalogueRowBounds
+import Hierarchy.ProtocolRAMHistogram
+import Hierarchy.ProtocolRAMPaidWidthCore
+import Hierarchy.ProtocolRAMCatalogueRowBounds
 
 namespace OAI
 /-! # Native expression work of the real sparse width scatter -/

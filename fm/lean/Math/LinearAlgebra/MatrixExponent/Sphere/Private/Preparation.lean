@@ -1,11 +1,11 @@
 import Mathlib.Tactic.Ring
 import Mathlib.Algebra.BigOperators.Ring.Finset
-import linear_algebra.matrix_exponent.sphere.Interpolation
+import LinearAlgebra.MatrixExponent.Sphere.Interpolation
 import Mathlib.Algebra.Polynomial.Reverse
 import Mathlib.Data.List.Sort
 import Mathlib.Data.Prod.Lex
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-import linear_algebra.matrix_exponent.spectral.Placements
+import LinearAlgebra.MatrixExponent.Spectral.Placements
 
 section
 /-!

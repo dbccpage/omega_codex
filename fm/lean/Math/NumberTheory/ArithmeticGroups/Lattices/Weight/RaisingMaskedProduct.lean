@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.weight.RaisingCoordinateMask
-import number_theory.arithmetic_groups.lattices.weight.RaisingProductCoordinates
-import number_theory.arithmetic_groups.lattices.NilSubmoduleAffineHomeomorphism
+import NumberTheory.ArithmeticGroups.Lattices.Weight.RaisingCoordinateMask
+import NumberTheory.ArithmeticGroups.Lattices.Weight.RaisingProductCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.NilSubmoduleAffineHomeomorphism
 
 /-! # Raising Masked Product -/
 

@@ -1,5 +1,5 @@
-import number_theory.prime_packets.FutureConditionalEntropy
-import number_theory.duke_prime_degree.entropy.DiagonalEntropy
+import NumberTheory.PrimePackets.FutureConditionalEntropy
+import NumberTheory.DukePrimeDegree.Entropy.DiagonalEntropy
 
 namespace OAI
 

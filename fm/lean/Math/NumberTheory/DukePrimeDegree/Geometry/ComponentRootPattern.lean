@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.KernelStabilizerMeasurable
-import number_theory.duke_prime_degree.geometry.MeasureConjugation
+import NumberTheory.DukePrimeDegree.Dynamics.KernelStabilizerMeasurable
+import NumberTheory.DukePrimeDegree.Geometry.MeasureConjugation
 
 namespace OAI
 

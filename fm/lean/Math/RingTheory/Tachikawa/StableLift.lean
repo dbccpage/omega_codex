@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.FiniteCoinduction
+import RingTheory.Tachikawa.FiniteCoinduction
 
 namespace OAI
 

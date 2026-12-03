@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityPriorEndpointLaw
+import Probability.InvariantIsing.Cavity.CavityPriorEndpointLaw
 
 namespace OAI
 

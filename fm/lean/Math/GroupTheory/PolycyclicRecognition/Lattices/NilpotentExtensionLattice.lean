@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentExtensionEmbedding
-import group_theory.polycyclic_recognition.algebra.FactorExtensionTopology
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentExtensionEmbedding
+import GroupTheory.PolycyclicRecognition.Algebra.FactorExtensionTopology
 
 namespace OAI
 

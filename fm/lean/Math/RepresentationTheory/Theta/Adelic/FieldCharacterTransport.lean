@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.QuadraticNormTransport
-import representation_theory.theta.adelic.FixedDeterminant
+import RepresentationTheory.Theta.Adelic.QuadraticNormTransport
+import RepresentationTheory.Theta.Adelic.FixedDeterminant
 
 /-! # Field Character Transport -/
 

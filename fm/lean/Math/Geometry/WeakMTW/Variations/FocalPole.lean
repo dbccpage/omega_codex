@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.MinimizerCompactness
-import geometry.weak_mtw.coordinates.FocalCoordinates
-import geometry.weak_mtw.variations.GeneratingQuadratic
-import geometry.weak_mtw.support.FirstCutSupport
+import Geometry.WeakMTW.Geodesics.MinimizerCompactness
+import Geometry.WeakMTW.Coordinates.FocalCoordinates
+import Geometry.WeakMTW.Variations.GeneratingQuadratic
+import Geometry.WeakMTW.Support.FirstCutSupport
 
 namespace OAI
 

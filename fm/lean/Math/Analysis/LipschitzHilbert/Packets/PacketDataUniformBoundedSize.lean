@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataRecenteredBoundedSize
-import analysis.lipschitz_hilbert.packets.PacketDataModelConfig
+import Analysis.LipschitzHilbert.Packets.PacketDataRecenteredBoundedSize
+import Analysis.LipschitzHilbert.Packets.PacketDataModelConfig
 
 namespace OAI
 

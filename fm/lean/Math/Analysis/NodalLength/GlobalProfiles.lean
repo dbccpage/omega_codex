@@ -1,4 +1,4 @@
-import analysis.nodal_length.InteriorMass
+import Analysis.NodalLength.InteriorMass
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import topology.coarse_assembly.FredholmSquare
+import Topology.CoarseAssembly.FredholmSquare
 import Mathlib.Analysis.Normed.Operator.Compact.FiniteDimension
 
 namespace OAI

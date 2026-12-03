@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CompactBoundaryLayerSequence
-import geometry.rcd.coordinates.AnnularSquareLimit
+import Geometry.RCD.Sobolev.CompactBoundaryLayerSequence
+import Geometry.RCD.Coordinates.AnnularSquareLimit
 
 namespace OAI
 

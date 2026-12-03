@@ -1,6 +1,6 @@
-import geometry.rcd.heat.KernelHeatContinuityEquation
-import geometry.rcd.coordinates.BoundedHeatLogRegular
-import geometry.rcd.heat.LocalLogarithmicDifferenceFlux
+import Geometry.RCD.Heat.KernelHeatContinuityEquation
+import Geometry.RCD.Coordinates.BoundedHeatLogRegular
+import Geometry.RCD.Heat.LocalLogarithmicDifferenceFlux
 
 namespace OAI
 

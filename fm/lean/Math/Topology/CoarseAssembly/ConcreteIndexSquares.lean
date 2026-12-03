@@ -1,4 +1,4 @@
-import topology.coarse_assembly.ConcreteIndexDiagrams
+import Topology.CoarseAssembly.ConcreteIndexDiagrams
 
 namespace OAI
 

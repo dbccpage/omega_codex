@@ -1,5 +1,5 @@
-import hierarchy.DescentScheduledResetChart
-import hierarchy.DescentIncomingCalendarFactors
+import Hierarchy.DescentScheduledResetChart
+import Hierarchy.DescentIncomingCalendarFactors
 
 namespace OAI
 /-! # The last physical normalized venue has the full final cap calendar and the frozen group count -/

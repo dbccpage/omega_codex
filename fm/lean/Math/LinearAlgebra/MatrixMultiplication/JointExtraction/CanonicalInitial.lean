@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.joint_extraction.CanonicalCW
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CanonicalCW
 import Mathlib.Tactic.FinCases
 
 namespace OAI

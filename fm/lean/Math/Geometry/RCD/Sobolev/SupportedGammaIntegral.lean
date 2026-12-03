@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.SobolevQuadraticEnergy
+import Geometry.RCD.Sobolev.SobolevQuadraticEnergy
 
 namespace OAI
 

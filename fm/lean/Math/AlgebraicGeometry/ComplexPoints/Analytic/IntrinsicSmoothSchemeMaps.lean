@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeManifold
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeManifold
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 
 /-! # Intrinsic Smooth Scheme Maps -/

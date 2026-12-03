@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.MetricIteration
-import geometry.rcd.coordinates.LimitChart
+import Geometry.RCD.Coordinates.MetricIteration
+import Geometry.RCD.Coordinates.LimitChart
 
 namespace OAI
 

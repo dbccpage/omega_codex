@@ -16,7 +16,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebra.homology.LinearDual
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.Algebra.Homology.LinearDual
 
 namespace OAI.Algebra.Homology.LinearDualNaturality
 

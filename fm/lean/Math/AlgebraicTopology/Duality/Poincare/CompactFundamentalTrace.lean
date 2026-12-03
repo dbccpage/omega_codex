@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.CapRelativeTrace
-import algebraic_topology.duality.poincare.CanonicalCapExcisionClass
+import AlgebraicTopology.Duality.Poincare.CapRelativeTrace
+import AlgebraicTopology.Duality.Poincare.CanonicalCapExcisionClass
 
 /-! # Compact Fundamental Trace -/
 

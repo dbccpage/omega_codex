@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular.TransitionCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.TransitionCocycle
 
 /-! # Cocycle Pullback -/
 

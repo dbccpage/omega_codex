@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.InternalHomComplex
-import number_theory.padic_hodge.integral_comparison.principal.LineFrame
-import number_theory.padic_hodge.integral_comparison.HomCoefficientNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Principal.InternalHomComplex
+import NumberTheory.PadicHodge.IntegralComparison.Principal.LineFrame
+import NumberTheory.PadicHodge.IntegralComparison.HomCoefficientNaturality
 
 /-! # Framed Hom Complex -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.FiniteStage
-import combinatorics.matching_count.algorithm.RationalStart
-import combinatorics.matching_count.algorithm.RationalCounts
-import combinatorics.matching_count.algorithm.EmpiricalDenom
+import Combinatorics.MatchingCount.Algorithm.FiniteStage
+import Combinatorics.MatchingCount.Algorithm.RationalStart
+import Combinatorics.MatchingCount.Algorithm.RationalCounts
+import Combinatorics.MatchingCount.Algorithm.EmpiricalDenom
 
 namespace OAI
 

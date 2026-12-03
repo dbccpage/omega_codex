@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlgebraSchemeDiagrams
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.AlgebraDiagramRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlgebraSchemeDiagrams
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.AlgebraDiagramRecovery
 
 /-! # Algebra Diagram Model -/
 

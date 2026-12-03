@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ConjugateCharacterLog
+import GroupTheory.PolycyclicRecognition.Algebra.ConjugateCharacterLog
 import Mathlib.LinearAlgebra.Eigenspace.Minpoly
 
 namespace OAI

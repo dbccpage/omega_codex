@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.UniformProductAccuracy
-import combinatorics.progressions.probability.SampledWeightCellLaw
+import Combinatorics.Progressions.Estimates.UniformProductAccuracy
+import Combinatorics.Progressions.Probability.SampledWeightCellLaw
 
 namespace OAI
 

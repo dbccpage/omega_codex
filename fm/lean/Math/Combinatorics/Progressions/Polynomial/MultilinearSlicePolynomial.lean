@@ -1,7 +1,7 @@
 import Mathlib.Algebra.MvPolynomial.Equiv
-import combinatorics.progressions.estimates.MultiaffineExpansion
-import combinatorics.progressions.estimates.SquarefreeSplitCount
-import combinatorics.progressions.lattices.MultilinearAffineExpansion
+import Combinatorics.Progressions.Estimates.MultiaffineExpansion
+import Combinatorics.Progressions.Estimates.SquarefreeSplitCount
+import Combinatorics.Progressions.Lattices.MultilinearAffineExpansion
 
 namespace OAI
 

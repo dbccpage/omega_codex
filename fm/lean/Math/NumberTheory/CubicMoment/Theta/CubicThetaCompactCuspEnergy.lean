@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaScalarCuspEnergy
-import number_theory.cubic_moment.theta.CubicThetaFiniteEnergySum
-import number_theory.cubic_moment.theta.CubicThetaScalarCuspVanishing
+import NumberTheory.CubicMoment.Theta.CubicThetaScalarCuspEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteEnergySum
+import NumberTheory.CubicMoment.Theta.CubicThetaScalarCuspVanishing
 
 namespace OAI
 

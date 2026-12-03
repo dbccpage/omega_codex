@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.FullGroupAffineData
-import group_theory.simple_amenable.amenability.BarrierAlgorithm
+import GroupTheory.SimpleAmenable.PolygonGeometry.FullGroupAffineData
+import GroupTheory.SimpleAmenable.Amenability.BarrierAlgorithm
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.plane_coloring.FourContinuity
+import Geometry.PlaneColoring.FourContinuity
 
 namespace OAI
 

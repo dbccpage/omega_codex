@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateIssued
-import hierarchy.DescentVenueCodes
+import Hierarchy.DescentPrivateIssued
+import Hierarchy.DescentVenueCodes
 
 namespace OAI
 /-! # Recovering the measured short cable venues from every actual issued history -/

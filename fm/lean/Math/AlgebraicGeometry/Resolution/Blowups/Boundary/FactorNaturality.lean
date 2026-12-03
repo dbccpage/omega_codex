@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.pointed.FlatIdealDescent
-import algebraic_geometry.resolution.blowups.boundary.FactorUniqueness
+import AlgebraicGeometry.Resolution.Blowups.Pointed.FlatIdealDescent
+import AlgebraicGeometry.Resolution.Blowups.Boundary.FactorUniqueness
 import Mathlib.RingTheory.RingHom.FaithfullyFlat
 
 /-! # Factor Naturality -/

@@ -1,4 +1,4 @@
-import three_flat.CrossingSupply
+import ThreeFlat.CrossingSupply
 import Mathlib.Data.Finsupp.SMul
 import Mathlib.Algebra.Module.BigOperators
 

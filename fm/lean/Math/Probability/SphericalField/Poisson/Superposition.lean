@@ -1,7 +1,7 @@
 import Mathlib
-import probability.spherical_field.poisson.FractionalMoments
-import probability.spherical_field.gibbs.ReplicaCalculus
-import probability.spherical_field.gibbs.Convexity
+import Probability.SphericalField.Poisson.FractionalMoments
+import Probability.SphericalField.Gibbs.ReplicaCalculus
+import Probability.SphericalField.Gibbs.Convexity
 
 namespace OAI
 

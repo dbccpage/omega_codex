@@ -1,5 +1,5 @@
-import analysis.markov_type.MarkovTransport
-import analysis.markov_type.Renormed
+import Analysis.MarkovType.MarkovTransport
+import Analysis.MarkovType.Renormed
 
 namespace OAI
 

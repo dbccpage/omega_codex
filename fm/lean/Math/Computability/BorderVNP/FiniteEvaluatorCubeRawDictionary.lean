@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCubeJointDictionary
-import computability.border_vnp.FiniteEvaluatorCubeBanksInputs
+import Computability.BorderVNP.FiniteEvaluatorCubeJointDictionary
+import Computability.BorderVNP.FiniteEvaluatorCubeBanksInputs
 
 /-! # Routed finite-field cube terms and complete native return tuples
 

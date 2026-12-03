@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.Array
 
 /-! Workspace for the signed-power serialization and its protected cells. -/
 namespace OAI

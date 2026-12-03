@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective_bochner.WeakMatrix
-import algebraic_geometry.divisor_class.chern.line.EnergySupport
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.WeakMatrix
+import AlgebraicGeometry.DivisorClass.Chern.Line.EnergySupport
 
 /-! # Pair Support -/
 

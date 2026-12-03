@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.GradientBounds
-import geometry.immersion.closed_surface.QuadraticError
+import Geometry.Immersion.ClosedSurface.GradientBounds
+import Geometry.Immersion.ClosedSurface.QuadraticError
 
 namespace OAI
 

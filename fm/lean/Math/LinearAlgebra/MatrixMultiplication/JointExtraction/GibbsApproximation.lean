@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.joint_extraction.EntropyMax
+import LinearAlgebra.MatrixMultiplication.JointExtraction.EntropyMax
 
 namespace OAI
 

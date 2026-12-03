@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.machines.MachineCopy
+import Computability.MaxCut.Machines.MachineCopy
 
 namespace OAI
 

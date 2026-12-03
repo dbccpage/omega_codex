@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.conormal.RestrictionSpan
-import algebraic_geometry.divisors.line_bundles.projective.MapCongr
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.RestrictionSpan
+import AlgebraicGeometry.Divisors.LineBundles.Projective.MapCongr
 
 /-! # Projective Diagram -/
 

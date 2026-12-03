@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CircleChainRule
-import analysis.circle_domains.sobolev.CovectorMetric
+import Analysis.CircleDomains.Topology.CircleChainRule
+import Analysis.CircleDomains.Sobolev.CovectorMetric
 
 namespace OAI
 

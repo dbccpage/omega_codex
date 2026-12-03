@@ -1,5 +1,5 @@
-import probability.gamma_passage.MGF
-import probability.gamma_passage.FirstMoment
+import Probability.GammaPassage.MGF
+import Probability.GammaPassage.FirstMoment
 import Mathlib.Analysis.Complex.Exponential
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum

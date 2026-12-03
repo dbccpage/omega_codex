@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.PicardPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.PicardPoints
 
 /-! # Poincare Classes -/
 

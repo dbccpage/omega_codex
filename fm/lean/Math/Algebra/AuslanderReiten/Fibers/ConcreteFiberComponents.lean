@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.fibers.FiniteFiberComponents
-import algebra.auslander_reiten.fibers.ConcreteFiberEvaluation
-import algebra.auslander_reiten.evaluation.EvaluatedTriangleArrows
+import Algebra.AuslanderReiten.Fibers.FiniteFiberComponents
+import Algebra.AuslanderReiten.Fibers.ConcreteFiberEvaluation
+import Algebra.AuslanderReiten.Evaluation.EvaluatedTriangleArrows
 
 namespace OAI
 

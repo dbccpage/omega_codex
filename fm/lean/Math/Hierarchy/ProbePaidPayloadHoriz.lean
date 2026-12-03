@@ -1,6 +1,6 @@
-import hierarchy.ProbeCoreCode
-import hierarchy.ProbePaidStripRoles
-import hierarchy.ProbePayloadFixedJoins
+import Hierarchy.ProbeCoreCode
+import Hierarchy.ProbePaidStripRoles
+import Hierarchy.ProbePayloadFixedJoins
 
 namespace OAI
 /-! # The measured edge and both true sockets of each payload-strip horizontal -/

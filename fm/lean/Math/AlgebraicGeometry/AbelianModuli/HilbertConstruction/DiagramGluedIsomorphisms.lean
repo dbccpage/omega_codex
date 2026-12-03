@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EquifiberedOverDiagrams
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.DiagramOpenIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.DiagramGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EquifiberedOverDiagrams
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.DiagramOpenIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.DiagramGluing
 
 /-! # Diagram Glued Isomorphisms -/
 

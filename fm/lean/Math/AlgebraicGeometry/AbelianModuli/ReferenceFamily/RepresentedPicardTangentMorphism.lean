@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ParameterClassMorphism
-import algebraic_geometry.abelian_moduli.reference_family.RepresentedPicardTangentBijection
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.GroupConormalMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ParameterClassMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RepresentedPicardTangentBijection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.GroupConormalMap
 
 /-! # Represented Picard Tangent Morphism -/
 

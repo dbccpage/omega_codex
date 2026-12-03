@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.NativeGrid
-import computability.multitape_weak_eth.Replay
+import Computability.MultitapeWeakETH.NativeGrid
+import Computability.MultitapeWeakETH.Replay
 
 /-! # Bounded binary enumeration of the compiled sparse graph histories -/
 

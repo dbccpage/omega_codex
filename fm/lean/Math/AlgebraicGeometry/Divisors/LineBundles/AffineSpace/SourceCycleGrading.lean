@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_space.SourceRank
-import algebraic_geometry.divisors.line_bundles.graded.GlobalSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.SourceRank
+import AlgebraicGeometry.Divisors.LineBundles.Graded.GlobalSpecialization
 
 /-! # Source Cycle Grading -/
 

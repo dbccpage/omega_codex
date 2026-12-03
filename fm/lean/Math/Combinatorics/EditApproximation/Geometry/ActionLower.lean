@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.Connections
+import Combinatorics.EditApproximation.Geometry.Connections
 
 namespace OAI
 

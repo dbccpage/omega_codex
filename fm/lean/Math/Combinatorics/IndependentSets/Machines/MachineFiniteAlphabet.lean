@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.Runtime
-import combinatorics.independent_sets.machines.MachineRepeat
+import Combinatorics.IndependentSets.Machines.Runtime
+import Combinatorics.IndependentSets.Machines.MachineRepeat
 
 namespace OAI
 

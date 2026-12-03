@@ -1,4 +1,4 @@
-import dynamics.standard_map.LiftEventMeasure
+import Dynamics.StandardMap.LiftEventMeasure
 
 namespace OAI
 

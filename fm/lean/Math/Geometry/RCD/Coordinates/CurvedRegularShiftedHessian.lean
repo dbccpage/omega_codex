@@ -1,9 +1,9 @@
-import geometry.rcd.coordinates.RegularCoreWeakMeasure
-import geometry.rcd.coordinates.BoundedRegularLocalization
-import geometry.rcd.sobolev.GoodCutoffFromResolvent
-import geometry.rcd.sobolev.HessianActionLocality
-import geometry.rcd.sobolev.BochnerSourceLocality
-import geometry.rcd.sobolev.ScalarBochnerConstruction
+import Geometry.RCD.Coordinates.RegularCoreWeakMeasure
+import Geometry.RCD.Coordinates.BoundedRegularLocalization
+import Geometry.RCD.Sobolev.GoodCutoffFromResolvent
+import Geometry.RCD.Sobolev.HessianActionLocality
+import Geometry.RCD.Sobolev.BochnerSourceLocality
+import Geometry.RCD.Sobolev.ScalarBochnerConstruction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.ModFiveUnsmoothing
-import number_theory.two_point.fourier.ModFiveSmoothedDecay
+import NumberTheory.TwoPoint.Fourier.ModFiveUnsmoothing
+import NumberTheory.TwoPoint.Fourier.ModFiveSmoothedDecay
 
 namespace OAI
 

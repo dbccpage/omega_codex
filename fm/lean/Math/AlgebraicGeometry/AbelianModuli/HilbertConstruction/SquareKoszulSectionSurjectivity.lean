@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.positive.PowerKoszulAcyclicity
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.AcyclicModuleSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.SectionKoszulAcyclic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Positive.PowerKoszulAcyclicity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.AcyclicModuleSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.SectionKoszulAcyclic
 
 /-! # Square Koszul Section Surjectivity -/
 

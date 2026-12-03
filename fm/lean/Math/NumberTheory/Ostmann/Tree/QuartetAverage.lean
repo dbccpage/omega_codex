@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.QuartetCoefficient
-import number_theory.ostmann.tree.QuartetSquareMeasure
-import number_theory.ostmann.tree.TwoPairRatioEnergy
+import NumberTheory.Ostmann.Tree.QuartetCoefficient
+import NumberTheory.Ostmann.Tree.QuartetSquareMeasure
+import NumberTheory.Ostmann.Tree.TwoPairRatioEnergy
 
 namespace OAI
 

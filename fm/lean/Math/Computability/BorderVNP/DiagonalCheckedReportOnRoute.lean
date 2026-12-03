@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCheckedRouteReadback
+import Computability.BorderVNP.DiagonalCheckedRouteReadback
 
 /-! # The reached reports at a checked calendar declaration -/
 

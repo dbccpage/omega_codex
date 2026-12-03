@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.SkewCenteringField
-import probability.log_concave.dynamics.Truncated
+import Probability.LogConcave.Sampling.SkewCenteringField
+import Probability.LogConcave.Dynamics.Truncated
 
 namespace OAI
 

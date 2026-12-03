@@ -1,5 +1,5 @@
-import computability.integer_multiplication.wave.Circle
-import computability.integer_multiplication.atoll.Rafter
+import Computability.IntegerMultiplication.Wave.Circle
+import Computability.IntegerMultiplication.Atoll.Rafter
 
 namespace OAI
 namespace Computability

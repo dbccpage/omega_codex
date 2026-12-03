@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.PhysicalRoundIntegrals
-import analysis.circle_domains.sobolev.ComplexCovectorEnergy
-import analysis.circle_domains.sobolev.MollificationEnergy
+import Analysis.CircleDomains.Sobolev.PhysicalRoundIntegrals
+import Analysis.CircleDomains.Sobolev.ComplexCovectorEnergy
+import Analysis.CircleDomains.Sobolev.MollificationEnergy
 
 namespace OAI
 

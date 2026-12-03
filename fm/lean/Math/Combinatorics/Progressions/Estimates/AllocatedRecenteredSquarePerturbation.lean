@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedRecenteredL1Source
+import Combinatorics.Progressions.Estimates.AllocatedRecenteredL1Source
 
 namespace OAI
 

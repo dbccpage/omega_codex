@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.fixed.SourceEnlargement
-import algebraic_geometry.pel_moduli.integral_model.coefficient.FiniteAffineOpens
+import AlgebraicGeometry.PELModuli.IntegralModel.Fixed.SourceEnlargement
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.FiniteAffineOpens
 
 /-! # Source Finite Affine Opens -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.cook_levin.CookLevin
-import combinatorics.k_median.machines.UnaryPolynomial
+import Combinatorics.KMedian.CookLevin.CookLevin
+import Combinatorics.KMedian.Machines.UnaryPolynomial
 
 namespace OAI
 

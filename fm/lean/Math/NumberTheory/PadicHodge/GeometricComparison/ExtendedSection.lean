@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
-import algebraic_geometry.comparison.betti.complex.Extension
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
+import AlgebraicGeometry.Comparison.Betti.Complex.Extension
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 
 /-! # Extended Section -/

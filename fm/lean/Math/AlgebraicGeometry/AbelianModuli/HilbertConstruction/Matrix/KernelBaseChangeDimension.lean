@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.KernelDimensionOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.KernelScalarEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.KernelDimensionOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.KernelScalarEmbedding
 import Mathlib.RingTheory.TensorProduct.Free
 
 /-! # Kernel Base Change Dimension -/

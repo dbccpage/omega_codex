@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PatternFrequencyNormSum
-import number_theory.ostmann.arithmetic.PrimePatternUniformBudget
+import NumberTheory.Ostmann.Arithmetic.PatternFrequencyNormSum
+import NumberTheory.Ostmann.Arithmetic.PrimePatternUniformBudget
 
 namespace OAI
 

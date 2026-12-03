@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.queries.RecordedCallForest
-import combinatorics.triangle_removal.process.EdgeMatching
-import combinatorics.triangle_removal.process.ValidIndexedAttachments
+import Combinatorics.TriangleRemoval.Queries.RecordedCallForest
+import Combinatorics.TriangleRemoval.Process.EdgeMatching
+import Combinatorics.TriangleRemoval.Process.ValidIndexedAttachments
 
 namespace OAI
 

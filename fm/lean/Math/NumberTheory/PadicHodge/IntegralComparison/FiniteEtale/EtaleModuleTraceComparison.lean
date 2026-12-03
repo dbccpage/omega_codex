@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.ModuleTrace
-import number_theory.padic_hodge.integral_comparison.finite_etale.TraceRank
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.ModuleTrace
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.TraceRank
 
 /-! # Etale Module Trace Comparison -/
 

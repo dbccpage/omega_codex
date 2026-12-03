@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.control.StepError
+import Probability.SphericalField.Control.StepError
 
 namespace OAI
 

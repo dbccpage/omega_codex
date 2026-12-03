@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.product.SupportTo
-import algebraic_geometry.cycle_class.thom.product.PresentationPoints
+import AlgebraicGeometry.CycleClass.Thom.Product.SupportTo
+import AlgebraicGeometry.CycleClass.Thom.Product.PresentationPoints
 
 /-! # Product Over -/
 

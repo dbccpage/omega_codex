@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkTermLaunch
-import computability.vpvnp.CompressorSourceGroups
+import Computability.VPVNP.CompressorShrinkTermLaunch
+import Computability.VPVNP.CompressorSourceGroups
 
 /-!
 # The certified term interval of the complete shrinking script

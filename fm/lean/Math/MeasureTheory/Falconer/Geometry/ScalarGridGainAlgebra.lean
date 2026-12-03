@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ScalarGridProjection
+import MeasureTheory.Falconer.Geometry.ScalarGridProjection
 
 namespace OAI
 

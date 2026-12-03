@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.sampling.FourierSampling
+import Analysis.IrrationalRotation.Sampling.FourierSampling
 
 namespace OAI
 

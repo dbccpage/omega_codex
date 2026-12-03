@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedBudgetGuards
+import NumberTheory.Ostmann.Characters.TemplateOneSidedBudgetGuards
 
 namespace OAI
 

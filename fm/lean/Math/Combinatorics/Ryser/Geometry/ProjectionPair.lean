@@ -1,5 +1,5 @@
-import combinatorics.ryser.geometry.AffineJoins
-import combinatorics.ryser.geometry.Cardinality
+import Combinatorics.Ryser.Geometry.AffineJoins
+import Combinatorics.Ryser.Geometry.Cardinality
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Basic.Real.Basic
 

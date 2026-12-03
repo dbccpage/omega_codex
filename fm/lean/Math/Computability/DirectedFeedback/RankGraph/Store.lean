@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.Model
+import Computability.DirectedFeedback.Model
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedExtent
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingPorts
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedExtent
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingPorts
 
 namespace OAI
 

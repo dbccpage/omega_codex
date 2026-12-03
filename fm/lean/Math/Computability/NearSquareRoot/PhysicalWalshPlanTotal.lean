@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshPlanCommand
-import computability.near_square_root.PhysicalWalshGatherTotal
-import computability.near_square_root.PhysicalWalshRoundedTotal
+import Computability.NearSquareRoot.PhysicalWalshPlanCommand
+import Computability.NearSquareRoot.PhysicalWalshGatherTotal
+import Computability.NearSquareRoot.PhysicalWalshRoundedTotal
 
 /-! # Total original-order Walsh execution at the numerical and geometry cutoff
 

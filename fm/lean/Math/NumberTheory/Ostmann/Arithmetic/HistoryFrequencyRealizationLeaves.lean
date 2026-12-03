@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.CanonicalHistoryLeafBulkDecode
-import number_theory.ostmann.arithmetic.HistoryFrequencyLeaves
+import NumberTheory.Ostmann.Arithmetic.CanonicalHistoryLeafBulkDecode
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyLeaves
 
 namespace OAI
 

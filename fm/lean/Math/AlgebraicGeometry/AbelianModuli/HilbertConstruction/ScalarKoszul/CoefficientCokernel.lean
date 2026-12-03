@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar_koszul.AugmentationIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ScalarKoszul.AugmentationIdeal
 
 /-! # Coefficient Cokernel -/
 

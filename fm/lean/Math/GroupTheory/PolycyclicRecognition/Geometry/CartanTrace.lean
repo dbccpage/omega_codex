@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanDecomposition
-import group_theory.polycyclic_recognition.algebra.QuotientTrace
+import GroupTheory.PolycyclicRecognition.Geometry.CartanDecomposition
+import GroupTheory.PolycyclicRecognition.Algebra.QuotientTrace
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.equations.GradientErrorConstant
+import Probability.SKValue.Equations.GradientErrorConstant
 
 namespace OAI
 

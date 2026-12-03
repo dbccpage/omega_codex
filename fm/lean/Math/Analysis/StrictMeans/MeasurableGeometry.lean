@@ -1,4 +1,4 @@
-import analysis.strict_means.CriticalPotential
+import Analysis.StrictMeans.CriticalPotential
 
 namespace OAI
 

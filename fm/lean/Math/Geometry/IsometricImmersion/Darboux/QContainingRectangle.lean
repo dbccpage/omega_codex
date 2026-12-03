@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.darboux.QEnergyApplication
+import Geometry.IsometricImmersion.Darboux.QEnergyApplication
 import Mathlib.Topology.MetricSpace.Thickening
 
 namespace OAI

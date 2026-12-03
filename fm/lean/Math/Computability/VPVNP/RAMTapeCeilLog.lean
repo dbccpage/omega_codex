@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeCeilLogCost
-import computability.vpvnp.RAMTapeStacks
+import Computability.VPVNP.RAMTapeCeilLogCost
+import Computability.VPVNP.RAMTapeStacks
 import Mathlib.Data.Fintype.Sum
 import Mathlib.Tactic.DeriveFintype
 

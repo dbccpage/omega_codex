@@ -1,6 +1,6 @@
-import optimization.linear_programming.oracle_spec.CompilerIO
-import computability.quantum_factoring.BitStackProcedures
-import computability.quantum_factoring.BitStackRelabel
+import Optimization.LinearProgramming.OracleSpec.CompilerIO
+import Computability.QuantumFactoring.BitStackProcedures
+import Computability.QuantumFactoring.BitStackRelabel
 
 /-! Existing finite Boolean-stack procedures run as internal subroutines of the oracle machine.
 This preserves their proved execution costs and leaves the oracle transcript untouched. -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.NormalMultiplicity
-import algebraic_geometry.divisor_class.chern.supported.Winding
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalMultiplicity
+import AlgebraicGeometry.DivisorClass.Chern.Supported.Winding
 
 /-! # Equation Thom Residue -/
 

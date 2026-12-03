@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterTransmissionAssigned
-import computability.border_vnp.TransmissionReverseSend
+import Computability.BorderVNP.CubeScatterTransmissionAssigned
+import Computability.BorderVNP.TransmissionReverseSend
 
 /-! # The prescribed value of every shared or data hop on a returning route -/
 

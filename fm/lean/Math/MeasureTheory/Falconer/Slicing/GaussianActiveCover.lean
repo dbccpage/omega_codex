@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianActiveRelation
-import measure_theory.falconer.slicing.GaussianTubeGeometry
+import MeasureTheory.Falconer.Slicing.GaussianActiveRelation
+import MeasureTheory.Falconer.Slicing.GaussianTubeGeometry
 
 namespace OAI
 

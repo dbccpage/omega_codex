@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.FactorSmoothness
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SmoothExtensionElimination
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.FactorSmoothness
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SmoothExtensionElimination
 
 /-! # Smoothness -/
 

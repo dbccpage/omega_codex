@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedWalshColumn
+import Hierarchy.DescentPackedWalshColumn
 
 namespace OAI
 /-! # Static extraction of the old ordinal's lane in a normalized spectrum -/

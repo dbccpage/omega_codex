@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.CbDilation
-import analysis.commutator.FactorGeneratedSpace
-import analysis.commutator.FactorMetric
-import analysis.commutator.MetricSimilarity
+import Analysis.Commutator.CbDilation
+import Analysis.Commutator.FactorGeneratedSpace
+import Analysis.Commutator.FactorMetric
+import Analysis.Commutator.MetricSimilarity
 
 namespace OAI
 

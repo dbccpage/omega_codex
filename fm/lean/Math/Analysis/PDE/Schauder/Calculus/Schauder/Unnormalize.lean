@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Congruence
+import Analysis.PDE.Schauder.Calculus.Schauder.Congruence
 
 /-! Pulling a genuine local Hölder Hessian estimate back through a linear isomorphism. -/
 

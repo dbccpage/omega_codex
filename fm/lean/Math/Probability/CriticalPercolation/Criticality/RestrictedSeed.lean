@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.gluing.PredictionFailure
-import probability.critical_percolation.product_measure.LevelContactMeasurability
-import probability.critical_percolation.gluing.ConditionalGluing
+import Probability.CriticalPercolation.Gluing.PredictionFailure
+import Probability.CriticalPercolation.ProductMeasure.LevelContactMeasurability
+import Probability.CriticalPercolation.Gluing.ConditionalGluing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedFactorFields
-import algorithms.subexponential_sat.sqrt_log_space.RingNodeSetup
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedFactorFields
+import Algorithms.SubexponentialSAT.SqrtLogSpace.RingNodeSetup
 
 /-! The actual ring producer determines both the factor cutoff and the native
 arithmetic cutoff. Its framed node stream uses the same increasing indices as

@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.PositiveSupport
+import Topology.ArtinGroups.ParabolicIntersections.PositiveSupport
 
 namespace OAI
 

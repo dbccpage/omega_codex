@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedTerminalScheduledSourceRate
-import computability.border_vnp.PackedTerminalPacketRate
-import computability.border_vnp.DiagonalJointWords
+import Computability.BorderVNP.PackedTerminalScheduledSourceRate
+import Computability.BorderVNP.PackedTerminalPacketRate
+import Computability.BorderVNP.DiagonalJointWords
 
 /-! # Hardware index limits of the two retained signed packet tapes -/
 

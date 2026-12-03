@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.NonlinearSobolevGain
-import geometry.prescribed_potential.LinearizedCommutator
+import Geometry.PrescribedPotential.NonlinearSobolevGain
+import Geometry.PrescribedPotential.LinearizedCommutator
 
 namespace OAI
 

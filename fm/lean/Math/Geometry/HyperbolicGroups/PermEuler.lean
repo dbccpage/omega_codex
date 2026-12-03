@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.PermSwitch
-import geometry.hyperbolic_groups.SetoidGlue
+import Geometry.HyperbolicGroups.PermSwitch
+import Geometry.HyperbolicGroups.SetoidGlue
 
 namespace OAI
 

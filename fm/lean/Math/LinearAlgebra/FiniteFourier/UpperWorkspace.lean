@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.Upper
-import linear_algebra.finite_fourier.OccupiedWord
+import LinearAlgebra.FiniteFourier.Upper
+import LinearAlgebra.FiniteFourier.OccupiedWord
 
 /-! # Reading the data registers after a packed occupied-word computation -/
 

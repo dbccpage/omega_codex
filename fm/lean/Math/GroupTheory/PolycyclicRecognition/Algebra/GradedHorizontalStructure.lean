@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.GradedGeneratorLimit
-import group_theory.polycyclic_recognition.algebra.CoordinateConjugation
-import group_theory.polycyclic_recognition.geometry.WordChartHeight
+import GroupTheory.PolycyclicRecognition.Algebra.GradedGeneratorLimit
+import GroupTheory.PolycyclicRecognition.Algebra.CoordinateConjugation
+import GroupTheory.PolycyclicRecognition.Geometry.WordChartHeight
 
 namespace OAI
 

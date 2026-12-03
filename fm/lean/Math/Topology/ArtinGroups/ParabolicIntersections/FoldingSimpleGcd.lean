@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.FoldingPositive
-import topology.artin_groups.parabolic_intersections.PositiveTransport
+import Topology.ArtinGroups.ParabolicIntersections.FoldingPositive
+import Topology.ArtinGroups.ParabolicIntersections.PositiveTransport
 
 namespace OAI
 

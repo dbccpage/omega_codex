@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.relative.NormalizationStalks
-import algebraic_geometry.intersection_theory.projection_formula.affine.FractionField
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.NormalizationStalks
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.FractionField
 
 /-! # Normalization Stalk Fields -/
 

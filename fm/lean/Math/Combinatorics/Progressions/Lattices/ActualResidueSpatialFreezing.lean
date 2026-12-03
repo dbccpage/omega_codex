@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.NormalizedTwistSpatialPartition
+import Combinatorics.Progressions.Geometry.NormalizedTwistSpatialPartition
 
 namespace OAI
 

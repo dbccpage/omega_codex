@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamContractionReplay
-import computability.border_vnp.TeamSiteEvents
+import Computability.BorderVNP.TeamContractionReplay
+import Computability.BorderVNP.TeamSiteEvents
 
 /-! # Recovering the unique finite choice prefix from a physical terminal witness
 

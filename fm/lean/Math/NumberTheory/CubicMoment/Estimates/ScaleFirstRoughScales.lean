@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ScaleFirstGeometry
-import number_theory.cubic_moment.estimates.PrimeBoxRange
+import NumberTheory.CubicMoment.Estimates.ScaleFirstGeometry
+import NumberTheory.CubicMoment.Estimates.PrimeBoxRange
 
 namespace OAI
 

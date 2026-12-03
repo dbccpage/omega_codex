@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.coordinates.ConcreteComparisonPositive
-import algebra.auslander_reiten.triangular.ConvertedTensorCriterion
+import Algebra.AuslanderReiten.Coordinates.ConcreteComparisonPositive
+import Algebra.AuslanderReiten.Triangular.ConvertedTensorCriterion
 
 namespace OAI
 

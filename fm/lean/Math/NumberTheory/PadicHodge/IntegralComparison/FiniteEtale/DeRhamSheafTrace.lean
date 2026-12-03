@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.TraceBasis
-import number_theory.padic_hodge.integral_comparison.affine_open.DeRhamTraceOverlap
-import number_theory.padic_hodge.integral_comparison.sheaf.ComplexBasisGluing
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.TraceBasis
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.DeRhamTraceOverlap
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.ComplexBasisGluing
 
 /-! # De Rham Sheaf Trace -/
 

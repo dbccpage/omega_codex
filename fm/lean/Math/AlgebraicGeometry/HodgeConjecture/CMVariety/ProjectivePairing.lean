@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.ComplexPairing
-import algebraic_topology.duality.Pairing
-import algebraic_topology.duality.poincare.Manifold
-import algebraic_topology.kunneth.ProjectiveFinitenessLe
+import AlgebraicGeometry.HodgeConjecture.CMVariety.ComplexPairing
+import AlgebraicTopology.Duality.Pairing
+import AlgebraicTopology.Duality.Poincare.Manifold
+import AlgebraicTopology.Kunneth.ProjectiveFinitenessLe
 
 /-! # Projective Pairing -/
 

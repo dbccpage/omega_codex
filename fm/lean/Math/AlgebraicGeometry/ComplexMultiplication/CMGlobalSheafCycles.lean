@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.reference.FilteredGlobalClasses
+import AlgebraicGeometry.ComplexMultiplication.Reference.FilteredGlobalClasses
 import Mathlib.Algebra.Homology.ShortComplex.Ab
 
 /-! # CM Global Sheaf Cycles -/

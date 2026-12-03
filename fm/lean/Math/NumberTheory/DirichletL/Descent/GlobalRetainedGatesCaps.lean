@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.GlobalRetainedGatesRadius
+import NumberTheory.DirichletL.Descent.GlobalRetainedGatesRadius
 
 namespace OAI
 

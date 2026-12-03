@@ -1,4 +1,4 @@
-import analysis.nonexpansive.Resolvents
+import Analysis.Nonexpansive.Resolvents
 
 namespace OAI
 

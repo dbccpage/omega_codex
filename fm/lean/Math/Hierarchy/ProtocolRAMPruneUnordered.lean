@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPrune
+import Hierarchy.ProtocolRAMPrune
 
 namespace OAI
 /-! # Reading the named unordered graph from a controller's physical endpoints -/

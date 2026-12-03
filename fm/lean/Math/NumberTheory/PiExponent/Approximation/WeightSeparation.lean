@@ -3,7 +3,7 @@ import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import number_theory.pi_exponent.approximation.WeightSeparationProducts
+import NumberTheory.PiExponent.Approximation.WeightSeparationProducts
 
 namespace OAI
 

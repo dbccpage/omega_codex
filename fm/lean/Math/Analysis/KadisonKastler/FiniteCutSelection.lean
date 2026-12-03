@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RealThresholdSelection
-import analysis.kadison_kastler.FiniteThresholdEstimate
-import analysis.kadison_kastler.ProjectionCommutatorEnergy
+import Analysis.KadisonKastler.RealThresholdSelection
+import Analysis.KadisonKastler.FiniteThresholdEstimate
+import Analysis.KadisonKastler.ProjectionCommutatorEnergy
 
 namespace OAI
 

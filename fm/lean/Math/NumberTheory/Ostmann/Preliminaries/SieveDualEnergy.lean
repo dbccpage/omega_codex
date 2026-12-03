@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.SievePhaseGram
+import NumberTheory.Ostmann.Preliminaries.SievePhaseGram
 
 namespace OAI
 

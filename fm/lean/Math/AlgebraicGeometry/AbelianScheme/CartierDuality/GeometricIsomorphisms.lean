@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.GeometricFiniteness
-import algebraic_geometry.abelian_scheme.cartier_duality.MultiplicationFlat
+import AlgebraicGeometry.AbelianScheme.CartierDuality.GeometricFiniteness
+import AlgebraicGeometry.AbelianScheme.CartierDuality.MultiplicationFlat
 import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 
 /-! # Geometric Isomorphisms -/

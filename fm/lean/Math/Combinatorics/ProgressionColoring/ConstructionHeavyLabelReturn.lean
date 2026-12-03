@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.ConstructionModel
-import combinatorics.progression_coloring.HeavyLabelReturn
+import Combinatorics.ProgressionColoring.ConstructionModel
+import Combinatorics.ProgressionColoring.HeavyLabelReturn
 
 namespace OAI
 

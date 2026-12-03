@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.material.Compiler
+import MathematicalPhysics.NavierStokes.Material.Compiler
 
 namespace OAI
 

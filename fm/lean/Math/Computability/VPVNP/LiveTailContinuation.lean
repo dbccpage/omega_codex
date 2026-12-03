@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveFirstTailPhysicalCount
-import computability.vpvnp.LiveProgramAdviceCapacity
+import Computability.VPVNP.LiveFirstTailPhysicalCount
+import Computability.VPVNP.LiveProgramAdviceCapacity
 
 /-!
 # Realizing the complete evaluator half of the live program

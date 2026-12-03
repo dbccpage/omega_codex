@@ -1,6 +1,6 @@
-import probability.posterior_replicas.regression.LabelDependence
-import probability.posterior_replicas.regression.StreamSlices
-import probability.posterior_replicas.regression.StreamTransfer
+import Probability.PosteriorReplicas.Regression.LabelDependence
+import Probability.PosteriorReplicas.Regression.StreamSlices
+import Probability.PosteriorReplicas.Regression.StreamTransfer
 
 namespace OAI
 

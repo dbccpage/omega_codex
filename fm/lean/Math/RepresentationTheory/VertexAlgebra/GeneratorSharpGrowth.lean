@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.AdjointMass
+import RepresentationTheory.VertexAlgebra.AdjointMass
 
 namespace OAI
 

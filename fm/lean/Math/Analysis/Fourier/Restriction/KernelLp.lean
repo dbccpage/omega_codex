@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.KernelL2
-import analysis.fourier.restriction.OperatorInterpolation
+import Analysis.Fourier.Restriction.KernelL2
+import Analysis.Fourier.Restriction.OperatorInterpolation
 
 open _root_.MeasureTheory Set
 open scoped ENNReal

@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.SimultaneousIncidenceCut
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SimultaneousIncidenceCut
 
 /-! # Incidence Component Constraint -/
 

@@ -1,7 +1,7 @@
-import geometry.relativity.cks.ComparatorDefinitions
-import geometry.relativity.cks.TailEnergy
-import geometry.relativity.cks.ChartDistance
-import geometry.relativity.cks.BoundaryPlane
+import Geometry.Relativity.CKS.ComparatorDefinitions
+import Geometry.Relativity.CKS.TailEnergy
+import Geometry.Relativity.CKS.ChartDistance
+import Geometry.Relativity.CKS.BoundaryPlane
 
 namespace OAI
 

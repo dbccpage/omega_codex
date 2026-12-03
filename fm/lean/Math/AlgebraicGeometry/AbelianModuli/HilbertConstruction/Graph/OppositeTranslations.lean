@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bilinear.OppositeTranslations
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.ClassPairing
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.PointTranslations
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointLineBundleTriviality
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Classes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bilinear.OppositeTranslations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.ClassPairing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.PointTranslations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointLineBundleTriviality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Classes
 
 /-! # Opposite Translations -/
 

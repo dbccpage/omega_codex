@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightRootCounterpart
-import number_theory.ostmann.arithmetic.HistorySmoothWeightSmooth
-import number_theory.ostmann.arithmetic.HistorySmoothWeightSourceXi
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightRootCounterpart
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightSmooth
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightSourceXi
 
 namespace OAI
 

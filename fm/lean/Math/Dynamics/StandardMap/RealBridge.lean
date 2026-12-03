@@ -1,4 +1,4 @@
-import dynamics.standard_map.LocalTestDetection
+import Dynamics.StandardMap.LocalTestDetection
 
 namespace OAI
 

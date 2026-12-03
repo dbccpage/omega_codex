@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.ActualRoundedGroupInputs
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.ActualRoundedGroupInputs
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

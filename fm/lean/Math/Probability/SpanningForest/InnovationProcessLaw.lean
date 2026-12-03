@@ -1,6 +1,6 @@
-import probability.spanning_forest.InnovationFiniteGaussian
-import probability.spanning_forest.BrownianFamilyIdentification
-import probability.spanning_forest.ContinuousPathLaw
+import Probability.SpanningForest.InnovationFiniteGaussian
+import Probability.SpanningForest.BrownianFamilyIdentification
+import Probability.SpanningForest.ContinuousPathLaw
 
 namespace OAI
 

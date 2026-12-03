@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ModularQuotientLift
-import algorithms.subexponential_sat.ArrayPrograms
-import algorithms.subexponential_sat.SubexpFactorProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ModularQuotientLift
+import Algorithms.SubexponentialSAT.ArrayPrograms
+import Algorithms.SubexponentialSAT.SubexpFactorProgram
 
 namespace OAI.Algorithms
 

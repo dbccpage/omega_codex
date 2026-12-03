@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.AnchoredInputStep
-import geometry.surface_immersion.correction.PolynomialCorrectionBudget
-import geometry.surface_immersion.correction.PreparedCorrection
+import Geometry.SurfaceImmersion.Geometry.AnchoredInputStep
+import Geometry.SurfaceImmersion.Correction.PolynomialCorrectionBudget
+import Geometry.SurfaceImmersion.Correction.PreparedCorrection
 
 namespace OAI
 

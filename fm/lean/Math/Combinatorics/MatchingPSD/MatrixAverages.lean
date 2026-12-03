@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.MatrixBounds
+import Combinatorics.MatchingPSD.MatrixBounds
 
 namespace OAI
 

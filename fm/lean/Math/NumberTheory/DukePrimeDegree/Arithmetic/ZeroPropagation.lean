@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.arithmetic.CyclicFixedOrders
+import NumberTheory.DukePrimeDegree.Arithmetic.CyclicFixedOrders
 
 namespace OAI
 

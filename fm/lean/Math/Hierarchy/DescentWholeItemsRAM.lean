@@ -1,6 +1,6 @@
-import hierarchy.DescentWholeItems
-import hierarchy.ProtocolRAMRowChoice
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentWholeItems
+import Hierarchy.ProtocolRAMRowChoice
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Native first-fit choice and immutable residual capacities of a whole-item pack -/

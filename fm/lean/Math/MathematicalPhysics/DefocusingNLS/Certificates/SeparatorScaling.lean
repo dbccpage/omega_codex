@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.RootDiskApplication
+import MathematicalPhysics.DefocusingNLS.Certificates.RootDiskApplication
 
 namespace OAI
 

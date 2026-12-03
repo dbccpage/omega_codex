@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.BoundaryParametrization
+import Analysis.DirectCrouzeix.BoundaryParametrization
 
 namespace OAI
 

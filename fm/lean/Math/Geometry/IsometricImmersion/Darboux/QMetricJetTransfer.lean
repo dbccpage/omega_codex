@@ -1,7 +1,7 @@
-import geometry.isometric_immersion.estimates.UniversalQRaw
-import geometry.isometric_immersion.metrics.LocalMetricPCoefficients
-import geometry.isometric_immersion.darboux.QSegmentDomain
-import geometry.isometric_immersion.calculus.CoordinateJetNorm
+import Geometry.IsometricImmersion.Estimates.UniversalQRaw
+import Geometry.IsometricImmersion.Metrics.LocalMetricPCoefficients
+import Geometry.IsometricImmersion.Darboux.QSegmentDomain
+import Geometry.IsometricImmersion.Calculus.CoordinateJetNorm
 
 namespace OAI
 

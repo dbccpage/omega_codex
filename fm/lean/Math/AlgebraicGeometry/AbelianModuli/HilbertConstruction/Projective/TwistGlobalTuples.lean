@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.Bundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.TwistFrameCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.CoefficientSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.LiftedFrameCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.Bundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.TwistFrameCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.CoefficientSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LiftedFrameCompatibility
 
 /-! # Twist Global Tuples -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechFunctor
-import number_theory.padic_hodge.integral_comparison.resolution.CohomologyMaps
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Resolution.CohomologyMaps
 import Mathlib.CategoryTheory.Linear.FunctorCategory
 
 /-! # Cech Linear -/

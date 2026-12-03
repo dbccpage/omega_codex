@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.SimplexCoordinates
+import RingTheory.BassTrace.SimplexCoordinates
 
 namespace OAI
 

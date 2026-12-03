@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.FiniteAssociativeBCH
-import group_theory.polycyclic_recognition.geometry.UniversalBCHCoefficientBound
+import GroupTheory.PolycyclicRecognition.Geometry.FiniteAssociativeBCH
+import GroupTheory.PolycyclicRecognition.Geometry.UniversalBCHCoefficientBound
 import Mathlib.Algebra.Module.Rat
 
 namespace OAI

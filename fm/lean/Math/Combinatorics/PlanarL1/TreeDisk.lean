@@ -1,5 +1,5 @@
-import combinatorics.planar_l1.HeightTree
-import combinatorics.planar_l1.Polygonal
+import Combinatorics.PlanarL1.HeightTree
+import Combinatorics.PlanarL1.Polygonal
 
 namespace OAI
 

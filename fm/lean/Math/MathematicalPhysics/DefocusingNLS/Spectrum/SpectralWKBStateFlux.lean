@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBFluxMargin
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBFrameBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBFluxMargin
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBFrameBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.ArithmeticSplitTreeSupport
-import number_theory.ostmann.arithmetic.ResidueQuotient
+import NumberTheory.Ostmann.Arithmetic.ArithmeticSplitTreeSupport
+import NumberTheory.Ostmann.Arithmetic.ResidueQuotient
 
 namespace OAI
 

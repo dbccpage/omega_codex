@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.matrices.NormRetractH
+import Analysis.MatrixSigning.Matrices.NormRetractH
 
 namespace OAI
 

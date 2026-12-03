@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.AffinePlaneNormalFrame
+import Analysis.RieszRectifiability.Packing.AffinePlaneNormalFrame
 
 namespace OAI
 

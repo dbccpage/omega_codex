@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.ScalarFreeGate
+import NumberTheory.Jacobsthal.Estimates.ScalarFreeGate
 
 namespace OAI
 

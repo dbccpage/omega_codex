@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.FiniteMoments
+import Analysis.BoundedHochschild.FiniteMoments
 
 namespace OAI
 

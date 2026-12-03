@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.Principal
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.Principal
 import Mathlib.RingTheory.OrderOfVanishing.Basic
 
 /-! # Principal Intersection Order -/

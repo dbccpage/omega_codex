@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.complexes.NormalizedInverseTwistHomotopy
-import topology.artin_groups.complexes.NormalizedReverseTwistHomotopy
-import topology.artin_groups.complexes.ReindexHomOperator
-import topology.artin_groups.complexes.InverseHomMatrix
+import Topology.ArtinGroups.Complexes.NormalizedInverseTwistHomotopy
+import Topology.ArtinGroups.Complexes.NormalizedReverseTwistHomotopy
+import Topology.ArtinGroups.Complexes.ReindexHomOperator
+import Topology.ArtinGroups.Complexes.InverseHomMatrix
 
 namespace OAI
 

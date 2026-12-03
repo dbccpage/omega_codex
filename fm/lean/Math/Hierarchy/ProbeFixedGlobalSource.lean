@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedGuardPages
-import hierarchy.ProbeFixedAcquisitionScale
-import hierarchy.ProbeFixedStockCap
-import hierarchy.ProtocolRAMCalendarGlobalCalibration
-import hierarchy.ProtocolRAMCalendarGlobalRoom
+import Hierarchy.ProbeFixedGuardPages
+import Hierarchy.ProbeFixedAcquisitionScale
+import Hierarchy.ProbeFixedStockCap
+import Hierarchy.ProtocolRAMCalendarGlobalCalibration
+import Hierarchy.ProtocolRAMCalendarGlobalRoom
 
 namespace OAI
 /-! # The two rounded global score arrays in the memory of a real outer trial -/

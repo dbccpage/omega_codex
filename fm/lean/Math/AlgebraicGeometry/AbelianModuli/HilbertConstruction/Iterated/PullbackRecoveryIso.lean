@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DiagramBaseChangeComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DiagramBaseChangeComposition
 import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-! # Pullback Recovery Iso -/

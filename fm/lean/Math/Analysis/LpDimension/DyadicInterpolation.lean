@@ -1,4 +1,4 @@
-import analysis.lp_dimension.Pareto
+import Analysis.LpDimension.Pareto
 
 namespace OAI
 

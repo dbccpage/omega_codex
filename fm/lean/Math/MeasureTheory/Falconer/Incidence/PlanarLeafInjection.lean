@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.FiniteBallBounds
-import measure_theory.falconer.measures.PrefixMass
+import MeasureTheory.Falconer.Incidence.FiniteBallBounds
+import MeasureTheory.Falconer.Measures.PrefixMass
 
 namespace OAI
 

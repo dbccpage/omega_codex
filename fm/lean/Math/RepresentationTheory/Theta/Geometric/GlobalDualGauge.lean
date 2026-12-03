@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.local.DualGaugeCompatibility
-import representation_theory.theta.geometric.local.DualGaugeCovariance
-import representation_theory.theta.geometric.GaugeOpens
+import RepresentationTheory.Theta.Geometric.Local.DualGaugeCompatibility
+import RepresentationTheory.Theta.Geometric.Local.DualGaugeCovariance
+import RepresentationTheory.Theta.Geometric.GaugeOpens
 
 /-! # Global Dual Gauge -/
 

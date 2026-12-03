@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.HaarTwoSidedTail
-import probability.invariant_ising.gaussian.GaussianMedianTail
+import Probability.InvariantIsing.Haar.HaarTwoSidedTail
+import Probability.InvariantIsing.Gaussian.GaussianMedianTail
 
 namespace OAI
 

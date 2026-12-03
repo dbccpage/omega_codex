@@ -1,4 +1,4 @@
-import analysis.henon_emden.Harmonic
+import Analysis.HenonEmden.Harmonic
 
 namespace OAI
 

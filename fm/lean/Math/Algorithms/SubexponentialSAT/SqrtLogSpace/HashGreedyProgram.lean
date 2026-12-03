@@ -1,17 +1,17 @@
-import algorithms.subexponential_sat.sqrt_log.BinaryArgminBootstrap
-import algorithms.subexponential_sat.sqrt_log.HashSelectProgramCore
-import algorithms.subexponential_sat.sqrt_log.HashSelectProgramLoop
-import algorithms.subexponential_sat.BitProgramSpace
-import algorithms.subexponential_sat.subexp.TupleProgram
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedy
-import algorithms.subexponential_sat.sqrt_log_space.Enumerators
-import algorithms.subexponential_sat.sqrt_log_space.StructuredSpace
-import algorithms.subexponential_sat.sqrt_log.LeafOuterProgramStorage
-import algorithms.subexponential_sat.CounterNormalizeProgram
-import algorithms.subexponential_sat.CounterConversions
-import algorithms.subexponential_sat.ModularPrograms
-import algorithms.subexponential_sat.sqrt_log_space.HashCandidates
-import algorithms.subexponential_sat.sqrt_log_space.HashCandidateProgram
+import Algorithms.SubexponentialSAT.SqrtLog.BinaryArgminBootstrap
+import Algorithms.SubexponentialSAT.SqrtLog.HashSelectProgramCore
+import Algorithms.SubexponentialSAT.SqrtLog.HashSelectProgramLoop
+import Algorithms.SubexponentialSAT.BitProgramSpace
+import Algorithms.SubexponentialSAT.Subexp.TupleProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedy
+import Algorithms.SubexponentialSAT.SqrtLogSpace.Enumerators
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StructuredSpace
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterProgramStorage
+import Algorithms.SubexponentialSAT.CounterNormalizeProgram
+import Algorithms.SubexponentialSAT.CounterConversions
+import Algorithms.SubexponentialSAT.ModularPrograms
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashCandidates
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashCandidateProgram
 
 /-! The actual fixed binary comparison/update used by the streaming selector.
 Its queue port is a bounded iterator frame, not a list of candidate records. -/

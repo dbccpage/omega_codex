@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.boundary.BoundaryBasedRay
-import geometry.cannon.flows.WeightedOscillation
+import Geometry.Cannon.Boundary.BoundaryBasedRay
+import Geometry.Cannon.Flows.WeightedOscillation
 
 namespace OAI
 

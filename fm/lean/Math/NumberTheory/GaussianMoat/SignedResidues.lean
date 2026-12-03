@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.WalkWords
+import NumberTheory.GaussianMoat.WalkWords
 
 namespace OAI
 

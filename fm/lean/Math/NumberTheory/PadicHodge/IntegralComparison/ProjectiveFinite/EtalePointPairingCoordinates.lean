@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_finite.EtalePointPairingData
-import number_theory.padic_hodge.integral_comparison.projective_coefficient.RefinementCoordinates
-import number_theory.padic_hodge.integral_comparison.projective_finite.CoefficientResidueMapCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.EtalePointPairingData
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveCoefficient.RefinementCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.CoefficientResidueMapCoordinates
 
 /-! # Etale Point Pairing Coordinates -/
 

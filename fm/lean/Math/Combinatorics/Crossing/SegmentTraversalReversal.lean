@@ -1,5 +1,5 @@
-import combinatorics.crossing.PolygonalChainTransversality
-import combinatorics.crossing.SegmentClosedIncidence
+import Combinatorics.Crossing.PolygonalChainTransversality
+import Combinatorics.Crossing.SegmentClosedIncidence
 
 namespace OAI
 

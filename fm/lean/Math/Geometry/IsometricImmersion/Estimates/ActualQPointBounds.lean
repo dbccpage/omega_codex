@@ -1,9 +1,9 @@
-import geometry.isometric_immersion.estimates.ActualQCompactBounds
-import geometry.isometric_immersion.metrics.ActualTestMetricPositive
-import geometry.isometric_immersion.estimates.ActualQWeightedRemainder
-import geometry.isometric_immersion.comparison.QMetricApproximationInputs
-import geometry.isometric_immersion.coordinates.ActualCentralShearMargins
-import geometry.isometric_immersion.coordinates.ActualPatchQRectangle
+import Geometry.IsometricImmersion.Estimates.ActualQCompactBounds
+import Geometry.IsometricImmersion.Metrics.ActualTestMetricPositive
+import Geometry.IsometricImmersion.Estimates.ActualQWeightedRemainder
+import Geometry.IsometricImmersion.Comparison.QMetricApproximationInputs
+import Geometry.IsometricImmersion.Coordinates.ActualCentralShearMargins
+import Geometry.IsometricImmersion.Coordinates.ActualPatchQRectangle
 
 namespace OAI
 

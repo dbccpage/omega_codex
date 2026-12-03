@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedPostEarlyPreflight
-import hierarchy.DescentNamedScheduledOriginalPreflight
-import hierarchy.DescentTerminalDatedScanBefore
-import hierarchy.DescentNamedOriginalReplayRead
+import Hierarchy.DescentNamedPostEarlyPreflight
+import Hierarchy.DescentNamedScheduledOriginalPreflight
+import Hierarchy.DescentTerminalDatedScanBefore
+import Hierarchy.DescentNamedOriginalReplayRead
 
 namespace OAI
 /-! The terminal prefix with one public scheduled reset, its actual retained venue banks,

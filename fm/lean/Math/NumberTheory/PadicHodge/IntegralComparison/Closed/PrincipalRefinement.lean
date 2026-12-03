@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth.EtaleCoordinates
-import number_theory.padic_hodge.integral_comparison.smooth.ClosedSections
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.EtaleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ClosedSections
 
 /-! # Principal Refinement -/
 

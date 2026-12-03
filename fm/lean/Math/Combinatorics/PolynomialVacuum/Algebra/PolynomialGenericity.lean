@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.PolynomialScalars
-import combinatorics.polynomial_vacuum.algebra.NodeFactors
+import Combinatorics.PolynomialVacuum.Algebra.PolynomialScalars
+import Combinatorics.PolynomialVacuum.Algebra.NodeFactors
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSelectedRefreshRows
-import computability.vpvnp.PairSelectedShrinkRows
-import computability.vpvnp.PairVirtualSelectedRoles
-import computability.vpvnp.PairVirtualCursorLeafNumbered
+import Computability.VPVNP.PairSelectedRefreshRows
+import Computability.VPVNP.PairSelectedShrinkRows
+import Computability.VPVNP.PairVirtualSelectedRoles
+import Computability.VPVNP.PairVirtualCursorLeafNumbered
 
 /-! # The three native readers on the same selected vertex burst -/
 

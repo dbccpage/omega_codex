@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveVirtualPairs
-import computability.vpvnp.LiveLocalGroupCount
+import Computability.VPVNP.LiveVirtualPairs
+import Computability.VPVNP.LiveLocalGroupCount
 
 /-!
 # Assembling the certificate on the fixed live instruction table

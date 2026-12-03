@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative_picard.SourceCartierIso
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative_picard.ImageSheafIso
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RelativePicard.SourceCartierIso
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RelativePicard.ImageSheafIso
 
 /-! # Image From Geometric -/
 

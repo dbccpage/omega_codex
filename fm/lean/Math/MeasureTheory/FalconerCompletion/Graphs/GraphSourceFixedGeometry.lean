@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.TwoRpowNMul
-import measure_theory.falconer_completion.graphs.GraphFixedSpatialTerm
+import MeasureTheory.FalconerCompletion.Angular.TwoRpowNMul
+import MeasureTheory.FalconerCompletion.Graphs.GraphFixedSpatialTerm
 
 namespace OAI
 

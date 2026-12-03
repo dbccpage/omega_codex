@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.convexity.MaximumJensenFamily
-import analysis.biholder_transport.regularity.FrameAbsorption
-import analysis.biholder_transport.linear_algebra.FirstRank
-import analysis.biholder_transport.coordinates.ChartParameter
+import Analysis.BiholderTransport.Convexity.MaximumJensenFamily
+import Analysis.BiholderTransport.Regularity.FrameAbsorption
+import Analysis.BiholderTransport.LinearAlgebra.FirstRank
+import Analysis.BiholderTransport.Coordinates.ChartParameter
 
 namespace OAI
 

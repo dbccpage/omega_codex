@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CechIntersections
-import number_theory.padic_hodge.integral_comparison.affine_open.DeRham
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CechIntersections
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.DeRham
 
 /-! # Cech De Rham -/
 

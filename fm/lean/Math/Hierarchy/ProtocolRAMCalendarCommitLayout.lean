@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMNativePriceLabels
-import hierarchy.ProtocolRAMStockCommitPortSources
-import hierarchy.ProtocolRAMCalendarCommitPrice
-import hierarchy.ProtocolRAMBinarySpan
+import Hierarchy.ProtocolRAMNativePriceLabels
+import Hierarchy.ProtocolRAMStockCommitPortSources
+import Hierarchy.ProtocolRAMCalendarCommitPrice
+import Hierarchy.ProtocolRAMBinarySpan
 
 namespace OAI
 /-! # Fresh commodity accumulation and immutable chronological stock snapshots -/

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.HalfLinePuncturedNeighborhood
-import geometry.surface_immersion.geometry.BoundaryIncidentPiece
+import Geometry.SurfaceImmersion.Geometry.HalfLinePuncturedNeighborhood
+import Geometry.SurfaceImmersion.Geometry.BoundaryIncidentPiece
 
 namespace OAI
 

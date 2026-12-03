@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.AffineOpenDifferential
-import algebraic_geometry.foundations.scheme.AffineOpenSmooth
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineOpenDifferential
+import AlgebraicGeometry.Foundations.Scheme.AffineOpenSmooth
 
 /-! # Intrinsic Open Differential -/
 

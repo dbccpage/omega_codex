@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.NormalizedDenseSubgroup
-import number_theory.duke_prime_degree.geometry.NormalizerKernelCovariance
+import NumberTheory.DukePrimeDegree.Dynamics.NormalizedDenseSubgroup
+import NumberTheory.DukePrimeDegree.Geometry.NormalizerKernelCovariance
 
 namespace OAI
 

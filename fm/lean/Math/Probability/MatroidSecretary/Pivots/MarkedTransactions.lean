@@ -1,5 +1,5 @@
-import probability.matroid_secretary.pivots.MarkedQueryProgramModel
-import probability.matroid_prophet.Main
+import Probability.MatroidSecretary.Pivots.MarkedQueryProgramModel
+import Probability.MatroidProphet.Main
 
 namespace OAI
 

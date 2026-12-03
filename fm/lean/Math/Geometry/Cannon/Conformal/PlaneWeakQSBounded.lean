@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.conformal.BoundedCrossRatios
+import Geometry.Cannon.Conformal.BoundedCrossRatios
 
 namespace OAI
 

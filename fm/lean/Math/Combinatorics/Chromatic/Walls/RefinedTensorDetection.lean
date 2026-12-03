@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.RefinedLaurent
-import combinatorics.chromatic.shuffle.CrossCancellation
+import Combinatorics.Chromatic.Walls.RefinedLaurent
+import Combinatorics.Chromatic.Shuffle.CrossCancellation
 
 namespace OAI
 

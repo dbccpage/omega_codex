@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.matrix_bounds.TraceInterpolation
+import Probability.BinarySweep.MatrixBounds.TraceInterpolation
 
 namespace OAI
 

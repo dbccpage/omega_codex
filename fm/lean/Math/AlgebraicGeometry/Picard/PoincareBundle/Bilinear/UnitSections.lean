@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.FrameProducts
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ProductSections
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.FrameProducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ProductSections
 
 /-! # Unit Sections -/
 

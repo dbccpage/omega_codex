@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_gap.terminal.TerminalDeterministic
-import probability.sk_gap.brownian.GibbsContinuity
-import probability.sk_gap.localization.RareCoordinate
-import probability.sk_gap.posterior.GaussianChannel
+import Probability.SKGap.Terminal.TerminalDeterministic
+import Probability.SKGap.Brownian.GibbsContinuity
+import Probability.SKGap.Localization.RareCoordinate
+import Probability.SKGap.Posterior.GaussianChannel
 
 namespace OAI
 

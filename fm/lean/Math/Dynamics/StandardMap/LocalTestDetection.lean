@@ -1,4 +1,4 @@
-import dynamics.standard_map.LocalMidpointAffine
+import Dynamics.StandardMap.LocalMidpointAffine
 
 namespace OAI
 

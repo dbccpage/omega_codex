@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.DiagonalSmallResidueNormActualProduct
-import number_theory.ostmann.arithmetic.HistoryResidueRegular
+import NumberTheory.Ostmann.Arithmetic.DiagonalSmallResidueNormActualProduct
+import NumberTheory.Ostmann.Arithmetic.HistoryResidueRegular
 
 namespace OAI
 

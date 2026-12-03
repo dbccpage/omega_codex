@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.RootTowerLengthEq
+import RingTheory.Multiplicity.RootTowerLengthEq
 
 namespace OAI
 

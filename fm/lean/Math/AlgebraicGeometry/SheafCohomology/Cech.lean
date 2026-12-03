@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.cech.Comparison
-import algebraic_geometry.sheaf_cohomology.CechFiniteCover
-import algebraic_geometry.sheaf_cohomology.LinearComparison
+import AlgebraicGeometry.SheafCohomology.Cech.Comparison
+import AlgebraicGeometry.SheafCohomology.CechFiniteCover
+import AlgebraicGeometry.SheafCohomology.LinearComparison
 
 /-! # Cech -/
 

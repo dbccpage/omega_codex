@@ -1,8 +1,8 @@
-import algebraic_geometry.formal_geometry.completion.projective.Numerics
-import algebraic_geometry.formal_geometry.completion.projective.SectionFiniteness
-import algebraic_geometry.sheaf_cohomology.projective.PresentationSections
-import algebraic_geometry.sheaf_cohomology.projective.GlobalSectionsMono
-import algebraic_geometry.sheaf_cohomology.projective.ExactSequenceFinrank
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.Numerics
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.SectionFiniteness
+import AlgebraicGeometry.SheafCohomology.Projective.PresentationSections
+import AlgebraicGeometry.SheafCohomology.Projective.GlobalSectionsMono
+import AlgebraicGeometry.SheafCohomology.Projective.ExactSequenceFinrank
 
 /-! # Hilbert Additivity -/
 

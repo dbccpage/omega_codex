@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.cones.BimoduleTwoConeExact
-import algebra.auslander_reiten.bar.BarTensorRegular
-import algebra.auslander_reiten.cones.TwoConeBaseRestriction
+import Algebra.AuslanderReiten.Cones.BimoduleTwoConeExact
+import Algebra.AuslanderReiten.Bar.BarTensorRegular
+import Algebra.AuslanderReiten.Cones.TwoConeBaseRestriction
 
 namespace OAI
 

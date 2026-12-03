@@ -1,9 +1,9 @@
 import Mathlib
-import topology.artin_groups.coxeter.ReducedWordProperty
-import topology.artin_groups.complexes.PacketPermEnumeration
-import topology.artin_groups.coxeter.AltListMap
-import topology.artin_groups.coxeter.OrdinaryTwistBraid
-import topology.artin_groups.complexes.HighestLocalGeneratorTest
+import Topology.ArtinGroups.Coxeter.ReducedWordProperty
+import Topology.ArtinGroups.Complexes.PacketPermEnumeration
+import Topology.ArtinGroups.Coxeter.AltListMap
+import Topology.ArtinGroups.Coxeter.OrdinaryTwistBraid
+import Topology.ArtinGroups.Complexes.HighestLocalGeneratorTest
 
 namespace OAI
 

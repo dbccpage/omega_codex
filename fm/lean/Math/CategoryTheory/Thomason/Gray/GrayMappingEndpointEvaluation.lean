@@ -1,8 +1,8 @@
-import category_theory.thomason.gray.GlobePastingDensity
-import category_theory.thomason.gray.PastingGlobeChains
-import category_theory.thomason.gray.TopologicalIntervalCylinder
-import category_theory.thomason.strict.StrictTerminalConeCategory
-import category_theory.thomason.transfer.PastingGlobeCylinderPushout
+import CategoryTheory.Thomason.Gray.GlobePastingDensity
+import CategoryTheory.Thomason.Gray.PastingGlobeChains
+import CategoryTheory.Thomason.Gray.TopologicalIntervalCylinder
+import CategoryTheory.Thomason.Strict.StrictTerminalConeCategory
+import CategoryTheory.Thomason.Transfer.PastingGlobeCylinderPushout
 
 namespace OAI
 

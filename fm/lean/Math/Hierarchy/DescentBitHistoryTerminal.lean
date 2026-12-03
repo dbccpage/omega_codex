@@ -1,5 +1,5 @@
-import hierarchy.DescentFiniteWordRead
-import hierarchy.DescentBoundedBitHistory
+import Hierarchy.DescentFiniteWordRead
+import Hierarchy.DescentBoundedBitHistory
 
 namespace OAI
 /-! # Final word-port representation of an exactly bit-addressed atom history -/

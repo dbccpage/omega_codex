@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.CoefficientDerivative
-import algebraic_geometry.divisor_class.chern.holomorphic.DerivativeBound
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CoefficientDerivative
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.DerivativeBound
 
 /-! # Coefficient Energy Bound -/
 

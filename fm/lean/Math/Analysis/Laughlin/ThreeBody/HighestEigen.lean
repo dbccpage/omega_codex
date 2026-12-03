@@ -1,6 +1,6 @@
-import analysis.laughlin.spin.WeightSlice
-import analysis.laughlin.three_body.HighestReadout
-import analysis.laughlin.three_body.SpinCovariance
+import Analysis.Laughlin.Spin.WeightSlice
+import Analysis.Laughlin.ThreeBody.HighestReadout
+import Analysis.Laughlin.ThreeBody.SpinCovariance
 
 namespace OAI
 

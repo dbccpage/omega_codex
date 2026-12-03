@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.FixedRestriction
-import algebraic_geometry.picard.poincare_bundle.tensor.PullbackSwap
-import algebraic_geometry.picard.poincare_bundle.tensor.SwapNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.FixedRestriction
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.PullbackSwap
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.SwapNaturality
 
 /-! # Exchanged Restriction -/
 

@@ -1,4 +1,4 @@
-import analysis.o_infinity.RowCocycleDefect
+import Analysis.OInfinity.RowCocycleDefect
 
 namespace OAI
 

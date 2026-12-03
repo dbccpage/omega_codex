@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.MapRestrict
+import Algebra.GroupRing.MapRestrict
 
 namespace OAI
 

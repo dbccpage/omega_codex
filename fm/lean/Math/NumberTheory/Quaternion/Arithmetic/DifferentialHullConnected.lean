@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.DifferentialPrime
-import number_theory.arithmetic_groups.lattices.DifferentialHullGroup
-import number_theory.arithmetic_groups.lattices.ConnectedBaseChange
+import NumberTheory.Quaternion.Arithmetic.DifferentialPrime
+import NumberTheory.ArithmeticGroups.Lattices.DifferentialHullGroup
+import NumberTheory.ArithmeticGroups.Lattices.ConnectedBaseChange
 
 /-! # Differential Hull Connected -/
 

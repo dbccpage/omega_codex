@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ModularRadonScaling
+import Analysis.KadisonKastler.ModularRadonScaling
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.PosPart.Isometric
 
 namespace OAI

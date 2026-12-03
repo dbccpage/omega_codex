@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.IdealThetaMellin
-import number_theory.cubic_moment.estimates.HeckeThetaCompletion
+import NumberTheory.CubicMoment.Estimates.IdealThetaMellin
+import NumberTheory.CubicMoment.Estimates.HeckeThetaCompletion
 
 namespace OAI
 

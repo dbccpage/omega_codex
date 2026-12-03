@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.ManifoldCompactExtension
-import geometry.nodal_sets.elliptic.SeedCoordinateField
-import geometry.nodal_sets.elliptic.SeedPatchTopology
+import Geometry.NodalSets.Charts.ManifoldCompactExtension
+import Geometry.NodalSets.Elliptic.SeedCoordinateField
+import Geometry.NodalSets.Elliptic.SeedPatchTopology
 
 namespace OAI
 

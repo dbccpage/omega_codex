@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.KernelFactorization
+import NumberTheory.Ostmann.QuadraticCenter.KernelFactorization
 
 namespace OAI
 

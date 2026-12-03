@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.NormalizationRings
+import AlgebraicGeometry.NumericalDimension.NormalizationRings
 
 namespace OAI
 

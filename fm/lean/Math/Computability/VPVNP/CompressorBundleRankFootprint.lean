@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsPortRankScan
-import computability.vpvnp.CompressorSlotScanFootprint
+import Computability.VPVNP.CompressorRecordsPortRankScan
+import Computability.VPVNP.CompressorSlotScanFootprint
 
 /-! # Probe addresses of the absolute-port rank scan
 

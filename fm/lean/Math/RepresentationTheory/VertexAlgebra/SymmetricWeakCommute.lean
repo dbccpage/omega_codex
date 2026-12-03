@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.TimeAverageGraph
+import RepresentationTheory.VertexAlgebra.TimeAverageGraph
 
 namespace OAI
 

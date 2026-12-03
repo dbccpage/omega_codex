@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.FiniteFlatCoverDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.FiniteFlatCoverDescent
 
 /-! # Affine Open Cover -/
 

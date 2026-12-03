@@ -1,6 +1,6 @@
-import computability.unique_games.decoding.ProductLaw
-import computability.unique_games.decoding.WeightedPartition
-import computability.unique_games.soundness.ConditionalSimulationLemmas
+import Computability.UniqueGames.Decoding.ProductLaw
+import Computability.UniqueGames.Decoding.WeightedPartition
+import Computability.UniqueGames.Soundness.ConditionalSimulationLemmas
 
 namespace OAI
 

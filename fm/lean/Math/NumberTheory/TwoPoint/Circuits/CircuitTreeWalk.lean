@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitCanonicalTree
-import number_theory.two_point.circuits.CircuitQueryWalk
+import NumberTheory.TwoPoint.Circuits.CircuitCanonicalTree
+import NumberTheory.TwoPoint.Circuits.CircuitQueryWalk
 
 namespace OAI
 

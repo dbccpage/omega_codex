@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.LagrangeDegree
+import Combinatorics.PolynomialVacuum.Algebra.LagrangeDegree
 
 namespace OAI
 

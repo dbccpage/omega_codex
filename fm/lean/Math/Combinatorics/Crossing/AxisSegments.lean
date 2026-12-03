@@ -1,4 +1,4 @@
-import combinatorics.crossing.ProperSegmentCrossing
+import Combinatorics.Crossing.ProperSegmentCrossing
 
 namespace OAI
 

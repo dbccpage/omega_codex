@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.validation.ValidationGapCosts
-import combinatorics.sharp_ramsey.parameters.ProjectionScales
+import Combinatorics.SharpRamsey.Validation.ValidationGapCosts
+import Combinatorics.SharpRamsey.Parameters.ProjectionScales
 
 namespace OAI
 

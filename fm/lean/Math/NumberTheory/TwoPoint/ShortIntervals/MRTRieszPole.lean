@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTRieszMangoldt
-import number_theory.two_point.short_intervals.MRTRieszBounds
-import number_theory.two_point.short_intervals.MRTZetaPole
+import NumberTheory.TwoPoint.ShortIntervals.MRTRieszMangoldt
+import NumberTheory.TwoPoint.ShortIntervals.MRTRieszBounds
+import NumberTheory.TwoPoint.ShortIntervals.MRTZetaPole
 
 namespace OAI
 

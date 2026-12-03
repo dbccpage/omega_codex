@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularStripSpectralBoundary
-import analysis.kadison_kastler.ModularKMSVectors
+import Analysis.KadisonKastler.ModularStripSpectralBoundary
+import Analysis.KadisonKastler.ModularKMSVectors
 
 namespace OAI
 

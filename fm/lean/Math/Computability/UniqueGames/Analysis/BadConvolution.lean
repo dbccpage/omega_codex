@@ -1,10 +1,10 @@
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Tauto
-import computability.unique_games.analysis.AntecedentCountLemmas
-import computability.unique_games.analysis.DegreeCover
-import computability.unique_games.analysis.DyadicError
-import computability.unique_games.analysis.SubspaceCountingLemmas
+import Computability.UniqueGames.Analysis.AntecedentCountLemmas
+import Computability.UniqueGames.Analysis.DegreeCover
+import Computability.UniqueGames.Analysis.DyadicError
+import Computability.UniqueGames.Analysis.SubspaceCountingLemmas
 
 namespace OAI
 

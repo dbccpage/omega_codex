@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MonoidHomOpenLocality
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.BaseSquareIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.UniversalPointedHomomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.DualProjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterPullbackMonoidIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MonoidHomOpenLocality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.BaseSquareIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.UniversalPointedHomomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.DualProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterPullbackMonoidIso
 
 /-! # Pointed Dual Hom -/
 

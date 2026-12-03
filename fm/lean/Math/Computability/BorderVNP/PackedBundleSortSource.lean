@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBundleSort
-import computability.border_vnp.CellPacketGeometryGateBudget
+import Computability.BorderVNP.PackedBundleSort
+import Computability.BorderVNP.CellPacketGeometryGateBudget
 
 /-! # Constructing the scalar header fields from public placement and geometry words
 

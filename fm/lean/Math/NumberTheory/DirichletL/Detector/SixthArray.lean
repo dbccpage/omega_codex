@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.SixthMask
-import number_theory.dirichlet_l.detector.RawArithmetic
+import NumberTheory.DirichletL.Detector.SixthMask
+import NumberTheory.DirichletL.Detector.RawArithmetic
 
 namespace OAI
 

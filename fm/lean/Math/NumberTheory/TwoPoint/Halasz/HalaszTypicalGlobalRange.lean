@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszTypicalGlobalMean
-import number_theory.two_point.halasz.HalaszShortEndpoint
+import NumberTheory.TwoPoint.Halasz.HalaszTypicalGlobalMean
+import NumberTheory.TwoPoint.Halasz.HalaszShortEndpoint
 
 namespace OAI
 

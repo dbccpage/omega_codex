@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.DetectorPlainFiberCount
-import number_theory.dirichlet_l.hecke.DetectorCoefficientTransfer
-import number_theory.dirichlet_l.hecke.InverseAmplificationRowwise
+import NumberTheory.DirichletL.Hecke.DetectorPlainFiberCount
+import NumberTheory.DirichletL.Hecke.DetectorCoefficientTransfer
+import NumberTheory.DirichletL.Hecke.InverseAmplificationRowwise
 
 namespace OAI
 

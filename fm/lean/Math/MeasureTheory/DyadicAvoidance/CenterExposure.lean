@@ -1,4 +1,4 @@
-import measure_theory.dyadic_avoidance.AdaptiveLabels
+import MeasureTheory.DyadicAvoidance.AdaptiveLabels
 
 namespace OAI
 

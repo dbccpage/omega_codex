@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaForcingProfile
-import number_theory.cubic_moment.theta.CubicThetaForcingCore
+import NumberTheory.CubicMoment.Theta.CubicThetaForcingProfile
+import NumberTheory.CubicMoment.Theta.CubicThetaForcingCore
 import Mathlib.Topology.Order.ProjIcc
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 

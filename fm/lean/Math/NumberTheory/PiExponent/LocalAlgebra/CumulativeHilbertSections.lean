@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Fin
-import number_theory.pi_exponent.geometry.NormalizationGrowth
-import number_theory.pi_exponent.polynomials.HomogeneousQuotientDimension
+import NumberTheory.PiExponent.Geometry.NormalizationGrowth
+import NumberTheory.PiExponent.Polynomials.HomogeneousQuotientDimension
 
 namespace OAI
 

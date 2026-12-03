@@ -1,5 +1,5 @@
 import Mathlib.Tactic.LinearCombination
-import analysis.laughlin.pair.PolynomialLadder
+import Analysis.Laughlin.Pair.PolynomialLadder
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.IntegralProducts
-import algebraic_geometry.complex_multiplication.RationalGroupEndomorphisms
+import AlgebraicGeometry.ComplexMultiplication.IntegralProducts
+import AlgebraicGeometry.ComplexMultiplication.RationalGroupEndomorphisms
 import Mathlib.AlgebraicGeometry.Group.Abelian
-import algebraic_geometry.foundations.ProjectiveSpaceIs
+import AlgebraicGeometry.Foundations.ProjectiveSpaceIs
 import Mathlib.NumberTheory.NumberField.CMField
 
 /-! # Abelian Groups -/

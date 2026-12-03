@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.picard.GlobalFunctions
-import algebraic_geometry.pel_moduli.integral_model.picard.ModuleHomSheaf
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.GlobalFunctions
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.ModuleHomSheaf
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Module Hom Gluing -/

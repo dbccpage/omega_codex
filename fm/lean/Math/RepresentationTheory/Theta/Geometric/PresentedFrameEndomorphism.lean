@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.intrinsic_frame.CentralIdentification
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.CentralIdentification
 
 /-! # Presented Frame Endomorphism -/
 

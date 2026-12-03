@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.CovectorAlternationAction
-import algebraic_geometry.divisor_class.chern.line.CovectorHessian
-import algebraic_geometry.divisor_class.chern.line.CovectorConnectionOperator
+import AlgebraicGeometry.DivisorClass.Chern.CovectorAlternationAction
+import AlgebraicGeometry.DivisorClass.Chern.Line.CovectorHessian
+import AlgebraicGeometry.DivisorClass.Chern.Line.CovectorConnectionOperator
 
 /-! # Hessian Bilinear -/
 

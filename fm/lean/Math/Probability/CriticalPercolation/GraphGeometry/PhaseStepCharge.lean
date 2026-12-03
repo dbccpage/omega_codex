@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.product_measure.Delta
-import probability.critical_percolation.graph_geometry.WiredEvent
-import probability.critical_percolation.graph_geometry.ProbIsolateThree
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.ProductMeasure.Delta
+import Probability.CriticalPercolation.GraphGeometry.WiredEvent
+import Probability.CriticalPercolation.GraphGeometry.ProbIsolateThree
 
 namespace OAI
 

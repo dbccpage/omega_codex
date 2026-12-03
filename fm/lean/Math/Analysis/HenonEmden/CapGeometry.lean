@@ -1,4 +1,4 @@
-import analysis.henon_emden.PotentialContinuity
+import Analysis.HenonEmden.PotentialContinuity
 
 namespace OAI
 

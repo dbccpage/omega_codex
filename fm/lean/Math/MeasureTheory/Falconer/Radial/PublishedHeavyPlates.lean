@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.AffineSubspaceFrostman
+import MeasureTheory.Falconer.Radial.AffineSubspaceFrostman
 
 namespace OAI
 

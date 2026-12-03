@@ -1,16 +1,16 @@
-import computability.vpvnp.CompressorSlotPhaseCosts
-import computability.vpvnp.CompressorRecordGreedyPass
-import computability.vpvnp.CompressorRecordRefreshPrepare
-import computability.vpvnp.CompressorRecordRefreshSupplyScan
-import computability.vpvnp.CompressorRecordsBundleScan
-import computability.vpvnp.CompressorRecordsShrinkScan
-import computability.vpvnp.CompressorBundleFixedGather
-import computability.vpvnp.CompressorBundleKeyTable
-import computability.vpvnp.CompressorShrinkMotifAbsolute
-import computability.vpvnp.CompressorRecordsPortRankRAM
-import computability.vpvnp.CompressorRecordsBundlePrefixRAM
-import computability.vpvnp.CompressorRecordsABWidths
-import computability.vpvnp.CompressorShrinkDemandGatherCall
+import Computability.VPVNP.CompressorSlotPhaseCosts
+import Computability.VPVNP.CompressorRecordGreedyPass
+import Computability.VPVNP.CompressorRecordRefreshPrepare
+import Computability.VPVNP.CompressorRecordRefreshSupplyScan
+import Computability.VPVNP.CompressorRecordsBundleScan
+import Computability.VPVNP.CompressorRecordsShrinkScan
+import Computability.VPVNP.CompressorBundleFixedGather
+import Computability.VPVNP.CompressorBundleKeyTable
+import Computability.VPVNP.CompressorShrinkMotifAbsolute
+import Computability.VPVNP.CompressorRecordsPortRankRAM
+import Computability.VPVNP.CompressorRecordsBundlePrefixRAM
+import Computability.VPVNP.CompressorRecordsABWidths
+import Computability.VPVNP.CompressorShrinkDemandGatherCall
 
 /-!
 # Native worker traffic at an actual compressor state

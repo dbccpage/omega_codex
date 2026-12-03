@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.OneParameterIntegralCurve
-import group_theory.polycyclic_recognition.algebra.DynkinInput
+import GroupTheory.PolycyclicRecognition.Analysis.OneParameterIntegralCurve
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinInput
 
 namespace OAI
 

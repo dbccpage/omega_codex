@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.PeriodFrameFamilies
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PeriodFrameFamilies
 
 /-! # Period Matrix Families -/
 

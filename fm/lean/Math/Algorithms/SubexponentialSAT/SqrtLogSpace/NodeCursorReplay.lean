@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryAssembler
-import algorithms.subexponential_sat.sqrt_log_space.NodeFinishReplay
-import algorithms.subexponential_sat.sqrt_log.ProgramTapeReplayMacros
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryAssembler
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NodeFinishReplay
+import Algorithms.SubexponentialSAT.SqrtLog.ProgramTapeReplayMacros
 
 /-! Actual node-cursor initialization and frame parsing never read or write
 the external marked-record cursor320 or accumulated mass322. -/

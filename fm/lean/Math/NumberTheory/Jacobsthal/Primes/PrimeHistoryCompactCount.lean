@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.CanonicalCoupledHistories
+import NumberTheory.Jacobsthal.Estimates.CanonicalCoupledHistories
 
 namespace OAI
 

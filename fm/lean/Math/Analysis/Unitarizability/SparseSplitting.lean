@@ -1,4 +1,4 @@
-import analysis.unitarizability.EndpointAssignment
+import Analysis.Unitarizability.EndpointAssignment
 import Mathlib.Analysis.InnerProductSpace.l2Space
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Tactic.NormNum

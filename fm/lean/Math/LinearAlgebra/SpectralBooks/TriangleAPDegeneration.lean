@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.GeometricRestriction
-import linear_algebra.spectral_books.TriangleAPFormat
+import LinearAlgebra.SpectralBooks.GeometricRestriction
+import LinearAlgebra.SpectralBooks.TriangleAPFormat
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Specializing the wire triangle to arithmetic-progression support

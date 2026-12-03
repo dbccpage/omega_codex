@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteInnerAveraging
+import Analysis.KadisonKastler.FiniteInnerAveraging
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 
 namespace OAI

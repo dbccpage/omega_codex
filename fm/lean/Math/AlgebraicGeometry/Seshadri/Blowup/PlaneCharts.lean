@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.EtalePointChart
-import algebraic_geometry.seshadri.blowup.Gluing
+import AlgebraicGeometry.Seshadri.Geometry.EtalePointChart
+import AlgebraicGeometry.Seshadri.Blowup.Gluing
 
 namespace OAI
 

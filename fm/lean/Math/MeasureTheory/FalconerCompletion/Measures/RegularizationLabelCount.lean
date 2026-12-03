@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.recursion.DivisionBlocksControl
+import MeasureTheory.FalconerCompletion.Recursion.DivisionBlocksControl
 
 namespace OAI
 

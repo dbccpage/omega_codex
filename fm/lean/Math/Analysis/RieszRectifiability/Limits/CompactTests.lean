@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.MeanZero
+import Analysis.RieszRectifiability.Kernel.MeanZero
 
 namespace OAI
 

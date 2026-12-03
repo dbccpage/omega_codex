@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldSpinProductLaw
+import Probability.InvariantIsing.Fields.FieldSpinProductLaw
 
 namespace OAI
 

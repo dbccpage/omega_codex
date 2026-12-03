@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCubeOpenPlacement
-import computability.border_vnp.FiniteEvaluatorCubeOpenCensus
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenPlacement
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenCensus
 
 /-! # Original signed bundle headers and controls at the native data-writer entry
 

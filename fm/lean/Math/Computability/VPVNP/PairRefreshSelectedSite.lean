@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshHookSite
-import computability.vpvnp.PairRefreshTraversalBounds
+import Computability.VPVNP.PairRefreshHookSite
+import Computability.VPVNP.PairRefreshTraversalBounds
 
 /-!
 # A refresh hook at its selected physical row

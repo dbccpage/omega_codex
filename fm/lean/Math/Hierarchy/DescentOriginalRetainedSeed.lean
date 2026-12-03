@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalRetainedWorld
-import hierarchy.DescentBundleSeed
+import Hierarchy.DescentOriginalRetainedWorld
+import Hierarchy.DescentBundleSeed
 
 namespace OAI
 /-! # Genuine recipe fields and the physical stride of the original seed -/

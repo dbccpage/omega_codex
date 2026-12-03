@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.Site
-import number_theory.padic_hodge.integral_comparison.crystalline.SliceImage
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.Site
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SliceImage
 import Mathlib.CategoryTheory.Limits.FullSubcategory
 
 /-! # Products -/

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.MetricCoercivity
-import geometry.nodal_sets.charts.MetricFrameOps
+import Geometry.NodalSets.Charts.MetricCoercivity
+import Geometry.NodalSets.Charts.MetricFrameOps
 
 namespace OAI
 

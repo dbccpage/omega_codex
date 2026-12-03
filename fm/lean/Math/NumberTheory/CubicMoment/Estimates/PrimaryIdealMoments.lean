@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimaryHeckeCharacter
-import number_theory.cubic_moment.estimates.IdealMixedMoments
+import NumberTheory.CubicMoment.Estimates.PrimaryHeckeCharacter
+import NumberTheory.CubicMoment.Estimates.IdealMixedMoments
 
 namespace OAI
 

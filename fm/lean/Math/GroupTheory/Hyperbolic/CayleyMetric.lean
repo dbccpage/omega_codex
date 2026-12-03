@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.ThinTriangles
+import GroupTheory.Hyperbolic.ThinTriangles
 
 namespace OAI
 

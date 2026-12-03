@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorDeterministicGroup
+import Computability.VPVNP.CompressorDeterministicGroup
 
 /-! # Communication charges across a source-group split
 

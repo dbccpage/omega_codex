@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.PuncturedParametricDbarPrimitive
-import algebraic_geometry.comparison.betti.PuncturedDirections
+import AlgebraicGeometry.Comparison.Betti.PuncturedParametricDbarPrimitive
+import AlgebraicGeometry.Comparison.Betti.PuncturedDirections
 
 /-! # Punctured Parametric Dbar -/
 

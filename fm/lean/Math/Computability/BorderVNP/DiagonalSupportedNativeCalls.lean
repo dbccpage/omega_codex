@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSupportedSparseTeams
+import Computability.BorderVNP.DiagonalSupportedSparseTeams
 
 /-! # The selected native sparse continuations and their readbacks -/
 

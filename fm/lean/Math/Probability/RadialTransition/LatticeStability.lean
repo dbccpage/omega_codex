@@ -1,4 +1,4 @@
-import probability.radial_transition.ScaledKernels
+import Probability.RadialTransition.ScaledKernels
 
 namespace OAI
 

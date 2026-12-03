@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.jacobsthal.estimates.LocalGraphIff
-import number_theory.jacobsthal.estimates.NestedDegreeBounds
+import NumberTheory.Jacobsthal.Estimates.LocalGraphIff
+import NumberTheory.Jacobsthal.Estimates.NestedDegreeBounds
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentProfiledResetArgumentHeaders
-import hierarchy.DescentProfiledResetArchiveReturn
-import hierarchy.DescentProfiledResetRangeFields
-import hierarchy.DescentProfiledResetAcquiredRoles
+import Hierarchy.DescentProfiledResetArgumentHeaders
+import Hierarchy.DescentProfiledResetArchiveReturn
+import Hierarchy.DescentProfiledResetRangeFields
+import Hierarchy.DescentProfiledResetAcquiredRoles
 
 namespace OAI
 /-! # The actual seven fields of the successor archive after a registered reset -/

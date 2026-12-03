@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.MinimalComplexReduction
-import ring_theory.multiplicity.ScalarExtensionHomotopy
+import RingTheory.Multiplicity.MinimalComplexReduction
+import RingTheory.Multiplicity.ScalarExtensionHomotopy
 
 namespace OAI
 

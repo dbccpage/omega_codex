@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.EmbeddingDecomposition
+import AlgebraicGeometry.ComplexMultiplication.EmbeddingDecomposition
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 /-! # Rank Three Embedding Coordinates -/

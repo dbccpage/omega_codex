@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.CutFiberAverage
-import number_theory.ostmann.tree.QuartetFactorizationFibers
+import NumberTheory.Ostmann.Tree.CutFiberAverage
+import NumberTheory.Ostmann.Tree.QuartetFactorizationFibers
 
 namespace OAI
 

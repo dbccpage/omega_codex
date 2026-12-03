@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.JointEigenspace
-import analysis.irrational_rotation.model.OperatorProperties
-import analysis.irrational_rotation.analysis.GeneratedVonNeumann
+import Analysis.IrrationalRotation.Model.JointEigenspace
+import Analysis.IrrationalRotation.Model.OperatorProperties
+import Analysis.IrrationalRotation.Analysis.GeneratedVonNeumann
 
 namespace OAI
 

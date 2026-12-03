@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.MobiusRegroup
-import number_theory.dirichlet_l.moments.FixedRay
-import number_theory.dirichlet_l.moments.RowNorm
+import NumberTheory.DirichletL.Moments.MobiusRegroup
+import NumberTheory.DirichletL.Moments.FixedRay
+import NumberTheory.DirichletL.Moments.RowNorm
 
 namespace OAI
 

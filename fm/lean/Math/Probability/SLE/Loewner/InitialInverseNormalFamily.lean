@@ -1,4 +1,4 @@
-import probability.sle.loewner.InitialInverseChart
+import Probability.SLE.Loewner.InitialInverseChart
 import TauCeti.Analysis.Complex.Conformal.Montel.Basic
 
 namespace OAI

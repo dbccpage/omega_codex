@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.GeometricIsogeny
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.GeometricIsogeny
 import Mathlib.Data.ZMod.Basic
 
 /-! # Torsion Tower -/

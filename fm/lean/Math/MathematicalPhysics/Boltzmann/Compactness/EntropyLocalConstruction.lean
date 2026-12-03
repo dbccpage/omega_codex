@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.approximation.CapEntropyMoments
-import mathematical_physics.boltzmann.compactness.LocalAdmissibility
-import mathematical_physics.boltzmann.compactness.EntropyDissipationAverage
+import MathematicalPhysics.Boltzmann.Approximation.CapEntropyMoments
+import MathematicalPhysics.Boltzmann.Compactness.LocalAdmissibility
+import MathematicalPhysics.Boltzmann.Compactness.EntropyDissipationAverage
 
 namespace OAI
 

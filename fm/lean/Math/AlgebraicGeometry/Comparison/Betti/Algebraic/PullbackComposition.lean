@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.PullbackComposition
+import AlgebraicGeometry.Comparison.Betti.PullbackComposition
 
 /-! # Pullback Composition -/
 

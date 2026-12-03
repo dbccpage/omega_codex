@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.Connectivity
+import Combinatorics.ListHadwiger.Connectivity
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteComparison
-import algebraic_geometry.cycle_class.geometric.SmallMayerVietoris
-import algebraic_geometry.cycle_class.geometric.RelativeChainSupport
-import algebraic_geometry.cycle_class.geometric.Point
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteComparison
+import AlgebraicGeometry.CycleClass.Geometric.SmallMayerVietoris
+import AlgebraicGeometry.CycleClass.Geometric.RelativeChainSupport
+import AlgebraicGeometry.CycleClass.Geometric.Point
 
 /-! # Locally Finite Compact Restriction -/
 

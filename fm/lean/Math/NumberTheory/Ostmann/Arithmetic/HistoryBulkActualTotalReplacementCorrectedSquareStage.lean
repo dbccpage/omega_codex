@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementCorrectedSquarePoint
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementMean
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementCorrectedSquarePoint
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementMean
 
 namespace OAI
 

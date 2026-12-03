@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.LineFieldFrames
-import algebraic_geometry.hilbert_scheme.presentations.projective.OverlapRationalMonomials
-import algebraic_geometry.hilbert_scheme.presentations.projective.FrameExponents
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.LineFieldFrames
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.OverlapRationalMonomials
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.FrameExponents
 
 /-! # Line Rational Cocycle -/
 

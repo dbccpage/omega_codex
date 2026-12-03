@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.SlopeBoxMask
-import analysis.lipschitz_hilbert.estimates.MaskIntegral
+import Analysis.LipschitzHilbert.Estimates.SlopeBoxMask
+import Analysis.LipschitzHilbert.Estimates.MaskIntegral
 
 namespace OAI
 

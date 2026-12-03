@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterPositiveMassExclusion
-import number_theory.ostmann.characters.TailCharacterRotation
+import NumberTheory.Ostmann.Characters.CharacterPositiveMassExclusion
+import NumberTheory.Ostmann.Characters.TailCharacterRotation
 
 namespace OAI
 

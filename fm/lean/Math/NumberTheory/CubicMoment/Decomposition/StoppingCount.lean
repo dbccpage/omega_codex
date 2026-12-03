@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.RoughMoebius
+import NumberTheory.CubicMoment.Estimates.RoughMoebius
 
 namespace OAI
 

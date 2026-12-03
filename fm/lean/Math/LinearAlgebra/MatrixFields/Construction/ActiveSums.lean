@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.histories.HistorySums
+import LinearAlgebra.MatrixFields.Histories.HistorySums
 
 namespace OAI
 

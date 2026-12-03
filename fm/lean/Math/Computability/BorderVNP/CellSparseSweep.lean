@@ -1,4 +1,4 @@
-import computability.border_vnp.CellSparseTable
+import Computability.BorderVNP.CellSparseTable
 
 /-! # Scanning original private boxes while retaining their copy multiplicities -/
 

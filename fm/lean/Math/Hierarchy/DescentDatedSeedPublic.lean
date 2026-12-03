@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedSeedPublicCode
-import hierarchy.DescentDatedSeedBooted
-import hierarchy.DescentDatedSeedBootTariff
-import hierarchy.DescentTerminalFullPins
-import hierarchy.DescentPrivateHeaderCheap
+import Hierarchy.DescentDatedSeedPublicCode
+import Hierarchy.DescentDatedSeedBooted
+import Hierarchy.DescentDatedSeedBootTariff
+import Hierarchy.DescentTerminalFullPins
+import Hierarchy.DescentPrivateHeaderCheap
 
 namespace OAI
 /-! # One native startup across every proposal in the original candidate alphabet -/

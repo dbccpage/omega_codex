@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.PolynomialBasisExtension
+import NumberTheory.ArithmeticGroups.Lattices.PolynomialBasisExtension
 
 /-! # Uniform Polynomial Stabilizer -/
 

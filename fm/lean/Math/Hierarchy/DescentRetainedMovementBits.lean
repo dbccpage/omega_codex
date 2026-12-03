@@ -1,7 +1,7 @@
-import hierarchy.DescentRetainedMovementVolume
-import hierarchy.DescentDatedRetainedPitches
-import hierarchy.DescentWalshDyadicChosen
-import hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentRetainedMovementVolume
+import Hierarchy.DescentDatedRetainedPitches
+import Hierarchy.DescentWalshDyadicChosen
+import Hierarchy.DescentPackedChunkWork
 
 namespace OAI
 /-! # Calendar bit cost of the authentic retained data shuffle -/

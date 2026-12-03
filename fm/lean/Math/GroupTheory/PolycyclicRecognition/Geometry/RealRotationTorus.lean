@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.RealCartanRotations
+import GroupTheory.PolycyclicRecognition.Geometry.RealCartanRotations
 
 namespace OAI
 

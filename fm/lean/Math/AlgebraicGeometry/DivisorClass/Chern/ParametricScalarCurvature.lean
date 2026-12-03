@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ParameterDerivative
-import algebraic_geometry.divisor_class.chern.RealScalarOperator
+import AlgebraicGeometry.DivisorClass.Chern.ParameterDerivative
+import AlgebraicGeometry.DivisorClass.Chern.RealScalarOperator
 
 /-! # Parametric Scalar Curvature -/
 

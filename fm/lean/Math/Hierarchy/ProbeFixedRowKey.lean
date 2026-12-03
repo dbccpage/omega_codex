@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedQuoteDigits
-import hierarchy.ProbeStripQuoteStock
+import Hierarchy.ProbeFixedQuoteDigits
+import Hierarchy.ProbeStripQuoteStock
 
 namespace OAI
 /-! # The finite native key of a selected row on the fixed stock price grid -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteChains
-import algebraic_geometry.cycle_class.geometric.SingularChainSupport
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteChains
+import AlgebraicGeometry.CycleClass.Geometric.SingularChainSupport
 import Mathlib.Topology.Compactness.LocallyFinite
 
 /-! # Locally Finite Compact -/

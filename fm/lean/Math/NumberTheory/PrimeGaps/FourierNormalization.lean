@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.EulerProducts
+import NumberTheory.PrimeGaps.EulerProducts
 
 namespace OAI
 

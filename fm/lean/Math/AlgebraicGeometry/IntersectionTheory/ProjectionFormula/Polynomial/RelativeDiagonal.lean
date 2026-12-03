@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.DiagonalParameters
-import algebraic_geometry.intersection_theory.projection_formula.relative.TensorKernel
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.DiagonalParameters
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.TensorKernel
 
 /-! # Relative Diagonal -/
 

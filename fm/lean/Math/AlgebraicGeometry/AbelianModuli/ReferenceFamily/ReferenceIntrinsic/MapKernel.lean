@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_intrinsic.Transport
-import algebraic_geometry.abelian_moduli.reference_family.PeriodProjectionNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceIntrinsic.Transport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PeriodProjectionNaturality
 
 /-! # Map Kernel -/
 

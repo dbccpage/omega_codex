@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.ForwardSum
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ForwardSum
 
 namespace OAI
 

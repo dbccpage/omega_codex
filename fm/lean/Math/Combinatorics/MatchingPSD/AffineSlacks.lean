@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_psd.AffineModel
-import combinatorics.matching_psd.FiniteFactorization
+import Combinatorics.MatchingPSD.AffineModel
+import Combinatorics.MatchingPSD.FiniteFactorization
 
 namespace OAI
 

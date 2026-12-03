@@ -1,4 +1,4 @@
-import geometry.pinned_distances.EmpiricalCompactness
+import Geometry.PinnedDistances.EmpiricalCompactness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryChainAlgebra
-import algebra.finitistic.encoding.DirectedBound
+import Algebra.Finitistic.Ordinary.OrdinaryChainAlgebra
+import Algebra.Finitistic.Encoding.DirectedBound
 
 namespace OAI
 noncomputable section

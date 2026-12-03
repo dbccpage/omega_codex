@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PrincipalSmoothLimit
+import Analysis.CircleDomains.Sobolev.PrincipalSmoothLimit
 
 namespace OAI
 

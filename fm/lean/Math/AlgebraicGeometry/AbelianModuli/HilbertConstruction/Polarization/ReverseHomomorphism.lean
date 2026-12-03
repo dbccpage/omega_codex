@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.KernelAnnihilator
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.KernelFactorization
-import algebraic_geometry.abelian_moduli.hilbert_construction.EndomorphismScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.KernelAnnihilator
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.KernelFactorization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EndomorphismScalars
 
 /-! # Reverse Homomorphism -/
 

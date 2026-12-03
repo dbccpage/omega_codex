@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.VectorIdempotentCompleteness
+import Algebra.Finitistic.Localization.VectorIdempotentCompleteness
 
 namespace OAI
 noncomputable section

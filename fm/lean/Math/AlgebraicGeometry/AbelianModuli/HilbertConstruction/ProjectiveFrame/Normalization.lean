@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_frame.ScalarRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveFrame.ScalarRigidity
 import Mathlib.LinearAlgebra.Pi
 
 /-! # Normalization -/

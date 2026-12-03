@@ -1,4 +1,4 @@
-import hierarchy.TaggedWidePeerRoom
+import Hierarchy.TaggedWidePeerRoom
 
 namespace OAI
 /-! # Numerical pre/post aperture operands read from the three original chronological shelves -/

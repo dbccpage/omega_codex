@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.ExcludedDescent
+import Combinatorics.FiniteCircle.ExcludedDescent
 
 namespace OAI
 

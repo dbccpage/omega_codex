@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.SmallCohomology
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CrystallineRestrictionExt
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.SmallCohomology
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CrystallineRestrictionExt
 
 /-! # Small Reduction Square -/
 

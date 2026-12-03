@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.FlatEndingSplice
-import analysis.conductivity.fourier.TorusFourierAnalytic
+import Analysis.Conductivity.Branching.FlatEndingSplice
+import Analysis.Conductivity.Fourier.TorusFourierAnalytic
 
 namespace OAI
 

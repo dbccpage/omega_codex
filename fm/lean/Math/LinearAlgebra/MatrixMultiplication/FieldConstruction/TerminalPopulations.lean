@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_history.Populations
-import linear_algebra.matrix_multiplication.entropy.ConditionalRateBridge
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Populations
+import LinearAlgebra.MatrixMultiplication.Entropy.ConditionalRateBridge
 
 namespace OAI
 

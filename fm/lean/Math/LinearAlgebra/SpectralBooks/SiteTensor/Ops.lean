@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.site_tensor.Raw
-import linear_algebra.spectral_books.site_tensor.Product
-import linear_algebra.spectral_books.site_tensor.SumDef
+import LinearAlgebra.SpectralBooks.SiteTensor.Raw
+import LinearAlgebra.SpectralBooks.SiteTensor.Product
+import LinearAlgebra.SpectralBooks.SiteTensor.SumDef
 
 /-! # Direct sum of finite coefficient tensors -/
 

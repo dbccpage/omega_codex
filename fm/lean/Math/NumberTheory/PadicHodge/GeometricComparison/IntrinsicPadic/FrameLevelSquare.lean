@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameLevelMap
-import number_theory.padic_hodge.geometric_comparison.PDTruncationLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameLevelMap
+import NumberTheory.PadicHodge.GeometricComparison.PDTruncationLevel
 
 /-! # Frame Level Square -/
 

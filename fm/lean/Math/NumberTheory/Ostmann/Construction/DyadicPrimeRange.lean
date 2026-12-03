@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Base
-import number_theory.ostmann.construction.HarmonicResidueDomination
+import NumberTheory.Ostmann.Construction.HarmonicResidueDomination
 
 namespace OAI
 

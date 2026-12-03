@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.TraceBound
+import Analysis.BernoulliCone.TraceBound
 
 namespace OAI
 

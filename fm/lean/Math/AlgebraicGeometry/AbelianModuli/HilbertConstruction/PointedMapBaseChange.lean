@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterPullbackMonoidIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterPullbackMonoidIso
 
 /-! # Pointed Map Base Change -/
 

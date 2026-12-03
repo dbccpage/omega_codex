@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.candidates.ExternalWitnessMoments
-import combinatorics.balanced_ryser.candidates.ExternalWitnessTail
-import combinatorics.balanced_ryser.incidence.CandidateIncidenceCompletion
+import Combinatorics.BalancedRyser.Candidates.ExternalWitnessMoments
+import Combinatorics.BalancedRyser.Candidates.ExternalWitnessTail
+import Combinatorics.BalancedRyser.Incidence.CandidateIncidenceCompletion
 
 namespace OAI
 

@@ -3,8 +3,8 @@ import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
-import computability.perfect_completeness.foundations.SourceClause
-import computability.perfect_completeness.reduction.OccurrenceGame
+import Computability.PerfectCompleteness.Foundations.SourceClause
+import Computability.PerfectCompleteness.Reduction.OccurrenceGame
 
 namespace OAI
 

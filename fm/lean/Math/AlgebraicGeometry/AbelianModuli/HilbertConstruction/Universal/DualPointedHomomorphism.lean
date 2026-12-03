@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.universal.PolarizedDualPointedHomomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.FaithfullyFlatTensorEpi
-import algebraic_geometry.abelian_moduli.hilbert_construction.MonoidHomEpiDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.RepresentingIsoPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Universal.PolarizedDualPointedHomomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FaithfullyFlatTensorEpi
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MonoidHomEpiDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.RepresentingIsoPoints
 
 /-! # Dual Pointed Homomorphism -/
 

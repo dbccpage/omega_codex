@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.OperatorQRDiagonalTranslation
+import NumberTheory.ArithmeticGroups.Lattices.OperatorQRDiagonalTranslation
 
 /-! # Operator QR Unipotent Translation -/
 

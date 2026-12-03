@@ -1,5 +1,5 @@
-import representation_theory.foulkes_howe.SymmetricPairing
-import representation_theory.foulkes_howe.PairingPerfection
+import RepresentationTheory.FoulkesHowe.SymmetricPairing
+import RepresentationTheory.FoulkesHowe.PairingPerfection
 
 namespace OAI
 

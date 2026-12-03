@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorSlotNetwork
+import Computability.VPVNP.CompressorSlotNetwork
 
 /-!
 # Extracting the base target and lane displacement from the endpoint arrays

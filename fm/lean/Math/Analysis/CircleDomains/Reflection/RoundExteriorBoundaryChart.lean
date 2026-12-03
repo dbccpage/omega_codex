@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.ExteriorDiskNormalization
+import Analysis.CircleDomains.Uniformization.ExteriorDiskNormalization
 
 namespace OAI
 

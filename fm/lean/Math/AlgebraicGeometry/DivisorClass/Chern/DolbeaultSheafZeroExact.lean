@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.DolbeaultSheafMaps
-import algebraic_geometry.divisor_class.chern.abelian.SheafLocalExact
+import AlgebraicGeometry.DivisorClass.Chern.DolbeaultSheafMaps
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.SheafLocalExact
 
 /-! # Dolbeault Sheaf Zero Exact -/
 

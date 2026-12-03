@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_gap.IntertwiningSpin
-import analysis.laughlin_gap.PairSpin
+import Analysis.LaughlinGap.IntertwiningSpin
+import Analysis.LaughlinGap.PairSpin
 
 namespace OAI
 

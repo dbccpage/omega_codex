@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DegreewiseRelations
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.IdealIncidence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DegreewiseRelations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.IdealIncidence
 
 /-! # Graded Ideal Reconstruction -/
 

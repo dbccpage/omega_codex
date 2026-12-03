@@ -1,4 +1,4 @@
-import topology.coarse_assembly.K1TwoByTwo
+import Topology.CoarseAssembly.K1TwoByTwo
 import Mathlib.Analysis.Normed.Ring.Units
 
 namespace OAI

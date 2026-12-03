@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.TailMaskCollision
-import number_theory.ostmann.preliminaries.MertensShortBlockMass
+import NumberTheory.Ostmann.Construction.TailMaskCollision
+import NumberTheory.Ostmann.Preliminaries.MertensShortBlockMass
 
 namespace OAI
 

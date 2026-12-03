@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.simplicial.NormMap
+import Geometry.Borsuk.Simplicial.NormMap
 
 namespace OAI
 

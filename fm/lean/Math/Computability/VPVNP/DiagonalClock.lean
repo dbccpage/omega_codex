@@ -1,7 +1,7 @@
-import computability.vpvnp.PolynomialBounds
-import computability.vpvnp.LiveEvaluatorTail
-import computability.vpvnp.RAMParameters
-import computability.vpvnp.RAMClock
+import Computability.VPVNP.PolynomialBounds
+import Computability.VPVNP.LiveEvaluatorTail
+import Computability.VPVNP.RAMParameters
+import Computability.VPVNP.RAMClock
 
 /-! # Choosing the length and field widths of the diagonal chain
 

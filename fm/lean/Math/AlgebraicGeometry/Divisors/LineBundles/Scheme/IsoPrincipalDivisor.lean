@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.RationalDivisorRestriction
+import AlgebraicGeometry.Divisors.LineBundles.RationalDivisorRestriction
 
 /-! # Iso Principal Divisor -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.Comparison
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.Projectors
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.Purity
-import linear_algebra.endomorphisms.Commuting
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.Comparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.Projectors
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.Purity
+import LinearAlgebra.Endomorphisms.Commuting
 
 /-! # Comparison Embedding Purity -/
 

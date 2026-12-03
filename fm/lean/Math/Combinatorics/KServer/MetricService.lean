@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_server.JointTravel
-import combinatorics.k_server.MetricMatching
+import Combinatorics.KServer.JointTravel
+import Combinatorics.KServer.MetricMatching
 
 namespace OAI
 

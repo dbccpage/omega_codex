@@ -1,4 +1,4 @@
-import computability.fourier_transform.NetworkRoles
+import Computability.FourierTransform.NetworkRoles
 
 namespace OAI
 

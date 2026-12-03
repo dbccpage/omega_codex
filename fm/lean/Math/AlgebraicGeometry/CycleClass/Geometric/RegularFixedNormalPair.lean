@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.NormalCoordinatesDifferentiable
-import algebraic_geometry.cycle_class.geometric.ComplexNormalAtlas
+import AlgebraicGeometry.ComplexPoints.Analytic.NormalCoordinatesDifferentiable
+import AlgebraicGeometry.CycleClass.Geometric.ComplexNormalAtlas
 
 /-! # Regular Fixed Normal Pair -/
 

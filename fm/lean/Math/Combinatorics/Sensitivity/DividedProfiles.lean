@@ -1,4 +1,4 @@
-import combinatorics.sensitivity.ProfileArithmetic
+import Combinatorics.Sensitivity.ProfileArithmetic
 
 namespace OAI
 

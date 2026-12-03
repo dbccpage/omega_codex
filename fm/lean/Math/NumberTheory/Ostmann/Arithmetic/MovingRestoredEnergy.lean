@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingRestoredMultiplier
-import number_theory.ostmann.arithmetic.MovingTemplateAmplitudeRestore
-import number_theory.ostmann.arithmetic.MovingTemplateSupport
+import NumberTheory.Ostmann.Arithmetic.MovingRestoredMultiplier
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateAmplitudeRestore
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateSupport
 
 namespace OAI
 

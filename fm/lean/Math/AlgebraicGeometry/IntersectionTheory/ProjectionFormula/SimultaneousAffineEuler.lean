@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.EulerStrata
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.EulerStrata
 
 /-! # Simultaneous Affine Euler -/
 

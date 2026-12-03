@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeHostScatterLayout
+import Computability.BorderVNP.CubeHostScatterLayout
 
 /-! # Native row and owner tests before entering the per-bit host scatter -/
 

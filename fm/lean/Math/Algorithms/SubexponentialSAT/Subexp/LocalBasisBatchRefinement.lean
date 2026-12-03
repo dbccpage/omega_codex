@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.LocalBasisBatchColor
-import algorithms.subexponential_sat.subexp.GlobalBasisRefinement
-import algorithms.subexponential_sat.subexp.GlobalKernel
-import algorithms.subexponential_sat.subexp.CoefficientNormalization
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchColor
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisRefinement
+import Algorithms.SubexponentialSAT.Subexp.GlobalKernel
+import Algorithms.SubexponentialSAT.Subexp.CoefficientNormalization
 
 namespace OAI.Algorithms
 

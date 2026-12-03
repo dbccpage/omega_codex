@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressionState
-import computability.vpvnp.NetworkHalfIso
-import computability.vpvnp.SlotDemandKernel
-import computability.vpvnp.ShrinkEnergy
+import Computability.VPVNP.CompressionState
+import Computability.VPVNP.NetworkHalfIso
+import Computability.VPVNP.SlotDemandKernel
+import Computability.VPVNP.ShrinkEnergy
 
 /-!
 # Reindexing the actual input of a shrinking pass

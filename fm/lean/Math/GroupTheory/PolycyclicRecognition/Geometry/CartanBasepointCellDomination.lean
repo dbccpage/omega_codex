@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.analysis.CellProfileRestriction
-import group_theory.polycyclic_recognition.analysis.BasepointCellDomination
-import group_theory.polycyclic_recognition.geometry.CartanBoxRadiusProbability
-import group_theory.polycyclic_recognition.geometry.CartanFactorHaarInvariance
+import GroupTheory.PolycyclicRecognition.Analysis.CellProfileRestriction
+import GroupTheory.PolycyclicRecognition.Analysis.BasepointCellDomination
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxRadiusProbability
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorHaarInvariance
 
 namespace OAI
 

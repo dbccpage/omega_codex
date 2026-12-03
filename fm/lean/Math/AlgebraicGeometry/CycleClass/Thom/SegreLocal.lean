@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.ProjectiveCover
-import algebraic_geometry.cycle_class.thom.SegreCompatibility
+import AlgebraicGeometry.CycleClass.Thom.ProjectiveCover
+import AlgebraicGeometry.CycleClass.Thom.SegreCompatibility
 
 /-! # Segre Local -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.GroupedPrimePair
+import NumberTheory.Ostmann.Construction.GroupedPrimePair
 
 namespace OAI
 

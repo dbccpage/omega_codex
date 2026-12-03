@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.contact.ModifiedActiveLowerJet
-import analysis.biholder_transport.regularity.ActiveLimit
+import Analysis.BiholderTransport.Contact.ModifiedActiveLowerJet
+import Analysis.BiholderTransport.Regularity.ActiveLimit
 
 namespace OAI
 

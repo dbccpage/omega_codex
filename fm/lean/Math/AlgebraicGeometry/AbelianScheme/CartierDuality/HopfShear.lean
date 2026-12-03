@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.NormCharactersEq
+import AlgebraicGeometry.AbelianScheme.CartierDuality.NormCharactersEq
 import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 import Mathlib.RingTheory.HopfAlgebra.Convolution
 import Mathlib.RingTheory.HopfAlgebra.GroupLike

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.SourceCornerQuantization
-import analysis.kadison_similarity.tracial.SourcePartialUnitaries
+import Analysis.KadisonSimilarity.Tracial.SourceCornerQuantization
+import Analysis.KadisonSimilarity.Tracial.SourcePartialUnitaries
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSewnRecordSection
-import computability.border_vnp.PackedSewnFragmentMaximal
+import Computability.BorderVNP.PackedSewnRecordSection
+import Computability.BorderVNP.PackedSewnFragmentMaximal
 
 /-! # Compiling sparse sewing intervals and their public site-local operands
 

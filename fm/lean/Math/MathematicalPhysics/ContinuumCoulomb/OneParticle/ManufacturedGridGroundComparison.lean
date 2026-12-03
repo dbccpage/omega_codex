@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedHubbardComparison
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedGroundUpper
-import mathematical_physics.continuum_coulomb.one_particle.GridNuclei
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedHubbardComparison
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedGroundUpper
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.GridNuclei
 
 namespace OAI
 

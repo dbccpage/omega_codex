@@ -1,8 +1,8 @@
-import geometry.periodic_tiling.FiniteMasks
-import geometry.periodic_tiling.TilesRegion
-import geometry.periodic_tiling.PlaneLattices
-import geometry.periodic_tiling.ConfigurationDifferenceReduction
-import geometry.periodic_tiling.BoundedDifferences
+import Geometry.PeriodicTiling.FiniteMasks
+import Geometry.PeriodicTiling.TilesRegion
+import Geometry.PeriodicTiling.PlaneLattices
+import Geometry.PeriodicTiling.ConfigurationDifferenceReduction
+import Geometry.PeriodicTiling.BoundedDifferences
 import Mathlib.Tactic.Choose
 import Lean.Elab.Tactic.Omega
 

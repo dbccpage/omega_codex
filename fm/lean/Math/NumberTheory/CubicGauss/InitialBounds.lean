@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gauss.DualGram
+import NumberTheory.CubicGauss.DualGram
 
 namespace OAI
 

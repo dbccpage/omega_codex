@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalNativeHost
+import Hierarchy.DescentTerminalNativeHost
 
 namespace OAI
 /-! # Paying original seed coefficients at their shared literal selector bits -/

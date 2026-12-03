@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.RelativeSequence
-import algebraic_topology.cohomology.singular.Stalk
+import AlgebraicTopology.Cohomology.Singular.RelativeSequence
+import AlgebraicTopology.Cohomology.Singular.Stalk
 
 /-! # Relative Open Support -/
 

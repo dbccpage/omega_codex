@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeCoefficient
-import computability.vpvnp.RAMTapeStackLift
+import Computability.VPVNP.RAMTapeCoefficient
+import Computability.VPVNP.RAMTapeStackLift
 
 /-!
 # Named stack ports for the literal coefficient machine

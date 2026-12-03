@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.DyadicMeanControl
-import geometry.rcd.coordinates.NormalizedDirectionError
+import Geometry.RCD.Coordinates.DyadicMeanControl
+import Geometry.RCD.Coordinates.NormalizedDirectionError
 
 namespace OAI
 

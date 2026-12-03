@@ -1,4 +1,4 @@
-import hierarchy.DescentContactDonorShape
+import Hierarchy.DescentContactDonorShape
 
 namespace OAI
 /-! # Post-trunk count of all positive contact sockets at original hosts -/

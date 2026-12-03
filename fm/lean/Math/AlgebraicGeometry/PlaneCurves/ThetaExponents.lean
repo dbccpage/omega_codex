@@ -3,7 +3,7 @@ import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import algebraic_geometry.plane_curves.Automorphic
+import AlgebraicGeometry.PlaneCurves.Automorphic
 
 namespace OAI
 

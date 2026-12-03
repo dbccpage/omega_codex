@@ -1,6 +1,6 @@
-import combinatorics.progressions.lattices.AllocatedIntegerJet
-import combinatorics.progressions.lattices.AllocatedIntegerTailZero
-import combinatorics.progressions.lattices.WeightedIntegerGridInversion
+import Combinatorics.Progressions.Lattices.AllocatedIntegerJet
+import Combinatorics.Progressions.Lattices.AllocatedIntegerTailZero
+import Combinatorics.Progressions.Lattices.WeightedIntegerGridInversion
 
 namespace OAI
 

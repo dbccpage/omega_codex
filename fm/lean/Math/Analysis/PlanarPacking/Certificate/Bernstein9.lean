@@ -1,10 +1,10 @@
-import analysis.planar_packing.certificate.LowBlock9_0
-import analysis.planar_packing.certificate.LowBlock9_1
-import analysis.planar_packing.certificate.LowBlock9_2
-import analysis.planar_packing.certificate.LowBlock9_10
-import analysis.planar_packing.certificate.LowBlock9_11
-import analysis.planar_packing.certificate.LowBlock9_12
-import analysis.planar_packing.certificate.CoarseBound9
+import Analysis.PlanarPacking.Certificate.LowBlock9_0
+import Analysis.PlanarPacking.Certificate.LowBlock9_1
+import Analysis.PlanarPacking.Certificate.LowBlock9_2
+import Analysis.PlanarPacking.Certificate.LowBlock9_10
+import Analysis.PlanarPacking.Certificate.LowBlock9_11
+import Analysis.PlanarPacking.Certificate.LowBlock9_12
+import Analysis.PlanarPacking.Certificate.CoarseBound9
 
 namespace OAI
 

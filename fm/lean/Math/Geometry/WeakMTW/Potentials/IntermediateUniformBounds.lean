@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.weak_mtw.potentials.ReverseGeodesic
-import geometry.weak_mtw.potentials.IntermediateCoordinates
-import geometry.weak_mtw.potentials.DiagonalEnvelope
-import geometry.weak_mtw.potentials.CompactFamilyControl
-import geometry.weak_mtw.potentials.ParametricEnvelopeBounds
+import Geometry.WeakMTW.Potentials.ReverseGeodesic
+import Geometry.WeakMTW.Potentials.IntermediateCoordinates
+import Geometry.WeakMTW.Potentials.DiagonalEnvelope
+import Geometry.WeakMTW.Potentials.CompactFamilyControl
+import Geometry.WeakMTW.Potentials.ParametricEnvelopeBounds
 
 namespace OAI
 

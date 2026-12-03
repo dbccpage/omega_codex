@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.cubic_sieve.QuotientColumns
-import number_theory.dirichlet_l.cubic_sieve.Recurrence
+import NumberTheory.DirichletL.CubicSieve.QuotientColumns
+import NumberTheory.DirichletL.CubicSieve.Recurrence
 
 namespace OAI
 

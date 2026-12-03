@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.Grading
-import algebraic_geometry.intersection_theory.projection_formula.principal.ClosedSectionCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Grading
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ClosedSectionCycle
 
 /-! # Pushforward Composition -/
 

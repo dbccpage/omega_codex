@@ -1,4 +1,4 @@
-import probability.free_ising.martingales.StoppedTimePrimitive
+import Probability.FreeIsing.Martingales.StoppedTimePrimitive
 
 namespace OAI
 

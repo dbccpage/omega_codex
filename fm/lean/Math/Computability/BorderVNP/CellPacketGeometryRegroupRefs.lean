@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryRegroup
+import Computability.BorderVNP.CellPacketGeometryRegroup
 
 /-! # Invariance of public descriptor references under stable site-major grouping -/
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.PriorGGExistence
-import probability.invariant_ising.fields.PriorPerturbedWardLimits
-import probability.invariant_ising.spectral.SpectralPartition
+import Probability.InvariantIsing.Fields.PriorGGExistence
+import Probability.InvariantIsing.Fields.PriorPerturbedWardLimits
+import Probability.InvariantIsing.Spectral.SpectralPartition
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.GlobalSmoothComparison
-import algebraic_topology.cohomology.singular.Homotopy
-import algebraic_topology.de_rham.comparison.SmoothSimplexClass
+import AlgebraicTopology.Cohomology.Singular.GlobalSmoothComparison
+import AlgebraicTopology.Cohomology.Singular.Homotopy
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexClass
 import Mathlib.Geometry.Manifold.Algebra.LieGroup
 
 /-! # Translation Cohomology -/

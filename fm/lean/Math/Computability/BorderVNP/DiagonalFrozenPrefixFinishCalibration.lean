@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPrefixFinishCalibration
-import computability.border_vnp.DiagonalNativeGeometryWindow
+import Computability.BorderVNP.DiagonalPrefixFinishCalibration
+import Computability.BorderVNP.DiagonalNativeGeometryWindow
 
 /-! # The selected signed finish fits the original reader and real geometry directories -/
 

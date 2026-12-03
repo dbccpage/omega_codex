@@ -1,4 +1,4 @@
-import combinatorics.k_median_recovery.refined.Charges
+import Combinatorics.KMedianRecovery.Refined.Charges
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.FiniteLp
+import Analysis.Fourier.Restriction.FiniteLp
 
 open OAI.Analysis.Fourier.Wave
 

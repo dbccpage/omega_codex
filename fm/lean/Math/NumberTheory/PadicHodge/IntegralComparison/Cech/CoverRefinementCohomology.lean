@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cech.CoverRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Cech.CoverRefinement
 
 /-! # Cover Refinement Cohomology -/
 

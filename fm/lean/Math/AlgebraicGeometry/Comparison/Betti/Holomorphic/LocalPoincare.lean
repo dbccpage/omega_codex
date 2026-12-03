@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.OpenPoincare
-import algebraic_geometry.comparison.betti.holomorphic.ChartMaps
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.OpenPoincare
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ChartMaps
 
 /-! # Local Poincare -/
 

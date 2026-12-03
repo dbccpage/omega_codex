@@ -1,4 +1,4 @@
-import combinatorics.crossing.PlanarSegments
+import Combinatorics.Crossing.PlanarSegments
 import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.Order.Interval.Set.Infinite
 

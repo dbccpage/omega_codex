@@ -1,4 +1,4 @@
-import combinatorics.ryser.geometry.Basic
+import Combinatorics.Ryser.Geometry.Basic
 import Mathlib.Tactic.Ring
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkPageProductIntegral
-import number_theory.ostmann.arithmetic.BulkIntegrands
+import NumberTheory.Ostmann.Arithmetic.BulkPageProductIntegral
+import NumberTheory.Ostmann.Arithmetic.BulkIntegrands
 
 namespace OAI
 

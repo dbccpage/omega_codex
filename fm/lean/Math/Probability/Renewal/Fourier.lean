@@ -1,4 +1,4 @@
-import probability.renewal.Definitions
+import Probability.Renewal.Definitions
 
 namespace OAI
 

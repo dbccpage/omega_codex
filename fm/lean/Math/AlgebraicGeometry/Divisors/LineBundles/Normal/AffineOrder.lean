@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.NormalizedBranchOrder
+import AlgebraicGeometry.Divisors.LineBundles.NormalizedBranchOrder
 
 /-! # Affine Order -/
 

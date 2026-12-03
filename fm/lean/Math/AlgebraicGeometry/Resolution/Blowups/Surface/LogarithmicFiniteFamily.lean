@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.surface.LogarithmicProgram
-import algebraic_geometry.resolution.blowups.uniform.IncidenceSurfaceExistence
+import AlgebraicGeometry.Resolution.Blowups.Surface.LogarithmicProgram
+import AlgebraicGeometry.Resolution.Blowups.Uniform.IncidenceSurfaceExistence
 
 /-! # Logarithmic Finite Family -/
 

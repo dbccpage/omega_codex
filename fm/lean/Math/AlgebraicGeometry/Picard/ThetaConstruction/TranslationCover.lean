@@ -1,9 +1,9 @@
-import algebraic_geometry.picard.theta_construction.ChernFrames
-import algebraic_geometry.picard.theta_construction.LocalLog
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicFrameComparison
-import algebraic_geometry.picard.theta_construction.TranslationDolbeaultSub
-import algebraic_geometry.abelian_moduli.reference_family.AnalyticPullbackTransitions
-import representation_theory.theta.geometric.AlgebraicTranslation
+import AlgebraicGeometry.Picard.ThetaConstruction.ChernFrames
+import AlgebraicGeometry.Picard.ThetaConstruction.LocalLog
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicFrameComparison
+import AlgebraicGeometry.Picard.ThetaConstruction.TranslationDolbeaultSub
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AnalyticPullbackTransitions
+import RepresentationTheory.Theta.Geometric.AlgebraicTranslation
 
 /-! # Translation Cover -/
 

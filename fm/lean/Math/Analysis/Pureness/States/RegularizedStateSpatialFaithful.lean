@@ -1,5 +1,5 @@
-import analysis.pureness.states.RegularizedStateExtendedAW
-import analysis.pureness.tensor.CauchySpatialFaithful
+import Analysis.Pureness.States.RegularizedStateExtendedAW
+import Analysis.Pureness.Tensor.CauchySpatialFaithful
 
 namespace OAI
 noncomputable section

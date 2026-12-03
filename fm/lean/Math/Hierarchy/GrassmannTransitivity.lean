@@ -1,4 +1,4 @@
-import computability.vpvnp.GrassmannTypes
+import Computability.VPVNP.GrassmannTypes
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.Order.ModularLattice
 import Mathlib.Tactic

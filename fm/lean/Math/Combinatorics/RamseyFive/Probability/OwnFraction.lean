@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.ClippedWeight
+import Combinatorics.RamseyFive.Entropy.ClippedWeight
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.FreeLocus
+import Analysis.LiebThirring.FreeLocus
 
 namespace OAI
 

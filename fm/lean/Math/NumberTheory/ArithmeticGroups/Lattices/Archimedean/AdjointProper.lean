@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.archimedean.AdjointOpenImage
-import number_theory.arithmetic_groups.lattices.finite.KernelProperMap
+import NumberTheory.ArithmeticGroups.Lattices.Archimedean.AdjointOpenImage
+import NumberTheory.ArithmeticGroups.Lattices.Finite.KernelProperMap
 
 /-! # Adjoint Proper -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveParameterCuts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveParameterCuts
 import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-! # Parameter Intersections -/

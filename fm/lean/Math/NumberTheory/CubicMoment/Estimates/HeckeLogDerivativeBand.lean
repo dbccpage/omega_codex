@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.AnalyticDiskAbsoluteBound
-import number_theory.cubic_moment.estimates.HeckeZeroFreeLog
+import NumberTheory.CubicMoment.Estimates.AnalyticDiskAbsoluteBound
+import NumberTheory.CubicMoment.Estimates.HeckeZeroFreeLog
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.TripleExponentialLocalProduct
-import number_theory.arithmetic_groups.lattices.weight.RaisingExponential
+import NumberTheory.ArithmeticGroups.Lattices.TripleExponentialLocalProduct
+import NumberTheory.ArithmeticGroups.Lattices.Weight.RaisingExponential
 
 /-! # Local Iwasawa Product -/
 

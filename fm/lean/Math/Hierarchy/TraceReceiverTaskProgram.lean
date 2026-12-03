@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverBeforeShape
-import hierarchy.TraceReceiverMapShape
-import hierarchy.TraceReceiverTaskTime
+import Hierarchy.TraceReceiverBeforeShape
+import Hierarchy.TraceReceiverMapShape
+import Hierarchy.TraceReceiverTaskTime
 
 namespace OAI
 /-! # Hardware of terminal-root task preparation and saved-map publication -/

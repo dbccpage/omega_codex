@@ -1,4 +1,4 @@
-import analysis.forest_space.ModulusProofs
+import Analysis.ForestSpace.ModulusProofs
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.HomogeneousElementaryExpressions
+import Combinatorics.Chromatic.GradedAlgebra.HomogeneousElementaryExpressions
 
 namespace OAI
 

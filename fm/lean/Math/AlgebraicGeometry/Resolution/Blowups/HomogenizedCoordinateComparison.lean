@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.coordinate.ShiftBranch
-import algebraic_geometry.resolution.blowups.HomogenizationIdempotence
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.ShiftBranch
+import AlgebraicGeometry.Resolution.Blowups.HomogenizationIdempotence
 
 /-! # Homogenized Coordinate Comparison -/
 

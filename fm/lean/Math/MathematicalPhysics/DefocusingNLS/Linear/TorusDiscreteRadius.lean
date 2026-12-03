@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.TorusLinearStep
+import MathematicalPhysics.DefocusingNLS.Linear.TorusLinearStep
 
 namespace OAI
 

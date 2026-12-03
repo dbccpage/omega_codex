@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.IntegralPlaneLattice
-import geometry.heilbronn_triangle.IntegralPlaneReduction
-import geometry.heilbronn_triangle.FiniteIndexPlane
+import Geometry.HeilbronnTriangle.IntegralPlaneLattice
+import Geometry.HeilbronnTriangle.IntegralPlaneReduction
+import Geometry.HeilbronnTriangle.FiniteIndexPlane
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialDegreeReduction
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkInitialLocality
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialDegreeReduction
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkInitialLocality
 
 namespace OAI
 

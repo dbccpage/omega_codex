@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.RegularCurveNormalChart
-import analysis.circle_domains.topology.RegularCurveParameterIsolation
+import Analysis.CircleDomains.Modulus.RegularCurveNormalChart
+import Analysis.CircleDomains.Topology.RegularCurveParameterIsolation
 
 namespace OAI
 

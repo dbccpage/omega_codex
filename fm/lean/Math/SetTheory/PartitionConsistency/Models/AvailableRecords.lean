@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.models.LocalRecords
+import SetTheory.PartitionConsistency.Models.LocalRecords
 
 namespace OAI
 

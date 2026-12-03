@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpPreparedQuarticSetup
-import algorithms.subexponential_sat.SubexpPreparedRingStagingCore
-import algorithms.subexponential_sat.BitProgramSpace
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpPreparedQuarticSetup
+import Algorithms.SubexponentialSAT.SubexpPreparedRingStagingCore
+import Algorithms.SubexponentialSAT.BitProgramSpace
 
 namespace OAI.Algorithms
 

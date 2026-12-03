@@ -1,8 +1,8 @@
-import algebraic_geometry.formal_geometry.completion.HilbertPositivity
-import algebraic_geometry.formal_geometry.completion.HilbertTwist
-import algebraic_geometry.formal_geometry.completion.HilbertMonotonicity
-import algebraic_geometry.formal_geometry.completion.ClosedSectionGeneration
-import algebraic_geometry.formal_geometry.completion.LineBundleProjection
+import AlgebraicGeometry.FormalGeometry.Completion.HilbertPositivity
+import AlgebraicGeometry.FormalGeometry.Completion.HilbertTwist
+import AlgebraicGeometry.FormalGeometry.Completion.HilbertMonotonicity
+import AlgebraicGeometry.FormalGeometry.Completion.ClosedSectionGeneration
+import AlgebraicGeometry.FormalGeometry.Completion.LineBundleProjection
 
 /-! # Closed Hilbert Numerics -/
 

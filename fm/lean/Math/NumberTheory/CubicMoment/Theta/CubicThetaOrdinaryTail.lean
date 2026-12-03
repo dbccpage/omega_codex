@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularOrdinaryTail
-import number_theory.cubic_moment.theta.CubicThetaNoStopNegligible
+import NumberTheory.CubicMoment.Angular.AngularOrdinaryTail
+import NumberTheory.CubicMoment.Theta.CubicThetaNoStopNegligible
 
 namespace OAI
 

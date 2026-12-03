@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeAddressLogControl
-import computability.vpvnp.StructuredStackRuns
+import Computability.VPVNP.RAMTapeAddressLogControl
+import Computability.VPVNP.StructuredStackRuns
 
 /-!
 # Stack bank and returning routines for fixed RAM instruction tables

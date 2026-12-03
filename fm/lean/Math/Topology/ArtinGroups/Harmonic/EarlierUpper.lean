@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.CosetSignUpperTie
+import Topology.ArtinGroups.Harmonic.CosetSignUpperTie
 
 namespace OAI
 

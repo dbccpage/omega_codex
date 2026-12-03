@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTreeFrontier
-import computability.vpvnp.PairSelectedPacketOrders
-import computability.vpvnp.PairTraversalDisjoint
+import Computability.VPVNP.PairTreeFrontier
+import Computability.VPVNP.PairSelectedPacketOrders
+import Computability.VPVNP.PairTraversalDisjoint
 
 /-!
 # Descendant address lists of the actual selected descriptor rows

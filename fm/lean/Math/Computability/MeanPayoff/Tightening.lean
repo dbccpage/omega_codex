@@ -1,4 +1,4 @@
-import computability.mean_payoff.Orientation
+import Computability.MeanPayoff.Orientation
 
 namespace OAI
 

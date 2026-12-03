@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.Forms
-import algebraic_geometry.crystalline.cohomology.pd.PDDeRham
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.Forms
+import AlgebraicGeometry.Crystalline.Cohomology.PD.PDDeRham
 
 /-! # Poincare -/
 

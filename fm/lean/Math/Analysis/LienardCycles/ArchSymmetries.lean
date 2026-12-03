@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.WidthTransport
+import Analysis.LienardCycles.WidthTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.RelativeTorsion
+import AlgebraicGeometry.AbelianScheme.CartierDuality.RelativeTorsion
 
 /-! # Multiplication Covers -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredGeometry
-import hierarchy.DescentRegisteredDegreeStep
+import Hierarchy.DescentRegisteredGeometry
+import Hierarchy.DescentRegisteredDegreeStep
 
 namespace OAI
 /-! The degree stored by the chosen physical date registers. -/

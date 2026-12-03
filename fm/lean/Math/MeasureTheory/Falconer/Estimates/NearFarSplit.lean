@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProfileNear
-import measure_theory.falconer.angular.DyadicCapTerms
+import MeasureTheory.Falconer.Recursion.ProfileNear
+import MeasureTheory.Falconer.Angular.DyadicCapTerms
 
 namespace OAI
 

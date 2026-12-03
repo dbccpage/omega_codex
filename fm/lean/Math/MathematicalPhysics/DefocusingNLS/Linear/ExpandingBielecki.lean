@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingWeightedDuhamel
-import mathematical_physics.defocusing_nls.linear.ExpandingMildContraction
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingWeightedDuhamel
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingMildContraction
 
 namespace OAI
 

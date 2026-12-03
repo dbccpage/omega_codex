@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireTimelineLast
-import hierarchy.TaggedWideTimeOccupancy
+import Hierarchy.TaggedWireTimelineLast
+import Hierarchy.TaggedWideTimeOccupancy
 
 namespace OAI
 /-! # The actual state words on each adjacent chronological sheet -/

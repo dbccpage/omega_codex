@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.acyclic.ResolutionSource
-import algebraic_geometry.crystalline.cohomology.acyclic.PositiveNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.ResolutionSource
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.PositiveNaturality
 
 /-! # Positive Source -/
 

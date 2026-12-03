@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.RieszRectangle
+import NumberTheory.Jacobsthal.Partitions.RieszRectangle
 
 namespace OAI
 

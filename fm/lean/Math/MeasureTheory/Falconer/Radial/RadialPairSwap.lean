@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.AngularPairSwap
-import measure_theory.falconer.radial.RadialLocalization
-import measure_theory.falconer.graphs.ParentRetainedEnergy
+import MeasureTheory.Falconer.Angular.AngularPairSwap
+import MeasureTheory.Falconer.Radial.RadialLocalization
+import MeasureTheory.Falconer.Graphs.ParentRetainedEnergy
 
 namespace OAI
 

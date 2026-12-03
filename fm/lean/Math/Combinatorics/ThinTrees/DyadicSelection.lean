@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.ThresholdChain
+import Combinatorics.ThinTrees.ThresholdChain
 
 namespace OAI
 

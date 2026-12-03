@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.SourceKeyBoundsLemmas
-import computability.perfect_completeness.machines.ExactTargetOdometer
-import computability.perfect_completeness.machines.TargetTapeEnvelope
+import Computability.PerfectCompleteness.Foundations.SourceKeyBoundsLemmas
+import Computability.PerfectCompleteness.Machines.ExactTargetOdometer
+import Computability.PerfectCompleteness.Machines.TargetTapeEnvelope
 
 namespace OAI
 

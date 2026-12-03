@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.ThetaScalarKernel
-import representation_theory.weil.adelic_splitting.ThetaTest
-import representation_theory.weil.adelic_splitting.ThetaQuadratic
+import RepresentationTheory.Weil.AdelicSplitting.ThetaScalarKernel
+import RepresentationTheory.Weil.AdelicSplitting.ThetaTest
+import RepresentationTheory.Weil.AdelicSplitting.ThetaQuadratic
 
 /-! # Positive Scalar Product -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.band.RunBands
-import representation_theory.universal_square.balance.BalanceBlocks
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Band.RunBands
+import RepresentationTheory.UniversalSquare.Balance.BalanceBlocks
 
 namespace OAI
 

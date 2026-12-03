@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondVaryingLists
-import number_theory.dirichlet_l.descent.SecondPuncture
+import NumberTheory.DirichletL.Descent.SecondVaryingLists
+import NumberTheory.DirichletL.Descent.SecondPuncture
 
 namespace OAI
 

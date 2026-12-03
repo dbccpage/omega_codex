@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisterInstructionRun
-import hierarchy.DescentPackedProfileShelfRoom
+import Hierarchy.DescentRegisterInstructionRun
+import Hierarchy.DescentPackedProfileShelfRoom
 
 namespace OAI
 /-! # The original packed ballot remains available below all register dates -/

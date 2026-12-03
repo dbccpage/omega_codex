@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.ChargedQueryProgress
-import combinatorics.edit_approximation.geometry.ChargedIndexCost
-import combinatorics.edit_approximation.probability.FiniteQueryCostOrder
+import Combinatorics.EditApproximation.Geometry.ChargedQueryProgress
+import Combinatorics.EditApproximation.Geometry.ChargedIndexCost
+import Combinatorics.EditApproximation.Probability.FiniteQueryCostOrder
 
 namespace OAI
 

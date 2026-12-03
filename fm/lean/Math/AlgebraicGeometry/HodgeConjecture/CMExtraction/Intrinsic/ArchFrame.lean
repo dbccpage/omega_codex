@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ArchUnitaryCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.UnitaryFrameAction
-import algebraic_geometry.hodge_conjecture.cm_extraction.UnitaryCrossMatrix
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.PeriodDomain
-import representation_theory.theta.geometric.period.Ne
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ArchUnitaryCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.UnitaryFrameAction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.UnitaryCrossMatrix
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.PeriodDomain
+import RepresentationTheory.Theta.Geometric.Period.Ne
 
 /-! # Arch Frame -/
 

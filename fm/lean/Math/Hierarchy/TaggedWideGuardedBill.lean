@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideGuardedCost
-import hierarchy.TaggedWidePhysicalBill
+import Hierarchy.TaggedWideGuardedCost
+import Hierarchy.TaggedWidePhysicalBill
 
 namespace OAI
 /-! # The component charges read directly from the guarded native board -/

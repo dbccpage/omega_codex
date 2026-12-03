@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingPatternArithmeticComparison
+import NumberTheory.Ostmann.Arithmetic.MovingPatternArithmeticComparison
 
 namespace OAI
 

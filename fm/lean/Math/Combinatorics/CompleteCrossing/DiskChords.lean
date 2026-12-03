@@ -1,6 +1,6 @@
-import combinatorics.complete_crossing.DiskFilling
-import combinatorics.crossing.AlternatingPaths
-import combinatorics.crossing.SimultaneousExteriorArcs
+import Combinatorics.CompleteCrossing.DiskFilling
+import Combinatorics.Crossing.AlternatingPaths
+import Combinatorics.Crossing.SimultaneousExteriorArcs
 
 namespace OAI
 

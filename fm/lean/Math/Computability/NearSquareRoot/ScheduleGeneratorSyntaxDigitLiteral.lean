@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateLiteral
-import computability.near_square_root.ScheduleGeneratorSyntaxDigitFamily
+import Computability.NearSquareRoot.FixedCandidateLiteral
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxDigitFamily
 
 /-! # Local four-letter digit rules for the released multiplication candidate family -/
 

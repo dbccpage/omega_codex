@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.PolynomialSignSetQuery
-import analysis.symmetric_domains.SampleAllChambers
+import Analysis.SymmetricDomains.PolynomialSignSetQuery
+import Analysis.SymmetricDomains.SampleAllChambers
 
 namespace OAI
 

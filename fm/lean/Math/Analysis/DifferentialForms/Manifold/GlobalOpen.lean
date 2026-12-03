@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.OpenDeRhamX
+import Analysis.DifferentialForms.Manifold.OpenDeRhamX
 
 /-! # Global Open -/
 

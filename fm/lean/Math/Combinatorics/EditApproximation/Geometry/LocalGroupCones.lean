@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.CellGroupSelection
-import combinatorics.edit_approximation.geometry.LocalRefinementCones
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.CellGroupSelection
+import Combinatorics.EditApproximation.Geometry.LocalRefinementCones
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

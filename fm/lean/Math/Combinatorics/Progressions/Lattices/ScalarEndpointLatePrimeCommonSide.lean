@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.ScalarBaseAllowancePowerBudget
-import combinatorics.progressions.dynamics.ScalarEndpointScalePowerBudget
-import combinatorics.progressions.estimates.UnconditionedCommonSideScalarRatioBounds
+import Combinatorics.Progressions.Dynamics.ScalarBaseAllowancePowerBudget
+import Combinatorics.Progressions.Dynamics.ScalarEndpointScalePowerBudget
+import Combinatorics.Progressions.Estimates.UnconditionedCommonSideScalarRatioBounds
 
 namespace OAI
 

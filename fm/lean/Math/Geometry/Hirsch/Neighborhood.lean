@@ -1,4 +1,4 @@
-import geometry.hirsch.Locality
+import Geometry.Hirsch.Locality
 
 noncomputable section
 

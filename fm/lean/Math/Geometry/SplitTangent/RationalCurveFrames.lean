@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.split_tangent.Basic
-import geometry.split_tangent.FormalBoxes
-import geometry.split_tangent.ProjectiveLineFrame
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.FormalBoxes
+import Geometry.SplitTangent.ProjectiveLineFrame
 
 namespace OAI
 

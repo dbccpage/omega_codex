@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.PlaneGraph
+import Combinatorics.HalvingLines.PlaneGraph
 
 namespace OAI
 

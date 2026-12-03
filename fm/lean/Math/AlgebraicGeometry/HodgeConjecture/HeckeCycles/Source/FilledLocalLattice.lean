@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.IntrinsicFilledPEL
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.IntegralLattice
-import algebraic_geometry.hodge_conjecture.cm_extraction.PadicRationalLattice
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.IntrinsicFilledPEL
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.IntegralLattice
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PadicRationalLattice
 
 /-! # Filled Local Lattice -/
 

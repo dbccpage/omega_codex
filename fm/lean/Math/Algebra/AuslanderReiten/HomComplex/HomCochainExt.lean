@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.ExternalTensorHomComplex
-import algebra.auslander_reiten.resolutions.ResolutionExtZero
+import Algebra.AuslanderReiten.Tensor.ExternalTensorHomComplex
+import Algebra.AuslanderReiten.Resolutions.ResolutionExtZero
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
 

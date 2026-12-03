@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective.IntegrationDerivedClass
-import algebraic_geometry.comparison.betti.smooth.ConstantNormalization
-import algebraic_geometry.comparison.betti.derived.SheafNaturality
+import AlgebraicGeometry.Comparison.Betti.Projective.IntegrationDerivedClass
+import AlgebraicGeometry.Comparison.Betti.Smooth.ConstantNormalization
+import AlgebraicGeometry.Comparison.Betti.Derived.SheafNaturality
 
 /-! # Derived Normalization -/
 

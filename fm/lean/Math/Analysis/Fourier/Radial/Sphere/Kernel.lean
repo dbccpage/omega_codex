@@ -1,6 +1,6 @@
-import analysis.fourier.radial.sphere.Measure
-import analysis.fourier.restriction.Basic
-import measure_theory.kakeya.Maximal
+import Analysis.Fourier.Radial.Sphere.Measure
+import Analysis.Fourier.Restriction.Basic
+import MeasureTheory.Kakeya.Maximal
 
 open OAI.Analysis.Fourier.Wave
 

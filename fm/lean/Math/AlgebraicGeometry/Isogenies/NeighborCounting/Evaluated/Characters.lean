@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.Splitting
-import algebraic_geometry.isogenies.neighbor_counting.GenericParameters
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.Splitting
+import AlgebraicGeometry.Isogenies.NeighborCounting.GenericParameters
 
 /-! # Characters -/
 

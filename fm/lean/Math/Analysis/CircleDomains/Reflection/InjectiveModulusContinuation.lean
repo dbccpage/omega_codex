@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.ContinuationBoundaryValues
-import analysis.circle_domains.reflection.InjectiveCircleReflectionSides
+import Analysis.CircleDomains.Topology.ContinuationBoundaryValues
+import Analysis.CircleDomains.Reflection.InjectiveCircleReflectionSides
 
 namespace OAI
 

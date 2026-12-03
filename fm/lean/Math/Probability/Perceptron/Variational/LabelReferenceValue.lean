@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.CountableFreshMoment
-import probability.perceptron.cavity.FreshReference
+import Probability.Perceptron.Cavity.CountableFreshMoment
+import Probability.Perceptron.Cavity.FreshReference
 
 namespace OAI
 

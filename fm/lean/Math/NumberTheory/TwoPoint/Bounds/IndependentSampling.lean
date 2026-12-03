@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.FiniteProbability
-import number_theory.two_point.bounds.LinearPivots
+import NumberTheory.TwoPoint.Bounds.FiniteProbability
+import NumberTheory.TwoPoint.Bounds.LinearPivots
 import Mathlib.Logic.Equiv.Prod
 
 namespace OAI

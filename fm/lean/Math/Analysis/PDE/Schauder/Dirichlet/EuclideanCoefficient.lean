@@ -1,5 +1,5 @@
-import analysis.pde.nonlinear.MatrixPositive
-import analysis.normed.function.holder.banach.Linear
+import Analysis.PDE.Nonlinear.MatrixPositive
+import Analysis.Normed.Function.Holder.Banach.Linear
 
 open InnerProductSpace
 open scoped Matrix.Norms.Elementwise

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.cech.SingleFunctorCoordinates
-import number_theory.padic_hodge.integral_comparison.ordered_cech.EdgeRefinement
-import number_theory.padic_hodge.integral_comparison.ordered_cech.TotalProjection
+import NumberTheory.PadicHodge.IntegralComparison.Cech.SingleFunctorCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.EdgeRefinement
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.TotalProjection
 
 /-! # Single Global Source -/
 

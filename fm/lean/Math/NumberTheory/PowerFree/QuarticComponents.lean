@@ -1,4 +1,4 @@
-import number_theory.power_free.QuarticSurfaces
+import NumberTheory.PowerFree.QuarticSurfaces
 
 namespace OAI
 

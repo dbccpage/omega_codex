@@ -1,4 +1,4 @@
-import probability.matroid_prophet.SafeSamples
+import Probability.MatroidProphet.SafeSamples
 
 namespace OAI
 

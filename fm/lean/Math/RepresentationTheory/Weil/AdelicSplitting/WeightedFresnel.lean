@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.LocalFresnel
-import representation_theory.weil.adelic_splitting.ScalarLeviNormalization
+import RepresentationTheory.Weil.AdelicSplitting.LocalFresnel
+import RepresentationTheory.Weil.AdelicSplitting.ScalarLeviNormalization
 
 /-! # Weighted Fresnel -/
 

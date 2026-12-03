@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.Primes
+import Combinatorics.FiniteCircle.Primes
 
 namespace OAI
 

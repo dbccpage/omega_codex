@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.CanonicalDualFiberSquare
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AffineSchemeModels
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CanonicalDualFiberSquare
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AffineSchemeModels
 
 /-! # Affine Dual Product -/
 

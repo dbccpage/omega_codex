@@ -1,5 +1,5 @@
-import hierarchy.DescentResetReceiverDensity
-import hierarchy.DescentScheduledResetDegrees
+import Hierarchy.DescentResetReceiverDensity
+import Hierarchy.DescentScheduledResetDegrees
 
 namespace OAI
 /-! # Uniform packing of the actual reset's two persistent output words -/

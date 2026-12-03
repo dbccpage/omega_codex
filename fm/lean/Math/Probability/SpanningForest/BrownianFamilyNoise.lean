@@ -1,5 +1,5 @@
-import probability.spanning_forest.BrownianFamilyPast
-import probability.spanning_forest.GaussianSum
+import Probability.SpanningForest.BrownianFamilyPast
+import Probability.SpanningForest.GaussianSum
 
 namespace OAI
 

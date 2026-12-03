@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateIntegerSupport
-import number_theory.ostmann.characters.TemplatePrimeArithmetic
+import NumberTheory.Ostmann.Characters.TemplateIntegerSupport
+import NumberTheory.Ostmann.Characters.TemplatePrimeArithmetic
 
 namespace OAI
 

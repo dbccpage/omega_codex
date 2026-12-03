@@ -1,4 +1,4 @@
-import geometry.rcd.metric.ConvexPackingGrid
+import Geometry.RCD.Metric.ConvexPackingGrid
 
 namespace OAI
 

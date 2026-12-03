@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.HighWeightPrimeSet
-import number_theory.ostmann.quadratic_center.PrimeDivisorEnergy
+import NumberTheory.Ostmann.QuadraticCenter.HighWeightPrimeSet
+import NumberTheory.Ostmann.QuadraticCenter.PrimeDivisorEnergy
 
 namespace OAI
 

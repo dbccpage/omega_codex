@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.LinearAnalyticImage
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.SegreAt
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.LinearFiberCardinality
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.LinearAnalyticImage
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.SegreAt
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.LinearFiberCardinality
 
 /-! # Cone Normalization -/
 

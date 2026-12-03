@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointActiveCosts
-import probability.sle.multipoint.MultipointPatternProduct
+import Probability.SLE.Multipoint.MultipointActiveCosts
+import Probability.SLE.Multipoint.MultipointPatternProduct
 
 namespace OAI
 

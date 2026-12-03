@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.FiniteBasisCover
+import Analysis.PDE.Elliptic.FiniteBasisCover
 import Mathlib.Analysis.InnerProductSpace.Rayleigh
 
 open Set InnerProductSpace Metric

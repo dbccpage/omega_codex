@@ -1,5 +1,5 @@
-import hierarchy.ProtocolStackContraction
-import hierarchy.TaggedWideReportGrouping
+import Hierarchy.ProtocolStackContraction
+import Hierarchy.TaggedWideReportGrouping
 
 namespace OAI
 /-! # Which physical positive-bank pins may carry a true payload bit -/

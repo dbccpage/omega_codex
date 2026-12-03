@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveEvaluatorEncoding
+import Computability.VPVNP.LiveEvaluatorEncoding
 import Mathlib.Tactic.FinCases
-import computability.vpvnp.VerifierMachineSimulation
-import computability.vpvnp.RAMTapeSpaceTravel
+import Computability.VPVNP.VerifierMachineSimulation
+import Computability.VPVNP.RAMTapeSpaceTravel
 
 /-!
 # One finite-window evaluator transition in a live group

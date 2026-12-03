@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.NormalizedComponentQuotient
+import Analysis.CircleDomains.Modulus.NormalizedComponentQuotient
 import Mathlib.Analysis.Convex.Topology
 
 namespace OAI

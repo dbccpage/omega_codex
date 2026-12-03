@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireSocketWork
-import hierarchy.TaggedWideDatedRoleSheetCost
-import hierarchy.ProtocolRAMCatalogueRowBounds
+import Hierarchy.TaggedWireSocketWork
+import Hierarchy.TaggedWideDatedRoleSheetCost
+import Hierarchy.ProtocolRAMCatalogueRowBounds
 
 namespace OAI
 /-! Expression work of both orientations on a two-sided dated row sheet. -/

@@ -1,4 +1,4 @@
-import hierarchy.ProbeOuterRates
+import Hierarchy.ProbeOuterRates
 
 namespace OAI
 /-! # The two finite phases of the signed probe account -/

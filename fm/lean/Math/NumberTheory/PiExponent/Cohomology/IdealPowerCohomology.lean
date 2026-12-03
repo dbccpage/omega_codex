@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.ClosedThickeningSections
-import number_theory.pi_exponent.approximation.CoherentTwistPresentation
-import number_theory.pi_exponent.local_algebra.IdealPowerFiltration
+import NumberTheory.PiExponent.Approximation.ClosedThickeningSections
+import NumberTheory.PiExponent.Approximation.CoherentTwistPresentation
+import NumberTheory.PiExponent.LocalAlgebra.IdealPowerFiltration
 
 namespace OAI
 

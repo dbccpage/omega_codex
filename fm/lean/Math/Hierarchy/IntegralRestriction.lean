@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchSpecializationConstants
-import linear_algebra.spectral_books.WireMetricBaseChange
+import Computability.BorderVNP.BranchSpecializationConstants
+import LinearAlgebra.SpectralBooks.WireMetricBaseChange
 
 namespace OAI
 /-! # Good reduction of tensor restriction inequalities on integral tensors -/

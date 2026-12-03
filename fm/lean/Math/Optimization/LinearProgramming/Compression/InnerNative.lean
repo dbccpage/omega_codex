@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.InnerClock
-import optimization.linear_programming.bit_ram.HistoryMonotone
-import optimization.linear_programming.bit_ram.FragmentControl
+import Optimization.LinearProgramming.Compression.InnerClock
+import Optimization.LinearProgramming.BitRAM.HistoryMonotone
+import Optimization.LinearProgramming.BitRAM.FragmentControl
 
 /-! The RAM sign service may rely on the actual reachable ask format, including the prior
 call count, and receives an explicit public dimension polynomial for the complete program. -/

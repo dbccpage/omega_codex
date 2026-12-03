@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeCenterBudget
-import computability.near_square_root.InterchangeCenterBody
+import Computability.NearSquareRoot.InterchangeCenterBudget
+import Computability.NearSquareRoot.InterchangeCenterBody
 
 /-! # One bounded command for the entire centered field interchange
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.finite.SupportElementarySectionHead
-import algebraic_geometry.cycle_class.thom.IsolatedSupportAvoidance
+import AlgebraicGeometry.CycleClass.Thom.Finite.SupportElementarySectionHead
+import AlgebraicGeometry.CycleClass.Thom.IsolatedSupportAvoidance
 
 /-! # Isolated Section Head -/
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshNodePackedRouter
-import computability.near_square_root.PhysicalWalshFrontDispatch
-import computability.near_square_root.PhysicalWalshSparseSweep
+import Computability.NearSquareRoot.PhysicalWalshNodePackedRouter
+import Computability.NearSquareRoot.PhysicalWalshFrontDispatch
+import Computability.NearSquareRoot.PhysicalWalshSparseSweep
 
 /-! # The physical recursive Walsh sweep at every near-root exponent
 

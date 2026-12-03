@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingOrderedEnergy
-import mathematical_physics.defocusing_nls.linear.ExpandingNonlinearity
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingOrderedEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingNonlinearity
 
 namespace OAI
 

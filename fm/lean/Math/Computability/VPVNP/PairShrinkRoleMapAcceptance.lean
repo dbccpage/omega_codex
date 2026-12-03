@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleMapActions
-import computability.vpvnp.PairSimulationMapScanAcceptance
+import Computability.VPVNP.PairShrinkRoleMapActions
+import Computability.VPVNP.PairSimulationMapScanAcceptance
 
 /-!
 # Acceptance of the selected shrinking site's native map scan

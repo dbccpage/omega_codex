@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.routing.algorithm.Computability
-import linear_algebra.matrix_exponent.routing.algorithm.Sort
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Computability
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Sort
 
 /-! # Recovering inverse permutations by sorting the images -/
 

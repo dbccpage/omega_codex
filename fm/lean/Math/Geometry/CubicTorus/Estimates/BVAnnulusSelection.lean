@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.BVOrientedGraphCost
+import Geometry.CubicTorus.Regularity.BVOrientedGraphCost
 
 namespace OAI
 

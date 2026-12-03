@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.FiniteBranchesAt
+import Geometry.ComplexTorus.RiemannProjectivity.FiniteBranchesAt
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMFrozenFormat
-import hierarchy.ProtocolRAMPackedCost
+import Hierarchy.ProtocolRAMFrozenFormat
+import Hierarchy.ProtocolRAMPackedCost
 
 namespace OAI
 /-! # Native instruction counts for the complete reserved-format publisher -/

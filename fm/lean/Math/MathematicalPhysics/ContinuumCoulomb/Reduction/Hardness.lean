@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.SourceHardness
-import mathematical_physics.continuum_coulomb.reduction.OneInputHardness
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceHardness
+import MathematicalPhysics.ContinuumCoulomb.Reduction.OneInputHardness
 
 namespace OAI
 

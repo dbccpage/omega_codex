@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ControlledChainGenerators
+import GroupTheory.PolycyclicRecognition.Analysis.ControlledChainGenerators
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialGrowthNoFreePair
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialGrowthNoFreePair
 import Mathlib.GroupTheory.CoprodI
 
 namespace OAI

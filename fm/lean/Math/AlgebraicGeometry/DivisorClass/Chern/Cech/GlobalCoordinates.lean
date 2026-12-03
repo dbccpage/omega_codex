@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.GammaSectionsComparison
-import algebraic_geometry.divisor_class.chern.abelian.CechCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.GammaSectionsComparison
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.CechCoordinates
 
 /-! # Global Coordinates -/
 

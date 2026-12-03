@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.NormalStripRectangleGreen
+import Analysis.CircleDomains.Modulus.NormalStripRectangleGreen
 
 namespace OAI
 

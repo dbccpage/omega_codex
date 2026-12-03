@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.IdealMangoldtControlled
-import number_theory.cubic_moment.estimates.HeckeUniformLogDerivative
+import NumberTheory.CubicMoment.Estimates.IdealMangoldtControlled
+import NumberTheory.CubicMoment.Estimates.HeckeUniformLogDerivative
 
 namespace OAI
 

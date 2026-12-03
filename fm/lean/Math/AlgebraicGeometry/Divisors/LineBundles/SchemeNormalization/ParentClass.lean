@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme_normalization.FiniteParent
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.PreimageSupport
-import algebraic_geometry.divisors.line_bundles.finite.ParentGraphProjection
+import AlgebraicGeometry.Divisors.LineBundles.SchemeNormalization.FiniteParent
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.PreimageSupport
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ParentGraphProjection
 
 /-! # Parent Class -/
 

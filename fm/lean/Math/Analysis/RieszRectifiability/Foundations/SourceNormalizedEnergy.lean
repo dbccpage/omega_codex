@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.SourceRadialCutoffMass
-import analysis.riesz_rectifiability.kernel.SourceNormalizedMoments
-import analysis.riesz_rectifiability.kernel.OscillationEnergy
-import analysis.riesz_rectifiability.kernel.DyadicSourceTails
+import Analysis.RieszRectifiability.Kernel.SourceRadialCutoffMass
+import Analysis.RieszRectifiability.Kernel.SourceNormalizedMoments
+import Analysis.RieszRectifiability.Kernel.OscillationEnergy
+import Analysis.RieszRectifiability.Kernel.DyadicSourceTails
 
 namespace OAI
 

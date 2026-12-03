@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.PlainGlobalBound
-import number_theory.dirichlet_l.hecke.DyadicScale
+import NumberTheory.DirichletL.Moments.PlainGlobalBound
+import NumberTheory.DirichletL.Hecke.DyadicScale
 
 namespace OAI
 

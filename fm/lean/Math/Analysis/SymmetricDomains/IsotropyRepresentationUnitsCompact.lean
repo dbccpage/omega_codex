@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.PointSymmetryNegId
-import analysis.symmetric_domains.InvolutionDerivativeNegId
+import Analysis.SymmetricDomains.PointSymmetryNegId
+import Analysis.SymmetricDomains.InvolutionDerivativeNegId
 
 namespace OAI
 

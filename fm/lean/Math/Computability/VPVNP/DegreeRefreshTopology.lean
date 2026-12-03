@@ -1,4 +1,4 @@
-import computability.vpvnp.SlotGraph
+import Computability.VPVNP.SlotGraph
 import Mathlib.Algebra.Group.Units.Equiv
 import Mathlib.Algebra.Group.Prod
 import Mathlib.Logic.Equiv.Fin.Rotate

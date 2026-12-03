@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceReindex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceReindex
 
 /-! # Reindex Opens -/
 

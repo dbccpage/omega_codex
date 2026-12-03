@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.TaggedProductRecovery
+import Computability.DegreeRigidity.CohenForcing.TaggedProductRecovery
 
 namespace OAI
 

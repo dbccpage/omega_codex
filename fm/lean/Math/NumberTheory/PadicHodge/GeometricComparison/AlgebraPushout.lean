@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.QuotientModule
+import NumberTheory.PadicHodge.GeometricComparison.QuotientModule
 import Mathlib.RingTheory.IsTensorProduct
 
 /-! # Algebra Pushout -/

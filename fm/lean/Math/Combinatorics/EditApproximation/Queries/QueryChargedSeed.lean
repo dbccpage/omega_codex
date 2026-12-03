@@ -1,9 +1,9 @@
-import combinatorics.edit_approximation.binary.BitQuery
-import combinatorics.edit_approximation.geometry.ChargedSeedQuery
-import combinatorics.edit_approximation.binary.BinaryInitialKernel
-import combinatorics.edit_approximation.binary.BinarySeedMedianWork
-import combinatorics.edit_approximation.geometry.MemoCodeWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BitQuery
+import Combinatorics.EditApproximation.Geometry.ChargedSeedQuery
+import Combinatorics.EditApproximation.Binary.BinaryInitialKernel
+import Combinatorics.EditApproximation.Binary.BinarySeedMedianWork
+import Combinatorics.EditApproximation.Geometry.MemoCodeWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

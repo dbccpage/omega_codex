@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalPhysicalGraph
-import combinatorics.k_median.rounding.RationalPhysicalInvariant
+import Combinatorics.KMedian.Rounding.RationalPhysicalGraph
+import Combinatorics.KMedian.Rounding.RationalPhysicalInvariant
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BochnerMassFromEnergy
-import geometry.rcd.sobolev.GoodLaplacianCutoff
+import Geometry.RCD.Sobolev.BochnerMassFromEnergy
+import Geometry.RCD.Sobolev.GoodLaplacianCutoff
 
 namespace OAI
 

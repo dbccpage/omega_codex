@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.boundary.MonomialProgram
-import algebraic_geometry.resolution.blowups.control_prefix.CenterComparison
+import AlgebraicGeometry.Resolution.Blowups.Boundary.MonomialProgram
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.CenterComparison
 
 /-! # Monomial Program Naturality -/
 

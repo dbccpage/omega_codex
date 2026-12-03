@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.spatial.SpatialGreedy
-import combinatorics.sharp_ramsey.geometry.PrimeListRadial
+import Combinatorics.SharpRamsey.Spatial.SpatialGreedy
+import Combinatorics.SharpRamsey.Geometry.PrimeListRadial
 
 namespace OAI
 

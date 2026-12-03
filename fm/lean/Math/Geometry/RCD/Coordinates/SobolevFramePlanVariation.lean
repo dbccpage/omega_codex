@@ -1,5 +1,5 @@
-import geometry.rcd.transport.SobolevPlanVariation
-import geometry.rcd.transport.TestPlanLocalProperty
+import Geometry.RCD.Transport.SobolevPlanVariation
+import Geometry.RCD.Transport.TestPlanLocalProperty
 
 namespace OAI
 

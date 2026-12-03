@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.sparsification.GraphicNormalization
+import Combinatorics.ThinTrees.Sparsification.GraphicNormalization
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.RegularCoreAlgebra
-import analysis.kadison_kastler.ModularStateAction
-import analysis.kadison_kastler.SemifiniteFactor
-import analysis.kadison_kastler.BoundaryFiniteIsomorphism
+import Analysis.KadisonKastler.RegularCoreAlgebra
+import Analysis.KadisonKastler.ModularStateAction
+import Analysis.KadisonKastler.SemifiniteFactor
+import Analysis.KadisonKastler.BoundaryFiniteIsomorphism
 
 namespace OAI
 

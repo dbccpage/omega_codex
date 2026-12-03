@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.PreferredJetFrame
+import Geometry.SurfaceImmersion.Geometry.PreferredJetFrame
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedOneCubeCoordinates
+import Combinatorics.Progressions.Geometry.AllocatedOneCubeCoordinates
 
 namespace OAI
 

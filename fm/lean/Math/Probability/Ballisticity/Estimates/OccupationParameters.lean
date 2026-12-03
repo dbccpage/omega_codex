@@ -1,8 +1,8 @@
 import Mathlib
-import probability.ballisticity.crossings.FixedLowerCutoffEscape
-import probability.ballisticity.estimates.SharedShrinking
-import probability.ballisticity.crossings.UniformLowerCutoff
-import probability.ballisticity.estimates.ObservedPotential
+import Probability.Ballisticity.Crossings.FixedLowerCutoffEscape
+import Probability.Ballisticity.Estimates.SharedShrinking
+import Probability.Ballisticity.Crossings.UniformLowerCutoff
+import Probability.Ballisticity.Estimates.ObservedPotential
 
 namespace OAI
 

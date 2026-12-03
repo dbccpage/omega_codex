@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.MeasureInverseContinuity
+import Probability.InvariantIsing.Spectral.MeasureInverseContinuity
 
 namespace OAI
 

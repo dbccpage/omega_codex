@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.SpeedApprox
-import geometry.weak_hessian.local_bounds.AffineTime
+import Geometry.WeakHessian.LocalBounds.SpeedApprox
+import Geometry.WeakHessian.LocalBounds.AffineTime
 
 namespace OAI
 

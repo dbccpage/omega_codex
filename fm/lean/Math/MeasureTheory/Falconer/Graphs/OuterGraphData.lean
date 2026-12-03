@@ -1,8 +1,8 @@
-import measure_theory.falconer.fourier.PolicyJetData
-import measure_theory.falconer.graphs.GraphPolicyScales
-import measure_theory.falconer.graphs.GraphTestScales
-import measure_theory.falconer.graphs.JetStateGraph
-import measure_theory.falconer.estimates.OuterDescriptors
+import MeasureTheory.Falconer.Fourier.PolicyJetData
+import MeasureTheory.Falconer.Graphs.GraphPolicyScales
+import MeasureTheory.Falconer.Graphs.GraphTestScales
+import MeasureTheory.Falconer.Graphs.JetStateGraph
+import MeasureTheory.Falconer.Estimates.OuterDescriptors
 
 namespace OAI
 

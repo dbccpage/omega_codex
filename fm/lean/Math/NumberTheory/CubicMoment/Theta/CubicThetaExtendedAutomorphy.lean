@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaIntegerPeriodicity
-import number_theory.cubic_moment.theta.CubicThetaExtendedMultiplier
+import NumberTheory.CubicMoment.Theta.CubicThetaIntegerPeriodicity
+import NumberTheory.CubicMoment.Theta.CubicThetaExtendedMultiplier
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.continuum_transition.InnerGrid
+import Probability.ContinuumTransition.InnerGrid
 
 namespace OAI
 

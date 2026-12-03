@@ -1,4 +1,4 @@
-import hierarchy.ProbeIntegerBatch
+import Hierarchy.ProbeIntegerBatch
 
 namespace OAI
 /-! # A single native histogram mass for a finite menu of packet widths -/

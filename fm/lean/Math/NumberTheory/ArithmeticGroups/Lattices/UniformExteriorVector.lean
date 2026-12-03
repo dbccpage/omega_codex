@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.ExteriorCharacterPolynomial
-import number_theory.arithmetic_groups.lattices.PolynomialCharacterDerivative
-import number_theory.arithmetic_groups.lattices.UniformExteriorLine
+import NumberTheory.ArithmeticGroups.Lattices.ExteriorCharacterPolynomial
+import NumberTheory.ArithmeticGroups.Lattices.PolynomialCharacterDerivative
+import NumberTheory.ArithmeticGroups.Lattices.UniformExteriorLine
 
 /-! # Uniform Exterior Vector -/
 

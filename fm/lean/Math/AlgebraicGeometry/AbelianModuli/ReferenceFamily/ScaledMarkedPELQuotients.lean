@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.ScaledMarkedIsogenies
-import algebraic_geometry.abelian_moduli.reference_family.polarization.PeriodSimilitude
-import algebraic_geometry.abelian_moduli.reference_family.marked.LatticeMapLevelComparison
-import algebraic_geometry.abelian_moduli.reference_family.paired.PELQuotients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ScaledMarkedIsogenies
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarization.PeriodSimilitude
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Marked.LatticeMapLevelComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.PELQuotients
 
 /-! # Scaled Marked PEL Quotients -/
 

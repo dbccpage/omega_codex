@@ -1,9 +1,9 @@
-import hierarchy.DescentResetTypedSlots
-import hierarchy.DescentRawPrivateImage
-import hierarchy.DescentRelativeClassChip
-import hierarchy.DescentResetPeerThreshold
-import hierarchy.DescentResetCandidateMeta
-import hierarchy.DescentResetSourceClassRAM
+import Hierarchy.DescentResetTypedSlots
+import Hierarchy.DescentRawPrivateImage
+import Hierarchy.DescentRelativeClassChip
+import Hierarchy.DescentResetPeerThreshold
+import Hierarchy.DescentResetCandidateMeta
+import Hierarchy.DescentResetSourceClassRAM
 
 namespace OAI
 /-! # Filtering native private cable fields at one receiving site -/

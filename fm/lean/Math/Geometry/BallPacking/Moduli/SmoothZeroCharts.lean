@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.degree.EuclideanAtlasTransport
-import geometry.ball_packing.moduli.ZeroCharts
+import Geometry.BallPacking.Degree.EuclideanAtlasTransport
+import Geometry.BallPacking.Moduli.ZeroCharts
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalResetStemEntry
-import hierarchy.DescentPhysicalTrunkHeader
-import hierarchy.DescentResetStemDateSignature
+import Hierarchy.DescentPhysicalResetStemEntry
+import Hierarchy.DescentPhysicalTrunkHeader
+import Hierarchy.DescentResetStemDateSignature
 
 namespace OAI
 /-! # The projected stem job used by the physical calendar front -/

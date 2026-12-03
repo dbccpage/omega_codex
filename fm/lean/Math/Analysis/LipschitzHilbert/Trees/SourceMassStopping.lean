@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceShiftedDrop
-import analysis.lipschitz_hilbert.phase.AngularStopping
+import Analysis.LipschitzHilbert.Trees.SourceShiftedDrop
+import Analysis.LipschitzHilbert.Phase.AngularStopping
 
 namespace OAI
 

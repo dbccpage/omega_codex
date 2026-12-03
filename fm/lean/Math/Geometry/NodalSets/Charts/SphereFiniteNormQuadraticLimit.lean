@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereIntegratedFormComparison
-import geometry.nodal_sets.coefficients.SphereCoefficientNormConvergence
-import geometry.nodal_sets.spectral.SphereWeakResolvent
+import Geometry.NodalSets.Charts.SphereIntegratedFormComparison
+import Geometry.NodalSets.Coefficients.SphereCoefficientNormConvergence
+import Geometry.NodalSets.Spectral.SphereWeakResolvent
 
 namespace OAI
 

@@ -1,16 +1,16 @@
 import Mathlib
-import geometry.split_tangent.BoxMonomials
-import geometry.split_tangent.FiniteOpenMaps
-import geometry.split_tangent.RationalFamilies
-import geometry.split_tangent.GenericFiniteCovering
-import geometry.split_tangent.HolomorphicLocalDiffeomorph
-import geometry.split_tangent.BracketIntegrability
-import geometry.split_tangent.LeadingJetProduct
-import geometry.split_tangent.Basic
-import geometry.split_tangent.OpenManifold
-import geometry.split_tangent.PolynomialSpecialization
-import geometry.split_tangent.FormalBoxes
-import geometry.split_tangent.DenseRationalVariation
+import Geometry.SplitTangent.BoxMonomials
+import Geometry.SplitTangent.FiniteOpenMaps
+import Geometry.SplitTangent.RationalFamilies
+import Geometry.SplitTangent.GenericFiniteCovering
+import Geometry.SplitTangent.HolomorphicLocalDiffeomorph
+import Geometry.SplitTangent.BracketIntegrability
+import Geometry.SplitTangent.LeadingJetProduct
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.OpenManifold
+import Geometry.SplitTangent.PolynomialSpecialization
+import Geometry.SplitTangent.FormalBoxes
+import Geometry.SplitTangent.DenseRationalVariation
 
 namespace OAI
 

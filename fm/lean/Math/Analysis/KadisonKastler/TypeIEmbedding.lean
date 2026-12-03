@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TypeICyclicGeneration
-import analysis.kadison_kastler.HilbertMatrixGeneration
-import analysis.kadison_kastler.FiniteMatrixEmbedding
+import Analysis.KadisonKastler.TypeICyclicGeneration
+import Analysis.KadisonKastler.HilbertMatrixGeneration
+import Analysis.KadisonKastler.FiniteMatrixEmbedding
 
 namespace OAI
 

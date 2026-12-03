@@ -1,9 +1,9 @@
-import computability.vpvnp.LiveProgramNominationPaths
-import computability.vpvnp.LiveOutsideTraces
-import computability.vpvnp.LiveAuxiliaryGuardedCopy
-import computability.vpvnp.LiveProgramPairExponent
-import computability.vpvnp.LiveProgramPairAuxiliary
-import computability.vpvnp.LiveAuxiliaryHeaderPreparation
+import Computability.VPVNP.LiveProgramNominationPaths
+import Computability.VPVNP.LiveOutsideTraces
+import Computability.VPVNP.LiveAuxiliaryGuardedCopy
+import Computability.VPVNP.LiveProgramPairExponent
+import Computability.VPVNP.LiveProgramPairAuxiliary
+import Computability.VPVNP.LiveAuxiliaryHeaderPreparation
 
 /-!
 # Physical costs outside the compressed first-half pair

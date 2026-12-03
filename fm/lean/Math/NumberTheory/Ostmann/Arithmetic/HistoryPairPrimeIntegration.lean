@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairNumerators
-import number_theory.ostmann.arithmetic.HistoryPairRepresentatives
-import number_theory.ostmann.arithmetic.PrimeMixedLineFamilies
+import NumberTheory.Ostmann.Arithmetic.HistoryPairNumerators
+import NumberTheory.Ostmann.Arithmetic.HistoryPairRepresentatives
+import NumberTheory.Ostmann.Arithmetic.PrimeMixedLineFamilies
 
 namespace OAI
 

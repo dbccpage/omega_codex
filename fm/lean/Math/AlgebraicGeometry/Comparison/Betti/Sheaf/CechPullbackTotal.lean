@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.cech.TopTotalAugmentation
-import algebraic_geometry.comparison.betti.AdditiveCechPullbackBicomplex
+import AlgebraicGeometry.Comparison.Betti.Cech.TopTotalAugmentation
+import AlgebraicGeometry.Comparison.Betti.AdditiveCechPullbackBicomplex
 
 /-! # Cech Pullback Total -/
 

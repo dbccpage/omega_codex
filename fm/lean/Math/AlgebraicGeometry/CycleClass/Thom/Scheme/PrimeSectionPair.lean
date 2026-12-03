@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.scheme.SectionFixedPair
-import algebraic_geometry.hodge_conjecture.degree_two.SmoothAmbientRestriction
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairReindex
-import algebraic_geometry.cycle_class.thom.scheme_divisor.Module
-import algebraic_geometry.complex_points.analytic.RegularLocusComplement
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SectionFixedPair
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SmoothAmbientRestriction
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairReindex
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.Module
+import AlgebraicGeometry.ComplexPoints.Analytic.RegularLocusComplement
 
 /-! # Prime Section Pair -/
 

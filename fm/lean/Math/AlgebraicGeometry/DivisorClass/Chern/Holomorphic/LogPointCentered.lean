@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.LogPointEstimate
-import algebraic_geometry.divisor_class.chern.TranslateBallIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.LogPointEstimate
+import AlgebraicGeometry.DivisorClass.Chern.TranslateBallIntegral
 
 /-! # Log Point Centered -/
 

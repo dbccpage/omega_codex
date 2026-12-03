@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.exploration.CompileStop
-import probability.critical_percolation.graph_geometry.MapVertices
+import Probability.CriticalPercolation.Exploration.CompileStop
+import Probability.CriticalPercolation.GraphGeometry.MapVertices
 
 namespace OAI
 

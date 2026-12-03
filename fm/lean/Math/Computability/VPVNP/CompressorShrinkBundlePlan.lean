@@ -1,9 +1,9 @@
-import computability.vpvnp.CompressorGreedyLevelPlan
-import computability.vpvnp.CompressorRecordsShrinkInput
-import computability.vpvnp.CompressorShrinkTermRecipe
-import computability.vpvnp.CompressorShrinkMotifAbsolute
-import computability.vpvnp.CompressorBundleSortedWidths
-import computability.vpvnp.CompressorSlicePreparation
+import Computability.VPVNP.CompressorGreedyLevelPlan
+import Computability.VPVNP.CompressorRecordsShrinkInput
+import Computability.VPVNP.CompressorShrinkTermRecipe
+import Computability.VPVNP.CompressorShrinkMotifAbsolute
+import Computability.VPVNP.CompressorBundleSortedWidths
+import Computability.VPVNP.CompressorSlicePreparation
 
 /-!
 # Dense shrinking visits between greedy preparation and term selection

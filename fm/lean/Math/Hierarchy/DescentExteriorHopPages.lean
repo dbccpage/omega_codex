@@ -1,4 +1,4 @@
-import hierarchy.DescentExteriorHopLiteral
+import Hierarchy.DescentExteriorHopLiteral
 
 namespace OAI
 /-! # The consecutive literal table allocation for an exterior ancestry replay -/

@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.CompressionCounts
+import Computability.MultitapeWeakETH.CompressionCounts
 
 /-! # Deterministic enumeration of the compressor's self-delimiting choices
 

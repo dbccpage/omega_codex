@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.moments.PartitionExpansion
-import analysis.mutually_unbiased.moments.SmallPartitions
+import Analysis.MutuallyUnbiased.Moments.PartitionExpansion
+import Analysis.MutuallyUnbiased.Moments.SmallPartitions
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.LinearNormalization
-import computability.vpvnp.MonicGraphRelation
-import computability.vpvnp.PerronRelation
+import Computability.VPVNP.LinearNormalization
+import Computability.VPVNP.MonicGraphRelation
+import Computability.VPVNP.PerronRelation
 
 /-! # Bounded monic relations inside polynomially parametrized algebras
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective.SpaceSmooth
-import algebraic_geometry.sheaf_cohomology.projective.CoordinateExtensions
-import algebraic_geometry.sheaf_cohomology.projective.ToSpecZero
-import algebraic_geometry.crystalline.cohomology.AlgebraicForms
+import NumberTheory.PadicHodge.IntegralComparison.Projective.SpaceSmooth
+import AlgebraicGeometry.SheafCohomology.Projective.CoordinateExtensions
+import AlgebraicGeometry.SheafCohomology.Projective.ToSpecZero
+import AlgebraicGeometry.Crystalline.Cohomology.AlgebraicForms
 
 /-! # Chart Algebra -/
 

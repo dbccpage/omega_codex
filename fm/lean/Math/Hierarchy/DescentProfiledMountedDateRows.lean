@@ -1,6 +1,6 @@
-import hierarchy.DescentProfiledTerminalVenue
-import hierarchy.DescentRoleMountSpan
-import hierarchy.DescentDatedVenueBelow
+import Hierarchy.DescentProfiledTerminalVenue
+import Hierarchy.DescentRoleMountSpan
+import Hierarchy.DescentDatedVenueBelow
 
 namespace OAI
 /-! The selected final reset's venue, count and actor rows survive installation of the role tables. -/

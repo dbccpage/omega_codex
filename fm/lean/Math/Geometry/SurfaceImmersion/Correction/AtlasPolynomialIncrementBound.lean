@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AtlasPolynomialSmooth
-import geometry.surface_immersion.correction.AtlasPolynomialLinearity
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialSmooth
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialLinearity
 
 namespace OAI
 

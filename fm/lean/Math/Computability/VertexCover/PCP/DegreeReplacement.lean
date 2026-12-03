@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.pcp.PortTables
+import Computability.VertexCover.PCP.PortTables
 
 namespace OAI
 

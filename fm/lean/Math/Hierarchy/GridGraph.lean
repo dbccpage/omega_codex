@@ -1,4 +1,4 @@
-import hierarchy.PathWitness
+import Hierarchy.PathWitness
 
 namespace OAI
 /-! # Vertices and edges of the finite square grid -/

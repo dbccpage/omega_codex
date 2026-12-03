@@ -1,7 +1,7 @@
-import three_flat.diagonal.ShrinkTable
-import three_flat.diagonal.ShrinkHistogramStep
-import three_flat.diagonal.ShrinkEnergyBudget
-import three_flat.diagonal.HistogramRegister
+import ThreeFlat.Diagonal.ShrinkTable
+import ThreeFlat.Diagonal.ShrinkHistogramStep
+import ThreeFlat.Diagonal.ShrinkEnergyBudget
+import ThreeFlat.Diagonal.HistogramRegister
 
 namespace OAI
 /-! # One selected, admitted and regularized shrink on the physical graph -/

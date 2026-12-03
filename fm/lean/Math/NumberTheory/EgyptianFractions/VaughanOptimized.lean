@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.VaughanDyadicUniform
-import number_theory.egyptian_fractions.VaughanCutoff
+import NumberTheory.EgyptianFractions.VaughanDyadicUniform
+import NumberTheory.EgyptianFractions.VaughanCutoff
 
 namespace OAI
 noncomputable section

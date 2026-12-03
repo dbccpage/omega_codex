@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.FiniteIncrement
+import Geometry.Immersion.ClosedSurface.FiniteIncrement
 
 namespace OAI
 

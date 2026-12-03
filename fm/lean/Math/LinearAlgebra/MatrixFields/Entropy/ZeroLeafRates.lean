@@ -1,7 +1,7 @@
 import Mathlib
-import linear_algebra.matrix_fields.entropy.InitialLeafRates
-import linear_algebra.matrix_fields.extraction.ComplexLabelHierarchySeparation
-import linear_algebra.matrix_fields.extraction.ComplexRationalTypes
+import LinearAlgebra.MatrixFields.Entropy.InitialLeafRates
+import LinearAlgebra.MatrixFields.Extraction.ComplexLabelHierarchySeparation
+import LinearAlgebra.MatrixFields.Extraction.ComplexRationalTypes
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.ModuleHomOf
-import algebraic_geometry.sheaf_cohomology.projective.OverGenerator
-import algebraic_geometry.abelian_moduli.hilbert_construction.line.Bundles
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ModuleHomOf
+import AlgebraicGeometry.SheafCohomology.Projective.OverGenerator
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Line.Bundles
 import Mathlib.Topology.Sheaves.LocallySurjective
 
 /-! # Module Local Unit Lifts -/

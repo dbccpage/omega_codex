@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.NormalizedShell
+import NumberTheory.TotientAsymptotic.NormalizedShell
 
 namespace OAI
 

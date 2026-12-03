@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.TensorPresentation
+import Combinatorics.EuclideanRamsey.TensorPresentation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.GiantCollisionError
-import number_theory.ostmann.arithmetic.HistoryBulkReferencePeriodicMeanSourceScalar
-import number_theory.ostmann.construction.OffDiagonalExpectations
+import NumberTheory.Ostmann.Arithmetic.GiantCollisionError
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferencePeriodicMeanSourceScalar
+import NumberTheory.Ostmann.Construction.OffDiagonalExpectations
 
 namespace OAI
 

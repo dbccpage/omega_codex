@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BinaryGroupKernel
-import combinatorics.edit_approximation.binary.BinaryCeilingWork
-import combinatorics.edit_approximation.probability.Median
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryGroupKernel
+import Combinatorics.EditApproximation.Binary.BinaryCeilingWork
+import Combinatorics.EditApproximation.Probability.Median
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

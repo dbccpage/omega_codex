@@ -1,4 +1,4 @@
-import algebraic_geometry.plane_curves.LineNormalData
+import AlgebraicGeometry.PlaneCurves.LineNormalData
 
 namespace OAI
 

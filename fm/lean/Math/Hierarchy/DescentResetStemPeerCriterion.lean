@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemPeerChip
-import hierarchy.DescentResetPeerValues
+import Hierarchy.DescentResetStemPeerChip
+import Hierarchy.DescentResetPeerValues
 
 namespace OAI
 /-! # Reading an actual undirected stem edge from its compact candidate number -/

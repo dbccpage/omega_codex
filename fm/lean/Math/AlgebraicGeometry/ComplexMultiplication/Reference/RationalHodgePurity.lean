@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.reference.IntrinsicFilteredForms
-import algebraic_geometry.complex_multiplication.IntegralFilteredComponentForms
-import algebraic_geometry.complex_multiplication.IntegralComponentPurity
-import algebraic_geometry.complex_multiplication.ProjectiveRationalFilteredClasses
+import AlgebraicGeometry.ComplexMultiplication.Reference.IntrinsicFilteredForms
+import AlgebraicGeometry.ComplexMultiplication.IntegralFilteredComponentForms
+import AlgebraicGeometry.ComplexMultiplication.IntegralComponentPurity
+import AlgebraicGeometry.ComplexMultiplication.ProjectiveRationalFilteredClasses
 
 /-! # Rational Hodge Purity -/
 

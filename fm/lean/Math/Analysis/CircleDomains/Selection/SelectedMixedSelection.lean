@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.transfer.SelectedMixedModels
-import analysis.circle_domains.selection.SeededLevelPresentations
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Transfer.SelectedMixedModels
+import Analysis.CircleDomains.Selection.SeededLevelPresentations
 
 namespace OAI
 

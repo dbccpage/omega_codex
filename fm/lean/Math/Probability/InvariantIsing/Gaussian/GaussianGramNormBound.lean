@@ -1,6 +1,6 @@
-import probability.invariant_ising.gaussian.GaussianNormMoments
-import probability.invariant_ising.spectral.HermitianEigenvalueRoots
-import probability.invariant_ising.pressure.RandomSpectralMeasurability
+import Probability.InvariantIsing.Gaussian.GaussianNormMoments
+import Probability.InvariantIsing.Spectral.HermitianEigenvalueRoots
+import Probability.InvariantIsing.Pressure.RandomSpectralMeasurability
 
 namespace OAI
 

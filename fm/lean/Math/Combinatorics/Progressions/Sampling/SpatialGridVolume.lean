@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.SpatialStarCoordinates
-import combinatorics.progressions.lattices.NaturalScaleIntegerWindow
+import Combinatorics.Progressions.Geometry.SpatialStarCoordinates
+import Combinatorics.Progressions.Lattices.NaturalScaleIntegerWindow
 
 namespace OAI
 

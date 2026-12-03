@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.SharedSampling
+import Computability.DirectedFeedback.Games.SharedSampling
 
 namespace OAI
 

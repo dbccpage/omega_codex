@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverLorentzHopFrames
-import computability.border_vnp.CoverSiteRoundingLoads
+import Computability.BorderVNP.CoverLorentzHopFrames
+import Computability.BorderVNP.CoverSiteRoundingLoads
 
 /-!
 # The site potential and its initial segment realization

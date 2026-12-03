@@ -1,8 +1,8 @@
-import computability.near_square_root.SynchronizedLowerWord
-import computability.near_square_root.SynchronizedAxisProgram
-import computability.near_square_root.SynchronizedAxisSemantics
-import computability.near_square_root.SynchronizedControlledWalsh
-import computability.near_square_root.SynchronizedHalfTables
+import Computability.NearSquareRoot.SynchronizedLowerWord
+import Computability.NearSquareRoot.SynchronizedAxisProgram
+import Computability.NearSquareRoot.SynchronizedAxisSemantics
+import Computability.NearSquareRoot.SynchronizedControlledWalsh
+import Computability.NearSquareRoot.SynchronizedHalfTables
 
 /-! # Exact action of the expanded, physically encoded slot list -/
 

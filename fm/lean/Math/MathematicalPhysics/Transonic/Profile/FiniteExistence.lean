@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.profile.FiniteRadialProfile
-import mathematical_physics.transonic.shooting.MatchedExistence
+import MathematicalPhysics.Transonic.Profile.FiniteRadialProfile
+import MathematicalPhysics.Transonic.Shooting.MatchedExistence
 
 namespace OAI
 

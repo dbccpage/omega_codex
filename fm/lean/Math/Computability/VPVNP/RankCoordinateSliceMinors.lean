@@ -1,5 +1,5 @@
-import computability.vpvnp.RankCoordinateSliceReader
-import computability.vpvnp.RankCoordinateReplacement
+import Computability.VPVNP.RankCoordinateSliceReader
+import Computability.VPVNP.RankCoordinateReplacement
 
 /-! # Encoded entries and selected minors of a slice coordinate query -/
 

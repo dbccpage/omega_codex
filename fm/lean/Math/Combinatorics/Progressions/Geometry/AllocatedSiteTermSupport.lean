@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedSiteBufferLog
-import combinatorics.progressions.estimates.MixedCoveredSiteExtraction
+import Combinatorics.Progressions.Estimates.AllocatedSiteBufferLog
+import Combinatorics.Progressions.Estimates.MixedCoveredSiteExtraction
 
 namespace OAI
 

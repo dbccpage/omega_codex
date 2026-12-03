@@ -4,7 +4,7 @@ Derived from AINTLIB:
 The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.cech.UpNatLowDegrees
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatLowDegrees
 
 /-! # Up Nat Horizontal Edge -/
 

@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.pairing.SeamWeight
+import Combinatorics.PolynomialVacuum.Pairing.SeamWeight
 
 namespace OAI
 

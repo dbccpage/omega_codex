@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlEncodingPad
-import optimization.linear_programming.price_game.ControlExchanges
-import optimization.linear_programming.price_game.StatesCommunication
-import optimization.linear_programming.oracle_spec.DialogueProof
+import Optimization.LinearProgramming.PriceGame.ControlEncodingPad
+import Optimization.LinearProgramming.PriceGame.ControlExchanges
+import Optimization.LinearProgramming.PriceGame.StatesCommunication
+import Optimization.LinearProgramming.OracleSpec.DialogueProof
 
 /-! Transfer actual exchanges of the first-order price dispatcher to the bounded
 dialogue of the frozen bit machine, including its final dispatch and its actual wire prices. -/

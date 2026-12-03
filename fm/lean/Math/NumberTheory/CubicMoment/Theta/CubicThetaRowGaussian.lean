@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.GaussianSchwartz
-import number_theory.cubic_moment.theta.CubicThetaEisensteinResidues
+import NumberTheory.CubicMoment.Estimates.GaussianSchwartz
+import NumberTheory.CubicMoment.Theta.CubicThetaEisensteinResidues
 
 namespace OAI
 

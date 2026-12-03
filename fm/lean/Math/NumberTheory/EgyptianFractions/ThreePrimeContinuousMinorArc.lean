@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.ThreePrimeContinuousEnergy
-import number_theory.egyptian_fractions.ThreePrimeMinorArc
+import NumberTheory.EgyptianFractions.ThreePrimeContinuousEnergy
+import NumberTheory.EgyptianFractions.ThreePrimeMinorArc
 
 namespace OAI
 noncomputable section

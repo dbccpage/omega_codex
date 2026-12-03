@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlgebraSectionModules
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlgebraSectionModules
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Sheaf Overlap Equivalence -/

@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.Commit
-import optimization.linear_programming.lattice.Precision
+import Optimization.LinearProgramming.Compression.Commit
+import Optimization.LinearProgramming.Lattice.Precision
 
 /-! A single size cap for the existential and computed commitments in each epoch. -/
 namespace OAI

@@ -1,6 +1,6 @@
-import combinatorics.progressions.fourier.EuclideanCoefficientTorus
-import combinatorics.progressions.lattices.CoverBasisResidues
-import combinatorics.progressions.lattices.IntegerKernelCoordinates
+import Combinatorics.Progressions.Fourier.EuclideanCoefficientTorus
+import Combinatorics.Progressions.Lattices.CoverBasisResidues
+import Combinatorics.Progressions.Lattices.IntegerKernelCoordinates
 
 namespace OAI
 

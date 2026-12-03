@@ -1,6 +1,6 @@
-import hierarchy.GridSelector
-import three_flat.ram.TerminalWireArchive
-import three_flat.ram.ContractionMemory
+import Hierarchy.GridSelector
+import ThreeFlat.RAM.TerminalWireArchive
+import ThreeFlat.RAM.ContractionMemory
 
 namespace OAI
 /-! # Native check for the live end and all remaining selector padding

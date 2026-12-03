@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.ScalarAffineFibers
+import MeasureTheory.Falconer.Radial.ScalarAffineFibers
 
 namespace OAI
 

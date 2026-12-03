@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.reference_smooth.FormSheaf
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.FormSheaf
 import Mathlib.CategoryTheory.Sites.LocallyBijective
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 

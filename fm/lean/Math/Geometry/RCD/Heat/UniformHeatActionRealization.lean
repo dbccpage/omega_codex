@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CompactHeatActionRealization
+import Geometry.RCD.Heat.CompactHeatActionRealization
 
 namespace OAI
 

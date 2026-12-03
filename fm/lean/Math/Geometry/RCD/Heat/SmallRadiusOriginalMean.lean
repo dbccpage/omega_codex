@@ -1,6 +1,6 @@
-import geometry.rcd.heat.SmallRadiusHeatSecondVariation
-import geometry.rcd.harmonic.BalancedQuadraticError
-import geometry.rcd.heat.HeatMeanStrongLimit
+import Geometry.RCD.Heat.SmallRadiusHeatSecondVariation
+import Geometry.RCD.Harmonic.BalancedQuadraticError
+import Geometry.RCD.Heat.HeatMeanStrongLimit
 
 namespace OAI
 

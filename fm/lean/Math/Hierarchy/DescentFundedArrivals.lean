@@ -1,7 +1,7 @@
-import hierarchy.DescentSignedCableFields
-import hierarchy.DescentPackedColumnSum
-import hierarchy.DescentPackedSumWords
-import hierarchy.DescentStaticTablePages
+import Hierarchy.DescentSignedCableFields
+import Hierarchy.DescentPackedColumnSum
+import Hierarchy.DescentPackedSumWords
+import Hierarchy.DescentStaticTablePages
 
 namespace OAI
 /-! # Incoming reset grains from the previous signed windows in remixed coordinates -/

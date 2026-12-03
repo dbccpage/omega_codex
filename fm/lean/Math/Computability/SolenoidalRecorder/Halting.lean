@@ -1,5 +1,5 @@
 import Mathlib
-import computability.solenoidal_recorder.Checkpoints
+import Computability.SolenoidalRecorder.Checkpoints
 
 namespace OAI
 

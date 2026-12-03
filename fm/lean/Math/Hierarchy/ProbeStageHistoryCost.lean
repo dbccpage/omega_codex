@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageHistory
-import hierarchy.ProbeSaturationCost
+import Hierarchy.ProbeStageHistory
+import Hierarchy.ProbeSaturationCost
 
 namespace OAI
 /-! # Actual candidate probes and saturated lists along the retained history -/

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.DyadicPrimePartition
-import number_theory.joint_dickman.counting.UniformHyperbolaBlock
+import NumberTheory.JointDickman.Arithmetic.DyadicPrimePartition
+import NumberTheory.JointDickman.Counting.UniformHyperbolaBlock
 
 namespace OAI
 

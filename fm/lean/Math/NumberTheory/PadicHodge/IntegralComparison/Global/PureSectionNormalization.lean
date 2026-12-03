@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.global.PureIntrinsicCoordinates
-import number_theory.padic_hodge.integral_comparison.single.SurvivorCechEdge
+import NumberTheory.PadicHodge.IntegralComparison.Global.PureIntrinsicCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Single.SurvivorCechEdge
 
 /-! # Pure Section Normalization -/
 

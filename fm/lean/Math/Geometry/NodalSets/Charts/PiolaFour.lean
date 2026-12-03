@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 import Mathlib.LinearAlgebra.Matrix.Adjugate
-import geometry.nodal_sets.elliptic.ContravariantPullback
+import Geometry.NodalSets.Elliptic.ContravariantPullback
 
 namespace OAI
 

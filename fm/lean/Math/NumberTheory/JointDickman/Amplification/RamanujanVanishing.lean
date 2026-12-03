@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.RamanujanMultiplicative
+import NumberTheory.JointDickman.Amplification.RamanujanMultiplicative
 import Mathlib.Data.Nat.Factorization.Basic
 
 namespace OAI

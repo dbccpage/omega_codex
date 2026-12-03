@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingPicardContinuity
-import mathematical_physics.defocusing_nls.linear.ExpandingWeightedLocal
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPicardContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingWeightedLocal
 
 namespace OAI
 

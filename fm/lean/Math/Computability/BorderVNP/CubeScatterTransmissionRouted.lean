@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterCommonDecoder
-import computability.border_vnp.CubeTeamPrivateKeysPath
-import computability.border_vnp.CubePhysicalNativeAssignments
+import Computability.BorderVNP.CubeScatterCommonDecoder
+import Computability.BorderVNP.CubeTeamPrivateKeysPath
+import Computability.BorderVNP.CubePhysicalNativeAssignments
 
 /-! # The complete native transmission and private tapes of a routed cube
 

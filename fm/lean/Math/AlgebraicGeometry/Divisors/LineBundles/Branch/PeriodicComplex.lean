@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.LocalizationImage
-import algebraic_geometry.divisors.line_bundles.ProductPeriodicComplex
-import algebraic_geometry.divisors.line_bundles.periodic.Submodule
+import AlgebraicGeometry.Divisors.LineBundles.LocalizationImage
+import AlgebraicGeometry.Divisors.LineBundles.ProductPeriodicComplex
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.Submodule
 import Mathlib.RingTheory.Localization.AtPrime.Basic
 
 /-! # Periodic Complex -/

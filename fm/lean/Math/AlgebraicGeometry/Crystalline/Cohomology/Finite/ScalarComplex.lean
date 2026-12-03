@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.finite.ScalarForms
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.ScalarForms
 
 /-! # Scalar Complex -/
 

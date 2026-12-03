@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.shooting.ClampedFamily
+import MathematicalPhysics.Transonic.Shooting.ClampedFamily
 
 namespace OAI
 

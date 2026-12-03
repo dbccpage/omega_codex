@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorPrincipalBlock
+import Probability.InvariantIsing.Arrays.TensorPrincipalBlock
 
 namespace OAI
 

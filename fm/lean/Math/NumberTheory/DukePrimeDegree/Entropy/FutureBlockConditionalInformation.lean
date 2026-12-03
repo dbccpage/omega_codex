@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.FutureKernelCovariance
-import number_theory.duke_prime_degree.entropy.WholeFutureConditionalInformation
+import NumberTheory.DukePrimeDegree.Entropy.FutureKernelCovariance
+import NumberTheory.DukePrimeDegree.Entropy.WholeFutureConditionalInformation
 
 namespace OAI
 

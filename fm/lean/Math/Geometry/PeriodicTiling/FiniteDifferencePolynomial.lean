@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.ForwardDifference
+import Geometry.PeriodicTiling.ForwardDifference
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Basic.Real.Basic
 import Mathlib.RingTheory.Binomial

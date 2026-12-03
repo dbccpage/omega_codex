@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.book.BookBlowup
-import geometry.hyperbolic_groups.IndexedFillingValue
+import LinearAlgebra.SpectralBooks.Book.BookBlowup
+import Geometry.HyperbolicGroups.IndexedFillingValue
 
 /-!
 # Infinitesimal rays of a Busemann convex space

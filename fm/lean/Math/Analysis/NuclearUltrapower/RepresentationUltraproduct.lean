@@ -1,5 +1,5 @@
-import analysis.nuclear_ultrapower.TensorGap
-import analysis.nuclear_ultrapower.Schur
+import Analysis.NuclearUltrapower.TensorGap
+import Analysis.NuclearUltrapower.Schur
 
 namespace OAI
 

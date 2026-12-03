@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.CanonicalReferencePaid
+import NumberTheory.DirichletL.Energy.CanonicalReferencePaid
 
 namespace OAI
 

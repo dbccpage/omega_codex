@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.OverlapOver
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.SpanIndex
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.AffineComparisonDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.OverlapOver
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.SpanIndex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.AffineComparisonDescent
 
 /-! # Overlap Descent -/
 

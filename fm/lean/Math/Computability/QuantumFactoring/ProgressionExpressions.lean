@@ -1,9 +1,9 @@
 import Mathlib
-import computability.quantum_factoring.RationalConditionals
-import computability.quantum_factoring.RationalRounding
-import computability.quantum_factoring.PolynomialExpressions
-import computability.quantum_factoring.FilterExpressionSyntax
-import computability.quantum_factoring.ProgressionEvaluation
+import Computability.QuantumFactoring.RationalConditionals
+import Computability.QuantumFactoring.RationalRounding
+import Computability.QuantumFactoring.PolynomialExpressions
+import Computability.QuantumFactoring.FilterExpressionSyntax
+import Computability.QuantumFactoring.ProgressionEvaluation
 
 namespace OAI
 

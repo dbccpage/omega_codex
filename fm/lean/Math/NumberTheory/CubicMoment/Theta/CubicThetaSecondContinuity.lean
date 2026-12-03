@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaAxisDifferentials
-import number_theory.cubic_moment.theta.CubicThetaJointRegularity
+import NumberTheory.CubicMoment.Theta.CubicThetaAxisDifferentials
+import NumberTheory.CubicMoment.Theta.CubicThetaJointRegularity
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.HigherBiasSourceFrequencyCutoff
-import number_theory.ostmann.characters.SourceTemplateInitialPrior
-import number_theory.ostmann.characters.SourceTemplatePhaseSupport
-import number_theory.ostmann.characters.SourceTemplateWindow
+import NumberTheory.Ostmann.Characters.HigherBiasSourceFrequencyCutoff
+import NumberTheory.Ostmann.Characters.SourceTemplateInitialPrior
+import NumberTheory.Ostmann.Characters.SourceTemplatePhaseSupport
+import NumberTheory.Ostmann.Characters.SourceTemplateWindow
 
 namespace OAI
 

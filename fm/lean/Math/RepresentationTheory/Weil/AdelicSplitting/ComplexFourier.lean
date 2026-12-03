@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.RealCharacters
-import representation_theory.weil.adelic_splitting.TensorFourier
+import RepresentationTheory.Weil.AdelicSplitting.RealCharacters
+import RepresentationTheory.Weil.AdelicSplitting.TensorFourier
 
 /-! # Complex Fourier -/
 

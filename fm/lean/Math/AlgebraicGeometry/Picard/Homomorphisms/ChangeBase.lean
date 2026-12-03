@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.SmoothChart
+import AlgebraicGeometry.Picard.Homomorphisms.SmoothChart
 
 /-! # Change Base -/
 

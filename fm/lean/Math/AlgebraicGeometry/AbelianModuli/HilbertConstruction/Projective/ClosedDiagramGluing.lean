@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.DiagramGluedStructure
-import algebraic_geometry.abelian_moduli.hilbert_construction.DiagramGluedIsomorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.Products
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ParameterLoci
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.DiagramGluedStructure
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DiagramGluedIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.Products
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ParameterLoci
 
 /-! # Closed Diagram Gluing -/
 

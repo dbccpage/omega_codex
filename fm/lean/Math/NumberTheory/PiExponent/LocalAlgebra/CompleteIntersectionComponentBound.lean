@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.local_algebra.ComponentMultiplicityBound
-import number_theory.pi_exponent.local_algebra.PositiveDimensionalHilbert
-import number_theory.pi_exponent.local_algebra.PrimeHilbertComparison
-import number_theory.pi_exponent.local_algebra.RegularDegreePositivity
+import NumberTheory.PiExponent.LocalAlgebra.ComponentMultiplicityBound
+import NumberTheory.PiExponent.LocalAlgebra.PositiveDimensionalHilbert
+import NumberTheory.PiExponent.LocalAlgebra.PrimeHilbertComparison
+import NumberTheory.PiExponent.LocalAlgebra.RegularDegreePositivity
 
 namespace OAI
 

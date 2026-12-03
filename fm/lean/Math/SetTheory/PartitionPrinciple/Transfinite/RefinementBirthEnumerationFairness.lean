@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundForcingHistoryLimitConnection
-import set_theory.partition_principle.transfinite.RefinementBirthSchedules
+import SetTheory.PartitionPrinciple.Forcing.GroundForcingHistoryLimitConnection
+import SetTheory.PartitionPrinciple.Transfinite.RefinementBirthSchedules
 
 namespace OAI
 

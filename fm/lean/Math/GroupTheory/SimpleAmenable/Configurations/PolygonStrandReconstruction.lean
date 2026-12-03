@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.PolygonStringNormalization
+import GroupTheory.SimpleAmenable.Configurations.PolygonStringNormalization
 
 namespace OAI
 

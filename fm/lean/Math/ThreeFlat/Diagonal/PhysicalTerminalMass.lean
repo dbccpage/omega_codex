@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalArchiveRows
-import three_flat.diagonal.PhysicalRecordFamily
-import three_flat.diagonal.PhysicalRunCharges
+import ThreeFlat.Diagonal.PhysicalArchiveRows
+import ThreeFlat.Diagonal.PhysicalRecordFamily
+import ThreeFlat.Diagonal.PhysicalRunCharges
 
 namespace OAI
 /-! # Inherited endpoint pairs and terminal incident width in a native root charge -/

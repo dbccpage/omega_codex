@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.KernelSymmetry
-import number_theory.ostmann.supply.ResidueKernel
+import NumberTheory.Ostmann.Supply.KernelSymmetry
+import NumberTheory.Ostmann.Supply.ResidueKernel
 
 namespace OAI
 

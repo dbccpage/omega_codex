@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.PreparedWindows
-import combinatorics.ramsey_five.marking.OrderedHighConflict
+import Combinatorics.RamseyFive.Entropy.PreparedWindows
+import Combinatorics.RamseyFive.Marking.OrderedHighConflict
 
 namespace OAI
 

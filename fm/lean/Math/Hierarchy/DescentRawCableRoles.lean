@@ -1,7 +1,7 @@
-import hierarchy.DescentDonorChipLookup
-import hierarchy.DescentNativeDonorROM
-import hierarchy.DescentRawCableRoster
-import hierarchy.DescentStarKeys
+import Hierarchy.DescentDonorChipLookup
+import Hierarchy.DescentNativeDonorROM
+import Hierarchy.DescentRawCableRoster
+import Hierarchy.DescentStarKeys
 
 namespace OAI
 /-! # Reading all ordinary overlap flags from the donor's old endpoint records -/

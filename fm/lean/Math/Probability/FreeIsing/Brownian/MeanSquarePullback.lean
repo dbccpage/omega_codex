@@ -1,4 +1,4 @@
-import probability.free_ising.brownian.MeanSquareDescent
+import Probability.FreeIsing.Brownian.MeanSquareDescent
 
 namespace OAI
 

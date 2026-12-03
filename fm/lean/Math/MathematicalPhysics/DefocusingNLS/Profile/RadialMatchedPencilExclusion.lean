@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedKernelDeterminant
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakParameterLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralPencilExclusion
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedKernelDeterminant
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakParameterLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPencilExclusion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.PhysicalFaceUniqueness
+import Analysis.Conductivity.Variational.PhysicalFaceUniqueness
 
 namespace OAI
 

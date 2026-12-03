@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteEndpointRuns
+import Computability.BorderVNP.TeamSiteEndpointRuns
 
 /-!
 # A complete processor block on a live incoming frame

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySignedResiduesModulusActualDecode
-import number_theory.ostmann.arithmetic.HistorySignedResiduesModulusActualScales
-import number_theory.ostmann.construction.ActualAmplitude
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesModulusActualDecode
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesModulusActualScales
+import NumberTheory.Ostmann.Construction.ActualAmplitude
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.FrozenChecks
-import analysis.hard_sphere.conditioning.BathPhase
+import Analysis.HardSphere.Geometry.FrozenChecks
+import Analysis.HardSphere.Conditioning.BathPhase
 
 namespace OAI
 

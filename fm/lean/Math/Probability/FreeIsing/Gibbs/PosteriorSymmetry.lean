@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.FiniteIsingZeroField
-import probability.free_ising.posterior.ProgressiveIsingPosterior
+import Probability.FreeIsing.Estimates.FiniteIsingZeroField
+import Probability.FreeIsing.Posterior.ProgressiveIsingPosterior
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gauss.GaussianKernel
+import NumberTheory.CubicGauss.GaussianKernel
 
 namespace OAI
 

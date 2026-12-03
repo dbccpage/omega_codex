@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorOutgoing
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorOutgoing
 import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 import Mathlib.Analysis.Calculus.Deriv.Star
 

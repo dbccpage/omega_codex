@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.WeightedHeatLawDual
-import geometry.weak_hessian.calculus.CompactHopfDualLimit
+import Geometry.WeakHessian.HeatFlow.WeightedHeatLawDual
+import Geometry.WeakHessian.Calculus.CompactHopfDualLimit
 
 namespace OAI
 

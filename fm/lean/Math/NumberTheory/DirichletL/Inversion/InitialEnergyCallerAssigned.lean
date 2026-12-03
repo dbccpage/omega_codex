@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialEnergyCaller
-import number_theory.dirichlet_l.descent.SecondAssignedSum
+import NumberTheory.DirichletL.Inversion.InitialEnergyCaller
+import NumberTheory.DirichletL.Descent.SecondAssignedSum
 
 namespace OAI
 

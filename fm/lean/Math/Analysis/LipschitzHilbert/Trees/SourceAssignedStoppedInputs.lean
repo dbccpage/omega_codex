@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceAssignedVertexPath
-import analysis.lipschitz_hilbert.trees.SourceStoppedRecurrence
+import Analysis.LipschitzHilbert.Trees.SourceAssignedVertexPath
+import Analysis.LipschitzHilbert.Trees.SourceStoppedRecurrence
 
 namespace OAI
 

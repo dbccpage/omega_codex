@@ -1,6 +1,6 @@
-import computability.near_square_root.PermutationLayoutHeader
-import computability.near_square_root.PermutationLayoutCompile
-import computability.near_square_root.CRTPositionCompiledAction
+import Computability.NearSquareRoot.PermutationLayoutHeader
+import Computability.NearSquareRoot.PermutationLayoutCompile
+import Computability.NearSquareRoot.CRTPositionCompiledAction
 
 /-! # Actual forward, inverse, and prefix lookup tables for a physical batch -/
 

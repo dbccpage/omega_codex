@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.RootedCoefficientProgram
+import Combinatorics.ContingencyTables.Rooted.RootedCoefficientProgram
 
 namespace OAI
 

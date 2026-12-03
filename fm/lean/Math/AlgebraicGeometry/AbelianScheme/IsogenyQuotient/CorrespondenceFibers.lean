@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TotalParameters
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Fiberwise
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TotalParameters
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Fiberwise
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.Multiset.Fintype
 

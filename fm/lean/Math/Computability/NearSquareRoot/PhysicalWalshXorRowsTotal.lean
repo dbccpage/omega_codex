@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshXorRowsCommand
-import computability.near_square_root.PhysicalWalshXorOpcodeTotal
+import Computability.NearSquareRoot.PhysicalWalshXorRowsCommand
+import Computability.NearSquareRoot.PhysicalWalshXorOpcodeTotal
 
 /-! # Unrestricted termination of the emitted window row command -/
 

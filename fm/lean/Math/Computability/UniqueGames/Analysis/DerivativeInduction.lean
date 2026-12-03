@@ -1,8 +1,8 @@
 import Mathlib.FieldTheory.Finiteness
 import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.LinearAlgebra.Projection
-import computability.unique_games.analysis.CompressionCountLemmas
-import computability.unique_games.reduction.BinaryLinear
+import Computability.UniqueGames.Analysis.CompressionCountLemmas
+import Computability.UniqueGames.Reduction.BinaryLinear
 
 namespace OAI
 

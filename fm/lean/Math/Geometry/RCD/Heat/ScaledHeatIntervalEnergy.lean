@@ -1,13 +1,13 @@
-import geometry.rcd.heat.ScaledHeatGradientTimeDerivative
-import geometry.rcd.sobolev.TimeEnergyIntervalBound
-import geometry.rcd.coordinates.IntervalBilinearEnergy
-import geometry.rcd.heat.CompactTimePairingDerivative
-import geometry.rcd.heat.ScaledHeatHamiltonJacobiFromCompactness
-import geometry.rcd.heat.ScaledHeatMeasurableSobolev
-import geometry.rcd.heat.ScaledHeatIteratedFromCompactness
-import geometry.rcd.harmonic.SubtypeL2PairingLimit
-import geometry.rcd.heat.ScaledHeatCutoffEnergyLimit
-import geometry.rcd.sobolev.WeightedSobolevIntegralLower
+import Geometry.RCD.Heat.ScaledHeatGradientTimeDerivative
+import Geometry.RCD.Sobolev.TimeEnergyIntervalBound
+import Geometry.RCD.Coordinates.IntervalBilinearEnergy
+import Geometry.RCD.Heat.CompactTimePairingDerivative
+import Geometry.RCD.Heat.ScaledHeatHamiltonJacobiFromCompactness
+import Geometry.RCD.Heat.ScaledHeatMeasurableSobolev
+import Geometry.RCD.Heat.ScaledHeatIteratedFromCompactness
+import Geometry.RCD.Harmonic.SubtypeL2PairingLimit
+import Geometry.RCD.Heat.ScaledHeatCutoffEnergyLimit
+import Geometry.RCD.Sobolev.WeightedSobolevIntegralLower
 
 namespace OAI
 

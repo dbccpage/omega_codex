@@ -1,6 +1,6 @@
-import geometry.rcd.metric.DyadicDistanceSources
-import geometry.rcd.harmonic.RadialDyadicBudget
-import geometry.rcd.metric.BoundedVolumeBudget
+import Geometry.RCD.Metric.DyadicDistanceSources
+import Geometry.RCD.Harmonic.RadialDyadicBudget
+import Geometry.RCD.Metric.BoundedVolumeBudget
 
 namespace OAI
 

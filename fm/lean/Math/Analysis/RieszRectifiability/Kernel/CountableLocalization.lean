@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.PartitionSecondMoments
+import Analysis.RieszRectifiability.Kernel.PartitionSecondMoments
 
 namespace OAI
 

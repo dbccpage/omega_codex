@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedProductMellinSplit
+import NumberTheory.CubicMoment.Decomposition.StoppedProductMellinSplit
 
 namespace OAI
 

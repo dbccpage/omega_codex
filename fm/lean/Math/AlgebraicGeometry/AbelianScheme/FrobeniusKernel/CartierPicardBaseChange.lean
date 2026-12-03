@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CharacterPicardBaseChange
-import algebraic_geometry.abelian_scheme.cartier_duality.RepresentationMorphisms
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardHomomorphism
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CharacterPicardBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.RepresentationMorphisms
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardHomomorphism
 
 /-! # Cartier Picard Base Change -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AllocatedActiveResiduePointMass
-import combinatorics.progressions.sampling.AllocatedNaturalGridPoint
+import Combinatorics.Progressions.Lattices.AllocatedActiveResiduePointMass
+import Combinatorics.Progressions.Sampling.AllocatedNaturalGridPoint
 
 namespace OAI
 

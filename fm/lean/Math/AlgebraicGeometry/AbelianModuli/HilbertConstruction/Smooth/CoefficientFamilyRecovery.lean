@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.CoefficientModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.CoefficientModels
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Coefficient Family Recovery -/

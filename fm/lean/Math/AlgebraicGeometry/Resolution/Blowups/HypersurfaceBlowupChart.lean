@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.NoetherianCoordinateTransform
+import AlgebraicGeometry.Resolution.Blowups.NoetherianCoordinateTransform
 
 /-! # Hypersurface Blowup Chart -/
 

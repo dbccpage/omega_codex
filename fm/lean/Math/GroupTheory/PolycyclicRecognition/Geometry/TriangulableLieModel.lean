@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.LieModelMetric
-import group_theory.polycyclic_recognition.analysis.MetricQuasiEquivalence
+import GroupTheory.PolycyclicRecognition.Geometry.LieModelMetric
+import GroupTheory.PolycyclicRecognition.Analysis.MetricQuasiEquivalence
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Basic
 import Mathlib.LinearAlgebra.Matrix.Block
 import Mathlib.Topology.Algebra.Ring.Basic

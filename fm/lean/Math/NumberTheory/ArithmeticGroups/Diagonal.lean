@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.Coordinates
-import number_theory.arithmetic_groups.Trace
+import NumberTheory.ArithmeticGroups.Coordinates
+import NumberTheory.ArithmeticGroups.Trace
 
 /-! # Diagonal -/
 

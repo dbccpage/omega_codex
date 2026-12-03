@@ -1,9 +1,9 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialNegativeTail
-import number_theory.cubic_moment.transform.MetaplecticUniformNegativeLong
-import number_theory.cubic_moment.transform.MetaplecticNaturalCutoff
-import number_theory.cubic_moment.transform.MetaplecticRetainedSubpower
-import number_theory.cubic_moment.transform.MetaplecticUniformTruncation
-import number_theory.cubic_moment.transform.MetaplecticUniformRetained
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialNegativeTail
+import NumberTheory.CubicMoment.Transform.MetaplecticUniformNegativeLong
+import NumberTheory.CubicMoment.Transform.MetaplecticNaturalCutoff
+import NumberTheory.CubicMoment.Transform.MetaplecticRetainedSubpower
+import NumberTheory.CubicMoment.Transform.MetaplecticUniformTruncation
+import NumberTheory.CubicMoment.Transform.MetaplecticUniformRetained
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlReplayMachine
+import Optimization.LinearProgramming.PriceGame.ControlReplayMachine
 
 /-! Every intermediate public control state lies on the chosen chronological execution.
 This includes short tapes and the fixed states reached after an ordinary halt. -/

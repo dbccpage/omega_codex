@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.GoodRetainedWordSum
-import number_theory.two_point.bounds.FiniteProbability
+import NumberTheory.TwoPoint.Bounds.GoodRetainedWordSum
+import NumberTheory.TwoPoint.Bounds.FiniteProbability
 
 namespace OAI
 

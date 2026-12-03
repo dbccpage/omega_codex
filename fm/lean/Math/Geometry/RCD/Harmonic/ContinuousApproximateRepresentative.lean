@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.PointedRadialDistance
+import Geometry.RCD.Harmonic.PointedRadialDistance
 import Mathlib.MeasureTheory.Measure.OpenPos
 import Mathlib.Topology.Sequences
 

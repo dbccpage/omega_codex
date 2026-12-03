@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PortTables
-import combinatorics.independent_sets.pcp.VertexPadding
+import Combinatorics.IndependentSets.Expansion.PortTables
+import Combinatorics.IndependentSets.PCP.VertexPadding
 
 namespace OAI
 

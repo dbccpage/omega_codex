@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitPartialAssignment
+import NumberTheory.TwoPoint.Circuits.CircuitPartialAssignment
 
 namespace OAI
 

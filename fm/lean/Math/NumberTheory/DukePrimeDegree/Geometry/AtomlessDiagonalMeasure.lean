@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.dynamics.SmallCentralizer
-import number_theory.duke_prime_degree.entropy.CompactFutureLifts
-import number_theory.duke_prime_degree.dynamics.DiagonalFlowMaximal
+import NumberTheory.DukePrimeDegree.Dynamics.SmallCentralizer
+import NumberTheory.DukePrimeDegree.Entropy.CompactFutureLifts
+import NumberTheory.DukePrimeDegree.Dynamics.DiagonalFlowMaximal
 import Mathlib.Topology.Separation.Lemmas
 
 namespace OAI

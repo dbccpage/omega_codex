@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.geometry.MomentAnalysis
-import combinatorics.k_median.process.GeneratorAverage
+import Combinatorics.KMedian.Geometry.MomentAnalysis
+import Combinatorics.KMedian.Process.GeneratorAverage
 
 namespace OAI
 

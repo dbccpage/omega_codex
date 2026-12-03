@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.ExecutionSetupLocal
-import algorithms.subexponential_sat.sqrt_log.SetupWrapper
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.ExecutionSetupLocal
+import Algorithms.SubexponentialSAT.SqrtLog.SetupWrapper
 
 namespace OAI.Algorithms
 

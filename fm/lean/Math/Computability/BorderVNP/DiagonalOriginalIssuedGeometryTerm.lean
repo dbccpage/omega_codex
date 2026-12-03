@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCandidateReportTaskImage
+import Computability.BorderVNP.DiagonalCandidateReportTaskImage
 
 /-! # The issued geometry of a returned signed report
 

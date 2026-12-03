@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.PointFiberLinearForms
-import algebraic_geometry.intersection_theory.projection_formula.CutAwayFromPoint
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PointFiberLinearForms
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CutAwayFromPoint
 
 /-! # Simultaneous Fiber Cut -/
 

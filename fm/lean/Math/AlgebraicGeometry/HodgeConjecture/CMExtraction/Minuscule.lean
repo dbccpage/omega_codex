@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.Operators
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.MinusculeParameters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Operators
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.MinusculeParameters
 
 /-! # Minuscule -/
 

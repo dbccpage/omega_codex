@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.tensor.PageBounds
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.PageBounds
 import Mathlib.Algebra.Ring.NegOnePow
 
 /-! # Euler Weights -/

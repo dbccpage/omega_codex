@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.HardExteriorOscillation
-import analysis.riesz_rectifiability.nets.NativeCellMeanBounds
+import Analysis.RieszRectifiability.Foundations.HardExteriorOscillation
+import Analysis.RieszRectifiability.Nets.NativeCellMeanBounds
 
 namespace OAI
 

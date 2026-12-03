@@ -1,6 +1,6 @@
-import hierarchy.PriceRays
-import hierarchy.RecessionSlope
-import linear_algebra.spectral_books.PriceBlowup
+import Hierarchy.PriceRays
+import Hierarchy.RecessionSlope
+import LinearAlgebra.SpectralBooks.PriceBlowup
 
 namespace OAI
 /-! # A homogeneous system of prices on a Euclidean spectral flat -/

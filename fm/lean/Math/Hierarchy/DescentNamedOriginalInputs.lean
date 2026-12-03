@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedResetSheets
-import hierarchy.DescentPhysicalResetOriginalSeries
-import hierarchy.DescentResetPublicDonorRead
+import Hierarchy.DescentNamedResetSheets
+import Hierarchy.DescentPhysicalResetOriginalSeries
+import Hierarchy.DescentResetPublicDonorRead
 
 namespace OAI
 /-! # One original-cable compilation chart for the actual four reset sectors -/

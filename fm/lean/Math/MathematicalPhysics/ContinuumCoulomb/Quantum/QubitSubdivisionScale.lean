@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitSubdivisionMatrix
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitSubdivisionMatrix
 
 namespace OAI
 

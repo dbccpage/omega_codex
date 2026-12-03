@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.ActiveMixedLineTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActiveMixedLineTransport
 
 /-! # Mixed Line Ambient Kernel -/
 

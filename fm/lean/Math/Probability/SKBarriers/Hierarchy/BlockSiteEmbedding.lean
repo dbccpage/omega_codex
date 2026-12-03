@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.AverageMeanVariance
-import probability.sk_barriers.hierarchy.WeightedBlockMass
+import Probability.SKBarriers.Hierarchy.AverageMeanVariance
+import Probability.SKBarriers.Hierarchy.WeightedBlockMass
 
 namespace OAI
 

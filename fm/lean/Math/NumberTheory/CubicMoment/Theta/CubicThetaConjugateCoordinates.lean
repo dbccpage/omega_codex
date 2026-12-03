@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaGaussConjugation
-import number_theory.cubic_moment.theta.CubicThetaUnitPhaseSymbol
+import NumberTheory.CubicMoment.Theta.CubicThetaGaussConjugation
+import NumberTheory.CubicMoment.Theta.CubicThetaUnitPhaseSymbol
 
 namespace OAI
 

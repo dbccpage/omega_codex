@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.FrameEvaluation
-import representation_theory.theta.geometric.intrinsic_frame.UnitGluing
-import representation_theory.theta.geometric.complex.PointsDetectSections
-import algebraic_geometry.abelian_moduli.reference_family.RestrictedFrameTransition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.FrameEvaluation
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.UnitGluing
+import RepresentationTheory.Theta.Geometric.Complex.PointsDetectSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RestrictedFrameTransition
 
 /-! # Regular Gauge Gluing -/
 

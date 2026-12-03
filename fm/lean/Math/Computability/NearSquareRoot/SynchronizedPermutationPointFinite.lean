@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPermutationSweepExecute
+import Computability.NearSquareRoot.SynchronizedPermutationSweepExecute
 
 /-! # Resource maxima at a fixed physical switch width and reserve -/
 

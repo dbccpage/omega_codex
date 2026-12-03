@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.geometry.GridAllocation
-import analysis.hard_sphere.geometry.SiteGroups
-import analysis.hard_sphere.bridges.PhysicalPair
+import Analysis.HardSphere.Geometry.GridAllocation
+import Analysis.HardSphere.Geometry.SiteGroups
+import Analysis.HardSphere.Bridges.PhysicalPair
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalRoleMount
-import hierarchy.DescentTerminalRoleMountCharge
+import Hierarchy.DescentOriginalRoleMount
+import Hierarchy.DescentTerminalRoleMountCharge
 
 namespace OAI
 /-! The installed phase's one-copy allowance in the original funded terminal reel. -/

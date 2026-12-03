@@ -1,8 +1,8 @@
-import algebraic_topology.cohomology.singular.ManifoldSmoothPresheaf
-import algebraic_topology.cohomology.singular.ChartSmoothComparison
-import algebraic_topology.de_rham.comparison.SingularPresheaf
-import algebraic_topology.cohomology.singular.Stalk
-import algebraic_topology.cohomology.singular.StalkLocalIso
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothPresheaf
+import AlgebraicTopology.Cohomology.Singular.ChartSmoothComparison
+import AlgebraicTopology.DeRham.Comparison.SingularPresheaf
+import AlgebraicTopology.Cohomology.Singular.Stalk
+import AlgebraicTopology.Cohomology.Singular.StalkLocalIso
 
 /-! # Smooth Stalk Comparison -/
 

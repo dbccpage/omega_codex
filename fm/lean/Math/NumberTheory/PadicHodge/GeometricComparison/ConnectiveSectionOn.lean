@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.ConnectiveSectionCycle
+import NumberTheory.PadicHodge.GeometricComparison.ConnectiveSectionCycle
 
 /-! # Connective Section On -/
 

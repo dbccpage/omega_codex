@@ -1,4 +1,4 @@
-import computability.vpvnp.PairedChain
+import Computability.VPVNP.PairedChain
 
 /-! # Reindexing all shared bits of the live and primed chains
 

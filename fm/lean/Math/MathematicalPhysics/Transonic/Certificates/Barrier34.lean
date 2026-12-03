@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.certificates.BarrierData34
+import MathematicalPhysics.Transonic.Certificates.BarrierData34
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.WeightedDistanceCoincidence
-import measure_theory.falconer.fourier.DistanceSincCollision
+import MeasureTheory.Falconer.Graphs.WeightedDistanceCoincidence
+import MeasureTheory.Falconer.Fourier.DistanceSincCollision
 
 namespace OAI
 

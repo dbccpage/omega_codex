@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCountertermSample
-import mathematical_physics.continuum_coulomb.quantum.QuantumAxisSampleProgram
-import mathematical_physics.continuum_coulomb.programs.BisectionProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCountertermSample
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumAxisSampleProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.BisectionProgram
 
 namespace OAI
 

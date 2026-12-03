@@ -1,5 +1,5 @@
 import Mathlib.Data.ZMod.Basic
-import combinatorics.progressions.estimates.ActiveAveragedProfileComparison
+import Combinatorics.Progressions.Estimates.ActiveAveragedProfileComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.SeparatorLevels
+import Algebra.GroupRing.SeparatorLevels
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.quadratic.QuadraticFrequencyExpansion
-import number_theory.ostmann.quadratic_center.PrimeSetDivisorSum
-import number_theory.ostmann.quadratic_sieve.JacobiComplex
-import number_theory.ostmann.arithmetic.ArithmeticQuadraticCoefficient
+import NumberTheory.Ostmann.Quadratic.QuadraticFrequencyExpansion
+import NumberTheory.Ostmann.QuadraticCenter.PrimeSetDivisorSum
+import NumberTheory.Ostmann.QuadraticSieve.JacobiComplex
+import NumberTheory.Ostmann.Arithmetic.ArithmeticQuadraticCoefficient
 
 namespace OAI
 

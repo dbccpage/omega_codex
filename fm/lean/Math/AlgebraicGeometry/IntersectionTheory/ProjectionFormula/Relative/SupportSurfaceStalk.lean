@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.AdjacentSupportStalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.AdjacentSupportStalk
 
 /-! # Support Surface Stalk -/
 

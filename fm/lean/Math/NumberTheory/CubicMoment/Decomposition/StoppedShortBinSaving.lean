@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedBinMoment
-import number_theory.cubic_moment.decomposition.StoppedSmoothDiscard
+import NumberTheory.CubicMoment.Decomposition.StoppedBinMoment
+import NumberTheory.CubicMoment.Decomposition.StoppedSmoothDiscard
 
 namespace OAI
 

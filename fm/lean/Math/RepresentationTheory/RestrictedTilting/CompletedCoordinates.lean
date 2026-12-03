@@ -1,4 +1,4 @@
-import representation_theory.restricted_tilting.SpecializeCompletion
+import RepresentationTheory.RestrictedTilting.SpecializeCompletion
 
 namespace OAI
 

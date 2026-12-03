@@ -1,6 +1,6 @@
-import hierarchy.ProbeStripPortDestination
-import hierarchy.ProtocolRAMStockCommitPortSources
-import hierarchy.ProtocolRAMRepairScatter
+import Hierarchy.ProbeStripPortDestination
+import Hierarchy.ProtocolRAMStockCommitPortSources
+import Hierarchy.ProtocolRAMRepairScatter
 
 namespace OAI
 /-! # Extracting the commodity account of a physical accepted occurrence -/

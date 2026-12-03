@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpRawTemplateExecution
-import algorithms.subexponential_sat.SubexpTemplateSourceData
-import algorithms.subexponential_sat.subexp.SupportSelectionSemantics
-import algorithms.subexponential_sat.subexp.BlockCoefficientContext
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpRawTemplateExecution
+import Algorithms.SubexponentialSAT.SubexpTemplateSourceData
+import Algorithms.SubexponentialSAT.Subexp.SupportSelectionSemantics
+import Algorithms.SubexponentialSAT.Subexp.BlockCoefficientContext
 
 namespace OAI.Algorithms
 

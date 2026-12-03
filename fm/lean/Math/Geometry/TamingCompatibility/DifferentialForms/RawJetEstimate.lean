@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.InteriorEstimateApply
-import geometry.taming_compatibility.differential_forms.ClosedLiftData
-import geometry.taming_compatibility.differential_forms.JetOperator
+import Geometry.TamingCompatibility.DifferentialForms.InteriorEstimateApply
+import Geometry.TamingCompatibility.DifferentialForms.ClosedLiftData
+import Geometry.TamingCompatibility.DifferentialForms.JetOperator
 
 namespace OAI
 

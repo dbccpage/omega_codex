@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.SpatialEstimates
-import analysis.vlasov_maxwell.population.SelectedRemainder
-import analysis.vlasov_maxwell.population.MagneticEstimates
-import analysis.vlasov_maxwell.population.TransportRemainder
-import analysis.vlasov_maxwell.population.DirectExpandedTransportNear
-import analysis.vlasov_maxwell.population.DirectExpandedAssemble
+import Analysis.VlasovMaxwell.Population.SpatialEstimates
+import Analysis.VlasovMaxwell.Population.SelectedRemainder
+import Analysis.VlasovMaxwell.Population.MagneticEstimates
+import Analysis.VlasovMaxwell.Population.TransportRemainder
+import Analysis.VlasovMaxwell.Population.DirectExpandedTransportNear
+import Analysis.VlasovMaxwell.Population.DirectExpandedAssemble
 
 namespace OAI
 

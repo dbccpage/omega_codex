@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.LineSamplingKernelCommutator
-import analysis.lipschitz_hilbert.fourier.VerticalSamplingCommutator
-import analysis.lipschitz_hilbert.trees.SourceVectorSlices
+import Analysis.LipschitzHilbert.Fourier.LineSamplingKernelCommutator
+import Analysis.LipschitzHilbert.Fourier.VerticalSamplingCommutator
+import Analysis.LipschitzHilbert.Trees.SourceVectorSlices
 
 namespace OAI
 

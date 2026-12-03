@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedTailEntropy
-import probability.invariant_ising.core.KernelProductEntropy
+import Probability.InvariantIsing.Magnetic.RestrictedTailEntropy
+import Probability.InvariantIsing.Core.KernelProductEntropy
 
 namespace OAI
 

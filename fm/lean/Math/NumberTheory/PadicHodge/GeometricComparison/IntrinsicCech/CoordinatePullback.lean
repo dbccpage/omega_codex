@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech.ComplexPullback
-import number_theory.padic_hodge.geometric_comparison.de_rham.SheafificationPullbackSquare
-import number_theory.padic_hodge.geometric_comparison.intrinsic.AffineCechCoordinateUnit
+import NumberTheory.PadicHodge.GeometricComparison.Cech.ComplexPullback
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.SheafificationPullbackSquare
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.AffineCechCoordinateUnit
 
 /-! # Coordinate Pullback -/
 

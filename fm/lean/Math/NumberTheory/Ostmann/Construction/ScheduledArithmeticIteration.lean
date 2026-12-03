@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.IntervalArithmeticStep
-import number_theory.ostmann.construction.ScheduledFrequencyHistory
-import number_theory.ostmann.construction.VariableTransferIteration
+import NumberTheory.Ostmann.Arithmetic.IntervalArithmeticStep
+import NumberTheory.Ostmann.Construction.ScheduledFrequencyHistory
+import NumberTheory.Ostmann.Construction.VariableTransferIteration
 
 namespace OAI
 

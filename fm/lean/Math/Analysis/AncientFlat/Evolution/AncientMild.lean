@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.DuhamelCocycle
-import analysis.ancient_flat.evolution.TimeGreen
+import Analysis.AncientFlat.Evolution.DuhamelCocycle
+import Analysis.AncientFlat.Evolution.TimeGreen
 
 namespace OAI
 noncomputable section

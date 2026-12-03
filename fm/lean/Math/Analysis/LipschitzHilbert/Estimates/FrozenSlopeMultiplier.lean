@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketConvolution
+import Analysis.LipschitzHilbert.Packets.PacketConvolution
 import Mathlib.Analysis.Fourier.FourierTransform
 
 namespace OAI

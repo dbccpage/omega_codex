@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.WordRule
+import Geometry.PeriodicTiling.WordRule
 import Mathlib.Data.Nat.Prime.Basic
 import Mathlib.Data.Nat.GCD.BigOperators
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset

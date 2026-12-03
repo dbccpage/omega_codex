@@ -1,4 +1,4 @@
-import analysis.modular_recovery.CanonicalTomita
+import Analysis.ModularRecovery.CanonicalTomita
 
 namespace OAI
 

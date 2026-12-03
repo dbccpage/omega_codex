@@ -1,7 +1,7 @@
-import analysis.circle_domains.sobolev.PriorFilledSmoothBarrier
-import analysis.circle_domains.modulus.CompatibleLevelBarrier
-import analysis.circle_domains.sobolev.FilledSmoothBarrier
-import analysis.circle_domains.modulus.CompatibleLevelBarrier
+import Analysis.CircleDomains.Sobolev.PriorFilledSmoothBarrier
+import Analysis.CircleDomains.Modulus.CompatibleLevelBarrier
+import Analysis.CircleDomains.Sobolev.FilledSmoothBarrier
+import Analysis.CircleDomains.Modulus.CompatibleLevelBarrier
 
 namespace OAI
 

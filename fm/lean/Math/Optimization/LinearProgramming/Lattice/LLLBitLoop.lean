@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.LLLBitSweep
+import Optimization.LinearProgramming.Lattice.LLLBitSweep
 
 /-! The fixed outer indexed LLL loop. Its two branches first perform the complete column
 sweep and then use the actual integer Lovász test. A halted cursor is absorbing. -/

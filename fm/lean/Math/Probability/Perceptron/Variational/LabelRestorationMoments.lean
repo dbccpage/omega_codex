@@ -1,8 +1,8 @@
 import Mathlib
-import probability.perceptron.variational.GibbsRestoration
-import probability.perceptron.variational.RestorationMoments
-import probability.perceptron.variational.TiltedPathDiagonal
-import probability.perceptron.variational.CountableMarkedDiagonal
+import Probability.Perceptron.Variational.GibbsRestoration
+import Probability.Perceptron.Variational.RestorationMoments
+import Probability.Perceptron.Variational.TiltedPathDiagonal
+import Probability.Perceptron.Variational.CountableMarkedDiagonal
 
 namespace OAI
 

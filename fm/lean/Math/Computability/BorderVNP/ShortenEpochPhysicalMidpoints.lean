@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenEpochSewnLocality
-import computability.border_vnp.ShortenEpochQuotientMidpoint
-import computability.border_vnp.ShortenCombiningConcentration
+import Computability.BorderVNP.ShortenEpochSewnLocality
+import Computability.BorderVNP.ShortenEpochQuotientMidpoint
+import Computability.BorderVNP.ShortenCombiningConcentration
 
 /-!
 # Actual midpoint support of the three classes of output cables

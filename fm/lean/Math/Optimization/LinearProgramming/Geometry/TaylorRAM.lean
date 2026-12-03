@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.Exponential
-import optimization.linear_programming.ram.Code
-import optimization.linear_programming.compression.PowerBits
+import Optimization.LinearProgramming.Geometry.Exponential
+import Optimization.LinearProgramming.RAM.Code
+import Optimization.LinearProgramming.Compression.PowerBits
 
 /-! A fixed arithmetic-RAM loop for the two finite series in the geometric oracle. -/
 

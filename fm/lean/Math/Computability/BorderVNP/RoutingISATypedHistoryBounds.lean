@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISATypedBudget
-import computability.border_vnp.RoutingISACompactPath
-import computability.border_vnp.TeamContractionPaths
-import computability.border_vnp.RoutingISAOrdinaryCost
+import Computability.BorderVNP.RoutingISATypedBudget
+import Computability.BorderVNP.RoutingISACompactPath
+import Computability.BorderVNP.TeamContractionPaths
+import Computability.BorderVNP.RoutingISAOrdinaryCost
 
 /-! # Resource bounds for every chronological prepared cell path
 

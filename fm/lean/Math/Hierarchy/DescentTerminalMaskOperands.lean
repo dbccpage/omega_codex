@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalCellCoordinates
-import hierarchy.DescentTerminalMaskChannels
-import hierarchy.DescentPackedCensusPins
+import Hierarchy.DescentTerminalCellCoordinates
+import Hierarchy.DescentTerminalMaskChannels
+import Hierarchy.DescentPackedCensusPins
 
 namespace OAI
 /-! # Native rectangular operand arrays supply each scalar's authentic numerical primitive -/

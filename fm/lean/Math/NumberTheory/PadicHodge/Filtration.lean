@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.Linear
-import number_theory.padic_hodge.ExtremeSlopes
+import NumberTheory.PadicHodge.GeometricComparison.Linear
+import NumberTheory.PadicHodge.ExtremeSlopes
 
 /-! # Filtration -/
 

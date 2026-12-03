@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.CMFlatteningCenteredTransport
-import algebraic_geometry.complex_multiplication.RelativeNeighborhoodPullback
+import AlgebraicGeometry.ComplexMultiplication.CMFlatteningCenteredTransport
+import AlgebraicGeometry.ComplexMultiplication.RelativeNeighborhoodPullback
 
 /-! # Transported Normal Coclass -/
 

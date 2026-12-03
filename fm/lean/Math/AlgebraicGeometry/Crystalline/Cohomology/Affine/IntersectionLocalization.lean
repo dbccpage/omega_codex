@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.SuccessiveModule
+import AlgebraicGeometry.Crystalline.Cohomology.SuccessiveModule
 import Mathlib.AlgebraicGeometry.Modules.Tilde
 
 /-! # Intersection Localization -/

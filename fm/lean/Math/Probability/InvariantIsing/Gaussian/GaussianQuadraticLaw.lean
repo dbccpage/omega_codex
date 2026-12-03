@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianQuadraticPotential
+import Probability.InvariantIsing.Gaussian.GaussianQuadraticPotential
 import Mathlib.Probability.Distributions.Gaussian.Multivariate
 
 namespace OAI

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarNearGroundCompactness
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarNearGroundCompactness
 
 namespace OAI
 

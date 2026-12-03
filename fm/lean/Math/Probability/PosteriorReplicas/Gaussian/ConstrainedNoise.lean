@@ -1,5 +1,5 @@
-import probability.posterior_replicas.gaussian.ConstrainedGaussian
-import probability.posterior_replicas.gaussian.MatrixNoise
+import Probability.PosteriorReplicas.Gaussian.ConstrainedGaussian
+import Probability.PosteriorReplicas.Gaussian.MatrixNoise
 
 namespace OAI
 

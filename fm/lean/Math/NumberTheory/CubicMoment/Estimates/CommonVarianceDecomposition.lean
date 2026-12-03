@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CommonDispersionPoisson
-import number_theory.cubic_moment.estimates.DivisorCoprimePoisson
+import NumberTheory.CubicMoment.Estimates.CommonDispersionPoisson
+import NumberTheory.CubicMoment.Estimates.DivisorCoprimePoisson
 
 namespace OAI
 

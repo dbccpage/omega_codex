@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPublicPopulationRows
+import Computability.BorderVNP.ShortenPublicPopulationRows
 
 /-! # Stable-name batch of the actual moved segment classifiers
 

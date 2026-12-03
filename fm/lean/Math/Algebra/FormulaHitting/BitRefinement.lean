@@ -1,5 +1,5 @@
-import algebra.formula_hitting.BitArithmetic
-import algebra.formula_hitting.ProgramCost
+import Algebra.FormulaHitting.BitArithmetic
+import Algebra.FormulaHitting.ProgramCost
 
 namespace OAI
 

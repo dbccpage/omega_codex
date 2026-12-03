@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticSmoothedEnergy
-import number_theory.ostmann.quadratic.QuadraticGcdCoefficientBridge
-import number_theory.ostmann.quadratic.QuadraticCoprimeEnergy
+import NumberTheory.Ostmann.Quadratic.QuadraticSmoothedEnergy
+import NumberTheory.Ostmann.Quadratic.QuadraticGcdCoefficientBridge
+import NumberTheory.Ostmann.Quadratic.QuadraticCoprimeEnergy
 
 namespace OAI
 

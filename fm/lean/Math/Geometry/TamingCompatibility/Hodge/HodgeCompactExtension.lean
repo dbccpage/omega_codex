@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.FirstMatrixJoint
-import geometry.taming_compatibility.concentration.HodgeWeakResidual
+import Geometry.TamingCompatibility.DifferentialForms.FirstMatrixJoint
+import Geometry.TamingCompatibility.Concentration.HodgeWeakResidual
 
 namespace OAI
 

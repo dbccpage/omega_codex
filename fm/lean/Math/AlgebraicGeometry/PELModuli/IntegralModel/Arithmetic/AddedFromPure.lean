@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.integral.TwoLevelFineAway
-import algebraic_geometry.pel_moduli.integral_model.integral_added.FineBaseChange
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.LocalizationMaps
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.TwoLevelFineAway
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.FineBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.LocalizationMaps
 
 /-! # Added From Pure -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentProfiledMachineWord
-import hierarchy.DescentNormalizedCalendarLive
+import Hierarchy.DescentProfiledMachineWord
+import Hierarchy.DescentNormalizedCalendarLive
 
 namespace OAI
 /-! # The same word and payload pay the calendar and its observation registers -/

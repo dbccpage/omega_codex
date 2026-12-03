@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.Model
+import Geometry.WeakMTW.Model
 
 namespace OAI
 

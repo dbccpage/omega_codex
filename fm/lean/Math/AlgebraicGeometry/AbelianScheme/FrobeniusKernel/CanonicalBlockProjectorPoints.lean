@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalBlockComponents
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ReferencePointBicharacter
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalBlockComponents
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ReferencePointBicharacter
 
 /-! # Canonical Block Projector Points -/
 

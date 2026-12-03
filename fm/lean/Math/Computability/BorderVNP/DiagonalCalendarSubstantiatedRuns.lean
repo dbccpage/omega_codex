@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarSubstantiatedTeams
-import computability.border_vnp.DiagonalCalendarPrefixTeams
+import Computability.BorderVNP.DiagonalCalendarSubstantiatedTeams
+import Computability.BorderVNP.DiagonalCalendarPrefixTeams
 
 /-! # The original guarded completion on the selected calendar column -/
 

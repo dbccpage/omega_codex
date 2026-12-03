@@ -1,6 +1,6 @@
-import probability.free_ising.gaussian.TreeResponsePlanted
-import probability.free_ising.gaussian.TreeResponsePosterior
-import probability.free_ising.gibbs.CovarianceL2Limit
+import Probability.FreeIsing.Gaussian.TreeResponsePlanted
+import Probability.FreeIsing.Gaussian.TreeResponsePosterior
+import Probability.FreeIsing.Gibbs.CovarianceL2Limit
 
 namespace OAI
 

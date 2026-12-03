@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.EpochHandles
-import optimization.linear_programming.recovery.OddEpochRun
+import Optimization.LinearProgramming.Recovery.EpochHandles
+import Optimization.LinearProgramming.Recovery.OddEpochRun
 
 /-! One entire real restarted trial up to a genuine service interruption or the
 correct learned sign, including the typed input and the final physical scalar bit. -/

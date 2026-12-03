@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.frame_cech.SectionIso
-import number_theory.padic_hodge.integral_comparison.cech.PresentationSheafAugmentation
-import number_theory.padic_hodge.integral_comparison.cech.PresentationMap
-import number_theory.padic_hodge.integral_comparison.ext.ZeroPresheafSections
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.SectionIso
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresentationSheafAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresentationMap
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ZeroPresheafSections
 
 /-! # Source Coordinates -/
 

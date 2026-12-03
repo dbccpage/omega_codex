@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFSupportDuality
+import Probability.SKBarriers.Parisi.CDFSupportDuality
 
 namespace OAI
 

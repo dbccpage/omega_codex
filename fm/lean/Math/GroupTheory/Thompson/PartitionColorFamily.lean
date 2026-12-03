@@ -1,5 +1,5 @@
-import group_theory.thompson.RecursiveColoring
-import group_theory.thompson.IntervalFamily
+import GroupTheory.Thompson.RecursiveColoring
+import GroupTheory.Thompson.IntervalFamily
 
 namespace OAI
 

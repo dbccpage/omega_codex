@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpClauseScopeCorrectness
-import algorithms.subexponential_sat.SubexpClauseFamilyProgram
-import algorithms.subexponential_sat.subexp.OrderedScopeSystem
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpClauseScopeCorrectness
+import Algorithms.SubexponentialSAT.SubexpClauseFamilyProgram
+import Algorithms.SubexponentialSAT.Subexp.OrderedScopeSystem
 
 namespace OAI.Algorithms
 

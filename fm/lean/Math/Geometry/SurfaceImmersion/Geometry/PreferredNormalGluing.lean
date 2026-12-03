@@ -1,7 +1,7 @@
-import geometry.surface_immersion.geometry.PreferredNormal
-import geometry.immersion.closed_surface.ChartModel
-import geometry.surface_immersion.whitney.NormalCollarGluing
-import geometry.surface_immersion.geometry.ManifoldMetricCalculus
+import Geometry.SurfaceImmersion.Geometry.PreferredNormal
+import Geometry.Immersion.ClosedSurface.ChartModel
+import Geometry.SurfaceImmersion.Whitney.NormalCollarGluing
+import Geometry.SurfaceImmersion.Geometry.ManifoldMetricCalculus
 
 namespace OAI
 

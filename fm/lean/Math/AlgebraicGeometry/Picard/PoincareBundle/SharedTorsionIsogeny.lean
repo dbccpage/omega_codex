@@ -1,12 +1,12 @@
-import algebraic_geometry.picard.poincare_bundle.SharedTorsionHomomorphism
-import algebraic_geometry.picard.poincare_bundle.SharedDualComplement
-import algebraic_geometry.picard.poincare_bundle.DescendedIsogeny
-import algebraic_geometry.picard.poincare_bundle.PositiveMultiple
-import algebraic_geometry.picard.poincare_bundle.DualHomomorphism
-import algebraic_geometry.picard.poincare_bundle.SharedRepresentation
-import algebraic_geometry.picard.poincare_bundle.PositiveScalar
-import algebraic_geometry.picard.poincare_bundle.product.Noetherian
-import algebraic_geometry.picard.poincare_bundle.TorsionHomomorphism
+import AlgebraicGeometry.Picard.PoincareBundle.SharedTorsionHomomorphism
+import AlgebraicGeometry.Picard.PoincareBundle.SharedDualComplement
+import AlgebraicGeometry.Picard.PoincareBundle.DescendedIsogeny
+import AlgebraicGeometry.Picard.PoincareBundle.PositiveMultiple
+import AlgebraicGeometry.Picard.PoincareBundle.DualHomomorphism
+import AlgebraicGeometry.Picard.PoincareBundle.SharedRepresentation
+import AlgebraicGeometry.Picard.PoincareBundle.PositiveScalar
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Noetherian
+import AlgebraicGeometry.Picard.PoincareBundle.TorsionHomomorphism
 
 /-! # Shared Torsion Isogeny -/
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.PriorResidualSpinMarginal
+import Probability.InvariantIsing.Fields.PriorResidualSpinMarginal
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.KahlerMetric
+import Analysis.HodgeTheory.Decomposition.KahlerMetric
 
 /-! # Hermitian -/
 

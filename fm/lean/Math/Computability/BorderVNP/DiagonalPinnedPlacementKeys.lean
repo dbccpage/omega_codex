@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedCommonPlacement
-import computability.border_vnp.PackedNativeDemandPlacement
+import Computability.BorderVNP.DiagonalSignedCommonPlacement
+import Computability.BorderVNP.PackedNativeDemandPlacement
 
 /-! # Moving the canonical signed setup to the same physical placement RAM -/
 

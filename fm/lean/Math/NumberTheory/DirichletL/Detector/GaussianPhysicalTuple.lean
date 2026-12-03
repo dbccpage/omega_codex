@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.PhysicalRows
-import number_theory.dirichlet_l.detector.GaussianDensityBudget
+import NumberTheory.DirichletL.Detector.PhysicalRows
+import NumberTheory.DirichletL.Detector.GaussianDensityBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.Groups
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Groups
 import Mathlib.RingTheory.DedekindDomain.FiniteAdeleRing
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 

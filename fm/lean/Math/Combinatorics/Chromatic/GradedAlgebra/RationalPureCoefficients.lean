@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.RationalTorusFaithful
-import combinatorics.chromatic.graded_algebra.RationalCenteredAction
-import combinatorics.chromatic.walls.CenteredUnitRatio
+import Combinatorics.Chromatic.QuantumTorus.RationalTorusFaithful
+import Combinatorics.Chromatic.GradedAlgebra.RationalCenteredAction
+import Combinatorics.Chromatic.Walls.CenteredUnitRatio
 
 namespace OAI
 

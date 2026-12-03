@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.StateSuccessEntries
-import combinatorics.contingency_tables.sampling.FirstPaperCodeProposal
+import Combinatorics.ContingencyTables.Transport.StateSuccessEntries
+import Combinatorics.ContingencyTables.Sampling.FirstPaperCodeProposal
 
 namespace OAI
 

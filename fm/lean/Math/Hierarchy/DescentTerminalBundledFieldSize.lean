@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalFieldSize
-import hierarchy.DescentBundleTagKeys
+import Hierarchy.DescentTerminalFieldSize
+import Hierarchy.DescentBundleTagKeys
 
 namespace OAI
 /-! # The true immutable primitive dictionary and bounded bundle-slice metadata in the field bill -/

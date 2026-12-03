@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryProductWindowsEquation48
+import NumberTheory.Ostmann.Arithmetic.HistoryProductWindowsEquation48
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.form_domain.Slice
+import Analysis.HardSphere.FormDomain.Slice
 
 namespace OAI
 

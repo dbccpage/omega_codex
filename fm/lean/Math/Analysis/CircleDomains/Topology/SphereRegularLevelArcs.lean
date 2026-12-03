@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.SphereChartLipschitz
-import analysis.circle_domains.topology.SmallRegularLevelArcs
-import analysis.circle_domains.sobolev.LipschitzMappedCost
+import Analysis.CircleDomains.Sobolev.SphereChartLipschitz
+import Analysis.CircleDomains.Topology.SmallRegularLevelArcs
+import Analysis.CircleDomains.Sobolev.LipschitzMappedCost
 
 namespace OAI
 

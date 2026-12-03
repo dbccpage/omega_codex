@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.estimates.Rename
+import Computability.MaxCut.Estimates.Rename
 
 namespace OAI
 

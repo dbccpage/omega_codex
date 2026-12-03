@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISAScheduleClockSparseCalls
-import computability.border_vnp.RoutingISAScheduleClockSparse
-import computability.border_vnp.RoutingISASignedPrepCoupling
+import Computability.BorderVNP.RoutingISAScheduleClockSparseCalls
+import Computability.BorderVNP.RoutingISAScheduleClockSparse
+import Computability.BorderVNP.RoutingISASignedPrepCoupling
 
 /-! # Chronological clock of the arguments stage after report emission
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.coupling.FreshThreat
-import probability.ballisticity.estimates.BudgetAlgebra
+import Probability.Ballisticity.Coupling.FreshThreat
+import Probability.Ballisticity.Estimates.BudgetAlgebra
 
 namespace OAI
 

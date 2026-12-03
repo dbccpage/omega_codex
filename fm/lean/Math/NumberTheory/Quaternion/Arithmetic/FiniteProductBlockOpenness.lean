@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.IntegralBlockComplement
-import number_theory.quaternion.arithmetic.PrimeBlockDecomposition
+import NumberTheory.Quaternion.Arithmetic.IntegralBlockComplement
+import NumberTheory.Quaternion.Arithmetic.PrimeBlockDecomposition
 
 /-! # Finite Product Block Openness -/
 

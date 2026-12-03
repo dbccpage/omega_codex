@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.CartesianPolarizationFiberMap
-import algebraic_geometry.abelian_moduli.reference_family.PositiveLineFormulaTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CartesianPolarizationFiberMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PositiveLineFormulaTransport
 import Mathlib.AlgebraicGeometry.Sites.EtalePoint
 
 /-! # Positivity Descent -/

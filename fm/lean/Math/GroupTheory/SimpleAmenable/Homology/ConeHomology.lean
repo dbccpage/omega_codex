@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.ModelAssembly
-import group_theory.simple_amenable.homology.ConcreteHomology
+import GroupTheory.SimpleAmenable.Homology.ModelAssembly
+import GroupTheory.SimpleAmenable.Homology.ConcreteHomology
 
 namespace OAI
 

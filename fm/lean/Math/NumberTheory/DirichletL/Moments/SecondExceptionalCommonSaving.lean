@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SecondExceptionalPhysicalSaving
+import NumberTheory.DirichletL.Moments.SecondExceptionalPhysicalSaving
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedWorkWords
+import Computability.BorderVNP.PackedInheritedWorkWords
 
 /-! # Routing previous extents and birth words to their permanent site rows
 

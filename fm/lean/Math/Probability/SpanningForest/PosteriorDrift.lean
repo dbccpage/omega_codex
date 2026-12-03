@@ -1,5 +1,5 @@
-import probability.spanning_forest.PosteriorTiltLimit
-import probability.spanning_forest.CanonicalDrift
+import Probability.SpanningForest.PosteriorTiltLimit
+import Probability.SpanningForest.CanonicalDrift
 
 namespace OAI
 

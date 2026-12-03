@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.LatticeDualCoordinates
+import RepresentationTheory.Weil.AdelicSplitting.LatticeDualCoordinates
 import Mathlib.LinearAlgebra.Basis.SMul
 
 /-! # Position Basis -/

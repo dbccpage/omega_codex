@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedFourIndex
-import mathematical_physics.continuum_coulomb.one_particle.PlanarWellMatrix
-import mathematical_physics.continuum_coulomb.programs.PolynomialConstantBounds
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedFourIndex
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarWellMatrix
+import MathematicalPhysics.ContinuumCoulomb.Programs.PolynomialConstantBounds
 
 namespace OAI
 

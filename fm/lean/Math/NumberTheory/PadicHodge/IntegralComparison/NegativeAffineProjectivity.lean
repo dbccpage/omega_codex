@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.NegativeTerms
-import number_theory.padic_hodge.integral_comparison.affine.ProjectiveResolutionTerms
+import NumberTheory.PadicHodge.IntegralComparison.NegativeTerms
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ProjectiveResolutionTerms
 
 /-! # Negative Affine Projectivity -/
 

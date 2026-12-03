@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.RoundedReturnRegular
-import geometry.surface_immersion.whitney.SmoothCompactArc
+import Geometry.SurfaceImmersion.Geometry.RoundedReturnRegular
+import Geometry.SurfaceImmersion.Whitney.SmoothCompactArc
 
 namespace OAI
 

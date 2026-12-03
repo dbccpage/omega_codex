@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.AmpleAllPowersGeneration
-import number_theory.pi_exponent.geometry.LineBundleProduct
+import NumberTheory.PiExponent.Ampleness.AmpleAllPowersGeneration
+import NumberTheory.PiExponent.Geometry.LineBundleProduct
 
 namespace OAI
 

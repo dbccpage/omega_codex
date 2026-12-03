@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ApproximateMidpointProper
+import GroupTheory.PolycyclicRecognition.Algebra.ApproximateMidpointProper
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

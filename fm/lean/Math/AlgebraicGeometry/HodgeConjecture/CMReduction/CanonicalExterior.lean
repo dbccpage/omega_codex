@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.ComplexOperations
-import algebraic_geometry.hodge_conjecture.cm_reduction.GeometricPairing
-import algebraic_geometry.complex_multiplication.hodge_comparison.OneSpanning
-import algebraic_geometry.complex_multiplication.hodge_comparison.Intersection
-import algebraic_geometry.complex_multiplication.KnownExteriorCohomology
+import AlgebraicGeometry.HodgeConjecture.CMReduction.ComplexOperations
+import AlgebraicGeometry.HodgeConjecture.CMReduction.GeometricPairing
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.OneSpanning
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Intersection
+import AlgebraicGeometry.ComplexMultiplication.KnownExteriorCohomology
 
 /-! # Canonical Exterior -/
 

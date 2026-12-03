@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.geometry.OccupationWindow
+import Probability.Ballisticity.Geometry.OccupationWindow
 
 namespace OAI
 

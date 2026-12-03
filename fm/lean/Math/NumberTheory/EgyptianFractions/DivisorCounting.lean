@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.Defs
-import number_theory.egyptian_fractions.DivisorSplit
-import number_theory.egyptian_fractions.FiniteExpansion
+import NumberTheory.EgyptianFractions.Defs
+import NumberTheory.EgyptianFractions.DivisorSplit
+import NumberTheory.EgyptianFractions.FiniteExpansion
 
 namespace OAI
 noncomputable section

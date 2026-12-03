@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedIncidenceLoad
-import hierarchy.DescentInitialPackage
+import Hierarchy.DescentSeedIncidenceLoad
+import Hierarchy.DescentInitialPackage
 
 namespace OAI
 /-! # Initial ordinary-site and saturated hub loads from their actual native incidences -/

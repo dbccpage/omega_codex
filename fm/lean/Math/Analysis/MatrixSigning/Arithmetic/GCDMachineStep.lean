@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.DivisionLoopBridge
-import analysis.matrix_signing.arithmetic.GCDMachine
-import analysis.matrix_signing.arithmetic.DivisionLoopRun
+import Analysis.MatrixSigning.Arithmetic.DivisionLoopBridge
+import Analysis.MatrixSigning.Arithmetic.GCDMachine
+import Analysis.MatrixSigning.Arithmetic.DivisionLoopRun
 
 namespace OAI
 

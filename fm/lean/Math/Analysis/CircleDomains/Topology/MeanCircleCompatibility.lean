@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.MeanCircleLevelTrace
-import analysis.circle_domains.probability.FiniteTupleLevelLaws
-import analysis.circle_domains.modulus.FiniteLevelPayments
+import Analysis.CircleDomains.Rigidity.MeanCircleLevelTrace
+import Analysis.CircleDomains.Probability.FiniteTupleLevelLaws
+import Analysis.CircleDomains.Modulus.FiniteLevelPayments
 
 namespace OAI
 

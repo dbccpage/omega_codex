@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.SurfaceProperCriterion
-import algebraic_geometry.divisors.line_bundles.affine.RationalReciprocity
-import algebraic_geometry.divisors.line_bundles.cartier.Unit
+import AlgebraicGeometry.Divisors.LineBundles.SurfaceProperCriterion
+import AlgebraicGeometry.Divisors.LineBundles.Affine.RationalReciprocity
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.Unit
 
 /-! # Affine Function Units -/
 

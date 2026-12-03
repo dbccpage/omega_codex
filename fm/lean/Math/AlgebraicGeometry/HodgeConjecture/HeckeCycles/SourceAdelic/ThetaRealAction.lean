@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaRationalAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaArchimedeanAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaRationalAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaArchimedeanAction
 
 /-! # Theta Real Action -/
 

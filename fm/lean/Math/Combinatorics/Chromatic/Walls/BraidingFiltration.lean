@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.CellTransferSeparation
-import combinatorics.chromatic.walls.TripleSymbols
-import combinatorics.chromatic.graded_algebra.CenterCoefficientMembership
+import Combinatorics.Chromatic.Shuffle.CellTransferSeparation
+import Combinatorics.Chromatic.Walls.TripleSymbols
+import Combinatorics.Chromatic.GradedAlgebra.CenterCoefficientMembership
 
 namespace OAI
 

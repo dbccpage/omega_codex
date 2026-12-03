@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubterminalOpenChartRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubterminalOpenChartRepresentation
 import Mathlib.AlgebraicGeometry.Sites.BigZariski
 import Mathlib.CategoryTheory.Sites.Over
 import Mathlib.CategoryTheory.Sites.LocallySurjective

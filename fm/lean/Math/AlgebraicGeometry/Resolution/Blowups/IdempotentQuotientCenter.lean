@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ZeroDimensionalCoefficientCenter
+import AlgebraicGeometry.Resolution.Blowups.ZeroDimensionalCoefficientCenter
 import Mathlib.RingTheory.Localization.Away.Basic
 
 /-! # Idempotent Quotient Center -/

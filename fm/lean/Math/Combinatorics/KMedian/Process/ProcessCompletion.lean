@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.probability.Conditioning
-import combinatorics.k_median.process.PhysicalProcess
+import Combinatorics.KMedian.Probability.Conditioning
+import Combinatorics.KMedian.Process.PhysicalProcess
 
 namespace OAI
 

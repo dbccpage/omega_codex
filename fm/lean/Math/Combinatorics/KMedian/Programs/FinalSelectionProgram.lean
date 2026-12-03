@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.reduction.ReductionCostProgram
-import combinatorics.k_median.programs.InstanceRoundProgram
+import Combinatorics.KMedian.Reduction.ReductionCostProgram
+import Combinatorics.KMedian.Programs.InstanceRoundProgram
 
 namespace OAI
 

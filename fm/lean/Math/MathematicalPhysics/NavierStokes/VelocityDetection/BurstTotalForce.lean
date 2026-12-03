@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.BurstTotalReferenceSum
-import mathematical_physics.navier_stokes.velocity_detection.PeriodicCalculus
+import MathematicalPhysics.NavierStokes.VelocityDetection.BurstTotalReferenceSum
+import MathematicalPhysics.NavierStokes.VelocityDetection.PeriodicCalculus
 
 namespace OAI
 

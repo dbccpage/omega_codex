@@ -1,4 +1,4 @@
-import group_theory.universal_group.HomotopyProducts
+import GroupTheory.UniversalGroup.HomotopyProducts
 
 namespace OAI
 

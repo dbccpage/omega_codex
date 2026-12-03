@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.PhysicalTimeSupport
-import analysis.circle_domains.modulus.PhysicalLengthRestriction
+import Analysis.CircleDomains.Selection.PhysicalTimeSupport
+import Analysis.CircleDomains.Modulus.PhysicalLengthRestriction
 
 namespace OAI
 

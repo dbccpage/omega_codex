@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.tensor.BalancedTensorComplete
-import algebra.auslander_reiten.tensor.BalancedTensorMapEquiv
-import algebra.auslander_reiten.cones.CochainCokernelIso
-import algebra.auslander_reiten.duality.FiniteStableResolutionIso
+import Algebra.AuslanderReiten.Tensor.BalancedTensorComplete
+import Algebra.AuslanderReiten.Tensor.BalancedTensorMapEquiv
+import Algebra.AuslanderReiten.Cones.CochainCokernelIso
+import Algebra.AuslanderReiten.Duality.FiniteStableResolutionIso
 
 namespace OAI
 

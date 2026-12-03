@@ -1,5 +1,5 @@
-import hierarchy.DescentHaloReversePath
-import hierarchy.DescentHaloRankRAM
+import Hierarchy.DescentHaloReversePath
+import Hierarchy.DescentHaloRankRAM
 
 namespace OAI
 /-! # Rebase a truthful forward donor path using the common physical walk tables -/

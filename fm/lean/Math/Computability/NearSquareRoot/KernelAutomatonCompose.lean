@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelAutomatonAdd
+import Computability.NearSquareRoot.KernelAutomatonAdd
 import Mathlib.LinearAlgebra.Matrix.Kronecker
 import Mathlib.Logic.Equiv.Fin.Basic
 

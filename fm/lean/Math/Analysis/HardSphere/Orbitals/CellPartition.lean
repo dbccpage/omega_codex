@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.orbitals.CenteredCell
-import analysis.hard_sphere.geometry.SelectedUnitCellPenalty
+import Analysis.HardSphere.Orbitals.CenteredCell
+import Analysis.HardSphere.Geometry.SelectedUnitCellPenalty
 
 namespace OAI
 

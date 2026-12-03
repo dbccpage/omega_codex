@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.FiniteSubalgebraWitness
-import analysis.free_words.MatrixRangeCenter
+import Analysis.FreeWords.FiniteSubalgebraWitness
+import Analysis.FreeWords.MatrixRangeCenter
 
 namespace OAI
 

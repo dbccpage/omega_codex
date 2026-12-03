@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularCenterRadialData
-import geometry.rcd.harmonic.CenteredProjectionRows
-import geometry.rcd.coordinates.CenteredNormalization
+import Geometry.RCD.Coordinates.RegularCenterRadialData
+import Geometry.RCD.Harmonic.CenteredProjectionRows
+import Geometry.RCD.Coordinates.CenteredNormalization
 
 namespace OAI
 

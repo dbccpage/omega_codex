@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.quivers.Path
+import Topology.ArtinGroups.Quivers.Path
 
 namespace OAI
 

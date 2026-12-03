@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.AmplitudeMatrixBound
+import Analysis.LipschitzHilbert.Estimates.AmplitudeMatrixBound
 
 namespace OAI
 

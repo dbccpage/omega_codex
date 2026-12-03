@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.matrices.RationalElimination
-import analysis.matrix_signing.arithmetic.CleanRationalCompare
-import analysis.matrix_signing.matrices.PivotHistoryMachine
-import analysis.matrix_signing.optimization.StoredWitnessLift
+import Analysis.MatrixSigning.Matrices.RationalElimination
+import Analysis.MatrixSigning.Arithmetic.CleanRationalCompare
+import Analysis.MatrixSigning.Matrices.PivotHistoryMachine
+import Analysis.MatrixSigning.Optimization.StoredWitnessLift
 
 namespace OAI
 

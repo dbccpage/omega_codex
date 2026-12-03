@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.AffiliatedTransport
-import analysis.irrational_rotation.model.VectorTraceState
+import Analysis.IrrationalRotation.Model.AffiliatedTransport
+import Analysis.IrrationalRotation.Model.VectorTraceState
 
 namespace OAI
 

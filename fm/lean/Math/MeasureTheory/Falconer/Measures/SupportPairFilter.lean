@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.PairCorePruning
-import measure_theory.falconer.estimates.Availability
+import MeasureTheory.Falconer.Measures.PairCorePruning
+import MeasureTheory.Falconer.Estimates.Availability
 
 namespace OAI
 

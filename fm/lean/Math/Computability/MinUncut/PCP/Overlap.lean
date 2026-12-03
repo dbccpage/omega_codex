@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.DistributionMaps
-import computability.min_uncut.games.LabelBound
+import Computability.MinUncut.PCP.DistributionMaps
+import Computability.MinUncut.Games.LabelBound
 
 namespace OAI
 

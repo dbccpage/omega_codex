@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorProductBasic
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorReferenceRawLeaves
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseOutside
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseSpectator
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorProductBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorReferenceRawLeaves
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseOutside
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseSpectator
 
 namespace OAI
 

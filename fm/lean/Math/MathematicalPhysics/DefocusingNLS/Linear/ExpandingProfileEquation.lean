@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingModeEquation
-import mathematical_physics.defocusing_nls.linear.ExpandingProfilePropagator
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingModeEquation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfilePropagator
 
 namespace OAI
 

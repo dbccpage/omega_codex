@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorPublicRoute
-import computability.near_square_root.ScheduleInterpreterCommonBlank
+import Computability.NearSquareRoot.ScheduleGeneratorPublicRoute
+import Computability.NearSquareRoot.ScheduleInterpreterCommonBlank
 
 /-! # Uniform transition rows for physical sequencing and alphabet extension -/
 

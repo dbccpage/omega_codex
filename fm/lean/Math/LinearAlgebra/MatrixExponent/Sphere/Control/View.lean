@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.sphere.control.Reorder
-import linear_algebra.matrix_exponent.sphere.control.Depth
+import LinearAlgebra.MatrixExponent.Sphere.Control.Reorder
+import LinearAlgebra.MatrixExponent.Sphere.Control.Depth
 import Mathlib.Data.Fin.Tuple.Basic
 
 /-! # A uniform fusion script -/

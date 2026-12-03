@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityProjectionControl
-import probability.invariant_ising.cavity.CavityPhysicalBase
-import probability.invariant_ising.cavity.CavityPhysicalProjection
+import Probability.InvariantIsing.Cavity.CavityProjectionControl
+import Probability.InvariantIsing.Cavity.CavityPhysicalBase
+import Probability.InvariantIsing.Cavity.CavityPhysicalProjection
 
 namespace OAI
 

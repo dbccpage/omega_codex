@@ -1,9 +1,9 @@
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Ring
-import computability.perfect_completeness.foundations.LinearEvaluationLemmas
-import computability.perfect_completeness.sampling.BucketSampler
-import computability.perfect_completeness.sampling.CutSamplerReplayTransportLemmas
-import computability.perfect_completeness.sampling.UniformDifference
+import Computability.PerfectCompleteness.Foundations.LinearEvaluationLemmas
+import Computability.PerfectCompleteness.Sampling.BucketSampler
+import Computability.PerfectCompleteness.Sampling.CutSamplerReplayTransportLemmas
+import Computability.PerfectCompleteness.Sampling.UniformDifference
 
 namespace OAI
 

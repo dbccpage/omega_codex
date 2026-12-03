@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.ActualDistanceGraphAssembly
-import measure_theory.falconer.recursion.ParentInactiveRemoval
-import measure_theory.falconer.recursion.ParentHFBridge
+import MeasureTheory.Falconer.Graphs.ActualDistanceGraphAssembly
+import MeasureTheory.Falconer.Recursion.ParentInactiveRemoval
+import MeasureTheory.Falconer.Recursion.ParentHFBridge
 
 namespace OAI
 

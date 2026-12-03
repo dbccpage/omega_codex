@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedGlobalData
-import number_theory.padic_hodge.integral_comparison.truncated_model.AdditiveGlobal
-import number_theory.padic_hodge.integral_comparison.principal.SupportedGlobalCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedGlobalData
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.AdditiveGlobal
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SupportedGlobalCoefficients
 
 /-! # Principal Supported Global -/
 

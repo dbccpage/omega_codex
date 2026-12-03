@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedPhysicalLongImage
-import combinatorics.progressions.lattices.AllocatedWholeResidueShift
+import Combinatorics.Progressions.Estimates.AllocatedPhysicalLongImage
+import Combinatorics.Progressions.Lattices.AllocatedWholeResidueShift
 
 namespace OAI
 

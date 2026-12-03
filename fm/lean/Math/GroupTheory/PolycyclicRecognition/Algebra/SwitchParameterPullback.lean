@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SuccessfulParameterMass
+import GroupTheory.PolycyclicRecognition.Algebra.SuccessfulParameterMass
 
 namespace OAI
 

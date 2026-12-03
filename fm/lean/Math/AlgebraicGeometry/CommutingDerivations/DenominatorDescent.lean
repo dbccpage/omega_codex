@@ -1,4 +1,4 @@
-import algebraic_geometry.commuting_derivations.DerivationOperations
+import AlgebraicGeometry.CommutingDerivations.DerivationOperations
 import Mathlib.Algebra.MvPolynomial.PDeriv
 import Mathlib.RingTheory.Localization.Away.Basic
 

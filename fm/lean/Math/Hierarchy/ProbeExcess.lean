@@ -1,4 +1,4 @@
-import hierarchy.ProbeScore
+import Hierarchy.ProbeScore
 import Mathlib.Tactic
 
 namespace OAI

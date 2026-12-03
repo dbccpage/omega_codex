@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairVariableBSquareErrorSelectedBasic
-import number_theory.ostmann.arithmetic.HistorySelectedSourceAtomBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryPairVariableBSquareErrorSelectedBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedSourceAtomBounds
 
 namespace OAI
 

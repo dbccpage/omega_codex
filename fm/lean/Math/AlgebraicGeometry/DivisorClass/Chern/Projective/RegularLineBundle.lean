@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective.RegularRatioCocycle
-import algebraic_geometry.divisor_class.chern.regular.LineBundle
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveScheme
+import AlgebraicGeometry.DivisorClass.Chern.Projective.RegularRatioCocycle
+import AlgebraicGeometry.DivisorClass.Chern.Regular.LineBundle
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveScheme
 
 /-! # Regular Line Bundle -/
 

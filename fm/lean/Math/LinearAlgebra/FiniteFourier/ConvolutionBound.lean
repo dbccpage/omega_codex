@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.GridInputs
+import LinearAlgebra.FiniteFourier.GridInputs
 
 /-! # The fixed-convolution circuit estimate used for grid factors -/
 

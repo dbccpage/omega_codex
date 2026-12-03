@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCubeStartupWorkspace
-import computability.border_vnp.CubeRouteExteriorBootstrap
+import Computability.BorderVNP.DiagonalCubeStartupWorkspace
+import Computability.BorderVNP.CubeRouteExteriorBootstrap
 
 /-! # Choosing the signed header before the private routed payload and the live pin -/
 

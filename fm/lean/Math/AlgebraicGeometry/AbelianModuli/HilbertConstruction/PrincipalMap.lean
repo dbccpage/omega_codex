@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.NaturalPrincipalOpenImmersion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NaturalPrincipalOpenImmersion
 
 /-! # Principal Map -/
 

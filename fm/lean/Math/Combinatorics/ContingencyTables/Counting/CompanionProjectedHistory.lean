@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionHistoryReadback
-import combinatorics.contingency_tables.transport.FiniteBoundedProjectedHistory
+import Combinatorics.ContingencyTables.Counting.CompanionHistoryReadback
+import Combinatorics.ContingencyTables.Transport.FiniteBoundedProjectedHistory
 
 namespace OAI
 

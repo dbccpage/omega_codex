@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.analysis.Operator
+import Probability.LogConcave.Analysis.Operator
 
 namespace OAI
 

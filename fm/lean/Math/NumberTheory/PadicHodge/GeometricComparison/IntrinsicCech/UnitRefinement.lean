@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.PresheafUnit
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Refinement
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.PresheafUnit
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Refinement
 
 /-! # Unit Refinement -/
 

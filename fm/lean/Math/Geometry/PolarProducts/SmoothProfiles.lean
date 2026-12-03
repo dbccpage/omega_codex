@@ -1,4 +1,4 @@
-import geometry.polar_products.EmbeddingInverse
+import Geometry.PolarProducts.EmbeddingInverse
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GeometricSource
-import geometry.complex_ball.ArithmeticQuotientEquationsData
-import representation_theory.theta.PoissonAutomorphyNormalizationData
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GeometricSource
+import Geometry.ComplexBall.ArithmeticQuotientEquationsData
+import RepresentationTheory.Theta.PoissonAutomorphyNormalizationData
 
 /-! # Complex Action -/
 

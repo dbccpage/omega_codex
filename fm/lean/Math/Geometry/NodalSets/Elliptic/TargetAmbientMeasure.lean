@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CompactDifferentialBound
-import geometry.nodal_sets.Model
+import Geometry.NodalSets.Elliptic.CompactDifferentialBound
+import Geometry.NodalSets.Model
 
 namespace OAI
 

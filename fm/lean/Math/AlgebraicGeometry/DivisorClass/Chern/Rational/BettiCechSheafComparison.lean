@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.GammaSectionsComparison
-import algebraic_geometry.divisor_class.chern.rational.BettiSheafComparison
+import AlgebraicGeometry.DivisorClass.Chern.GammaSectionsComparison
+import AlgebraicGeometry.DivisorClass.Chern.Rational.BettiSheafComparison
 
 /-! # Betti Cech Sheaf Comparison -/
 

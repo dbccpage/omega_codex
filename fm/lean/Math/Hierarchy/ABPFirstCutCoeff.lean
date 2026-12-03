@@ -1,5 +1,5 @@
-import hierarchy.Models
-import hierarchy.GraphMonomials
+import Hierarchy.Models
+import Hierarchy.GraphMonomials
 
 namespace OAI
 /-! # Coefficients of a branching program on selected variable slots

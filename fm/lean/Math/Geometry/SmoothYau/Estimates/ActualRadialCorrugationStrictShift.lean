@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.geometry.CoordinateCovariantSecondAddConst
+import Geometry.SmoothYau.Geometry.CoordinateCovariantSecondAddConst
 
 namespace OAI
 

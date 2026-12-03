@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.general.ChowAssociativity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ChowAssociativity
 
 /-! # Chow Inner Swap -/
 

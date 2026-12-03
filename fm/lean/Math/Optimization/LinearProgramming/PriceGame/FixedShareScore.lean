@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.FixedShare
-import optimization.linear_programming.price_game.Majority
-import optimization.linear_programming.price_game.MomentLocalCost
+import Optimization.LinearProgramming.PriceGame.FixedShare
+import Optimization.LinearProgramming.PriceGame.Majority
+import Optimization.LinearProgramming.PriceGame.MomentLocalCost
 
 /-! The interval score estimate on the actual sequence of outer weights. -/
 namespace OAI

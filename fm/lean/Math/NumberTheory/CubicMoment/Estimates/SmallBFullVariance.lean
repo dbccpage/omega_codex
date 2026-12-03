@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.SmallBCommonSum
-import number_theory.cubic_moment.estimates.SmallBCommonCutoff
-import number_theory.cubic_moment.estimates.LargeCommonSaving
-import number_theory.cubic_moment.estimates.CommonVarianceSum
+import NumberTheory.CubicMoment.Estimates.SmallBCommonSum
+import NumberTheory.CubicMoment.Estimates.SmallBCommonCutoff
+import NumberTheory.CubicMoment.Estimates.LargeCommonSaving
+import NumberTheory.CubicMoment.Estimates.CommonVarianceSum
 
 namespace OAI
 

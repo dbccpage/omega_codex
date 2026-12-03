@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanRootWidths
-import group_theory.polycyclic_recognition.geometry.CartanGroupBoxes
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRootWidths
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGroupBoxes
 
 namespace OAI
 

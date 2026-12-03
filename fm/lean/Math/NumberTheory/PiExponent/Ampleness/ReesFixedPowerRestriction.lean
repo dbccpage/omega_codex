@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.ReesFixedPower
-import number_theory.pi_exponent.ampleness.ReesFixedRestriction
+import NumberTheory.PiExponent.Ampleness.ReesFixedPower
+import NumberTheory.PiExponent.Ampleness.ReesFixedRestriction
 
 namespace OAI
 

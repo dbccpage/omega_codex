@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.ConjugateCopies
+import Analysis.FreeWords.ConjugateCopies
 
 namespace OAI
 

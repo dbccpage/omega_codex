@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.SourceSignedSelectedFarBound
-import analysis.lipschitz_hilbert.trees.SourcePositiveSelectedSynthesis
+import Analysis.LipschitzHilbert.Geometry.SourceSignedSelectedFarBound
+import Analysis.LipschitzHilbert.Trees.SourcePositiveSelectedSynthesis
 
 namespace OAI
 

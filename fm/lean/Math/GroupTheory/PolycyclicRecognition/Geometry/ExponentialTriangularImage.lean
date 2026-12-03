@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.TriangularExponentialKernel
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularExponentialKernel
 
 namespace OAI
 

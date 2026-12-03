@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshTraversalValue
-import computability.vpvnp.PairSelectedKernelReaders
+import Computability.VPVNP.PairRefreshTraversalValue
+import Computability.VPVNP.PairSelectedKernelReaders
 
 /-!
 # Witnesses and histogram exponents at the selected refresh node

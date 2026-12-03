@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarseProbability
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Coarse.CoarseProbability
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

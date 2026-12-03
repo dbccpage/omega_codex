@@ -1,5 +1,5 @@
-import computability.fourier_transform.RecursionBounds
-import computability.fourier_transform.TensorCertificate
+import Computability.FourierTransform.RecursionBounds
+import Computability.FourierTransform.TensorCertificate
 
 namespace OAI
 namespace PowerSaving

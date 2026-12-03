@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.PhaseCoordinateCovector
-import geometry.surface_immersion.correction.TensorOperatorSmooth
+import Geometry.SurfaceImmersion.Atlas.PhaseCoordinateCovector
+import Geometry.SurfaceImmersion.Correction.TensorOperatorSmooth
 
 namespace OAI
 

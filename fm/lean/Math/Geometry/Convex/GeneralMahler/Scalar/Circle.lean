@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.scalar.Regular
-import geometry.convex.general_mahler.scalar.Pass
+import Geometry.Convex.GeneralMahler.Scalar.Regular
+import Geometry.Convex.GeneralMahler.Scalar.Pass
 
 namespace OAI
 /-! Circular profile and layer bound envelopes. -/

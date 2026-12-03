@@ -1,6 +1,6 @@
-import three_flat.ram.TickGroupScanSetup
-import three_flat.ram.TickChunkProgram
-import three_flat.ram.TickCheckedBank
+import ThreeFlat.RAM.TickGroupScanSetup
+import ThreeFlat.RAM.TickChunkProgram
+import ThreeFlat.RAM.TickCheckedBank
 
 namespace OAI
 /-! # The native program for the history scan phase -/

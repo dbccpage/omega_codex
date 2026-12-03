@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenSeedInputs
-import computability.border_vnp.DiagonalSewnTape
-import computability.border_vnp.DiagonalEnrichedSiteWiring
+import Computability.BorderVNP.PackedFrozenSeedInputs
+import Computability.BorderVNP.DiagonalSewnTape
+import Computability.BorderVNP.DiagonalEnrichedSiteWiring
 
 /-! # The installed original grid on the concrete native tape wiring -/
 

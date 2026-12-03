@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTControlledReserveTile
-import computability.near_square_root.CRTControlledReserveRulers
-import computability.near_square_root.CRTControlledRowStreams
-import computability.near_square_root.CRTControlledBudget
+import Computability.NearSquareRoot.CRTControlledReserveTile
+import Computability.NearSquareRoot.CRTControlledReserveRulers
+import Computability.NearSquareRoot.CRTControlledRowStreams
+import Computability.NearSquareRoot.CRTControlledBudget
 
 /-! # Packing the low address suffix into each middle record -/
 

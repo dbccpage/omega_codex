@@ -1,6 +1,6 @@
-import hierarchy.DescentExteriorShelf
-import hierarchy.DescentExteriorContent
-import hierarchy.DescentTerminalScanFacts
+import Hierarchy.DescentExteriorShelf
+import Hierarchy.DescentExteriorContent
+import Hierarchy.DescentTerminalScanFacts
 
 namespace OAI
 /-! # Readback of the single installed exterior advice and the dynamically filled key bank -/

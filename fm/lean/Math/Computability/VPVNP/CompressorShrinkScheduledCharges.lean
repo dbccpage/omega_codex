@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorShrinkAllocatedTables
-import computability.vpvnp.CompressorShrinkSlotWindow
-import computability.vpvnp.CompressorScheduledSlotRates
-import computability.vpvnp.CompressorPublishedHeadWindows
-import computability.vpvnp.CompressorShrinkLevelSpace
+import Computability.VPVNP.CompressorShrinkAllocatedTables
+import Computability.VPVNP.CompressorShrinkSlotWindow
+import Computability.VPVNP.CompressorScheduledSlotRates
+import Computability.VPVNP.CompressorPublishedHeadWindows
+import Computability.VPVNP.CompressorShrinkLevelSpace
 
 /-! # Tapes and traffic of the three shrinking output windows
 

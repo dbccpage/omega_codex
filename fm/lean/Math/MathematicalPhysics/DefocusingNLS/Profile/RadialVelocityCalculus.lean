@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialGreenEnergy
-import mathematical_physics.defocusing_nls.profile.RadialUniformDeformation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialGreenEnergy
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformDeformation
 
 namespace OAI
 

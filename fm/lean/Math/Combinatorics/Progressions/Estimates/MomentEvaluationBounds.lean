@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.BufferedSiteExpansion
-import combinatorics.progressions.polynomial.FiniteMomentPolynomial
+import Combinatorics.Progressions.Estimates.BufferedSiteExpansion
+import Combinatorics.Progressions.Polynomial.FiniteMomentPolynomial
 
 namespace OAI
 

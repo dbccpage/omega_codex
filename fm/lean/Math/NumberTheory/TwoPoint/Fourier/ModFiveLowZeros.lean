@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFiveHighZeros
+import NumberTheory.TwoPoint.Fourier.ModFiveHighZeros
 import Mathlib.Topology.MetricSpace.Thickening
 
 namespace OAI

@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.SlotWeight
-import number_theory.ordinary_correlations.high_trace.RecordPacket
-import number_theory.ordinary_correlations.high_trace.ExceptionalCodeSlot
-import number_theory.ordinary_correlations.high_trace.FlatCode
+import NumberTheory.OrdinaryCorrelations.HighTrace.SlotWeight
+import NumberTheory.OrdinaryCorrelations.HighTrace.RecordPacket
+import NumberTheory.OrdinaryCorrelations.HighTrace.ExceptionalCodeSlot
+import NumberTheory.OrdinaryCorrelations.HighTrace.FlatCode
 
 namespace OAI
 

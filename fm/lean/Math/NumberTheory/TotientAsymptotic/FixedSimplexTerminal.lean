@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FordTruncatedRows
-import number_theory.totient_asymptotic.TerminalPrimeGap
+import NumberTheory.TotientAsymptotic.FordTruncatedRows
+import NumberTheory.TotientAsymptotic.TerminalPrimeGap
 
 namespace OAI
 

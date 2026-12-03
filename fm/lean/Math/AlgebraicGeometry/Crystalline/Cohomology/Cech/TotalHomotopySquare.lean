@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.cech.TotalHomotopy
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.TotalHomotopy
 
 /-! # Total Homotopy Square -/
 

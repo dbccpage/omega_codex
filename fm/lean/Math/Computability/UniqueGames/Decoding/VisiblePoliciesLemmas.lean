@@ -1,8 +1,8 @@
-import computability.unique_games.decoding.MatrixCoordinates
-import computability.unique_games.decoding.TableKeysLemmas
-import computability.unique_games.inverse.AffineWitnessLemmas
-import computability.unique_games.inverse.RowErasureMatrixLemmas
-import computability.unique_games.inverse.ShortcodeInterfaceLemmas
+import Computability.UniqueGames.Decoding.MatrixCoordinates
+import Computability.UniqueGames.Decoding.TableKeysLemmas
+import Computability.UniqueGames.Inverse.AffineWitnessLemmas
+import Computability.UniqueGames.Inverse.RowErasureMatrixLemmas
+import Computability.UniqueGames.Inverse.ShortcodeInterfaceLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.RadialNonstationary
-import measure_theory.falconer.shells.OriginalShellIntegral
+import MeasureTheory.Falconer.Radial.RadialNonstationary
+import MeasureTheory.Falconer.Shells.OriginalShellIntegral
 
 namespace OAI
 

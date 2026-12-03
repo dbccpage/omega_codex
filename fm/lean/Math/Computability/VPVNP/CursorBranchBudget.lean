@@ -1,6 +1,6 @@
-import computability.vpvnp.IteratedCompression
-import computability.vpvnp.CursorState
-import computability.vpvnp.CursorCompressionBudget
+import Computability.VPVNP.IteratedCompression
+import Computability.VPVNP.CursorState
+import Computability.VPVNP.CursorCompressionBudget
 
 /-!
 # Budgets of a selected compressed cursor network

@@ -1,6 +1,6 @@
-import hierarchy.HistorySelectedSeedDecode
-import hierarchy.TraceReceiverSeedWords
-import three_flat.diagonal.TracePairLeafShape
+import Hierarchy.HistorySelectedSeedDecode
+import Hierarchy.TraceReceiverSeedWords
+import ThreeFlat.Diagonal.TracePairLeafShape
 
 namespace OAI
 /-! # The selected seed emitter reads the literal leaf of the assembled physical forest -/

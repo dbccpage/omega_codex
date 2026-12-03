@@ -1,8 +1,8 @@
-import number_theory.ostmann.arithmetic.MovingPatternHalfLogWindowSelectedRate
-import number_theory.ostmann.arithmetic.MovingPatternSupportedArithmetic
-import number_theory.ostmann.arithmetic.MovingPatternLogPrimeObservableCost
-import number_theory.ostmann.arithmetic.MovingInternalErrorRate
-import number_theory.ostmann.arithmetic.MovingPatternBulkMultiplier
+import NumberTheory.Ostmann.Arithmetic.MovingPatternHalfLogWindowSelectedRate
+import NumberTheory.Ostmann.Arithmetic.MovingPatternSupportedArithmetic
+import NumberTheory.Ostmann.Arithmetic.MovingPatternLogPrimeObservableCost
+import NumberTheory.Ostmann.Arithmetic.MovingInternalErrorRate
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkMultiplier
 
 namespace OAI
 

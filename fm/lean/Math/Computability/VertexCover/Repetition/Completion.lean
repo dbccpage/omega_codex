@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.games.Basic
-import computability.vertex_cover.games.Stochastic
-import computability.vertex_cover.repetition.Factorization
+import Computability.VertexCover.Games.Basic
+import Computability.VertexCover.Games.Stochastic
+import Computability.VertexCover.Repetition.Factorization
 
 namespace OAI
 

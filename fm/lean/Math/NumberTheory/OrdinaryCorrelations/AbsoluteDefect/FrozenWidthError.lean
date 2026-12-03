@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.SharpWindowIocAdd
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SharpWindowIocAdd
 
 namespace OAI
 

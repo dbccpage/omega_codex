@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationPrivateFields
-import computability.vpvnp.PairSimulationStackMemory
+import Computability.VPVNP.PairSimulationPrivateFields
+import Computability.VPVNP.PairSimulationStackMemory
 
 /-!
 # Moving a logical-order half-wire field into a private bit stack

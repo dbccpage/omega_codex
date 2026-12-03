@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.graph_geometry.GraphBalls
-import probability.critical_percolation.gluing.RelayMoves
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.GraphGeometry.GraphBalls
+import Probability.CriticalPercolation.Gluing.RelayMoves
 
 namespace OAI
 

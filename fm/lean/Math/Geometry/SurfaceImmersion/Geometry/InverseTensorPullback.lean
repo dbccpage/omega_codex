@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.PositiveTensorPullback
+import Geometry.SurfaceImmersion.Geometry.PositiveTensorPullback
 
 namespace OAI
 

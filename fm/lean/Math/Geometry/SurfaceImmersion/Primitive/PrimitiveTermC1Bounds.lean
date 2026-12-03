@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.PhaseCovectorFamily
-import geometry.surface_immersion.correction.SmoothPrimitiveFamily
-import geometry.surface_immersion.atlas.CrossAtlasTensorBounds
+import Geometry.SurfaceImmersion.Atlas.PhaseCovectorFamily
+import Geometry.SurfaceImmersion.Correction.SmoothPrimitiveFamily
+import Geometry.SurfaceImmersion.Atlas.CrossAtlasTensorBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.projection.ReducedSupport
-import algebraic_geometry.cycle_class.thom.scheme.RegularSupport
+import AlgebraicGeometry.Divisors.LineBundles.Projection.ReducedSupport
+import AlgebraicGeometry.CycleClass.Thom.Scheme.RegularSupport
 
 /-! # Support Dimension -/
 

@@ -1,4 +1,4 @@
-import geometry.einstein_four.FourHeatGaussian
+import Geometry.EinsteinFour.FourHeatGaussian
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 

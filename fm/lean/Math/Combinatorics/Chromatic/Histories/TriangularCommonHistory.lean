@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.histories.CommonHistoryLeaves
-import combinatorics.chromatic.walls.TriangularAnchored
+import Combinatorics.Chromatic.Histories.CommonHistoryLeaves
+import Combinatorics.Chromatic.Walls.TriangularAnchored
 
 namespace OAI
 

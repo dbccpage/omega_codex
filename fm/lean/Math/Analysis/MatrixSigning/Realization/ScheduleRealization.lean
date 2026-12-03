@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.realization.VectorRealization
-import analysis.matrix_signing.potential.Parameters2
+import Analysis.MatrixSigning.Realization.VectorRealization
+import Analysis.MatrixSigning.Potential.Parameters2
 
 namespace OAI
 

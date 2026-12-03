@@ -1,4 +1,4 @@
-import hierarchy.DescentGadgetHistory
+import Hierarchy.DescentGadgetHistory
 
 namespace OAI
 /-! # Every retained scalar in a chosen subround has a physical local contraction history -/

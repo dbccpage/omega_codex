@@ -1,4 +1,4 @@
-import dynamics.standard_map.CurveCellIntegral
+import Dynamics.StandardMap.CurveCellIntegral
 
 namespace OAI
 

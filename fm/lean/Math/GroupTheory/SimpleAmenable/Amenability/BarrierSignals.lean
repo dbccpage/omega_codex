@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.random_fields.FieldSignalData
+import GroupTheory.SimpleAmenable.RandomFields.FieldSignalData
 
 namespace OAI
 

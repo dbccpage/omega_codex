@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.UniformPrograms
-import computability.degree_rigidity.computability.Joins
+import Computability.DegreeRigidity.Effective.UniformPrograms
+import Computability.DegreeRigidity.Computability.Joins
 
 namespace OAI
 

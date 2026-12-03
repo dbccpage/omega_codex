@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.EtaleCoordinates
-import number_theory.padic_hodge.integral_comparison.bounded_smooth.WittFreeAcyclicity
-import number_theory.padic_hodge.integral_comparison.bounded_smooth.WittFrameDeRhamIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.EtaleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSmooth.WittFreeAcyclicity
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSmooth.WittFrameDeRhamIso
 
 /-! # Subchart Free Acyclicity -/
 

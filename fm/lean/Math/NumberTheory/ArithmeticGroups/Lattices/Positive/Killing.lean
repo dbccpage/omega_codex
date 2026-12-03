@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.bracket.CartanAutomorphism
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.CartanAutomorphism
 import Mathlib.LinearAlgebra.QuadraticForm.Basic
 
 /-! # Killing -/

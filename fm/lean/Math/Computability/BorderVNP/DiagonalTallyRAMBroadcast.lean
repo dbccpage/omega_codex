@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyRAMLayout
+import Computability.BorderVNP.DiagonalTallyRAMLayout
 
 /-! # Uniqueness of the actual common bit prefix
 

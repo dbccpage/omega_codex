@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.NormalityGrid
+import NumberTheory.TotientAsymptotic.NormalityGrid
 
 namespace OAI
 

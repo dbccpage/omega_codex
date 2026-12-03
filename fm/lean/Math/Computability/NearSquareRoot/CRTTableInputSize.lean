@@ -1,6 +1,6 @@
-import computability.integer_multiplication.code.Iter
-import computability.near_square_root.BoxScale
-import computability.near_square_root.CRTTree
+import Computability.IntegerMultiplication.Code.Iter
+import Computability.NearSquareRoot.BoxScale
+import Computability.NearSquareRoot.CRTTree
 
 /-! # Size of a CRT table query on one complete control setting
 

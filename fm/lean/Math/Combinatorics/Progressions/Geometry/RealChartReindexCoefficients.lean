@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.RealPolynomialChartSubstitution
+import Combinatorics.Progressions.Polynomial.RealPolynomialChartSubstitution
 
 namespace OAI
 

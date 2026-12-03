@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular.CoefficientConormalLinearity
-import algebraic_geometry.abelian_moduli.reference_family.affine.ChartConormalRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.CoefficientConormalLinearity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ChartConormalRestriction
 import Mathlib.AlgebraicGeometry.Properties
 
 /-! # Presentation Conormal Linearity -/

@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.ProbePositiveWordAppend
-import topology.artin_groups.harmonic.MaximalReducedMonoidPrefix
+import Topology.ArtinGroups.Harmonic.ProbePositiveWordAppend
+import Topology.ArtinGroups.Harmonic.MaximalReducedMonoidPrefix
 
 namespace OAI
 

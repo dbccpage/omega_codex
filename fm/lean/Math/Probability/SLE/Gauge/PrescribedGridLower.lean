@@ -1,6 +1,6 @@
-import probability.sle.mass.LocalGridMass
-import probability.sle.MomentGauge
-import probability.sle.HausdorffLimits
+import Probability.SLE.Mass.LocalGridMass
+import Probability.SLE.MomentGauge
+import Probability.SLE.HausdorffLimits
 
 namespace OAI
 

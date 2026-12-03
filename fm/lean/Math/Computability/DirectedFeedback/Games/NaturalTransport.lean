@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.games.KMSAnalyticHybridEnergyImageSplit
-import computability.directed_feedback.games.A4IndexCount
+import Computability.DirectedFeedback.Games.KMSAnalyticHybridEnergyImageSplit
+import Computability.DirectedFeedback.Games.A4IndexCount
 
 namespace OAI
 

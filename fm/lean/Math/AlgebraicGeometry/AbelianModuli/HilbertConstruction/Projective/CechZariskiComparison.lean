@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.ZariskiComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CoefficientCech
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.ZariskiComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CoefficientCech
 
 /-! # Cech Zariski Comparison -/
 

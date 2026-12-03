@@ -1,4 +1,4 @@
-import measure_theory.self_similar.TranslationGain
+import MeasureTheory.SelfSimilar.TranslationGain
 
 namespace OAI
 

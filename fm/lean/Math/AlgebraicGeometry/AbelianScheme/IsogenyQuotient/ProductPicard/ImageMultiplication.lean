@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.ImageLineValue
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.ImageGroup
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RigidifiedProductClassMultiplication
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.ImageLineValue
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.ImageGroup
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RigidifiedProductClassMultiplication
 
 /-! # Image Multiplication -/
 

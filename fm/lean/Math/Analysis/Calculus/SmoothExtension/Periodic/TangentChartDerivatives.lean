@@ -1,4 +1,4 @@
-import analysis.calculus.smooth_extension.periodic.TangentChart
+import Analysis.Calculus.SmoothExtension.Periodic.TangentChart
 
 /-! Exact local conversion between twice differentiating in the extended
 periodic tangent fields and the corresponding coordinate second derivative. -/

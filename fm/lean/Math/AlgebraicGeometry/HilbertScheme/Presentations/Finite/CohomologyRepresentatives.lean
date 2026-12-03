@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.HomologySequences
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.HomologySequences
 
 /-! # Cohomology Representatives -/
 

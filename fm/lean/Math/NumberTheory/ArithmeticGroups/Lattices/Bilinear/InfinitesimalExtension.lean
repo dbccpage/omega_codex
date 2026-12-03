@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.compact.RationalForm
-import number_theory.arithmetic_groups.lattices.infinitesimal.Action
+import NumberTheory.ArithmeticGroups.Lattices.Compact.RationalForm
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.Action
 
 /-! # Infinitesimal Extension -/
 

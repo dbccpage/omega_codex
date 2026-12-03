@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationCenteredFamily
-import analysis.lipschitz_hilbert.packets.SourceSupportedConcentrationFamily
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationCentered
-import analysis.lipschitz_hilbert.trees.SourcePolarizedInterval
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationCenteredFamily
+import Analysis.LipschitzHilbert.Packets.SourceSupportedConcentrationFamily
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationCentered
+import Analysis.LipschitzHilbert.Trees.SourcePolarizedInterval
 
 namespace OAI
 

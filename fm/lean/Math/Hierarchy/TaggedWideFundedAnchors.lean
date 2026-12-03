@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideFrozenSlots
-import hierarchy.TaggedWideFrozenSeries
-import hierarchy.ProtocolRAMFrozenWindowPorts
-import hierarchy.TaggedWideFundedCutPins
+import Hierarchy.TaggedWideFrozenSlots
+import Hierarchy.TaggedWideFrozenSeries
+import Hierarchy.ProtocolRAMFrozenWindowPorts
+import Hierarchy.TaggedWideFundedCutPins
 
 namespace OAI
 /-! # Linking original socket receipts to the three control fields of a purchased cut -/

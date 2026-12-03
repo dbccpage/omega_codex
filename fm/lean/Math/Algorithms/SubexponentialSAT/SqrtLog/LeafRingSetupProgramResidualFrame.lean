@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafRingSetupProgramNative
-import algorithms.subexponential_sat.sqrt_log.ProgramTapeReplayMacros
-import algorithms.subexponential_sat.SubexpPrimeProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafRingSetupProgramNative
+import Algorithms.SubexponentialSAT.SqrtLog.ProgramTapeReplayMacros
+import Algorithms.SubexponentialSAT.SubexpPrimeProgram
 
 namespace OAI.Algorithms
 

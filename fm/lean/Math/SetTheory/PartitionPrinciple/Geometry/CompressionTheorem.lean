@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.InaccessibleBounds
+import SetTheory.PartitionPrinciple.Transfinite.InaccessibleBounds
 
 namespace OAI
 

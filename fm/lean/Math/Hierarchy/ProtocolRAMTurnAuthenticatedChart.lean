@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMTurnAuthenticated
-import hierarchy.ProtocolRAMTurnCaptured
-import hierarchy.TaggedWirePublicSeatOrder
-import hierarchy.TaggedWireRoleTableROM
+import Hierarchy.ProtocolRAMTurnAuthenticated
+import Hierarchy.ProtocolRAMTurnCaptured
+import Hierarchy.TaggedWirePublicSeatOrder
+import Hierarchy.TaggedWireRoleTableROM
 
 namespace OAI
 /-! # Authenticating the native chart on each original source that contributes bits -/

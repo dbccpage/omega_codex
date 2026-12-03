@@ -1,8 +1,8 @@
-import optimization.linear_programming.compression.ParameterPowerRAM
-import optimization.linear_programming.compression.ParameterPolynomialRAM
-import optimization.linear_programming.ram.NatCast
-import optimization.linear_programming.ram.Footprint
-import optimization.linear_programming.ram.RAMPolynomial
+import Optimization.LinearProgramming.Compression.ParameterPowerRAM
+import Optimization.LinearProgramming.Compression.ParameterPolynomialRAM
+import Optimization.LinearProgramming.RAM.NatCast
+import Optimization.LinearProgramming.RAM.Footprint
+import Optimization.LinearProgramming.RAM.RAMPolynomial
 import Mathlib.Algebra.Polynomial.Eval.Defs
 
 /-! ## Initialization of the dimensions and cutoffs on the scalar/address RAM

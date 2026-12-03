@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.AdicIdealContainment
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.AdicIdealContainment
 
 /-! # Formal Coefficient Ideal -/
 

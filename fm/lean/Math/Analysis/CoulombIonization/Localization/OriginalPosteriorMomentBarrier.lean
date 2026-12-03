@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.ionization.MasterJointPosterior
-import analysis.coulomb_ionization.variational.MasterKernelFubini
-import analysis.coulomb_ionization.field_analysis.PuncturedGreenBarrier
+import Analysis.CoulombIonization.Ionization.MasterJointPosterior
+import Analysis.CoulombIonization.Variational.MasterKernelFubini
+import Analysis.CoulombIonization.FieldAnalysis.PuncturedGreenBarrier
 
 namespace OAI
 

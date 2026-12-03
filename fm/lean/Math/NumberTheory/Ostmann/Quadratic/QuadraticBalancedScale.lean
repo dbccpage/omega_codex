@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticBalancedKernel
+import NumberTheory.Ostmann.Quadratic.QuadraticBalancedKernel
 
 namespace OAI
 

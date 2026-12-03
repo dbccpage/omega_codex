@@ -1,10 +1,10 @@
 import Mathlib.Algebra.Polynomial.Eval.Defs
 import Mathlib.Tactic.Ring
-import computability.bin_packing.cook_levin.PolynomialMachine
-import computability.bin_packing.information.SourceHonest
-import computability.bin_packing.information.SourceLoopInit
-import computability.bin_packing.pcp.FinalBooleanVerifier
-import computability.bin_packing.pcp.SourceAmplification
+import Computability.BinPacking.CookLevin.PolynomialMachine
+import Computability.BinPacking.Information.SourceHonest
+import Computability.BinPacking.Information.SourceLoopInit
+import Computability.BinPacking.PCP.FinalBooleanVerifier
+import Computability.BinPacking.PCP.SourceAmplification
 
 namespace OAI
 

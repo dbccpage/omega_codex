@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafBlocks
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Intertwining
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafBlocks
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Intertwining
 
 /-! # Sheaf Pairing Adjoints -/
 

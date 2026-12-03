@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityBasePerturbedLaw
-import probability.invariant_ising.arrays.TensorPerturbedWardLimit
+import Probability.InvariantIsing.Cavity.CavityBasePerturbedLaw
+import Probability.InvariantIsing.Arrays.TensorPerturbedWardLimit
 
 namespace OAI
 

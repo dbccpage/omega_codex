@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.NoncomparableOriginalIntegral
-import measure_theory.falconer.fourier.JetStateFarSupport
+import MeasureTheory.Falconer.Fourier.NoncomparableOriginalIntegral
+import MeasureTheory.Falconer.Fourier.JetStateFarSupport
 
 namespace OAI
 

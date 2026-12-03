@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.WeightedOrder
-import algebraic_geometry.hilbert_scheme.presentations.uniform.MonomialBound
+import AlgebraicGeometry.HilbertScheme.Presentations.WeightedOrder
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.MonomialBound
 
 /-! # Regular Initial Ideal -/
 

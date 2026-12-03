@@ -1,9 +1,9 @@
-import algebra.auslander_reiten.coordinates.TensorFiniteTop
-import algebra.auslander_reiten.fibers.ExplicitBimoduleFiber
-import algebra.auslander_reiten.evaluation.TensorSourceUnit
-import algebra.auslander_reiten.tensor.ExternalEnvelopingScalar
-import algebra.auslander_reiten.tensor.ExternalTensorCoordinates
-import algebra.auslander_reiten.resolutions.FiniteResolutionLinear
+import Algebra.AuslanderReiten.Coordinates.TensorFiniteTop
+import Algebra.AuslanderReiten.Fibers.ExplicitBimoduleFiber
+import Algebra.AuslanderReiten.Evaluation.TensorSourceUnit
+import Algebra.AuslanderReiten.Tensor.ExternalEnvelopingScalar
+import Algebra.AuslanderReiten.Tensor.ExternalTensorCoordinates
+import Algebra.AuslanderReiten.Resolutions.FiniteResolutionLinear
 
 namespace OAI
 

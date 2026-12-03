@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedGeometry
-import number_theory.cubic_moment.decomposition.DistinguishedRoughness
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedGeometry
+import NumberTheory.CubicMoment.Decomposition.DistinguishedRoughness
 
 namespace OAI
 

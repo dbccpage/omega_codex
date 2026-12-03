@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.contact.GlobalSupport
+import Analysis.BiholderTransport.Contact.GlobalSupport
 
 namespace OAI
 

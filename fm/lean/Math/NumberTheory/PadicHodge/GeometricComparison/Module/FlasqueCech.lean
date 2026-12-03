@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech.CechSheaf
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChange
-import algebraic_geometry.sheaf_cohomology.cech.FlasqueExact
+import NumberTheory.PadicHodge.GeometricComparison.Cech.CechSheaf
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChange
+import AlgebraicGeometry.SheafCohomology.Cech.FlasqueExact
 
 /-! # Flasque Cech -/
 

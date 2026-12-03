@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ProductBoundaryAlgebra
-import analysis.kadison_kastler.ScalarSectionSelection
+import Analysis.KadisonKastler.ProductBoundaryAlgebra
+import Analysis.KadisonKastler.ScalarSectionSelection
 
 namespace OAI
 

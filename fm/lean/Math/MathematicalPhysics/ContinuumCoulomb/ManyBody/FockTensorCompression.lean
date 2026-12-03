@@ -1,5 +1,5 @@
-import analysis.laughlin.tensor.ExteriorIsometry
-import analysis.laughlin.tensor.PairContraction
+import Analysis.Laughlin.Tensor.ExteriorIsometry
+import Analysis.Laughlin.Tensor.PairContraction
 
 namespace OAI
 

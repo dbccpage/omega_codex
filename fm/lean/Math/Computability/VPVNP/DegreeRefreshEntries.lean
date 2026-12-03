@@ -1,5 +1,5 @@
-import computability.vpvnp.DegreeRefreshCosts
-import computability.vpvnp.MotifEntryWitness
+import Computability.VPVNP.DegreeRefreshCosts
+import Computability.VPVNP.MotifEntryWitness
 
 /-!
 # Scalar entries in an actual degree-refresh branch

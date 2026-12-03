@@ -1,4 +1,4 @@
-import mathematical_physics.elasticity.WeakLimits
+import MathematicalPhysics.Elasticity.WeakLimits
 
 namespace OAI
 

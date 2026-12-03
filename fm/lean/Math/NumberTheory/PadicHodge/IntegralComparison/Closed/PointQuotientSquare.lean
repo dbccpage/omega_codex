@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.OrientedResidue
-import number_theory.padic_hodge.integral_comparison.cech.StructurePullbackUnit
+import NumberTheory.PadicHodge.IntegralComparison.Principal.OrientedResidue
+import NumberTheory.PadicHodge.IntegralComparison.Cech.StructurePullbackUnit
 
 /-! # Point Quotient Square -/
 

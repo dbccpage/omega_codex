@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.NormalizedSlowTail
+import MathematicalPhysics.DefocusingNLS.Profile.NormalizedSlowTail
 
 namespace OAI
 

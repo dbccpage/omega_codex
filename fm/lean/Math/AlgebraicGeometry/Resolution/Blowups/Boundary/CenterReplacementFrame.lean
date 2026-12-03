@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.CenterGeneratorReplacement
-import algebraic_geometry.resolution.blowups.etale.RefinementHelpers
+import AlgebraicGeometry.Resolution.Blowups.CenterGeneratorReplacement
+import AlgebraicGeometry.Resolution.Blowups.Etale.RefinementHelpers
 
 /-! # Center Replacement Frame -/
 

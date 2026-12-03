@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.CountableMeetingBound
-import analysis.circle_domains.selection.TwoTerminalHitBound
+import Analysis.CircleDomains.Selection.CountableMeetingBound
+import Analysis.CircleDomains.Selection.TwoTerminalHitBound
 
 namespace OAI
 

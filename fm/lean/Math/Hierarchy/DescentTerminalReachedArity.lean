@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalRoleShelfData
-import hierarchy.DescentTerminalReachedRole
+import Hierarchy.DescentTerminalRoleShelfData
+import Hierarchy.DescentTerminalReachedRole
 
-import hierarchy.DescentTerminalAritySector
+import Hierarchy.DescentTerminalAritySector
 
 namespace OAI
 

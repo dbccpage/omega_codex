@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveHeaderPairReadback
-import computability.vpvnp.LiveAuxiliaryHeaderInputs
-import computability.vpvnp.LiveAuxiliaryStages
+import Computability.VPVNP.LiveHeaderPairReadback
+import Computability.VPVNP.LiveAuxiliaryHeaderInputs
+import Computability.VPVNP.LiveAuxiliaryStages
 
 /-!
 # The seven source arrays for the native auxiliary pair

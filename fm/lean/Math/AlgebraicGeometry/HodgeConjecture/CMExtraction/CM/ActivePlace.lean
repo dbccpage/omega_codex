@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.QuadraticModel
-import algebraic_geometry.pel_moduli.cm_points.LocalPadic
-import representation_theory.theta.adelic.SplitUnitary
-import representation_theory.weil.adelic_splitting.Integral
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.QuadraticModel
+import AlgebraicGeometry.PELModuli.CMPoints.LocalPadic
+import RepresentationTheory.Theta.Adelic.SplitUnitary
+import RepresentationTheory.Weil.AdelicSplitting.Integral
 
 /-! # Active Place -/
 

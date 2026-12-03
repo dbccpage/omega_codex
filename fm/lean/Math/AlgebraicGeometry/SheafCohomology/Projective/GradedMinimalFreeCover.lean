@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedAugmentationBasisLift
-import algebraic_geometry.sheaf_cohomology.projective.GradedNakayamaGeneration
-import algebraic_geometry.sheaf_cohomology.projective.HomogeneousPolynomialMatrix
+import AlgebraicGeometry.SheafCohomology.Projective.GradedAugmentationBasisLift
+import AlgebraicGeometry.SheafCohomology.Projective.GradedNakayamaGeneration
+import AlgebraicGeometry.SheafCohomology.Projective.HomogeneousPolynomialMatrix
 
 /-! # Graded Minimal Free Cover -/
 

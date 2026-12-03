@@ -1,5 +1,5 @@
-import algebra.finitistic.bimodule.BimoduleShiftColumns
-import algebra.finitistic.bimodule.BimoduleTotalDifferential
+import Algebra.Finitistic.Bimodule.BimoduleShiftColumns
+import Algebra.Finitistic.Bimodule.BimoduleTotalDifferential
 
 namespace OAI
 noncomputable section

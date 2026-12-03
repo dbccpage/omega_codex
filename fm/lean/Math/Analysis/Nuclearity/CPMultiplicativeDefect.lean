@@ -1,4 +1,4 @@
-import analysis.nuclearity.UnitalCPContraction
+import Analysis.Nuclearity.UnitalCPContraction
 
 namespace OAI
 

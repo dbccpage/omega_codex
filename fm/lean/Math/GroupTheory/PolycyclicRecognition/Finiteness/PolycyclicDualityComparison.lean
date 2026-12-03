@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.DualityEndgame
+import GroupTheory.PolycyclicRecognition.Finiteness.DualityEndgame
 
 namespace OAI
 

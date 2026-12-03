@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereDifferenceTestMaps
-import geometry.nodal_sets.elliptic.RealL2PairingRepresentatives
+import Geometry.NodalSets.Charts.SphereDifferenceTestMaps
+import Geometry.NodalSets.Elliptic.RealL2PairingRepresentatives
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.ArithmeticCoanalytic
+import Computability.DegreeRigidity.Computability.ArithmeticCoanalytic
 
 namespace OAI
 

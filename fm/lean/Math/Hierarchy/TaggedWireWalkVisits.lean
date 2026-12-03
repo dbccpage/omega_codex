@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireSpineVisits
+import Hierarchy.TaggedWireSpineVisits
 
 namespace OAI
 /-! # Ordinals of the comparison turns of a word spine -/

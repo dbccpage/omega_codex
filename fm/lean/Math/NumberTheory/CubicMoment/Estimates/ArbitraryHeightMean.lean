@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimaryNormMultiplicity
-import number_theory.cubic_moment.estimates.HeightAveraging
-import number_theory.cubic_moment.estimates.HeightMeanSquare
+import NumberTheory.CubicMoment.Estimates.PrimaryNormMultiplicity
+import NumberTheory.CubicMoment.Estimates.HeightAveraging
+import NumberTheory.CubicMoment.Estimates.HeightMeanSquare
 
 namespace OAI
 

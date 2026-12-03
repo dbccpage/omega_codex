@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.ScalarLogFirst
-import geometry.smooth_yau.geometry.ThreeDirectionsNormedSpace
+import Geometry.SmoothYau.Estimates.ScalarLogFirst
+import Geometry.SmoothYau.Geometry.ThreeDirectionsNormedSpace
 
 namespace OAI
 

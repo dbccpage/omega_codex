@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.FormalBlockFamily
-import linear_algebra.spectral_books.Tensor
+import LinearAlgebra.SpectralBooks.FormalBlockFamily
+import LinearAlgebra.SpectralBooks.Tensor
 
 /-! # Formal correctness of one rank-based block recursion -/
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedBoxPlanDepth
+import Computability.NearSquareRoot.SynchronizedBoxPlanDepth
 
 /-! # Chronological physical stage headers for the synchronized transform
 

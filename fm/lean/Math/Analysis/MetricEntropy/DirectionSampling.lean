@@ -1,5 +1,5 @@
-import analysis.metric_entropy.DirectionTuples
-import analysis.metric_entropy.FiniteProductCounting
+import Analysis.MetricEntropy.DirectionTuples
+import Analysis.MetricEntropy.FiniteProductCounting
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 

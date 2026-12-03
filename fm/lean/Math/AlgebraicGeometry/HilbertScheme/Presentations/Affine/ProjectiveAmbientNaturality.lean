@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.ProjectiveAmbient
-import algebraic_geometry.hilbert_scheme.presentations.projective.PointNaturality
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.AmbientProjections
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.ProjectiveAmbient
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.PointNaturality
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.AmbientProjections
 
 /-! # Projective Ambient Naturality -/
 

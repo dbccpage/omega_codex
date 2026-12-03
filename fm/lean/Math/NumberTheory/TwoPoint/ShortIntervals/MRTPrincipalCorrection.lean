@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTCharacterZeroTerms
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterZeroTerms
 import Mathlib.Analysis.Calculus.LogDeriv
 
 namespace OAI

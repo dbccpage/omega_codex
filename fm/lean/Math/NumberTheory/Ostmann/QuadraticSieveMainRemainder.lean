@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveMainCancellation
+import NumberTheory.Ostmann.QuadraticSieveMainCancellation
 
 namespace OAI
 

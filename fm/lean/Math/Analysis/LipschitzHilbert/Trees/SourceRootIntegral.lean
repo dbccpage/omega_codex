@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceRootCells
-import analysis.lipschitz_hilbert.trees.SourceAmplitudeMeasurable
+import Analysis.LipschitzHilbert.Trees.SourceRootCells
+import Analysis.LipschitzHilbert.Trees.SourceAmplitudeMeasurable
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 namespace OAI

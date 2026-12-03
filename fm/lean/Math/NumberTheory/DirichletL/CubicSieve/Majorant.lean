@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.FrequencyDyads
+import NumberTheory.DirichletL.CubicSieve.FrequencyDyads
 
 namespace OAI
 

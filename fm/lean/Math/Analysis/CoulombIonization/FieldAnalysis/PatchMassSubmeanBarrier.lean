@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.CoupledCoreExcessBarrier
-import analysis.coulomb_ionization.field_analysis.ThinFieldFeedbackBarrier
+import Analysis.CoulombIonization.RadialBounds.CoupledCoreExcessBarrier
+import Analysis.CoulombIonization.FieldAnalysis.ThinFieldFeedbackBarrier
 
 namespace OAI
 

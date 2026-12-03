@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.kernel.Compensation
+import Probability.GaussianInformation.Kernel.Compensation
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Metric Set

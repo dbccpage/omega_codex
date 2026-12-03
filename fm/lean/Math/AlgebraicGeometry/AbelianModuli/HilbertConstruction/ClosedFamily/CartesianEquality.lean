@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.EmbeddingCartesianKernels
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.Transport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.EmbeddingCartesianKernels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.Transport
 
 /-! # Cartesian Equality -/
 

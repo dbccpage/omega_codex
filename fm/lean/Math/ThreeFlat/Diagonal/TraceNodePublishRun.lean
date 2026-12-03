@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceNodeHeaderMount
-import three_flat.diagonal.TraceNodeJournalSource
-import three_flat.diagonal.PhysicalNodeArchiveChargeRun
+import ThreeFlat.Diagonal.TraceNodeHeaderMount
+import ThreeFlat.Diagonal.TraceNodeJournalSource
+import ThreeFlat.Diagonal.PhysicalNodeArchiveChargeRun
 
 namespace OAI
 /-! # Running the native compactor and publishing its terminal work and parent columns -/

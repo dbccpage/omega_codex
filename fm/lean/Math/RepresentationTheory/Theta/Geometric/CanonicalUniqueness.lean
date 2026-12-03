@@ -1,8 +1,8 @@
-import representation_theory.theta.geometric.AlbaneseFormFaithfulness
-import representation_theory.theta.geometric.ComponentFormFaithfulness
-import representation_theory.theta.geometric.SmoothPullbackFaithfulness
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.PeriodForms
-import algebraic_geometry.complex_points.analytic.IntrinsicDerivativeScalars
+import RepresentationTheory.Theta.Geometric.AlbaneseFormFaithfulness
+import RepresentationTheory.Theta.Geometric.ComponentFormFaithfulness
+import RepresentationTheory.Theta.Geometric.SmoothPullbackFaithfulness
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.PeriodForms
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicDerivativeScalars
 
 /-! # Canonical Uniqueness -/
 

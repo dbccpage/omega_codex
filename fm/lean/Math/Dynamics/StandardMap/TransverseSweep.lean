@@ -1,4 +1,4 @@
-import dynamics.standard_map.WeightedChart
+import Dynamics.StandardMap.WeightedChart
 
 namespace OAI
 

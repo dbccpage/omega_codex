@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularLeadingBound
-import mathematical_physics.defocusing_nls.spectrum.SpectralFieldParameterLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularLeadingBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFieldParameterLimit
 
 namespace OAI
 

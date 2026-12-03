@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.reference.HomPullback
+import AlgebraicGeometry.ComplexMultiplication.Reference.HomPullback
 
 /-! # Integer Transport Naturality -/
 

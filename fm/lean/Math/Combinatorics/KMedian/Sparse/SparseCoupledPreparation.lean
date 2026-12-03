@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.preparation.CoupledPreparation
-import combinatorics.k_median.sparse.SparsePreparedProbability
-import combinatorics.k_median.sparse.SparseBundleEncoding
-import combinatorics.k_median.sparse.SparseOuterReal
+import Combinatorics.KMedian.Preparation.CoupledPreparation
+import Combinatorics.KMedian.Sparse.SparsePreparedProbability
+import Combinatorics.KMedian.Sparse.SparseBundleEncoding
+import Combinatorics.KMedian.Sparse.SparseOuterReal
 
 namespace OAI
 

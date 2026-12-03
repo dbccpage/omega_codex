@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.RieszRectangleBound
-import number_theory.ostmann.zero_density.CharacterZeroFreeLogDerivative
+import NumberTheory.Ostmann.ZeroDensity.RieszRectangleBound
+import NumberTheory.Ostmann.ZeroDensity.CharacterZeroFreeLogDerivative
 
 namespace OAI
 

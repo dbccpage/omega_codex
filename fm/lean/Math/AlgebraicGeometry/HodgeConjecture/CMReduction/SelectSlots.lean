@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.EvenAppend
+import AlgebraicGeometry.HodgeConjecture.CMReduction.EvenAppend
 import Mathlib.GroupTheory.Perm.Basic
 
 /-! # Select Slots -/

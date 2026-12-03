@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMHistogram
-import hierarchy.ProbePotential
+import Hierarchy.ProtocolRAMHistogram
+import Hierarchy.ProbePotential
 
 namespace OAI
 /-! # Advised quotes from exact integer stock and the box maximizer -/

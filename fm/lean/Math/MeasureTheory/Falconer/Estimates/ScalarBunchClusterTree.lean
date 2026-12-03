@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarClusterBunching
+import MeasureTheory.Falconer.Estimates.ScalarClusterBunching
 
 namespace OAI
 

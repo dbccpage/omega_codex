@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTCorrectionSummability
-import number_theory.two_point.bounds.SmoothWindowSum
+import NumberTheory.TwoPoint.ShortIntervals.MRTCorrectionSummability
+import NumberTheory.TwoPoint.Bounds.SmoothWindowSum
 
 namespace OAI
 

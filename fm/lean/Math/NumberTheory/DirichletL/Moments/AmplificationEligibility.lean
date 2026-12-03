@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.AmplificationEnergy
-import number_theory.dirichlet_l.moments.AmplificationMask
-import number_theory.dirichlet_l.hecke.InverseAmplificationMask
+import NumberTheory.DirichletL.Moments.AmplificationEnergy
+import NumberTheory.DirichletL.Moments.AmplificationMask
+import NumberTheory.DirichletL.Hecke.InverseAmplificationMask
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import topology.coarse_assembly.Lattice
+import Topology.CoarseAssembly.Lattice
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Data.Finsupp.Basic
 import Mathlib.Topology.Instances.Real.Lemmas

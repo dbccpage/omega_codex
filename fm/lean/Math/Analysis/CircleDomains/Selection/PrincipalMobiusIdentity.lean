@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.LimitSphereExtension
+import Analysis.CircleDomains.Topology.LimitSphereExtension
 import Mathlib.Analysis.Complex.Liouville
 
 namespace OAI

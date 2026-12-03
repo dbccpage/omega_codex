@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.IntervalArithmeticStep
-import number_theory.ostmann.construction.ScheduledFrequencyHistory
+import NumberTheory.Ostmann.Arithmetic.IntervalArithmeticStep
+import NumberTheory.Ostmann.Construction.ScheduledFrequencyHistory
 
 namespace OAI
 

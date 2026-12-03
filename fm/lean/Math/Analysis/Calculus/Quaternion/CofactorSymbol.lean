@@ -1,5 +1,5 @@
-import analysis.calculus.quaternion.ThirdTensor
-import analysis.calculus.quaternion.Algebra
+import Analysis.Calculus.Quaternion.ThirdTensor
+import Analysis.Calculus.Quaternion.Algebra
 
 /-! The algebraic principal symbol of divergence of a Hessian cofactor. -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.finite.PDForms
-import algebraic_geometry.crystalline.cohomology.pd.FormsExterior
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.PDForms
+import AlgebraicGeometry.Crystalline.Cohomology.PD.FormsExterior
 import Mathlib.LinearAlgebra.ExteriorPower.Basis
 
 /-! # Ordered PD -/

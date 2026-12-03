@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.modules.CoinducedEmbedding
-import algebra.auslander_reiten.modules.SplitModules
+import Algebra.AuslanderReiten.Modules.CoinducedEmbedding
+import Algebra.AuslanderReiten.Modules.SplitModules
 
 namespace OAI
 

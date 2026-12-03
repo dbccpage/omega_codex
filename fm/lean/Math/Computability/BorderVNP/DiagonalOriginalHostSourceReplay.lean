@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPinnedRouteObservation
+import Computability.BorderVNP.DiagonalPinnedRouteObservation
 
 namespace OAI
 namespace Computability

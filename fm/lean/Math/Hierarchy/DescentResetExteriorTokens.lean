@@ -1,6 +1,6 @@
-import hierarchy.DescentExteriorTokenLedger
-import hierarchy.DescentResetSourceFrame
-import hierarchy.DescentReentryLoad
+import Hierarchy.DescentExteriorTokenLedger
+import Hierarchy.DescentResetSourceFrame
+import Hierarchy.DescentReentryLoad
 
 namespace OAI
 /-! # The authenticated old external words are charged to their actual reset primary -/

@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeafContract
-import algorithms.subexponential_sat.sqrt_log_space.NativeOuterBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeafContract
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeOuterBudgets
 
 /-! The actual canonical large-input run. All leaf services are constructed
 internally, and the fixed program has both full physical outputs and a single

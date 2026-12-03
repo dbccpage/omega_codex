@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.SpatialMatrixBlockWideProbability
-import combinatorics.progressions.sampling.JointMeasureProductiveNarrowSampler
+import Combinatorics.Progressions.Linear.SpatialMatrixBlockWideProbability
+import Combinatorics.Progressions.Sampling.JointMeasureProductiveNarrowSampler
 
 namespace OAI
 

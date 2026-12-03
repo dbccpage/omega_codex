@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CharacterAverageDescent
-import analysis.kadison_kastler.AmenableMatrixStability
+import Analysis.KadisonKastler.CharacterAverageDescent
+import Analysis.KadisonKastler.AmenableMatrixStability
 
 namespace OAI
 

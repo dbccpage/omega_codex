@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarWriterScanAt
-import computability.border_vnp.DiagonalCalendarRawWriterMetadata
+import Computability.BorderVNP.DiagonalCalendarWriterScanAt
+import Computability.BorderVNP.DiagonalCalendarRawWriterMetadata
 
 /-! # Real signed calendar writers before and after declaration checks -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.ReverseRegular
-import analysis.biholder_transport.calculus.SecondTaylorComposition
-import analysis.biholder_transport.volume.ExponentialJacobian
+import Analysis.BiholderTransport.Regularity.ReverseRegular
+import Analysis.BiholderTransport.Calculus.SecondTaylorComposition
+import Analysis.BiholderTransport.Volume.ExponentialJacobian
 
 namespace OAI
 

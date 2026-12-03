@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CompactDetectorGeneral
-import mathematical_physics.navier_stokes.forced_computation.detector.CompactDetectorNames
-import mathematical_physics.navier_stokes.forced_computation.detector.CompactDetectorViscosity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CompactDetectorGeneral
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CompactDetectorNames
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CompactDetectorViscosity
 
 namespace OAI
 

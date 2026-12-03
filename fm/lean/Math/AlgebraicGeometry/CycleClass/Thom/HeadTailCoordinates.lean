@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.finite.ProductCoordinates
+import AlgebraicGeometry.CycleClass.Thom.Finite.ProductCoordinates
 
 /-! # Head Tail Coordinates -/
 

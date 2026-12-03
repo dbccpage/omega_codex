@@ -1,6 +1,6 @@
-import topology.coarse_assembly.MultiplierBoundaryNearby
-import topology.coarse_assembly.DiagonalFamilyContinuity
-import topology.coarse_assembly.SeparatedFamilyBoundary
+import Topology.CoarseAssembly.MultiplierBoundaryNearby
+import Topology.CoarseAssembly.DiagonalFamilyContinuity
+import Topology.CoarseAssembly.SeparatedFamilyBoundary
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.cutoffs.RegularTail
-import analysis.hard_sphere.thermodynamics.CutoffAsymptotics
+import Analysis.HardSphere.Cutoffs.RegularTail
+import Analysis.HardSphere.Thermodynamics.CutoffAsymptotics
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationRuntimeLaw
-import combinatorics.low_space_subset_sum.representation.RepresentationBoundedTrial
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationRuntimeLaw
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationBoundedTrial
 
 namespace OAI
 

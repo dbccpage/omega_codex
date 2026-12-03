@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRegisterLoomBlend
-import computability.near_square_root.ScheduleRegisterWitness
+import Computability.NearSquareRoot.ScheduleRegisterLoomBlend
+import Computability.NearSquareRoot.ScheduleRegisterWitness
 
 /-! # Common-register witnesses for the finite-series and narrow transpose primitives -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.DominantCoefficientOnReference
-import algebraic_geometry.divisors.line_bundles.line_bundle.GenericRegularRepresentative
-import algebraic_geometry.divisors.line_bundles.line_bundle.OpenSquareCoefficient
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.DominantCoefficientOnReference
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.GenericRegularRepresentative
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.OpenSquareCoefficient
 
 /-! # Dominant Open Square -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.StableProjectiveTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.AffineTransportNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.OverHomInduction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableProjectiveTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.AffineTransportNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.OverHomInduction
 
 /-! # Ambient Transport Over Naturality -/
 

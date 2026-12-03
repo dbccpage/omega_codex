@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.Frobenius
+import AlgebraicGeometry.FormalGeometry.Completion.Frobenius
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import Mathlib.RingTheory.IntegralClosure.IsIntegral.Basic
 

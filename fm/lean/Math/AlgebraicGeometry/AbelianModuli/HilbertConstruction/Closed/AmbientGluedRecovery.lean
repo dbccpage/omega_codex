@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.AmbientProjectiveGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.AmbientProjectiveGluing
 
 /-! # Ambient Glued Recovery -/
 

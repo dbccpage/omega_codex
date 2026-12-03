@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.linear.ProjectiveFractionCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Linear.ProjectiveFractionCoordinates
 
 /-! # Projective Chart Coordinate Change -/
 

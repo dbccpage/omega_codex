@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.OrderedSweep
+import Combinatorics.TreewidthL1.OrderedSweep
 
 namespace OAI
 

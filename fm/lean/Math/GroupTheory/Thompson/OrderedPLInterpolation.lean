@@ -1,6 +1,6 @@
-import group_theory.thompson.AffinePiece
-import group_theory.thompson.DyadicGapChain
-import group_theory.thompson.OrderedChainKnots
+import GroupTheory.Thompson.AffinePiece
+import GroupTheory.Thompson.DyadicGapChain
+import GroupTheory.Thompson.OrderedChainKnots
 import Mathlib.Data.List.Forall2
 import Mathlib.Topology.Order.MonotoneContinuity
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentRecordedResetFromChips
-import hierarchy.DescentIssuedChronology
+import Hierarchy.DescentRecordedResetFromChips
+import Hierarchy.DescentIssuedChronology
 
 namespace OAI
 /-! # A single physical prefix program and clock for every history at one reset date -/

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ComplexDerivationDescent
-import group_theory.polycyclic_recognition.geometry.ComplexifiedOperatorExponential
+import GroupTheory.PolycyclicRecognition.Algebra.ComplexDerivationDescent
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexifiedOperatorExponential
 
 namespace OAI
 

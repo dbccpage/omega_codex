@@ -1,9 +1,9 @@
-import optimization.linear_programming.compression.CallableCapacityTerm
-import optimization.linear_programming.compression.SymbolicWorkspaceAddress
-import optimization.linear_programming.compression.SymbolicQueryTime
-import optimization.linear_programming.compression.MinorProxyCacheLayout
-import optimization.linear_programming.primal_dual.OutputSetup
-import optimization.linear_programming.ram.RAMFrame
+import Optimization.LinearProgramming.Compression.CallableCapacityTerm
+import Optimization.LinearProgramming.Compression.SymbolicWorkspaceAddress
+import Optimization.LinearProgramming.Compression.SymbolicQueryTime
+import Optimization.LinearProgramming.Compression.MinorProxyCacheLayout
+import Optimization.LinearProgramming.PrimalDual.OutputSetup
+import Optimization.LinearProgramming.RAM.RAMFrame
 
 /-! Fixed address code installing the capacity, incoming row, and first free
 work cell of the numerical comparator from the six live cache headers. -/

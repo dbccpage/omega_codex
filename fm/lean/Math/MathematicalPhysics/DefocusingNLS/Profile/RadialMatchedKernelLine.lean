@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakDeterminant
-import mathematical_physics.defocusing_nls.spectrum.SpectralKernelCoefficientLine
-import mathematical_physics.defocusing_nls.spectrum.SpectralGaugeObservationLine
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakDeterminant
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralKernelCoefficientLine
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGaugeObservationLine
 
 namespace OAI
 

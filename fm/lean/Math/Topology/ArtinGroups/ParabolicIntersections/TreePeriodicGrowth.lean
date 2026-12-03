@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.TreePeriodicPaths
-import topology.artin_groups.parabolic_intersections.TreeSegmentCount
-import topology.artin_groups.parabolic_intersections.TreeShortcutHyperbolic
+import Topology.ArtinGroups.ParabolicIntersections.TreePeriodicPaths
+import Topology.ArtinGroups.ParabolicIntersections.TreeSegmentCount
+import Topology.ArtinGroups.ParabolicIntersections.TreeShortcutHyperbolic
 
 namespace OAI
 

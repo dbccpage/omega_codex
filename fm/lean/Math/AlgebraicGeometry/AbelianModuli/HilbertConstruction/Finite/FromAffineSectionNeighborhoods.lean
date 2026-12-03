@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.FiniteGeneratingSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.RestrictionGeneratingSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.FiniteGeneratingSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RestrictionGeneratingSections
 
 /-! # From Affine Section Neighborhoods -/
 

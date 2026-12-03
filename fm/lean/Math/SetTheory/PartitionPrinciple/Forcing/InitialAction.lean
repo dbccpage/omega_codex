@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.TaskSystem
+import SetTheory.PartitionPrinciple.Geometry.TaskSystem
 
 namespace OAI
 

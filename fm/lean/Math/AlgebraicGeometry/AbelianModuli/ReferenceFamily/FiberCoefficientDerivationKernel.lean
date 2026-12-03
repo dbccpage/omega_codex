@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.BaseChangedCoefficientDerivations
-import algebraic_geometry.abelian_moduli.reference_family.relative.CoefficientDerivationKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.BaseChangedCoefficientDerivations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.CoefficientDerivationKernel
 
 /-! # Fiber Coefficient Derivation Kernel -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.RealCharacterComplexification
-import number_theory.ostmann.zero_density.CharacterZeroInverseSquare
+import NumberTheory.Ostmann.ZeroDensity.RealCharacterComplexification
+import NumberTheory.Ostmann.ZeroDensity.CharacterZeroInverseSquare
 
 namespace OAI
 

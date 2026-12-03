@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normal.SliceDetection
-import algebraic_geometry.cycle_class.thom.product.PointCanonical
+import AlgebraicGeometry.CycleClass.Thom.Normal.SliceDetection
+import AlgebraicGeometry.CycleClass.Thom.Product.PointCanonical
 
 /-! # Slice -/
 

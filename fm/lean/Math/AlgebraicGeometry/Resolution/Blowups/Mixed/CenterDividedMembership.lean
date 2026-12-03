@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.MixedCenterSmoothness
-import algebraic_geometry.resolution.blowups.smooth.AlgebraReduced
+import AlgebraicGeometry.Resolution.Blowups.Global.MixedCenterSmoothness
+import AlgebraicGeometry.Resolution.Blowups.Smooth.AlgebraReduced
 
 /-! # Center Divided Membership -/
 

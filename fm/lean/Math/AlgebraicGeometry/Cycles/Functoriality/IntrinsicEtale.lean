@@ -1,7 +1,7 @@
-import algebraic_geometry.cycles.functoriality.AnalyticInverse
+import AlgebraicGeometry.Cycles.Functoriality.AnalyticInverse
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothClosedImmersion
-import algebraic_geometry.complex_points.analytic.IntrinsicOpenDifferential
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothClosedImmersion
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicOpenDifferential
 
 /-! # Intrinsic Etale -/
 

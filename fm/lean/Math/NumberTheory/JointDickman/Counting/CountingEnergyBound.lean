@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CountingModelMean
+import NumberTheory.JointDickman.Counting.CountingModelMean
 
 namespace OAI
 

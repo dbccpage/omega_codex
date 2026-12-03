@@ -1,4 +1,4 @@
-import combinatorics.crossing.VertexSpokeBounds
+import Combinatorics.Crossing.VertexSpokeBounds
 import Mathlib.Analysis.Real.Sqrt
 
 namespace OAI

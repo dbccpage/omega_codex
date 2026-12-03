@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISAAddressProof
+import Computability.BorderVNP.RoutingISAAddressProof
 
 /-! # Arithmetic fit at the physical routing addresses
 

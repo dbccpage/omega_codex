@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.geometry.ProjectiveLatticePullback
+import NumberTheory.PiExponent.Geometry.ProjectiveLatticePullback
 
 namespace OAI
 

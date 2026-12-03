@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.SourceMap
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.GroupHomFlat
-import algebraic_geometry.abelian_scheme.cartier_duality.FiniteImages
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.SourceMap
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.GroupHomFlat
+import AlgebraicGeometry.AbelianScheme.CartierDuality.FiniteImages
 
 /-! # Source -/
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.PriceStep
-import optimization.linear_programming.geometry.NamedRequests
+import Optimization.LinearProgramming.Geometry.PriceStep
+import Optimization.LinearProgramming.Geometry.NamedRequests
 
 /-! Charged, canonical minor calls of a single deterministic price step. -/
 namespace OAI

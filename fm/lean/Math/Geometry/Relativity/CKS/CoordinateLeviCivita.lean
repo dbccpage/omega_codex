@@ -1,4 +1,4 @@
-import geometry.relativity.cks.FoliationPhysicalLeaf
+import Geometry.Relativity.CKS.FoliationPhysicalLeaf
 
 namespace OAI
 

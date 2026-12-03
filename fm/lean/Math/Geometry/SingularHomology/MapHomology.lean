@@ -1,7 +1,7 @@
-import dynamics.entropy_counterexample.MapData
-import dynamics.entropy_counterexample.MapContinuity
-import dynamics.entropy_counterexample.MapQuotientContinuity
-import geometry.singular_homology.SkewProductHomology
+import Dynamics.EntropyCounterexample.MapData
+import Dynamics.EntropyCounterexample.MapContinuity
+import Dynamics.EntropyCounterexample.MapQuotientContinuity
+import Geometry.SingularHomology.SkewProductHomology
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.vpvnp.PairPendingArguments
-import computability.vpvnp.PairShrinkSurvivingBuffer
-import computability.vpvnp.CompressorShrinkSelectedSlices
-import computability.vpvnp.ShrinkStateOutput
-import computability.vpvnp.ShrinkSupplyLocal
+import Computability.VPVNP.PairPendingArguments
+import Computability.VPVNP.PairShrinkSurvivingBuffer
+import Computability.VPVNP.CompressorShrinkSelectedSlices
+import Computability.VPVNP.ShrinkStateOutput
+import Computability.VPVNP.ShrinkSupplyLocal
 
 /-!
 # Surviving supply operands in the shrinking kernel

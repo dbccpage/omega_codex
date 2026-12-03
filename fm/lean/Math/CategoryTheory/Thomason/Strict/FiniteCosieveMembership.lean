@@ -1,5 +1,5 @@
-import category_theory.thomason.simplicial.PosetSieveNaturality
-import category_theory.thomason.transfer.FiniteStreetSievePushouts
+import CategoryTheory.Thomason.Simplicial.PosetSieveNaturality
+import CategoryTheory.Thomason.Transfer.FiniteStreetSievePushouts
 
 namespace OAI
 

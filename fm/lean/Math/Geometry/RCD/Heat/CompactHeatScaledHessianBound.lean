@@ -1,7 +1,7 @@
-import geometry.rcd.heat.BoundedHeatQuantitativeHessian
-import geometry.rcd.sobolev.CompactFactorScaledEnergy
-import geometry.rcd.heat.CompactHeatOsmoticVanishing
-import geometry.rcd.sobolev.HessianDensityMassBound
+import Geometry.RCD.Heat.BoundedHeatQuantitativeHessian
+import Geometry.RCD.Sobolev.CompactFactorScaledEnergy
+import Geometry.RCD.Heat.CompactHeatOsmoticVanishing
+import Geometry.RCD.Sobolev.HessianDensityMassBound
 
 namespace OAI
 

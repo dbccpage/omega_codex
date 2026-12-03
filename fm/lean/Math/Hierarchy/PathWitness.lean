@@ -1,4 +1,4 @@
-import hierarchy.GraphContractions
+import Hierarchy.GraphContractions
 
 namespace OAI
 /-! # Finite paths in the graph contraction classification -/

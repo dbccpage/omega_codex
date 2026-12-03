@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstCommonSourcePowerBudget
-import number_theory.dirichlet_l.moments.FirstMixedAllowance
+import NumberTheory.DirichletL.Moments.FirstCommonSourcePowerBudget
+import NumberTheory.DirichletL.Moments.FirstMixedAllowance
 
 namespace OAI
 

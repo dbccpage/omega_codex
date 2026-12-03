@@ -1,6 +1,6 @@
 import Mathlib.NumberTheory.Harmonic.Bounds
-import number_theory.ostmann.quadratic_center.RationalPhaseSeparation
-import number_theory.ostmann.construction.SeparatedPhasePacking
+import NumberTheory.Ostmann.QuadraticCenter.RationalPhaseSeparation
+import NumberTheory.Ostmann.Construction.SeparatedPhasePacking
 
 namespace OAI
 

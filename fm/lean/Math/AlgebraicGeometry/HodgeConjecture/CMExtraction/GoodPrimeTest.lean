@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.GoodPrimeTest
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.GoodPrimeTest
 
 /-! # Good Prime Test -/
 

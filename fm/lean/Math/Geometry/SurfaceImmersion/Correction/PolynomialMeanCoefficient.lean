@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialQuadraticPhases
-import geometry.surface_immersion.correction.PolynomialPerturbationBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialQuadraticPhases
+import Geometry.SurfaceImmersion.Correction.PolynomialPerturbationBounds
 
 namespace OAI
 

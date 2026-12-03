@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.EllipticCurl
+import Geometry.Perimeter.Regularity.EllipticCurl
 
 namespace OAI
 

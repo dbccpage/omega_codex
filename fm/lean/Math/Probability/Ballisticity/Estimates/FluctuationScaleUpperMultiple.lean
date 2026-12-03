@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.TruncatedVarianceDouble
+import Probability.Ballisticity.Estimates.TruncatedVarianceDouble
 
 namespace OAI
 

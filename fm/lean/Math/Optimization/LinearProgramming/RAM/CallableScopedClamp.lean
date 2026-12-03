@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.CallableScopedAccess
+import Optimization.LinearProgramming.RAM.CallableScopedAccess
 
 /-! Restrict the ambient ROM's memory operands while proving a local call, then replay its
 successful execution in the original ROM, at the same absolute program counter. -/

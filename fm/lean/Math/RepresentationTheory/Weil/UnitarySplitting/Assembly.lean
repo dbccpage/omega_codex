@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.Weighted
-import representation_theory.weil.unitary_splitting.TensorFrameCoordinates
-import representation_theory.weil.unitary_splitting.FormScaling
+import RepresentationTheory.Weil.UnitarySplitting.Weighted
+import RepresentationTheory.Weil.UnitarySplitting.TensorFrameCoordinates
+import RepresentationTheory.Weil.UnitarySplitting.FormScaling
 
 /-! # Assembly -/
 

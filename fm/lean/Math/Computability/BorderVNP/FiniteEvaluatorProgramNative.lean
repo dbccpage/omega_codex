@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteEvaluatorProgram
-import computability.border_vnp.FiniteEvaluatorBoundedReassociation
-import computability.border_vnp.FiniteEvaluatorCellsCubeNative
-import computability.border_vnp.FiniteEvaluatorCubePost
+import Computability.BorderVNP.FiniteEvaluatorProgram
+import Computability.BorderVNP.FiniteEvaluatorBoundedReassociation
+import Computability.BorderVNP.FiniteEvaluatorCellsCubeNative
+import Computability.BorderVNP.FiniteEvaluatorCubePost
 
 /-! # Bounded native paths of the closed positive field evaluator
 

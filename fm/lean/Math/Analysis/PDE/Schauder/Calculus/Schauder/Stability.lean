@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.PotentialBound
-import analysis.pde.schauder.calculus.schauder.MollificationSupport
+import Analysis.PDE.Schauder.Calculus.Schauder.PotentialBound
+import Analysis.PDE.Schauder.Calculus.Schauder.MollificationSupport
 
 /-! Quantitative stability of the actual Newtonian solution and its first two derivatives. -/
 

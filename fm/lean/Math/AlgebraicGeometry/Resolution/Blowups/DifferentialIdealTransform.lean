@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.DifferentialBlowupTransform
-import algebraic_geometry.resolution.blowups.ResidualCoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.DifferentialBlowupTransform
+import AlgebraicGeometry.Resolution.Blowups.ResidualCoefficientTransform
 
 /-! # Differential Ideal Transform -/
 

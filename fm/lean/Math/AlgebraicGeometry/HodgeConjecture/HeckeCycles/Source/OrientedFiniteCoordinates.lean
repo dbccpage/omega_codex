@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.OrientedTraceFrame
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.TracePhase
-import representation_theory.hecke.radial_dilation.PositionReindex
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.OrientedTraceFrame
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.TracePhase
+import RepresentationTheory.Hecke.RadialDilation.PositionReindex
 
 /-! # Oriented Finite Coordinates -/
 

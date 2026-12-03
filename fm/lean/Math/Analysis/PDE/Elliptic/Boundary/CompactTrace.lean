@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.PhysicalHolder
-import analysis.pde.elliptic.boundary.CompactHolder
+import Analysis.PDE.Elliptic.Boundary.PhysicalHolder
+import Analysis.PDE.Elliptic.Boundary.CompactHolder
 
 /-! A uniform Hölder modulus for the actual Hessian trace on any compact
 regular part of the boundary, for a family of nonlinear Dirichlet solutions. -/

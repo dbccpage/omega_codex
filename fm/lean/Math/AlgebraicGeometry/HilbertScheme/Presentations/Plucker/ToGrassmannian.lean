@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.plucker.Overlap
+import AlgebraicGeometry.HilbertScheme.Presentations.Plucker.Overlap
 
 /-! # To Grassmannian -/
 

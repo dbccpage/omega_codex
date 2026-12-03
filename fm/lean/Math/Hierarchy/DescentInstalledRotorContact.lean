@@ -1,8 +1,8 @@
-import hierarchy.DescentInstalledPortKeys
-import hierarchy.DescentResetOriginalOperandSite
-import hierarchy.DescentClosedDeviceArgumentKeys
-import hierarchy.DescentCalendarPublicSocketField
-import hierarchy.DescentRotorApertureLane
+import Hierarchy.DescentInstalledPortKeys
+import Hierarchy.DescentResetOriginalOperandSite
+import Hierarchy.DescentClosedDeviceArgumentKeys
+import Hierarchy.DescentCalendarPublicSocketField
+import Hierarchy.DescentRotorApertureLane
 
 namespace OAI
 /-! # Word and endpoint of the installed public rotor contact -/

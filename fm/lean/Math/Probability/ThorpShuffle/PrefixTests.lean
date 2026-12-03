@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.TaggedCompletion
+import Probability.ThorpShuffle.TaggedCompletion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.ForecastInactiveFixedPhysical
+import Combinatorics.Progressions.Sampling.ForecastInactiveFixedPhysical
 
 namespace OAI
 

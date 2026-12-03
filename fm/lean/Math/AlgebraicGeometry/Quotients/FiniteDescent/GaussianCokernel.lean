@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.ComplexGaussian
+import AlgebraicGeometry.Quotients.FiniteDescent.ComplexGaussian
 import Mathlib.LinearAlgebra.Quotient.Basic
 
 /-! # Gaussian Cokernel -/

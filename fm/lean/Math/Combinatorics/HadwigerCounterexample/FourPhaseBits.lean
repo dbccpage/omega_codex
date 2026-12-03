@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.PolynomialRankBounds
+import Combinatorics.HadwigerCounterexample.PolynomialRankBounds
 
 namespace OAI
 

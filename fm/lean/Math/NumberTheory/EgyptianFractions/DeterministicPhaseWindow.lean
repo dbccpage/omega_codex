@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.DyadicSum
+import NumberTheory.EgyptianFractions.DyadicSum
 
 namespace OAI
 noncomputable section

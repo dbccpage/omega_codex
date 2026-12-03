@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.PullbackTripleComparison
+import AlgebraicGeometry.FormalGeometry.Completion.PullbackTripleComparison
 
 /-! # Pullback Equality Comparisons -/
 

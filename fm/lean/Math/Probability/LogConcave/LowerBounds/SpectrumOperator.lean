@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.lower_bounds.WeightedEvaluation
+import Probability.LogConcave.LowerBounds.WeightedEvaluation
 
 namespace OAI
 

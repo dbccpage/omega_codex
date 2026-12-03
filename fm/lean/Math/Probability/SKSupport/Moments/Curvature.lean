@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_support.moments.ThirdFields
-import probability.sk_support.moments.StrictMoments
-import probability.sk_support.density.SampleJets
+import Probability.SKSupport.Moments.ThirdFields
+import Probability.SKSupport.Moments.StrictMoments
+import Probability.SKSupport.Density.SampleJets
 
 namespace OAI
 

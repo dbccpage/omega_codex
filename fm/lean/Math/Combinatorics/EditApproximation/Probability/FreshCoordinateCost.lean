@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.geometry.RankedMemoWork
+import Combinatorics.EditApproximation.Geometry.RankedMemoWork
 import Mathlib.Probability.Independence.Integration
 import Mathlib.MeasureTheory.Integral.Pi
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

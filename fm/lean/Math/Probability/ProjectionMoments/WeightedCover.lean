@@ -1,4 +1,4 @@
-import probability.projection_moments.CapDuality
+import Probability.ProjectionMoments.CapDuality
 
 namespace OAI
 

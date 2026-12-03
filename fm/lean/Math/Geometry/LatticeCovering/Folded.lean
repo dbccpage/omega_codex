@@ -1,4 +1,4 @@
-import geometry.lattice_covering.Model
+import Geometry.LatticeCovering.Model
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.approximation.FrameSubopens
+import NumberTheory.PiExponent.Approximation.FrameSubopens
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ConvolutionPrimeColoring
-import linear_algebra.finite_fourier.ConvolutionSmoothPacking
+import LinearAlgebra.FiniteFourier.ConvolutionPrimeColoring
+import LinearAlgebra.FiniteFourier.ConvolutionSmoothPacking
 import Mathlib.Algebra.GCDMonoid.FinsetLemmas
 import Mathlib.Data.Nat.GCD.Prime
 

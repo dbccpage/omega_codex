@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SelectedSectionImmersion
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.ProjectivePresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveImmersions
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceOverComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SelectedSectionImmersion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.ProjectivePresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveImmersions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceOverComposition
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Quasi Projective Presentation -/

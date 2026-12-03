@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.Factorial
+import AlgebraicGeometry.Quotients.FiniteDescent.Factorial
 import Mathlib.RingTheory.Smooth.AdicCompletion
 import Mathlib.RingTheory.Unramified.Finite
 import Mathlib.RingTheory.Etale.Basic

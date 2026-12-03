@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.DyadicReflectionlessMeasureLimit
-import analysis.riesz_rectifiability.rigidity.PlanarReflectionlessSupport
-import analysis.riesz_rectifiability.foundations.TwoSidedIntrinsicDensity
+import Analysis.RieszRectifiability.Rigidity.DyadicReflectionlessMeasureLimit
+import Analysis.RieszRectifiability.Rigidity.PlanarReflectionlessSupport
+import Analysis.RieszRectifiability.Foundations.TwoSidedIntrinsicDensity
 
 namespace OAI
 

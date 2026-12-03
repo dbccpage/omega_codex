@@ -1,6 +1,6 @@
-import hierarchy.DescentOperandReadShape
-import hierarchy.DescentArgumentWidthArithmetic
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentOperandReadShape
+import Hierarchy.DescentArgumentWidthArithmetic
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # Before-epoch rate for the five actual old, path, anchor, role and rank selectors -/

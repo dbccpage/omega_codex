@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedReferenceErrorWindowBound
-import combinatorics.progressions.fourier.AllocatedProjectedFourierData
-import combinatorics.progressions.sampling.AllocatedUnifiedSamplingBudget
+import Combinatorics.Progressions.Estimates.AllocatedReferenceErrorWindowBound
+import Combinatorics.Progressions.Fourier.AllocatedProjectedFourierData
+import Combinatorics.Progressions.Sampling.AllocatedUnifiedSamplingBudget
 
 namespace OAI
 

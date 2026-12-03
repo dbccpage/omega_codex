@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.sphere.print.Shows
-import linear_algebra.matrix_exponent.sphere.geometry.Boundary
-import linear_algebra.matrix_exponent.sphere.panel.Terminal
-import linear_algebra.matrix_exponent.sphere.print.children.Correct
-import linear_algebra.matrix_exponent.assembly.Boundary
+import LinearAlgebra.MatrixExponent.Sphere.Print.Shows
+import LinearAlgebra.MatrixExponent.Sphere.Geometry.Boundary
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Terminal
+import LinearAlgebra.MatrixExponent.Sphere.Print.Children.Correct
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
 
 /-! # Locating an exterior collector by its original station name -/
 

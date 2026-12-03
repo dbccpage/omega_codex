@@ -1,7 +1,7 @@
-import arithmetic_geometry.models.spreading_out.AffineGeometric
-import arithmetic_geometry.models.spreading_out.HypersurfaceChartBaseChange
-import arithmetic_geometry.models.spreading_out.Hypersurface
-import arithmetic_geometry.models.spreading_out.HypersurfaceCoefficients
+import ArithmeticGeometry.Models.SpreadingOut.AffineGeometric
+import ArithmeticGeometry.Models.SpreadingOut.HypersurfaceChartBaseChange
+import ArithmeticGeometry.Models.SpreadingOut.Hypersurface
+import ArithmeticGeometry.Models.SpreadingOut.HypersurfaceCoefficients
 
 /-! # Hypersurface Geometric -/
 

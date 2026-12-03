@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductComposition
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.RefinementProduct
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.RefinedReindex
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.RefinementCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductComposition
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.RefinementProduct
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.RefinedReindex
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.RefinementCoefficient
 
 /-! # Reindex Product -/
 

@@ -1,4 +1,4 @@
-import analysis.free_entropy.GaussianLinearTail
+import Analysis.FreeEntropy.GaussianLinearTail
 
 namespace OAI
 

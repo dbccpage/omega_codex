@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.Sheaves
-import algebraic_geometry.divisor_class.chern.holomorphic.SlitLog
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.Sheaves
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.SlitLog
 import Mathlib.Topology.Sheaves.LocallySurjective
 import Mathlib.Topology.Sheaves.Abelian
 import Mathlib.Algebra.Category.Grp.AB

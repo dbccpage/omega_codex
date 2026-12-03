@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.RankOneFilling
+import Analysis.CircleDomains.Transfer.RankOneFilling
 
 namespace OAI
 

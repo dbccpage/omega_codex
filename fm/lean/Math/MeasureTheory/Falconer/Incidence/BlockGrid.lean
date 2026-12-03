@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.RoundedProfilePieces
-import measure_theory.falconer.incidence.BlockRegularization
+import MeasureTheory.Falconer.Recursion.RoundedProfilePieces
+import MeasureTheory.Falconer.Incidence.BlockRegularization
 
 namespace OAI
 

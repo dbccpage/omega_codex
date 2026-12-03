@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMStageColumnRead
-import hierarchy.ProtocolRAMCalendarBoot
-import hierarchy.ProbeStageRawInput
+import Hierarchy.ProtocolRAMStageColumnRead
+import Hierarchy.ProtocolRAMCalendarBoot
+import Hierarchy.ProbeStageRawInput
 
 namespace OAI
 /-! # The same calendar boot retains the actual exterior permutation -/

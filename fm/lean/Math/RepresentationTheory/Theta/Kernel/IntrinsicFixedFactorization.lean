@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicTensorComparison
-import representation_theory.theta.kernel.IntrinsicSplitRegularity
+import RepresentationTheory.Theta.Kernel.IntrinsicTensorComparison
+import RepresentationTheory.Theta.Kernel.IntrinsicSplitRegularity
 
 /-! # Intrinsic Fixed Factorization -/
 

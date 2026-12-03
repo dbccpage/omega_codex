@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.optimization.SimplexDiameter
-import combinatorics.k_median.optimization.ComputedNearest
-import combinatorics.k_median.optimization.TruncatedObjective
+import Combinatorics.KMedian.Optimization.SimplexDiameter
+import Combinatorics.KMedian.Optimization.ComputedNearest
+import Combinatorics.KMedian.Optimization.TruncatedObjective
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.packed.Fore
+import Computability.IntegerMultiplication.Packed.Fore
 
 namespace OAI
 namespace Computability

@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.SchemeHolomorphicBasisNeighborhoods
-import algebraic_geometry.comparison.betti.AnalytifiedForm
-import algebraic_geometry.comparison.betti.BasisRangeSurjectivity
+import AlgebraicGeometry.Comparison.Betti.SchemeHolomorphicBasisNeighborhoods
+import AlgebraicGeometry.Comparison.Betti.AnalytifiedForm
+import AlgebraicGeometry.Comparison.Betti.BasisRangeSurjectivity
 
 /-! # Analytified Holomorphic Surjectivity -/
 

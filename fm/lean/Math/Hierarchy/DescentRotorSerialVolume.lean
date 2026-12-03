@@ -1,6 +1,6 @@
-import hierarchy.DescentRotorFlatFields
-import hierarchy.DescentRotorPrivateFields
-import hierarchy.DescentFixedMenu
+import Hierarchy.DescentRotorFlatFields
+import Hierarchy.DescentRotorPrivateFields
+import Hierarchy.DescentFixedMenu
 
 namespace OAI
 /-! Every numerical serial emitted by the private-rotor table fits the scheduled reserve gain. -/

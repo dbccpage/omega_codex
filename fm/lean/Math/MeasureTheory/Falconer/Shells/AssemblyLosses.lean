@@ -1,6 +1,6 @@
-import measure_theory.falconer.recursion.FrostmanProfiles
-import measure_theory.falconer.estimates.RegularizationSubpower
-import measure_theory.falconer.shells.ShellSummability
+import MeasureTheory.Falconer.Recursion.FrostmanProfiles
+import MeasureTheory.Falconer.Estimates.RegularizationSubpower
+import MeasureTheory.Falconer.Shells.ShellSummability
 
 namespace OAI
 

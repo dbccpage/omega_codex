@@ -1,4 +1,4 @@
-import algebra.finitistic.bimodule.BimoduleTotalUnderlying
+import Algebra.Finitistic.Bimodule.BimoduleTotalUnderlying
 import Mathlib.CategoryTheory.Localization.Preadditive
 
 namespace OAI

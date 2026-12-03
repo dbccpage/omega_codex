@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.gluing.SlotContour
-import probability.critical_percolation.gluing.CorridorSeparation
+import Probability.CriticalPercolation.Gluing.SlotContour
+import Probability.CriticalPercolation.Gluing.CorridorSeparation
 
 namespace OAI
 

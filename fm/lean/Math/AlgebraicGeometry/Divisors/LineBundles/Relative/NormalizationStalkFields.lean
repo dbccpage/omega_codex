@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.relative.NormalizationStalks
-import algebraic_geometry.divisors.line_bundles.affine.FractionField
+import AlgebraicGeometry.Divisors.LineBundles.Relative.NormalizationStalks
+import AlgebraicGeometry.Divisors.LineBundles.Affine.FractionField
 
 /-! # Normalization Stalk Fields -/
 

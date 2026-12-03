@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.PreprocessingRegularTables
-import computability.min_uncut.pcp.ExpanderRowControl
+import Computability.MinUncut.PCP.PreprocessingRegularTables
+import Computability.MinUncut.PCP.ExpanderRowControl
 
 namespace OAI
 

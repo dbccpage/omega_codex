@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConditionalStar
+import Geometry.HyperbolicGroups.ConditionalStar
 
 namespace OAI
 

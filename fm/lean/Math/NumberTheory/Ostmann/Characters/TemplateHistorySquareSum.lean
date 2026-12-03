@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.BinaryPriorSum
-import number_theory.ostmann.characters.PrimeResidueCost
-import number_theory.ostmann.characters.TemplateHistoryWeightBound
+import NumberTheory.Ostmann.Characters.BinaryPriorSum
+import NumberTheory.Ostmann.Characters.PrimeResidueCost
+import NumberTheory.Ostmann.Characters.TemplateHistoryWeightBound
 
 namespace OAI
 

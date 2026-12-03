@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.Structural
-import combinatorics.independent_sets.expansion.PreprocessingStageMaps
+import Combinatorics.IndependentSets.Machines.Structural
+import Combinatorics.IndependentSets.Expansion.PreprocessingStageMaps
 
 namespace OAI
 

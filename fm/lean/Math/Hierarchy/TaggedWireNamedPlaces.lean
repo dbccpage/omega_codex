@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireSiteBits
-import hierarchy.TaggedWireNativeSlot
-import hierarchy.ProbePlacedTerm
+import Hierarchy.TaggedWireSiteBits
+import Hierarchy.TaggedWireNativeSlot
+import Hierarchy.ProbePlacedTerm
 
 namespace OAI
 /-! # Immutable bit placements for positive and zero-width original rows -/

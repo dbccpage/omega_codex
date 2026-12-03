@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.PPTResidualCount
-import number_theory.totient_asymptotic.PPTTailMass
-import number_theory.totient_asymptotic.CandidateNormalMass
+import NumberTheory.TotientAsymptotic.PPTResidualCount
+import NumberTheory.TotientAsymptotic.PPTTailMass
+import NumberTheory.TotientAsymptotic.CandidateNormalMass
 
 namespace OAI
 

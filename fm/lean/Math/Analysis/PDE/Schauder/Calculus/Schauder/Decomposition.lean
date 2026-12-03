@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.schauder.NearCutoff
-import analysis.pde.schauder.calculus.schauder.TruncationCancellation
-import analysis.pde.schauder.calculus.schauder.Convolution
+import Analysis.PDE.Schauder.Calculus.Schauder.NearCutoff
+import Analysis.PDE.Schauder.Calculus.Schauder.TruncationCancellation
+import Analysis.PDE.Schauder.Calculus.Schauder.Convolution
 
 /-! Exact near/far decomposition of the actual Newtonian Hessian. -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEpochProfileRecords
+import Computability.BorderVNP.ShortenEpochProfileRecords
 
 /-!
 # Local physical size after joint histogram sewing

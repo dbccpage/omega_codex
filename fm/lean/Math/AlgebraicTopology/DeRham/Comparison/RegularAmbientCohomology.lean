@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.Span
+import AlgebraicGeometry.CycleClass.Geometric.Span
 
 /-! # Regular Ambient Cohomology -/
 

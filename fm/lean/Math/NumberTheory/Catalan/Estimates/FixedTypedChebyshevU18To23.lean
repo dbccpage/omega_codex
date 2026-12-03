@@ -1,7 +1,7 @@
 import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.NormNum
-import number_theory.catalan.determinants.RealColumnDeterminant
-import number_theory.catalan.estimates.FixedTypedChebyshevUData
+import NumberTheory.Catalan.Determinants.RealColumnDeterminant
+import NumberTheory.Catalan.Estimates.FixedTypedChebyshevUData
 
 namespace OAI
 

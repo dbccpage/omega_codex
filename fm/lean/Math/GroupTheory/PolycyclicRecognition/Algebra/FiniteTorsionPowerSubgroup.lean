@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FiniteIntegerReductions
-import group_theory.polycyclic_recognition.algebra.TorsionFreeCyclicExtension
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteIntegerReductions
+import GroupTheory.PolycyclicRecognition.Algebra.TorsionFreeCyclicExtension
 import Mathlib.GroupTheory.Torsion
 
 namespace OAI

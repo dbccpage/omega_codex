@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.PhysicalPlaneCoordinates
+import Analysis.CircleDomains.Topology.PhysicalPlaneCoordinates
 import Mathlib.Analysis.Complex.RealDeriv
 
 namespace OAI

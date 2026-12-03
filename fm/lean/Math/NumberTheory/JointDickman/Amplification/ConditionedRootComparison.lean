@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.UnoccupiedRootLaw
+import NumberTheory.JointDickman.Amplification.UnoccupiedRootLaw
 
 namespace OAI
 

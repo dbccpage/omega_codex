@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarLocatedShape
-import computability.border_vnp.DiagonalLocatedFrozenRouting
+import Computability.BorderVNP.DiagonalCalendarLocatedShape
+import Computability.BorderVNP.DiagonalLocatedFrozenRouting
 
 /-! # The routed arena and original crossings of the calendar deployment -/
 

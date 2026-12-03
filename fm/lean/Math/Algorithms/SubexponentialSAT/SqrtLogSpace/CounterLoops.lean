@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.Enumerators
+import Algorithms.SubexponentialSAT.SqrtLogSpace.Enumerators
 
 /-! Actual binary counted loops whose invariant couples the current cursor to
 remaining fuel. The invariant is transferred through the concrete decrement

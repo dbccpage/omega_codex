@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryPaletteLayout
-import hierarchy.DescentOrdinaryRefsROM
-import hierarchy.DescentPackedScalarDonorOperands
+import Hierarchy.DescentOrdinaryPaletteLayout
+import Hierarchy.DescentOrdinaryRefsROM
+import Hierarchy.DescentPackedScalarDonorOperands
 
 namespace OAI
 /-! The same numerical date on every old state, from the immutable primitive and original donor files. -/

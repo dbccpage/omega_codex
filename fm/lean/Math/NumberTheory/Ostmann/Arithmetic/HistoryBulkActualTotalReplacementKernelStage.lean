@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementKernelPoint
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementMean
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementKernelPoint
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementMean
 
 namespace OAI
 

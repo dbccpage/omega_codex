@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.FamilyTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.FamilyTransport
 
 /-! # Target Transport -/
 

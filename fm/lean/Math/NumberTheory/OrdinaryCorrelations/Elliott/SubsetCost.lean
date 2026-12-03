@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.PowersetFirstMoment
-import number_theory.ordinary_correlations.absolute_defect.PrimeProductSquarefree
-import number_theory.ordinary_correlations.elliott.OneAddSumLeProduct
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PowersetFirstMoment
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeProductSquarefree
+import NumberTheory.OrdinaryCorrelations.Elliott.OneAddSumLeProduct
 
 namespace OAI
 

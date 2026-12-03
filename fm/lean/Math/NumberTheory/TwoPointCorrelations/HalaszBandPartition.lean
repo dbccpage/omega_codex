@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.HalaszLogBands
+import NumberTheory.TwoPointCorrelations.HalaszLogBands
 import Mathlib.Data.Nat.Log
 
 namespace OAI

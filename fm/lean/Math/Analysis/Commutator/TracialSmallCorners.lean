@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.ProjectionLifts
-import analysis.commutator.TracialUltrapowerTransfer
+import Analysis.Commutator.ProjectionLifts
+import Analysis.Commutator.TracialUltrapowerTransfer
 
 namespace OAI
 

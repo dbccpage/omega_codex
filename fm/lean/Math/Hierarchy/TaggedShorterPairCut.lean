@@ -1,4 +1,4 @@
-import hierarchy.TaggedShorterPair
+import Hierarchy.TaggedShorterPair
 import Mathlib.SetTheory.Cardinal.Finite
 
 namespace OAI

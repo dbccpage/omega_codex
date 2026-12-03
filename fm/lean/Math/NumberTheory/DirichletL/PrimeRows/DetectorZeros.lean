@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.BufferedContour
-import number_theory.dirichlet_l.hecke.DetectorZeros
+import NumberTheory.DirichletL.PrimeRows.BufferedContour
+import NumberTheory.DirichletL.Hecke.DetectorZeros
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.CohenPrefixOverwrite
-import computability.degree_rigidity.representation.GenericTotality
+import Computability.DegreeRigidity.CohenForcing.CohenPrefixOverwrite
+import Computability.DegreeRigidity.Representation.GenericTotality
 
 namespace OAI
 

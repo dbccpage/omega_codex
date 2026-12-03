@@ -1,5 +1,5 @@
-import mathematical_physics.rapid_forcing.NamePrograms
-import mathematical_physics.rapid_forcing.RawSyntax
+import MathematicalPhysics.RapidForcing.NamePrograms
+import MathematicalPhysics.RapidForcing.RawSyntax
 
 namespace OAI
 

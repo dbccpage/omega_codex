@@ -1,6 +1,6 @@
 import Mathlib
-import probability.three_state.EntropyRecursion
-import probability.three_state.Resolvents
+import Probability.ThreeState.EntropyRecursion
+import Probability.ThreeState.Resolvents
 
 namespace OAI
 

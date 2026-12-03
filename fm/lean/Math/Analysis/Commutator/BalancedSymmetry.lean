@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.BalancedDefect
+import Analysis.Commutator.BalancedDefect
 
 namespace OAI
 

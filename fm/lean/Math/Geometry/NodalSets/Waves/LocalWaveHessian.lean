@@ -1,5 +1,5 @@
-import geometry.nodal_sets.waves.LocalWaveJets
-import geometry.nodal_sets.waves.WaveHessian
+import Geometry.NodalSets.Waves.LocalWaveJets
+import Geometry.NodalSets.Waves.WaveHessian
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.VariableCharts
-import algebraic_geometry.hilbert_scheme.presentations.EmbeddedCechExactness
+import AlgebraicGeometry.HilbertScheme.Presentations.VariableCharts
+import AlgebraicGeometry.HilbertScheme.Presentations.EmbeddedCechExactness
 
 /-! # Ordered Cech Reindexing -/
 

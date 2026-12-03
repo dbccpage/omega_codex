@@ -1,5 +1,5 @@
-import geometry.rcd.metric.FiniteSignedRadon
-import geometry.rcd.metric.SignedSourceWeight
+import Geometry.RCD.Metric.FiniteSignedRadon
+import Geometry.RCD.Metric.SignedSourceWeight
 
 namespace OAI
 

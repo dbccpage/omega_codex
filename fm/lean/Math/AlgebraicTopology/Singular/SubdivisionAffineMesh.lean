@@ -14,8 +14,8 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.singular.CoverSmallQuasiIso
-import algebraic_topology.singular.ExcisionLebesgue
+import AlgebraicTopology.Singular.CoverSmallQuasiIso
+import AlgebraicTopology.Singular.ExcisionLebesgue
 import Mathlib.Analysis.Normed.Module.Convex
 
 /-! # Subdivision Affine Mesh -/

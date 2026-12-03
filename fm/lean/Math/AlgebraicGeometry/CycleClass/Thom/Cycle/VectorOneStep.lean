@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.cycle.VectorPresentation
-import algebraic_geometry.cycle_class.thom.finite.SectionCup
-import algebraic_geometry.cycle_class.thom.finite.SectionStepIsolation
+import AlgebraicGeometry.CycleClass.Thom.Cycle.VectorPresentation
+import AlgebraicGeometry.CycleClass.Thom.Finite.SectionCup
+import AlgebraicGeometry.CycleClass.Thom.Finite.SectionStepIsolation
 
 /-! # Vector One Step -/
 

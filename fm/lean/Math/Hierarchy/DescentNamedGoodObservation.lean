@@ -1,13 +1,13 @@
-import hierarchy.DescentOriginalOperandLocation
-import hierarchy.DescentNamedGoodCoordinates
-import hierarchy.DescentNamedFreshMenus
-import hierarchy.DescentFreshOperandObservation
-import hierarchy.DescentGoodMatrixGathered
-import hierarchy.DescentOriginalWideMatrix
-import hierarchy.DescentResetMiddleFieldRoom
-import hierarchy.DescentNamedGoodControlRegisters
-import hierarchy.DescentReachedGoodTapRows
-import hierarchy.DescentNamedRecordedMatrixAt
+import Hierarchy.DescentOriginalOperandLocation
+import Hierarchy.DescentNamedGoodCoordinates
+import Hierarchy.DescentNamedFreshMenus
+import Hierarchy.DescentFreshOperandObservation
+import Hierarchy.DescentGoodMatrixGathered
+import Hierarchy.DescentOriginalWideMatrix
+import Hierarchy.DescentResetMiddleFieldRoom
+import Hierarchy.DescentNamedGoodControlRegisters
+import Hierarchy.DescentReachedGoodTapRows
+import Hierarchy.DescentNamedRecordedMatrixAt
 
 namespace OAI
 namespace Hierarchy.DescentDatedAddressBook.PhysicalReset

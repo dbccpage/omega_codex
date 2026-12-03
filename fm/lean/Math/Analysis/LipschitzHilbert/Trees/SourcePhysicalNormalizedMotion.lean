@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceNormalizedMotion
-import analysis.lipschitz_hilbert.trees.SourceSnapshotPolynomial
+import Analysis.LipschitzHilbert.Trees.SourceNormalizedMotion
+import Analysis.LipschitzHilbert.Trees.SourceSnapshotPolynomial
 
 namespace OAI
 

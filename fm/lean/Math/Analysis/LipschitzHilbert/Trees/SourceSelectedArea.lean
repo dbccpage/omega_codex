@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceSelectedDuality
+import Analysis.LipschitzHilbert.Trees.SourceSelectedDuality
 
 namespace OAI
 

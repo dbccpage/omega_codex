@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sum_product.alignment.PairTail06
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.PairTail06
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.BesselDerivatives
+import NumberTheory.DirichletL.Eisenstein.BesselDerivatives
 
 namespace OAI
 

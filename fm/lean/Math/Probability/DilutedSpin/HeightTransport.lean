@@ -1,4 +1,4 @@
-import probability.diluted_spin.RootProjectionShiftError
+import Probability.DilutedSpin.RootProjectionShiftError
 
 namespace OAI
 

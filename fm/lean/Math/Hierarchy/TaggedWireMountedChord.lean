@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireHistorySockets
-import hierarchy.TaggedWireInstalledRows
-import hierarchy.ProtocolRAMCatalogueCoreMount
-import hierarchy.TaggedWideActivePartition
+import Hierarchy.TaggedWireHistorySockets
+import Hierarchy.TaggedWireInstalledRows
+import Hierarchy.ProtocolRAMCatalogueCoreMount
+import Hierarchy.TaggedWideActivePartition
 
 namespace OAI
 /-! # Positive reported chords in either native row orientation -/

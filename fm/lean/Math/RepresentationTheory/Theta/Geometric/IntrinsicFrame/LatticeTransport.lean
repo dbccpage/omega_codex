@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic_frame.Exponential
-import representation_theory.theta.geometric.MovingLatticeAction
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.Exponential
+import RepresentationTheory.Theta.Geometric.MovingLatticeAction
 
 /-! # Lattice Transport -/
 

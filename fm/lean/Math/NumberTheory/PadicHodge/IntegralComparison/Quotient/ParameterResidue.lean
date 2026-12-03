@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ConormalParameterResidue
-import number_theory.padic_hodge.integral_comparison.ConormalAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.ConormalParameterResidue
+import NumberTheory.PadicHodge.IntegralComparison.ConormalAdjunction
 
 /-! # Parameter Residue -/
 

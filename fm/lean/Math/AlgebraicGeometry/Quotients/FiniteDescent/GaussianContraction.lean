@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.GaussianCokernel
+import AlgebraicGeometry.Quotients.FiniteDescent.GaussianCokernel
 
 /-! # Gaussian Contraction -/
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.DilatedWindows
-import number_theory.two_point.bounds.SmoothTailDensity
+import NumberTheory.TwoPoint.Bounds.DilatedWindows
+import NumberTheory.TwoPoint.Bounds.SmoothTailDensity
 
 namespace OAI
 

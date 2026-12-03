@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryPlainContracts
-import computability.vpvnp.RankQueryStackGramSpace
+import Computability.VPVNP.RankQueryPlainContracts
+import Computability.VPVNP.RankQueryStackGramSpace
 
 /-!
 # Full fixed Schur computation for Cramer minors

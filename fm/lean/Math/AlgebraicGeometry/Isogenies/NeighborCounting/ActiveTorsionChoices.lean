@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.ActiveTypedSubspaces
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActiveTypedSubspaces
 import Mathlib.Algebra.Group.Subgroup.Map
 
 /-! # Active Torsion Choices -/

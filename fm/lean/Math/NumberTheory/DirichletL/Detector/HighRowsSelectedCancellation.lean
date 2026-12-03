@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.PrincipalSlotEstimate
+import NumberTheory.DirichletL.PrincipalSlotEstimate
 
 namespace OAI
 

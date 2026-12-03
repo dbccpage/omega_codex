@@ -1,5 +1,5 @@
-import representation_theory.row_column.TensorFilter
-import representation_theory.row_column.HookIsometry
+import RepresentationTheory.RowColumn.TensorFilter
+import RepresentationTheory.RowColumn.HookIsometry
 
 namespace OAI
 

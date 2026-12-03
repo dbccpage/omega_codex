@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsSelectedArenaDemand
-import computability.vpvnp.CompressorRecordsSelectedScoreRun
+import Computability.VPVNP.CompressorRecordsSelectedArenaDemand
+import Computability.VPVNP.CompressorRecordsSelectedScoreRun
 
 /-!
 # Chronological layout, position and demand-record passes

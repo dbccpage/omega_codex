@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.NegativeLaurentHomology
-import algebraic_geometry.sheaf_cohomology.projective.OrderedCechTopSupport
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeLaurentHomology
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedCechTopSupport
 
 /-! # Negative Laurent Top -/
 

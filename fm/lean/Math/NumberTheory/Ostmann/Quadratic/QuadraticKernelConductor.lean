@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticReciprocityCharacter
+import NumberTheory.Ostmann.Quadratic.QuadraticReciprocityCharacter
 
 namespace OAI
 

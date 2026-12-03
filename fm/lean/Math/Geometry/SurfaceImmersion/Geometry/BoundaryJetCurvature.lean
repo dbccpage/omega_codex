@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.BoundaryJetSecondForm
-import geometry.surface_immersion.geometry.PureRadialGauss
+import Geometry.SurfaceImmersion.Geometry.BoundaryJetSecondForm
+import Geometry.SurfaceImmersion.Geometry.PureRadialGauss
 
 namespace OAI
 

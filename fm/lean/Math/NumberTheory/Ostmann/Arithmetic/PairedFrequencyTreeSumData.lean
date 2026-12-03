@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PairedFrequencyTreeSum
-import number_theory.ostmann.characters.FrequencyExposureLeaves
+import NumberTheory.Ostmann.Arithmetic.PairedFrequencyTreeSum
+import NumberTheory.Ostmann.Characters.FrequencyExposureLeaves
 
 namespace OAI
 

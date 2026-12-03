@@ -1,5 +1,5 @@
-import computability.depth_three.Core
-import computability.depth_three.SparseFiniteFamily
+import Computability.DepthThree.Core
+import Computability.DepthThree.SparseFiniteFamily
 
 namespace OAI
 

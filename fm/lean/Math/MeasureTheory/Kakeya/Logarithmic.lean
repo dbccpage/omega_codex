@@ -1,7 +1,7 @@
-import analysis.fourier.local_smoothing.Main
-import measure_theory.kakeya.log.Restriction
-import measure_theory.kakeya.log.TubeBound
-import measure_theory.kakeya.log.VolumeLocalization
+import Analysis.Fourier.LocalSmoothing.Main
+import MeasureTheory.Kakeya.Log.Restriction
+import MeasureTheory.Kakeya.Log.TubeBound
+import MeasureTheory.Kakeya.Log.VolumeLocalization
 
 open OAI.Analysis.Fourier.Wave
 

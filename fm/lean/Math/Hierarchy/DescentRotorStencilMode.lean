@@ -1,5 +1,5 @@
-import hierarchy.DescentRotorRootPresence
-import hierarchy.DescentResetSignedStencilRun
+import Hierarchy.DescentRotorRootPresence
+import Hierarchy.DescentResetSignedStencilRun
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.GroupStage

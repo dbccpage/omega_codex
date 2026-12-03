@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.HistogramResidueProjection
+import NumberTheory.JointDickman.Probability.HistogramResidueProjection
 
 namespace OAI
 

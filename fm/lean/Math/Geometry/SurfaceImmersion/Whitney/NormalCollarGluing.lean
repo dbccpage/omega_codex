@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.NormalInterpolation
-import geometry.immersion.closed_surface.MetricModel
+import Geometry.SurfaceImmersion.Geometry.NormalInterpolation
+import Geometry.Immersion.ClosedSurface.MetricModel
 
 namespace OAI
 

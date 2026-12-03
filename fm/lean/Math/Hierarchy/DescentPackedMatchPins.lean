@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedEpochReader
-import hierarchy.DescentPackedProfileArchive
-import hierarchy.DescentPackedInputNumber
+import Hierarchy.DescentPackedEpochReader
+import Hierarchy.DescentPackedProfileArchive
+import Hierarchy.DescentPackedInputNumber
 
 namespace OAI
 /-! # The ordinary matcher's input on an original chronological profile shelf -/

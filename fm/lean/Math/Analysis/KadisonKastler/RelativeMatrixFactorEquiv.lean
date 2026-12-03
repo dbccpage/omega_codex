@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FactorIsomorphism
-import analysis.kadison_kastler.ProjectionMatrixInsertion
+import Analysis.KadisonKastler.FactorIsomorphism
+import Analysis.KadisonKastler.ProjectionMatrixInsertion
 
 namespace OAI
 

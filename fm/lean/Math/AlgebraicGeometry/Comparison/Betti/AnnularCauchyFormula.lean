@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.CauchyAnnulusInvariance
+import AlgebraicGeometry.Comparison.Betti.CauchyAnnulusInvariance
 
 /-! # Annular Cauchy Formula -/
 

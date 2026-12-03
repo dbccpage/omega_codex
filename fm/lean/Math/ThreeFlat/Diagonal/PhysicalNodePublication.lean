@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalNodeProgram
-import three_flat.ram.AdmissionPost
+import ThreeFlat.Diagonal.PhysicalNodeProgram
+import ThreeFlat.RAM.AdmissionPost
 
 namespace OAI
 /-! # The native charge and parent scans of one true chronological node layer -/

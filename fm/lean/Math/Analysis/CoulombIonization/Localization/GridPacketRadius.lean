@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.RotationCoreKernelIntegrable
-import analysis.coulomb_ionization.localization.PacketCloud
+import Analysis.CoulombIonization.Variational.RotationCoreKernelIntegrable
+import Analysis.CoulombIonization.Localization.PacketCloud
 
 namespace OAI
 

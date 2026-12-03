@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.GraphCutScalarBounds
-import analysis.kadison_kastler.ModularSpectralCuts
+import Analysis.KadisonKastler.GraphCutScalarBounds
+import Analysis.KadisonKastler.ModularSpectralCuts
 
 namespace OAI
 

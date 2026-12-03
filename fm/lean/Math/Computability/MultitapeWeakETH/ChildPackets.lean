@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.HistoryPacket
-import computability.integer_multiplication.code.Chunk
-import computability.vpvnp.PairRefreshHalfDecoder
+import Computability.MultitapeWeakETH.HistoryPacket
+import Computability.IntegerMultiplication.Code.Chunk
+import Computability.VPVNP.PairRefreshHalfDecoder
 
 /-! # Separating the old child packets from the remaining private choices -/
 

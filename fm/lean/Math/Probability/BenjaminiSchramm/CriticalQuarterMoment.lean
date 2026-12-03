@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.CriticalFullspaceProfiles
-import probability.benjamini_schramm.NormalizedQuarterMoment
+import Probability.BenjaminiSchramm.CriticalFullspaceProfiles
+import Probability.BenjaminiSchramm.NormalizedQuarterMoment
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.IntervalTangentConnectivity
-import group_theory.simple_amenable.homology.ClippedLineSlide
-import group_theory.simple_amenable.homology.GlobalTangentChain
+import GroupTheory.SimpleAmenable.PolygonGeometry.IntervalTangentConnectivity
+import GroupTheory.SimpleAmenable.Homology.ClippedLineSlide
+import GroupTheory.SimpleAmenable.Homology.GlobalTangentChain
 
 namespace OAI
 

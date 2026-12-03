@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.SupportCochainVanishing
+import AlgebraicGeometry.Comparison.Betti.SupportCochainVanishing
 import Mathlib.Order.Preorder.Finite
 
 /-! # Support Top Cochains -/

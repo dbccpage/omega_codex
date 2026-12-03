@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideOutputSlices
-import hierarchy.TaggedWideReportedBonds
+import Hierarchy.TaggedWideOutputSlices
+import Hierarchy.TaggedWideReportedBonds
 
 namespace OAI
 /-! # Decoding the archive's actual common IDs onto the fixed terminal barrel -/

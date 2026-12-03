@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.SectorRectangles
+import Algebra.OddKaplansky.SectorRectangles
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.projection_volume.ProductVolume
+import Geometry.ProjectionVolume.ProductVolume
 
 namespace OAI
 

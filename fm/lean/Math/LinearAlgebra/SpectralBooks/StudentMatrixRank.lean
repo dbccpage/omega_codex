@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.BookRank
-import linear_algebra.spectral_books.StudentBook
+import LinearAlgebra.SpectralBooks.BookRank
+import LinearAlgebra.SpectralBooks.StudentBook
 
 /-! # Matrix rank and the higher-dimensional book
 

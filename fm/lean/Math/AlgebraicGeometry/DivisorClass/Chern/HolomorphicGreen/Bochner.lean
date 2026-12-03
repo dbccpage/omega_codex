@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_green.BochnerForcing
-import algebraic_geometry.divisor_class.chern.projective.ForcingLpPair
-import algebraic_geometry.divisor_class.chern.projective_bochner.Functional
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicGreen.BochnerForcing
+import AlgebraicGeometry.DivisorClass.Chern.Projective.ForcingLpPair
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.Functional
 
 /-! # Bochner -/
 

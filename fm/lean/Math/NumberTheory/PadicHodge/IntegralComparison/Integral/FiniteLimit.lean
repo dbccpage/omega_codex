@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.integral.CocycleLimit
-import number_theory.padic_hodge.integral_comparison.CoverCocycleClasses
-import algebraic_geometry.formal_geometry.completion.finite.CoefficientDetection
+import NumberTheory.PadicHodge.IntegralComparison.Integral.CocycleLimit
+import NumberTheory.PadicHodge.IntegralComparison.CoverCocycleClasses
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CoefficientDetection
 
 /-! # Finite Limit -/
 

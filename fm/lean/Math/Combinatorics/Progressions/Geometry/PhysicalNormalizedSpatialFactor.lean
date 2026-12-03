@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.PhysicalSpatialResidueSupport
+import Combinatorics.Progressions.Lattices.PhysicalSpatialResidueSupport
 
 namespace OAI
 

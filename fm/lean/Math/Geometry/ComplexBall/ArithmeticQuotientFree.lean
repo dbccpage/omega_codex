@@ -1,7 +1,7 @@
-import geometry.complex_ball.ArithmeticQuotient
-import number_theory.approximation.Weak
-import number_theory.arithmetic_groups.lattices.ArithmeticLatticeCompactness
-import number_theory.arithmetic_groups.TorsionFreeLevel
+import Geometry.ComplexBall.ArithmeticQuotient
+import NumberTheory.Approximation.Weak
+import NumberTheory.ArithmeticGroups.Lattices.ArithmeticLatticeCompactness
+import NumberTheory.ArithmeticGroups.TorsionFreeLevel
 
 /-! # Arithmetic Quotient Free -/
 

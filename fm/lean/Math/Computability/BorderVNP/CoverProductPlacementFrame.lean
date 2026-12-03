@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverPlacedTileFrame
-import computability.border_vnp.CoverRelativePlacement
+import Computability.BorderVNP.CoverPlacedTileFrame
+import Computability.BorderVNP.CoverRelativePlacement
 
 /-! # Moving a row of product-tile addresses
 

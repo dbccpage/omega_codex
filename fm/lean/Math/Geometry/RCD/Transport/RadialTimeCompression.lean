@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.RadialTimeReplacement
+import Geometry.RCD.Harmonic.RadialTimeReplacement
 
 namespace OAI
 

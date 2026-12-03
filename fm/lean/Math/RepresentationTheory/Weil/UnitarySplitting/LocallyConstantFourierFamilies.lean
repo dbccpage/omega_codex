@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.CompactLocallyConstantFamilies
-import representation_theory.weil.unitary_splitting.BilinearFourierPairing
+import RepresentationTheory.Weil.UnitarySplitting.CompactLocallyConstantFamilies
+import RepresentationTheory.Weil.UnitarySplitting.BilinearFourierPairing
 
 /-! # Locally Constant Fourier Families -/
 

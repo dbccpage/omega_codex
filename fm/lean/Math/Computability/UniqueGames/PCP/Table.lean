@@ -1,6 +1,6 @@
-import computability.unique_games.pcp.AlphabetGraphLemmas
-import computability.unique_games.pcp.GenericGraphTables
-import computability.unique_games.pcp.QueriesLemmas
+import Computability.UniqueGames.PCP.AlphabetGraphLemmas
+import Computability.UniqueGames.PCP.GenericGraphTables
+import Computability.UniqueGames.PCP.QueriesLemmas
 
 namespace OAI
 

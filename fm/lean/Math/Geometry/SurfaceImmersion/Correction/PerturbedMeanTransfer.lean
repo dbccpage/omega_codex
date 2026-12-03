@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.PerturbedSolverTransfer
-import geometry.surface_immersion.correction.ChartedMeanProfile
+import Geometry.SurfaceImmersion.Geometry.PerturbedSolverTransfer
+import Geometry.SurfaceImmersion.Correction.ChartedMeanProfile
 
 namespace OAI
 

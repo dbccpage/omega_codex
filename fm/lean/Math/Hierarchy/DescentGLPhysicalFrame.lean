@@ -1,4 +1,4 @@
-import hierarchy.DescentGLPhysicalTrajectory
+import Hierarchy.DescentGLPhysicalTrajectory
 
 namespace OAI
 /-! The central solver preserves every word outside its rectangular arena,

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.lattices.NilpotentCyclicHomExtension
-import group_theory.polycyclic_recognition.algebra.UnipotentCyclicEmbedding
-import group_theory.polycyclic_recognition.algebra.PolynomialModelHom
-import group_theory.polycyclic_recognition.algebra.PolynomialModelWords
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentCyclicHomExtension
+import GroupTheory.PolycyclicRecognition.Algebra.UnipotentCyclicEmbedding
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialModelHom
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialModelWords
 
 namespace OAI
 

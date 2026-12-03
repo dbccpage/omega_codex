@@ -1,5 +1,5 @@
-import analysis.operator_algebra.IntertwinerTensorCompression
-import analysis.operator_algebra.StandardMultiplicationEvaluation
+import Analysis.OperatorAlgebra.IntertwinerTensorCompression
+import Analysis.OperatorAlgebra.StandardMultiplicationEvaluation
 
 namespace OAI
 

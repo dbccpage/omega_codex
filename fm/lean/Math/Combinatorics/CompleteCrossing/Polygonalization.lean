@@ -1,7 +1,7 @@
-import combinatorics.complete_crossing.Assembly
-import combinatorics.crossing.PolygonalNormalization
-import combinatorics.crossing.ProperCrossingLocality
-import combinatorics.crossing.ProperSegmentCrossing
+import Combinatorics.CompleteCrossing.Assembly
+import Combinatorics.Crossing.PolygonalNormalization
+import Combinatorics.Crossing.ProperCrossingLocality
+import Combinatorics.Crossing.ProperSegmentCrossing
 
 namespace OAI
 

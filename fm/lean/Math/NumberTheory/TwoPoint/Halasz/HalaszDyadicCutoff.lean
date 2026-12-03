@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszWeakStripScale
+import NumberTheory.TwoPoint.Halasz.HalaszWeakStripScale
 
 namespace OAI
 

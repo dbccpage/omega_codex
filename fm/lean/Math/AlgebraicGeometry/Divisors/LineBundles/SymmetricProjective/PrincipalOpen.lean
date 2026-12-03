@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.projective.PrincipalLocalization
-import algebraic_geometry.divisors.line_bundles.projective.LocalizationRange
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.Localization
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.Base
-import algebraic_geometry.divisors.line_bundles.symmetric.LocalizationEquiv
+import AlgebraicGeometry.Divisors.LineBundles.Projective.PrincipalLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Projective.LocalizationRange
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.Localization
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.Base
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.LocalizationEquiv
 
 /-! # Principal Open -/
 

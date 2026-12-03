@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.PrincipalRealBeltrami
+import Analysis.CircleDomains.Rigidity.PrincipalRealBeltrami
 import Mathlib.MeasureTheory.Measure.QuasiMeasurePreserving
 
 namespace OAI

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FiniteCenter
-import analysis.kadison_kastler.TraceHullTrace
+import Analysis.KadisonKastler.FiniteCenter
+import Analysis.KadisonKastler.TraceHullTrace
 
 namespace OAI
 

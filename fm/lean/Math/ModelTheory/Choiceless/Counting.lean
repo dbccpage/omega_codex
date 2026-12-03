@@ -1,4 +1,4 @@
-import model_theory.choiceless.Grid
+import ModelTheory.Choiceless.Grid
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveCompressedPairCursorStartup
-import computability.vpvnp.LiveVirtualCompressedBudget
-import computability.vpvnp.PaperPairParameters
+import Computability.VPVNP.LiveCompressedPairCursorStartup
+import Computability.VPVNP.LiveVirtualCompressedBudget
+import Computability.VPVNP.PaperPairParameters
 
 /-! # The eight native startup rows fit the compressed pair's burst budget -/
 

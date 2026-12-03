@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.picard.ParameterFlatness
-import representation_theory.theta.geometric.OpenRationalPointSurjectivity
-import representation_theory.theta.geometric.ParameterizedHomogeneousPicard
-import representation_theory.theta.geometric.AbelianScheme
+import RepresentationTheory.Theta.Geometric.Picard.ParameterFlatness
+import RepresentationTheory.Theta.Geometric.OpenRationalPointSurjectivity
+import RepresentationTheory.Theta.Geometric.ParameterizedHomogeneousPicard
+import RepresentationTheory.Theta.Geometric.AbelianScheme
 
 /-! # Finite Type Universality -/
 

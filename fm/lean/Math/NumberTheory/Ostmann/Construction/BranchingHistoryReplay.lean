@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.IntegerHistoryReconstruction
+import NumberTheory.Ostmann.Arithmetic.IntegerHistoryReconstruction
 
 namespace OAI
 

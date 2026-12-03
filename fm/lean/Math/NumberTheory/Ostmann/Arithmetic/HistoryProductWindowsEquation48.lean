@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryProductWindowsGeometricSupport
-import number_theory.ostmann.arithmetic.HistoryProductWindowsNormalize
+import NumberTheory.Ostmann.Arithmetic.HistoryProductWindowsGeometricSupport
+import NumberTheory.Ostmann.Arithmetic.HistoryProductWindowsNormalize
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentWidenedRotorBoard
-import hierarchy.DescentRootObservationWidth
-import hierarchy.DescentRecordedPublicBoard
+import Hierarchy.DescentWidenedRotorBoard
+import Hierarchy.DescentRootObservationWidth
+import Hierarchy.DescentRecordedPublicBoard
 
 namespace OAI
 /-! # Public rotor archives from a shared narrow saved packet -/

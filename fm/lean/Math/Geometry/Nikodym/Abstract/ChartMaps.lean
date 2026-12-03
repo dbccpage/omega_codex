@@ -1,5 +1,5 @@
-import geometry.nikodym.abstract.Chart
-import geometry.nikodym.AtlasMaps
+import Geometry.Nikodym.Abstract.Chart
+import Geometry.Nikodym.AtlasMaps
 
 noncomputable section
 open Set _root_.MeasureTheory Manifold Bundle

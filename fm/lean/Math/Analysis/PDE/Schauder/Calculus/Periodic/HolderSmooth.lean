@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.periodic.HolderFamily
-import analysis.pde.schauder.calculus.HolderDerivative
+import Analysis.PDE.Schauder.Calculus.Periodic.HolderFamily
+import Analysis.PDE.Schauder.Calculus.HolderDerivative
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 
 open Set Filter Module

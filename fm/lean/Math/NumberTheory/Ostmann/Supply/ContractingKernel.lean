@@ -1,6 +1,6 @@
-import number_theory.ostmann.supply.KernelScalarBounds
-import number_theory.ostmann.supply.LocalBlockBound
-import number_theory.ostmann.supply.UnitKernelMean
+import NumberTheory.Ostmann.Supply.KernelScalarBounds
+import NumberTheory.Ostmann.Supply.LocalBlockBound
+import NumberTheory.Ostmann.Supply.UnitKernelMean
 
 namespace OAI
 

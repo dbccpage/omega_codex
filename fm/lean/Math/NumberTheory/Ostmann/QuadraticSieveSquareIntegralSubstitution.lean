@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveSquareIntegralBase
+import NumberTheory.Ostmann.QuadraticSieveSquareIntegralBase
 
 namespace OAI
 

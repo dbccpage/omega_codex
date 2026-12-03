@@ -1,7 +1,7 @@
-import combinatorics.crossing.SegmentAugmentation
-import combinatorics.crossing.ReconnectionChords
-import combinatorics.crossing.SubdivisionPointEndpoints
-import combinatorics.crossing.ExteriorSegmentGraph
+import Combinatorics.Crossing.SegmentAugmentation
+import Combinatorics.Crossing.ReconnectionChords
+import Combinatorics.Crossing.SubdivisionPointEndpoints
+import Combinatorics.Crossing.ExteriorSegmentGraph
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.NonemptyCechExtra
-import algebraic_geometry.crystalline.cohomology.ComplexAssemblyQuasi
+import AlgebraicGeometry.Crystalline.Cohomology.NonemptyCechExtra
+import AlgebraicGeometry.Crystalline.Cohomology.ComplexAssemblyQuasi
 import Mathlib.CategoryTheory.Sites.Abelian
 
 /-! # Presentation Resolution -/

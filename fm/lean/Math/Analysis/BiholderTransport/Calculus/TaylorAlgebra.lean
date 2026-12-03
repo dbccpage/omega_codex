@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.Pole
+import Analysis.BiholderTransport.LinearAlgebra.Pole
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import hierarchy.ProbeFixedStoredRoleWords
-import hierarchy.ProbeFixedUniformFailureExpr
-import hierarchy.ProbeFixedElectionPages
-import hierarchy.ProtocolRAMCatalystLiveOwners
-import hierarchy.ProtocolRAMRepairCommodity
-import hierarchy.TaggedWireInstallShape
+import Hierarchy.ProbeFixedStoredRoleWords
+import Hierarchy.ProbeFixedUniformFailureExpr
+import Hierarchy.ProbeFixedElectionPages
+import Hierarchy.ProtocolRAMCatalystLiveOwners
+import Hierarchy.ProtocolRAMRepairCommodity
+import Hierarchy.TaggedWireInstallShape
 
 namespace OAI
 /-! The retained input of an installed strip uses its actual inventory row. -/

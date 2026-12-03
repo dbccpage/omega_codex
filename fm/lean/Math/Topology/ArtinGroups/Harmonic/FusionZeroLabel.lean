@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.UnfoldedCartanSymm
-import topology.artin_groups.harmonic.CanonicalFusionMultiplicity
+import Topology.ArtinGroups.Complexes.UnfoldedCartanSymm
+import Topology.ArtinGroups.Harmonic.CanonicalFusionMultiplicity
 
 namespace OAI
 

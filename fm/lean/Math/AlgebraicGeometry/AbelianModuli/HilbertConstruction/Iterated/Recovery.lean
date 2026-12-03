@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.IsomorphismEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.BaseMapMorphismEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.IsomorphismEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.BaseMapMorphismEquality
 
 /-! # Recovery -/
 

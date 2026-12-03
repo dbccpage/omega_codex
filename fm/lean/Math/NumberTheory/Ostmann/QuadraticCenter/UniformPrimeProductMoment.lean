@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PrimeMomentAsymptotics
+import NumberTheory.Ostmann.Characters.PrimeMomentAsymptotics
 
 namespace OAI
 

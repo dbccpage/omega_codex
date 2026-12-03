@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.one_particle.RationalTripleQuadrature
-import mathematical_physics.continuum_coulomb.programs.CappedKernelProgram
-import mathematical_physics.continuum_coulomb.nuclei.SlabSections
-import mathematical_physics.continuum_coulomb.one_particle.CappedCoulombMass
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalTripleQuadrature
+import MathematicalPhysics.ContinuumCoulomb.Programs.CappedKernelProgram
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabSections
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CappedCoulombMass
 
 namespace OAI
 

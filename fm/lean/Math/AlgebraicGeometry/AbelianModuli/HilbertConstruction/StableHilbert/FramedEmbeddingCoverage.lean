@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.FramedCoverage
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.NormalizedEmbeddingCoverage
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PowerEmbeddingCoverage
-import algebraic_geometry.abelian_moduli.hilbert_construction.power_embedding.ArbitraryBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.FramedCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.NormalizedEmbeddingCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PowerEmbeddingCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PowerEmbedding.ArbitraryBaseChange
 
 /-! # Framed Embedding Coverage -/
 

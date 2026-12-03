@@ -1,6 +1,6 @@
-import hierarchy.DescentNetworkWorld
-import hierarchy.DescentHubNetwork
-import hierarchy.CorrectionBatch
+import Hierarchy.DescentNetworkWorld
+import Hierarchy.DescentHubNetwork
+import Hierarchy.CorrectionBatch
 
 namespace OAI
 /-! # Original marked copy graph and its immutable field table -/

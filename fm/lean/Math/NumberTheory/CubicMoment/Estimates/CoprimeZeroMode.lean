@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.WidePoissonRecurrence
+import NumberTheory.CubicMoment.Estimates.WidePoissonRecurrence
 
 namespace OAI
 

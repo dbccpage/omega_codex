@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.UniformFreeModeConstants
-import geometry.surface_immersion.geometry.NormalizedPerturbedDifference
+import Geometry.SurfaceImmersion.Correction.UniformFreeModeConstants
+import Geometry.SurfaceImmersion.Geometry.NormalizedPerturbedDifference
 
 namespace OAI
 

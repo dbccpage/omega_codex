@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaArithmeticGlobalWeak
-import number_theory.cubic_moment.theta.CubicThetaWeakUniqueness
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticGlobalWeak
+import NumberTheory.CubicMoment.Theta.CubicThetaWeakUniqueness
 
 namespace OAI
 

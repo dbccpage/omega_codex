@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.reference.ActiveParameterComparison
-import algebraic_geometry.isogenies.neighbor_counting.reference.ActiveAmbientData
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.ActiveParameterComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.ActiveAmbientData
 
 /-! # Coordinate Active Comparison -/
 

@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.ComplementTateLattices
-import representation_theory.theta.geometric.relative.PositionScaling
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyQuotientConstructedPosition
-import representation_theory.theta.geometric.intrinsic.BranchLattices
+import RepresentationTheory.Theta.Geometric.ComplementTateLattices
+import RepresentationTheory.Theta.Geometric.Relative.PositionScaling
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyQuotientConstructedPosition
+import RepresentationTheory.Theta.Geometric.Intrinsic.BranchLattices
 
 /-! # Isogeny Quotient Relative Position -/
 

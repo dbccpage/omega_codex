@@ -1,6 +1,6 @@
-import probability.diluted_spin.CommonFresh
-import probability.diluted_spin.CompoundSuperposition
-import probability.diluted_spin.ParameterPalm
+import Probability.DilutedSpin.CommonFresh
+import Probability.DilutedSpin.CompoundSuperposition
+import Probability.DilutedSpin.ParameterPalm
 
 namespace OAI
 

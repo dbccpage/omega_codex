@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.ParametersCentralBudget
+import NumberTheory.DirichletL.ParametersCentralBudget
 
 namespace OAI
 

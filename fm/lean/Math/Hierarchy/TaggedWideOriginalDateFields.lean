@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideNumberedBranchRoles
-import hierarchy.ProbeFixedWideOriginalRolePages
+import Hierarchy.TaggedWideNumberedBranchRoles
+import Hierarchy.ProbeFixedWideOriginalRolePages
 
 namespace OAI
 /-! # Authenticated branch roles from the original funded settlement -/

@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.operators.TracialFiniteness
-import analysis.irrational_rotation.rotation.RotationTrace
-import analysis.irrational_rotation.product.ProductTracialVector
+import Analysis.IrrationalRotation.Operators.TracialFiniteness
+import Analysis.IrrationalRotation.Rotation.RotationTrace
+import Analysis.IrrationalRotation.Product.ProductTracialVector
 
 namespace OAI
 

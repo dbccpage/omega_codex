@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cones.ConeEnd
-import algebra.auslander_reiten.hom_complex.FullHomComposition
+import Algebra.AuslanderReiten.Cones.ConeEnd
+import Algebra.AuslanderReiten.HomComplex.FullHomComposition
 
 namespace OAI
 

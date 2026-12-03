@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationSweepPlace
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveRetain
+import Computability.NearSquareRoot.SynchronizedPermutationSweepPlace
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveRetain
 
 /-! # Effective conjugation of the native sparse switch pass -/
 

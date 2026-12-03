@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_drop.SequentialCStarChain
-import analysis.jiang_su.dimension_drop.PermutationUnitary
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionDrop.SequentialCStarChain
+import Analysis.JiangSu.DimensionDrop.PermutationUnitary
 
 namespace OAI
 

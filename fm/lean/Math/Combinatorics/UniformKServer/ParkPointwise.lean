@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.ParkCoefficients
-import combinatorics.uniform_k_server.ParkScale
+import Combinatorics.UniformKServer.ParkCoefficients
+import Combinatorics.UniformKServer.ParkScale
 
 namespace OAI
 

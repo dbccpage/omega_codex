@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalRosterPrefix
-import hierarchy.DescentPaddedRasterValue
-import hierarchy.DescentScalarVenueFields
+import Hierarchy.DescentPhysicalRosterPrefix
+import Hierarchy.DescentPaddedRasterValue
+import Hierarchy.DescentScalarVenueFields
 
 namespace OAI
 /-! # Exact target-name digits at every real and padded old host -/

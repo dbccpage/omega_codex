@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeFinBank
-import computability.near_square_root.InterchangeRepairPhysical
+import Computability.NearSquareRoot.InterchangeFinBank
+import Computability.NearSquareRoot.InterchangeRepairPhysical
 
 /-!
 # Passing the native packed row group to the Hamming interchange

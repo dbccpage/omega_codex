@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.Wedge
+import Geometry.TamingCompatibility.DifferentialForms.Wedge
 
 namespace OAI
 

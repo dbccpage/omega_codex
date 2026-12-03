@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CovarianceRealOperator
-import geometry.surface_immersion.correction.SmoothPeriodicCorrector
+import Geometry.SurfaceImmersion.Geometry.CovarianceRealOperator
+import Geometry.SurfaceImmersion.Correction.SmoothPeriodicCorrector
 
 namespace OAI
 

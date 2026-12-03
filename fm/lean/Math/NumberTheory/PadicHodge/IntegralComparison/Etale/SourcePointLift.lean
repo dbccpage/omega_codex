@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.etale.SourceLiftReduction
+import NumberTheory.PadicHodge.IntegralComparison.Etale.SourceLiftReduction
 
 /-! # Source Point Lift -/
 

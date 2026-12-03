@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.BlowupMeasure
+import Analysis.RieszRectifiability.Foundations.BlowupMeasure
 
 namespace OAI
 

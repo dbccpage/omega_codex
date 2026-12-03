@@ -1,5 +1,5 @@
 import Mathlib.Data.Fin.VecNotation
-import three_flat.ram.PhysicalProcedure
+import ThreeFlat.RAM.PhysicalProcedure
 
 namespace OAI
 /-! # Scalar literal writes in a native continuation -/

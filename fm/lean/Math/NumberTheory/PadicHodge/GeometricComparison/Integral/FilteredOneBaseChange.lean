@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.integral_cech.Coordinate
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreeCechScalarFiltration
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.Coordinate
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreeCechScalarFiltration
 
 /-! # Filtered One Base Change -/
 

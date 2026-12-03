@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProfileIntervalChain
-import measure_theory.falconer.estimates.DyadicPolynomialBudget
+import MeasureTheory.Falconer.Recursion.ProfileIntervalChain
+import MeasureTheory.Falconer.Estimates.DyadicPolynomialBudget
 
 namespace OAI
 

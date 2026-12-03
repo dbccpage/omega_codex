@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.OriginalInverseStateShell
-import measure_theory.falconer.fourier.ScaledInverseIntegration
+import MeasureTheory.Falconer.Shells.OriginalInverseStateShell
+import MeasureTheory.Falconer.Fourier.ScaledInverseIntegration
 
 namespace OAI
 

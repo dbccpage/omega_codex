@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.NearMaximalHeightSelection
-import analysis.circle_domains.transfer.ModelLocalizedSelection
-import analysis.circle_domains.selection.SelectedHeightError
+import Analysis.CircleDomains.Selection.NearMaximalHeightSelection
+import Analysis.CircleDomains.Transfer.ModelLocalizedSelection
+import Analysis.CircleDomains.Selection.SelectedHeightError
 
 namespace OAI
 

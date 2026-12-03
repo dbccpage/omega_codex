@@ -1,6 +1,6 @@
-import computability.border_vnp.CellProfileEmitAddress
-import computability.border_vnp.CellSparseFactorCode
-import computability.quantum_factoring.BitStackOptions
+import Computability.BorderVNP.CellProfileEmitAddress
+import Computability.BorderVNP.CellSparseFactorCode
+import Computability.QuantumFactoring.BitStackOptions
 
 /-! # Typed factor fields for the one-copy private table printer -/
 

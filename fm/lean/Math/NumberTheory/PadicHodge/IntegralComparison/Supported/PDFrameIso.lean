@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.crystalline_principal.Iso
-import number_theory.padic_hodge.integral_comparison.supported.PDComplex
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechTopNaturality
-import number_theory.padic_hodge.integral_comparison.pd.LogarithmicFrame
+import NumberTheory.PadicHodge.IntegralComparison.CrystallinePrincipal.Iso
+import NumberTheory.PadicHodge.IntegralComparison.Supported.PDComplex
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechTopNaturality
+import NumberTheory.PadicHodge.IntegralComparison.PD.LogarithmicFrame
 
 /-! # PD Frame Iso -/
 

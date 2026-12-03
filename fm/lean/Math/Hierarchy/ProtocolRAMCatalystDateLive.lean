@@ -1,6 +1,6 @@
-import hierarchy.ProbeCommittedMaskLive
-import hierarchy.ProtocolRAMNativeMaskSpace
-import hierarchy.ProtocolRAMStockStageFrame
+import Hierarchy.ProbeCommittedMaskLive
+import Hierarchy.ProtocolRAMNativeMaskSpace
+import Hierarchy.ProtocolRAMStockStageFrame
 
 namespace OAI
 /-! # Native live-strip test for a debit occurring after the labels and stock seed -/

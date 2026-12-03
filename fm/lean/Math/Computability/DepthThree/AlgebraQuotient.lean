@@ -1,4 +1,4 @@
-import computability.depth_three.AlgebraPolynomial
+import Computability.DepthThree.AlgebraPolynomial
 import Mathlib.RingTheory.AdjoinRoot
 
 namespace OAI

@@ -1,8 +1,8 @@
-import computability.perfect_completeness.machines.BinaryParsingLemmas
-import computability.perfect_completeness.machines.EncodingLemmas
-import computability.perfect_completeness.Model
-import computability.perfect_completeness.reduction.Value
-import computability.unique_games.machines.MachineFiniteAlphabet
+import Computability.PerfectCompleteness.Machines.BinaryParsingLemmas
+import Computability.PerfectCompleteness.Machines.EncodingLemmas
+import Computability.PerfectCompleteness.Model
+import Computability.PerfectCompleteness.Reduction.Value
+import Computability.UniqueGames.Machines.MachineFiniteAlphabet
 
 namespace OAI
 

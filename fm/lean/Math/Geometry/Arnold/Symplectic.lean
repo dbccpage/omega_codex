@@ -1,4 +1,4 @@
-import geometry.arnold.Orbit
+import Geometry.Arnold.Orbit
 
 namespace OAI
 

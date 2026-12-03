@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.UniformFiniteRadialScale
+import Analysis.BiholderTransport.CostGeometry.UniformFiniteRadialScale
 
 namespace OAI
 

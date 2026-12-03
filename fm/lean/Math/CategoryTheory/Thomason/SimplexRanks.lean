@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.SimplexAtoms
+import CategoryTheory.Thomason.SimplexAtoms
 
 namespace OAI
 

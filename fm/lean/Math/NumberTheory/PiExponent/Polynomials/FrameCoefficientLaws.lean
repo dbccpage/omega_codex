@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.geometry.ProjectiveFrameNaturality
+import NumberTheory.PiExponent.Geometry.ProjectiveFrameNaturality
 
 namespace OAI
 

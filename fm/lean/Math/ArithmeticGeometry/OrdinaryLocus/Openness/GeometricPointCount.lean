@@ -1,7 +1,7 @@
-import arithmetic_geometry.ordinary_locus.openness.PointDistinct
-import arithmetic_geometry.ordinary_locus.openness.GeometricPointImage
-import arithmetic_geometry.ordinary_locus.openness.CountTopology
-import arithmetic_geometry.ordinary_locus.openness.Multiplication
+import ArithmeticGeometry.OrdinaryLocus.Openness.PointDistinct
+import ArithmeticGeometry.OrdinaryLocus.Openness.GeometricPointImage
+import ArithmeticGeometry.OrdinaryLocus.Openness.CountTopology
+import ArithmeticGeometry.OrdinaryLocus.Openness.Multiplication
 import Mathlib.Data.Fintype.EquivFin
 
 /-! # Geometric Point Count -/

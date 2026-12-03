@@ -1,5 +1,5 @@
-import analysis.factor_generation.Generation
-import analysis.relative_generation.LocusTopology
+import Analysis.FactorGeneration.Generation
+import Analysis.RelativeGeneration.LocusTopology
 
 namespace OAI
 

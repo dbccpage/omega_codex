@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.IntrinsicLogCochains
-import algebraic_geometry.divisor_class.chern.cech.ConnectingLogLift
-import algebraic_geometry.divisor_class.chern.SecondCechResolutionRefinement
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.IntrinsicLogCochains
+import AlgebraicGeometry.DivisorClass.Chern.Cech.ConnectingLogLift
+import AlgebraicGeometry.DivisorClass.Chern.SecondCechResolutionRefinement
 
 /-! # Resolution Lifts -/
 

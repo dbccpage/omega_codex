@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.positive.NaturalKernelPoint
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.ExponentFiniteGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Positive.NaturalKernelPoint
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.ExponentFiniteGeneration
 
 /-! # Balanced Natural Exponents -/
 

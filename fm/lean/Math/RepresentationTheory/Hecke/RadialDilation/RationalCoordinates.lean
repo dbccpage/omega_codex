@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.Complexification
+import RepresentationTheory.Hecke.RadialDilation.Complexification
 
 /-! # Rational Coordinates -/
 

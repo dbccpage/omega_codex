@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCompiledGuardedDirectory
+import Computability.BorderVNP.DiagonalCompiledGuardedDirectory
 
 /-! # True selected cable-bin capacity before native reports and task publication -/
 

@@ -6,9 +6,9 @@ import Mathlib.Tactic.ComputeDegree
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.Ring
-import number_theory.catalan.energy.BarrierDescartesCoefficientDegree
-import number_theory.catalan.energy.BarrierTailPairRational
-import number_theory.catalan.first_barrier.BarrierCaseOneRootExistence
+import NumberTheory.Catalan.Energy.BarrierDescartesCoefficientDegree
+import NumberTheory.Catalan.Energy.BarrierTailPairRational
+import NumberTheory.Catalan.FirstBarrier.BarrierCaseOneRootExistence
 
 namespace OAI
 

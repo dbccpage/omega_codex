@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.InverseWeylDifference
-import number_theory.ostmann.quadratic_center.LocalCorrelationCutoffLiteral
-import number_theory.ostmann.quadratic_center.QuadraticCorrelationScale
+import NumberTheory.Ostmann.QuadraticCenter.InverseWeylDifference
+import NumberTheory.Ostmann.QuadraticCenter.LocalCorrelationCutoffLiteral
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticCorrelationScale
 
 namespace OAI
 

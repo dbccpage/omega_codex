@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.OutsideChainTemplate
-import combinatorics.ramsey.cycle_clique.construction.OptimalPathSystem
+import Combinatorics.Ramsey.CycleClique.Construction.OutsideChainTemplate
+import Combinatorics.Ramsey.CycleClique.Construction.OptimalPathSystem
 
 namespace OAI
 

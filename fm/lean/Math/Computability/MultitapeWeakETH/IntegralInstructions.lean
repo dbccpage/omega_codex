@@ -1,5 +1,5 @@
-import computability.integer_multiplication.brief.Mantissa
-import computability.multitape_weak_eth.IntegralSums
+import Computability.IntegerMultiplication.Brief.Mantissa
+import Computability.MultitapeWeakETH.IntegralSums
 
 /-! # Polynomial-time signed-word programs for arithmetic in a fixed integral basis -/
 

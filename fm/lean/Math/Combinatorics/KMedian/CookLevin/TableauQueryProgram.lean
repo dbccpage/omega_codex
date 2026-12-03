@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.cook_levin.TableauDirectories
-import combinatorics.k_median.machines.FiniteCases
+import Combinatorics.KMedian.CookLevin.TableauDirectories
+import Combinatorics.KMedian.Machines.FiniteCases
 
 namespace OAI
 

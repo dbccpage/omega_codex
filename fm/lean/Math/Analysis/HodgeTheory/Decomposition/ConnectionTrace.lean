@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.CovectorConnection
+import Analysis.HodgeTheory.Decomposition.CovectorConnection
 import Mathlib.LinearAlgebra.Matrix.Trace
 
 /-! # Connection Trace -/

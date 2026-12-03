@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BlockTateCoordinates
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TateChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BlockTateCoordinates
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TateChoices
 
 /-! # Block Tate Choices -/
 

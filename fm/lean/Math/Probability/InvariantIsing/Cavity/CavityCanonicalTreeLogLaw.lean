@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCanonicalLogLaw
-import probability.invariant_ising.cavity.CavityDiracAverage
+import Probability.InvariantIsing.Cavity.CavityCanonicalLogLaw
+import Probability.InvariantIsing.Cavity.CavityDiracAverage
 
 namespace OAI
 

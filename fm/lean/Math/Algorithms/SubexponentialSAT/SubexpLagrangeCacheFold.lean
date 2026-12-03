@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpLagrangeCacheAlgebra
-import algorithms.subexponential_sat.Truncation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpLagrangeCacheAlgebra
+import Algorithms.SubexponentialSAT.Truncation
 
 namespace OAI.Algorithms
 

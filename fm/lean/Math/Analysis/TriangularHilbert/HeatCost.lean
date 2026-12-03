@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.StarInsertion
+import Analysis.TriangularHilbert.StarInsertion
 
 namespace OAI
 

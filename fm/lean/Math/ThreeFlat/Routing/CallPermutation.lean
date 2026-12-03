@@ -1,4 +1,4 @@
-import three_flat.routing.Lookup
+import ThreeFlat.Routing.Lookup
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

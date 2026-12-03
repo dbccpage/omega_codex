@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.ExternalTensorComplex
+import Algebra.AuslanderReiten.Tensor.ExternalTensorComplex
 
 namespace OAI
 

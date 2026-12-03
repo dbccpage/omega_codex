@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.OperatorGraph
+import Analysis.LiebThirring.OperatorGraph
 
 namespace OAI
 

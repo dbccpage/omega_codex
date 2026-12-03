@@ -1,5 +1,5 @@
-import three_flat.diagonal.TickPhaseModel
-import three_flat.diagonal.TickPhysicalOrder
+import ThreeFlat.Diagonal.TickPhaseModel
+import ThreeFlat.Diagonal.TickPhysicalOrder
 
 namespace OAI
 /-! # Reading the local team value as a physical matrix entry -/

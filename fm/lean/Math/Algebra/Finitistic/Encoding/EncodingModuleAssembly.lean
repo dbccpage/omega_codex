@@ -1,6 +1,6 @@
-import algebra.finitistic.rectification.VertexModuleAssembly
-import algebra.finitistic.encoding.EncodingLinearity
-import algebra.finitistic.rectification.CanonicalArrowCompatibility
+import Algebra.Finitistic.Rectification.VertexModuleAssembly
+import Algebra.Finitistic.Encoding.EncodingLinearity
+import Algebra.Finitistic.Rectification.CanonicalArrowCompatibility
 
 namespace OAI
 noncomputable section

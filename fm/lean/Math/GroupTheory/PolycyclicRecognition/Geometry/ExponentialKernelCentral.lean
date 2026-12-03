@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.IntrinsicAdjointExponential
-import group_theory.polycyclic_recognition.geometry.TriangularExponentialKernel
+import GroupTheory.PolycyclicRecognition.Geometry.IntrinsicAdjointExponential
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularExponentialKernel
 
 namespace OAI
 

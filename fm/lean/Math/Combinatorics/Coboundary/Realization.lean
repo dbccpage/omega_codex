@@ -1,6 +1,6 @@
-import combinatorics.coboundary.Complex
-import combinatorics.coboundary.Expansion
-import group_theory.congruence.Resolution
+import Combinatorics.Coboundary.Complex
+import Combinatorics.Coboundary.Expansion
+import GroupTheory.Congruence.Resolution
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.IntrinsicDerivativeConjugation
-import arithmetic_geometry.descent.cm_variety.PresentedChartPeriods
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicDerivativeConjugation
+import ArithmeticGeometry.Descent.CMVariety.PresentedChartPeriods
 
 /-! # Presented Derivative Coordinates -/
 

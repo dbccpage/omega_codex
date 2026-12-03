@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.HeckeScalar
+import NumberTheory.PadicHodge.GeometricComparison.HeckeScalar
 
 /-! # Finite Scalar Extension -/
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QuerySharedGeometry
-import combinatorics.edit_approximation.queries.QueryHistoryBounds
+import Combinatorics.EditApproximation.Queries.QuerySharedGeometry
+import Combinatorics.EditApproximation.Queries.QueryHistoryBounds
 
 namespace OAI
 

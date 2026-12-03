@@ -1,4 +1,4 @@
-import dynamics.standard_map.ConeGrowth
+import Dynamics.StandardMap.ConeGrowth
 
 namespace OAI
 

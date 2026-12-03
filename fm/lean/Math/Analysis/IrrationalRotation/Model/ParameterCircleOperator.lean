@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.ParameterCircleWeights
-import analysis.irrational_rotation.model.RotationMeasurable
+import Analysis.IrrationalRotation.Model.ParameterCircleWeights
+import Analysis.IrrationalRotation.Model.RotationMeasurable
 import Mathlib.MeasureTheory.Function.Floor
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic

@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchingRAM
-import hierarchy.DescentPackedProfileWindow
+import Hierarchy.DescentPackedMatchingRAM
+import Hierarchy.DescentPackedProfileWindow
 
 namespace OAI
 /-! # The actual profile count of each packed source chunk -/

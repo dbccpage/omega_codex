@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant_scheme.GlobalDegree
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstantScheme.GlobalDegree
 
 /-! # Torsion Degree -/
 

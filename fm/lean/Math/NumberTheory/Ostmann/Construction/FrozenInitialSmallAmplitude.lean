@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.SelectedInitialScheduledAmplitude
-import number_theory.ostmann.construction.ScheduledAmplitudeAlphabet
-import number_theory.ostmann.arithmetic.MovingGiantAmbientAmplitude
+import NumberTheory.Ostmann.Construction.SelectedInitialScheduledAmplitude
+import NumberTheory.Ostmann.Construction.ScheduledAmplitudeAlphabet
+import NumberTheory.Ostmann.Arithmetic.MovingGiantAmbientAmplitude
 
 namespace OAI
 

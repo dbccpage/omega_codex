@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.HaarFunctionalCalculus
+import Analysis.KadisonKastler.HaarFunctionalCalculus
 import Mathlib.Topology.MetricSpace.ThickenedIndicator
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic

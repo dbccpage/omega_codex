@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.WedgeAssociativity
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.WedgeAssociativity
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-! # Covector Products -/

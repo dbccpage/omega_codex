@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.support.ConeCharts
-import algebraic_geometry.divisors.line_bundles.DivisorRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Support.ConeCharts
+import AlgebraicGeometry.Divisors.LineBundles.DivisorRestriction
 
 /-! # Specialization Locality -/
 

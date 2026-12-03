@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.LocalSymmetricPiola
+import Analysis.Conductivity.Variational.LocalSymmetricPiola
 
 namespace OAI
 

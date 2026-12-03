@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.GlobalPhaseGerms
-import geometry.surface_immersion.correction.ManifoldSmoothingLinearity
+import Geometry.SurfaceImmersion.Atlas.GlobalPhaseGerms
+import Geometry.SurfaceImmersion.Correction.ManifoldSmoothingLinearity
 
 namespace OAI
 

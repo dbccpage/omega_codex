@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticHeatContinuity
+import Probability.InvariantIsing.Magnetic.MagneticHeatContinuity
 import Mathlib.Probability.Moments.MGFAnalytic
 
 namespace OAI

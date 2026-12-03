@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Contact
+import Geometry.Convex.GeneralMahler.Contact
 
 namespace OAI
 /-! Eq13 covariance equals Q+Ct on centered tests. -/

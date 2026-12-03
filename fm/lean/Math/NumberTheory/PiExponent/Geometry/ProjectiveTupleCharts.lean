@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.CechHigher
-import number_theory.pi_exponent.geometry.ProjectiveCoordinateFiniteSections
+import NumberTheory.PiExponent.Cohomology.CechHigher
+import NumberTheory.PiExponent.Geometry.ProjectiveCoordinateFiniteSections
 
 namespace OAI
 

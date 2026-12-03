@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ScalarMatrixTrace
-import analysis.kadison_kastler.VaryingQuotient
+import Analysis.KadisonKastler.ScalarMatrixTrace
+import Analysis.KadisonKastler.VaryingQuotient
 
 namespace OAI
 

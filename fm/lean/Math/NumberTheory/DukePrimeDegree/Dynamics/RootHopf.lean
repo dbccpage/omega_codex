@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RootContraction
+import NumberTheory.DukePrimeDegree.Geometry.RootContraction
 
 namespace OAI
 

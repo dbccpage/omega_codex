@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.EtaleReduced
-import algebraic_geometry.pel_moduli.integral_model.Base
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.EtaleReduced
+import AlgebraicGeometry.PELModuli.IntegralModel.Base
 import Mathlib.RingTheory.Etale.Field
 
 /-! # Field Extension Reduced -/

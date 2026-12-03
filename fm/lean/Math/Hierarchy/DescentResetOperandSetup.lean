@@ -1,10 +1,10 @@
-import hierarchy.DescentRetainedSevenRun
-import hierarchy.DescentResetOperandSetupChart
-import hierarchy.DescentResetRetainedSetup
-import hierarchy.DescentResetRetainedPlacement
-import hierarchy.DescentOperandInputCast
-import hierarchy.DescentResetRetainedCableLaw
-import hierarchy.DescentResetOperandSlices
+import Hierarchy.DescentRetainedSevenRun
+import Hierarchy.DescentResetOperandSetupChart
+import Hierarchy.DescentResetRetainedSetup
+import Hierarchy.DescentResetRetainedPlacement
+import Hierarchy.DescentOperandInputCast
+import Hierarchy.DescentResetRetainedCableLaw
+import Hierarchy.DescentResetOperandSlices
 
 namespace OAI
 /-! # The fixed reset-operand setup from the prior libraries to the emitted query tables -/

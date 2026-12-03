@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PrimeRectangleEndpointFactor
-import linear_algebra.finite_fourier.PrimeRoutedPieces
-import linear_algebra.finite_fourier.PrimeRoutedUniform
+import LinearAlgebra.FiniteFourier.PrimeRectangleEndpointFactor
+import LinearAlgebra.FiniteFourier.PrimeRoutedPieces
+import LinearAlgebra.FiniteFourier.PrimeRoutedUniform
 
 /-! # Compiling the free part of an ordinary routed pencil
 

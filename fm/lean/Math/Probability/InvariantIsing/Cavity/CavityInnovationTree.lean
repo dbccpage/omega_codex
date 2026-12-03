@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityGaussianTiltLaw
-import probability.ising_perceptron.RetainedDisplacement
+import Probability.InvariantIsing.Cavity.CavityGaussianTiltLaw
+import Probability.IsingPerceptron.RetainedDisplacement
 
 namespace OAI
 

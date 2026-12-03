@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.MatrixStateRetraction
-import analysis.kadison_kastler.MatrixClosureVectorTrace
-import analysis.kadison_kastler.StatePreservingWeakLimit
-import analysis.kadison_kastler.PublishedExpectedMatrixSubfactor
+import Analysis.KadisonKastler.MatrixStateRetraction
+import Analysis.KadisonKastler.MatrixClosureVectorTrace
+import Analysis.KadisonKastler.StatePreservingWeakLimit
+import Analysis.KadisonKastler.PublishedExpectedMatrixSubfactor
 
 namespace OAI
 

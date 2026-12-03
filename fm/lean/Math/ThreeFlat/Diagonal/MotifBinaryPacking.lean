@@ -1,4 +1,4 @@
-import computability.quantum_factoring.BitEncoding
+import Computability.QuantumFactoring.BitEncoding
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

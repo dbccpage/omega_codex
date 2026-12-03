@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.CharacterKernelApproximation
+import NumberTheory.Quaternion.Arithmetic.CharacterKernelApproximation
 import Mathlib.Algebra.Quaternion
 
 /-! # Norm -/

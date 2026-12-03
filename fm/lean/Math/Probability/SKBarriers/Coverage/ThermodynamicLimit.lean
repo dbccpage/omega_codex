@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.parisi.QuantileClamp
-import probability.sk_barriers.interpolation.GuerraUpper
+import Probability.SKBarriers.Parisi.QuantileClamp
+import Probability.SKBarriers.Interpolation.GuerraUpper
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.gram_data.Main
-import analysis.mutually_unbiased.gram_functions.Main
-import analysis.mutually_unbiased.certificate.AuxiliaryInterpretation
+import Analysis.MutuallyUnbiased.GramData.Main
+import Analysis.MutuallyUnbiased.GramFunctions.Main
+import Analysis.MutuallyUnbiased.Certificate.AuxiliaryInterpretation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.weil.local.Coordinates
+import RepresentationTheory.Weil.Local.Coordinates
 import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-! # Archimedean Classification -/

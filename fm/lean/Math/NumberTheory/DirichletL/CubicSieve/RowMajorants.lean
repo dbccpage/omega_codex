@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.IntegratedTransfer
+import NumberTheory.DirichletL.CubicSieve.IntegratedTransfer
 
 namespace OAI
 

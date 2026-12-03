@@ -1,5 +1,5 @@
 import Mathlib
-import probability.subsphere.regression.Gaussian
+import Probability.Subsphere.Regression.Gaussian
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCatalystLayoutTypes
-import hierarchy.ProtocolRAMTerminalSinkSpace
-import hierarchy.ProtocolRAMCatalogueRowBounds
-import hierarchy.ProtocolRAMRowChoiceFits
+import Hierarchy.ProtocolRAMCatalystLayoutTypes
+import Hierarchy.ProtocolRAMTerminalSinkSpace
+import Hierarchy.ProtocolRAMCatalogueRowBounds
+import Hierarchy.ProtocolRAMRowChoiceFits
 
 namespace OAI
 /-! # Native terminal memory for the original paid catalogue and both route passes -/

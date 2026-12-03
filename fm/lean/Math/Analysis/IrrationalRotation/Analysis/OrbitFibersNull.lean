@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.OrbitMeasurable
+import Analysis.IrrationalRotation.Analysis.OrbitMeasurable
 
 namespace OAI
 

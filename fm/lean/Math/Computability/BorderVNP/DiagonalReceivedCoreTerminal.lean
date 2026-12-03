@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalReceivedCoreSound
-import computability.border_vnp.DiagonalNativeTerminalCell
-import computability.border_vnp.CellPacketGeometrySignedPlacements
+import Computability.BorderVNP.DiagonalReceivedCoreSound
+import Computability.BorderVNP.DiagonalNativeTerminalCell
+import Computability.BorderVNP.CellPacketGeometrySignedPlacements
 
 /-! # The published cell directory and the source used by the signed path decoder -/
 

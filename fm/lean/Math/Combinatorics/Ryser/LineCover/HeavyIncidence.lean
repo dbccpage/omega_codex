@@ -1,6 +1,6 @@
-import combinatorics.ryser.line_cover.Definitions
-import combinatorics.ryser.line_cover.ProjectiveLift
-import combinatorics.ryser.incidence.Uniform
+import Combinatorics.Ryser.LineCover.Definitions
+import Combinatorics.Ryser.LineCover.ProjectiveLift
+import Combinatorics.Ryser.Incidence.Uniform
 
 namespace OAI
 

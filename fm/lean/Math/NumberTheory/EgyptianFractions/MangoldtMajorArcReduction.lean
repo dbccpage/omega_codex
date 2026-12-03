@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.MangoldtMinorArcActual
-import number_theory.egyptian_fractions.ThreePrimeAnalyticReduction
+import NumberTheory.EgyptianFractions.MangoldtMinorArcActual
+import NumberTheory.EgyptianFractions.ThreePrimeAnalyticReduction
 
 namespace OAI
 noncomputable section

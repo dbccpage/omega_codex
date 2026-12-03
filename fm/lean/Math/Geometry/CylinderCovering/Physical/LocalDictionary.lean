@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.physical.ProjectionDictionary
-import geometry.cylinder_covering.radial.PartitionAffine
+import Geometry.CylinderCovering.Physical.ProjectionDictionary
+import Geometry.CylinderCovering.Radial.PartitionAffine
 
 namespace OAI
 

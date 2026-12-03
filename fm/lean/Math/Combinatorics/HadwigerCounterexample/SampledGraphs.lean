@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_matching.BasicMatching
+import Combinatorics.HadwigerMatching.BasicMatching
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Combinatorics.SimpleGraph.Clique
 import Lean.Elab.Tactic.Omega

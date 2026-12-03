@@ -1,4 +1,4 @@
-import geometry.rcd.heat.ScaledTimeError
+import Geometry.RCD.Heat.ScaledTimeError
 
 namespace OAI
 

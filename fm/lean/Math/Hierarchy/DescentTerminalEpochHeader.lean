@@ -1,8 +1,8 @@
-import hierarchy.DescentSeedPackedHeaderNumbers
-import computability.vpvnp.RAMMemory
-import hierarchy.DescentTerminalObservationPrefix
-import hierarchy.DescentTerminalEpochFold
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentSeedPackedHeaderNumbers
+import Computability.VPVNP.RAMMemory
+import Hierarchy.DescentTerminalObservationPrefix
+import Hierarchy.DescentTerminalEpochFold
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Fixed physical input addresses for all epoch selector bits -/

@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.batch_descent.Dictionary
-import linear_algebra.matrix_exponent.packing.Frame
-import linear_algebra.matrix_exponent.rounds.Bins
-import linear_algebra.matrix_exponent.diagram.Canonical
-import linear_algebra.matrix_exponent.diagram.Replacement
-import linear_algebra.matrix_exponent.transcript.Seats
-import linear_algebra.matrix_exponent.assembly.history.FaceNames
+import LinearAlgebra.MatrixExponent.BatchDescent.Dictionary
+import LinearAlgebra.MatrixExponent.Packing.Frame
+import LinearAlgebra.MatrixExponent.Rounds.Bins
+import LinearAlgebra.MatrixExponent.Diagram.Canonical
+import LinearAlgebra.MatrixExponent.Diagram.Replacement
+import LinearAlgebra.MatrixExponent.Transcript.Seats
+import LinearAlgebra.MatrixExponent.Assembly.History.FaceNames
 
 section
 /-! # Local replacement of a stack of identical tables -/

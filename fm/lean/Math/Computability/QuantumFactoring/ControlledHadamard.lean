@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalAmplification
-import computability.quantum_factoring.ReadOnlyCircuit
+import Computability.QuantumFactoring.PhysicalAmplification
+import Computability.QuantumFactoring.ReadOnlyCircuit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.complex.LineProductCoordinates
-import algebraic_geometry.divisor_class.chern.PlaneProductCharts
+import AlgebraicGeometry.DivisorClass.Chern.Complex.LineProductCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.PlaneProductCharts
 
 /-! # Product Real Coordinates -/
 

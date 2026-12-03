@@ -1,7 +1,7 @@
 import Mathlib
-import probability.thorp_compatibility.ConditionalEntropy
-import probability.thorp_compatibility.EntropyEstimate
-import probability.thorp_compatibility.WeightedGibbs
+import Probability.ThorpCompatibility.ConditionalEntropy
+import Probability.ThorpCompatibility.EntropyEstimate
+import Probability.ThorpCompatibility.WeightedGibbs
 
 namespace OAI
 

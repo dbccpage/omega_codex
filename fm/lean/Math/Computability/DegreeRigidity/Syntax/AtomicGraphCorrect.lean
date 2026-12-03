@@ -1,6 +1,6 @@
-import computability.degree_rigidity.syntax.AtomicGraph
-import computability.degree_rigidity.syntax.AtomicEncoding
-import computability.degree_rigidity.set_models.NameUnionCode
+import Computability.DegreeRigidity.Syntax.AtomicGraph
+import Computability.DegreeRigidity.Syntax.AtomicEncoding
+import Computability.DegreeRigidity.SetModels.NameUnionCode
 
 namespace OAI
 

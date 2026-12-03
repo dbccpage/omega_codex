@@ -1,4 +1,4 @@
-import hierarchy.DescentIrreducibleSearch
+import Hierarchy.DescentIrreducibleSearch
 import Mathlib.Data.List.ProdSigma
 import Mathlib.RingTheory.AdjoinRoot
 

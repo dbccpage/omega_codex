@@ -1,19 +1,19 @@
-import hierarchy.DescentPhysicalOperandSelection
-import hierarchy.DescentDatedRetainedTicket
-import hierarchy.DescentTerminalExecUnique
-import hierarchy.DescentPhysicalOperandMenu
-import hierarchy.DescentPhysicalResetHeadFrame
-import hierarchy.DescentPhysicalResetActors
-import hierarchy.DescentPhysicalResetOriginalSeries
-import hierarchy.DescentStemProjectedRegister
-import hierarchy.DescentPhysicalResetSceneInputs
-import hierarchy.DescentPhysicalResetCandidateReturn
-import hierarchy.DescentResetCompactedCandidates
-import hierarchy.DescentContactOutputIssued
-import hierarchy.DescentPhysicalResetMixedSources
-import hierarchy.DescentPhysicalStemOperand
-import hierarchy.DescentResetTrunkOperand
-import hierarchy.DescentPublicDateMachine
+import Hierarchy.DescentPhysicalOperandSelection
+import Hierarchy.DescentDatedRetainedTicket
+import Hierarchy.DescentTerminalExecUnique
+import Hierarchy.DescentPhysicalOperandMenu
+import Hierarchy.DescentPhysicalResetHeadFrame
+import Hierarchy.DescentPhysicalResetActors
+import Hierarchy.DescentPhysicalResetOriginalSeries
+import Hierarchy.DescentStemProjectedRegister
+import Hierarchy.DescentPhysicalResetSceneInputs
+import Hierarchy.DescentPhysicalResetCandidateReturn
+import Hierarchy.DescentResetCompactedCandidates
+import Hierarchy.DescentContactOutputIssued
+import Hierarchy.DescentPhysicalResetMixedSources
+import Hierarchy.DescentPhysicalStemOperand
+import Hierarchy.DescentResetTrunkOperand
+import Hierarchy.DescentPublicDateMachine
 
 namespace OAI
 /-! One dated reset body from the previous packed graph to its ranked operand and node books. -/

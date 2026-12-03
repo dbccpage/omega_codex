@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.stability.StableRootInverse
-import probability.sk_gap.entropy.QuenchedWeightedMean
-import probability.sk_gap.localization.DisorderRecipeEvent
+import Probability.SKGap.Stability.StableRootInverse
+import Probability.SKGap.Entropy.QuenchedWeightedMean
+import Probability.SKGap.Localization.DisorderRecipeEvent
 
 namespace OAI
 

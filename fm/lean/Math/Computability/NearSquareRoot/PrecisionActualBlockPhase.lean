@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionBatchPhaseRead
-import computability.near_square_root.PrecisionGridInstruction
-import computability.near_square_root.SynchronizedNumberedBits
+import Computability.NearSquareRoot.PrecisionBatchPhaseRead
+import Computability.NearSquareRoot.PrecisionGridInstruction
+import Computability.NearSquareRoot.SynchronizedNumberedBits
 
 /-! # Preparing a phase for an actual local descriptor and packed address -/
 

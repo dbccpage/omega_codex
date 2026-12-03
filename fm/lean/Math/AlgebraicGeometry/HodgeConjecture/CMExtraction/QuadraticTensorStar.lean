@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.QuadraticTensorEquiv
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.CoefficientConjugation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.QuadraticTensorEquiv
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.CoefficientConjugation
 
 /-! # Quadratic Tensor Star -/
 

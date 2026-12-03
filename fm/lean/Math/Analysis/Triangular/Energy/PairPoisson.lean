@@ -1,4 +1,4 @@
-import analysis.triangular.energy.LatticePoisson
+import Analysis.Triangular.Energy.LatticePoisson
 
 namespace OAI
 

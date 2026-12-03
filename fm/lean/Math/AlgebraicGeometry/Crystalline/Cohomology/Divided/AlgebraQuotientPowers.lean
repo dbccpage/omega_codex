@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.divided.AlgebraQuotientEquivalence
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.AlgebraQuotientEquivalence
 
 /-! # Algebra Quotient Powers -/
 

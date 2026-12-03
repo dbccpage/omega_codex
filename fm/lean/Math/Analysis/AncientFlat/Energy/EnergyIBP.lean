@@ -1,5 +1,5 @@
-import analysis.ancient_flat.energy.EnergyWeight
-import analysis.ancient_flat.evolution.TraceFour
+import Analysis.AncientFlat.Energy.EnergyWeight
+import Analysis.AncientFlat.Evolution.TraceFour
 
 namespace OAI
 noncomputable section

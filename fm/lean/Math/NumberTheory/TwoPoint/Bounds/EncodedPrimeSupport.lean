@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PrimeWordEncoding
+import NumberTheory.TwoPoint.Bounds.PrimeWordEncoding
 
 namespace OAI
 

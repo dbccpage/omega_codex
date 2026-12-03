@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.modeled.CoordinateRetraction
+import AlgebraicGeometry.Resolution.Blowups.Modeled.CoordinateRetraction
 
 /-! # Modeled Coordinate Retraction -/
 

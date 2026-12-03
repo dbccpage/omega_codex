@@ -1,4 +1,4 @@
-import geometry.hirsch.Dilation
+import Geometry.Hirsch.Dilation
 
 noncomputable section
 

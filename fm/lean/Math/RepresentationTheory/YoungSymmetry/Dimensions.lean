@@ -1,5 +1,5 @@
-import representation_theory.young_symmetry.Irreducible
-import representation_theory.finite_unitary.Uncertainty
+import RepresentationTheory.YoungSymmetry.Irreducible
+import RepresentationTheory.FiniteUnitary.Uncertainty
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityProjectorMeasurability
-import probability.invariant_ising.cavity.CavityCompressionFactors
-import probability.invariant_ising.cavity.CavityCutoffTotalBound
+import Probability.InvariantIsing.Cavity.CavityProjectorMeasurability
+import Probability.InvariantIsing.Cavity.CavityCompressionFactors
+import Probability.InvariantIsing.Cavity.CavityCutoffTotalBound
 
 namespace OAI
 

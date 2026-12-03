@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.encoding.FinalCNFPattern
-import computability.vertex_cover.machines.DenseParse
-import computability.vertex_cover.machines.TableBase
+import Computability.VertexCover.Encoding.FinalCNFPattern
+import Computability.VertexCover.Machines.DenseParse
+import Computability.VertexCover.Machines.TableBase
 
 namespace OAI
 

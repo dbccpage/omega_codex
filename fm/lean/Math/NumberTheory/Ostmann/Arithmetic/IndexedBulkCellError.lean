@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkWeightedCellComparison
-import number_theory.ostmann.arithmetic.IndexedBulkKernelComparison
+import NumberTheory.Ostmann.Arithmetic.BulkWeightedCellComparison
+import NumberTheory.Ostmann.Arithmetic.IndexedBulkKernelComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateGraphAnchors
+import NumberTheory.Ostmann.Characters.TemplateGraphAnchors
 
 namespace OAI
 

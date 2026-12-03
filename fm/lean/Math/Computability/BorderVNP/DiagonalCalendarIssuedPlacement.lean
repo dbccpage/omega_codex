@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarSourceRoom
+import Computability.BorderVNP.DiagonalCalendarSourceRoom
 
 /-! # The directory, row capacity, and scalar IDs of the issued calendar task -/
 

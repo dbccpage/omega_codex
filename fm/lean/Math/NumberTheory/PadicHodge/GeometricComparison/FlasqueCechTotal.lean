@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.FlasqueCechGlobal
+import NumberTheory.PadicHodge.GeometricComparison.FlasqueCechGlobal
 
 /-! # Flasque Cech Total -/
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedCirculant
-import computability.near_square_root.SynchronizedPaddedChirp
-import computability.near_square_root.SynchronizedChirpBound
+import Computability.NearSquareRoot.SynchronizedCirculant
+import Computability.NearSquareRoot.SynchronizedPaddedChirp
+import Computability.NearSquareRoot.SynchronizedChirpBound
 
 /-! # Fourier multipliers of the padded Bluestein convolution
 

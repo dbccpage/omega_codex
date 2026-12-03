@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.FiberwiseMultiplication
-import algebraic_geometry.picard.poincare_bundle.line.FrameUnits
+import AlgebraicGeometry.Picard.PoincareBundle.FiberwiseMultiplication
+import AlgebraicGeometry.Picard.PoincareBundle.Line.FrameUnits
 
 /-! # Multiplication Ext -/
 

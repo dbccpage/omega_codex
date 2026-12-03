@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.IntegralNaturality
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.SourceGroupIso
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.LiftBlockInclusion
-import algebraic_geometry.isogenies.neighbor_counting.InclusionSquares
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.IntegralNaturality
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.SourceGroupIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.LiftBlockInclusion
+import AlgebraicGeometry.Isogenies.NeighborCounting.InclusionSquares
 
 /-! # Generic Block Inclusion -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.RadialScaleWindow
+import MeasureTheory.Falconer.Radial.RadialScaleWindow
 
 namespace OAI
 

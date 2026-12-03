@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.CyclicKernelSum
-import number_theory.joint_dickman.probability.GeometricSquareKernel
+import NumberTheory.JointDickman.Probability.CyclicKernelSum
+import NumberTheory.JointDickman.Probability.GeometricSquareKernel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.markov_type.NormCompression
+import Analysis.MarkovType.NormCompression
 import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Order.Interval.Finset.Fin

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.InnerProductSpace.l2Space
-import analysis.irrational_rotation.model.Analytic
+import Analysis.IrrationalRotation.Model.Analytic
 import Mathlib.MeasureTheory.Measure.SeparableMeasure
 import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 

@@ -1,4 +1,4 @@
-import analysis.henon_emden.KernelBalls
+import Analysis.HenonEmden.KernelBalls
 
 namespace OAI
 

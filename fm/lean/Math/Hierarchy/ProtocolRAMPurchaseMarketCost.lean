@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPurchaseClock
-import hierarchy.ProtocolRAMPurchaseMarketRun
-import hierarchy.ProtocolRAMPurchaseHardware
+import Hierarchy.ProtocolRAMPurchaseClock
+import Hierarchy.ProtocolRAMPurchaseMarketRun
+import Hierarchy.ProtocolRAMPurchaseHardware
 
 namespace OAI
 /-! # Public resource bounds for the entire frozen sweep -/

@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.pairing.RowPeriodic
-import combinatorics.polynomial_vacuum.cylinder.BoundaryDecomposition
-import combinatorics.polynomial_vacuum.cylinder.StripArcs
+import Combinatorics.PolynomialVacuum.Pairing.RowPeriodic
+import Combinatorics.PolynomialVacuum.Cylinder.BoundaryDecomposition
+import Combinatorics.PolynomialVacuum.Cylinder.StripArcs
 
 namespace OAI
 

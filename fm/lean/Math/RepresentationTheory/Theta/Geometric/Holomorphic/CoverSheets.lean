@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.period.ThetaAt
-import geometry.complex_torus.riemann_projectivity.HolomorphicManifold
+import RepresentationTheory.Theta.Geometric.Period.ThetaAt
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicManifold
 import Mathlib.Analysis.Calculus.FDeriv.OfCompLeft
 import Mathlib.Geometry.Manifold.LocalDiffeomorph
 

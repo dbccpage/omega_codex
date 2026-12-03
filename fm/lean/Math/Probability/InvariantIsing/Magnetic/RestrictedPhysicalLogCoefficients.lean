@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityHaarPenalizedLimit
-import probability.invariant_ising.magnetic.RestrictedHaarLogObservable
-import probability.invariant_ising.cavity.CavityRotationVectorNorm
-import probability.invariant_ising.magnetic.RestrictedRotationProbability
+import Probability.InvariantIsing.Cavity.CavityHaarPenalizedLimit
+import Probability.InvariantIsing.Magnetic.RestrictedHaarLogObservable
+import Probability.InvariantIsing.Cavity.CavityRotationVectorNorm
+import Probability.InvariantIsing.Magnetic.RestrictedRotationProbability
 
 namespace OAI
 

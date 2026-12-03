@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.ProfilePublicMachine
-import combinatorics.contingency_tables.sampling.FirstPaperInputWordBudget
-import combinatorics.contingency_tables.machines.PublicInputLength
+import Combinatorics.ContingencyTables.Sampling.ProfilePublicMachine
+import Combinatorics.ContingencyTables.Sampling.FirstPaperInputWordBudget
+import Combinatorics.ContingencyTables.Machines.PublicInputLength
 
 namespace OAI
 

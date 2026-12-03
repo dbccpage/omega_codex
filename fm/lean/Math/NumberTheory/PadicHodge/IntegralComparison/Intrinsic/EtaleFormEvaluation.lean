@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.EtaleFormDuality
-import number_theory.padic_hodge.integral_comparison.etale.FormDualEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.EtaleFormDuality
+import NumberTheory.PadicHodge.IntegralComparison.Etale.FormDualEvaluation
 
 /-! # Etale Form Evaluation -/
 

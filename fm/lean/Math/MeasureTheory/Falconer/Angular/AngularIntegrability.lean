@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.FourierEnergy
+import MeasureTheory.Falconer.Fourier.FourierEnergy
 import Mathlib.Analysis.SpecialFunctions.Pow.Integral
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic

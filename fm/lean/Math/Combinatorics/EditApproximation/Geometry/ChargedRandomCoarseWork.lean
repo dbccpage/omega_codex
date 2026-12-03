@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.geometry.ChargedRandomCoarseOracle
-import combinatorics.edit_approximation.queries.QueryWeightedWork
-import combinatorics.edit_approximation.geometry.ChargedRandomExpansion
-import combinatorics.edit_approximation.probability.FreshCoordinateCost
+import Combinatorics.EditApproximation.Geometry.ChargedRandomCoarseOracle
+import Combinatorics.EditApproximation.Queries.QueryWeightedWork
+import Combinatorics.EditApproximation.Geometry.ChargedRandomExpansion
+import Combinatorics.EditApproximation.Probability.FreshCoordinateCost
 
 namespace OAI
 

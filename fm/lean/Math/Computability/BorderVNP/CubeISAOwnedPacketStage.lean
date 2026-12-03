@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAOwnedRowSetupPacket
-import computability.border_vnp.CubeISAOwnedRowSelectors
-import computability.border_vnp.CubeISAOwnedStageFrame
+import Computability.BorderVNP.CubeISAOwnedRowSetupPacket
+import Computability.BorderVNP.CubeISAOwnedRowSelectors
+import Computability.BorderVNP.CubeISAOwnedStageFrame
 
 /-! # Packet scatter and vertex stages from the installed side of an owned row -/
 

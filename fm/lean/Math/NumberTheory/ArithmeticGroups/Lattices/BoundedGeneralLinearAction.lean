@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.BoundedDiagonalAction
-import number_theory.arithmetic_groups.lattices.infinitesimal.Action
+import NumberTheory.ArithmeticGroups.Lattices.BoundedDiagonalAction
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.Action
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-! # Bounded General Linear Action -/

@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finite_tensor.MovingCoordinates
-import algebra.finite_tensor.RelativeDerivatives
+import Algebra.FiniteTensor.MovingCoordinates
+import Algebra.FiniteTensor.RelativeDerivatives
 
 namespace OAI
 

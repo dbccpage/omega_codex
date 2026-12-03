@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.IndexPresentation
+import Computability.DegreeRigidity.OrdinalCodes.IndexPresentation
 import Mathlib.Data.Finset.Lattice.Fold
 
 namespace OAI

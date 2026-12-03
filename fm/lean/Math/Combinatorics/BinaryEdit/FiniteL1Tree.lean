@@ -1,6 +1,6 @@
-import combinatorics.binary_edit.FiniteSpectralTree
-import combinatorics.binary_edit.FiniteDisplacement
-import combinatorics.binary_edit.FiniteNumeric
+import Combinatorics.BinaryEdit.FiniteSpectralTree
+import Combinatorics.BinaryEdit.FiniteDisplacement
+import Combinatorics.BinaryEdit.FiniteNumeric
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FreeSectionLifting
-import algebraic_geometry.abelian_moduli.hilbert_construction.residue.CyclesNakayama
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FreeSectionLifting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Residue.CyclesNakayama
 
 /-! # Cohomology Section Lifting -/
 

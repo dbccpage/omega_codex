@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.site_tensor.Diagonal
-import linear_algebra.spectral_books.SpectralPoint
-import linear_algebra.spectral_books.Spectrum
+import LinearAlgebra.SpectralBooks.SiteTensor.Diagonal
+import LinearAlgebra.SpectralBooks.SpectralPoint
+import LinearAlgebra.SpectralBooks.Spectrum
 import Mathlib.Data.Fin.VecNotation
 
 /-! # Evaluating three-site tensors at a finite-site spectral point

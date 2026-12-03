@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.Data
+import NumberTheory.ArithmeticGroups.Data
 
 /-! # Datum -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.evolution.MildBurgersJets
-import probability.sk_value.equations.BetaBound
-import probability.sk_value.equations.WeightedCap
+import Probability.SKValue.Evolution.MildBurgersJets
+import Probability.SKValue.Equations.BetaBound
+import Probability.SKValue.Equations.WeightedCap
 
 namespace OAI
 

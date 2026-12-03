@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationShrinkMapRowRetention
-import computability.vpvnp.PairShrinkRoleMapStartReads
-import computability.vpvnp.PairSimulationShrinkRouteReads
+import Computability.VPVNP.PairSimulationShrinkMapRowRetention
+import Computability.VPVNP.PairShrinkRoleMapStartReads
+import Computability.VPVNP.PairSimulationShrinkRouteReads
 
 /-!
 # Reads of the shrinking site's map header and route

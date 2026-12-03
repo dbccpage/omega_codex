@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.regularity.ParamPrimitive
+import Analysis.VlasovMaxwell.Regularity.ParamPrimitive
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RankedTagTopology
-import analysis.circle_domains.selection.TagPairAvoidance
+import Analysis.CircleDomains.Topology.RankedTagTopology
+import Analysis.CircleDomains.Selection.TagPairAvoidance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.HalfListBounds
-import number_theory.ostmann.construction.HalfListMean
+import NumberTheory.Ostmann.Construction.HalfListBounds
+import NumberTheory.Ostmann.Construction.HalfListMean
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.YoungPairingLimit
+import Geometry.RCD.Harmonic.YoungPairingLimit
 
 namespace OAI
 

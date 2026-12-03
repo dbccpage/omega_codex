@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMSchedule
-import hierarchy.TaggedShorterCheapCPU
+import Hierarchy.ProtocolRAMSchedule
+import Hierarchy.TaggedShorterCheapCPU
 
 namespace OAI
 /-! # Allowed opcodes at every linked controller instruction -/

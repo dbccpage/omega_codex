@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicKernelArithmetic
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceGeometricFrame
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicKernelArithmetic
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceGeometricFrame
 
 /-! # Intrinsic Kernel Sum Model -/
 

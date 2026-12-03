@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.UnipotentBracketGroup
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentBracketGroup
 
 /-! # Orthogonal Bracket Unit Compactness -/
 

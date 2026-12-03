@@ -1,7 +1,7 @@
-import category_theory.thomason.gray.GrayMappingInterchangeEvaluation
-import category_theory.thomason.simplicial.ExhaustionWeakEquivalence
-import category_theory.thomason.simplicial.HornWeakEquivalences
-import category_theory.thomason.simplicial.TerminalConeUniversal
+import CategoryTheory.Thomason.Gray.GrayMappingInterchangeEvaluation
+import CategoryTheory.Thomason.Simplicial.ExhaustionWeakEquivalence
+import CategoryTheory.Thomason.Simplicial.HornWeakEquivalences
+import CategoryTheory.Thomason.Simplicial.TerminalConeUniversal
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Data.Set.UnionLift
 import Mathlib.Topology.LocallyFinite

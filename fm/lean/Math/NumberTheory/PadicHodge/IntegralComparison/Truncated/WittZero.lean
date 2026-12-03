@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.truncated.Witt
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.Witt
 import Mathlib.RingTheory.WittVector.Complete
 
 /-! # Witt Zero -/

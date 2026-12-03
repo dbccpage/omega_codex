@@ -1,8 +1,8 @@
-import hierarchy.TaggedWireFundedTargetStage
-import hierarchy.TaggedWireChosenStripTarget
-import hierarchy.ProbeFixedEarnedLabels
-import hierarchy.ProbeFixedWideEarnedTree
-import hierarchy.TaggedWireFundedEarnedAgreement
+import Hierarchy.TaggedWireFundedTargetStage
+import Hierarchy.TaggedWireChosenStripTarget
+import Hierarchy.ProbeFixedEarnedLabels
+import Hierarchy.ProbeFixedWideEarnedTree
+import Hierarchy.TaggedWireFundedEarnedAgreement
 
 namespace OAI
 /-! # Physical load of a chosen original strip on the two alternative histogram histories -/

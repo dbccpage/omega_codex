@@ -1,6 +1,6 @@
-import set_theory.partition_principle.forcing.GroundStructuralForcingHistoryConstruction
-import set_theory.partition_principle.geometry.GroundRepresentativeIndexSteps
-import set_theory.partition_principle.transfinite.GroundRefinementFullIndexSize
+import SetTheory.PartitionPrinciple.Forcing.GroundStructuralForcingHistoryConstruction
+import SetTheory.PartitionPrinciple.Geometry.GroundRepresentativeIndexSteps
+import SetTheory.PartitionPrinciple.Transfinite.GroundRefinementFullIndexSize
 
 namespace OAI
 

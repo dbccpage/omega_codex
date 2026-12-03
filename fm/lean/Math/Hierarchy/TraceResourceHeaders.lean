@@ -1,5 +1,5 @@
-import hierarchy.TraceResourceRoom
-import hierarchy.TraceResourceMount
+import Hierarchy.TraceResourceRoom
+import Hierarchy.TraceResourceMount
 
 namespace OAI
 /-! # Installing the two fixed scan headers from common public words -/

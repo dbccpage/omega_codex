@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCountingBoundary
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCountingBoundary
 
 namespace OAI
 

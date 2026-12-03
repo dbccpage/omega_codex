@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme.RationalUnitEvaluation
-import algebraic_geometry.cycle_class.thom.WindingNormalization
+import AlgebraicGeometry.CycleClass.Thom.Scheme.RationalUnitEvaluation
+import AlgebraicGeometry.CycleClass.Thom.WindingNormalization
 
 /-! # Rational Boundary -/
 

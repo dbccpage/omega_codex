@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OperatorSpecification
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CompactKernels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OperatorSpecification
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CompactKernels
 
 /-! # Compact Kernel Prescription -/
 

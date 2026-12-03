@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SeparatedPositiveSum
-import combinatorics.progressions.polynomial.IntegerPolynomialActiveProfileSupport
+import Combinatorics.Progressions.Estimates.SeparatedPositiveSum
+import Combinatorics.Progressions.Polynomial.IntegerPolynomialActiveProfileSupport
 
 namespace OAI
 

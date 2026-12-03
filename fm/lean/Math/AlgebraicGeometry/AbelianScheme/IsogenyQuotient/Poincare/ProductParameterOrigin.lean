@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ZeroProduct
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ZeroProduct
 
 /-! # Product Parameter Origin -/
 

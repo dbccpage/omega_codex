@@ -3,7 +3,7 @@ import Mathlib.RingTheory.MvPolynomial.IrreducibleQuadratic
 import Mathlib.RingTheory.Polynomial.UniqueFactorization
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
-import analysis.laughlin.EnergyNonnegative
+import Analysis.Laughlin.EnergyNonnegative
 
 namespace OAI
 

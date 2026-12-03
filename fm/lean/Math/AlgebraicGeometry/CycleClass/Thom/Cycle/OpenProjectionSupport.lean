@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.cycle.RegularOpenProjection
-import algebraic_geometry.cycle_class.thom.projection.TargetSupport
+import AlgebraicGeometry.CycleClass.Thom.Cycle.RegularOpenProjection
+import AlgebraicGeometry.CycleClass.Thom.Projection.TargetSupport
 
 /-! # Open Projection Support -/
 

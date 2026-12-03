@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.DeRhamLattice
-import number_theory.padic_hodge.geometric_comparison.integral.FilteredOneBaseChange
-import number_theory.padic_hodge.geometric_comparison.SaturatedBase
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.DeRhamLattice
+import NumberTheory.PadicHodge.GeometricComparison.Integral.FilteredOneBaseChange
+import NumberTheory.PadicHodge.GeometricComparison.SaturatedBase
 
 /-! # Filtered Lattice -/
 

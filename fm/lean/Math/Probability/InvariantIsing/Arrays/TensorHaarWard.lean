@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorCoefficientDerivative
+import Probability.InvariantIsing.Arrays.TensorCoefficientDerivative
 
 namespace OAI
 

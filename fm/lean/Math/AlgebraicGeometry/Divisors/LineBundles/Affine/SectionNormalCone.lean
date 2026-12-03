@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.LocalizedSectionNormalCone
-import algebraic_geometry.divisors.line_bundles.normal.ConeLocalDetection
-import algebraic_geometry.divisors.line_bundles.normal.ConeSymmetric
+import AlgebraicGeometry.Divisors.LineBundles.LocalizedSectionNormalCone
+import AlgebraicGeometry.Divisors.LineBundles.Normal.ConeLocalDetection
+import AlgebraicGeometry.Divisors.LineBundles.Normal.ConeSymmetric
 
 /-! # Section Normal Cone -/
 

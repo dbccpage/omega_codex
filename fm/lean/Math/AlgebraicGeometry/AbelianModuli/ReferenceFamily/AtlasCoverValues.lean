@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.RepresentationAtlasIs
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RepresentationAtlasIs
 
 /-! # Atlas Cover Values -/
 

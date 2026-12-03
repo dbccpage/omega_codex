@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.GaussianKMSBoundary
-import analysis.kadison_kastler.EntireRealUniqueness
+import Analysis.KadisonKastler.GaussianKMSBoundary
+import Analysis.KadisonKastler.EntireRealUniqueness
 
 namespace OAI
 

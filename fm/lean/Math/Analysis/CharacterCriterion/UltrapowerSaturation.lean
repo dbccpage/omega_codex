@@ -1,4 +1,4 @@
-import analysis.character_criterion.DiagonalIteration
+import Analysis.CharacterCriterion.DiagonalIteration
 
 namespace OAI
 

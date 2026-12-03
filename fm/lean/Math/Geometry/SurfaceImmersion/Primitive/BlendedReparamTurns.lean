@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.BlendedVelocityPath
-import geometry.surface_immersion.primitive.PositiveDensityTurns
+import Geometry.SurfaceImmersion.Primitive.BlendedVelocityPath
+import Geometry.SurfaceImmersion.Primitive.PositiveDensityTurns
 
 namespace OAI
 

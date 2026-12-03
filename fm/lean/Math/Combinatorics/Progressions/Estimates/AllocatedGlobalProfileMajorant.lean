@@ -1,7 +1,7 @@
-import combinatorics.progressions.probability.AllocatedProbabilityProfileMass
-import combinatorics.progressions.probability.AllocatedProbabilityWindowMesh
-import combinatorics.progressions.probability.AllocatedSiteWindowProbability
-import combinatorics.progressions.probability.AllocatedWindowProbability
+import Combinatorics.Progressions.Probability.AllocatedProbabilityProfileMass
+import Combinatorics.Progressions.Probability.AllocatedProbabilityWindowMesh
+import Combinatorics.Progressions.Probability.AllocatedSiteWindowProbability
+import Combinatorics.Progressions.Probability.AllocatedWindowProbability
 
 namespace OAI
 

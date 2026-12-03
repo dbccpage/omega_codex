@@ -1,5 +1,5 @@
-import analysis.sphere_isometry.BarycentricBasic
-import analysis.sphere_isometry.ConvexDiameter
+import Analysis.SphereIsometry.BarycentricBasic
+import Analysis.SphereIsometry.ConvexDiameter
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith

@@ -1,5 +1,5 @@
-import probability.free_ising.trees.ConeComplementFusion
-import probability.free_ising.trees.PathCutCost
+import Probability.FreeIsing.Trees.ConeComplementFusion
+import Probability.FreeIsing.Trees.PathCutCost
 
 namespace OAI
 

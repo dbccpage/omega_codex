@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.approximation.PositiveVolterra
-import mathematical_physics.boltzmann.branching.MainPositiveRemainderBound
-import mathematical_physics.boltzmann.branching.SmallFirstGain
-import mathematical_physics.boltzmann.branching.TwoCoreLimit
-import mathematical_physics.boltzmann.compactness.SelectedLargeOutput
-import mathematical_physics.boltzmann.compactness.SelectedTwoGainLimit
+import MathematicalPhysics.Boltzmann.Approximation.PositiveVolterra
+import MathematicalPhysics.Boltzmann.Branching.MainPositiveRemainderBound
+import MathematicalPhysics.Boltzmann.Branching.SmallFirstGain
+import MathematicalPhysics.Boltzmann.Branching.TwoCoreLimit
+import MathematicalPhysics.Boltzmann.Compactness.SelectedLargeOutput
+import MathematicalPhysics.Boltzmann.Compactness.SelectedTwoGainLimit
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
 

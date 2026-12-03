@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.ChartCoefficientFaithful
-import analysis.hodge_theory.decomposition.CoordinateLp
-import algebraic_geometry.complex_multiplication.hodge_comparison.CutoffDifferential
+import Analysis.HodgeTheory.Decomposition.ChartCoefficientFaithful
+import Analysis.HodgeTheory.Decomposition.CoordinateLp
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CutoffDifferential
 
 /-! # Chart Test Absorption -/
 

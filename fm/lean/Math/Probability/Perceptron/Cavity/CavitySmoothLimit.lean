@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.LevelTrialApprox
-import probability.perceptron.cavity.CavityTelescoping
+import Probability.Perceptron.Variational.LevelTrialApprox
+import Probability.Perceptron.Cavity.CavityTelescoping
 
 namespace OAI
 

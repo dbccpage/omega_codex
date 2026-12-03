@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.RationalHeightDescent
+import SetTheory.PartitionPrinciple.Geometry.RationalHeightDescent
 
 namespace OAI
 

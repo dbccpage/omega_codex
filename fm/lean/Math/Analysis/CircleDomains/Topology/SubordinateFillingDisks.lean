@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.FillingDisks
-import analysis.circle_domains.transfer.SubordinateGridStage
+import Analysis.CircleDomains.Topology.FillingDisks
+import Analysis.CircleDomains.Transfer.SubordinateGridStage
 
 namespace OAI
 

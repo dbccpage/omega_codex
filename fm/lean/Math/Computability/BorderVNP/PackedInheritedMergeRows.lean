@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedMergeField
-import computability.border_vnp.PackedInheritedPlacementWork
+import Computability.BorderVNP.PackedInheritedMergeField
+import Computability.BorderVNP.PackedInheritedPlacementWork
 
 /-! # Merged site rows on the actual value stack with report operands
 

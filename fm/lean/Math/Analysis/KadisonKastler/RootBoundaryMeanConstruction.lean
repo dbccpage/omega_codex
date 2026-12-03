@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ScalarBoundaryRoot
-import analysis.kadison_kastler.ShiftBoundaryScalarAlgebra
+import Analysis.KadisonKastler.ScalarBoundaryRoot
+import Analysis.KadisonKastler.ShiftBoundaryScalarAlgebra
 
 namespace OAI
 

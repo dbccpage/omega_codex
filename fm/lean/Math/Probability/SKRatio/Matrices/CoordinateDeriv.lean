@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.matrices.TendstoGaussianPDFRealTop
+import Probability.SKRatio.Matrices.TendstoGaussianPDFRealTop
 
 namespace OAI
 

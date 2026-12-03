@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.assembly.attachment.Frame
-import linear_algebra.matrix_exponent.assembly.restore.Travel
-import linear_algebra.matrix_exponent.assembly.shipment.Bound
-import linear_algebra.matrix_exponent.assembly.Compute
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Frame
+import LinearAlgebra.MatrixExponent.Assembly.Restore.Travel
+import LinearAlgebra.MatrixExponent.Assembly.Shipment.Bound
+import LinearAlgebra.MatrixExponent.Assembly.Compute
 
 /-!
 # Assigning canonical slots and outlets

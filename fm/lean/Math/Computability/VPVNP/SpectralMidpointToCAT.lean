@@ -1,6 +1,6 @@
-import computability.vpvnp.Barycenter
-import computability.vpvnp.FractionalGeodesic
-import computability.vpvnp.WireGeodesic
+import Computability.VPVNP.Barycenter
+import Computability.VPVNP.FractionalGeodesic
+import Computability.VPVNP.WireGeodesic
 import Mathlib.Topology.Order.Compact
 
 /-!

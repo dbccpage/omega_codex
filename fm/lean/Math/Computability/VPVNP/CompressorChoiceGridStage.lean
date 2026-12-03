@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorChoiceGrid
-import computability.vpvnp.RAMParameters
-import computability.vpvnp.PrimedCounterRenameRun
+import Computability.VPVNP.CompressorChoiceGrid
+import Computability.VPVNP.RAMParameters
+import Computability.VPVNP.PrimedCounterRenameRun
 
 /-!
 # Executing rounded-grid selection and outer term choice on demand records

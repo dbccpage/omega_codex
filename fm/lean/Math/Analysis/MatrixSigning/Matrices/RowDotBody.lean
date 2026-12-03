@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.matrices.RowDotCounter
-import analysis.matrix_signing.matrices.RowDotModel
-import analysis.matrix_signing.matrices.RowDotPrimitives
+import Analysis.MatrixSigning.Matrices.RowDotCounter
+import Analysis.MatrixSigning.Matrices.RowDotModel
+import Analysis.MatrixSigning.Matrices.RowDotPrimitives
 
 namespace OAI
 

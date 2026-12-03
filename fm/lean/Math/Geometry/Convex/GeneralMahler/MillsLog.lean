@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Mills
+import Geometry.Convex.GeneralMahler.Mills
 
 namespace OAI
 /-! Polynomial bounds and primitive integrations for log profiles. -/

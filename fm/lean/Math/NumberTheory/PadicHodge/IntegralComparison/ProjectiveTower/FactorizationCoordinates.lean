@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.projective_tower.FactorizationTrace
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveTower.FactorizationTrace
 
 /-! # Factorization Coordinates -/
 

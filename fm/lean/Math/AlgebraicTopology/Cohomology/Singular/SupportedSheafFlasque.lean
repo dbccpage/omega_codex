@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.SheafClosedSupport
+import AlgebraicGeometry.CycleClass.Geometric.SheafClosedSupport
 
 /-! # Supported Sheaf Flasque -/
 

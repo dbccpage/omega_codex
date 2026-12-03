@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseTable
+import Computability.BorderVNP.ParseTable
 import Mathlib.Data.Nat.Log
 
 /-! # Binary parameter factors for a batch of coefficient queries

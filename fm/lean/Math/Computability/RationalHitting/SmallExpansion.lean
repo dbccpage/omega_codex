@@ -1,4 +1,4 @@
-import computability.rational_hitting.LaurentReduction
+import Computability.RationalHitting.LaurentReduction
 
 namespace OAI
 

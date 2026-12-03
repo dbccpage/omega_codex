@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanScaleTransition
+import GroupTheory.PolycyclicRecognition.Geometry.CartanScaleTransition
 
 namespace OAI
 

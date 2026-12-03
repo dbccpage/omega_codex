@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.SobolevEmbedding
+import Geometry.PrescribedPotential.SobolevEmbedding
 
 namespace OAI
 

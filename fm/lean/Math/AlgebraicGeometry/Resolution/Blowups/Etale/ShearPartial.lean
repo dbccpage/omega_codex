@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.relative.DifferentialEquiv
-import algebraic_geometry.resolution.blowups.etale.ModuleDerivations
-import algebraic_geometry.resolution.blowups.coordinate.Shear
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialEquiv
+import AlgebraicGeometry.Resolution.Blowups.Etale.ModuleDerivations
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.Shear
 
 /-! # Shear Partial -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.group_schemes.Tower
-import algebraic_geometry.group_schemes.CoordinateMaps
+import AlgebraicGeometry.GroupSchemes.Tower
+import AlgebraicGeometry.GroupSchemes.CoordinateMaps
 
 /-! # Nontrivial Multiplication -/
 

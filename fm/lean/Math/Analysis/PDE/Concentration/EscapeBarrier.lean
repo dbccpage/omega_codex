@@ -1,4 +1,4 @@
-import analysis.pde.concentration.RadialBarrier
+import Analysis.PDE.Concentration.RadialBarrier
 
 namespace OAI.Analysis.PDE.Concentration
 

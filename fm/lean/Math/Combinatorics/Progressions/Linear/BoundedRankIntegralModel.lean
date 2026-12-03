@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.FreeDegreeRankNilmanifold
+import Combinatorics.Progressions.Nilpotent.FreeDegreeRankNilmanifold
 
 namespace OAI
 

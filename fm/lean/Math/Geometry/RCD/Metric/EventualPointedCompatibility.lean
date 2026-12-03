@@ -1,4 +1,4 @@
-import geometry.rcd.metric.PointedLimitCompatibility
+import Geometry.RCD.Metric.PointedLimitCompatibility
 
 namespace OAI
 

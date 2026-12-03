@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenSeedIntervals
+import Computability.BorderVNP.ShortenSeedIntervals
 import Mathlib.Order.Interval.Finset.Fin
 
 /-!

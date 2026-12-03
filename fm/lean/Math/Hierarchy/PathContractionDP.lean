@@ -1,5 +1,5 @@
-import hierarchy.ChainProduct
-import hierarchy.PathTableVars
+import Hierarchy.ChainProduct
+import Hierarchy.PathTableVars
 
 namespace OAI
 /-! # Path contraction by propagation of boundary labels -/

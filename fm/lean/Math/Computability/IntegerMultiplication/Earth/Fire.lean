@@ -1,4 +1,4 @@
-import computability.integer_multiplication.earth.Half
+import Computability.IntegerMultiplication.Earth.Half
 
 namespace OAI
 namespace Computability

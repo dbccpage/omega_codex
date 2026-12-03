@@ -1,5 +1,5 @@
-import geometry.einstein_four.CotangentHamiltonian
-import geometry.einstein_four.FourDeterminantDerivative
+import Geometry.EinsteinFour.CotangentHamiltonian
+import Geometry.EinsteinFour.FourDeterminantDerivative
 import Mathlib.LinearAlgebra.Basis.Prod
 import Mathlib.Topology.Algebra.Module.Determinant
 

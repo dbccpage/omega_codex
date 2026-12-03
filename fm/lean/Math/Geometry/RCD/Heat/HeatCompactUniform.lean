@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HeatGammaEnergyEstimate
-import geometry.rcd.heat.HeatLaplacianContraction
-import geometry.rcd.sobolev.GammaLpNorm
+import Geometry.RCD.Heat.HeatGammaEnergyEstimate
+import Geometry.RCD.Heat.HeatLaplacianContraction
+import Geometry.RCD.Sobolev.GammaLpNorm
 
 namespace OAI
 

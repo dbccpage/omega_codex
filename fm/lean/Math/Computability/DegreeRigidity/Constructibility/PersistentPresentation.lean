@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.JumpIdeal
-import computability.degree_rigidity.set_models.IdealPresentation
+import Computability.DegreeRigidity.Computability.JumpIdeal
+import Computability.DegreeRigidity.SetModels.IdealPresentation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.FinitePositiveBound
+import Geometry.Borsuk.MatrixGeometry.FinitePositiveBound
 
 namespace OAI
 

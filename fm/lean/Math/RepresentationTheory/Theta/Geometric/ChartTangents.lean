@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.TangentSources
-import representation_theory.theta.geometric.RegularTangent
+import RepresentationTheory.Theta.Geometric.TangentSources
+import RepresentationTheory.Theta.Geometric.RegularTangent
 
 /-! # Chart Tangents -/
 

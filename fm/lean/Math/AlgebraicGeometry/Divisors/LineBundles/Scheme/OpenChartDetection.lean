@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.open.ImageCohomologyDetection
+import AlgebraicGeometry.Divisors.LineBundles.Open.ImageCohomologyDetection
 
 /-! # Open Chart Detection -/
 

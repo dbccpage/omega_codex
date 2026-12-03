@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundOrdinalEnumerationFamilies
+import SetTheory.PartitionPrinciple.Transfinite.GroundOrdinalEnumerationFamilies
 
 namespace OAI
 

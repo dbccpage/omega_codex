@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.IntegralTopology
-import representation_theory.theta.adelic.TensorProjective
-import representation_theory.weil.adelic_splitting.NontrivialLocalCharacter
-import representation_theory.weil.adelic_splitting.RationalLevi
+import RepresentationTheory.Theta.Adelic.IntegralTopology
+import RepresentationTheory.Theta.Adelic.TensorProjective
+import RepresentationTheory.Weil.AdelicSplitting.NontrivialLocalCharacter
+import RepresentationTheory.Weil.AdelicSplitting.RationalLevi
 
 /-! # Finite Schwartz -/
 

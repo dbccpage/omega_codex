@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.SimilaritySource
-import analysis.ancient_flat.geometry.NormalizedWindow
+import Analysis.AncientFlat.Evolution.SimilaritySource
+import Analysis.AncientFlat.Geometry.NormalizedWindow
 
 namespace OAI
 noncomputable section

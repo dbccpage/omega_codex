@@ -1,4 +1,4 @@
-import three_flat.diagonal.RefreshPartyNative
+import ThreeFlat.Diagonal.RefreshPartyNative
 
 namespace OAI
 /-! # Full per-half logical word widths, on the same seven registers as the bit lookup -/

@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.LocalBoundedStabilization
-import representation_theory.hecke.radial_dilation.SimultaneousFinitePhase
+import RepresentationTheory.Hecke.RadialDilation.LocalBoundedStabilization
+import RepresentationTheory.Hecke.RadialDilation.SimultaneousFinitePhase
 
 /-! # Local Finite Family Stabilization -/
 

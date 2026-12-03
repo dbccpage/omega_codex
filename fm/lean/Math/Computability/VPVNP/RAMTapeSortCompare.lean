@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeSortRecordCode
+import Computability.VPVNP.RAMTapeSortRecordCode
 
 /-! # Return values and exact costs of the physical sorting comparator -/
 

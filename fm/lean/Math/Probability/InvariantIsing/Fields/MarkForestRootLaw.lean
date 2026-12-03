@@ -1,4 +1,4 @@
-import probability.ising_perceptron.ChildLabel
+import Probability.IsingPerceptron.ChildLabel
 
 namespace OAI
 

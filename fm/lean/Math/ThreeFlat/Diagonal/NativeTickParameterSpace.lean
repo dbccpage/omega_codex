@@ -1,7 +1,7 @@
-import three_flat.diagonal.NavigationNodeArchive
-import three_flat.diagonal.PhysicalRegisterSpace
-import three_flat.diagonal.TraceBitParameterBudget
-import three_flat.ram.TraceMountedParameters
+import ThreeFlat.Diagonal.NavigationNodeArchive
+import ThreeFlat.Diagonal.PhysicalRegisterSpace
+import ThreeFlat.Diagonal.TraceBitParameterBudget
+import ThreeFlat.RAM.TraceMountedParameters
 
 namespace OAI
 /-! # Capacity for the tick parameters before the H trace is constructed -/

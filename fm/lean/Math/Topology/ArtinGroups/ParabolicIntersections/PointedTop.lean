@@ -1,8 +1,8 @@
-import topology.artin_groups.parabolic_intersections.PointedWeighted
-import topology.artin_groups.harmonic.FrameFamilyTopProportional
+import Topology.ArtinGroups.ParabolicIntersections.PointedWeighted
+import Topology.ArtinGroups.Harmonic.FrameFamilyTopProportional
 import Mathlib
-import topology.artin_groups.harmonic.FusionProfilePositiveEvery
-import topology.artin_groups.harmonic.FrameFamily
+import Topology.ArtinGroups.Harmonic.FusionProfilePositiveEvery
+import Topology.ArtinGroups.Harmonic.FrameFamily
 
 namespace OAI
 

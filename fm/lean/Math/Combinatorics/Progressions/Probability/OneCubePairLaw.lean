@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SampledCommonSlice
+import Combinatorics.Progressions.Estimates.SampledCommonSlice
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.nikodym.BallMass
+import Geometry.Nikodym.BallMass
 
 open OAI.Analysis.Fourier.Wave
 

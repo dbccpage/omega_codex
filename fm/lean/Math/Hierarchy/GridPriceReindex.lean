@@ -1,5 +1,5 @@
-import hierarchy.CorrectionProducts
-import linear_algebra.spectral_books.spectral_placement_prices.ShortenPrice
+import Hierarchy.CorrectionProducts
+import LinearAlgebra.SpectralBooks.SpectralPlacementPrices.ShortenPrice
 
 namespace OAI
 /-! # Price of a relabelled external bit bank -/

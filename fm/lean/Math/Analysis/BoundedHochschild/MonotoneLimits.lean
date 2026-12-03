@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.StarPreduals
+import Analysis.BoundedHochschild.StarPreduals
 
 namespace OAI
 

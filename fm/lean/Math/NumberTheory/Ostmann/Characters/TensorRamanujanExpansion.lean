@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.FiniteCoordinateEnergy
+import NumberTheory.Ostmann.Supply.FiniteCoordinateEnergy
 
 namespace OAI
 

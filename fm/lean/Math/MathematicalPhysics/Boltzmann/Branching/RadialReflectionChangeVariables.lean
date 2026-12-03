@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.NormalGainMeasureActions
+import MathematicalPhysics.Boltzmann.Branching.NormalGainMeasureActions
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.conjugate_points.Neck
+import Geometry.ConjugatePoints.Neck
 
 namespace OAI
 

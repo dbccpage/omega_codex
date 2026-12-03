@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.DiskHalfPlane
-import probability.sle.ChartMeasurability
+import Probability.SLE.DiskHalfPlane
+import Probability.SLE.ChartMeasurability
 
 namespace OAI
 

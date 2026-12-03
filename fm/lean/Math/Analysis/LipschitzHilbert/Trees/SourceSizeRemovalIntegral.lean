@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceTwoSidedSizeArea
-import analysis.lipschitz_hilbert.trees.SourceTwoSidedRemovedIntegral
+import Analysis.LipschitzHilbert.Trees.SourceTwoSidedSizeArea
+import Analysis.LipschitzHilbert.Trees.SourceTwoSidedRemovedIntegral
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.ExceptionalAffineChartRestriction
-import number_theory.pi_exponent.jets.AffineJetQuotient
+import NumberTheory.PiExponent.Ampleness.ExceptionalAffineChartRestriction
+import NumberTheory.PiExponent.Jets.AffineJetQuotient
 
 namespace OAI
 

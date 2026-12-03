@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.FrameMatrices
-import number_theory.arithmetic_groups.lattices.StabilizerRestriction
+import NumberTheory.ArithmeticGroups.Lattices.FrameMatrices
+import NumberTheory.ArithmeticGroups.Lattices.StabilizerRestriction
 
 /-! # Lattice Frame Action -/
 

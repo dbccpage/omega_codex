@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.VariationSum
+import Analysis.LipschitzHilbert.Estimates.VariationSum
 
 namespace OAI
 

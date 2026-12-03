@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedDyads
-import number_theory.cubic_moment.decomposition.StoppingLabelWeights
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedDyads
+import NumberTheory.CubicMoment.Decomposition.StoppingLabelWeights
 
 namespace OAI
 

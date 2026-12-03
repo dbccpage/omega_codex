@@ -1,6 +1,6 @@
-import probability.diluted_spin.JointGridSelection
-import probability.diluted_spin.RootShiftIntegrability
-import probability.diluted_spin.ScheduledRootMultileaf
+import Probability.DilutedSpin.JointGridSelection
+import Probability.DilutedSpin.RootShiftIntegrability
+import Probability.DilutedSpin.ScheduledRootMultileaf
 
 namespace OAI
 

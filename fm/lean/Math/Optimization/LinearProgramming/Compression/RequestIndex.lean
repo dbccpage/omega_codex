@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.RequestBasis
-import optimization.linear_programming.compression.Online
+import Optimization.LinearProgramming.Compression.RequestBasis
+import Optimization.LinearProgramming.Compression.Online
 import Mathlib.Data.Finset.Sort
 import Mathlib.Data.Finset.Preimage
 

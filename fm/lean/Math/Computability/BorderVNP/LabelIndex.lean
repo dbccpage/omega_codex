@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATableState
+import Computability.BorderVNP.RoutingISATableState
 
 /-! # Sparse incidence directories for the public label chooser (§8.1)
 

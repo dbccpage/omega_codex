@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialSmallInverse
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSmallInverse
 
 namespace OAI
 

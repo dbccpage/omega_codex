@@ -1,4 +1,4 @@
-import information_theory.entanglement.ProductInstrumentStep
+import InformationTheory.Entanglement.ProductInstrumentStep
 
 namespace OAI
 

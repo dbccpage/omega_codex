@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.CochainQuotientCohomology
-import number_theory.padic_hodge.geometric_comparison.AdicCompatible
+import NumberTheory.PadicHodge.GeometricComparison.CochainQuotientCohomology
+import NumberTheory.PadicHodge.GeometricComparison.AdicCompatible
 
 /-! # Cochain Quotient Tower -/
 

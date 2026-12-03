@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.conductivity.branching.PhysicalFiniteEndingData
-import analysis.conductivity.flux.PhysicalSplicedGreen
-import analysis.conductivity.variational.CentralCorrectedRepresentative
-import analysis.conductivity.variational.PhysicalEndOpen
-import analysis.conductivity.geometry.PhysicalRegionGluing
+import Analysis.Conductivity.Branching.PhysicalFiniteEndingData
+import Analysis.Conductivity.Flux.PhysicalSplicedGreen
+import Analysis.Conductivity.Variational.CentralCorrectedRepresentative
+import Analysis.Conductivity.Variational.PhysicalEndOpen
+import Analysis.Conductivity.Geometry.PhysicalRegionGluing
 
 namespace OAI
 

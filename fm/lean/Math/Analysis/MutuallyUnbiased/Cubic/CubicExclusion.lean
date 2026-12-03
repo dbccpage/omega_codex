@@ -1,6 +1,6 @@
 import Mathlib.Data.Fintype.EquivFin
-import analysis.mutually_unbiased.cubic.CubicHadamard
-import analysis.mutually_unbiased.cubic.CubicBlock
+import Analysis.MutuallyUnbiased.Cubic.CubicHadamard
+import Analysis.MutuallyUnbiased.Cubic.CubicBlock
 
 namespace OAI
 

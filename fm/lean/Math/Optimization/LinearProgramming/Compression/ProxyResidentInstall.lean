@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProxyResidentInstallCore
-import optimization.linear_programming.compression.ProxyResidentLayout
+import Optimization.LinearProgramming.Compression.ProxyResidentInstallCore
+import Optimization.LinearProgramming.Compression.ProxyResidentLayout
 
 /-! Native installation of the finite ordinary cache into the resident numerical RAM. -/
 

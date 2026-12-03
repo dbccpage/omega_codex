@@ -1,5 +1,5 @@
-import combinatorics.binary_edit.SegmentCode
-import combinatorics.binary_edit.LCS
+import Combinatorics.BinaryEdit.SegmentCode
+import Combinatorics.BinaryEdit.LCS
 
 namespace OAI
 

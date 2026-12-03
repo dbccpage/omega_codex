@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.BinaryStackMoves
-import analysis.matrix_signing.arithmetic.RationalCompareCorrectness
+import Analysis.MatrixSigning.Machines.BinaryStackMoves
+import Analysis.MatrixSigning.Arithmetic.RationalCompareCorrectness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.ShrinkDemands
-import three_flat.diagonal.CompressorIncidences
+import ThreeFlat.Diagonal.ShrinkDemands
+import ThreeFlat.Diagonal.CompressorIncidences
 
 namespace OAI
 /-! # Width and rank sums obtained by the two local bundle scans -/

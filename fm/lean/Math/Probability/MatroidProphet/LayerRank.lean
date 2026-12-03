@@ -1,4 +1,4 @@
-import probability.matroid_prophet.LayerGreedy
+import Probability.MatroidProphet.LayerGreedy
 
 namespace OAI
 

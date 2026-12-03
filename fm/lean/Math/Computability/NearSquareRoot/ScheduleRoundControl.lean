@@ -1,4 +1,4 @@
-import computability.near_square_root.ShortWordSpace
+import Computability.NearSquareRoot.ShortWordSpace
 
 /-!
 # Physical enumeration of geometric scheduling slots

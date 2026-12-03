@@ -1,9 +1,9 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarCDFLimit
-import probability.sk_barriers.hierarchy.HierarchySandwich
-import probability.sk_barriers.hierarchy.HierarchyScoreGeneral
-import probability.sk_barriers.scalar.ScalarSymmetricTaylor
-import probability.sk_barriers.scalar.UniformExpansion
+import Probability.SKBarriers.Scalar.ScalarCDFLimit
+import Probability.SKBarriers.Hierarchy.HierarchySandwich
+import Probability.SKBarriers.Hierarchy.HierarchyScoreGeneral
+import Probability.SKBarriers.Scalar.ScalarSymmetricTaylor
+import Probability.SKBarriers.Scalar.UniformExpansion
 
 namespace OAI
 

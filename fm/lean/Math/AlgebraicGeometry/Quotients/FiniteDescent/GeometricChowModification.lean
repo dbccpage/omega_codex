@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.ProjectiveChowModification
-import algebraic_geometry.quotients.finite_descent.GeometricModificationIntegral
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveChowModification
+import AlgebraicGeometry.Quotients.FiniteDescent.GeometricModificationIntegral
 
 /-! # Geometric Chow Modification -/
 

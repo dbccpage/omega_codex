@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.Model
+import Geometry.QuadricBundles.Model
 
 namespace OAI
 

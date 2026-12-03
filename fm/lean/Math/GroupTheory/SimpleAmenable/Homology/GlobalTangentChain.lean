@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.LabelShiftedCharts
-import group_theory.simple_amenable.polygon_geometry.RectangularBound
+import GroupTheory.SimpleAmenable.PolygonGeometry.LabelShiftedCharts
+import GroupTheory.SimpleAmenable.PolygonGeometry.RectangularBound
 
 namespace OAI
 

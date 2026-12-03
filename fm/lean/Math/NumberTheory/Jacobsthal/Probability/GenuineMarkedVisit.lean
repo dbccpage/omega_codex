@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.analysis.RawCompactPlacement
+import NumberTheory.Jacobsthal.Analysis.RawCompactPlacement
 
 namespace OAI
 

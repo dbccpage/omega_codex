@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceSlottedLattice
-import analysis.lipschitz_hilbert.trees.SourcePhysicalCoefficient
-import analysis.lipschitz_hilbert.trees.SourcePolarizedInterval
+import Analysis.LipschitzHilbert.Trees.SourceSlottedLattice
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalCoefficient
+import Analysis.LipschitzHilbert.Trees.SourcePolarizedInterval
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.OccupationAlgebra
-import probability.ballisticity.crossings.CommonCutCounting
+import Probability.Ballisticity.Estimates.OccupationAlgebra
+import Probability.Ballisticity.Crossings.CommonCutCounting
 
 namespace OAI
 

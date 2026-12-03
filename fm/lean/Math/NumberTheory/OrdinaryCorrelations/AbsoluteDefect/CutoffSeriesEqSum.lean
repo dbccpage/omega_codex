@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.Vertical
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Vertical
 
 namespace OAI
 

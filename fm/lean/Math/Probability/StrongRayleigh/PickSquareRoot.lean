@@ -1,4 +1,4 @@
-import probability.strong_rayleigh.RightHalfPlaneDerivative
+import Probability.StrongRayleigh.RightHalfPlaneDerivative
 
 namespace OAI
 

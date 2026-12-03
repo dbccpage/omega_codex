@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelRepairCoordinates
+import Computability.NearSquareRoot.KernelRepairCoordinates
 import Mathlib.LinearAlgebra.Matrix.Reindex
 
 /-! # The binary query pencil on independent rational component rows -/

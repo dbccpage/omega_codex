@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RandomWalkIdentityBoundary
+import Analysis.KadisonKastler.RandomWalkIdentityBoundary
 
 namespace OAI
 

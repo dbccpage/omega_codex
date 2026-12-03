@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.HorizontalGraphComplexification
-import analysis.symmetric_domains.SquarefreeRelationOffDenominator
+import Analysis.SymmetricDomains.HorizontalGraphComplexification
+import Analysis.SymmetricDomains.SquarefreeRelationOffDenominator
 
 namespace OAI
 

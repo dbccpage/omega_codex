@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.SectionPullback
+import AlgebraicGeometry.Seshadri.Sheaves.SectionPullback
 
 namespace OAI
 

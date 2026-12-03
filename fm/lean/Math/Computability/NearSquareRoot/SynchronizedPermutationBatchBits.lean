@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPermutationBatchSemantics
+import Computability.NearSquareRoot.SynchronizedPermutationBatchSemantics
 
 /-! # The literal bit action of one batched switch layer -/
 

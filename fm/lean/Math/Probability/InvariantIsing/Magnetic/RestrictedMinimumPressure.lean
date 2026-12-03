@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.PriorZeroFieldPressure
+import Probability.InvariantIsing.Fields.PriorZeroFieldPressure
 
 namespace OAI
 

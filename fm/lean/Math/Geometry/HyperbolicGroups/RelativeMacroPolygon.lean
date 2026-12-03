@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConeMappedWalk
-import geometry.hyperbolic_groups.RelativeApexLocal
+import Geometry.HyperbolicGroups.ConeMappedWalk
+import Geometry.HyperbolicGroups.RelativeApexLocal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PolarizedPELFamilyTangent
-import algebraic_geometry.abelian_moduli.reference_family.PELAffineTangentInjection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PolarizedPELFamilyTangent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PELAffineTangentInjection
 
 /-! # Fine PEL Tangent Dimension -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.RestrictedAwaySame
-import representation_theory.theta.adelic.FiniteSchwartz
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RestrictedAwaySame
+import RepresentationTheory.Theta.Adelic.FiniteSchwartz
 
 /-! # Active Away Projection -/
 

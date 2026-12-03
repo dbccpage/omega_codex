@@ -1,5 +1,5 @@
-import computability.bin_packing.arithmetic.NatExpression
-import computability.bin_packing.inventory.InventoryPrefixConservation
+import Computability.BinPacking.Arithmetic.NatExpression
+import Computability.BinPacking.Inventory.InventoryPrefixConservation
 
 namespace OAI
 

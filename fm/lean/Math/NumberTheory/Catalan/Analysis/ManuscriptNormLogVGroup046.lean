@@ -1,4 +1,4 @@
-import number_theory.catalan.analysis.ManuscriptNormLogVGroup056
+import NumberTheory.Catalan.Analysis.ManuscriptNormLogVGroup056
 
 namespace OAI
 

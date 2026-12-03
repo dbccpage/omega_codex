@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CoarseShiftedShort
-import number_theory.joint_dickman.arithmetic.ResidueSmoothingIdentity
+import NumberTheory.JointDickman.Counting.CoarseShiftedShort
+import NumberTheory.JointDickman.Arithmetic.ResidueSmoothingIdentity
 
 namespace OAI
 

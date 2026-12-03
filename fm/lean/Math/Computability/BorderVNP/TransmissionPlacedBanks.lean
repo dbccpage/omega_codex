@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionPlacedImage
-import computability.border_vnp.TransmissionAcrossHistory
+import Computability.BorderVNP.TransmissionPlacedImage
+import Computability.BorderVNP.TransmissionAcrossHistory
 
 /-! # Reconstructing physical endpoint banks inside returning directory scans -/
 

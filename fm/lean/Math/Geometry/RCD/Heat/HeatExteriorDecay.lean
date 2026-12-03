@@ -1,4 +1,4 @@
-import geometry.rcd.heat.GaussianMassEnvelope
+import Geometry.RCD.Heat.GaussianMassEnvelope
 
 namespace OAI
 

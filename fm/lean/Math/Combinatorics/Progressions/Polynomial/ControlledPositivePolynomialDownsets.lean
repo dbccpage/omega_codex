@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.SquarefreeModelBudget
-import combinatorics.progressions.estimates.NativePositiveCoefficientBases
+import Combinatorics.Progressions.Dynamics.SquarefreeModelBudget
+import Combinatorics.Progressions.Estimates.NativePositiveCoefficientBases
 
 namespace OAI
 

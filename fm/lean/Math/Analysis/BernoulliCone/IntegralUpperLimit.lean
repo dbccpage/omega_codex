@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.IntegratedPrimitive
+import Analysis.BernoulliCone.IntegratedPrimitive
 
 namespace OAI
 

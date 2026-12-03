@@ -1,4 +1,4 @@
-import hierarchy.ProbeFormats
+import Hierarchy.ProbeFormats
 import Mathlib.Data.Finset.Sort
 import Mathlib.Data.Fintype.Perm
 

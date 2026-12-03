@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.sphere.GaussianPolar
+import Probability.Perceptron.Sphere.GaussianPolar
 
 namespace OAI
 

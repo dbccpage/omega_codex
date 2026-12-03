@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.WeakRightAveraging
-import analysis.bounded_hochschild.CompactInvariantSets
+import Analysis.BoundedHochschild.WeakRightAveraging
+import Analysis.BoundedHochschild.CompactInvariantSets
 
 namespace OAI
 

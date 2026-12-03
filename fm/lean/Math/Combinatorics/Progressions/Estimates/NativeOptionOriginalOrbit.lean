@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.OptionMarkedPolynomialProjection
-import combinatorics.progressions.polynomial.RefilteredPolynomialProjection
+import Combinatorics.Progressions.Polynomial.OptionMarkedPolynomialProjection
+import Combinatorics.Progressions.Polynomial.RefilteredPolynomialProjection
 
 namespace OAI
 

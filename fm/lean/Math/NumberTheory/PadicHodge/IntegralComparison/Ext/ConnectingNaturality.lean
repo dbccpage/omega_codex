@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ext.ZeroCokernel
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ZeroCokernel
 
 /-! # Connecting Naturality -/
 

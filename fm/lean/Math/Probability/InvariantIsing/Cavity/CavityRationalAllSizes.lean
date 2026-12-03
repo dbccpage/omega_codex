@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityAffinePressureLimit
-import probability.invariant_ising.cavity.CavityResidueConvergence
+import Probability.InvariantIsing.Cavity.CavityAffinePressureLimit
+import Probability.InvariantIsing.Cavity.CavityResidueConvergence
 
 namespace OAI
 

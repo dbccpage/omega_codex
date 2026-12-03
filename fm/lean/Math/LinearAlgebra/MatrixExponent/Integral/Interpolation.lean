@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.integral.Nodes
+import LinearAlgebra.MatrixExponent.Integral.Nodes
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-! # Polynomial interpolation over algebraic integers -/

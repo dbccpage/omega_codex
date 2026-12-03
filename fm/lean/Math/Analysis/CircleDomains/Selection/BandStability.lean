@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.BandLimits
+import Analysis.CircleDomains.Uniformization.BandLimits
 import Mathlib.Topology.MetricSpace.HausdorffDistance
 import Mathlib.Analysis.Normed.Group.Lemmas
 import Mathlib.Analysis.Normed.Group.Real

@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.ScaleGeometry
+import NumberTheory.ShortEgyptian.ScaleGeometry
 
 namespace OAI
 

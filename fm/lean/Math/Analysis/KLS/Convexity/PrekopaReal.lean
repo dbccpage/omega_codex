@@ -1,4 +1,4 @@
-import analysis.kls.convexity.Prekopa
+import Analysis.KLS.Convexity.Prekopa
 
 namespace OAI
 

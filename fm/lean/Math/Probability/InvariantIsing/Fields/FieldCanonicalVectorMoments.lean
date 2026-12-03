@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldEndpointMoment
+import Probability.InvariantIsing.Fields.FieldEndpointMoment
 
 namespace OAI
 

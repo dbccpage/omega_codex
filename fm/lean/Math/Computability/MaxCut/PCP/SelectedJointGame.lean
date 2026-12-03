@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.DistributionMaps
-import computability.max_cut.pcp.SelectedInformation
+import Computability.MaxCut.PCP.DistributionMaps
+import Computability.MaxCut.PCP.SelectedInformation
 
 namespace OAI
 

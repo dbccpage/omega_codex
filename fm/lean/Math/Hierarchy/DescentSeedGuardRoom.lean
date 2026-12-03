@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedTokenLaneFit
-import hierarchy.DescentSeedPrintedPitch
-import hierarchy.DescentStackScale
+import Hierarchy.DescentSeedTokenLaneFit
+import Hierarchy.DescentSeedPrintedPitch
+import Hierarchy.DescentStackScale
 
 namespace OAI
 /-! # Native width guards on the arbitrary original ballot checker and its retained primitive pages -/

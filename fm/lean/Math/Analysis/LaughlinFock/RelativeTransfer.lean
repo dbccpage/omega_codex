@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.RowTraces
+import Analysis.LaughlinFock.RowTraces
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.routing.StableCompactionRank
+import ThreeFlat.Routing.StableCompactionRank
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 

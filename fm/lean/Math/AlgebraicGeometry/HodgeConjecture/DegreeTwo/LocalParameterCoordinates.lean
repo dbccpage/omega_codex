@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ParameterCoordinates
-import algebraic_geometry.hodge_conjecture.degree_two.PrincipalSmoothLocalization
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ParameterCoordinates
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PrincipalSmoothLocalization
 
 /-! # Local Parameter Coordinates -/
 

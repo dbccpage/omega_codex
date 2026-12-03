@@ -1,6 +1,6 @@
-import computability.fourier_transform.WordCompilation
-import computability.fourier_transform.SectorPacking
-import computability.fourier_transform.TraversalPrograms
+import Computability.FourierTransform.WordCompilation
+import Computability.FourierTransform.SectorPacking
+import Computability.FourierTransform.TraversalPrograms
 
 namespace OAI
 

@@ -5,9 +5,9 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.Notation
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Mathlib.Algebra.Homology.Notation
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_geometry.cycle.transport.CohomologySheaf
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Definitions.AlgebraicGeometry.Cycle.Transport.CohomologySheaf
 
 namespace OAI.AlgebraicGeometry.Cycle.TransportCohomologySection
 

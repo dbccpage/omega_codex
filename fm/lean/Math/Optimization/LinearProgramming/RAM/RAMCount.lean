@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Code
+import Optimization.LinearProgramming.RAM.Code
 
 /-! Address-register arithmetic built from unit-cost RAM increments and decrements. -/
 namespace OAI

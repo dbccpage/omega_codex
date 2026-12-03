@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFeedAction
-import hierarchy.TaggedWireWidthRebase
+import Hierarchy.TaggedWireFeedAction
+import Hierarchy.TaggedWireWidthRebase
 
 namespace OAI
 /-! # One deterministic feed matrix on the original chronological width functions -/

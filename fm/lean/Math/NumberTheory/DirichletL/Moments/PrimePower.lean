@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.Correlation
+import NumberTheory.DirichletL.Moments.Correlation
 import Mathlib.NumberTheory.NumberField.Basic
 import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 import Mathlib.RingTheory.Ideal.Quotient.PowTransition

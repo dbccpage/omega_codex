@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.VariableMetricIntegral
-import algebraic_geometry.divisor_class.chern.holomorphic.AdjointPointPairs
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.VariableMetricIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AdjointPointPairs
 
 /-! # Restricted Pair Zero -/
 

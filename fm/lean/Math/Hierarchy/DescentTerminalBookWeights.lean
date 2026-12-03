@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRouteInvoice
-import hierarchy.DescentTerminalWeightWords
+import Hierarchy.DescentTerminalRouteInvoice
+import Hierarchy.DescentTerminalWeightWords
 
 namespace OAI
 /-! # Sizes of the physical book dictionaries and values of every printed weight -/

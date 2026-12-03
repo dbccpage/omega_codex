@@ -1,4 +1,4 @@
-import geometry.rcd.heat.LogarithmicEnergyIdentity
+import Geometry.RCD.Heat.LogarithmicEnergyIdentity
 
 namespace OAI
 

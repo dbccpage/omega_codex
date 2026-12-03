@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_open.QuasicoherentEpimorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineOpen.QuasicoherentEpimorphisms
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-! # Coefficient Section Exactness -/

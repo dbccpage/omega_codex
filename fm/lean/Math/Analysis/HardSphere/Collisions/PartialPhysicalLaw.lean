@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.AuxiliaryChecks
-import analysis.hard_sphere.conditioning.ConditionedCommon
+import Analysis.HardSphere.Geometry.AuxiliaryChecks
+import Analysis.HardSphere.Conditioning.ConditionedCommon
 
 namespace OAI
 

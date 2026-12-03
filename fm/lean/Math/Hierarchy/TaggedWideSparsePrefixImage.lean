@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideDatedROM
+import Hierarchy.TaggedWideDatedROM
 
 namespace OAI
 /-! # Rewriting the prepared advice on the actual postsettlement heap -/

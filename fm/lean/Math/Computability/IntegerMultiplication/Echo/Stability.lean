@@ -1,4 +1,4 @@
-import computability.integer_multiplication.echo.Global
+import Computability.IntegerMultiplication.Echo.Global
 
 namespace OAI
 namespace Computability

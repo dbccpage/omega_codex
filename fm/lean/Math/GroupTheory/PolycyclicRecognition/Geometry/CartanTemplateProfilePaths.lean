@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanSelectedProfilePaths
-import group_theory.polycyclic_recognition.geometry.CartanTemplateSupports
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSelectedProfilePaths
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTemplateSupports
 
 namespace OAI
 

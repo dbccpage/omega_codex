@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveHeader
-import computability.near_square_root.InterchangeROMAddressAffineWidthRestore
-import computability.near_square_root.BoundedProductRight
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveHeader
+import Computability.NearSquareRoot.InterchangeROMAddressAffineWidthRestore
+import Computability.NearSquareRoot.BoundedProductRight
 
 /-! # Retaining the short directory header through generated batch programs -/
 

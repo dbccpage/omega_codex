@@ -1,8 +1,8 @@
-import algebraic_geometry.comparison.betti.ManifoldHolomorphicStalk
-import algebraic_geometry.comparison.betti.holomorphic.RingedMap
-import algebraic_geometry.comparison.betti.module.RingedStalkPushforward
-import algebraic_geometry.comparison.betti.LocalHolomorphicComposition
-import algebraic_geometry.comparison.betti.holomorphic.GermMaps
+import AlgebraicGeometry.Comparison.Betti.ManifoldHolomorphicStalk
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.RingedMap
+import AlgebraicGeometry.Comparison.Betti.Module.RingedStalkPushforward
+import AlgebraicGeometry.Comparison.Betti.LocalHolomorphicComposition
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.GermMaps
 
 /-! # Ringed Stalk Charts -/
 

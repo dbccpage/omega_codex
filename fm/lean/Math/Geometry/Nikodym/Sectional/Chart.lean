@@ -1,5 +1,5 @@
-import geometry.nikodym.sectional.Definition
-import geometry.nikodym.SpaceFormChart
+import Geometry.Nikodym.Sectional.Definition
+import Geometry.Nikodym.SpaceFormChart
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

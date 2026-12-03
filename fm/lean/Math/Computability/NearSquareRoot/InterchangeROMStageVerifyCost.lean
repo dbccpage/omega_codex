@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMStageVerifyPayload
+import Computability.NearSquareRoot.InterchangeROMStageVerifyPayload
 
 /-! # Recursive charges of the selected, decoded rectangle stage -/
 

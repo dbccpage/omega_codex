@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.periodic_groups.formulas.BooleanCircuits
-import group_theory.periodic_groups.formulas.Addressable
+import GroupTheory.PeriodicGroups.Formulas.BooleanCircuits
+import GroupTheory.PeriodicGroups.Formulas.Addressable
 
 namespace OAI
 

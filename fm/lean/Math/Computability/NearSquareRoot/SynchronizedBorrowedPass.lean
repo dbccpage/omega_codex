@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedBorrowing
-import computability.near_square_root.SynchronizedComplement
+import Computability.NearSquareRoot.SynchronizedBorrowing
+import Computability.NearSquareRoot.SynchronizedComplement
 import Mathlib.Data.Matrix.ColumnRowPartitioned
 
 /-! Applying restored transforms on borrowed coordinates. Each batch may borrow

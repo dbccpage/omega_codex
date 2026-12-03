@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingOutsideResidues
-import number_theory.ostmann.arithmetic.MovingReducedCoefficient
+import NumberTheory.Ostmann.Arithmetic.MovingOutsideResidues
+import NumberTheory.Ostmann.Arithmetic.MovingReducedCoefficient
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ParameterDifferential
-import algebraic_geometry.hodge_conjecture.degree_two.SubmersionCoordinates
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ParameterDifferential
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SubmersionCoordinates
 
 /-! # Parameter Coordinates -/
 

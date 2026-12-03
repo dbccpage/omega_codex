@@ -1,11 +1,11 @@
 import Mathlib
-import probability.sk_support.diffusion.AbsIncrement
-import probability.sk_support.diffusion.FeedbackVerification
-import probability.sk_support.backward.BackwardGradientMild
-import probability.sk_support.foundations.StepData
-import probability.sk_support.support.NoTerminalPlateau
-import probability.sk_support.support.GapCurvature
-import probability.sk_support.diffusion.Uniqueness
+import Probability.SKSupport.Diffusion.AbsIncrement
+import Probability.SKSupport.Diffusion.FeedbackVerification
+import Probability.SKSupport.Backward.BackwardGradientMild
+import Probability.SKSupport.Foundations.StepData
+import Probability.SKSupport.Support.NoTerminalPlateau
+import Probability.SKSupport.Support.GapCurvature
+import Probability.SKSupport.Diffusion.Uniqueness
 
 namespace OAI
 

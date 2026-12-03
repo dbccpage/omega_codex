@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.ContinuousBracketChange
-import number_theory.arithmetic_groups.lattices.minkowski.LieLocalExponential
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousBracketChange
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.LieLocalExponential
 import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 
 /-! # Change Derivative -/

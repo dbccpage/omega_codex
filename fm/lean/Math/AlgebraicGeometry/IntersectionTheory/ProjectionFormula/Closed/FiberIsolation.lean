@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.local.ParameterFiber
-import algebraic_geometry.intersection_theory.projection_formula.GeometricSupportLocalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.ParameterFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GeometricSupportLocalization
 
 /-! # Fiber Isolation -/
 

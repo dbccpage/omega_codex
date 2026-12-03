@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.CharacterPolynomialDistance
-import number_theory.joint_dickman.amplification.HalaszMeanLimit
-import number_theory.joint_dickman.counting.NearCofactorWindow
+import NumberTheory.JointDickman.Analysis.CharacterPolynomialDistance
+import NumberTheory.JointDickman.Amplification.HalaszMeanLimit
+import NumberTheory.JointDickman.Counting.NearCofactorWindow
 
 namespace OAI
 

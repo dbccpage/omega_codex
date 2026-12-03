@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import number_theory.ostmann.supply.GoodSieveMultipliers
+import NumberTheory.Ostmann.Supply.GoodSieveMultipliers
 
 namespace OAI
 

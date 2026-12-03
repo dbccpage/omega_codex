@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.variational.StepEntropy
-import probability.perceptron.variational.RightDerivativeIntegral
-import probability.perceptron.variational.DensityLipschitz
+import Probability.Perceptron.Variational.StepEntropy
+import Probability.Perceptron.Variational.RightDerivativeIntegral
+import Probability.Perceptron.Variational.DensityLipschitz
 
 namespace OAI
 

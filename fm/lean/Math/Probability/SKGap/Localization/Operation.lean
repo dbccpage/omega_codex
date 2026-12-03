@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.DiscreteMatrixCalculus
-import probability.sk_gap.localization.Error
+import Probability.SKGap.Matrix.DiscreteMatrixCalculus
+import Probability.SKGap.Localization.Error
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gram.EuclideanDomain
-import number_theory.cubic_gram.Periodization
+import NumberTheory.CubicGram.EuclideanDomain
+import NumberTheory.CubicGram.Periodization
 
 namespace OAI
 

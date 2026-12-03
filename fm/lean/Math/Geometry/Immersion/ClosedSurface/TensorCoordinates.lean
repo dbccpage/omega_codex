@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.MetricTensors
+import Geometry.Immersion.ClosedSurface.MetricTensors
 
 namespace OAI
 

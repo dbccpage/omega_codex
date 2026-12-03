@@ -1,4 +1,4 @@
-import hierarchy.DescentSharedBookScan
+import Hierarchy.DescentSharedBookScan
 
 namespace OAI
 /-! # Native host-by-shape rows contain the installed fallback ranks -/

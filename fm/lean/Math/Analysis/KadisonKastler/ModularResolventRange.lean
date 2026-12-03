@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ModularPairingComplexification
-import analysis.kadison_kastler.ModularRadonSelfAdjoint
-import analysis.kadison_kastler.TomitaCentralizerGraph
+import Analysis.KadisonKastler.ModularPairingComplexification
+import Analysis.KadisonKastler.ModularRadonSelfAdjoint
+import Analysis.KadisonKastler.TomitaCentralizerGraph
 
 namespace OAI
 

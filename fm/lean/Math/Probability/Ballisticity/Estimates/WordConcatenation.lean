@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.geometry.FiniteWordGeometry
-import probability.ballisticity.estimates.SuccessfulWords
+import Probability.Ballisticity.Geometry.FiniteWordGeometry
+import Probability.Ballisticity.Estimates.SuccessfulWords
 
 namespace OAI
 

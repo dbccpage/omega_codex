@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedRoutingExport
-import computability.border_vnp.PackedRoutingHeaders
-import computability.border_vnp.PrivatePlacementNetwork
+import Computability.BorderVNP.PackedRoutingExport
+import Computability.BorderVNP.PackedRoutingHeaders
+import Computability.BorderVNP.PrivatePlacementNetwork
 
 /-! # The native geometry arrays supply the true cell-bank placement
 

@@ -1,4 +1,4 @@
-import analysis.metric_entropy.DirectionTuples
+import Analysis.MetricEntropy.DirectionTuples
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Finset.Max
 import Mathlib.Data.Finset.Powerset

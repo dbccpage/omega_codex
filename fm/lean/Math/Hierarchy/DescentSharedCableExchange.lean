@@ -1,5 +1,5 @@
-import hierarchy.DescentSharedCableNames
-import hierarchy.DescentPackedGroupExchange
+import Hierarchy.DescentSharedCableNames
+import Hierarchy.DescentPackedGroupExchange
 
 namespace OAI
 /-! # Short remote source-wire receipts across genuine shared neighbor words -/

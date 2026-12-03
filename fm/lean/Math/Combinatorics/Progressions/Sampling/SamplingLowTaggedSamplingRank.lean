@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.LowTaggedCoordinateRestriction
-import combinatorics.progressions.polynomial.PiCoordinatePolynomialCoefficients
+import Combinatorics.Progressions.Geometry.LowTaggedCoordinateRestriction
+import Combinatorics.Progressions.Polynomial.PiCoordinatePolynomialCoefficients
 
 namespace OAI
 

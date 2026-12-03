@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.WeakLenses
+import Analysis.DiamondDistortion.WeakLenses
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMSortCost
-import computability.vpvnp.RAMSortIncident
-import computability.vpvnp.RAMSortBlockSlices
+import Computability.VPVNP.RAMSortCost
+import Computability.VPVNP.RAMSortIncident
+import Computability.VPVNP.RAMSortBlockSlices
 
 /-!
 # Costed sorting replay on the validator's physical messages

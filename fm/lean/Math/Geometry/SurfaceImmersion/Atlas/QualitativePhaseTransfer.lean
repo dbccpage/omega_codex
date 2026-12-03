@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.AtlasPhases
+import Geometry.Immersion.ClosedSurface.AtlasPhases
 
 namespace OAI
 

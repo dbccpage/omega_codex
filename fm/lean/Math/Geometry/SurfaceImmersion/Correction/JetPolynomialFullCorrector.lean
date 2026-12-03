@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.JetPolynomialOperations
-import geometry.surface_immersion.correction.LocalPeriodicCorrector
+import Geometry.SurfaceImmersion.Correction.JetPolynomialOperations
+import Geometry.SurfaceImmersion.Correction.LocalPeriodicCorrector
 
 namespace OAI
 

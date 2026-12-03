@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.clusters.ForcedDisconnectContinuity
-import probability.critical_percolation.graph_geometry.GraphBalls
-import probability.critical_percolation.modular.CriticalHeavyIdentity
-import probability.critical_percolation.modular.SignedDiscrepancyContinuity
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.Clusters.ForcedDisconnectContinuity
+import Probability.CriticalPercolation.GraphGeometry.GraphBalls
+import Probability.CriticalPercolation.Modular.CriticalHeavyIdentity
+import Probability.CriticalPercolation.Modular.SignedDiscrepancyContinuity
 
 namespace OAI
 

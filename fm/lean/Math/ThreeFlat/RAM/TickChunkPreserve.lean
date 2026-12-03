@@ -1,5 +1,5 @@
-import three_flat.ram.TickIdentity
-import three_flat.ram.TickBitRelation
+import ThreeFlat.RAM.TickIdentity
+import ThreeFlat.RAM.TickBitRelation
 
 namespace OAI
 /-! # Preserving external chunk bits in nonscan history phases -/

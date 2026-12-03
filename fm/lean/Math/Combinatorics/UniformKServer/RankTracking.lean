@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.ConditionalLaw
+import Combinatorics.UniformKServer.ConditionalLaw
 
 namespace OAI
 

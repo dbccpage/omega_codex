@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.TrialSmoothTest
+import Analysis.CoulombIonization.FormDomain.TrialSmoothTest
 
 namespace OAI
 

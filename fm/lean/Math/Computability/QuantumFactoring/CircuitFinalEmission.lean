@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.FactoringCircuit
-import computability.quantum_factoring.CircuitProgramEmission
+import Computability.QuantumFactoring.FactoringCircuit
+import Computability.QuantumFactoring.CircuitProgramEmission
 
 namespace OAI
 

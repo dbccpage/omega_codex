@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.CenteredCodegreeNeighborSum
-import combinatorics.triangle_removal.spectral.ExtendStarMulVec
+import Combinatorics.TriangleRemoval.Tracking.CenteredCodegreeNeighborSum
+import Combinatorics.TriangleRemoval.Spectral.ExtendStarMulVec
 
 namespace OAI
 

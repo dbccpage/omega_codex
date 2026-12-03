@@ -1,4 +1,4 @@
-import analysis.nodal_length.ConformalLength
+import Analysis.NodalLength.ConformalLength
 
 namespace OAI
 

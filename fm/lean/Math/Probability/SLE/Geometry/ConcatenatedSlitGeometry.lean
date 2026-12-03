@@ -1,5 +1,5 @@
-import probability.sle.geometry.FiniteSimpleSlit
-import probability.sle.geometry.PublishedFiniteBoundaryExtension
+import Probability.SLE.Geometry.FiniteSimpleSlit
+import Probability.SLE.Geometry.PublishedFiniteBoundaryExtension
 
 namespace OAI
 

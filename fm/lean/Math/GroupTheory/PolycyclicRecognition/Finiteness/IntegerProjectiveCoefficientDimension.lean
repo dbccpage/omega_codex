@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.TensorProjectiveTower
-import group_theory.polycyclic_recognition.finiteness.ProjectiveTowerDimension
+import GroupTheory.PolycyclicRecognition.Finiteness.TensorProjectiveTower
+import GroupTheory.PolycyclicRecognition.Finiteness.ProjectiveTowerDimension
 
 namespace OAI
 

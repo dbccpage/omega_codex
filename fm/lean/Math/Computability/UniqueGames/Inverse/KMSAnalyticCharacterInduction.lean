@@ -1,7 +1,7 @@
 import Mathlib.FieldTheory.Finiteness
-import computability.unique_games.inverse.KMSAffineRestrictionComplementLemmas
-import computability.unique_games.inverse.KMSAnalyticBlockFrequenciesLemmas
-import computability.unique_games.inverse.KMSFourthMomentMixedBaseLemmas
+import Computability.UniqueGames.Inverse.KMSAffineRestrictionComplementLemmas
+import Computability.UniqueGames.Inverse.KMSAnalyticBlockFrequenciesLemmas
+import Computability.UniqueGames.Inverse.KMSFourthMomentMixedBaseLemmas
 
 namespace OAI
 

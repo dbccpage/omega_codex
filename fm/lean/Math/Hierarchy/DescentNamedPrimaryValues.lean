@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedPacketRankRead
-import hierarchy.DescentNamedPrimaryControls
+import Hierarchy.DescentNamedPacketRankRead
+import Hierarchy.DescentNamedPrimaryControls
 
 namespace OAI
 /-! Retained operand control words from the preceding registered venue. -/

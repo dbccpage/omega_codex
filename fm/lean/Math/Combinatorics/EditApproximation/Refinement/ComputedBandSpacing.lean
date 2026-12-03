@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.BandRounding
-import combinatorics.edit_approximation.geometry.Parameters
+import Combinatorics.EditApproximation.Geometry.BandRounding
+import Combinatorics.EditApproximation.Geometry.Parameters
 
 namespace OAI
 

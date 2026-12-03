@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBankSiteOperands
+import Computability.BorderVNP.PackedBankSiteOperands
 
 /-! # Terminal hook tests on the canonical sewn assignment
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.KernelCharacters
+import AlgebraicGeometry.Picard.Homomorphisms.KernelCharacters
 
 /-! # Frobenius Characters -/
 

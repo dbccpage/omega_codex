@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.geometry.CoordinateMean
+import Combinatorics.IndependentSets.Geometry.CoordinateMean
 
 namespace OAI
 

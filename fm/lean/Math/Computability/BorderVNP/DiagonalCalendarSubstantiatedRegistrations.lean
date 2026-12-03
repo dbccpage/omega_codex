@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarRegistrationAtNativeNext
-import computability.border_vnp.DiagonalCalendarSourceRunsAtCandidates
-import computability.border_vnp.DiagonalCalendarSubstantiatedSources
+import Computability.BorderVNP.DiagonalCalendarRegistrationAtNativeNext
+import Computability.BorderVNP.DiagonalCalendarSourceRunsAtCandidates
+import Computability.BorderVNP.DiagonalCalendarSubstantiatedSources
 
 /-! # Completion from the original registered reports at the selected native calls
 

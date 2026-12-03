@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.FiniteFamilyAbelianization
+import Analysis.PureInfiniteness.FiniteFamilyAbelianization
 
 namespace OAI
 

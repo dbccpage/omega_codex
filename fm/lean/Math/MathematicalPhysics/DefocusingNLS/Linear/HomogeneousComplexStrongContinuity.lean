@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousComplexSemigroup
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousComplexSemigroup
 
 namespace OAI
 

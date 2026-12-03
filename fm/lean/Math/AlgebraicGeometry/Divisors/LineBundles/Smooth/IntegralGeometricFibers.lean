@@ -1,6 +1,6 @@
-import arithmetic_geometry.models.spreading_out.GeometricFieldComponents
-import algebraic_geometry.quotients.finite_descent.SchemeSmooth
-import algebraic_geometry.foundations.scheme.SmoothProjectiveDecomposition
+import ArithmeticGeometry.Models.SpreadingOut.GeometricFieldComponents
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeSmooth
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjectiveDecomposition
 import Mathlib.AlgebraicGeometry.Geometrically.Integral
 import Mathlib.Analysis.Complex.Polynomial.Basic
 

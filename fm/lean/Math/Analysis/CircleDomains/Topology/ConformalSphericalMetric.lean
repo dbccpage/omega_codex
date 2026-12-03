@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.MetricComposition
+import Analysis.CircleDomains.Sobolev.MetricComposition
 
 namespace OAI
 

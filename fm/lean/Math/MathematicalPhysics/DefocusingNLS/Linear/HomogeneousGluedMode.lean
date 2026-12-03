@@ -1,8 +1,8 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousGluedCanonicalTail
-import mathematical_physics.defocusing_nls.linear.HomogeneousGluedLocalL2
-import mathematical_physics.defocusing_nls.linear.HomogeneousGluedCutoff
-import mathematical_physics.defocusing_nls.linear.HomogeneousGluedEigenpair
-import mathematical_physics.defocusing_nls.profile.RadialSpectralMode
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousGluedCanonicalTail
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousGluedLocalL2
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousGluedCutoff
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousGluedEigenpair
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralMode
 
 namespace OAI
 

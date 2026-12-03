@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.presentation.SmallSwapActions
+import GroupTheory.PeriodicGroups.Presentation.SmallSwapActions
 
 namespace OAI
 

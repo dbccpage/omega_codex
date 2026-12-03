@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.learning.TestRowSize
-import combinatorics.sharp_ramsey.learning.PreparedProposals
-import combinatorics.sharp_ramsey.learning.PoissonSupport
+import Combinatorics.SharpRamsey.Learning.TestRowSize
+import Combinatorics.SharpRamsey.Learning.PreparedProposals
+import Combinatorics.SharpRamsey.Learning.PoissonSupport
 
 namespace OAI
 

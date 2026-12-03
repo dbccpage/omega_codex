@@ -1,4 +1,4 @@
-import hierarchy.DescentCalibratedResetChart
+import Hierarchy.DescentCalibratedResetChart
 
 namespace OAI
 /-! # One reset word size for the finite set of attained incoming degrees -/

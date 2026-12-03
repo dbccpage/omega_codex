@@ -1,6 +1,6 @@
 import Mathlib.Data.Nat.PrimeFin
-import number_theory.ostmann.arithmetic.MovingRegularTransfer
-import number_theory.ostmann.construction.PrimeProductMatching
+import NumberTheory.Ostmann.Arithmetic.MovingRegularTransfer
+import NumberTheory.Ostmann.Construction.PrimeProductMatching
 
 namespace OAI
 

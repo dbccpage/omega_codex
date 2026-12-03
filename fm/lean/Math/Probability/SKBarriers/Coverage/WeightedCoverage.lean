@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.WeightedMoments
-import probability.sk_barriers.coverage.PaleyZygmund
-import probability.sk_barriers.coverage.WeightedConcentration
-import probability.sk_barriers.coverage.SubGaussianQuantile
+import Probability.SKBarriers.Hierarchy.WeightedMoments
+import Probability.SKBarriers.Coverage.PaleyZygmund
+import Probability.SKBarriers.Coverage.WeightedConcentration
+import Probability.SKBarriers.Coverage.SubGaussianQuantile
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.EllipticFamilyEstimate
-import geometry.perimeter.regularity.EllipticLocality
+import Geometry.Perimeter.Regularity.EllipticFamilyEstimate
+import Geometry.Perimeter.Regularity.EllipticLocality
 
 namespace OAI
 

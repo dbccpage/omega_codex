@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.ActualSampleWitness
+import NumberTheory.Jacobsthal.Paths.ActualSampleWitness
 
 namespace OAI
 

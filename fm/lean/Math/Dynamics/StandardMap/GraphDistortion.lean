@@ -1,4 +1,4 @@
-import dynamics.standard_map.LogDerivativeCore
+import Dynamics.StandardMap.LogDerivativeCore
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.PathCostMeasure
-import analysis.circle_domains.selection.SparseTags
+import Analysis.CircleDomains.Probability.PathCostMeasure
+import Analysis.CircleDomains.Selection.SparseTags
 
 namespace OAI
 

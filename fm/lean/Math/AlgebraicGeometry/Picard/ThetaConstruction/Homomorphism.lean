@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.DescendedPicardHomomorphism
-import algebraic_geometry.picard.theta_construction.IntegralDualDifferenceDescent
+import RepresentationTheory.Theta.Geometric.DescendedPicardHomomorphism
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualDifferenceDescent
 
 /-! # Homomorphism -/
 

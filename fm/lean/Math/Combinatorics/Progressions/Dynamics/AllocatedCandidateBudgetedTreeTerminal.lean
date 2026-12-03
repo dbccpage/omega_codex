@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedCandidateStageDataConstruction
-import combinatorics.progressions.geometry.CertifiedFullChartBudgetedTreeTerminal
+import Combinatorics.Progressions.Estimates.AllocatedCandidateStageDataConstruction
+import Combinatorics.Progressions.Geometry.CertifiedFullChartBudgetedTreeTerminal
 
 namespace OAI
 

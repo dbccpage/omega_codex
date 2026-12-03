@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SourceBlockWindows
+import NumberTheory.DirichletL.Moments.SourceBlockWindows
 
 namespace OAI
 

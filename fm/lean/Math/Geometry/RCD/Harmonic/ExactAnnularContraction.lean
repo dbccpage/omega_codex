@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.RadialVolumeProfile
+import Geometry.RCD.Harmonic.RadialVolumeProfile
 
 namespace OAI
 

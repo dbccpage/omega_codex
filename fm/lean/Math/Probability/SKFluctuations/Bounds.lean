@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.MapCLM
+import Probability.SKFluctuations.MapCLM
 
 namespace OAI
 

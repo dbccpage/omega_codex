@@ -1,7 +1,7 @@
-import hierarchy.DescentResetStemRaw
-import hierarchy.DescentResetStemHeaderROM
-import hierarchy.ProbeStageColumnScan
-import hierarchy.ProbeStageProgramSize
+import Hierarchy.DescentResetStemRaw
+import Hierarchy.DescentResetStemHeaderROM
+import Hierarchy.ProbeStageColumnScan
+import Hierarchy.ProbeStageProgramSize
 
 namespace OAI
 /-! # Broadcast runtime reset descriptors over the packed groups of each actor -/

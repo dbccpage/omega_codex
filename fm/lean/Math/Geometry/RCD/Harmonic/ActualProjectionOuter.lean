@@ -1,7 +1,7 @@
-import geometry.rcd.harmonic.ActualTwoCenterProjection
-import geometry.rcd.coordinates.NormalizedTransportDefect
-import geometry.rcd.harmonic.ScaledProjectionOuter
-import geometry.rcd.harmonic.ProjectionResidualValues
+import Geometry.RCD.Harmonic.ActualTwoCenterProjection
+import Geometry.RCD.Coordinates.NormalizedTransportDefect
+import Geometry.RCD.Harmonic.ScaledProjectionOuter
+import Geometry.RCD.Harmonic.ProjectionResidualValues
 
 namespace OAI
 

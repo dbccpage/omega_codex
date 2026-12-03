@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticInverseCurvature
-import probability.invariant_ising.fields.FieldSpinLinear
+import Probability.InvariantIsing.Magnetic.MagneticInverseCurvature
+import Probability.InvariantIsing.Fields.FieldSpinLinear
 
 namespace OAI
 

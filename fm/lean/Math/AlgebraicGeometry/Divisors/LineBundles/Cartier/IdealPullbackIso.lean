@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.IdealPullbackChartSurjective
-import algebraic_geometry.divisors.line_bundles.line_bundle.SurjectiveIso
-import algebraic_geometry.divisors.line_bundles.cartier.IdealBundle
+import AlgebraicGeometry.Divisors.LineBundles.IdealPullbackChartSurjective
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.SurjectiveIso
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealBundle
 
 /-! # Ideal Pullback Iso -/
 

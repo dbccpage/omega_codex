@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationLeafCount
-import computability.vpvnp.PairSimulationStackNativeCalls
-import computability.vpvnp.PairSimulationHistory
+import Computability.VPVNP.PairSimulationLeafCount
+import Computability.VPVNP.PairSimulationStackNativeCalls
+import Computability.VPVNP.PairSimulationHistory
 
 /-!
 # Native stack nominations at cursor leaves

@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Ring.Finset
-import computability.bin_packing.packing.PackingCoordinates
+import Computability.BinPacking.Packing.PackingCoordinates
 
 namespace OAI
 

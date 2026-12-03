@@ -1,5 +1,5 @@
-import hierarchy.DescentMatcherRateNumbers
-import hierarchy.DescentPackedPhase
+import Hierarchy.DescentMatcherRateNumbers
+import Hierarchy.DescentPackedPhase
 
 namespace OAI
 /-! # Shared literal ROM for the two score ledgers and the dynamic winner gather -/

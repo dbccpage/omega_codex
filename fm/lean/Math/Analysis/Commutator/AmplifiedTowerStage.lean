@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.MatrixDiffuseTransfer
+import Analysis.Commutator.MatrixDiffuseTransfer
 
 namespace OAI
 

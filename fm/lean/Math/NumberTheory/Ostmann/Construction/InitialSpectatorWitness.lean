@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InitialSpectatorSplit
+import NumberTheory.Ostmann.Construction.InitialSpectatorSplit
 
 namespace OAI
 

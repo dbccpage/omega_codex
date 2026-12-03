@@ -1,7 +1,7 @@
-import hierarchy.DescentCalendarPeerRegisters
-import hierarchy.DescentPeerApertureFourWords
-import hierarchy.DescentPhysicalResetJointScene
-import hierarchy.DescentPhysicalResetTrunkCensusRead
+import Hierarchy.DescentCalendarPeerRegisters
+import Hierarchy.DescentPeerApertureFourWords
+import Hierarchy.DescentPhysicalResetJointScene
+import Hierarchy.DescentPhysicalResetTrunkCensusRead
 
 namespace OAI
 /-! # Original sparse peer, compact inverse and old roster on the attained date -/

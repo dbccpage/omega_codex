@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.GroupedBulkSymmetrization
-import number_theory.ostmann.arithmetic.MovingAmplitudeIndex
+import NumberTheory.Ostmann.Arithmetic.GroupedBulkSymmetrization
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeIndex
 
 namespace OAI
 

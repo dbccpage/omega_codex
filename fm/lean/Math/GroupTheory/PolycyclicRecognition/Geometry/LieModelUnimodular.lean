@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.analysis.CoarseModelUnimodular
-import group_theory.polycyclic_recognition.analysis.MetricQuasiEquivalence
-import group_theory.polycyclic_recognition.lattices.SolvableLatticeRecognition
-import group_theory.polycyclic_recognition.geometry.LieModelMetric
+import GroupTheory.PolycyclicRecognition.Analysis.CoarseModelUnimodular
+import GroupTheory.PolycyclicRecognition.Analysis.MetricQuasiEquivalence
+import GroupTheory.PolycyclicRecognition.Lattices.SolvableLatticeRecognition
+import GroupTheory.PolycyclicRecognition.Geometry.LieModelMetric
 
 namespace OAI
 

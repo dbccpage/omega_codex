@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.ExpSum
+import Probability.SKGap.Localization.ExpSum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.einstein_four.TraceDecomposition
-import geometry.einstein_four.HighestProjection
+import Geometry.EinsteinFour.TraceDecomposition
+import Geometry.EinsteinFour.HighestProjection
 
 namespace OAI
 

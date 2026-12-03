@@ -1,10 +1,10 @@
-import hierarchy.TraceNativePorts
-import hierarchy.PhysicalTracePlan
-import hierarchy.TraceRecordScale
-import hierarchy.TraceRecordInput
-import hierarchy.TraceRegisterGuard
-import three_flat.diagonal.PhysicalProgramRecords
-import three_flat.diagonal.PhysicalHistogramRows
+import Hierarchy.TraceNativePorts
+import Hierarchy.PhysicalTracePlan
+import Hierarchy.TraceRecordScale
+import Hierarchy.TraceRecordInput
+import Hierarchy.TraceRegisterGuard
+import ThreeFlat.Diagonal.PhysicalProgramRecords
+import ThreeFlat.Diagonal.PhysicalHistogramRows
 
 namespace OAI
 /-! # Histogram records for the repeated physical compression schedule

@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.collision.TransverseStripeWeak
-import mathematical_physics.boltzmann.jets.JetFamilyBounds
+import MathematicalPhysics.Boltzmann.Collision.TransverseStripeWeak
+import MathematicalPhysics.Boltzmann.Jets.JetFamilyBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideSiteScatter
-import hierarchy.ProtocolRAMRowChoice
-import hierarchy.TaggedWireRolePageCore
+import Hierarchy.TaggedWideSiteScatter
+import Hierarchy.ProtocolRAMRowChoice
+import Hierarchy.TaggedWireRolePageCore
 
 namespace OAI
 /-! # Native forward-lookup compilation for every local party and finite field -/

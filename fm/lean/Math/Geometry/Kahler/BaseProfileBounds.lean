@@ -1,4 +1,4 @@
-import geometry.kahler.BaseDensityInduction
+import Geometry.Kahler.BaseDensityInduction
 
 namespace OAI
 

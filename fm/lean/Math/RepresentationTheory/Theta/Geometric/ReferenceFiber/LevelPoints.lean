@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.reference_fiber.IntrinsicRational
-import representation_theory.theta.geometric.reference.TransportedLevel
-import representation_theory.theta.geometric.reference_fiber.RationalMarking
-import representation_theory.theta.geometric.intrinsic.RationalExponential
+import RepresentationTheory.Theta.Geometric.ReferenceFiber.IntrinsicRational
+import RepresentationTheory.Theta.Geometric.Reference.TransportedLevel
+import RepresentationTheory.Theta.Geometric.ReferenceFiber.RationalMarking
+import RepresentationTheory.Theta.Geometric.Intrinsic.RationalExponential
 
 /-! # Level Points -/
 

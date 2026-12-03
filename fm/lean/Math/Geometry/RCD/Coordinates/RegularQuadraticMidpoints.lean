@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularQuadraticTransportPaths
-import geometry.rcd.transport.QuadraticMidpointSelection
+import Geometry.RCD.Coordinates.RegularQuadraticTransportPaths
+import Geometry.RCD.Transport.QuadraticMidpointSelection
 
 namespace OAI
 

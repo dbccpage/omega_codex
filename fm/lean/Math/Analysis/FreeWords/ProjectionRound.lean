@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.ProjectionSubdivision
-import analysis.free_words.RationalWeights
-import analysis.free_words.UnitaryExtension
+import Analysis.FreeWords.ProjectionSubdivision
+import Analysis.FreeWords.RationalWeights
+import Analysis.FreeWords.UnitaryExtension
 
 namespace OAI
 

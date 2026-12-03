@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.TensorGroupRaw
-import linear_algebra.spectral_books.spectral_placement_prices.ShortenPrice
+import LinearAlgebra.SpectralBooks.TensorGroupRaw
+import LinearAlgebra.SpectralBooks.SpectralPlacementPrices.ShortenPrice
 
 namespace OAI
 /-! # Contracting ports at common physical sites -/

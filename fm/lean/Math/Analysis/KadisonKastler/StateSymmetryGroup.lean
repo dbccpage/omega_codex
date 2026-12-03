@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.StateSymmetry
+import Analysis.KadisonKastler.StateSymmetry
 
 namespace OAI
 

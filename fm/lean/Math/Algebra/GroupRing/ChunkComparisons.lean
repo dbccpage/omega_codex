@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.ListPassages
-import algebra.group_ring.AffineIntervals
+import Algebra.GroupRing.ListPassages
+import Algebra.GroupRing.AffineIntervals
 
 namespace OAI
 

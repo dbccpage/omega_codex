@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.RadialOffException
-import combinatorics.ramsey_five.geometry.DyadCount
+import Combinatorics.RamseyFive.Geometry.RadialOffException
+import Combinatorics.RamseyFive.Geometry.DyadCount
 
 namespace OAI
 

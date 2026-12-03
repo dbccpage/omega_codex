@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.cech.BaseChange
-import algebraic_geometry.crystalline.cohomology.mixed_cech.PresheafContraction
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.BaseChange
+import AlgebraicGeometry.Crystalline.Cohomology.MixedCech.PresheafContraction
 import Mathlib.CategoryTheory.Sites.CoverLifting
 import Mathlib.CategoryTheory.Sites.Pullback
 

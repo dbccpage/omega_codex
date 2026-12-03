@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingFiniteGates
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingGateClock
-import mathematical_physics.navier_stokes.forced_computation.programs.PullbackMass
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingFiniteGates
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingGateClock
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.PullbackMass
 
 namespace OAI
 

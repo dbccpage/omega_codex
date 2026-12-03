@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.Profiles
-import geometry.convex.general_mahler.TestFun
+import Geometry.Convex.GeneralMahler.Profiles
+import Geometry.Convex.GeneralMahler.TestFun
 
 namespace OAI
 /-! Profile regularity by derivative recurrences and log tail bounds. -/

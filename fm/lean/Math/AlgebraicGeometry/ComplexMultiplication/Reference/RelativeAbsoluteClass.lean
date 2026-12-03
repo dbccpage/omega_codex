@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.IntegerSingularHomology
-import algebraic_geometry.complex_multiplication.reference.RelativeUnitClass
-import algebraic_geometry.complex_multiplication.RelativeDualAbsoluteExtension
+import AlgebraicGeometry.ComplexMultiplication.IntegerSingularHomology
+import AlgebraicGeometry.ComplexMultiplication.Reference.RelativeUnitClass
+import AlgebraicGeometry.ComplexMultiplication.RelativeDualAbsoluteExtension
 
 /-! # Relative Absolute Class -/
 

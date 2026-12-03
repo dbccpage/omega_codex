@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.FiniteFlatRetract
-import algebraic_geometry.abelian_scheme.cartier_duality.IntrinsicRetracts
+import AlgebraicGeometry.PELModuli.CMPoints.FiniteFlatRetract
+import AlgebraicGeometry.AbelianScheme.CartierDuality.IntrinsicRetracts
 
 /-! # Finite Flat Cover Retract -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetAtlasTraffic
-import hierarchy.DescentResetClippedDatePrice
+import Hierarchy.DescentResetAtlasTraffic
+import Hierarchy.DescentResetClippedDatePrice
 
 namespace OAI
 /-! Converting the native atlas word bill into a dated bit bill at the physical clipped pitch. -/

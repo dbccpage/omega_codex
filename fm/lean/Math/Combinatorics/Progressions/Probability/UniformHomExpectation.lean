@@ -1,5 +1,5 @@
 import Mathlib.Data.ZMod.Basic
-import combinatorics.progressions.estimates.UniformHomFiberWeights
+import Combinatorics.Progressions.Estimates.UniformHomFiberWeights
 
 namespace OAI
 

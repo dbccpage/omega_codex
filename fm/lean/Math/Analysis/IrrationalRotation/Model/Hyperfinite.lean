@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.Commutant
-import analysis.irrational_rotation.model.OperatorProperties
+import Analysis.IrrationalRotation.Model.Commutant
+import Analysis.IrrationalRotation.Model.OperatorProperties
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 
 namespace OAI

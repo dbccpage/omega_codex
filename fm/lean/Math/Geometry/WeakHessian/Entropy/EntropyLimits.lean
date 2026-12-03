@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.calculus.RnDerivRestrictReference
-import geometry.weak_hessian.entropy.EntropyRealContinuousSupport
-import geometry.weak_hessian.entropy.ZeroDensity
+import Geometry.WeakHessian.Calculus.RnDerivRestrictReference
+import Geometry.WeakHessian.Entropy.EntropyRealContinuousSupport
+import Geometry.WeakHessian.Entropy.ZeroDensity
 
 namespace OAI
 

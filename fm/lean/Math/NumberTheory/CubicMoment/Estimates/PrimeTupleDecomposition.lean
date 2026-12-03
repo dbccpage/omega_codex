@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.Decomposition
-import number_theory.cubic_moment.estimates.PrimeDetector
-import number_theory.cubic_moment.estimates.SieveMobius
+import NumberTheory.CubicMoment.Decomposition.Decomposition
+import NumberTheory.CubicMoment.Estimates.PrimeDetector
+import NumberTheory.CubicMoment.Estimates.SieveMobius
 
 namespace OAI
 

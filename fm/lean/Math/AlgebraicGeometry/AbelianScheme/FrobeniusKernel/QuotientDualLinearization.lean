@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientDualCover
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ActionLaws
-import algebraic_geometry.picard.poincare_bundle.kernel.GlobalLineDescent
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientDualCover
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ActionLaws
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.GlobalLineDescent
 
 /-! # Quotient Dual Linearization -/
 

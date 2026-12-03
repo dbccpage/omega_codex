@@ -1,5 +1,5 @@
-import representation_theory.weil.local.CompactQuadraticPhase
-import representation_theory.weil.local.NonarchimedeanNormalization
+import RepresentationTheory.Weil.Local.CompactQuadraticPhase
+import RepresentationTheory.Weil.Local.NonarchimedeanNormalization
 
 /-! # Gaussian Nonarchimedean -/
 

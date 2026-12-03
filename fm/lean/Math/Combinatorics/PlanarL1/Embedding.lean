@@ -1,5 +1,5 @@
-import combinatorics.planar_l1.Schedule
-import combinatorics.planar_l1.PlanarMetric
+import Combinatorics.PlanarL1.Schedule
+import Combinatorics.PlanarL1.PlanarMetric
 
 namespace OAI
 

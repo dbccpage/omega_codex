@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TracialHilbertConjugation
-import analysis.kadison_kastler.BoundaryFiniteIsomorphism
+import Analysis.KadisonKastler.TracialHilbertConjugation
+import Analysis.KadisonKastler.BoundaryFiniteIsomorphism
 
 namespace OAI
 

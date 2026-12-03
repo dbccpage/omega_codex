@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.ModelPartition
+import RingTheory.DirectFiniteness.ModelPartition
 
 namespace OAI
 

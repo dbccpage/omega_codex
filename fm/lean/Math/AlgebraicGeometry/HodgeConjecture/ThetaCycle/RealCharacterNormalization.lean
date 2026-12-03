@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.FieldAdelicCharacter
-import representation_theory.weil.adelic_splitting.Characters
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.FieldAdelicCharacter
+import RepresentationTheory.Weil.AdelicSplitting.Characters
 import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
 import Mathlib.Algebra.Order.Archimedean.Real.Hom
 

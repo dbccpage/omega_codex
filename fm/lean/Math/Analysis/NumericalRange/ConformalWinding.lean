@@ -1,4 +1,4 @@
-import analysis.numerical_range.ConformalJacobian
+import Analysis.NumericalRange.ConformalJacobian
 
 namespace OAI
 

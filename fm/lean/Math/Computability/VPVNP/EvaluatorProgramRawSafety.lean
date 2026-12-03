@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorProgramMonomial
-import computability.vpvnp.EvaluatorMonomialSafety
+import Computability.VPVNP.EvaluatorProgramMonomial
+import Computability.VPVNP.EvaluatorMonomialSafety
 
 /-!
 # All-branch resources from the raw input to the monomial result

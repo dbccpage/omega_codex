@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.MultiplicityBudgets
-import combinatorics.ramsey_five.geometry.FlatPoints
+import Combinatorics.RamseyFive.Entropy.MultiplicityBudgets
+import Combinatorics.RamseyFive.Geometry.FlatPoints
 
 namespace OAI
 

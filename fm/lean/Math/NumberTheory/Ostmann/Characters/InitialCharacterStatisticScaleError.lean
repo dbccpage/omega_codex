@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.InitialCharacterStatisticScaleSourceError
+import NumberTheory.Ostmann.Characters.InitialCharacterStatisticScaleSourceError
 
 namespace OAI
 

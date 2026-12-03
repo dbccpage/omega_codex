@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.ReesUlrichCech
-import ring_theory.multiplicity.TensorCechEuler
+import RingTheory.Multiplicity.ReesUlrichCech
+import RingTheory.Multiplicity.TensorCechEuler
 
 namespace OAI
 

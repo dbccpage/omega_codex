@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.LineBundleProjectionFormula
-import algebraic_geometry.sheaf_cohomology.projective.AdditiveCoproductSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundleProjectionFormula
+import AlgebraicGeometry.SheafCohomology.Projective.AdditiveCoproductSections
 
 /-! # Pushforward Sections -/
 

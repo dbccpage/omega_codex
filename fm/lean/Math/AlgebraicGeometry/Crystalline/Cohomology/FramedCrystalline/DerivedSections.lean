@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.framed_crystalline.DerivedAdjunction
+import AlgebraicGeometry.Crystalline.Cohomology.FramedCrystalline.DerivedAdjunction
 
 /-! # Derived Sections -/
 

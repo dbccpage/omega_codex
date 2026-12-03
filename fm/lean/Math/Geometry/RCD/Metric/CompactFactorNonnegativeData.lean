@@ -1,4 +1,4 @@
-import geometry.rcd.metric.CompactFactorL2
+import Geometry.RCD.Metric.CompactFactorL2
 
 namespace OAI
 

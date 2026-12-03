@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.UniversalSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.universal.SectionsBundleTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.PresentationSectionData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.UniversalSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Universal.SectionsBundleTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PresentationSectionData
 
 /-! # Embedding Universal Sections -/
 

@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.TwoStatePositiveCorner
-import analysis.kadison_kastler.TwoStatePositiveTransport
-import analysis.kadison_kastler.SpatialVectorTransport
-import analysis.kadison_kastler.TypeIIICyclicState
+import Analysis.KadisonKastler.TwoStatePositiveCorner
+import Analysis.KadisonKastler.TwoStatePositiveTransport
+import Analysis.KadisonKastler.SpatialVectorTransport
+import Analysis.KadisonKastler.TypeIIICyclicState
 
 namespace OAI
 

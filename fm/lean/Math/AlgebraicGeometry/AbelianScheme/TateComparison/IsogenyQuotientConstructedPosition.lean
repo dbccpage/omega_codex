@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.QuotientFramedLatticeType
-import algebraic_geometry.abelian_scheme.tate_comparison.RelativePositionFromKernel
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplexIntegralBlocks
+import AlgebraicGeometry.AbelianScheme.TateComparison.QuotientFramedLatticeType
+import AlgebraicGeometry.AbelianScheme.TateComparison.RelativePositionFromKernel
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplexIntegralBlocks
 
 /-! # Isogeny Quotient Constructed Position -/
 

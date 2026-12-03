@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.WindowParameters
+import NumberTheory.GaussianMoat.WindowParameters
 
 namespace OAI
 

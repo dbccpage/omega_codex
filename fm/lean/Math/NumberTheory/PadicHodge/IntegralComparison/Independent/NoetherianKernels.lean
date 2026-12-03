@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.independent.OpenGenerators
-import number_theory.padic_hodge.integral_comparison.independent.AffineFiniteGenerators
-import number_theory.padic_hodge.integral_comparison.independent.QuasicoherentKernels
+import NumberTheory.PadicHodge.IntegralComparison.Independent.OpenGenerators
+import NumberTheory.PadicHodge.IntegralComparison.Independent.AffineFiniteGenerators
+import NumberTheory.PadicHodge.IntegralComparison.Independent.QuasicoherentKernels
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Noetherian Kernels -/

@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.SelectedDensityNormalization
+import Combinatorics.Progressions.Probability.SelectedDensityNormalization
 
 namespace OAI
 

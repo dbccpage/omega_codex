@@ -1,9 +1,9 @@
-import hierarchy.FixedGraphABP
-import hierarchy.HereditaryWitnesses
-import hierarchy.GraphWitnessSeparation
-import hierarchy.GraphBaseChange
-import hierarchy.ABPHomogeneousComponent
-import hierarchy.ProjectionModel
+import Hierarchy.FixedGraphABP
+import Hierarchy.HereditaryWitnesses
+import Hierarchy.GraphWitnessSeparation
+import Hierarchy.GraphBaseChange
+import Hierarchy.ABPHomogeneousComponent
+import Hierarchy.ProjectionModel
 
 namespace OAI
 /-! # The complete binary tree's ABP lower bound from homogeneous spectral flats -/

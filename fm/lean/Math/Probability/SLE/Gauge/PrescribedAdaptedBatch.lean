@@ -1,8 +1,8 @@
-import probability.sle.gauge.PrescribedTestPast
-import probability.sle.gauge.PrescribedCanonicalTests
-import probability.sle.gauge.CanonicalBatchFailure
-import probability.sle.loewner.ActualRadiusStopsRegular
-import probability.sle.mass.DenseCoverMassTests
+import Probability.SLE.Gauge.PrescribedTestPast
+import Probability.SLE.Gauge.PrescribedCanonicalTests
+import Probability.SLE.Gauge.CanonicalBatchFailure
+import Probability.SLE.Loewner.ActualRadiusStopsRegular
+import Probability.SLE.Mass.DenseCoverMassTests
 
 namespace OAI
 

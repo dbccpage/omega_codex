@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CrosscapAxisImageVelocity
+import Geometry.SurfaceImmersion.Whitney.CrosscapAxisImageVelocity
 
 namespace OAI
 

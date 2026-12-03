@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.CandidateCollisionGeometry
-import number_theory.joint_dickman.amplification.IndependentForcedHits
+import NumberTheory.JointDickman.Amplification.CandidateCollisionGeometry
+import NumberTheory.JointDickman.Amplification.IndependentForcedHits
 
 namespace OAI
 

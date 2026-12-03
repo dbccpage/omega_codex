@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RowEnergy
+import Analysis.KadisonKastler.RowEnergy
 
 namespace OAI
 

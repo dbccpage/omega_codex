@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.operators.AffiliatedTransport
-import analysis.irrational_rotation.analysis.FieldMultiplierAdjoint
-import analysis.irrational_rotation.model.Rotation
+import Analysis.IrrationalRotation.Operators.AffiliatedTransport
+import Analysis.IrrationalRotation.Analysis.FieldMultiplierAdjoint
+import Analysis.IrrationalRotation.Model.Rotation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.degree_rigidity.computability.ArithmeticSkolem
-import computability.degree_rigidity.computability.ArithmeticWitnessTree
-import computability.degree_rigidity.constructibility.PersistentNonidentity
+import Computability.DegreeRigidity.Computability.ArithmeticSkolem
+import Computability.DegreeRigidity.Computability.ArithmeticWitnessTree
+import Computability.DegreeRigidity.Constructibility.PersistentNonidentity
 
 namespace OAI
 

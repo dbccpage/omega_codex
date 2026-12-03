@@ -1,5 +1,5 @@
-import probability.diluted_spin.CoordinateFiber
-import probability.diluted_spin.ProductEvaluationContinuity
+import Probability.DilutedSpin.CoordinateFiber
+import Probability.DilutedSpin.ProductEvaluationContinuity
 
 namespace OAI
 

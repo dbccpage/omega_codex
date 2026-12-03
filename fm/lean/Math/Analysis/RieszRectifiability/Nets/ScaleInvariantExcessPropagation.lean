@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.BlowupBilateralBeta
-import analysis.riesz_rectifiability.foundations.UniformBilateralExcessPropagation
-import analysis.riesz_rectifiability.foundations.BlowupExcess
-import analysis.riesz_rectifiability.foundations.BlowupOscillation
+import Analysis.RieszRectifiability.Flatness.BlowupBilateralBeta
+import Analysis.RieszRectifiability.Foundations.UniformBilateralExcessPropagation
+import Analysis.RieszRectifiability.Foundations.BlowupExcess
+import Analysis.RieszRectifiability.Foundations.BlowupOscillation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.GroupPointNormalization
-import algebraic_geometry.abelian_moduli.reference_family.SchemeDualNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GroupPointNormalization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SchemeDualNaturality
 
 /-! # Group Point Subtraction -/
 

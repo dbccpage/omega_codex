@@ -4,9 +4,9 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.TwistShiftIso
-import algebraic_geometry.sheaf_cohomology.projective.TensorFrameSections
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleCancellationPairing
+import AlgebraicGeometry.SheafCohomology.Projective.TwistShiftIso
+import AlgebraicGeometry.SheafCohomology.Projective.TensorFrameSections
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleCancellationPairing
 
 /-! # Power Cancellation Pairing -/
 

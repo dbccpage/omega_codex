@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.CrossPoincarePeriodMaps
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.MultiplicationPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CrossPoincarePeriodMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.MultiplicationPeriods
 
 /-! # Period Similitude -/
 

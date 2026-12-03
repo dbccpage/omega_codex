@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.AllocatedKernelOutputRegularity
-import combinatorics.progressions.probability.CanonicalZeroSpatialDensity
+import Combinatorics.Progressions.Linear.AllocatedKernelOutputRegularity
+import Combinatorics.Progressions.Probability.CanonicalZeroSpatialDensity
 
 namespace OAI
 

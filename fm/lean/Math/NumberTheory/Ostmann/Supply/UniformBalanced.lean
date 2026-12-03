@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.UniformNorms
+import NumberTheory.Ostmann.Supply.UniformNorms
 
 namespace OAI
 

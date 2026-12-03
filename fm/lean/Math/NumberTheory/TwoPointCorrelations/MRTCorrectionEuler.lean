@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTMultiplicativeReduction
+import NumberTheory.TwoPointCorrelations.MRTMultiplicativeReduction
 import Mathlib.NumberTheory.EulerProduct.Basic
 import Mathlib.Analysis.PSeries
 import Mathlib.Topology.Algebra.InfiniteSum.Real

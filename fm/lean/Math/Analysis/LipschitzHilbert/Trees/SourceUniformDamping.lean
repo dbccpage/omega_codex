@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceLpDamping
+import Analysis.LipschitzHilbert.Trees.SourceLpDamping
 
 namespace OAI
 

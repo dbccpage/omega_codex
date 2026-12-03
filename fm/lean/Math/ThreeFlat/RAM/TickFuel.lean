@@ -1,4 +1,4 @@
-import three_flat.ram.DeterministicBlock
+import ThreeFlat.RAM.DeterministicBlock
 
 namespace OAI
 /-! # Accumulating certified native phase bounds at a single common fuel -/

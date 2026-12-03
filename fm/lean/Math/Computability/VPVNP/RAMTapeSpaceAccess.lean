@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSpaceSeek
-import computability.vpvnp.RAMTapeStackAccess
+import Computability.VPVNP.RAMTapeSpaceSeek
+import Computability.VPVNP.RAMTapeStackAccess
 
 /-!
 # Displacement for a packed stack instruction

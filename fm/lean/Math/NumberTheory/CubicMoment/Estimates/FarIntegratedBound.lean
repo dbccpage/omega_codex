@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.FarHeightBound
-import number_theory.cubic_moment.estimates.HeightPolynomialIntegral
-import number_theory.cubic_moment.estimates.DyadicWeightIntegral
+import NumberTheory.CubicMoment.Estimates.FarHeightBound
+import NumberTheory.CubicMoment.Estimates.HeightPolynomialIntegral
+import NumberTheory.CubicMoment.Estimates.DyadicWeightIntegral
 
 namespace OAI
 

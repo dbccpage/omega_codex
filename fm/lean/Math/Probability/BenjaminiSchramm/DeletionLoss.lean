@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.DeletionBound
+import Probability.BenjaminiSchramm.DeletionBound
 
 namespace OAI
 

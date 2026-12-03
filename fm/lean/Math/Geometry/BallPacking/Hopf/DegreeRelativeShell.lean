@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.circle_action.DegreeCircleCovariance
+import Geometry.BallPacking.CircleAction.DegreeCircleCovariance
 
 namespace OAI
 

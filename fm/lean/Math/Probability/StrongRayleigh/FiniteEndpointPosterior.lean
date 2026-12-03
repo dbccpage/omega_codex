@@ -1,9 +1,9 @@
-import probability.strong_rayleigh.FiniteFieldTilt
-import probability.strong_rayleigh.FiniteMarginalObservation
-import probability.strong_rayleigh.DensityBayes
-import probability.strong_rayleigh.TiltPartition
-import probability.strong_rayleigh.GaussianObservation
-import probability.strong_rayleigh.IndependentAtomObservation
+import Probability.StrongRayleigh.FiniteFieldTilt
+import Probability.StrongRayleigh.FiniteMarginalObservation
+import Probability.StrongRayleigh.DensityBayes
+import Probability.StrongRayleigh.TiltPartition
+import Probability.StrongRayleigh.GaussianObservation
+import Probability.StrongRayleigh.IndependentAtomObservation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.Rectangles
+import GroupTheory.Hyperbolic.Rectangles
 
 namespace OAI
 

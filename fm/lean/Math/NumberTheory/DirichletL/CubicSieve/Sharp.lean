@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.ExponentImprovement
+import NumberTheory.DirichletL.CubicSieve.ExponentImprovement
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.estimates.InnerAssembly
-import computability.min_uncut.estimates.FourthTest
+import Computability.MinUncut.Estimates.InnerAssembly
+import Computability.MinUncut.Estimates.FourthTest
 
 namespace OAI
 

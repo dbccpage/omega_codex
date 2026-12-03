@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CountingExecutedMachine
-import combinatorics.contingency_tables.counting.CountingBranchSuccess
-import combinatorics.contingency_tables.counting.CountingMachineMainEvent
+import Combinatorics.ContingencyTables.Counting.CountingExecutedMachine
+import Combinatorics.ContingencyTables.Counting.CountingBranchSuccess
+import Combinatorics.ContingencyTables.Counting.CountingMachineMainEvent
 
 namespace OAI
 

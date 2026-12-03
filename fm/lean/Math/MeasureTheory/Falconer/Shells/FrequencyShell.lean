@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.FrequencyMeasure
-import measure_theory.falconer.slicing.GaussianLocalization
+import MeasureTheory.Falconer.Measures.FrequencyMeasure
+import MeasureTheory.Falconer.Slicing.GaussianLocalization
 
 namespace OAI
 

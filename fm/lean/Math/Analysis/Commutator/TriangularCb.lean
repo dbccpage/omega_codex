@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.CyclicSpatialImplementation
-import analysis.commutator.RectangularColumn
-import analysis.commutator.HilbertPair
-import analysis.commutator.AmplificationIsometry
+import Analysis.Commutator.CyclicSpatialImplementation
+import Analysis.Commutator.RectangularColumn
+import Analysis.Commutator.HilbertPair
+import Analysis.Commutator.AmplificationIsometry
 
 namespace OAI
 

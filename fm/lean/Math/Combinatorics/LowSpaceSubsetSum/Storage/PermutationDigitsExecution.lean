@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.storage.PermutationArray
+import Combinatorics.LowSpaceSubsetSum.Storage.PermutationArray
 
 namespace OAI
 

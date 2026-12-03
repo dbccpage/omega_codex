@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TypeIIIMatrixCorner
-import analysis.kadison_kastler.CommutatorRangeError
+import Analysis.KadisonKastler.TypeIIIMatrixCorner
+import Analysis.KadisonKastler.CommutatorRangeError
 
 namespace OAI
 

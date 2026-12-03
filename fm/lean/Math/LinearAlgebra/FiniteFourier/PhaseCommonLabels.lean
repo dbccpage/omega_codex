@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.TriangleLabelPrice
-import linear_algebra.spectral_books.PlacementDiagonal
-import linear_algebra.spectral_books.DiagonalProduct
+import LinearAlgebra.FiniteFourier.TriangleLabelPrice
+import LinearAlgebra.SpectralBooks.PlacementDiagonal
+import LinearAlgebra.SpectralBooks.DiagonalProduct
 
 /-! # Construction of a phase from two shared triangle labels
 

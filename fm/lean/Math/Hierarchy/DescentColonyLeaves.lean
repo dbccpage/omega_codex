@@ -1,4 +1,4 @@
-import hierarchy.DescentColonyCover
+import Hierarchy.DescentColonyCover
 
 namespace OAI
 /-! # Number of actual leaves in the simultaneous colony partition -/

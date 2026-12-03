@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.NilpotentCentralRoots
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentCentralRoots
 
 namespace OAI
 

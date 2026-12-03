@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.CharacterSheafQuasicoherence
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.FromOpenSectionBases
-import algebraic_geometry.abelian_moduli.hilbert_construction.TameCharacters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.CharacterSheafQuasicoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.FromOpenSectionBases
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TameCharacters
 
 /-! # Character Line Bundles -/
 

@@ -1,9 +1,9 @@
-import optimization.linear_programming.recovery.WitnessSolveCode
-import optimization.linear_programming.elimination.UniformBounds
-import optimization.linear_programming.elimination.SolveEquiv
-import optimization.linear_programming.ram.CallableReentrant
-import optimization.linear_programming.ram.CallableOddCalls
-import optimization.linear_programming.ram.CallableWindow
+import Optimization.LinearProgramming.Recovery.WitnessSolveCode
+import Optimization.LinearProgramming.Elimination.UniformBounds
+import Optimization.LinearProgramming.Elimination.SolveEquiv
+import Optimization.LinearProgramming.RAM.CallableReentrant
+import Optimization.LinearProgramming.RAM.CallableOddCalls
+import Optimization.LinearProgramming.RAM.CallableWindow
 
 /-! A normal call of the fixed rectangular solver on an augmented tableau in the
 caller's logical memory. The caller's high registers survive the invocation. -/

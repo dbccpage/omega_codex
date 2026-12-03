@@ -1,5 +1,5 @@
-import hierarchy.DescentVacantPrimaryToken
-import hierarchy.DescentDecodedEmptyPrimary
+import Hierarchy.DescentVacantPrimaryToken
+import Hierarchy.DescentDecodedEmptyPrimary
 
 namespace OAI
 /-! # Range words on an empty root of a physical primary -/

@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.AllocatedCanonicalSpatialProxy
-import combinatorics.progressions.lattices.AllocatedResidueSpatialDensity
+import Combinatorics.Progressions.Geometry.AllocatedCanonicalSpatialProxy
+import Combinatorics.Progressions.Lattices.AllocatedResidueSpatialDensity
 
 namespace OAI
 

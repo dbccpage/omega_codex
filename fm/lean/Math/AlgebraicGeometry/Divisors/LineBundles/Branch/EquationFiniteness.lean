@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.branch.EquationEuler
+import AlgebraicGeometry.Divisors.LineBundles.Branch.EquationEuler
 
 /-! # Equation Finiteness -/
 

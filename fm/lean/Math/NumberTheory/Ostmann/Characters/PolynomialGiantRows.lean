@@ -1,5 +1,5 @@
 import Mathlib.Algebra.MvPolynomial.CommRing
-import number_theory.ostmann.construction.GiantReversalRows
+import NumberTheory.Ostmann.Construction.GiantReversalRows
 
 namespace OAI
 

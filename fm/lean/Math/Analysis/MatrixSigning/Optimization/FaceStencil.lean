@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.C1Rational
-import analysis.matrix_signing.potential.Parameters2
-import analysis.matrix_signing.potential.FaceState
+import Analysis.MatrixSigning.Potential.C1Rational
+import Analysis.MatrixSigning.Potential.Parameters2
+import Analysis.MatrixSigning.Potential.FaceState
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.PhaseFailure
+import Analysis.IrrationalRotation.Model.PhaseFailure
 
 namespace OAI
 

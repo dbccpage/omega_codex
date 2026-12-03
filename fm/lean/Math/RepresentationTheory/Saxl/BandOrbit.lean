@@ -1,4 +1,4 @@
-import representation_theory.saxl.PositionTensor
+import RepresentationTheory.Saxl.PositionTensor
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.NormalizedPositiveWindowRow
+import Probability.FreeIsing.Estimates.NormalizedPositiveWindowRow
 
 namespace OAI
 

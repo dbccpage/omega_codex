@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkCallFields
-import computability.vpvnp.PairShrinkSurvivingOperands
-import computability.vpvnp.PairShrinkHiddenSlots
-import computability.vpvnp.LiveHeaderBits
+import Computability.VPVNP.PairShrinkCallFields
+import Computability.VPVNP.PairShrinkSurvivingOperands
+import Computability.VPVNP.PairShrinkHiddenSlots
+import Computability.VPVNP.LiveHeaderBits
 
 /-!
 # Supply bits of a shrinking map in the caller's private memory

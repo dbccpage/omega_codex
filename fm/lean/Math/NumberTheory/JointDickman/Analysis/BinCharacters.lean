@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.FiniteStatistics
-import number_theory.joint_dickman.amplification.BinDecorrelation
+import NumberTheory.JointDickman.Amplification.FiniteStatistics
+import NumberTheory.JointDickman.Amplification.BinDecorrelation
 
 namespace OAI
 

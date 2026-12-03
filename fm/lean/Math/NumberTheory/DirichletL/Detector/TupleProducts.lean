@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.TupleScaling
-import number_theory.dirichlet_l.detector.PhysicalNorms
+import NumberTheory.DirichletL.Detector.TupleScaling
+import NumberTheory.DirichletL.Detector.PhysicalNorms
 
 namespace OAI
 

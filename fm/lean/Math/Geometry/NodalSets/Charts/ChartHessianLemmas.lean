@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.ChartMetric
+import Geometry.NodalSets.Charts.ChartMetric
 
 namespace OAI
 

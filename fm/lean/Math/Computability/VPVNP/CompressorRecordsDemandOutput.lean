@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsDemandScan
+import Computability.VPVNP.CompressorRecordsDemandScan
 
 /-!
 # Constructing the genuine old-arc inputs of the slot compiler

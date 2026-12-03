@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousMatchedObservation
-import mathematical_physics.defocusing_nls.linear.HomogeneousComplexDecomposition
-import mathematical_physics.defocusing_nls.linear.HomogeneousComplexSemigroup
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousMatchedObservation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousComplexDecomposition
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousComplexSemigroup
 
 namespace OAI
 

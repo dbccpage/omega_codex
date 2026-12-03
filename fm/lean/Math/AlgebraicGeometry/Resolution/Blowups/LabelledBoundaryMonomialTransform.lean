@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.mixed_boundary.Equations
-import algebraic_geometry.resolution.blowups.ResidualCoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.Equations
+import AlgebraicGeometry.Resolution.Blowups.ResidualCoefficientTransform
 
 /-! # Labelled Boundary Monomial Transform -/
 

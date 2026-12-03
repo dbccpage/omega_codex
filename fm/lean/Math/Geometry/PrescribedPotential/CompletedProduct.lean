@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.BoundedBilinearCompletion
-import geometry.prescribed_potential.GlobalProduct
-import geometry.prescribed_potential.GlobalStrongEmbedding
-import geometry.prescribed_potential.PatchCutoffs
+import Geometry.PrescribedPotential.BoundedBilinearCompletion
+import Geometry.PrescribedPotential.GlobalProduct
+import Geometry.PrescribedPotential.GlobalStrongEmbedding
+import Geometry.PrescribedPotential.PatchCutoffs
 
 namespace OAI
 

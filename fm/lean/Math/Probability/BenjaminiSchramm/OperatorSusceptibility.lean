@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.SusceptibilityComparison
-import probability.benjamini_schramm.ReciprocalDecay
-import probability.benjamini_schramm.VolumeEntropy
+import Probability.BenjaminiSchramm.SusceptibilityComparison
+import Probability.BenjaminiSchramm.ReciprocalDecay
+import Probability.BenjaminiSchramm.VolumeEntropy
 
 namespace OAI
 

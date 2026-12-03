@@ -1,4 +1,4 @@
-import geometry.harmonic_growth.Curvature
+import Geometry.HarmonicGrowth.Curvature
 
 namespace OAI
 

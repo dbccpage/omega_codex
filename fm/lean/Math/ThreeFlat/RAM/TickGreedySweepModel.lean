@@ -1,4 +1,4 @@
-import three_flat.ram.TickGreedyRow
+import ThreeFlat.RAM.TickGreedyRow
 
 namespace OAI
 /-! # Word-array representation and list replay of the greedy scheduler -/

@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.surface.AuxiliaryProgramEtalePullback
-import algebraic_geometry.resolution.blowups.surface.HistoryProgramNaturality
-import algebraic_geometry.resolution.blowups.SameEtalePullbackExistence
-import algebraic_geometry.resolution.blowups.uniform.ControlPrefixOpenExtension
-import algebraic_geometry.resolution.blowups.global.ResidualNeighborhoodBoundary
+import AlgebraicGeometry.Resolution.Blowups.Surface.AuxiliaryProgramEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.Surface.HistoryProgramNaturality
+import AlgebraicGeometry.Resolution.Blowups.SameEtalePullbackExistence
+import AlgebraicGeometry.Resolution.Blowups.Uniform.ControlPrefixOpenExtension
+import AlgebraicGeometry.Resolution.Blowups.Global.ResidualNeighborhoodBoundary
 
 /-! # History Program Etale Pullback -/
 

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.calculus.MovingIntervalCalculus
-import geometry.isometric_immersion.caps.EnergyCauchySchwarz
+import Geometry.IsometricImmersion.Calculus.MovingIntervalCalculus
+import Geometry.IsometricImmersion.Caps.EnergyCauchySchwarz
 
 namespace OAI
 

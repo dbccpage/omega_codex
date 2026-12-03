@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedPhysicalLongImage
-import combinatorics.progressions.estimates.IndependentPMFOption
+import Combinatorics.Progressions.Estimates.AllocatedPhysicalLongImage
+import Combinatorics.Progressions.Estimates.IndependentPMFOption
 
 namespace OAI
 

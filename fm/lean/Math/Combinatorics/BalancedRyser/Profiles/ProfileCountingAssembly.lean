@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.profiles.ProfileSourceMarkLimit
-import combinatorics.balanced_ryser.profiles.ProfileWitnessPayment
+import Combinatorics.BalancedRyser.Profiles.ProfileSourceMarkLimit
+import Combinatorics.BalancedRyser.Profiles.ProfileWitnessPayment
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedGuard
-import three_flat.routing.TypedWiring
+import Hierarchy.TaggedGuard
+import ThreeFlat.Routing.TypedWiring
 
 namespace OAI
 /-! # Guarding a row check with an already exposed record flag -/

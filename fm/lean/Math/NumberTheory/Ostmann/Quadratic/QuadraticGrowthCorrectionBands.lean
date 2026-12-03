@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticDoubledBandBudget
-import number_theory.ostmann.quadratic.QuadraticGrowthDivisorBudget
-import number_theory.ostmann.quadratic.QuadraticVariableMatrixBands
+import NumberTheory.Ostmann.Quadratic.QuadraticDoubledBandBudget
+import NumberTheory.Ostmann.Quadratic.QuadraticGrowthDivisorBudget
+import NumberTheory.Ostmann.Quadratic.QuadraticVariableMatrixBands
 
 namespace OAI
 

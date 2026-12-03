@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.GraphFillingDisks
-import analysis.circle_domains.topology.SubordinateFillingDisks
+import Analysis.CircleDomains.Topology.GraphFillingDisks
+import Analysis.CircleDomains.Topology.SubordinateFillingDisks
 
 namespace OAI
 

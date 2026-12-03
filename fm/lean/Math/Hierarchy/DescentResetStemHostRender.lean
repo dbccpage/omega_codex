@@ -1,7 +1,7 @@
-import hierarchy.DescentResetStemWord
-import hierarchy.DescentResetActualSourcePull
-import hierarchy.DescentResetStemHostRank
-import hierarchy.DescentResetStemMissing
+import Hierarchy.DescentResetStemWord
+import Hierarchy.DescentResetActualSourcePull
+import Hierarchy.DescentResetStemHostRank
+import Hierarchy.DescentResetStemMissing
 
 namespace OAI
 /-! # The source rank of an original stem from a single shared old-host word -/

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaGramRowKernel
-import number_theory.cubic_moment.theta.CubicThetaPositiveFourierSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaGramRowKernel
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveFourierSmooth
 
 namespace OAI
 

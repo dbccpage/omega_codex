@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.HyperplaneRegularityDescent
-import algebraic_geometry.hilbert_scheme.presentations.projective.ZeroCech
+import AlgebraicGeometry.HilbertScheme.Presentations.HyperplaneRegularityDescent
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.ZeroCech
 
 /-! # Regular Coordinate Flag -/
 

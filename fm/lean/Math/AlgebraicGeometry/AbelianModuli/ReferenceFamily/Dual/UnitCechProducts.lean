@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.UnitCechClasses
-import algebraic_geometry.abelian_moduli.reference_family.cech.Add
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.UnitCechClasses
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.Add
 
 /-! # Unit Cech Products -/
 

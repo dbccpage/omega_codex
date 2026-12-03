@@ -1,5 +1,5 @@
 import Mathlib.Data.ZMod.Units
-import number_theory.ostmann.characters.TemplateOutgoingPivot
+import NumberTheory.Ostmann.Characters.TemplateOutgoingPivot
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.gaussian.GaussianSpinTrace
+import Probability.SKBarriers.Gaussian.GaussianSpinTrace
 
 namespace OAI
 

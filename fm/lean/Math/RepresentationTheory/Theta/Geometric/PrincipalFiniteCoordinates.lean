@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.PrincipalLocalMatrices
-import representation_theory.theta.geometric.PrincipalAwayLattice
+import RepresentationTheory.Theta.Geometric.PrincipalLocalMatrices
+import RepresentationTheory.Theta.Geometric.PrincipalAwayLattice
 
 /-! # Principal Finite Coordinates -/
 

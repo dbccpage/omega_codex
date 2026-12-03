@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyIncrementCovariance
-import probability.sk_barriers.scalar.ScalarSusceptibilitySum
+import Probability.SKBarriers.Hierarchy.HierarchyIncrementCovariance
+import Probability.SKBarriers.Scalar.ScalarSusceptibilitySum
 
 namespace OAI
 

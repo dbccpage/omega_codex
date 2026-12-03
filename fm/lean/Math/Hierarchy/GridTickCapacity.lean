@@ -1,5 +1,5 @@
-import hierarchy.TickResourceBounds
-import hierarchy.GridTraceCap
+import Hierarchy.TickResourceBounds
+import Hierarchy.GridTraceCap
 
 namespace OAI
 /-! # Capacity of each receiving tick after the factor schedule -/

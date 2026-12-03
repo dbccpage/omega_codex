@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedRadixAddressTape
-import computability.integer_multiplication.code.Iter
+import Computability.NearSquareRoot.SynchronizedRadixAddressTape
+import Computability.IntegerMultiplication.Code.Iter
 
 /-! # Swapping the outer half selector with a radix stage bit on tape
 

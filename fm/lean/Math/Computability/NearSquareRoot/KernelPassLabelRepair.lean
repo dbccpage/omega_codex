@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelPassLabelBank
-import computability.near_square_root.KernelPassRepairAssembly
+import Computability.NearSquareRoot.KernelPassLabelBank
+import Computability.NearSquareRoot.KernelPassRepairAssembly
 
 /-! # The full-rate binary repair on a jointly routed pencil
 

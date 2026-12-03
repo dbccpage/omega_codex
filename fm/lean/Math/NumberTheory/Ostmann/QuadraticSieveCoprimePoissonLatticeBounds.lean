@@ -1,6 +1,6 @@
 import Mathlib.Analysis.PSeries
 import Mathlib.Tactic
-import number_theory.ostmann.QuadraticSievePoissonDilation
+import NumberTheory.Ostmann.QuadraticSievePoissonDilation
 
 namespace OAI
 

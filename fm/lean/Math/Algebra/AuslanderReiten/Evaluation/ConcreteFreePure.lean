@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.evaluation.ConcreteFreeInput
-import algebra.auslander_reiten.ext.ExternalEvaluatedFreeValues
-import algebra.auslander_reiten.evaluation.TensorFreeEvaluationCoordinates
+import Algebra.AuslanderReiten.Evaluation.ConcreteFreeInput
+import Algebra.AuslanderReiten.Ext.ExternalEvaluatedFreeValues
+import Algebra.AuslanderReiten.Evaluation.TensorFreeEvaluationCoordinates
 
 namespace OAI
 

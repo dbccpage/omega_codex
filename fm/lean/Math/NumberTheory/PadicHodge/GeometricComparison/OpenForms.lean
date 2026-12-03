@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.OpenSectionPresheaf
-import algebraic_geometry.crystalline.cohomology.cech.Cover
+import NumberTheory.PadicHodge.GeometricComparison.OpenSectionPresheaf
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.Cover
 
 /-! # Open Forms -/
 

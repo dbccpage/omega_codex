@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ComplexPairing
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.RealStructure
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ComplexPairing
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.RealStructure
 
 /-! # Component Membership -/
 

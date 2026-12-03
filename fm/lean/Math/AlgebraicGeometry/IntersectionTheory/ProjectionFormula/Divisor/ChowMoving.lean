@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.Approximation
-import algebraic_geometry.intersection_theory.projection_formula.Supports
-import algebraic_geometry.intersection_theory.projection_formula.smooth.Normal
-import algebraic_geometry.intersection_theory.projection_formula.CurveSupports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.Approximation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.Normal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CurveSupports
 
 /-! # Chow Moving -/
 

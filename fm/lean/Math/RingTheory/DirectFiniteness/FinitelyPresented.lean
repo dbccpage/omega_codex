@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.direct_finiteness.PrescribedPresentation
-import ring_theory.direct_finiteness.OddTorsion
-import ring_theory.direct_finiteness.Main
+import RingTheory.DirectFiniteness.PrescribedPresentation
+import RingTheory.DirectFiniteness.OddTorsion
+import RingTheory.DirectFiniteness.Main
 
 namespace OAI
 

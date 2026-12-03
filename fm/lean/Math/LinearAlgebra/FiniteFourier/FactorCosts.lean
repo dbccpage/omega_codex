@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.ExtensionCostBound
-import linear_algebra.finite_fourier.GeometricCost
-import linear_algebra.finite_fourier.GridFactor
+import LinearAlgebra.FiniteFourier.ExtensionCostBound
+import LinearAlgebra.FiniteFourier.GeometricCost
+import LinearAlgebra.FiniteFourier.GridFactor
 
 /-! # Uniform cost of a single geometric-grid axis -/
 

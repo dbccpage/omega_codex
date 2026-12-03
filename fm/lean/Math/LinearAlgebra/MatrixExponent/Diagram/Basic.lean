@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.diagram.Permute
-import linear_algebra.matrix_exponent.diagram.Wide
+import LinearAlgebra.MatrixExponent.Diagram.Permute
+import LinearAlgebra.MatrixExponent.Diagram.Wide
 
 /-!
 # Bit networks as finite directed multigraphs

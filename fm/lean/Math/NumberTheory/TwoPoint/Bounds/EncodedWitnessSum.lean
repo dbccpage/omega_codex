@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.CodedWitnessFiber
-import number_theory.two_point.bounds.PrimeWordEncoding
+import NumberTheory.TwoPoint.Bounds.CodedWitnessFiber
+import NumberTheory.TwoPoint.Bounds.PrimeWordEncoding
 
 namespace OAI
 

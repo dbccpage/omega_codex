@@ -1,5 +1,5 @@
-import combinatorics.progressions.sampling.AllocatedFrozenGridLaw
-import combinatorics.progressions.sampling.CoveredSamplerHaarDensity
+import Combinatorics.Progressions.Sampling.AllocatedFrozenGridLaw
+import Combinatorics.Progressions.Sampling.CoveredSamplerHaarDensity
 
 namespace OAI
 

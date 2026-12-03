@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenVirtualStage
-import computability.border_vnp.PackedBankLocalPopulation
-import computability.border_vnp.PackedBankPrivateScalarReplay
+import Computability.BorderVNP.PackedFrozenVirtualStage
+import Computability.BorderVNP.PackedBankLocalPopulation
+import Computability.BorderVNP.PackedBankPrivateScalarReplay
 
 /-! # Population and address bounds from the actual measured normalized stage -/
 

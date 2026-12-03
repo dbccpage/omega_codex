@@ -1,12 +1,12 @@
 import Mathlib.Algebra.Polynomial.Eval.Degree
 import Mathlib.Algebra.Polynomial.FieldDivision
 import Mathlib.Algebra.Polynomial.RuleOfSigns
-import number_theory.catalan.energy.BarrierBracketRootSimplicity
-import number_theory.catalan.second_barrier.BarrierCaseTwoBracketYGroup0
-import number_theory.catalan.second_barrier.BarrierCaseTwoDescartesY0
-import number_theory.catalan.second_barrier.BarrierCaseTwoDescartesY1
-import number_theory.catalan.second_barrier.BarrierCaseTwoDescartesY2
-import number_theory.catalan.second_barrier.BarrierCaseTwoDescartesY3Group3
+import NumberTheory.Catalan.Energy.BarrierBracketRootSimplicity
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoBracketYGroup0
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoDescartesY0
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoDescartesY1
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoDescartesY2
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoDescartesY3Group3
 
 namespace OAI
 

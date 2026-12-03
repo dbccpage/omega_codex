@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySiteSymmetry
-import probability.invariant_ising.cavity.CavitySpinSplit
+import Probability.InvariantIsing.Cavity.CavitySiteSymmetry
+import Probability.InvariantIsing.Cavity.CavitySpinSplit
 
 namespace OAI
 

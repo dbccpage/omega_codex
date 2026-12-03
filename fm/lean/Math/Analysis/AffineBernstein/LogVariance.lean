@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.PositiveMatrixTraceBound
-import analysis.affine_bernstein.LogCaccioppoli
+import Analysis.AffineBernstein.PositiveMatrixTraceBound
+import Analysis.AffineBernstein.LogCaccioppoli
 
 namespace OAI
 

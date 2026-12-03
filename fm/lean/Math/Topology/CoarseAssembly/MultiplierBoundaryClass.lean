@@ -1,7 +1,7 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.RoeIdealizer
-import topology.coarse_assembly.CayleyBoundary
-import topology.coarse_assembly.RelativeUnitary
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.RoeIdealizer
+import Topology.CoarseAssembly.CayleyBoundary
+import Topology.CoarseAssembly.RelativeUnitary
 
 namespace OAI
 

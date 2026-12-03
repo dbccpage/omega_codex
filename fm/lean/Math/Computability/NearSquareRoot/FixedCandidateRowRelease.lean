@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateTupleCalibration
-import computability.near_square_root.ScheduleArithmeticRelease
+import Computability.NearSquareRoot.FixedCandidateTupleCalibration
+import Computability.NearSquareRoot.ScheduleArithmeticRelease
 
 /-! # The independent tape-machine specification from physical array kernels -/
 

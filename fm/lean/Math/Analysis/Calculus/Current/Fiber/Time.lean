@@ -1,4 +1,4 @@
-import analysis.calculus.current.fiber.Cofactor
+import Analysis.Calculus.Current.Fiber.Cofactor
 
 /-! Strict positivity in the manuscript's physical-time direction. -/
 

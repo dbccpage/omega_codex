@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.NormalVectors
-import analysis.bounded_hochschild.PositiveDecomposition
+import Analysis.BoundedHochschild.NormalVectors
+import Analysis.BoundedHochschild.PositiveDecomposition
 
 namespace OAI
 

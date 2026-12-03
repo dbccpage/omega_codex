@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.FitProperness
+import Analysis.LienardCycles.FitProperness
 
 namespace OAI
 

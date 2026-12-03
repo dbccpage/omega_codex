@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.SmoothPairPhysicalGrid
+import Combinatorics.Progressions.Sampling.SmoothPairPhysicalGrid
 
 namespace OAI
 

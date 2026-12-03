@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_morphism.ProductCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.family.RestrictionCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.family_morphism.TensorRestrictionSquare
-import algebraic_geometry.abelian_moduli.reference_family.product.ChartMorphismCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorMapCoordinateLaws
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyMorphism.ProductCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.RestrictionCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyMorphism.TensorRestrictionSquare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.ChartMorphismCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorMapCoordinateLaws
 
 /-! # Product Restriction Square -/
 

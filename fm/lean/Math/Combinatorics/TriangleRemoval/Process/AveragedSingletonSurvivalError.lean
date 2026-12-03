@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.process.EdgeFamilyDegree
-import combinatorics.triangle_removal.process.CardBiUnion
-import combinatorics.triangle_removal.probability.AbsPmfMean
+import Combinatorics.TriangleRemoval.Process.EdgeFamilyDegree
+import Combinatorics.TriangleRemoval.Process.CardBiUnion
+import Combinatorics.TriangleRemoval.Probability.AbsPmfMean
 
 namespace OAI
 

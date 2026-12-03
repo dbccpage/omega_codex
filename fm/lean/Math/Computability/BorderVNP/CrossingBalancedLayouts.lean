@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingJunctionCost
+import Computability.BorderVNP.CrossingJunctionCost
 
 /-!
 # The finite collection of layouts for the border identity

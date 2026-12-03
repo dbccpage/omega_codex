@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.ModuleTotalEdgeComparison
-import number_theory.padic_hodge.period_invariants.EtaQuasiIsomorphisms
+import NumberTheory.PadicHodge.PeriodInvariants.ModuleTotalEdgeComparison
+import NumberTheory.PadicHodge.PeriodInvariants.EtaQuasiIsomorphisms
 
 /-! # Total Edge Zero Comparison -/
 

@@ -1,11 +1,11 @@
-import representation_theory.hecke.AwayPhase
-import representation_theory.hecke.SphericalCovariance
-import representation_theory.hecke.CanonicalDilation
-import representation_theory.hecke.ImageAction
-import representation_theory.hecke.IntrinsicConclusion
-import representation_theory.hecke.CanonicalRelations
-import representation_theory.hecke.RadialComparison
-import algebraic_geometry.hodge_conjecture.cm_extraction.AuxiliaryCoordinate
+import RepresentationTheory.Hecke.AwayPhase
+import RepresentationTheory.Hecke.SphericalCovariance
+import RepresentationTheory.Hecke.CanonicalDilation
+import RepresentationTheory.Hecke.ImageAction
+import RepresentationTheory.Hecke.IntrinsicConclusion
+import RepresentationTheory.Hecke.CanonicalRelations
+import RepresentationTheory.Hecke.RadialComparison
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AuxiliaryCoordinate
 
 /-! # Intrinsic Family -/
 

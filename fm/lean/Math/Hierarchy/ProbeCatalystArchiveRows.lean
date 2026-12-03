@@ -1,5 +1,5 @@
-import hierarchy.ProbeCatalystArchiveGeometry
-import hierarchy.ProtocolRAMCalendarMesh
+import Hierarchy.ProbeCatalystArchiveGeometry
+import Hierarchy.ProtocolRAMCalendarMesh
 
 namespace OAI
 /-! # Padded reserve records on a full mixed repair calendar -/

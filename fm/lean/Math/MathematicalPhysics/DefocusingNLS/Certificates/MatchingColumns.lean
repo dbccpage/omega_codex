@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.FreeMatching
+import MathematicalPhysics.DefocusingNLS.Certificates.FreeMatching
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import Mathlib.RingTheory.Polynomial.Pochhammer
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFrozenTerminalMeasure
+import Computability.BorderVNP.PackedFrozenTerminalMeasure
 
 /-! # Terminal packet-source volume of the routed seed and selected history -/
 

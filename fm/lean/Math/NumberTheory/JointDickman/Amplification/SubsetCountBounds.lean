@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeCountChernoff
+import NumberTheory.JointDickman.Arithmetic.PrimeCountChernoff
 import Mathlib.Analysis.SpecialFunctions.BinaryEntropy
 
 namespace OAI

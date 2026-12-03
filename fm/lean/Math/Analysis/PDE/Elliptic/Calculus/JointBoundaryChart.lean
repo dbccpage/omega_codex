@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.PhysicalSmoothChart
-import analysis.pde.elliptic.PeriodicChartCoverage
+import Analysis.PDE.Elliptic.Boundary.PhysicalSmoothChart
+import Analysis.PDE.Elliptic.PeriodicChartCoverage
 
 noncomputable section
 open Set Filter Metric

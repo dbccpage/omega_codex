@@ -1,5 +1,5 @@
-import analysis.ancient_flat.regularity.FreezingResidual
-import analysis.ancient_flat.regularity.FourthInterpolation
+import Analysis.AncientFlat.Regularity.FreezingResidual
+import Analysis.AncientFlat.Regularity.FourthInterpolation
 
 namespace OAI
 noncomputable section

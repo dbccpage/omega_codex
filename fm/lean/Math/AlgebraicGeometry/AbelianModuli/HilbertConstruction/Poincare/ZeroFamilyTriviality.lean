@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.FamilyTriviality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.FamilyTriviality
 
 /-! # Zero Family Triviality -/
 

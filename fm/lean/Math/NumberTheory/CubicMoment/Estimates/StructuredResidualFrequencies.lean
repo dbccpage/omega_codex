@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.FullPrimeConvolution
-import number_theory.cubic_moment.estimates.NoncubeOrdinaryBounds
-import number_theory.cubic_gram.MixedPoisson
+import NumberTheory.CubicMoment.Estimates.FullPrimeConvolution
+import NumberTheory.CubicMoment.Estimates.NoncubeOrdinaryBounds
+import NumberTheory.CubicGram.MixedPoisson
 
 namespace OAI
 

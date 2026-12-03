@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.NormalizationArithmetic
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.NormalizationArithmetic
 
 namespace OAI
 

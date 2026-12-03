@@ -4,9 +4,9 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Chris Birkbeck
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.PullbackCompMonoidal
-import algebraic_geometry.sheaf_cohomology.projective.TensorSections
-import algebraic_geometry.sheaf_cohomology.projective.PullbackUnitMonoidal
+import AlgebraicGeometry.SheafCohomology.Projective.PullbackCompMonoidal
+import AlgebraicGeometry.SheafCohomology.Projective.TensorSections
+import AlgebraicGeometry.SheafCohomology.Projective.PullbackUnitMonoidal
 
 /-! # Pullback Frame Composition -/
 

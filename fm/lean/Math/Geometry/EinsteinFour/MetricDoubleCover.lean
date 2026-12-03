@@ -1,6 +1,6 @@
-import geometry.einstein_four.ClassificationScaling
-import geometry.einstein_four.OrientationQuotient
-import geometry.einstein_four.TopologicalNumbers
+import Geometry.EinsteinFour.ClassificationScaling
+import Geometry.EinsteinFour.OrientationQuotient
+import Geometry.EinsteinFour.TopologicalNumbers
 import Mathlib.Topology.Covering.Basic
 
 namespace OAI

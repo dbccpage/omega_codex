@@ -1,5 +1,5 @@
-import probability.sle.mass.CanonicalMassRandomTime
-import probability.sle.stochastic.ProgressiveRandomTime
+import Probability.SLE.Mass.CanonicalMassRandomTime
+import Probability.SLE.Stochastic.ProgressiveRandomTime
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.Batcher
-import three_flat.routing.CompareWord
-import three_flat.routing.StableCompactionRank
+import LinearAlgebra.SpectralBooks.Batcher
+import ThreeFlat.Routing.CompareWord
+import ThreeFlat.Routing.StableCompactionRank
 import Mathlib.Order.Interval.Finset.Fin
 
 namespace OAI

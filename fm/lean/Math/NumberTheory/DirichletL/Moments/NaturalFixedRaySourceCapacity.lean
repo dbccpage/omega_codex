@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceBatch
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceBatch
 
 namespace OAI
 

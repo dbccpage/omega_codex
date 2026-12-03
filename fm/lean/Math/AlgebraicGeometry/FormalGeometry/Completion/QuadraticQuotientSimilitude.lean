@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.RationalQuadraticForm
-import algebraic_geometry.formal_geometry.completion.QuadraticKernelQuotient
+import AlgebraicGeometry.FormalGeometry.Completion.RationalQuadraticForm
+import AlgebraicGeometry.FormalGeometry.Completion.QuadraticKernelQuotient
 
 /-! # Quadratic Quotient Similitude -/
 

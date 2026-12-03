@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.charts.CoordinateIntegrand
-import geometry.taming_compatibility.differential_forms.Sign
+import Geometry.TamingCompatibility.Charts.CoordinateIntegrand
+import Geometry.TamingCompatibility.DifferentialForms.Sign
 
 namespace OAI
 

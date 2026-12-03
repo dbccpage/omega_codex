@@ -1,6 +1,6 @@
-import hierarchy.DescentResetCanvasIngressRate
-import hierarchy.DescentDatedCanvasRate
-import hierarchy.DescentDatedResetOutput
+import Hierarchy.DescentResetCanvasIngressRate
+import Hierarchy.DescentDatedCanvasRate
+import Hierarchy.DescentDatedResetOutput
 
 namespace OAI
 /-! # One actual reset from the acquired prior token and neighbor tensors to the final output catalogue -/

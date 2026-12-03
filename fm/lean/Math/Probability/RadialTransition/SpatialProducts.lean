@@ -1,4 +1,4 @@
-import probability.radial_transition.CanonicalCosts
+import Probability.RadialTransition.CanonicalCosts
 
 namespace OAI
 

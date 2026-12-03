@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.RestoredLinearizedMetric
-import geometry.surface_immersion.atlas.AtlasMetricExpansion
+import Geometry.SurfaceImmersion.Correction.RestoredLinearizedMetric
+import Geometry.SurfaceImmersion.Atlas.AtlasMetricExpansion
 
 namespace OAI
 

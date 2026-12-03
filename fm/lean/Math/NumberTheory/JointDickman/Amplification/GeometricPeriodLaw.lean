@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.GeometricCoefficientLaw
+import NumberTheory.JointDickman.Counting.GeometricCoefficientLaw
 
 namespace OAI
 

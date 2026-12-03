@@ -1,5 +1,5 @@
-import computability.near_square_root.CommonAlphabetNumbering
-import computability.near_square_root.KernelComputableAddress
+import Computability.NearSquareRoot.CommonAlphabetNumbering
+import Computability.NearSquareRoot.KernelComputableAddress
 import Mathlib.Data.Nat.Digits.Defs
 
 /-! # Arithmetic for numbering finite function tables

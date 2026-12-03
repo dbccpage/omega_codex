@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SupportSheafCupShift
-import algebraic_geometry.hodge_conjecture.degree_two.SmallSheafQuasiIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportSheafCupShift
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SmallSheafQuasiIso
 
 /-! # Support Sheaf Cup Cohomology -/
 

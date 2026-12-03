@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.WeightedWordNorm
+import GroupTheory.PolycyclicRecognition.Geometry.WeightedWordNorm
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.FieldSimp
 

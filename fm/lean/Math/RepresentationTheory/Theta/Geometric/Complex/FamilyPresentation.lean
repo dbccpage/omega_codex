@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.complex.PELClassification
-import arithmetic_geometry.descent.cm_variety.PulledBackPresentations
-import algebraic_geometry.abelian_moduli.reference_family.polarized.Projectivity
+import RepresentationTheory.Theta.Geometric.Complex.PELClassification
+import ArithmeticGeometry.Descent.CMVariety.PulledBackPresentations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.Projectivity
 
 /-! # Family Presentation -/
 

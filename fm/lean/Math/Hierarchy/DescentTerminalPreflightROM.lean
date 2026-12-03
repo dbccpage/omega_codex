@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalBookRowCount
-import hierarchy.DescentTerminalLookupPages
-import hierarchy.DescentTerminalBinPackCheap
+import Hierarchy.DescentTerminalBookRowCount
+import Hierarchy.DescentTerminalLookupPages
+import Hierarchy.DescentTerminalBinPackCheap
 
 namespace OAI
 /-! # The genuine fixed count, remainder and next-boundary tables at preflight entry -/

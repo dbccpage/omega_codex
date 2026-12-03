@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cascade.IndexedTiltedWeights
+import Probability.Perceptron.Cascade.IndexedTiltedWeights
 
 namespace OAI
 

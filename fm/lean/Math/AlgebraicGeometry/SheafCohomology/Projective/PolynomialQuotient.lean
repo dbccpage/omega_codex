@@ -1,8 +1,8 @@
-import arithmetic_geometry.ordinary_locus.openness.ClosedImmersionModuleEpi
-import arithmetic_geometry.ordinary_locus.openness.LineBundleQuasicoherent
-import algebraic_geometry.sheaf_cohomology.projective.GlobalSectionsSurjective
-import algebraic_geometry.sheaf_cohomology.projective.DegreeZeroPolynomials
-import algebraic_geometry.sheaf_cohomology.projective.ClosedTwistSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.ClosedImmersionModuleEpi
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundleQuasicoherent
+import AlgebraicGeometry.SheafCohomology.Projective.GlobalSectionsSurjective
+import AlgebraicGeometry.SheafCohomology.Projective.DegreeZeroPolynomials
+import AlgebraicGeometry.SheafCohomology.Projective.ClosedTwistSections
 
 /-! # Polynomial Quotient -/
 

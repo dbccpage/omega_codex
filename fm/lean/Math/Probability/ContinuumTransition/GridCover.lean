@@ -1,4 +1,4 @@
-import probability.continuum_transition.QuadraticBlocks
+import Probability.ContinuumTransition.QuadraticBlocks
 
 namespace OAI
 

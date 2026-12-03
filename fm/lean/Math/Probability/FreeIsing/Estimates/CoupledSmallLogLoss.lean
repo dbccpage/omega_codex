@@ -1,6 +1,6 @@
-import probability.free_ising.energy.CoupledAttenuation
-import probability.free_ising.energy.MomentTail
-import probability.free_ising.estimates.LogInterpolation
+import Probability.FreeIsing.Energy.CoupledAttenuation
+import Probability.FreeIsing.Energy.MomentTail
+import Probability.FreeIsing.Estimates.LogInterpolation
 
 namespace OAI
 

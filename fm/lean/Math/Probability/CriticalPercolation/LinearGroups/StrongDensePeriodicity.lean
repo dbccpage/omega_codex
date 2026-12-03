@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.linear_groups.StrongDenseEigenvalues
-import probability.critical_percolation.linear_groups.PeriodicSpectrum
-import probability.critical_percolation.linear_groups.ProjectivePeriodicity
+import Probability.CriticalPercolation.LinearGroups.StrongDenseEigenvalues
+import Probability.CriticalPercolation.LinearGroups.PeriodicSpectrum
+import Probability.CriticalPercolation.LinearGroups.ProjectivePeriodicity
 
 namespace OAI
 

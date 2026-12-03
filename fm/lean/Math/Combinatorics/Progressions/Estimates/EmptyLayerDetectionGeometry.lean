@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.MixedRealCoordinates
-import combinatorics.progressions.probability.ScaledArrayLaw
+import Combinatorics.Progressions.Geometry.MixedRealCoordinates
+import Combinatorics.Progressions.Probability.ScaledArrayLaw
 
 namespace OAI
 

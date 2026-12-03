@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CharacterHemisphereContraction
+import GroupTheory.PolycyclicRecognition.Geometry.CharacterHemisphereContraction
 import Mathlib.Algebra.Module.ZLattice.Basic
 
 namespace OAI

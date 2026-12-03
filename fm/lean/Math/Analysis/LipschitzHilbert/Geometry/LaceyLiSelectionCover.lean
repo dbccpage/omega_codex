@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.PositiveRectangleAuxiliary
-import analysis.lipschitz_hilbert.geometry.RectangleCoverSelection
+import Analysis.LipschitzHilbert.Geometry.PositiveRectangleAuxiliary
+import Analysis.LipschitzHilbert.Geometry.RectangleCoverSelection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.Loops
-import optimization.linear_programming.compression.PowerBits
-import optimization.linear_programming.primal_dual.Bits
+import Optimization.LinearProgramming.RAM.Loops
+import Optimization.LinearProgramming.Compression.PowerBits
+import Optimization.LinearProgramming.PrimalDual.Bits
 import Mathlib.Algebra.Order.Floor.Ring
 
 /-! Range reduction for the rounded base-two power oracle. -/

@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.NormalizedCharacterPoisson
-import number_theory.ostmann.construction.OriginalSignedFourier
-import number_theory.ostmann.construction.PhysicalAmplification
+import NumberTheory.Ostmann.Characters.NormalizedCharacterPoisson
+import NumberTheory.Ostmann.Construction.OriginalSignedFourier
+import NumberTheory.Ostmann.Construction.PhysicalAmplification
 
 namespace OAI
 

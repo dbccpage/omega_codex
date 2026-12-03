@@ -1,8 +1,8 @@
-import algebraic_geometry.isogenies.neighbor_counting.lifted.GraphLineComparison
-import algebraic_geometry.isogenies.neighbor_counting.geometric.MixedLineKernel
-import algebraic_geometry.isogenies.neighbor_counting.geometric.PlaneKernels
-import algebraic_geometry.isogenies.neighbor_counting.geometric.MultiplicativeKernel
-import algebraic_geometry.isogenies.neighbor_counting.kernel.FactorSquares
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.GraphLineComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.MixedLineKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.PlaneKernels
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.MultiplicativeKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.FactorSquares
 
 /-! # Special Factor -/
 

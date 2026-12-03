@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.CovarianceLimit
-import probability.free_ising.estimates.ContinuousModification
+import Probability.FreeIsing.Conditioning.CovarianceLimit
+import Probability.FreeIsing.Estimates.ContinuousModification
 
 namespace OAI
 

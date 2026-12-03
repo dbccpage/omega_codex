@@ -1,7 +1,7 @@
-import computability.multitape_weak_eth.ResidueFold
-import computability.multitape_weak_eth.GridProgram
-import computability.multitape_weak_eth.ReaderEnumeration
-import computability.multitape_weak_eth.SearchWidth
+import Computability.MultitapeWeakETH.ResidueFold
+import Computability.MultitapeWeakETH.GridProgram
+import Computability.MultitapeWeakETH.ReaderEnumeration
+import Computability.MultitapeWeakETH.SearchWidth
 
 /-! # Executing all fixed-length searches in polynomial time in the candidate pool size -/
 

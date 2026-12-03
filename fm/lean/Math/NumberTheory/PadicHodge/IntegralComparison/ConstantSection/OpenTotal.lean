@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.constant_section.TotalNaturality
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.SquareSplit
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.TotalNaturality
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.SquareSplit
 
 /-! # Open Total -/
 

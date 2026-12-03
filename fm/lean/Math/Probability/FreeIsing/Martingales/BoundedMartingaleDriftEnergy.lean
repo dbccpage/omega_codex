@@ -1,4 +1,4 @@
-import probability.free_ising.martingales.DriftEnergy
+import Probability.FreeIsing.Martingales.DriftEnergy
 
 namespace OAI
 

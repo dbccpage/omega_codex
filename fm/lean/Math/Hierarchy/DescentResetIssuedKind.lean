@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedIssuedRoles
-import hierarchy.DescentResetAssignedKind
-import hierarchy.DescentNextSignedRAM
-import hierarchy.DescentDatedOperandTagRead
+import Hierarchy.DescentDatedIssuedRoles
+import Hierarchy.DescentResetAssignedKind
+import Hierarchy.DescentNextSignedRAM
+import Hierarchy.DescentDatedOperandTagRead
 
 namespace OAI
 /-! # The reset menu emits a valid physical pointer kind at every operand socket -/

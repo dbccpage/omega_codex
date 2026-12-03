@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairBulkCoordinatesMatching
-import number_theory.ostmann.arithmetic.HistoryPairBulkCoordinatesOrder
-import number_theory.ostmann.conclusion.BulkPositionPermutation
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkCoordinatesMatching
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkCoordinatesOrder
+import NumberTheory.Ostmann.Conclusion.BulkPositionPermutation
 
 namespace OAI
 

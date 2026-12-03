@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedRawCaptureFields
-import hierarchy.DescentOrdinaryMaterialParentRoom
-import hierarchy.DescentOrdinaryMaterialPitch
+import Hierarchy.DescentDatedRawCaptureFields
+import Hierarchy.DescentOrdinaryMaterialParentRoom
+import Hierarchy.DescentOrdinaryMaterialPitch
 
 namespace OAI
 /-! # Retained ordinary parent mass and exact support in the original finite address raster -/

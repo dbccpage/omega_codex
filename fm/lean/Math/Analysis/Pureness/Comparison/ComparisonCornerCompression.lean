@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.Comparison
+import Analysis.Pureness.Comparison.Comparison
 import Mathlib.Analysis.CStarAlgebra.Projection
 
 namespace OAI

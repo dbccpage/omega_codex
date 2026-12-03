@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.SphereModel
-import measure_theory.falconer.fourier.SmoothReciprocal
+import MeasureTheory.Falconer.Angular.SphereModel
+import MeasureTheory.Falconer.Fourier.SmoothReciprocal
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 
 namespace OAI

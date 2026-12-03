@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.JointCanonicalSymmetry
+import LinearAlgebra.MatrixFields.Construction.JointCanonicalSymmetry
 
 namespace OAI
 

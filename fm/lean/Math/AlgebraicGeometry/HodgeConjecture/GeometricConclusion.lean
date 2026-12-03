@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.InitialCofinalModuli
-import algebraic_geometry.hodge_conjecture.IsogenyQuotientComparison
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.InitialCofinalModuli
+import AlgebraicGeometry.HodgeConjecture.IsogenyQuotientComparison
 
 /-! # Geometric Conclusion -/
 

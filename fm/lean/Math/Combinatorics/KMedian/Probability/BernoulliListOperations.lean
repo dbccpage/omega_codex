@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseBernoulliFeatures
-import combinatorics.k_median.binary.BinaryAutoExtras
+import Combinatorics.KMedian.Sparse.SparseBernoulliFeatures
+import Combinatorics.KMedian.Binary.BinaryAutoExtras
 
 namespace OAI
 

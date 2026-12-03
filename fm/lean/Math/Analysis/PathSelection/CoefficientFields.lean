@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.path_selection.ClockAlgebra
-import analysis.path_selection.ExpansionAlgebra
+import Analysis.PathSelection.ClockAlgebra
+import Analysis.PathSelection.ExpansionAlgebra
 
 namespace OAI
 

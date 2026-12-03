@@ -1,19 +1,19 @@
-import analysis.mutually_unbiased.mixed_semantics.SourceRules
-import analysis.mutually_unbiased.mixed_semantics.FiniteSums
-import analysis.mutually_unbiased.mixed_semantics.Coordinates
-import analysis.mutually_unbiased.mixed_semantics.Canonical97
-import analysis.mutually_unbiased.mixed_semantics.Canonical98
-import analysis.mutually_unbiased.mixed_semantics.Canonical111
-import analysis.mutually_unbiased.mixed_semantics.Canonical143
-import analysis.mutually_unbiased.mixed_semantics.Canonical151
-import analysis.mutually_unbiased.mixed_semantics.Canonical185
-import analysis.mutually_unbiased.mixed_semantics.Canonical188
-import analysis.mutually_unbiased.mixed_semantics.Canonical189
-import analysis.mutually_unbiased.mixed_semantics.Canonical190
-import analysis.mutually_unbiased.mixed_semantics.Canonical191
-import analysis.mutually_unbiased.mixed_semantics.Canonical192
-import analysis.mutually_unbiased.mixed_semantics.Canonical193
-import analysis.mutually_unbiased.mixed_semantics.Canonical194
+import Analysis.MutuallyUnbiased.MixedSemantics.SourceRules
+import Analysis.MutuallyUnbiased.MixedSemantics.FiniteSums
+import Analysis.MutuallyUnbiased.MixedSemantics.Coordinates
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical97
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical98
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical111
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical143
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical151
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical185
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical188
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical189
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical190
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical191
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical192
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical193
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical194
 
 namespace OAI
 

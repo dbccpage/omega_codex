@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.CenteredTupleProfiles
+import NumberTheory.TwoPoint.Bounds.CenteredTupleProfiles
 
 namespace OAI
 

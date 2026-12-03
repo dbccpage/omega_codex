@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.construction.ConservativeHulls
+import SetTheory.PartitionConsistency.Construction.ConservativeHulls
 
 namespace OAI
 

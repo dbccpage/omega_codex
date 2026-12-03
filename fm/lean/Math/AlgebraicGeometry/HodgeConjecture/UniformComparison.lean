@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.ComparisonAssemblyUniformComparisonRadial
-import algebraic_geometry.hodge_conjecture.IntrinsicGeometricThetaComparison
-import number_theory.padic_hodge.Occurrence
+import AlgebraicGeometry.HodgeConjecture.ComparisonAssemblyUniformComparisonRadial
+import AlgebraicGeometry.HodgeConjecture.IntrinsicGeometricThetaComparison
+import NumberTheory.PadicHodge.Occurrence
 
 /-! # Uniform Comparison -/
 

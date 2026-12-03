@@ -1,5 +1,5 @@
-import geometry.rcd.transport.DimensionalPotential
-import geometry.rcd.heat.EntropyPowerRateContinuous
+import Geometry.RCD.Transport.DimensionalPotential
+import Geometry.RCD.Heat.EntropyPowerRateContinuous
 
 namespace OAI
 

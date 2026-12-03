@@ -1,5 +1,5 @@
-import geometry.harmonic_growth.Attainment
-import geometry.harmonic_growth.EndpointBounds
+import Geometry.HarmonicGrowth.Attainment
+import Geometry.HarmonicGrowth.EndpointBounds
 
 namespace OAI
 

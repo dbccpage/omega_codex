@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.open.AffineIsoEvaluation
-import algebraic_geometry.comparison.betti.projective.IntersectionHolomorphy
-import algebraic_geometry.sheaf_cohomology.projective.CoordinateExtensions
+import AlgebraicGeometry.Comparison.Betti.Open.AffineIsoEvaluation
+import AlgebraicGeometry.Comparison.Betti.Projective.IntersectionHolomorphy
+import AlgebraicGeometry.SheafCohomology.Projective.CoordinateExtensions
 
 /-! # Chart Section Map -/
 

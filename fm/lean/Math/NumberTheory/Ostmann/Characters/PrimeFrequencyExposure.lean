@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.BinaryPriorExposure
-import number_theory.ostmann.characters.FrequencyExposureLeaves
-import number_theory.ostmann.characters.PrimeResiduePrior
+import NumberTheory.Ostmann.Characters.BinaryPriorExposure
+import NumberTheory.Ostmann.Characters.FrequencyExposureLeaves
+import NumberTheory.Ostmann.Characters.PrimeResiduePrior
 
 namespace OAI
 

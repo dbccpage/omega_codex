@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.PublishedCorrection
-import analysis.kadison_kastler.CompletelyPositive
-import analysis.kadison_kastler.FaithfulRepresentation
-import analysis.kadison_kastler.Range
+import Analysis.KadisonKastler.PublishedCorrection
+import Analysis.KadisonKastler.CompletelyPositive
+import Analysis.KadisonKastler.FaithfulRepresentation
+import Analysis.KadisonKastler.Range
 
 namespace OAI
 

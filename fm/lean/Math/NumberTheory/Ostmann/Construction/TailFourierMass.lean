@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.TailSieveMasks
-import number_theory.ostmann.characters.NormalizedResidueIndicator
+import NumberTheory.Ostmann.Construction.TailSieveMasks
+import NumberTheory.Ostmann.Characters.NormalizedResidueIndicator
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.graphs.Related2
+import Combinatorics.MatchingCount.Graphs.Related2
 
 namespace OAI
 

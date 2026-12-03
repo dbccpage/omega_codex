@@ -1,8 +1,8 @@
-import algebraic_geometry.intersection_theory.projection_formula.regular.SequenceModule
-import algebraic_geometry.intersection_theory.projection_formula.regular.ParameterTorReduction
-import algebraic_geometry.intersection_theory.projection_formula.parameter.PrimeEuler
-import algebraic_geometry.intersection_theory.projection_formula.tor.EulerTruncation
-import algebraic_geometry.intersection_theory.projection_formula.tor.EulerTransport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Regular.SequenceModule
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Regular.ParameterTorReduction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.PrimeEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.EulerTruncation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.EulerTransport
 
 /-! # Sequence Reduction -/
 

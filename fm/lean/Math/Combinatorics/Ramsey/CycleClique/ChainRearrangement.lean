@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.ramsey.cycle_clique.ChainProfiles
-import combinatorics.ramsey.cycle_clique.MarkedChains
-import combinatorics.ramsey.cycle_clique.OptimalSystems
-import combinatorics.ramsey.cycle_clique.PathSystems
-import combinatorics.ramsey.cycle_clique.SystemInsertion
+import Combinatorics.Ramsey.CycleClique.ChainProfiles
+import Combinatorics.Ramsey.CycleClique.MarkedChains
+import Combinatorics.Ramsey.CycleClique.OptimalSystems
+import Combinatorics.Ramsey.CycleClique.PathSystems
+import Combinatorics.Ramsey.CycleClique.SystemInsertion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedProbabilityMajorantMass
+import Combinatorics.Progressions.Probability.AllocatedProbabilityMajorantMass
 
 namespace OAI
 

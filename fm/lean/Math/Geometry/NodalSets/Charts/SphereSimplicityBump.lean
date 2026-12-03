@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SeedChartScalarExtension
-import geometry.nodal_sets.elliptic.CompactSmoothExtension
-import geometry.nodal_sets.elliptic.SeedCoordPatchTopology
+import Geometry.NodalSets.Charts.SeedChartScalarExtension
+import Geometry.NodalSets.Elliptic.CompactSmoothExtension
+import Geometry.NodalSets.Elliptic.SeedCoordPatchTopology
 
 namespace OAI
 

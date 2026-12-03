@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryMaterialScan
-import hierarchy.DescentParentFilterFused
+import Hierarchy.DescentOrdinaryMaterialScan
+import Hierarchy.DescentParentFilterFused
 
 namespace OAI
 /-! Recover the single previous parent represented by a native seat on the actual old rack. -/

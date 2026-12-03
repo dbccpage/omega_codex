@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpPayloadBounds
-import algorithms.subexponential_sat.SubexpDensePolynomial
-import algorithms.subexponential_sat.SubexpPostfixControl
-import algorithms.subexponential_sat.BitProgramCompile
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpPayloadBounds
+import Algorithms.SubexponentialSAT.SubexpDensePolynomial
+import Algorithms.SubexponentialSAT.SubexpPostfixControl
+import Algorithms.SubexponentialSAT.BitProgramCompile
 
 namespace OAI.Algorithms
 

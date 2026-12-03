@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.AcyclicHomQuasiIso
-import algebraic_geometry.comparison.betti.ResolutionExactImage
-import algebraic_geometry.comparison.betti.InjectiveHomologyExt
+import AlgebraicGeometry.Comparison.Betti.AcyclicHomQuasiIso
+import AlgebraicGeometry.Comparison.Betti.ResolutionExactImage
+import AlgebraicGeometry.Comparison.Betti.InjectiveHomologyExt
 
 /-! # Resolution Ext Calculation -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.CovectorCommutator
-import algebraic_geometry.divisor_class.chern.ConnectionCurvatureBounds
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CovectorCommutator
+import AlgebraicGeometry.DivisorClass.Chern.ConnectionCurvatureBounds
 
 /-! # Base Curvature Bounds -/
 

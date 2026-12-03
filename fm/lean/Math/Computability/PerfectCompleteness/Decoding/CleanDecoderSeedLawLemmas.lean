@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.CleanLeftDecoderLemmas
-import computability.perfect_completeness.decoding.DependentDecoderSampling
-import computability.perfect_completeness.foundations.HierarchicalFrozenTablesLemmas
+import Computability.PerfectCompleteness.Decoding.CleanLeftDecoderLemmas
+import Computability.PerfectCompleteness.Decoding.DependentDecoderSampling
+import Computability.PerfectCompleteness.Foundations.HierarchicalFrozenTablesLemmas
 
 namespace OAI
 

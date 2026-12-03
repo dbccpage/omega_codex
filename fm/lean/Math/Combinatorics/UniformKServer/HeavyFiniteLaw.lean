@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.HeavyBirths
-import combinatorics.uniform_k_server.HeavySeparation
+import Combinatorics.UniformKServer.HeavyBirths
+import Combinatorics.UniformKServer.HeavySeparation
 
 namespace OAI
 

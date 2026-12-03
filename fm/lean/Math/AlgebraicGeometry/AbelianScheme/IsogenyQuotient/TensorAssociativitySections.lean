@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TensorSymmetrySections
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TensorSymmetrySections
 
 /-! # Tensor Associativity Sections -/
 

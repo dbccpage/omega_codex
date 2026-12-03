@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.ParameterInfinity
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportClosure
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ParameterInfinity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportClosure
 
 /-! # Parameter Restriction -/
 

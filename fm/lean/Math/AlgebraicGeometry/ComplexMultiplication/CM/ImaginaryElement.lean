@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.cm.TypeHodgeStructure
+import AlgebraicGeometry.ComplexMultiplication.CM.TypeHodgeStructure
 import Mathlib.NumberTheory.NumberField.Completion.InfinitePlace
 
 /-! # Imaginary Element -/

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.AlgebraicSmoothCechProduct
-import number_theory.padic_hodge.integral_comparison.ManifoldWedgeLeibniz
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraicSmoothCechProduct
+import NumberTheory.PadicHodge.IntegralComparison.ManifoldWedgeLeibniz
 
 /-! # Total D -/
 

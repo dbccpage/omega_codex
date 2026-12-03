@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.SmallDivisorEnergy
+import NumberTheory.Ostmann.QuadraticCenter.SmallDivisorEnergy
 
 namespace OAI
 

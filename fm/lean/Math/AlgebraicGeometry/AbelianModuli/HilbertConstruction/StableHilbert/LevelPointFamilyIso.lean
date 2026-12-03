@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LevelForgetful
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.LevelIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LevelForgetful
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.LevelIso
 
 /-! # Level Point Family Iso -/
 

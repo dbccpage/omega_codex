@@ -1,6 +1,6 @@
-import measure_theory.falconer.shells.TwoRootMixtureFinite
-import measure_theory.falconer.shells.TwoSidedShell
-import measure_theory.falconer.estimates.IndependentClassEquation27
+import MeasureTheory.Falconer.Shells.TwoRootMixtureFinite
+import MeasureTheory.Falconer.Shells.TwoSidedShell
+import MeasureTheory.Falconer.Estimates.IndependentClassEquation27
 
 namespace OAI
 

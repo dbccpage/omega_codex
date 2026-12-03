@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.FiniteMellinProduct
+import NumberTheory.CubicMoment.Estimates.FiniteMellinProduct
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

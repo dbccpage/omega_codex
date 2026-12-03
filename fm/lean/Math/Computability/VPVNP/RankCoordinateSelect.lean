@@ -1,9 +1,9 @@
-import computability.vpvnp.RankCoordinateColumn
-import computability.vpvnp.RankCoordinateOrdinalABI
-import computability.vpvnp.RankPrefixRead
-import computability.vpvnp.RankPrefixTemplate
-import computability.vpvnp.RankPrefixWorkspace
-import computability.vpvnp.RankQueryGramExecution
+import Computability.VPVNP.RankCoordinateColumn
+import Computability.VPVNP.RankCoordinateOrdinalABI
+import Computability.VPVNP.RankPrefixRead
+import Computability.VPVNP.RankPrefixTemplate
+import Computability.VPVNP.RankPrefixWorkspace
+import Computability.VPVNP.RankQueryGramExecution
 
 /-! # Computing greedy row and column indices from a streamed matrix
 

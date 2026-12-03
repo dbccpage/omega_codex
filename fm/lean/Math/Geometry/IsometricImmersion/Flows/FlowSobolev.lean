@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.flows.FlowImageMargin
-import geometry.isometric_immersion.energy.RegionSobolev
+import Geometry.IsometricImmersion.Flows.FlowImageMargin
+import Geometry.IsometricImmersion.Energy.RegionSobolev
 
 namespace OAI
 

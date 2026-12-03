@@ -1,4 +1,4 @@
-import geometry.polar_products.MoserFlow
+import Geometry.PolarProducts.MoserFlow
 
 namespace OAI
 

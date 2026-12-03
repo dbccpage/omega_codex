@@ -1,7 +1,7 @@
-import number_theory.quaternion.arithmetic.MatrixScalarMap
-import number_theory.quaternion.arithmetic.LocalModel
-import number_theory.quaternion.arithmetic.Product
-import number_theory.quaternion.arithmetic.ExceptionalApproximation
+import NumberTheory.Quaternion.Arithmetic.MatrixScalarMap
+import NumberTheory.Quaternion.Arithmetic.LocalModel
+import NumberTheory.Quaternion.Arithmetic.Product
+import NumberTheory.Quaternion.Arithmetic.ExceptionalApproximation
 
 /-! # Matrix Approximation -/
 

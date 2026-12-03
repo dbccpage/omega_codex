@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ShiftedDensityCompact
-import geometry.surface_immersion.primitive.LoopDensityMoments
+import Geometry.SurfaceImmersion.Geometry.ShiftedDensityCompact
+import Geometry.SurfaceImmersion.Primitive.LoopDensityMoments
 
 namespace OAI
 

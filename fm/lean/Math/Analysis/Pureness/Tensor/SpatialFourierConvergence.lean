@@ -1,6 +1,6 @@
-import analysis.pureness.tensor.SpatialFiniteFourier
-import analysis.pureness.tensor.SpatialGroupPolynomialDensity
-import analysis.pureness.operators.DenseOperatorConvergence
+import Analysis.Pureness.Tensor.SpatialFiniteFourier
+import Analysis.Pureness.Tensor.SpatialGroupPolynomialDensity
+import Analysis.Pureness.Operators.DenseOperatorConvergence
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetReceiverPitch
-import hierarchy.DescentNamedResetSheetScale
-import hierarchy.DescentResetRootControlScale
+import Hierarchy.DescentResetReceiverPitch
+import Hierarchy.DescentNamedResetSheetScale
+import Hierarchy.DescentResetRootControlScale
 
 namespace OAI
 /-! # Local scalar prices for the actual dictionaries of a packed reset -/

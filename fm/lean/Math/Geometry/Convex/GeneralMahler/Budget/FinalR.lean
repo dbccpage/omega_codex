@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.budget.Penalty
+import Geometry.Convex.GeneralMahler.Budget.Penalty
 
 namespace OAI
 /-! Interaction with R and cost of Sigma. -/

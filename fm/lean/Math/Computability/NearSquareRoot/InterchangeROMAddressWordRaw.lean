@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMAddressWord
-import computability.near_square_root.InterchangeOpcodeCodec
+import Computability.NearSquareRoot.InterchangeROMAddressWord
+import Computability.NearSquareRoot.InterchangeOpcodeCodec
 
 /-! # Running the literal word accepted by the finite stage checker -/
 

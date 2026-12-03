@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CenteredSpace
-import analysis.commutator.MatrixTrace
-import analysis.commutator.TracialConjugation
+import Analysis.Commutator.CenteredSpace
+import Analysis.Commutator.MatrixTrace
+import Analysis.Commutator.TracialConjugation
 
 namespace OAI
 

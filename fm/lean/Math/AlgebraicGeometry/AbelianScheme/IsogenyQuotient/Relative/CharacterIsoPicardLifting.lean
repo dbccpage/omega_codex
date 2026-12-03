@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FamilyPicardKernelCover
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard.KernelLocalClassCovers
-import algebraic_geometry.formal_geometry.completion.FppfPairLift
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FamilyPicardKernelCover
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Picard.KernelLocalClassCovers
+import AlgebraicGeometry.FormalGeometry.Completion.FppfPairLift
 
 /-! # Character Iso Picard Lifting -/
 

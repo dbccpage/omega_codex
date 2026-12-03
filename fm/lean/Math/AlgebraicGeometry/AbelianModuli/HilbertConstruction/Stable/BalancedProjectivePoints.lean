@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.BalancedOrbitEquality
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.FramePointBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.BalancedOrbitEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.FramePointBaseChange
 
 /-! # Balanced Projective Points -/
 

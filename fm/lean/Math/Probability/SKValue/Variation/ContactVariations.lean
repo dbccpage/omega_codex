@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.variation.FirstVariationCompact
+import Probability.SKValue.Variation.FirstVariationCompact
 
 namespace OAI
 

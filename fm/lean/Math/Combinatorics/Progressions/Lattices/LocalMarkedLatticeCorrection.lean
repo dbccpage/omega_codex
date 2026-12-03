@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CommonMarkedDirectionModel
-import combinatorics.progressions.estimates.MarkedUnitOrbit
+import Combinatorics.Progressions.Estimates.CommonMarkedDirectionModel
+import Combinatorics.Progressions.Estimates.MarkedUnitOrbit
 
 namespace OAI
 

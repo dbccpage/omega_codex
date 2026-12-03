@@ -1,5 +1,5 @@
 import Mathlib.Data.List.Perm.Basic
-import computability.unique_games.reduction.GapSemanticsLemmas
+import Computability.UniqueGames.Reduction.GapSemanticsLemmas
 
 namespace OAI
 

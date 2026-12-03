@@ -1,5 +1,5 @@
-import probability.matroid_prophet.reverse.Hybrid
-import probability.matroid_prophet.RevealComposition
+import Probability.MatroidProphet.Reverse.Hybrid
+import Probability.MatroidProphet.RevealComposition
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.GlobalBasisRowPrepare
-import algorithms.subexponential_sat.subexp.GlobalBasisRowsFrame
-import algorithms.subexponential_sat.subexp.GlobalBasisCoveredRow
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisRowPrepare
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisRowsFrame
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisCoveredRow
 
 namespace OAI.Algorithms
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.CoproductSymbol
-import combinatorics.chromatic.shuffle.TensorDivisibility
+import Combinatorics.Chromatic.Walls.CoproductSymbol
+import Combinatorics.Chromatic.Shuffle.TensorDivisibility
 
 namespace OAI
 

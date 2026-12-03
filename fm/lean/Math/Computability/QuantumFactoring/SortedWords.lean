@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.BitEncoding
-import computability.quantum_factoring.FactorEncoding
+import Computability.QuantumFactoring.BitEncoding
+import Computability.QuantumFactoring.FactorEncoding
 
 namespace OAI
 

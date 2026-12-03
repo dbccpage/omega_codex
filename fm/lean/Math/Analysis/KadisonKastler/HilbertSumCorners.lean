@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.IsometricCornerAlgebra
-import analysis.kadison_kastler.HilbertSumOperators
+import Analysis.KadisonKastler.IsometricCornerAlgebra
+import Analysis.KadisonKastler.HilbertSumOperators
 
 namespace OAI
 

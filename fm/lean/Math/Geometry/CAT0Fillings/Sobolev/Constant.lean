@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.gradient.ClosedLinear
-import geometry.cat0_fillings.sobolev.Completion
-import geometry.cat0_fillings.sobolev.CriticalNorm
+import Geometry.CAT0Fillings.Gradient.ClosedLinear
+import Geometry.CAT0Fillings.Sobolev.Completion
+import Geometry.CAT0Fillings.Sobolev.CriticalNorm
 
 namespace OAI
 

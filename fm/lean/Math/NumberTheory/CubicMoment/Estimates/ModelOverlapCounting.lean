@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeCubeRoughness
-import number_theory.cubic_moment.estimates.CubeExclusions
+import NumberTheory.CubicMoment.Estimates.PrimeCubeRoughness
+import NumberTheory.CubicMoment.Estimates.CubeExclusions
 
 namespace OAI
 

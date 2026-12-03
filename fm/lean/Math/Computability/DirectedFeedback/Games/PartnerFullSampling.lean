@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.probability.Mixture
+import Computability.DirectedFeedback.Probability.Mixture
 
 namespace OAI
 

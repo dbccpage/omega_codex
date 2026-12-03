@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRetainedDecoder
-import hierarchy.DescentLocalPrivateNames
+import Hierarchy.DescentResetRetainedDecoder
+import Hierarchy.DescentLocalPrivateNames
 
 namespace OAI
 /-! # The finite least-match lookup recovers the new recipe's actual first private use -/

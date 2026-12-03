@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_sieve.JacobiFamilyMoment
-import number_theory.ostmann.supply.PrimeSubsetProducts
-import number_theory.ostmann.preliminaries.FallingFactorialError
+import NumberTheory.Ostmann.QuadraticSieve.JacobiFamilyMoment
+import NumberTheory.Ostmann.Supply.PrimeSubsetProducts
+import NumberTheory.Ostmann.Preliminaries.FallingFactorialError
 
 namespace OAI
 

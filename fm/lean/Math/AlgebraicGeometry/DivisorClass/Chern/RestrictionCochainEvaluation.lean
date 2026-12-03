@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.Chains
-import algebraic_topology.cohomology.singular.Coefficients
+import AlgebraicTopology.Cohomology.Singular.Chains
+import AlgebraicTopology.Cohomology.Singular.Coefficients
 
 /-! # Restriction Cochain Evaluation -/
 

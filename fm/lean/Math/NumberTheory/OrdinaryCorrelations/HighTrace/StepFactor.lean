@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.KappaPos
+import NumberTheory.OrdinaryCorrelations.HighTrace.KappaPos
 
 namespace OAI
 

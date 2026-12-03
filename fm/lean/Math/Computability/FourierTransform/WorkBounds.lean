@@ -1,5 +1,5 @@
-import computability.fourier_transform.CompilerEnvironment
-import computability.fourier_transform.IntegerPrograms
+import Computability.FourierTransform.CompilerEnvironment
+import Computability.FourierTransform.IntegerPrograms
 
 namespace OAI
 

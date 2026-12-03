@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Scheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Scheme
 
 /-! # Preservation Geometric Criterion -/
 

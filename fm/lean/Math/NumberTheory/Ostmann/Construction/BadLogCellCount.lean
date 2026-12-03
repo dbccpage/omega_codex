@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.UnbalancedLogMass
-import number_theory.ostmann.Section07SmoothPartition
+import NumberTheory.Ostmann.Construction.UnbalancedLogMass
+import NumberTheory.Ostmann.Section07SmoothPartition
 
 namespace OAI
 

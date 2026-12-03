@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.RetainedSplitFilter
+import Computability.QuantumFactoring.RetainedSplitFilter
 
 namespace OAI
 

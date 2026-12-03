@@ -1,5 +1,5 @@
-import probability.sle.geometry.ExteriorLaplacianTest
-import probability.sle.gauge.ConformalSausageTransfer
+import Probability.SLE.Geometry.ExteriorLaplacianTest
+import Probability.SLE.Gauge.ConformalSausageTransfer
 
 namespace OAI
 

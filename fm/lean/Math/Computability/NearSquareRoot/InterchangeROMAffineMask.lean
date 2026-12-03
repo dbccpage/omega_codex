@@ -1,5 +1,5 @@
-import computability.integer_multiplication.carry.Remainder
-import computability.integer_multiplication.carry.Shrink
+import Computability.IntegerMultiplication.Carry.Remainder
+import Computability.IntegerMultiplication.Carry.Shrink
 import Mathlib.Data.Nat.ModEq
 
 /-! # Binary arithmetic for affine routing masks

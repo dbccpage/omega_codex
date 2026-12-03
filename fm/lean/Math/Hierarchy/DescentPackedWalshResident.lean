@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedWalshArena
+import Hierarchy.DescentPackedWalshArena
 
 namespace OAI
 /-! # All depth passes reuse a single literal image and the previously computed local transforms -/

@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.Core
+import Analysis.HodgeTheory.Decomposition.Core
 
 /-! # Degree One -/
 

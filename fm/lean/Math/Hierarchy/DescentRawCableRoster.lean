@@ -1,9 +1,9 @@
-import hierarchy.DescentDonorPublicCounts
-import hierarchy.DescentRawCablePanel
-import hierarchy.DescentSharedCableNames
-import hierarchy.DescentCableDonorNames
-import hierarchy.DescentRecordedBranch
-import hierarchy.DescentGadgetNetwork
+import Hierarchy.DescentDonorPublicCounts
+import Hierarchy.DescentRawCablePanel
+import Hierarchy.DescentSharedCableNames
+import Hierarchy.DescentCableDonorNames
+import Hierarchy.DescentRecordedBranch
+import Hierarchy.DescentGadgetNetwork
 
 namespace OAI
 /-! # Source-block panel for the entire ordinary raw-cable census -/

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaEnergyInverseContinuation
+import NumberTheory.CubicMoment.Theta.CubicThetaEnergyInverseContinuation
 
 namespace OAI
 

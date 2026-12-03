@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.UniformInfinitesimalCutoff
-import analysis.kadison_kastler.SelfAdjointApproximation
+import Analysis.KadisonKastler.UniformInfinitesimalCutoff
+import Analysis.KadisonKastler.SelfAdjointApproximation
 
 namespace OAI
 

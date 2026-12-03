@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalRoleRooms
-import hierarchy.DescentNamedResetOutput
+import Hierarchy.DescentPhysicalRoleRooms
+import Hierarchy.DescentNamedResetOutput
 
 namespace OAI
 /-! # Role and birth lookup shapes on the original calendar's reset output -/

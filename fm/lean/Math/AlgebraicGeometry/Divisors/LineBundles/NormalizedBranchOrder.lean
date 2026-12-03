@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.NormalizationLocalDivisor
-import algebraic_geometry.intersection_theory.projection_formula.SemilocalNormalization
+import AlgebraicGeometry.Divisors.LineBundles.NormalizationLocalDivisor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SemilocalNormalization
 
 /-! # Normalized Branch Order -/
 

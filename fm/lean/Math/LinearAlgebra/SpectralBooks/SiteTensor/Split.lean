@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.TensorGroupRaw
-import linear_algebra.spectral_books.WireTransport
+import LinearAlgebra.SpectralBooks.TensorGroupRaw
+import LinearAlgebra.SpectralBooks.WireTransport
 
 /-! # Local restrictions for the two exterior factorizations
 

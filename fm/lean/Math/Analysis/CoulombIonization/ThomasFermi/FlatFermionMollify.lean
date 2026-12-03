@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.FlatFermionGradient
+import Analysis.CoulombIonization.ThomasFermi.FlatFermionGradient
 
 namespace OAI
 

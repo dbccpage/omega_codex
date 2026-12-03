@@ -1,5 +1,5 @@
-import combinatorics.crossing.StraightChainIntersections
-import combinatorics.crossing.ConnectorTrackAvoidance
+import Combinatorics.Crossing.StraightChainIntersections
+import Combinatorics.Crossing.ConnectorTrackAvoidance
 
 namespace OAI
 

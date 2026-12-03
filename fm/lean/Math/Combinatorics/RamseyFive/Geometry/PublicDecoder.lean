@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.geometry.SampledPoints
-import combinatorics.ramsey_five.probability.MeasurePublicTable
-import combinatorics.ramsey_five.probability.PoissonProposal
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Geometry.SampledPoints
+import Combinatorics.RamseyFive.Probability.MeasurePublicTable
+import Combinatorics.RamseyFive.Probability.PoissonProposal
 
 namespace OAI
 

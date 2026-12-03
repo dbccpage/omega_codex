@@ -1,6 +1,6 @@
-import analysis.planar_packing.JetError
-import analysis.planar_packing.BernsteinBoxes
-import analysis.planar_packing.TaylorControl
+import Analysis.PlanarPacking.JetError
+import Analysis.PlanarPacking.BernsteinBoxes
+import Analysis.PlanarPacking.TaylorControl
 
 namespace OAI
 

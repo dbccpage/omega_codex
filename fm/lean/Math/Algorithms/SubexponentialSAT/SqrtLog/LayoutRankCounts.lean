@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutBlocks
-import algorithms.subexponential_sat.MulticolorTypes
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutBlocks
+import Algorithms.SubexponentialSAT.MulticolorTypes
 
 namespace OAI.Algorithms
 

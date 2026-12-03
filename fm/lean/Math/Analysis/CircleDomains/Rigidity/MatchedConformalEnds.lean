@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ProjectionEndFibers
-import analysis.circle_domains.transfer.ContinuousSourceProjection
+import Analysis.CircleDomains.Selection.ProjectionEndFibers
+import Analysis.CircleDomains.Transfer.ContinuousSourceProjection
 
 namespace OAI
 

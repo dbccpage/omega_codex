@@ -1,5 +1,5 @@
-import combinatorics.ryser.line_cover.InjectionSampling
-import combinatorics.ryser.probability.Product
+import Combinatorics.Ryser.LineCover.InjectionSampling
+import Combinatorics.Ryser.Probability.Product
 import Mathlib.Data.Fintype.CardEmbedding
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Tactic.Ring

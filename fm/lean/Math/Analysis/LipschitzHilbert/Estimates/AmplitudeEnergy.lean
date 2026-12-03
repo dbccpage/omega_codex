@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.FiniteRestrictedStrong
+import Analysis.LipschitzHilbert.Estimates.FiniteRestrictedStrong
 import Mathlib.MeasureTheory.Function.LpSeminorm.ChebyshevMarkov
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedOracleDraw
-import combinatorics.contingency_tables.counting.CompanionCorrectionArithmetic
-import combinatorics.contingency_tables.transport.PowerOfTwoApproximation
+import Combinatorics.ContingencyTables.Rooted.RootedOracleDraw
+import Combinatorics.ContingencyTables.Counting.CompanionCorrectionArithmetic
+import Combinatorics.ContingencyTables.Transport.PowerOfTwoApproximation
 
 namespace OAI
 

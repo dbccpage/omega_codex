@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.FiniteDependentApproximation
-import combinatorics.contingency_tables.machines.FiniteFairBits
+import Combinatorics.ContingencyTables.Transport.FiniteDependentApproximation
+import Combinatorics.ContingencyTables.Machines.FiniteFairBits
 import Mathlib.Data.Nat.Factorial.Basic
 import Mathlib.Algebra.Order.Field.Basic
 

@@ -1,7 +1,7 @@
-import probability.diluted_spin.ActualCharging
-import probability.diluted_spin.LabeledColorHistory
-import probability.diluted_spin.ShapeMarginal
-import probability.diluted_spin.TreeSampleProjection
+import Probability.DilutedSpin.ActualCharging
+import Probability.DilutedSpin.LabeledColorHistory
+import Probability.DilutedSpin.ShapeMarginal
+import Probability.DilutedSpin.TreeSampleProjection
 
 namespace OAI
 

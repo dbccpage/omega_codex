@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.branching.ChildJetScaling
-import analysis.conductivity.sources.WordGeometry
-import analysis.conductivity.variational.PhysicalOpenVoltage
+import Analysis.Conductivity.Branching.ChildJetScaling
+import Analysis.Conductivity.Sources.WordGeometry
+import Analysis.Conductivity.Variational.PhysicalOpenVoltage
 
 namespace OAI
 

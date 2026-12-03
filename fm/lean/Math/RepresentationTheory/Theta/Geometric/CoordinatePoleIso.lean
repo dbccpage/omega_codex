@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.EqualFrameTransitionGluing
+import RepresentationTheory.Theta.Geometric.EqualFrameTransitionGluing
 
 /-! # Coordinate Pole Iso -/
 

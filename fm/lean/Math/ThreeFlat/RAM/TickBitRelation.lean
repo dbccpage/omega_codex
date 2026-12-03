@@ -1,5 +1,5 @@
-import three_flat.ram.ChunkRequestExpr
-import three_flat.diagonal.TickBitRule
+import ThreeFlat.RAM.ChunkRequestExpr
+import ThreeFlat.Diagonal.TickBitRule
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Data.List.OfFn
 

@@ -1,4 +1,4 @@
-import probability.diluted_spin.CountedSteps
+import Probability.DilutedSpin.CountedSteps
 
 namespace OAI
 

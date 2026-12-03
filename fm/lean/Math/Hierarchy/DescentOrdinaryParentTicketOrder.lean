@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryParentAddress
-import hierarchy.DescentOrdinaryShortSlotOrder
+import Hierarchy.DescentOrdinaryParentAddress
+import Hierarchy.DescentOrdinaryShortSlotOrder
 
 namespace OAI
 /-! # The first grain of each surviving parent has its original physical donor order. -/

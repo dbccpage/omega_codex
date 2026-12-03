@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ProjectiveGlobalFunctions
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.IsoGlobalFunctions
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.IsoMorphismProperty
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.HomogeneousCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ProjectiveGlobalFunctions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.IsoGlobalFunctions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.IsoMorphismProperty
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.HomogeneousCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceBaseChange
 
 /-! # Projective Presentation Constants -/
 

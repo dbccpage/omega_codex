@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.ParameterPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.ParameterPullback
 
 /-! # Divisor Parameter -/
 

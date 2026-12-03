@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.construction.GraphWitness
-import combinatorics.sharp_ramsey.construction.SourceSizes
-import combinatorics.sharp_ramsey.bounds.Lower
+import Combinatorics.SharpRamsey.Construction.GraphWitness
+import Combinatorics.SharpRamsey.Construction.SourceSizes
+import Combinatorics.SharpRamsey.Bounds.Lower
 
 namespace OAI
 

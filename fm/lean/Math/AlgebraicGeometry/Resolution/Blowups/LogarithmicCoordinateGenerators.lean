@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.ModuleDerivations
-import algebraic_geometry.resolution.blowups.relative.LogarithmicBoundary
+import AlgebraicGeometry.Resolution.Blowups.Etale.ModuleDerivations
+import AlgebraicGeometry.Resolution.Blowups.Relative.LogarithmicBoundary
 
 /-! # Logarithmic Coordinate Generators -/
 

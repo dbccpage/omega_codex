@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.coordinate.LaurentVanishing
-import algebraic_geometry.comparison.betti.laurent.SectorTo
+import AlgebraicGeometry.Comparison.Betti.Coordinate.LaurentVanishing
+import AlgebraicGeometry.Comparison.Betti.Laurent.SectorTo
 
 /-! # Laurent Ambient -/
 

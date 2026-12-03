@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LargeTupleSingleton
-import number_theory.cubic_moment.estimates.TripleTransitionSmoothed
+import NumberTheory.CubicMoment.Estimates.LargeTupleSingleton
+import NumberTheory.CubicMoment.Estimates.TripleTransitionSmoothed
 
 namespace OAI
 

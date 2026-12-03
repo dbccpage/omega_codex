@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.WeakNormalEquation
-import geometry.taming_compatibility.charts.RealTestLocality
+import Geometry.TamingCompatibility.Functional.WeakNormalEquation
+import Geometry.TamingCompatibility.Charts.RealTestLocality
 
 namespace OAI
 

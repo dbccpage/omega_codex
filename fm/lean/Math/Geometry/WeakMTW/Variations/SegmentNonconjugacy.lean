@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.variations.GeometricFirstCut
+import Geometry.WeakMTW.Variations.GeometricFirstCut
 
 namespace OAI
 

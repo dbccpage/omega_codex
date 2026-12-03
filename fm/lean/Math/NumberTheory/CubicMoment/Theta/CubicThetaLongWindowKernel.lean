@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaLongWindow
-import number_theory.cubic_moment.theta.CubicThetaRadialProfilePairing
-import number_theory.cubic_moment.theta.CubicThetaRadialProfileAlgebra
-import number_theory.cubic_moment.theta.CubicThetaResidueKernelPairing
+import NumberTheory.CubicMoment.Theta.CubicThetaLongWindow
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialProfilePairing
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialProfileAlgebra
+import NumberTheory.CubicMoment.Theta.CubicThetaResidueKernelPairing
 
 namespace OAI
 

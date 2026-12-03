@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.potentials.IntermediateGrowth
-import geometry.weak_mtw.potentials.IntermediateStatement
+import Geometry.WeakMTW.Potentials.IntermediateGrowth
+import Geometry.WeakMTW.Potentials.IntermediateStatement
 
 namespace OAI
 

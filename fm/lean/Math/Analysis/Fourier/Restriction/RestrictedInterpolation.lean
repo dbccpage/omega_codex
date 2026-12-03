@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.RestrictedNormalized
+import Analysis.Fourier.Restriction.RestrictedNormalized
 
 open OAI.Analysis.Fourier.Wave
 

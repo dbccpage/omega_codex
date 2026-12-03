@@ -1,6 +1,6 @@
-import hierarchy.DescentReachedAtomHalo
-import hierarchy.DescentHaloDonorChart
-import hierarchy.DescentIssuedHostRoster
+import Hierarchy.DescentReachedAtomHalo
+import Hierarchy.DescentHaloDonorChart
+import Hierarchy.DescentIssuedHostRoster
 
 namespace OAI
 /-! # The previous scalar-book donor's sorted, physically mounted four-hop ordinal -/

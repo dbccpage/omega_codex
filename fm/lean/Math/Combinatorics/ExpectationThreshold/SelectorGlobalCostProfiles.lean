@@ -1,6 +1,6 @@
-import combinatorics.expectation_threshold.SelectorDefinitions
-import combinatorics.expectation_threshold.SelectorCountingWordsProducts
-import combinatorics.expectation_threshold.TupleGeometric
+import Combinatorics.ExpectationThreshold.SelectorDefinitions
+import Combinatorics.ExpectationThreshold.SelectorCountingWordsProducts
+import Combinatorics.ExpectationThreshold.TupleGeometric
 
 namespace OAI
 

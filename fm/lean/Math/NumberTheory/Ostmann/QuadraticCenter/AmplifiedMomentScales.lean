@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.AmplifiedLower
-import number_theory.ostmann.quadratic_center.ParameterCostBounds
+import NumberTheory.Ostmann.QuadraticCenter.AmplifiedLower
+import NumberTheory.Ostmann.QuadraticCenter.ParameterCostBounds
 
 namespace OAI
 

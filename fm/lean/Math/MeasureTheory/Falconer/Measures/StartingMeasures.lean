@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.Availability
+import MeasureTheory.Falconer.Estimates.Availability
 
 namespace OAI
 

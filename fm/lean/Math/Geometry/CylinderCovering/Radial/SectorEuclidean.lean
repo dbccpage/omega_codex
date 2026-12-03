@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.radial.SectorWeighted
+import Geometry.CylinderCovering.Radial.SectorWeighted
 
 namespace OAI
 

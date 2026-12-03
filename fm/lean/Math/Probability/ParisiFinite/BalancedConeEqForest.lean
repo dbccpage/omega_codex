@@ -1,6 +1,6 @@
 import Mathlib
-import probability.parisi_finite.NegativeFlip
-import probability.parisi_finite.TermNormSub
+import Probability.ParisiFinite.NegativeFlip
+import Probability.ParisiFinite.TermNormSub
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import hierarchy.ProbeStripDirectoryCore
-import hierarchy.ProbePayloadAccounts
-import hierarchy.ProbeStripAccounts
-import hierarchy.ProtocolRAMPurchaseMarketPorts
-import hierarchy.ProtocolRAMPurchaseInventory
-import hierarchy.ProtocolRAMOccurrenceHeader
+import Hierarchy.ProbeStripDirectoryCore
+import Hierarchy.ProbePayloadAccounts
+import Hierarchy.ProbeStripAccounts
+import Hierarchy.ProtocolRAMPurchaseMarketPorts
+import Hierarchy.ProtocolRAMPurchaseInventory
+import Hierarchy.ProtocolRAMOccurrenceHeader
 
 namespace OAI
 /-! # Addresses of actual strip commodities on the native inventory tape

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.decoding.DimensionTwoProcedure
-import combinatorics.ramsey_five.geometry.DimensionFourHighIntegrals
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Decoding.DimensionTwoProcedure
+import Combinatorics.RamseyFive.Geometry.DimensionFourHighIntegrals
 
 namespace OAI
 

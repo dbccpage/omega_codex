@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.SourceCoefficient
-import number_theory.dirichlet_l.detector.FrequencySupport
+import NumberTheory.DirichletL.Detector.SourceCoefficient
+import NumberTheory.DirichletL.Detector.FrequencySupport
 
 namespace OAI
 

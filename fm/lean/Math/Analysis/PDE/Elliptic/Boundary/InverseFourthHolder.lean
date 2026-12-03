@@ -1,8 +1,8 @@
-import analysis.pde.elliptic.boundary.fourth.ChartJets
-import analysis.pde.elliptic.boundary.fourth.ComposeTensor
-import analysis.pde.elliptic.boundary.InverseThirdHolder
-import analysis.pde.elliptic.boundary.fourth.Pullback
-import analysis.pde.elliptic.boundary.fourth.ChartBounds
+import Analysis.PDE.Elliptic.Boundary.Fourth.ChartJets
+import Analysis.PDE.Elliptic.Boundary.Fourth.ComposeTensor
+import Analysis.PDE.Elliptic.Boundary.InverseThirdHolder
+import Analysis.PDE.Elliptic.Boundary.Fourth.Pullback
+import Analysis.PDE.Elliptic.Boundary.Fourth.ChartBounds
 
 noncomputable section
 open Set Filter

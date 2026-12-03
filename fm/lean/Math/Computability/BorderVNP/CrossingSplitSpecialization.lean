@@ -1,6 +1,6 @@
-import computability.border_vnp.SignedFamily
-import computability.vpvnp.Circuits
-import computability.vpvnp.BalancedCoefficients
+import Computability.BorderVNP.SignedFamily
+import Computability.VPVNP.Circuits
+import Computability.VPVNP.BalancedCoefficients
 
 /-!
 # The one-hot specialization of the signed universal polynomial

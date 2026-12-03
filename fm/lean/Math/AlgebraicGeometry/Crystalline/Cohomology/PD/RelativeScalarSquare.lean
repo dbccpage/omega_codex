@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.pd.RelativeScalarMap
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamEquivalence
+import AlgebraicGeometry.Crystalline.Cohomology.PD.RelativeScalarMap
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamEquivalence
 
 /-! # Relative Scalar Square -/
 

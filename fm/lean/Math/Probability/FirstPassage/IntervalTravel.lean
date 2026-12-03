@@ -1,4 +1,4 @@
-import probability.first_passage.BallTravel
+import Probability.FirstPassage.BallTravel
 
 namespace OAI
 

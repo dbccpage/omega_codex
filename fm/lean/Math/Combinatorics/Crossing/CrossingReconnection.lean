@@ -1,4 +1,4 @@
-import combinatorics.crossing.SegmentCrossingCoordinates
+import Combinatorics.Crossing.SegmentCrossingCoordinates
 import Mathlib.Analysis.Convex.PathConnected
 
 namespace OAI

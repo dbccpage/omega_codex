@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.Groups
-import geometry.complex_ball.ArithmeticQuotientEquationsData
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Groups
+import Geometry.ComplexBall.ArithmeticQuotientEquationsData
 
 /-! # Matrix Realization -/
 

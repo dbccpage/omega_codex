@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.nonunital.RelativeCoefficient
-import analysis.jiang_su.absorption.OneSidedIntertwiningChain2
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Nonunital.RelativeCoefficient
+import Analysis.JiangSu.Absorption.OneSidedIntertwiningChain2
 
 namespace OAI
 

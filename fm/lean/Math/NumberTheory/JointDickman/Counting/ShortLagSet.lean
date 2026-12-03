@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.ArithmeticLagCorrelations
+import NumberTheory.JointDickman.Counting.ArithmeticLagCorrelations
 
 namespace OAI
 

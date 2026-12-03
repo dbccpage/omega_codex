@@ -1,4 +1,4 @@
-import analysis.cotype.NoiseHypercontractivity
+import Analysis.Cotype.NoiseHypercontractivity
 
 namespace OAI
 

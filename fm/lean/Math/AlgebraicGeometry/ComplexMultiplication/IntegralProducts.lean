@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.AffineProducts
+import AlgebraicGeometry.ComplexMultiplication.AffineProducts
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 

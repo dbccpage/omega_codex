@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.DisjointCoordinates
-import number_theory.two_point.bounds.IndependentSampling
+import NumberTheory.TwoPoint.Walks.DisjointCoordinates
+import NumberTheory.TwoPoint.Bounds.IndependentSampling
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.SymmetricCorrection
-import analysis.conductivity.variational.PreliminaryQ
+import Analysis.Conductivity.Variational.SymmetricCorrection
+import Analysis.Conductivity.Variational.PreliminaryQ
 
 namespace OAI
 

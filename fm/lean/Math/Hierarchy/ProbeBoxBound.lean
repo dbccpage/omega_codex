@@ -1,4 +1,4 @@
-import hierarchy.ProbeDiscrepancy
+import Hierarchy.ProbeDiscrepancy
 
 namespace OAI
 /-! # Bounding the true discrepancy using a zero spectral scale -/

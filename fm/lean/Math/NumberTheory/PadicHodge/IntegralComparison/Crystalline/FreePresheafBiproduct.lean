@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.relative_crystalline.FreePresheaf
-import number_theory.padic_hodge.integral_comparison.BigCrystallineCohomology
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCrystalline.FreePresheaf
+import NumberTheory.PadicHodge.IntegralComparison.BigCrystallineCohomology
 import Mathlib.CategoryTheory.Limits.Shapes.Biproducts
 
 /-! # Free Presheaf Biproduct -/

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech.TransportedCone
-import number_theory.padic_hodge.geometric_comparison.CechTopConeCoordinates
-import number_theory.padic_hodge.geometric_comparison.CochainEdge
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TransportedCone
+import NumberTheory.PadicHodge.GeometricComparison.CechTopConeCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.CochainEdge
 
 /-! # Flasque Cech Transported Global -/
 

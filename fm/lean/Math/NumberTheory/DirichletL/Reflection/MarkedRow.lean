@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.CanonicalPool
-import number_theory.dirichlet_l.descent.ActiveReflection
+import NumberTheory.DirichletL.Reflection.CanonicalPool
+import NumberTheory.DirichletL.Descent.ActiveReflection
 
 namespace OAI
 

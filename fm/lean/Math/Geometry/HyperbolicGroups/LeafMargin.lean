@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.StarIncidence
+import Geometry.HyperbolicGroups.StarIncidence
 
 namespace OAI
 

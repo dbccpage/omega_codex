@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.charts.RadialBundleSources
+import Geometry.TamingCompatibility.Charts.RadialBundleSources
 
 namespace OAI
 

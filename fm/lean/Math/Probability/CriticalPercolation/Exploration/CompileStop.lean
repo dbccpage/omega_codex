@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.exploration.PrefixState
-import probability.critical_percolation.exploration.ScoreMeanStep
+import Probability.CriticalPercolation.Exploration.PrefixState
+import Probability.CriticalPercolation.Exploration.ScoreMeanStep
 
 namespace OAI
 

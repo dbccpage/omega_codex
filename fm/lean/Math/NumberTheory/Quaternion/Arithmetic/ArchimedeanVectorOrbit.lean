@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.MinkowskiLocalProjections
+import NumberTheory.Quaternion.Arithmetic.MinkowskiLocalProjections
 
 /-! # Archimedean Vector Orbit -/
 

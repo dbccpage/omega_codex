@@ -1,12 +1,12 @@
-import hierarchy.DescentSeedSiteOrdinals
-import hierarchy.DescentColonies
-import hierarchy.DescentSeedSignedBroadcast
-import hierarchy.DescentOperandStateBanks
-import hierarchy.DescentSeedRegisterLayout
-import hierarchy.DescentOperandStateCodec
-import hierarchy.DescentDatedImage
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentOperandColumnProgram
+import Hierarchy.DescentSeedSiteOrdinals
+import Hierarchy.DescentColonies
+import Hierarchy.DescentSeedSignedBroadcast
+import Hierarchy.DescentOperandStateBanks
+import Hierarchy.DescentSeedRegisterLayout
+import Hierarchy.DescentOperandStateCodec
+import Hierarchy.DescentDatedImage
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentOperandColumnProgram
 
 namespace OAI
 /-! The immutable original socket fields, copy digit, and seven native operand columns. -/

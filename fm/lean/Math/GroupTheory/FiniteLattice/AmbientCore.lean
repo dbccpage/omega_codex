@@ -1,5 +1,5 @@
-import group_theory.finite_lattice.CorePreimage
-import group_theory.finite_lattice.GeneratedNormality
+import GroupTheory.FiniteLattice.CorePreimage
+import GroupTheory.FiniteLattice.GeneratedNormality
 
 namespace OAI
 

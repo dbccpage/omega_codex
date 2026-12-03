@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.arithmetic.DischargedSmoothMinorArc
-import number_theory.joint_dickman.amplification.DiscardedRegionBound
-import number_theory.joint_dickman.amplification.EndpointFourierReflection
-import number_theory.joint_dickman.amplification.MinorArcMeasurable
+import NumberTheory.JointDickman.Arithmetic.DischargedSmoothMinorArc
+import NumberTheory.JointDickman.Amplification.DiscardedRegionBound
+import NumberTheory.JointDickman.Amplification.EndpointFourierReflection
+import NumberTheory.JointDickman.Amplification.MinorArcMeasurable
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.GraphGap
+import Computability.MinUncut.PCP.GraphGap
 
 namespace OAI
 

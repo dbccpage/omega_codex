@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CharacterOrthogonality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CharacterOrthogonality
 
 /-! # Character Sums -/
 

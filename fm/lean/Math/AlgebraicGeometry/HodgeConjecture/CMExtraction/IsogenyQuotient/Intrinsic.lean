@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IntrinsicFineTargetData
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.DualMaps
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.DualPoincare
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.BaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TotalParameters
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.FineKernelData
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IntrinsicFineTargetData
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.DualMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.DualPoincare
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.BaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TotalParameters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.FineKernelData
 
 /-! # Intrinsic -/
 

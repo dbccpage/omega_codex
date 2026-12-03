@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBooleanNetwork
-import computability.border_vnp.BitVolume
+import Computability.BorderVNP.ParseBooleanNetwork
+import Computability.BorderVNP.BitVolume
 
 /-! # The physical degree and entry types of a Boolean verifier network -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.balanced_transport.EnergyCurve
-import mathematical_physics.navier_stokes.balanced_transport.EnergySlice
+import MathematicalPhysics.NavierStokes.BalancedTransport.EnergyCurve
+import MathematicalPhysics.NavierStokes.BalancedTransport.EnergySlice
 
 namespace OAI
 

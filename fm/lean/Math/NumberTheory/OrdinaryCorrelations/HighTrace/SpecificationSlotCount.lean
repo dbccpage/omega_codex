@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.UnselectedCard
-import number_theory.ordinary_correlations.high_trace.SpecificationTemplate
+import NumberTheory.OrdinaryCorrelations.HighTrace.UnselectedCard
+import NumberTheory.OrdinaryCorrelations.HighTrace.SpecificationTemplate
 
 namespace OAI
 

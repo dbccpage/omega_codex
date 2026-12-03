@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.SectionCokernelEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.ExactPairs
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.SectionCokernelEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.ExactPairs
 
 /-! # Section Cokernel Cohomology -/
 

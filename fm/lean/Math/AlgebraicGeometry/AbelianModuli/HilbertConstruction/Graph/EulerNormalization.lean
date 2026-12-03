@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.EulerSquareNormalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.BiextensionPoincarePoint
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.EulerSquareNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.BiextensionPoincarePoint
 
 /-! # Euler Normalization -/
 

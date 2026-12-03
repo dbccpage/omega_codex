@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangePivotBatch
-import computability.near_square_root.ScheduleRegisterSelect
-import computability.integer_multiplication.code.Pace
+import Computability.NearSquareRoot.InterchangePivotBatch
+import Computability.NearSquareRoot.ScheduleRegisterSelect
+import Computability.IntegerMultiplication.Code.Pace
 
 /-!
 # Compiling pivot descriptors from finite positional data

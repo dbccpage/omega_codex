@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.ReopenedCommonMeasure
+import NumberTheory.DirichletL.Descent.ReopenedCommonMeasure
 
 namespace OAI
 

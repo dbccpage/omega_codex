@@ -1,5 +1,5 @@
-import hierarchy.DescentSIMDLookup
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentSIMDLookup
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Physical order, framing and tariff of all packed directed socket columns -/

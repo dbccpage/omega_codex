@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.Rerooting
+import Combinatorics.ParityLifts.Rerooting
 
 namespace OAI
 

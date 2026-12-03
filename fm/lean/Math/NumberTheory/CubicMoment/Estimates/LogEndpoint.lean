@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.FourierCutoff
+import NumberTheory.CubicMoment.Estimates.FourierCutoff
 
 namespace OAI
 

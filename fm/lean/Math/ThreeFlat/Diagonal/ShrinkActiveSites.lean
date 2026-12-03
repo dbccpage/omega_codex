@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorLocalIncidence
-import three_flat.diagonal.ShrinkOwnerKernel
-import three_flat.diagonal.HistoryGroupedFactor
+import ThreeFlat.Diagonal.CompressorLocalIncidence
+import ThreeFlat.Diagonal.ShrinkOwnerKernel
+import ThreeFlat.Diagonal.HistoryGroupedFactor
 
 namespace OAI
 /-! # Bounded local table of exactly the motifs occupied at a shrinking site -/

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.LipschitzMeasureOrder
-import geometry.rcd.coordinates.WeightedBilinearMeasure
+import Geometry.RCD.Sobolev.LipschitzMeasureOrder
+import Geometry.RCD.Coordinates.WeightedBilinearMeasure
 
 namespace OAI
 

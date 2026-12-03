@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.SingularSeries
+import NumberTheory.JointDickman.Amplification.SingularSeries
 
 namespace OAI
 

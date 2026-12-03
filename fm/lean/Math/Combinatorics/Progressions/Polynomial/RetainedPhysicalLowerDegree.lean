@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RefilteredReconstructionDiagram
-import combinatorics.progressions.lattices.RetainedLatticeNormalization
+import Combinatorics.Progressions.Estimates.RefilteredReconstructionDiagram
+import Combinatorics.Progressions.Lattices.RetainedLatticeNormalization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.CokernelLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.CokernelLocalization
 import Mathlib.Algebra.Module.FinitePresentation
 
 /-! # Module Rank Presentation -/

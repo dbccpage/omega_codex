@@ -1,5 +1,5 @@
-import computability.vpvnp.RankCoordinateArgumentStage
-import computability.vpvnp.RankCoordinateLabelWord
+import Computability.VPVNP.RankCoordinateArgumentStage
+import Computability.VPVNP.RankCoordinateLabelWord
 
 /-! # Shared advice and live ports of the two slice readers
 

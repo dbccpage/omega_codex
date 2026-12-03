@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.GeometricBoundaryPoint
-import analysis.pde.dirichlet.rough.RegularityGlobal
+import Analysis.PDE.Dirichlet.Rough.GeometricBoundaryPoint
+import Analysis.PDE.Dirichlet.Rough.RegularityGlobal
 
 noncomputable section
 open Set Module

@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.InverseMetricJet
-import geometry.nodal_sets.charts.NormalTaylorMetric
-import geometry.nodal_sets.elliptic.TransformedDrift
+import Geometry.NodalSets.Charts.InverseMetricJet
+import Geometry.NodalSets.Charts.NormalTaylorMetric
+import Geometry.NodalSets.Elliptic.TransformedDrift
 
 namespace OAI
 

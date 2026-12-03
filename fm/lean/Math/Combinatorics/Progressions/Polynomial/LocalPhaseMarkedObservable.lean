@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.MarkedParameterOrbit
-import combinatorics.progressions.estimates.MarkedUnitOrbit
-import combinatorics.progressions.fourier.MarkedRealFrequencyCompatibility
-import combinatorics.progressions.lattices.RealMarkedAffineShift
+import Combinatorics.Progressions.Estimates.MarkedParameterOrbit
+import Combinatorics.Progressions.Estimates.MarkedUnitOrbit
+import Combinatorics.Progressions.Fourier.MarkedRealFrequencyCompatibility
+import Combinatorics.Progressions.Lattices.RealMarkedAffineShift
 
 namespace OAI
 

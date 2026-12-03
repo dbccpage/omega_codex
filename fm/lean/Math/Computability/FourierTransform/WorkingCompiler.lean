@@ -1,5 +1,5 @@
-import computability.fourier_transform.WorkingTransform
-import computability.fourier_transform.LocalCompiler
+import Computability.FourierTransform.WorkingTransform
+import Computability.FourierTransform.LocalCompiler
 
 namespace OAI
 

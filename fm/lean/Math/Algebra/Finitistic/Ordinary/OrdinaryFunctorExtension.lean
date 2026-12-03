@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinarySupportedExtension
+import Algebra.Finitistic.Ordinary.OrdinarySupportedExtension
 import Mathlib.Algebra.Homology.Additive
 
 namespace OAI

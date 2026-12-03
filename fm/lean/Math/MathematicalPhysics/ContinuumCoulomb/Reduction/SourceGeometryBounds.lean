@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.reduction.SourceNormalizedLattice
-import mathematical_physics.continuum_coulomb.reduction.SourcePositiveBounds
-import mathematical_physics.continuum_coulomb.one_particle.ContactExtent
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceNormalizedLattice
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourcePositiveBounds
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactExtent
 
 namespace OAI
 

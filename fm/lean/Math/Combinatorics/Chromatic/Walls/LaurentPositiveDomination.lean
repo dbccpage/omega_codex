@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.ConeSectionDomination
-import combinatorics.chromatic.walls.TriangularPositivePowers
+import Combinatorics.Chromatic.QuantumTorus.ConeSectionDomination
+import Combinatorics.Chromatic.Walls.TriangularPositivePowers
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CompactComplex
-import algebraic_geometry.hodge_conjecture.theta_cycle.MovingTotalPeriod
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CompactComplex
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.MovingTotalPeriod
 
 /-! # Total Projector -/
 

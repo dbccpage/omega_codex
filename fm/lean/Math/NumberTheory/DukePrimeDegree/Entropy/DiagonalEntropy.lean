@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.EntropyInverse
-import number_theory.duke_prime_degree.entropy.EntropyBalance
-import number_theory.duke_prime_degree.geometry.RootWeights
+import NumberTheory.DukePrimeDegree.Entropy.EntropyInverse
+import NumberTheory.DukePrimeDegree.Entropy.EntropyBalance
+import NumberTheory.DukePrimeDegree.Geometry.RootWeights
 
 namespace OAI
 

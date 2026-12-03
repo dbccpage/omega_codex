@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective.AdjunctionGlobal
-import number_theory.padic_hodge.integral_comparison.smooth.ProjectivePureTrace
+import NumberTheory.PadicHodge.IntegralComparison.Projective.AdjunctionGlobal
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ProjectivePureTrace
 
 /-! # Projective Form Trace -/
 

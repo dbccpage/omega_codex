@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.local.AlignedGlobalCurrentTuple
-import combinatorics.balanced_ryser.local.AlignedGlobalGeneratorTest
-import combinatorics.balanced_ryser.local.LocalTiming
-import combinatorics.balanced_ryser.local.LocalUsedFreshMean
+import Combinatorics.BalancedRyser.Local.AlignedGlobalCurrentTuple
+import Combinatorics.BalancedRyser.Local.AlignedGlobalGeneratorTest
+import Combinatorics.BalancedRyser.Local.LocalTiming
+import Combinatorics.BalancedRyser.Local.LocalUsedFreshMean
 
 namespace OAI
 

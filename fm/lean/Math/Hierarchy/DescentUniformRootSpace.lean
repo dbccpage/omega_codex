@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedSheetRoom
-import hierarchy.DescentNamedFrontDimensions
-import hierarchy.DescentScheduledContactRoom
+import Hierarchy.DescentNamedSheetRoom
+import Hierarchy.DescentNamedFrontDimensions
+import Hierarchy.DescentScheduledContactRoom
 
 namespace OAI
 /-! # Reset workspace bounds over a common family of recorded schedules -/

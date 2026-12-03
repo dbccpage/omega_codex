@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.ClosedWalkNormalization
+import NumberTheory.TwoPoint.Walks.ClosedWalkNormalization
 
 namespace OAI
 

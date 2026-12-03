@@ -1,9 +1,9 @@
 import Mathlib
-import probability.perceptron.cavity.CavityBulkUncappedLog
-import probability.perceptron.cavity.CavityCounts
-import probability.perceptron.cavity.CavitySphericalGrid
-import probability.perceptron.cavity.BulkCavityData
-import probability.perceptron.variational.UniformUncapLimit
+import Probability.Perceptron.Cavity.CavityBulkUncappedLog
+import Probability.Perceptron.Cavity.CavityCounts
+import Probability.Perceptron.Cavity.CavitySphericalGrid
+import Probability.Perceptron.Cavity.BulkCavityData
+import Probability.Perceptron.Variational.UniformUncapLimit
 
 namespace OAI
 

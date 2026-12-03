@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.presentations.EndomorphismBridge
-import algebraic_geometry.pel_moduli.integral_model.cm.GeneratorCriterion
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.EndomorphismBridge
+import AlgebraicGeometry.PELModuli.IntegralModel.CM.GeneratorCriterion
 
 /-! # Generator -/
 

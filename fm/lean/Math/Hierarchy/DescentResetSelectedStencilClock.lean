@@ -1,7 +1,7 @@
-import hierarchy.DescentResetChosenStencilVolume
-import hierarchy.DescentResetSelectedAtlasTraffic
-import hierarchy.DescentPhysicalResetStencilTariff
-import hierarchy.DescentResetClippedDatePrice
+import Hierarchy.DescentResetChosenStencilVolume
+import Hierarchy.DescentResetSelectedAtlasTraffic
+import Hierarchy.DescentPhysicalResetStencilTariff
+import Hierarchy.DescentResetClippedDatePrice
 
 namespace OAI
 /-! The scheduled stencil may use a smaller receiver batch than its stand-alone

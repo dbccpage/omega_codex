@@ -1,6 +1,6 @@
-import hierarchy.ProbeShapeMenus
-import hierarchy.ProtocolRAMCalendarStripChart
-import hierarchy.ProbeMenuSizes
+import Hierarchy.ProbeShapeMenus
+import Hierarchy.ProtocolRAMCalendarStripChart
+import Hierarchy.ProbeMenuSizes
 
 namespace OAI
 /-! # One finite alphabet, coefficient bound and copy count for the two installed strip catalogues -/

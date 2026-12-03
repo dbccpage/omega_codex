@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.jet_reduction.ConvolutionJetReduction
-import linear_algebra.finite_fourier.ConvolutionJetQuadratic
-import linear_algebra.finite_fourier.RingFixedConvolution
-import linear_algebra.finite_fourier.CircuitRingCombine
+import LinearAlgebra.FiniteFourier.JetReduction.ConvolutionJetReduction
+import LinearAlgebra.FiniteFourier.ConvolutionJetQuadratic
+import LinearAlgebra.FiniteFourier.RingFixedConvolution
+import LinearAlgebra.FiniteFourier.CircuitRingCombine
 
 /-! # Circuit size for fixed monic reduction in the jet product
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.TargetBaseChangeIsomorphism
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.TargetBaseChangeIsomorphism
 import Mathlib.AlgebraicGeometry.Fiber
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 

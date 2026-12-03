@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.Algebra
+import Analysis.KadisonKastler.Algebra
 import Mathlib.Analysis.CStarAlgebra.Exponential
 import Mathlib.Analysis.SpecialFunctions.Exponential
 import Mathlib.Analysis.Calculus.MeanValue

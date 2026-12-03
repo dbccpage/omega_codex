@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.PresheafSections
-import number_theory.padic_hodge.geometric_comparison.frame.FunctorIsomorphisms
-import number_theory.padic_hodge.geometric_comparison.IsIso
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.PresheafSections
+import NumberTheory.PadicHodge.GeometricComparison.Frame.FunctorIsomorphisms
+import NumberTheory.PadicHodge.GeometricComparison.IsIso
 
 /-! # Restricted Sections Iso -/
 

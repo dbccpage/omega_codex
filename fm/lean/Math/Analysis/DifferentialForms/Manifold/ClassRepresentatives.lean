@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.ManifoldDeRham
+import Analysis.DifferentialForms.Manifold.ManifoldDeRham
 
 /-! # Class Representatives -/
 

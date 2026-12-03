@@ -1,4 +1,4 @@
-import hierarchy.DescentPinCohorts
+import Hierarchy.DescentPinCohorts
 
 namespace OAI
 /-! # The exterior binary chart of an ordinary physical radix step -/

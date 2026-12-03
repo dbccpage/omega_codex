@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateStepZero
-import combinatorics.progressions.estimates.AllocatedExternalCandidateUniformSuccessor
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateStepZero
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateUniformSuccessor
 
 namespace OAI
 

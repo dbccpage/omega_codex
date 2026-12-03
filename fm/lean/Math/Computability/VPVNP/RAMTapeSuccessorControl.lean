@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSuccessorCap
-import computability.vpvnp.RAMTapeSuccessorScan
-import computability.vpvnp.RAMTapeRoutinePorts
+import Computability.VPVNP.RAMTapeSuccessorCap
+import Computability.VPVNP.RAMTapeSuccessorScan
+import Computability.VPVNP.RAMTapeRoutinePorts
 
 /-!
 # The fixed stack control for checking a parsed successor field

@@ -1,5 +1,5 @@
-import probability.spanning_forest.ExponentialFamily
-import probability.spanning_forest.FiniteGradientResponse
+import Probability.SpanningForest.ExponentialFamily
+import Probability.SpanningForest.FiniteGradientResponse
 
 namespace OAI
 

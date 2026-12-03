@@ -1,7 +1,7 @@
 import Mathlib.Algebra.MvPolynomial.Funext
-import combinatorics.progressions.geometry.MultilinearBoxInverse
-import combinatorics.progressions.polynomial.CRTPolynomialChargeBound
-import combinatorics.progressions.polynomial.DiagonalTensorPolynomial
+import Combinatorics.Progressions.Geometry.MultilinearBoxInverse
+import Combinatorics.Progressions.Polynomial.CRTPolynomialChargeBound
+import Combinatorics.Progressions.Polynomial.DiagonalTensorPolynomial
 
 namespace OAI
 

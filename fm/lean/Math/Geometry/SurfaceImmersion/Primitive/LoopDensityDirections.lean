@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.LoopDensityTriangle
+import Geometry.SurfaceImmersion.Primitive.LoopDensityTriangle
 
 namespace OAI
 

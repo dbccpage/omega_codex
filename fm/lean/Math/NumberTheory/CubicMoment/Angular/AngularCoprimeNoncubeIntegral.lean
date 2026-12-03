@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.angular.AngularHeightDivisorBounds
-import number_theory.cubic_moment.estimates.LargeDivisorLogSaving
-import number_theory.cubic_moment.estimates.PrimeMassIntegral
-import number_theory.cubic_moment.angular.AngularSignedNoncubeIntegral
-import number_theory.cubic_moment.estimates.NormMellinMoments
+import NumberTheory.CubicMoment.Angular.AngularHeightDivisorBounds
+import NumberTheory.CubicMoment.Estimates.LargeDivisorLogSaving
+import NumberTheory.CubicMoment.Estimates.PrimeMassIntegral
+import NumberTheory.CubicMoment.Angular.AngularSignedNoncubeIntegral
+import NumberTheory.CubicMoment.Estimates.NormMellinMoments
 
 namespace OAI
 

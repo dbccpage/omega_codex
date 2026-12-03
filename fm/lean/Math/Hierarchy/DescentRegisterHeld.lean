@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisterTypes
-import hierarchy.DescentDatedStageVenue
-import hierarchy.DescentVenueRosterDefinition
+import Hierarchy.DescentRegisterTypes
+import Hierarchy.DescentDatedStageVenue
+import Hierarchy.DescentVenueRosterDefinition
 
 namespace OAI
 /-! # Meaning of the physical register count and venue at a reached date -/

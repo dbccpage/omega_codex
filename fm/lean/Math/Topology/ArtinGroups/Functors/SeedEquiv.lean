@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.Initial
-import topology.artin_groups.complexes.Sum
-import topology.artin_groups.functors.ColorPacketPerm
+import Topology.ArtinGroups.Complexes.Initial
+import Topology.ArtinGroups.Complexes.Sum
+import Topology.ArtinGroups.Functors.ColorPacketPerm
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.WeightedPartitions
+import Combinatorics.HadwigerCounterexample.WeightedPartitions
 
 namespace OAI
 

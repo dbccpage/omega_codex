@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.flows.HeightFlowUniformBounds
-import geometry.isometric_immersion.energy.WeightPrimitiveParameter
+import Geometry.IsometricImmersion.Flows.HeightFlowUniformBounds
+import Geometry.IsometricImmersion.Energy.WeightPrimitiveParameter
 
 namespace OAI
 

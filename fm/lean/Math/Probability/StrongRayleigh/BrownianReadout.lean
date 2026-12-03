@@ -1,5 +1,5 @@
-import probability.strong_rayleigh.AsymptoticReadout
-import probability.strong_rayleigh.BrownianSublinear
+import Probability.StrongRayleigh.AsymptoticReadout
+import Probability.StrongRayleigh.BrownianSublinear
 
 namespace OAI
 

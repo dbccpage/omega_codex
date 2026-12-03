@@ -1,4 +1,4 @@
-import dynamics.standard_map.ClippedTests
+import Dynamics.StandardMap.ClippedTests
 
 namespace OAI
 

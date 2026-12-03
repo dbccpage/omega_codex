@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.thermal.Order
-import analysis.fourier_l_log_l.dyadic.Circle
+import Analysis.FourierLLogL.Thermal.Order
+import Analysis.FourierLLogL.Dyadic.Circle
 
 /-! # The spatial form and the discrete Gaussian bounds -/
 open Function Set Filter

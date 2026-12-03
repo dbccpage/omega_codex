@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.CoarsePathConcatenation
-import group_theory.polycyclic_recognition.geometry.GoodProfileFlow
+import GroupTheory.PolycyclicRecognition.Analysis.CoarsePathConcatenation
+import GroupTheory.PolycyclicRecognition.Geometry.GoodProfileFlow
 
 namespace OAI
 

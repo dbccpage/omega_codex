@@ -1,7 +1,7 @@
-import analysis.nuclearity.UnitalIdealQuotient
-import analysis.weak_infiniteness.TensorFoundations
-import analysis.jiang_su.excision.PureStateNorming
-import analysis.jiang_su.excision.PureGNSCommutant
+import Analysis.Nuclearity.UnitalIdealQuotient
+import Analysis.WeakInfiniteness.TensorFoundations
+import Analysis.JiangSu.Excision.PureStateNorming
+import Analysis.JiangSu.Excision.PureGNSCommutant
 
 namespace OAI
 

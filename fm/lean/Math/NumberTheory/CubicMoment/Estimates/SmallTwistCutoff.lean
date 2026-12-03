@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SmallTwistPower
+import NumberTheory.CubicMoment.Estimates.SmallTwistPower
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.frostman.Content
+import MeasureTheory.Falconer.Frostman.Content
 
 namespace OAI
 

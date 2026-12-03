@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.CharacterZeroFreeStrip
-import number_theory.joint_dickman.analysis.ZetaRectangleLog
+import NumberTheory.JointDickman.Analysis.CharacterZeroFreeStrip
+import NumberTheory.JointDickman.Analysis.ZetaRectangleLog
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.SectionEvaluation
-import arithmetic_geometry.ordinary_locus.openness.TrivialBundleSectionBijectivity
-import algebraic_geometry.quotients.finite_descent.PullbackSectionCongr
+import ArithmeticGeometry.OrdinaryLocus.Openness.SectionEvaluation
+import ArithmeticGeometry.OrdinaryLocus.Openness.TrivialBundleSectionBijectivity
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackSectionCongr
 
 /-! # Section Evaluation Local -/
 

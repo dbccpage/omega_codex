@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.locally.PrincipalIdealSheaf
-import algebraic_geometry.resolution.blowups.global_blowup.Data
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalIdealSheaf
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Data
 
 /-! # Principal Regular -/
 

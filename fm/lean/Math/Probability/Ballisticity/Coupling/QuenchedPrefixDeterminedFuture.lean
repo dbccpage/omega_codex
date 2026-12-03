@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.geometry.TubeEndpoint
+import Probability.Ballisticity.Geometry.TubeEndpoint
 
 namespace OAI
 

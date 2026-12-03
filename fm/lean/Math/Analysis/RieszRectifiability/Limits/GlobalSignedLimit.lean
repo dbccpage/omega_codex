@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.OpenOverlapCutoff
-import analysis.riesz_rectifiability.limits.GlueLocalLimits
+import Analysis.RieszRectifiability.Kernel.OpenOverlapCutoff
+import Analysis.RieszRectifiability.Limits.GlueLocalLimits
 
 namespace OAI
 

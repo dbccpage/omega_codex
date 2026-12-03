@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SimplicityEnergyDensity
-import geometry.nodal_sets.charts.SphereDifferentialCoordinates
+import Geometry.NodalSets.Charts.SimplicityEnergyDensity
+import Geometry.NodalSets.Charts.SphereDifferentialCoordinates
 
 namespace OAI
 

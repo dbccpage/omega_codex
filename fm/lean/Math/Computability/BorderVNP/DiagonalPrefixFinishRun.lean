@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedFinishFromReads
-import computability.border_vnp.DiagonalJointPositiveProgram
+import Computability.BorderVNP.DiagonalSignedFinishFromReads
+import Computability.BorderVNP.DiagonalJointPositiveProgram
 
 /-! # The checked finish of an actual returning positive prefix -/
 

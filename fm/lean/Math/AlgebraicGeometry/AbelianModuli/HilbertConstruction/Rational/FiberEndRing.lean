@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.EndRingEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.FiberBundleIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.EndRingEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.FiberBundleIsomorphisms
 
 /-! # Fiber End Ring -/
 

@@ -1,8 +1,8 @@
-import computability.near_square_root.PhysicalWalshNodeCall
-import computability.near_square_root.PhysicalWalshNodeFrames
-import computability.near_square_root.PhysicalWalshNodeBase
-import computability.near_square_root.PhysicalWalshNodeEntry
-import computability.near_square_root.PhysicalWalshNodeFuel
+import Computability.NearSquareRoot.PhysicalWalshNodeCall
+import Computability.NearSquareRoot.PhysicalWalshNodeFrames
+import Computability.NearSquareRoot.PhysicalWalshNodeBase
+import Computability.NearSquareRoot.PhysicalWalshNodeEntry
+import Computability.NearSquareRoot.PhysicalWalshNodeFuel
 
 /-! # A compiled recursive Walsh piece on the actual ordered records
 

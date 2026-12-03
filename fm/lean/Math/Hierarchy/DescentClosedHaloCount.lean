@@ -1,5 +1,5 @@
-import hierarchy.DescentClosedPeerTable
-import hierarchy.DescentSortedRoster
+import Hierarchy.DescentClosedPeerTable
+import Hierarchy.DescentSortedRoster
 import Mathlib.Algebra.BigOperators.Ring.Finset
 
 namespace OAI

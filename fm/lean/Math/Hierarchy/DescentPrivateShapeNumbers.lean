@@ -1,5 +1,5 @@
-import hierarchy.DescentAtomSchedule
-import hierarchy.DescentSixPartyGadget
+import Hierarchy.DescentAtomSchedule
+import Hierarchy.DescentSixPartyGadget
 
 namespace OAI
 /-! # Local private argument capacity and the fixed physical site population -/

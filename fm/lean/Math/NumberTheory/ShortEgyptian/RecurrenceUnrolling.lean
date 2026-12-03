@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.MomentRecurrence
+import NumberTheory.ShortEgyptian.MomentRecurrence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.RestrictedModelErrorBudget
+import Combinatorics.Progressions.Dynamics.RestrictedModelErrorBudget
 
 namespace OAI
 

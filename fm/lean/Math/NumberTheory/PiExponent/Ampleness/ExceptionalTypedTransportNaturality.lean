@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.ExceptionalTypedRestriction
-import number_theory.pi_exponent.ampleness.ExceptionalTypedTransport
+import NumberTheory.PiExponent.Ampleness.ExceptionalTypedRestriction
+import NumberTheory.PiExponent.Ampleness.ExceptionalTypedTransport
 
 namespace OAI
 

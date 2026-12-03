@@ -1,4 +1,4 @@
-import computability.scheduling.BinaryCosts
+import Computability.Scheduling.BinaryCosts
 
 namespace OAI
 

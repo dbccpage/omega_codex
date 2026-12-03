@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.HermitianDiagonal
-import representation_theory.weil.unitary_splitting.TensorUnitary
+import RepresentationTheory.Weil.UnitarySplitting.HermitianDiagonal
+import RepresentationTheory.Weil.UnitarySplitting.TensorUnitary
 
 /-! # Hermitian Gaussian Discriminant -/
 

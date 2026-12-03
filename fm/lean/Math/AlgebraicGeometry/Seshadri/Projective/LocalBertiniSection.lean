@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.BertiniEquations
-import algebraic_geometry.seshadri.configurations.RationalPoint
-import algebraic_geometry.seshadri.divisors.SectionChart
-import algebraic_geometry.seshadri.geometry.LocalCoordinateAtlas
+import AlgebraicGeometry.Seshadri.Projective.BertiniEquations
+import AlgebraicGeometry.Seshadri.Configurations.RationalPoint
+import AlgebraicGeometry.Seshadri.Divisors.SectionChart
+import AlgebraicGeometry.Seshadri.Geometry.LocalCoordinateAtlas
 
 namespace OAI
 

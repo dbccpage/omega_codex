@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.quotient.CoefficientMap
-import algebraic_geometry.hilbert_scheme.presentations.ChartCoefficientMap
+import AlgebraicGeometry.HilbertScheme.Presentations.Quotient.CoefficientMap
+import AlgebraicGeometry.HilbertScheme.Presentations.ChartCoefficientMap
 
 /-! # Coefficient Map -/
 

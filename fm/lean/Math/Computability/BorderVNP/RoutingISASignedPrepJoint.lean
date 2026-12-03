@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPrepCoupling
-import computability.border_vnp.RoutingISASignedPrepRouteFiber
+import Computability.BorderVNP.RoutingISASignedPrepCoupling
+import Computability.BorderVNP.RoutingISASignedPrepRouteFiber
 
 /-! # The actual joint route inside the signed preparations -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.FractionalSymbolPositivity
-import analysis.riesz_rectifiability.rigidity.FractionalSymbolInvariance
+import Analysis.RieszRectifiability.Rigidity.FractionalSymbolPositivity
+import Analysis.RieszRectifiability.Rigidity.FractionalSymbolInvariance
 
 namespace OAI
 

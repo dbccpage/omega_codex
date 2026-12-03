@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.amplification.PoweringMean
-import combinatorics.k_median.expanders.PathCount
+import Combinatorics.KMedian.Amplification.PoweringMean
+import Combinatorics.KMedian.Expanders.PathCount
 
 namespace OAI
 

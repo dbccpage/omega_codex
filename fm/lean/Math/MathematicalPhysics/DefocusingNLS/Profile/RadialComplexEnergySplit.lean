@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialComplexEnergy
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialGaugeEnergy
+import MathematicalPhysics.DefocusingNLS.Profile.RadialComplexEnergy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialGaugeEnergy
 
 namespace OAI
 

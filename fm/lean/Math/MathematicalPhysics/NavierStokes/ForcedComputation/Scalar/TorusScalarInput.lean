@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarPeriodicProperties
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarPeriodicProperties
 
 namespace OAI
 

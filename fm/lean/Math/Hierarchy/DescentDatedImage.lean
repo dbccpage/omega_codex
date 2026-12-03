@@ -1,5 +1,5 @@
-import hierarchy.DescentImage
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentImage
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # The fixed instruction tape installs each epoch's literal words into its own measured RAM -/

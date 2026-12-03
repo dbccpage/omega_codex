@@ -1,4 +1,4 @@
-import topology.coarse_assembly.FiberConstants
+import Topology.CoarseAssembly.FiberConstants
 import Mathlib.Analysis.InnerProductSpace.TensorProduct
 
 namespace OAI

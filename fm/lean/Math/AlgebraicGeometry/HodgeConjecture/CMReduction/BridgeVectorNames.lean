@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.Bridge
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Bridge
 
 /-! # Bridge Vector Names -/
 

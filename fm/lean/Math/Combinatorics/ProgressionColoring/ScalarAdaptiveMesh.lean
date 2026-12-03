@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.ScalarMesh
-import combinatorics.progression_coloring.AdaptiveMesh
+import Combinatorics.ProgressionColoring.ScalarMesh
+import Combinatorics.ProgressionColoring.AdaptiveMesh
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sat_computability.ClauseRestoration
+import Probability.SATComputability.ClauseRestoration
 
 namespace OAI
 

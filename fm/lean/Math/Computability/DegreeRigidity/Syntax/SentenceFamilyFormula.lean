@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.SentenceCodeFamily
-import computability.degree_rigidity.syntax.SentenceCodeDefinability
+import Computability.DegreeRigidity.Syntax.SentenceCodeFamily
+import Computability.DegreeRigidity.Syntax.SentenceCodeDefinability
 
 namespace OAI
 

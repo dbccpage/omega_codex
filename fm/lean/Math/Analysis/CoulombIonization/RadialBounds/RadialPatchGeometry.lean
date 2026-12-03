@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.TailParticleCount
-import analysis.coulomb_ionization.variational.FreshPatchBudget
+import Analysis.CoulombIonization.RadialBounds.TailParticleCount
+import Analysis.CoulombIonization.Variational.FreshPatchBudget
 
 namespace OAI
 

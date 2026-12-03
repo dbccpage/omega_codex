@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRefreshArgumentReads
-import computability.vpvnp.CompressorRefreshTraversalHeaders
+import Computability.VPVNP.CompressorRefreshArgumentReads
+import Computability.VPVNP.CompressorRefreshTraversalHeaders
 
 /-!
 # Header and singleton-row reads of the refresh role

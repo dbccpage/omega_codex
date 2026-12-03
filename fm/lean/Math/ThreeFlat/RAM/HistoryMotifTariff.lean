@@ -1,9 +1,9 @@
-import three_flat.diagonal.HistoryMotifTariffGather
-import three_flat.ram.HistoryMotifTariffShrinkParty
-import three_flat.ram.HistorySelectedFrame
-import three_flat.diagonal.ShrinkWordRoot
-import three_flat.ram.HistoryMotifTariffShrinkExecution
-import three_flat.diagonal.HistoryMotifTariffRefreshExecution
+import ThreeFlat.Diagonal.HistoryMotifTariffGather
+import ThreeFlat.RAM.HistoryMotifTariffShrinkParty
+import ThreeFlat.RAM.HistorySelectedFrame
+import ThreeFlat.Diagonal.ShrinkWordRoot
+import ThreeFlat.RAM.HistoryMotifTariffShrinkExecution
+import ThreeFlat.Diagonal.HistoryMotifTariffRefreshExecution
 
 namespace OAI
 /-! # Native time of the typed party and motif joins of one physical site -/

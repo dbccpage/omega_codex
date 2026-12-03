@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.GeometricMatrix
-import computability.fourier_circuit.Triangular
+import LinearAlgebra.FiniteFourier.GeometricMatrix
+import Computability.FourierCircuit.Triangular
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import Mathlib.Tactic
 

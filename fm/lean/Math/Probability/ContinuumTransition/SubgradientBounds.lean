@@ -1,4 +1,4 @@
-import probability.continuum_transition.CompactSequences
+import Probability.ContinuumTransition.CompactSequences
 
 namespace OAI
 

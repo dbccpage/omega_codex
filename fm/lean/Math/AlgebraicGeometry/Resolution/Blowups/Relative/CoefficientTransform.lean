@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.relative.DifferentialBlowup
-import algebraic_geometry.resolution.blowups.relative.CoefficientIdeal
-import algebraic_geometry.resolution.blowups.CanonicalCoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialBlowup
+import AlgebraicGeometry.Resolution.Blowups.Relative.CoefficientIdeal
+import AlgebraicGeometry.Resolution.Blowups.CanonicalCoefficientTransform
 
 /-! # Coefficient Transform -/
 

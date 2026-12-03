@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.rational.BettiFinite
-import number_theory.padic_hodge.geometric_comparison.cohomology.BaseChangeNaturality
-import number_theory.padic_hodge.geometric_comparison.HeckeScalarNaturality
-import number_theory.padic_hodge.geometric_comparison.HeckeSummandTransport
+import NumberTheory.PadicHodge.GeometricComparison.Rational.BettiFinite
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.BaseChangeNaturality
+import NumberTheory.PadicHodge.GeometricComparison.HeckeScalarNaturality
+import NumberTheory.PadicHodge.GeometricComparison.HeckeSummandTransport
 
 /-! # Complex Betti -/
 

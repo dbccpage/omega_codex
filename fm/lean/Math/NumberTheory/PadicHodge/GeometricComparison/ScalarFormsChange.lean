@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.DeRhamGlobalId
-import number_theory.padic_hodge.geometric_comparison.SemilinearCharpolyTo
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamGlobalId
+import NumberTheory.PadicHodge.GeometricComparison.SemilinearCharpolyTo
 
 /-! # Scalar Forms Change -/
 

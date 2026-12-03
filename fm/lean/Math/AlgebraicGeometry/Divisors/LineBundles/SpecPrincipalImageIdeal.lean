@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.RegularRingEquiv
-import algebraic_geometry.divisors.line_bundles.scheme.SchemeIdealModule
+import AlgebraicGeometry.Divisors.LineBundles.RegularRingEquiv
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SchemeIdealModule
 import Mathlib.AlgebraicGeometry.IdealSheaf.Basic
 
 /-! # Spec Principal Image Ideal -/

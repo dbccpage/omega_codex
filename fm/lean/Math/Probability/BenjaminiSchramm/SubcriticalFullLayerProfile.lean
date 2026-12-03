@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.FullNegativeLayerProfile
-import probability.benjamini_schramm.SubcriticalLayerPrefactor
+import Probability.BenjaminiSchramm.FullNegativeLayerProfile
+import Probability.BenjaminiSchramm.SubcriticalLayerPrefactor
 
 namespace OAI
 

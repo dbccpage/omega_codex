@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularRestrictedNoStopParameters
-import number_theory.cubic_moment.angular.AngularScaleFirstStoppedDyads
-import number_theory.cubic_moment.estimates.RoughProductTwoStage
-import number_theory.cubic_moment.decomposition.DistinguishedScaleRows
+import NumberTheory.CubicMoment.Angular.AngularRestrictedNoStopParameters
+import NumberTheory.CubicMoment.Angular.AngularScaleFirstStoppedDyads
+import NumberTheory.CubicMoment.Estimates.RoughProductTwoStage
+import NumberTheory.CubicMoment.Decomposition.DistinguishedScaleRows
 
 namespace OAI
 

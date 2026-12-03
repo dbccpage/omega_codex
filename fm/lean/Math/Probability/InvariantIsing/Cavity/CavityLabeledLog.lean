@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityLabeledPriorTransport
-import probability.invariant_ising.cavity.CavityLogNormalizerTransport
+import Probability.InvariantIsing.Cavity.CavityLabeledPriorTransport
+import Probability.InvariantIsing.Cavity.CavityLogNormalizerTransport
 
 namespace OAI
 

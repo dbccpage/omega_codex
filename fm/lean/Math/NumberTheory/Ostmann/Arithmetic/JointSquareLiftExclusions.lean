@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.UniformCoordinateAverage
-import number_theory.ostmann.arithmetic.SquareLiftExclusions
-import number_theory.ostmann.arithmetic.WeightedFlagComparison
+import NumberTheory.Ostmann.Tree.UniformCoordinateAverage
+import NumberTheory.Ostmann.Arithmetic.SquareLiftExclusions
+import NumberTheory.Ostmann.Arithmetic.WeightedFlagComparison
 
 namespace OAI
 

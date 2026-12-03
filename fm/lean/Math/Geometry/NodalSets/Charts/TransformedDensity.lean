@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Calculus.Deriv.Abs
 import Mathlib.LinearAlgebra.Determinant
-import geometry.nodal_sets.charts.PositiveMetric
-import geometry.nodal_sets.elliptic.LocalSpatialJet
+import Geometry.NodalSets.Charts.PositiveMetric
+import Geometry.NodalSets.Elliptic.LocalSpatialJet
 
 namespace OAI
 

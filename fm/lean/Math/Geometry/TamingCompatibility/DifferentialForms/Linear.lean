@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.ContDiffApply
+import Geometry.TamingCompatibility.DifferentialForms.ContDiffApply
 
 namespace OAI
 

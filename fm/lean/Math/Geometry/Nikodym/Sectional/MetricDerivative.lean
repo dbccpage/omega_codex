@@ -1,5 +1,5 @@
-import geometry.nikodym.sectional.CurvatureAlgebra
-import geometry.nikodym.ParallelMetric
+import Geometry.Nikodym.Sectional.CurvatureAlgebra
+import Geometry.Nikodym.ParallelMetric
 
 noncomputable section
 namespace OAI.Geometry.Nikodym.SmoothCoordinateMetric

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.RawBoxRationalWitness
+import NumberTheory.Jacobsthal.Paths.RawBoxRationalWitness
 
 namespace OAI
 

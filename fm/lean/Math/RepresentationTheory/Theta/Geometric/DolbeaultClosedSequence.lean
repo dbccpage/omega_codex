@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.manifold.DolbeaultSheafOneExact
-import algebraic_geometry.divisor_class.chern.ManifoldDolbeaultZeroKernel
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.DolbeaultSheafOneExact
+import AlgebraicGeometry.DivisorClass.Chern.ManifoldDolbeaultZeroKernel
 
 /-! # Dolbeault Closed Sequence -/
 

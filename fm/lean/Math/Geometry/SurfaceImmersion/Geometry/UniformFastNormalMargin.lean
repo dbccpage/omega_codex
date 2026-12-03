@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.DirectionStability
-import geometry.immersion.closed_surface.ImmersionJets
+import Geometry.Immersion.ClosedSurface.DirectionStability
+import Geometry.Immersion.ClosedSurface.ImmersionJets
 
 namespace OAI
 

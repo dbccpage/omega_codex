@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchAffineTarget
-import computability.border_vnp.BranchCurveGraphCoordinates
+import Computability.BorderVNP.BranchAffineTarget
+import Computability.BorderVNP.BranchCurveGraphCoordinates
 
 /-! # The selected affine slice rows on the graph deformation
 

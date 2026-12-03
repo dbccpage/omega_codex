@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeProjectionRaw
-import geometry.taming_compatibility.hodge.HodgeLocalCoefficients
+import Geometry.TamingCompatibility.Hodge.HodgeProjectionRaw
+import Geometry.TamingCompatibility.Hodge.HodgeLocalCoefficients
 
 namespace OAI
 

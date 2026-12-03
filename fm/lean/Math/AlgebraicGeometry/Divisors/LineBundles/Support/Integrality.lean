@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.support.Projection
+import AlgebraicGeometry.Divisors.LineBundles.Support.Projection
 
 /-! # Integrality -/
 

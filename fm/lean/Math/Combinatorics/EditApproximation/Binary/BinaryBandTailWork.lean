@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BinaryRepresentativeWork
+import Combinatorics.EditApproximation.Binary.BinaryRepresentativeWork
 
 namespace OAI
 

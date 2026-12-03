@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.SharedAngular
-import measure_theory.falconer.fourier.DyadicTransforms
+import MeasureTheory.Falconer.Angular.SharedAngular
+import MeasureTheory.Falconer.Fourier.DyadicTransforms
 
 namespace OAI
 

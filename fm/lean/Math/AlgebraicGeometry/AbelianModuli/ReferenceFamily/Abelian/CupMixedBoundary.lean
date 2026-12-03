@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.abelian.CupCommonCover
-import algebraic_geometry.abelian_moduli.reference_family.regular.CupRefinedPullback
-import algebraic_geometry.abelian_moduli.reference_family.regular.CupMixedBoundary
-import algebraic_geometry.albanese.construction.Smooth
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.CupCommonCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.CupRefinedPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.CupMixedBoundary
+import AlgebraicGeometry.Albanese.Construction.Smooth
 
 /-! # Cup Mixed Boundary -/
 

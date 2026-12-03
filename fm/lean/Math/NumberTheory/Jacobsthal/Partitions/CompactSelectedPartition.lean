@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.UncappedHighRemoval
-import number_theory.jacobsthal.probability.RetainedCompactEvent
+import NumberTheory.Jacobsthal.Estimates.UncappedHighRemoval
+import NumberTheory.Jacobsthal.Probability.RetainedCompactEvent
 
 namespace OAI
 

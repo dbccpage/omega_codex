@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.VectorGradient
-import algebraic_geometry.complex_multiplication.hodge_comparison.EllipticDifferenceEstimate
+import Analysis.HodgeTheory.Decomposition.VectorGradient
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.EllipticDifferenceEstimate
 
 /-! # Vector Elliptic Estimate -/
 

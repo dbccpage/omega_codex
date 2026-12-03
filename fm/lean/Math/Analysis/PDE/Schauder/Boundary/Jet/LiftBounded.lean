@@ -1,4 +1,4 @@
-import analysis.pde.schauder.boundary.jet.LiftEvaluation
+import Analysis.PDE.Schauder.Boundary.Jet.LiftEvaluation
 
 noncomputable section
 open Set Filter

@@ -2,7 +2,7 @@ import Mathlib.Data.Matrix.Mul
 import Mathlib.LinearAlgebra.Matrix.Defs
 import Mathlib.Topology.Instances.Real.Lemmas
 import Mathlib.Topology.Order.Basic
-import algebraic_geometry.plane_curves.Rows
+import AlgebraicGeometry.PlaneCurves.Rows
 
 namespace OAI
 

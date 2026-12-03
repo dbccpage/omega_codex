@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.holomorphic.FunctionPure
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FunctionPure
 
 /-! # Section Frames -/
 

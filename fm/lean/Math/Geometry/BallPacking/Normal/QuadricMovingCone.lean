@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.ball_packing.ball_maps.CubicBubbleSeparated
-import geometry.ball_packing.models.LiouvilleRadialCalculus
-import geometry.ball_packing.normal.TailLineCoordinates
+import Geometry.BallPacking.BallMaps.CubicBubbleSeparated
+import Geometry.BallPacking.Models.LiouvilleRadialCalculus
+import Geometry.BallPacking.Normal.TailLineCoordinates
 
 namespace OAI
 

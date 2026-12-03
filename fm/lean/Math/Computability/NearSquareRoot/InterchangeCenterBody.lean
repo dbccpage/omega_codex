@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeBQuestResolve
+import Computability.NearSquareRoot.InterchangeBQuestResolve
 
 /-!
 # Combining small recursive calls with a full-volume reserve schedule

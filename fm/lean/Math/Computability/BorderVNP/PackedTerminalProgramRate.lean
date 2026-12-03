@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedTerminalRoutingCapacity
-import computability.border_vnp.PackedHistoryGeometryRate
+import Computability.BorderVNP.PackedTerminalRoutingCapacity
+import Computability.BorderVNP.PackedHistoryGeometryRate
 
 /-! # Native clock for the emitted terminal rows of the actual grid history
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.NormalizedHighShellError
-import measure_theory.falconer.fourier.WeightedDistanceFourier
+import MeasureTheory.Falconer.Shells.NormalizedHighShellError
+import MeasureTheory.Falconer.Fourier.WeightedDistanceFourier
 
 namespace OAI
 

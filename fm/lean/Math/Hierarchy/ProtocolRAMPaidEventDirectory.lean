@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarPaidSlices
-import hierarchy.ProtocolRAMPaidPairDirectory
-import hierarchy.ProtocolRAMPaidSliceFits
+import Hierarchy.ProtocolRAMCalendarPaidSlices
+import Hierarchy.ProtocolRAMPaidPairDirectory
+import Hierarchy.ProtocolRAMPaidSliceFits
 
 namespace OAI
 /-! # Actual row directories of every sparse paid event on the original calendar tape -/

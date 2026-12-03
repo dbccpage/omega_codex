@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionTargetTrace
-import combinatorics.contingency_tables.counting.CompanionTrace
+import Combinatorics.ContingencyTables.Counting.CompanionTargetTrace
+import Combinatorics.ContingencyTables.Counting.CompanionTrace
 
 namespace OAI
 

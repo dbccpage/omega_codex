@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.criticality.GrowthAlternatives
-import probability.critical_percolation.criticality.SparseLinearCritical
-import probability.critical_percolation.growth.SuperpolynomialMain
-import probability.critical_percolation.modular.ModularClusterMass
-import probability.critical_percolation.modular.UnimodularGeometric
+import Probability.CriticalPercolation.Criticality.GrowthAlternatives
+import Probability.CriticalPercolation.Criticality.SparseLinearCritical
+import Probability.CriticalPercolation.Growth.SuperpolynomialMain
+import Probability.CriticalPercolation.Modular.ModularClusterMass
+import Probability.CriticalPercolation.Modular.UnimodularGeometric
 
 namespace OAI
 

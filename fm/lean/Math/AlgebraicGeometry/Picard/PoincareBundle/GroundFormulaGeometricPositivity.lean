@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.PositiveFormulaAffineSquare
-import algebraic_geometry.picard.poincare_bundle.field.ProductBaseChange
+import AlgebraicGeometry.Picard.PoincareBundle.PositiveFormulaAffineSquare
+import AlgebraicGeometry.Picard.PoincareBundle.Field.ProductBaseChange
 
 /-! # Ground Formula Geometric Positivity -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialInnerLimit
-import mathematical_physics.defocusing_nls.profile.RadialInnerCoreLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialInnerLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialInnerCoreLimit
 
 namespace OAI
 

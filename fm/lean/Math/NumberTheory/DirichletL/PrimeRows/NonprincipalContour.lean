@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.prime_rows.PrincipalMask
-import number_theory.dirichlet_l.prime_rows.SelectedFirst
-import number_theory.dirichlet_l.detector.CompensatedRows
+import NumberTheory.DirichletL.PrimeRows.PrincipalMask
+import NumberTheory.DirichletL.PrimeRows.SelectedFirst
+import NumberTheory.DirichletL.Detector.CompensatedRows
 
 namespace OAI
 

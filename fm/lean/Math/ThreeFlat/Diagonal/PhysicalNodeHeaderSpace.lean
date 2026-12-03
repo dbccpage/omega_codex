@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalRegisterSpace
-import three_flat.diagonal.TickScratchRegion
+import ThreeFlat.Diagonal.PhysicalRegisterSpace
+import ThreeFlat.Diagonal.TickScratchRegion
 
 namespace OAI
 /-! # Word and scratch space for the physical node headers -/

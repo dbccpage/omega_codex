@@ -1,4 +1,4 @@
-import three_flat.diagonal.HistoryPortLayout
+import ThreeFlat.Diagonal.HistoryPortLayout
 
 namespace OAI
 /-! # Address of an actual half-port bit in a stage's contiguous owner rows -/

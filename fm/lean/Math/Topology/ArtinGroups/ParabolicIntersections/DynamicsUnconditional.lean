@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.VisualAcylindrical
-import topology.artin_groups.parabolic_intersections.DynamicsMain
+import Topology.ArtinGroups.ParabolicIntersections.VisualAcylindrical
+import Topology.ArtinGroups.ParabolicIntersections.DynamicsMain
 
 namespace OAI
 

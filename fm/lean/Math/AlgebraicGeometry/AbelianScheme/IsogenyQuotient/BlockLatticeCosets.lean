@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Hecke
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SuperlatticeType
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Hecke
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SuperlatticeType
 
 /-! # Block Lattice Cosets -/
 

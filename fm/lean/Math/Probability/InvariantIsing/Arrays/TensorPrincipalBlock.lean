@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorPrincipalObservables
+import Probability.InvariantIsing.Arrays.TensorPrincipalObservables
 
 namespace OAI
 

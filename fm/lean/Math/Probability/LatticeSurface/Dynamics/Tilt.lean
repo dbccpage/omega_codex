@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.dynamics.TiltSupport
+import Probability.LatticeSurface.Dynamics.TiltSupport
 
 namespace OAI
 

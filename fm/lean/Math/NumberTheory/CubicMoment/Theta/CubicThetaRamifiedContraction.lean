@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedMiddleSupport
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedMiddleSupport
 
 namespace OAI
 

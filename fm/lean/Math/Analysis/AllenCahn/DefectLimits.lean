@@ -1,4 +1,4 @@
-import analysis.allen_cahn.SmallDefect
+import Analysis.AllenCahn.SmallDefect
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListData
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawFamilyProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListData
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawFamilyProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingProgram
 
 namespace OAI
 

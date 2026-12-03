@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.LowestDegreeClasses
-import algebraic_geometry.complex_multiplication.reference.FilteredPullback
+import AlgebraicGeometry.ComplexMultiplication.Reference.LowestDegreeClasses
+import AlgebraicGeometry.ComplexMultiplication.Reference.FilteredPullback
 
 /-! # Filtered Global Classes -/
 

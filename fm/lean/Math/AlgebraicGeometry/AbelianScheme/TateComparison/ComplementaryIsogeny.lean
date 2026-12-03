@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.KernelDetermination
+import AlgebraicGeometry.AbelianScheme.TateComparison.KernelDetermination
 
 /-! # Complementary Isogeny -/
 

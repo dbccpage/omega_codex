@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.LineWeightAverage
-import analysis.lipschitz_hilbert.trees.SourcePlaneIntegral
+import Analysis.LipschitzHilbert.Fourier.LineWeightAverage
+import Analysis.LipschitzHilbert.Trees.SourcePlaneIntegral
 
 namespace OAI
 

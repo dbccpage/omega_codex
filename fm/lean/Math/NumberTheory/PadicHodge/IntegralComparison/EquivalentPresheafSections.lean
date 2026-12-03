@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ExhaustiveSectionNaturality
+import NumberTheory.PadicHodge.IntegralComparison.ExhaustiveSectionNaturality
 
 /-! # Equivalent Presheaf Sections -/
 

@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.CyclicEigenbasis
+import LinearAlgebra.FiniteFourier.CyclicEigenbasis
 
 /-! # Fourier bases of free cyclic orbits
 

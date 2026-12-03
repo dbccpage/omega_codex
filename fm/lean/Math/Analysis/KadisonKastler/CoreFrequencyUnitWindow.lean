@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CoreFrequencyVectors
+import Analysis.KadisonKastler.CoreFrequencyVectors
 
 namespace OAI
 

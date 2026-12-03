@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.TreeQuarterPhysical
-import computability.quantum_factoring.OracleReadOnly
+import Computability.QuantumFactoring.TreeQuarterPhysical
+import Computability.QuantumFactoring.OracleReadOnly
 
 namespace OAI
 

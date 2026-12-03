@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ExpandedScheduleState
-import number_theory.ostmann.construction.WordTransferFourier
-import number_theory.ostmann.construction.WordTransferGuardReplay
+import NumberTheory.Ostmann.Construction.ExpandedScheduleState
+import NumberTheory.Ostmann.Construction.WordTransferFourier
+import NumberTheory.Ostmann.Construction.WordTransferGuardReplay
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.DeRhamComplex
-import algebraic_geometry.comparison.betti.DolbeaultRealization
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.DeRhamComplex
+import AlgebraicGeometry.Comparison.Betti.DolbeaultRealization
 
 /-! # Factorization -/
 

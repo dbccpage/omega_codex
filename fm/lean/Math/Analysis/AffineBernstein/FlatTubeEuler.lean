@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.HessianVariation
-import analysis.affine_bernstein.FlatWeightedEuler
+import Analysis.AffineBernstein.HessianVariation
+import Analysis.AffineBernstein.FlatWeightedEuler
 
 namespace OAI
 

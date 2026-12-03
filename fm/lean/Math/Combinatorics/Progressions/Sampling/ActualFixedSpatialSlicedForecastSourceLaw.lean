@@ -1,6 +1,6 @@
-import combinatorics.progressions.lattices.AffineIntervalNormalizedBounds
-import combinatorics.progressions.sampling.AllocatedExternalLocalGoodForecastPath
-import combinatorics.progressions.sampling.ForecastLawNativeRawJointMean
+import Combinatorics.Progressions.Lattices.AffineIntervalNormalizedBounds
+import Combinatorics.Progressions.Sampling.AllocatedExternalLocalGoodForecastPath
+import Combinatorics.Progressions.Sampling.ForecastLawNativeRawJointMean
 
 namespace OAI
 

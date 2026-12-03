@@ -1,5 +1,5 @@
-import analysis.pureness.states.QuotientGenuineQuasitrace
-import analysis.pureness.quasitrace.QuasitraceQuotientValueMetricLimits
+import Analysis.Pureness.States.QuotientGenuineQuasitrace
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientValueMetricLimits
 import Mathlib.Analysis.CStarAlgebra.Projection
 
 namespace OAI

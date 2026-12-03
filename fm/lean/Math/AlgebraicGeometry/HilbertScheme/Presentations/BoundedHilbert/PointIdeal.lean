@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.QuotientPoint
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.FieldPoints
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.QuotientPoint
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.FieldPoints
 
 /-! # Point Ideal -/
 

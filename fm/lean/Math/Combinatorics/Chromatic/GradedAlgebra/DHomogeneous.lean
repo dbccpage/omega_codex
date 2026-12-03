@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.Taylor
-import combinatorics.chromatic.graded_algebra.DegreeSet
+import Combinatorics.Chromatic.Walls.Taylor
+import Combinatorics.Chromatic.GradedAlgebra.DegreeSet
 
 namespace OAI
 

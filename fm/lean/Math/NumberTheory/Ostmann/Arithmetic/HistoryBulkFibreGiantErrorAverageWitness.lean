@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualRootReferenceFamily
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantApproximationFibreIdentities
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantErrorAverageCompensation
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualRootReferenceFamily
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantApproximationFibreIdentities
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantErrorAverageCompensation
 
 namespace OAI
 

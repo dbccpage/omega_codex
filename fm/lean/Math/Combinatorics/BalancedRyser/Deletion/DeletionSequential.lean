@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.balanced_ryser.deletion.Deletion
-import combinatorics.balanced_ryser.probability.UniformThreshold
+import Combinatorics.BalancedRyser.Deletion.Deletion
+import Combinatorics.BalancedRyser.Probability.UniformThreshold
 
 namespace OAI
 

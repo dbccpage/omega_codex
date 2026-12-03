@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealLocalWeakDifferenceBound
+import Geometry.NodalSets.Elliptic.RealLocalWeakDifferenceBound
 
 namespace OAI
 

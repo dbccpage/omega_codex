@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.SamplingSkeleton
+import NumberTheory.JointDickman.Counting.SamplingSkeleton
 import Mathlib.InformationTheory.Hamming
 
 namespace OAI

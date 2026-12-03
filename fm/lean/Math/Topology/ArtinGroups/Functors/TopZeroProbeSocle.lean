@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.functors.TermwiseSplitInjection
-import topology.artin_groups.complexes.GeneratorArrayZeroCap
+import Topology.ArtinGroups.Functors.TermwiseSplitInjection
+import Topology.ArtinGroups.Complexes.GeneratorArrayZeroCap
 
 namespace OAI
 

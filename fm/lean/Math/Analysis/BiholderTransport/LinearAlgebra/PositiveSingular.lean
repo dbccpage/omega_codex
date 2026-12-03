@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.calculus.SecondDerivativeSlice
-import analysis.biholder_transport.linear_algebra.DividedHessian
-import analysis.biholder_transport.regularity.NormMinMax
+import Analysis.BiholderTransport.Calculus.SecondDerivativeSlice
+import Analysis.BiholderTransport.LinearAlgebra.DividedHessian
+import Analysis.BiholderTransport.Regularity.NormMinMax
 
 namespace OAI
 

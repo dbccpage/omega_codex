@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.AffineGrassmannian
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.LocalClassification
-import algebraic_geometry.hilbert_scheme.presentations.affine.ChartPointRecovery
-import algebraic_geometry.hilbert_scheme.presentations.normalized.DegreeCoordinateRecovery
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.AffineGrassmannian
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.LocalClassification
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.ChartPointRecovery
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.DegreeCoordinateRecovery
 
 /-! # Parameter Coordinates -/
 

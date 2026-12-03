@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.gibbs.ReplicaCalculus
+import Probability.SphericalField.Gibbs.ReplicaCalculus
 
 namespace OAI
 

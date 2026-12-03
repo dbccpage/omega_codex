@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.DefinablePower
+import Computability.DegreeRigidity.Syntax.DefinablePower
 
 namespace OAI
 

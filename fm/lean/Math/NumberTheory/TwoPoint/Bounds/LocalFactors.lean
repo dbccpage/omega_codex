@@ -1,4 +1,4 @@
-import number_theory.two_point.Basic
+import NumberTheory.TwoPoint.Basic
 import Mathlib.Data.Nat.Factorization.Induction
 import Mathlib.Algebra.BigOperators.Finsupp.Basic
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset

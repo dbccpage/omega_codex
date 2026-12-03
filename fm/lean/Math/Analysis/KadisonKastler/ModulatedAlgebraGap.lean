@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ProbabilityMatrixDistance
-import analysis.kadison_kastler.AmenableEmbedding
-import analysis.kadison_kastler.PoissonBoundaryLimit
+import Analysis.KadisonKastler.ProbabilityMatrixDistance
+import Analysis.KadisonKastler.AmenableEmbedding
+import Analysis.KadisonKastler.PoissonBoundaryLimit
 
 namespace OAI
 

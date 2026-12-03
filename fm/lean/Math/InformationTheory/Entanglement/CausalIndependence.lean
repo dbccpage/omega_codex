@@ -1,4 +1,4 @@
-import information_theory.entanglement.CausalPublic
+import InformationTheory.Entanglement.CausalPublic
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELWeilNaturality
-import algebraic_geometry.abelian_scheme.tate_comparison.PELWeilSelfDuality
-import algebraic_geometry.abelian_scheme.tate_comparison.BilinearDualTransport
-import algebraic_geometry.abelian_scheme.tate_comparison.FramedPreimageDecomposition
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELWeilNaturality
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELWeilSelfDuality
+import AlgebraicGeometry.AbelianScheme.TateComparison.BilinearDualTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.FramedPreimageDecomposition
 
 /-! # Geometric Weil Preimages -/
 

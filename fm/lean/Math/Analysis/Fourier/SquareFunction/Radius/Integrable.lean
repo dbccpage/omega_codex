@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.BoundaryConvergence
-import analysis.fourier.square_function.Scaling
+import Analysis.Fourier.SquareFunction.BoundaryConvergence
+import Analysis.Fourier.SquareFunction.Scaling
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 

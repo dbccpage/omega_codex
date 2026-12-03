@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideLocalRun
-import hierarchy.ProbeFixedWideCorrectedSpillSource
-import hierarchy.ProbeFixedWideTerminalFloors
+import Hierarchy.ProbeFixedWideLocalRun
+import Hierarchy.ProbeFixedWideCorrectedSpillSource
+import Hierarchy.ProbeFixedWideTerminalFloors
 
 namespace OAI
 /-! # The original terminal role tape retained by the priced and unpriced window scans -/

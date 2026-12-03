@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSiteTagRead
-import computability.border_vnp.PackedHistoryPrivateSites
-import computability.border_vnp.PackedInheritedParallelValue
-import computability.border_vnp.PackedInheritedDenseValue
+import Computability.BorderVNP.DiagonalSiteTagRead
+import Computability.BorderVNP.PackedHistoryPrivateSites
+import Computability.BorderVNP.PackedInheritedParallelValue
+import Computability.BorderVNP.PackedInheritedDenseValue
 
 /-! # Pointwise reads of original private site programs on parallel and sorted tables -/
 

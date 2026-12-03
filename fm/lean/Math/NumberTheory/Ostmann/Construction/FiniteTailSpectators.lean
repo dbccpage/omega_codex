@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.TailSpectatorSupply
-import number_theory.ostmann.construction.WholeShellRetainedLinearMass
-import number_theory.ostmann.construction.PrimeFamilyEnumeration
-import number_theory.ostmann.construction.SpectatorBulkScale
+import NumberTheory.Ostmann.Construction.TailSpectatorSupply
+import NumberTheory.Ostmann.Construction.WholeShellRetainedLinearMass
+import NumberTheory.Ostmann.Construction.PrimeFamilyEnumeration
+import NumberTheory.Ostmann.Construction.SpectatorBulkScale
 
 namespace OAI
 

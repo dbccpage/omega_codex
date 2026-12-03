@@ -1,4 +1,4 @@
-import geometry.rcd.transport.OptimalSubplanSplice
+import Geometry.RCD.Transport.OptimalSubplanSplice
 
 namespace OAI
 

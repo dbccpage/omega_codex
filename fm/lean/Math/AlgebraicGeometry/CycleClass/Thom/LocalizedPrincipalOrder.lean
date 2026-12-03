@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.LocalizedPrimeLength
-import algebraic_geometry.cycle_class.thom.regular.EquationQuotients
+import AlgebraicGeometry.CycleClass.Thom.LocalizedPrimeLength
+import AlgebraicGeometry.CycleClass.Thom.Regular.EquationQuotients
 import Mathlib.RingTheory.OrderOfVanishing.Basic
 
 /-! # Localized Principal Order -/

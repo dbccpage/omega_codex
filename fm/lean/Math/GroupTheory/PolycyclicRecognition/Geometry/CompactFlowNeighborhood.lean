@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.GradedFlowLimit
+import GroupTheory.PolycyclicRecognition.Geometry.GradedFlowLimit
 import Mathlib.Topology.MetricSpace.Thickening
 import Mathlib.Topology.UrysohnsLemma
 

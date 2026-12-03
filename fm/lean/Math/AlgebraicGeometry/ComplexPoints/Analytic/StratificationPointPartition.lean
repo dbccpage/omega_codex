@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.geometric.IntegralSmoothStratification
-import algebraic_geometry.foundations.scheme.ComplexPointExistence
-import algebraic_geometry.complex_points.analytic.SchemePointUnderlying
-import algebraic_geometry.complex_points.analytic.CycleStratumRealization
-import algebraic_geometry.complex_points.analytic.SchemeImmersionPointTopology
+import AlgebraicGeometry.CycleClass.Geometric.IntegralSmoothStratification
+import AlgebraicGeometry.Foundations.Scheme.ComplexPointExistence
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointUnderlying
+import AlgebraicGeometry.ComplexPoints.Analytic.CycleStratumRealization
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeImmersionPointTopology
 import Mathlib.Topology.LocallyClosed
 
 /-! # Stratification Point Partition -/

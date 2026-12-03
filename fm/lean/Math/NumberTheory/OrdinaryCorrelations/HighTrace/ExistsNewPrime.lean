@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.DivisorFamily
-import number_theory.ordinary_correlations.high_trace.LastEdge
+import NumberTheory.OrdinaryCorrelations.HighTrace.DivisorFamily
+import NumberTheory.OrdinaryCorrelations.HighTrace.LastEdge
 
 namespace OAI
 

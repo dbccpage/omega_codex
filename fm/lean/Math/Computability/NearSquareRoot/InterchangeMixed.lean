@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeFrameBody
-import computability.near_square_root.InterchangeRequestHeader
-import computability.near_square_root.InterchangeBatchFrame
-import computability.near_square_root.InterchangeSpectralFibre
+import Computability.NearSquareRoot.InterchangeFrameBody
+import Computability.NearSquareRoot.InterchangeRequestHeader
+import Computability.NearSquareRoot.InterchangeBatchFrame
+import Computability.NearSquareRoot.InterchangeSpectralFibre
 
 /-! # Combining the small-row and full-volume child ledgers -/
 

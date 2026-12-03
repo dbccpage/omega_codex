@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchShape
-import hierarchy.DescentPackedMatchProfileTable
+import Hierarchy.DescentPackedMatchShape
+import Hierarchy.DescentPackedMatchProfileTable
 
 namespace OAI
 /-! # Polynomial local storage before the shared finite matching-table lookup -/

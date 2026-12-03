@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFiveUnsmoothing
+import NumberTheory.TwoPoint.Fourier.ModFiveUnsmoothing
 import StrongPNT.Erdos970.PNT5_Strong
 
 namespace OAI

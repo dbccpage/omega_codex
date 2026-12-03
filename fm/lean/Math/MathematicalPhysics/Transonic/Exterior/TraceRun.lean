@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.exterior.Step
+import MathematicalPhysics.Transonic.Exterior.Step
 
 namespace OAI
 

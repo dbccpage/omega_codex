@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineLatticeEnvelope
+import Analysis.LipschitzHilbert.Fourier.LineLatticeEnvelope
 
 namespace OAI
 

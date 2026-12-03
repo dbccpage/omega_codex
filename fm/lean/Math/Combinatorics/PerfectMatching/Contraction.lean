@@ -1,5 +1,5 @@
-import combinatorics.perfect_matching.OddCuts
-import combinatorics.perfect_matching.Coupling
+import Combinatorics.PerfectMatching.OddCuts
+import Combinatorics.PerfectMatching.Coupling
 
 namespace OAI
 

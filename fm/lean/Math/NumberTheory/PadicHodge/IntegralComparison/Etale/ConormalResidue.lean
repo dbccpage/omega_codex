@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.etale.ConormalBaseChange
-import number_theory.padic_hodge.integral_comparison.ExteriorAdjunctionBaseChange
-import number_theory.padic_hodge.integral_comparison.smooth.ConormalRank
+import NumberTheory.PadicHodge.IntegralComparison.Etale.ConormalBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.ExteriorAdjunctionBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ConormalRank
 
 /-! # Conormal Residue -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyQuotientFibers
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyQuotientFibers
 
 /-! # Flag Composites -/
 

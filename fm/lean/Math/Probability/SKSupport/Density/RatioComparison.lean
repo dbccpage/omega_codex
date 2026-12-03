@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.backward.BackwardRescale
-import probability.sk_support.parabolic.ReverseBurgers
+import Probability.SKSupport.Backward.BackwardRescale
+import Probability.SKSupport.Parabolic.ReverseBurgers
 
 namespace OAI
 

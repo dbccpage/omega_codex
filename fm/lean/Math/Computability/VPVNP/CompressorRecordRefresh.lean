@@ -1,7 +1,7 @@
-import computability.vpvnp.BitSlotXor
-import computability.vpvnp.CompressorRecordRefreshRAM
-import computability.vpvnp.CompressorRecordSlices
-import computability.vpvnp.DegreeRefreshActualStep
+import Computability.VPVNP.BitSlotXor
+import Computability.VPVNP.CompressorRecordRefreshRAM
+import Computability.VPVNP.CompressorRecordSlices
+import Computability.VPVNP.DegreeRefreshActualStep
 
 /-!
 # Directly indexed records of the degree-restoring step

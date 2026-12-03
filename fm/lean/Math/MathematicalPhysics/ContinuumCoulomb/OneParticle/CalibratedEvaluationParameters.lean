@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.programs.CoulombEvaluationProgram
-import mathematical_physics.continuum_coulomb.reduction.ComputableHopping
-import mathematical_physics.continuum_coulomb.one_particle.CalibrationSquareError
+import MathematicalPhysics.ContinuumCoulomb.Programs.CoulombEvaluationProgram
+import MathematicalPhysics.ContinuumCoulomb.Reduction.ComputableHopping
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CalibrationSquareError
 
 namespace OAI
 

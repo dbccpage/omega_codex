@@ -1,5 +1,5 @@
-import representation_theory.weil.local.NormSmallSubgroup
-import representation_theory.weil.local.QuadraticNormSubgroup
+import RepresentationTheory.Weil.Local.NormSmallSubgroup
+import RepresentationTheory.Weil.Local.QuadraticNormSubgroup
 
 /-! # Norm Square Classes -/
 

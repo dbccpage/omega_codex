@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.CuntzMatrices
-import analysis.kadison_kastler.BlockMatrices
-import analysis.kadison_kastler.SmallContractionUnitaryAverage
-import analysis.kadison_kastler.PublishedDixmier
+import Analysis.KadisonKastler.CuntzMatrices
+import Analysis.KadisonKastler.BlockMatrices
+import Analysis.KadisonKastler.SmallContractionUnitaryAverage
+import Analysis.KadisonKastler.PublishedDixmier
 
 namespace OAI
 

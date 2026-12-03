@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.RegularPrimeSets
+import NumberTheory.JointDickman.Arithmetic.RegularPrimeSets
 
 namespace OAI
 

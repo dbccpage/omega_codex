@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.RealBulkKernelPair
+import NumberTheory.Ostmann.Arithmetic.RealBulkKernelPair
 
 namespace OAI
 

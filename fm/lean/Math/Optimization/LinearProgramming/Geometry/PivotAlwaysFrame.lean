@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.PivotBasis
+import Optimization.LinearProgramming.Geometry.PivotBasis
 import Init.Data.Vector.OfFn
 
 /-! The rounded pivot frame remains triangular for every possible sequence of rational

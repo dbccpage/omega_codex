@@ -1,5 +1,5 @@
-import geometry.nikodym.abstract.ChartMetric
-import geometry.nikodym.beltrami.Length
+import Geometry.Nikodym.Abstract.ChartMetric
+import Geometry.Nikodym.Beltrami.Length
 import Mathlib.Geometry.Manifold.Riemannian.PathELength
 
 noncomputable section

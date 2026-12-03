@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.AtomicOutputs
-import mathematical_physics.continuum_coulomb.programs.SourceMetadataProgram
-import mathematical_physics.continuum_coulomb.programs.BisectionProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.AtomicOutputs
+import MathematicalPhysics.ContinuumCoulomb.Programs.SourceMetadataProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.BisectionProgram
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.interior.Interpolation
-import analysis.pde.schauder.calculus.schauder.UniformCutoff
+import Analysis.PDE.Schauder.Calculus.Interior.Interpolation
+import Analysis.PDE.Schauder.Calculus.Schauder.UniformCutoff
 
 /-! Actual global Hölder lower jets with arbitrarily small top-order cost. -/
 

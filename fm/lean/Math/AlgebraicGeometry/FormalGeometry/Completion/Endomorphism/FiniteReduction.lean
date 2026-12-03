@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.MultiplicationDescent
-import algebraic_geometry.formal_geometry.completion.TorsionPointDetection
-import algebraic_geometry.formal_geometry.completion.TorsionSchemeRestriction
+import AlgebraicGeometry.FormalGeometry.Completion.MultiplicationDescent
+import AlgebraicGeometry.FormalGeometry.Completion.TorsionPointDetection
+import AlgebraicGeometry.FormalGeometry.Completion.TorsionSchemeRestriction
 import Mathlib.GroupTheory.QuotientGroup.Basic
 
 /-! # Finite Reduction -/

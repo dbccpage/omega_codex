@@ -1,5 +1,5 @@
-import hierarchy.DescentMaterialTariffNumbers
-import hierarchy.DescentSelectedDonorRateNumbers
+import Hierarchy.DescentMaterialTariffNumbers
+import Hierarchy.DescentSelectedDonorRateNumbers
 
 namespace OAI
 /-! # An age rate for the fifteen-field emitter, independent of its host and group populations -/

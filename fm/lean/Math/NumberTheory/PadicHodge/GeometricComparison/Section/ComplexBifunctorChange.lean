@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.section.ComplexBifunctor
+import NumberTheory.PadicHodge.GeometricComparison.Section.ComplexBifunctor
 
 /-! # Complex Bifunctor Change -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairReindex
-import algebraic_geometry.cycle_class.geometric.ImmersionNormalFin
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairReindex
+import AlgebraicGeometry.CycleClass.Geometric.ImmersionNormalFin
 
 /-! # Source Transport -/
 

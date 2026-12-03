@@ -1,7 +1,7 @@
-import three_flat.diagonal.RefreshTableStep
-import three_flat.diagonal.PhysicalStateWidth
-import three_flat.diagonal.BlockEnergyPotential
-import three_flat.diagonal.FixedMotifMaxWidth
+import ThreeFlat.Diagonal.RefreshTableStep
+import ThreeFlat.Diagonal.PhysicalStateWidth
+import ThreeFlat.Diagonal.BlockEnergyPotential
+import ThreeFlat.Diagonal.FixedMotifMaxWidth
 
 namespace OAI
 /-! # Total and individual copy counts of the physical refresh table -/

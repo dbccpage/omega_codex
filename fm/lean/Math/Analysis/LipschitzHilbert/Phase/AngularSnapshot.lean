@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.phase.AngularExceptionCount
-import analysis.lipschitz_hilbert.phase.AngularGraphMass
-import analysis.lipschitz_hilbert.phase.AngularGraphPrediction
+import Analysis.LipschitzHilbert.Phase.AngularExceptionCount
+import Analysis.LipschitzHilbert.Phase.AngularGraphMass
+import Analysis.LipschitzHilbert.Phase.AngularGraphPrediction
 
 namespace OAI
 

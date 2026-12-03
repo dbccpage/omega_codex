@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.SquareParts
+import NumberTheory.DirichletL.QuadraticSieve.SquareParts
 
 namespace OAI
 

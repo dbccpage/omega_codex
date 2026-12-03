@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.sampling.AllSmallBoolean
-import combinatorics.contingency_tables.sampling.AllSmallInitialization
-import combinatorics.contingency_tables.sampling.FirstPaperInitialization
-import combinatorics.contingency_tables.sampling.FirstPaperBinaryParameters
+import Combinatorics.ContingencyTables.Sampling.AllSmallBoolean
+import Combinatorics.ContingencyTables.Sampling.AllSmallInitialization
+import Combinatorics.ContingencyTables.Sampling.FirstPaperInitialization
+import Combinatorics.ContingencyTables.Sampling.FirstPaperBinaryParameters
 
 namespace OAI
 

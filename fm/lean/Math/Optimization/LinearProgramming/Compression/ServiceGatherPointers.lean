@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ServiceAddressPlan
-import optimization.linear_programming.compression.ServiceGeneratorTable
-import optimization.linear_programming.compression.UniformIndex
+import Optimization.LinearProgramming.Compression.ServiceAddressPlan
+import Optimization.LinearProgramming.Compression.ServiceGeneratorTable
+import Optimization.LinearProgramming.Compression.UniformIndex
 
 namespace OAI
 namespace Optimization

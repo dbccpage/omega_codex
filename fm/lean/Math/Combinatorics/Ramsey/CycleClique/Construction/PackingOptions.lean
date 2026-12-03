@@ -1,6 +1,6 @@
-import combinatorics.ramsey.cycle_clique.construction.OutsidePathRules
-import combinatorics.ramsey.cycle_clique.construction.BallGrowth
-import combinatorics.ramsey.cycle_clique.construction.IndependentPacking
+import Combinatorics.Ramsey.CycleClique.Construction.OutsidePathRules
+import Combinatorics.Ramsey.CycleClique.Construction.BallGrowth
+import Combinatorics.Ramsey.CycleClique.Construction.IndependentPacking
 
 namespace OAI
 

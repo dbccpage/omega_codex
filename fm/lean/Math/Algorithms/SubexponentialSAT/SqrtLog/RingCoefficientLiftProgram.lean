@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.MatrixProgramSupport
-import algorithms.subexponential_sat.ModularRingPrograms
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.sqrt_log.IrreducibleSearchProgramStorage
-import algorithms.subexponential_sat.sqrt_log.RingProgramModel
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.MatrixProgramSupport
+import Algorithms.SubexponentialSAT.ModularRingPrograms
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.SqrtLog.IrreducibleSearchProgramStorage
+import Algorithms.SubexponentialSAT.SqrtLog.RingProgramModel
 
 namespace OAI.Algorithms
 

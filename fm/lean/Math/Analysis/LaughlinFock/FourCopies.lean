@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.FourLie
+import Analysis.LaughlinFock.FourLie
 
 namespace OAI
 

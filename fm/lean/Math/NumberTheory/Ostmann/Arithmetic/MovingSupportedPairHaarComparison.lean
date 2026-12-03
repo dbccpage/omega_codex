@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingSeparatedSupportedPair
-import number_theory.ostmann.arithmetic.MovingPairCoprimeComparison
-import number_theory.ostmann.arithmetic.MovingCompensationSupport
+import NumberTheory.Ostmann.Arithmetic.MovingSeparatedSupportedPair
+import NumberTheory.Ostmann.Arithmetic.MovingPairCoprimeComparison
+import NumberTheory.Ostmann.Arithmetic.MovingCompensationSupport
 
 namespace OAI
 

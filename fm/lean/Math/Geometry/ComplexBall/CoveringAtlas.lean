@@ -1,4 +1,4 @@
-import geometry.complex_ball.QuotientAtlas
+import Geometry.ComplexBall.QuotientAtlas
 
 /-! # Covering Atlas -/
 

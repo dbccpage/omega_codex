@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.relative.CoefficientFamilyInterval
+import AlgebraicGeometry.Resolution.Blowups.Relative.CoefficientFamilyInterval
 
 /-! # Interval Center -/
 

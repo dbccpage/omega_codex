@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.PlacedEnvelopeDomains
-import geometry.nodal_sets.waves.LocalCompactWaves
+import Geometry.NodalSets.Elliptic.PlacedEnvelopeDomains
+import Geometry.NodalSets.Waves.LocalCompactWaves
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CompactThomTrace
-import algebraic_topology.de_rham.comparison.GeometricCycleClass
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactThomTrace
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleClass
 
 /-! # Thom Geometric Comparison -/
 

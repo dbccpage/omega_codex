@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryProductWindows
-import number_theory.ostmann.arithmetic.HistorySmoothWeightPivotRatio
+import NumberTheory.Ostmann.Arithmetic.HistoryProductWindows
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightPivotRatio
 
 namespace OAI
 

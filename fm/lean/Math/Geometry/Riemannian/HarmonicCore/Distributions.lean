@@ -1,4 +1,4 @@
-import geometry.riemannian.harmonic_core.HigherDerivative
+import Geometry.Riemannian.HarmonicCore.HigherDerivative
 
 namespace OAI
 

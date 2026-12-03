@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedDiscrepancyCeilings
-import hierarchy.ProbeFixedStripCounts
+import Hierarchy.ProbeFixedDiscrepancyCeilings
+import Hierarchy.ProbeFixedStripCounts
 
 namespace OAI
 /-! # One height threshold for both modes' physical repair counters and score words -/

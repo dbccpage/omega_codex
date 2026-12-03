@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.CountableMatrixBarOperators
-import analysis.bounded_hochschild.CochainLimitDifferential
+import Analysis.BoundedHochschild.CountableMatrixBarOperators
+import Analysis.BoundedHochschild.CochainLimitDifferential
 
 namespace OAI
 

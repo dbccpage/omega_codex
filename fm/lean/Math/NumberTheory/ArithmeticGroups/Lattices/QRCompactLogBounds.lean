@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.OperatorQRVal
-import number_theory.arithmetic_groups.lattices.AdjacentWeightBounds
+import NumberTheory.ArithmeticGroups.Lattices.OperatorQRVal
+import NumberTheory.ArithmeticGroups.Lattices.AdjacentWeightBounds
 
 /-! # QR Compact Log Bounds -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.analysis.CompactGibbsIbp
-import probability.log_concave.sampling.MeanMaterialL2
+import Probability.LogConcave.Analysis.CompactGibbsIbp
+import Probability.LogConcave.Sampling.MeanMaterialL2
 
 namespace OAI
 

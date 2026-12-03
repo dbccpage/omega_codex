@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.base.IntrinsicFormsScalarMap
-import number_theory.padic_hodge.geometric_comparison.forms.ScalarHomExt
-import algebraic_geometry.crystalline.cohomology.OpenSectionGeometricPullback
+import AlgebraicGeometry.Crystalline.Cohomology.Base.IntrinsicFormsScalarMap
+import NumberTheory.PadicHodge.GeometricComparison.Forms.ScalarHomExt
+import AlgebraicGeometry.Crystalline.Cohomology.OpenSectionGeometricPullback
 
 /-! # Forms Scalar Open Map -/
 

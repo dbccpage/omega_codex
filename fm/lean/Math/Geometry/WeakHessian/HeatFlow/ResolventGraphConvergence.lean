@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.BoundedSecondGenerator
+import Geometry.WeakHessian.HeatFlow.BoundedSecondGenerator
 
 namespace OAI
 

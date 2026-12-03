@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedAttemptStates
+import Hierarchy.ProbeFixedAttemptStates
 
 namespace OAI
 /-! # The retained stock bank at the last feed of the fixed calendar -/

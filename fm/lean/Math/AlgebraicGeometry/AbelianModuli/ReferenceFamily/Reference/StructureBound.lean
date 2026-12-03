@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.CechAnalytificationLinear
-import algebraic_geometry.abelian_moduli.reference_family.DolbeaultClassScalars
-import algebraic_geometry.abelian_moduli.reference_family.reference.DolbeaultSurjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CechAnalytificationLinear
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DolbeaultClassScalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.DolbeaultSurjection
 
 /-! # Structure Bound -/
 

@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.counting.ExactWordDraw
+import Combinatorics.LowSpaceSubsetSum.Counting.ExactWordDraw
 
 namespace OAI
 

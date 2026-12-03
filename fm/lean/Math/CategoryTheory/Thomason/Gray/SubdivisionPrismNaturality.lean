@@ -1,4 +1,4 @@
-import category_theory.thomason.simplicial.SubdivisionWeakLifting
+import CategoryTheory.Thomason.Simplicial.SubdivisionWeakLifting
 
 namespace OAI
 

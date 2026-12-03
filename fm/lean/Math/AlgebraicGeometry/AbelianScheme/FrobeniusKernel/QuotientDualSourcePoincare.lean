@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientDualIs
-import algebraic_geometry.isogenies.neighbor_counting.PoincareNormalization
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientDualIs
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareNormalization
 
 /-! # Quotient Dual Source Poincare -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.CommonStage
-import arithmetic_geometry.models.spreading_out.Diagram
-import arithmetic_geometry.models.DiagramComposition
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.CommonStage
+import ArithmeticGeometry.Models.SpreadingOut.Diagram
+import ArithmeticGeometry.Models.DiagramComposition
 
 /-! # Generic Morphisms -/
 

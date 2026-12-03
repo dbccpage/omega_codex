@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketSupplementalTyped
+import Computability.BorderVNP.CellPacketSupplementalTyped
 
 /-! # The patched descriptor image and the true spliced cell input -/
 

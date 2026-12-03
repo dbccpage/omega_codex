@@ -1,4 +1,4 @@
-import algebra.finitistic.selection.GroupAlgebraPresentation
+import Algebra.Finitistic.Selection.GroupAlgebraPresentation
 import Mathlib.Data.Set.Finite.List
 import Lean.Elab.Tactic.Omega
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.dictionary.InverseMarkedReferenceDivisors
+import NumberTheory.DirichletL.Dictionary.InverseMarkedReferenceDivisors
 
 namespace OAI
 

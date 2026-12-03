@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordGreedyInit
-import computability.vpvnp.CompressorSourceTransport
+import Computability.VPVNP.CompressorRecordGreedyInit
+import Computability.VPVNP.CompressorSourceTransport
 
 /-!
 # External addresses of greedy row preparation

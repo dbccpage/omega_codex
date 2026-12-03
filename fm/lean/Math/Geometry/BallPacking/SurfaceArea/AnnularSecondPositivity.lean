@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.toric.ToricClosedShift
+import Geometry.BallPacking.Toric.ToricClosedShift
 
 namespace OAI
 

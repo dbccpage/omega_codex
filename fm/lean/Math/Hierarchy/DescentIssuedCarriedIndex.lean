@@ -1,6 +1,6 @@
-import hierarchy.DescentRetainedOriginalUnit
-import hierarchy.DescentIssuedSerialCap
-import hierarchy.DescentScheduledLaneReset
+import Hierarchy.DescentRetainedOriginalUnit
+import Hierarchy.DescentIssuedSerialCap
+import Hierarchy.DescentScheduledLaneReset
 
 namespace OAI
 /-! The actual retained source indexes a bounded-numbered segment in its new trunk. -/

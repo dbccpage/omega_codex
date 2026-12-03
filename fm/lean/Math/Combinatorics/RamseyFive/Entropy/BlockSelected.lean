@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.RevealDomains
+import Combinatorics.RamseyFive.Entropy.RevealDomains
 
 namespace OAI
 

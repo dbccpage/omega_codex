@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceCover
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceCover
 
 /-! # Transport Period Form -/
 

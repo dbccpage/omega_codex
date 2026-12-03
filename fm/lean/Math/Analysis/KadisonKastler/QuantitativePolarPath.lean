@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.SmoothingInverse
+import Analysis.KadisonKastler.SmoothingInverse
 
 namespace OAI
 

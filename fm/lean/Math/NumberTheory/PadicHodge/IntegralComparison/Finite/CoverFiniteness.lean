@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite.CoverCocycles
-import algebraic_geometry.formal_geometry.completion.finite_torsor.SchemeBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Finite.CoverCocycles
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.SchemeBaseChange
 
 /-! # Cover Finiteness -/
 

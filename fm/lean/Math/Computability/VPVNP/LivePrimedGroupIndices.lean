@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderRuns
-import computability.vpvnp.PrimedCounterGuessWord
+import Computability.VPVNP.LiveHeaderRuns
+import Computability.VPVNP.PrimedCounterGuessWord
 
 /-!
 # Preparing the two primed group indices

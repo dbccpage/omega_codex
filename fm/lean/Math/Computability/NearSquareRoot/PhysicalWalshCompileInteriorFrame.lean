@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshCompileXorRoute
-import computability.near_square_root.PhysicalWalshCompileInteriorNative
-import computability.near_square_root.PhysicalWalshCompileInteriorHeaderRaw
-import computability.near_square_root.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.PhysicalWalshCompileXorRoute
+import Computability.NearSquareRoot.PhysicalWalshCompileInteriorNative
+import Computability.NearSquareRoot.PhysicalWalshCompileInteriorHeaderRaw
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
 
 /-! # Reusing a compact descriptor when the interior pass changes row length -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.AngularDerivativeStar
-import measure_theory.falconer_completion.angular.InverseAngularTerms
+import MeasureTheory.FalconerCompletion.Angular.AngularDerivativeStar
+import MeasureTheory.FalconerCompletion.Angular.InverseAngularTerms
 
 namespace OAI
 

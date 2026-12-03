@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.rational.CoordinateDictionary
+import Geometry.CylinderCovering.Rational.CoordinateDictionary
 
 namespace OAI
 

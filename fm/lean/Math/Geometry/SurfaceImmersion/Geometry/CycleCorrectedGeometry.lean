@@ -1,7 +1,7 @@
-import geometry.surface_immersion.geometry.ReferenceCorrectedFamily
-import geometry.surface_immersion.primitive.CircularCycleMetrics
-import geometry.surface_immersion.geometry.IndependentRadiusBox
-import geometry.surface_immersion.primitive.PreparedCircularFamilyGeometry
+import Geometry.SurfaceImmersion.Geometry.ReferenceCorrectedFamily
+import Geometry.SurfaceImmersion.Primitive.CircularCycleMetrics
+import Geometry.SurfaceImmersion.Geometry.IndependentRadiusBox
+import Geometry.SurfaceImmersion.Primitive.PreparedCircularFamilyGeometry
 
 namespace OAI
 

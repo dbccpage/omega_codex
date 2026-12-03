@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeDPCount
-import combinatorics.matching_count.sampling.TreeFastDPEntry
-import combinatorics.matching_count.complexity.TreePolynomialGrid
+import Combinatorics.MatchingCount.Sampling.TreeDPCount
+import Combinatorics.MatchingCount.Sampling.TreeFastDPEntry
+import Combinatorics.MatchingCount.Complexity.TreePolynomialGrid
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.UpperLeaves
+import Analysis.BernoulliCone.UpperLeaves
 
 namespace OAI
 

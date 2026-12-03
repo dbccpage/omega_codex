@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankSortedCell
-import computability.border_vnp.PackedBankRoundRowSize
+import Computability.BorderVNP.PackedBankSortedCell
+import Computability.BorderVNP.PackedBankRoundRowSize
 
 /-! # Fixed public row sizes in the final owner-sorted directory
 

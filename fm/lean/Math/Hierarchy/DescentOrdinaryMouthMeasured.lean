@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryMouthReturn
-import hierarchy.DescentPackedMatchChooserFrame
-import hierarchy.ProtocolRAMPrefixAgreement
+import Hierarchy.DescentOrdinaryMouthReturn
+import Hierarchy.DescentPackedMatchChooserFrame
+import Hierarchy.ProtocolRAMPrefixAgreement
 
 namespace OAI
 /-! The return of newborn operands reads one old chip raster and the same reached ordinary

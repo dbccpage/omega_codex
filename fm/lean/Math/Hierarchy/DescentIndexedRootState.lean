@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedRootReindex
-import hierarchy.DescentRootOperandRoom
+import Hierarchy.DescentNamedRootReindex
+import Hierarchy.DescentRootOperandRoom
 
 namespace OAI
 namespace Hierarchy.DescentFallbackPeriod.Projected.Receiver

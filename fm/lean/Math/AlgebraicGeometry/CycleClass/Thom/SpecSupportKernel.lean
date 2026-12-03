@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.affine.SupportKernel
+import AlgebraicGeometry.CycleClass.Thom.Affine.SupportKernel
 
 /-! # Spec Support Kernel -/
 

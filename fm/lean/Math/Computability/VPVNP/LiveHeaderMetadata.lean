@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderSingleRun
-import computability.vpvnp.LiveHeaderProgramFit
+import Computability.VPVNP.LiveHeaderSingleRun
+import Computability.VPVNP.LiveHeaderProgramFit
 
 /-!
 # Running all width, phase, and mode stages consecutively

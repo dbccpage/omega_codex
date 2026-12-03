@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRateNumbers
-import hierarchy.DescentGroupingFactor
+import Hierarchy.DescentResetRateNumbers
+import Hierarchy.DescentGroupingFactor
 
 namespace OAI
 /-! # Dyadic grouping for the fixed nonhub reset paths -/

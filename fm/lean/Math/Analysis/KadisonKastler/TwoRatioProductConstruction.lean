@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TwoRatioPointedConstruction
-import analysis.kadison_kastler.ModularSiteEigen
+import Analysis.KadisonKastler.TwoRatioPointedConstruction
+import Analysis.KadisonKastler.ModularSiteEigen
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.HistoryEvaluator
-import computability.multitape_weak_eth.TerminalEnumeration
+import Computability.MultitapeWeakETH.HistoryEvaluator
+import Computability.MultitapeWeakETH.TerminalEnumeration
 
 /-! # Reading a terminal factor from a shared assignment and a padded private word -/
 

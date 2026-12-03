@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalAdmittedOriginalRegistrations
+import Computability.BorderVNP.DiagonalAdmittedOriginalRegistrations
 
 /-! # Original report registrations at the actual restored start -/
 

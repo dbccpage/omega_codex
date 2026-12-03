@@ -1,7 +1,7 @@
-import hierarchy.DescentResetArchiveValues
-import hierarchy.DescentResetVenueScalarSpan
-import hierarchy.DescentPackedSourceUnique
-import hierarchy.DescentPrimitiveBirthDigits
+import Hierarchy.DescentResetArchiveValues
+import Hierarchy.DescentResetVenueScalarSpan
+import Hierarchy.DescentPackedSourceUnique
+import Hierarchy.DescentPrimitiveBirthDigits
 
 namespace OAI
 /-! # The scalar count read by metadata is the same seventh digit written to the dated archive -/

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Diagram
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.CrystallineCohomology
-import number_theory.padic_hodge.integral_comparison.crystalline.RelativeResolution
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Diagram
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.CrystallineCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.RelativeResolution
 
 /-! # Relative Sheaf Complex -/
 

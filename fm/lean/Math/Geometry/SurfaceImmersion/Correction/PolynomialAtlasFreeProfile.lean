@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialAtlasFree
+import Geometry.SurfaceImmersion.Correction.PolynomialAtlasFree
 
 namespace OAI
 

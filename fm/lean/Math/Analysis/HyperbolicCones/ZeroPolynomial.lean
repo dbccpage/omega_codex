@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.LineEvaluation
-import analysis.hyperbolic_cones.MatrixBasic
+import Analysis.HyperbolicCones.LineEvaluation
+import Analysis.HyperbolicCones.MatrixBasic
 
 namespace OAI
 

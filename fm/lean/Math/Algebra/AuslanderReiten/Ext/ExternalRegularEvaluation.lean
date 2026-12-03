@@ -1,8 +1,8 @@
-import algebra.auslander_reiten.bar.NativeBarAugmentation
-import algebra.auslander_reiten.ext.ExternalEvaluationAugmentation
-import algebra.auslander_reiten.bar.BarTensorRegularIsoCoordinates
-import algebra.auslander_reiten.ext.ExternalRegularMapPure
-import algebra.auslander_reiten.tensor.ExternalBalancedHomExt
+import Algebra.AuslanderReiten.Bar.NativeBarAugmentation
+import Algebra.AuslanderReiten.Ext.ExternalEvaluationAugmentation
+import Algebra.AuslanderReiten.Bar.BarTensorRegularIsoCoordinates
+import Algebra.AuslanderReiten.Ext.ExternalRegularMapPure
+import Algebra.AuslanderReiten.Tensor.ExternalBalancedHomExt
 
 namespace OAI
 

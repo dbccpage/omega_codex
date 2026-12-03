@@ -1,7 +1,7 @@
-import computability.integer_multiplication.lea.Wintry
-import computability.near_square_root.PrecisionCarryConvolution
-import computability.near_square_root.PrecisionCarrySetup
-import computability.near_square_root.PrecisionCarryMachine
+import Computability.IntegerMultiplication.Lea.Wintry
+import Computability.NearSquareRoot.PrecisionCarryConvolution
+import Computability.NearSquareRoot.PrecisionCarrySetup
+import Computability.NearSquareRoot.PrecisionCarryMachine
 
 /-! # From recovered coefficients to the fixed-width binary product
 

@@ -1,5 +1,5 @@
-import analysis.planar_packing.Nodes
-import analysis.planar_packing.Entries
+import Analysis.PlanarPacking.Nodes
+import Analysis.PlanarPacking.Entries
 
 namespace OAI
 

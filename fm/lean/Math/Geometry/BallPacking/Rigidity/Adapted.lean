@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.holder.BanachSpace
-import geometry.ball_packing.rigidity.CompatibleStructures
+import Geometry.BallPacking.Holder.BanachSpace
+import Geometry.BallPacking.Rigidity.CompatibleStructures
 
 namespace OAI
 

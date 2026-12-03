@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.HeckeNormalizationDefect
+import AlgebraicGeometry.AbelianScheme.TateComparison.HeckeNormalizationDefect
 
 /-! # Preconnected Hecke Differences -/
 

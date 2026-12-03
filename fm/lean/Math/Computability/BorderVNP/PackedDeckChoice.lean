@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchVerifierConjunction
-import computability.border_vnp.ParseBatchSortCompare
+import Computability.BorderVNP.ParseBatchVerifierConjunction
+import Computability.BorderVNP.ParseBatchSortCompare
 import Mathlib.Data.List.MinMax
 import Mathlib.Data.List.FinRange
 

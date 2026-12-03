@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.RestrictedPairMoments
+import Probability.InvariantIsing.Magnetic.RestrictedPairMoments
 
 namespace OAI
 

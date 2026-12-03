@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedTerminalAperture
-import hierarchy.DescentTerminalFundedPreflight
-import hierarchy.DescentTerminalPacketHomeInstall
-import hierarchy.DescentTerminalBookBitPrice
+import Hierarchy.DescentDatedTerminalAperture
+import Hierarchy.DescentTerminalFundedPreflight
+import Hierarchy.DescentTerminalPacketHomeInstall
+import Hierarchy.DescentTerminalBookBitPrice
 
 namespace OAI
 /-! # Last address of packet home installation and the three purchased scan tables -/

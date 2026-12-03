@@ -1,6 +1,6 @@
-import probability.diluted_spin.AveragedEnergyRoot
-import probability.diluted_spin.CavityTrialIdentity
-import probability.diluted_spin.MarkMeanProjection
+import Probability.DilutedSpin.AveragedEnergyRoot
+import Probability.DilutedSpin.CavityTrialIdentity
+import Probability.DilutedSpin.MarkMeanProjection
 
 namespace OAI
 

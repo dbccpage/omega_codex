@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.EqualitySoftening
-import combinatorics.contingency_tables.transport.SliceFactorial
-import combinatorics.contingency_tables.transport.IntegerBoxTruncation
+import Combinatorics.ContingencyTables.Transport.EqualitySoftening
+import Combinatorics.ContingencyTables.Transport.SliceFactorial
+import Combinatorics.ContingencyTables.Transport.IntegerBoxTruncation
 
 namespace OAI
 

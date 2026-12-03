@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.tensor.ComplexInitialTargetKernel
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialKernelExecution
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexInitialTargetKernel
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialKernelExecution
 
 namespace OAI
 

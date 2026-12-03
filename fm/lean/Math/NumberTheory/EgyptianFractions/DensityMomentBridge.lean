@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.DensityAssembly
-import number_theory.egyptian_fractions.DivisorFactorBound
-import number_theory.egyptian_fractions.ResidueLevels
+import NumberTheory.EgyptianFractions.DensityAssembly
+import NumberTheory.EgyptianFractions.DivisorFactorBound
+import NumberTheory.EgyptianFractions.ResidueLevels
 
 namespace OAI
 noncomputable section

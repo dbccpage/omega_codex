@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.CompactSetMeanApproximation
-import group_theory.polycyclic_recognition.analysis.AffineProfileConcentration
+import GroupTheory.PolycyclicRecognition.Analysis.CompactSetMeanApproximation
+import GroupTheory.PolycyclicRecognition.Analysis.AffineProfileConcentration
 
 namespace OAI
 

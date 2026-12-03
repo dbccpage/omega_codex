@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.SharpKernelL1
+import Analysis.LipschitzHilbert.Fourier.SharpKernelL1
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 namespace OAI

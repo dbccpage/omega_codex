@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWidePrefixLayouts
-import hierarchy.ProbeFixedWideEventCode
+import Hierarchy.ProbeFixedWidePrefixLayouts
+import Hierarchy.ProbeFixedWideEventCode
 
 namespace OAI
 /-! # Size of the wide input carrying the signed roles and paid event slices -/

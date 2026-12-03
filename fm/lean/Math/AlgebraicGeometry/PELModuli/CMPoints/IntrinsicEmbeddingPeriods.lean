@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.EmbeddingHodgeMembership
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.EmbeddingConjugation
+import AlgebraicGeometry.PELModuli.CMPoints.EmbeddingHodgeMembership
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.EmbeddingConjugation
 
 /-! # Intrinsic Embedding Periods -/
 

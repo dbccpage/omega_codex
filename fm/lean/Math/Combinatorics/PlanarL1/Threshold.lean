@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.Cuts
+import Combinatorics.PlanarL1.Cuts
 
 namespace OAI
 

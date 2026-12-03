@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeValuation
-import number_theory.cubic_moment.theta.CubicThetaPrimeRowRecurrence
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeValuation
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRowRecurrence
 
 namespace OAI
 

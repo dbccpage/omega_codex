@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTPositionDescriptorEval
-import computability.near_square_root.CRTPositionLayerTable
-import computability.integer_multiplication.staff.Nat
+import Computability.NearSquareRoot.CRTPositionDescriptorEval
+import Computability.NearSquareRoot.CRTPositionLayerTable
+import Computability.IntegerMultiplication.Staff.Nat
 
 /-! # Preparing the directed XOR reads for all three address chunks
 

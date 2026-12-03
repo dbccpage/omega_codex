@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.MinimalFace
+import Combinatorics.MatchingEntropy.MinimalFace
 
 namespace OAI
 

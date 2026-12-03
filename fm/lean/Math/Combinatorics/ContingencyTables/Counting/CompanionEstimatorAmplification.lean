@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionEstimatorWords
-import combinatorics.contingency_tables.transport.FiniteMedianConfidence
+import Combinatorics.ContingencyTables.Counting.CompanionEstimatorWords
+import Combinatorics.ContingencyTables.Transport.FiniteMedianConfidence
 
 namespace OAI
 

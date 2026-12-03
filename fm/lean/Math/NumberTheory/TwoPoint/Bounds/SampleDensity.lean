@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.FiniteAverages
-import number_theory.two_point.circuits.FourierCorrection
+import NumberTheory.TwoPoint.Bounds.FiniteAverages
+import NumberTheory.TwoPoint.Circuits.FourierCorrection
 
 namespace OAI
 

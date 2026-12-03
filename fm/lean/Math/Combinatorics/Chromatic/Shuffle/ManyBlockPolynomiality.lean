@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.AllPairDiagonal
-import combinatorics.chromatic.graded_algebra.RationalPolynomialDivisibility
+import Combinatorics.Chromatic.Shuffle.AllPairDiagonal
+import Combinatorics.Chromatic.GradedAlgebra.RationalPolynomialDivisibility
 
 namespace OAI
 

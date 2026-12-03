@@ -1,4 +1,4 @@
-import probability.gamma_passage.SpatialFirstExit
+import Probability.GammaPassage.SpatialFirstExit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ExactPhysicalProgram
-import combinatorics.contingency_tables.sampling.ExactGateTyped
+import Combinatorics.ContingencyTables.Sampling.ExactPhysicalProgram
+import Combinatorics.ContingencyTables.Sampling.ExactGateTyped
 
 namespace OAI
 

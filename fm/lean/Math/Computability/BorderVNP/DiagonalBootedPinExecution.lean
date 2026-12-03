@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointBootedSupport
-import computability.border_vnp.DiagonalNativeWiredFiber
+import Computability.BorderVNP.DiagonalJointBootedSupport
+import Computability.BorderVNP.DiagonalNativeWiredFiber
 
 /-! # Building a live column from the actual booted and jointly returning teams -/
 

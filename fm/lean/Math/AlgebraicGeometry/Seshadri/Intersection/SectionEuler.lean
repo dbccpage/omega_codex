@@ -1,9 +1,9 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.ProjectiveCurveCohomology
-import algebraic_geometry.seshadri.intersection.FiniteEuler
-import algebraic_geometry.seshadri.intersection.EulerExact
-import algebraic_geometry.seshadri.divisors.SectionCokernel
-import algebraic_geometry.seshadri.divisors.SectionMono
+import AlgebraicGeometry.Seshadri.Cohomology.ProjectiveCurveCohomology
+import AlgebraicGeometry.Seshadri.Intersection.FiniteEuler
+import AlgebraicGeometry.Seshadri.Intersection.EulerExact
+import AlgebraicGeometry.Seshadri.Divisors.SectionCokernel
+import AlgebraicGeometry.Seshadri.Divisors.SectionMono
 
 namespace OAI
 

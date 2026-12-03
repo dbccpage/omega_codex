@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaAngularContinuity
-import number_theory.cubic_moment.theta.CubicThetaFourierMode
+import NumberTheory.CubicMoment.Theta.CubicThetaAngularContinuity
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierMode
 import Mathlib.Analysis.Calculus.SmoothSeries
 
 namespace OAI

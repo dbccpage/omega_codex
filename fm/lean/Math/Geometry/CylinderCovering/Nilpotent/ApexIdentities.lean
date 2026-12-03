@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.nilpotent.Theorem
-import geometry.cylinder_covering.nilpotent.ApexBridge
+import Geometry.CylinderCovering.Nilpotent.Theorem
+import Geometry.CylinderCovering.Nilpotent.ApexBridge
 
 namespace OAI
 

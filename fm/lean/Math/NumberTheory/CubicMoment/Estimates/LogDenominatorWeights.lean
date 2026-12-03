@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SmoothLogDenominator
-import number_theory.cubic_moment.estimates.CompactParameterWeights
-import number_theory.cubic_moment.estimates.UniformWeightCoordinates
+import NumberTheory.CubicMoment.Estimates.SmoothLogDenominator
+import NumberTheory.CubicMoment.Estimates.CompactParameterWeights
+import NumberTheory.CubicMoment.Estimates.UniformWeightCoordinates
 
 namespace OAI
 

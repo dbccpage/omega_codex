@@ -1,7 +1,7 @@
-import three_flat.diagonal.RefreshChoiceNative
-import three_flat.diagonal.RefreshSourceFrame
-import three_flat.diagonal.RefreshDenseAddress
-import three_flat.ram.SweepSegment
+import ThreeFlat.Diagonal.RefreshChoiceNative
+import ThreeFlat.Diagonal.RefreshSourceFrame
+import ThreeFlat.Diagonal.RefreshDenseAddress
+import ThreeFlat.RAM.SweepSegment
 
 namespace OAI
 /-! # Refresh preparation publishes the descriptor of every true motif -/

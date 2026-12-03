@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighIncidenceStream
-import algorithms.subexponential_sat.sqrt_log.LeafBranchProgramCount
-import algorithms.subexponential_sat.sqrt_log_space.Enumerators
-import algorithms.subexponential_sat.sqrt_log.HighIncidenceProgramPrepareBounds
-import algorithms.subexponential_sat.sqrt_log.HighIncidenceProgramOrder
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighIncidenceStream
+import Algorithms.SubexponentialSAT.SqrtLog.LeafBranchProgramCount
+import Algorithms.SubexponentialSAT.SqrtLogSpace.Enumerators
+import Algorithms.SubexponentialSAT.SqrtLog.HighIncidenceProgramPrepareBounds
+import Algorithms.SubexponentialSAT.SqrtLog.HighIncidenceProgramOrder
 
 /-! The supplied high-coordinate odometer with a fixed-width exact accumulator.
 The residual callback is an actual command; its interface is discharged by the

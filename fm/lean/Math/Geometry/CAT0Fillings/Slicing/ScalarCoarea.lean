@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.charts.ScalarPieces
-import geometry.cat0_fillings.slicing.CoordinateDerivative
-import geometry.cat0_fillings.slicing.CoordinateIntegral
-import geometry.cat0_fillings.currents.Summation
+import Geometry.CAT0Fillings.Charts.ScalarPieces
+import Geometry.CAT0Fillings.Slicing.CoordinateDerivative
+import Geometry.CAT0Fillings.Slicing.CoordinateIntegral
+import Geometry.CAT0Fillings.Currents.Summation
 
 namespace OAI
 

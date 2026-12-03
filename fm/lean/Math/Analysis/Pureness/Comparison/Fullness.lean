@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.FaithfulTrace
+import Analysis.Pureness.Comparison.FaithfulTrace
 import Mathlib.Analysis.Normed.Ring.Units
 import Mathlib.Topology.Sequences
 import Mathlib.Algebra.BigOperators.Group.List.Basic

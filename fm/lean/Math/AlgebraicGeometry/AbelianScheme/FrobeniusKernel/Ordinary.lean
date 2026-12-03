@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Torsion
-import algebraic_geometry.picard.homomorphisms.Etale
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Torsion
+import AlgebraicGeometry.Picard.Homomorphisms.Etale
 
 /-! # Ordinary -/
 

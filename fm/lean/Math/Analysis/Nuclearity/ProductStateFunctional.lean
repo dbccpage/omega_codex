@@ -1,8 +1,8 @@
-import analysis.weak_infiniteness.SpatialVectorStates
-import analysis.weak_infiniteness.WordTensorDensity
-import analysis.weak_infiniteness.States
-import analysis.weak_infiniteness.UniformModels
-import analysis.tracial_splitting.PreparedBlocks
+import Analysis.WeakInfiniteness.SpatialVectorStates
+import Analysis.WeakInfiniteness.WordTensorDensity
+import Analysis.WeakInfiniteness.States
+import Analysis.WeakInfiniteness.UniformModels
+import Analysis.TracialSplitting.PreparedBlocks
 
 namespace OAI
 

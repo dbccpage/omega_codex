@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.UnorderedLinePair
+import Geometry.SurfaceImmersion.Geometry.UnorderedLinePair
 
 namespace OAI
 

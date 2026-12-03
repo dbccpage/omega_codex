@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.GroupOperationDescent
-import arithmetic_geometry.models.spreading_out.GenericFaithfulness
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.GroupOperationDescent
+import ArithmeticGeometry.Models.SpreadingOut.GenericFaithfulness
 
 /-! # Group Models -/
 

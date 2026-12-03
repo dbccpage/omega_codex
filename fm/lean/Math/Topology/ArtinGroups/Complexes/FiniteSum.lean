@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.quivers.SmulMul
-import topology.artin_groups.quivers.Level
+import Topology.ArtinGroups.Quivers.SmulMul
+import Topology.ArtinGroups.Quivers.Level
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.SemilinearBasisCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.SemilinearBasisCoordinates
 import Mathlib.LinearAlgebra.Trace
 
 /-! # Semilinear Trace -/

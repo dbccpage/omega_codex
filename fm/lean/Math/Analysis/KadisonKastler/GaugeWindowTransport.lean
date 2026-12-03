@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CoreTraceScalarGauge
-import analysis.kadison_kastler.L2GaugeStarTransport
-import analysis.kadison_kastler.L2FourierNaturality
+import Analysis.KadisonKastler.CoreTraceScalarGauge
+import Analysis.KadisonKastler.L2GaugeStarTransport
+import Analysis.KadisonKastler.L2FourierNaturality
 
 namespace OAI
 

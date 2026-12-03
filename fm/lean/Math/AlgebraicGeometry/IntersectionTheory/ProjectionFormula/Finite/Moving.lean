@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.etale.Point
-import algebraic_geometry.intersection_theory.projection_formula.smooth.CycleSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Etale.Point
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.CycleSupport
 
 /-! # Moving -/
 

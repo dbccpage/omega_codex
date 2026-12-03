@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalFunctor
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalSourceNaturality
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalFunctor
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalSourceNaturality
 
 /-! # Total Square -/
 

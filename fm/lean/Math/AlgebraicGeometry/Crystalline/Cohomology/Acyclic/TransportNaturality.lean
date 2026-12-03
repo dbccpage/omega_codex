@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.acyclic.AllDegreesNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.AllDegreesNaturality
 
 /-! # Transport Naturality -/
 

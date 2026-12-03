@@ -1,4 +1,4 @@
-import analysis.separable_quotients.positive.SeparatedWitness
+import Analysis.SeparableQuotients.Positive.SeparatedWitness
 
 namespace OAI
 

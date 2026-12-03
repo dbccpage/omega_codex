@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.SatakeBaseChange
-import algebraic_geometry.hodge_conjecture.cm_extraction.Parameters
-import algebraic_geometry.hodge_conjecture.cm_extraction.DualRadial
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SatakeBaseChange
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Parameters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.DualRadial
 
 /-! # Dual Radial Satake -/
 

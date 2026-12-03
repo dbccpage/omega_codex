@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PELArithmeticRecovery
-import algebraic_geometry.abelian_moduli.reference_family.reference_intrinsic.MapKernel
-import algebraic_geometry.abelian_moduli.reference_family.reference.PeriodPointDetection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PELArithmeticRecovery
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceIntrinsic.MapKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PeriodPointDetection
 
 /-! # PEL Orbit Recovery -/
 

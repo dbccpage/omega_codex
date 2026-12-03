@@ -1,5 +1,5 @@
-import combinatorics.crossing.FourCycles
-import combinatorics.crossing.RectangleAlgebra
+import Combinatorics.Crossing.FourCycles
+import Combinatorics.Crossing.RectangleAlgebra
 
 namespace OAI
 

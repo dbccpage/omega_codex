@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.IncidenceTraceFixedComposition
+import AlgebraicGeometry.Resolution.Blowups.IncidenceTraceFixedComposition
 
 /-! # Same Trace Composition -/
 

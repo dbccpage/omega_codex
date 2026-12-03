@@ -1,6 +1,6 @@
-import hierarchy.DescentResetCompactGeometryPosted
-import hierarchy.DescentResetCompactGeometryRead
-import hierarchy.DescentResetStemHalo
+import Hierarchy.DescentResetCompactGeometryPosted
+import Hierarchy.DescentResetCompactGeometryRead
+import Hierarchy.DescentResetStemHalo
 
 namespace OAI
 /-! # Both authentic trunk inputs on the compact actor raster -/

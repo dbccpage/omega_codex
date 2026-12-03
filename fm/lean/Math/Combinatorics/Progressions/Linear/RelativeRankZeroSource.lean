@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RelativePatchAmplification
+import Combinatorics.Progressions.Estimates.RelativePatchAmplification
 
 namespace OAI
 

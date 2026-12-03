@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedProgramMass
-import computability.border_vnp.DiagonalJointWords
+import Computability.BorderVNP.DiagonalSignedProgramMass
+import Computability.BorderVNP.DiagonalJointWords
 
 /-! # Numeric report words and private call bounds on the selected processor -/
 

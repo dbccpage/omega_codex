@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkResidentHeaderWords
-import computability.vpvnp.PairShrinkSiteBank
-import computability.vpvnp.PairShrinkResidentSources
+import Computability.VPVNP.PairShrinkResidentHeaderWords
+import Computability.VPVNP.PairShrinkSiteBank
+import Computability.VPVNP.PairShrinkResidentSources
 
 /-!
 # Recovering both native party contracts in the retained memory

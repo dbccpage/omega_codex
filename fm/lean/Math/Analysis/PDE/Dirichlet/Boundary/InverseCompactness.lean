@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.boundary.InverseLimitExtension
-import analysis.pde.dirichlet.path.BanachCompactness
+import Analysis.PDE.Dirichlet.Boundary.InverseLimitExtension
+import Analysis.PDE.Dirichlet.Path.BanachCompactness
 
 noncomputable section
 open Set Module Filter

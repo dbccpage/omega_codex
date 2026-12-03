@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateDonorBillNumbers
-import hierarchy.DescentPrivateDepotNames
-import hierarchy.DescentPrivateDepotClock
+import Hierarchy.DescentPrivateDonorBillNumbers
+import Hierarchy.DescentPrivateDepotNames
+import Hierarchy.DescentPrivateDepotClock
 
 namespace OAI
 /-! # Charging the literal six-field donor and both recursive meter tables on the same date -/

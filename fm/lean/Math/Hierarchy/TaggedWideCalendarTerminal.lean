@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCalendarLeaf
-import hierarchy.TaggedWideCalendarContraction
+import Hierarchy.TaggedWideCalendarLeaf
+import Hierarchy.TaggedWideCalendarContraction
 
 namespace OAI
 /-! # Closing a retained or pruned original signed calendar branch -/

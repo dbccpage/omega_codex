@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.affine_bernstein.ActualRoundFEquation
-import analysis.affine_bernstein.TubeMetricPositivity
-import analysis.affine_bernstein.ActualGlobalBase
-import analysis.affine_bernstein.ActualGlobalAngular
+import Analysis.AffineBernstein.ActualRoundFEquation
+import Analysis.AffineBernstein.TubeMetricPositivity
+import Analysis.AffineBernstein.ActualGlobalBase
+import Analysis.AffineBernstein.ActualGlobalAngular
 
 namespace OAI
 

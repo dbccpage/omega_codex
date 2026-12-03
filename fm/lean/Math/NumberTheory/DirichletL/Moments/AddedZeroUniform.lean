@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.AddedZero
+import NumberTheory.DirichletL.Moments.AddedZero
 
 namespace OAI
 

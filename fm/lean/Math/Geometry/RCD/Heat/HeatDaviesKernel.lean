@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatWeightedRows
+import Geometry.RCD.Heat.HeatWeightedRows
 
 namespace OAI
 

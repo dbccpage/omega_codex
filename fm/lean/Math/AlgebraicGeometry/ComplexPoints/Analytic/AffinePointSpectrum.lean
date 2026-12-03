@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.PrincipalOpen
+import AlgebraicGeometry.ComplexPoints.Analytic.PrincipalOpen
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-! # Affine Point Spectrum -/

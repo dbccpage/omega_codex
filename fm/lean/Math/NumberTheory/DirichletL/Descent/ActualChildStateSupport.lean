@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.ActualChildState
-import number_theory.dirichlet_l.descent.SecondCutoffScale
-import number_theory.dirichlet_l.descent.SecondPhysicalRows
+import NumberTheory.DirichletL.Descent.ActualChildState
+import NumberTheory.DirichletL.Descent.SecondCutoffScale
+import NumberTheory.DirichletL.Descent.SecondPhysicalRows
 
 namespace OAI
 

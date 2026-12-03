@@ -1,5 +1,5 @@
-import geometry.rcd.heat.EVIGeodesicConvexity
-import analysis.rcd_heat.ExistingAnalytic
+import Geometry.RCD.Heat.EVIGeodesicConvexity
+import Analysis.RCDHeat.ExistingAnalytic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.DynkinProductTails
-import group_theory.polycyclic_recognition.algebra.FactorQuotientAction
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinProductTails
+import GroupTheory.PolycyclicRecognition.Algebra.FactorQuotientAction
 
 namespace OAI
 

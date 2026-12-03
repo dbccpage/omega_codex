@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ShortComplexOf
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompletionCokernelEq
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ShortComplexOf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompletionCokernelEq
 
 /-! # Short Complex Comm -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.PatchingExtension
-import analysis.free_words.PatchingFill
+import Analysis.FreeWords.PatchingExtension
+import Analysis.FreeWords.PatchingFill
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.cartesian.GeneralDefinitions
-import geometry.cylinder_covering.angular.OrdinaryCapsDefinitions
+import Geometry.CylinderCovering.Cartesian.GeneralDefinitions
+import Geometry.CylinderCovering.Angular.OrdinaryCapsDefinitions
 
 namespace OAI
 

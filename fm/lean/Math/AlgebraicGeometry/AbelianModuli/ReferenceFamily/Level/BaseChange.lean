@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.GroupDescentIs
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.GeometricLevel
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.BaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GroupDescentIs
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.GeometricLevel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.BaseChange
 
 /-! # Base Change -/
 

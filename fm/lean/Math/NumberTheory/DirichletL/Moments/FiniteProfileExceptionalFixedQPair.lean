@@ -1,9 +1,9 @@
-import number_theory.dirichlet_l.moments.CommonExceptionalSymmetry
-import number_theory.dirichlet_l.moments.SecondExceptionalPairBound
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalFixedQWindow
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalPhysicalHeight
-import number_theory.dirichlet_l.moments.CommonExceptionalWindow
-import number_theory.dirichlet_l.moments.ExceptionalWindowHeight
+import NumberTheory.DirichletL.Moments.CommonExceptionalSymmetry
+import NumberTheory.DirichletL.Moments.SecondExceptionalPairBound
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalFixedQWindow
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalPhysicalHeight
+import NumberTheory.DirichletL.Moments.CommonExceptionalWindow
+import NumberTheory.DirichletL.Moments.ExceptionalWindowHeight
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.GiantMeanBounds
-import number_theory.ostmann.preliminaries.WindowTestStability
-import number_theory.ostmann.supply.Statement
+import NumberTheory.Ostmann.Construction.GiantMeanBounds
+import NumberTheory.Ostmann.Preliminaries.WindowTestStability
+import NumberTheory.Ostmann.Supply.Statement
 
 namespace OAI
 

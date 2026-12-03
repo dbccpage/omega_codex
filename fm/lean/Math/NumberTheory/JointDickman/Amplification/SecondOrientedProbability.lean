@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.OrientedProbabilityBound
-import number_theory.joint_dickman.amplification.ConditionalOrientedEvent
-import number_theory.joint_dickman.probability.ConditionalCoinSwap
+import NumberTheory.JointDickman.Amplification.OrientedProbabilityBound
+import NumberTheory.JointDickman.Amplification.ConditionalOrientedEvent
+import NumberTheory.JointDickman.Probability.ConditionalCoinSwap
 
 namespace OAI
 

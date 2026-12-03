@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.parameter.ChartShift
+import Analysis.PDE.Dirichlet.Rough.Parameter.ChartShift
 
 noncomputable section
 open Set Filter Metric

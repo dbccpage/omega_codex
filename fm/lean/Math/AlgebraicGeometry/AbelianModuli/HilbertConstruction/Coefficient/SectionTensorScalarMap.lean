@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionSpanning
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionFrameCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompatibleTensorScalarAction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionSpanning
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionFrameCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompatibleTensorScalarAction
 
 /-! # Section Tensor Scalar Map -/
 

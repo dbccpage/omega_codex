@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.Form
-import analysis.coulomb_ionization.form_domain.CosetWedge
-import analysis.coulomb_ionization.variational.BlockPermutations
+import Analysis.CoulombIonization.FormDomain.Form
+import Analysis.CoulombIonization.FormDomain.CosetWedge
+import Analysis.CoulombIonization.Variational.BlockPermutations
 
 namespace OAI
 

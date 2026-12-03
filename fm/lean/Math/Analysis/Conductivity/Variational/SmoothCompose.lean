@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.SmoothSupportedAdd
+import Analysis.Conductivity.Variational.SmoothSupportedAdd
 
 namespace OAI
 

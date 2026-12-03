@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalFamilyCoarseWork
-import combinatorics.edit_approximation.geometry.ChargedRandomCoarseKeys
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalFamilyCoarseWork
+import Combinatorics.EditApproximation.Geometry.ChargedRandomCoarseKeys
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

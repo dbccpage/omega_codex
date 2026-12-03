@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.OuterGraphData
-import measure_theory.falconer.graphs.TwoGraphScales
-import measure_theory.falconer.estimates.TwoPolicyEnergy
+import MeasureTheory.Falconer.Graphs.OuterGraphData
+import MeasureTheory.Falconer.Graphs.TwoGraphScales
+import MeasureTheory.Falconer.Estimates.TwoPolicyEnergy
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.FiniteProduct
-import probability.sk_barriers.spin_glass.FiniteIndicators
-import probability.sk_barriers.dynamics.GreedyRecursion
-import probability.sk_barriers.dynamics.GridThreshold
+import Probability.SKBarriers.SpinGlass.FiniteProduct
+import Probability.SKBarriers.SpinGlass.FiniteIndicators
+import Probability.SKBarriers.Dynamics.GreedyRecursion
+import Probability.SKBarriers.Dynamics.GridThreshold
 
 namespace OAI
 

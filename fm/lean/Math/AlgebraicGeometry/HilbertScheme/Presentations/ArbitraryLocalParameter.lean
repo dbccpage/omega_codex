@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.flat.IntrinsicFamilyBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.FlatModelPolynomial
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.LocalParameter
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.IntrinsicFamilyBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.FlatModelPolynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.LocalParameter
 
 /-! # Arbitrary Local Parameter -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedTestUniformSpatialComparison
+import Combinatorics.Progressions.Geometry.AllocatedTestUniformSpatialComparison
 
 namespace OAI
 

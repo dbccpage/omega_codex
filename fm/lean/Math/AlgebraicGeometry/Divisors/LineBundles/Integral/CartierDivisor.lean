@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.integral.CartierGenericPoint
-import algebraic_geometry.divisors.line_bundles.cartier.IdealSubopenEquation
-import algebraic_geometry.divisors.line_bundles.cartier.IdealDivisorSupport
+import AlgebraicGeometry.Divisors.LineBundles.Integral.CartierGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealSubopenEquation
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealDivisorSupport
 
 /-! # Cartier Divisor -/
 

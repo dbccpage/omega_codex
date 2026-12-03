@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicResolution
-import algebraic_geometry.crystalline.cohomology.koszul.AugmentationFormula
-import number_theory.padic_hodge.geometric_comparison.SmallCrystallineSheafAdapter
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicResolution
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.AugmentationFormula
+import NumberTheory.PadicHodge.GeometricComparison.SmallCrystallineSheafAdapter
 
 /-! # Intrinsic Augmentation -/
 

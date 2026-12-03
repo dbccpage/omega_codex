@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneHeatLaplacian
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneHeatLaplacian
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedCanonicalGuardsGood
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCanonicalGuardsGood
 
 namespace OAI
 

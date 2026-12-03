@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ServiceClearAddress
-import optimization.linear_programming.ram.FrameClear
+import Optimization.LinearProgramming.Compression.ServiceClearAddress
+import Optimization.LinearProgramming.RAM.FrameClear
 
 /-! Clear the virtual numerical solver's finite scalar and address windows without
 touching a saved caller scalar. On entry scalar register 1 is already disposable. -/

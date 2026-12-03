@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ThinEnsemble
-import analysis.coulomb_radii.localization.ShellChoice
+import Analysis.CoulombRadii.RandomFields.ThinEnsemble
+import Analysis.CoulombRadii.Localization.ShellChoice
 
 namespace OAI
 

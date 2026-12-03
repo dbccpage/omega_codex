@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.BatchedTwoMinors
+import LinearAlgebra.FiniteFourier.BatchedTwoMinors
 
 /-! # The joint robust lower estimate for every bounded range of orders
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordsBundleRAM
-import computability.vpvnp.RAMChain
-import computability.vpvnp.RAMBuckets
+import Computability.VPVNP.CompressorRecordsBundleRAM
+import Computability.VPVNP.RAMChain
+import Computability.VPVNP.RAMBuckets
 
 /-!
 # Native scan classifying each old outgoing port

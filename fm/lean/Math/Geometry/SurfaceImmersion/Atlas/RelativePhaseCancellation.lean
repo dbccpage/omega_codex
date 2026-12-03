@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.FixedCompactCancellation
+import Geometry.SurfaceImmersion.Geometry.FixedCompactCancellation
 
 namespace OAI
 

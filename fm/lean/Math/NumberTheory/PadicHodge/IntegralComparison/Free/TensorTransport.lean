@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.RingTheory.TensorProduct.Maps
-import number_theory.padic_hodge.period_invariants.CompatibleAlgebraEquiv
+import NumberTheory.PadicHodge.PeriodInvariants.CompatibleAlgebraEquiv
 
 /-! # Tensor Transport -/
 

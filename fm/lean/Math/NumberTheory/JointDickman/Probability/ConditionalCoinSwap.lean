@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.ConditionalCoinAverage
+import NumberTheory.JointDickman.Probability.ConditionalCoinAverage
 
 namespace OAI
 

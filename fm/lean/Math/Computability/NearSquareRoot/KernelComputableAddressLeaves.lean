@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelComputableAddress
-import computability.near_square_root.KernelComputableDyadic
+import Computability.NearSquareRoot.KernelComputableAddress
+import Computability.NearSquareRoot.KernelComputableDyadic
 
 /-! # Primitive recursive entries of the local binary Walsh and routing leaves -/
 

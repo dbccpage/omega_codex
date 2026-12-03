@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.preparation.RepresentativeBundles
-import combinatorics.k_median.optimization.ComputedNearest
+import Combinatorics.KMedian.Preparation.RepresentativeBundles
+import Combinatorics.KMedian.Optimization.ComputedNearest
 
 namespace OAI
 

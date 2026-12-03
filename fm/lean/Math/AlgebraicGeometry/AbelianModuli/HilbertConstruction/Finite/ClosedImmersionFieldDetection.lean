@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.AlgebraSurjectivityFieldDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.TensorIsoNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.AlgebraSurjectivityFieldDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.TensorIsoNaturality
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 

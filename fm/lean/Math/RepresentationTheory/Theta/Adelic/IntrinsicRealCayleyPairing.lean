@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.IntrinsicCayleyPairing
-import representation_theory.theta.adelic.RealCayleyNormalization
+import RepresentationTheory.Theta.Adelic.IntrinsicCayleyPairing
+import RepresentationTheory.Theta.Adelic.RealCayleyNormalization
 
 /-! # Intrinsic Real Cayley Pairing -/
 

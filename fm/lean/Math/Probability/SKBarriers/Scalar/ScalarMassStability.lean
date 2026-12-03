@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarHierarchy
-import probability.sk_barriers.gaussian.GaussianMassStability
-import probability.sk_barriers.scalar.DslopeLipschitz
+import Probability.SKBarriers.Scalar.ScalarHierarchy
+import Probability.SKBarriers.Gaussian.GaussianMassStability
+import Probability.SKBarriers.Scalar.DslopeLipschitz
 
 namespace OAI
 

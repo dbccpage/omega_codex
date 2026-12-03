@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.MarkedInactive
+import NumberTheory.DirichletL.Reflection.MarkedInactive
 
 namespace OAI
 

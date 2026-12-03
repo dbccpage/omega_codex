@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePacketPriorPort
-import hierarchy.TaggedWireTurnData
+import Hierarchy.TaggedWirePacketPriorPort
+import Hierarchy.TaggedWireTurnData
 
 namespace OAI
 /-! # The two local packet port bits for arbitrary intermediate and outgoing states -/

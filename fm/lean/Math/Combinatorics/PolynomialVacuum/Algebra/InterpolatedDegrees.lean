@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.algebra.SpectatorDegree
-import combinatorics.polynomial_vacuum.algebra.LagrangeDegree
-import combinatorics.polynomial_vacuum.algebra.LastPolynomial
+import Combinatorics.PolynomialVacuum.Algebra.SpectatorDegree
+import Combinatorics.PolynomialVacuum.Algebra.LagrangeDegree
+import Combinatorics.PolynomialVacuum.Algebra.LastPolynomial
 
 namespace OAI
 

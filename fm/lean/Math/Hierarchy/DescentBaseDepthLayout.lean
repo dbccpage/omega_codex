@@ -1,4 +1,4 @@
-import hierarchy.DescentBaseDepthBatch
+import Hierarchy.DescentBaseDepthBatch
 
 namespace OAI
 /-! # Public address layout of the native smoothed-depth computation -/

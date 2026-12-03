@@ -1,4 +1,4 @@
-import hierarchy.TaggedBinaryBarrelTurns
+import Hierarchy.TaggedBinaryBarrelTurns
 
 namespace OAI
 /-! # Physical equality on the overlapping passive portions of two named rows -/

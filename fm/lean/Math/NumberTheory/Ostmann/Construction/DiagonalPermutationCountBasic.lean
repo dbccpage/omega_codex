@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.BadArrangementCount
-import number_theory.ostmann.construction.DiagonalCounterpartReindexBands
+import NumberTheory.Ostmann.Conclusion.BadArrangementCount
+import NumberTheory.Ostmann.Construction.DiagonalCounterpartReindexBands
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketChunk
-import computability.border_vnp.CellSerializedLength
-import computability.border_vnp.TransmissionSiteStrings
+import Computability.BorderVNP.CellPacketChunk
+import Computability.BorderVNP.CellSerializedLength
+import Computability.BorderVNP.TransmissionSiteStrings
 
 /-! # Public words and private one-copy site strings in a cell packet
 

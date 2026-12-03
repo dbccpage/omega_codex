@@ -1,7 +1,7 @@
-import computability.unique_games.games.UniformTarget
-import computability.unique_games.machines.MachineFiniteAlphabet
-import computability.unique_games.machines.MachineSubdivisionBodySpecLemmas
-import computability.unique_games.pcp.SourceRuntimeSpace
+import Computability.UniqueGames.Games.UniformTarget
+import Computability.UniqueGames.Machines.MachineFiniteAlphabet
+import Computability.UniqueGames.Machines.MachineSubdivisionBodySpecLemmas
+import Computability.UniqueGames.PCP.SourceRuntimeSpace
 
 namespace OAI
 

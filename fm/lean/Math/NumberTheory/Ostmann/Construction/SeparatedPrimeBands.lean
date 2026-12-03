@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SeparatedMassIntervals
+import NumberTheory.Ostmann.Construction.SeparatedMassIntervals
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.LearningAddressMachine
-import optimization.linear_programming.price_game.ControlScalarMachine
-import computability.quantum_factoring.BitStackFold
+import Optimization.LinearProgramming.PriceGame.LearningAddressMachine
+import Optimization.LinearProgramming.PriceGame.ControlScalarMachine
+import Computability.QuantumFactoring.BitStackFold
 
 /-! The low address bits determine the sign-dependent terminal mass. The comparison
 scans the physical address word, even when the supplied binary level exceeds its length. -/

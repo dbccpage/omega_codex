@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.OffWitnessFamily
-import number_theory.ostmann.quadratic_center.UniformPrimeProductMoment
+import NumberTheory.Ostmann.QuadraticCenter.OffWitnessFamily
+import NumberTheory.Ostmann.QuadraticCenter.UniformPrimeProductMoment
 
 namespace OAI
 

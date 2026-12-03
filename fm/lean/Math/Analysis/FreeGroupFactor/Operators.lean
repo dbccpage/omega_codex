@@ -1,4 +1,4 @@
-import analysis.free_group_factor.Taylor
+import Analysis.FreeGroupFactor.Taylor
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszMixedInner
-import number_theory.two_point.halasz.HalaszDenominatorMass
-import number_theory.two_point.halasz.HalaszMixedBounds
+import NumberTheory.TwoPoint.Halasz.HalaszMixedInner
+import NumberTheory.TwoPoint.Halasz.HalaszDenominatorMass
+import NumberTheory.TwoPoint.Halasz.HalaszMixedBounds
 
 namespace OAI
 

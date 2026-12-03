@@ -1,4 +1,4 @@
-import hierarchy.DescentAtomSchedule
+import Hierarchy.DescentAtomSchedule
 
 namespace OAI
 /-! # Integral wire grains at the actual ordinary and reset ages -/

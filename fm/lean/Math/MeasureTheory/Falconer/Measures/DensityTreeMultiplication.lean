@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.FiniteMassMultiplication
+import MeasureTheory.Falconer.Measures.FiniteMassMultiplication
 
 namespace OAI
 

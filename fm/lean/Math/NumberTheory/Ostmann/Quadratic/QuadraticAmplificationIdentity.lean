@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticAmplificationCoefficients
-import number_theory.ostmann.quadratic.QuadraticSieveTranspose
-import number_theory.ostmann.construction.DistinctProductError
+import NumberTheory.Ostmann.Quadratic.QuadraticAmplificationCoefficients
+import NumberTheory.Ostmann.Quadratic.QuadraticSieveTranspose
+import NumberTheory.Ostmann.Construction.DistinctProductError
 
 namespace OAI
 

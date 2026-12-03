@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.CutAlgebra
+import Analysis.FreeWords.CutAlgebra
 
 namespace OAI
 

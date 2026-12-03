@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalSelectedReportRows
-import computability.border_vnp.DiagonalRoutedSparseProposalFields
-import computability.border_vnp.DiagonalSparseReportOrdinals
-import computability.border_vnp.DiagonalRoutedProposalGeometry
-import computability.border_vnp.DiagonalReportSlottedPublication
-import computability.border_vnp.DiagonalCanonicalFragmentPlacements
+import Computability.BorderVNP.DiagonalSelectedReportRows
+import Computability.BorderVNP.DiagonalRoutedSparseProposalFields
+import Computability.BorderVNP.DiagonalSparseReportOrdinals
+import Computability.BorderVNP.DiagonalRoutedProposalGeometry
+import Computability.BorderVNP.DiagonalReportSlottedPublication
+import Computability.BorderVNP.DiagonalCanonicalFragmentPlacements
 
 /-! # Sparse fields of a concrete selected report before its argument checker -/
 

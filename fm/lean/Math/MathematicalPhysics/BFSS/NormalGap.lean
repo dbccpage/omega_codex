@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.bfss.EnergyExtraction
-import mathematical_physics.bfss.LowerContinuity
+import MathematicalPhysics.BFSS.EnergyExtraction
+import MathematicalPhysics.BFSS.LowerContinuity
 
 namespace OAI
 

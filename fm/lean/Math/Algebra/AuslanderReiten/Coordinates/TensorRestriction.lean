@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.homology.RestrictionProjective
+import Algebra.AuslanderReiten.Homology.RestrictionProjective
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.RingTheory.TensorProduct.Finite
 import Mathlib.LinearAlgebra.FreeModule.Finite.Basic

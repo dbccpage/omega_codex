@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubicDyadicCoverage
+import NumberTheory.CubicMoment.Estimates.CubicDyadicCoverage
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.ForceExpressions
+import MathematicalPhysics.NavierStokes.VelocityDetection.ForceExpressions
 
 namespace OAI
 

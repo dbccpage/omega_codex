@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.FlatOrderEq
+import AlgebraicGeometry.Divisors.LineBundles.FlatOrderEq
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! # Flat Morphism Order -/

@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.SliceCoordinates
-import measure_theory.falconer.slicing.TransverseFrame
+import MeasureTheory.Falconer.Slicing.SliceCoordinates
+import MeasureTheory.Falconer.Slicing.TransverseFrame
 
 namespace OAI
 

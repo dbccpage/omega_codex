@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitProbe
-import optimization.linear_programming.lattice.BitDriverWire
+import Optimization.LinearProgramming.Lattice.BitProbe
+import Optimization.LinearProgramming.Lattice.BitDriverWire
 
 /-! Finite state and transitions of the repeated-direction rounding controller. -/
 namespace OAI

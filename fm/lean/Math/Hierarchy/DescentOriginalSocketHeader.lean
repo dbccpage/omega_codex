@@ -1,8 +1,8 @@
-import hierarchy.DescentOriginalBoardFields
-import hierarchy.DescentOriginalOperandLocation
-import hierarchy.DescentNamedCableHeaderRoom
-import hierarchy.DescentRegisteredSocketKeys
-import hierarchy.DescentClosedProgramArgument
+import Hierarchy.DescentOriginalBoardFields
+import Hierarchy.DescentOriginalOperandLocation
+import Hierarchy.DescentNamedCableHeaderRoom
+import Hierarchy.DescentRegisteredSocketKeys
+import Hierarchy.DescentClosedProgramArgument
 
 namespace OAI
 /-! # The four actual registered fields of an original reached public socket -/

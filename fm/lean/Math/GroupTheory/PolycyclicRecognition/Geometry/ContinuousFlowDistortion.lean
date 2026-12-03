@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.LogDistortion
+import GroupTheory.PolycyclicRecognition.Algebra.LogDistortion
 import Mathlib.Algebra.Order.Floor.Semiring
 import Mathlib.Topology.MetricSpace.ProperSpace
 

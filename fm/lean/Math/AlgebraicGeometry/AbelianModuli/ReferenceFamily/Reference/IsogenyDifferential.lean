@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.IsogenyKernel
-import representation_theory.theta.geometric.VectorPeriodDifferential
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.IsogenyKernel
+import RepresentationTheory.Theta.Geometric.VectorPeriodDifferential
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeMaps
 
 /-! # Isogeny Differential -/
 

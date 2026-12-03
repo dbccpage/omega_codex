@@ -1,5 +1,5 @@
-import probability.gamma_passage.ShapeDeficit
-import probability.gamma_passage.HighDensityOriented
+import Probability.GammaPassage.ShapeDeficit
+import Probability.GammaPassage.HighDensityOriented
 
 namespace OAI
 

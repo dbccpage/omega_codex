@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.cycle_class.thom.immersion.SupportedSourceCup
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeTopPullback
-import algebraic_geometry.cycle_class.thom.immersion.SupportedThomSource
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.Immersion.SupportedSourceCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeTopPullback
+import AlgebraicGeometry.CycleClass.Thom.Immersion.SupportedThomSource
 
 /-! # Global Supported Cup -/
 

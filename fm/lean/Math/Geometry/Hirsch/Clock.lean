@@ -1,4 +1,4 @@
-import geometry.hirsch.Overlay
+import Geometry.Hirsch.Overlay
 
 noncomputable section
 

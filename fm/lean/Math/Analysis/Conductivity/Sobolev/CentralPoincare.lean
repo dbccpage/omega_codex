@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.CentralAnchor
+import Analysis.Conductivity.Variational.CentralAnchor
 
 namespace OAI
 

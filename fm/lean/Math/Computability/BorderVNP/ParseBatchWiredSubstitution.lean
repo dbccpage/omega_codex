@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchWiredGrid
-import computability.border_vnp.ResidueNumberedExpansion
+import Computability.BorderVNP.ParseBatchWiredGrid
+import Computability.BorderVNP.ResidueNumberedExpansion
 
 /-! # The initial physical team contraction in the residue diagonal
 

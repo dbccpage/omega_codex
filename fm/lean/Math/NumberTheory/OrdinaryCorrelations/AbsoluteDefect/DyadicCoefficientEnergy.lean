@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.ProductSupportBand
-import number_theory.ordinary_correlations.absolute_defect.SparseCardOfMoment
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ProductSupportBand
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SparseCardOfMoment
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.CanonicalCenteringBins
+import NumberTheory.TwoPoint.Walks.CanonicalCenteringBins
 
 namespace OAI
 

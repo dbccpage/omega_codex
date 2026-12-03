@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorDemandGather
+import ThreeFlat.Diagonal.CompressorDemandGather
 
 namespace OAI
 /-! # The demand words fed to the physical histogram are the old wire widths -/

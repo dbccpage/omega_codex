@@ -1,6 +1,6 @@
 import Mathlib
-import probability.coordinate_sweeps.Conditioning
-import probability.coordinate_sweeps.SparseBound
+import Probability.CoordinateSweeps.Conditioning
+import Probability.CoordinateSweeps.SparseBound
 
 namespace OAI
 

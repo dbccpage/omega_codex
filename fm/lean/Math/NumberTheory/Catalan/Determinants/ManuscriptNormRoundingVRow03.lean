@@ -1,10 +1,10 @@
 import Mathlib.Tactic.Linarith
-import number_theory.catalan.analysis.ManuscriptNormLogVGroup013
-import number_theory.catalan.analysis.ManuscriptNormLogVGroup014
-import number_theory.catalan.analysis.ManuscriptNormLogVGroup015
-import number_theory.catalan.analysis.ManuscriptNormLogVGroup016
-import number_theory.catalan.analysis.ManuscriptNormLogVGroup017
-import number_theory.catalan.estimates.ManuscriptCaseOneX4PointRounding
+import NumberTheory.Catalan.Analysis.ManuscriptNormLogVGroup013
+import NumberTheory.Catalan.Analysis.ManuscriptNormLogVGroup014
+import NumberTheory.Catalan.Analysis.ManuscriptNormLogVGroup015
+import NumberTheory.Catalan.Analysis.ManuscriptNormLogVGroup016
+import NumberTheory.Catalan.Analysis.ManuscriptNormLogVGroup017
+import NumberTheory.Catalan.Estimates.ManuscriptCaseOneX4PointRounding
 
 namespace OAI
 

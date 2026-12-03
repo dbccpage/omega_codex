@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.ScalingAssembly
-import analysis.weak_infiniteness.SeparatingPositivesProducer
+import Analysis.WeakInfiniteness.ScalingAssembly
+import Analysis.WeakInfiniteness.SeparatingPositivesProducer
 
 namespace OAI
 

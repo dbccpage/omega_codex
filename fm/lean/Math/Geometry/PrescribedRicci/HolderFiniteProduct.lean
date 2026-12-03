@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.InterpolationExponents
-import geometry.prescribed_ricci.LpPowerBounds
+import Geometry.PrescribedRicci.InterpolationExponents
+import Geometry.PrescribedRicci.LpPowerBounds
 
 namespace OAI
 

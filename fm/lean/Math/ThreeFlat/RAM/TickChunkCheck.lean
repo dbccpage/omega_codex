@@ -1,7 +1,7 @@
-import three_flat.ram.TickChunkProgram
-import three_flat.ram.TickChunkReads
-import three_flat.ram.TickRequestStream
-import three_flat.ram.TickCheckedStream
+import ThreeFlat.RAM.TickChunkProgram
+import ThreeFlat.RAM.TickChunkReads
+import ThreeFlat.RAM.TickRequestStream
+import ThreeFlat.RAM.TickCheckedStream
 
 namespace OAI
 /-! # Group comparison records for a physical external chunk -/

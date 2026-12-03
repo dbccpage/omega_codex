@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.SectionOnOpenUnit
-import algebraic_geometry.complex_multiplication.RelativeNeighborhoodPullback
+import AlgebraicGeometry.ComplexMultiplication.SectionOnOpenUnit
+import AlgebraicGeometry.ComplexMultiplication.RelativeNeighborhoodPullback
 
 /-! # Relative Class Open Restriction -/
 

@@ -1,5 +1,5 @@
-import analysis.weak_infiniteness.NuclearCoefficients
-import analysis.weak_infiniteness.CentralVacuum
+import Analysis.WeakInfiniteness.NuclearCoefficients
+import Analysis.WeakInfiniteness.CentralVacuum
 
 namespace OAI
 

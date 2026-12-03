@@ -1,5 +1,5 @@
-import computability.vpvnp.RegularizedMotifs
-import computability.vpvnp.WidthRounding
+import Computability.VPVNP.RegularizedMotifs
+import Computability.VPVNP.WidthRounding
 import Mathlib.Algebra.BigOperators.Fin
 
 /-!

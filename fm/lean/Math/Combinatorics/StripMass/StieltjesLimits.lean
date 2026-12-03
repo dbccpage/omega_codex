@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.QuarticIntegrals
+import Combinatorics.StripMass.QuarticIntegrals
 
 namespace OAI
 

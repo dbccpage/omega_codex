@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.Bridge
-import algebraic_geometry.hodge_conjecture.cm_reduction.PackedRegroup
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Bridge
+import AlgebraicGeometry.HodgeConjecture.CMReduction.PackedRegroup
 
 /-! # Bridge Regroup -/
 

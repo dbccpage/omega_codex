@@ -1,5 +1,5 @@
-import analysis.pde.concentration.ActualEnergy
-import analysis.pde.concentration.LocalSupermean
+import Analysis.PDE.Concentration.ActualEnergy
+import Analysis.PDE.Concentration.LocalSupermean
 
 namespace OAI.Analysis.PDE.Concentration
 

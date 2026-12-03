@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.State2
-import combinatorics.k_median_recovery.recovery.Ball
-import combinatorics.k_median_recovery.machines.FirstSize
-import combinatorics.k_median_recovery.sampling.Kernel
+import Combinatorics.KMedianRecovery.Recovery.State2
+import Combinatorics.KMedianRecovery.Recovery.Ball
+import Combinatorics.KMedianRecovery.Machines.FirstSize
+import Combinatorics.KMedianRecovery.Sampling.Kernel
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.OpenDisjointify
-import analysis.conductivity.flux.PiolaFluxContDiff
+import Analysis.Conductivity.Branching.OpenDisjointify
+import Analysis.Conductivity.Flux.PiolaFluxContDiff
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.Kernels
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.TypeKernelSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.TypeFromAffineSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.Kernels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.TypeKernelSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.TypeFromAffineSections
 
 /-! # Quasicoherent Kernels -/
 

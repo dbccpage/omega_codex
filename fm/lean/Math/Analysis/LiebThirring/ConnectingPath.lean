@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.FieldFlow
+import Analysis.LiebThirring.FieldFlow
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkStarIndex
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkStarIndex
 
 namespace OAI
 

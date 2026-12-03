@@ -1,4 +1,4 @@
-import analysis.finite_factor.sampling.LayerCake
+import Analysis.FiniteFactor.Sampling.LayerCake
 
 namespace OAI
 

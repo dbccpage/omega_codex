@@ -1,7 +1,7 @@
-import probability.invariant_ising.magnetic.RestrictedProjectorLogAverage
-import probability.invariant_ising.magnetic.RestrictedPhysicalProjectorIncrement
-import probability.invariant_ising.cavity.CavityOrientedProjectors
-import probability.invariant_ising.magnetic.RestrictedOrientationLog
+import Probability.InvariantIsing.Magnetic.RestrictedProjectorLogAverage
+import Probability.InvariantIsing.Magnetic.RestrictedPhysicalProjectorIncrement
+import Probability.InvariantIsing.Cavity.CavityOrientedProjectors
+import Probability.InvariantIsing.Magnetic.RestrictedOrientationLog
 
 namespace OAI
 

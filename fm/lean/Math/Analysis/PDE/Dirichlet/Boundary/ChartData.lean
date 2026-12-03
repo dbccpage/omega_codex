@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.DirichletChartEllipticity
-import analysis.pde.elliptic.boundary.HalfPatch
-import analysis.pde.dirichlet.periodic.chart.SchauderReturnBounds
+import Analysis.PDE.Elliptic.DirichletChartEllipticity
+import Analysis.PDE.Elliptic.Boundary.HalfPatch
+import Analysis.PDE.Dirichlet.Periodic.Chart.SchauderReturnBounds
 
 open Set Metric InnerProductSpace
 open scoped Topology Matrix.Norms.Elementwise

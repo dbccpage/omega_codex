@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ideal.ColonLocalization
-import algebraic_geometry.resolution.blowups.blowup.Functor
+import AlgebraicGeometry.Resolution.Blowups.Ideal.ColonLocalization
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Functor
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Noetherian Ideal Sheaf Colon -/

@@ -1,7 +1,7 @@
-import computability.perfect_completeness.machines.BinaryNameSearch
-import computability.perfect_completeness.machines.BinaryOccurrenceRename
-import computability.perfect_completeness.machines.BinaryParsingLemmas
-import computability.perfect_completeness.machines.BinaryTokenMachine
+import Computability.PerfectCompleteness.Machines.BinaryNameSearch
+import Computability.PerfectCompleteness.Machines.BinaryOccurrenceRename
+import Computability.PerfectCompleteness.Machines.BinaryParsingLemmas
+import Computability.PerfectCompleteness.Machines.BinaryTokenMachine
 
 namespace OAI
 

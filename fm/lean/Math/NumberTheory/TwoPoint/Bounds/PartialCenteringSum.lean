@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.CenteredTupleProfiles
-import number_theory.two_point.walks.TupleSliceSupport
+import NumberTheory.TwoPoint.Bounds.CenteredTupleProfiles
+import NumberTheory.TwoPoint.Walks.TupleSliceSupport
 
 namespace OAI
 

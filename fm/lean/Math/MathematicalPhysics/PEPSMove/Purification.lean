@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.peps_move.FilterSlack
-import mathematical_physics.peps_move.MoveBounds
+import MathematicalPhysics.PEPSMove.FilterSlack
+import MathematicalPhysics.PEPSMove.MoveBounds
 
 namespace OAI
 

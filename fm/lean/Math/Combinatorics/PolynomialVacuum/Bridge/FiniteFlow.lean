@@ -1,1 +1,1 @@
-import combinatorics.honeycomb_corridor.IntegerPotential
+import Combinatorics.HoneycombCorridor.IntegerPotential

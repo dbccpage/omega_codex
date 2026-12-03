@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ising_perceptron.RetainedDisplacement
-import probability.ising_perceptron.TiltedLabelLaw
+import Probability.IsingPerceptron.RetainedDisplacement
+import Probability.IsingPerceptron.TiltedLabelLaw
 
 namespace OAI
 

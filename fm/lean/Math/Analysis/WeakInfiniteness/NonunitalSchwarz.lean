@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.CPSchwarz
+import Analysis.WeakInfiniteness.CPSchwarz
 
 namespace OAI
 

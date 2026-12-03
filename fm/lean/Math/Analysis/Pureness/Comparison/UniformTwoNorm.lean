@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.TracialState
+import Analysis.Pureness.Comparison.TracialState
 import Mathlib.Topology.MetricSpace.Lipschitz
 import Mathlib.Tactic.Linarith
 

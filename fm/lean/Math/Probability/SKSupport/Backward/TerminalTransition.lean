@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.backward.TerminalTailValue
-import probability.sk_support.moments.StripSquareMoment
+import Probability.SKSupport.Backward.TerminalTailValue
+import Probability.SKSupport.Moments.StripSquareMoment
 
 namespace OAI
 

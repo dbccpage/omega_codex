@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.rough.boundary.ShiftGeometry
-import analysis.calculus.smooth_extension.periodic.TangentPeriodization
-import analysis.pde.elliptic.PeriodicChartCoverage
+import Analysis.PDE.Dirichlet.Rough.Boundary.ShiftGeometry
+import Analysis.Calculus.SmoothExtension.Periodic.TangentPeriodization
+import Analysis.PDE.Elliptic.PeriodicChartCoverage
 
 noncomputable section
 open Set Filter Metric

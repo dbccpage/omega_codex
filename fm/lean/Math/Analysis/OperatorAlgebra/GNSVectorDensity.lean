@@ -1,4 +1,4 @@
-import analysis.operator_algebra.GNSHilbertStructure
+import Analysis.OperatorAlgebra.GNSHilbertStructure
 
 namespace OAI
 

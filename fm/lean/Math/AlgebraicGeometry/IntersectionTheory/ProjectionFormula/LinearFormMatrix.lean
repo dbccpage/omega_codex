@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.LinearFormAutomorphism
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LinearFormAutomorphism
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-! # Linear Form Matrix -/

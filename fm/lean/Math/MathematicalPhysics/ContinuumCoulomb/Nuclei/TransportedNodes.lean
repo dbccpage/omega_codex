@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.nuclei.MoserInverse
-import mathematical_physics.continuum_coulomb.nuclei.Cubature
-import mathematical_physics.continuum_coulomb.nuclei.NuclearCoordinates
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserInverse
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.Cubature
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearCoordinates
 
 namespace OAI
 

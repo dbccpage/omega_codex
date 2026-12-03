@@ -1,4 +1,4 @@
-import probability.sle.LoewnerReflection
+import Probability.SLE.LoewnerReflection
 
 namespace OAI
 

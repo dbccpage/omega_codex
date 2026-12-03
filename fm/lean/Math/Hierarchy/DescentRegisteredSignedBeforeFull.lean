@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedFundedCompactRoom
-import hierarchy.DescentDatedSignedSpace
+import Hierarchy.DescentDatedFundedCompactRoom
+import Hierarchy.DescentDatedSignedSpace
 
 namespace OAI
 /-! # Address validation at the original signed output within the complete registered date -/

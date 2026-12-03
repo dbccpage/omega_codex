@@ -1,4 +1,4 @@
-import algebra.drinfeld.Lattice
+import Algebra.Drinfeld.Lattice
 
 namespace OAI
 

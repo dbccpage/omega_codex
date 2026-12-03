@@ -1,6 +1,6 @@
-import probability.sle.loewner.ActualRadiusStops
-import probability.sle.ChartMeasurability
-import probability.sle.InverseMoments
+import Probability.SLE.Loewner.ActualRadiusStops
+import Probability.SLE.ChartMeasurability
+import Probability.SLE.InverseMoments
 
 namespace OAI
 

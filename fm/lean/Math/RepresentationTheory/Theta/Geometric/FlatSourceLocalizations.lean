@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.FlatCompositionDescent
-import algebraic_geometry.formal_geometry.completion.StalkFlat
+import AlgebraicGeometry.FormalGeometry.Completion.FlatCompositionDescent
+import AlgebraicGeometry.FormalGeometry.Completion.StalkFlat
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 
 /-! # Flat Source Localizations -/

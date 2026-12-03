@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.control.Intervals
+import Probability.SphericalField.Control.Intervals
 
 namespace OAI
 

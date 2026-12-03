@@ -1,9 +1,9 @@
-import computability.border_vnp.PackedFrozenSignedPacketGeometry
-import computability.border_vnp.PackedFrozenRoutingNames
-import computability.border_vnp.PackedFrozenSignedEmitter
-import computability.border_vnp.PackedTerminalStagedSewnImage
-import computability.border_vnp.PackedSewnFragmentSelectedFields
-import computability.border_vnp.DiagonalBootedProfilePublication
+import Computability.BorderVNP.PackedFrozenSignedPacketGeometry
+import Computability.BorderVNP.PackedFrozenRoutingNames
+import Computability.BorderVNP.PackedFrozenSignedEmitter
+import Computability.BorderVNP.PackedTerminalStagedSewnImage
+import Computability.BorderVNP.PackedSewnFragmentSelectedFields
+import Computability.BorderVNP.DiagonalBootedProfilePublication
 
 /-! # Native cell placement on the attained frozen grid and the actual free directory -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.GeometricProduct
-import algebraic_geometry.quotients.finite_descent.FiberCech
+import AlgebraicGeometry.Quotients.FiniteDescent.GeometricProduct
+import AlgebraicGeometry.Quotients.FiniteDescent.FiberCech
 import Mathlib.AlgebraicGeometry.Geometrically.Integral
 
 /-! # Product Residue -/

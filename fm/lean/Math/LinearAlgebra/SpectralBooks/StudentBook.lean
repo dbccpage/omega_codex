@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.BookSpineBall
-import linear_algebra.spectral_books.Dimension
-import linear_algebra.spectral_books.SpineRadial
+import LinearAlgebra.SpectralBooks.BookSpineBall
+import LinearAlgebra.SpectralBooks.Dimension
+import LinearAlgebra.SpectralBooks.SpineRadial
 
 /-! # The finite Student test in a spectral book
 

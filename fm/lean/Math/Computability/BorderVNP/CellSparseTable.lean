@@ -1,4 +1,4 @@
-import computability.border_vnp.CellSparseChecks
+import Computability.BorderVNP.CellSparseChecks
 
 /-! # Boolean tests for one-copy private truth tables and gadget positions -/
 

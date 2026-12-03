@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.SharedAngular
+import MeasureTheory.Falconer.Angular.SharedAngular
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 namespace OAI

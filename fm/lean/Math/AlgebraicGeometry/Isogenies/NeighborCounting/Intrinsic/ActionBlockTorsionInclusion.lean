@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.lifted.GeometricBlockIso
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.SheafComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.GeometricBlockIso
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.SheafComparison
 
 /-! # Action Block Torsion Inclusion -/
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorScheduledTrace
-import computability.vpvnp.CompressorTimelineDepth
-import computability.vpvnp.CompressorPrefixLevelScale
+import Computability.VPVNP.CompressorScheduledTrace
+import Computability.VPVNP.CompressorTimelineDepth
+import Computability.VPVNP.CompressorPrefixLevelScale
 
 /-! # Applying the descriptor induction to the paper's iterated compressor
 

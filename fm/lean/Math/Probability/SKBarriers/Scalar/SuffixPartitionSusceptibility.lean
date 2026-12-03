@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarSuffixSusceptibility
-import probability.sk_barriers.hierarchy.AppendTimeGrid
-import probability.sk_barriers.gaussian.LipschitzChainRepresentation
+import Probability.SKBarriers.Scalar.ScalarSuffixSusceptibility
+import Probability.SKBarriers.Hierarchy.AppendTimeGrid
+import Probability.SKBarriers.Gaussian.LipschitzChainRepresentation
 
 namespace OAI
 

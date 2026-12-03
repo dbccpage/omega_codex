@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HeckeStripGrowth
+import NumberTheory.CubicMoment.Estimates.HeckeStripGrowth
 import Mathlib.Topology.Algebra.Module.Cardinality
 
 namespace OAI

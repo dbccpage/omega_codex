@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.models.CubicPhysicalLocality
+import Geometry.BallPacking.Models.CubicPhysicalLocality
 
 namespace OAI
 

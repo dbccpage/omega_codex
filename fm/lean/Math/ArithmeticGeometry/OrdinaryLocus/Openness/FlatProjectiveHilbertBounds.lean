@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.FlatProjectiveRankBounds
-import arithmetic_geometry.ordinary_locus.openness.CompositePushforwardProjectiveSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.FlatProjectiveRankBounds
+import ArithmeticGeometry.OrdinaryLocus.Openness.CompositePushforwardProjectiveSections
 
 /-! # Flat Projective Hilbert Bounds -/
 

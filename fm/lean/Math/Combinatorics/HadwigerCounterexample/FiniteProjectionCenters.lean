@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ProjectionNets
+import Combinatorics.HadwigerCounterexample.ProjectionNets
 
 namespace OAI
 

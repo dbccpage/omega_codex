@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.CalibratedBisection
-import mathematical_physics.continuum_coulomb.programs.CalibratedEvaluationProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CalibratedBisection
+import MathematicalPhysics.ContinuumCoulomb.Programs.CalibratedEvaluationProgram
 
 namespace OAI
 

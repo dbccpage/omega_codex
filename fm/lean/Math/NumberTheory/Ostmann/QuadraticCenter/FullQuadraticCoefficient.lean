@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.DivisorWeightedCoefficient
-import number_theory.ostmann.preliminaries.CardinalKernelNorm
-import number_theory.ostmann.quadratic_center.OuterDivisorDecay
+import NumberTheory.Ostmann.QuadraticCenter.DivisorWeightedCoefficient
+import NumberTheory.Ostmann.Preliminaries.CardinalKernelNorm
+import NumberTheory.Ostmann.QuadraticCenter.OuterDivisorDecay
 
 namespace OAI
 

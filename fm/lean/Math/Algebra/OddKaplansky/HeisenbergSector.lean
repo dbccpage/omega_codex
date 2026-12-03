@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.HeisenbergRepresentation
+import Algebra.OddKaplansky.HeisenbergRepresentation
 
 namespace OAI
 

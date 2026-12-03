@@ -1,4 +1,4 @@
-import geometry.harmonic_growth.HopfSpectrum
+import Geometry.HarmonicGrowth.HopfSpectrum
 
 namespace OAI
 

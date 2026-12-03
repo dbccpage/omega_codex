@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingLoad
+import Computability.BorderVNP.RoutingLoad
 import Mathlib.Data.Fintype.CardEmbedding
 import Mathlib.Data.Fintype.BigOperators
 

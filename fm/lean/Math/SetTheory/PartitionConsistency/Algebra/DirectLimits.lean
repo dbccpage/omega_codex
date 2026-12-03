@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.algebra.PersistentProfiles
+import SetTheory.PartitionConsistency.Algebra.PersistentProfiles
 
 namespace OAI
 

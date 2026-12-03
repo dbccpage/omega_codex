@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.NetworkRecursionEmission
-import computability.quantum_factoring.OpsEmits
-import computability.quantum_factoring.MachineWiringEmission
+import Computability.QuantumFactoring.NetworkRecursionEmission
+import Computability.QuantumFactoring.OpsEmits
+import Computability.QuantumFactoring.MachineWiringEmission
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCubeRawDictionary
-import computability.border_vnp.FiniteEvaluatorCubeBanksNative
-import computability.border_vnp.CubeTeamOwnedReplaySetup
+import Computability.BorderVNP.FiniteEvaluatorCubeRawDictionary
+import Computability.BorderVNP.FiniteEvaluatorCubeBanksNative
+import Computability.BorderVNP.CubeTeamOwnedReplaySetup
 
 /-! # The native cube lookup on every history in a physical field arena
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.FactorSystemCocycleReduction
-import group_theory.polycyclic_recognition.algebra.FactorExtensionConjugation
-import group_theory.polycyclic_recognition.algebra.NilpotentLangMap
+import GroupTheory.PolycyclicRecognition.Algebra.FactorSystemCocycleReduction
+import GroupTheory.PolycyclicRecognition.Algebra.FactorExtensionConjugation
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentLangMap
 
 namespace OAI
 

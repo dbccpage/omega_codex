@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.GreedyTableMachine
-import combinatorics.contingency_tables.sampling.GreedyRowComplexity
+import Combinatorics.ContingencyTables.Sampling.GreedyTableMachine
+import Combinatorics.ContingencyTables.Sampling.GreedyRowComplexity
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import geometry.riemannian.harmonic_core.SphericalMean
-import geometry.riemannian.harmonic_core.MetricLaplacian
-import geometry.riemannian.harmonic_core.PolarMetric
-import geometry.riemannian.harmonic_core.MaximumPrinciple
-import geometry.riemannian.harmonic_core.PolarDensity
+import Geometry.Riemannian.HarmonicCore.SphericalMean
+import Geometry.Riemannian.HarmonicCore.MetricLaplacian
+import Geometry.Riemannian.HarmonicCore.PolarMetric
+import Geometry.Riemannian.HarmonicCore.MaximumPrinciple
+import Geometry.Riemannian.HarmonicCore.PolarDensity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.UnitaryPresentation
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.MultiplicityOne
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.UnitaryPresentation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.MultiplicityOne
 
 /-! # One Unitary -/
 

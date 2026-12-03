@@ -1,5 +1,5 @@
-import geometry.bundle_tests.Base
-import geometry.complex_bundle.Pullback
+import Geometry.BundleTests.Base
+import Geometry.ComplexBundle.Pullback
 
 namespace OAI
 

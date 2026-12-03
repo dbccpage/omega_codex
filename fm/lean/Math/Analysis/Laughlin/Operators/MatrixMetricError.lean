@@ -1,4 +1,4 @@
-import analysis.laughlin.asymptotics.TruncatedMetricPerturbation
+import Analysis.Laughlin.Asymptotics.TruncatedMetricPerturbation
 
 namespace OAI
 

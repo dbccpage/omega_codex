@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireNamedAperture
+import Hierarchy.TaggedWireNamedAperture
 
 namespace OAI
 noncomputable section

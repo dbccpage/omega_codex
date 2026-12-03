@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumReferenceEdges
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumReferenceEdges
 
 namespace OAI
 

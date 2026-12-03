@@ -1,5 +1,5 @@
-import geometry.rcd.heat.ScaledHeatAveragedHamiltonJacobi
-import geometry.rcd.metric.HamiltonJacobiDensity
+import Geometry.RCD.Heat.ScaledHeatAveragedHamiltonJacobi
+import Geometry.RCD.Metric.HamiltonJacobiDensity
 
 namespace OAI
 

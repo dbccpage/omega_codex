@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.UniformBirdInput
+import Optimization.LinearProgramming.Compression.UniformBirdInput
 
 /-! Translate the loader’s output registers into the input convention of the fixed
 Bird determinant subroutine. No scalar data is read or changed by this block. -/

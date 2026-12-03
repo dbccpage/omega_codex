@@ -1,12 +1,12 @@
-import representation_theory.theta.geometric.torus.TorusRegularCone
-import representation_theory.theta.geometric.torus.TorusCone
-import representation_theory.theta.geometric.torus.TorusConeSurjectivity
-import representation_theory.theta.geometric.torus.TorusFiniteConeFibers
-import representation_theory.theta.geometric.torus.TorusPeriodAlgebraicCoordinates
-import representation_theory.theta.geometric.torus.Manifold
-import geometry.complex_torus.riemann_projectivity.SeparatingLinearCoordinates
-import geometry.complex_torus.riemann_projectivity.GlobalEquation
-import geometry.complex_torus.riemann_projectivity.PolynomialSeparationFinite
+import RepresentationTheory.Theta.Geometric.Torus.TorusRegularCone
+import RepresentationTheory.Theta.Geometric.Torus.TorusCone
+import RepresentationTheory.Theta.Geometric.Torus.TorusConeSurjectivity
+import RepresentationTheory.Theta.Geometric.Torus.TorusFiniteConeFibers
+import RepresentationTheory.Theta.Geometric.Torus.TorusPeriodAlgebraicCoordinates
+import RepresentationTheory.Theta.Geometric.Torus.Manifold
+import Geometry.ComplexTorus.RiemannProjectivity.SeparatingLinearCoordinates
+import Geometry.ComplexTorus.RiemannProjectivity.GlobalEquation
+import Geometry.ComplexTorus.RiemannProjectivity.PolynomialSeparationFinite
 
 /-! # Torus Algebraic Period Cone -/
 

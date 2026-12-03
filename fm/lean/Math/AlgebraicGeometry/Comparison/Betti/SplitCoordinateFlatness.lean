@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.SplitCoordinateCompletion
-import algebraic_geometry.comparison.betti.FaithfulLocalCompletion
-import algebraic_geometry.comparison.betti.FlatDescentTower
+import AlgebraicGeometry.Comparison.Betti.SplitCoordinateCompletion
+import AlgebraicGeometry.Comparison.Betti.FaithfulLocalCompletion
+import AlgebraicGeometry.Comparison.Betti.FlatDescentTower
 import Mathlib.RingTheory.Polynomial.Basic
 
 /-! # Split Coordinate Flatness -/

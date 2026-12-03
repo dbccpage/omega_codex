@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.boundary.PolynomialPacking
+import Geometry.Cannon.Boundary.PolynomialPacking
 
 namespace OAI
 

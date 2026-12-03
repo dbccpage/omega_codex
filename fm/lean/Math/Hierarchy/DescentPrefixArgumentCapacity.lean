@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedOperandBill
-import hierarchy.DescentOriginalRangeSlots
-import hierarchy.DescentBundleNodeCapacity
-import hierarchy.DescentResetRetainedCalendarWidths
+import Hierarchy.DescentNamedOperandBill
+import Hierarchy.DescentOriginalRangeSlots
+import Hierarchy.DescentBundleNodeCapacity
+import Hierarchy.DescentResetRetainedCalendarWidths
 
 namespace OAI
 /-! # Flattened argument capacity at every cut of the named trajectory -/

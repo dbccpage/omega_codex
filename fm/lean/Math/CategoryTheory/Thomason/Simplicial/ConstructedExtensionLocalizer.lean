@@ -1,9 +1,9 @@
-import category_theory.thomason.gray.SimplicialHomotopyWhiskering
-import category_theory.thomason.simplicial.BarycentricSortedCoordinates
-import category_theory.thomason.simplicial.CanonicalExtensionCartesian
-import category_theory.thomason.simplicial.ExhaustionWeakEquivalence
-import category_theory.thomason.simplicial.FiniteSingularRelativeLifting
-import category_theory.thomason.transfer.SimplicialRangeGluing
+import CategoryTheory.Thomason.Gray.SimplicialHomotopyWhiskering
+import CategoryTheory.Thomason.Simplicial.BarycentricSortedCoordinates
+import CategoryTheory.Thomason.Simplicial.CanonicalExtensionCartesian
+import CategoryTheory.Thomason.Simplicial.ExhaustionWeakEquivalence
+import CategoryTheory.Thomason.Simplicial.FiniteSingularRelativeLifting
+import CategoryTheory.Thomason.Transfer.SimplicialRangeGluing
 import Mathlib.Geometry.Convex.ConvexSpace.Barycenter
 import Mathlib.Tactic.Linarith
 import Mathlib.Topology.MetricSpace.Bounded

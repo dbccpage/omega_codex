@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.CanonicalReduction
-import number_theory.dirichlet_l.prime_rows.CubeFiniteIntegral
+import NumberTheory.DirichletL.PrimeRows.CanonicalReduction
+import NumberTheory.DirichletL.PrimeRows.CubeFiniteIntegral
 
 namespace OAI
 

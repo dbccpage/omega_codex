@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.CheegerHeat
-import geometry.weak_hessian.heat_flow.RealHeatRangeError
+import Geometry.WeakHessian.HeatFlow.CheegerHeat
+import Geometry.WeakHessian.HeatFlow.RealHeatRangeError
 
 namespace OAI
 

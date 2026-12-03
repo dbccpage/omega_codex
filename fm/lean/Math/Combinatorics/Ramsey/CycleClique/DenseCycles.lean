@@ -1,13 +1,13 @@
 import Mathlib
-import combinatorics.ramsey.cycle_clique.Basic
-import combinatorics.ramsey.cycle_clique.BreadthFirst
-import combinatorics.ramsey.cycle_clique.ColouredPaths
-import combinatorics.ramsey.cycle_clique.Density
-import combinatorics.ramsey.cycle_clique.DistanceLayers
-import combinatorics.ramsey.cycle_clique.Exceptional
-import combinatorics.ramsey.cycle_clique.Independence
-import combinatorics.ramsey.cycle_clique.InducedGraphs
-import combinatorics.ramsey.cycle_clique.LongPaths
+import Combinatorics.Ramsey.CycleClique.Basic
+import Combinatorics.Ramsey.CycleClique.BreadthFirst
+import Combinatorics.Ramsey.CycleClique.ColouredPaths
+import Combinatorics.Ramsey.CycleClique.Density
+import Combinatorics.Ramsey.CycleClique.DistanceLayers
+import Combinatorics.Ramsey.CycleClique.Exceptional
+import Combinatorics.Ramsey.CycleClique.Independence
+import Combinatorics.Ramsey.CycleClique.InducedGraphs
+import Combinatorics.Ramsey.CycleClique.LongPaths
 
 namespace OAI
 

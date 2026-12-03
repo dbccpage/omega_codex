@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairSourceRetraction
-import algebraic_geometry.hodge_conjecture.degree_two.SourceCompactGysin
-import algebraic_geometry.hodge_conjecture.degree_two.CompactCupAssociativity
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairSourceRetraction
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SourceCompactGysin
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactCupAssociativity
 
 /-! # Source Gysin Projection -/
 

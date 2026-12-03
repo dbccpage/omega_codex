@@ -1,4 +1,4 @@
-import computability.superstring.Combinators
+import Computability.Superstring.Combinators
 
 namespace OAI
 

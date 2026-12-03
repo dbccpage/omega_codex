@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.OverMorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ComparisonIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.OverMorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ComparisonIso
 
 /-! # Common Recovery -/
 

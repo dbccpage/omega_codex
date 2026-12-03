@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.NormalizedCriticalRowConvergence
-import probability.free_ising.estimates.NormalizedSubcriticalRowConvergence
+import Probability.FreeIsing.Estimates.NormalizedCriticalRowConvergence
+import Probability.FreeIsing.Estimates.NormalizedSubcriticalRowConvergence
 
 namespace OAI
 

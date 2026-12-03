@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FiniteGoodPartTransfer
+import Combinatorics.Progressions.Estimates.FiniteGoodPartTransfer
 
 namespace OAI
 

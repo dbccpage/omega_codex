@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceMaskDictionary
-import three_flat.ram.EffectSeedProcedure
+import ThreeFlat.Diagonal.TraceMaskDictionary
+import ThreeFlat.RAM.EffectSeedProcedure
 
 namespace OAI
 /-! # One sparse startup for the local LUT IDs, XOR offsets and inverse offset dictionary -/

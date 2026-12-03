@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.CountableFutureSigma
-import number_theory.duke_prime_degree.geometry.CountableRootPrefixAtoms
-import number_theory.duke_prime_degree.geometry.RootPrefixProductKernel
+import NumberTheory.DukePrimeDegree.Entropy.CountableFutureSigma
+import NumberTheory.DukePrimeDegree.Geometry.CountableRootPrefixAtoms
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixProductKernel
 
 namespace OAI
 

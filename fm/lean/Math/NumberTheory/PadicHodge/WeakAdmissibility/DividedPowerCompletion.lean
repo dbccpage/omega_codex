@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.ThetaDividedPowers
-import number_theory.padic_hodge.weak_admissibility.BoundedCompletion
+import NumberTheory.PadicHodge.WeakAdmissibility.ThetaDividedPowers
+import NumberTheory.PadicHodge.WeakAdmissibility.BoundedCompletion
 
 /-! # Divided Power Completion -/
 

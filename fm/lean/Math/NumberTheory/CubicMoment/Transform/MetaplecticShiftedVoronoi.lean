@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticTwistedTail
-import number_theory.cubic_moment.transform.MetaplecticPrimalFinite
+import NumberTheory.CubicMoment.Transform.MetaplecticTwistedTail
+import NumberTheory.CubicMoment.Transform.MetaplecticPrimalFinite
 
 namespace OAI
 

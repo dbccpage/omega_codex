@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRealStableCoordinates
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRealStableCoordinates
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 namespace OAI

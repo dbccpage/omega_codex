@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.GlobalSupportedSourceThom
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.GlobalSupportedSourceThom
 
 /-! # Regular Compact Thom Stage -/
 

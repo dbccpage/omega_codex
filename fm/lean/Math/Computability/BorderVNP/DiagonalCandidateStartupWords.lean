@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCubeOpenBoot
-import computability.border_vnp.DiagonalCandidateOpenedMemory
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenBoot
+import Computability.BorderVNP.DiagonalCandidateOpenedMemory
 
 /-! # Sparse-call frame words from the signed startup packet -/
 

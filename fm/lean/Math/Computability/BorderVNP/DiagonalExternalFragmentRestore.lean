@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExternalFragmentCover
+import Computability.BorderVNP.DiagonalExternalFragmentCover
 
 /-! # Reading occupied and omitted bits after the private sparse-input expansion
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.RepresentativeCosts
-import analysis.vlasov_maxwell.regularity.IntegralBallPolarFlip
+import Analysis.VlasovMaxwell.Population.RepresentativeCosts
+import Analysis.VlasovMaxwell.Regularity.IntegralBallPolarFlip
 
 namespace OAI
 

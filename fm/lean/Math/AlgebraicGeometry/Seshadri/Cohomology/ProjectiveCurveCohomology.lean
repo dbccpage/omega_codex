@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.CurveCohomology
-import algebraic_geometry.seshadri.cohomology.CurveH0Finite
-import algebraic_geometry.seshadri.cohomology.CurveH1Finite
+import AlgebraicGeometry.Seshadri.Cohomology.CurveCohomology
+import AlgebraicGeometry.Seshadri.Cohomology.CurveH0Finite
+import AlgebraicGeometry.Seshadri.Cohomology.CurveH1Finite
 
 namespace OAI
 

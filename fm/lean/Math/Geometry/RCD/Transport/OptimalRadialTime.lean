@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.WeightedRadialRigidity
+import Geometry.RCD.Harmonic.WeightedRadialRigidity
 
 namespace OAI
 

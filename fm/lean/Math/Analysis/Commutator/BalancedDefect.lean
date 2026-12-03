@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CFCIntertwiner
-import analysis.commutator.CFCTraceMoments
+import Analysis.Commutator.CFCIntertwiner
+import Analysis.Commutator.CFCTraceMoments
 
 namespace OAI
 

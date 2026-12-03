@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.lattices.NilshadowLatticeRealization
-import group_theory.polycyclic_recognition.algebra.SectionFactorTopology
-import group_theory.polycyclic_recognition.lattices.NilpotentExtensionLattice
+import GroupTheory.PolycyclicRecognition.Lattices.NilshadowLatticeRealization
+import GroupTheory.PolycyclicRecognition.Algebra.SectionFactorTopology
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentExtensionLattice
 
 namespace OAI
 

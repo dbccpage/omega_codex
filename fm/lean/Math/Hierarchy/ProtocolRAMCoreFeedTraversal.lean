@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMFeedBlocks
-import hierarchy.ProtocolRAMCoreRouteCost
-import hierarchy.ProtocolRAMCalendarPaidSlices
+import Hierarchy.ProtocolRAMFeedBlocks
+import Hierarchy.ProtocolRAMCoreRouteCost
+import Hierarchy.ProtocolRAMCalendarPaidSlices
 
 namespace OAI
 /-! # Actual boundary-feed walks on one physical commodity column -/

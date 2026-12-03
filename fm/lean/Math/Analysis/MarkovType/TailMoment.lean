@@ -1,4 +1,4 @@
-import analysis.markov_type.FiniteProbability
+import Analysis.MarkovType.FiniteProbability
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 namespace OAI

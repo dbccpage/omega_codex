@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.projective.DifferentialTransition
+import NumberTheory.PadicHodge.IntegralComparison.Projective.DifferentialTransition
 
 /-! # Oriented Differentials -/
 

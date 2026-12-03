@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundSemanticAugmentedClassRequests
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticAugmentedClassRequests
 
 namespace OAI
 

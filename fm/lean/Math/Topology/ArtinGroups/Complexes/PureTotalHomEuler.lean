@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.HomInternalSupport
-import topology.artin_groups.complexes.PureUpperBoundariesZero
+import Topology.ArtinGroups.Complexes.HomInternalSupport
+import Topology.ArtinGroups.Complexes.PureUpperBoundariesZero
 
 namespace OAI
 

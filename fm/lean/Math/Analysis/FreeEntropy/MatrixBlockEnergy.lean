@@ -1,4 +1,4 @@
-import analysis.free_entropy.SpectralClustering
+import Analysis.FreeEntropy.SpectralClustering
 
 namespace OAI
 

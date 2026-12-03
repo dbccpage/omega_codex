@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.DerivativeIntegral
-import algebraic_geometry.divisor_class.chern.projective.CovariantIntegralBound
+import AlgebraicGeometry.DivisorClass.Chern.Line.DerivativeIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Projective.CovariantIntegralBound
 
 /-! # Derivative Integral Bound -/
 

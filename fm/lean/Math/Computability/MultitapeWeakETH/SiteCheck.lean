@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.AddressProgram
-import computability.multitape_weak_eth.FrameDecoding
+import Computability.MultitapeWeakETH.AddressProgram
+import Computability.MultitapeWeakETH.FrameDecoding
 
 /-! # The Boolean checks at variable slots and clause sites -/
 

@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.NormalFiberCount
-import geometry.heilbronn_triangle.DeterminantFibers
+import Geometry.HeilbronnTriangle.NormalFiberCount
+import Geometry.HeilbronnTriangle.DeterminantFibers
 
 namespace OAI
 

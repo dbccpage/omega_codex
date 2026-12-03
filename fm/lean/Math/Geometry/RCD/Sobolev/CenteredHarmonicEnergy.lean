@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.CenteredHarmonicDirection
+import Geometry.RCD.Harmonic.CenteredHarmonicDirection
 
 namespace OAI
 

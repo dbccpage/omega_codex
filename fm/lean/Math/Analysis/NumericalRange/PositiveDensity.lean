@@ -1,4 +1,4 @@
-import analysis.numerical_range.DensityIdentification
+import Analysis.NumericalRange.DensityIdentification
 
 namespace OAI
 

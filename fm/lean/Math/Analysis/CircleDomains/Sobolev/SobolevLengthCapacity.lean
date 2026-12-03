@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SobolevCapacityCover
-import analysis.circle_domains.sobolev.SquareAverageL2
+import Analysis.CircleDomains.Sobolev.SobolevCapacityCover
+import Analysis.CircleDomains.Sobolev.SquareAverageL2
 
 namespace OAI
 

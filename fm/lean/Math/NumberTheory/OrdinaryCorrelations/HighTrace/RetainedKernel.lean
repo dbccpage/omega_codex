@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.UsedPrimeReciprocal
-import number_theory.ordinary_correlations.high_trace.IntegerResiduesAdd
+import NumberTheory.OrdinaryCorrelations.HighTrace.UsedPrimeReciprocal
+import NumberTheory.OrdinaryCorrelations.HighTrace.IntegerResiduesAdd
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalBudget
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalBudget
 
 /-! # Assembling independently proved physical leaves
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialQuadraticFamily
+import Geometry.SurfaceImmersion.Correction.PolynomialQuadraticFamily
 
 namespace OAI
 

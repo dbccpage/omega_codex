@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.DualIdealCoefficients
-import algebraic_geometry.pel_moduli.integral_model.section.ConormalDerivations
+import AlgebraicGeometry.PELModuli.IntegralModel.DualIdealCoefficients
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.ConormalDerivations
 
 /-! # Dual Lifts -/
 

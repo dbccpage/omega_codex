@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PreparedFiniteNestedFrontNativeBudget
-import combinatorics.progressions.fourier.AllocatedExternalCandidateSpatialNativeFrequencyTransport
+import Combinatorics.Progressions.Dynamics.PreparedFiniteNestedFrontNativeBudget
+import Combinatorics.Progressions.Fourier.AllocatedExternalCandidateSpatialNativeFrequencyTransport
 
 namespace OAI
 

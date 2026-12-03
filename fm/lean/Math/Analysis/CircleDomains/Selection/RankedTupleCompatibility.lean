@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.FiniteTupleCompatibility
+import Analysis.CircleDomains.Selection.FiniteTupleCompatibility
 
 namespace OAI
 

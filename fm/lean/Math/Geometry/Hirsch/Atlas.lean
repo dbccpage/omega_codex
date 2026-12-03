@@ -1,4 +1,4 @@
-import geometry.hirsch.Carriers
+import Geometry.Hirsch.Carriers
 
 noncomputable section
 

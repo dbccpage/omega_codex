@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolyZExtension
+import GroupTheory.PolycyclicRecognition.Algebra.PolyZExtension
 
 namespace OAI
 

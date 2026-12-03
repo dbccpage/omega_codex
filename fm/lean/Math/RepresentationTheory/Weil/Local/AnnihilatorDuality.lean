@@ -1,5 +1,5 @@
-import representation_theory.weil.local.NonarchimedeanNorm
-import representation_theory.weil.local.NonarchimedeanFourier
+import RepresentationTheory.Weil.Local.NonarchimedeanNorm
+import RepresentationTheory.Weil.Local.NonarchimedeanFourier
 
 /-! # Annihilator Duality -/
 

@@ -1,6 +1,6 @@
-import probability.free_ising.gaussian.FiniteIsingGaussianEnergy
-import probability.free_ising.stochastic.FiniteFieldEntropyIntegral
-import probability.free_ising.trees.GibbsField
+import Probability.FreeIsing.Gaussian.FiniteIsingGaussianEnergy
+import Probability.FreeIsing.Stochastic.FiniteFieldEntropyIntegral
+import Probability.FreeIsing.Trees.GibbsField
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingFourierSupported
-import number_theory.ostmann.construction.WordTransferGuardPolynomial
+import NumberTheory.Ostmann.Arithmetic.MovingFourierSupported
+import NumberTheory.Ostmann.Construction.WordTransferGuardPolynomial
 
 namespace OAI
 

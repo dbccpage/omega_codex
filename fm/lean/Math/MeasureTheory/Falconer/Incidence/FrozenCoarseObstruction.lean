@@ -1,6 +1,6 @@
-import measure_theory.falconer.incidence.WeakCoarsePacketGain
-import measure_theory.falconer.incidence.FrozenPacketUpper
-import measure_theory.falconer.estimates.PacketGrowthGap
+import MeasureTheory.Falconer.Incidence.WeakCoarsePacketGain
+import MeasureTheory.Falconer.Incidence.FrozenPacketUpper
+import MeasureTheory.Falconer.Estimates.PacketGrowthGap
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.counting.CompanionBinIntervals
-import combinatorics.contingency_tables.counting.CompanionOracleFiniteStep
-import combinatorics.contingency_tables.machines.FiniteWordPadding
-import combinatorics.contingency_tables.transport.RationalWalkApproximation
+import Combinatorics.ContingencyTables.Counting.CompanionBinIntervals
+import Combinatorics.ContingencyTables.Counting.CompanionOracleFiniteStep
+import Combinatorics.ContingencyTables.Machines.FiniteWordPadding
+import Combinatorics.ContingencyTables.Transport.RationalWalkApproximation
 
 namespace OAI
 

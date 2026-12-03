@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorFieldDerivativeIntegrability
-import probability.invariant_ising.arrays.TensorFieldDerivativeLaw
+import Probability.InvariantIsing.Arrays.TensorFieldDerivativeIntegrability
+import Probability.InvariantIsing.Arrays.TensorFieldDerivativeLaw
 
 namespace OAI
 

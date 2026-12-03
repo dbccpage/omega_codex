@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorInitialScheduled
-import computability.vpvnp.CompressorInitialProbeRate
-import computability.vpvnp.CompressorCurrentResident
+import Computability.VPVNP.CompressorInitialScheduled
+import Computability.VPVNP.CompressorInitialProbeRate
+import Computability.VPVNP.CompressorCurrentResident
 
 /-! # The stored cursor state at the first selected compression pass
 

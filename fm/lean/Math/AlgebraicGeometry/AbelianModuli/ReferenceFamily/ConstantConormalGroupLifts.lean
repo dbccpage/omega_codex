@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.constructed.ConormalRatio
-import algebraic_geometry.abelian_moduli.reference_family.constructed.ConormalCoefficientSquare
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.TranslatedConormal
-import algebraic_geometry.abelian_moduli.reference_family.ConormalUnitLogCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.ConormalRatio
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.ConormalCoefficientSquare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.TranslatedConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ConormalUnitLogCoordinates
 
 /-! # Constant Conormal Group Lifts -/
 

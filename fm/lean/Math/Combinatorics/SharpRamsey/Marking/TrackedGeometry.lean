@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.UniformStep
-import combinatorics.sharp_ramsey.marking.TrackedSelection
+import Combinatorics.SharpRamsey.Marking.UniformStep
+import Combinatorics.SharpRamsey.Marking.TrackedSelection
 
 namespace OAI
 

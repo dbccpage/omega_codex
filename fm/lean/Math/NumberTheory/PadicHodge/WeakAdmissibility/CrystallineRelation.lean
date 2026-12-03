@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.DividedPowerCompletion
-import number_theory.padic_hodge.weak_admissibility.DividedPowerRelation
+import NumberTheory.PadicHodge.WeakAdmissibility.DividedPowerCompletion
+import NumberTheory.PadicHodge.WeakAdmissibility.DividedPowerRelation
 
 /-! # Crystalline Relation -/
 

@@ -1,4 +1,4 @@
-import combinatorics.crossing.OrderedKnotCover
+import Combinatorics.Crossing.OrderedKnotCover
 
 namespace OAI
 

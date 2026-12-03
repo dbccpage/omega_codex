@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.Cutoff
-import analysis.pde.schauder.calculus.schauder.NearField
+import Analysis.PDE.Schauder.Calculus.Schauder.Cutoff
+import Analysis.PDE.Schauder.Calculus.Schauder.NearField
 
 /-! The near contribution with a smooth cutoff has the expected r^α bound. -/
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SinglePrimeBilinear
-import number_theory.cubic_moment.estimates.SemiprimeSmoothWeights
+import NumberTheory.CubicMoment.Estimates.SinglePrimeBilinear
+import NumberTheory.CubicMoment.Estimates.SemiprimeSmoothWeights
 
 namespace OAI
 

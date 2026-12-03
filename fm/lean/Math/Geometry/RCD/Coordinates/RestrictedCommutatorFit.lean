@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.ActualFitCommutator
-import geometry.rcd.coordinates.RadialFitRestriction
-import geometry.rcd.harmonic.RadialDerivativeError
+import Geometry.RCD.Coordinates.ActualFitCommutator
+import Geometry.RCD.Coordinates.RadialFitRestriction
+import Geometry.RCD.Harmonic.RadialDerivativeError
 
 namespace OAI
 

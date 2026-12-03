@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.RotatedNonstationary
+import MeasureTheory.Falconer.Estimates.RotatedNonstationary
 
 namespace OAI
 

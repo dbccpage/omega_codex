@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.CandidateDefectPrimes
-import number_theory.joint_dickman.amplification.ConditionedRootComparison
+import NumberTheory.JointDickman.Arithmetic.CandidateDefectPrimes
+import NumberTheory.JointDickman.Amplification.ConditionedRootComparison
 
 namespace OAI
 

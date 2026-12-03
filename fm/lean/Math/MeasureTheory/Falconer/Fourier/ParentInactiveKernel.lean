@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ParentCellGeometry
-import measure_theory.falconer.angular.ActualInactiveCircle
+import MeasureTheory.Falconer.Recursion.ParentCellGeometry
+import MeasureTheory.Falconer.Angular.ActualInactiveCircle
 
 namespace OAI
 

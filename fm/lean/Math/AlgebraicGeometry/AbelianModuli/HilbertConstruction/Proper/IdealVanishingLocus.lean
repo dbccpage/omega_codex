@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.IdentityParameterIdealRecovery
-import algebraic_geometry.hilbert_scheme.presentations.proper.FamilyIdealVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IdentityParameterIdealRecovery
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.FamilyIdealVanishing
 
 /-! # Ideal Vanishing Locus -/
 

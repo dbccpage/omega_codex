@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_construction.PairMarginals
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.PairMarginals
 
 namespace OAI
 

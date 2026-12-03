@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective.ResidueLocalAdjunction
-import number_theory.padic_hodge.integral_comparison.principal_residue.Adjunction
-import number_theory.padic_hodge.integral_comparison.smooth.FormCoherence
+import NumberTheory.PadicHodge.IntegralComparison.Projective.ResidueLocalAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalResidue.Adjunction
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.FormCoherence
 
 /-! # Principal Adjunction -/
 

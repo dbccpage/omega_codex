@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CyclicGaugeKernel
-import analysis.kadison_kastler.L2FourierNaturality
-import analysis.kadison_kastler.L2SwapIntertwining
+import Analysis.KadisonKastler.CyclicGaugeKernel
+import Analysis.KadisonKastler.L2FourierNaturality
+import Analysis.KadisonKastler.L2SwapIntertwining
 
 namespace OAI
 

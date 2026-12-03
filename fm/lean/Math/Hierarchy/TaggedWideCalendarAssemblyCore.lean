@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideCalendarReceipt
+import Hierarchy.TaggedWideCalendarReceipt
 
 namespace OAI
 /-! # Installing the native signed calendar, checked prefix and paid machine -/

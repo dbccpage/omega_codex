@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.paired.HeckeKernelClassification
-import algebraic_geometry.abelian_moduli.reference_family.pel.ParameterPullbackComparison
-import algebraic_geometry.abelian_moduli.reference_family.paired.PELQuotientComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.HeckeKernelClassification
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.ParameterPullbackComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.PELQuotientComparison
 
 /-! # Hecke Pair Recovery -/
 

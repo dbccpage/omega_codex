@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ActionData
-import algebraic_geometry.abelian_scheme.tate_comparison.BaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ActionData
+import AlgebraicGeometry.AbelianScheme.TateComparison.BaseChange
 
 /-! # Functor Action -/
 

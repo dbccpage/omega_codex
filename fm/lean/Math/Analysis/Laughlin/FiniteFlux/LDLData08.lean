@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.Matrix
+import Analysis.Laughlin.FourBody.Matrix
 
 namespace OAI
 

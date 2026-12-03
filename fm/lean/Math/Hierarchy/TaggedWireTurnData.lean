@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireSideSites
-import hierarchy.TaggedWireTurnOffsets
+import Hierarchy.TaggedWireSideSites
+import Hierarchy.TaggedWireTurnOffsets
 
 namespace OAI
 /-! # Private scalar read at the actual signed source or occurrence of a turn -/

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.CompletedCohomologyProjective
-import group_theory.polycyclic_recognition.algebra.RepCofiber
+import GroupTheory.PolycyclicRecognition.Finiteness.CompletedCohomologyProjective
+import GroupTheory.PolycyclicRecognition.Algebra.RepCofiber
 
 namespace OAI
 

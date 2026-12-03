@@ -1,5 +1,5 @@
-import probability.sle.geometry.ArcHeightExtension
-import probability.sle.stochastic.PlanarRetractComplement
+import Probability.SLE.Geometry.ArcHeightExtension
+import Probability.SLE.Stochastic.PlanarRetractComplement
 
 namespace OAI
 

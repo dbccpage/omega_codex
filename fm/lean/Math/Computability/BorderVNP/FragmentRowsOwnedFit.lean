@@ -1,7 +1,7 @@
-import computability.border_vnp.FragmentRowsBucketStored
-import computability.border_vnp.FragmentRowsArenaBounds
-import computability.border_vnp.CellSparseExteriorNativeOwned
-import computability.border_vnp.DiagonalTallyAllocatedTaskSource
+import Computability.BorderVNP.FragmentRowsBucketStored
+import Computability.BorderVNP.FragmentRowsArenaBounds
+import Computability.BorderVNP.CellSparseExteriorNativeOwned
+import Computability.BorderVNP.DiagonalTallyAllocatedTaskSource
 
 /-! # Physical window bounds for an owned cell in the signed cube allocation -/
 

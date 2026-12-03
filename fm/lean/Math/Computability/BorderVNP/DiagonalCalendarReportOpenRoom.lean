@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarBundleAddresses
-import computability.border_vnp.DiagonalCalendarTaskRoom
-import computability.border_vnp.DiagonalFrozenOpenRoom
+import Computability.BorderVNP.DiagonalCalendarBundleAddresses
+import Computability.BorderVNP.DiagonalCalendarTaskRoom
+import Computability.BorderVNP.DiagonalFrozenOpenRoom
 
 /-! # Report-scanner addresses on the chosen calendar and its two actual appended banks -/
 

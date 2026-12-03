@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.RadialZoomLaw
+import MeasureTheory.Falconer.Radial.RadialZoomLaw
 
 namespace OAI
 

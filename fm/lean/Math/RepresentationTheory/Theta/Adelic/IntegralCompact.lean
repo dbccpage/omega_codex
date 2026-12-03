@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.FiniteSchwartz
+import RepresentationTheory.Theta.Adelic.FiniteSchwartz
 
 /-! # Integral Compact -/
 

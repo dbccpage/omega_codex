@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.LaguerreHilbert
+import MathematicalPhysics.DefocusingNLS.Certificates.LaguerreHilbert
 
 namespace OAI
 

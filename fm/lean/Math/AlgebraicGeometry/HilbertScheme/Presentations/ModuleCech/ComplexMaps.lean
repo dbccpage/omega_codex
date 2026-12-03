@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.CechComplex
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.TermMaps
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.CechComplex
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.TermMaps
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 
 /-! # Complex Maps -/

@@ -1,5 +1,5 @@
-import computability.integer_multiplication.param.Cut
-import computability.integer_multiplication.net.Count
+import Computability.IntegerMultiplication.Param.Cut
+import Computability.IntegerMultiplication.Net.Count
 
 namespace OAI
 namespace Computability

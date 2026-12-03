@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FrobeniusComparison
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PointSpecializationFormula
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ModuliPoint
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FrobeniusComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PointSpecializationFormula
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ModuliPoint
 
 /-! # Frobenius Point Action -/
 

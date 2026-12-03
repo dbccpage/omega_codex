@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.collisions.NormalizedInsertion
-import analysis.hard_sphere.geometry.TorusLiftBox
+import Analysis.HardSphere.Collisions.NormalizedInsertion
+import Analysis.HardSphere.Geometry.TorusLiftBox
 
 namespace OAI
 

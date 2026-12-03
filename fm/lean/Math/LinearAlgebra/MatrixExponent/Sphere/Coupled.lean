@@ -4,9 +4,9 @@ import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.RingTheory.Polynomial.Basic
 import Mathlib.RingTheory.LaurentSeries
 import Mathlib.RingTheory.PowerSeries.Expand
-import linear_algebra.matrix_exponent.sphere.Block
-import linear_algebra.matrix_exponent.routing.GeometryJets
-import linear_algebra.matrix_exponent.sphere.private.Preparation
+import LinearAlgebra.MatrixExponent.Sphere.Block
+import LinearAlgebra.MatrixExponent.Routing.GeometryJets
+import LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
 
 /-!
 # Laurent reconstruction for moving insertions

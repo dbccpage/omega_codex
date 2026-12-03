@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.FamilyScalarFrame
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.FamilyScalarFrame
 
 /-! # Scalar Frame Target -/
 

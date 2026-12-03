@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Functor
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Instances
-import number_theory.padic_hodge.geometric_comparison.functor.ResolutionBicomplex
-import number_theory.padic_hodge.geometric_comparison.functor.ResolutionTotal
-import algebraic_geometry.crystalline.cohomology.CochainAugmentation
-import algebraic_geometry.sheaf_cohomology.cech.UpNatHorizontalEdge
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Functor
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Instances
+import NumberTheory.PadicHodge.GeometricComparison.Functor.ResolutionBicomplex
+import NumberTheory.PadicHodge.GeometricComparison.Functor.ResolutionTotal
+import AlgebraicGeometry.Crystalline.Cohomology.CochainAugmentation
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatHorizontalEdge
 
 /-! # Bicomplex -/
 

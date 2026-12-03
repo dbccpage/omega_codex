@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.diagonal.LocalSerreCancellation
-import algebraic_geometry.cycle_class.thom.diagonal.SourceNeighborhood
-import algebraic_geometry.cycle_class.thom.diagonal.IntersectionSupport
-import algebraic_geometry.cycle_class.thom.diagonal.ClosedIntersectionRestriction
-import algebraic_geometry.cycle_class.thom.supported.ProjectiveSupportIsolation
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.LocalSerreCancellation
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.SourceNeighborhood
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.IntersectionSupport
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.ClosedIntersectionRestriction
+import AlgebraicGeometry.CycleClass.Thom.Supported.ProjectiveSupportIsolation
 
 /-! # Positive Serre Intersection -/
 

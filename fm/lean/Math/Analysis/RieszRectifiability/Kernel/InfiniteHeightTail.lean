@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.EnergyFromTruncations
-import analysis.riesz_rectifiability.kernel.ShiftedHeightTail
+import Analysis.RieszRectifiability.Kernel.EnergyFromTruncations
+import Analysis.RieszRectifiability.Kernel.ShiftedHeightTail
 
 namespace OAI
 

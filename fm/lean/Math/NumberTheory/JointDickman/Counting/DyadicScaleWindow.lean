@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.GeometricDyadicPartition
+import NumberTheory.JointDickman.Amplification.GeometricDyadicPartition
 
 namespace OAI
 

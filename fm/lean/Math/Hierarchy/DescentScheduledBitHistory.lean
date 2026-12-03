@@ -1,5 +1,5 @@
-import hierarchy.DescentBoundedWorldHistory
-import hierarchy.DescentMeasuredEpoch
+import Hierarchy.DescentBoundedWorldHistory
+import Hierarchy.DescentMeasuredEpoch
 
 namespace OAI
 /-! # Actual physical branch histories through an arbitrary finite shrink schedule -/

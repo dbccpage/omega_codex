@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticEulerCancellation
+import NumberTheory.Ostmann.Quadratic.QuadraticEulerCancellation
 
 namespace OAI
 

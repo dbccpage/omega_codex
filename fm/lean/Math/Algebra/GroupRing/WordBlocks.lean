@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.ContiguousSplit
+import Algebra.GroupRing.ContiguousSplit
 
 namespace OAI
 

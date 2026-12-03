@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingConstructedLiveProductStep
+import NumberTheory.Ostmann.Arithmetic.MovingConstructedLiveProductStep
 
 namespace OAI
 

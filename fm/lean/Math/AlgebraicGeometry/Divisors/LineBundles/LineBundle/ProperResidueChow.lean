@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.ProperReciprocity
-import algebraic_geometry.divisors.line_bundles.line_bundle.ProperResidueFamily
-import algebraic_geometry.divisors.line_bundles.line_bundle.Intersection
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ProperReciprocity
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ProperResidueFamily
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.Intersection
 
 /-! # Proper Residue Chow -/
 

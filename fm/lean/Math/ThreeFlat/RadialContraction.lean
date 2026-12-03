@@ -1,4 +1,4 @@
-import geometry.hyperbolic_groups.TangentRay
+import Geometry.HyperbolicGroups.TangentRay
 
 namespace OAI
 /-! # Contracting two segments by the same arclength

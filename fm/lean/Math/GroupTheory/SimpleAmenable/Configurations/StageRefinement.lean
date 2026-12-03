@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.StageFiberSum
-import group_theory.simple_amenable.simplicial.TripleComposition
+import GroupTheory.SimpleAmenable.Configurations.StageFiberSum
+import GroupTheory.SimpleAmenable.Simplicial.TripleComposition
 
 namespace OAI
 

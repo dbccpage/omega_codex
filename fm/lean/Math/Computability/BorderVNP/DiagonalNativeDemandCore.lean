@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeCoreDirectory
-import computability.border_vnp.PackedNativeDemandPacket
+import Computability.BorderVNP.DiagonalNativeCoreDirectory
+import Computability.BorderVNP.PackedNativeDemandPacket
 
 /-! # Private coordinates selected by the same directory as the signed packet -/
 

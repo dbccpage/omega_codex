@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTTableSemantics
-import computability.near_square_root.CRTTableInputRows
-import computability.near_square_root.CRTTableCoefficients
+import Computability.NearSquareRoot.CRTTableSemantics
+import Computability.NearSquareRoot.CRTTableInputRows
+import Computability.NearSquareRoot.CRTTableCoefficients
 
 /-! # CRT offsets from the physically prepared rows
 

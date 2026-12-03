@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.global.DifferentialTransform
+import AlgebraicGeometry.Resolution.Blowups.Global.DifferentialTransform
 
 /-! # Kernel Order Equiv -/
 

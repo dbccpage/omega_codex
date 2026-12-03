@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.charts.MultiplicityRestriction
-import geometry.cat0_fillings.currents.ActionSeries
-import geometry.cat0_fillings.prism.Family
-import geometry.cat0_fillings.prism.IntegralAction
+import Geometry.CAT0Fillings.Charts.MultiplicityRestriction
+import Geometry.CAT0Fillings.Currents.ActionSeries
+import Geometry.CAT0Fillings.Prism.Family
+import Geometry.CAT0Fillings.Prism.IntegralAction
 
 namespace OAI
 

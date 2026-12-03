@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.bar.ModuleBarSuffix
-import algebra.auslander_reiten.ext.NatCubicExt
+import Algebra.AuslanderReiten.Bar.ModuleBarSuffix
+import Algebra.AuslanderReiten.Ext.NatCubicExt
 
 namespace OAI
 

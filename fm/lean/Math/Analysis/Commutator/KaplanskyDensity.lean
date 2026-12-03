@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.KaplanskyRational
-import analysis.commutator.KaplanskySelfAdjoint
+import Analysis.Commutator.KaplanskyRational
+import Analysis.Commutator.KaplanskySelfAdjoint
 
 namespace OAI
 

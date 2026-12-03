@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionComputedInitial
-import combinatorics.contingency_tables.machines.PairedCatalogProgram
+import Combinatorics.ContingencyTables.Counting.CompanionComputedInitial
+import Combinatorics.ContingencyTables.Machines.PairedCatalogProgram
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.Amenable
+import Analysis.KadisonKastler.Amenable
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 
 namespace OAI

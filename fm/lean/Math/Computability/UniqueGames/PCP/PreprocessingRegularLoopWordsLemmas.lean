@@ -1,12 +1,12 @@
 import Mathlib.Tactic.DeriveFintype
-import computability.unique_games.machines.MachineDrain
-import computability.unique_games.machines.MachineFiniteTable
-import computability.unique_games.machines.MachineInitialHeaders
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.pcp.PreprocessingRegularWords
-import computability.unique_games.pcp.PreprocessingTablesLemmas
-import computability.unique_games.pcp.RawInitialTablesLemmas
-import computability.unique_games.pcp.SourceMachine
+import Computability.UniqueGames.Machines.MachineDrain
+import Computability.UniqueGames.Machines.MachineFiniteTable
+import Computability.UniqueGames.Machines.MachineInitialHeaders
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.PCP.PreprocessingRegularWords
+import Computability.UniqueGames.PCP.PreprocessingTablesLemmas
+import Computability.UniqueGames.PCP.RawInitialTablesLemmas
+import Computability.UniqueGames.PCP.SourceMachine
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialMeanCoefficient
-import geometry.surface_immersion.geometry.FiniteQuadraticVariation
+import Geometry.SurfaceImmersion.Correction.PolynomialMeanCoefficient
+import Geometry.SurfaceImmersion.Geometry.FiniteQuadraticVariation
 
 namespace OAI
 

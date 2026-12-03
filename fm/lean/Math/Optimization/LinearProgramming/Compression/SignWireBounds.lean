@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.QueryWire
-import optimization.linear_programming.compression.BinaryCanonical
+import Optimization.LinearProgramming.Lattice.QueryWire
+import Optimization.LinearProgramming.Compression.BinaryCanonical
 
 /-! The shared cutoff bounds every individual coefficient, every intermediate
 natural in the binary packet reader, and the complete request length. -/

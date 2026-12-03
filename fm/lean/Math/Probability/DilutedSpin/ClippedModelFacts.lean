@@ -1,6 +1,6 @@
-import probability.diluted_spin.CompoundRate
-import probability.diluted_spin.FunctionalStability
-import probability.diluted_spin.UpperMoments
+import Probability.DilutedSpin.CompoundRate
+import Probability.DilutedSpin.FunctionalStability
+import Probability.DilutedSpin.UpperMoments
 
 namespace OAI
 

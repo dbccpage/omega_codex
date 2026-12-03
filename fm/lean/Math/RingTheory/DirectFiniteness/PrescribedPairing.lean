@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.PrescribedSlots
+import RingTheory.DirectFiniteness.PrescribedSlots
 
 namespace OAI
 

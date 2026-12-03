@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.primes.CanonicalTagPrimePartition
-import number_theory.jacobsthal.primes.IntervalPrimesDefinition
+import NumberTheory.Jacobsthal.Primes.CanonicalTagPrimePartition
+import NumberTheory.Jacobsthal.Primes.IntervalPrimesDefinition
 
 namespace OAI
 

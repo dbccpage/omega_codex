@@ -1,9 +1,9 @@
-import number_theory.arithmetic_groups.lattices.RegionFromKANFactors
-import number_theory.arithmetic_groups.lattices.QRMatrixReconstruction
-import number_theory.arithmetic_groups.lattices.BoundedUpperUnipotentSet
-import number_theory.arithmetic_groups.lattices.compact.TriangularConjugates
-import number_theory.arithmetic_groups.lattices.BruhatSiegelCoordinates
-import number_theory.arithmetic_groups.lattices.QRCompactTriangularTranslations
+import NumberTheory.ArithmeticGroups.Lattices.RegionFromKANFactors
+import NumberTheory.ArithmeticGroups.Lattices.QRMatrixReconstruction
+import NumberTheory.ArithmeticGroups.Lattices.BoundedUpperUnipotentSet
+import NumberTheory.ArithmeticGroups.Lattices.Compact.TriangularConjugates
+import NumberTheory.ArithmeticGroups.Lattices.BruhatSiegelCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.QRCompactTriangularTranslations
 
 /-! # Orthogonal Siegel Bruhat Reduction -/
 

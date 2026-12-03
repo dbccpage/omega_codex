@@ -1,11 +1,11 @@
-import hierarchy.DescentProfiledChosenOuterReturn
-import hierarchy.DescentProfiledMatchedInvoice
-import hierarchy.DescentProfiledDonorCharge
-import hierarchy.DescentProfiledArchiveProfileCharge
-import hierarchy.DescentProfiledRowCharge
-import hierarchy.DescentProfiledFundedRasterCharge
-import hierarchy.DescentProfiledPrimitiveCharge
-import hierarchy.DescentChosenArgumentPhase
+import Hierarchy.DescentProfiledChosenOuterReturn
+import Hierarchy.DescentProfiledMatchedInvoice
+import Hierarchy.DescentProfiledDonorCharge
+import Hierarchy.DescentProfiledArchiveProfileCharge
+import Hierarchy.DescentProfiledRowCharge
+import Hierarchy.DescentProfiledFundedRasterCharge
+import Hierarchy.DescentProfiledPrimitiveCharge
+import Hierarchy.DescentChosenArgumentPhase
 
 namespace OAI
 /-! # The attained word price for a registered ordinary descent, at the paid original row counts -/

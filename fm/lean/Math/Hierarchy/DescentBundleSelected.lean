@@ -1,6 +1,6 @@
-import hierarchy.DescentBundleQuotient
-import hierarchy.DescentBundleExpose
-import hierarchy.DescentBoundedWorldHistory
+import Hierarchy.DescentBundleQuotient
+import Hierarchy.DescentBundleExpose
+import Hierarchy.DescentBoundedWorldHistory
 
 namespace OAI
 /-! # Real selected six-party scalar calls and their whole-word retained attachments -/

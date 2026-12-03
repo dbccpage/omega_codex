@@ -1,6 +1,6 @@
 import Mathlib.GroupTheory.Perm.ViaEmbedding
-import number_theory.ostmann.characters.TemplateOneSidedPhaseQuotient
-import number_theory.ostmann.characters.TemplateParityActionsAnchors
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseQuotient
+import NumberTheory.Ostmann.Characters.TemplateParityActionsAnchors
 
 namespace OAI
 

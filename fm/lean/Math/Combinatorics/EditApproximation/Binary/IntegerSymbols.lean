@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.InputViews
+import Combinatorics.EditApproximation.Geometry.InputViews
 import Mathlib.Logic.Equiv.Nat
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

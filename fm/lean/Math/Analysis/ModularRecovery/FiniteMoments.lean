@@ -1,4 +1,4 @@
-import analysis.modular_recovery.ErgodicAverages
+import Analysis.ModularRecovery.ErgodicAverages
 
 namespace OAI
 

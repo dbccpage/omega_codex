@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.flux.CascadeFluxLocal
-import analysis.conductivity.branching.CascadeProfileDeriv
-import analysis.conductivity.flux.PotentialCurl
+import Analysis.Conductivity.Flux.CascadeFluxLocal
+import Analysis.Conductivity.Branching.CascadeProfileDeriv
+import Analysis.Conductivity.Flux.PotentialCurl
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.FourNaturalitySquares
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FourNaturalitySquares
 import Mathlib.CategoryTheory.Whiskering
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.ExternalFactorCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.AmbientCechNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.ExternalFactorCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.AmbientCechNaturality
 
 /-! # External Factor Cohomology Naturality -/
 

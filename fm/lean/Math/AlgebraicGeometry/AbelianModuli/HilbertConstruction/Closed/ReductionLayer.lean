@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coherent.ClosedDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.AnnihilatorSubobjects
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.QuasicoherentKernels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coherent.ClosedDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AnnihilatorSubobjects
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.QuasicoherentKernels
 
 /-! # Reduction Layer -/
 

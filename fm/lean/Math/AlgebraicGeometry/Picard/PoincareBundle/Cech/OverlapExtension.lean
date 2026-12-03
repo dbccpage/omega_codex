@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.AdjointCechInvariant
+import AlgebraicGeometry.Picard.PoincareBundle.AdjointCechInvariant
 import Mathlib.CategoryTheory.Adjunction.FullyFaithful
 
 /-! # Overlap Extension -/

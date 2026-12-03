@@ -1,4 +1,4 @@
-import combinatorics.square_difference.OutsideFourier
+import Combinatorics.SquareDifference.OutsideFourier
 
 namespace OAI
 

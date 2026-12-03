@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.fields.HeightCost
-import probability.spherical_field.heat.WordStability
+import Probability.SphericalField.Fields.HeightCost
+import Probability.SphericalField.Heat.WordStability
 
 namespace OAI
 

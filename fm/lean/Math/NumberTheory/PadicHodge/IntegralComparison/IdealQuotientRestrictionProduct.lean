@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.IdealQuotientEq
-import number_theory.padic_hodge.integral_comparison.module.IdealQuotientProduct
+import NumberTheory.PadicHodge.GeometricComparison.IdealQuotientEq
+import NumberTheory.PadicHodge.IntegralComparison.Module.IdealQuotientProduct
 
 /-! # Ideal Quotient Restriction Product -/
 

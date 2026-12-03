@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.LowBlock
+import Probability.ParisiFinite.LowBlock
 
 namespace OAI
 

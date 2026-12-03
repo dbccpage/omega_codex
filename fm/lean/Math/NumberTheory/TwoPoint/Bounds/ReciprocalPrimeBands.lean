@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PrimePartialSummation
-import number_theory.two_point.bounds.ThetaLogError
+import NumberTheory.TwoPoint.Bounds.PrimePartialSummation
+import NumberTheory.TwoPoint.Bounds.ThetaLogError
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

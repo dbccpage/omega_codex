@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.procedure.Fork
+import Analysis.FourierLLogL.Procedure.Fork
 
 /-! # The road seen from the input. This representation can truncate the play at transfers. -/
 open Function Set Filter

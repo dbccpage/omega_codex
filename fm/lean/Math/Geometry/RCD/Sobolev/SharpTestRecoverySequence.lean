@@ -1,5 +1,5 @@
-import geometry.rcd.transport.HopfDirichletSequence
-import geometry.rcd.sobolev.InteriorSmoothTestBounds
+import Geometry.RCD.Transport.HopfDirichletSequence
+import Geometry.RCD.Sobolev.InteriorSmoothTestBounds
 
 namespace OAI
 

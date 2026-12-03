@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.Interchange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.PoincareMultiplications
-import algebraic_geometry.picard.poincare_bundle.biextension.Compatibility
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.Interchange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.PoincareMultiplications
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.Compatibility
 
 /-! # Poincare Interchange -/
 

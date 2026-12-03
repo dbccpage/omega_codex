@@ -1,8 +1,8 @@
-import algebra.depth_five.ProductRankAssembly
-import algebra.depth_five.IntermediateFactorization
-import algebra.depth_five.IntermediateDimension
-import algebra.depth_five.BidegreeDimension
-import algebra.depth_five.BidegreeBridge
+import Algebra.DepthFive.ProductRankAssembly
+import Algebra.DepthFive.IntermediateFactorization
+import Algebra.DepthFive.IntermediateDimension
+import Algebra.DepthFive.BidegreeDimension
+import Algebra.DepthFive.BidegreeBridge
 
 namespace OAI
 

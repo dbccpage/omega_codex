@@ -1,5 +1,5 @@
-import geometry.rcd.metric.MeasuredBallLaw
-import geometry.rcd.sobolev.NestedBallCutoff
+import Geometry.RCD.Metric.MeasuredBallLaw
+import Geometry.RCD.Sobolev.NestedBallCutoff
 
 namespace OAI
 

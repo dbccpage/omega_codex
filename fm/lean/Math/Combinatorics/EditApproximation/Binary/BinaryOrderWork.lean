@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryArithmeticWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryArithmeticWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

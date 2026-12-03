@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.principal.MatrixRealization
-import representation_theory.theta.geometric.StableCMArithmetic
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.MatrixRealization
+import RepresentationTheory.Theta.Geometric.StableCMArithmetic
 
 /-! # Archimedean Discrete -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.support.LaurentChart
-import algebraic_geometry.divisors.line_bundles.laurent.FiberGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.Support.LaurentChart
+import AlgebraicGeometry.Divisors.LineBundles.Laurent.FiberGenericPoint
 
 /-! # Punctured Generic Point -/
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbePaidChordWeights
-import hierarchy.ProbeFixedPastPaidEnds
+import Hierarchy.ProbePaidChordWeights
+import Hierarchy.ProbeFixedPastPaidEnds
 
 namespace OAI
 /-! # The signed graph before a future selector extension -/

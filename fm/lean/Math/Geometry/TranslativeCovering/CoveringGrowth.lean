@@ -1,4 +1,4 @@
-import geometry.translative_covering.RadialShell
+import Geometry.TranslativeCovering.RadialShell
 
 namespace OAI
 

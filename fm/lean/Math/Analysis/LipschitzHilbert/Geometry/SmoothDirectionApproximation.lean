@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineMollification
+import Analysis.LipschitzHilbert.Fourier.LineMollification
 
 namespace OAI
 

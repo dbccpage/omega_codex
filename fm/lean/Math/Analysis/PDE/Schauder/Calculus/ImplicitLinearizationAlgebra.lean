@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.LinearizationAlgebra
+import Analysis.PDE.Schauder.Calculus.LinearizationAlgebra
 
 noncomputable section
 namespace OAI.Analysis.PDE.Schauder

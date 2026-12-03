@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.etale.ConnectedComponents
-import number_theory.padic_hodge.integral_comparison.Interfaces
+import NumberTheory.PadicHodge.IntegralComparison.Etale.ConnectedComponents
+import NumberTheory.PadicHodge.IntegralComparison.Interfaces
 
 /-! # Etale Degree Zero -/
 

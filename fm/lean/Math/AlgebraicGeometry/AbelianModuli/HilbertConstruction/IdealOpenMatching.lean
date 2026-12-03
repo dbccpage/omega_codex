@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.IdealGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.directed.OpenRefinement
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IdealGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Directed.OpenRefinement
 
 /-! # Ideal Open Matching -/
 

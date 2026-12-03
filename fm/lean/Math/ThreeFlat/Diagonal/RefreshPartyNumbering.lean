@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshPartyMeaning
-import three_flat.diagonal.CompressorHalfPorts
+import ThreeFlat.Diagonal.RefreshPartyMeaning
+import ThreeFlat.Diagonal.CompressorHalfPorts
 
 namespace OAI
 /-! # The refresh lookup uses exactly the half ordinals in retained node records -/

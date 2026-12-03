@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.finite_laws.LinearEvenMoment
-import probability.binary_sweep.young_theory.HookInducedMoment
-import probability.binary_sweep.matrix_bounds.BlockTrace
+import Probability.BinarySweep.FiniteLaws.LinearEvenMoment
+import Probability.BinarySweep.YoungTheory.HookInducedMoment
+import Probability.BinarySweep.MatrixBounds.BlockTrace
 
 namespace OAI
 

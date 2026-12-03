@@ -1,7 +1,7 @@
-import hierarchy.DescentContactNumbers
-import hierarchy.DescentContactCodes
-import hierarchy.DescentPackedWords
-import hierarchy.ProtocolRAMPortRanks
+import Hierarchy.DescentContactNumbers
+import Hierarchy.DescentContactCodes
+import Hierarchy.DescentPackedWords
+import Hierarchy.ProtocolRAMPortRanks
 import Mathlib.Data.Nat.Pairing
 
 namespace OAI

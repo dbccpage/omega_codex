@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.BoundaryForwardScaling
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryForwardScaling
 
 namespace OAI
 

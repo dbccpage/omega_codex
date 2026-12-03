@@ -1,4 +1,4 @@
-import three_flat.diagonal.RefreshStageNav
+import ThreeFlat.Diagonal.RefreshStageNav
 
 namespace OAI
 /-! # Refresh directory reads and materialized row descriptors -/

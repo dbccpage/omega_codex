@@ -1,4 +1,4 @@
-import analysis.o_infinity.CocycleFlip
+import Analysis.OInfinity.CocycleFlip
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.contact.GlobalSupport
-import analysis.biholder_transport.regularity.EuclideanUpper
+import Analysis.BiholderTransport.Contact.GlobalSupport
+import Analysis.BiholderTransport.Regularity.EuclideanUpper
 
 namespace OAI
 

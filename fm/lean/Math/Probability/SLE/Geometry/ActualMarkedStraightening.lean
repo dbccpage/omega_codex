@@ -1,4 +1,4 @@
-import probability.sle.geometry.CompleteAccessGuide
+import Probability.SLE.Geometry.CompleteAccessGuide
 
 namespace OAI
 

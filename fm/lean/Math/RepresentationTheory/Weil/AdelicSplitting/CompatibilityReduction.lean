@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.GraphReduction
+import RepresentationTheory.Weil.AdelicSplitting.GraphReduction
 
 /-! # Compatibility Reduction -/
 

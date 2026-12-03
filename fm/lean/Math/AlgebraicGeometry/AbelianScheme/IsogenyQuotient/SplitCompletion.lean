@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.Arithmetic
+import AlgebraicGeometry.PELModuli.CMPoints.Arithmetic
 import Mathlib.RingTheory.Nakayama
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 

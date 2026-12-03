@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.Intertwiner
-import analysis.kadison_kastler.CompleteCommutantDistance
+import Analysis.KadisonKastler.Intertwiner
+import Analysis.KadisonKastler.CompleteCommutantDistance
 
 namespace OAI
 

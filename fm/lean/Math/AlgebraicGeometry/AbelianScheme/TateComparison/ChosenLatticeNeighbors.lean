@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.LatticeNeighbor
+import AlgebraicGeometry.AbelianScheme.TateComparison.LatticeNeighbor
 
 /-! # Chosen Lattice Neighbors -/
 

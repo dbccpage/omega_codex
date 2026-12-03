@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.ExponentialRecipe
+import Combinatorics.VariableWL.ExponentialRecipe
 
 namespace OAI
 

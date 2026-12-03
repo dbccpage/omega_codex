@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Threshold
+import Geometry.Convex.GeneralMahler.Threshold
 
 namespace OAI
 /-! Divided difference evaluated on two possibly different frames. -/

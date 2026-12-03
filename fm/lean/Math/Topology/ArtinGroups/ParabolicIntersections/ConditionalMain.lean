@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.NonCliqueDynamics
-import topology.artin_groups.parabolic_intersections.AcyclicTwist
+import Topology.ArtinGroups.ParabolicIntersections.NonCliqueDynamics
+import Topology.ArtinGroups.ParabolicIntersections.AcyclicTwist
 
 namespace OAI
 

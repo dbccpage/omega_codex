@@ -1,4 +1,4 @@
-import probability.first_passage.CharacteristicLengths
+import Probability.FirstPassage.CharacteristicLengths
 
 namespace OAI
 

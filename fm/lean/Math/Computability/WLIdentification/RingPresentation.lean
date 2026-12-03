@@ -1,4 +1,4 @@
-import computability.wl_identification.TypedArithmetic
+import Computability.WLIdentification.TypedArithmetic
 
 namespace OAI
 

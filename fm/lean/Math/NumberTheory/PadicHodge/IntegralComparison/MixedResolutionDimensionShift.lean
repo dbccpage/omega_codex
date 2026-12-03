@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.mapped.AugmentedCycleMaps
-import number_theory.padic_hodge.integral_comparison.contravariant.ResolutionShift
-import number_theory.padic_hodge.integral_comparison.ext.SourceMappedSequenceConnecting
+import NumberTheory.PadicHodge.IntegralComparison.Mapped.AugmentedCycleMaps
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ResolutionShift
+import NumberTheory.PadicHodge.IntegralComparison.Ext.SourceMappedSequenceConnecting
 
 /-! # Mixed Resolution Dimension Shift -/
 

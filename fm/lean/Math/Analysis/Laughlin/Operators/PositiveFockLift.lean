@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Complex.Order
 import Mathlib.LinearAlgebra.Matrix.PosDef
-import analysis.laughlin.fock.Hamiltonian
+import Analysis.Laughlin.Fock.Hamiltonian
 
 namespace OAI
 

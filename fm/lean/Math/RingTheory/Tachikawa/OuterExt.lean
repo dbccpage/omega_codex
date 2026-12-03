@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.OuterTensor
+import RingTheory.Tachikawa.OuterTensor
 
 namespace OAI
 

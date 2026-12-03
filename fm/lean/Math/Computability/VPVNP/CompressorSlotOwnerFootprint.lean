@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSlotLevelRun
-import computability.vpvnp.CompressorRecordsOrdinalFootprint
-import computability.vpvnp.RAMChoicePrefix
+import Computability.VPVNP.CompressorSlotLevelRun
+import Computability.VPVNP.CompressorRecordsOrdinalFootprint
+import Computability.VPVNP.RAMChoicePrefix
 
 /-!
 # External addresses touched by the endpoint-owner scans

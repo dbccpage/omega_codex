@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.TangentSource
-import analysis.pde.elliptic.boundary.TraceHolder
+import Analysis.PDE.Elliptic.Boundary.TangentSource
+import Analysis.PDE.Elliptic.Boundary.TraceHolder
 
 /-! The differentiated chart equation for the actual potential, rather
 than an arbitrary extension of its stored jet. -/

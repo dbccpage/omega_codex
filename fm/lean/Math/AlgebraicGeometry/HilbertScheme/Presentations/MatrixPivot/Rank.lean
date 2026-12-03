@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.matrix_pivot.PivotCokernel
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixPivot.PivotCokernel
 import Mathlib.RingTheory.Grassmannian
 
 /-! # Rank -/

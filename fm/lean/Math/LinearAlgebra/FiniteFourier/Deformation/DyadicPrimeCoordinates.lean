@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.deformation.DyadicPrimePresentation
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeCRT
+import LinearAlgebra.FiniteFourier.Deformation.DyadicPrimePresentation
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeCRT
 
 /-! # The scalar and binomial coordinate change on a dyadic-list prime axis
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.DiagonalModule
-import algebraic_geometry.cycle_class.thom.tor_algebra.ExternalTensorSquare
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.DiagonalModule
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.ExternalTensorSquare
 import Mathlib.CategoryTheory.Monoidal.Tor
 
 /-! # Diagonal Comparison -/

@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveProgramTerminalStage
-import computability.vpvnp.LiveExponentOperands
-import computability.vpvnp.LivePairExponentCount
+import Computability.VPVNP.LiveProgramTerminalStage
+import Computability.VPVNP.LiveExponentOperands
+import Computability.VPVNP.LivePairExponentCount
 
 /-! # The terminal exponent test in the linked first-half group
 

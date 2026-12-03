@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOriginalHeaderRoom
-import hierarchy.ProtocolRAMPrefixAgreement
+import Hierarchy.DescentDatedOriginalHeaderRoom
+import Hierarchy.ProtocolRAMPrefixAgreement
 
 namespace OAI
 /-! # The original, previous, and newborn headers on one physical operand-preparation execution -/

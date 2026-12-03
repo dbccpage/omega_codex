@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.CohomologyComparison
-import algebraic_geometry.quotients.finite_descent.OpenModule
+import AlgebraicGeometry.PELModuli.IntegralModel.CohomologyComparison
+import AlgebraicGeometry.Quotients.FiniteDescent.OpenModule
 
 /-! # Supported Modules -/
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.ActualComparison
-import number_theory.totient_asymptotic.CollisionCanceled
+import NumberTheory.TotientAsymptotic.ActualComparison
+import NumberTheory.TotientAsymptotic.CollisionCanceled
 
 namespace OAI
 

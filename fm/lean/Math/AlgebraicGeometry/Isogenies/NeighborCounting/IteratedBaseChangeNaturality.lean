@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.BlockGroupComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.BlockGroupComparison
 
 /-! # Iterated Base Change Naturality -/
 

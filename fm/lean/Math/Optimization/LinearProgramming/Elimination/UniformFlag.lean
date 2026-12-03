@@ -1,4 +1,4 @@
-import optimization.linear_programming.elimination.UniformAccess
+import Optimization.LinearProgramming.Elimination.UniformAccess
 
 /-! Fixed active-flag routines for the adaptive basis scan. The determinant is in scalar
 register 6. Index registers 18 and 19 give the flag array and the current candidate. -/

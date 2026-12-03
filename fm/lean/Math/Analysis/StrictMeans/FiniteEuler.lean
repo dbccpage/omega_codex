@@ -1,4 +1,4 @@
-import analysis.strict_means.GridSupport
+import Analysis.StrictMeans.GridSupport
 
 namespace OAI
 

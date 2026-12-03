@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.ExponentialEvolution
+import MathematicalPhysics.Heisenberg.ExponentialEvolution
 
 namespace OAI
 

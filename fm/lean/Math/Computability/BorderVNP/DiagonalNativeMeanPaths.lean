@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativeCorePaths
-import computability.border_vnp.DiagonalPhysicalMeanOwner
-import computability.border_vnp.DiagonalBottomChoices
+import Computability.BorderVNP.DiagonalNativeCorePaths
+import Computability.BorderVNP.DiagonalPhysicalMeanOwner
+import Computability.BorderVNP.DiagonalBottomChoices
 
 /-! # Recovered original witnesses and passing paths on the selected native cube placement -/
 

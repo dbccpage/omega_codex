@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketFields
+import Computability.BorderVNP.CellPacketFields
 import Mathlib.Data.List.GetD
 
 /-! # Relocating site-local box references into the merged cell directory -/

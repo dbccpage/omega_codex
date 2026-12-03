@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.IntegralFinsuppFunctor
-import group_theory.polycyclic_recognition.algebra.TwistedBilateralDifference
+import GroupTheory.PolycyclicRecognition.Analysis.IntegralFinsuppFunctor
+import GroupTheory.PolycyclicRecognition.Algebra.TwistedBilateralDifference
 import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology
 
 namespace OAI

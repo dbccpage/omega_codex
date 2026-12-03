@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.ConformalBoundaryChart
+import Analysis.CircleDomains.Reflection.ConformalBoundaryChart
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.SubexpNormalizeProgram
-import algorithms.subexponential_sat.ListRegisterProgram
-import algorithms.subexponential_sat.BitProgramSpace
-import algorithms.subexponential_sat.ExecWorklistProgram
+import Algorithms.SubexponentialSAT.SubexpNormalizeProgram
+import Algorithms.SubexponentialSAT.ListRegisterProgram
+import Algorithms.SubexponentialSAT.BitProgramSpace
+import Algorithms.SubexponentialSAT.ExecWorklistProgram
 
 /-! Concrete LIFO storage for normalized formula bodies.
 

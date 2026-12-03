@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.PresheafTensorPullbackIso
-import algebraic_geometry.picard.homomorphisms.SchemeGroup
+import AlgebraicGeometry.Picard.Homomorphisms.PresheafTensorPullbackIso
+import AlgebraicGeometry.Picard.Homomorphisms.SchemeGroup
 import Mathlib.Algebra.Category.Grp.Basic
 
 /-! # Scheme Pullback -/

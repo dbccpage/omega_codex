@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateMaskPeriodPrice
-import hierarchy.DescentResetReceivedVolume
-import three_flat.routing.CallBatches
+import Hierarchy.DescentPrivateMaskPeriodPrice
+import Hierarchy.DescentResetReceivedVolume
+import ThreeFlat.Routing.CallBatches
 
 namespace OAI
 /-! The private mask dictionaries are shared by every old rack and every projected field. -/

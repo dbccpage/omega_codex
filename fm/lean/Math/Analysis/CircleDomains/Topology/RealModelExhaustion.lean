@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.transfer.CountableRealTransfer
-import analysis.circle_domains.selection.RealStageEstimates
-import analysis.circle_domains.topology.SphereCoreExhaustion
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Transfer.CountableRealTransfer
+import Analysis.CircleDomains.Selection.RealStageEstimates
+import Analysis.CircleDomains.Topology.SphereCoreExhaustion
 
 namespace OAI
 

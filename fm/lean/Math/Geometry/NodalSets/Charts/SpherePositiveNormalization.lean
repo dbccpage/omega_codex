@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.SphereNormalizedSimpleUniqueness
+import Geometry.NodalSets.Charts.SphereNormalizedSimpleUniqueness
 
 namespace OAI
 

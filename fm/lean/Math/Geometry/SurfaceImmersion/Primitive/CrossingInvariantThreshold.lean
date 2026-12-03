@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.CrossingThreshold
+import Geometry.SurfaceImmersion.Primitive.CrossingThreshold
 
 namespace OAI
 

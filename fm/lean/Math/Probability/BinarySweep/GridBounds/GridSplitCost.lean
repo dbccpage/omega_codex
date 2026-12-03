@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.grid_bounds.GridSplit
-import probability.binary_sweep.grid_bounds.GridProjectedMoment
-import probability.binary_sweep.young_theory.HookHilbertOccurrence
+import Probability.BinarySweep.GridBounds.GridSplit
+import Probability.BinarySweep.GridBounds.GridProjectedMoment
+import Probability.BinarySweep.YoungTheory.HookHilbertOccurrence
 
 namespace OAI
 

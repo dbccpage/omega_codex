@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.punctured.ProductCharts
-import algebraic_geometry.divisors.line_bundles.global.SpecializationComparison
+import AlgebraicGeometry.Divisors.LineBundles.Punctured.ProductCharts
+import AlgebraicGeometry.Divisors.LineBundles.Global.SpecializationComparison
 
 /-! # Point -/
 

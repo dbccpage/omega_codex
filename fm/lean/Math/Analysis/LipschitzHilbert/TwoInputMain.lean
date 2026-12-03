@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ThreeInputMain
-import analysis.lipschitz_hilbert.estimates.HorizontalHilbertProof
+import Analysis.LipschitzHilbert.Estimates.ThreeInputMain
+import Analysis.LipschitzHilbert.Estimates.HorizontalHilbertProof
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.BalancedBox
+import Combinatorics.ContingencyTables.Transport.BalancedBox
 
 namespace OAI
 

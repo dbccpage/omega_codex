@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalSelectionProgram
-import combinatorics.edit_approximation.refinement.PhysicalRefinementLocality
+import Combinatorics.EditApproximation.Refinement.PhysicalSelectionProgram
+import Combinatorics.EditApproximation.Refinement.PhysicalRefinementLocality
 
 namespace OAI
 

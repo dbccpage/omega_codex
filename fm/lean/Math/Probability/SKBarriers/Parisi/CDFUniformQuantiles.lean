@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.parisi.QuantileChain
-import probability.sk_barriers.parisi.CDFQuantileInverse
+import Probability.SKBarriers.Parisi.QuantileChain
+import Probability.SKBarriers.Parisi.CDFQuantileInverse
 
 namespace OAI
 

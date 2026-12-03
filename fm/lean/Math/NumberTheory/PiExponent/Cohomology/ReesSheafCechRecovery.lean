@@ -1,10 +1,10 @@
-import number_theory.pi_exponent.ampleness.ReesProductAugmentation
-import number_theory.pi_exponent.approximation.AdditiveKernelTransport
-import number_theory.pi_exponent.cohomology.CechZeroAdditive
-import number_theory.pi_exponent.cohomology.FreeCechSections
-import number_theory.pi_exponent.cohomology.ReesCechRecovery
-import number_theory.pi_exponent.cohomology.ReesCohomologySetup
-import number_theory.pi_exponent.cohomology.ReesSheafCechNaturality
+import NumberTheory.PiExponent.Ampleness.ReesProductAugmentation
+import NumberTheory.PiExponent.Approximation.AdditiveKernelTransport
+import NumberTheory.PiExponent.Cohomology.CechZeroAdditive
+import NumberTheory.PiExponent.Cohomology.FreeCechSections
+import NumberTheory.PiExponent.Cohomology.ReesCechRecovery
+import NumberTheory.PiExponent.Cohomology.ReesCohomologySetup
+import NumberTheory.PiExponent.Cohomology.ReesSheafCechNaturality
 
 namespace OAI
 

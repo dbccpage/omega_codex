@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.real.BallPELHecke
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Real.BallPELHecke
 
 /-! # Ball PEL Origin -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWeightedFluxBalance
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWeightedFluxBalance
 
 namespace OAI
 

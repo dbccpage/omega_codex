@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CodeSearchProgramCallback
-import algorithms.subexponential_sat.RecordMappedPrograms
-import algorithms.subexponential_sat.sqrt_log.LocalCodeSearch
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSearchProgramCallback
+import Algorithms.SubexponentialSAT.RecordMappedPrograms
+import Algorithms.SubexponentialSAT.SqrtLog.LocalCodeSearch
 
 namespace OAI.Algorithms
 

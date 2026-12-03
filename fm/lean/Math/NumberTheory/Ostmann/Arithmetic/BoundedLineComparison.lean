@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.ArithmeticLineComparison
-import number_theory.ostmann.arithmetic.ArithmeticHistoryLines
+import NumberTheory.Ostmann.Arithmetic.ArithmeticLineComparison
+import NumberTheory.Ostmann.Arithmetic.ArithmeticHistoryLines
 
 namespace OAI
 

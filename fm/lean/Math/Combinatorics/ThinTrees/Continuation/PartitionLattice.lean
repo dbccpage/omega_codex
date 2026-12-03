@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.metric.CompactCharging
+import Combinatorics.ThinTrees.Metric.CompactCharging
 
 namespace OAI
 

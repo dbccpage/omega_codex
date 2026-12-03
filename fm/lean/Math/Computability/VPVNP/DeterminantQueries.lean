@@ -1,5 +1,5 @@
-import computability.vpvnp.DeterminantQueryBounds
-import computability.vpvnp.RankQuery
+import Computability.VPVNP.DeterminantQueryBounds
+import Computability.VPVNP.RankQuery
 
 /-!
 # Computing matrix rank by querying a weighted determinant

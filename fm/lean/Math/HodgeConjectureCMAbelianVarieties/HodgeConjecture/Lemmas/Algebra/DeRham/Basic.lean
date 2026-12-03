@@ -16,7 +16,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebra.de_rham.Basic
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Definitions.Algebra.DeRham.Basic
 
 namespace OAI.Algebra.DeRham.BasicSquared
 

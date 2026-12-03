@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.IntrinsicBallisticity
-import probability.benjamini_schramm.IntrinsicRadiusUpper
-import probability.benjamini_schramm.IntrinsicRadiusLower
+import Probability.BenjaminiSchramm.IntrinsicBallisticity
+import Probability.BenjaminiSchramm.IntrinsicRadiusUpper
+import Probability.BenjaminiSchramm.IntrinsicRadiusLower
 
 namespace OAI
 

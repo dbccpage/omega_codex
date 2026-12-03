@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.PicardFaithfullyFlat
-import representation_theory.theta.geometric.ParameterizedHomogeneousPicard
-import representation_theory.theta.geometric.HomogeneousSheafInjection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.PicardFaithfullyFlat
+import RepresentationTheory.Theta.Geometric.ParameterizedHomogeneousPicard
+import RepresentationTheory.Theta.Geometric.HomogeneousSheafInjection
 
 /-! # Poincare Second Axis -/
 

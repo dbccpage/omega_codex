@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainLayoutWordBounds
-import algorithms.subexponential_sat.SubexpMainAssignment
-import algorithms.subexponential_sat.SubexpMainUniversalTypes
-import algorithms.subexponential_sat.subexp.AssignmentFrontendBounds
-import algorithms.subexponential_sat.subexp.PackingTupleBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainLayoutWordBounds
+import Algorithms.SubexponentialSAT.SubexpMainAssignment
+import Algorithms.SubexponentialSAT.SubexpMainUniversalTypes
+import Algorithms.SubexponentialSAT.Subexp.AssignmentFrontendBounds
+import Algorithms.SubexponentialSAT.Subexp.PackingTupleBounds
 
 namespace OAI.Algorithms
 

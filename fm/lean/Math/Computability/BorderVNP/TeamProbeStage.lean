@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamTapeInputEmitWord
+import Computability.BorderVNP.TeamTapeInputEmitWord
 import Mathlib.Tactic.FinCases
 
 /-! # Staging and appending one physical half of a team memory probe -/

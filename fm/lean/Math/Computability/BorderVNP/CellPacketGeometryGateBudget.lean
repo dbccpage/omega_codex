@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryCounts
+import Computability.BorderVNP.CellPacketGeometryCounts
 
 /-! # Gate charges of both public sparse word and descriptor sorts
 

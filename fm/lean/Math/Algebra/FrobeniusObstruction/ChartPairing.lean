@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.frobenius_obstruction.ResiduePairing
-import algebra.frobenius_obstruction.NormalPrimitives
+import Algebra.FrobeniusObstruction.ResiduePairing
+import Algebra.FrobeniusObstruction.NormalPrimitives
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.EventMeasurability
-import probability.unimodular_percolation.deformation.ClusterProducts
-import probability.unimodular_percolation.escape.CollisionTails
+import Probability.BenjaminiSchramm.EventMeasurability
+import Probability.UnimodularPercolation.Deformation.ClusterProducts
+import Probability.UnimodularPercolation.Escape.CollisionTails
 
 namespace OAI
 

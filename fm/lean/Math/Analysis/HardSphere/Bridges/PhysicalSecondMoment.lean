@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.bridges.ReferenceHit
-import analysis.hard_sphere.comparison.FrozenLikelihood
-import analysis.hard_sphere.bridges.RouteInsertion
+import Analysis.HardSphere.Bridges.ReferenceHit
+import Analysis.HardSphere.Comparison.FrozenLikelihood
+import Analysis.HardSphere.Bridges.RouteInsertion
 
 namespace OAI
 

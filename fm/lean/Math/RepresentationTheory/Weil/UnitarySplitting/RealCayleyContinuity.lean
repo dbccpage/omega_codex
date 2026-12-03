@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.RealCayleyEnergyDeterminant
-import representation_theory.weil.unitary_splitting.RealCanonicalCayley
-import representation_theory.weil.unitary_splitting.Weak
+import RepresentationTheory.Weil.UnitarySplitting.RealCayleyEnergyDeterminant
+import RepresentationTheory.Weil.UnitarySplitting.RealCanonicalCayley
+import RepresentationTheory.Weil.UnitarySplitting.Weak
 
 /-! # Real Cayley Continuity -/
 

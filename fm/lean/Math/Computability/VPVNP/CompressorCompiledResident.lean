@@ -1,10 +1,10 @@
-import computability.vpvnp.CompressorDetailedResident
-import computability.vpvnp.CompressorSelectedChildDirectory
-import computability.vpvnp.CompressorSelectedPayloadReadback
-import computability.vpvnp.CompressorRefreshPayloadHistory
-import computability.vpvnp.PairShrinkResidentHeaderWords
-import computability.vpvnp.PairShrinkResidentSources
-import computability.vpvnp.PairShrinkPhysicalSourceBounds
+import Computability.VPVNP.CompressorDetailedResident
+import Computability.VPVNP.CompressorSelectedChildDirectory
+import Computability.VPVNP.CompressorSelectedPayloadReadback
+import Computability.VPVNP.CompressorRefreshPayloadHistory
+import Computability.VPVNP.PairShrinkResidentHeaderWords
+import Computability.VPVNP.PairShrinkResidentSources
+import Computability.VPVNP.PairShrinkPhysicalSourceBounds
 
 /-!
 # Resident data from the two compiled compressor passes

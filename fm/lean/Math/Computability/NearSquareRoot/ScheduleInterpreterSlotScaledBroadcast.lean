@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleInterpreterSlotScaledSeed
-import computability.near_square_root.ScheduleInterpreterSlotInstall
+import Computability.NearSquareRoot.ScheduleInterpreterSlotScaledSeed
+import Computability.NearSquareRoot.ScheduleInterpreterSlotInstall
 import Batteries.Tactic.OpenPrivate
 
 /-! # Broadcasting a measured fence to every head

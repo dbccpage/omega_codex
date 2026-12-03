@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.Conjugacy
-import geometry.singular_homology.HomologyTransfer
+import Dynamics.EntropyCounterexample.Conjugacy
+import Geometry.SingularHomology.HomologyTransfer
 
 namespace OAI
 

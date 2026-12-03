@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.BoundaryExpansion
-import combinatorics.honeycomb_chords.SpectralCommutation
+import Combinatorics.HoneycombChords.BoundaryExpansion
+import Combinatorics.HoneycombChords.SpectralCommutation
 
 namespace OAI
 

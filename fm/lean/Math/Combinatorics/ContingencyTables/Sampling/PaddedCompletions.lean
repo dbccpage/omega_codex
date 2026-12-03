@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.RowColumnPenalties
+import Combinatorics.ContingencyTables.Transport.RowColumnPenalties
 
 namespace OAI
 

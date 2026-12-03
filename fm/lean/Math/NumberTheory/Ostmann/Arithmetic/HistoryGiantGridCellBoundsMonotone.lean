@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.PrimeCellActualErrorBudgetBasic
+import NumberTheory.Ostmann.Arithmetic.PrimeCellActualErrorBudgetBasic
 
 namespace OAI
 

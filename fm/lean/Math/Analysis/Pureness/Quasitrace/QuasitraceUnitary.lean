@@ -1,4 +1,4 @@
-import analysis.pureness.quasitrace.QuasitracePullback
+import Analysis.Pureness.Quasitrace.QuasitracePullback
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 
 namespace OAI

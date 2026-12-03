@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceVolumePins
-import three_flat.diagonal.TraceBitPins
-import three_flat.diagonal.TraceDiagonalBudget
-import three_flat.ram.CapacityPadding
+import ThreeFlat.Diagonal.TraceVolumePins
+import ThreeFlat.Diagonal.TraceBitPins
+import ThreeFlat.Diagonal.TraceDiagonalBudget
+import ThreeFlat.RAM.CapacityPadding
 
 namespace OAI
 /-! # Tracing fixed native programs with a single common table at each diagonal scale -/

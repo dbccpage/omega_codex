@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveRecursionNumericsBasic
+import NumberTheory.Ostmann.QuadraticSieveRecursionNumericsBasic
 
 namespace OAI
 

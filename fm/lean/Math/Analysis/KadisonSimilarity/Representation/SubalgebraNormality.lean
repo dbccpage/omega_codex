@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.TracialNormalityCriterion
+import Analysis.KadisonSimilarity.Tracial.TracialNormalityCriterion
 
 namespace OAI
 

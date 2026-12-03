@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.PolynomialShearBCH
+import Combinatorics.Progressions.Nilpotent.PolynomialShearBCH
 
 namespace OAI
 

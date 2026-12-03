@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.BulkSeparatedPrimeBound
-import number_theory.ostmann.construction.PrimeRestorationDifference
-import number_theory.ostmann.construction.SignedBulkGain
+import NumberTheory.Ostmann.Arithmetic.BulkSeparatedPrimeBound
+import NumberTheory.Ostmann.Construction.PrimeRestorationDifference
+import NumberTheory.Ostmann.Construction.SignedBulkGain
 
 namespace OAI
 

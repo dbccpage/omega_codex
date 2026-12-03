@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.HeavyProcess
+import Combinatorics.UniformKServer.HeavyProcess
 
 namespace OAI
 

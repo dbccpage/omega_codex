@@ -1,6 +1,6 @@
 import Mathlib.NumberTheory.Padics.PadicVal.Basic
-import combinatorics.progressions.lattices.CRTPrescribedProductStep
-import combinatorics.progressions.lattices.CRTValuationProduct
+import Combinatorics.Progressions.Lattices.CRTPrescribedProductStep
+import Combinatorics.Progressions.Lattices.CRTValuationProduct
 
 namespace OAI
 

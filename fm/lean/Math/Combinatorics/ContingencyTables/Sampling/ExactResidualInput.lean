@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.ExactSamplingParameters
-import combinatorics.contingency_tables.sampling.ExactMatrixTrial
-import combinatorics.contingency_tables.machines.ScheduledResidualLaw
+import Combinatorics.ContingencyTables.Sampling.ExactSamplingParameters
+import Combinatorics.ContingencyTables.Sampling.ExactMatrixTrial
+import Combinatorics.ContingencyTables.Machines.ScheduledResidualLaw
 
 namespace OAI
 

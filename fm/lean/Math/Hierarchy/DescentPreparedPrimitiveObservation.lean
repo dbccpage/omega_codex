@@ -1,4 +1,4 @@
-import hierarchy.DescentPreparedPrimitiveRole
+import Hierarchy.DescentPreparedPrimitiveRole
 
 namespace OAI
 /-! # One measured prior bank establishes every active depth and every zero guard of the primitive publisher -/

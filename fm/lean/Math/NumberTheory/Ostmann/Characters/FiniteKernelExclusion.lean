@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.KernelPairSelection
+import NumberTheory.Ostmann.Quadratic.KernelPairSelection
 
 namespace OAI
 

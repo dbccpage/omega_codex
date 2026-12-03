@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.affine_bundle.Localization
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.Localization
 
 /-! # Cartesian Complement Range -/
 

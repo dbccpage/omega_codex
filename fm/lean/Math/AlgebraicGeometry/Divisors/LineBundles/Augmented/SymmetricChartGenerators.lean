@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.augmented.SymmetricChart
-import algebraic_geometry.divisors.line_bundles.graded.ChartAddition
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.SymmetricChart
+import AlgebraicGeometry.Divisors.LineBundles.Graded.ChartAddition
 
 /-! # Symmetric Chart Generators -/
 

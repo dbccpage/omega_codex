@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.NaturalSmallChains
-import algebraic_geometry.cycle_class.geometric.SmallMayerVietoris
+import AlgebraicTopology.Cohomology.Singular.NaturalSmallChains
+import AlgebraicGeometry.CycleClass.Geometric.SmallMayerVietoris
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 
 /-! # Controlled Chain Support -/

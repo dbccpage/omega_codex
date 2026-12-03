@@ -1,7 +1,7 @@
-import combinatorics.progressions.geometry.AllocatedChartIdealModelBound
-import combinatorics.progressions.geometry.AllocatedSlicedOneCubeRowTransport
-import combinatorics.progressions.geometry.AllocatedSlicedRowIdealSupport
-import combinatorics.progressions.probability.AllocatedSlicedCoveredExpectation
+import Combinatorics.Progressions.Geometry.AllocatedChartIdealModelBound
+import Combinatorics.Progressions.Geometry.AllocatedSlicedOneCubeRowTransport
+import Combinatorics.Progressions.Geometry.AllocatedSlicedRowIdealSupport
+import Combinatorics.Progressions.Probability.AllocatedSlicedCoveredExpectation
 
 namespace OAI
 

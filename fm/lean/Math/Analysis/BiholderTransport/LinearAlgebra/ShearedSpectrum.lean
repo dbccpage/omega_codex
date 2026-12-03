@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.ShearedOperator
+import Analysis.BiholderTransport.LinearAlgebra.ShearedOperator
 
 namespace OAI
 

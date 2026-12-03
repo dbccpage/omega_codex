@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective_finite.EtaleAdjunction
-import number_theory.padic_hodge.integral_comparison.projective_coefficient.UnitMap
-import number_theory.padic_hodge.integral_comparison.finite_etale.ModuleTrace
-import number_theory.padic_hodge.integral_comparison.closed.HomUnitEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.EtaleAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveCoefficient.UnitMap
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.ModuleTrace
+import NumberTheory.PadicHodge.IntegralComparison.Closed.HomUnitEvaluation
 
 /-! # Adjunction Trace -/
 

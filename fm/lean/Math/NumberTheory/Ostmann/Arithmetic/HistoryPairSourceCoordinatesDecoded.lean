@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryCompensationRepresentativePatternsDecoded
-import number_theory.ostmann.arithmetic.HistoryPairSourceCoordinatesBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationRepresentativePatternsDecoded
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceCoordinatesBasic
 
 namespace OAI
 

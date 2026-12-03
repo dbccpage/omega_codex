@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.process.CommonNeighbors
+import Combinatorics.TriangleRemoval.Process.CommonNeighbors
 
 namespace OAI
 

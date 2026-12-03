@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.half.wave.LowKernel
+import Analysis.Fourier.WavePackets.Half.Wave.LowKernel
 
 open OAI.Analysis.Fourier.Wave
 

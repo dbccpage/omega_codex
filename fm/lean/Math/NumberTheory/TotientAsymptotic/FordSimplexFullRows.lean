@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FordSimplexRows
+import NumberTheory.TotientAsymptotic.FordSimplexRows
 
 namespace OAI
 

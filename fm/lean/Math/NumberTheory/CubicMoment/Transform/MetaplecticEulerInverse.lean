@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticEulerFactor
-import number_theory.cubic_moment.estimates.IdealDirichletBounds
+import NumberTheory.CubicMoment.Transform.MetaplecticEulerFactor
+import NumberTheory.CubicMoment.Estimates.IdealDirichletBounds
 
 namespace OAI
 

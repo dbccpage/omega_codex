@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.WeightedStripKernel
-import analysis.kadison_kastler.ModularSpectralPhase
-import analysis.kadison_kastler.CharacterContinuity
+import Analysis.KadisonKastler.WeightedStripKernel
+import Analysis.KadisonKastler.ModularSpectralPhase
+import Analysis.KadisonKastler.CharacterContinuity
 
 namespace OAI
 

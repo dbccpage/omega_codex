@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ReferenceOperatorStability
-import geometry.surface_immersion.atlas.InducedMetricReadTolerance
+import Geometry.SurfaceImmersion.Geometry.ReferenceOperatorStability
+import Geometry.SurfaceImmersion.Atlas.InducedMetricReadTolerance
 
 namespace OAI
 

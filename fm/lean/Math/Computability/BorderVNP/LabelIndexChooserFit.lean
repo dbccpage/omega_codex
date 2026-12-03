@@ -1,7 +1,7 @@
-import computability.border_vnp.LabelIndexChooserSpace
-import computability.border_vnp.CubeLabelPassFit
-import computability.border_vnp.CubeLabelTraffic
-import computability.border_vnp.CubeLabelISARealization
+import Computability.BorderVNP.LabelIndexChooserSpace
+import Computability.BorderVNP.CubeLabelPassFit
+import Computability.BorderVNP.CubeLabelTraffic
+import Computability.BorderVNP.CubeLabelISARealization
 
 /-! # Fit of the complete label program on the indexed traffic table -/
 

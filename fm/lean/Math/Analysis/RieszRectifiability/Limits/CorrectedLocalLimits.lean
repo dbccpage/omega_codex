@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.MeanCorrectionAdmissible
-import analysis.riesz_rectifiability.kernel.CorrectedSingularTests
+import Analysis.RieszRectifiability.Kernel.MeanCorrectionAdmissible
+import Analysis.RieszRectifiability.Kernel.CorrectedSingularTests
 
 namespace OAI
 

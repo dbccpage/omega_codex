@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_witt.FrameTransition
-import number_theory.padic_hodge.integral_comparison.bounded_level.FrameMap
-import number_theory.padic_hodge.integral_comparison.bounded_frame.SectionChange
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.FrameTransition
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.FrameMap
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.SectionChange
 
 /-! # Level Map -/
 

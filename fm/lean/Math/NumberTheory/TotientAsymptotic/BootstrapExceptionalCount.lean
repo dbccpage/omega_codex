@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.BootstrapGoodValues
-import number_theory.totient_asymptotic.CountingEnvelopeReal
-import number_theory.totient_asymptotic.BootstrapGaussianBudget
+import NumberTheory.TotientAsymptotic.BootstrapGoodValues
+import NumberTheory.TotientAsymptotic.CountingEnvelopeReal
+import NumberTheory.TotientAsymptotic.BootstrapGaussianBudget
 
 namespace OAI
 

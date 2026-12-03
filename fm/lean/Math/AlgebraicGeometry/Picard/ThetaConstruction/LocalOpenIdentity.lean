@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.UnramifiedStalkNeighborhood
-import algebraic_geometry.picard.theta_construction.OpenUnitUnramifiedGroup
-import algebraic_geometry.abelian_moduli.hilbert_construction.UnramifiedSections
-import algebraic_geometry.formal_geometry.completion.StalkFlat
+import AlgebraicGeometry.Picard.ThetaConstruction.UnramifiedStalkNeighborhood
+import AlgebraicGeometry.Picard.ThetaConstruction.OpenUnitUnramifiedGroup
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.UnramifiedSections
+import AlgebraicGeometry.FormalGeometry.Completion.StalkFlat
 
 /-! # Local Open Identity -/
 

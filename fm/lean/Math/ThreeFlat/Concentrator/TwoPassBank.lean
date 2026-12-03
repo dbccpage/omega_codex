@@ -1,4 +1,4 @@
-import three_flat.concentrator.Family
+import ThreeFlat.Concentrator.Family
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

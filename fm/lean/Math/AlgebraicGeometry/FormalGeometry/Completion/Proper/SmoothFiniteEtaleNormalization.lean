@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite.EtaleNormalization
-import algebraic_geometry.formal_geometry.completion.NormalizationComponentCover
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.EtaleNormalization
+import AlgebraicGeometry.FormalGeometry.Completion.NormalizationComponentCover
 
 /-! # Smooth Finite Etale Normalization -/
 

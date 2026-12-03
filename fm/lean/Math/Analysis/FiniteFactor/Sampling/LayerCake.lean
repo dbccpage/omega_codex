@@ -1,4 +1,4 @@
-import analysis.finite_factor.sampling.Rectangle
+import Analysis.FiniteFactor.Sampling.Rectangle
 import Mathlib.MeasureTheory.Integral.Layercake
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.mapped.FunctorConcentration
-import number_theory.padic_hodge.integral_comparison.principal_reference.Concentration
+import NumberTheory.PadicHodge.IntegralComparison.Mapped.FunctorConcentration
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.Concentration
 
 /-! # Concentration Single -/
 

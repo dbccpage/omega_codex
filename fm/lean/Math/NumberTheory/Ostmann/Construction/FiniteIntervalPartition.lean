@@ -1,6 +1,6 @@
 import Mathlib.Data.Finset.Max
 import Mathlib.Order.Interval.Finset.Nat
-import number_theory.ostmann.zero_density.IntegerProgressionPartition
+import NumberTheory.Ostmann.ZeroDensity.IntegerProgressionPartition
 
 namespace OAI
 

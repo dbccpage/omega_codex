@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.PeriodJet
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PeriodJet
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-! # Test Density -/

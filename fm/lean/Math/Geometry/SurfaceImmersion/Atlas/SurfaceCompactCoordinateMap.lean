@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.SurfaceLocalCoordinateMap
-import geometry.surface_immersion.atlas.CompactLocalChart
-import geometry.surface_immersion.atlas.CoordinateInverseGerm
+import Geometry.SurfaceImmersion.Atlas.SurfaceLocalCoordinateMap
+import Geometry.SurfaceImmersion.Atlas.CompactLocalChart
+import Geometry.SurfaceImmersion.Atlas.CoordinateInverseGerm
 
 namespace OAI
 

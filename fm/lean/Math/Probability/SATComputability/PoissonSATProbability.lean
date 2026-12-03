@@ -1,6 +1,6 @@
-import probability.sat_computability.AuxiliaryEnergy
-import probability.sat_computability.PoissonCountBounds
-import probability.random_sat.Main
+import Probability.SATComputability.AuxiliaryEnergy
+import Probability.SATComputability.PoissonCountBounds
+import Probability.RandomSAT.Main
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedRetainedRanges
-import hierarchy.DescentResetIssuedRange
+import Hierarchy.DescentNamedRetainedRanges
+import Hierarchy.DescentResetIssuedRange
 
 namespace OAI
 /-! # Read the three printed terminal range digits from the chosen reset's real operand words -/

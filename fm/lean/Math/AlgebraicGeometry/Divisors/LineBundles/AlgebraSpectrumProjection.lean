@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.integral.FiberGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberGenericPoint
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra

@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalSignedDemandPacket
-import computability.border_vnp.DiagonalEnrichedPacketGeometry
-import computability.border_vnp.DiagonalFrozenReaderBounds
-import computability.border_vnp.DiagonalEnrichedRealization
-import computability.border_vnp.DiagonalEnrichedSiteWiring
-import computability.border_vnp.DiagonalFixedSignedSites
+import Computability.BorderVNP.DiagonalSignedDemandPacket
+import Computability.BorderVNP.DiagonalEnrichedPacketGeometry
+import Computability.BorderVNP.DiagonalFrozenReaderBounds
+import Computability.BorderVNP.DiagonalEnrichedRealization
+import Computability.BorderVNP.DiagonalEnrichedSiteWiring
+import Computability.BorderVNP.DiagonalFixedSignedSites
 
 /-! # The charged reader on one physical site table and one initialized signed seed -/
 

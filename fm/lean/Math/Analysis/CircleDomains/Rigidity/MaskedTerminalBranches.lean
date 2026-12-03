@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MaskedCircleFillings
-import analysis.circle_domains.topology.CircleTerminalBranches
+import Analysis.CircleDomains.Rigidity.MaskedCircleFillings
+import Analysis.CircleDomains.Topology.CircleTerminalBranches
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import topology.coarse_assembly.CoefficientDecomposition
+import Topology.CoarseAssembly.CoefficientDecomposition
 
 namespace OAI
 

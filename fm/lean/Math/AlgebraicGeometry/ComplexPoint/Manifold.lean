@@ -14,12 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_geometry.complex_point.SmoothCoordinates
-import category_theory.concrete_category.Notation
+import AlgebraicGeometry.ComplexPoint.SmoothCoordinates
+import CategoryTheory.ConcreteCategory.Notation
 import Mathlib.Analysis.InnerProductSpace.Basic
 import Mathlib.Geometry.Manifold.IsManifold.Basic
 import Mathlib.Topology.Homotopy.Contractible
-import algebraic_geometry.smooth.Equidimensional
+import AlgebraicGeometry.Smooth.Equidimensional
 import Mathlib.Analysis.Normed.Module.Connected
 import Mathlib.Geometry.Manifold.Complex
 

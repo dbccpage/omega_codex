@@ -1,9 +1,9 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.support.ProductInduction
-import representation_theory.universal_square.support.WordRelabel
-import representation_theory.universal_square.balance.BalanceProjection
-import representation_theory.universal_square.support.SupportTransport
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Support.ProductInduction
+import RepresentationTheory.UniversalSquare.Support.WordRelabel
+import RepresentationTheory.UniversalSquare.Balance.BalanceProjection
+import RepresentationTheory.UniversalSquare.Support.SupportTransport
 
 namespace OAI
 

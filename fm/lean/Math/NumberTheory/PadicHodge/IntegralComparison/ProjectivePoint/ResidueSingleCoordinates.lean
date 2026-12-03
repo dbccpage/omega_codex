@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ResidueData
-import number_theory.padic_hodge.integral_comparison.projective_point.ScalarCoordinates
-import number_theory.padic_hodge.integral_comparison.koszul.RefinedResidueSingleCoordinates
-import number_theory.padic_hodge.integral_comparison.projective_point.ResidueClassCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ResidueData
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ScalarCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.RefinedResidueSingleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ResidueClassCoordinates
 
 /-! # Residue Single Coordinates -/
 

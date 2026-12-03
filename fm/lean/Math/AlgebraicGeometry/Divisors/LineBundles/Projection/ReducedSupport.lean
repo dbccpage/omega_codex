@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.product.SupportOverIso
+import AlgebraicGeometry.CycleClass.Thom.Product.SupportOverIso
 
 /-! # Reduced Support -/
 

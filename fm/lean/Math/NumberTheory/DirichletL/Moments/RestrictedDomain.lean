@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.LiveDomain
-import number_theory.dirichlet_l.moments.RestrictedWindow
+import NumberTheory.DirichletL.Moments.LiveDomain
+import NumberTheory.DirichletL.Moments.RestrictedWindow
 
 namespace OAI
 

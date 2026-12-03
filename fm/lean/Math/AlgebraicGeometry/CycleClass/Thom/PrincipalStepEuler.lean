@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.local.Euler
-import algebraic_geometry.cycle_class.thom.PrincipalStepIsolation
-import algebraic_geometry.cycle_class.thom.ResidualTailAmbientEuler
+import AlgebraicGeometry.CycleClass.Thom.Local.Euler
+import AlgebraicGeometry.CycleClass.Thom.PrincipalStepIsolation
+import AlgebraicGeometry.CycleClass.Thom.ResidualTailAmbientEuler
 
 /-! # Principal Step Euler -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPrivateTranslate
-import computability.border_vnp.CellEmitStatementCost
+import Computability.BorderVNP.CellPrivateTranslate
+import Computability.BorderVNP.CellEmitStatementCost
 
 /-! # Operational cost decomposition for the fixed private packet translator
 

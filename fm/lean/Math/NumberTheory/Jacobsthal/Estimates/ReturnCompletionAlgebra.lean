@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.renewal.RegenerationBandBounds
+import NumberTheory.Jacobsthal.Renewal.RegenerationBandBounds
 
 namespace OAI
 

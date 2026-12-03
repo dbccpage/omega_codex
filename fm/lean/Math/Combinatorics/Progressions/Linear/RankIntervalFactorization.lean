@@ -1,7 +1,7 @@
-import combinatorics.progressions.geometry.UnitIntervalBox
-import combinatorics.progressions.linear.NativeRankRelationExistence
-import combinatorics.progressions.linear.RankUnadaptedFactorization
-import combinatorics.progressions.nilpotent.NativeRankZeroNiltest
+import Combinatorics.Progressions.Geometry.UnitIntervalBox
+import Combinatorics.Progressions.Linear.NativeRankRelationExistence
+import Combinatorics.Progressions.Linear.RankUnadaptedFactorization
+import Combinatorics.Progressions.Nilpotent.NativeRankZeroNiltest
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkHiddenGuess
-import computability.vpvnp.RAMProcessorReportPrefix
-import computability.vpvnp.PrimedInputRAMFlowEval
+import Computability.VPVNP.PairShrinkHiddenGuess
+import Computability.VPVNP.RAMProcessorReportPrefix
+import Computability.VPVNP.PrimedInputRAMFlowEval
 
 /-! # Exact branch stream, reads and clock for a native hidden-field scan -/
 

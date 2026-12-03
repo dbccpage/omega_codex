@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_section.ComplexExact
-import number_theory.padic_hodge.integral_comparison.crystalline.ResolutionSectionSurjectivity
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSection.ComplexExact
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ResolutionSectionSurjectivity
 
 /-! # Resolution Complex Exact -/
 

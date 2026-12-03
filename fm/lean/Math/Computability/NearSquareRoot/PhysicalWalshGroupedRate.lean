@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshGrouped
-import computability.near_square_root.PhysicalWalshSparseSweep
-import computability.near_square_root.Asymptotic
+import Computability.NearSquareRoot.PhysicalWalshGrouped
+import Computability.NearSquareRoot.PhysicalWalshSparseSweep
+import Computability.NearSquareRoot.Asymptotic
 
 /-! # Sparse runtime of the grouped selected-Walsh pass
 

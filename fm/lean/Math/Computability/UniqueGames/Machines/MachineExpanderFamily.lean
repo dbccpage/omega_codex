@@ -1,4 +1,4 @@
-import computability.unique_games.machines.MachineExpanderFamilyLoop
+import Computability.UniqueGames.Machines.MachineExpanderFamilyLoop
 
 namespace OAI
 

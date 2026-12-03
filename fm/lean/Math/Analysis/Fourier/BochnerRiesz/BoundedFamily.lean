@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.FamilyConvergence
+import Analysis.Fourier.BochnerRiesz.FamilyConvergence
 
 open OAI.Analysis.Fourier.Wave
 

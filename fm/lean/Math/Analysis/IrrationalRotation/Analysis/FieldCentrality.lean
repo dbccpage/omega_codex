@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.FiberCentrality
+import Analysis.IrrationalRotation.Analysis.FiberCentrality
 import Mathlib.Dynamics.Ergodic.Function
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
 

@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.PullbackLaws
-import analysis.differential_forms.manifold.LocalDerivative
+import Analysis.DifferentialForms.Manifold.PullbackLaws
+import Analysis.DifferentialForms.Manifold.LocalDerivative
 
 /-! # Local Pullback -/
 

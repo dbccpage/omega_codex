@@ -1,4 +1,4 @@
-import combinatorics.square_difference.LowProduct
+import Combinatorics.SquareDifference.LowProduct
 
 namespace OAI
 

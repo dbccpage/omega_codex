@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRefreshLevelRecipe
-import computability.vpvnp.CompressorRecordRefreshBuild
-import computability.vpvnp.CompressorSourceWalk
+import Computability.VPVNP.CompressorRefreshLevelRecipe
+import Computability.VPVNP.CompressorRecordRefreshBuild
+import Computability.VPVNP.CompressorSourceWalk
 
 /-!
 # Source runs of the physical degree-refresh calendar

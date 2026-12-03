@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.product.ProductCocycleWindow
-import analysis.irrational_rotation.product.ProductScaleConsequences
+import Analysis.IrrationalRotation.Product.ProductCocycleWindow
+import Analysis.IrrationalRotation.Product.ProductScaleConsequences
 
 namespace OAI
 

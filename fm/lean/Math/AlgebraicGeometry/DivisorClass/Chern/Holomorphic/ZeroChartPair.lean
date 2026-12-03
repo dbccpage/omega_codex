@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ZeroCovectorMetric
-import algebraic_geometry.divisor_class.chern.projective.GlobalPairCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.ZeroCovectorMetric
+import AlgebraicGeometry.DivisorClass.Chern.Projective.GlobalPairCoordinates
 
 /-! # Zero Chart Pair -/
 

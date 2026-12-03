@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.charts.FirstJetGauge
+import Geometry.TamingCompatibility.Charts.FirstJetGauge
 
 namespace OAI
 

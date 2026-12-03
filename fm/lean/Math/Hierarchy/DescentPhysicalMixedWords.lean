@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalPrivatePanelCapture
+import Hierarchy.DescentPhysicalPrivatePanelCapture
 
 namespace OAI
 /-! # Both physical candidate sectors use one compact directory and the same three attained ranks -/

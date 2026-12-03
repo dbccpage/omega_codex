@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatHarmonicMassControl
-import geometry.rcd.heat.HeatMassDiagonalSelection
+import Geometry.RCD.Heat.HeatHarmonicMassControl
+import Geometry.RCD.Heat.HeatMassDiagonalSelection
 
 namespace OAI
 

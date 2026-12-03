@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.SubexponentialTransfer
-import combinatorics.edit_approximation.geometry.Work
+import Combinatorics.EditApproximation.Geometry.SubexponentialTransfer
+import Combinatorics.EditApproximation.Geometry.Work
 
 namespace OAI
 

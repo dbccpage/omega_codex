@@ -1,6 +1,6 @@
-import computability.perfect_completeness.algebra.MatrixTriangularFoldingLemmas
-import computability.perfect_completeness.decoding.TwoResponseCollisionLemmas
-import computability.perfect_completeness.foundations.ManyGoodRowsLemmas
+import Computability.PerfectCompleteness.Algebra.MatrixTriangularFoldingLemmas
+import Computability.PerfectCompleteness.Decoding.TwoResponseCollisionLemmas
+import Computability.PerfectCompleteness.Foundations.ManyGoodRowsLemmas
 
 namespace OAI
 

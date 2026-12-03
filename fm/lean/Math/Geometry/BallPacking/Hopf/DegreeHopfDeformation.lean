@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.hopf.AffineHopfRestriction
+import Geometry.BallPacking.Hopf.AffineHopfRestriction
 
 namespace OAI
 

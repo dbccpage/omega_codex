@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.OperatorParameterJets
-import algebraic_geometry.comparison.betti.smooth.HolomorphicSliceDerivatives
+import AlgebraicGeometry.Comparison.Betti.OperatorParameterJets
+import AlgebraicGeometry.Comparison.Betti.Smooth.HolomorphicSliceDerivatives
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 
 /-! # Mixed Jet Algebra -/

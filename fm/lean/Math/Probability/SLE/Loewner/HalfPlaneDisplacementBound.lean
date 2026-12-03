@@ -1,4 +1,4 @@
-import probability.sle.mass.HalfPlaneZeroMass
+import Probability.SLE.Mass.HalfPlaneZeroMass
 
 namespace OAI
 

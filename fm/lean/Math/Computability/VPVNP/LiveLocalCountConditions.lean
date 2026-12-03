@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveLocalGroupCount
-import computability.vpvnp.LiveProgramPaperParameters
-import computability.vpvnp.PaperPairParameters
-import computability.vpvnp.LiveHeaderResources
+import Computability.VPVNP.LiveLocalGroupCount
+import Computability.VPVNP.LiveProgramPaperParameters
+import Computability.VPVNP.PaperPairParameters
+import Computability.VPVNP.LiveHeaderResources
 
 /-!
 # Numeric bounds for the native local group count

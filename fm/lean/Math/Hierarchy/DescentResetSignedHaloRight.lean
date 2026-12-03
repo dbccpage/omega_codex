@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSignedHaloDecoder
-import hierarchy.DescentStaticUnary
+import Hierarchy.DescentResetSignedHaloDecoder
+import Hierarchy.DescentStaticUnary
 
 namespace OAI
 /-! # One extra shared direction page for the original target, retaining the old rank matrix -/

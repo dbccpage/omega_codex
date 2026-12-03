@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineConjugationDerivative
+import Analysis.LipschitzHilbert.Fourier.LineConjugationDerivative
 
 namespace OAI
 

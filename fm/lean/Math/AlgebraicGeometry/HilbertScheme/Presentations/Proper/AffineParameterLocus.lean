@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.FlatIdealCoefficients
-import algebraic_geometry.hilbert_scheme.presentations.ideal.ContainmentParameterRepresentation
-import algebraic_geometry.hilbert_scheme.presentations.closed.FactorizationCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.FlatIdealCoefficients
+import AlgebraicGeometry.HilbertScheme.Presentations.Ideal.ContainmentParameterRepresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.FactorizationCriterion
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiCompact
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 

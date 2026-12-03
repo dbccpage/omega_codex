@@ -1,7 +1,7 @@
-import computability.vpvnp.DegreeRefreshStep
-import computability.vpvnp.DegreeRefreshPayloads
-import computability.vpvnp.DegreeRefreshPorts
-import computability.vpvnp.NetworkIso
+import Computability.VPVNP.DegreeRefreshStep
+import Computability.VPVNP.DegreeRefreshPayloads
+import Computability.VPVNP.DegreeRefreshPorts
+import Computability.VPVNP.NetworkIso
 
 /-!
 # The degree refresh on the actual lifted slots

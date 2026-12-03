@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.FieldVectorState
+import Analysis.IrrationalRotation.Analysis.FieldVectorState
 import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 
 namespace OAI

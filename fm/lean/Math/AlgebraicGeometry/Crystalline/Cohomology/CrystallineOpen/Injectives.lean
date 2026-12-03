@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_open.SheafExactness
-import number_theory.padic_hodge.integral_comparison.FlatModuleKanExtension
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineOpen.SheafExactness
+import NumberTheory.PadicHodge.IntegralComparison.FlatModuleKanExtension
 import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 
 /-! # Injectives -/

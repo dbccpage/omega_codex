@@ -1,4 +1,4 @@
-import analysis.trace_cone.WeakClosure
+import Analysis.TraceCone.WeakClosure
 
 namespace OAI
 

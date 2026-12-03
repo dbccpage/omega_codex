@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.CoordinateWindowTarget
-import group_theory.simple_amenable.central_covers.PrimitiveTable
+import GroupTheory.SimpleAmenable.PolygonGeometry.CoordinateWindowTarget
+import GroupTheory.SimpleAmenable.CentralCovers.PrimitiveTable
 
 namespace OAI
 

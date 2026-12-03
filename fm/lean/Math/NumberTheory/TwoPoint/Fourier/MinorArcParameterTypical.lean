@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MinorArcParameterIntegral
-import number_theory.two_point.fourier.MinorArcTypicalIntegral
+import NumberTheory.TwoPoint.Fourier.MinorArcParameterIntegral
+import NumberTheory.TwoPoint.Fourier.MinorArcTypicalIntegral
 
 namespace OAI
 

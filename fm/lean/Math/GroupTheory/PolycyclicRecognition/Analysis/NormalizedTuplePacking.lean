@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.NormalizedPairPacking
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponential
+import GroupTheory.PolycyclicRecognition.Analysis.NormalizedPairPacking
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponential
 import Mathlib.Topology.MetricSpace.Pseudo.Pi
 
 namespace OAI

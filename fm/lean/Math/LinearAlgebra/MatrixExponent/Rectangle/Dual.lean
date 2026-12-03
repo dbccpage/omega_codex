@@ -1,16 +1,16 @@
-import linear_algebra.matrix_exponent.rectangle.Weights
+import LinearAlgebra.MatrixExponent.Rectangle.Weights
 import Mathlib.LinearAlgebra.Matrix.Rank
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-import linear_algebra.matrix_exponent.rectangle.Bounds
-import linear_algebra.matrix_exponent.FieldExtension
-import linear_algebra.matrix_exponent.rectangle.FiniteModel
-import linear_algebra.matrix_exponent.UpperBound
-import linear_algebra.matrix_exponent.rectangle.Rows
-import linear_algebra.matrix_exponent.rectangle.Threshold
-import linear_algebra.matrix_exponent.rectangle.Support
-import linear_algebra.matrix_exponent.rectangle.sparse.Law
+import LinearAlgebra.MatrixExponent.Rectangle.Bounds
+import LinearAlgebra.MatrixExponent.FieldExtension
+import LinearAlgebra.MatrixExponent.Rectangle.FiniteModel
+import LinearAlgebra.MatrixExponent.UpperBound
+import LinearAlgebra.MatrixExponent.Rectangle.Rows
+import LinearAlgebra.MatrixExponent.Rectangle.Threshold
+import LinearAlgebra.MatrixExponent.Rectangle.Support
+import LinearAlgebra.MatrixExponent.Rectangle.Sparse.Law
 import Mathlib.Analysis.Subadditive
-import linear_algebra.tensor_spectrum.TagGrowth
+import LinearAlgebra.TensorSpectrum.TagGrowth
 
 section
 /-!

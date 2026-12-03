@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalSelectionResampling
-import combinatorics.edit_approximation.probability.FiniteResampling
+import Combinatorics.EditApproximation.Refinement.PhysicalSelectionResampling
+import Combinatorics.EditApproximation.Probability.FiniteResampling
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.vpvnp.PairNodeArguments
-import computability.vpvnp.PairTraversalNodeBounds
-import computability.vpvnp.PairSimulationMapWordBounds
-import computability.vpvnp.CompressorDescriptorSquare
-import computability.vpvnp.CompressorDescriptorBranchSpace
+import Computability.VPVNP.PairNodeArguments
+import Computability.VPVNP.PairTraversalNodeBounds
+import Computability.VPVNP.PairSimulationMapWordBounds
+import Computability.VPVNP.CompressorDescriptorSquare
+import Computability.VPVNP.CompressorDescriptorBranchSpace
 
 /-!
 # Word capacity of the private DFS argument frames

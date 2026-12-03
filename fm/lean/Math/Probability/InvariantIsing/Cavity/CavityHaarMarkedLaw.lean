@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityHaarJointLaw
-import probability.invariant_ising.cavity.CavityGaussianMarkedLaw
+import Probability.InvariantIsing.Cavity.CavityHaarJointLaw
+import Probability.InvariantIsing.Cavity.CavityGaussianMarkedLaw
 
 namespace OAI
 

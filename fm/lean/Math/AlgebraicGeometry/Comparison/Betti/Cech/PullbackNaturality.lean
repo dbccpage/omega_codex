@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.cech.PullbackGlobalIsomorphism
-import algebraic_geometry.comparison.betti.AdditiveCechImage
+import AlgebraicGeometry.Comparison.Betti.Cech.PullbackGlobalIsomorphism
+import AlgebraicGeometry.Comparison.Betti.AdditiveCechImage
 
 /-! # Pullback Naturality -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.ShiftedBlocks
-import computability.vpvnp.CrossingCard
+import Computability.VPVNP.ShiftedBlocks
+import Computability.VPVNP.CrossingCard
 import Mathlib.Data.Fintype.EquivFin
 
 /-!

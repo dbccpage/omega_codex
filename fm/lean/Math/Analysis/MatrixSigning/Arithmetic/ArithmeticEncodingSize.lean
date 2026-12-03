@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.ArithmeticBounds
-import analysis.matrix_signing.arithmetic.RationalArithmetic
+import Analysis.MatrixSigning.Arithmetic.ArithmeticBounds
+import Analysis.MatrixSigning.Arithmetic.RationalArithmetic
 
 namespace OAI
 

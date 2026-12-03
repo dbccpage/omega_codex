@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FixedPivotPrimeOriginal
-import number_theory.ostmann.construction.FixedPivotTopSupport
+import NumberTheory.Ostmann.Construction.FixedPivotPrimeOriginal
+import NumberTheory.Ostmann.Construction.FixedPivotTopSupport
 
 namespace OAI
 

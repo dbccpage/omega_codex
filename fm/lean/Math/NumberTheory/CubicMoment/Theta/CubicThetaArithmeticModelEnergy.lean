@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaArithmeticModelIdentity
-import number_theory.cubic_moment.theta.CubicThetaCoefficientEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticModelIdentity
+import NumberTheory.CubicMoment.Theta.CubicThetaCoefficientEnergy
 
 namespace OAI
 

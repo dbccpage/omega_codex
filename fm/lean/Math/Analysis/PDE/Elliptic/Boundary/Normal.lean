@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.Flattening
-import analysis.pde.elliptic.boundary.PullbackEllipticity
+import Analysis.PDE.Elliptic.Boundary.Flattening
+import Analysis.PDE.Elliptic.Boundary.PullbackEllipticity
 
 noncomputable section
 namespace OAI.Analysis.PDE.Elliptic

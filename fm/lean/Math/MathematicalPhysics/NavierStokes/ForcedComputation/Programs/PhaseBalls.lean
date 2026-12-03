@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.FastVectorArithmetic
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.FastVectorArithmetic
 
 namespace OAI
 

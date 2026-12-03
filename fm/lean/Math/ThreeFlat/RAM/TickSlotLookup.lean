@@ -1,4 +1,4 @@
-import three_flat.ram.TickSlotStep
+import ThreeFlat.RAM.TickSlotStep
 
 namespace OAI
 /-! # Reading the scheduler's physical per-vertex owner table -/

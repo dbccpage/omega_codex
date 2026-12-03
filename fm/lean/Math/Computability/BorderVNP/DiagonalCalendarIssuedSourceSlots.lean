@@ -1,10 +1,10 @@
-import computability.border_vnp.DiagonalCalendarReturnedMarkers
-import computability.border_vnp.DiagonalCalendarOriginalReceiver
-import computability.border_vnp.DiagonalCalendarOriginalPrograms
-import computability.border_vnp.DiagonalCalendarPlacementExtents
-import computability.border_vnp.DiagonalCalendarTaskRoom
-import computability.border_vnp.DiagonalPrefixFinishCalibration
-import computability.border_vnp.PackedFrozenTemplateSourceSlots
+import Computability.BorderVNP.DiagonalCalendarReturnedMarkers
+import Computability.BorderVNP.DiagonalCalendarOriginalReceiver
+import Computability.BorderVNP.DiagonalCalendarOriginalPrograms
+import Computability.BorderVNP.DiagonalCalendarPlacementExtents
+import Computability.BorderVNP.DiagonalCalendarTaskRoom
+import Computability.BorderVNP.DiagonalPrefixFinishCalibration
+import Computability.BorderVNP.PackedFrozenTemplateSourceSlots
 
 /-! # Published pointer values for the original rows of the installed calendar -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.RobustProjectionSets
+import MeasureTheory.Falconer.Geometry.RobustProjectionSets
 
 namespace OAI
 

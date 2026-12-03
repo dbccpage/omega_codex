@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.PVCommutatorSymbolLinearity
-import analysis.lipschitz_hilbert.estimates.FiniteSignedFunctions
-import analysis.lipschitz_hilbert.estimates.SignedPVCommutator
+import Analysis.LipschitzHilbert.Fourier.PVCommutatorSymbolLinearity
+import Analysis.LipschitzHilbert.Estimates.FiniteSignedFunctions
+import Analysis.LipschitzHilbert.Estimates.SignedPVCommutator
 
 namespace OAI
 

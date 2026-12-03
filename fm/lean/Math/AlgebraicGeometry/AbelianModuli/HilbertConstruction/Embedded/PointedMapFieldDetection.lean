@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.PointedMapFieldDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.StalkPullbackDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.PointedMapFieldDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StalkPullbackDetection
 
 /-! # Pointed Map Field Detection -/
 

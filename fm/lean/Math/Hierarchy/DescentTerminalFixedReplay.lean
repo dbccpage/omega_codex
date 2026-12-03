@@ -1,8 +1,8 @@
-import hierarchy.DescentExteriorSnapshotArea
-import hierarchy.DescentExteriorSnapshotSeed
-import hierarchy.DescentTerminalPacketHomeInstall
-import hierarchy.DescentTerminalCohortFrames
-import hierarchy.DescentTerminalExecUnique
+import Hierarchy.DescentExteriorSnapshotArea
+import Hierarchy.DescentExteriorSnapshotSeed
+import Hierarchy.DescentTerminalPacketHomeInstall
+import Hierarchy.DescentTerminalCohortFrames
+import Hierarchy.DescentTerminalExecUnique
 
 namespace OAI
 /-! The dated replay, stable frozen census and public-home scan on one original memory. -/

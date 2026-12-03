@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.MarketPotentials
+import Optimization.LinearProgramming.PriceGame.MarketPotentials
 
 /-! The finite-horizon Bellman potential for augmenting between prescribed endpoints. -/
 

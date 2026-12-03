@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTTableControlPacking
-import computability.near_square_root.CRTTableEntry
+import Computability.NearSquareRoot.CRTTableControlPacking
+import Computability.NearSquareRoot.CRTTableEntry
 
 /-! # Reading the correct shear value from a packed whole-level CRT table -/
 

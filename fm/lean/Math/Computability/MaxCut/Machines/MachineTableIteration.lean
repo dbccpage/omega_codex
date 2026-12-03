@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.GraphIterationBounds
-import computability.max_cut.games.FinalCNFOutput
+import Computability.MaxCut.Games.GraphIterationBounds
+import Computability.MaxCut.Games.FinalCNFOutput
 
 namespace OAI
 

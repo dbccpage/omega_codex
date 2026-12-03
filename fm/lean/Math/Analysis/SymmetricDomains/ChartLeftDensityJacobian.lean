@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.EulerSpectrum
+import Analysis.SymmetricDomains.EulerSpectrum
 
 namespace OAI
 

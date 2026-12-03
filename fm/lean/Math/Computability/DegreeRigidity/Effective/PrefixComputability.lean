@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.OracleCode
+import Computability.DegreeRigidity.Computability.OracleCode
 import Mathlib.Computability.Primrec.List
 
 namespace OAI

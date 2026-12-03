@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.OrbitAverageFunctions
+import NumberTheory.DukePrimeDegree.Dynamics.OrbitAverageFunctions
 
 namespace OAI
 

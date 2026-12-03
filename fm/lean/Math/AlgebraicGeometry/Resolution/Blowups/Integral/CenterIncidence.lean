@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ControlledIdealKernel
-import algebraic_geometry.resolution.blowups.open.ImmersionSmoothImage
+import AlgebraicGeometry.Resolution.Blowups.ControlledIdealKernel
+import AlgebraicGeometry.Resolution.Blowups.Open.ImmersionSmoothImage
 
 /-! # Center Incidence -/
 

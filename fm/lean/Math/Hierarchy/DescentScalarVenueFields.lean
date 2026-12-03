@@ -1,5 +1,5 @@
-import hierarchy.DescentScalarVenueMask
-import hierarchy.DescentPackedActorMask
+import Hierarchy.DescentScalarVenueMask
+import Hierarchy.DescentPackedActorMask
 
 namespace OAI
 /-! # The full receiving column of old and matched six-party venue fields -/

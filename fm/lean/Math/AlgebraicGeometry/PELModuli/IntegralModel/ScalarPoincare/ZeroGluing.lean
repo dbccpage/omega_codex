@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.scalar_poincare.FrameEquations
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.ZeroGluingHom
+import AlgebraicGeometry.PELModuli.IntegralModel.ScalarPoincare.FrameEquations
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.ZeroGluingHom
 
 /-! # Zero Gluing -/
 

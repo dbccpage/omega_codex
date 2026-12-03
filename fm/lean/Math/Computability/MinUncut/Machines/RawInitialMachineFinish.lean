@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.machines.MachineRegularOwnerProgram
-import computability.min_uncut.machines.RawInitialMachinePhases
+import Computability.MinUncut.Machines.MachineRegularOwnerProgram
+import Computability.MinUncut.Machines.RawInitialMachinePhases
 
 namespace OAI
 

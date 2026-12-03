@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ResidueClassData
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ResidueClassData
 
 /-! # Residue Map Data -/
 

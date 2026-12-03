@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.geometric.PELChosenComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.PELChosenComparison
 
 /-! # Point Isogeny Comparison -/
 

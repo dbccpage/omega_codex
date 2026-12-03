@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Order.Floor.Semiring
-import combinatorics.progressions.lattices.IntegerMinorNormalization
-import combinatorics.progressions.sampling.RationalSpanGrid
+import Combinatorics.Progressions.Lattices.IntegerMinorNormalization
+import Combinatorics.Progressions.Sampling.RationalSpanGrid
 
 namespace OAI
 

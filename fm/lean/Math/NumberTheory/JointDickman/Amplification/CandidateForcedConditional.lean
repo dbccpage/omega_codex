@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.CandidateForcedEvent
-import number_theory.joint_dickman.amplification.FiniteEventUnion
+import NumberTheory.JointDickman.Amplification.CandidateForcedEvent
+import NumberTheory.JointDickman.Amplification.FiniteEventUnion
 
 namespace OAI
 

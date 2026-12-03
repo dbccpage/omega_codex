@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialWronskian
-import mathematical_physics.defocusing_nls.profile.RadialFreeShootingData
-import mathematical_physics.defocusing_nls.profile.RadialFreeRiccati
+import MathematicalPhysics.DefocusingNLS.Profile.RadialWronskian
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeShootingData
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeRiccati
 
 namespace OAI
 

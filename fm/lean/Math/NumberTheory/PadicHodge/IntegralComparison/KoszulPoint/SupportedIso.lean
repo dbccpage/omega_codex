@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.koszul.TerminalScalars
-import number_theory.padic_hodge.integral_comparison.koszul_point.SupportedTransfer
-import number_theory.padic_hodge.integral_comparison.supported.PureForget
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.TerminalScalars
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.SupportedTransfer
+import NumberTheory.PadicHodge.IntegralComparison.Supported.PureForget
 
 /-! # Supported Iso -/
 

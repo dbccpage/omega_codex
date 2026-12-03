@@ -1,7 +1,7 @@
 import Mathlib.Algebra.CharP.CharAndCard
-import combinatorics.balanced_ryser.incidence.StabilityCoprimeReduction
-import combinatorics.balanced_ryser.incidence.StabilityLargeFiber
-import combinatorics.balanced_ryser.incidence.StabilityPolynomial
+import Combinatorics.BalancedRyser.Incidence.StabilityCoprimeReduction
+import Combinatorics.BalancedRyser.Incidence.StabilityLargeFiber
+import Combinatorics.BalancedRyser.Incidence.StabilityPolynomial
 
 namespace OAI
 

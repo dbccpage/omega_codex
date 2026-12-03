@@ -1,4 +1,4 @@
-import probability.continuum_transition.BlockEnergy
+import Probability.ContinuumTransition.BlockEnergy
 
 namespace OAI
 

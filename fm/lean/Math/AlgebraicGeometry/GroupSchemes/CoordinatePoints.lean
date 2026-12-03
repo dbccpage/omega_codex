@@ -1,4 +1,4 @@
-import algebraic_geometry.group_schemes.CoordinateMaps
+import AlgebraicGeometry.GroupSchemes.CoordinateMaps
 
 /-! # Coordinate Points -/
 

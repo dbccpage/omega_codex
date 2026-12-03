@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSparseReportDelivery
-import computability.border_vnp.DiagonalSignedPreparedPlacements
-import computability.border_vnp.FiniteEvaluatorProducedCellMemory
+import Computability.BorderVNP.DiagonalSparseReportDelivery
+import Computability.BorderVNP.DiagonalSignedPreparedPlacements
+import Computability.BorderVNP.FiniteEvaluatorProducedCellMemory
 
 /-! # The actual history geometry fields of the issued signed argument -/
 

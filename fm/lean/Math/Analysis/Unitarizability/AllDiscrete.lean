@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.unitarizability.DiscreteModel
-import analysis.unitarizability.NearOne
-import analysis.unitarizability.Amenable
+import Analysis.Unitarizability.DiscreteModel
+import Analysis.Unitarizability.NearOne
+import Analysis.Unitarizability.Amenable
 
 namespace OAI
 

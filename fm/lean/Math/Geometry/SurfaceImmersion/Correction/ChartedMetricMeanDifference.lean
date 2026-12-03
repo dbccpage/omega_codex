@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.ChartedMetricMean
+import Geometry.SurfaceImmersion.Correction.ChartedMetricMean
 
 namespace OAI
 

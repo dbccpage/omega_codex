@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.sphere.general.Weight
-import linear_algebra.matrix_exponent.sphere.verifier.Caps
-import linear_algebra.matrix_exponent.sphere.proof.Accept
-import linear_algebra.matrix_exponent.sphere.scalar.Term
-import linear_algebra.matrix_exponent.sphere.geometry.Origin
-import linear_algebra.matrix_exponent.sphere.price.Allowance
-import linear_algebra.matrix_exponent.sphere.copy.Overlay
-import linear_algebra.matrix_exponent.rounds.contraction.Access
+import LinearAlgebra.MatrixExponent.Sphere.General.Weight
+import LinearAlgebra.MatrixExponent.Sphere.Verifier.Caps
+import LinearAlgebra.MatrixExponent.Sphere.Proof.Accept
+import LinearAlgebra.MatrixExponent.Sphere.Scalar.Term
+import LinearAlgebra.MatrixExponent.Sphere.Geometry.Origin
+import LinearAlgebra.MatrixExponent.Sphere.Price.Allowance
+import LinearAlgebra.MatrixExponent.Sphere.Copy.Overlay
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
 
 /-!
 # Reading the scalar weight from a child address

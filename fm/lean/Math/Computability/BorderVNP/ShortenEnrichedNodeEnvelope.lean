@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEnrichedNodeFrame
+import Computability.BorderVNP.ShortenEnrichedNodeFrame
 
 /-! # Row and word budget for an actual scheduled node
 

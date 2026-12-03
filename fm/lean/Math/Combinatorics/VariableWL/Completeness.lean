@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.MachineCellular
+import Combinatorics.VariableWL.MachineCellular
 
 namespace OAI
 

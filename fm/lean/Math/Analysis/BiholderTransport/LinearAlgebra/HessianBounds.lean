@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.HessianCoordinates
-import analysis.biholder_transport.linear_algebra.CompactLocalPositiveBounds
+import Analysis.BiholderTransport.LinearAlgebra.HessianCoordinates
+import Analysis.BiholderTransport.LinearAlgebra.CompactLocalPositiveBounds
 
 namespace OAI
 

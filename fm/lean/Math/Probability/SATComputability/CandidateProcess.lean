@@ -1,6 +1,6 @@
-import probability.sat_computability.BatchKilling
-import probability.diluted_spin.FiniteProducts
-import probability.diluted_spin.FiniteProjection
+import Probability.SATComputability.BatchKilling
+import Probability.DilutedSpin.FiniteProducts
+import Probability.DilutedSpin.FiniteProjection
 
 namespace OAI
 

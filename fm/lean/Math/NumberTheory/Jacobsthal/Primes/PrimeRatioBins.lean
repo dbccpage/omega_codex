@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.MeasurableSpace.CountablyGenerated
-import number_theory.jacobsthal.estimates.InverseWeightGrowth
-import number_theory.jacobsthal.primes.HighPrimeRemoval
+import NumberTheory.Jacobsthal.Estimates.InverseWeightGrowth
+import NumberTheory.Jacobsthal.Primes.HighPrimeRemoval
 
 namespace OAI
 

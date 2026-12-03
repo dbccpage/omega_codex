@@ -1,4 +1,4 @@
-import algebra.determinantal.SingularValues
+import Algebra.Determinantal.SingularValues
 
 namespace OAI
 

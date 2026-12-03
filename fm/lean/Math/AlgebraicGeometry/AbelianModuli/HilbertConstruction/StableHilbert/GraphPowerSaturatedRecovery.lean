@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.GraphPowerIntrinsicRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.SaturatedMarkedRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.TorsionStableRankLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.GraphPowerIntrinsicRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.SaturatedMarkedRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.TorsionStableRankLift
 
 /-! # Graph Power Saturated Recovery -/
 

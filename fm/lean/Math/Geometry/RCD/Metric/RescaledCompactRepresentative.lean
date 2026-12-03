@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.CompactGradientRepresentative
+import Geometry.RCD.Sobolev.CompactGradientRepresentative
 
 namespace OAI
 

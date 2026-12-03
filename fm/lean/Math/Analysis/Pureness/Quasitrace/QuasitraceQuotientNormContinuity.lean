@@ -1,4 +1,4 @@
-import analysis.pureness.quasitrace.QuasitraceComplexNormContinuity
+import Analysis.Pureness.Quasitrace.QuasitraceComplexNormContinuity
 
 namespace OAI
 noncomputable section

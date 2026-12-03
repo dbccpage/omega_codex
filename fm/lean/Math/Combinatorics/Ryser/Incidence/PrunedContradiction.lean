@@ -1,9 +1,9 @@
-import combinatorics.ryser.incidence.FourAnchors
-import combinatorics.ryser.incidence.CoordinateTransfer
-import combinatorics.ryser.geometry.Normalization
-import combinatorics.ryser.incidence.WalkQuotients
-import combinatorics.ryser.incidence.GraphParameters
-import combinatorics.ryser.incidence.ExtractedContradiction
+import Combinatorics.Ryser.Incidence.FourAnchors
+import Combinatorics.Ryser.Incidence.CoordinateTransfer
+import Combinatorics.Ryser.Geometry.Normalization
+import Combinatorics.Ryser.Incidence.WalkQuotients
+import Combinatorics.Ryser.Incidence.GraphParameters
+import Combinatorics.Ryser.Incidence.ExtractedContradiction
 
 namespace OAI
 

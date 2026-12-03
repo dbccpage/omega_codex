@@ -1,4 +1,4 @@
-import analysis.littlewood.Chunks
+import Analysis.Littlewood.Chunks
 
 namespace OAI
 

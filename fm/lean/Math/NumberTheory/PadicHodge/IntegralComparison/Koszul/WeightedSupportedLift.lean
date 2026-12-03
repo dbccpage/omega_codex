@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.koszul.CanonicalSupportedLift
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.CanonicalSupportedLift
 
 /-! # Weighted Supported Lift -/
 

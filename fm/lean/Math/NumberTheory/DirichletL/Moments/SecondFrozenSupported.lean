@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.CommonLiveHeight
-import number_theory.dirichlet_l.moments.SecondSupportedChildren
-import number_theory.dirichlet_l.moments.SecondOriginalChildren
-import number_theory.dirichlet_l.moments.SecondDivisorSupport
+import NumberTheory.DirichletL.Moments.CommonLiveHeight
+import NumberTheory.DirichletL.Moments.SecondSupportedChildren
+import NumberTheory.DirichletL.Moments.SecondOriginalChildren
+import NumberTheory.DirichletL.Moments.SecondDivisorSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.ChartFamilyTransportComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.IntersectionAffineComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.ChartFamilyTransportComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.IntersectionAffineComparison
 
 /-! # Intersection Affine Transport Comparison -/
 

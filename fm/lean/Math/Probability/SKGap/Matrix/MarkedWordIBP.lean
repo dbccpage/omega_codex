@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.matrix.WordDerivative
+import Probability.SKGap.Matrix.WordDerivative
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.phase.Timelike
+import MathematicalPhysics.Transonic.Phase.Timelike
 
 namespace OAI
 

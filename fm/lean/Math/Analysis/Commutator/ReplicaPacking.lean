@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.PartialDecomposition
-import analysis.commutator.ProperIsometryReplicas
-import analysis.commutator.WeakOperatorLimit
-import analysis.commutator.WeakOperatorAlgebra
+import Analysis.Commutator.PartialDecomposition
+import Analysis.Commutator.ProperIsometryReplicas
+import Analysis.Commutator.WeakOperatorLimit
+import Analysis.Commutator.WeakOperatorAlgebra
 
 namespace OAI
 

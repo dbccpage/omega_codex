@@ -1,6 +1,6 @@
-import hierarchy.DescentResidentGeometryRead
-import hierarchy.DescentOrdinaryRootTables
-import hierarchy.DescentDepotPage
+import Hierarchy.DescentResidentGeometryRead
+import Hierarchy.DescentOrdinaryRootTables
+import Hierarchy.DescentDepotPage
 
 namespace OAI
 /-! # Bump placement of the actual donor owner, four-hop rank, hub, and root tables -/

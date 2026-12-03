@@ -1,6 +1,6 @@
-import computability.integer_multiplication.adic.Packet
-import computability.integer_multiplication.adic.Arrange
-import computability.integer_multiplication.strip.Route
+import Computability.IntegerMultiplication.Adic.Packet
+import Computability.IntegerMultiplication.Adic.Arrange
+import Computability.IntegerMultiplication.Strip.Route
 
 namespace OAI
 namespace Computability

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.MediatorThreeStageProgram
-import mathematical_physics.continuum_coulomb.programs.RationalSumProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.MediatorThreeStageProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.RationalSumProgram
 
 namespace OAI
 

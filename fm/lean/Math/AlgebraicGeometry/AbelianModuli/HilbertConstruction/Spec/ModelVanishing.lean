@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.CechModelVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.CoefficientCechComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.ChangeTensorExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.CechModelVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.CoefficientCechComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.ChangeTensorExactness
 
 /-! # Model Vanishing -/
 

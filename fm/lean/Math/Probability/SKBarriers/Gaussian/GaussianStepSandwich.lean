@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.calculus.ParameterGrowth
-import probability.sk_barriers.gaussian.ExponentialAverage
-import probability.sk_barriers.gaussian.GaussianStepAlgebra
+import Probability.SKBarriers.Calculus.ParameterGrowth
+import Probability.SKBarriers.Gaussian.ExponentialAverage
+import Probability.SKBarriers.Gaussian.GaussianStepAlgebra
 
 namespace OAI
 

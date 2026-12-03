@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.FrozenPrimeArithmeticNorm
-import number_theory.ostmann.arithmetic.BulkCollisionSupport
+import NumberTheory.Ostmann.Arithmetic.FrozenPrimeArithmeticNorm
+import NumberTheory.Ostmann.Arithmetic.BulkCollisionSupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedSelectorCircuit
+import Hierarchy.ProbeFixedSelectorCircuit
 
 namespace OAI
 /-! # The signed packet, count checker and broadcast comparison in one trivalent net -/

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.TurnRectangleMatching
+import Combinatorics.StripMass.TurnRectangleMatching
 
 namespace OAI
 

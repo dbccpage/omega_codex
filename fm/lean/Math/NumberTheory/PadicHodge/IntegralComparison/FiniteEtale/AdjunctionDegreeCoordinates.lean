@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.AdjunctionEvaluation
-import number_theory.padic_hodge.integral_comparison.projective_coefficient.HomDegreeCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.AdjunctionEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveCoefficient.HomDegreeCoordinates
 
 /-! # Adjunction Degree Coordinates -/
 

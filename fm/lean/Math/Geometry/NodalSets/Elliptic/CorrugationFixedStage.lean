@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CorrugationAdmissibleStage
-import geometry.nodal_sets.elliptic.CorrugationFixedCutoff
+import Geometry.NodalSets.Elliptic.CorrugationAdmissibleStage
+import Geometry.NodalSets.Elliptic.CorrugationFixedCutoff
 
 namespace OAI
 

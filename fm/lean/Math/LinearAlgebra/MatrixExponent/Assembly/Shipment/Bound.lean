@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.assembly.restore.Spans
-import linear_algebra.matrix_exponent.transcript.match.Reciprocal
-import linear_algebra.matrix_exponent.assembly.Volumes
-import linear_algebra.matrix_exponent.assembly.PayloadProgram
-import linear_algebra.matrix_exponent.batch_descent.trail.Compact
-import linear_algebra.matrix_exponent.rounds.contraction.Shipment
+import LinearAlgebra.MatrixExponent.Assembly.Restore.Spans
+import LinearAlgebra.MatrixExponent.Transcript.Match.Reciprocal
+import LinearAlgebra.MatrixExponent.Assembly.Volumes
+import LinearAlgebra.MatrixExponent.Assembly.PayloadProgram
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.Compact
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
 
 /-! # Reuse one old label to program a station or a relay -/
 

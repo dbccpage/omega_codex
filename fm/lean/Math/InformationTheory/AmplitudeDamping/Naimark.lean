@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.BlockFactors
+import InformationTheory.AmplitudeDamping.BlockFactors
 
 namespace OAI
 

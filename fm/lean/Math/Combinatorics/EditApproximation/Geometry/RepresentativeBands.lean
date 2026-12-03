@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.ComputedBands
-import combinatorics.edit_approximation.geometry.PrefixComparison
-import combinatorics.edit_approximation.geometry.InitialCones
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.ComputedBands
+import Combinatorics.EditApproximation.Geometry.PrefixComparison
+import Combinatorics.EditApproximation.Geometry.InitialCones
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

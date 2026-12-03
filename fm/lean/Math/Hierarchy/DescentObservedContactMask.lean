@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalContactMeta
-import hierarchy.DescentResetOriginalFees
+import Hierarchy.DescentPhysicalContactMeta
+import Hierarchy.DescentResetOriginalFees
 
 namespace OAI
 /-! # Four attained contact fields and their native per-receiver comparison -/

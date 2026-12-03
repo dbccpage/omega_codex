@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.Decomposition
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.Decomposition
 
 /-! # Paired Projectors -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.OriginalParameterChoice
+import NumberTheory.Ostmann.Construction.OriginalParameterChoice
 
 namespace OAI
 

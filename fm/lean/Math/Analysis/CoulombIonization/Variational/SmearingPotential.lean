@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CompactPotential
+import Analysis.CoulombIonization.Variational.CompactPotential
 
 namespace OAI
 

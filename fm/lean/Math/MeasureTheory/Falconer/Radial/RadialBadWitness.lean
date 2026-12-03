@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.RadialSphereLaw
+import MeasureTheory.Falconer.Radial.RadialSphereLaw
 
 namespace OAI
 

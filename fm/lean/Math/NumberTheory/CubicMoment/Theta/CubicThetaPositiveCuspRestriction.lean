@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPositiveStripBound
-import number_theory.cubic_moment.theta.CubicThetaCuspRestriction
-import number_theory.cubic_moment.theta.CubicThetaStripFiniteVolume
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveStripBound
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspRestriction
+import NumberTheory.CubicMoment.Theta.CubicThetaStripFiniteVolume
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.dyadic_avoidance.FirstDefault
+import MeasureTheory.DyadicAvoidance.FirstDefault
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.StandardSmoothOpens
-import algebraic_geometry.comparison.betti.open.AffineIsoEvaluation
-import algebraic_geometry.comparison.betti.affine.ExteriorRestrictions
+import AlgebraicGeometry.Comparison.Betti.StandardSmoothOpens
+import AlgebraicGeometry.Comparison.Betti.Open.AffineIsoEvaluation
+import AlgebraicGeometry.Comparison.Betti.Affine.ExteriorRestrictions
 
 /-! # Standard Smooth Basis -/
 

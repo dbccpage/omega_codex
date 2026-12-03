@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularProfileSum
-import measure_theory.falconer.estimates.RegularizationSubpower
+import MeasureTheory.Falconer.Angular.AngularProfileSum
+import MeasureTheory.Falconer.Estimates.RegularizationSubpower
 
 namespace OAI
 

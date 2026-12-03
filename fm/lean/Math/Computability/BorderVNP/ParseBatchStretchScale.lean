@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalAdvice
-import computability.border_vnp.ParseBatchUniversal
+import Computability.BorderVNP.DiagonalAdvice
+import Computability.BorderVNP.ParseBatchUniversal
 
 /-!
 # Instantiating the parse network at the stretch scales of Section 9

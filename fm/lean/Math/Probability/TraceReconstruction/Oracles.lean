@@ -1,4 +1,4 @@
-import probability.trace_reconstruction.InitialMoments
+import Probability.TraceReconstruction.InitialMoments
 
 namespace OAI
 

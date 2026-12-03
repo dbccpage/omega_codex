@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.Contraction
+import Computability.MultitapeWeakETH.Contraction
 
 /-! # Composing field tables with auxiliary processor wires
 

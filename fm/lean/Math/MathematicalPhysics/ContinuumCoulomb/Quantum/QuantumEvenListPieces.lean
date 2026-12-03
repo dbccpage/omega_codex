@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumInflatedListProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumPlanarRouteData
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumInflatedListProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPlanarRouteData
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.power_free.RationalCoordinates
+import NumberTheory.PowerFree.RationalCoordinates
 
 namespace OAI
 

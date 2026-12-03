@@ -1,5 +1,5 @@
-import computability.vpvnp.Hamiltonian
-import computability.vpvnp.QueryProgram
+import Computability.VPVNP.Hamiltonian
+import Computability.VPVNP.QueryProgram
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-!

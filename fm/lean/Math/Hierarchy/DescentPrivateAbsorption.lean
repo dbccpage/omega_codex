@@ -1,4 +1,4 @@
-import hierarchy.DescentNetworkPartition
+import Hierarchy.DescentNetworkPartition
 
 namespace OAI
 /-! # Identifying the precise physical cables absorbed by a pair of site quotients -/

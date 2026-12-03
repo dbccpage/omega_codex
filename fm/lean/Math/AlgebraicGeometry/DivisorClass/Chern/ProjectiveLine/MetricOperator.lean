@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective_line.MetricCoordinates
-import analysis.hodge_theory.decomposition.EuclideanBilinearMetric
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.MetricCoordinates
+import Analysis.HodgeTheory.Decomposition.EuclideanBilinearMetric
 
 /-! # Metric Operator -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ArithmeticComparedQuotientExistence
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.AbelianPair
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ReducedFineComplexAffine
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ArithmeticComparedQuotientExistence
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.AbelianPair
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ReducedFineComplexAffine
 
 /-! # Arithmetic Abelian Pair Existence -/
 

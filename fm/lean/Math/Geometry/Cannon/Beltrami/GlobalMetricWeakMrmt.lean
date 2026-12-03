@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.beltrami.Mollifier
-import geometry.cannon.conformal.WeakQSInverseShrink
+import Geometry.Cannon.Beltrami.Mollifier
+import Geometry.Cannon.Conformal.WeakQSInverseShrink
 
 namespace OAI
 

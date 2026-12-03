@@ -1,5 +1,5 @@
-import algebra.depth_five.ImmPathShifts
-import algebra.depth_five.Pairings
+import Algebra.DepthFive.ImmPathShifts
+import Algebra.DepthFive.Pairings
 
 namespace OAI
 

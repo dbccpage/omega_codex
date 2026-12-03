@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.AllocatedModularRankCongruenceOutput
-import combinatorics.progressions.linear.SmoothMatrixBlockBudget
+import Combinatorics.Progressions.Linear.AllocatedModularRankCongruenceOutput
+import Combinatorics.Progressions.Linear.SmoothMatrixBlockBudget
 
 namespace OAI
 

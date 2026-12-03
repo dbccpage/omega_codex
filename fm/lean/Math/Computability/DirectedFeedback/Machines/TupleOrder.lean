@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.TestEmit
+import Computability.DirectedFeedback.Games.TestEmit
 
 namespace OAI
 

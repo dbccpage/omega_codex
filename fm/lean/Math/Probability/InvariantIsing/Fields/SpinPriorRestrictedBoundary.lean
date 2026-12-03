@@ -1,7 +1,7 @@
-import probability.invariant_ising.fields.SpinPriorPerturbationCost
-import probability.invariant_ising.fields.SpinPriorFieldMean
-import probability.invariant_ising.magnetic.MagneticSliceFieldBound
-import probability.invariant_ising.arrays.TensorContactStep
+import Probability.InvariantIsing.Fields.SpinPriorPerturbationCost
+import Probability.InvariantIsing.Fields.SpinPriorFieldMean
+import Probability.InvariantIsing.Magnetic.MagneticSliceFieldBound
+import Probability.InvariantIsing.Arrays.TensorContactStep
 
 namespace OAI
 

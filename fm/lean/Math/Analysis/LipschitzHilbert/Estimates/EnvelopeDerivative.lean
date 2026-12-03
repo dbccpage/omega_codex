@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.PolynomialEnvelope
+import Analysis.LipschitzHilbert.Estimates.PolynomialEnvelope
 import Mathlib.Analysis.Calculus.Deriv.Pow
 
 namespace OAI

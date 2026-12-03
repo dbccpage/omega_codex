@@ -1,10 +1,10 @@
 import Mathlib
-import probability.critical_percolation.exploration.IncidenceIdentity
-import probability.critical_percolation.modular.WeightedQueryLaw
-import probability.critical_percolation.modular.WeightedDiscrepancyLimit
-import probability.critical_percolation.modular.WeightedExplorationCost
-import probability.critical_percolation.modular.PeakVolumeBand
-import probability.critical_percolation.criticality.FourthMomentFatou
+import Probability.CriticalPercolation.Exploration.IncidenceIdentity
+import Probability.CriticalPercolation.Modular.WeightedQueryLaw
+import Probability.CriticalPercolation.Modular.WeightedDiscrepancyLimit
+import Probability.CriticalPercolation.Modular.WeightedExplorationCost
+import Probability.CriticalPercolation.Modular.PeakVolumeBand
+import Probability.CriticalPercolation.Criticality.FourthMomentFatou
 
 namespace OAI
 

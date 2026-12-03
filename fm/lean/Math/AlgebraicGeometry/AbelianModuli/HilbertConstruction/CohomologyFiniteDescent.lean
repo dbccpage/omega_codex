@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.EquivalenceCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.EquivalenceCohomology
 
 /-! # Cohomology Finite Descent -/
 

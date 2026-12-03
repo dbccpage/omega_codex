@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTerminalPrefix
-import computability.vpvnp.PairSimulationTerminalLink
+import Computability.VPVNP.PairTerminalPrefix
+import Computability.VPVNP.PairSimulationTerminalLink
 
 /-!
 # Live terminal-prefix instruction table

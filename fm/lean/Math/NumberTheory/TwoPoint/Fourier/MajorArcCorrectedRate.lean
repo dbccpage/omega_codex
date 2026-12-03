@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MajorArcGlobalRate
-import number_theory.two_point.short_intervals.MRTCorrectionSummability
+import NumberTheory.TwoPoint.Fourier.MajorArcGlobalRate
+import NumberTheory.TwoPoint.ShortIntervals.MRTCorrectionSummability
 
 namespace OAI
 

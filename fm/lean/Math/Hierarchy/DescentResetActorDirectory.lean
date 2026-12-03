@@ -1,7 +1,7 @@
-import hierarchy.DescentHostCountMask
-import hierarchy.DescentActorDirectoryFlags
-import hierarchy.DescentActorCompactRAM
-import hierarchy.DescentResetActorRaster
+import Hierarchy.DescentHostCountMask
+import Hierarchy.DescentActorDirectoryFlags
+import Hierarchy.DescentActorCompactRAM
+import Hierarchy.DescentResetActorRaster
 
 namespace OAI
 /-! # Compressing the reset actor directory using its actual high-window flags -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalSeedArchive
-import hierarchy.DescentSeedOriginIdentity
+import Hierarchy.DescentOriginalSeedArchive
+import Hierarchy.DescentSeedOriginIdentity
 
 namespace OAI
 /-! # The original seed archive transported to the physical site and edge names -/

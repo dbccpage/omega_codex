@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.geometric.SectionAlgebra
-import algebraic_geometry.formal_geometry.completion.affine.BaseAlgebraPoints
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.SectionAlgebra
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.BaseAlgebraPoints
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 

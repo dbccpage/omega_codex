@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.CenterPointedFrame
-import algebraic_geometry.resolution.blowups.pointed.FlatContainment
-import algebraic_geometry.resolution.blowups.smooth.DualCenterPowerRoot
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CenterPointedFrame
+import AlgebraicGeometry.Resolution.Blowups.Pointed.FlatContainment
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DualCenterPowerRoot
 
 /-! # Center Power Root -/
 

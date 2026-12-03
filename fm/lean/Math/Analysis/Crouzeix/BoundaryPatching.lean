@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.BoundaryChart
+import Analysis.Crouzeix.BoundaryChart
 
 namespace OAI
 

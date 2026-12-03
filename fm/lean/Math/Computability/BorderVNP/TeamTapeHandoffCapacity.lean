@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamTapeHandoffFrame
-import computability.vpvnp.RAMTapeSuccessorCap
-import computability.vpvnp.RAMTapePublicExprArithmetic
+import Computability.BorderVNP.TeamTapeHandoffFrame
+import Computability.VPVNP.RAMTapeSuccessorCap
+import Computability.VPVNP.RAMTapePublicExprArithmetic
 import Mathlib.Tactic.FinCases
 
 /-!

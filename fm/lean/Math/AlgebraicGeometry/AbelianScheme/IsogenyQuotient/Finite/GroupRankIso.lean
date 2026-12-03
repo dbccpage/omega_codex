@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CartierRank
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CartierRank
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 

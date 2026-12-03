@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.FermionL2
-import analysis.coulomb_ionization.localization.PacketFourier
+import Analysis.CoulombIonization.Localization.FermionL2
+import Analysis.CoulombIonization.Localization.PacketFourier
 
 namespace OAI
 

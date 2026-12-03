@@ -1,4 +1,4 @@
-import combinatorics.cycle_decomposition.LayerCosts
+import Combinatorics.CycleDecomposition.LayerCosts
 
 namespace OAI
 

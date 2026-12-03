@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.BaseChange
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 
 /-! # Product -/

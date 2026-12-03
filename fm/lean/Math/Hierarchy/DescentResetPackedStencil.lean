@@ -1,8 +1,8 @@
-import hierarchy.DescentPackedMaskedData
-import hierarchy.DescentResetLocalOverflow
-import hierarchy.DescentPackedResetImage
-import hierarchy.DescentPackedSplitContribution
-import hierarchy.DescentFallbackShapeTable
+import Hierarchy.DescentPackedMaskedData
+import Hierarchy.DescentResetLocalOverflow
+import Hierarchy.DescentPackedResetImage
+import Hierarchy.DescentPackedSplitContribution
+import Hierarchy.DescentFallbackShapeTable
 
 namespace OAI
 /-! # A single shared packed lookup for the selected reset leaf shape and exceptional bit -/

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.ShiftedSieveRemainder
+import NumberTheory.TotientAsymptotic.ShiftedSieveRemainder
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SplitGroupScheme
-import algebraic_geometry.picard.poincare_bundle.kernel.Splitting
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SplitGroupScheme
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Splitting
 
 /-! # Split Kernel Projection -/
 

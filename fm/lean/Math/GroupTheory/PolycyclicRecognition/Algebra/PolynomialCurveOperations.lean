@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialCoordinateCurves
-import group_theory.polycyclic_recognition.geometry.NilpotentDerivationFlowSmooth
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialCoordinateCurves
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentDerivationFlowSmooth
 
 namespace OAI
 

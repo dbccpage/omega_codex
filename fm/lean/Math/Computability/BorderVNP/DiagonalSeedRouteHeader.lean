@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedHistorySeedExecution
-import computability.border_vnp.PackedHistoryBroadcastRAM
-import computability.border_vnp.PackedHistoryGeometryRate
-import computability.border_vnp.DiagonalRouteHeaderCapacity
-import computability.border_vnp.DiagonalCubeDeclarationRoom
+import Computability.BorderVNP.PackedHistorySeedExecution
+import Computability.BorderVNP.PackedHistoryBroadcastRAM
+import Computability.BorderVNP.PackedHistoryGeometryRate
+import Computability.BorderVNP.DiagonalRouteHeaderCapacity
+import Computability.BorderVNP.DiagonalCubeDeclarationRoom
 
 /-! # Route capacity of the real sparse seed profile and cube declaration
 

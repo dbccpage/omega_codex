@@ -1,10 +1,10 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.ultrapower.Construction
-import analysis.kaplansky.ultrapower.Unitary
-import analysis.kaplansky.ultrapower.DenseUnits
-import analysis.kaplansky.ultrapower.MatrixDenseUnits
-import analysis.kaplansky.quotient.MaximalClosedIdeal
-import analysis.kaplansky.stable_finiteness.TraceFree
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Ultrapower.Construction
+import Analysis.Kaplansky.Ultrapower.Unitary
+import Analysis.Kaplansky.Ultrapower.DenseUnits
+import Analysis.Kaplansky.Ultrapower.MatrixDenseUnits
+import Analysis.Kaplansky.Quotient.MaximalClosedIdeal
+import Analysis.Kaplansky.StableFiniteness.TraceFree
 
 namespace OAI
 

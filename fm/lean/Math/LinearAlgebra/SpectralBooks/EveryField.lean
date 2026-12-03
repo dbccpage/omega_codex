@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalPaidColumns
-import linear_algebra.spectral_books.CompanionBorderSize
-import linear_algebra.spectral_books.CompanionGeometry
-import linear_algebra.spectral_books.CompanionProfileScalarExtension
-import linear_algebra.spectral_books.independent_set_graph.CompanionPstarGrid
+import Computability.BorderVNP.DiagonalPaidColumns
+import LinearAlgebra.SpectralBooks.CompanionBorderSize
+import LinearAlgebra.SpectralBooks.CompanionGeometry
+import LinearAlgebra.SpectralBooks.CompanionProfileScalarExtension
+import LinearAlgebra.SpectralBooks.IndependentSetGraph.CompanionPstarGrid
 
 /-! # Matrix multiplication over every field
 

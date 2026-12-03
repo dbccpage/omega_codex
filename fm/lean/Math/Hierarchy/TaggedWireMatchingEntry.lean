@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireRouteOrientation
-import hierarchy.TaggedWireInitialStock
+import Hierarchy.TaggedWireRouteOrientation
+import Hierarchy.TaggedWireInitialStock
 
 namespace OAI
 /-! # The entry matrix on the actual exposed payload and reserve bits -/

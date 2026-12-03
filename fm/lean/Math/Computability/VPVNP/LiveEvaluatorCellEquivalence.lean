@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveEvaluatorStep
+import Computability.VPVNP.LiveEvaluatorStep
 
 /-!
 # Equivalence of the scheduled cell comparisons with a tape transition

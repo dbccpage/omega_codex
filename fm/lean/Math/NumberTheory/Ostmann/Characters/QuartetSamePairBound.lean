@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.SamePairHeldAverage
-import number_theory.ostmann.characters.QuartetOrientedValue
-import number_theory.ostmann.characters.QuartetRatioSwap
+import NumberTheory.Ostmann.Tree.SamePairHeldAverage
+import NumberTheory.Ostmann.Characters.QuartetOrientedValue
+import NumberTheory.Ostmann.Characters.QuartetRatioSwap
 
 namespace OAI
 

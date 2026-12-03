@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaAllGridEquation
+import NumberTheory.CubicMoment.Theta.CubicThetaAllGridEquation
 import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
 import Mathlib.Analysis.Calculus.FDeriv.Analytic
 

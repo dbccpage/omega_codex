@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledVariationSplit
-import analysis.lipschitz_hilbert.trees.SourceBadEventUnion
+import Analysis.LipschitzHilbert.Trees.SourceLabeledVariationSplit
+import Analysis.LipschitzHilbert.Trees.SourceBadEventUnion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.restricted_tilting.RegularActions
+import RepresentationTheory.RestrictedTilting.RegularActions
 
 namespace OAI
 

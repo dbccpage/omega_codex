@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingStepMap
-import mathematical_physics.defocusing_nls.nonlinear.CutoffStepForcing
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingStepMap
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffStepForcing
 
 namespace OAI
 

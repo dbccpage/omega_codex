@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.InitialCharacterStatisticScaleBasic
-import number_theory.ostmann.characters.TemplateTerminalFrequency
+import NumberTheory.Ostmann.Characters.InitialCharacterStatisticScaleBasic
+import NumberTheory.Ostmann.Characters.TemplateTerminalFrequency
 
 namespace OAI
 

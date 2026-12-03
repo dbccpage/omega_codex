@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.eisenstein.HyperbolicVolume
-import number_theory.dirichlet_l.cubic_sieve.UniformTransfer
+import NumberTheory.DirichletL.Eisenstein.HyperbolicVolume
+import NumberTheory.DirichletL.CubicSieve.UniformTransfer
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.BoundaryRotation
-import geometry.hyperbolic_groups.PictureLeaf
+import Geometry.HyperbolicGroups.BoundaryRotation
+import Geometry.HyperbolicGroups.PictureLeaf
 
 namespace OAI
 

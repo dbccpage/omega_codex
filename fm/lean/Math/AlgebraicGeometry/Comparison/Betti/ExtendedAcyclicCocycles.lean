@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.acyclic.DerivedRepresentatives
+import AlgebraicGeometry.Comparison.Betti.Acyclic.DerivedRepresentatives
 import Mathlib.Algebra.Homology.Embedding.CochainComplex
 
 /-! # Extended Acyclic Cocycles -/

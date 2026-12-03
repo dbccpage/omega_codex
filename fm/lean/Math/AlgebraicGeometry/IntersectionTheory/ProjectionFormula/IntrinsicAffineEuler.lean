@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.Prime
-import algebraic_geometry.intersection_theory.projection_formula.SimultaneousAffineEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.Prime
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SimultaneousAffineEuler
 
 /-! # Intrinsic Affine Euler -/
 

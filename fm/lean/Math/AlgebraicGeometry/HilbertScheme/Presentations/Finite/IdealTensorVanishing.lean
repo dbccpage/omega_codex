@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.ideal_tensor.VanishingDescent
+import AlgebraicGeometry.HilbertScheme.Presentations.IdealTensor.VanishingDescent
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 /-! # Ideal Tensor Vanishing -/

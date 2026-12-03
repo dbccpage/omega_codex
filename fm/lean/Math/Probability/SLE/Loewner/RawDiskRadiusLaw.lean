@@ -1,6 +1,6 @@
-import probability.sle.geometry.CanonicalDiskTails
-import probability.sle.gauge.CanonicalDenseSections
-import probability.sle.geometry.ProductDensity
+import Probability.SLE.Geometry.CanonicalDiskTails
+import Probability.SLE.Gauge.CanonicalDenseSections
+import Probability.SLE.Geometry.ProductDensity
 
 namespace OAI
 

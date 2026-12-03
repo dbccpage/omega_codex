@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ScalarBinaryBranch
-import measure_theory.falconer.recursion.ScalarBranchGrowth
+import MeasureTheory.Falconer.Recursion.ScalarBinaryBranch
+import MeasureTheory.Falconer.Recursion.ScalarBranchGrowth
 
 namespace OAI
 

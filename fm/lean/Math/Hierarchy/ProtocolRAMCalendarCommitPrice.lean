@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMStockCommitDebit
-import hierarchy.ProtocolRAMCalendarFrozen
-import hierarchy.ProtocolRAMCalendarCash
+import Hierarchy.ProtocolRAMStockCommitDebit
+import Hierarchy.ProtocolRAMCalendarFrozen
+import Hierarchy.ProtocolRAMCalendarCash
 
 namespace OAI
 /-! # Pricing the archived words of the actually executed stock commit -/

@@ -1,4 +1,4 @@
-import combinatorics.matching_count.complexity.TreeCostMeasure
+import Combinatorics.MatchingCount.Complexity.TreeCostMeasure
 
 namespace OAI
 

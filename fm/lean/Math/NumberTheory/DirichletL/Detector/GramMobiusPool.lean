@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GramIdealDilation
-import number_theory.dirichlet_l.moments.MobiusRegroup
+import NumberTheory.DirichletL.Detector.GramIdealDilation
+import NumberTheory.DirichletL.Moments.MobiusRegroup
 
 namespace OAI
 

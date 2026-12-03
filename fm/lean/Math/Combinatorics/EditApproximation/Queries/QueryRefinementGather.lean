@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.queries.QueryHistoryInputs
-import combinatorics.edit_approximation.queries.QuerySharedInputs
-import combinatorics.edit_approximation.queries.QueryActionInputs
-import combinatorics.edit_approximation.binary.BitQuery
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryHistoryInputs
+import Combinatorics.EditApproximation.Queries.QuerySharedInputs
+import Combinatorics.EditApproximation.Queries.QueryActionInputs
+import Combinatorics.EditApproximation.Binary.BitQuery
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

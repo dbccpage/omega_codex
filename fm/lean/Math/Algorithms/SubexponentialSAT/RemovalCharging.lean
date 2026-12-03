@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SAT
-import algorithms.subexponential_sat.SunflowerBranch
-import algorithms.subexponential_sat.InsertionInvariant
-import algorithms.subexponential_sat.SparsificationConstants
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SAT
+import Algorithms.SubexponentialSAT.SunflowerBranch
+import Algorithms.SubexponentialSAT.InsertionInvariant
+import Algorithms.SubexponentialSAT.SparsificationConstants
 
 namespace OAI.Algorithms
 

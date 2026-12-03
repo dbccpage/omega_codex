@@ -1,8 +1,8 @@
-import combinatorics.discrete_convexity.HalfDensity
-import combinatorics.discrete_convexity.DensityConstants
-import combinatorics.discrete_convexity.LabelCoupling
-import combinatorics.discrete_convexity.MandatoryCoupling
-import combinatorics.discrete_convexity.UnionTuples
+import Combinatorics.DiscreteConvexity.HalfDensity
+import Combinatorics.DiscreteConvexity.DensityConstants
+import Combinatorics.DiscreteConvexity.LabelCoupling
+import Combinatorics.DiscreteConvexity.MandatoryCoupling
+import Combinatorics.DiscreteConvexity.UnionTuples
 
 namespace OAI
 

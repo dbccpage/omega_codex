@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneSquareContinuity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneSquareContinuity
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

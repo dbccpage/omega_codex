@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.RecordIndexTime
+import Probability.Ballisticity.Estimates.RecordIndexTime
 
 namespace OAI
 

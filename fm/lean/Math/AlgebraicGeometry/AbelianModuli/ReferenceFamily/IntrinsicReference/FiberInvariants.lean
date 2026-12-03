@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.FiberComparison
-import representation_theory.theta.geometric.FieldMarkingPeriodInvariants
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.FiberComparison
+import RepresentationTheory.Theta.Geometric.FieldMarkingPeriodInvariants
 
 /-! # Fiber Invariants -/
 

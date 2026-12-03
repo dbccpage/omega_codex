@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshPieceGeometry
-import computability.near_square_root.PhysicalWalshRowFusion
+import Computability.NearSquareRoot.PhysicalWalshPieceGeometry
+import Computability.NearSquareRoot.PhysicalWalshRowFusion
 
 /-! # Exact action of the full Walsh piece schedule -/
 

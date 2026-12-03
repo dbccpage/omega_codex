@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingFusionBinary
-import computability.vpvnp.OracleBinaryTarget
+import Computability.BorderVNP.CrossingFusionBinary
+import Computability.VPVNP.OracleBinaryTarget
 
 /-! # Checking the range of binary mode fields
 

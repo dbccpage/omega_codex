@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.RationalQuadratureProgram
-import computability.quantum_factoring.BitStackRationalDivision
+import MathematicalPhysics.ContinuumCoulomb.Programs.RationalQuadratureProgram
+import Computability.QuantumFactoring.BitStackRationalDivision
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

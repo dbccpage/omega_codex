@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMaterializedBits
-import algorithms.subexponential_sat.SubexpLEFactorSystem
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMaterializedBits
+import Algorithms.SubexponentialSAT.SubexpLEFactorSystem
 
 namespace OAI.Algorithms
 

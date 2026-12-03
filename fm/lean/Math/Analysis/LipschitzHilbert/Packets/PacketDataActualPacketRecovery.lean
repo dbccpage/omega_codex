@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.PacketDataActualReferenceCentral
-import analysis.lipschitz_hilbert.packets.PacketDataPacketRecovery
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedBoundaryGain
-import analysis.lipschitz_hilbert.trees.SourceTotalWeightBudget
+import Analysis.LipschitzHilbert.Packets.PacketDataActualReferenceCentral
+import Analysis.LipschitzHilbert.Packets.PacketDataPacketRecovery
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedBoundaryGain
+import Analysis.LipschitzHilbert.Trees.SourceTotalWeightBudget
 
 namespace OAI
 

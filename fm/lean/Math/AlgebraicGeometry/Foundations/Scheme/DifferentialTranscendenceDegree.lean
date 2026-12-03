@@ -5,7 +5,7 @@ import Mathlib.FieldTheory.SeparablyGenerated
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 import Mathlib.LinearAlgebra.Dimension.Finite
-import algebraic_geometry.foundations.scheme.TranscendenceEtale
+import AlgebraicGeometry.Foundations.Scheme.TranscendenceEtale
 
 /-! # Differential Transcendence Degree -/
 

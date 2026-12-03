@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.SectionComparisonPullback
-import algebraic_geometry.divisor_class.chern.cech.DegreeOneBoundary
-import algebraic_geometry.abelian_moduli.reference_family.cech.VerticalPullbackSquare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.SectionComparisonPullback
+import AlgebraicGeometry.DivisorClass.Chern.Cech.DegreeOneBoundary
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.VerticalPullbackSquare
 
 /-! # Resolution Pullback Edges -/
 

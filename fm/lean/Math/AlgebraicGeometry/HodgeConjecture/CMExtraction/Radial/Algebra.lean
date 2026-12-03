@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.Action
-import algebraic_geometry.hodge_conjecture.cm_extraction.SphericalMultiplication
-import representation_theory.theta.geometric.active.Algebra
-import algebraic_geometry.abelian_scheme.tate_comparison.Commutativity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.Action
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SphericalMultiplication
+import RepresentationTheory.Theta.Geometric.Active.Algebra
+import AlgebraicGeometry.AbelianScheme.TateComparison.Commutativity
 
 /-! # Algebra -/
 

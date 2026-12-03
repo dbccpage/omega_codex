@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.MetricCovariantInsertion
-import analysis.hodge_theory.decomposition.BivectorBasisTransport
-import analysis.hodge_theory.decomposition.ConnectionLinearCalculus
+import Analysis.HodgeTheory.Decomposition.MetricCovariantInsertion
+import Analysis.HodgeTheory.Decomposition.BivectorBasisTransport
+import Analysis.HodgeTheory.Decomposition.ConnectionLinearCalculus
 
 /-! # Lefschetz Connection -/
 

@@ -1,5 +1,5 @@
-import probability.spanning_forest.CylinderLimitMeasure
-import probability.spanning_forest.BinaryWeakConvergence
+import Probability.SpanningForest.CylinderLimitMeasure
+import Probability.SpanningForest.BinaryWeakConvergence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.CurvatureContraction
-import algebraic_geometry.divisor_class.chern.OneCovectorProjectionNorm
+import AlgebraicGeometry.DivisorClass.Chern.Line.CurvatureContraction
+import AlgebraicGeometry.DivisorClass.Chern.OneCovectorProjectionNorm
 
 /-! # Curvature Norm -/
 

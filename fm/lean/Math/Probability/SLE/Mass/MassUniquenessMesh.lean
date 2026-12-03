@@ -1,4 +1,4 @@
-import probability.sle.mass.MassUniquenessPartitions
+import Probability.SLE.Mass.MassUniquenessPartitions
 import Mathlib.Topology.Instances.NNReal.Lemmas
 import Mathlib.Topology.UniformSpace.HeineCantor
 

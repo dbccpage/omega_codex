@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.FeedbackBorder
-import linear_algebra.finite_fourier.CircuitReindex
+import LinearAlgebra.FiniteFourier.FeedbackBorder
+import LinearAlgebra.FiniteFourier.CircuitReindex
 
 /-! # Relabeling and scaling in the feedback model
 

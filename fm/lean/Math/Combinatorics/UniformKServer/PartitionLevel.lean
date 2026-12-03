@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.DyadicTiers
-import combinatorics.uniform_k_server.GeometricMass
-import combinatorics.uniform_k_server.LevelMap
+import Combinatorics.UniformKServer.DyadicTiers
+import Combinatorics.UniformKServer.GeometricMass
+import Combinatorics.UniformKServer.LevelMap
 
 namespace OAI
 

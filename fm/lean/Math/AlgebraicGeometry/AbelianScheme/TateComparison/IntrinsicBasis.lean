@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Circle
-import algebraic_geometry.abelian_scheme.tate_comparison.TateProducts
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Torsion
+import AlgebraicGeometry.AbelianScheme.TateComparison.Circle
+import AlgebraicGeometry.AbelianScheme.TateComparison.TateProducts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Torsion
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 
 /-! # Intrinsic Basis -/

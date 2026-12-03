@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSpaceTravel
-import computability.vpvnp.RAMTapeStackControl
+import Computability.VPVNP.RAMTapeSpaceTravel
+import Computability.VPVNP.RAMTapeStackControl
 
 /-!
 # Physical head displacement during a stack seek and rewind

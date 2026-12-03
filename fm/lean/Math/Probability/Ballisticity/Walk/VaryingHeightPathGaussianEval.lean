@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.walk.GaussianPathFiniteLawSingleton
+import Probability.Ballisticity.Walk.GaussianPathFiniteLawSingleton
 
 namespace OAI
 

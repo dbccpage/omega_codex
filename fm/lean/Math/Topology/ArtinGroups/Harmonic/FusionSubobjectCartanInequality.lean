@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.DimensionNonneg
+import Topology.ArtinGroups.Harmonic.DimensionNonneg
 
 namespace OAI
 

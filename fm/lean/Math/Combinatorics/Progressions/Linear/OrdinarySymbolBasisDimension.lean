@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PointwiseSymbolBudget
-import combinatorics.progressions.estimates.ProjectedPointwiseCoefficient
+import Combinatorics.Progressions.Dynamics.PointwiseSymbolBudget
+import Combinatorics.Progressions.Estimates.ProjectedPointwiseCoefficient
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.mass.MassCompensatorRecovery
-import probability.sle.gauge.MomentCoefficientConvergence
+import Probability.SLE.Mass.MassCompensatorRecovery
+import Probability.SLE.Gauge.MomentCoefficientConvergence
 
 namespace OAI
 

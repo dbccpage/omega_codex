@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatHessianTails
-import geometry.rcd.heat.CompactHeatLocalScaledHessianLimit
-import geometry.rcd.sobolev.CutoffIntegralLimit
+import Geometry.RCD.Heat.CompactHeatHessianTails
+import Geometry.RCD.Heat.CompactHeatLocalScaledHessianLimit
+import Geometry.RCD.Sobolev.CutoffIntegralLimit
 
 namespace OAI
 /-! # Global convergence of the actual scaled heat Hessian -/

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticMeanShift
-import probability.invariant_ising.magnetic.MagneticUniformSlabBounds
+import Probability.InvariantIsing.Magnetic.MagneticMeanShift
+import Probability.InvariantIsing.Magnetic.MagneticUniformSlabBounds
 
 namespace OAI
 

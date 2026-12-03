@@ -1,8 +1,8 @@
-import hierarchy.DescentOriginalEpochSheetCharge
-import hierarchy.DescentEpochVoteHeader
-import hierarchy.DescentPackedEpochShelfLayout
-import hierarchy.DescentPackedProfileValidity
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentOriginalEpochSheetCharge
+import Hierarchy.DescentEpochVoteHeader
+import Hierarchy.DescentPackedEpochShelfLayout
+import Hierarchy.DescentPackedProfileValidity
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Shared literal advice for the packed epoch check -/

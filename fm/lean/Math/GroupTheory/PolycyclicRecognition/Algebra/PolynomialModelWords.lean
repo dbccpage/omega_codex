@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialModelDifference
-import group_theory.polycyclic_recognition.geometry.PolynomialModelExponential
-import group_theory.polycyclic_recognition.algebra.OrderedCentralWords
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialModelDifference
+import GroupTheory.PolycyclicRecognition.Geometry.PolynomialModelExponential
+import GroupTheory.PolycyclicRecognition.Algebra.OrderedCentralWords
 
 namespace OAI
 

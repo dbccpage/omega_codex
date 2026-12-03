@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.middle.Tiles
+import Geometry.Convex.GeneralMahler.Middle.Tiles
 
 namespace OAI
 namespace GeneralMahler.SCal.Mid.Tab

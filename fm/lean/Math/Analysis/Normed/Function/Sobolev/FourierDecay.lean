@@ -1,4 +1,4 @@
-import analysis.normed.function.sobolev.FourierRegularity
+import Analysis.Normed.Function.Sobolev.FourierRegularity
 import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
 
 open OAI.Analysis.Fourier.Wave

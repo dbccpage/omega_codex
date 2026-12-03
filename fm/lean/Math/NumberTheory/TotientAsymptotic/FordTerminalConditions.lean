@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.FordInitialCount
-import number_theory.totient_asymptotic.NormalTerminalFactors
-import number_theory.totient_asymptotic.PartBelowProduct
+import NumberTheory.TotientAsymptotic.FordInitialCount
+import NumberTheory.TotientAsymptotic.NormalTerminalFactors
+import NumberTheory.TotientAsymptotic.PartBelowProduct
 
 namespace OAI
 

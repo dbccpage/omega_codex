@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.SourceMap
-import algebraic_geometry.abelian_scheme.isogeny_quotient.UnbundledPicardPullbackHom
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GroupMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.SourceMap
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UnbundledPicardPullbackHom
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GroupMaps
 
 /-! # Picard Image Source Group -/
 

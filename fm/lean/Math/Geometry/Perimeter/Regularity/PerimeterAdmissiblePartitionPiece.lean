@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.IndicatorConvolutionVariationLocalLe
+import Geometry.Perimeter.Regularity.IndicatorConvolutionVariationLocalLe
 
 namespace OAI
 

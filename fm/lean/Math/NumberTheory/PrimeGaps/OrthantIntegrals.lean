@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.LevelMoments
+import NumberTheory.PrimeGaps.LevelMoments
 
 namespace OAI
 

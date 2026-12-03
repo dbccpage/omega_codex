@@ -1,4 +1,4 @@
-import geometry.rcd.heat.FinitePrefixEnvelope
+import Geometry.RCD.Heat.FinitePrefixEnvelope
 
 namespace OAI
 

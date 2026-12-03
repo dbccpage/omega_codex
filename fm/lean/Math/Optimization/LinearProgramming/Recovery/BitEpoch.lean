@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.Restart
-import optimization.linear_programming.oracle_spec.PriceGame
-import optimization.linear_programming.oracle_spec.SubstitutionResources
+import Optimization.LinearProgramming.Recovery.Restart
+import Optimization.LinearProgramming.OracleSpec.PriceGame
+import Optimization.LinearProgramming.OracleSpec.SubstitutionResources
 
 /-! A finite bit-PCG epoch with an interrupting numerical service. The total Boolean
 oracle in this proof returns each actual answer before the first interrupt and then an

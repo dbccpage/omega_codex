@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.ShortPeriodLift
+import Combinatorics.ProgressionColoring.ShortPeriodLift
 
 namespace OAI
 

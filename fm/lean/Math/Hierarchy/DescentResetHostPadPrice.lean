@@ -1,7 +1,7 @@
-import hierarchy.DescentResetPriorHostPad
-import hierarchy.DescentOrdinaryHostPadPrice
-import hierarchy.DescentRetainedMovementBits
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentResetPriorHostPad
+import Hierarchy.DescentOrdinaryHostPadPrice
+import Hierarchy.DescentRetainedMovementBits
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # The full CPU and address bill for the predecessor host alignment -/

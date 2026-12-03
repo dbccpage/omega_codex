@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.angular.AngularKummerPrimeSum
+import NumberTheory.CubicMoment.Angular.AngularKummerPrimeSum
 
 namespace OAI
 

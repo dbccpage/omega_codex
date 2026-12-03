@@ -1,4 +1,4 @@
-import analysis.numerical_range.CompleteResolvent
+import Analysis.NumericalRange.CompleteResolvent
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedParentFilterRAM
-import hierarchy.DescentOrdinaryParallelSide
+import Hierarchy.DescentPackedParentFilterRAM
+import Hierarchy.DescentOrdinaryParallelSide
 
 namespace OAI
 /-! # Literal donor-walk labels for the two-sided parent classifier -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.IdealUniversality
-import algebraic_geometry.hilbert_scheme.presentations.graded.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.IdealUniversality
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.BaseChange
 
 /-! # Quotient Base Change -/
 

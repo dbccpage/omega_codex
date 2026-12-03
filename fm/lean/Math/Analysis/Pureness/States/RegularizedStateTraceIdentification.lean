@@ -1,8 +1,8 @@
-import analysis.pureness.states.CauchyQuotientAdditivity
-import analysis.pureness.quasitrace.AdditiveQuasitraceTrace
-import analysis.pureness.quasitrace.QuasitraceExtremalReduction
-import analysis.pureness.states.NormalizedStateQuotientTwoQuasitrace
-import analysis.pureness.cuntz.FinOneMatrixTransport
+import Analysis.Pureness.States.CauchyQuotientAdditivity
+import Analysis.Pureness.Quasitrace.AdditiveQuasitraceTrace
+import Analysis.Pureness.Quasitrace.QuasitraceExtremalReduction
+import Analysis.Pureness.States.NormalizedStateQuotientTwoQuasitrace
+import Analysis.Pureness.Cuntz.FinOneMatrixTransport
 
 namespace OAI
 noncomputable section

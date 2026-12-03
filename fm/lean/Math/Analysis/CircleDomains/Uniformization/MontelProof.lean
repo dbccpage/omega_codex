@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.MontelAscoli
+import Analysis.CircleDomains.Uniformization.MontelAscoli
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.SpatialProductCyclic
+import Analysis.KadisonKastler.SpatialProductCyclic
 import Mathlib.Topology.Algebra.Module.Basic
 
 namespace OAI

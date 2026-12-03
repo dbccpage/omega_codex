@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.boundary_model.Intersections
-import algebraic_geometry.resolution.blowups.mixed_boundary.AdmissiblePreservation
-import algebraic_geometry.resolution.blowups.boundary.Schedule
-import algebraic_geometry.resolution.blowups.boundary.ExtractionOrder
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.Intersections
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.AdmissiblePreservation
+import AlgebraicGeometry.Resolution.Blowups.Boundary.Schedule
+import AlgebraicGeometry.Resolution.Blowups.Boundary.ExtractionOrder
 
 /-! # Intersection Centers -/
 

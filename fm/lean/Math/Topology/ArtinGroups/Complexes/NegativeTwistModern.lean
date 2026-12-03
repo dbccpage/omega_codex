@@ -1,9 +1,9 @@
 import Mathlib
-import topology.artin_groups.quivers.ClosedNeighborhood
-import topology.artin_groups.complexes.LayerConeEquivalence
-import topology.artin_groups.complexes.NegativeConeIndex
-import topology.artin_groups.complexes.HighConeIndex
-import topology.artin_groups.complexes.EmptyTestIndex
+import Topology.ArtinGroups.Quivers.ClosedNeighborhood
+import Topology.ArtinGroups.Complexes.LayerConeEquivalence
+import Topology.ArtinGroups.Complexes.NegativeConeIndex
+import Topology.ArtinGroups.Complexes.HighConeIndex
+import Topology.ArtinGroups.Complexes.EmptyTestIndex
 
 namespace OAI
 

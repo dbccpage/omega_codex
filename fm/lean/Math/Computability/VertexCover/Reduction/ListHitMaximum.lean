@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.reduction.NormAttainedSupport
-import computability.vertex_cover.reduction.PairSeedFiberCard
+import Computability.VertexCover.Reduction.NormAttainedSupport
+import Computability.VertexCover.Reduction.PairSeedFiberCard
 
 namespace OAI
 

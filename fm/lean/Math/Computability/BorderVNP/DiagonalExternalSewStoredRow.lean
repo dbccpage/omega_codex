@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExternalSewFieldImage
+import Computability.BorderVNP.DiagonalExternalSewFieldImage
 
 /-! # Stored endpoint rows of the sewn and grouped layout
 

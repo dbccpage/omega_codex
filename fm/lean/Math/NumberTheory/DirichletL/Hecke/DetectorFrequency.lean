@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.hecke.DetectorFourierWitness
-import number_theory.dirichlet_l.hecke.DetectorProfilesCutoffs
-import number_theory.dirichlet_l.hecke.DetectorCoefficientBounds
-import number_theory.dirichlet_l.hecke.DetectorDyadicSupport
+import NumberTheory.DirichletL.Hecke.DetectorFourierWitness
+import NumberTheory.DirichletL.Hecke.DetectorProfilesCutoffs
+import NumberTheory.DirichletL.Hecke.DetectorCoefficientBounds
+import NumberTheory.DirichletL.Hecke.DetectorDyadicSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.AllocatedRecenteredSampledMass
-import combinatorics.progressions.sampling.AllocatedReferenceIdealSampling
+import Combinatorics.Progressions.Probability.AllocatedRecenteredSampledMass
+import Combinatorics.Progressions.Sampling.AllocatedReferenceIdealSampling
 
 namespace OAI
 

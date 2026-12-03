@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalAction
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalAction
 
 namespace OAI
 

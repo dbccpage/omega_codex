@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.ReferenceWeightedQuadrature
+import NumberTheory.Jacobsthal.Estimates.ReferenceWeightedQuadrature
 
 namespace OAI
 

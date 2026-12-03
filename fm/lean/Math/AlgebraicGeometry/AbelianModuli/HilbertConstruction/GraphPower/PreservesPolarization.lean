@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.GraphPowerRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.DualTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.FamilyTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.FamilyPoincareCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.GraphPowerRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.DualTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.FamilyTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.FamilyPoincareCompatibility
 
 /-! # Preserves Polarization -/
 

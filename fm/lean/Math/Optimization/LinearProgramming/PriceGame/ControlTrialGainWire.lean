@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.TrialQueryTraces
-import optimization.linear_programming.price_game.TrialMarketFractionSize
-import optimization.linear_programming.price_game.TrialExecutionStep
+import Optimization.LinearProgramming.PriceGame.TrialQueryTraces
+import Optimization.LinearProgramming.PriceGame.TrialMarketFractionSize
+import Optimization.LinearProgramming.PriceGame.TrialExecutionStep
 
 namespace OAI
 namespace Optimization

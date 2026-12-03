@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.uniform.IncidenceSurfaceProgram
+import AlgebraicGeometry.Resolution.Blowups.Uniform.IncidenceSurfaceProgram
 
 /-! # Incidence Surface Length -/
 

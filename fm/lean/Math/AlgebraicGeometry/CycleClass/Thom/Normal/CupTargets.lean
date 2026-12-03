@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.EvenIntersectionAssociativity
-import algebraic_geometry.cycle_class.thom.normal.CupDegrees
+import AlgebraicGeometry.CycleClass.Thom.EvenIntersectionAssociativity
+import AlgebraicGeometry.CycleClass.Thom.Normal.CupDegrees
 
 /-! # Cup Targets -/
 

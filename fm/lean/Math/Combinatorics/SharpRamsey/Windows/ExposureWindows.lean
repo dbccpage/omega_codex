@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.exposure.SourceExposure
-import combinatorics.sharp_ramsey.windows.WindowLayout
-import combinatorics.sharp_ramsey.windows.WindowDeletion
+import Combinatorics.SharpRamsey.Exposure.SourceExposure
+import Combinatorics.SharpRamsey.Windows.WindowLayout
+import Combinatorics.SharpRamsey.Windows.WindowDeletion
 
 namespace OAI
 

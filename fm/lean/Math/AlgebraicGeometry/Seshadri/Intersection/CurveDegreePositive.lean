@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.SectionEuler
+import AlgebraicGeometry.Seshadri.Intersection.SectionEuler
 
 namespace OAI
 

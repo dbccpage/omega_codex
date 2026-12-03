@@ -1,4 +1,4 @@
-import computability.vpvnp.PairNodeFieldGuess
+import Computability.VPVNP.PairNodeFieldGuess
 
 /-!
 # Filling all half-wire arguments of a child

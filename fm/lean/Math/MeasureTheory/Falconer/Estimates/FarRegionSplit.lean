@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.ComparableBands
-import measure_theory.falconer.measures.FarOriginalSupport
-import measure_theory.falconer.estimates.NoncomparableOriginalPointwise
+import MeasureTheory.Falconer.Estimates.ComparableBands
+import MeasureTheory.Falconer.Measures.FarOriginalSupport
+import MeasureTheory.Falconer.Estimates.NoncomparableOriginalPointwise
 
 namespace OAI
 

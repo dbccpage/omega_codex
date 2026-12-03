@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.IntegralQuotientKernel
-import group_theory.polycyclic_recognition.lattices.NilpotentCyclicKernelCompletion
+import GroupTheory.PolycyclicRecognition.Analysis.IntegralQuotientKernel
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentCyclicKernelCompletion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.PlacementPullback
-import linear_algebra.spectral_books.RawPriceTransport
+import LinearAlgebra.SpectralBooks.PlacementPullback
+import LinearAlgebra.SpectralBooks.RawPriceTransport
 
 /-! # Placement prices used in the two-cut comparison -/
 

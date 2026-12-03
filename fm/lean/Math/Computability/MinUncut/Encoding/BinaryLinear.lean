@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.encoding.BinaryCoordinates
+import Computability.MinUncut.Encoding.BinaryCoordinates
 
 namespace OAI
 

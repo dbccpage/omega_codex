@@ -1,6 +1,6 @@
-import computability.vpvnp.RankCoordinateDimension
-import computability.vpvnp.RankQueryStackRegister
-import computability.vpvnp.RegisterTable
+import Computability.VPVNP.RankCoordinateDimension
+import Computability.VPVNP.RankQueryStackRegister
+import Computability.VPVNP.RegisterTable
 
 /-! # Register arithmetic for a physical prefix-rank query
 

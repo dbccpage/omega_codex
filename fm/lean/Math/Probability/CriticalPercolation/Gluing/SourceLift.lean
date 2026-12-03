@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.gluing.FreshCollar
-import probability.critical_percolation.gluing.SourceGraph
+import Probability.CriticalPercolation.Gluing.FreshCollar
+import Probability.CriticalPercolation.Gluing.SourceGraph
 
 namespace OAI
 

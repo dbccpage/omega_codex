@@ -1,7 +1,7 @@
-import topology.coarse_assembly.SampledHomotopyEstimates
-import topology.coarse_assembly.PartitionMapNorm
-import topology.coarse_assembly.RipsUniformHomotopy
-import topology.coarse_assembly.SeparatedFamilyNearby
+import Topology.CoarseAssembly.SampledHomotopyEstimates
+import Topology.CoarseAssembly.PartitionMapNorm
+import Topology.CoarseAssembly.RipsUniformHomotopy
+import Topology.CoarseAssembly.SeparatedFamilyNearby
 
 namespace OAI
 

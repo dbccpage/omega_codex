@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.ConcreteCornerGeometry
-import analysis.free_words.TraceTransferDefinitions
+import Analysis.FreeWords.ConcreteCornerGeometry
+import Analysis.FreeWords.TraceTransferDefinitions
 
 namespace OAI
 

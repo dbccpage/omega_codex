@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedAddressRate
-import hierarchy.DescentDyadicSpan
-import hierarchy.DescentHaloWalkRAM
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentDyadicSpan
+import Hierarchy.DescentHaloWalkRAM
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! Public words for the common rank directory used first by the donor

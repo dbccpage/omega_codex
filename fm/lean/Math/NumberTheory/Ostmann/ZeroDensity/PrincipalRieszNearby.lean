@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.PrincipalRieszFinite
-import number_theory.ostmann.zero_density.PrincipalRieszDecay
+import NumberTheory.Ostmann.ZeroDensity.PrincipalRieszFinite
+import NumberTheory.Ostmann.ZeroDensity.PrincipalRieszDecay
 
 namespace OAI
 

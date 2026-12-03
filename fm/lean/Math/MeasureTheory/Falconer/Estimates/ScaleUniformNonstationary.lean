@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.ScaledAngularTransport
-import measure_theory.falconer.angular.ReciprocalSineBounds
-import measure_theory.falconer.angular.AngularNonstationary
+import MeasureTheory.Falconer.Angular.ScaledAngularTransport
+import MeasureTheory.Falconer.Angular.ReciprocalSineBounds
+import MeasureTheory.Falconer.Angular.AngularNonstationary
 
 namespace OAI
 

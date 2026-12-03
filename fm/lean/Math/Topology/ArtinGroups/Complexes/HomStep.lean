@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.quivers.LinearMatrix
-import topology.artin_groups.complexes.HomSpaceDuality
+import Topology.ArtinGroups.Quivers.LinearMatrix
+import Topology.ArtinGroups.Complexes.HomSpaceDuality
 
 namespace OAI
 

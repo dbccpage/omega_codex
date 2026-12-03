@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.PolynomialAffineDerivative
-import geometry.surface_immersion.geometry.ParameterTaylorRemainder
-import geometry.surface_immersion.correction.PolynomialVariationBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialAffineDerivative
+import Geometry.SurfaceImmersion.Geometry.ParameterTaylorRemainder
+import Geometry.SurfaceImmersion.Correction.PolynomialVariationBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.LeafGoodSet
+import NumberTheory.DukePrimeDegree.Geometry.LeafGoodSet
 
 namespace OAI
 

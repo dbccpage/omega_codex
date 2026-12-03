@@ -1,10 +1,10 @@
 import Mathlib.Algebra.BigOperators.Fin
-import computability.unique_games.machines.MachineCompare
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.machines.MachineDrain
-import computability.unique_games.machines.MachineLookupLemmas
-import computability.unique_games.pcp.InputLemmas
+import Computability.UniqueGames.Machines.MachineCompare
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.Machines.MachineDrain
+import Computability.UniqueGames.Machines.MachineLookupLemmas
+import Computability.UniqueGames.PCP.InputLemmas
 
 namespace OAI
 

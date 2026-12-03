@@ -1,5 +1,5 @@
-import information_theory.entanglement.TraceStateBounds
-import information_theory.entanglement.QuantumStepKernel
+import InformationTheory.Entanglement.TraceStateBounds
+import InformationTheory.Entanglement.QuantumStepKernel
 
 namespace OAI
 

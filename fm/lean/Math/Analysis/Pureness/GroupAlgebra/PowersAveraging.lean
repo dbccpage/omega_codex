@@ -1,5 +1,5 @@
-import analysis.pureness.group_algebra.PowersProjectionEstimate
-import analysis.pureness.operators.UnitaryAverages
+import Analysis.Pureness.GroupAlgebra.PowersProjectionEstimate
+import Analysis.Pureness.Operators.UnitaryAverages
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 
 namespace OAI

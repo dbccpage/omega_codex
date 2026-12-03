@@ -1,4 +1,4 @@
-import probability.switch_chain.TransitiveAverage
+import Probability.SwitchChain.TransitiveAverage
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.ExactFunctorZero
-import number_theory.padic_hodge.integral_comparison.acyclic.ExactFunctorPositive
-import number_theory.padic_hodge.integral_comparison.InjectiveSectionCohomology
-import number_theory.padic_hodge.integral_comparison.ExactInjectiveResolution
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ExactFunctorZero
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ExactFunctorPositive
+import NumberTheory.PadicHodge.IntegralComparison.InjectiveSectionCohomology
+import NumberTheory.PadicHodge.IntegralComparison.ExactInjectiveResolution
 
 /-! # Injective Exact Functor -/
 

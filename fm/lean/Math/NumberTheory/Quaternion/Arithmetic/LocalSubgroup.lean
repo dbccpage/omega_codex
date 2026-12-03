@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.ExponentialProducts
+import NumberTheory.Quaternion.Arithmetic.ExponentialProducts
 
 /-! # Local Subgroup -/
 

@@ -1,6 +1,6 @@
-import number_theory.two_point.circuits.CircuitRestrictionFourier
-import number_theory.two_point.circuits.CircuitRestrictionSurvival
-import number_theory.two_point.circuits.CircuitDecisionTree
+import NumberTheory.TwoPoint.Circuits.CircuitRestrictionFourier
+import NumberTheory.TwoPoint.Circuits.CircuitRestrictionSurvival
+import NumberTheory.TwoPoint.Circuits.CircuitDecisionTree
 
 namespace OAI
 

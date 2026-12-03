@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.ScalarDescent
+import AlgebraicGeometry.ComplexMultiplication.ScalarDescent
 import Mathlib.LinearAlgebra.ExteriorPower.Basis
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.LinearAlgebra.TensorProduct.Tower

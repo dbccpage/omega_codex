@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaProjectedSmoothMellin
-import number_theory.cubic_moment.theta.CubicThetaDualMellinIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaProjectedSmoothMellin
+import NumberTheory.CubicMoment.Theta.CubicThetaDualMellinIntegral
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMMarkLoad
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMMarkLoad
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Constant instruction text and linear clock for native chain purchases -/

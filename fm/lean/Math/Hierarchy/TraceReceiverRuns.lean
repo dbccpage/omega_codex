@@ -1,6 +1,6 @@
-import hierarchy.GridInstalledDistribution
-import hierarchy.TraceReceiverProgram
-import hierarchy.TraceReceiverSeedWords
+import Hierarchy.GridInstalledDistribution
+import Hierarchy.TraceReceiverProgram
+import Hierarchy.TraceReceiverSeedWords
 
 namespace OAI
 /-! # The installed grid's receiver value from its actual allocated streams -/

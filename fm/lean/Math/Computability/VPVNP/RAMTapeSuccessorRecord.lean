@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeRoutinePorts
+import Computability.VPVNP.RAMTapeRoutinePorts
 
 /-!
 # Prepending a five-word successor record

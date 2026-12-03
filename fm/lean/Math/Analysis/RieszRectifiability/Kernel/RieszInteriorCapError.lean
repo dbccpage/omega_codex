@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.CappedRieszInterior
+import Analysis.RieszRectifiability.Kernel.CappedRieszInterior
 
 namespace OAI
 

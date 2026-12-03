@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.FrontendProgram
-import algorithms.subexponential_sat.SubexpParameterProgram
-import algorithms.subexponential_sat.StructuredCalls
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.FrontendProgram
+import Algorithms.SubexponentialSAT.SubexpParameterProgram
+import Algorithms.SubexponentialSAT.StructuredCalls
 
 namespace OAI.Algorithms
 

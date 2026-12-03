@@ -1,5 +1,5 @@
-import analysis.operator_algebra.DensitySpatialRepresentation
-import analysis.nuclearity.SpatialCoefficientEstimate
+import Analysis.OperatorAlgebra.DensitySpatialRepresentation
+import Analysis.Nuclearity.SpatialCoefficientEstimate
 
 namespace OAI
 

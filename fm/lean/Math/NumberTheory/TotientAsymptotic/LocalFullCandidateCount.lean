@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.LocalOriginalDecay
-import number_theory.totient_asymptotic.LocalSuffixPruning
-import number_theory.totient_asymptotic.LocalCandidateArithmetic
+import NumberTheory.TotientAsymptotic.LocalOriginalDecay
+import NumberTheory.TotientAsymptotic.LocalSuffixPruning
+import NumberTheory.TotientAsymptotic.LocalCandidateArithmetic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialPropagation
-import mathematical_physics.continuum_coulomb.quantum.QuantumReferenceModel
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialPropagation
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumReferenceModel
 
 namespace OAI
 

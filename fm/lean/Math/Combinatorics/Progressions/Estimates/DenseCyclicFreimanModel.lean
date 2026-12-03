@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FreimanInverseLift
-import combinatorics.progressions.estimates.SmallDifferenceGrowth
+import Combinatorics.Progressions.Estimates.FreimanInverseLift
+import Combinatorics.Progressions.Estimates.SmallDifferenceGrowth
 
 namespace OAI
 

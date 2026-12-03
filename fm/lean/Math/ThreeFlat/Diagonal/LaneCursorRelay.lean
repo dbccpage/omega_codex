@@ -1,4 +1,4 @@
-import three_flat.diagonal.LaneCursor
+import ThreeFlat.Diagonal.LaneCursor
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.Fintype.BigOperators
 

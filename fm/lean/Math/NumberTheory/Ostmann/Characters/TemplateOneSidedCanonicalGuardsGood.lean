@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedCanonicalGuardsWeight
-import number_theory.ostmann.characters.TemplateOneSidedWindowRegularityMasks
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCanonicalGuardsWeight
+import NumberTheory.Ostmann.Characters.TemplateOneSidedWindowRegularityMasks
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanMeasuredRegionsFromLifts
-import group_theory.polycyclic_recognition.geometry.CartanUniformTwoPathRestrictions
+import GroupTheory.PolycyclicRecognition.Geometry.CartanMeasuredRegionsFromLifts
+import GroupTheory.PolycyclicRecognition.Geometry.CartanUniformTwoPathRestrictions
 
 namespace OAI
 

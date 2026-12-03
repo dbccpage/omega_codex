@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.split_tangent.EmbeddedHolomorphicAtlas
-import geometry.split_tangent.HolomorphicTangentMapAt
-import geometry.split_tangent.Basic
+import Geometry.SplitTangent.EmbeddedHolomorphicAtlas
+import Geometry.SplitTangent.HolomorphicTangentMapAt
+import Geometry.SplitTangent.Basic
 
 namespace OAI
 

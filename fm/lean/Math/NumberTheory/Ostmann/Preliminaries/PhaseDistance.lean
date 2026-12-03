@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.Round
-import number_theory.ostmann.quadratic_center.RealQuadraticPhase
+import NumberTheory.Ostmann.QuadraticCenter.RealQuadraticPhase
 
 namespace OAI
 

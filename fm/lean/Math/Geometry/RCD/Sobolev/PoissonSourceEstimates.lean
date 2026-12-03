@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.PositiveDirichletFunctional
-import geometry.rcd.sobolev.PoissonHeight
-import geometry.rcd.sobolev.PoissonEnergyError
+import Geometry.RCD.Sobolev.PositiveDirichletFunctional
+import Geometry.RCD.Sobolev.PoissonHeight
+import Geometry.RCD.Sobolev.PoissonEnergyError
 
 namespace OAI
 

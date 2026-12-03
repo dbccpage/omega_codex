@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.SplitPairedTrace
+import RepresentationTheory.Hecke.RadialDilation.SplitPairedTrace
 
 /-! # Representative Embeddings -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentHaloRebaseRAM
-import hierarchy.DescentCableDonorNames
+import Hierarchy.DescentHaloRebaseRAM
+import Hierarchy.DescentCableDonorNames
 
 namespace OAI
 /-! The rank digit in two retained parents can be compared at their common new source. -/

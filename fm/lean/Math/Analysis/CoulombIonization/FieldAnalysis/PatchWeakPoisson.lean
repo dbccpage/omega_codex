@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.RetainedFieldIdentity
-import analysis.coulomb_ionization.variational.CoulombTestCharge
-import analysis.coulomb_ionization.radial_bounds.ShellCoulombDuality
+import Analysis.CoulombIonization.FieldAnalysis.RetainedFieldIdentity
+import Analysis.CoulombIonization.Variational.CoulombTestCharge
+import Analysis.CoulombIonization.RadialBounds.ShellCoulombDuality
 
 namespace OAI
 

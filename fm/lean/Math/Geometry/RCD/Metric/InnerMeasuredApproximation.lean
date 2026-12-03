@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.UniformNormalizedInnerTests
-import geometry.rcd.metric.ApproximationRestriction
+import Geometry.RCD.Coordinates.UniformNormalizedInnerTests
+import Geometry.RCD.Metric.ApproximationRestriction
 
 namespace OAI
 

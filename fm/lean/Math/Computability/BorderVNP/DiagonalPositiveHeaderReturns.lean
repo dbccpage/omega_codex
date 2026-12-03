@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPositiveHeaderInstalled
-import computability.border_vnp.CubeScatterTransmissionRecovery
+import Computability.BorderVNP.DiagonalPositiveHeaderInstalled
+import Computability.BorderVNP.CubeScatterTransmissionRecovery
 
 /-! # Per-execution physical header inversion, including zero-valued continuations -/
 

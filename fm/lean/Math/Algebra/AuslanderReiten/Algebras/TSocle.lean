@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.algebras.TCoordinates
-import algebra.auslander_reiten.algebras.TSimple
-import algebra.auslander_reiten.cocycles.CocycleDetector
+import Algebra.AuslanderReiten.Algebras.TCoordinates
+import Algebra.AuslanderReiten.Algebras.TSimple
+import Algebra.AuslanderReiten.Cocycles.CocycleDetector
 
 namespace OAI
 

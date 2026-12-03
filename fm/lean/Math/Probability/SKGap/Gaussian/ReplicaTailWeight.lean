@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.LogPartitionDeviationProbability
+import Probability.SKGap.Localization.LogPartitionDeviationProbability
 
 namespace OAI
 

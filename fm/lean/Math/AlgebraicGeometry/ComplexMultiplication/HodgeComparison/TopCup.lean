@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.Powers
-import algebraic_topology.de_rham.comparison.TopBidegree
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Powers
+import AlgebraicTopology.DeRham.Comparison.TopBidegree
 
 /-! # Top Cup -/
 

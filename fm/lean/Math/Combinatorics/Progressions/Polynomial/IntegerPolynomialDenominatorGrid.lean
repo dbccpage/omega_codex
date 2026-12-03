@@ -1,5 +1,5 @@
 import Mathlib.Algebra.MvPolynomial.CommRing
-import combinatorics.progressions.sampling.RationalSpanGrid
+import Combinatorics.Progressions.Sampling.RationalSpanGrid
 
 namespace OAI
 

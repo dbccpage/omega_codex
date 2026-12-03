@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CentralVectorSpace
-import analysis.kadison_kastler.ConjugateMatrixStages
-import analysis.kadison_kastler.FiniteMatrixInjectivity
+import Analysis.KadisonKastler.CentralVectorSpace
+import Analysis.KadisonKastler.ConjugateMatrixStages
+import Analysis.KadisonKastler.FiniteMatrixInjectivity
 
 namespace OAI
 

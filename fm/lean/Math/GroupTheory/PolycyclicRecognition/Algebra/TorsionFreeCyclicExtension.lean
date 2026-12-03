@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CharacteristicFiniteIndex
-import group_theory.polycyclic_recognition.finiteness.PolycyclicDualityComparison
+import GroupTheory.PolycyclicRecognition.Algebra.CharacteristicFiniteIndex
+import GroupTheory.PolycyclicRecognition.Finiteness.PolycyclicDualityComparison
 
 namespace OAI
 

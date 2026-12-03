@@ -1,7 +1,7 @@
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentPackedZip
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentPackedZip
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Read the completed signed stem at the relay, at the original SIMD chunk -/

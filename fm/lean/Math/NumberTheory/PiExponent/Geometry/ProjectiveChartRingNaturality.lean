@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.geometry.ProjectiveChartRingNaturalityCore
+import NumberTheory.PiExponent.Geometry.ProjectiveChartRingNaturalityCore
 
 namespace OAI
 

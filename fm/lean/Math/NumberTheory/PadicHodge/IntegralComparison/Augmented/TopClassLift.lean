@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.augmented_cech.TopClassCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.TopClassCoefficients
 import Mathlib.Algebra.Category.Grp.Ulift
 
 /-! # Top Class Lift -/

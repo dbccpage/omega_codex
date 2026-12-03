@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.PerturbationScales
-import combinatorics.progression_coloring.LocalTail
+import Combinatorics.ProgressionColoring.PerturbationScales
+import Combinatorics.ProgressionColoring.LocalTail
 
 namespace OAI
 

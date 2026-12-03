@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.homology.RegularAugmentation
+import GroupTheory.SimpleAmenable.Homology.RegularAugmentation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RightObservableUniformity
-import number_theory.duke_prime_degree.dynamics.ShearingWindow
+import NumberTheory.DukePrimeDegree.Geometry.RightObservableUniformity
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingWindow
 
 namespace OAI
 

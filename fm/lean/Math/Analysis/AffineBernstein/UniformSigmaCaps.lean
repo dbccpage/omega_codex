@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.affine_bernstein.CompleteSphericalCaps
-import analysis.affine_bernstein.ActualProductBounds
-import analysis.affine_bernstein.TiltedLIntegral
-import analysis.affine_bernstein.SigmaCapHelpers
+import Analysis.AffineBernstein.CompleteSphericalCaps
+import Analysis.AffineBernstein.ActualProductBounds
+import Analysis.AffineBernstein.TiltedLIntegral
+import Analysis.AffineBernstein.SigmaCapHelpers
 
 namespace OAI
 

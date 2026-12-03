@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.graph.ComponentProjectionCycle
-import algebraic_geometry.divisors.line_bundles.graph.OpenNormalPreimage
-import algebraic_geometry.divisors.line_bundles.PresentationComponentCycles
-import algebraic_geometry.divisors.line_bundles.graph.ChowPullback
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ComponentProjectionCycle
+import AlgebraicGeometry.Divisors.LineBundles.Graph.OpenNormalPreimage
+import AlgebraicGeometry.Divisors.LineBundles.PresentationComponentCycles
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ChowPullback
 
 /-! # Component Pullback Preimage -/
 

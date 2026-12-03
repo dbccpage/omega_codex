@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.RibbonWheels
+import RingTheory.DirectFiniteness.RibbonWheels
 
 namespace OAI
 

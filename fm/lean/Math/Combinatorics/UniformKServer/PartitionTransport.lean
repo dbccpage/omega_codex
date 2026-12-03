@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.LevelAnchorContinuity
+import Combinatorics.UniformKServer.LevelAnchorContinuity
 
 namespace OAI
 

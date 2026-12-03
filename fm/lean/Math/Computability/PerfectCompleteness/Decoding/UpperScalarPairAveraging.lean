@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.UpperScalarCutErasure
-import computability.perfect_completeness.decoding.UpperScalarFreshProjectionLemmas
-import computability.perfect_completeness.foundations.HierarchicalFrozenTablesLemmas
+import Computability.PerfectCompleteness.Decoding.UpperScalarCutErasure
+import Computability.PerfectCompleteness.Decoding.UpperScalarFreshProjectionLemmas
+import Computability.PerfectCompleteness.Foundations.HierarchicalFrozenTablesLemmas
 
 namespace OAI
 

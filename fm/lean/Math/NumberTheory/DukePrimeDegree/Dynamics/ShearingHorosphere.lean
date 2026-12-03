@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.ShearingCompactness
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingCompactness
 
 namespace OAI
 

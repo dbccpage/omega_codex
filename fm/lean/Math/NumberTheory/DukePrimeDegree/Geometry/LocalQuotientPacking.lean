@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.QuantitativeDistanceNet
-import number_theory.duke_prime_degree.geometry.SmallMatrixLength
+import NumberTheory.DukePrimeDegree.Geometry.QuantitativeDistanceNet
+import NumberTheory.DukePrimeDegree.Geometry.SmallMatrixLength
 
 namespace OAI
 

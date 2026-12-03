@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.RotationFourierDensity
-import analysis.irrational_rotation.rotation.RotationMoments
+import Analysis.IrrationalRotation.Rotation.RotationFourierDensity
+import Analysis.IrrationalRotation.Rotation.RotationMoments
 
 namespace OAI
 

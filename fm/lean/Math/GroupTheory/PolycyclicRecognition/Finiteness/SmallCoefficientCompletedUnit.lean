@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SmallCoefficientIdentityDimension
+import GroupTheory.PolycyclicRecognition.Algebra.SmallCoefficientIdentityDimension
 
 namespace OAI
 

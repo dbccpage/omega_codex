@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.Density
-import analysis.coulomb_ionization.radial_bounds.LocalDensityTraceBarrier
+import Analysis.CoulombIonization.Fermionic.Density
+import Analysis.CoulombIonization.RadialBounds.LocalDensityTraceBarrier
 
 namespace OAI
 

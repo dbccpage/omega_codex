@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.FirstExitFragmentArray
-import analysis.circle_domains.modulus.EventualFragmentBudget
+import Analysis.CircleDomains.Selection.FirstExitFragmentArray
+import Analysis.CircleDomains.Modulus.EventualFragmentBudget
 
 namespace OAI
 

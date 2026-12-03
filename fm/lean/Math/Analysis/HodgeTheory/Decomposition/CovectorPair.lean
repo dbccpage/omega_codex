@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.Hermitian
-import analysis.differential_forms.manifold.ExteriorCovectorEquivalence
+import Analysis.HodgeTheory.Decomposition.Hermitian
+import Analysis.DifferentialForms.Manifold.ExteriorCovectorEquivalence
 import Mathlib.Analysis.InnerProductSpace.ExteriorPower
 
 /-! # Covector Pair -/

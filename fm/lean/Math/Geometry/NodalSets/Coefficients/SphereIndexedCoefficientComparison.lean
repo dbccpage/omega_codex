@@ -1,5 +1,5 @@
-import geometry.nodal_sets.spectral.SphereIndexedRayleigh
-import geometry.nodal_sets.spectral.SphereRayleighComparison
+import Geometry.NodalSets.Spectral.SphereIndexedRayleigh
+import Geometry.NodalSets.Spectral.SphereRayleighComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityRestrictedSpinTest
-import probability.invariant_ising.cavity.CavityWeakRadialCutoff
+import Probability.InvariantIsing.Cavity.CavityRestrictedSpinTest
+import Probability.InvariantIsing.Cavity.CavityWeakRadialCutoff
 
 namespace OAI
 

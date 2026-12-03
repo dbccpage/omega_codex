@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.InfiniteCenter
-import analysis.commutator.UnitaryCenterTransport
+import Analysis.Commutator.InfiniteCenter
+import Analysis.Commutator.UnitaryCenterTransport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.angular.GeneralGeometry
-import geometry.cylinder_covering.radial.SectorEuclidean
+import Geometry.CylinderCovering.Angular.GeneralGeometry
+import Geometry.CylinderCovering.Radial.SectorEuclidean
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.CupPrescriptions
+import Combinatorics.PolynomialVacuum.Algebra.CupPrescriptions
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedOperand
-import hierarchy.DescentPackedFieldGather
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentPackedOperand
+import Hierarchy.DescentPackedFieldGather
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Native assembly of ten packed operand columns and their common short-key transition -/

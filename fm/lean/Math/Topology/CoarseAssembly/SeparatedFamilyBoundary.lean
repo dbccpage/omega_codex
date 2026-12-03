@@ -1,8 +1,8 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.DiagonalFamilyDefect
-import topology.coarse_assembly.SeparatedRips
-import topology.coarse_assembly.MultiplierBoundaryClass
-import topology.coarse_assembly.UnitalStructureAlgebra
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.DiagonalFamilyDefect
+import Topology.CoarseAssembly.SeparatedRips
+import Topology.CoarseAssembly.MultiplierBoundaryClass
+import Topology.CoarseAssembly.UnitalStructureAlgebra
 
 namespace OAI
 

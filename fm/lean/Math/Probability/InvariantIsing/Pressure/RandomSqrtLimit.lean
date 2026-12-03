@@ -1,4 +1,4 @@
-import probability.invariant_ising.pressure.RandomThermalSqueeze
+import Probability.InvariantIsing.Pressure.RandomThermalSqueeze
 
 namespace OAI
 

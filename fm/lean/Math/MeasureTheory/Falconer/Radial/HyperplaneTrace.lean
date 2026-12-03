@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.HyperplaneFourier
-import measure_theory.falconer.graphs.SmoothFiberEstimate
+import MeasureTheory.Falconer.Radial.HyperplaneFourier
+import MeasureTheory.Falconer.Graphs.SmoothFiberEstimate
 
 namespace OAI
 

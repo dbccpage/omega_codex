@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourcePolarizedCoefficient
-import analysis.lipschitz_hilbert.trees.SourceFourPolarizedConcentration
-import analysis.lipschitz_hilbert.estimates.IntervalPolarization
+import Analysis.LipschitzHilbert.Trees.SourcePolarizedCoefficient
+import Analysis.LipschitzHilbert.Trees.SourceFourPolarizedConcentration
+import Analysis.LipschitzHilbert.Estimates.IntervalPolarization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.gamma_passage.EndpointTranslationProbability
+import Probability.GammaPassage.EndpointTranslationProbability
 
 namespace OAI
 

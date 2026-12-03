@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CorrugationRegimeBounds
+import Geometry.NodalSets.Elliptic.CorrugationRegimeBounds
 
 namespace OAI
 

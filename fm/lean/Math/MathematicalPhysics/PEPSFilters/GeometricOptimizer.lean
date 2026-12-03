@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.peps_filters.GridCollar
-import mathematical_physics.peps_filters.CollarWeights
+import MathematicalPhysics.PEPSFilters.GridCollar
+import MathematicalPhysics.PEPSFilters.CollarWeights
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedProgramBoxRoster
-import computability.border_vnp.PackedSubdivisionPrivatePrograms
-import computability.border_vnp.ShortenPublicSubdivisionRows
+import Computability.BorderVNP.PackedProgramBoxRoster
+import Computability.BorderVNP.PackedSubdivisionPrivatePrograms
+import Computability.BorderVNP.ShortenPublicSubdivisionRows
 
 /-! # Box descriptors at reserved initial subdivision rows
 

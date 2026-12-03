@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FamilyNormalizedPullback
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PullIsoLaws
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FamilyNormalizedPullback
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PullIsoLaws
 
 /-! # Family Point Isomorphisms -/
 

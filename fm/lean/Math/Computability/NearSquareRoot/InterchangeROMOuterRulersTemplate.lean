@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMOuterRulersNative
-import computability.near_square_root.InterchangeROMFamilyGeometry
+import Computability.NearSquareRoot.InterchangeROMOuterRulersNative
+import Computability.NearSquareRoot.InterchangeROMFamilyGeometry
 
 /-! # The two generated bank adapters of the selected template -/
 

@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.CircleFormBoundary
-import analysis.circle_domains.sobolev.RoundAnnulusGreen
-import analysis.circle_domains.sobolev.LocalImageAreaForm
-import analysis.circle_domains.sobolev.ExteriorAnnulusEnergy
+import Analysis.CircleDomains.Topology.CircleFormBoundary
+import Analysis.CircleDomains.Sobolev.RoundAnnulusGreen
+import Analysis.CircleDomains.Sobolev.LocalImageAreaForm
+import Analysis.CircleDomains.Sobolev.ExteriorAnnulusEnergy
 
 namespace OAI
 

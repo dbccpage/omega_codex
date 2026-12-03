@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.ProducedQueryRankInventory
-import algorithms.subexponential_sat.sqrt_log.LeafPackingFiberBoundsQuery
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.ProducedQueryRankInventory
+import Algorithms.SubexponentialSAT.SqrtLog.LeafPackingFiberBoundsQuery
 
 namespace OAI.Algorithms
 

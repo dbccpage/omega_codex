@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.RefinementLevelThreeUnionGuards
+import SetTheory.PartitionPrinciple.Geometry.RefinementLevelThreeUnionGuards
 
 namespace OAI
 

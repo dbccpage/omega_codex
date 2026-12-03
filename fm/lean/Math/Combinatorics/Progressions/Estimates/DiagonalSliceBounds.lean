@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.DiagonalImageDensity
+import Combinatorics.Progressions.Probability.DiagonalImageDensity
 
 namespace OAI
 

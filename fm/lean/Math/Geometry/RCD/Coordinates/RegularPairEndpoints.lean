@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularEllipsoids
+import Geometry.RCD.Coordinates.RegularEllipsoids
 
 namespace OAI
 

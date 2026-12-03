@@ -1,5 +1,5 @@
-import algebra.finitistic.encoding.EncodingModuleAssembly
-import algebra.finitistic.rectification.LeftVertexHomology
+import Algebra.Finitistic.Encoding.EncodingModuleAssembly
+import Algebra.Finitistic.Rectification.LeftVertexHomology
 
 namespace OAI
 noncomputable section

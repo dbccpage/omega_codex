@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.ReferenceLowControl
+import NumberTheory.DirichletL.Energy.ReferenceLowControl
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.regular.FunctionGluing
-import algebraic_geometry.foundations.scheme.ProjectiveCoordinateCover
+import AlgebraicGeometry.DivisorClass.Chern.Regular.FunctionGluing
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveCoordinateCover
 
 /-! # Regular Ratios -/
 

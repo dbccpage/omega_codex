@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.TrialExecutionMarket
+import Optimization.LinearProgramming.PriceGame.TrialExecutionMarket
 import Mathlib.Algebra.GCDMonoid.Finset
 
 namespace OAI

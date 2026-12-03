@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularHeckeCharacter
-import number_theory.cubic_moment.angular.AngularHeckeGrowth
-import number_theory.cubic_moment.estimates.PublishedPrimitiveHecke
+import NumberTheory.CubicMoment.Angular.AngularHeckeCharacter
+import NumberTheory.CubicMoment.Angular.AngularHeckeGrowth
+import NumberTheory.CubicMoment.Estimates.PublishedPrimitiveHecke
 
 namespace OAI
 

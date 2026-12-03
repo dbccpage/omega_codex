@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.games.Explicit
-import computability.directed_feedback.games.ActualAdviceStochasticBridge
+import Computability.DirectedFeedback.Games.Explicit
+import Computability.DirectedFeedback.Games.ActualAdviceStochasticBridge
 
 namespace OAI
 

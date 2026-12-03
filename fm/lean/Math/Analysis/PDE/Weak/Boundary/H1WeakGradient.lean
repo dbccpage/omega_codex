@@ -1,6 +1,6 @@
-import analysis.pde.weak.elliptic.H1
-import analysis.pde.variational.WeakGradient
-import analysis.pde.green.GreenReal
+import Analysis.PDE.Weak.Elliptic.H1
+import Analysis.PDE.Variational.WeakGradient
+import Analysis.PDE.Green.GreenReal
 
 /-! The gradient component of the H¹ graph completion is the actual
 distributional gradient of its value component. -/

@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.RadialSphereLaw
-import measure_theory.falconer.radial.RadialCollisionMass
+import MeasureTheory.Falconer.Radial.RadialSphereLaw
+import MeasureTheory.Falconer.Radial.RadialCollisionMass
 
 namespace OAI
 

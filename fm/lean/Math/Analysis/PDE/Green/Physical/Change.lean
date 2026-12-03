@@ -1,5 +1,5 @@
-import analysis.calculus.current.physical.Jacobian
-import analysis.calculus.current.physical.Parameters
+import Analysis.Calculus.Current.Physical.Jacobian
+import Analysis.Calculus.Current.Physical.Parameters
 import Mathlib
 
 /-! Exact change of variables from the moving physical fiber to a fixed ball. -/

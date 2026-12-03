@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.RepeatedQueryEnergy
-import combinatorics.hadwiger_counterexample.TemplateTypicality
+import Combinatorics.HadwigerCounterexample.RepeatedQueryEnergy
+import Combinatorics.HadwigerCounterexample.TemplateTypicality
 
 namespace OAI
 

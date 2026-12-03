@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.coloring.Vector
-import linear_algebra.matrix_exponent.routing.algorithm.Code
-import linear_algebra.matrix_exponent.coloring.Shift
-import linear_algebra.matrix_exponent.coloring.Formula
-import linear_algebra.matrix_exponent.routing.control.Decor
-import linear_algebra.matrix_exponent.routing.GeometryControl
-import linear_algebra.matrix_exponent.coloring.VectorSort
-import linear_algebra.matrix_exponent.transport.System
+import LinearAlgebra.MatrixExponent.Coloring.Vector
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Code
+import LinearAlgebra.MatrixExponent.Coloring.Shift
+import LinearAlgebra.MatrixExponent.Coloring.Formula
+import LinearAlgebra.MatrixExponent.Routing.Control.Decor
+import LinearAlgebra.MatrixExponent.Routing.GeometryControl
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
+import LinearAlgebra.MatrixExponent.Transport.System
 
 section
 /-!

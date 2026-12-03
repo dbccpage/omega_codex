@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldSpinMeasurability
+import Probability.InvariantIsing.Fields.FieldSpinMeasurability
 
 namespace OAI
 

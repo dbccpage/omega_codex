@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AmpleFiniteSectionNeighborhood
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AmpleNorm
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AmpleFiniteSectionNeighborhood
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AmpleNorm
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 
 /-! # Ample Descent -/

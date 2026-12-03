@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ZeroHomologyOpenCover
-import algebraic_topology.duality.poincare.Manifold
+import AlgebraicGeometry.DivisorClass.Chern.ZeroHomologyOpenCover
+import AlgebraicTopology.Duality.Poincare.Manifold
 
 /-! # Top Compact Open Cover -/
 

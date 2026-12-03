@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.section.BaseRestriction
-import algebraic_geometry.cycle_class.thom.section.ClosedSupport
-import algebraic_geometry.cycle_class.thom.normalization_affine.OpenRange
+import AlgebraicGeometry.CycleClass.Thom.Section.BaseRestriction
+import AlgebraicGeometry.CycleClass.Thom.Section.ClosedSupport
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.OpenRange
 
 /-! # Closed Support Restriction -/
 

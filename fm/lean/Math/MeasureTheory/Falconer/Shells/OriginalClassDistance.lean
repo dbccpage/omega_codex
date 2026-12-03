@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ClassRecombination
-import measure_theory.falconer.shells.EndpointWeightedDistance
+import MeasureTheory.Falconer.Estimates.ClassRecombination
+import MeasureTheory.Falconer.Shells.EndpointWeightedDistance
 
 namespace OAI
 

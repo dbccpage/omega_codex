@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.ClashMachineFull
-import computability.perfect_completeness.machines.ValidityMachine
+import Computability.PerfectCompleteness.Machines.ClashMachineFull
+import Computability.PerfectCompleteness.Machines.ValidityMachine
 
 namespace OAI
 

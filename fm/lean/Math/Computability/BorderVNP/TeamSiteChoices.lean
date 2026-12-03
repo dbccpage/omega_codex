@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamPrivateValue
-import computability.border_vnp.TeamPrivateCall
+import Computability.BorderVNP.TeamPrivateValue
+import Computability.BorderVNP.TeamPrivateCall
 
 /-! # Choice prefixes for complete physical processor paths
 

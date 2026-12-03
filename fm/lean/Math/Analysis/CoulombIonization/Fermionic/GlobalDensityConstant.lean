@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.Density
-import analysis.coulomb_ionization.variational.Space
+import Analysis.CoulombIonization.Fermionic.Density
+import Analysis.CoulombIonization.Variational.Space
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentExteriorMatrixDateCore
+import Hierarchy.DescentExteriorMatrixDateCore
 
-import hierarchy.DescentExteriorMatrixRegister
+import Hierarchy.DescentExteriorMatrixRegister
 
 namespace OAI
 

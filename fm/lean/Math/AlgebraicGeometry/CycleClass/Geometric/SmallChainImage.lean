@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.SubdivisionSmallness
+import AlgebraicGeometry.CycleClass.Geometric.SubdivisionSmallness
 import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Basic
 
 /-! # Small Chain Image -/

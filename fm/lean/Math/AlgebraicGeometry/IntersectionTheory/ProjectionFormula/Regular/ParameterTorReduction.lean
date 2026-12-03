@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.parameter.TorSpecialization
-import algebraic_geometry.intersection_theory.projection_formula.AnnihilatedParameterComplex
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.TorSpecialization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.AnnihilatedParameterComplex
 
 /-! # Parameter Tor Reduction -/
 

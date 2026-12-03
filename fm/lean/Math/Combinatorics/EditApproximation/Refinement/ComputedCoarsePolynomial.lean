@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.coarse.CoarseCompletePolynomial
-import combinatorics.edit_approximation.refinement.ComputedCoarseIndexedWork
-import combinatorics.edit_approximation.refinement.ComputedRetainedValues
+import Combinatorics.EditApproximation.Coarse.CoarseCompletePolynomial
+import Combinatorics.EditApproximation.Refinement.ComputedCoarseIndexedWork
+import Combinatorics.EditApproximation.Refinement.ComputedRetainedValues
 
 namespace OAI
 

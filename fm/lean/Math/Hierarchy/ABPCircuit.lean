@@ -1,6 +1,6 @@
-import hierarchy.Models
-import hierarchy.ABPCircuitBuilder
-import computability.vpvnp.PolynomialBounds
+import Hierarchy.Models
+import Hierarchy.ABPCircuitBuilder
+import Computability.VPVNP.PolynomialBounds
 
 namespace OAI
 /-! # Simulating an algebraic branching program by an arithmetic circuit

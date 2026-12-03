@@ -1,9 +1,9 @@
-import analysis.mutually_unbiased.certificate.IntegerMerge
-import analysis.mutually_unbiased.mixed_data.Source18
-import analysis.mutually_unbiased.mixed_semantics.NumericVector
-import analysis.mutually_unbiased.mixed_sources.Basic
-import analysis.mutually_unbiased.pair_semantics.Boundary13
-import analysis.mutually_unbiased.pair_semantics.Boundary14
+import Analysis.MutuallyUnbiased.Certificate.IntegerMerge
+import Analysis.MutuallyUnbiased.MixedData.Source18
+import Analysis.MutuallyUnbiased.MixedSemantics.NumericVector
+import Analysis.MutuallyUnbiased.MixedSources.Basic
+import Analysis.MutuallyUnbiased.PairSemantics.Boundary13
+import Analysis.MutuallyUnbiased.PairSemantics.Boundary14
 
 namespace OAI
 

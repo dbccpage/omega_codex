@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalHostISARoom
-import hierarchy.DescentChosenExteriorHeadWidths
-import hierarchy.DescentChosenGrainRoom
+import Hierarchy.DescentTerminalHostISARoom
+import Hierarchy.DescentChosenExteriorHeadWidths
+import Hierarchy.DescentChosenGrainRoom
 
 namespace OAI
 /-! # The purchased finite host fits the ISA at its chosen dyadic height -/

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.Crossing
+import LinearAlgebra.SpectralBooks.Crossing
 
 /-! # The three wires and the progression support
 

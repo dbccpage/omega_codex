@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.HomUniversalPoint
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.ParameterQuasiProjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveParameterCuts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.HomUniversalPoint
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.ParameterQuasiProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveParameterCuts
 
 /-! # Iso Parameters -/
 

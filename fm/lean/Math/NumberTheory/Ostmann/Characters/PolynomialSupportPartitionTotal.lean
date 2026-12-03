@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PolynomialSupportPartition
+import NumberTheory.Ostmann.Characters.PolynomialSupportPartition
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.ControlledMatrixConjugation
-import analysis.free_words.HaarEndpointsDefinitions
+import Analysis.FreeWords.ControlledMatrixConjugation
+import Analysis.FreeWords.HaarEndpointsDefinitions
 
 namespace OAI
 

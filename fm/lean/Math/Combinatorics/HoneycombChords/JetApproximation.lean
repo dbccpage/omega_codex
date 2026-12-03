@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.FourierApproximation
-import combinatorics.honeycomb_chords.StripProducts
+import Combinatorics.HoneycombChords.FourierApproximation
+import Combinatorics.HoneycombChords.StripProducts
 
 namespace OAI
 

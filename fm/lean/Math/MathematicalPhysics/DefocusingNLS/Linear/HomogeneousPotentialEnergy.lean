@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPrincipalCommutator
-import mathematical_physics.defocusing_nls.linear.HomogeneousDerivativeEnergy
-import mathematical_physics.defocusing_nls.linear.HomogeneousFreeEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPrincipalCommutator
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDerivativeEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFreeEnergy
 
 namespace OAI
 

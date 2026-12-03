@@ -1,5 +1,5 @@
-import analysis.pureness.projections.QuotientProjectionNormality
-import analysis.pureness.quasitrace.QuasitraceUltraproductAWEmbedding
+import Analysis.Pureness.Projections.QuotientProjectionNormality
+import Analysis.Pureness.Quasitrace.QuasitraceUltraproductAWEmbedding
 
 namespace OAI
 noncomputable section

@@ -1,7 +1,7 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.EntropyLyapunov
-import dynamics.standard_map.coding.PositiveWeakBernoulliRate
-import dynamics.standard_map.coding.CenteredDecoder
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.EntropyLyapunov
+import Dynamics.StandardMap.Coding.PositiveWeakBernoulliRate
+import Dynamics.StandardMap.Coding.CenteredDecoder
 
 namespace OAI
 

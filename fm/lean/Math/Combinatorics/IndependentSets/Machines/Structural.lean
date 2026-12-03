@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineFiniteAlphabet
-import combinatorics.independent_sets.machines.MachineRegularTableBounds
+import Combinatorics.IndependentSets.Machines.MachineFiniteAlphabet
+import Combinatorics.IndependentSets.Machines.MachineRegularTableBounds
 
 namespace OAI
 

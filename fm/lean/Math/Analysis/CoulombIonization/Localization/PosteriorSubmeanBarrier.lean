@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.BoundedL1PotentialBarrier
-import analysis.coulomb_ionization.field_analysis.BarrierObservationTowerBarrier
-import analysis.coulomb_ionization.localization.ActualPointInverseBarrier
+import Analysis.CoulombIonization.RadialBounds.BoundedL1PotentialBarrier
+import Analysis.CoulombIonization.FieldAnalysis.BarrierObservationTowerBarrier
+import Analysis.CoulombIonization.Localization.ActualPointInverseBarrier
 
 namespace OAI
 

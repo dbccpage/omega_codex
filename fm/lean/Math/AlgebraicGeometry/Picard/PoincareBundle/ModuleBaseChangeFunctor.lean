@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.ModuleBaseChange
+import AlgebraicGeometry.Picard.PoincareBundle.ModuleBaseChange
 
 /-! # Module Base Change Functor -/
 

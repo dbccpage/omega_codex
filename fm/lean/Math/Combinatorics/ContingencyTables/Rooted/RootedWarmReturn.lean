@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedTargetTrace
-import combinatorics.contingency_tables.rooted.RootedCappedReturn
-import combinatorics.contingency_tables.transport.FiniteLawMoments
+import Combinatorics.ContingencyTables.Rooted.RootedTargetTrace
+import Combinatorics.ContingencyTables.Rooted.RootedCappedReturn
+import Combinatorics.ContingencyTables.Transport.FiniteLawMoments
 
 namespace OAI
 

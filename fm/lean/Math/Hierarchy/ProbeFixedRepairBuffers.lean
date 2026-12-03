@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedFailureWords
-import hierarchy.ProbeFixedScalarQuoteCells
-import hierarchy.ProbeFixedRowPages
+import Hierarchy.ProbeFixedFailureWords
+import Hierarchy.ProbeFixedScalarQuoteCells
+import Hierarchy.ProbeFixedRowPages
 
 namespace OAI
 /-! # Price and shape pages consumed by the native failure-row replay -/

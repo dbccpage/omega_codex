@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.Force
+import LinearAlgebra.FiniteFourier.Force
 import Mathlib.Analysis.Convex.Cone.Extension
 import Mathlib.Analysis.InnerProductSpace.Dual
 import Mathlib.Analysis.Normed.Module.FiniteDimension

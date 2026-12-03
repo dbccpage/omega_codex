@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.GridCompatibility
-import analysis.circle_domains.transfer.ReciprocalGridSelection
+import Analysis.CircleDomains.Transfer.GridCompatibility
+import Analysis.CircleDomains.Transfer.ReciprocalGridSelection
 
 namespace OAI
 

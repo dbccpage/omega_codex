@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleInterpreterCommonBlank
-import computability.near_square_root.ScheduleMachineRun
+import Computability.NearSquareRoot.ScheduleInterpreterCommonBlank
+import Computability.NearSquareRoot.ScheduleMachineRun
 
 /-!
 # Recode a physical slot by independent tape-alphabet permutations

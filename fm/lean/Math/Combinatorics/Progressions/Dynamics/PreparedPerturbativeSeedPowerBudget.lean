@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedOriginalSampleFullSliceLipschitz
-import combinatorics.progressions.estimates.SlicedToleranceMonotonicity
-import combinatorics.progressions.lattices.AllocatedAffineScaleEnvelope
+import Combinatorics.Progressions.Estimates.AllocatedOriginalSampleFullSliceLipschitz
+import Combinatorics.Progressions.Estimates.SlicedToleranceMonotonicity
+import Combinatorics.Progressions.Lattices.AllocatedAffineScaleEnvelope
 
 namespace OAI
 

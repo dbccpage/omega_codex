@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueChartFormula
+import Computability.BorderVNP.ResidueChartFormula
 import Mathlib.LinearAlgebra.Matrix.Nondegenerate
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
 

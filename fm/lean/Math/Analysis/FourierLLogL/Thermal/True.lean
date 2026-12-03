@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.thermal.Reference
-import analysis.fourier_l_log_l.finite.Tail
+import Analysis.FourierLLogL.Thermal.Reference
+import Analysis.FourierLLogL.Finite.Tail
 
 /-! # True-law estimates used to supervise all attempts -/
 open Function Set Filter

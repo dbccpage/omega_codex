@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateAmplitudePriorStates
+import NumberTheory.Ostmann.Characters.TemplateAmplitudePriorStates
 
 namespace OAI
 

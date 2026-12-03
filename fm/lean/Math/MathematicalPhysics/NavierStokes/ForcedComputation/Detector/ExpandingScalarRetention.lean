@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingScalar
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingInitialCapture
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingFiniteRetention
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingScalar
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingInitialCapture
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingFiniteRetention
 
 namespace OAI
 

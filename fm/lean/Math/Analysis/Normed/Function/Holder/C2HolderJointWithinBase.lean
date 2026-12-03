@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.C2HolderJointBase
-import analysis.pde.dirichlet.closed.DerivativeTrace
+import Analysis.Normed.Function.Holder.C2HolderJointBase
+import Analysis.PDE.Dirichlet.Closed.DerivativeTrace
 
 /-! Joint one-sided differentiation on an arbitrary spatial set. The parameter
 remainder is controlled in the bounded-function norm; no extension of the

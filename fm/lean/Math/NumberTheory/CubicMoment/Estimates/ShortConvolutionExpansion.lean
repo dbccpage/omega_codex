@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ShortMoebiusProducts
-import number_theory.cubic_moment.estimates.ShortFactorMoments
+import NumberTheory.CubicMoment.Estimates.ShortMoebiusProducts
+import NumberTheory.CubicMoment.Estimates.ShortFactorMoments
 
 namespace OAI
 

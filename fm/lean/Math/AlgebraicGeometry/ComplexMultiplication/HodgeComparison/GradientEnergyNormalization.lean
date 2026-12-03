@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.SchwartzGradient
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricNormalization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SchwartzGradient
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricNormalization
 
 /-! # Gradient Energy Normalization -/
 

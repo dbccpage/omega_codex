@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeSymbol
-import geometry.taming_compatibility.hodge.HodgeMatrixEnergy
+import Geometry.TamingCompatibility.Hodge.HodgeSymbol
+import Geometry.TamingCompatibility.Hodge.HodgeMatrixEnergy
 
 namespace OAI
 

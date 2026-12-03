@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PushforwardModuleComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PullbackSectionMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_pullback.ModuleValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PushforwardModuleComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PullbackSectionMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenPullback.ModuleValues
 
 /-! # Open Pullback Values -/
 

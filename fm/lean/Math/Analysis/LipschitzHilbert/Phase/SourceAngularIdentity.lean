@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.AngularSegmentWeight
-import analysis.lipschitz_hilbert.phase.SourceAngularAmplitude
+import Analysis.LipschitzHilbert.Phase.AngularSegmentWeight
+import Analysis.LipschitzHilbert.Phase.SourceAngularAmplitude
 
 namespace OAI
 

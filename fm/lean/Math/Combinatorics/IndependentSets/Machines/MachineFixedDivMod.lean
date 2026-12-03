@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineCopy
-import combinatorics.independent_sets.machines.PushWord
+import Combinatorics.IndependentSets.Machines.MachineCopy
+import Combinatorics.IndependentSets.Machines.PushWord
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.relative.CrossNaturality
-import algebraic_geometry.cycle_class.geometric.RelativeUniversalCoefficientNaturality
+import AlgebraicGeometry.CycleClass.Thom.Relative.CrossNaturality
+import AlgebraicGeometry.CycleClass.Geometric.RelativeUniversalCoefficientNaturality
 
 /-! # Slant -/
 

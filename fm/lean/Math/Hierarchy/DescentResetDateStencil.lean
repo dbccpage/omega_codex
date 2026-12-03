@@ -1,5 +1,5 @@
-import hierarchy.DescentResetMiddleAny
-import hierarchy.DescentResetTotalStencil
+import Hierarchy.DescentResetMiddleAny
+import Hierarchy.DescentResetTotalStencil
 
 namespace OAI
 /-! # Public procedure between the reset estimator and the signed-cable window -/

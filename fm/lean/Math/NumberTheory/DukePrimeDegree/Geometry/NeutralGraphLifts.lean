@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.NeutralFutureCoordinates
-import number_theory.duke_prime_degree.geometry.RadialLocalInjectivity
+import NumberTheory.DukePrimeDegree.Entropy.NeutralFutureCoordinates
+import NumberTheory.DukePrimeDegree.Geometry.RadialLocalInjectivity
 
 namespace OAI
 

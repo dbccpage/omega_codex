@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.MatrixAverageTrace
-import analysis.free_words.PartialUnitaryAlgebra
-import analysis.free_words.PartialUnitaryNorm
+import Analysis.FreeWords.MatrixAverageTrace
+import Analysis.FreeWords.PartialUnitaryAlgebra
+import Analysis.FreeWords.PartialUnitaryNorm
 
 namespace OAI
 

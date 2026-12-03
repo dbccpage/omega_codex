@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.NegRealization
-import algebraic_geometry.hodge_conjecture.Elementary
+import AlgebraicGeometry.HodgeConjecture.NegRealization
+import AlgebraicGeometry.HodgeConjecture.Elementary
 
 /-! # Normalize -/
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.HistoryPostorder
-import three_flat.diagonal.HistoryPortLayout
-import three_flat.diagonal.HistoryWork
+import ThreeFlat.Diagonal.HistoryPostorder
+import ThreeFlat.Diagonal.HistoryPortLayout
+import ThreeFlat.Diagonal.HistoryWork
 
 namespace OAI
 /-! # Per-slot pin-map generation and the global binary width account -/

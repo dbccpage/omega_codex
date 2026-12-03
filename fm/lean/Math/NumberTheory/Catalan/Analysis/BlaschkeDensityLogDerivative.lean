@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.LogDeriv
-import number_theory.catalan.estimates.BlaschkeEndpointGeometry
+import NumberTheory.Catalan.Estimates.BlaschkeEndpointGeometry
 
 namespace OAI
 

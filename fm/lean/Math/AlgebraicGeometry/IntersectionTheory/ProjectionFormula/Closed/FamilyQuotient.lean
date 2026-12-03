@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.closed.ImageStalkModule
-import algebraic_geometry.intersection_theory.projection_formula.ScalarKernelModule
-import algebraic_geometry.intersection_theory.projection_formula.parameter.AtPoint
-import algebraic_geometry.intersection_theory.projection_formula.stalk.KernelSquare
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.ImageStalkModule
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ScalarKernelModule
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.AtPoint
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.KernelSquare
 
 /-! # Family Quotient -/
 

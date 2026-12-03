@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.RootLeafHopf
+import NumberTheory.DukePrimeDegree.Dynamics.RootLeafHopf
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import Mathlib.MeasureTheory.Measure.Regular
 

@@ -1,7 +1,7 @@
 import Mathlib
-import algebra.frobenius_obstruction.Obstruction
-import algebra.algebraic_obstruction.SeriesJets
-import algebra.algebraic_obstruction.AdicFunctor
+import Algebra.FrobeniusObstruction.Obstruction
+import Algebra.AlgebraicObstruction.SeriesJets
+import Algebra.AlgebraicObstruction.AdicFunctor
 
 namespace OAI
 

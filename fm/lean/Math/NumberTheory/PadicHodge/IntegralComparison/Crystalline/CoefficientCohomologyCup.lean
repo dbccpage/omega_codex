@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.CochainCup
-import number_theory.padic_hodge.integral_comparison.mapped.CochainCup
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.CochainCup
+import NumberTheory.PadicHodge.IntegralComparison.Mapped.CochainCup
 
 /-! # Coefficient Cohomology Cup -/
 

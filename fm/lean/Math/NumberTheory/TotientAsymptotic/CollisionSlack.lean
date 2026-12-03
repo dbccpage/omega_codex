@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CollisionAlgebra
-import number_theory.totient_asymptotic.PublishedComparison
+import NumberTheory.TotientAsymptotic.CollisionAlgebra
+import NumberTheory.TotientAsymptotic.PublishedComparison
 
 namespace OAI
 

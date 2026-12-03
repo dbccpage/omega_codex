@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRouteCandidates
-import computability.quantum_factoring.BitStackListOps
-import computability.quantum_factoring.BitStackListIndex
-import computability.quantum_factoring.BitStackAdder
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRouteCandidates
+import Computability.QuantumFactoring.BitStackListOps
+import Computability.QuantumFactoring.BitStackListIndex
+import Computability.QuantumFactoring.BitStackAdder
 
 namespace OAI
 

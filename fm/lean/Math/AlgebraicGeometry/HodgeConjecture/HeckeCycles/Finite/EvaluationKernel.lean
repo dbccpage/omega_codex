@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.ProductRelations
-import algebraic_geometry.hodge_conjecture.hecke_cycles.RestrictedTensorExpansion
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.ProductRelations
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.RestrictedTensorExpansion
 
 /-! # Evaluation Kernel -/
 

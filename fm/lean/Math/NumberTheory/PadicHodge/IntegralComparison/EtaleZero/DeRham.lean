@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_etale.ZeroFrameDeRhamIso
-import number_theory.padic_hodge.integral_comparison.zero_level.DeRhamComplex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedEtale.ZeroFrameDeRhamIso
+import NumberTheory.PadicHodge.IntegralComparison.ZeroLevel.DeRhamComplex
 
 /-! # De Rham -/
 

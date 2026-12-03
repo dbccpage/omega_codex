@@ -1,8 +1,8 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.IsomorphismTargetFibers
-import algebraic_geometry.hilbert_scheme.presentations.relative.TargetRestrictionIsomorphism
-import algebraic_geometry.hilbert_scheme.presentations.finite.FiberIsomorphismAtTarget
-import algebraic_geometry.hilbert_scheme.presentations.finite.StalkIsomorphismNeighborhood
-import algebraic_geometry.hilbert_scheme.presentations.MaximalIsomorphismOpen
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.IsomorphismTargetFibers
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.TargetRestrictionIsomorphism
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.FiberIsomorphismAtTarget
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.StalkIsomorphismNeighborhood
+import AlgebraicGeometry.HilbertScheme.Presentations.MaximalIsomorphismOpen
 
 /-! # Relative Fiber Isomorphism Neighborhood -/
 

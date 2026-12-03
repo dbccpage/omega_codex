@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coherent.BinaryBiproduct
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coherent.BinaryBiproduct
 
 /-! # Zero Module Coherence -/
 

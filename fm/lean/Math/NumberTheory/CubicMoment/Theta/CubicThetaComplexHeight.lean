@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaHeatMoments
+import NumberTheory.CubicMoment.Theta.CubicThetaHeatMoments
 import Mathlib.Analysis.Calculus.ParametricIntegral
 
 namespace OAI

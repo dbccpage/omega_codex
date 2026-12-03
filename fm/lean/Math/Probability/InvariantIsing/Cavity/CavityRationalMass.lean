@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityRationalCounts
+import Probability.InvariantIsing.Cavity.CavityRationalCounts
 
 namespace OAI
 

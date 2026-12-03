@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedResetDateInputs
-import hierarchy.DescentResetIssuedSenderPrice
+import Hierarchy.DescentNamedResetDateInputs
+import Hierarchy.DescentResetIssuedSenderPrice
 
 namespace OAI
 /-! The physical schedule actually retains the atlas's shared operand bank. Its

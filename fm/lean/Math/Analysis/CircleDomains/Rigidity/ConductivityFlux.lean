@@ -1,7 +1,7 @@
-import analysis.circle_domains.rigidity.ConductivityExterior
-import analysis.circle_domains.rigidity.SmoothReplacementFlux
-import analysis.circle_domains.sobolev.PhysicalRoundIntegrals
-import analysis.circle_domains.rigidity.PrincipalCircleFluxLimit
+import Analysis.CircleDomains.Rigidity.ConductivityExterior
+import Analysis.CircleDomains.Rigidity.SmoothReplacementFlux
+import Analysis.CircleDomains.Sobolev.PhysicalRoundIntegrals
+import Analysis.CircleDomains.Rigidity.PrincipalCircleFluxLimit
 
 namespace OAI
 

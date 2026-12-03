@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.CechAxisBaseChange
-import representation_theory.theta.geometric.normalized.KernelBaseChange
+import RepresentationTheory.Theta.Geometric.CechAxisBaseChange
+import RepresentationTheory.Theta.Geometric.Normalized.KernelBaseChange
 
 /-! # Cech Axis Tensor Comparison -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.machines.Loop
-import computability.vertex_cover.machines.FiniteMemory
+import Computability.VertexCover.Machines.Loop
+import Computability.VertexCover.Machines.FiniteMemory
 
 namespace OAI
 

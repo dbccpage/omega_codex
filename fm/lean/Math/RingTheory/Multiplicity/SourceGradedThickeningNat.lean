@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.LechMapCochain
+import RingTheory.Multiplicity.LechMapCochain
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.core.ReferenceInfiniteReplicas
-import probability.invariant_ising.arrays.CoordinatePairData
+import Probability.InvariantIsing.Core.ReferenceInfiniteReplicas
+import Probability.InvariantIsing.Arrays.CoordinatePairData
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.ElementaryCP
-import analysis.weak_infiniteness.NonunitalColumnApproximation
-import analysis.weak_infiniteness.NonunitalCompression
+import Analysis.WeakInfiniteness.ElementaryCP
+import Analysis.WeakInfiniteness.NonunitalColumnApproximation
+import Analysis.WeakInfiniteness.NonunitalCompression
 
 namespace OAI
 

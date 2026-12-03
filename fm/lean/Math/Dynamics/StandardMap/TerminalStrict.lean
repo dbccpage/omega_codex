@@ -1,4 +1,4 @@
-import dynamics.standard_map.RemainderCap
+import Dynamics.StandardMap.RemainderCap
 
 namespace OAI
 

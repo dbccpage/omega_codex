@@ -1,1 +1,1 @@
-import number_theory.ostmann.Corollaries
+import NumberTheory.Ostmann.Corollaries

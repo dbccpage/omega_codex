@@ -1,8 +1,8 @@
-import hierarchy.DescentStageVenueDate
-import hierarchy.DescentPackedColumnSum
-import hierarchy.DescentScalarHaloPortROM
-import hierarchy.DescentVenueShape
-import hierarchy.DescentSignedCableFields
+import Hierarchy.DescentStageVenueDate
+import Hierarchy.DescentPackedColumnSum
+import Hierarchy.DescentScalarHaloPortROM
+import Hierarchy.DescentVenueShape
+import Hierarchy.DescentSignedCableFields
 
 namespace OAI
 /-! # Addresses of the three real packed successor banks and the halo directory -/

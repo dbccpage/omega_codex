@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.ProxySeriesCost
+import Optimization.LinearProgramming.Compression.ProxySeriesCost
 
 /-! Register frames for linking the logarithm series and dyadic search kernels. -/
 

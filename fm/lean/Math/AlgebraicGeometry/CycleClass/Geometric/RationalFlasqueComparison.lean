@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.RationalFlasqueLowDegree
-import algebraic_topology.cohomology.singular.LeftExactHomologyComposition
+import AlgebraicTopology.DeRham.Comparison.RationalFlasqueLowDegree
+import AlgebraicTopology.Cohomology.Singular.LeftExactHomologyComposition
 
 /-! # Rational Flasque Comparison -/
 

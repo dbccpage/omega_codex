@@ -1,7 +1,7 @@
-import representation_theory.hecke.radial_dilation.FiniteQuadratic
-import representation_theory.hecke.radial_dilation.QuadraticCommutator
-import representation_theory.hecke.radial_dilation.FiniteGenerators
-import representation_theory.hecke.radial_dilation.FiniteSchur
+import RepresentationTheory.Hecke.RadialDilation.FiniteQuadratic
+import RepresentationTheory.Hecke.RadialDilation.QuadraticCommutator
+import RepresentationTheory.Hecke.RadialDilation.FiniteGenerators
+import RepresentationTheory.Hecke.RadialDilation.FiniteSchur
 
 /-! # Finite Quadratic Lift -/
 

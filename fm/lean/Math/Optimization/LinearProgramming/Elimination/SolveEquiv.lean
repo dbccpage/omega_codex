@@ -1,4 +1,4 @@
-import optimization.linear_programming.elimination.MaskSolve
+import Optimization.LinearProgramming.Elimination.MaskSolve
 
 /-! The dynamic and fixed-width routines choose the same descending greedy basis. Their
 outputs coincide, including the coefficient choice for nonunique solutions. -/

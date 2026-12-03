@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.SlotCoefficients
-import number_theory.dirichlet_l.reflection.ActiveProducts
+import NumberTheory.DirichletL.Reflection.SlotCoefficients
+import NumberTheory.DirichletL.Reflection.ActiveProducts
 
 namespace OAI
 

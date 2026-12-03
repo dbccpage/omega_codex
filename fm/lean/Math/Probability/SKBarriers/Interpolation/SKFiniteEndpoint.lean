@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.interpolation.SKFiniteInterpolation
-import probability.sk_barriers.interpolation.SKSmallField
-import probability.sk_barriers.interpolation.AdaptiveEndpointAlgebra
+import Probability.SKBarriers.Interpolation.SKFiniteInterpolation
+import Probability.SKBarriers.Interpolation.SKSmallField
+import Probability.SKBarriers.Interpolation.AdaptiveEndpointAlgebra
 
 namespace OAI
 

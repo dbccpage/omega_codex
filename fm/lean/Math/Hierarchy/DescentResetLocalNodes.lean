@@ -1,6 +1,6 @@
-import hierarchy.DescentInstalledPrivateDonors
-import hierarchy.DescentBatchedNodeOrder
-import hierarchy.DescentRosterOrder
+import Hierarchy.DescentInstalledPrivateDonors
+import Hierarchy.DescentBatchedNodeOrder
+import Hierarchy.DescentRosterOrder
 
 namespace OAI
 /-! # Bounded node order and role fields at each physically installed reset site -/

@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.MatchedPotentialContraction
-import combinatorics.progressions.fourier.BohrTorusApproximation
+import Combinatorics.Progressions.Dynamics.MatchedPotentialContraction
+import Combinatorics.Progressions.Fourier.BohrTorusApproximation
 
 namespace OAI
 

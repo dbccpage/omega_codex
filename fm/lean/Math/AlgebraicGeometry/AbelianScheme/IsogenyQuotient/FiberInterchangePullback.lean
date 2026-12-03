@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.InterchangePullback
-import algebraic_geometry.picard.poincare_bundle.bilinear.InterchangeTransport
-import algebraic_geometry.picard.poincare_bundle.line.Fibers
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.InterchangePullback
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.InterchangeTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Fibers
 
 /-! # Fiber Interchange Pullback -/
 

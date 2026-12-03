@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistoryPortBit
-import three_flat.diagonal.TraceCircuitArray
+import ThreeFlat.Diagonal.HistoryPortBit
+import ThreeFlat.Diagonal.TraceCircuitArray
 
 namespace OAI
 /-! # Reading equal-width outgoing and incoming half-ports in physical order -/

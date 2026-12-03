@@ -1,4 +1,4 @@
-import analysis.mahler.CoordinateSphere
+import Analysis.Mahler.CoordinateSphere
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

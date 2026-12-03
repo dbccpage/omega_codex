@@ -1,7 +1,7 @@
-import computability.vpvnp.EvaluatorDigitFetch
-import computability.vpvnp.EvaluatorDigitCallbacks
-import computability.vpvnp.EvaluatorRadixRows
-import computability.vpvnp.EvaluatorRoutine
+import Computability.VPVNP.EvaluatorDigitFetch
+import Computability.VPVNP.EvaluatorDigitCallbacks
+import Computability.VPVNP.EvaluatorRadixRows
+import Computability.VPVNP.EvaluatorRoutine
 
 /-!
 # Executing one label at one radix position

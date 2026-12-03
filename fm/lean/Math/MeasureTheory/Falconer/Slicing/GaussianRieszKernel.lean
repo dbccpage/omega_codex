@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.PointRieszPotential
-import measure_theory.falconer.slicing.GaussianRowMap
+import MeasureTheory.Falconer.Recursion.PointRieszPotential
+import MeasureTheory.Falconer.Slicing.GaussianRowMap
 
 namespace OAI
 

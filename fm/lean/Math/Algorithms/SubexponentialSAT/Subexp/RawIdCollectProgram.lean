@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.RawIdEncoding
-import algorithms.subexponential_sat.subexp.FactorPacketRows
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.RawIdEncoding
+import Algorithms.SubexponentialSAT.Subexp.FactorPacketRows
 
 namespace OAI.Algorithms
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeISAOperand
+import Computability.VPVNP.RAMTapeISAOperand
 
 /-!
 # Clearing a finite set of work stacks

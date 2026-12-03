@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ideal_sheaf.CongruencePullback
-import algebraic_geometry.resolution.blowups.ideal_sheaf.EqualityGluing
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.CongruencePullback
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.EqualityGluing
 
 /-! # Congruence Local -/
 

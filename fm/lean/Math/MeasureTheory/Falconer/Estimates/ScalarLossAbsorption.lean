@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarParameterChoice
+import MeasureTheory.Falconer.Estimates.ScalarParameterChoice
 
 namespace OAI
 

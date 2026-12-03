@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ProfileDerivatives
+import Analysis.LienardCycles.ProfileDerivatives
 
 namespace OAI
 

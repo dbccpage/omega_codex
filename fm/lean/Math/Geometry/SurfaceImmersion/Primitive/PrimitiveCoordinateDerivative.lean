@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.PrimitiveCoordinateGerms
-import geometry.surface_immersion.primitive.PrimitiveDataC1
-import geometry.surface_immersion.primitive.PrimitiveAmplitudeChain
+import Geometry.SurfaceImmersion.Primitive.PrimitiveCoordinateGerms
+import Geometry.SurfaceImmersion.Primitive.PrimitiveDataC1
+import Geometry.SurfaceImmersion.Primitive.PrimitiveAmplitudeChain
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.SurfaceConstructionQ
-import algebraic_geometry.complex_multiplication.hodge_comparison.PositiveCohomologyConjugation
-import algebraic_topology.kunneth.ProjectiveFinitenessLe
+import AlgebraicGeometry.HodgeConjecture.SurfaceConstructionQ
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PositiveCohomologyConjugation
+import AlgebraicTopology.Kunneth.ProjectiveFinitenessLe
 
 /-! # Fundamental Comparison -/
 

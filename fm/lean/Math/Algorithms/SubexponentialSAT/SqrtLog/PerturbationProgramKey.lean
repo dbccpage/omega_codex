@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PerturbationProgramABI
-import algorithms.subexponential_sat.subexp.TupleProgram
-import algorithms.subexponential_sat.SubexpConvolutionStore
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationProgramABI
+import Algorithms.SubexponentialSAT.Subexp.TupleProgram
+import Algorithms.SubexponentialSAT.SubexpConvolutionStore
 
 namespace OAI.Algorithms
 

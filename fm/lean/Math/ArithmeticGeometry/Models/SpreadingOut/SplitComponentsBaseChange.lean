@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.FiniteOpenDescent
+import ArithmeticGeometry.Models.SpreadingOut.FiniteOpenDescent
 
 /-! # Split Components Base Change -/
 

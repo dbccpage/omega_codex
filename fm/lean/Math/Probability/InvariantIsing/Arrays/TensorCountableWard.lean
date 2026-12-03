@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorPrincipalWard
-import probability.invariant_ising.arrays.TensorCountableHamiltonian
-import probability.invariant_ising.arrays.CountableWardSubtype
+import Probability.InvariantIsing.Arrays.TensorPrincipalWard
+import Probability.InvariantIsing.Arrays.TensorCountableHamiltonian
+import Probability.InvariantIsing.Arrays.CountableWardSubtype
 
 namespace OAI
 

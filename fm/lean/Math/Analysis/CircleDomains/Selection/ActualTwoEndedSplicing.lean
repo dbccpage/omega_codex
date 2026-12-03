@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.TwoEndedCollarSplicing
-import analysis.circle_domains.modulus.ActualTwoEndedBudget
-import analysis.circle_domains.selection.FragmentReindexing
+import Analysis.CircleDomains.Topology.TwoEndedCollarSplicing
+import Analysis.CircleDomains.Modulus.ActualTwoEndedBudget
+import Analysis.CircleDomains.Selection.FragmentReindexing
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.crossing.EndpointFlagPairing
-import combinatorics.crossing.CyclicSumArithmetic
-import combinatorics.crossing.RectangleAlgebra
+import Combinatorics.Crossing.EndpointFlagPairing
+import Combinatorics.Crossing.CyclicSumArithmetic
+import Combinatorics.Crossing.RectangleAlgebra
 
 namespace OAI
 

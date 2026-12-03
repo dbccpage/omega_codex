@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeBinPartition
-import number_theory.joint_dickman.arithmetic.RepeatedPrimeDensity
+import NumberTheory.JointDickman.Arithmetic.PrimeBinPartition
+import NumberTheory.JointDickman.Arithmetic.RepeatedPrimeDensity
 
 namespace OAI
 

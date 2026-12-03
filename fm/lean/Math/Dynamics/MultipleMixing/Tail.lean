@@ -1,4 +1,4 @@
-import dynamics.multiple_mixing.WeakLimits
+import Dynamics.MultipleMixing.WeakLimits
 
 namespace OAI
 

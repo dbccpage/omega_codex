@@ -1,4 +1,4 @@
-import number_theory.cubic_gram.MellinNorm
+import NumberTheory.CubicGram.MellinNorm
 
 namespace OAI
 

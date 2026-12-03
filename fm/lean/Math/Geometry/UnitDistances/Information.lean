@@ -1,4 +1,4 @@
-import geometry.unit_distances.Wedges
+import Geometry.UnitDistances.Wedges
 
 namespace OAI
 

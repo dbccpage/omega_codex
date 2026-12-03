@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.Line
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Line
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.PrescriptionDegree
-import combinatorics.polynomial_vacuum.algebra.RegularInterpolation
+import Combinatorics.PolynomialVacuum.Algebra.PrescriptionDegree
+import Combinatorics.PolynomialVacuum.Algebra.RegularInterpolation
 
 namespace OAI
 

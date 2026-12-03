@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.NormalJetMapFirstPhase
+import Geometry.SmoothYau.Smoothness.NormalJetMapFirstPhase
 
 namespace OAI
 

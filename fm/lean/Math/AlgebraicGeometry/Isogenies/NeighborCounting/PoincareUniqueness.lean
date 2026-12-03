@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.PoincareNormalization
-import algebraic_geometry.isogenies.neighbor_counting.RigidifiedUniqueness
-import algebraic_geometry.abelian_scheme.HomExtensionLocalRings
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareNormalization
+import AlgebraicGeometry.Isogenies.NeighborCounting.RigidifiedUniqueness
+import AlgebraicGeometry.AbelianScheme.HomExtensionLocalRings
 
 /-! # Poincare Uniqueness -/
 

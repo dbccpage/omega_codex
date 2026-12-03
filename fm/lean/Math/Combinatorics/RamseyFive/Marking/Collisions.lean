@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.SequentialLaw
-import combinatorics.ramsey_five.entropy.RelationMassCrossed
-import combinatorics.ramsey_five.geometry.Cores
+import Combinatorics.RamseyFive.Entropy.SequentialLaw
+import Combinatorics.RamseyFive.Entropy.RelationMassCrossed
+import Combinatorics.RamseyFive.Geometry.Cores
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.MixedQuartetBounds
-import number_theory.ostmann.tree.SamePairMeanBounds
+import NumberTheory.Ostmann.Characters.MixedQuartetBounds
+import NumberTheory.Ostmann.Tree.SamePairMeanBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.WeightedHeatGradient
-import geometry.weak_hessian.local_bounds.PositiveProbes
+import Geometry.WeakHessian.HeatFlow.WeightedHeatGradient
+import Geometry.WeakHessian.LocalBounds.PositiveProbes
 
 namespace OAI
 

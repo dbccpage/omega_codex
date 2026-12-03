@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.ChartFrameTests
-import algebraic_geometry.divisor_class.chern.CovariantBundleCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ChartFrameTests
+import AlgebraicGeometry.DivisorClass.Chern.CovariantBundleCoordinates
 
 /-! # Chart Test Derivatives -/
 

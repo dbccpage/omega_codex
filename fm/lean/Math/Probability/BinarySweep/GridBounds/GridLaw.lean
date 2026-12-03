@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.analytic.OneAxis
-import probability.binary_sweep.grid_bounds.BoardLaw
-import probability.binary_sweep.mixing.BinarySplitChoices
+import Probability.BinarySweep.Analytic.OneAxis
+import Probability.BinarySweep.GridBounds.BoardLaw
+import Probability.BinarySweep.Mixing.BinarySplitChoices
 
 namespace OAI
 

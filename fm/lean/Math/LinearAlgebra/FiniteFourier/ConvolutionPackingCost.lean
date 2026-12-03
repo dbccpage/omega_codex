@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ConvolutionPrimes
-import linear_algebra.finite_fourier.ConvolutionRecurrence
+import LinearAlgebra.FiniteFourier.ConvolutionPrimes
+import LinearAlgebra.FiniteFourier.ConvolutionRecurrence
 
 /-! # Work per coefficient at the packed parameters
 

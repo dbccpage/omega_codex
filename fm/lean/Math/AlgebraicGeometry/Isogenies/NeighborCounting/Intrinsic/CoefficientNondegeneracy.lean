@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.CartierNondegeneracy
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.KernelComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.CartierNondegeneracy
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.KernelComparison
 
 /-! # Coefficient Nondegeneracy -/
 

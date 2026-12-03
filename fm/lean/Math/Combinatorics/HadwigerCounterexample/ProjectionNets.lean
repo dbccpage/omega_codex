@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.RoundedRefinements
+import Combinatorics.HadwigerCounterexample.RoundedRefinements
 
 namespace OAI
 

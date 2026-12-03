@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationLeafImageHandler
+import Computability.VPVNP.PairSimulationLeafImageHandler
 
 /-! # Per-leaf instruction and probe bounds at the actual auxiliary cutoff -/
 

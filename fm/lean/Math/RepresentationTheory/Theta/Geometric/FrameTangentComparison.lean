@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.intrinsic_frame.PresentedTangents
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.PresentedTangents
 
 /-! # Frame Tangent Comparison -/
 

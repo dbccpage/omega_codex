@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.IsometricLocalTransforms
+import Analysis.RieszRectifiability.Foundations.IsometricLocalTransforms
 
 namespace OAI
 

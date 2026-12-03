@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SourceMetricFolner
-import group_theory.polycyclic_recognition.analysis.FolnerInvariantMean
+import GroupTheory.PolycyclicRecognition.Analysis.SourceMetricFolner
+import GroupTheory.PolycyclicRecognition.Analysis.FolnerInvariantMean
 
 namespace OAI
 

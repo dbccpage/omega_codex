@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticFieldMinimum
+import Probability.InvariantIsing.Magnetic.MagneticFieldMinimum
 
 namespace OAI
 

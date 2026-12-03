@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.FieldExtension
-import algebraic_geometry.quotients.finite_descent.CechAffineBaseChange
+import AlgebraicGeometry.Quotients.FiniteDescent.FieldExtension
+import AlgebraicGeometry.Quotients.FiniteDescent.CechAffineBaseChange
 import Mathlib.LinearAlgebra.Dimension.Constructions
 
 /-! # Cech Field Base Change -/

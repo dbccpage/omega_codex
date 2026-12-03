@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.DetectorPlainExceptional
+import NumberTheory.DirichletL.Moments.DetectorPlainExceptional
 
 namespace OAI
 

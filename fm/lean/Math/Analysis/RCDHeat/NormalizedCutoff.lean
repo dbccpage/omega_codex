@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.CouplingRepair
+import Analysis.RCDHeat.CouplingRepair
 
 namespace OAI
 

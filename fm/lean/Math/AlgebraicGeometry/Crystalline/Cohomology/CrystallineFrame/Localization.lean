@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.divided.AffineLocalization
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Map
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.AffineLocalization
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Map
 
 /-! # Localization -/
 

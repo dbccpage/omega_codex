@@ -1,4 +1,4 @@
-import hierarchy.TraceReceiverForest
+import Hierarchy.TraceReceiverForest
 
 namespace OAI
 /-! # One increased public work rate for all terminal traversals -/

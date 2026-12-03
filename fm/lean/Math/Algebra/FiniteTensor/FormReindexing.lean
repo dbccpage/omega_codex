@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finite_tensor.SeparatedForms
+import Algebra.FiniteTensor.SeparatedForms
 
 namespace OAI
 

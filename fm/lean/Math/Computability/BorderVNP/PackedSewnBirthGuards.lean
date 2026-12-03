@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedOuterBirthCases
-import computability.border_vnp.PackedOuterCompilerRows
-import computability.border_vnp.PackedOuterSignFree
-import computability.border_vnp.PackedProgramBoxRoster
-import computability.border_vnp.FiniteSewnFieldSchema
+import Computability.BorderVNP.PackedOuterBirthCases
+import Computability.BorderVNP.PackedOuterCompilerRows
+import Computability.BorderVNP.PackedOuterSignFree
+import Computability.BorderVNP.PackedProgramBoxRoster
+import Computability.BorderVNP.FiniteSewnFieldSchema
 
 /-! # Guard invariants after replay and the final exterior incidence stage -/
 

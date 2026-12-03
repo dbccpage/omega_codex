@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedNativeTicketRead
+import Hierarchy.DescentDatedNativeTicketRead
 
 namespace OAI
 /-! # The old private, external pin, and empty arms of the native ticket program -/

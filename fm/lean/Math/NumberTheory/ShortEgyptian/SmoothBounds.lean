@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.DivisorCover
+import NumberTheory.ShortEgyptian.DivisorCover
 
 namespace OAI
 

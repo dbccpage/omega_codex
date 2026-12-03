@@ -1,6 +1,6 @@
-import analysis.pde.concentration.physical.Geometry
-import analysis.pde.concentration.physical.Positivity
-import analysis.calculus.current.Flux
+import Analysis.PDE.Concentration.Physical.Geometry
+import Analysis.PDE.Concentration.Physical.Positivity
+import Analysis.Calculus.Current.Flux
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

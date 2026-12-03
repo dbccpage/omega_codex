@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.IndependentLargeCoefficients
-import number_theory.joint_dickman.probability.SitePartition
+import NumberTheory.JointDickman.Counting.IndependentLargeCoefficients
+import NumberTheory.JointDickman.Probability.SitePartition
 
 namespace OAI
 

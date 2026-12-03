@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.HighWeightDecay
-import number_theory.ostmann.zero_density.DensityCorrelationMass
+import NumberTheory.Ostmann.QuadraticCenter.HighWeightDecay
+import NumberTheory.Ostmann.ZeroDensity.DensityCorrelationMass
 
 namespace OAI
 

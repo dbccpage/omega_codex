@@ -1,4 +1,4 @@
-import probability.projection_moments.GaussianDensity
+import Probability.ProjectionMoments.GaussianDensity
 
 namespace OAI
 

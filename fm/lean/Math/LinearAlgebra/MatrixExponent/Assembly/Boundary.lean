@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.assembly.Neighborhood
-import linear_algebra.matrix_exponent.diagram.Replacement
-import linear_algebra.matrix_exponent.packing.Frame
-import linear_algebra.matrix_exponent.assembly.AppendAddress
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.Diagram.Replacement
+import LinearAlgebra.MatrixExponent.Packing.Frame
+import LinearAlgebra.MatrixExponent.Assembly.AppendAddress
 
 /-!
 # Representing a diagram by short records

@@ -1,6 +1,6 @@
-import analysis.brenier.Atomic
-import analysis.brenier.FiniteCoupling
-import analysis.brenier.Quantization
+import Analysis.Brenier.Atomic
+import Analysis.Brenier.FiniteCoupling
+import Analysis.Brenier.Quantization
 
 namespace OAI
 

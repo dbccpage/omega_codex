@@ -1,6 +1,6 @@
-import probability.sle.multipoint.MultipointLevelWeights
-import probability.sle.multipoint.MultipointMomentIntegration
-import probability.sle.loewner.CanonicalRadiusKernel
+import Probability.SLE.Multipoint.MultipointLevelWeights
+import Probability.SLE.Multipoint.MultipointMomentIntegration
+import Probability.SLE.Loewner.CanonicalRadiusKernel
 
 namespace OAI
 

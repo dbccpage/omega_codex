@@ -1,4 +1,4 @@
-import computability.loop_matching.BitAdd
+import Computability.LoopMatching.BitAdd
 
 namespace OAI
 

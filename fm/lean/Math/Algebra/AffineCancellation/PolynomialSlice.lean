@@ -1,4 +1,4 @@
-import algebra.affine_cancellation.RationalSlice
+import Algebra.AffineCancellation.RationalSlice
 
 namespace OAI
 

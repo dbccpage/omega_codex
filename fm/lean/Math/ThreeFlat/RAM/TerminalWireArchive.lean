@@ -1,9 +1,9 @@
-import three_flat.ram.TerminalWireHeader
+import ThreeFlat.RAM.TerminalWireHeader
 import Mathlib.Algebra.Ring.Fin
-import three_flat.ram.CheckRowsBlock
-import three_flat.ram.TickProcedureContracts
-import three_flat.ram.HeaderPipeline
-import three_flat.ram.MotifRows
+import ThreeFlat.RAM.CheckRowsBlock
+import ThreeFlat.RAM.TickProcedureContracts
+import ThreeFlat.RAM.HeaderPipeline
+import ThreeFlat.RAM.MotifRows
 
 namespace OAI
 /-! # Validate the final shared boundary-wire suffix after histogram admission -/

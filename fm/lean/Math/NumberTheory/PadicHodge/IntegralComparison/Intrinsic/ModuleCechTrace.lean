@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.ModuleTracePresheaf
-import number_theory.padic_hodge.integral_comparison.cech.TransferCoefficients
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.TopEdgeTransfer
-import number_theory.padic_hodge.integral_comparison.module_cech.CohomologyNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.ModuleTracePresheaf
+import NumberTheory.PadicHodge.IntegralComparison.Cech.TransferCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.TopEdgeTransfer
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.CohomologyNaturality
 
 /-! # Module Cech Trace -/
 

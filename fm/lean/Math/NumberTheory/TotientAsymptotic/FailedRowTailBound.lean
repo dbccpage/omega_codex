@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FailedRowMass
+import NumberTheory.TotientAsymptotic.FailedRowMass
 
 namespace OAI
 

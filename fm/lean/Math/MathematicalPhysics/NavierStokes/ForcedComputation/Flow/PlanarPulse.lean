@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarCutoff
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarParking
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarCutoff
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarParking
 
 namespace OAI
 

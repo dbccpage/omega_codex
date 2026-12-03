@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.FlasqueBiproduct
+import AlgebraicGeometry.Comparison.Betti.FlasqueBiproduct
 import Mathlib
 
 /-! # Injective Flasque -/

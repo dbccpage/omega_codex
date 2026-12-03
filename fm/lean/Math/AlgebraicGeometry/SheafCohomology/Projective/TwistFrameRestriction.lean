@@ -4,11 +4,11 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.HyperplanePowerFrameTransition
-import algebraic_geometry.sheaf_cohomology.projective.HyperplaneTransitions
-import algebraic_geometry.sheaf_cohomology.projective.TwistFrameScalar
-import algebraic_geometry.sheaf_cohomology.projective.FrameTransitionTransport
-import algebraic_geometry.sheaf_cohomology.projective.NegativeTwistTransitions
+import AlgebraicGeometry.SheafCohomology.Projective.HyperplanePowerFrameTransition
+import AlgebraicGeometry.SheafCohomology.Projective.HyperplaneTransitions
+import AlgebraicGeometry.SheafCohomology.Projective.TwistFrameScalar
+import AlgebraicGeometry.SheafCohomology.Projective.FrameTransitionTransport
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeTwistTransitions
 
 /-! # Twist Frame Restriction -/
 

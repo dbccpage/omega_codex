@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.integral_affine.FirstThreeSheaf
-import number_theory.padic_hodge.geometric_comparison.LocalizingPresheafUnit
-import number_theory.padic_hodge.geometric_comparison.SheafificationUnit
+import NumberTheory.PadicHodge.GeometricComparison.IntegralAffine.FirstThreeSheaf
+import NumberTheory.PadicHodge.GeometricComparison.LocalizingPresheafUnit
+import NumberTheory.PadicHodge.GeometricComparison.SheafificationUnit
 
 /-! # First Three Unit -/
 

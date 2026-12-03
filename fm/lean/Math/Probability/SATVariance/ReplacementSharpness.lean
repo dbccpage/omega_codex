@@ -1,4 +1,4 @@
-import probability.sat_variance.LifetimeSharpness
+import Probability.SATVariance.LifetimeSharpness
 
 namespace OAI
 

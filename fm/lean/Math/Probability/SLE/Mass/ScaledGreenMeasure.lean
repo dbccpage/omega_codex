@@ -1,6 +1,6 @@
-import probability.sle.mass.DilationMass
-import probability.sle.loewner.RawScaledGreenKernel
-import probability.sle.geometry.ScaledMarkedKernel
+import Probability.SLE.Mass.DilationMass
+import Probability.SLE.Loewner.RawScaledGreenKernel
+import Probability.SLE.Geometry.ScaledMarkedKernel
 
 namespace OAI
 

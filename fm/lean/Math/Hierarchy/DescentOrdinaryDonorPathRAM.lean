@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryDonorPathWord
-import hierarchy.DescentPackedOperandOrigins
+import Hierarchy.DescentOrdinaryDonorPathWord
+import Hierarchy.DescentPackedOperandOrigins
 
 namespace OAI
 /-! # One packed row program for all signed parent endpoint paths -/

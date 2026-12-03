@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.holomorphic.LocalFrames
-import algebraic_geometry.comparison.betti.holomorphic.FormFrames
-import algebraic_geometry.comparison.betti.holomorphic.OpenDomainSheaf
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.LocalFrames
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FormFrames
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.OpenDomainSheaf
 
 /-! # Coefficient Independence -/
 

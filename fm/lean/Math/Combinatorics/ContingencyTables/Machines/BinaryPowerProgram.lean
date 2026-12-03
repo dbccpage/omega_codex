@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.IntegerMatrixProgram
+import Combinatorics.ContingencyTables.Machines.IntegerMatrixProgram
 
 namespace OAI
 

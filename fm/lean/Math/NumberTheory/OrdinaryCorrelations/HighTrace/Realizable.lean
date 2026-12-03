@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.SourcePrimeUpper
-import number_theory.ordinary_correlations.high_trace.SupportEqUsed
-import number_theory.ordinary_correlations.high_trace.WitnessTestDescriptor
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourcePrimeUpper
+import NumberTheory.OrdinaryCorrelations.HighTrace.SupportEqUsed
+import NumberTheory.OrdinaryCorrelations.HighTrace.WitnessTestDescriptor
 
 namespace OAI
 

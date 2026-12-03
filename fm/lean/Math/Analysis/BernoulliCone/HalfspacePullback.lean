@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.ShapeDiffeomorphism
+import Analysis.BernoulliCone.ShapeDiffeomorphism
 
 namespace OAI
 

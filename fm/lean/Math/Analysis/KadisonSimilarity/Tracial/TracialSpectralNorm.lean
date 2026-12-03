@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.GeneratedCompression
-import analysis.kadison_similarity.tracial.TracialCornerHilbert
-import analysis.kadison_similarity.free_product.SpectralArc
+import Analysis.KadisonSimilarity.FreeProduct.GeneratedCompression
+import Analysis.KadisonSimilarity.Tracial.TracialCornerHilbert
+import Analysis.KadisonSimilarity.FreeProduct.SpectralArc
 
 namespace OAI
 

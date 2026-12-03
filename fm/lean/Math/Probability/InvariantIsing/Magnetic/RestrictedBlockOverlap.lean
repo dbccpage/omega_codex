@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedRootShift
-import probability.invariant_ising.magnetic.RestrictedPairOrder
+import Probability.InvariantIsing.Magnetic.RestrictedRootShift
+import Probability.InvariantIsing.Magnetic.RestrictedPairOrder
 
 namespace OAI
 

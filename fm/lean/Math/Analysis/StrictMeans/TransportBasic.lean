@@ -1,4 +1,4 @@
-import analysis.strict_means.LawDensity
+import Analysis.StrictMeans.LawDensity
 
 namespace OAI
 

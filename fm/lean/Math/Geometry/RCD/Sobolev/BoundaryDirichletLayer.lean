@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.BoundaryDirichletLocal
-import geometry.rcd.metric.FiniteCoverIntegral
-import geometry.rcd.sobolev.DirichletPoincare
+import Geometry.RCD.Sobolev.BoundaryDirichletLocal
+import Geometry.RCD.Metric.FiniteCoverIntegral
+import Geometry.RCD.Sobolev.DirichletPoincare
 
 namespace OAI
 

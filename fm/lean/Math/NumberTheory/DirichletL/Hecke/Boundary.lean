@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.IdealEuler
+import NumberTheory.DirichletL.IdealEuler
 import Mathlib.RingTheory.UniqueFactorizationDomain.Multiplicative
 
 namespace OAI

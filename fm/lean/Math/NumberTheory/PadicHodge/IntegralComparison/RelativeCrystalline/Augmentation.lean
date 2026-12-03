@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.relative_crystalline.FormComplex
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamTensor
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCrystalline.FormComplex
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamTensor
 
 /-! # Augmentation -/
 

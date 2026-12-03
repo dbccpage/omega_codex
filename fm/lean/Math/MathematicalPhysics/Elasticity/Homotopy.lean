@@ -1,5 +1,5 @@
-import mathematical_physics.elasticity.Parameters
-import mathematical_physics.elasticity.ODE
+import MathematicalPhysics.Elasticity.Parameters
+import MathematicalPhysics.Elasticity.ODE
 
 namespace OAI
 

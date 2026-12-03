@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedEnrichedEpochRecords
-import computability.border_vnp.PackedHistoryNormalizedMachine
-import computability.border_vnp.PackedSiteRecords
+import Computability.BorderVNP.PackedEnrichedEpochRecords
+import Computability.BorderVNP.PackedHistoryNormalizedMachine
+import Computability.BorderVNP.PackedSiteRecords
 
 /-! # Records in the selected history of the named processor machine
 

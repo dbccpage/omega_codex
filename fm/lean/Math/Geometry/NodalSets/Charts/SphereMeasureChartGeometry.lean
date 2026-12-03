@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Function.Jacobian
-import geometry.nodal_sets.charts.SphereTransitionFrame
+import Geometry.NodalSets.Charts.SphereTransitionFrame
 
 namespace OAI
 

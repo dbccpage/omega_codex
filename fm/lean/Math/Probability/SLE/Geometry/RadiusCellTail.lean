@@ -1,5 +1,5 @@
-import probability.sle.geometry.FiniteCellTailKernel
-import probability.sle.geometry.ExtendedDiskAngle
+import Probability.SLE.Geometry.FiniteCellTailKernel
+import Probability.SLE.Geometry.ExtendedDiskAngle
 
 namespace OAI
 

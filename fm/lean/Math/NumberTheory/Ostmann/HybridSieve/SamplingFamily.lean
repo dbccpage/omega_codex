@@ -1,4 +1,4 @@
-import number_theory.ostmann.hybrid_sieve.SamplingIntervals
+import NumberTheory.Ostmann.HybridSieve.SamplingIntervals
 
 namespace OAI
 

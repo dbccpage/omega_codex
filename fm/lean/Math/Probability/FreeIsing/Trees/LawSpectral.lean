@@ -1,8 +1,8 @@
-import probability.free_ising.estimates.CenteredLocalDensity
-import probability.free_ising.spectral.RadialPowerGrowth
-import probability.free_ising.spectral.SpectralTransfer
-import probability.free_ising.trees.Escape
-import probability.free_ising.trees.WordAction
+import Probability.FreeIsing.Estimates.CenteredLocalDensity
+import Probability.FreeIsing.Spectral.RadialPowerGrowth
+import Probability.FreeIsing.Spectral.SpectralTransfer
+import Probability.FreeIsing.Trees.Escape
+import Probability.FreeIsing.Trees.WordAction
 
 namespace OAI
 

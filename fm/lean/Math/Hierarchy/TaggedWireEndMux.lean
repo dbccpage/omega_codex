@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireEndMuxData
-import hierarchy.TaggedWideOutputRecords
-import hierarchy.TaggedWidePrivateOrdinals
+import Hierarchy.TaggedWireEndMuxData
+import Hierarchy.TaggedWideOutputRecords
+import Hierarchy.TaggedWidePrivateOrdinals
 
 namespace OAI
 /-! # Reading the original paid or un-compacted private word on a fixed barrel wire -/

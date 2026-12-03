@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamBurstProbeControl
+import Computability.BorderVNP.TeamBurstProbeControl
 
 /-! # Path replay through the consecutive team-memory probe loop
 

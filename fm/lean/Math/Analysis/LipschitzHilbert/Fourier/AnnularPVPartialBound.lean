@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.fourier.AnnularPVCommutatorSquare
-import analysis.lipschitz_hilbert.fourier.AnnularBoundedSynthesis
-import analysis.lipschitz_hilbert.fourier.AnnularPVFromNarrow
-import analysis.lipschitz_hilbert.fourier.AnnularPVReconstruction
+import Analysis.LipschitzHilbert.Fourier.AnnularPVCommutatorSquare
+import Analysis.LipschitzHilbert.Fourier.AnnularBoundedSynthesis
+import Analysis.LipschitzHilbert.Fourier.AnnularPVFromNarrow
+import Analysis.LipschitzHilbert.Fourier.AnnularPVReconstruction
 
 namespace OAI
 

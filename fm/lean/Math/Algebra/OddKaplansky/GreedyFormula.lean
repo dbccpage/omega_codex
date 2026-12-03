@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.GreedyRectangle
+import Algebra.OddKaplansky.GreedyRectangle
 
 namespace OAI
 

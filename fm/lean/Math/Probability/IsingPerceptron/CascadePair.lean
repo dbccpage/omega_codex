@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ising_perceptron.ArrayGeometry
-import probability.ising_perceptron.FiniteGaussianVariation
-import probability.ising_perceptron.JointShapes
+import Probability.IsingPerceptron.ArrayGeometry
+import Probability.IsingPerceptron.FiniteGaussianVariation
+import Probability.IsingPerceptron.JointShapes
 
 namespace OAI
 

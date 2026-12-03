@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceSelectedBoxSeparation
-import analysis.lipschitz_hilbert.estimates.TileLatticeEnvelope
+import Analysis.LipschitzHilbert.Trees.SourceSelectedBoxSeparation
+import Analysis.LipschitzHilbert.Estimates.TileLatticeEnvelope
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.rational.InversionDefinitions
-import geometry.cylinder_covering.convexity.ThresholdInversion
+import Geometry.CylinderCovering.Rational.InversionDefinitions
+import Geometry.CylinderCovering.Convexity.ThresholdInversion
 
 namespace OAI
 

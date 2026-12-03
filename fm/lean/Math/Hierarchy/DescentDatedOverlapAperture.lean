@@ -1,5 +1,5 @@
-import hierarchy.DescentOverlapTables
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentOverlapTables
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # Native nondivisible changes of packed group width between consecutive dates -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.presentations.FixedFamilyEquations
-import algebraic_geometry.pel_moduli.integral_model.presentations.Parameter
-import algebraic_geometry.pel_moduli.integral_model.IntrinsicPointedDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.FixedFamilyEquations
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.Parameter
+import AlgebraicGeometry.PELModuli.IntegralModel.IntrinsicPointedDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationBaseChange
 
 /-! # Equation Base Change -/
 

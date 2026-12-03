@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.FinitePriceSpace
-import linear_algebra.spectral_books.GeodesicExtensionTower
-import linear_algebra.spectral_books.GridPriceSelection
+import LinearAlgebra.SpectralBooks.FinitePriceSpace
+import LinearAlgebra.SpectralBooks.GeodesicExtensionTower
+import LinearAlgebra.SpectralBooks.GridPriceSelection
 
 /-! # Realizing the selected grid prices as metric spaces
 

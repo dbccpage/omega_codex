@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.stability.FieldSquareSum
+import Probability.SKGap.Stability.FieldSquareSum
 
 namespace OAI
 

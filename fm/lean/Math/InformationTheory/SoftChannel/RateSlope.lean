@@ -1,4 +1,4 @@
-import information_theory.soft_channel.HighReserve
+import InformationTheory.SoftChannel.HighReserve
 
 namespace OAI
 

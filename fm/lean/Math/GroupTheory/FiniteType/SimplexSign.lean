@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.finite_type.DuffyTriangle
-import group_theory.finite_type.SimplexRotation
+import GroupTheory.FiniteType.DuffyTriangle
+import GroupTheory.FiniteType.SimplexRotation
 
 namespace OAI
 

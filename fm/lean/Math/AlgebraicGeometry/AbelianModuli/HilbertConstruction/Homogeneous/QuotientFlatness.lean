@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GradedIdealReconstruction
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.Quotient
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GradedIdealReconstruction
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.Quotient
 import Mathlib.RingTheory.Flat.Basic
 
 /-! # Quotient Flatness -/

@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.FixedRefinementBudget
+import Combinatorics.Progressions.Dynamics.FixedRefinementBudget
 
 namespace OAI
 

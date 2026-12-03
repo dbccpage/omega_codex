@@ -1,6 +1,6 @@
 import Mathlib.NumberTheory.Chebyshev
-import number_theory.ostmann.zero_density.PrincipalRieszIntegral
-import number_theory.ostmann.zero_density.RieszFiniteSum
+import NumberTheory.Ostmann.ZeroDensity.PrincipalRieszIntegral
+import NumberTheory.Ostmann.ZeroDensity.RieszFiniteSum
 
 namespace OAI
 

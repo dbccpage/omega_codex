@@ -1,8 +1,8 @@
-import hierarchy.DescentSeedProposalExecution
-import hierarchy.DescentSeedTokenReads
-import hierarchy.DescentExteriorAppendedWords
-import hierarchy.DescentSeedCountedRoleSource
-import hierarchy.DescentSeedInitialBlockKeys
+import Hierarchy.DescentSeedProposalExecution
+import Hierarchy.DescentSeedTokenReads
+import Hierarchy.DescentExteriorAppendedWords
+import Hierarchy.DescentSeedCountedRoleSource
+import Hierarchy.DescentSeedInitialBlockKeys
 
 namespace OAI
 /-! # Original global primitive receipts in the complete initialized memory -/

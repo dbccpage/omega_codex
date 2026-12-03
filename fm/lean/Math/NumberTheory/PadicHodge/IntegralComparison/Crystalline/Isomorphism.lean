@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.CartesianMaps
-import number_theory.padic_hodge.integral_comparison.divided_power.Inverse
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.CartesianMaps
+import NumberTheory.PadicHodge.IntegralComparison.DividedPower.Inverse
 
 /-! # Isomorphism -/
 

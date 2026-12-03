@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularOriginalFarPartition
-import measure_theory.falconer.angular.AngularFarSpatialSum
+import MeasureTheory.Falconer.Angular.AngularOriginalFarPartition
+import MeasureTheory.Falconer.Angular.AngularFarSpatialSum
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentGroupPeerOrder
-import hierarchy.DescentMountedSortedRoster
-import hierarchy.DescentPackedMatchTerrain
-import hierarchy.DescentColonyDynamicSplit
+import Hierarchy.DescentGroupPeerOrder
+import Hierarchy.DescentMountedSortedRoster
+import Hierarchy.DescentPackedMatchTerrain
+import Hierarchy.DescentColonyDynamicSplit
 
 namespace OAI
 /-! # Physical reads of the matching neighbor aperture at every previous host -/

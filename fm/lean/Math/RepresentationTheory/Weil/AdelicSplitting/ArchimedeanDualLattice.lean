@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanCharacterLattice
-import representation_theory.weil.adelic_splitting.NontrivialLocalCharacter
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanCharacterLattice
+import RepresentationTheory.Weil.AdelicSplitting.NontrivialLocalCharacter
 
 /-! # Archimedean Dual Lattice -/
 

@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.LatticeComponents
+import NumberTheory.GaussianMoat.LatticeComponents
 
 namespace OAI
 

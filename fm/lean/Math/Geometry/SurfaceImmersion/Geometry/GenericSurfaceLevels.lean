@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.GenericCoordinateLevels
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
-import geometry.surface_immersion.correction.SmoothingAtlas
+import Geometry.SurfaceImmersion.Atlas.GenericCoordinateLevels
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Correction.SmoothingAtlas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.UniqueLinearLift
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ThetaClass
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.UniqueLinearLift
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ThetaClass
 
 /-! # Theta Lift Kernel -/
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.SeparatedQuotientNet
-import number_theory.duke_prime_degree.geometry.DyadicBoundaryCuts
+import NumberTheory.DukePrimeDegree.Geometry.SeparatedQuotientNet
+import NumberTheory.DukePrimeDegree.Geometry.DyadicBoundaryCuts
 
 namespace OAI
 

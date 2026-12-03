@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedInputRAMChoices
+import Computability.VPVNP.PrimedInputRAMChoices
 
 /-!
 # Assembling the inputs to the primed parses

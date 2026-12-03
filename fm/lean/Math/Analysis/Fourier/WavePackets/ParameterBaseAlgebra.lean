@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.PositiveImplicitFamily
-import analysis.pde.schauder.calculus.parameter.Zero
+import Analysis.PDE.Schauder.Calculus.PositiveImplicitFamily
+import Analysis.PDE.Schauder.Calculus.Parameter.Zero
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

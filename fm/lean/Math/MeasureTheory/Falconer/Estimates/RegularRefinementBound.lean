@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.RegularScaleCoefficients
-import measure_theory.falconer.estimates.PacketScaleCombination
+import MeasureTheory.Falconer.Estimates.RegularScaleCoefficients
+import MeasureTheory.Falconer.Estimates.PacketScaleCombination
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealIntegralSquare
+import Geometry.NodalSets.Elliptic.RealIntegralSquare
 
 namespace OAI
 

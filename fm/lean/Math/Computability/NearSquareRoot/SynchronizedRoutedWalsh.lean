@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedBlockSlots
-import computability.near_square_root.SynchronizedIdleWalsh
+import Computability.NearSquareRoot.SynchronizedBlockSlots
+import Computability.NearSquareRoot.SynchronizedIdleWalsh
 
 /-! # Explicit routing of active and idle Walsh pairs
 

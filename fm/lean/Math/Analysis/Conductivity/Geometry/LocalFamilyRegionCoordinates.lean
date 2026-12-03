@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.geometry.ParametricCorrectionRegionPiola
+import Analysis.Conductivity.Geometry.ParametricCorrectionRegionPiola
 
 namespace OAI
 

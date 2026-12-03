@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarMixedBounds
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarProcessorData
-import mathematical_physics.navier_stokes.forced_computation.flow.CompactEuclideanBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarMixedBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarProcessorData
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.CompactEuclideanBounds
 
 namespace OAI
 

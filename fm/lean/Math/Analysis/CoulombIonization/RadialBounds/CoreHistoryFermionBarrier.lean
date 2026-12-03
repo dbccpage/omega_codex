@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.CoreHistoryCoordinatesBarrier
+import Analysis.CoulombIonization.Localization.CoreHistoryCoordinatesBarrier
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.branching.PhysicalAttachedAssembly
-import analysis.conductivity.variational.AxialLocalRegularity
-import analysis.conductivity.flux.CascadeTensorLocality
+import Analysis.Conductivity.Branching.PhysicalAttachedAssembly
+import Analysis.Conductivity.Variational.AxialLocalRegularity
+import Analysis.Conductivity.Flux.CascadeTensorLocality
 
 namespace OAI
 

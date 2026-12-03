@@ -1,5 +1,5 @@
-import representation_theory.weil.local.Uniformizer
-import representation_theory.weil.local.CompactSquareComparison
+import RepresentationTheory.Weil.Local.Uniformizer
+import RepresentationTheory.Weil.Local.CompactSquareComparison
 import Mathlib.Data.ZMod.QuotientGroup
 
 /-! # Finite Square Classes -/

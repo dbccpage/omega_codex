@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.PrincipalInput
-import number_theory.dirichlet_l.detector.PrincipalTransport
-import number_theory.dirichlet_l.detector.CanonicalPhysicalRows
+import NumberTheory.DirichletL.Detector.PrincipalInput
+import NumberTheory.DirichletL.Detector.PrincipalTransport
+import NumberTheory.DirichletL.Detector.CanonicalPhysicalRows
 
 namespace OAI
 

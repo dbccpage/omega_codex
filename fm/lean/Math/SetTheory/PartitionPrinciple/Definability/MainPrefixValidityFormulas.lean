@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundLinkedMainStageLevels
+import SetTheory.PartitionPrinciple.Transfinite.GroundLinkedMainStageLevels
 
 namespace OAI
 

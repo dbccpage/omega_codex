@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.JointBooleanWeightBudget
-import combinatorics.progressions.sampling.BooleanSamplerDivergence
+import Combinatorics.Progressions.Dynamics.JointBooleanWeightBudget
+import Combinatorics.Progressions.Sampling.BooleanSamplerDivergence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.AllocatedFiniteIdealMaskBudget
+import Combinatorics.Progressions.Dynamics.AllocatedFiniteIdealMaskBudget
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.ClosedOperatorCoordinates
-import algebraic_geometry.divisor_class.chern.holomorphic.AntiOneSourcePair
-import algebraic_geometry.divisor_class.chern.holomorphic.ClosedDolbeaultOne
+import AlgebraicGeometry.DivisorClass.Chern.ClosedOperatorCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AntiOneSourcePair
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ClosedDolbeaultOne
 
 /-! # Closed One -/
 

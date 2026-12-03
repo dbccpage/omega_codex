@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorSignedCubeInputs
-import computability.border_vnp.FiniteEvaluatorPublicFiber
+import Computability.BorderVNP.FiniteEvaluatorSignedCubeInputs
+import Computability.BorderVNP.FiniteEvaluatorPublicFiber
 
 /-! # The scalar deck read by each team of a checked public word
 

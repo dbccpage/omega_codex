@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingSignedFormulas
+import NumberTheory.Ostmann.Arithmetic.MovingSignedFormulas
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.TreeReadout
-import computability.quantum_factoring.CircuitEmissionBasic
-import computability.quantum_factoring.NetworkExpressionEmission
+import Computability.QuantumFactoring.TreeReadout
+import Computability.QuantumFactoring.CircuitEmissionBasic
+import Computability.QuantumFactoring.NetworkExpressionEmission
 
 namespace OAI
 

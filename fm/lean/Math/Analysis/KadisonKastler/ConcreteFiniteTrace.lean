@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ConcreteTraceTransfer
-import analysis.factor_generation.NormalTrace
+import Analysis.KadisonKastler.ConcreteTraceTransfer
+import Analysis.FactorGeneration.NormalTrace
 
 namespace OAI
 

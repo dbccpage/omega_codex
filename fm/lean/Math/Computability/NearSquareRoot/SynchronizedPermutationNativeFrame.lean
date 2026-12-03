@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledEffectiveTemplate
-import computability.near_square_root.PhysicalWalshAgendaOps
+import Computability.NearSquareRoot.CRTControlledEffectiveTemplate
+import Computability.NearSquareRoot.PhysicalWalshAgendaOps
 
 /-! # One literal command for the two estimates on a native array operation -/
 

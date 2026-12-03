@@ -1,5 +1,5 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.stable_finiteness.StateExists
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.StableFiniteness.StateExists
 import Mathlib.Analysis.CStarAlgebra.GelfandNaimarkSegal
 
 namespace OAI

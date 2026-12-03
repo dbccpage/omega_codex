@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SeparatedCornerBridge
+import Geometry.SurfaceImmersion.Whitney.SeparatedCornerBridge
 
 namespace OAI
 

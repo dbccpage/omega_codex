@@ -1,5 +1,5 @@
-import analysis.modular_theory.WeightedDensity
-import analysis.modular_theory.NormalAdjointMap
+import Analysis.ModularTheory.WeightedDensity
+import Analysis.ModularTheory.NormalAdjointMap
 
 namespace OAI
 

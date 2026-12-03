@@ -1,5 +1,5 @@
-import probability.diluted_spin.ConditionalScheduledMean
-import probability.diluted_spin.VertexContinuity
+import Probability.DilutedSpin.ConditionalScheduledMean
+import Probability.DilutedSpin.VertexContinuity
 
 namespace OAI
 

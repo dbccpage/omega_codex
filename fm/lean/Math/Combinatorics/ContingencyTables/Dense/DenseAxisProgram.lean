@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.ProfileExchangeProgram
-import combinatorics.contingency_tables.machines.ListWordProgram
-import combinatorics.contingency_tables.dense.DenseAxisProposal
+import Combinatorics.ContingencyTables.Sampling.ProfileExchangeProgram
+import Combinatorics.ContingencyTables.Machines.ListWordProgram
+import Combinatorics.ContingencyTables.Dense.DenseAxisProposal
 
 namespace OAI
 

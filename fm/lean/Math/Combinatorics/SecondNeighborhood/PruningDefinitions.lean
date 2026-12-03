@@ -1,4 +1,4 @@
-import combinatorics.second_neighborhood.Basic
+import Combinatorics.SecondNeighborhood.Basic
 import Mathlib.Data.Finset.Prod
 import Mathlib.Data.Fintype.Prod
 

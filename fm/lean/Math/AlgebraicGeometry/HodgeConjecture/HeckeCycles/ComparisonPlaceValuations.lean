@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ClosureEmbeddingTransport
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.OppositeParameters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ClosureEmbeddingTransport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.OppositeParameters
 
 /-! # Comparison Place Valuations -/
 

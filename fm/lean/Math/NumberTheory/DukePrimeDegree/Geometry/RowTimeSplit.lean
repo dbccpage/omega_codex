@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RowRootChart
+import NumberTheory.DukePrimeDegree.Geometry.RowRootChart
 
 namespace OAI
 

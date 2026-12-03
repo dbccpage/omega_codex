@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.FractionalContourRectangles
+import NumberTheory.JointDickman.Analysis.FractionalContourRectangles
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

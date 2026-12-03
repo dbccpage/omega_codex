@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFixedPrefix
-import hierarchy.TaggedWireBranchReplay
+import Hierarchy.TaggedWireFixedPrefix
+import Hierarchy.TaggedWireBranchReplay
 
 namespace OAI
 /-! # An encoded complete branch reaches its actual original funded terminal store -/

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarSumCalibration
-import hierarchy.ProtocolRAMGuardAdvice
-import hierarchy.ProbeOuterAccount
+import Hierarchy.ProtocolRAMCalendarSumCalibration
+import Hierarchy.ProtocolRAMGuardAdvice
+import Hierarchy.ProbeOuterAccount
 
 namespace OAI
 /-! # Calibrating a complete outer score scan from its resident commodity table -/

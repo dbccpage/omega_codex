@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.SourceTwoSidedSizeSelection
+import Analysis.LipschitzHilbert.Geometry.SourceTwoSidedSizeSelection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.OrderedTimes
-import probability.ballisticity.estimates.SymmetrizedMgf
+import Probability.Ballisticity.Estimates.OrderedTimes
+import Probability.Ballisticity.Estimates.SymmetrizedMgf
 
 namespace OAI
 

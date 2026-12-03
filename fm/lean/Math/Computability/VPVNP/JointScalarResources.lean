@@ -1,4 +1,4 @@
-import computability.vpvnp.JointScalarMachine
+import Computability.VPVNP.JointScalarMachine
 
 /-!
 # Resources of the joint signed scalar checker

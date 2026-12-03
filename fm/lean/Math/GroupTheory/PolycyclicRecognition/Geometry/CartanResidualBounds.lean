@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanResidualExponential
-import group_theory.polycyclic_recognition.geometry.CartanBoxMaps
+import GroupTheory.PolycyclicRecognition.Geometry.CartanResidualExponential
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxMaps
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.RelativeGlobalStep
-import geometry.hyperbolic_groups.RelativeSmallPartition
+import Geometry.HyperbolicGroups.RelativeGlobalStep
+import Geometry.HyperbolicGroups.RelativeSmallPartition
 
 namespace OAI
 

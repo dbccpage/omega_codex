@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.machines.CachedCompletionWeights
-import combinatorics.contingency_tables.machines.CachedDecisionSemantics
-import combinatorics.contingency_tables.transport.BooleanEnumeration
-import combinatorics.contingency_tables.transport.ListedIntegerLaw
+import Combinatorics.ContingencyTables.Machines.CachedCompletionWeights
+import Combinatorics.ContingencyTables.Machines.CachedDecisionSemantics
+import Combinatorics.ContingencyTables.Transport.BooleanEnumeration
+import Combinatorics.ContingencyTables.Transport.ListedIntegerLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.PositiveSerreIntersection
-import algebraic_geometry.cycle_class.thom.ZeroCodimensionSerre
+import AlgebraicGeometry.CycleClass.Thom.PositiveSerreIntersection
+import AlgebraicGeometry.CycleClass.Thom.ZeroCodimensionSerre
 
 /-! # Serre Intersection -/
 

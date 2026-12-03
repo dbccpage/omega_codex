@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.BlockRegularization
-import measure_theory.falconer.estimates.PrefixCounting
+import MeasureTheory.Falconer.Incidence.BlockRegularization
+import MeasureTheory.Falconer.Estimates.PrefixCounting
 import Mathlib.Tactic.FieldSimp
 
 namespace OAI

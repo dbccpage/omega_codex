@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.FittingGeneralized
-import number_theory.padic_hodge.geometric_comparison.ProjectionProduct
-import number_theory.padic_hodge.geometric_comparison.finite.Intersection
+import NumberTheory.PadicHodge.GeometricComparison.FittingGeneralized
+import NumberTheory.PadicHodge.GeometricComparison.ProjectionProduct
+import NumberTheory.PadicHodge.GeometricComparison.Finite.Intersection
 
 /-! # Hecke Projection -/
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkPartyABReads
-import computability.vpvnp.PairShrinkSurvivingReadBounds
-import computability.vpvnp.PairSimulationFieldReadSafety
+import Computability.VPVNP.PairShrinkPartyABReads
+import Computability.VPVNP.PairShrinkSurvivingReadBounds
+import Computability.VPVNP.PairSimulationFieldReadSafety
 
 /-!
 # External read region of the selected shrinking-party gather

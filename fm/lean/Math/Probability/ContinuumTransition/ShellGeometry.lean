@@ -1,4 +1,4 @@
-import probability.continuum_transition.ProfileBounds
+import Probability.ContinuumTransition.ProfileBounds
 
 namespace OAI
 

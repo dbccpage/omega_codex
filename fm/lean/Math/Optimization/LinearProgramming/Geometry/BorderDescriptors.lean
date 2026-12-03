@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.BorderRows
-import optimization.linear_programming.geometry.BorderTable
+import Optimization.LinearProgramming.Geometry.BorderRows
+import Optimization.LinearProgramming.Geometry.BorderTable
 
 /-! Prepare all signed determinant batches from the original matrix, pivot table and layout. -/
 namespace OAI

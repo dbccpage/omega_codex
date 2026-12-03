@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.branching.RelativeCutoffConvergence
-import mathematical_physics.boltzmann.collision.CollisionDissipation
-import mathematical_physics.boltzmann.collision.ScalarEntropyConvex
-import mathematical_physics.boltzmann.compactness.EntropyIntegralBalance
-import mathematical_physics.boltzmann.compactness.KineticEntropyErrorLimit
+import MathematicalPhysics.Boltzmann.Branching.RelativeCutoffConvergence
+import MathematicalPhysics.Boltzmann.Collision.CollisionDissipation
+import MathematicalPhysics.Boltzmann.Collision.ScalarEntropyConvex
+import MathematicalPhysics.Boltzmann.Compactness.EntropyIntegralBalance
+import MathematicalPhysics.Boltzmann.Compactness.KineticEntropyErrorLimit
 
 namespace OAI
 

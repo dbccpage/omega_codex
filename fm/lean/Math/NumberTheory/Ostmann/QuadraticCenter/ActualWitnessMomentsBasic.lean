@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.AdaptiveArray
-import number_theory.ostmann.quadratic_center.PrimeProductMomentScales
-import number_theory.ostmann.quadratic_center.WitnessProbabilityBounds
+import NumberTheory.Ostmann.QuadraticCenter.AdaptiveArray
+import NumberTheory.Ostmann.QuadraticCenter.PrimeProductMomentScales
+import NumberTheory.Ostmann.QuadraticCenter.WitnessProbabilityBounds
 
 namespace OAI
 

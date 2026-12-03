@@ -1,9 +1,9 @@
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Analysis.Real.Sqrt
-import number_theory.catalan.arithmetic.OddPrimeLoss
-import number_theory.catalan.estimates.TwoAdicQuadratic
-import number_theory.catalan.prime_limits.ContinuousWeightedPNT
-import number_theory.catalan.prime_limits.ImportedPNTCoreBridge
+import NumberTheory.Catalan.Arithmetic.OddPrimeLoss
+import NumberTheory.Catalan.Estimates.TwoAdicQuadratic
+import NumberTheory.Catalan.PrimeLimits.ContinuousWeightedPNT
+import NumberTheory.Catalan.PrimeLimits.ImportedPNTCoreBridge
 
 namespace OAI
 

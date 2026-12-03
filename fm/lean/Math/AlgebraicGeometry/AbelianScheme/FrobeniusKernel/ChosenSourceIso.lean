@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EquivariantBlockIso
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointsChosenBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ActiveSplittingSourceTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EquivariantBlockIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointsChosenBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ActiveSplittingSourceTransport
 
 /-! # Chosen Source Iso -/
 

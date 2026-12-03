@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.JoinedJunctionCost
+import Analysis.CircleDomains.Modulus.JoinedJunctionCost
 
 namespace OAI
 

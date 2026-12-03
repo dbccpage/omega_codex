@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CircleLifts
-import analysis.circle_domains.modulus.ActualWedgeCost
+import Analysis.CircleDomains.Topology.CircleLifts
+import Analysis.CircleDomains.Modulus.ActualWedgeCost
 
 namespace OAI
 

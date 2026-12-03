@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.estimates.ActualRemainderFactors
+import Geometry.IsometricImmersion.Estimates.ActualRemainderFactors
 
 namespace OAI
 

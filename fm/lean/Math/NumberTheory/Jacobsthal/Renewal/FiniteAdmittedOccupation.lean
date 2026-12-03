@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.estimates.SignedCompletedPowers
-import number_theory.jacobsthal.partitions.ContinuousHighPartition
-import number_theory.jacobsthal.paths.FlagMeasurePartition
+import NumberTheory.Jacobsthal.Estimates.SignedCompletedPowers
+import NumberTheory.Jacobsthal.Partitions.ContinuousHighPartition
+import NumberTheory.Jacobsthal.Paths.FlagMeasurePartition
 
 namespace OAI
 

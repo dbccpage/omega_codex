@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.SingleStationaryIntegral
-import measure_theory.falconer.angular.AngularStationarySpatial
+import MeasureTheory.Falconer.Angular.SingleStationaryIntegral
+import MeasureTheory.Falconer.Angular.AngularStationarySpatial
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.analysis.OrderedTriangleFubini
+import NumberTheory.Jacobsthal.Analysis.OrderedTriangleFubini
 
 namespace OAI
 

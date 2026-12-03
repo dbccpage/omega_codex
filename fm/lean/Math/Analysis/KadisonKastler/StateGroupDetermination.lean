@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.StateSymmetryGroup
+import Analysis.KadisonKastler.StateSymmetryGroup
 
 namespace OAI
 

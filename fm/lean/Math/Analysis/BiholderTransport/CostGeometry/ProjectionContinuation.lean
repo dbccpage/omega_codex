@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.UniformLocalGap
-import analysis.biholder_transport.cost_geometry.LimitIsolation
-import analysis.biholder_transport.cost_geometry.PrecutExtension
+import Analysis.BiholderTransport.CostGeometry.UniformLocalGap
+import Analysis.BiholderTransport.CostGeometry.LimitIsolation
+import Analysis.BiholderTransport.CostGeometry.PrecutExtension
 
 namespace OAI
 

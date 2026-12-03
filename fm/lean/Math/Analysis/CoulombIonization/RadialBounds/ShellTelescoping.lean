@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.UnshiftedCellCountBarrier
-import analysis.coulomb_ionization.radial_bounds.ShellCutoffBounds
-import analysis.coulomb_ionization.form_domain.GraphWeightIntegral
+import Analysis.CoulombIonization.RadialBounds.UnshiftedCellCountBarrier
+import Analysis.CoulombIonization.RadialBounds.ShellCutoffBounds
+import Analysis.CoulombIonization.FormDomain.GraphWeightIntegral
 
 namespace OAI
 

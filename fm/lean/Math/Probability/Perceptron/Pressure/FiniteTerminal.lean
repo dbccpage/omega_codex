@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.HeatLogBCF
-import probability.perceptron.variational.CovarianceMatrix
+import Probability.Perceptron.Variational.HeatLogBCF
+import Probability.Perceptron.Variational.CovarianceMatrix
 
 namespace OAI
 

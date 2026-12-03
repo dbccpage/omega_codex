@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.SchemeImageDominance
+import AlgebraicGeometry.FormalGeometry.Completion.SchemeImageDominance
 import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-! # Over Scheme Image -/

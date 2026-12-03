@@ -1,4 +1,4 @@
-import geometry.hirsch.Counting
+import Geometry.Hirsch.Counting
 
 noncomputable section
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentReservedMatrixRow
-import hierarchy.DescentOperandPreparedPackets
-import hierarchy.DescentRecordedRootBook
-import hierarchy.DescentPreparedReservations
+import Hierarchy.DescentReservedMatrixRow
+import Hierarchy.DescentOperandPreparedPackets
+import Hierarchy.DescentRecordedRootBook
+import Hierarchy.DescentPreparedReservations
 
 namespace OAI
 /-! # The funded matrix packet in the original good-root gather -/

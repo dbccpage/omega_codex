@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.TensorPowerDistribution
-import algebraic_geometry.seshadri.local_algebra.PowerIdeal
+import AlgebraicGeometry.Seshadri.Sheaves.TensorPowerDistribution
+import AlgebraicGeometry.Seshadri.LocalAlgebra.PowerIdeal
 
 namespace OAI
 

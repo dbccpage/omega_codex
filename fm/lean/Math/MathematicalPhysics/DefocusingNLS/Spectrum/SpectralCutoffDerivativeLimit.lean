@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCutoffWeights
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialCollarMultiplier
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCutoffWeights
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialCollarMultiplier
 
 namespace OAI
 

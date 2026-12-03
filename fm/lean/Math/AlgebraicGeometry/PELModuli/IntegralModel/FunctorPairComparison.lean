@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.PairBaseChangeProjection
+import AlgebraicGeometry.PELModuli.IntegralModel.PairBaseChangeProjection
 
 /-! # Functor Pair Comparison -/
 

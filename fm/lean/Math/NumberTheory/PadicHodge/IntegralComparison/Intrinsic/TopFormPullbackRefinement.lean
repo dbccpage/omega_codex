@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.TopEdgeTransfer
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.TopEdgeMap
-import number_theory.padic_hodge.integral_comparison.module_cech.CoverRefinement
-import algebraic_geometry.crystalline.cohomology.base.IntrinsicCechCoordinatePullback
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.TopEdgeTransfer
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.TopEdgeMap
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.CoverRefinement
+import AlgebraicGeometry.Crystalline.Cohomology.Base.IntrinsicCechCoordinatePullback
 
 /-! # Top Form Pullback Refinement -/
 

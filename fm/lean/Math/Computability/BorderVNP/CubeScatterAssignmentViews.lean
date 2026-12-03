@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterAssignment
-import computability.border_vnp.CubeISAOwnedVertexModel
+import Computability.BorderVNP.CubeScatterAssignment
+import Computability.BorderVNP.CubeISAOwnedVertexModel
 
 /-! # Reading routed choices in the native singleton and packet banks -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.TensorInjectivityExtensions
+import AlgebraicGeometry.HilbertScheme.Presentations.TensorInjectivityExtensions
 import Mathlib.Algebra.Module.Torsion.Basic
 import Mathlib.RingTheory.Ideal.Quotient.Basic
 import Mathlib.LinearAlgebra.Basis.VectorSpace

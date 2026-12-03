@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.CenterBandExpansion
-import number_theory.two_point.bounds.ShortSumSampling
-import number_theory.two_point.bounds.RoughShiftBoundary
+import NumberTheory.TwoPoint.Bounds.CenterBandExpansion
+import NumberTheory.TwoPoint.Bounds.ShortSumSampling
+import NumberTheory.TwoPoint.Bounds.RoughShiftBoundary
 
 namespace OAI
 

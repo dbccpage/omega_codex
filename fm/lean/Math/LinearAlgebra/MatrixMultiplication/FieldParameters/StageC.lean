@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_parameters.Entropy
-import linear_algebra.matrix_multiplication.recovery.Staggering
+import LinearAlgebra.MatrixMultiplication.FieldParameters.Entropy
+import LinearAlgebra.MatrixMultiplication.Recovery.Staggering
 
 namespace OAI
 

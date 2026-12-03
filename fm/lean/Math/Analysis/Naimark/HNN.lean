@@ -1,4 +1,4 @@
-import analysis.naimark.Peaking
+import Analysis.Naimark.Peaking
 
 namespace OAI
 

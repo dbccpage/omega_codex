@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.TotalSpace
-import algebraic_geometry.pel_moduli.integral_model.integral_added.ScalarChange
-import algebraic_geometry.pel_moduli.integral_model.relative.ScalarIntrinsicComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.TotalSpace
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.ScalarChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.ScalarIntrinsicComparison
 
 /-! # Scalar Points -/
 

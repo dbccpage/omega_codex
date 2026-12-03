@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationResourceMoments
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationResourceMoments
 
 namespace OAI
 

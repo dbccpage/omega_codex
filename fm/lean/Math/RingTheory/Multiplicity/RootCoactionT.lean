@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.RootBundleChartsDenominator
+import RingTheory.Multiplicity.RootBundleChartsDenominator
 
 namespace OAI
 

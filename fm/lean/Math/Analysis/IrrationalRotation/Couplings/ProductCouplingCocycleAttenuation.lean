@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.couplings.ProductCouplingCocycleBounds
-import analysis.irrational_rotation.couplings.ProductConditionalEvents
+import Analysis.IrrationalRotation.Couplings.ProductCouplingCocycleBounds
+import Analysis.IrrationalRotation.Couplings.ProductConditionalEvents
 
 namespace OAI
 

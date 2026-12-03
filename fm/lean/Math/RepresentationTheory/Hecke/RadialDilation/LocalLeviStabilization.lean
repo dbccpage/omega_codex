@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.LocalTestStabilizers
-import representation_theory.hecke.radial_dilation.LocalLiftChoice
-import representation_theory.weil.local.NonarchimedeanTestSpace
+import RepresentationTheory.Hecke.RadialDilation.LocalTestStabilizers
+import RepresentationTheory.Hecke.RadialDilation.LocalLiftChoice
+import RepresentationTheory.Weil.Local.NonarchimedeanTestSpace
 
 /-! # Local Levi Stabilization -/
 

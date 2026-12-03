@@ -1,7 +1,7 @@
-import hierarchy.DescentResetCoefficient
-import hierarchy.DescentResetGoodSites
-import hierarchy.DescentResetMixedCharge
-import hierarchy.DescentBadBundles
+import Hierarchy.DescentResetCoefficient
+import Hierarchy.DescentResetGoodSites
+import Hierarchy.DescentResetMixedCharge
+import Hierarchy.DescentBadBundles
 
 namespace OAI
 /-! # The wire amount of the actual substituted reset network -/

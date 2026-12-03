@@ -1,6 +1,6 @@
-import hierarchy.DescentResetOriginalScalarValues
-import hierarchy.DescentContactSelfRanks
-import hierarchy.DescentResetTrunkCompactSuffix
+import Hierarchy.DescentResetOriginalScalarValues
+import Hierarchy.DescentContactSelfRanks
+import Hierarchy.DescentResetTrunkCompactSuffix
 
 namespace OAI
 /-! # The decoded self and palette digits at each occupied compact rack row -/

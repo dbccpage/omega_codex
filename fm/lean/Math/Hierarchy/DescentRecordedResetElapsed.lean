@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSlotIndex
-import hierarchy.DescentResetSplicePrice
+import Hierarchy.DescentResetSlotIndex
+import Hierarchy.DescentResetSplicePrice
 
 namespace OAI
 /-! # Every recorded reset follows an ordinary round in a shrinking epoch -/

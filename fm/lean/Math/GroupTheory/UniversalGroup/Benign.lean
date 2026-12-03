@@ -1,4 +1,4 @@
-import group_theory.universal_group.RopeTrick
+import GroupTheory.UniversalGroup.RopeTrick
 
 namespace OAI
 

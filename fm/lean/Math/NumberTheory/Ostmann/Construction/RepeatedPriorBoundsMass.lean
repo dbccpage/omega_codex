@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.RepeatedPriorBoundsBasic
-import number_theory.ostmann.construction.RepeatedPriorBoundsCenters
-import number_theory.ostmann.construction.RepeatedPriorBoundsProduct
+import NumberTheory.Ostmann.Construction.RepeatedPriorBoundsBasic
+import NumberTheory.Ostmann.Construction.RepeatedPriorBoundsCenters
+import NumberTheory.Ostmann.Construction.RepeatedPriorBoundsProduct
 
 namespace OAI
 

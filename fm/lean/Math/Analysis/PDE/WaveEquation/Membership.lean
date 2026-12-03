@@ -1,4 +1,4 @@
-import analysis.pde.wave_equation.Estimate
+import Analysis.PDE.WaveEquation.Estimate
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CoherentCechFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.SectionFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.GlobalSectionsFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CoherentCechFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.SectionFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.GlobalSectionsFunctor
 
 /-! # Coherent Section Finiteness -/
 

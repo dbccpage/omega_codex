@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.UnipotentLieLogarithm
-import group_theory.polycyclic_recognition.geometry.NilpotentDerivationFlow
+import GroupTheory.PolycyclicRecognition.Geometry.UnipotentLieLogarithm
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentDerivationFlow
 
 namespace OAI
 

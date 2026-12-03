@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationLeafImagePreparation
-import computability.vpvnp.PairSimulationLeafReadback
-import computability.vpvnp.PairSimulationLeafArena
+import Computability.VPVNP.PairSimulationLeafImagePreparation
+import Computability.VPVNP.PairSimulationLeafReadback
+import Computability.VPVNP.PairSimulationLeafArena
 
 /-! # Exact cursor-leaf role of the bounded terminal-site simulator -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterPaddingPublished
-import computability.border_vnp.CubeScatterPaddingBanksOutside
+import Computability.BorderVNP.CubeScatterPaddingPublished
+import Computability.BorderVNP.CubeScatterPaddingBanksOutside
 
 /-! # Transporting the real boot, dynamic header, and powers images to the padding scan -/
 

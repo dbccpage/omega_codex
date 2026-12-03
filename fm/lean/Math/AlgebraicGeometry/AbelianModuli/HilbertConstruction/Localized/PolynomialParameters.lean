@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.EvaluationIdeal
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.SequenceFlatBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.EvaluationIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.SequenceFlatBaseChange
 
 /-! # Polynomial Parameters -/
 

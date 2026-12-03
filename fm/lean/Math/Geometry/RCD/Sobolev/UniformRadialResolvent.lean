@@ -1,5 +1,5 @@
-import geometry.rcd.metric.RescaledBallVolume
-import analysis.rcd_heat.ExistingAnalytic
+import Geometry.RCD.Metric.RescaledBallVolume
+import Analysis.RCDHeat.ExistingAnalytic
 
 namespace OAI
 

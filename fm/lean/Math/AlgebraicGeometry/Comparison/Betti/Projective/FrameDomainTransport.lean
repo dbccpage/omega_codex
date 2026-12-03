@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.UnitFrame
-import algebraic_geometry.comparison.betti.projective_twist.IntersectionMaps
+import AlgebraicGeometry.Comparison.Betti.Open.UnitFrame
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.IntersectionMaps
 
 /-! # Frame Domain Transport -/
 

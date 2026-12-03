@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedPhaseTerminalMaskedNorm
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseTerminalMaskedNorm
 
 namespace OAI
 

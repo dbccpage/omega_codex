@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.UniformGramLayout
-import optimization.linear_programming.elimination.Mask
+import Optimization.LinearProgramming.Geometry.UniformGramLayout
+import Optimization.LinearProgramming.Elimination.Mask
 
 /-! A single linear-time scalar/address-RAM loop applies a selected-coordinate mask in place. -/
 namespace OAI

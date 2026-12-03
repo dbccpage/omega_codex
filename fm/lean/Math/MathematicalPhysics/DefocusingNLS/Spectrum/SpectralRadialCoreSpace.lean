@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialTraceEvaluation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialTraceEvaluation
 import Mathlib.Analysis.Normed.Operator.Compact.Basic
 
 namespace OAI

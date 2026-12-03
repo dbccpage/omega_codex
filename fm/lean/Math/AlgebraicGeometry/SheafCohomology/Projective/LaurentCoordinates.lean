@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialSections
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialSections
 
 /-! # Laurent Coordinates -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PoissonUniformValue
-import geometry.rcd.coordinates.RadialFitRestriction
+import Geometry.RCD.Sobolev.PoissonUniformValue
+import Geometry.RCD.Coordinates.RadialFitRestriction
 
 namespace OAI
 

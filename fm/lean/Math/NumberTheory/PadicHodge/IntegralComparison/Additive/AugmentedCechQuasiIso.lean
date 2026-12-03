@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechQuasiIso
-import number_theory.padic_hodge.integral_comparison.augmented_cech.CoefficientNaturality
-import number_theory.padic_hodge.integral_comparison.lifted.IntegerSheaves
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.CoefficientNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Lifted.IntegerSheaves
 
 /-! # Augmented Cech Quasi Iso -/
 

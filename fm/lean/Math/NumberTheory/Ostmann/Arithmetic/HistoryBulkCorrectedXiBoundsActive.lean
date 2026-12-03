@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkCorrectedXiBoundsBasic
-import number_theory.ostmann.arithmetic.HistoryPairBulkCoordinatesMatching
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkCorrectedXiBoundsBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkCoordinatesMatching
 
 namespace OAI
 

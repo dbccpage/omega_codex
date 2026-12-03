@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.Chow
-import algebraic_geometry.intersection_theory.projection_formula.integral.TargetGraphProduct
-import algebraic_geometry.intersection_theory.projection_formula.ChowPushforwardComposition
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.Chow
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.TargetGraphProduct
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ChowPushforwardComposition
 
 /-! # Chow -/
 

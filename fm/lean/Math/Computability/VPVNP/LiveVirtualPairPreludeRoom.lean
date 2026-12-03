@@ -1,8 +1,8 @@
-import computability.vpvnp.PairTerminalPreludeBudget
-import computability.vpvnp.LiveVirtualPairCanonicalScan
-import computability.vpvnp.LiveVirtualPairCursorBoundary
-import computability.vpvnp.LiveCompressedPairPaperStartup
-import computability.vpvnp.FixedProgramOperandFits
+import Computability.VPVNP.PairTerminalPreludeBudget
+import Computability.VPVNP.LiveVirtualPairCanonicalScan
+import Computability.VPVNP.LiveVirtualPairCursorBoundary
+import Computability.VPVNP.LiveCompressedPairPaperStartup
+import Computability.VPVNP.FixedProgramOperandFits
 
 /-! # Public words and room of the selected terminal prelude -/
 

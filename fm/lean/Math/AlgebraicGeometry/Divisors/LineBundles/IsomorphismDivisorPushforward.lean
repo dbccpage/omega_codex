@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.closed.PrincipalPushforward
-import algebraic_geometry.intersection_theory.projection_formula.CyclePushforward
-import algebraic_geometry.intersection_theory.projection_formula.principal.ClosedSectionCycle
+import AlgebraicGeometry.Divisors.LineBundles.Closed.PrincipalPushforward
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CyclePushforward
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ClosedSectionCycle
 
 /-! # Isomorphism Divisor Pushforward -/
 

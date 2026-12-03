@@ -1,6 +1,6 @@
-import measure_theory.falconer.measures.EndpointScaleProduct
-import measure_theory.falconer.recursion.ProfileEndpointBound
-import measure_theory.falconer.recursion.ProfileStepBudget
+import MeasureTheory.Falconer.Measures.EndpointScaleProduct
+import MeasureTheory.Falconer.Recursion.ProfileEndpointBound
+import MeasureTheory.Falconer.Recursion.ProfileStepBudget
 
 namespace OAI
 

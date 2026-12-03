@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.HorizontalProfileLabels
+import GroupTheory.PolycyclicRecognition.Analysis.HorizontalProfileLabels
 import Mathlib.MeasureTheory.Group.Prod
 
 namespace OAI

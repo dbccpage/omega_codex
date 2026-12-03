@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenEpochTerminalChoice
-import computability.border_vnp.CoverProductPlacementFrame
-import computability.border_vnp.ParseBatchVerifierConjunction
+import Computability.BorderVNP.ShortenEpochTerminalChoice
+import Computability.BorderVNP.CoverProductPlacementFrame
+import Computability.BorderVNP.ParseBatchVerifierConjunction
 
 /-!
 # Computing the first aligned final site move

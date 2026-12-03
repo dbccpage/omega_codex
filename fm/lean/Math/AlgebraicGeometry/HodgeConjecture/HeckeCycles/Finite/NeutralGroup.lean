@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.GroupDecomposition
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.GroupDecomposition
 
 /-! # Neutral Group -/
 

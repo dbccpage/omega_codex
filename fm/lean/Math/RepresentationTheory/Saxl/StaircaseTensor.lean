@@ -1,4 +1,4 @@
-import representation_theory.saxl.TableauTransport
+import RepresentationTheory.Saxl.TableauTransport
 
 namespace OAI
 

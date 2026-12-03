@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.PeriodUniformizer
-import number_theory.padic_hodge.weak_admissibility.ComparisonScalars
+import NumberTheory.PadicHodge.WeakAdmissibility.PeriodUniformizer
+import NumberTheory.PadicHodge.WeakAdmissibility.ComparisonScalars
 
 /-! # De Rham Field -/
 

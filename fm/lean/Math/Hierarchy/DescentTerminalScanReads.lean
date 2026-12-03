@@ -1,6 +1,6 @@
-import hierarchy.DescentSIMDLookup
-import hierarchy.DescentTerminalSumExpr
-import hierarchy.DescentTerminalScanFacts
+import Hierarchy.DescentSIMDLookup
+import Hierarchy.DescentTerminalSumExpr
+import Hierarchy.DescentTerminalScanFacts
 
 namespace OAI
 /-! Exact expression and writable cell of the original terminal scans. -/

@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ConstituentCharacterCore
-import number_theory.ostmann.construction.ConstituentUniqueRootEnergy
-import number_theory.ostmann.construction.ScheduledPhaseNorm
+import NumberTheory.Ostmann.Construction.ConstituentCharacterCore
+import NumberTheory.Ostmann.Construction.ConstituentUniqueRootEnergy
+import NumberTheory.Ostmann.Construction.ScheduledPhaseNorm
 
 namespace OAI
 

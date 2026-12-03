@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedCompleteStageCharges
-import computability.border_vnp.PackedHistoryNormalizedEnriched
+import Computability.BorderVNP.PackedCompleteStageCharges
+import Computability.BorderVNP.PackedHistoryNormalizedEnriched
 
 /-! # All crossing cables in a named program's attained physical histories -/
 

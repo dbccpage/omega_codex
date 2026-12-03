@@ -1,5 +1,5 @@
-import analysis.pde.green.LocalExtension
-import analysis.calculus.smooth_extension.periodic.extension.Sum
+import Analysis.PDE.Green.LocalExtension
+import Analysis.Calculus.SmoothExtension.Periodic.Extension.Sum
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

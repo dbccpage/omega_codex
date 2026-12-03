@@ -1,5 +1,5 @@
-import analysis.finite_factor.orbit_sampling.OrderedRestriction
-import analysis.finite_factor.SubmeasureL2Density
+import Analysis.FiniteFactor.OrbitSampling.OrderedRestriction
+import Analysis.FiniteFactor.SubmeasureL2Density
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.grid_bounds.GridChildAverage
+import Probability.BinarySweep.GridBounds.GridChildAverage
 
 namespace OAI
 

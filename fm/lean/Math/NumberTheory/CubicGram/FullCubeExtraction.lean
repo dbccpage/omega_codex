@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gram.CubeExtraction
-import number_theory.cubic_gram.LatticeCounts
+import NumberTheory.CubicGram.CubeExtraction
+import NumberTheory.CubicGram.LatticeCounts
 
 namespace OAI
 

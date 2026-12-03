@@ -1,7 +1,7 @@
-import computability.degree_rigidity.set_models.ChoiceFromOrdinalCover
-import computability.degree_rigidity.set_models.NameEvaluationGraph
-import computability.degree_rigidity.set_models.ExtensionSigmaReplacement
-import computability.degree_rigidity.set_models.ExtensionPowerSet
+import Computability.DegreeRigidity.SetModels.ChoiceFromOrdinalCover
+import Computability.DegreeRigidity.SetModels.NameEvaluationGraph
+import Computability.DegreeRigidity.SetModels.ExtensionSigmaReplacement
+import Computability.DegreeRigidity.SetModels.ExtensionPowerSet
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.plane_topology.Arc
+import Geometry.Cannon.PlaneTopology.Arc
 
 namespace OAI
 

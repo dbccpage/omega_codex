@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.ExponentialChartODE
-import arithmetic_geometry.descent.cm_variety.MultiplicationFieldFlow
-import arithmetic_geometry.descent.cm_variety.FlowNeighborhoods
+import ArithmeticGeometry.Descent.CMVariety.ExponentialChartODE
+import ArithmeticGeometry.Descent.CMVariety.MultiplicationFieldFlow
+import ArithmeticGeometry.Descent.CMVariety.FlowNeighborhoods
 
 /-! # Local Exponential Family -/
 

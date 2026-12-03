@@ -1,5 +1,5 @@
-import combinatorics.progressions.sampling.ActualForecastModelPrecision
-import combinatorics.progressions.sampling.ForecastPhysicalQuarterRecovery
+import Combinatorics.Progressions.Sampling.ActualForecastModelPrecision
+import Combinatorics.Progressions.Sampling.ForecastPhysicalQuarterRecovery
 
 namespace OAI
 

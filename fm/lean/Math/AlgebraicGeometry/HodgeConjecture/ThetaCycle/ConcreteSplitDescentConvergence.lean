@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteSplitBallForms
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoverChartSections
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteSplitBallForms
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoverChartSections
 
 /-! # Concrete Split Descent Convergence -/
 

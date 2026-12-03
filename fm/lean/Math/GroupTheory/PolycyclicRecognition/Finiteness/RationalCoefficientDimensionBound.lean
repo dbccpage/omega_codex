@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.RationalFiniteResolution
-import group_theory.polycyclic_recognition.finiteness.RationalGroupHomology
-import group_theory.polycyclic_recognition.geometry.HeightKernelTorsionBound
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalFiniteResolution
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalGroupHomology
+import GroupTheory.PolycyclicRecognition.Geometry.HeightKernelTorsionBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.variational.PeriodicH1Equation
+import Analysis.PDE.Variational.PeriodicH1Equation
 
 open Set Filter _root_.MeasureTheory
 noncomputable section

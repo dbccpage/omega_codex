@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.gradient.Chart
-import geometry.cat0_fillings.gradient.HilbertAtlas
-import geometry.cat0_fillings.tangent.Coordinates
+import Geometry.CAT0Fillings.Gradient.Chart
+import Geometry.CAT0Fillings.Gradient.HilbertAtlas
+import Geometry.CAT0Fillings.Tangent.Coordinates
 
 namespace OAI
 

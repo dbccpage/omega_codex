@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.local.DivisorWeights
-import algebraic_geometry.intersection_theory.projection_formula.stalk.DivisorSupport
-import algebraic_geometry.intersection_theory.projection_formula.stalk.PrimeQuotient
-import algebraic_geometry.intersection_theory.projection_formula.Truncation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.DivisorWeights
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.DivisorSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.PrimeQuotient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Truncation
 
 /-! # Geometric Divisor Euler -/
 

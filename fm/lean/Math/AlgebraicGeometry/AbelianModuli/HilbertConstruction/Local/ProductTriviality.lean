@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ProductFrame
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.PointedFiniteAffineCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.Products
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ProductFrame
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.PointedFiniteAffineCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.Products
 
 /-! # Product Triviality -/
 

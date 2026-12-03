@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.Analytic
-import analysis.irrational_rotation.model.WeightedShift
-import analysis.irrational_rotation.model.GeneratedVonNeumann
-import analysis.irrational_rotation.model.FieldDiagonal
+import Analysis.IrrationalRotation.Model.Analytic
+import Analysis.IrrationalRotation.Model.WeightedShift
+import Analysis.IrrationalRotation.Model.GeneratedVonNeumann
+import Analysis.IrrationalRotation.Model.FieldDiagonal
 import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 import Mathlib.Analysis.Fourier.AddCircle
 import Mathlib.MeasureTheory.Function.LpSpace.Basic

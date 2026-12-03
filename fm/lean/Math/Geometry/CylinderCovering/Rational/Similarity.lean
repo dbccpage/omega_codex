@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.rational.SimilarityDefinitions
+import Geometry.CylinderCovering.Rational.SimilarityDefinitions
 
 namespace OAI
 

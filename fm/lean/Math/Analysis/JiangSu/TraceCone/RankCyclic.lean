@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.trace_cone.Rank
-import analysis.jiang_su.absorption.FunctionalIntertwining
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.TraceCone.Rank
+import Analysis.JiangSu.Absorption.FunctionalIntertwining
 
 namespace OAI
 

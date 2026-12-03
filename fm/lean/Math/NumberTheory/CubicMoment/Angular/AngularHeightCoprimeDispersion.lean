@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularHeightPoissonTotal
-import number_theory.cubic_moment.estimates.CoprimePoissonSeries
+import NumberTheory.CubicMoment.Angular.AngularHeightPoissonTotal
+import NumberTheory.CubicMoment.Estimates.CoprimePoissonSeries
 
 namespace OAI
 

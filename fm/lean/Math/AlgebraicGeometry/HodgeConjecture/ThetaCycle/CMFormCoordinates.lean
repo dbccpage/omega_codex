@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CMArchimedeanCoordinates
-import algebraic_geometry.hodge_conjecture.theta_cycle.CMGlobalFrames
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CMArchimedeanCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CMGlobalFrames
 
 /-! # CM Form Coordinates -/
 

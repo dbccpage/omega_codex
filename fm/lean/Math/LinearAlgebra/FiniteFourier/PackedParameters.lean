@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.ConvolutionAtTwoPrimes
-import linear_algebra.finite_fourier.ConvolutionDyadicPacking
-import linear_algebra.finite_fourier.ConvolutionPackingCost
+import LinearAlgebra.FiniteFourier.ConvolutionAtTwoPrimes
+import LinearAlgebra.FiniteFourier.ConvolutionDyadicPacking
+import LinearAlgebra.FiniteFourier.ConvolutionPackingCost
 
 /-! # Simultaneous choice of the three packed prime lists
 

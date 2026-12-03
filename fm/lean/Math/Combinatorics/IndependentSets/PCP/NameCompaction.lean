@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.ClauseVerifier
+import Combinatorics.IndependentSets.PCP.ClauseVerifier
 
 namespace OAI
 

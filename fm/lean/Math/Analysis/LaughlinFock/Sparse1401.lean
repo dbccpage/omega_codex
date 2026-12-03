@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.PartsTrace
+import Analysis.LaughlinFock.PartsTrace
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle.ChartMeasurability
-import probability.sle.InteriorDiskProof
-import probability.sle.PhysicalTransport
+import Probability.SLE.ChartMeasurability
+import Probability.SLE.InteriorDiskProof
+import Probability.SLE.PhysicalTransport
 
 namespace OAI
 

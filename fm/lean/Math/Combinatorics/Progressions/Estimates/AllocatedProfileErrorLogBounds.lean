@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.AllocatedProbabilityProfileKernel
+import Combinatorics.Progressions.Linear.AllocatedProbabilityProfileKernel
 
 namespace OAI
 

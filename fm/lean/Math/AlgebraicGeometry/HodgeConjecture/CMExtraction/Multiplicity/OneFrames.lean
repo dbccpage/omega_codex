@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CMGlobalFrames
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CMGlobalFrames
 
 /-! # One Frames -/
 

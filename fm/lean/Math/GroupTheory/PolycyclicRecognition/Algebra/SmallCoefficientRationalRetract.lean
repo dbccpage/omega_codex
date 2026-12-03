@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SmallCoefficientRationalMean
-import group_theory.polycyclic_recognition.algebra.RationalTensorDimension
+import GroupTheory.PolycyclicRecognition.Analysis.SmallCoefficientRationalMean
+import GroupTheory.PolycyclicRecognition.Algebra.RationalTensorDimension
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.KilledObservable
-import analysis.hard_sphere.cutoffs.PathDiameter
+import Analysis.HardSphere.Geometry.KilledObservable
+import Analysis.HardSphere.Cutoffs.PathDiameter
 
 namespace OAI
 

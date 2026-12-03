@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.ChartIntegralBound
-import algebraic_geometry.divisor_class.chern.holomorphic.ZeroChartPair
-import algebraic_geometry.divisor_class.chern.holomorphic.PotentialChartPair
-import algebraic_geometry.divisor_class.chern.holomorphic.LogPointCentered
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ChartIntegralBound
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ZeroChartPair
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.PotentialChartPair
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.LogPointCentered
 
 /-! # Metric Point Estimate -/
 

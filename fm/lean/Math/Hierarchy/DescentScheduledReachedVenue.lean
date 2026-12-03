@@ -1,8 +1,8 @@
-import hierarchy.DescentReachedPostedActorPlanes
-import hierarchy.DescentRegisteredSelectedReady
-import hierarchy.DescentScheduledEstimatorWords
-import hierarchy.DescentRecordedCensusMass
-import hierarchy.DescentResetActorWordCalibration
+import Hierarchy.DescentReachedPostedActorPlanes
+import Hierarchy.DescentRegisteredSelectedReady
+import Hierarchy.DescentScheduledEstimatorWords
+import Hierarchy.DescentRecordedCensusMass
+import Hierarchy.DescentResetActorWordCalibration
 
 namespace OAI
 /-! # The selected reset returns every original venue register after the two prior-archive passes -/

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityReplicaCovarianceLaw
-import probability.invariant_ising.cavity.CavityRandomTiltMoment
+import Probability.InvariantIsing.Cavity.CavityReplicaCovarianceLaw
+import Probability.InvariantIsing.Cavity.CavityRandomTiltMoment
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Diffuse
+import Analysis.InterpolatedFactors.Diffuse
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.GraphEdgeMeanBound
-import number_theory.joint_dickman.counting.CoefficientTripleBound
+import NumberTheory.JointDickman.Amplification.GraphEdgeMeanBound
+import NumberTheory.JointDickman.Counting.CoefficientTripleBound
 
 namespace OAI
 

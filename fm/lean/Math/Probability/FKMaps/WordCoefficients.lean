@@ -1,6 +1,6 @@
-import probability.fk_maps.InventoryRenewal
-import probability.fk_maps.PlaneTrees
-import probability.fk_maps.SimpleWalk
+import Probability.FKMaps.InventoryRenewal
+import Probability.FKMaps.PlaneTrees
+import Probability.FKMaps.SimpleWalk
 
 namespace OAI
 

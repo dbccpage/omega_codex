@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.RationalOrderTransport
+import AlgebraicGeometry.CycleClass.Thom.RationalOrderTransport
 import Mathlib.RingTheory.Ideal.Height
 
 /-! # Localization Stalks -/

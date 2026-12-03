@@ -1,5 +1,5 @@
-import analysis.lipschitz_free.FiniteQuotients
-import analysis.lipschitz_free.PortGraphs
+import Analysis.LipschitzFree.FiniteQuotients
+import Analysis.LipschitzFree.PortGraphs
 
 namespace OAI
 

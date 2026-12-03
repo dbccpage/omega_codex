@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.nilpotent.SmoothRate
-import geometry.cylinder_covering.physical.WeightLipschitz
+import Geometry.CylinderCovering.Nilpotent.SmoothRate
+import Geometry.CylinderCovering.Physical.WeightLipschitz
 
 namespace OAI
 

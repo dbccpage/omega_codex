@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.ActiveUniformGrowth
-import analysis.biholder_transport.regularity.FiniteSimplexRepresentation
+import Analysis.BiholderTransport.Coordinates.ActiveUniformGrowth
+import Analysis.BiholderTransport.Regularity.FiniteSimplexRepresentation
 
 namespace OAI
 

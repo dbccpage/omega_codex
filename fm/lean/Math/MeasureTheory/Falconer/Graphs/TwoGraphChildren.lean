@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.JetStateGraph
-import measure_theory.falconer.recursion.TwoProfileEnergy
+import MeasureTheory.Falconer.Graphs.JetStateGraph
+import MeasureTheory.Falconer.Recursion.TwoProfileEnergy
 
 namespace OAI
 

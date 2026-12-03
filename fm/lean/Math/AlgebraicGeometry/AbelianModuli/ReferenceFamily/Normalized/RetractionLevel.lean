@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarized.RetractionCarrier
-import algebraic_geometry.abelian_moduli.reference_family.level.PreservationDescent
-import algebraic_geometry.abelian_moduli.reference_family.polarized.IteratedCarrier
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.OpenProductData
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.RetractionCarrier
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.PreservationDescent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.IteratedCarrier
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.OpenProductData
 
 /-! # Retraction Level -/
 

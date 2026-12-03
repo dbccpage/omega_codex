@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorViscosity
-import mathematical_physics.navier_stokes.forced_computation.programs.VelocityTimeScale
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorViscosity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.VelocityTimeScale
 
 namespace OAI
 

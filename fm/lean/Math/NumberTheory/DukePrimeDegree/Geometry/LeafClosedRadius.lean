@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.LeafSmallRadius
+import NumberTheory.DukePrimeDegree.Geometry.LeafSmallRadius
 
 namespace OAI
 

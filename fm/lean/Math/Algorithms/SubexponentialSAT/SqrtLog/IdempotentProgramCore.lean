@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.IdempotentTernary
-import algorithms.subexponential_sat.sqrt_log.RingProgramAlgebra
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentTernary
+import Algorithms.SubexponentialSAT.SqrtLog.RingProgramAlgebra
 
 namespace OAI.Algorithms
 

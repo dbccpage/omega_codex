@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.EmptyModuleSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EmptyModuleSections
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Disjoint Coefficient Section Product -/

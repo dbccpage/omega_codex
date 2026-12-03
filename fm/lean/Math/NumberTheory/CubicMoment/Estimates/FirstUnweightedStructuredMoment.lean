@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.FirstScaledStructuredMoment
-import number_theory.cubic_moment.estimates.StructuredSupportBounds
+import NumberTheory.CubicMoment.Estimates.FirstScaledStructuredMoment
+import NumberTheory.CubicMoment.Estimates.StructuredSupportBounds
 
 namespace OAI
 

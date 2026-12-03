@@ -1,9 +1,9 @@
-import hierarchy.ProbePaidOriginalFaces
-import hierarchy.ProbePaidNativeSelectors
-import hierarchy.ProbePaidNativeRate
-import hierarchy.ProbeFixedRowFaces
-import hierarchy.ProbeFixedNativeStrips
-import hierarchy.ProtocolRAMCatalystPurchasedDate
+import Hierarchy.ProbePaidOriginalFaces
+import Hierarchy.ProbePaidNativeSelectors
+import Hierarchy.ProbePaidNativeRate
+import Hierarchy.ProbeFixedRowFaces
+import Hierarchy.ProbeFixedNativeStrips
+import Hierarchy.ProtocolRAMCatalystPurchasedDate
 
 namespace OAI
 /-! # Direct and mate bits of the actual finite-mesh ballot -/

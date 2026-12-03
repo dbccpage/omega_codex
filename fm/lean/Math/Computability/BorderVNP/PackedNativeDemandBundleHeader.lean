@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedNativeDemandDestination
-import computability.border_vnp.PackedBundleGeometryHeaders
+import Computability.BorderVNP.PackedNativeDemandDestination
+import Computability.BorderVNP.PackedBundleGeometryHeaders
 
 /-! # Header addresses at an original's attained native private placement -/
 

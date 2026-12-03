@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.NuclearPacking
+import Analysis.TracialSplitting.NuclearPacking
 
 namespace OAI
 

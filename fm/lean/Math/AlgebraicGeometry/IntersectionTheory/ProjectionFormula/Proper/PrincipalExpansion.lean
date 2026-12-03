@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.proper.AffineEuler
-import algebraic_geometry.intersection_theory.projection_formula.CoveredPrincipalExpansion
-import algebraic_geometry.intersection_theory.projection_formula.affine.PrincipalCodimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Proper.AffineEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CoveredPrincipalExpansion
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.PrincipalCodimension
 
 /-! # Principal Expansion -/
 

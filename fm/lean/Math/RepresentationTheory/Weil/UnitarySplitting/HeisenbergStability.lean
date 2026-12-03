@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.RealChartTestSpace
-import representation_theory.weil.unitary_splitting.UltraMultiplier
+import RepresentationTheory.Weil.UnitarySplitting.RealChartTestSpace
+import RepresentationTheory.Weil.UnitarySplitting.UltraMultiplier
 
 /-! # Heisenberg Stability -/
 

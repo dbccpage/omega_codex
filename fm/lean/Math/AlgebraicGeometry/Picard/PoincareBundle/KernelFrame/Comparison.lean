@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.symmetric.MultiplicativeFrames
-import algebraic_geometry.picard.poincare_bundle.symmetric.TransverseFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Symmetric.MultiplicativeFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Symmetric.TransverseFrames
 
 /-! # Comparison -/
 

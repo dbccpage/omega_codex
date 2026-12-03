@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.PeriodSurjectivityOne
-import algebraic_geometry.complex_multiplication.hodge_comparison.PositiveCohomologyConjugation
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PeriodSurjectivityOne
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PositiveCohomologyConjugation
 
 /-! # Period Edges -/
 

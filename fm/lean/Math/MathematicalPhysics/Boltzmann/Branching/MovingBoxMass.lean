@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.LateBoxAccessMeasure
-import mathematical_physics.boltzmann.approximation.PositiveSourceFormula
-import mathematical_physics.boltzmann.branching.EuclideanKineticMap
+import MathematicalPhysics.Boltzmann.Branching.LateBoxAccessMeasure
+import MathematicalPhysics.Boltzmann.Approximation.PositiveSourceFormula
+import MathematicalPhysics.Boltzmann.Branching.EuclideanKineticMap
 
 namespace OAI
 

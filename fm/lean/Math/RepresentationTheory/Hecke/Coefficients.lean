@@ -1,5 +1,5 @@
-import representation_theory.hecke.Dual
-import representation_theory.hecke.CosetCalculusArithmeticMeasure
+import RepresentationTheory.Hecke.Dual
+import RepresentationTheory.Hecke.CosetCalculusArithmeticMeasure
 
 /-! # Coefficients -/
 

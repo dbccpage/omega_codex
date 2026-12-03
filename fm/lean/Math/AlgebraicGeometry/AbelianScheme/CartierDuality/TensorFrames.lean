@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.FramedRecovery
-import algebraic_geometry.picard.poincare_bundle.tensor.LinePullback
+import AlgebraicGeometry.AbelianScheme.CartierDuality.FramedRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.LinePullback
 
 /-! # Tensor Frames -/
 

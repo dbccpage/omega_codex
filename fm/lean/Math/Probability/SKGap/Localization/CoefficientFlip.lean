@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.Taylor
-import probability.sk_gap.localization.ScalarVariance
+import Probability.SKGap.Localization.Taylor
+import Probability.SKGap.Localization.ScalarVariance
 
 namespace OAI
 

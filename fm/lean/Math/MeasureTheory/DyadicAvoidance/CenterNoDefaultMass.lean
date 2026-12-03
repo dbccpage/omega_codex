@@ -1,6 +1,6 @@
-import measure_theory.dyadic_avoidance.CenterFailureBound
-import measure_theory.dyadic_avoidance.RoutedExposure
-import measure_theory.dyadic_avoidance.RoutedFirstDefault
+import MeasureTheory.DyadicAvoidance.CenterFailureBound
+import MeasureTheory.DyadicAvoidance.RoutedExposure
+import MeasureTheory.DyadicAvoidance.RoutedFirstDefault
 
 namespace OAI
 

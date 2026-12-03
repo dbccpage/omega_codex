@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.AutomorphismsFiniteOverField
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.UnitSubgroup
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.AutomorphismsFiniteOverField
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.UnitSubgroup
 import Mathlib.GroupTheory.OrderOfElement
 
 /-! # Automorphism Finite Order -/

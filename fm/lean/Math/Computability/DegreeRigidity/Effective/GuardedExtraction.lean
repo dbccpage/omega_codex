@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.GuardedOutcomes
+import Computability.DegreeRigidity.Effective.GuardedOutcomes
 
 namespace OAI
 

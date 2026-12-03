@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FixedObservableCorrelation
+import Combinatorics.Progressions.Estimates.FixedObservableCorrelation
 
 namespace OAI
 

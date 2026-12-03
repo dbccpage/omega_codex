@@ -1,4 +1,4 @@
-import category_theory.globular.CylinderFramework
+import CategoryTheory.Globular.CylinderFramework
 
 namespace OAI
 

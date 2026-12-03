@@ -1,7 +1,7 @@
-import hierarchy.DescentPhysicalResetDateOperands
-import hierarchy.DescentStemCalendarRegister
-import hierarchy.DescentStemRegisterNumbers
-import hierarchy.DescentNamedResetSheets
+import Hierarchy.DescentPhysicalResetDateOperands
+import Hierarchy.DescentStemCalendarRegister
+import Hierarchy.DescentStemRegisterNumbers
+import Hierarchy.DescentNamedResetSheets
 
 namespace OAI
 /-! # The real numbered register fields of the date, using the original signed controls -/

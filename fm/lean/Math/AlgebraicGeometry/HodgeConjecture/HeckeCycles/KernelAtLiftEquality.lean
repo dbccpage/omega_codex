@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PELRestrictionNaturality
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PointSubgroupCoherence
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PELRestrictionNaturality
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PointSubgroupCoherence
 
 /-! # Kernel At Lift Equality -/
 

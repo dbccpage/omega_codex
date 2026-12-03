@@ -1,4 +1,4 @@
-import hierarchy.DescentBinaryPolynomial
+import Hierarchy.DescentBinaryPolynomial
 import Mathlib.FieldTheory.Finite.GaloisField
 import Mathlib.FieldTheory.PrimitiveElement
 import Mathlib.Algebra.Polynomial.Degree.Units

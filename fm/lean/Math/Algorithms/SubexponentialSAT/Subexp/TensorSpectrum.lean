@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.LocalSpectrum
-import algorithms.subexponential_sat.subexp.LocalSpectrum
-import algorithms.subexponential_sat.MulticolorTypes
-import algorithms.subexponential_sat.subexp.MatrixSupport
-import algorithms.subexponential_sat.SubexpSwapMultiplicity
-import algorithms.subexponential_sat.SpectralRank
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.LocalSpectrum
+import Algorithms.SubexponentialSAT.Subexp.LocalSpectrum
+import Algorithms.SubexponentialSAT.MulticolorTypes
+import Algorithms.SubexponentialSAT.Subexp.MatrixSupport
+import Algorithms.SubexponentialSAT.SubexpSwapMultiplicity
+import Algorithms.SubexponentialSAT.SpectralRank
 
 namespace OAI.Algorithms
 

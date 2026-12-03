@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.TrialPathGrid
-import optimization.linear_programming.price_game.TrialLogDepth
-import optimization.linear_programming.price_game.TrialExecutionComplexity
+import Optimization.LinearProgramming.PriceGame.TrialPathGrid
+import Optimization.LinearProgramming.PriceGame.TrialLogDepth
+import Optimization.LinearProgramming.PriceGame.TrialExecutionComplexity
 
 /-! The price/output invariant for each cached child retained in a partially completed
 node schedule. Both possible answers are admitted at every source query. -/

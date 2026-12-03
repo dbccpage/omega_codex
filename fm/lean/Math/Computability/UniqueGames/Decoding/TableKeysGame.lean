@@ -1,4 +1,4 @@
-import computability.unique_games.reduction.ActualGame
+import Computability.UniqueGames.Reduction.ActualGame
 
 namespace OAI
 

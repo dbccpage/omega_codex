@@ -1,4 +1,4 @@
-import geometry.einstein_four.SphericalMeasureInvariance
+import Geometry.EinsteinFour.SphericalMeasureInvariance
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import Mathlib.Analysis.InnerProductSpace.Calculus
 

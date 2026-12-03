@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.separation.ComplexTypeCounting
-import linear_algebra.matrix_multiplication.entropy.ComplexTypeEntropy
-import linear_algebra.matrix_multiplication.separation.ComplexHierarchyTypeCounting
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexTypeCounting
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexTypeEntropy
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexHierarchyTypeCounting
 import Mathlib.GroupTheory.GroupAction.Basic
 
 namespace OAI

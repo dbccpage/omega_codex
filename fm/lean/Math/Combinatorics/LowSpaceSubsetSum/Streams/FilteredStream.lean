@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.streams.ResidueSort
-import combinatorics.low_space_subset_sum.streams.PaddedRows
+import Combinatorics.LowSpaceSubsetSum.Streams.ResidueSort
+import Combinatorics.LowSpaceSubsetSum.Streams.PaddedRows
 
 namespace OAI
 

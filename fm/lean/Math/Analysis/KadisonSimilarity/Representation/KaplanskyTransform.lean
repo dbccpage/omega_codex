@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.SpectralStepDischarge
+import Analysis.KadisonSimilarity.Representation.SpectralStepDischarge
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 
 namespace OAI

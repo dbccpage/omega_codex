@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.RegularMatrixEmbedding
+import NumberTheory.Quaternion.Arithmetic.RegularMatrixEmbedding
 import Mathlib.RingTheory.TensorProduct.Finite
 import Mathlib.RingTheory.Flat.Basic
 import Mathlib.LinearAlgebra.TensorProduct.Basis

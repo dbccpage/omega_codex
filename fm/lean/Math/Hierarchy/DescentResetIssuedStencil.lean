@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPackedStencil
-import hierarchy.DescentResetPackedSplit
-import hierarchy.DescentFallbackOrderPivot
+import Hierarchy.DescentResetPackedStencil
+import Hierarchy.DescentResetPackedSplit
+import Hierarchy.DescentFallbackOrderPivot
 
 namespace OAI
 /-! # The physically evaluated stencil returns the actual measured reset endpoint -/

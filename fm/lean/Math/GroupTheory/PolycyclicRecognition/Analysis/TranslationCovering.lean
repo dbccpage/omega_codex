@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.TranslationLocalHomeomorph
+import GroupTheory.PolycyclicRecognition.Algebra.TranslationLocalHomeomorph
 import Mathlib.Topology.Covering.Basic
 import Mathlib.Topology.Homotopy.Lifting
 

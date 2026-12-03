@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionOpcodeCall
-import computability.near_square_root.CRTControlledEffectiveRectangle
+import Computability.NearSquareRoot.CRTPositionOpcodeCall
+import Computability.NearSquareRoot.CRTControlledEffectiveRectangle
 
 /-! # The named interpreter of a nested opcode sum -/
 

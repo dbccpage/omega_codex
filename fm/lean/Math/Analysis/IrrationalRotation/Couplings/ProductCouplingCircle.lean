@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.ProductCouplingCircle
-import analysis.irrational_rotation.couplings.ProductCoupling
-import analysis.irrational_rotation.rotation.CircleRepresentative
-import analysis.irrational_rotation.analysis.DensityTransport
+import Analysis.IrrationalRotation.Model.ProductCouplingCircle
+import Analysis.IrrationalRotation.Couplings.ProductCoupling
+import Analysis.IrrationalRotation.Rotation.CircleRepresentative
+import Analysis.IrrationalRotation.Analysis.DensityTransport
 
 namespace OAI
 

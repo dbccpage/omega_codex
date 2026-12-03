@@ -1,7 +1,7 @@
-import topology.artin_groups.parabolic_intersections.RelativeLowerRetraction
-import topology.artin_groups.parabolic_intersections.RelativeTies
-import topology.artin_groups.parabolic_intersections.PointedTypeComponent
-import topology.artin_groups.parabolic_intersections.PointedCosetProduct
+import Topology.ArtinGroups.ParabolicIntersections.RelativeLowerRetraction
+import Topology.ArtinGroups.ParabolicIntersections.RelativeTies
+import Topology.ArtinGroups.ParabolicIntersections.PointedTypeComponent
+import Topology.ArtinGroups.ParabolicIntersections.PointedCosetProduct
 
 namespace OAI
 

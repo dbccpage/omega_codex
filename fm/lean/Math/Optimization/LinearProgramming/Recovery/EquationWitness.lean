@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.LP
-import optimization.linear_programming.elimination.SolveEquiv
+import Optimization.LinearProgramming.Recovery.LP
+import Optimization.LinearProgramming.Elimination.SolveEquiv
 
 /-! The normal solver recovers the marked vector directly from the equations of its
 final support. One row enforces the anchor value one. The one-dimensionality proved

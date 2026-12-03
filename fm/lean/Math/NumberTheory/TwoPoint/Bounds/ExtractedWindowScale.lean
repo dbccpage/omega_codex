@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PrimeAlphabetSize
-import number_theory.two_point.bounds.RoughShiftEndpoints
+import NumberTheory.TwoPoint.Bounds.PrimeAlphabetSize
+import NumberTheory.TwoPoint.Bounds.RoughShiftEndpoints
 
 namespace OAI
 

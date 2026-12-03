@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.FiniteOperators
-import representation_theory.theta.Generators
-import representation_theory.theta.Convergence
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.FiniteOperators
+import RepresentationTheory.Theta.Generators
+import RepresentationTheory.Theta.Convergence
 
 /-! # Substitution -/
 

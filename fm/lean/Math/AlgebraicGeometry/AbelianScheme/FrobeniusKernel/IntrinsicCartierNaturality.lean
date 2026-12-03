@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicPicardHomomorphism
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CharacterDualSource
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafTorsionMaps
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicPicardHomomorphism
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CharacterDualSource
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafTorsionMaps
 
 /-! # Intrinsic Cartier Naturality -/
 

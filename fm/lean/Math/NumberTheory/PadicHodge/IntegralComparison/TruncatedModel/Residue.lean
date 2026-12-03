@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.OrdinarySymbols
-import number_theory.padic_hodge.integral_comparison.etale.FormSections
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.OrdinarySymbols
+import NumberTheory.PadicHodge.IntegralComparison.Etale.FormSections
 
 /-! # Residue -/
 

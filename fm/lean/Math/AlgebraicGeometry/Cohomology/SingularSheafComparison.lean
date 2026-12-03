@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge.FiltrationId
-import algebraic_geometry.cohomology.SingularComparison
+import AlgebraicGeometry.Hodge.FiltrationId
+import AlgebraicGeometry.Cohomology.SingularComparison
 
 /-! # Singular Sheaf Comparison -/
 

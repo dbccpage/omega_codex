@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.model.ConcreteSpectral
-import analysis.irrational_rotation.rotation.Rotation
-import analysis.irrational_rotation.rotation.RotationDiagonalState
-import analysis.irrational_rotation.spectral.RotationQuasinilpotent
-import analysis.irrational_rotation.spectral.DeterminantWeightBridge
+import Analysis.IrrationalRotation.Model.ConcreteSpectral
+import Analysis.IrrationalRotation.Rotation.Rotation
+import Analysis.IrrationalRotation.Rotation.RotationDiagonalState
+import Analysis.IrrationalRotation.Spectral.RotationQuasinilpotent
+import Analysis.IrrationalRotation.Spectral.DeterminantWeightBridge
 
 namespace OAI
 

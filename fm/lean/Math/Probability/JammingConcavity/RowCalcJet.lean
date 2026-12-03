@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.RowDerivativeApprox
+import Probability.JammingConcavity.RowDerivativeApprox
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationShrinkMapItem
-import computability.vpvnp.PairSimulationShrinkLayoutBranch
+import Computability.VPVNP.PairSimulationShrinkMapItem
+import Computability.VPVNP.PairSimulationShrinkLayoutBranch
 
 /-!
 # The published shrinking map row and its route trace

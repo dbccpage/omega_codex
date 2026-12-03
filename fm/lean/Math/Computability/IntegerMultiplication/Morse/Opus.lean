@@ -1,4 +1,4 @@
-import computability.integer_multiplication.morse.Buckle
+import Computability.IntegerMultiplication.Morse.Buckle
 
 namespace OAI
 namespace Computability

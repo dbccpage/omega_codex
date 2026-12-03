@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleStagingOffer
-import computability.near_square_root.ScheduleStagingControl
+import Computability.NearSquareRoot.ScheduleStagingOffer
+import Computability.NearSquareRoot.ScheduleStagingControl
 
 /-!
 # Controller representations of the public digit ports

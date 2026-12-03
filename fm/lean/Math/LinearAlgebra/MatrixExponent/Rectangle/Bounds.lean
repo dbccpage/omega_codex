@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.CircuitCost
-import linear_algebra.matrix_exponent.Bilinearize
-import linear_algebra.matrix_exponent.rectangle.sparse.Law
+import LinearAlgebra.MatrixExponent.CircuitCost
+import LinearAlgebra.MatrixExponent.Bilinearize
+import LinearAlgebra.MatrixExponent.Rectangle.Sparse.Law
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-! # Universal arithmetic bounds and the coordinate planes -/

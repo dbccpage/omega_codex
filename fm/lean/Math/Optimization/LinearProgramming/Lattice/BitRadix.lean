@@ -1,7 +1,7 @@
-import optimization.linear_programming.lattice.BitRadixGrowth
-import optimization.linear_programming.lattice.BitSelectorConstants
-import optimization.linear_programming.lattice.RadixRAMCell
-import optimization.linear_programming.oracle_spec.BitStackDeployment
+import Optimization.LinearProgramming.Lattice.BitRadixGrowth
+import Optimization.LinearProgramming.Lattice.BitSelectorConstants
+import Optimization.LinearProgramming.Lattice.RadixRAMCell
+import Optimization.LinearProgramming.OracleSpec.BitStackDeployment
 
 /-! The final signed radix vector is also computed by a uniform finite bit program. -/
 namespace OAI

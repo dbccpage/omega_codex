@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.NeutralRank
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PolarizedCartierRepresentative
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ConnectedMultiplicativeCriterion
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TorsionCharacters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.NeutralRank
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PolarizedCartierRepresentative
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ConnectedMultiplicativeCriterion
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TorsionCharacters
 
 /-! # Multiplicative Factor -/
 

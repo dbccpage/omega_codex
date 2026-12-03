@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.WordResampling
+import NumberTheory.TwoPoint.Walks.WordResampling
 
 namespace OAI
 

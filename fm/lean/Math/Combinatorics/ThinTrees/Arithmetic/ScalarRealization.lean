@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialCoordinates
-import analysis.matrix_signing.complexity.PolynomialMatrixFold
-import combinatorics.thin_trees.arithmetic.BinaryArithmetic
-import combinatorics.thin_trees.rational_matrix.Squares
+import Analysis.MatrixSigning.Complexity.PolynomialCoordinates
+import Analysis.MatrixSigning.Complexity.PolynomialMatrixFold
+import Combinatorics.ThinTrees.Arithmetic.BinaryArithmetic
+import Combinatorics.ThinTrees.RationalMatrix.Squares
 
 namespace OAI
 

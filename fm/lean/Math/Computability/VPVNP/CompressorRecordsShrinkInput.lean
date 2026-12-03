@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRecordsShrinkGreedy
-import computability.vpvnp.CompressorRecordsShrinkPlacement
-import computability.vpvnp.CompressorRecordsShrinkRankArena
-import computability.vpvnp.CompressorRecordsShrinkWidthArena
+import Computability.VPVNP.CompressorRecordsShrinkGreedy
+import Computability.VPVNP.CompressorRecordsShrinkPlacement
+import Computability.VPVNP.CompressorRecordsShrinkRankArena
+import Computability.VPVNP.CompressorRecordsShrinkWidthArena
 
 /-!
 # Physical input to term selection at a shrinking level

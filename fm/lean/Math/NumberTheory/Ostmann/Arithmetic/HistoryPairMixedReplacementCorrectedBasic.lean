@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairActiveReindex
-import number_theory.ostmann.arithmetic.HistorySmoothWeightCorrected
-import number_theory.ostmann.construction.DiagonalRegroupingRootCorrection
+import NumberTheory.Ostmann.Arithmetic.HistoryPairActiveReindex
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightCorrected
+import NumberTheory.Ostmann.Construction.DiagonalRegroupingRootCorrection
 
 namespace OAI
 

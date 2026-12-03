@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityHaarGibbsNumerator
-import probability.invariant_ising.cavity.CavityFiniteCappedComparison
-import probability.invariant_ising.cavity.CavityHaarSpinNumerator
+import Probability.InvariantIsing.Cavity.CavityHaarGibbsNumerator
+import Probability.InvariantIsing.Cavity.CavityFiniteCappedComparison
+import Probability.InvariantIsing.Cavity.CavityHaarSpinNumerator
 
 namespace OAI
 

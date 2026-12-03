@@ -1,4 +1,4 @@
-import geometry.nikodym.sectional.Tensor
+import Geometry.Nikodym.Sectional.Tensor
 
 noncomputable section
 namespace OAI.Geometry.Nikodym.SmoothCoordinateMetric

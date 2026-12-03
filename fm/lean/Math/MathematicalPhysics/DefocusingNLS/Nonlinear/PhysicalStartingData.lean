@@ -1,8 +1,8 @@
-import mathematical_physics.defocusing_nls.linear.SobolevTranslation
-import mathematical_physics.defocusing_nls.linear.ExpandingSobolevEquiv
-import mathematical_physics.defocusing_nls.linear.ExpandingBlowupObservation
-import mathematical_physics.defocusing_nls.nonlinear.CutoffFamilyContinuity
-import mathematical_physics.defocusing_nls.nonlinear.CutoffGlobalOrbit
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevTranslation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingSobolevEquiv
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingBlowupObservation
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffFamilyContinuity
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffGlobalOrbit
 
 namespace OAI
 

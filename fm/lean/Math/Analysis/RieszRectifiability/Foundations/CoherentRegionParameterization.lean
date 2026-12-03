@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.BilateralBetaWitnesses
-import analysis.riesz_rectifiability.nets.CellRegionMass
-import analysis.riesz_rectifiability.surfaces.CoherentCellCharts
+import Analysis.RieszRectifiability.Flatness.BilateralBetaWitnesses
+import Analysis.RieszRectifiability.Nets.CellRegionMass
+import Analysis.RieszRectifiability.Surfaces.CoherentCellCharts
 
 namespace OAI
 

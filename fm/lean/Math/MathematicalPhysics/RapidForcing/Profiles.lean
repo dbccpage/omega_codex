@@ -1,4 +1,4 @@
-import mathematical_physics.rapid_forcing.MachineDigits
+import MathematicalPhysics.RapidForcing.MachineDigits
 
 namespace OAI
 

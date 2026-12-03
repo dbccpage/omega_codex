@@ -1,4 +1,4 @@
-import hierarchy.DescentBaseOverload
+import Hierarchy.DescentBaseOverload
 
 namespace OAI
 /-! # Bounding initial colony marks by off-diagonal mass -/

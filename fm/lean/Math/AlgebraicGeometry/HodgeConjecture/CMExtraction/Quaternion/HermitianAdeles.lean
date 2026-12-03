@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.FiniteUnitary
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.PointOne
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.LocalRational
-import representation_theory.theta.adelic.RationalSU
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.FiniteUnitary
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.PointOne
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.LocalRational
+import RepresentationTheory.Theta.Adelic.RationalSU
 
 /-! # Hermitian Adeles -/
 

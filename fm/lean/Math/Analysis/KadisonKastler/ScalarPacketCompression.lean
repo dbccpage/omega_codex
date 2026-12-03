@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ScalarPacketMeasure
-import analysis.kadison_kastler.IsometricCompressionState
+import Analysis.KadisonKastler.ScalarPacketMeasure
+import Analysis.KadisonKastler.IsometricCompressionState
 
 namespace OAI
 

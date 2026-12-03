@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.L2TensorCoordinates
+import Analysis.KadisonKastler.L2TensorCoordinates
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

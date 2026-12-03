@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.Wrapper
-import combinatorics.matching_count.complexity.OriginalCost
+import Combinatorics.MatchingCount.Machines.Wrapper
+import Combinatorics.MatchingCount.Complexity.OriginalCost
 
 namespace OAI
 

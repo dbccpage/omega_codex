@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.FlatSeedExcess
+import Analysis.RieszRectifiability.Flatness.FlatSeedExcess
 
 namespace OAI
 

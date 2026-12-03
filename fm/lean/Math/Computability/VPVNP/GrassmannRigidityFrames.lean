@@ -3,7 +3,7 @@ import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.StdBasis
 import Mathlib.Tactic
-import computability.vpvnp.GrassmannTypes
+import Computability.VPVNP.GrassmannTypes
 
 namespace OAI
 /-!

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.HomologySupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.FieldSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.HomologySupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.FieldSupport
 import Mathlib.RingTheory.LocalRing.Module
 
 /-! # Flat Cochain Support -/

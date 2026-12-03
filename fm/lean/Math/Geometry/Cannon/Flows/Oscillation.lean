@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.modulus.AnnularPatternDistance
+import Geometry.Cannon.Modulus.AnnularPatternDistance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.grid_bounds.EmptyGrid
+import Probability.BinarySweep.GridBounds.EmptyGrid
 
 namespace OAI
 

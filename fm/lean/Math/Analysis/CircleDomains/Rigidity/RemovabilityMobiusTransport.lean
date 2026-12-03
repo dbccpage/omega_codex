@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.ConformalNormalization
+import Analysis.CircleDomains.Modulus.ConformalNormalization
 
 namespace OAI
 

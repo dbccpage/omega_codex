@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.TorsorLabels
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant_scheme.Translations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.TorsorLabels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstantScheme.Translations
 
 /-! # Self Pullback Translations -/
 

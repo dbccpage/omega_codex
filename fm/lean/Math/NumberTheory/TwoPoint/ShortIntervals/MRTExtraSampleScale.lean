@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTSampleCost
+import NumberTheory.TwoPoint.ShortIntervals.MRTSampleCost
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

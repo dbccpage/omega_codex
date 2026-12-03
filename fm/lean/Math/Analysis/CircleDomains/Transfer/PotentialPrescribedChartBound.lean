@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PotentialRectangleDerivativeBounds
+import Analysis.CircleDomains.Sobolev.PotentialRectangleDerivativeBounds
 
 namespace OAI
 

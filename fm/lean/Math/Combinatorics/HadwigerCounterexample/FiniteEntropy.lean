@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FiniteLaws
+import Combinatorics.HadwigerCounterexample.FiniteLaws
 import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
 import Mathlib.Tactic.FieldSimp
 

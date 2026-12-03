@@ -1,9 +1,9 @@
 import Mathlib
-import probability.binary_sweep.conditional.MainEasyCases
-import probability.binary_sweep.young_theory.YoungDimensionLower
-import probability.binary_sweep.grid_bounds.DenseClosing
-import probability.binary_sweep.sparse_bounds.SparseNumerics
-import probability.binary_sweep.young_theory.YoungTranspose
+import Probability.BinarySweep.Conditional.MainEasyCases
+import Probability.BinarySweep.YoungTheory.YoungDimensionLower
+import Probability.BinarySweep.GridBounds.DenseClosing
+import Probability.BinarySweep.SparseBounds.SparseNumerics
+import Probability.BinarySweep.YoungTheory.YoungTranspose
 
 namespace OAI
 

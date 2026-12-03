@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionTrajectoryProgram
-import combinatorics.contingency_tables.counting.CompanionObservedUpdateProgram
+import Combinatorics.ContingencyTables.Counting.CompanionTrajectoryProgram
+import Combinatorics.ContingencyTables.Counting.CompanionObservedUpdateProgram
 
 namespace OAI
 

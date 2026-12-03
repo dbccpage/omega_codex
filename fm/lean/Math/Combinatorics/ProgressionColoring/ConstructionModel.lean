@@ -1,6 +1,6 @@
-import combinatorics.progression_coloring.ConstructionArithmetic
-import combinatorics.progression_coloring.ScalarAdaptiveMesh
-import combinatorics.progression_coloring.LiteralLabelRectangles
+import Combinatorics.ProgressionColoring.ConstructionArithmetic
+import Combinatorics.ProgressionColoring.ScalarAdaptiveMesh
+import Combinatorics.ProgressionColoring.LiteralLabelRectangles
 import Mathlib.Data.Fintype.BigOperators
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.Continuation
+import Analysis.DirectCrouzeix.Continuation
 
 namespace OAI
 

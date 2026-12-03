@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.cones.TwoConeProjective
-import algebra.auslander_reiten.cones.CokernelLinearCongr
-import algebra.auslander_reiten.cones.CokernelProduct
+import Algebra.AuslanderReiten.Cones.TwoConeProjective
+import Algebra.AuslanderReiten.Cones.CokernelLinearCongr
+import Algebra.AuslanderReiten.Cones.CokernelProduct
 
 namespace OAI
 

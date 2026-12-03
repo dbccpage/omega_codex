@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.GraphTripleSupport
+import NumberTheory.JointDickman.Amplification.GraphTripleSupport
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.growth.HomogeneousGeometry
-import probability.critical_percolation.graph_geometry.FiniteCoverSums
-import probability.critical_percolation.harmonic.FiniteHilbert
+import Probability.CriticalPercolation.Growth.HomogeneousGeometry
+import Probability.CriticalPercolation.GraphGeometry.FiniteCoverSums
+import Probability.CriticalPercolation.Harmonic.FiniteHilbert
 
 namespace OAI
 

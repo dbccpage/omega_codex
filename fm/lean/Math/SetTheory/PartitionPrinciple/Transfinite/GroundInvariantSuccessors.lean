@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.AttachmentOldCodeLaws
-import set_theory.partition_principle.geometry.FixedCompressionSeeds
+import SetTheory.PartitionPrinciple.Definability.AttachmentOldCodeLaws
+import SetTheory.PartitionPrinciple.Geometry.FixedCompressionSeeds
 
 namespace OAI
 

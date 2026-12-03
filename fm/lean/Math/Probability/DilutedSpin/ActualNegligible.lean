@@ -1,7 +1,7 @@
-import probability.diluted_spin.ForkTree
-import probability.diluted_spin.PerturbedSizeCoupling
-import probability.diluted_spin.SizeSpinRoot
-import probability.diluted_spin.SpinBaseComparison
+import Probability.DilutedSpin.ForkTree
+import Probability.DilutedSpin.PerturbedSizeCoupling
+import Probability.DilutedSpin.SizeSpinRoot
+import Probability.DilutedSpin.SpinBaseComparison
 
 namespace OAI
 

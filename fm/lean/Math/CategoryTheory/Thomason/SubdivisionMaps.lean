@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.HornRealization
+import CategoryTheory.Thomason.HornRealization
 
 namespace OAI
 

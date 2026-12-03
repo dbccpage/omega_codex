@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.evaluation.ConcreteBranchBeta
-import algebra.auslander_reiten.evaluation.ConcreteBetaValue
-import algebra.auslander_reiten.homology.DimensionOneDetector
+import Algebra.AuslanderReiten.Evaluation.ConcreteBranchBeta
+import Algebra.AuslanderReiten.Evaluation.ConcreteBetaValue
+import Algebra.AuslanderReiten.Homology.DimensionOneDetector
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.BoundedCompactCutoff
-import analysis.circle_domains.sobolev.BoundedSobolevChain
+import Analysis.CircleDomains.Topology.BoundedCompactCutoff
+import Analysis.CircleDomains.Sobolev.BoundedSobolevChain
 
 namespace OAI
 

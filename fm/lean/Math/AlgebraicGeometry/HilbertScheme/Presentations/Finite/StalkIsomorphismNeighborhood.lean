@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.AffineStalkIsomorphismNeighborhood
-import algebraic_geometry.hilbert_scheme.presentations.IteratedPullbackIsomorphism
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.AffineStalkIsomorphismNeighborhood
+import AlgebraicGeometry.HilbertScheme.Presentations.IteratedPullbackIsomorphism
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Stalk Isomorphism Neighborhood -/

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ShortSumSampling
+import NumberTheory.TwoPoint.Bounds.ShortSumSampling
 import Mathlib.Algebra.BigOperators.Module
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 

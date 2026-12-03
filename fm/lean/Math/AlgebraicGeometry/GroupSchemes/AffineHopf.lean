@@ -1,4 +1,4 @@
-import algebraic_geometry.group_schemes.FiniteEtale
+import AlgebraicGeometry.GroupSchemes.FiniteEtale
 
 /-! # Affine Hopf -/
 

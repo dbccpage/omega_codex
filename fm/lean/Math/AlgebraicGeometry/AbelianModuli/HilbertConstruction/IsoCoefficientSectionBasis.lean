@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.RingSectionBasis
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.SectionAdjunction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.RingSectionBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.SectionAdjunction
 
 /-! # Iso Coefficient Section Basis -/
 

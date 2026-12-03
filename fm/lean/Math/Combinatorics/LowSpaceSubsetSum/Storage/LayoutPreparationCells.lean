@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.storage.LayoutSamplerCells
-import combinatorics.low_space_subset_sum.storage.CanonicalMixerCells
-import combinatorics.low_space_subset_sum.representation.RepresentationLayoutPreparation
+import Combinatorics.LowSpaceSubsetSum.Storage.LayoutSamplerCells
+import Combinatorics.LowSpaceSubsetSum.Storage.CanonicalMixerCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationLayoutPreparation
 
 namespace OAI
 

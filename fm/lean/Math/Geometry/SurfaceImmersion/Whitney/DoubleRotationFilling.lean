@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialRotationFrame
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Correction.PolynomialRotationFrame
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
 
 namespace OAI
 

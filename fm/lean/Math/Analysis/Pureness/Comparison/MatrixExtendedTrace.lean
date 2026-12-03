@@ -1,5 +1,5 @@
-import analysis.pureness.comparison.MatrixTraceValues
-import analysis.pureness.comparison.MatrixTraceCompression
+import Analysis.Pureness.Comparison.MatrixTraceValues
+import Analysis.Pureness.Comparison.MatrixTraceCompression
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.BaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.BaseChange
 
 /-! # Common Stage -/
 

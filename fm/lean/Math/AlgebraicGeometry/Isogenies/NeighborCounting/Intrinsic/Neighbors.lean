@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.SubspaceCounts
-import algebraic_geometry.isogenies.neighbor_counting.QuotientGraphs
+import AlgebraicGeometry.Isogenies.NeighborCounting.SubspaceCounts
+import AlgebraicGeometry.Isogenies.NeighborCounting.QuotientGraphs
 
 /-! # Neighbors -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FiniteProjectionPartition
-import analysis.kadison_kastler.FiniteSignFourthMoment
+import Analysis.KadisonKastler.FiniteProjectionPartition
+import Analysis.KadisonKastler.FiniteSignFourthMoment
 import Mathlib.Algebra.Order.BigOperators.Expect
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.GeneratingDegreeExpansion
-import number_theory.joint_dickman.amplification.OrderedBinTuples
+import NumberTheory.JointDickman.Amplification.GeneratingDegreeExpansion
+import NumberTheory.JointDickman.Amplification.OrderedBinTuples
 
 namespace OAI
 

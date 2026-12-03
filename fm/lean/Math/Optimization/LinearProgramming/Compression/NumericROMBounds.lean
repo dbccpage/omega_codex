@@ -1,8 +1,8 @@
 import Mathlib.Tactic.GCongr
-import optimization.linear_programming.compression.ProxyNumericComplexity
-import optimization.linear_programming.compression.SignWirePolynomial
-import optimization.linear_programming.compression.TaggedClock
-import optimization.linear_programming.compression.InnerCostEnvelope
+import Optimization.LinearProgramming.Compression.ProxyNumericComplexity
+import Optimization.LinearProgramming.Compression.SignWirePolynomial
+import Optimization.LinearProgramming.Compression.TaggedClock
+import Optimization.LinearProgramming.Compression.InnerCostEnvelope
 
 /-! ## Uniform polynomial clocks, scalar heights and physical window for the numerical minor ROM
 

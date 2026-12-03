@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RenyiMidpointCompression
+import Geometry.RCD.Transport.RenyiMidpointCompression
 
 namespace OAI
 

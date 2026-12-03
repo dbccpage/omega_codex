@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.MultiplicationFinite
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.ConnectedReducedConstants
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.Support
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.MultiplicationFinite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.ConnectedReducedConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.Support
 
 /-! # Torsion Hom Rigidity -/
 

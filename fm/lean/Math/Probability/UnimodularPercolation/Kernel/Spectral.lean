@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.kernel.Sprinkling
+import Probability.UnimodularPercolation.Kernel.Sprinkling
 
 namespace OAI
 

@@ -9,9 +9,9 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.pcp.GenericGraphTables
-import computability.unique_games.pcp.GraphTables
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.PCP.GenericGraphTables
+import Computability.UniqueGames.PCP.GraphTables
 
 namespace OAI
 

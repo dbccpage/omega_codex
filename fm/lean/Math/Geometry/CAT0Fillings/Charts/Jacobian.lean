@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.charts.Differentiability
-import geometry.cat0_fillings.charts.Scalar
+import Geometry.CAT0Fillings.Charts.Differentiability
+import Geometry.CAT0Fillings.Charts.Scalar
 
 namespace OAI
 

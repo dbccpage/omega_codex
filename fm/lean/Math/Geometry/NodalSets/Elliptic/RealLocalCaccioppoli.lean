@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealInhomogeneousCaccioppoli
+import Geometry.NodalSets.Elliptic.RealInhomogeneousCaccioppoli
 
 namespace OAI
 

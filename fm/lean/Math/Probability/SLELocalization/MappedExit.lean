@@ -1,10 +1,10 @@
 import Mathlib
-import probability.sle_localization.BrownianSupport
-import probability.sle_localization.CommonClocks
-import probability.sle_localization.ConformalLocalization
-import probability.sle_localization.FirstDisk
-import probability.sle.IntegralLimits
-import probability.sle.ItoIsometry
+import Probability.SLELocalization.BrownianSupport
+import Probability.SLELocalization.CommonClocks
+import Probability.SLELocalization.ConformalLocalization
+import Probability.SLELocalization.FirstDisk
+import Probability.SLE.IntegralLimits
+import Probability.SLE.ItoIsometry
 
 namespace OAI
 

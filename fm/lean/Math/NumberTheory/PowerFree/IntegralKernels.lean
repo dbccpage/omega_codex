@@ -1,4 +1,4 @@
-import number_theory.power_free.Jacobians
+import NumberTheory.PowerFree.Jacobians
 
 namespace OAI
 

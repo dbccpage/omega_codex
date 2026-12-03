@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.SegreLocal
-import algebraic_geometry.cycle_class.thom.SegreAffineRing
+import AlgebraicGeometry.CycleClass.Thom.SegreLocal
+import AlgebraicGeometry.CycleClass.Thom.SegreAffineRing
 
 /-! # Segre Tensor Chart -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.AtlasFromAffineCover
-import algebraic_geometry.resolution.blowups.open.AffineBoundaryRestriction
+import AlgebraicGeometry.Resolution.Blowups.Global.AtlasFromAffineCover
+import AlgebraicGeometry.Resolution.Blowups.Open.AffineBoundaryRestriction
 
 /-! # Mixed Atlas Open Gluing -/
 

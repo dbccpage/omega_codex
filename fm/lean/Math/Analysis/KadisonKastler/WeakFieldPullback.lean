@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.WeakFieldCoefficients
-import analysis.kadison_kastler.ScalarBoundaryMean
+import Analysis.KadisonKastler.WeakFieldCoefficients
+import Analysis.KadisonKastler.ScalarBoundaryMean
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.FrameCechClass
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.SectionRestriction
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.Closed
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.FrameCechClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.SectionRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.Closed
 
 /-! # Frame Reduced Pair -/
 

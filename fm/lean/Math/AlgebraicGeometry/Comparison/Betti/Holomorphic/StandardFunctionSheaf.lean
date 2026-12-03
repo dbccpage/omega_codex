@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.StalkGerms
-import algebraic_geometry.comparison.betti.holomorphic.SectionManifold
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.StalkGerms
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.SectionManifold
 import Mathlib.Geometry.Manifold.Sheaf.Smooth
 
 /-! # Standard Function Sheaf -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.UnitValueDetection
+import AlgebraicGeometry.AbelianScheme.CartierDuality.UnitValueDetection
 import Mathlib.Algebra.CharP.Reduced
 
 /-! # Multiplicative Geometric Torsion -/

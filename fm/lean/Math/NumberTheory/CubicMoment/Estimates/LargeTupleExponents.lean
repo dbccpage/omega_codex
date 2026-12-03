@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LargeTupleSupport
-import number_theory.cubic_moment.estimates.PrimeGroupingGap
+import NumberTheory.CubicMoment.Estimates.LargeTupleSupport
+import NumberTheory.CubicMoment.Estimates.PrimeGroupingGap
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.RegularTreeExtension
+import Computability.DegreeRigidity.SetModels.RegularTreeExtension
 
 namespace OAI
 

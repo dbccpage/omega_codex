@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverFrameConvergence
+import Computability.BorderVNP.CoverFrameConvergence
 import Mathlib.MeasureTheory.Measure.HasOuterApproxClosed
 
 /-!

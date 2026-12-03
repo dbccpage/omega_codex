@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cubic_torus.estimates.BVBallProbability
-import geometry.cubic_torus.regularity.BVNormalTiltMeasure
+import Geometry.CubicTorus.Estimates.BVBallProbability
+import Geometry.CubicTorus.Regularity.BVNormalTiltMeasure
 
 namespace OAI
 

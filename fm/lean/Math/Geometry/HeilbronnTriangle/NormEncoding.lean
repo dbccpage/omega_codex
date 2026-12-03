@@ -1,8 +1,8 @@
-import geometry.heilbronn_triangle.FiniteFieldLabels
-import geometry.heilbronn_triangle.NormHomogeneity
-import geometry.heilbronn_triangle.MonomialCount
-import geometry.heilbronn_triangle.PolynomialCoefficients
-import geometry.heilbronn_triangle.TripleEnumeration
+import Geometry.HeilbronnTriangle.FiniteFieldLabels
+import Geometry.HeilbronnTriangle.NormHomogeneity
+import Geometry.HeilbronnTriangle.MonomialCount
+import Geometry.HeilbronnTriangle.PolynomialCoefficients
+import Geometry.HeilbronnTriangle.TripleEnumeration
 
 namespace OAI
 

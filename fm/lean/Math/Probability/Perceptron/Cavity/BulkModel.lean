@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.interpolation.GibbsOverlapArray
+import Probability.Perceptron.Interpolation.GibbsOverlapArray
 
 namespace OAI
 

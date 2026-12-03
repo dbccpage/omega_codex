@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.AffineTestMorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.AffineTestMorphisms
 import Mathlib.CategoryTheory.Comma.Over.Basic
 
 /-! # Noetherian Affine Tests -/

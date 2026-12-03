@@ -1,4 +1,4 @@
-import analysis.disk_maximal.Geometry
+import Analysis.DiskMaximal.Geometry
 
 namespace OAI
 

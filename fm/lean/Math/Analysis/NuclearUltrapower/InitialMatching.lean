@@ -1,4 +1,4 @@
-import analysis.nuclear_ultrapower.InducedApproximation
+import Analysis.NuclearUltrapower.InducedApproximation
 
 namespace OAI
 

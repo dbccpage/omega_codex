@@ -1,6 +1,6 @@
-import computability.vpvnp.PairNodeChildSlots
-import computability.vpvnp.PairPendingArguments
-import computability.vpvnp.PairTraversalRows
+import Computability.VPVNP.PairNodeChildSlots
+import Computability.VPVNP.PairPendingArguments
+import Computability.VPVNP.PairTraversalRows
 
 /-!
 # Ordered arguments at the child addresses in a descriptor row

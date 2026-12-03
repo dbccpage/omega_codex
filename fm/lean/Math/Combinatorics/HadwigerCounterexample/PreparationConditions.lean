@@ -1,6 +1,6 @@
-import combinatorics.hadwiger_counterexample.LeafMixtures
-import combinatorics.hadwiger_counterexample.CoverAlternatives
-import combinatorics.hadwiger_counterexample.ZeroDiscrepancyLemma
+import Combinatorics.HadwigerCounterexample.LeafMixtures
+import Combinatorics.HadwigerCounterexample.CoverAlternatives
+import Combinatorics.HadwigerCounterexample.ZeroDiscrepancyLemma
 
 namespace OAI
 

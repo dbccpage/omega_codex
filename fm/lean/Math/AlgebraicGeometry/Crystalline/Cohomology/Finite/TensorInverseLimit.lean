@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.module.InverseLimit
+import AlgebraicGeometry.Crystalline.Cohomology.Module.InverseLimit
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 

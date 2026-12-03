@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.BochnerConvex
+import Geometry.WeakHessian.Sobolev.BochnerConvex
 
 namespace OAI
 

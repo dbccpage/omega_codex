@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.IntegralMarkedMaps
+import ArithmeticGeometry.Descent.CMVariety.IntegralMarkedMaps
 
 /-! # Linear Lift Derivative -/
 

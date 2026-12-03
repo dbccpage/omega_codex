@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.sphere.plant.Decoded
-import linear_algebra.matrix_exponent.sphere.Seam
+import LinearAlgebra.MatrixExponent.Sphere.Plant.Decoded
+import LinearAlgebra.MatrixExponent.Sphere.Seam
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Algebra.Order.Chebyshev
-import linear_algebra.matrix_exponent.prices.Fields
-import linear_algebra.matrix_exponent.prices.MovingForms
-import linear_algebra.matrix_exponent.sphere.private.Preparation
-import linear_algebra.matrix_exponent.spectrum.Comparison
-import linear_algebra.matrix_exponent.sphere.print.Seating
-import linear_algebra.matrix_exponent.prices.WireRecovery
+import LinearAlgebra.MatrixExponent.Prices.Fields
+import LinearAlgebra.MatrixExponent.Prices.MovingForms
+import LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
+import LinearAlgebra.MatrixExponent.Spectrum.Comparison
+import LinearAlgebra.MatrixExponent.Sphere.Print.Seating
+import LinearAlgebra.MatrixExponent.Prices.WireRecovery
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-! # Splitting a homogeneous state into consecutive groups of species -/

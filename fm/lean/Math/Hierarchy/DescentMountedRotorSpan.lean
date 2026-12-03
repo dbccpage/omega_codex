@@ -1,5 +1,5 @@
-import hierarchy.DescentMountedGoodRotor
-import hierarchy.DescentOriginalRotorCount
+import Hierarchy.DescentMountedGoodRotor
+import Hierarchy.DescentOriginalRotorCount
 
 namespace OAI
 /-! # Three physical range fields on a mounted good router -/

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalAddressBanks
-import hierarchy.DescentTerminalDataPlane
-import hierarchy.DescentTerminalEmitterAllocation
+import Hierarchy.DescentTerminalAddressBanks
+import Hierarchy.DescentTerminalDataPlane
+import Hierarchy.DescentTerminalEmitterAllocation
 
 namespace OAI
 /-! # Compact real addresses for the terminal flights and the two width-header scans -/

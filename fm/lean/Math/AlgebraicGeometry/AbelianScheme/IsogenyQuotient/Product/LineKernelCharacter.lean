@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.ParameterCharacter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.FamilyLineTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.CharacterPicardValue
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.ParameterCharacter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.FamilyLineTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.CharacterPicardValue
 
 /-! # Line Kernel Character -/
 

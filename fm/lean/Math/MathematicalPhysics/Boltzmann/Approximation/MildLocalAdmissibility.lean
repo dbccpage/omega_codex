@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.compactness.LocalAdmissibility
-import mathematical_physics.boltzmann.compactness.EntropyLocalConstruction
-import mathematical_physics.boltzmann.approximation.MildConservation
-import mathematical_physics.boltzmann.approximation.MildConservation
+import MathematicalPhysics.Boltzmann.Compactness.LocalAdmissibility
+import MathematicalPhysics.Boltzmann.Compactness.EntropyLocalConstruction
+import MathematicalPhysics.Boltzmann.Approximation.MildConservation
+import MathematicalPhysics.Boltzmann.Approximation.MildConservation
 
 namespace OAI
 

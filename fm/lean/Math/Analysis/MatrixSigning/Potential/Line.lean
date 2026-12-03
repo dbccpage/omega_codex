@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.potential.Coordinates
+import Analysis.MatrixSigning.Potential.Coordinates
 
 namespace OAI
 

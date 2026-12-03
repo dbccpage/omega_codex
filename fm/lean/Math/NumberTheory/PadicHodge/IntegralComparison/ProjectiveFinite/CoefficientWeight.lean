@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective.FixedCoefficientPointFraction
-import number_theory.padic_hodge.integral_comparison.finite_coefficient.SectionEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Projective.FixedCoefficientPointFraction
+import NumberTheory.PadicHodge.IntegralComparison.FiniteCoefficient.SectionEvaluation
 
 /-! # Coefficient Weight -/
 

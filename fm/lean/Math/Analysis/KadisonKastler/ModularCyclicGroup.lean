@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularCyclicPhase
-import analysis.kadison_kastler.ModularStrongContinuity
+import Analysis.KadisonKastler.ModularCyclicPhase
+import Analysis.KadisonKastler.ModularStrongContinuity
 
 namespace OAI
 

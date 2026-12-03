@@ -2,11 +2,11 @@ import Mathlib.Algebra.MvPolynomial.Degrees
 import Mathlib.Algebra.MvPolynomial.Eval
 import Mathlib.Analysis.Normed.Group.Constructions
 import Mathlib.Topology.MetricSpace.Lipschitz
-import combinatorics.progressions.estimates.UniformProductAccuracy
-import combinatorics.progressions.lattices.ResidueSliceNormalizedCell
-import combinatorics.progressions.linear.RationalMatrixSeparation
-import combinatorics.progressions.polynomial.IntegerPolynomialCongruence
-import combinatorics.progressions.polynomial.PolynomialTermCount
+import Combinatorics.Progressions.Estimates.UniformProductAccuracy
+import Combinatorics.Progressions.Lattices.ResidueSliceNormalizedCell
+import Combinatorics.Progressions.Linear.RationalMatrixSeparation
+import Combinatorics.Progressions.Polynomial.IntegerPolynomialCongruence
+import Combinatorics.Progressions.Polynomial.PolynomialTermCount
 
 namespace OAI
 

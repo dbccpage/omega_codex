@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.ForestPenaltyApplication
+import Combinatorics.ContingencyTables.Rooted.ForestPenaltyApplication
 
 namespace OAI
 

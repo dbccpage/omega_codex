@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.PoissonWeight
-import probability.sk_gap.brownian.WorstContinuousFieldMgf
-import probability.sk_gap.localization.DimensionDecayPos
+import Probability.SKGap.Localization.PoissonWeight
+import Probability.SKGap.Brownian.WorstContinuousFieldMgf
+import Probability.SKGap.Localization.DimensionDecayPos
 
 namespace OAI
 

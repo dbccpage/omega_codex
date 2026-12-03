@@ -1,6 +1,6 @@
-import probability.free_ising.conditioning.CopyDifference
-import probability.free_ising.spectral.KoopmanInvolutions
-import probability.free_ising.spectral.SpectralClosure
+import Probability.FreeIsing.Conditioning.CopyDifference
+import Probability.FreeIsing.Spectral.KoopmanInvolutions
+import Probability.FreeIsing.Spectral.SpectralClosure
 
 namespace OAI
 

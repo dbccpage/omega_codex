@@ -1,6 +1,6 @@
-import hierarchy.DescentIncomingPitchNumber
-import hierarchy.DescentIncomingChunkWork
-import hierarchy.DescentIncomingPitchBounds
+import Hierarchy.DescentIncomingPitchNumber
+import Hierarchy.DescentIncomingChunkWork
+import Hierarchy.DescentIncomingPitchBounds
 
 namespace OAI
 /-! # Every incoming stage pitch pays one host word and the occupied group digits -/

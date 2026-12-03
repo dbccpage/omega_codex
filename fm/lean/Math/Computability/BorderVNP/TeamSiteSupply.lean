@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteSupplyGuard
+import Computability.BorderVNP.TeamSiteSupplyGuard
 
 /-! # Finite processor executions on arbitrary choice supplies
 

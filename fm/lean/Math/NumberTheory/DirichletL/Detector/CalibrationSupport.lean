@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.Calibration
-import number_theory.dirichlet_l.detector.PhysicalAnalytic
+import NumberTheory.DirichletL.Detector.Calibration
+import NumberTheory.DirichletL.Detector.PhysicalAnalytic
 
 namespace OAI
 

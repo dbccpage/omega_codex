@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.cycle_class.thom.EquationNormalPair
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.EquationNormalPair
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 /-! # Manifold Equation Coordinates -/

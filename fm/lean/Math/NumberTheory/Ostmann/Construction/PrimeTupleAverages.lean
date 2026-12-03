@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PrimeTupleTranslation
-import number_theory.ostmann.construction.DistinctTupleProducts
+import NumberTheory.Ostmann.Construction.PrimeTupleTranslation
+import NumberTheory.Ostmann.Construction.DistinctTupleProducts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.curve.TangentBoundedChoices
+import AlgebraicGeometry.Resolution.Blowups.Curve.TangentBoundedChoices
 
 /-! # Intrinsic Tangent Bound Cover -/
 

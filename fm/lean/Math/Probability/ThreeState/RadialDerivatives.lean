@@ -1,5 +1,5 @@
 import Mathlib
-import probability.three_state.RadialMoments
+import Probability.ThreeState.RadialMoments
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteSewnTileSources
-import computability.border_vnp.FiniteSewnFieldCopyCover
-import computability.border_vnp.DiagonalExternalTileRuns
+import Computability.BorderVNP.FiniteSewnTileSources
+import Computability.BorderVNP.FiniteSewnFieldCopyCover
+import Computability.BorderVNP.DiagonalExternalTileRuns
 
 /-! # At most six exterior staging intervals per original tile and copy
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.geometry.SignedHeight
+import Probability.Ballisticity.Geometry.SignedHeight
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.ProductTailDensity
-import analysis.irrational_rotation.couplings.BiasedTailDensity
-import analysis.irrational_rotation.product.ProductCoordinateSplit
-import analysis.irrational_rotation.analysis.DensityTransport
+import Analysis.IrrationalRotation.Model.ProductTailDensity
+import Analysis.IrrationalRotation.Couplings.BiasedTailDensity
+import Analysis.IrrationalRotation.Product.ProductCoordinateSplit
+import Analysis.IrrationalRotation.Analysis.DensityTransport
 
 namespace OAI
 

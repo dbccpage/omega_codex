@@ -1,6 +1,6 @@
-import hierarchy.DescentResetHaloBroadcast
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentResetHaloBroadcast
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! # Original public and private reset digits from the measured compact receiver -/

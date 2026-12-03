@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.ChartOneTestDerivatives
-import algebraic_geometry.divisor_class.chern.holomorphic.WeightedChartPairs
-import algebraic_geometry.divisor_class.chern.holomorphic.SupportedAdjointPairs
-import algebraic_geometry.divisor_class.chern.CovariantLocality
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ChartOneTestDerivatives
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.WeightedChartPairs
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.SupportedAdjointPairs
+import AlgebraicGeometry.DivisorClass.Chern.CovariantLocality
 
 /-! # One Adjoint Metric Pairs -/
 

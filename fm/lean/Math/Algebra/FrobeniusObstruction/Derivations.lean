@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.frobenius_obstruction.Coordinates
+import Algebra.FrobeniusObstruction.Coordinates
 
 namespace OAI
 

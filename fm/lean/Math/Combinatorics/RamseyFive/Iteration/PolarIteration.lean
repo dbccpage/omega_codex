@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.iteration.TerminalStream
-import combinatorics.ramsey_five.entropy.IteratedBudgets
+import Combinatorics.RamseyFive.Iteration.TerminalStream
+import Combinatorics.RamseyFive.Entropy.IteratedBudgets
 
 namespace OAI
 

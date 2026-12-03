@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.k_median.reduction.RationalLocalChoice
-import combinatorics.k_median.reduction.RationalCompletion
-import combinatorics.k_median.sparse.SparseDeletion
-import combinatorics.k_median.reduction.RationalThreshold
-import combinatorics.k_median.reduction.BadCenterBound
+import Combinatorics.KMedian.Reduction.RationalLocalChoice
+import Combinatorics.KMedian.Reduction.RationalCompletion
+import Combinatorics.KMedian.Sparse.SparseDeletion
+import Combinatorics.KMedian.Reduction.RationalThreshold
+import Combinatorics.KMedian.Reduction.BadCenterBound
 
 namespace OAI
 

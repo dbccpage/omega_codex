@@ -2,7 +2,7 @@ import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.MeasureTheory.Measure.Regular
 import Mathlib.Topology.UrysohnsLemma
-import topology.pontryagin.CcFubini
+import Topology.Pontryagin.CcFubini
 
 /-! # Finite Measure Fubini -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.FiniteMax
+import Probability.SKGap.Localization.FiniteMax
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.projective.ConnectionEnergyBlocks
-import algebraic_geometry.divisor_class.chern.line.ConnectionCoefficientComplex
-import algebraic_geometry.divisor_class.chern.GradientCoefficientComplex
-import algebraic_geometry.divisor_class.chern.ConnectionMatrixComplex
+import AlgebraicGeometry.DivisorClass.Chern.Projective.ConnectionEnergyBlocks
+import AlgebraicGeometry.DivisorClass.Chern.Line.ConnectionCoefficientComplex
+import AlgebraicGeometry.DivisorClass.Chern.GradientCoefficientComplex
+import AlgebraicGeometry.DivisorClass.Chern.ConnectionMatrixComplex
 
 /-! # Connection Coefficient Complex -/
 

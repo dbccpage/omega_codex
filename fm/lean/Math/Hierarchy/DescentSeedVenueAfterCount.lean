@@ -1,8 +1,8 @@
-import hierarchy.DescentSeedNativeWideNode
-import hierarchy.DescentSeedCountImage
-import hierarchy.DescentDatedSeedCleared
-import hierarchy.DescentDatedVenueFloor
-import hierarchy.DescentDatedVenueBelow
+import Hierarchy.DescentSeedNativeWideNode
+import Hierarchy.DescentSeedCountImage
+import Hierarchy.DescentDatedSeedCleared
+import Hierarchy.DescentDatedVenueFloor
+import Hierarchy.DescentDatedVenueBelow
 
 namespace OAI
 /-! # The initial reached venue after the seed census and the two node pages -/

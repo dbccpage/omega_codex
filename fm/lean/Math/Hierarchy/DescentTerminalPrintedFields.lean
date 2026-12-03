@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalChronologicalBooks
+import Hierarchy.DescentTerminalChronologicalBooks
 
 namespace OAI
 /-! # Six bounded numeric leaf columns of one physical scalar descriptor -/

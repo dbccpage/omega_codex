@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DyadicEstimates
+import NumberTheory.DirichletL.Hecke.DyadicEstimates
 
 namespace OAI
 

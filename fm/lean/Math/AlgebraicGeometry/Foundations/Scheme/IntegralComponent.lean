@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.SmoothProjectiveDecomposition
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjectiveDecomposition
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 
 /-! # Integral Component -/

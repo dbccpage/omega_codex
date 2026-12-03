@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ScalarStatusAlgebra
+import Combinatorics.HadwigerCounterexample.ScalarStatusAlgebra
 
 namespace OAI
 

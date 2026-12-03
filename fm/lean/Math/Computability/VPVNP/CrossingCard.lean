@@ -1,5 +1,5 @@
-import computability.vpvnp.ShiftedPairing
-import computability.vpvnp.StateCount
+import Computability.VPVNP.ShiftedPairing
+import Computability.VPVNP.StateCount
 import Lemmata.FockCircuits.FiniteIdentity
 
 /-!

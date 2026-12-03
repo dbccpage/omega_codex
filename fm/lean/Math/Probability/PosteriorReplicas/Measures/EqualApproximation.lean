@@ -1,5 +1,5 @@
-import probability.posterior_replicas.gaussian.MatrixNoise
-import probability.posterior_replicas.measures.EqualBaseMeasures
+import Probability.PosteriorReplicas.Gaussian.MatrixNoise
+import Probability.PosteriorReplicas.Measures.EqualBaseMeasures
 
 namespace OAI
 

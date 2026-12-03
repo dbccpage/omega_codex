@@ -1,11 +1,11 @@
-import hierarchy.GridPhysicalRootCount
-import hierarchy.GridPhysicalSelectorOrder
-import hierarchy.GridPhysicalAdmission
-import hierarchy.TraceAdmissionRecoveryScale
-import hierarchy.TraceResourceNodeRegistration
-import three_flat.diagonal.TraceNodePublish
-import hierarchy.TraceResourceGridScale
-import hierarchy.TraceNodeBankAdmission
+import Hierarchy.GridPhysicalRootCount
+import Hierarchy.GridPhysicalSelectorOrder
+import Hierarchy.GridPhysicalAdmission
+import Hierarchy.TraceAdmissionRecoveryScale
+import Hierarchy.TraceResourceNodeRegistration
+import ThreeFlat.Diagonal.TraceNodePublish
+import Hierarchy.TraceResourceGridScale
+import Hierarchy.TraceNodeBankAdmission
 
 namespace OAI
 /-! # The deterministic registration procedure on the actual terminal guard output -/

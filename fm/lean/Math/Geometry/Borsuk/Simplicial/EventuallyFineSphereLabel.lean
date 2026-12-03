@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.simplicial.UnitRadial
-import geometry.borsuk.simplicial.FineCrossMapMesh
+import Geometry.Borsuk.Simplicial.UnitRadial
+import Geometry.Borsuk.Simplicial.FineCrossMapMesh
 
 namespace OAI
 

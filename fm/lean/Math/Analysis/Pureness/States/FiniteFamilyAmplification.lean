@@ -1,5 +1,5 @@
-import analysis.pureness.cuntz.FiniteMatrixFlattenNaturality
-import analysis.pureness.states.FiniteFamilyNuclearTrace
+import Analysis.Pureness.Cuntz.FiniteMatrixFlattenNaturality
+import Analysis.Pureness.States.FiniteFamilyNuclearTrace
 
 namespace OAI
 noncomputable section

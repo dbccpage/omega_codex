@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Power
-import algebraic_geometry.picard.homomorphisms.Group
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Power
+import AlgebraicGeometry.Picard.Homomorphisms.Group
 
 /-! # Frobenius Level -/
 

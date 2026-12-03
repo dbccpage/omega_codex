@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteMatchedSymbol
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteMatchedSymbol
 
 namespace OAI
 

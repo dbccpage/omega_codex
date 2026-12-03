@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.ColumnTransfer
+import Combinatorics.HoneycombChords.ColumnTransfer
 
 namespace OAI
 

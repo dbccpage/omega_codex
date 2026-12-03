@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFixedTurnClock
-import hierarchy.ProbeStageProgramSize
+import Hierarchy.TaggedWireFixedTurnClock
+import Hierarchy.ProbeStageProgramSize
 
 namespace OAI
 /-! # Instruction text for the eleven physical signed classifier columns -/

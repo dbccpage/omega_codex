@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.FractionalContourRectangles
-import number_theory.joint_dickman.analysis.FractionalPositiveIntegral
+import NumberTheory.JointDickman.Analysis.FractionalContourRectangles
+import NumberTheory.JointDickman.Analysis.FractionalPositiveIntegral
 
 namespace OAI
 

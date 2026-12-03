@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CMOrthonormalFrames
-import representation_theory.theta.adelic.BallGeometryData
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CMOrthonormalFrames
+import RepresentationTheory.Theta.Adelic.BallGeometryData
 
 /-! # Ball Arithmetic -/
 

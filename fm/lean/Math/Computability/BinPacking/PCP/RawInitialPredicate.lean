@@ -1,9 +1,9 @@
 import Mathlib.Computability.Encoding
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Tactic.FinCases
-import computability.bin_packing.pcp.AlphabetRetraction
-import computability.bin_packing.pcp.FiniteGraph
-import computability.bin_packing.reductions.BinaryCoordinates
+import Computability.BinPacking.PCP.AlphabetRetraction
+import Computability.BinPacking.PCP.FiniteGraph
+import Computability.BinPacking.Reductions.BinaryCoordinates
 
 namespace OAI
 

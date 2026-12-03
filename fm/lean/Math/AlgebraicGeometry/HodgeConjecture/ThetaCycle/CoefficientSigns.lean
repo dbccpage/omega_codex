@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.Lagrangians
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Lagrangians
 
 /-! # Coefficient Signs -/
 

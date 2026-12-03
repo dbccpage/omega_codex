@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.relative_cech.Total
-import number_theory.padic_hodge.integral_comparison.presheaf.OrderedCechEdge
-import number_theory.padic_hodge.integral_comparison.supported.OrderedCech
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.Total
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.OrderedCechEdge
+import NumberTheory.PadicHodge.IntegralComparison.Supported.OrderedCech
 
 /-! # Supported Extension -/
 

@@ -1,10 +1,10 @@
-import computability.border_vnp.DiagonalExternalSewNumericName
-import computability.border_vnp.FiniteBottomPaidDictionary
-import computability.border_vnp.PackedSeedBaseCaps
-import computability.border_vnp.PackedBottomBoxScalars
-import computability.border_vnp.PackedBankPublicReplay
-import computability.border_vnp.PackedBankFullProgramFields
-import computability.border_vnp.PackedHistoryNormalizedGridRoutes
+import Computability.BorderVNP.DiagonalExternalSewNumericName
+import Computability.BorderVNP.FiniteBottomPaidDictionary
+import Computability.BorderVNP.PackedSeedBaseCaps
+import Computability.BorderVNP.PackedBottomBoxScalars
+import Computability.BorderVNP.PackedBankPublicReplay
+import Computability.BorderVNP.PackedBankFullProgramFields
+import Computability.BorderVNP.PackedHistoryNormalizedGridRoutes
 
 /-! # Bank and scalar bounds of the routed finite-field seed
 

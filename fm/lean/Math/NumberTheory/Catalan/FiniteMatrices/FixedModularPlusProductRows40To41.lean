@@ -1,6 +1,6 @@
 import Mathlib.Tactic.FinCases
-import number_theory.catalan.finite_matrices.FixedModularPlusInvRows36To47
-import number_theory.catalan.finite_matrices.FixedModularPlusModRows24To35
+import NumberTheory.Catalan.FiniteMatrices.FixedModularPlusInvRows36To47
+import NumberTheory.Catalan.FiniteMatrices.FixedModularPlusModRows24To35
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.RingPullbackMapDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.FunctionsFromAffineFactorization
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointedFamilyFiberConnectedness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.RingPullbackMapDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.FunctionsFromAffineFactorization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointedFamilyFiberConnectedness
 
 /-! # Functions Local Ring Criterion -/
 

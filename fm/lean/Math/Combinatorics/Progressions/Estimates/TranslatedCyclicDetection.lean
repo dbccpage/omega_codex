@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialCyclicDetection
+import Combinatorics.Progressions.Polynomial.PolynomialCyclicDetection
 
 namespace OAI
 

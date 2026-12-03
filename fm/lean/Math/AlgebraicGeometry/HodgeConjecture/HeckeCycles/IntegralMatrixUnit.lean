@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.local.MatrixPivot
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.SymplecticLocal
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Local.MatrixPivot
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.SymplecticLocal
 
 /-! # Integral Matrix Unit -/
 

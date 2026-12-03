@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.LogRenormalization
-import mathematical_physics.boltzmann.branching.VariableSurvival
-import mathematical_physics.boltzmann.collision.VelocityCutoffEntropyError
+import MathematicalPhysics.Boltzmann.Branching.LogRenormalization
+import MathematicalPhysics.Boltzmann.Branching.VariableSurvival
+import MathematicalPhysics.Boltzmann.Collision.VelocityCutoffEntropyError
 
 namespace OAI
 

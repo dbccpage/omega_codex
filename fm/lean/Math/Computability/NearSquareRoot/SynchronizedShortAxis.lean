@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedRestoredDepth
-import computability.near_square_root.SynchronizedRadixLayers
+import Computability.NearSquareRoot.SynchronizedRestoredDepth
+import Computability.NearSquareRoot.SynchronizedRadixLayers
 import Mathlib.Data.Nat.Log
 
 /-! # Uniform finite-layer bound for an arbitrary short axis -/

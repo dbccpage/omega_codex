@@ -1,7 +1,7 @@
-import three_flat.diagonal.SlotImage
-import three_flat.diagonal.CompressorHalfValues
-import three_flat.diagonal.RefreshDemandRows
-import three_flat.diagonal.CompressorLaneSplit
+import ThreeFlat.Diagonal.SlotImage
+import ThreeFlat.Diagonal.CompressorHalfValues
+import ThreeFlat.Diagonal.RefreshDemandRows
+import ThreeFlat.Diagonal.CompressorLaneSplit
 
 namespace OAI
 /-! # Lane changes and numerical consumers of the common graph image -/

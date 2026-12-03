@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FinsuppRepresentationModule
+import GroupTheory.PolycyclicRecognition.Algebra.FinsuppRepresentationModule
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialHeadCoordinates
-import analysis.kadison_similarity.free_product.TracialPropagation
+import Analysis.KadisonSimilarity.Tracial.TracialHeadCoordinates
+import Analysis.KadisonSimilarity.FreeProduct.TracialPropagation
 
 namespace OAI
 

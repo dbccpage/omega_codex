@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.InitialAffineCharts
-import analysis.riesz_rectifiability.surfaces.PlaneDiskLowerArea
+import Analysis.RieszRectifiability.Surfaces.InitialAffineCharts
+import Analysis.RieszRectifiability.Surfaces.PlaneDiskLowerArea
 
 namespace OAI
 

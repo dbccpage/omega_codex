@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.entropy.ControlledSubordinateObservation
-import number_theory.duke_prime_degree.entropy.LowEntropyRadialHeight
-import number_theory.duke_prime_degree.dynamics.TriangularStabilizer
-import number_theory.duke_prime_degree.geometry.UpperRootGlobalCoordinates
+import NumberTheory.DukePrimeDegree.Entropy.ControlledSubordinateObservation
+import NumberTheory.DukePrimeDegree.Entropy.LowEntropyRadialHeight
+import NumberTheory.DukePrimeDegree.Dynamics.TriangularStabilizer
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootGlobalCoordinates
 
 namespace OAI
 

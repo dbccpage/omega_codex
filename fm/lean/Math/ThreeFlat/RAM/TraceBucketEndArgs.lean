@@ -1,5 +1,5 @@
-import three_flat.ram.TraceBucketOperands
-import three_flat.diagonal.TraceBucketRelayFit
+import ThreeFlat.RAM.TraceBucketOperands
+import ThreeFlat.Diagonal.TraceBucketRelayFit
 
 namespace OAI
 /-! # Numerical parameters of the relay bank and hidden-padding rows -/

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.ProjectiveLeafEquality
-import number_theory.duke_prime_degree.geometry.RootPrefixFactorChart
+import NumberTheory.DukePrimeDegree.Geometry.ProjectiveLeafEquality
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixFactorChart
 
 namespace OAI
 

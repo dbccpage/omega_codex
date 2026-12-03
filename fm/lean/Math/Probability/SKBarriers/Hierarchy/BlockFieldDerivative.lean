@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.BlockDerivativeSum
+import Probability.SKBarriers.Hierarchy.BlockDerivativeSum
 
 namespace OAI
 

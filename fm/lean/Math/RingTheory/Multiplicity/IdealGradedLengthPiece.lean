@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.LechHilbertSerre
+import RingTheory.Multiplicity.LechHilbertSerre
 
 namespace OAI
 

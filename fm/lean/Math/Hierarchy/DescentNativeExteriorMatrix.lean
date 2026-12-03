@@ -1,5 +1,5 @@
-import hierarchy.DescentNativeExteriorRows
-import hierarchy.DescentExteriorMatrixPath
+import Hierarchy.DescentNativeExteriorRows
+import Hierarchy.DescentExteriorMatrixPath
 
 namespace OAI
 /-! # The branch's physical cumulative matrix is its one three-flight exterior rotation -/

@@ -1,19 +1,19 @@
-import geometry.surface_immersion.atlas.GridAdjustedIncrement
-import geometry.surface_immersion.correction.GridMeanData
-import geometry.surface_immersion.correction.GridMeanBudgets
-import geometry.surface_immersion.atlas.GridCardinality
-import geometry.surface_immersion.primitive.GridIncrementProfile
-import geometry.surface_immersion.correction.PolynomialFiniteAtlasTrial
-import geometry.surface_immersion.correction.PolynomialTensorReadBudget
-import geometry.surface_immersion.correction.GridFreeMeanIdentity
-import geometry.surface_immersion.atlas.GridIncrementEnvelope
-import geometry.surface_immersion.correction.GridFreeCorrection
-import geometry.surface_immersion.correction.GridGlobalQuadraticCorrection
-import geometry.surface_immersion.correction.GridFreeSupport
-import geometry.surface_immersion.correction.PolynomialAtlasFreeProfile
-import geometry.surface_immersion.atlas.AtlasLinearMapBounds
-import geometry.surface_immersion.atlas.CatalogPhaseBounds
-import geometry.surface_immersion.atlas.FiniteAtlasIncrement
+import Geometry.SurfaceImmersion.Atlas.GridAdjustedIncrement
+import Geometry.SurfaceImmersion.Correction.GridMeanData
+import Geometry.SurfaceImmersion.Correction.GridMeanBudgets
+import Geometry.SurfaceImmersion.Atlas.GridCardinality
+import Geometry.SurfaceImmersion.Primitive.GridIncrementProfile
+import Geometry.SurfaceImmersion.Correction.PolynomialFiniteAtlasTrial
+import Geometry.SurfaceImmersion.Correction.PolynomialTensorReadBudget
+import Geometry.SurfaceImmersion.Correction.GridFreeMeanIdentity
+import Geometry.SurfaceImmersion.Atlas.GridIncrementEnvelope
+import Geometry.SurfaceImmersion.Correction.GridFreeCorrection
+import Geometry.SurfaceImmersion.Correction.GridGlobalQuadraticCorrection
+import Geometry.SurfaceImmersion.Correction.GridFreeSupport
+import Geometry.SurfaceImmersion.Correction.PolynomialAtlasFreeProfile
+import Geometry.SurfaceImmersion.Atlas.AtlasLinearMapBounds
+import Geometry.SurfaceImmersion.Atlas.CatalogPhaseBounds
+import Geometry.SurfaceImmersion.Atlas.FiniteAtlasIncrement
 
 namespace OAI
 

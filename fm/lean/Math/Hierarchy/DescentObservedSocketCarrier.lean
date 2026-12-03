@@ -1,6 +1,6 @@
-import hierarchy.DescentObservedPublicRotorRows
-import hierarchy.DescentMeasuredPublicBoard
-import hierarchy.DescentRotorActualAperture
+import Hierarchy.DescentObservedPublicRotorRows
+import Hierarchy.DescentMeasuredPublicBoard
+import Hierarchy.DescentRotorActualAperture
 
 namespace OAI
 /-! # Recovering the unique original carrier at a physical public rotor socket -/

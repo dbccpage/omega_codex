@@ -1,9 +1,9 @@
-import hierarchy.DescentOrdinaryPriorPad
-import hierarchy.DescentOrdinaryRefsROM
-import hierarchy.DescentOrdinaryBornBook
-import hierarchy.DescentOrdinaryRoleControl
-import hierarchy.DescentOrdinaryGatherOnly
-import hierarchy.DescentPreviousOperandLayout
+import Hierarchy.DescentOrdinaryPriorPad
+import Hierarchy.DescentOrdinaryRefsROM
+import Hierarchy.DescentOrdinaryBornBook
+import Hierarchy.DescentOrdinaryRoleControl
+import Hierarchy.DescentOrdinaryGatherOnly
+import Hierarchy.DescentPreviousOperandLayout
 
 namespace OAI
 /-! # Physical directory of an ordinary successor's original operand books -/

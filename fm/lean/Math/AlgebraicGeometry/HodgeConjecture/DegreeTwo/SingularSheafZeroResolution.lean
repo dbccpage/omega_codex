@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ThomGoodShiftFlasque
-import algebraic_topology.cohomology.singular.StalkExactness
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ThomGoodShiftFlasque
+import AlgebraicTopology.Cohomology.Singular.StalkExactness
 
 /-! # Singular Sheaf Zero Resolution -/
 

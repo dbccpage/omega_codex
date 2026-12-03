@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.AdaptiveAlpha
+import Combinatorics.UniformKServer.AdaptiveAlpha
 
 namespace OAI
 

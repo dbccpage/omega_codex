@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveProgramCompressedPairPaths
+import Computability.VPVNP.LiveProgramCompressedPairPaths
 
 /-!
 # Compressed path occurrences and the native exponent-stage handoff

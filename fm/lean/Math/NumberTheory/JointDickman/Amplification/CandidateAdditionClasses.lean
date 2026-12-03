@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.amplification.AdditionScaleDichotomy
-import number_theory.joint_dickman.amplification.LowCardinalityPartition
-import number_theory.joint_dickman.amplification.SmallCandidateMultiplicity
-import number_theory.joint_dickman.arithmetic.CandidateExceptionalPrimes
+import NumberTheory.JointDickman.Amplification.AdditionScaleDichotomy
+import NumberTheory.JointDickman.Amplification.LowCardinalityPartition
+import NumberTheory.JointDickman.Amplification.SmallCandidateMultiplicity
+import NumberTheory.JointDickman.Arithmetic.CandidateExceptionalPrimes
 
 namespace OAI
 

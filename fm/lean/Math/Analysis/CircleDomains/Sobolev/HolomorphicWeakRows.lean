@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.ComplexWeakGradient
-import analysis.circle_domains.sobolev.HolomorphicScalarEnergy
-import analysis.circle_domains.sobolev.WeakPairL2
+import Analysis.CircleDomains.Sobolev.ComplexWeakGradient
+import Analysis.CircleDomains.Sobolev.HolomorphicScalarEnergy
+import Analysis.CircleDomains.Sobolev.WeakPairL2
 
 namespace OAI
 

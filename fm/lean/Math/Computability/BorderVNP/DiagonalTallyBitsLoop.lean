@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyBits
+import Computability.BorderVNP.DiagonalTallyBits
 
 /-! # Packing every claimed subtotal at its allocated physical destination -/
 

@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.EuclideanForms
+import Analysis.HodgeTheory.Decomposition.EuclideanForms
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-! # Chart Integral -/

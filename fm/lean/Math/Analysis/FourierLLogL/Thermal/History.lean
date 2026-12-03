@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.thermal.Spatial
-import analysis.fourier_l_log_l.dyadic.Node
+import Analysis.FourierLLogL.Thermal.Spatial
+import Analysis.FourierLLogL.Dyadic.Node
 
 /-! # Thermal certificates and tightening -/
 open Function Set Filter

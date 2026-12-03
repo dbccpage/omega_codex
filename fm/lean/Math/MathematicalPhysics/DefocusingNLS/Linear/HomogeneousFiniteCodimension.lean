@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousEssentialContraction
-import mathematical_physics.defocusing_nls.linear.HomogeneousWeakSubsequence
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousEssentialContraction
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousWeakSubsequence
 
 namespace OAI
 

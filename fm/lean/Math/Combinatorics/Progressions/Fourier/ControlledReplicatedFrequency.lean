@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ComparisonAmbient
+import Combinatorics.Progressions.Estimates.ComparisonAmbient
 
 namespace OAI
 

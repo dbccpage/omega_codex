@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.GapCompactness
-import number_theory.arithmetic_groups.lattices.compact.Cover
-import number_theory.arithmetic_groups.lattices.LatticeStabilizers
-import number_theory.arithmetic_groups.lattices.Discrete
+import NumberTheory.ArithmeticGroups.Lattices.GapCompactness
+import NumberTheory.ArithmeticGroups.Lattices.Compact.Cover
+import NumberTheory.ArithmeticGroups.Lattices.LatticeStabilizers
+import NumberTheory.ArithmeticGroups.Lattices.Discrete
 
 /-! # Compact Transport -/
 

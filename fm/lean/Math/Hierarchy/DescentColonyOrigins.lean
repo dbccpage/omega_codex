@@ -1,4 +1,4 @@
-import hierarchy.DescentColonies
+import Hierarchy.DescentColonies
 
 namespace OAI
 /-! # Tracking a propagated split to its actual heavy interval -/

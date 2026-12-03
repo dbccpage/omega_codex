@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.TranslationMajorDetectedPotential
+import Combinatorics.Progressions.Dynamics.TranslationMajorDetectedPotential
 
 namespace OAI
 

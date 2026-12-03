@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.SquarefreeRieszExpansion
-import number_theory.joint_dickman.analysis.SquarefreeRieszPrimitive
-import number_theory.joint_dickman.analysis.RieszLogPolynomial
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszExpansion
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszPrimitive
+import NumberTheory.JointDickman.Analysis.RieszLogPolynomial
 
 namespace OAI
 

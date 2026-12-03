@@ -1,7 +1,7 @@
-import hierarchy.DescentNativeBankLookup
-import hierarchy.DescentResetCableSlots
-import hierarchy.DescentStaticWordColumn
-import hierarchy.DescentPortFlowRAM
+import Hierarchy.DescentNativeBankLookup
+import Hierarchy.DescentResetCableSlots
+import Hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPortFlowRAM
 
 namespace OAI
 /-! # Measured terminal ordinals in the sparse public cable directory -/

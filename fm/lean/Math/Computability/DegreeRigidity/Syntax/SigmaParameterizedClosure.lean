@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.SigmaParameterized
-import computability.degree_rigidity.representation.SourceTheory
+import Computability.DegreeRigidity.Syntax.SigmaParameterized
+import Computability.DegreeRigidity.Representation.SourceTheory
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundMainSuccessorProfilePreservation
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainSuccessorProfilePreservation
 
 namespace OAI
 

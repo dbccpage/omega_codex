@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.open.SquareBaseChange
+import AlgebraicGeometry.Picard.PoincareBundle.Open.SquareBaseChange
 
 /-! # Square Sections -/
 

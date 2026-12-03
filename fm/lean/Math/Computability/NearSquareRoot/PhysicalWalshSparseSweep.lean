@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshPieceRate
-import computability.near_square_root.PhysicalWalshPieceClock
+import Computability.NearSquareRoot.PhysicalWalshPieceRate
+import Computability.NearSquareRoot.PhysicalWalshPieceClock
 
 /-! # Physical time and space for the complete sweep of even Walsh pieces
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.multiplication.Cartesian
-import algebraic_geometry.abelian_moduli.hilbert_construction.multiplication.RationalFibers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Multiplication.Cartesian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Multiplication.RationalFibers
 
 /-! # Geometric Fibers -/
 

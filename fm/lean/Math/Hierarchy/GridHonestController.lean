@@ -1,5 +1,5 @@
-import hierarchy.GridSelector
-import hierarchy.UniversalGrid
+import Hierarchy.GridSelector
+import Hierarchy.UniversalGrid
 
 namespace OAI
 /-! # Reading one grid selector against its fixed evaluator description -/

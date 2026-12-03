@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CompactFamilyBallJetEstimate
-import geometry.nodal_sets.elliptic.RealTranslatedJetEmbedding
+import Geometry.NodalSets.Elliptic.CompactFamilyBallJetEstimate
+import Geometry.NodalSets.Elliptic.RealTranslatedJetEmbedding
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarIssuingRoutes
-import computability.border_vnp.DiagonalCalendarPhysicalPostOperands
-import computability.border_vnp.DiagonalIssuedDataAtRoster
+import Computability.BorderVNP.DiagonalCalendarIssuingRoutes
+import Computability.BorderVNP.DiagonalCalendarPhysicalPostOperands
+import Computability.BorderVNP.DiagonalIssuedDataAtRoster
 
 /-! # Physical post requests on the original issued calendar fields -/
 

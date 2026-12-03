@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.CoarseGrid
-import number_theory.joint_dickman.probability.KernelDenominatorSum
+import NumberTheory.JointDickman.Amplification.CoarseGrid
+import NumberTheory.JointDickman.Probability.KernelDenominatorSum
 
 namespace OAI
 

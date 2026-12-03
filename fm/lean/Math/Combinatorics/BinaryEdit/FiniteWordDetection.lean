@@ -1,7 +1,7 @@
-import combinatorics.binary_edit.FiniteTreeInstantiation
-import combinatorics.binary_edit.FiniteVectorDetection
-import combinatorics.binary_edit.WordFinite
-import combinatorics.binary_edit.FiniteCoordinates
+import Combinatorics.BinaryEdit.FiniteTreeInstantiation
+import Combinatorics.BinaryEdit.FiniteVectorDetection
+import Combinatorics.BinaryEdit.WordFinite
+import Combinatorics.BinaryEdit.FiniteCoordinates
 
 namespace OAI
 

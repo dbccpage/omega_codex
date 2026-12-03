@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.modulus.RadialCellEnergy
-import geometry.cannon.flows.Oscillation
-import geometry.cannon.energy.RawFunction
+import Geometry.Cannon.Modulus.RadialCellEnergy
+import Geometry.Cannon.Flows.Oscillation
+import Geometry.Cannon.Energy.RawFunction
 
 namespace OAI
 

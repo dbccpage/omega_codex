@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryFamilyRefinement
-import combinatorics.edit_approximation.queries.QueryPhysicalProgramCost
-import combinatorics.edit_approximation.queries.QueryFamilyReaderBounds
+import Combinatorics.EditApproximation.Queries.QueryFamilyRefinement
+import Combinatorics.EditApproximation.Queries.QueryPhysicalProgramCost
+import Combinatorics.EditApproximation.Queries.QueryFamilyReaderBounds
 
 namespace OAI
 

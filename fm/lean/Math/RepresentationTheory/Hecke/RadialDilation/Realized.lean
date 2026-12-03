@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.GeometricSpecs
-import representation_theory.hecke.radial_dilation.RepresentativeEmbeddings
+import RepresentationTheory.Hecke.RadialDilation.GeometricSpecs
+import RepresentationTheory.Hecke.RadialDilation.RepresentativeEmbeddings
 
 /-! # Realized -/
 

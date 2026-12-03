@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedLayerEffectiveDispatch
-import computability.near_square_root.PhysicalBoxWalshAccuracy
-import computability.near_square_root.PhysicalBoxWalshFamily
+import Computability.NearSquareRoot.FixedLayerEffectiveDispatch
+import Computability.NearSquareRoot.PhysicalBoxWalshAccuracy
+import Computability.NearSquareRoot.PhysicalBoxWalshFamily
 
 /-! # The selected Walsh command on the row dispatcher's typed inputs -/
 

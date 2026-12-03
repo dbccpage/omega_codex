@@ -1,6 +1,6 @@
-import hierarchy.DescentArchiveCellRead
-import hierarchy.DescentNodeCellRolePage
-import hierarchy.DescentOrdinaryHostPad
+import Hierarchy.DescentArchiveCellRead
+import Hierarchy.DescentNodeCellRolePage
+import Hierarchy.DescentOrdinaryHostPad
 
 namespace OAI
 /-! # Recovering the signed primitive-token row on the compact ordinary host prefix -/

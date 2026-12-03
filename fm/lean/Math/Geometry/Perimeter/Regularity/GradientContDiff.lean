@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.C1MinRegularTest
+import Geometry.Perimeter.Regularity.C1MinRegularTest
 
 namespace OAI
 

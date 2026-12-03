@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalCableOrder
-import hierarchy.DescentTerminalDenseGraphRead
+import Hierarchy.DescentTerminalCableOrder
+import Hierarchy.DescentTerminalDenseGraphRead
 
 namespace OAI
 /-! # Actual group slot starts in the single densely paid terminal bit stream -/

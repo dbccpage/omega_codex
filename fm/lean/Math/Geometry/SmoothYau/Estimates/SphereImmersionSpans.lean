@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.FderivMetricPairing
+import Geometry.SmoothYau.Smoothness.FderivMetricPairing
 
 namespace OAI
 

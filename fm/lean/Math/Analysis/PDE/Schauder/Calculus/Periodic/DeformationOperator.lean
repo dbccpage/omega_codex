@@ -1,8 +1,8 @@
-import analysis.pde.schauder.calculus.deformation.Operator
-import analysis.pde.schauder.calculus.deformation.Periodic
-import analysis.pde.schauder.calculus.TransformedValue
-import analysis.pde.schauder.calculus.LatticeJets
-import analysis.normed.operator.closed_subspace.CalculusClosedSubspace
+import Analysis.PDE.Schauder.Calculus.Deformation.Operator
+import Analysis.PDE.Schauder.Calculus.Deformation.Periodic
+import Analysis.PDE.Schauder.Calculus.TransformedValue
+import Analysis.PDE.Schauder.Calculus.LatticeJets
+import Analysis.Normed.Operator.ClosedSubspace.CalculusClosedSubspace
 
 open Set Module
 open scoped ContDiff

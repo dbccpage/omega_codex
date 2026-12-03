@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.sampling.CirclePhaseSummability
+import Analysis.IrrationalRotation.Sampling.CirclePhaseSummability
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.GraphPowerCompatibilityParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.ParameterPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.ParameterPullbackCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.GraphPowerCompatibilityParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.ParameterPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.ParameterPullbackCoherence
 
 /-! # Graph Power Parameter Restriction -/
 

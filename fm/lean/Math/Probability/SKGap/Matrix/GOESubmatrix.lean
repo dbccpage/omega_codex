@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.matrix.MatrixQuad
-import probability.sk_gap.gaussian.GOEGaussian
-import probability.sk_gap.gaussian.GaussianSquareTail
+import Probability.SKGap.Matrix.MatrixQuad
+import Probability.SKGap.Gaussian.GOEGaussian
+import Probability.SKGap.Gaussian.GaussianSquareTail
 
 namespace OAI
 

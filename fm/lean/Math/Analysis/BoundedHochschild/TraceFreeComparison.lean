@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.PartialIsometryChains
-import analysis.bounded_hochschild.TraceFreeSeparation
-import analysis.bounded_hochschild.CentralComparison
+import Analysis.BoundedHochschild.PartialIsometryChains
+import Analysis.BoundedHochschild.TraceFreeSeparation
+import Analysis.BoundedHochschild.CentralComparison
 
 namespace OAI
 

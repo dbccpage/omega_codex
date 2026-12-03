@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.IntrinsicHodgeMaps
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicHodgeMaps
 
 /-! # Faithfulness -/
 

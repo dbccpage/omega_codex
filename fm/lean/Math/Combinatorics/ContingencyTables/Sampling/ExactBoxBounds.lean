@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.sampling.OriginalTableEnumeration
-import combinatorics.contingency_tables.sampling.ProfileBoxEnumeration
-import combinatorics.contingency_tables.sampling.FirstPaperCorrectionBudget
-import combinatorics.contingency_tables.sampling.RareBranchRuntime
+import Combinatorics.ContingencyTables.Sampling.OriginalTableEnumeration
+import Combinatorics.ContingencyTables.Sampling.ProfileBoxEnumeration
+import Combinatorics.ContingencyTables.Sampling.FirstPaperCorrectionBudget
+import Combinatorics.ContingencyTables.Sampling.RareBranchRuntime
 
 namespace OAI
 

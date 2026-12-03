@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.Proper
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.Proper
 import Mathlib.LinearAlgebra.Prod
 import Mathlib.RingTheory.Localization.Away.Basic
 

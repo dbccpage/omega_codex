@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalRowPlan
+import Hierarchy.DescentTerminalRowPlan
 
 namespace OAI
 /-! # Early paid-site first and last cells of the actual compiled row plan -/

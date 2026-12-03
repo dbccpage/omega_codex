@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedFieldGather
-import hierarchy.DescentCoarseCoordinates
-import computability.vpvnp.LiveHeaderBits
+import Hierarchy.DescentPackedFieldGather
+import Hierarchy.DescentCoarseCoordinates
+import Computability.VPVNP.LiveHeaderBits
 
 namespace OAI
 /-! # Recovering old relative order from the physically remixed binary planes -/

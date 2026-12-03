@@ -1,4 +1,4 @@
-import analysis.strict_means.BoundaryCells
+import Analysis.StrictMeans.BoundaryCells
 
 namespace OAI
 

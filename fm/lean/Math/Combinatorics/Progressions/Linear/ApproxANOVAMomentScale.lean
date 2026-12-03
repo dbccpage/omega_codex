@@ -1,4 +1,4 @@
-import combinatorics.progressions.results.Basic
+import Combinatorics.Progressions.Results.Basic
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.geometry.InnerClmRealRight
-import analysis.hard_sphere.geometry.NormSqIntegral
-import analysis.hard_sphere.geometry.SmoothMultiplier
+import Analysis.HardSphere.Geometry.InnerClmRealRight
+import Analysis.HardSphere.Geometry.NormSqIntegral
+import Analysis.HardSphere.Geometry.SmoothMultiplier
 
 namespace OAI
 

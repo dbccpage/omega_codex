@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.SieveGoldbachLocal
-import number_theory.two_point.bounds.PrimeReciprocalTheorem
+import NumberTheory.TwoPoint.Bounds.SieveGoldbachLocal
+import NumberTheory.TwoPoint.Bounds.PrimeReciprocalTheorem
 
 namespace OAI
 

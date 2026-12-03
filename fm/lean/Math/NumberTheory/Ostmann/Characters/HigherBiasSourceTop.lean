@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HigherBiasSourceScale
-import number_theory.ostmann.characters.RichShellSelection
+import NumberTheory.Ostmann.Characters.HigherBiasSourceScale
+import NumberTheory.Ostmann.Characters.RichShellSelection
 
 namespace OAI
 

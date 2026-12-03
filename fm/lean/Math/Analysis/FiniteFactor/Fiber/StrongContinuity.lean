@@ -1,4 +1,4 @@
-import analysis.finite_factor.BoundedMatrixOperator
+import Analysis.FiniteFactor.BoundedMatrixOperator
 import Mathlib.Topology.MetricSpace.UniformConvergence
 
 namespace OAI

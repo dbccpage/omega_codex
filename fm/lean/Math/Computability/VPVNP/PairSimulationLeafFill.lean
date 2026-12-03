@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationLeafPointers
+import Computability.VPVNP.PairSimulationLeafPointers
 
 /-!
 # Installing a scalar field in the validator's represented stack bank

@@ -1,4 +1,4 @@
-import geometry.hyperbolic_groups.TangentRay
+import Geometry.HyperbolicGroups.TangentRay
 
 namespace OAI
 /-! # Radial clipping in the port graph estimate -/

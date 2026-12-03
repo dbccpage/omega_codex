@@ -1,4 +1,4 @@
-import combinatorics.crossing.PolygonalNormalization
+import Combinatorics.Crossing.PolygonalNormalization
 
 namespace OAI
 

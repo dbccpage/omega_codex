@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ScalarBoundaryMean
+import Analysis.KadisonKastler.ScalarBoundaryMean
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.Inner
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMTurnRoleData
-import hierarchy.TaggedWireOriginalRows
-import hierarchy.TaggedWireVirtualSites
+import Hierarchy.ProtocolRAMTurnRoleData
+import Hierarchy.TaggedWireOriginalRows
+import Hierarchy.TaggedWireVirtualSites
 
 namespace OAI
 /-! # Pointwise native role resolution for every original terminal item -/

@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMProgram
-import computability.near_square_root.InterchangeStageRoute
+import Computability.NearSquareRoot.InterchangeROMProgram
+import Computability.NearSquareRoot.InterchangeStageRoute
 
 /-! # Numbered register banks of a shared rectangle stage -/
 

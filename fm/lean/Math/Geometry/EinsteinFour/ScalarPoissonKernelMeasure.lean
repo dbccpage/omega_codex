@@ -1,4 +1,4 @@
-import geometry.einstein_four.RiemannianVolumePositive
+import Geometry.EinsteinFour.RiemannianVolumePositive
 import Mathlib.MeasureTheory.Measure.OpenPos
 
 namespace OAI

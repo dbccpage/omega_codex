@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.calculus.StronglyConvexVariance
+import Probability.SKBarriers.Calculus.StronglyConvexVariance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.RealWeakGaussian
-import representation_theory.weil.unitary_splitting.WeakCayleyTestCoefficients
+import RepresentationTheory.Weil.UnitarySplitting.RealWeakGaussian
+import RepresentationTheory.Weil.UnitarySplitting.WeakCayleyTestCoefficients
 
 /-! # Real Cayley Schwartz -/
 

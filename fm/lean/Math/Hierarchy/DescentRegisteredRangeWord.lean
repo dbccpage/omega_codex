@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalRangeWord
-import hierarchy.DescentDatedRegisteredPages
+import Hierarchy.DescentOriginalRangeWord
+import Hierarchy.DescentDatedRegisteredPages
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.GraphRounding
+import Computability.VPVNP.GraphRounding
 import Mathlib.Data.Fintype.BigOperators
 
 /-!

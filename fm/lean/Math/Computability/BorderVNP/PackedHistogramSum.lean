@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedScanSpec
+import Computability.BorderVNP.PackedScanSpec
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Order.Fin.Tuple
 import Mathlib.Tactic

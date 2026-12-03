@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RecoveryRandomizedFamily
-import analysis.kadison_kastler.RecoveryRowDrift
-import analysis.kadison_kastler.ComplexRowExtraction
+import Analysis.KadisonKastler.RecoveryRandomizedFamily
+import Analysis.KadisonKastler.RecoveryRowDrift
+import Analysis.KadisonKastler.ComplexRowExtraction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.CharacterFamilyScalars
-import algebraic_geometry.picard.poincare_bundle.ParameterCharacterValues
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterTranslations
+import AlgebraicGeometry.Picard.PoincareBundle.CharacterFamilyScalars
+import AlgebraicGeometry.Picard.PoincareBundle.ParameterCharacterValues
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterTranslations
 
 /-! # Character Family Evaluation -/
 

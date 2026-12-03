@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.EmbeddedMorphismRepresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveProducts
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.PointSectionEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.EmbeddedMorphismRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveProducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.PointSectionEquivalence
 
 /-! # Family Operation Parameters -/
 

@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.HalfspacePullback
+import Analysis.BernoulliCone.HalfspacePullback
 
 namespace OAI
 

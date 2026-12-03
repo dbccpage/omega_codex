@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.OriginalResidualVector
+import Combinatorics.ContingencyTables.Sampling.OriginalResidualVector
 
 namespace OAI
 

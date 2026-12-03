@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSelectedInitialFinalStatistic
-import number_theory.ostmann.arithmetic.MovingNormalizedFinalRate
+import NumberTheory.Ostmann.Arithmetic.MovingSelectedInitialFinalStatistic
+import NumberTheory.Ostmann.Arithmetic.MovingNormalizedFinalRate
 
 namespace OAI
 

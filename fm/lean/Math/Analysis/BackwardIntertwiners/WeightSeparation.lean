@@ -1,4 +1,4 @@
-import analysis.backward_intertwiners.CoefficientSupport
+import Analysis.BackwardIntertwiners.CoefficientSupport
 
 namespace OAI
 

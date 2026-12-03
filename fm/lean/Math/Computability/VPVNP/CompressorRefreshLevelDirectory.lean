@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRefreshPlacementRows
-import computability.vpvnp.CompressorRecordRefreshOldWidths
-import computability.vpvnp.PairTraversalScanDirectory
+import Computability.VPVNP.CompressorRefreshPlacementRows
+import Computability.VPVNP.CompressorRecordRefreshOldWidths
+import Computability.VPVNP.PairTraversalScanDirectory
 
 /-!
 # The selected refresh's immediate-preimage directory

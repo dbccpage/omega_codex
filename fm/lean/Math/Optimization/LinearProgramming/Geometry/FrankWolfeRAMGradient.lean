@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.MatVec
-import optimization.linear_programming.geometry.FrankWolfe
+import Optimization.LinearProgramming.RAM.MatVec
+import Optimization.LinearProgramming.Geometry.FrankWolfe
 
 /-! The fixed RAM call that reads the residual projector and builds the complete gradient array. -/
 namespace OAI

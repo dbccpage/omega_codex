@@ -1,6 +1,6 @@
-import probability.posterior_replicas.information.FiniteStateDensity
-import probability.posterior_replicas.information.GenericInformationBound
-import probability.posterior_replicas.information.StateSide
+import Probability.PosteriorReplicas.Information.FiniteStateDensity
+import Probability.PosteriorReplicas.Information.GenericInformationBound
+import Probability.PosteriorReplicas.Information.StateSide
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceFrequencyFamilyRoots
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedIntegralReplacementMeans
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceFrequencyFamilyRoots
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedIntegralReplacementMeans
 
 namespace OAI
 

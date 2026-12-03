@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.NonemptyTupleFields
+import SetTheory.PartitionPrinciple.Definability.NonemptyTupleFields
 
 namespace OAI
 

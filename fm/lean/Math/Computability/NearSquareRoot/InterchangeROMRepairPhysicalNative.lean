@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSelectedOpenLocal
-import computability.near_square_root.InterchangeROMRepairPhysicalSelectedOpenCases
-import computability.near_square_root.InterchangeROMStageSelectPacked
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSelectedOpenLocal
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSelectedOpenCases
+import Computability.NearSquareRoot.InterchangeROMStageSelectPacked
 
 /-! # The compiled native interchange, with its physical recursive requests -/
 

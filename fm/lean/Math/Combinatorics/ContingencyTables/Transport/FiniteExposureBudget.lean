@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.FinitePrefixVariance
+import Combinatorics.ContingencyTables.Transport.FinitePrefixVariance
 
 namespace OAI
 

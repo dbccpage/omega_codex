@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.ModuleHomSheaf
+import ArithmeticGeometry.OrdinaryLocus.Openness.ModuleHomSheaf
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Module Hom Gluing -/

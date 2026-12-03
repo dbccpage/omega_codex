@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCandidateOriginalPublication
+import Computability.BorderVNP.DiagonalCandidateOriginalPublication
 
 /-! # The entered publication and native writer at a registered candidate -/
 

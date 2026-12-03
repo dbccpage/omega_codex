@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.ProjectivePELFineConstruction
-import algebraic_geometry.abelian_moduli.reference_family.CompatiblePureFineConstruction
-import algebraic_geometry.abelian_moduli.reference_family.ArithmeticRefinement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ProjectivePELFineConstruction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CompatiblePureFineConstruction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ArithmeticRefinement
 
 /-! # Refinement From Auxiliary Model -/
 

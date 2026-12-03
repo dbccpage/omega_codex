@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.FinalExponentialContradiction
-import number_theory.ostmann.construction.SpectatorBulkScale
-import number_theory.ostmann.arithmetic.ArithmeticErrorRates
+import NumberTheory.Ostmann.Construction.FinalExponentialContradiction
+import NumberTheory.Ostmann.Construction.SpectatorBulkScale
+import NumberTheory.Ostmann.Arithmetic.ArithmeticErrorRates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.probability.FinitePMF
-import combinatorics.matching_count.graphs.CompleteGraph
+import Combinatorics.MatchingCount.Probability.FinitePMF
+import Combinatorics.MatchingCount.Graphs.CompleteGraph
 
 namespace OAI
 

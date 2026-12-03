@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalHull
+import Computability.DegreeRigidity.SetModels.InternalHull
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.FullModelLinearity
+import NumberTheory.JointDickman.Amplification.FullModelLinearity
 
 namespace OAI
 

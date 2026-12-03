@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeSharedRowsLoad
+import Computability.BorderVNP.CubeSharedRowsLoad
 
 /-! # Appending the actual seven-word shared transmission record -/
 

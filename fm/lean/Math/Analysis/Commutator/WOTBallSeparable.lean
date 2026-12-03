@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.WOTCompact
+import Analysis.Commutator.WOTCompact
 
 namespace OAI
 

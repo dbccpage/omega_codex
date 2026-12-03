@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionLimitModel
-import analysis.riesz_rectifiability.surfaces.QuantitativeConvexChartContraction
-import analysis.riesz_rectifiability.restart.ActiveRegionChartLift
+import Analysis.RieszRectifiability.Restart.ActiveRegionLimitModel
+import Analysis.RieszRectifiability.Surfaces.QuantitativeConvexChartContraction
+import Analysis.RieszRectifiability.Restart.ActiveRegionChartLift
 
 namespace OAI
 

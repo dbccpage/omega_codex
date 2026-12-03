@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMAddressStep
-import computability.near_square_root.InterchangeROMLegalWord
+import Computability.NearSquareRoot.InterchangeROMAddressStep
+import Computability.NearSquareRoot.InterchangeROMLegalWord
 
 /-! # One effective physical program for a finite word of movements -/
 

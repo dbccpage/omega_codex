@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourcePhysicalShiftedResidual
-import analysis.lipschitz_hilbert.packets.SourceRestrictedPacketAmplitude
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalShiftedResidual
+import Analysis.LipschitzHilbert.Packets.SourceRestrictedPacketAmplitude
 
 namespace OAI
 

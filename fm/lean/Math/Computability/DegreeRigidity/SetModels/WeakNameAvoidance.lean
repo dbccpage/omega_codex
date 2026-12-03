@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.CountableNameAvoidance
-import computability.degree_rigidity.set_models.WeakNameDifference
-import computability.degree_rigidity.representation.GroundGenericRequirements
+import Computability.DegreeRigidity.SetModels.CountableNameAvoidance
+import Computability.DegreeRigidity.SetModels.WeakNameDifference
+import Computability.DegreeRigidity.Representation.GroundGenericRequirements
 
 namespace OAI
 

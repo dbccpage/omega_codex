@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.Staircase
-import analysis.circle_domains.selection.StaircaseMean
+import Analysis.CircleDomains.Selection.Staircase
+import Analysis.CircleDomains.Selection.StaircaseMean
 
 namespace OAI
 

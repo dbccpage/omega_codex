@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.LieScalarSimplicity
+import NumberTheory.Quaternion.Arithmetic.LieScalarSimplicity
 import Mathlib.Algebra.Lie.DirectSum
 
 /-! # Product Lie Ideals -/

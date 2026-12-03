@@ -1,9 +1,9 @@
-import hierarchy.DescentRoleMountSpan
-import hierarchy.DescentNamedEarlyMatrixWord
-import hierarchy.DescentNamedTerminalPointerPins
-import hierarchy.DescentNamedOriginalReplayRead
-import hierarchy.DescentNamedPostEarlyPreflight
-import hierarchy.DescentSnapshotRankCapture
+import Hierarchy.DescentRoleMountSpan
+import Hierarchy.DescentNamedEarlyMatrixWord
+import Hierarchy.DescentNamedTerminalPointerPins
+import Hierarchy.DescentNamedOriginalReplayRead
+import Hierarchy.DescentNamedPostEarlyPreflight
+import Hierarchy.DescentSnapshotRankCapture
 
 namespace OAI
 /-! # The public packet homes and cohort counts on the scheduled terminal execution -/

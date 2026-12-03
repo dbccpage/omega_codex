@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedReportSetup
-import computability.border_vnp.DiagonalLocalReportSetup
+import Computability.BorderVNP.DiagonalSignedReportSetup
+import Computability.BorderVNP.DiagonalLocalReportSetup
 
 /-! # Physical local report rows and the sparse continuation -/
 

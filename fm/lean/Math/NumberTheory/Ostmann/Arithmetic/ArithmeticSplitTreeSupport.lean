@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.ArithmeticSplitData
+import NumberTheory.Ostmann.Arithmetic.ArithmeticSplitData
 
 namespace OAI
 

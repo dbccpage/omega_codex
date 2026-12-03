@@ -1,5 +1,5 @@
-import geometry.einstein_four.ChartConnectionTransition
-import geometry.einstein_four.WeightedConnectionCurvature
+import Geometry.EinsteinFour.ChartConnectionTransition
+import Geometry.EinsteinFour.WeightedConnectionCurvature
 
 namespace OAI
 

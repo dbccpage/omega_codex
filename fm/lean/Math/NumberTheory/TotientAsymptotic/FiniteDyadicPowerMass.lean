@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FinitePowerTail
-import number_theory.totient_asymptotic.FiniteDyadicLogTail
+import NumberTheory.TotientAsymptotic.FinitePowerTail
+import NumberTheory.TotientAsymptotic.FiniteDyadicLogTail
 
 namespace OAI
 

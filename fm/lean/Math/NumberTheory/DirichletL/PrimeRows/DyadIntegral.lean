@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.prime_rows.DyadBound
-import number_theory.dirichlet_l.prime_rows.Measurable
-import number_theory.dirichlet_l.prime_rows.ProfileIntegral
+import NumberTheory.DirichletL.PrimeRows.DyadBound
+import NumberTheory.DirichletL.PrimeRows.Measurable
+import NumberTheory.DirichletL.PrimeRows.ProfileIntegral
 
 namespace OAI
 

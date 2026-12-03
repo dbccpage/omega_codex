@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.TransportCocycle
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.TransportCocycle
 
 /-! # Relation Lift -/
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpTemplateExecution
-import algorithms.subexponential_sat.SubexpCacheArgumentCost
-import algorithms.subexponential_sat.BitProgramSelectedSpace
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpTemplateExecution
+import Algorithms.SubexponentialSAT.SubexpCacheArgumentCost
+import Algorithms.SubexponentialSAT.BitProgramSelectedSpace
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.NormalizedLinearModel
-import geometry.surface_immersion.geometry.CompactPlaneZero
+import Geometry.SurfaceImmersion.Correction.NormalizedLinearModel
+import Geometry.SurfaceImmersion.Geometry.CompactPlaneZero
 
 namespace OAI
 

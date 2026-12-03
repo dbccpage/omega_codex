@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.Array
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.RAM.Array
+import Optimization.LinearProgramming.RAM.Loops
 
 /-! ## In-place backwards move of an overlapping scalar window
 

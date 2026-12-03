@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.Block
-import topology.artin_groups.harmonic.Coset
+import Topology.ArtinGroups.Harmonic.Block
+import Topology.ArtinGroups.Harmonic.Coset
 
 namespace OAI
 

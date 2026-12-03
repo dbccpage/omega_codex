@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialPolynomialNeighborhood
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPolynomialNeighborhood
 
 namespace OAI
 

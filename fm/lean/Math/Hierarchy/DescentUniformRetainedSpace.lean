@@ -1,7 +1,7 @@
-import hierarchy.DescentOriginalPeerRegions
-import hierarchy.DescentDatedRetainedPitches
-import hierarchy.DescentRetainedCalendarAperture
-import hierarchy.DescentInitialArgumentCapacity
+import Hierarchy.DescentOriginalPeerRegions
+import Hierarchy.DescentDatedRetainedPitches
+import Hierarchy.DescentRetainedCalendarAperture
+import Hierarchy.DescentInitialArgumentCapacity
 
 namespace OAI
 /-! # Retained archive address bounds for varying structural heights -/

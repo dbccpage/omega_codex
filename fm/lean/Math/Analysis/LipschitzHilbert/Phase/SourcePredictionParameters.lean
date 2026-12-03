@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceNormalizedDecay
-import analysis.lipschitz_hilbert.phase.SourcePhaseParameters
+import Analysis.LipschitzHilbert.Trees.SourceNormalizedDecay
+import Analysis.LipschitzHilbert.Phase.SourcePhaseParameters
 
 namespace OAI
 

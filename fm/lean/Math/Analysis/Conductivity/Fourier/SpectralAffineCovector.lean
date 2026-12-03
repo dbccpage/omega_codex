@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.geometry.TorusAffineField
-import analysis.conductivity.fourier.TorusSpectralContinuation
+import Analysis.Conductivity.Geometry.TorusAffineField
+import Analysis.Conductivity.Fourier.TorusSpectralContinuation
 
 namespace OAI
 

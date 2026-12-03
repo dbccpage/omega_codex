@@ -1,10 +1,10 @@
 import Mathlib.Algebra.Order.BigOperators.Expect
-import computability.unique_games.gadgets.OrientedBlockKernel
-import computability.unique_games.gadgets.QuotientLemmas
-import computability.unique_games.quadratic.GenericSeparationLemmas
-import computability.unique_games.quadratic.HarmonicLoss
-import computability.unique_games.quadratic.OrientedRestrictionLemmas
-import computability.unique_games.quadratic.TraceDual
+import Computability.UniqueGames.Gadgets.OrientedBlockKernel
+import Computability.UniqueGames.Gadgets.QuotientLemmas
+import Computability.UniqueGames.Quadratic.GenericSeparationLemmas
+import Computability.UniqueGames.Quadratic.HarmonicLoss
+import Computability.UniqueGames.Quadratic.OrientedRestrictionLemmas
+import Computability.UniqueGames.Quadratic.TraceDual
 
 namespace OAI
 

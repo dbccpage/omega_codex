@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.Endpoints
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Endpoints
 
 /-! # Changed Endpoint -/
 

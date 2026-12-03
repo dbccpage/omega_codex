@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.heat.Average
+import Probability.SphericalField.Heat.Average
 
 namespace OAI
 

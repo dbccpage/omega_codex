@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceBanks
-import three_flat.diagonal.TraceWordTests
-import computability.vpvnp.RAMMemory
+import ThreeFlat.Diagonal.TraceBanks
+import ThreeFlat.Diagonal.TraceWordTests
+import Computability.VPVNP.RAMMemory
 
 namespace OAI
 /-! # Joining two native input banks and their static pin maps -/

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.SmoothConvolution
-import measure_theory.falconer.radial.SmoothRadialEstimate
+import MeasureTheory.Falconer.Estimates.SmoothConvolution
+import MeasureTheory.Falconer.Radial.SmoothRadialEstimate
 
 namespace OAI
 

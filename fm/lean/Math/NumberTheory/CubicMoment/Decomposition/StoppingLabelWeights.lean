@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SparseStoppingLabels
-import number_theory.cubic_moment.estimates.LargeTupleCount
+import NumberTheory.CubicMoment.Estimates.SparseStoppingLabels
+import NumberTheory.CubicMoment.Estimates.LargeTupleCount
 
 namespace OAI
 

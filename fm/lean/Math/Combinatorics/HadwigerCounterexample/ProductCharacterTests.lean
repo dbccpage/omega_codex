@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ConditionedCorrelations
+import Combinatorics.HadwigerCounterexample.ConditionedCorrelations
 
 namespace OAI
 

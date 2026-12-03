@@ -1,5 +1,5 @@
-import computability.border_vnp.CellReportRowWidths
-import computability.border_vnp.CellLocalSweepStatic
+import Computability.BorderVNP.CellReportRowWidths
+import Computability.BorderVNP.CellLocalSweepStatic
 
 /-! # Mixed local-load and global-bit-width clock for every actual subtotal row -/
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.CNFNormalization
-import computability.vpvnp.ExactOnePadding
-import computability.vpvnp.Hardness
+import Computability.VPVNP.CNFNormalization
+import Computability.VPVNP.ExactOnePadding
+import Computability.VPVNP.Hardness
 
 /-!
 # Polynomial-size exact-one presentations of VNP families

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ShortSlopeLpRealization
-import analysis.lipschitz_hilbert.estimates.L2Indicator
+import Analysis.LipschitzHilbert.Estimates.ShortSlopeLpRealization
+import Analysis.LipschitzHilbert.Estimates.L2Indicator
 
 namespace OAI
 

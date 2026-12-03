@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.SmoothAffinePairLaw
+import Combinatorics.Progressions.Lattices.SmoothAffinePairLaw
 
 namespace OAI
 

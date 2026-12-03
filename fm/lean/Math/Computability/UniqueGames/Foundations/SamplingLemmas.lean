@@ -4,9 +4,9 @@ import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import computability.unique_games.foundations.Conditioning
-import computability.unique_games.foundations.MixtureLemmas
-import computability.unique_games.foundations.ValueLemmas
+import Computability.UniqueGames.Foundations.Conditioning
+import Computability.UniqueGames.Foundations.MixtureLemmas
+import Computability.UniqueGames.Foundations.ValueLemmas
 
 namespace OAI
 

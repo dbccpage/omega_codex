@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularCoordinates
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularCoordinates
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import Mathlib.Analysis.Calculus.Deriv.Prod
 

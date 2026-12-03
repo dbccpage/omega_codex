@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SparseStoppedBilinear
-import number_theory.cubic_moment.estimates.SparseModelCounting
+import NumberTheory.CubicMoment.Estimates.SparseStoppedBilinear
+import NumberTheory.CubicMoment.Estimates.SparseModelCounting
 
 namespace OAI
 

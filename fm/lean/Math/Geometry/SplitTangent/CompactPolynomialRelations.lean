@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.split_tangent.CompactSetLimits
-import geometry.split_tangent.Basic
-import geometry.split_tangent.PolynomialRelationLocus
+import Geometry.SplitTangent.CompactSetLimits
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.PolynomialRelationLocus
 
 namespace OAI
 

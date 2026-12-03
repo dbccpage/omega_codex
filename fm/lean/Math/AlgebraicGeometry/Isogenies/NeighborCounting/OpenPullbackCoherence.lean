@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.open.Adjunction
-import algebraic_geometry.isogenies.neighbor_counting.NormalizedSquares
+import AlgebraicGeometry.Picard.PoincareBundle.Open.Adjunction
+import AlgebraicGeometry.Isogenies.NeighborCounting.NormalizedSquares
 
 /-! # Open Pullback Coherence -/
 

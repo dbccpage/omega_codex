@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.FiniteThreshold
-import combinatorics.uniform_k_server.FirstHit
-import combinatorics.uniform_k_server.RadiusTail
+import Combinatorics.UniformKServer.FiniteThreshold
+import Combinatorics.UniformKServer.FirstHit
+import Combinatorics.UniformKServer.RadiusTail
 
 namespace OAI
 

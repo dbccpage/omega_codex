@@ -1,5 +1,5 @@
-import analysis.mahler.ExteriorFlux
-import analysis.mahler.OpenHessian
+import Analysis.Mahler.ExteriorFlux
+import Analysis.Mahler.OpenHessian
 
 namespace OAI
 

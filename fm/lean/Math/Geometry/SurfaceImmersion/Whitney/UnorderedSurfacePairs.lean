@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CompactDoublePairs
+import Geometry.SurfaceImmersion.Whitney.CompactDoublePairs
 
 namespace OAI
 

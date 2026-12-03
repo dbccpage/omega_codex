@@ -1,9 +1,9 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.DominantGlobalFrame
-import algebraic_geometry.divisors.line_bundles.line_bundle.GlobalDivisor
-import algebraic_geometry.divisors.line_bundles.proper.PrincipalPullbackProjection
-import algebraic_geometry.divisors.line_bundles.line_bundle.DominantOpenCycle
-import algebraic_geometry.divisors.line_bundles.MorphismRestrictGenericPoint
-import algebraic_geometry.divisors.line_bundles.open.ImmersionNoetherian
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.DominantGlobalFrame
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.GlobalDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Proper.PrincipalPullbackProjection
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.DominantOpenCycle
+import AlgebraicGeometry.Divisors.LineBundles.MorphismRestrictGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.Open.ImmersionNoetherian
 
 /-! # Proper Global Projection -/
 

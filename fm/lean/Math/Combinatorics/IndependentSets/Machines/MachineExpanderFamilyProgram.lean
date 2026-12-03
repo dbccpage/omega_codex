@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineUnaryAffine
-import combinatorics.independent_sets.expansion.ExpanderTableWords
-import combinatorics.independent_sets.machines.MachineExpanderTableProgram
-import combinatorics.independent_sets.machines.MachineAlphabetTransport
+import Combinatorics.IndependentSets.Machines.MachineUnaryAffine
+import Combinatorics.IndependentSets.Expansion.ExpanderTableWords
+import Combinatorics.IndependentSets.Machines.MachineExpanderTableProgram
+import Combinatorics.IndependentSets.Machines.MachineAlphabetTransport
 
 namespace OAI
 

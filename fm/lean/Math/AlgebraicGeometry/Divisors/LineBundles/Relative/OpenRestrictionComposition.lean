@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologySections
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologySections
 
 /-! # Open Restriction Composition -/
 

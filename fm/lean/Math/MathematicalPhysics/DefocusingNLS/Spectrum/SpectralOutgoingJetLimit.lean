@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralOutgoingPolynomialLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralCorrectionLimit
-import mathematical_physics.defocusing_nls.profile.RadialExteriorJetLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralOutgoingPolynomialLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCorrectionLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorJetLimit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.PowerSeriesIs
+import AlgebraicGeometry.Quotients.FiniteDescent.PowerSeriesIs
 import Mathlib.RingTheory.AdicCompletion.AsTensorProduct
 import Mathlib.RingTheory.RingHom.Flat
 

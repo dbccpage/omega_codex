@@ -1,5 +1,5 @@
-import algebra.formal_group.honda.Differential
-import algebra.formal_group.honda.SpecialFiber
+import Algebra.FormalGroup.Honda.Differential
+import Algebra.FormalGroup.Honda.SpecialFiber
 
 namespace OAI
 

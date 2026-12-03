@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.UniformQuadraticLabelCancellation
-import geometry.surface_immersion.geometry.MetricForcedFactorBudgets
+import Geometry.SurfaceImmersion.Geometry.UniformQuadraticLabelCancellation
+import Geometry.SurfaceImmersion.Geometry.MetricForcedFactorBudgets
 
 namespace OAI
 

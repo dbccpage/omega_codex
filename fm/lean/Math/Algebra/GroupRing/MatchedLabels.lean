@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.EntropyStages
-import algebra.group_ring.BlockPropagation
+import Algebra.GroupRing.EntropyStages
+import Algebra.GroupRing.BlockPropagation
 
 namespace OAI
 

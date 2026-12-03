@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.SpecFieldOf
+import AlgebraicGeometry.Divisors.LineBundles.SpecFieldOf
 
 /-! # Fraction Field -/
 

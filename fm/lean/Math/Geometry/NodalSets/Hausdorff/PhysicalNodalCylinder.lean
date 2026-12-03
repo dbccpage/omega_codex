@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.TransverseCylinderVolume
-import geometry.nodal_sets.hausdorff.PhysicalNodalDisk
+import Geometry.NodalSets.Elliptic.TransverseCylinderVolume
+import Geometry.NodalSets.Hausdorff.PhysicalNodalDisk
 
 namespace OAI
 

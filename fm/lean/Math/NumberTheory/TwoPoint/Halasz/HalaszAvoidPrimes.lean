@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszDistinctMoment
+import NumberTheory.TwoPoint.Halasz.HalaszDistinctMoment
 import Mathlib.Data.Nat.Factorization.Basic
 import Mathlib.Data.Nat.Dist
 

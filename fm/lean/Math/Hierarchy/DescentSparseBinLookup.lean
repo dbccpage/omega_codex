@@ -1,5 +1,5 @@
-import hierarchy.DescentSparseBinRAM
-import hierarchy.DescentFirstColonyRAM
+import Hierarchy.DescentSparseBinRAM
+import Hierarchy.DescentFirstColonyRAM
 
 namespace OAI
 /-! # Physical header reads and inverse lookups in the bounded bin directory -/

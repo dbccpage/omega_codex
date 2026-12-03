@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.LongestPaths
+import Combinatorics.Ramsey.CycleClique.Construction.LongestPaths
 
 namespace OAI
 

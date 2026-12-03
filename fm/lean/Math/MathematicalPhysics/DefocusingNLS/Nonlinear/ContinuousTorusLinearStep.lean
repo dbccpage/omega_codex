@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.nonlinear.ContinuousTorusFrame
-import mathematical_physics.defocusing_nls.linear.TorusLinearStep
-import mathematical_physics.defocusing_nls.linear.TorusFrameNormalization
+import MathematicalPhysics.DefocusingNLS.Nonlinear.ContinuousTorusFrame
+import MathematicalPhysics.DefocusingNLS.Linear.TorusLinearStep
+import MathematicalPhysics.DefocusingNLS.Linear.TorusFrameNormalization
 
 namespace OAI
 

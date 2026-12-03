@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AffineModelsAbove
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.OverChartPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AffineModelsAbove
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.OverChartPoints
 
 /-! # Affine Scheme Models -/
 

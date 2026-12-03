@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.FullPathCompactSelection
+import NumberTheory.Jacobsthal.Paths.FullPathCompactSelection
 
 namespace OAI
 

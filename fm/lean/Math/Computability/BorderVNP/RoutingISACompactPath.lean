@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISACompactNative
+import Computability.BorderVNP.RoutingISACompactNative
 
 /-!
 # Replayable paths of the compact directory machine

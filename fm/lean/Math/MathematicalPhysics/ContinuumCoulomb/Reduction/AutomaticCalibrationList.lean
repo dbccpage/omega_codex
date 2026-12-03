@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.AutomaticCalibrationNormalization
-import computability.quantum_factoring.BitStackListMapWith
+import MathematicalPhysics.ContinuumCoulomb.Reduction.AutomaticCalibrationNormalization
+import Computability.QuantumFactoring.BitStackListMapWith
 
 namespace OAI
 

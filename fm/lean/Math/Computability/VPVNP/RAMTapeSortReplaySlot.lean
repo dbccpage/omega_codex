@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSortDecision
-import computability.vpvnp.RAMTapeSortRowAddress
-import computability.vpvnp.RAMSortCost
+import Computability.VPVNP.RAMTapeSortDecision
+import Computability.VPVNP.RAMTapeSortRowAddress
+import Computability.VPVNP.RAMSortCost
 
 /-! # The decoded value and validity of an addressed sorting record
 

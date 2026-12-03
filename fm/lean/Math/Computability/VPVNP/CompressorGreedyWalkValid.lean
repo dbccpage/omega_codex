@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsShrinkGreedyPhases
+import Computability.VPVNP.CompressorRecordsShrinkGreedyPhases
 
 /-!
 # Dispatcher guards for the greedy record readers

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.geometry.FixedBatchTransition
+import Combinatorics.KMedian.Geometry.FixedBatchTransition
 
 namespace OAI
 

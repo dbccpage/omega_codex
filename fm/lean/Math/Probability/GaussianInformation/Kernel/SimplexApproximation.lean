@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.kernel.EnergyBayes
+import Probability.GaussianInformation.Kernel.EnergyBayes
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Metric Set

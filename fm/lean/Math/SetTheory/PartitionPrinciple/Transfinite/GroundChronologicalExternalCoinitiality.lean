@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundInitialExternalChronology
+import SetTheory.PartitionPrinciple.Transfinite.GroundInitialExternalChronology
 
 namespace OAI
 

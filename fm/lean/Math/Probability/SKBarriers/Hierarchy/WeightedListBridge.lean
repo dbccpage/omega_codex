@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.replicas.TripleBaseFactor
+import Probability.SKBarriers.Replicas.TripleBaseFactor
 
 namespace OAI
 

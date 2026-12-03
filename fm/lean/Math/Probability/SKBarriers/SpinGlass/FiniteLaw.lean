@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.dynamics.FiniteMarkovPath
+import Probability.SKBarriers.Dynamics.FiniteMarkovPath
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.MovedConeSupport
-import algebraic_geometry.intersection_theory.projection_formula.ProjectedSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.MovedConeSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProjectedSupport
 
 /-! # Moved Proper Position -/
 

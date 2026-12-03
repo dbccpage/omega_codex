@@ -1,5 +1,5 @@
-import group_theory.thompson.InvariantMean
-import group_theory.thompson.ProbabilityDefects
+import GroupTheory.Thompson.InvariantMean
+import GroupTheory.Thompson.ProbabilityDefects
 import Mathlib.Analysis.LocallyConvex.Separation
 import Mathlib.Analysis.LocallyConvex.WithSeminorms
 import Mathlib.Analysis.Convex.Topology

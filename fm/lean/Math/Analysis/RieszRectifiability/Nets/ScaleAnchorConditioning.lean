@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.OrderedSpanConditioning
+import Analysis.RieszRectifiability.Kernel.OrderedSpanConditioning
 
 namespace OAI
 

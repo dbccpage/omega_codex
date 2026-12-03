@@ -1,9 +1,9 @@
-import hierarchy.DescentTerminalWholeRows
-import hierarchy.DescentTerminalPointerSource
-import hierarchy.DescentTerminalPointerPages
-import hierarchy.DescentPriorOperandTerminal
-import hierarchy.DescentTerminalSignedGrainWord
-import hierarchy.DescentTerminalMaskChannels
+import Hierarchy.DescentTerminalWholeRows
+import Hierarchy.DescentTerminalPointerSource
+import Hierarchy.DescentTerminalPointerPages
+import Hierarchy.DescentPriorOperandTerminal
+import Hierarchy.DescentTerminalSignedGrainWord
+import Hierarchy.DescentTerminalMaskChannels
 
 namespace OAI
 /-! # The last native source is the preceding state, its signed wires and the two pin tables -/

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.fredholm.SurjectiveParametricReduction
+import Geometry.BallPacking.Fredholm.SurjectiveParametricReduction
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorShrinkScheduledTail
-import computability.vpvnp.CompressorShrinkSlotFrame
-import computability.vpvnp.CompressorShrinkSelectedReadback
-import computability.vpvnp.CompressorShrinkTablesPhysical
+import Computability.VPVNP.CompressorShrinkScheduledTail
+import Computability.VPVNP.CompressorShrinkSlotFrame
+import Computability.VPVNP.CompressorShrinkSelectedReadback
+import Computability.VPVNP.CompressorShrinkTablesPhysical
 
 /-!
 # The four published addresses used to read surviving shrink operands

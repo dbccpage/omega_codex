@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedReelEntering
-import hierarchy.DescentNamedWideSourceRows
-import hierarchy.DescentTerminalBranchPaidJoin
+import Hierarchy.DescentNamedReelEntering
+import Hierarchy.DescentNamedWideSourceRows
+import Hierarchy.DescentTerminalBranchPaidJoin
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.SeedNamed

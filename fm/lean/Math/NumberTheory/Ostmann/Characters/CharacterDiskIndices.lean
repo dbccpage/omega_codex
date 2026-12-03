@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.CharacterZeroPartialSums
-import number_theory.ostmann.zero_density.CompletedFiniteLogDerivative
+import NumberTheory.Ostmann.ZeroDensity.CharacterZeroPartialSums
+import NumberTheory.Ostmann.ZeroDensity.CompletedFiniteLogDerivative
 
 namespace OAI
 

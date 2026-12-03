@@ -1,5 +1,5 @@
-import three_flat.ram.ContractionRelocate
-import three_flat.ram.ContractionStartup
+import ThreeFlat.RAM.ContractionRelocate
+import ThreeFlat.RAM.ContractionStartup
 
 namespace OAI
 /-! # Tail entry to the contraction kernel after generating a network -/

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.StructuredMeanValue
-import number_theory.cubic_moment.estimates.OrdinaryMixedSieve
+import NumberTheory.CubicMoment.Estimates.StructuredMeanValue
+import NumberTheory.CubicMoment.Estimates.OrdinaryMixedSieve
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.SourceFixedForm
-import algebraic_geometry.hodge_conjecture.cm_extraction.OneBallAction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SourceFixedForm
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OneBallAction
 
 /-! # Source Fixed Form -/
 

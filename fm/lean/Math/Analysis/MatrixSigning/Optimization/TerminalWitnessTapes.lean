@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.machines.TerminalVectorReplace
+import Analysis.MatrixSigning.Machines.TerminalVectorReplace
 
 namespace OAI
 

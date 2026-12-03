@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamPrivateMeterCallBanks
+import Computability.BorderVNP.TeamPrivateMeterCallBanks
 
 /-! # Complete fixed private code with per-call initialization of the native timer -/
 

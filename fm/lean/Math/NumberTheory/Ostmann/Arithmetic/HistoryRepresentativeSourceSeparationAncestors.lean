@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryRepresentativeSourceSeparationInjective
+import NumberTheory.Ostmann.Arithmetic.HistoryRepresentativeSourceSeparationInjective
 
 namespace OAI
 

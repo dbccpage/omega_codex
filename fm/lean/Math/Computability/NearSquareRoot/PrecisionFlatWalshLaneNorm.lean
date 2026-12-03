@@ -1,4 +1,4 @@
-import computability.near_square_root.PrecisionFlatWalshUnlane
+import Computability.NearSquareRoot.PrecisionFlatWalshUnlane
 
 /-! # Euclidean norms of the physical split and reassembled Walsh banks -/
 

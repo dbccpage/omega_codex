@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.FieldFrobenius
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EndomorphismComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.FieldFrobenius
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EndomorphismComparison
 
 /-! # Frobenius Comparison -/
 

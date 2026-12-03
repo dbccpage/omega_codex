@@ -1,10 +1,10 @@
-import algebraic_geometry.resolution.blowups.global.BoundaryCoefficientSequenceLift
-import algebraic_geometry.resolution.blowups.uniform.ClosedCarrierAtlasLift
-import algebraic_geometry.resolution.blowups.uniform.CanonicalBoundaryComparison
-import algebraic_geometry.resolution.blowups.control_prefix.UniformIsoTransport
-import algebraic_geometry.resolution.blowups.CarrierComparisonIsoComposition
-import algebraic_geometry.resolution.blowups.IncidenceTraceCarrier
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonOpen
+import AlgebraicGeometry.Resolution.Blowups.Global.BoundaryCoefficientSequenceLift
+import AlgebraicGeometry.Resolution.Blowups.Uniform.ClosedCarrierAtlasLift
+import AlgebraicGeometry.Resolution.Blowups.Uniform.CanonicalBoundaryComparison
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.UniformIsoTransport
+import AlgebraicGeometry.Resolution.Blowups.CarrierComparisonIsoComposition
+import AlgebraicGeometry.Resolution.Blowups.IncidenceTraceCarrier
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonOpen
 
 /-! # Coefficient Prefix Lift -/
 

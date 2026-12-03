@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityCouplingAlgebra
+import Probability.InvariantIsing.Cavity.CavityCouplingAlgebra
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import analysis.kadison_similarity.derivation.CyclicSpectralSum
-import analysis.kadison_similarity.representation.RadonNikodymCoordinates
-import analysis.kadison_similarity.representation.L2HilbertSum
-import analysis.kadison_similarity.representation.HilbertSumIsometries
-import analysis.kadison_similarity.representation.L2ScalarIntertwining
+import Analysis.KadisonSimilarity.Derivation.CyclicSpectralSum
+import Analysis.KadisonSimilarity.Representation.RadonNikodymCoordinates
+import Analysis.KadisonSimilarity.Representation.L2HilbertSum
+import Analysis.KadisonSimilarity.Representation.HilbertSumIsometries
+import Analysis.KadisonSimilarity.Representation.L2ScalarIntertwining
 
 namespace OAI
 

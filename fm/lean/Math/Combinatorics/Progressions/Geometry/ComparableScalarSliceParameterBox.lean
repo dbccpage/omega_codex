@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.DenseResidueScalarRectangleGeometry
+import Combinatorics.Progressions.Lattices.DenseResidueScalarRectangleGeometry
 
 namespace OAI
 

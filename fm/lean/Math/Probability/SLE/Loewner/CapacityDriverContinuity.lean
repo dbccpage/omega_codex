@@ -1,4 +1,4 @@
-import probability.sle.loewner.InitialDrivingContinuity
+import Probability.SLE.Loewner.InitialDrivingContinuity
 
 namespace OAI
 

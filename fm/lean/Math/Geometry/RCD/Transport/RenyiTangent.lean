@@ -1,4 +1,4 @@
-import analysis.rcd_heat.WeightedRenyi
+import Analysis.RCDHeat.WeightedRenyi
 import Mathlib.Analysis.Convex.Deriv
 
 namespace OAI

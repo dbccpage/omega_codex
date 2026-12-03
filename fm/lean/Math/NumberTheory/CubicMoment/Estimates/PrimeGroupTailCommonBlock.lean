@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeGroupTailCommonRow
-import number_theory.cubic_moment.estimates.HeightGramContinuity
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailCommonRow
+import NumberTheory.CubicMoment.Estimates.HeightGramContinuity
 
 namespace OAI
 

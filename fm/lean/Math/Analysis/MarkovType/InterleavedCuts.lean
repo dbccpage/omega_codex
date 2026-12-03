@@ -1,4 +1,4 @@
-import analysis.markov_type.EndNorm
+import Analysis.MarkovType.EndNorm
 
 namespace OAI
 

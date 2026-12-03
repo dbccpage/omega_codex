@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SelectedAlphabetPressure
-import probability.invariant_ising.core.FiniteTypePressure
+import Probability.InvariantIsing.Spectral.SelectedAlphabetPressure
+import Probability.InvariantIsing.Core.FiniteTypePressure
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.cech.Signs
-import algebraic_geometry.hilbert_scheme.presentations.LaurentMonomials
-import algebraic_geometry.hilbert_scheme.presentations.KillVariables
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.Signs
+import AlgebraicGeometry.HilbertScheme.Presentations.LaurentMonomials
+import AlgebraicGeometry.HilbertScheme.Presentations.KillVariables
 import Mathlib.Data.Finset.Image
 
 /-! # Variable Embedding -/

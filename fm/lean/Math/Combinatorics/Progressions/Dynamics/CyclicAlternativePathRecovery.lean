@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CyclicOrdinaryShiftBranches
+import Combinatorics.Progressions.Estimates.CyclicOrdinaryShiftBranches
 
 namespace OAI
 

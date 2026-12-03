@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.coordinates.RoundDisk
-import geometry.isometric_immersion.immersions.CompactBoundaryExtremum
-import geometry.isometric_immersion.immersions.RankOne2
+import Geometry.IsometricImmersion.Coordinates.RoundDisk
+import Geometry.IsometricImmersion.Immersions.CompactBoundaryExtremum
+import Geometry.IsometricImmersion.Immersions.RankOne2
 
 namespace OAI
 

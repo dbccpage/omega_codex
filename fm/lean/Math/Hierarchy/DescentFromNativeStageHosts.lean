@@ -1,5 +1,5 @@
-import hierarchy.DescentFromSplitStageHosts
-import hierarchy.DescentNativeSocketScale
+import Hierarchy.DescentFromSplitStageHosts
+import Hierarchy.DescentNativeSocketScale
 
 namespace OAI
 /-! # Oracle descent at the exact local port, terminal bin and source copy counts -/

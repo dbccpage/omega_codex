@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.ReplacementPairRecovery
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementPairRecovery
 
 /-! # Transport of the canonical cut pairing to another map presentation -/
 

@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.QuarticCertificates
+import Probability.GaussianPropeller.QuarticCertificates
 
 namespace OAI
 

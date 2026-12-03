@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.ScoreSlots
-import probability.log_concave.jet_estimates.ForestTensor
+import Probability.LogConcave.Sampling.ScoreSlots
+import Probability.LogConcave.JetEstimates.ForestTensor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FamilyPicardCharacters
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CoverDenseSurjectivity
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FamilyPicardCharacters
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CoverDenseSurjectivity
 
 /-! # Picard -/
 

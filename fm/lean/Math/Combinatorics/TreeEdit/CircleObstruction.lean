@@ -1,5 +1,5 @@
-import combinatorics.tree_edit.SampledSpectrum
-import combinatorics.tree_edit.PrimeSupply
+import Combinatorics.TreeEdit.SampledSpectrum
+import Combinatorics.TreeEdit.PrimeSupply
 
 namespace OAI
 

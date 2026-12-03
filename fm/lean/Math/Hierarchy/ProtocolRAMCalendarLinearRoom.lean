@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageRecordSpace
+import Hierarchy.ProbeStageRecordSpace
 
 namespace OAI
 /-! # Address capacity for linear-sized calendar tables -/

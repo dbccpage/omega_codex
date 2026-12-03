@@ -1,5 +1,5 @@
-import computability.vpvnp.CubeFilling
-import computability.vpvnp.SpectralGeometry
+import Computability.VPVNP.CubeFilling
+import Computability.VPVNP.SpectralGeometry
 
 /-!
 # The star estimate for cube corners in a CAT(0) space

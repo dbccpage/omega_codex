@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.reference.SupportedCycleRelativeClass
-import algebraic_geometry.complex_multiplication.RelativeDualAbsoluteExtension
-import algebraic_geometry.complex_multiplication.RelativeAbsoluteTopPullback
-import algebraic_geometry.complex_multiplication.reference.BettiBridge
+import AlgebraicGeometry.ComplexMultiplication.Reference.SupportedCycleRelativeClass
+import AlgebraicGeometry.ComplexMultiplication.RelativeDualAbsoluteExtension
+import AlgebraicGeometry.ComplexMultiplication.RelativeAbsoluteTopPullback
+import AlgebraicGeometry.ComplexMultiplication.Reference.BettiBridge
 
 /-! # Cycle Relative Absolute -/
 

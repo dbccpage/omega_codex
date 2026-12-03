@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.FieldSectionSpanning
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.LinearCombinationNonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.FieldExtensionReflection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.FieldSectionSpanning
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.LinearCombinationNonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.FieldExtensionReflection
 
 /-! # Degree Generation Field Descent -/
 

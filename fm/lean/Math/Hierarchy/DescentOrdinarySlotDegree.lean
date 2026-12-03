@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSlotIndex
-import hierarchy.DescentCapacityCalendar
+import Hierarchy.DescentResetSlotIndex
+import Hierarchy.DescentCapacityCalendar
 
 namespace OAI
 /-! The public capacity digit and host degree at each position in one reset period. -/

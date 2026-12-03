@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SeparateGroupClosure
+import GroupTheory.PolycyclicRecognition.Algebra.SeparateGroupClosure
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_overgroups.DoubleEffective
-import group_theory.simple_overgroups.SemanticActionMonoid
-import group_theory.simple_overgroups.SemanticActions
-import group_theory.simple_overgroups.SemanticDouble
+import GroupTheory.SimpleOvergroups.DoubleEffective
+import GroupTheory.SimpleOvergroups.SemanticActionMonoid
+import GroupTheory.SimpleOvergroups.SemanticActions
+import GroupTheory.SimpleOvergroups.SemanticDouble
 
 namespace OAI
 

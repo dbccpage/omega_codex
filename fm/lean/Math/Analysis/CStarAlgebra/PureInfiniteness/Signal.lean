@@ -1,4 +1,4 @@
-import analysis.c_star_algebra.pure_infiniteness.IdealComparison
+import Analysis.CStarAlgebra.PureInfiniteness.IdealComparison
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.sle.geometry.PhysicalCenteredWeights
-import probability.sle.mass.CompactLevelMoments
-import probability.sle.angle.TargetPotentialMeasurability
+import Probability.SLE.Geometry.PhysicalCenteredWeights
+import Probability.SLE.Mass.CompactLevelMoments
+import Probability.SLE.Angle.TargetPotentialMeasurability
 
 namespace OAI
 

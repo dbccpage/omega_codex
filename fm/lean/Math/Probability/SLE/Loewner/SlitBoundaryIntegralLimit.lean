@@ -1,4 +1,4 @@
-import probability.sle.loewner.SlitReflectedInterior
+import Probability.SLE.Loewner.SlitReflectedInterior
 
 namespace OAI
 

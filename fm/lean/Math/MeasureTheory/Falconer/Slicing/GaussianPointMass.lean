@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianPointBound
+import MeasureTheory.Falconer.Slicing.GaussianPointBound
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.ConditionalFamilyLaws
-import group_theory.simple_amenable.central_covers.GlobalAlignedCentrality
-import group_theory.simple_amenable.polygon_geometry.OffsetFrames
+import GroupTheory.SimpleAmenable.CentralCovers.ConditionalFamilyLaws
+import GroupTheory.SimpleAmenable.CentralCovers.GlobalAlignedCentrality
+import GroupTheory.SimpleAmenable.PolygonGeometry.OffsetFrames
 
 namespace OAI
 

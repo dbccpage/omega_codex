@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.taming_compatibility.currents.NormalDistribution
-import geometry.taming_compatibility.differential_forms.TestEvaluation
-import geometry.taming_compatibility.currents.DistributionEvaluation
-import geometry.taming_compatibility.differential_forms.RawTest
+import Geometry.TamingCompatibility.Currents.NormalDistribution
+import Geometry.TamingCompatibility.DifferentialForms.TestEvaluation
+import Geometry.TamingCompatibility.Currents.DistributionEvaluation
+import Geometry.TamingCompatibility.DifferentialForms.RawTest
 
 namespace OAI
 

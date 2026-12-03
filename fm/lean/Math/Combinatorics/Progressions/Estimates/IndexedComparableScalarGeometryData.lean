@@ -1,7 +1,7 @@
-import combinatorics.progressions.geometry.CanonicalScalarParameterBox
-import combinatorics.progressions.geometry.IndexedComparableScalarParameterBox
-import combinatorics.progressions.lattices.AffineCommonReferenceBudget
-import combinatorics.progressions.sampling.SelectedPhysicalGridBudget
+import Combinatorics.Progressions.Geometry.CanonicalScalarParameterBox
+import Combinatorics.Progressions.Geometry.IndexedComparableScalarParameterBox
+import Combinatorics.Progressions.Lattices.AffineCommonReferenceBudget
+import Combinatorics.Progressions.Sampling.SelectedPhysicalGridBudget
 
 namespace OAI
 

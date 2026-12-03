@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedDescriptorInputs
+import Computability.BorderVNP.PackedDescriptorInputs
 
 /-! # Boolean interval clipping on the physical sparse cable table
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalBranchEstimates
+import Analysis.HardSphere.Allocation.PhysicalBranchEstimates
 
 namespace OAI
 

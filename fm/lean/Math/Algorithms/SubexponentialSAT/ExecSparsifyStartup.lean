@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecCNFCodeTransport
-import algorithms.subexponential_sat.ExecSparsifyEncoding
-import algorithms.subexponential_sat.SubexpNormalizationCorrectness
-import algorithms.subexponential_sat.CandidatePrepareProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecCNFCodeTransport
+import Algorithms.SubexponentialSAT.ExecSparsifyEncoding
+import Algorithms.SubexponentialSAT.SubexpNormalizationCorrectness
+import Algorithms.SubexponentialSAT.CandidatePrepareProgram
 
 namespace OAI.Algorithms
 

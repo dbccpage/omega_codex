@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.ChartSobolevAlgebra
+import Geometry.PrescribedRicci.ChartSobolevAlgebra
 
 namespace OAI
 

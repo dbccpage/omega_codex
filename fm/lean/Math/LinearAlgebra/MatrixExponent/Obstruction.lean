@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.Rectangle
-import linear_algebra.matrix_exponent.routing.Square
-import linear_algebra.matrix_exponent.routing.Dual
-import linear_algebra.matrix_exponent.tagged.Reduction
-import linear_algebra.matrix_exponent.Iteration
-import linear_algebra.matrix_exponent.shaving.Network
+import LinearAlgebra.MatrixExponent.Rectangle
+import LinearAlgebra.MatrixExponent.Routing.Square
+import LinearAlgebra.MatrixExponent.Routing.Dual
+import LinearAlgebra.MatrixExponent.Tagged.Reduction
+import LinearAlgebra.MatrixExponent.Iteration
+import LinearAlgebra.MatrixExponent.Shaving.Network
 
 /-!
 # The two alternatives on the spectral space

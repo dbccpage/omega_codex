@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.pulses.ForcingCoefficientSign
-import geometry.isometric_immersion.pulses.PulseMoment
+import Geometry.IsometricImmersion.Pulses.ForcingCoefficientSign
+import Geometry.IsometricImmersion.Pulses.PulseMoment
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 

@@ -1,4 +1,4 @@
-import analysis.cotype.BConvexity
+import Analysis.Cotype.BConvexity
 
 namespace OAI
 

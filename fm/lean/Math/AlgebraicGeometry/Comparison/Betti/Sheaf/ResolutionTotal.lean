@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.sheaf.CechStalk
-import algebraic_geometry.comparison.betti.sheaf.StalkQuasiIso
-import algebraic_geometry.comparison.betti.TotalComplexDegreeZero
+import AlgebraicGeometry.Comparison.Betti.Sheaf.CechStalk
+import AlgebraicGeometry.Comparison.Betti.Sheaf.StalkQuasiIso
+import AlgebraicGeometry.Comparison.Betti.TotalComplexDegreeZero
 
 /-! # Resolution Total -/
 

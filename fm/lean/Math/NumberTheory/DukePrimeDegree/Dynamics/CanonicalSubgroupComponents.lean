@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.LatticeInvariantVersions
-import number_theory.duke_prime_degree.geometry.NormalizerKernelCovariance
+import NumberTheory.DukePrimeDegree.Dynamics.LatticeInvariantVersions
+import NumberTheory.DukePrimeDegree.Geometry.NormalizerKernelCovariance
 
 namespace OAI
 

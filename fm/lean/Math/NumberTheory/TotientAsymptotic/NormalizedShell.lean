@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.AdditiveShellUnion
-import number_theory.totient_asymptotic.TailCutScale
+import NumberTheory.TotientAsymptotic.AdditiveShellUnion
+import NumberTheory.TotientAsymptotic.TailCutScale
 
 namespace OAI
 

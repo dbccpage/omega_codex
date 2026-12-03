@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationMapConsistency
+import Computability.VPVNP.PairSimulationMapConsistency
 
 /-!
 # Scanning a resident field for the cursor routing constraints

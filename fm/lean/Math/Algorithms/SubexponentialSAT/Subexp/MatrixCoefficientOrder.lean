@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.MatrixImageServices
-import algorithms.subexponential_sat.subexp.ConstructivePacking
-import algorithms.subexponential_sat.subexp.BlockwiseEnumeration
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.MatrixImageServices
+import Algorithms.SubexponentialSAT.Subexp.ConstructivePacking
+import Algorithms.SubexponentialSAT.Subexp.BlockwiseEnumeration
 
 namespace OAI.Algorithms
 

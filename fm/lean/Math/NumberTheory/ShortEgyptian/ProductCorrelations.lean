@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.BilinearProducts
+import NumberTheory.ShortEgyptian.BilinearProducts
 
 namespace OAI
 

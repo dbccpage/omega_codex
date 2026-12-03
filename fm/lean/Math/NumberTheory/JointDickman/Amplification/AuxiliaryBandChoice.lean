@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.AuxiliaryBandCount
+import NumberTheory.JointDickman.Amplification.AuxiliaryBandCount
 
 namespace OAI
 

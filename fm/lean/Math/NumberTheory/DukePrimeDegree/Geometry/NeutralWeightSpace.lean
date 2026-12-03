@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.NeutralDiagonal
+import NumberTheory.DukePrimeDegree.Geometry.NeutralDiagonal
 import Mathlib.MeasureTheory.Measure.Haar.Basic
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 

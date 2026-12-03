@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.lattices.SemidirectUniformLattice
+import GroupTheory.PolycyclicRecognition.Lattices.SemidirectUniformLattice
 
 namespace OAI
 

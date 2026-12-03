@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.LocalParametricJets
-import algebraic_geometry.hodge_conjecture.theta_cycle.SmoothConvergence
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.LocalParametricJets
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SmoothConvergence
 
 /-! # Local Parametric Forms -/
 

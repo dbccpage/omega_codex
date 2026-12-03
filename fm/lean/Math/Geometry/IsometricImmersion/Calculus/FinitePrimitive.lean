@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.energy.WeightPrimitive
+import Geometry.IsometricImmersion.Energy.WeightPrimitive
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CollarExtension
+import Analysis.CircleDomains.Topology.CollarExtension
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.Topology.Order.OrderClosed

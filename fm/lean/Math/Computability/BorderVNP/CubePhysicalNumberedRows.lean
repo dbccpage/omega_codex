@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalNativeNumbering
+import Computability.BorderVNP.DiagonalNativeNumbering
 
 /-! # Physical subtotal arrays in the native batch, grammar and scalar coordinates -/
 

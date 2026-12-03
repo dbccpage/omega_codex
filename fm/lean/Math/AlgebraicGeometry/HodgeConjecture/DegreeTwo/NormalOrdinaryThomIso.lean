@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.degree_two.NormalSourceSheafComparison
-import algebraic_geometry.hodge_conjecture.degree_two.SupportCupForget
-import algebraic_topology.duality.poincare.CapRelativeTrace
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologyExtensionNaturality
-import algebraic_geometry.hodge_conjecture.degree_two.OrdinaryHomeomorphCohomology
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalSourceSheafComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportCupForget
+import AlgebraicTopology.Duality.Poincare.CapRelativeTrace
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologyExtensionNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.OrdinaryHomeomorphCohomology
 
 /-! # Normal Ordinary Thom Iso -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.SplitSelfPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.TranslationLabels
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.ProductLabels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.SplitSelfPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.TranslationLabels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.ProductLabels
 
 /-! # Torsor Labels -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalPrimitiveCover
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalTransitionLattice
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalPrimitiveCover
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalTransitionLattice
 import Mathlib.LinearAlgebra.StdBasis
 
 /-! # Integral Primitive Cover -/

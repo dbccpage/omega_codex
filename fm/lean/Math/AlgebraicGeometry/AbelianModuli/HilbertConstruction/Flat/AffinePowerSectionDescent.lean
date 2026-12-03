@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.AffineSectionSpanning
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.SectionNonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.LinearCombinationNonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.PowerBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.PowerStability
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.AffineSectionSpanning
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.SectionNonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.LinearCombinationNonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.PowerBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.PowerStability
 import Mathlib.AlgebraicGeometry.Morphisms.UnderlyingMap
 
 /-! # Affine Power Section Descent -/

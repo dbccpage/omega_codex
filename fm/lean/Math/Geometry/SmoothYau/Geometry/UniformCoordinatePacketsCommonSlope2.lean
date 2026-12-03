@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.RealImagCovector
-import geometry.smooth_yau.limits.CompactNormalImageNeighborhood
+import Geometry.SmoothYau.Estimates.RealImagCovector
+import Geometry.SmoothYau.Limits.CompactNormalImageNeighborhood
 
 namespace OAI
 

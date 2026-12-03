@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.matching_count.sampling.Plan
-import combinatorics.matching_count.sampling.TreeDPCount
-import combinatorics.matching_count.machines.TreeFastLookup
-import combinatorics.matching_count.complexity.TreeCostMeasure
-import combinatorics.matching_count.complexity.TreeCostTactic
+import Combinatorics.MatchingCount.Sampling.Plan
+import Combinatorics.MatchingCount.Sampling.TreeDPCount
+import Combinatorics.MatchingCount.Machines.TreeFastLookup
+import Combinatorics.MatchingCount.Complexity.TreeCostMeasure
+import Combinatorics.MatchingCount.Complexity.TreeCostTactic
 
 namespace OAI
 

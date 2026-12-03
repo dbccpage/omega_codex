@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.poincare_bundle.ExternalTensorSymmetry
-import algebraic_geometry.picard.poincare_bundle.FixedFiberSymmetry
-import algebraic_geometry.picard.poincare_bundle.tensor.NormalizedRestriction
-import algebraic_geometry.picard.poincare_bundle.RigidifiedFormulaEquivariance
-import algebraic_geometry.picard.poincare_bundle.line.Comparison
+import AlgebraicGeometry.Picard.PoincareBundle.ExternalTensorSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.FixedFiberSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.NormalizedRestriction
+import AlgebraicGeometry.Picard.PoincareBundle.RigidifiedFormulaEquivariance
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Comparison
 
 /-! # Inducing Formula Symmetry -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.segre.OpenRatioSections
+import AlgebraicGeometry.HilbertScheme.Presentations.Segre.OpenRatioSections
 
 /-! # Open Ratio Pullback -/
 

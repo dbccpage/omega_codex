@@ -1,10 +1,10 @@
-import mathematical_physics.boltzmann.collision.AxialJointAnalytic
-import mathematical_physics.boltzmann.collision.AxialSecondMismatch
-import mathematical_physics.boltzmann.collision.GaussianFrequency
-import mathematical_physics.boltzmann.collision.SheetIntervals
-import mathematical_physics.boltzmann.jets.JetEnvelopeTimeIntegral
-import mathematical_physics.boltzmann.jets.JetSupersolutions
-import mathematical_physics.boltzmann.jets.JetProfiles
+import MathematicalPhysics.Boltzmann.Collision.AxialJointAnalytic
+import MathematicalPhysics.Boltzmann.Collision.AxialSecondMismatch
+import MathematicalPhysics.Boltzmann.Collision.GaussianFrequency
+import MathematicalPhysics.Boltzmann.Collision.SheetIntervals
+import MathematicalPhysics.Boltzmann.Jets.JetEnvelopeTimeIntegral
+import MathematicalPhysics.Boltzmann.Jets.JetSupersolutions
+import MathematicalPhysics.Boltzmann.Jets.JetProfiles
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

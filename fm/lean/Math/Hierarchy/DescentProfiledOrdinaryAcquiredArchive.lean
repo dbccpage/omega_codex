@@ -1,6 +1,6 @@
-import hierarchy.DescentProfiledOrdinaryArchivePlaces
-import hierarchy.DescentProfiledOrdinaryArchiveSpans
-import hierarchy.DescentProfiledOrdinaryBasicPrimitive
+import Hierarchy.DescentProfiledOrdinaryArchivePlaces
+import Hierarchy.DescentProfiledOrdinaryArchiveSpans
+import Hierarchy.DescentProfiledOrdinaryBasicPrimitive
 
 namespace OAI
 /-! # The complete returned archive on an ordinary selected date -/

@@ -1,4 +1,4 @@
-import measure_theory.kakeya.HausdorffCovers
+import MeasureTheory.Kakeya.HausdorffCovers
 
 open Set _root_.MeasureTheory Metric Filter
 open scoped ENNReal Topology

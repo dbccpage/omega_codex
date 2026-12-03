@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionChirpTable
-import computability.near_square_root.PrecisionInvSqrtWord
-import computability.near_square_root.PrecisionChirpAccumulator
+import Computability.NearSquareRoot.PrecisionChirpTable
+import Computability.NearSquareRoot.PrecisionInvSqrtWord
+import Computability.NearSquareRoot.PrecisionChirpAccumulator
 
 /-! # Summation and scaling of fixed-point chirp rows
 

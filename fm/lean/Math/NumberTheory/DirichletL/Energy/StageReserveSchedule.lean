@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.StageReserve
-import number_theory.dirichlet_l.energy.WidthSchedule
+import NumberTheory.DirichletL.Energy.StageReserve
+import NumberTheory.DirichletL.Energy.WidthSchedule
 
 namespace OAI
 

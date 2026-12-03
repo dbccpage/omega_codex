@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.PointRecoveryFromEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.LevelIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.PointRecoveryFromEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.LevelIso
 
 /-! # Point Recovery From Level -/
 

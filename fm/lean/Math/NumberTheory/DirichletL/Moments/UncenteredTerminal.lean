@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.TerminalEnergy
-import number_theory.dirichlet_l.moments.AbsoluteEnergy
+import NumberTheory.DirichletL.Moments.TerminalEnergy
+import NumberTheory.DirichletL.Moments.AbsoluteEnergy
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ProductCoefficientMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProductSegreTwisting
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProjectiveBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.TwistingBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ProductCoefficientMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProductSegreTwisting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProjectiveBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.TwistingBundle
 
 /-! # Section Product Segre -/
 

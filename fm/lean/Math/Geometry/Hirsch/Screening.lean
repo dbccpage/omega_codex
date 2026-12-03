@@ -1,4 +1,4 @@
-import geometry.hirsch.JointGates
+import Geometry.Hirsch.JointGates
 
 noncomputable section
 

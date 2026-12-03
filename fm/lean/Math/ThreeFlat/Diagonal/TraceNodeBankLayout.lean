@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalNodeBankLayout
+import ThreeFlat.Diagonal.PhysicalNodeBankLayout
 
 namespace OAI
 /-! # Fixed machine addresses of the compact trace-node publisher -/

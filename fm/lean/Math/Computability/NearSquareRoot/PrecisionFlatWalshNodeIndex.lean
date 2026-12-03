@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshNode
+import Computability.NearSquareRoot.PhysicalWalshNode
 
 /-! # Coordinates of a physical nonterminal Walsh node -/
 

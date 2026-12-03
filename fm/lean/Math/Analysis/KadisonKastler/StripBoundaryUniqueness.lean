@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.HorizontalStripGluing
+import Analysis.KadisonKastler.HorizontalStripGluing
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Analysis.Complex.ReImTopology
 

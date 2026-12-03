@@ -1,8 +1,8 @@
-import hierarchy.DescentClosedProgramArgument
-import hierarchy.DescentInstalledPortKeys
-import hierarchy.DescentCalendarPublicSocketField
-import hierarchy.DescentRotorApertureLane
-import hierarchy.DescentRotorActualAperture
+import Hierarchy.DescentClosedProgramArgument
+import Hierarchy.DescentInstalledPortKeys
+import Hierarchy.DescentCalendarPublicSocketField
+import Hierarchy.DescentRotorApertureLane
+import Hierarchy.DescentRotorActualAperture
 
 namespace OAI
 /-! The public source leg of an occupied good rotor tap has the original

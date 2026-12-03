@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.Resolvent
+import Analysis.DirectCrouzeix.Resolvent
 
 namespace OAI
 

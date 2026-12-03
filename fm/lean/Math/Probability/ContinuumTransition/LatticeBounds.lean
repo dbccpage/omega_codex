@@ -1,4 +1,4 @@
-import probability.continuum_transition.CellEnergy
+import Probability.ContinuumTransition.CellEnergy
 
 namespace OAI
 

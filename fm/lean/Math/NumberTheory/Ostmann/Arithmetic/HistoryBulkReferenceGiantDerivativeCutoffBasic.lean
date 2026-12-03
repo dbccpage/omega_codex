@@ -1,8 +1,8 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceGiantDerivativeBasic
-import number_theory.ostmann.arithmetic.HistoryGiantPriorGridMixed
-import number_theory.ostmann.arithmetic.HistoryGiantPriorGridPrime
-import number_theory.ostmann.arithmetic.HistoryRepeatedSmoothPullback
-import number_theory.ostmann.arithmetic.HistorySmoothWeightDerivConstants
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceGiantDerivativeBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorGridMixed
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorGridPrime
+import NumberTheory.Ostmann.Arithmetic.HistoryRepeatedSmoothPullback
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightDerivConstants
 
 namespace OAI
 

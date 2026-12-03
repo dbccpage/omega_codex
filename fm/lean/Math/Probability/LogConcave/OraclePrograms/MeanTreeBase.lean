@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.oracle_programs.CircuitParameters
-import probability.log_concave.oracle_programs.MeanSize
-import probability.log_concave.numerics.BaseVariationCenters
+import Probability.LogConcave.OraclePrograms.CircuitParameters
+import Probability.LogConcave.OraclePrograms.MeanSize
+import Probability.LogConcave.Numerics.BaseVariationCenters
 
 namespace OAI
 

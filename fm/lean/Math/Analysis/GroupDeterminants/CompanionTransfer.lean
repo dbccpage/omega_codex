@@ -1,4 +1,4 @@
-import analysis.group_determinants.ProjectionCriterion
+import Analysis.GroupDeterminants.ProjectionCriterion
 
 namespace OAI
 

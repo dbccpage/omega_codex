@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.ScalarBandKernel
+import Analysis.LipschitzHilbert.Fourier.ScalarBandKernel
 
 namespace OAI
 

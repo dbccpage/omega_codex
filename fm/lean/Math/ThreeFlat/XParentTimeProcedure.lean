@@ -1,5 +1,5 @@
-import three_flat.XParentTimeLoop
-import three_flat.ram.PhysicalProcedure
+import ThreeFlat.XParentTimeLoop
+import ThreeFlat.RAM.PhysicalProcedure
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Data.Fintype.BigOperators
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealEllipticProducts
-import geometry.nodal_sets.elliptic.RealWeightedCommutator
+import Geometry.NodalSets.Elliptic.RealEllipticProducts
+import Geometry.NodalSets.Elliptic.RealWeightedCommutator
 
 namespace OAI
 

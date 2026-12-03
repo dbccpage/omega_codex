@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleSchoolStack
-import computability.near_square_root.ScheduleSchoolRelease
+import Computability.NearSquareRoot.ScheduleSchoolStack
+import Computability.NearSquareRoot.ScheduleSchoolRelease
 
 /-!
 # Polynomial-time, linear-space fallback for the common schedule

@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPermutationSweepDirectory
+import Computability.NearSquareRoot.SynchronizedPermutationSweepDirectory
 
 /-! # Directory sweep for a generated permutation row of the Fourier schedule -/
 

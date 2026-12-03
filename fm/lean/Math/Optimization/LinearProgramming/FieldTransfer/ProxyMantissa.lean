@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.ProxySeries
+import Optimization.LinearProgramming.Compression.ProxySeries
 
 /-! The dyadic output of the two truncated real series in §§3.4 and 8. -/
 

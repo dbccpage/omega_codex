@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.SphericalBasis
-import algebraic_geometry.abelian_scheme.tate_comparison.ConvolutionCoefficients
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralConvolution
-import algebraic_geometry.abelian_scheme.tate_comparison.IdentityCorrespondence
+import AlgebraicGeometry.AbelianScheme.TateComparison.SphericalBasis
+import AlgebraicGeometry.AbelianScheme.TateComparison.ConvolutionCoefficients
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralConvolution
+import AlgebraicGeometry.AbelianScheme.TateComparison.IdentityCorrespondence
 
 /-! # Integral Spherical Algebra -/
 

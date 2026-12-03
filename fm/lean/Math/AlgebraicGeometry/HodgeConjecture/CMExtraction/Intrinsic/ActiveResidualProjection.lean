@@ -1,5 +1,5 @@
-import representation_theory.hecke.BlockResidual
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FilledPEL
+import RepresentationTheory.Hecke.BlockResidual
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FilledPEL
 
 /-! # Active Residual Projection -/
 

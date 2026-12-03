@@ -1,4 +1,4 @@
-import computability.near_square_root.FixedCandidateFrame
+import Computability.NearSquareRoot.FixedCandidateFrame
 
 /-! # Keeping the operand-width ruler across a physical layer
 

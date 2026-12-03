@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.calculus.SmoothNormalizedChart
-import analysis.pde.elliptic.boundary.chart.Constants
-import analysis.pde.schauder.boundary.SchauderNormalization
+import Analysis.PDE.Elliptic.Calculus.SmoothNormalizedChart
+import Analysis.PDE.Elliptic.Boundary.Chart.Constants
+import Analysis.PDE.Schauder.Boundary.SchauderNormalization
 
 noncomputable section
 open Set Filter Metric InnerProductSpace

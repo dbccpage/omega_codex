@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_points.analytic.RegularLocusComplement
-import algebraic_geometry.cycle_class.geometric.RelativeCochainTriple
-import algebraic_geometry.cycle_class.geometric.RelativeCochainFunctoriality
+import AlgebraicGeometry.ComplexPoints.Analytic.RegularLocusComplement
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCochainTriple
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCochainFunctoriality
 
 /-! # Extension -/
 

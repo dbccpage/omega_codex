@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.EndpointCoefficientMass
-import number_theory.joint_dickman.probability.EndpointSplitAverage
+import NumberTheory.JointDickman.Counting.EndpointCoefficientMass
+import NumberTheory.JointDickman.Probability.EndpointSplitAverage
 
 namespace OAI
 

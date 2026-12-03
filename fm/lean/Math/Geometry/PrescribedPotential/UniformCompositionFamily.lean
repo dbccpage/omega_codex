@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.CircleRadialCalculus
-import geometry.prescribed_potential.HigherJetComposition
-import geometry.prescribed_potential.QuasilinearJetBasics
+import Geometry.PrescribedPotential.CircleRadialCalculus
+import Geometry.PrescribedPotential.HigherJetComposition
+import Geometry.PrescribedPotential.QuasilinearJetBasics
 
 namespace OAI
 

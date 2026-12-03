@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.uniform.FamilyCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.DegreeGeneratedBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.SubmoduleFiberEquality
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.FamilyCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.DegreeGeneratedBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.SubmoduleFiberEquality
 
 /-! # Family Generation -/
 

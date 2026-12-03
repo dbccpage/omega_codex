@@ -1,5 +1,5 @@
-import geometry.rcd.transport.FiniteComponentChord
-import geometry.rcd.transport.RenyiPathSemicontinuity
+import Geometry.RCD.Transport.FiniteComponentChord
+import Geometry.RCD.Transport.RenyiPathSemicontinuity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFrozenSelectedMeasures
+import Computability.BorderVNP.PackedFrozenSelectedMeasures
 
 /-! # Physical tape bounds using only the reached epoch and round rectangles -/
 

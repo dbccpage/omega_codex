@@ -1,5 +1,5 @@
-import computability.integer_multiplication.loom.Shuttling
-import computability.integer_multiplication.Earlier
+import Computability.IntegerMultiplication.Loom.Shuttling
+import Computability.IntegerMultiplication.Earlier
 
 namespace OAI
 namespace Computability

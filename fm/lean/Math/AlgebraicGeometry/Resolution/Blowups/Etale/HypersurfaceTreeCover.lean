@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.AffineEtaleControlTree
-import algebraic_geometry.resolution.blowups.etale.RefinementHelpers
+import AlgebraicGeometry.Resolution.Blowups.Smooth.AffineEtaleControlTree
+import AlgebraicGeometry.Resolution.Blowups.Etale.RefinementHelpers
 
 /-! # Hypersurface Tree Cover -/
 

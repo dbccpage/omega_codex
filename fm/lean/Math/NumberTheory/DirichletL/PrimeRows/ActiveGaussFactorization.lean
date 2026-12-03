@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.IdealGenerators
+import NumberTheory.DirichletL.PrimeRows.IdealGenerators
 
 namespace OAI
 

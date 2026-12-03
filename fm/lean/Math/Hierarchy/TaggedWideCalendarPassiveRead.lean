@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCalendarPinGeometry
-import hierarchy.TaggedWidePassiveRows
+import Hierarchy.TaggedWideCalendarPinGeometry
+import Hierarchy.TaggedWidePassiveRows
 
 namespace OAI
 /-! # Dated control words and actual state reads evaluate the retained party circuits -/

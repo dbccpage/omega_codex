@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.SelfConditionalKernel
-import number_theory.duke_prime_degree.entropy.InfiniteFutureStationarity
-import number_theory.duke_prime_degree.entropy.CountableFutureMap
+import NumberTheory.DukePrimeDegree.Entropy.SelfConditionalKernel
+import NumberTheory.DukePrimeDegree.Entropy.InfiniteFutureStationarity
+import NumberTheory.DukePrimeDegree.Entropy.CountableFutureMap
 import Mathlib.Probability.Kernel.Composition.Prod
 
 namespace OAI

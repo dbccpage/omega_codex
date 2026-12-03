@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.coordinates.PatchGeometry
-import geometry.isometric_immersion.metrics.ModelMetric
+import Geometry.IsometricImmersion.Coordinates.PatchGeometry
+import Geometry.IsometricImmersion.Metrics.ModelMetric
 import Mathlib.Analysis.Distribution.ContDiffMapSupportedIn
 import Mathlib.Analysis.Matrix.Normed
 

@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.SpatialCompensator
-import probability.free_ising.estimates.ProgressivePrimitive
+import Probability.FreeIsing.Brownian.SpatialCompensator
+import Probability.FreeIsing.Estimates.ProgressivePrimitive
 
 namespace OAI
 

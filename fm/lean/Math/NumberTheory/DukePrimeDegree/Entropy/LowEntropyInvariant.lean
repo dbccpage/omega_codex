@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.HorosphereAtomicSupport
+import NumberTheory.DukePrimeDegree.Geometry.HorosphereAtomicSupport
 
 namespace OAI
 

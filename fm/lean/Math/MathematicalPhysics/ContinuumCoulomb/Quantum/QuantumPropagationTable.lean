@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPropagationSupport
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryDeltaProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumFixedMatrixProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPropagationSupport
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryDeltaProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFixedMatrixProgram
 
 namespace OAI
 

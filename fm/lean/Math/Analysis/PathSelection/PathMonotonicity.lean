@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.path_selection.RecursiveClocks
-import analysis.path_selection.SectorInduction
+import Analysis.PathSelection.RecursiveClocks
+import Analysis.PathSelection.SectorInduction
 
 namespace OAI
 

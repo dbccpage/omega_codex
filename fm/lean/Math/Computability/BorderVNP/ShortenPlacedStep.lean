@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPhysicalRows
-import computability.border_vnp.PackedProfiles
+import Computability.BorderVNP.ShortenPhysicalRows
+import Computability.BorderVNP.PackedProfiles
 
 /-!
 # Placed packs and one physical node of an epoch

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.dyadic.QuadraticBounds
+import Probability.GaussianInformation.Dyadic.QuadraticBounds
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Set

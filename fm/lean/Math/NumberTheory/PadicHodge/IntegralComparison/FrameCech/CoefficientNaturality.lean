@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.ChainCoefficientNaturality
-import number_theory.padic_hodge.integral_comparison.frame_cech.ExtCoordinates
-import number_theory.padic_hodge.integral_comparison.frame_cech.FunctorCoordinates
-import number_theory.padic_hodge.integral_comparison.module.ProductScalarKernel
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ChainCoefficientNaturality
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.ExtCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.FunctorCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Module.ProductScalarKernel
 
 /-! # Coefficient Naturality -/
 

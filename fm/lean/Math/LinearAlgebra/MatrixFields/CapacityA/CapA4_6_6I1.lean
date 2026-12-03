@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.capacity_a.CapA4_6_6I1Pair
+import LinearAlgebra.MatrixFields.CapacityA.CapA4_6_6I1Pair
 
 namespace OAI
 

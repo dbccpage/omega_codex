@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.TreeMessageEntropy
-import combinatorics.sharp_ramsey.execution.ExecutedCosts
+import Combinatorics.SharpRamsey.Entropy.TreeMessageEntropy
+import Combinatorics.SharpRamsey.Execution.ExecutedCosts
 
 namespace OAI
 

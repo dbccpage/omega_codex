@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalFrozenRawWriter
-import computability.border_vnp.DiagonalFrozenReturnInputs
+import Computability.BorderVNP.DiagonalFrozenRawWriter
+import Computability.BorderVNP.DiagonalFrozenReturnInputs
 
 /-! # The actual geometry return and its signed directory scan -/
 

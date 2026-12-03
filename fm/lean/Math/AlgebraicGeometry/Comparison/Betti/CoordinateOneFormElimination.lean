@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.coordinate.LineOneFormElimination
-import algebraic_geometry.comparison.betti.ProductCoordinateHigherElimination
-import algebraic_geometry.divisor_class.chern.AntiOneFormBasis
+import AlgebraicGeometry.Comparison.Betti.Coordinate.LineOneFormElimination
+import AlgebraicGeometry.Comparison.Betti.ProductCoordinateHigherElimination
+import AlgebraicGeometry.DivisorClass.Chern.AntiOneFormBasis
 
 /-! # Coordinate One Form Elimination -/
 

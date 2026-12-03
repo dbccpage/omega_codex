@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.PresentationComplexPoints
-import algebraic_geometry.complex_points.analytic.AffinePointMaps
+import AlgebraicGeometry.Foundations.Scheme.PresentationComplexPoints
+import AlgebraicGeometry.ComplexPoints.Analytic.AffinePointMaps
 import Mathlib.RingTheory.Extension.Presentation.Basic
 
 /-! # Presented Complex Points -/

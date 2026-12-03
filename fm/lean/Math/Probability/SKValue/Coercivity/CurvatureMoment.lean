@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.variation.OrderVariations
-import probability.sk_value.equations.PolynomialMoment
-import probability.sk_value.processes.CurvatureNonneg
+import Probability.SKValue.Variation.OrderVariations
+import Probability.SKValue.Equations.PolynomialMoment
+import Probability.SKValue.Processes.CurvatureNonneg
 
 namespace OAI
 

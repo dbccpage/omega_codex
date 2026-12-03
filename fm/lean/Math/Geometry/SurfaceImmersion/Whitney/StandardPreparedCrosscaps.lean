@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.SurfaceCrosscapNormalForm
-import geometry.surface_immersion.whitney.SimplePreparedCrosscaps
+import Geometry.SurfaceImmersion.Whitney.SurfaceCrosscapNormalForm
+import Geometry.SurfaceImmersion.Whitney.SimplePreparedCrosscaps
 
 namespace OAI
 

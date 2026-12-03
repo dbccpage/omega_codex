@@ -1,5 +1,5 @@
-import optimization.linear_programming.contract.AppOracleMachine
-import optimization.linear_programming.oracle_spec.Machine
+import Optimization.LinearProgramming.Contract.AppOracleMachine
+import Optimization.LinearProgramming.OracleSpec.Machine
 import Mathlib.Analysis.Normed.Order.Lattice
 import Mathlib.Topology.Instances.Real.Lemmas
 

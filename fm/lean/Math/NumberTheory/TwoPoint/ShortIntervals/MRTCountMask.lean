@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTTypicalFactors
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalFactors
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

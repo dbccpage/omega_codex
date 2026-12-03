@@ -1,4 +1,4 @@
-import geometry.einstein_four.FrameBundle
+import Geometry.EinsteinFour.FrameBundle
 
 namespace OAI
 

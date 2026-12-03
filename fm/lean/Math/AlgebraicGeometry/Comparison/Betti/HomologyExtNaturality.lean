@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.InjectiveHomologyExt
-import algebraic_geometry.comparison.betti.CochainClasses
+import AlgebraicGeometry.Comparison.Betti.InjectiveHomologyExt
+import AlgebraicGeometry.Comparison.Betti.CochainClasses
 
 /-! # Homology Ext Naturality -/
 

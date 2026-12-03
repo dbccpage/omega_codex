@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.radius.Hilbert
-import analysis.fourier.square_function.shell.Continuity
+import Analysis.Fourier.SquareFunction.Radius.Hilbert
+import Analysis.Fourier.SquareFunction.Shell.Continuity
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,4 +1,4 @@
-import analysis.signed_disk.AffineDensities1
+import Analysis.SignedDisk.AffineDensities1
 
 namespace OAI
 

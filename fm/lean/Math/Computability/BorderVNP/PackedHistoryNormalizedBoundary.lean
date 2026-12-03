@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryNormalizedOuter
-import computability.border_vnp.PackedEnrichedEpochRecords
+import Computability.BorderVNP.PackedHistoryNormalizedOuter
+import Computability.BorderVNP.PackedEnrichedEpochRecords
 
 /-! # The admissible assigned boundary of the compiled site epochs -/
 

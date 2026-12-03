@@ -1,4 +1,4 @@
-import probability.sle.loewner.ReflectedSlitRiemann
+import Probability.SLE.Loewner.ReflectedSlitRiemann
 
 namespace OAI
 

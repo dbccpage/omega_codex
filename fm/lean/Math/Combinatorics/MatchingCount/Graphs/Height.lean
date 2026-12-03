@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.graphs.ColoredEdge
-import combinatorics.matching_count.graphs.Related
+import Combinatorics.MatchingCount.Graphs.ColoredEdge
+import Combinatorics.MatchingCount.Graphs.Related
 
 namespace OAI
 

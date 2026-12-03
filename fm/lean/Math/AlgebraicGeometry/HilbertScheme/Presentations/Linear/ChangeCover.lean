@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.CommonCover
-import algebraic_geometry.hilbert_scheme.presentations.StandardPolynomialCover
-import algebraic_geometry.hilbert_scheme.presentations.linear.Changes
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.CommonCover
+import AlgebraicGeometry.HilbertScheme.Presentations.StandardPolynomialCover
+import AlgebraicGeometry.HilbertScheme.Presentations.Linear.Changes
 
 /-! # Change Cover -/
 

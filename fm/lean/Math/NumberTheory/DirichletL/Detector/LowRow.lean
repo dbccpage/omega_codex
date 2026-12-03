@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.Physical
-import number_theory.dirichlet_l.descent.Completion
+import NumberTheory.DirichletL.Detector.Physical
+import NumberTheory.DirichletL.Descent.Completion
 
 namespace OAI
 

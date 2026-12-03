@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.NormalizationUnit
-import representation_theory.theta.geometric.local.ClosedPointScalars
-import algebraic_geometry.picard.theta_construction.RelativeFrameRigidity
-import algebraic_geometry.formal_geometry.completion.NormalizedFrameClassification
+import RepresentationTheory.Theta.Geometric.NormalizationUnit
+import RepresentationTheory.Theta.Geometric.Local.ClosedPointScalars
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeFrameRigidity
+import AlgebraicGeometry.FormalGeometry.Completion.NormalizedFrameClassification
 
 /-! # Relative Minimal Normalization -/
 

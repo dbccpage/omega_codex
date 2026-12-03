@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CanonicalHessianRestriction
-import geometry.rcd.sobolev.CanonicalHessianLocality
+import Geometry.RCD.Sobolev.CanonicalHessianRestriction
+import Geometry.RCD.Sobolev.CanonicalHessianLocality
 
 namespace OAI
 

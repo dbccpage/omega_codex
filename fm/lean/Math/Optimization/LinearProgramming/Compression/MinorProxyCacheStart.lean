@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.MinorProxyCacheFromPositive
-import optimization.linear_programming.compression.MinorProxyCacheBits
+import Optimization.LinearProgramming.Compression.MinorProxyCacheFromPositive
+import Optimization.LinearProgramming.Compression.MinorProxyCacheBits
 
 /-! A normal-entry polynomial-step, polynomial-bit batch of actual logarithm computations. -/
 namespace OAI

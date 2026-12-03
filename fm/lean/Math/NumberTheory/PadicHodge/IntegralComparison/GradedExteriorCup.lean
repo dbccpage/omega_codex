@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.GradedCupAlgebra
-import number_theory.padic_hodge.integral_comparison.TopExteriorDeterminant
+import NumberTheory.PadicHodge.IntegralComparison.GradedCupAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.TopExteriorDeterminant
 
 /-! # Graded Exterior Cup -/
 

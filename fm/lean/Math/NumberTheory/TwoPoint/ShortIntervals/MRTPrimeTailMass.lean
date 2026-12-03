@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTPrimeBands
+import NumberTheory.TwoPoint.ShortIntervals.MRTPrimeBands
 
 namespace OAI
 

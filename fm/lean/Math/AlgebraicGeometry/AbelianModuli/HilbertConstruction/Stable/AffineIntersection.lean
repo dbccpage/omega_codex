@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.AffineRelations
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.RankIntersectionMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.AffineRelations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.RankIntersectionMaps
 
 /-! # Affine Intersection -/
 

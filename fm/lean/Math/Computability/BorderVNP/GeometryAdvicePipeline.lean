@@ -1,7 +1,7 @@
-import computability.border_vnp.GeometryAdviceLiteral
-import computability.border_vnp.GeometryOutputStaged
-import computability.border_vnp.DiagonalResidueRAMLeadSum
-import computability.border_vnp.RoutingISATableEvents
+import Computability.BorderVNP.GeometryAdviceLiteral
+import Computability.BorderVNP.GeometryOutputStaged
+import Computability.BorderVNP.DiagonalResidueRAMLeadSum
+import Computability.BorderVNP.RoutingISATableEvents
 
 /-! # From actual processor literals and profile bits to packed public placement words -/
 

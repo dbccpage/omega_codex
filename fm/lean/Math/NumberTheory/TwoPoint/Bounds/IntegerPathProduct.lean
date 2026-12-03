@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.ClosedPathProduct
+import NumberTheory.TwoPoint.Walks.ClosedPathProduct
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.arithmetic.NaiveAlgorithm
-import linear_algebra.matrix_multiplication.arithmetic.LowerBound
-import linear_algebra.matrix_multiplication.arithmetic.Padding
+import LinearAlgebra.MatrixMultiplication.Arithmetic.NaiveAlgorithm
+import LinearAlgebra.MatrixMultiplication.Arithmetic.LowerBound
+import LinearAlgebra.MatrixMultiplication.Arithmetic.Padding
 
 namespace OAI
 

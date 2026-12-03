@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.RadixEncoding
-import mathematical_physics.navier_stokes.forced_computation.programs.GappedInstructions
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RadixEncoding
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.GappedInstructions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorSyntax
-import computability.near_square_root.ScheduleGeneratorSyntaxAddress
+import Computability.NearSquareRoot.ScheduleGeneratorSyntax
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxAddress
 import Batteries.Tactic.OpenPrivate
 
 /-! # Numerical transitions of the structured-program compiler

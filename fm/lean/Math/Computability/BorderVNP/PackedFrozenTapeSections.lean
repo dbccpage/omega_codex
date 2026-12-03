@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenTapeAssembly
-import computability.border_vnp.PackedFrozenTapeRekey
+import Computability.BorderVNP.PackedFrozenTapeAssembly
+import Computability.BorderVNP.PackedFrozenTapeRekey
 
 /-! # Composing complete public record sections of the saved node -/
 

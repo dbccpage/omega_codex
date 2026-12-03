@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.ModulatedJets
+import Geometry.SurfaceImmersion.Geometry.ModulatedJets
 
 namespace OAI
 

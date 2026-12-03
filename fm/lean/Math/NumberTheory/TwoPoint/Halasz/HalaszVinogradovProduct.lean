@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszEnergyDiagonal
-import number_theory.two_point.halasz.HalaszLongShortEnergy
-import number_theory.two_point.halasz.HalaszEnergyImage
+import NumberTheory.TwoPoint.Halasz.HalaszEnergyDiagonal
+import NumberTheory.TwoPoint.Halasz.HalaszLongShortEnergy
+import NumberTheory.TwoPoint.Halasz.HalaszEnergyImage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryWarmupAverage
-import combinatorics.edit_approximation.refinement.PhysicalLocalRefinement
+import Combinatorics.EditApproximation.Binary.BinaryWarmupAverage
+import Combinatorics.EditApproximation.Refinement.PhysicalLocalRefinement
 
 namespace OAI
 

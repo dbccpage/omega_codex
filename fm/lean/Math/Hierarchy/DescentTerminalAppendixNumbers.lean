@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalBinFormat
-import hierarchy.DescentTerminalDenseWindow
-import hierarchy.DescentTerminalPrimitiveSpace
+import Hierarchy.DescentTerminalBinFormat
+import Hierarchy.DescentTerminalDenseWindow
+import Hierarchy.DescentTerminalPrimitiveSpace
 
 namespace OAI
 /-! # Numerical sizes of the original terminal chip and its physical appendix -/

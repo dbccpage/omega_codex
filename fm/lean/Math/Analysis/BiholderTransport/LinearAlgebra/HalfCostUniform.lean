@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.CostSmooth
-import analysis.biholder_transport.coordinates.ChartCostJets
+import Analysis.BiholderTransport.CostGeometry.CostSmooth
+import Analysis.BiholderTransport.Coordinates.ChartCostJets
 
 namespace OAI
 

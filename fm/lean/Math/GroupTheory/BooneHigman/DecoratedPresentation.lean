@@ -1,4 +1,4 @@
-import group_theory.boone_higman.TreeRefinement
+import GroupTheory.BooneHigman.TreeRefinement
 
 namespace OAI
 

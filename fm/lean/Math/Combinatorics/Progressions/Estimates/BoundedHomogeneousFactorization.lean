@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.BooleanJetMatrixFactor
+import Combinatorics.Progressions.Linear.BooleanJetMatrixFactor
 
 namespace OAI
 

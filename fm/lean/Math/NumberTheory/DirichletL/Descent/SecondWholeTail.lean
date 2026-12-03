@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondTailCost
-import number_theory.dirichlet_l.descent.ChildCutoff
+import NumberTheory.DirichletL.Descent.SecondTailCost
+import NumberTheory.DirichletL.Descent.ChildCutoff
 
 namespace OAI
 

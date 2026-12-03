@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StateActionAverages
-import analysis.kadison_kastler.PureStateExtension
+import Analysis.KadisonKastler.StateActionAverages
+import Analysis.KadisonKastler.PureStateExtension
 import Mathlib.Analysis.InnerProductSpace.StarOrder
 
 namespace OAI

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ProductFrames
-import representation_theory.theta.geometric.intrinsic_frame.UnitGluing
+import RepresentationTheory.Theta.Geometric.ProductFrames
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.UnitGluing
 
 /-! # Product Gluing -/
 

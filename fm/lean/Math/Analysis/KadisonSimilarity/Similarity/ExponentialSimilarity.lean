@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.similarity.PositiveSimilarity
-import analysis.kadison_similarity.similarity.KirchbergExponentialNorm
+import Analysis.KadisonSimilarity.Similarity.PositiveSimilarity
+import Analysis.KadisonSimilarity.Similarity.KirchbergExponentialNorm
 
 namespace OAI
 

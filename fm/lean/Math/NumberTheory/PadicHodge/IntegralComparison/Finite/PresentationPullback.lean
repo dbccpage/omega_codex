@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.EtalePullbackGlobalSections
-import number_theory.padic_hodge.integral_comparison.CoverCharacter
-import algebraic_geometry.formal_geometry.completion.ShortExactTransport
+import NumberTheory.PadicHodge.IntegralComparison.EtalePullbackGlobalSections
+import NumberTheory.PadicHodge.IntegralComparison.CoverCharacter
+import AlgebraicGeometry.FormalGeometry.Completion.ShortExactTransport
 
 /-! # Presentation Pullback -/
 

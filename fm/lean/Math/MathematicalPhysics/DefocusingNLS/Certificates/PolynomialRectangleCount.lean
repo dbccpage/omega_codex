@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.PolynomialAnalyticMultiplicity
+import MathematicalPhysics.DefocusingNLS.Certificates.PolynomialAnalyticMultiplicity
 
 namespace OAI
 

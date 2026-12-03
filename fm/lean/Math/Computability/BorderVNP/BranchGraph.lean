@@ -1,4 +1,4 @@
-import computability.border_vnp.BranchCurvePlace
+import Computability.BorderVNP.BranchCurvePlace
 import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 
 /-!

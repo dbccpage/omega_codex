@@ -1,9 +1,9 @@
-import number_theory.ostmann.construction.ConstituentFinalPairDecay
-import number_theory.ostmann.construction.ConstituentFinalCostData
-import number_theory.ostmann.construction.ScheduledFinalPrimeRanges
-import number_theory.ostmann.construction.FinalPairPeriodScale
-import number_theory.ostmann.construction.ConstituentPrimeFrequencySupport
-import number_theory.ostmann.construction.ScheduledRootIndex
+import NumberTheory.Ostmann.Construction.ConstituentFinalPairDecay
+import NumberTheory.Ostmann.Construction.ConstituentFinalCostData
+import NumberTheory.Ostmann.Construction.ScheduledFinalPrimeRanges
+import NumberTheory.Ostmann.Construction.FinalPairPeriodScale
+import NumberTheory.Ostmann.Construction.ConstituentPrimeFrequencySupport
+import NumberTheory.Ostmann.Construction.ScheduledRootIndex
 
 namespace OAI
 

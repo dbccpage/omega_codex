@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevWeights
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevWeights
 import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 
 namespace OAI

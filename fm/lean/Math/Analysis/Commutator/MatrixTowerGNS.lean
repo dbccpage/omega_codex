@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.MatrixTowerClosure
-import analysis.commutator.NormalGNSClosure
-import analysis.commutator.StageGeneration
+import Analysis.Commutator.MatrixTowerClosure
+import Analysis.Commutator.NormalGNSClosure
+import Analysis.Commutator.StageGeneration
 
 namespace OAI
 

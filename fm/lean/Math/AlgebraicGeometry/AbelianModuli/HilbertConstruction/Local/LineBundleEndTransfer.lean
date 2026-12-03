@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.EndTransfer
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.TensorPowerValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.EndTransfer
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.TensorPowerValues
 
 /-! # Line Bundle End Transfer -/
 

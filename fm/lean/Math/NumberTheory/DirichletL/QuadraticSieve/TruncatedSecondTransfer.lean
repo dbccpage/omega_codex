@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.DyadicColumns
+import NumberTheory.DirichletL.QuadraticSieve.DyadicColumns
 
 namespace OAI
 

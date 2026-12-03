@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.ChartLogarithmDifferential
-import algebraic_geometry.pel_moduli.cm_points.InvariantDifferential
-import algebraic_geometry.pel_moduli.cm_points.HolomorphicInverseFamily
+import AlgebraicGeometry.PELModuli.CMPoints.ChartLogarithmDifferential
+import AlgebraicGeometry.PELModuli.CMPoints.InvariantDifferential
+import AlgebraicGeometry.PELModuli.CMPoints.HolomorphicInverseFamily
 
 /-! # Holomorphic Chart Logarithm -/
 

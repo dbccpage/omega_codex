@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.ChargePenalty
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.ChargePenalty
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 

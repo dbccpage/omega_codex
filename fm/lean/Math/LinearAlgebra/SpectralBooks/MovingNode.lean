@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.site_tensor.MovingTensor
+import LinearAlgebra.SpectralBooks.SiteTensor.MovingTensor
 
 /-! # The normalized log price at an exterior splitting node
 

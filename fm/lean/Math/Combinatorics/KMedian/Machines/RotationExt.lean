@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.machines.BlockRotation
+import Combinatorics.KMedian.Machines.BlockRotation
 
 namespace OAI
 

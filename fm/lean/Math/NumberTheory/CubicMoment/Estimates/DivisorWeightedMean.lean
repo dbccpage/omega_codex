@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.WeightedDivisorEnergy
-import number_theory.cubic_moment.estimates.DivisorCharacterMass
+import NumberTheory.CubicMoment.Estimates.WeightedDivisorEnergy
+import NumberTheory.CubicMoment.Estimates.DivisorCharacterMass
 
 namespace OAI
 

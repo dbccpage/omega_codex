@@ -1,4 +1,4 @@
-import computability.unique_games.pcp.RawInitialMachineReadClause
+import Computability.UniqueGames.PCP.RawInitialMachineReadClause
 
 namespace OAI
 

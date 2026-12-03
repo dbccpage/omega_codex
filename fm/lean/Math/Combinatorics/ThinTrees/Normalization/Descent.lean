@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.encoding.DenseCanonicalParser
-import analysis.matrix_signing.optimization.Coordinates
-import analysis.matrix_signing.realization.FaceQueryRealization
-import combinatorics.thin_trees.Representation
+import Analysis.MatrixSigning.Encoding.DenseCanonicalParser
+import Analysis.MatrixSigning.Optimization.Coordinates
+import Analysis.MatrixSigning.Realization.FaceQueryRealization
+import Combinatorics.ThinTrees.Representation
 
 namespace OAI
 

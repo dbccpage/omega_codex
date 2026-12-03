@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceCentralHolder
+import Analysis.LipschitzHilbert.Trees.SourceCentralHolder
 
 namespace OAI
 

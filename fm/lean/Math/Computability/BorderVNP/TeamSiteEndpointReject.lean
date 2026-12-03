@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteEndpointLive
+import Computability.BorderVNP.TeamSiteEndpointLive
 
 /-!
 # Actual rejecting instruction-loop paths at a live processor

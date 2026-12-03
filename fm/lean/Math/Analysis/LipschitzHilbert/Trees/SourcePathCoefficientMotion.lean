@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourcePredictionMotion
-import analysis.lipschitz_hilbert.trees.PathCoefficient
+import Analysis.LipschitzHilbert.Phase.SourcePredictionMotion
+import Analysis.LipschitzHilbert.Trees.PathCoefficient
 
 namespace OAI
 

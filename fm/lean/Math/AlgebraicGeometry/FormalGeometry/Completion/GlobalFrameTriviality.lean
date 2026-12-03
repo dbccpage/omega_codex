@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.GlobalNormalizedFrameClassification
-import algebraic_geometry.formal_geometry.completion.projective.RigidifiedFrames
+import AlgebraicGeometry.FormalGeometry.Completion.GlobalNormalizedFrameClassification
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.RigidifiedFrames
 
 /-! # Global Frame Triviality -/
 

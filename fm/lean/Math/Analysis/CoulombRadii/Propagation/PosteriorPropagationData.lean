@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.PropagationConstants
-import analysis.coulomb_radii.propagation.PropagationPosteriorMass
-import analysis.coulomb_radii.random_fields.PosteriorRegularBounds
+import Analysis.CoulombRadii.Propagation.PropagationConstants
+import Analysis.CoulombRadii.Propagation.PropagationPosteriorMass
+import Analysis.CoulombRadii.RandomFields.PosteriorRegularBounds
 
 namespace OAI
 

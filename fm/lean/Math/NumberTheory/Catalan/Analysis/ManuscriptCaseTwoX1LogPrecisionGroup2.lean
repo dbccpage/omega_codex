@@ -1,5 +1,5 @@
-import number_theory.catalan.analysis.ManuscriptNormLogVGroup056
-import number_theory.catalan.second_barrier.BarrierCaseTwoPointX1
+import NumberTheory.Catalan.Analysis.ManuscriptNormLogVGroup056
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoPointX1
 
 namespace OAI
 

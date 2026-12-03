@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.boundary.NormalBootstrap
-import analysis.pde.dirichlet.closed.DerivativeTrace
+import Analysis.PDE.Dirichlet.Rough.Boundary.NormalBootstrap
+import Analysis.PDE.Dirichlet.Closed.DerivativeTrace
 
 noncomputable section
 open Set Filter

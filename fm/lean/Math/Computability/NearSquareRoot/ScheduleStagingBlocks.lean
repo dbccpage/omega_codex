@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleStagingOpen
-import computability.near_square_root.ScheduleStagingPhases
+import Computability.NearSquareRoot.ScheduleStagingOpen
+import Computability.NearSquareRoot.ScheduleStagingPhases
 
 /-!
 # Controller runs between physical digit calls

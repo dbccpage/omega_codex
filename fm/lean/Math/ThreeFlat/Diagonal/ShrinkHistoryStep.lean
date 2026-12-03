@@ -1,6 +1,6 @@
-import three_flat.diagonal.MotifHistoryStep
-import three_flat.diagonal.ShrinkOwnerKernel
-import three_flat.diagonal.ShrinkSubdivision
+import ThreeFlat.Diagonal.MotifHistoryStep
+import ThreeFlat.Diagonal.ShrinkOwnerKernel
+import ThreeFlat.Diagonal.ShrinkSubdivision
 
 namespace OAI
 /-! # Concrete shrinking substitution on a packed lane graph

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.ComplexPicardConstruction
-import algebraic_geometry.abelian_moduli.reference_family.reference.DualLineUniversality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.ComplexPicardConstruction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.DualLineUniversality
 
 /-! # Infinitesimal Picard Construction -/
 

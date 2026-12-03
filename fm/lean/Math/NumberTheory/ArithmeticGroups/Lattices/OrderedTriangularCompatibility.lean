@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.OrderedSplitWeightData
-import number_theory.arithmetic_groups.lattices.UpperUnitriangularMatrices
-import number_theory.arithmetic_groups.lattices.OperatorWeightMatrix
-import number_theory.arithmetic_groups.lattices.UnipotentBracketGroup
+import NumberTheory.ArithmeticGroups.Lattices.OrderedSplitWeightData
+import NumberTheory.ArithmeticGroups.Lattices.UpperUnitriangularMatrices
+import NumberTheory.ArithmeticGroups.Lattices.OperatorWeightMatrix
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentBracketGroup
 
 /-! # Ordered Triangular Compatibility -/
 

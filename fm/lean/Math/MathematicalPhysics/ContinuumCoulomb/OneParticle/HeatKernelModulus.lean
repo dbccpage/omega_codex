@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarHeatKernel
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarHeatKernel
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

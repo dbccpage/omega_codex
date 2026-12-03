@@ -1,6 +1,6 @@
-import algebra.affine_cancellation.Primitive
-import algebra.affine_cancellation.LaurentDerivation
-import algebra.affine_cancellation.ReesClearing
+import Algebra.AffineCancellation.Primitive
+import Algebra.AffineCancellation.LaurentDerivation
+import Algebra.AffineCancellation.ReesClearing
 
 namespace OAI
 

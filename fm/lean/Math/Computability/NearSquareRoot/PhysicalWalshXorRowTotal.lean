@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshXorRowData
-import computability.near_square_root.FixedCandidateEffectiveTask
-import computability.near_square_root.BoundedProgramForget
+import Computability.NearSquareRoot.PhysicalWalshXorRowData
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.BoundedProgramForget
 
 /-! # Unrestricted termination of the native Walsh XOR row command -/
 

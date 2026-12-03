@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.biholder_transport.regularity.CenterRayLimit
-import analysis.biholder_transport.coordinates.ExpJacContinuity
-import analysis.biholder_transport.linear_algebra.BilinearGainLimit
-import analysis.biholder_transport.calculus.ScalarSecond
-import analysis.biholder_transport.linear_algebra.ChartOuterMatrix
-import analysis.biholder_transport.regularity.OuterDetCompact
+import Analysis.BiholderTransport.Regularity.CenterRayLimit
+import Analysis.BiholderTransport.Coordinates.ExpJacContinuity
+import Analysis.BiholderTransport.LinearAlgebra.BilinearGainLimit
+import Analysis.BiholderTransport.Calculus.ScalarSecond
+import Analysis.BiholderTransport.LinearAlgebra.ChartOuterMatrix
+import Analysis.BiholderTransport.Regularity.OuterDetCompact
 
 namespace OAI
 

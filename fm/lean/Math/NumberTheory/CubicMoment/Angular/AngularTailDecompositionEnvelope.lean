@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ScaleFirstTailDecompositionEnvelope
+import NumberTheory.CubicMoment.Estimates.ScaleFirstTailDecompositionEnvelope
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.weak.boundary.H1Pullback
+import Analysis.PDE.Weak.Boundary.H1Pullback
 
 /-! Zero-Dirichlet H¹ functions remain zero-Dirichlet H¹ functions under
 a genuine smooth boundary chart. The chain rule is obtained from smooth

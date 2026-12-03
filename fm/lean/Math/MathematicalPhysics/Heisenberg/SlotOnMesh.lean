@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.MeshCompletion
+import MathematicalPhysics.Heisenberg.MeshCompletion
 
 namespace OAI
 

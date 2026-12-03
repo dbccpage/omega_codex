@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairSquareProbabilityBasic
-import number_theory.ostmann.arithmetic.PrimeSquareResidueLaw
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSquareProbabilityBasic
+import NumberTheory.Ostmann.Arithmetic.PrimeSquareResidueLaw
 
 namespace OAI
 

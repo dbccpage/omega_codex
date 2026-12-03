@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.CommutatorHolder
+import Analysis.PDE.Elliptic.Boundary.CommutatorHolder
 
 noncomputable section
 namespace OAI.Analysis.PDE.Elliptic

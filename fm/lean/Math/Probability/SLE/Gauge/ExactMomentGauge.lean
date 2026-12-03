@@ -1,5 +1,5 @@
-import probability.sle.geometry.CanonicalDiskPositive
-import probability.sle.mass.MomentLevels
+import Probability.SLE.Geometry.CanonicalDiskPositive
+import Probability.SLE.Mass.MomentLevels
 
 namespace OAI
 

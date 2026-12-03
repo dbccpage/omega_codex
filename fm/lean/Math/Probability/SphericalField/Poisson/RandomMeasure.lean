@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.poisson.Laplace
+import Probability.SphericalField.Poisson.Laplace
 
 namespace OAI
 

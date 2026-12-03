@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RecoveryWeakLimit
-import analysis.kadison_kastler.ConcreteHaarRecovery
+import Analysis.KadisonKastler.RecoveryWeakLimit
+import Analysis.KadisonKastler.ConcreteHaarRecovery
 
 namespace OAI
 

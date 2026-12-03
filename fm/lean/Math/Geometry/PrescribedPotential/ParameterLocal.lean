@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.ParameterResolvent
-import geometry.prescribed_potential.VariablePoisson
+import Geometry.PrescribedPotential.ParameterResolvent
+import Geometry.PrescribedPotential.VariablePoisson
 
 namespace OAI
 

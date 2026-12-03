@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedEnormousProfiles
-import combinatorics.progressions.probability.IndependentEmbeddedMixture
+import Combinatorics.Progressions.Estimates.AllocatedEnormousProfiles
+import Combinatorics.Progressions.Probability.IndependentEmbeddedMixture
 
 namespace OAI
 

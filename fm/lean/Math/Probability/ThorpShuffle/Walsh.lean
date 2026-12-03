@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.PairAveraging
+import Probability.ThorpShuffle.PairAveraging
 
 namespace OAI
 

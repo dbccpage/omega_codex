@@ -1,4 +1,4 @@
-import group_theory.universal_group.GraphBundles
+import GroupTheory.UniversalGroup.GraphBundles
 
 namespace OAI
 

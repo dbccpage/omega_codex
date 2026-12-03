@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceScaleRestrictionSums
-import analysis.lipschitz_hilbert.trees.SourceDropDensity
+import Analysis.LipschitzHilbert.Trees.SourceScaleRestrictionSums
+import Analysis.LipschitzHilbert.Trees.SourceDropDensity
 
 namespace OAI
 

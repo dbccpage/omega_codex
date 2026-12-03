@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.StateScalingGraph
+import Analysis.KadisonKastler.StateScalingGraph
 
 namespace OAI
 

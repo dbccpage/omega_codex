@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.PlaneVertex
+import AlgebraicGeometry.Seshadri.Cohomology.PlaneVertex
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.ClearedSectionFrequency
-import combinatorics.progressions.linear.QuotientProjectionCoordinates
+import Combinatorics.Progressions.Fourier.ClearedSectionFrequency
+import Combinatorics.Progressions.Linear.QuotientProjectionCoordinates
 
 namespace OAI
 

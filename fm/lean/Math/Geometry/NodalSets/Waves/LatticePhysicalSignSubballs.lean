@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.CompactSignEvents
-import geometry.nodal_sets.elliptic.RescaledSignTransfer
-import geometry.nodal_sets.waves.LatticeSignSubballs
+import Geometry.NodalSets.Elliptic.CompactSignEvents
+import Geometry.NodalSets.Elliptic.RescaledSignTransfer
+import Geometry.NodalSets.Waves.LatticeSignSubballs
 
 namespace OAI
 

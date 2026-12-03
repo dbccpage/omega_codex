@@ -1,7 +1,7 @@
-import hierarchy.DescentResetWindowScope
-import hierarchy.DescentResetSignedScan
-import hierarchy.DescentResetWindowPriority
-import hierarchy.DescentResetLocalRoster
+import Hierarchy.DescentResetWindowScope
+import Hierarchy.DescentResetSignedScan
+import Hierarchy.DescentResetWindowPriority
+import Hierarchy.DescentResetLocalRoster
 
 namespace OAI
 /-! # Three native weighted positions at the actual reset parent and sign -/

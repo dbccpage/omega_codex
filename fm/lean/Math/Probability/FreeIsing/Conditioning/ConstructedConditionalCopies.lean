@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.FilteredFutureIndependence
-import probability.free_ising.posterior.ContinuousObservationHistory
+import Probability.FreeIsing.Estimates.FilteredFutureIndependence
+import Probability.FreeIsing.Posterior.ContinuousObservationHistory
 
 namespace OAI
 

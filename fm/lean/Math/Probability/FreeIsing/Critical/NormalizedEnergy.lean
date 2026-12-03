@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.FiniteEntropySmallTime
-import probability.free_ising.energy.NormalizedInfiniteTimeEnergy
+import Probability.FreeIsing.Conditioning.FiniteEntropySmallTime
+import Probability.FreeIsing.Energy.NormalizedInfiniteTimeEnergy
 
 namespace OAI
 

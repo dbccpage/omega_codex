@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.SphereChartScalarExtension
-import geometry.nodal_sets.charts.SphereL2LocalPullback
-import geometry.nodal_sets.charts.SphereSmallChartPartition
-import geometry.nodal_sets.spectral.SphereEigenDirectRepresentative
+import Geometry.NodalSets.Charts.SphereChartScalarExtension
+import Geometry.NodalSets.Charts.SphereL2LocalPullback
+import Geometry.NodalSets.Charts.SphereSmallChartPartition
+import Geometry.NodalSets.Spectral.SphereEigenDirectRepresentative
 
 namespace OAI
 

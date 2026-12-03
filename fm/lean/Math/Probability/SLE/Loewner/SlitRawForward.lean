@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitInitialEvolution
-import probability.sle.angle.TargetPositiveFlow
+import Probability.SLE.Loewner.SlitInitialEvolution
+import Probability.SLE.Angle.TargetPositiveFlow
 
 namespace OAI
 

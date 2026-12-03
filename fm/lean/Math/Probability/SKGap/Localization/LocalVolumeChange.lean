@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.LocalVolumeEnergy
-import probability.sk_gap.gaussian.ProductGaussianDensity
+import Probability.SKGap.Localization.LocalVolumeEnergy
+import Probability.SKGap.Gaussian.ProductGaussianDensity
 
 namespace OAI
 

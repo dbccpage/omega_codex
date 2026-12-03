@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.ReferenceCollisionGeometry
+import MathematicalPhysics.Boltzmann.Branching.ReferenceCollisionGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.ModuleRankPresentation
-import algebraic_geometry.pel_moduli.integral_model.reduced.MatrixKernelRankLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.ModuleRankPresentation
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.MatrixKernelRankLocus
 
 /-! # Module Rank Locus -/
 

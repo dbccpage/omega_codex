@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.AntiOneFormCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.AntiOneFormCoordinates
 
 /-! # One Covector Projection Norm -/
 

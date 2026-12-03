@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.reflection.AxialAreaDensity
+import Geometry.CubicTorus.Reflection.AxialAreaDensity
 
 namespace OAI
 

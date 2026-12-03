@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarsePrecision
-import combinatorics.edit_approximation.coarse.CoarseGlobalSeed
+import Combinatorics.EditApproximation.Coarse.CoarsePrecision
+import Combinatorics.EditApproximation.Coarse.CoarseGlobalSeed
 
 namespace OAI
 

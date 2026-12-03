@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCoreRouteImage
-import hierarchy.ProtocolRAMCalendarEconomicBootFrame
-import hierarchy.ProtocolRAMCalendarEconomicFits
+import Hierarchy.ProtocolRAMCoreRouteImage
+import Hierarchy.ProtocolRAMCalendarEconomicBootFrame
+import Hierarchy.ProtocolRAMCalendarEconomicFits
 
 namespace OAI
 /-! # Executing the joint subdivision startup for the reporting board and the adaptive account -/

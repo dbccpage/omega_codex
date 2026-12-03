@@ -1,8 +1,8 @@
-import computability.border_vnp.CubeScatterPaddingFit
-import computability.border_vnp.CubeScatterPaddingSetup
-import computability.border_vnp.CubeISAHeaderInstallGeometry
-import computability.border_vnp.CubeISAHeaderDecodeReadout
-import computability.border_vnp.RoutingISACubePowers
+import Computability.BorderVNP.CubeScatterPaddingFit
+import Computability.BorderVNP.CubeScatterPaddingSetup
+import Computability.BorderVNP.CubeISAHeaderInstallGeometry
+import Computability.BorderVNP.CubeISAHeaderDecodeReadout
+import Computability.BorderVNP.RoutingISACubePowers
 
 /-! # The padding verifier's operands in the actual primary and secondary headers -/
 

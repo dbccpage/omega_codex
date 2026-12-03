@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.FieldEulerFormula
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.PolynomialUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.FieldEulerFormula
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.PolynomialUniqueness
 
 /-! # Field Polynomial -/
 

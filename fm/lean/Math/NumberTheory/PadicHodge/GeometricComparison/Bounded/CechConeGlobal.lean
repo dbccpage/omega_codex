@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.bounded.SectionConeRefinement
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.RefinedReindex
-import number_theory.padic_hodge.geometric_comparison.FlasqueCechIndexedGlobal
-import number_theory.padic_hodge.geometric_comparison.bounded.FlasqueCechGlobal
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.SectionConeRefinement
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.RefinedReindex
+import NumberTheory.PadicHodge.GeometricComparison.FlasqueCechIndexedGlobal
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.FlasqueCechGlobal
 
 /-! # Cech Cone Global -/
 

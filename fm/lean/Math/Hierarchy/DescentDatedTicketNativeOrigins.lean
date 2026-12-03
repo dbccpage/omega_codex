@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedTicketOriginRows
-import hierarchy.DescentOrdinaryBornRoleNumerals
+import Hierarchy.DescentDatedTicketOriginRows
+import Hierarchy.DescentOrdinaryBornRoleNumerals
 
 namespace OAI
 /-! # The native socket of a live newborn operand -/

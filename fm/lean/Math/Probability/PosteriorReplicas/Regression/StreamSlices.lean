@@ -1,5 +1,5 @@
-import probability.posterior_replicas.regression.LearnerBasics
-import probability.posterior_replicas.regression.StreamIntegrals
+import Probability.PosteriorReplicas.Regression.LearnerBasics
+import Probability.PosteriorReplicas.Regression.StreamIntegrals
 
 namespace OAI
 

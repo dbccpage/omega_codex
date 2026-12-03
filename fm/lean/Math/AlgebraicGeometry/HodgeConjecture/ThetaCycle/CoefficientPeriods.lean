@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.Prescribed
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoordinateComparison
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Prescribed
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoordinateComparison
 
 /-! # Coefficient Periods -/
 

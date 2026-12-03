@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.ConsecutiveEnvelopeLower
+import Probability.InvariantIsing.Cavity.ConsecutiveEnvelopeLower
 
 namespace OAI
 

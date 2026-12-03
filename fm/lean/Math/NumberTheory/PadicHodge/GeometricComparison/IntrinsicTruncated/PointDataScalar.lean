@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PointDataTransport
-import number_theory.padic_hodge.integral_comparison.projective_point.SectionTransportScalar
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.ClosedPoint
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PointDataTransport
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.SectionTransportScalar
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.ClosedPoint
 
 /-! # Point Data Scalar -/
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.NakaiCartier
-import number_theory.pi_exponent.approximation.FrameTensorPowers
+import NumberTheory.PiExponent.Ampleness.NakaiCartier
+import NumberTheory.PiExponent.Approximation.FrameTensorPowers
 
 namespace OAI
 

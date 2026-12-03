@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalCoordinates
-import algebraic_geometry.complex_multiplication.WeightOne
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalCoordinates
+import AlgebraicGeometry.ComplexMultiplication.WeightOne
 
 /-! # Canonical Holomorphic Coordinates -/
 

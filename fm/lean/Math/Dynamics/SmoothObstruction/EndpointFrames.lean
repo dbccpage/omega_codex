@@ -1,6 +1,6 @@
-import dynamics.smooth_obstruction.ProductCoordinates
-import dynamics.smooth_obstruction.MinorTransfer
-import dynamics.smooth_obstruction.AsymptoticSplitting
+import Dynamics.SmoothObstruction.ProductCoordinates
+import Dynamics.SmoothObstruction.MinorTransfer
+import Dynamics.SmoothObstruction.AsymptoticSplitting
 
 namespace OAI
 

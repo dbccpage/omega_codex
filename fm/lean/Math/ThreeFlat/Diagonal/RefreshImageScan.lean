@@ -1,4 +1,4 @@
-import three_flat.diagonal.RefreshChoiceImage
+import ThreeFlat.Diagonal.RefreshChoiceImage
 
 namespace OAI
 /-! # Exact header scans indexed by a finite physical coordinate chart -/

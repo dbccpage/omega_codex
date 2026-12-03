@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalFrame
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalFrame
 
 namespace OAI
 

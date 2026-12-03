@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceBlockModulus
-import analysis.lipschitz_hilbert.trees.SourcePathDropMotion
-import analysis.lipschitz_hilbert.trees.PathDrops
+import Analysis.LipschitzHilbert.Trees.SourceBlockModulus
+import Analysis.LipschitzHilbert.Trees.SourcePathDropMotion
+import Analysis.LipschitzHilbert.Trees.PathDrops
 
 namespace OAI
 

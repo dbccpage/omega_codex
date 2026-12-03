@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPrimitive
+import Computability.NearSquareRoot.SynchronizedPrimitive
 import Mathlib.Tactic
 
 /-! # Bounded primitive-layer words for a short transform -/

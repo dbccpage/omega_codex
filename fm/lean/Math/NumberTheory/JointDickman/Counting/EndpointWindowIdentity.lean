@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.HistogramWindows
-import number_theory.joint_dickman.amplification.EndpointFourierBounds
+import NumberTheory.JointDickman.Counting.HistogramWindows
+import NumberTheory.JointDickman.Amplification.EndpointFourierBounds
 
 namespace OAI
 

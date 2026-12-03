@@ -1,5 +1,5 @@
-import hierarchy.GraphVNPPolynomial
-import computability.vpvnp.PolynomialBounds
+import Hierarchy.GraphVNPPolynomial
+import Computability.VPVNP.PolynomialBounds
 import Mathlib.Data.Fintype.BigOperators
 
 namespace OAI

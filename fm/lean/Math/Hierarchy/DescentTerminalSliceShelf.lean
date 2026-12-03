@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPointerPages
+import Hierarchy.DescentTerminalPointerPages
 
 namespace OAI
 /-! # Six contiguous terminal role banks from real block-major prior fields -/

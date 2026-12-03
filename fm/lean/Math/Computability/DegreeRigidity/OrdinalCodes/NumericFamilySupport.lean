@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.NumericParameters
-import computability.degree_rigidity.constructibility.UniformSentenceSupport
+import Computability.DegreeRigidity.OrdinalCodes.NumericParameters
+import Computability.DegreeRigidity.Constructibility.UniformSentenceSupport
 
 namespace OAI
 

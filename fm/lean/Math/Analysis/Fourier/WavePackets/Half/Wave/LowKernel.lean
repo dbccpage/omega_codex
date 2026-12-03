@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.half.wave.LowSummation
+import Analysis.Fourier.WavePackets.Half.Wave.LowSummation
 
 open OAI.Analysis.Fourier.Wave
 

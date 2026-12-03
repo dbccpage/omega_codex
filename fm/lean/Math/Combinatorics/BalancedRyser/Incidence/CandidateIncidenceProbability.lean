@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.candidates.CandidateProbabilityAssembly
-import combinatorics.balanced_ryser.incidence.CandidateIncidenceTests
-import combinatorics.balanced_ryser.probability.PatternTailAsymptotics
-import combinatorics.balanced_ryser.probability.RootPatternModel
+import Combinatorics.BalancedRyser.Candidates.CandidateProbabilityAssembly
+import Combinatorics.BalancedRyser.Incidence.CandidateIncidenceTests
+import Combinatorics.BalancedRyser.Probability.PatternTailAsymptotics
+import Combinatorics.BalancedRyser.Probability.RootPatternModel
 
 namespace OAI
 

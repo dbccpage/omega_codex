@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshPartyFits
-import three_flat.diagonal.SlotImageViews
+import ThreeFlat.Diagonal.RefreshPartyFits
+import ThreeFlat.Diagonal.SlotImageViews
 
 namespace OAI
 /-! # Bounds of refresh-party lookup from its real predecessor and header -/

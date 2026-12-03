@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.HalfspaceFiniteShiftProfile
+import Probability.BenjaminiSchramm.HalfspaceFiniteShiftProfile
 
 namespace OAI
 

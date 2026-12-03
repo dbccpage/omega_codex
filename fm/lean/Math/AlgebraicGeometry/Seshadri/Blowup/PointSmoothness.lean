@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.HyperplaneIdeal
-import algebraic_geometry.seshadri.blowup.PlaneCharts
+import AlgebraicGeometry.Seshadri.Projective.HyperplaneIdeal
+import AlgebraicGeometry.Seshadri.Blowup.PlaneCharts
 
 namespace OAI
 

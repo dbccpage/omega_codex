@@ -1,4 +1,4 @@
-import algebra.drinfeld.Logarithm
+import Algebra.Drinfeld.Logarithm
 
 namespace OAI
 

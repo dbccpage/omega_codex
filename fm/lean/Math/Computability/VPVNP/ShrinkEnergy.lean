@@ -1,5 +1,5 @@
-import computability.vpvnp.SlotDemandEnergy
-import computability.vpvnp.SurvivingSlots
+import Computability.VPVNP.SlotDemandEnergy
+import Computability.VPVNP.SurvivingSlots
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring

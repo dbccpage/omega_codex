@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTPositionCompilation
+import Computability.NearSquareRoot.CRTPositionCompilation
 
 /-! # Evaluation of emitted swaps and the two reflected matching rounds -/
 

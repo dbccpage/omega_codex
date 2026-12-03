@@ -1,4 +1,4 @@
-import analysis.pde.variational.FundamentalDomain
+import Analysis.PDE.Variational.FundamentalDomain
 
 open Set _root_.MeasureTheory
 open scoped ENNReal

@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.SpecialNormals
-import geometry.heilbronn_triangle.ShortestIntegralVector
+import Geometry.HeilbronnTriangle.SpecialNormals
+import Geometry.HeilbronnTriangle.ShortestIntegralVector
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.integral.OneForms
+import NumberTheory.PadicHodge.GeometricComparison.Integral.OneForms
 
 /-! # Zero Forms -/
 

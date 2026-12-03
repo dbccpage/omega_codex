@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PivotArithmeticTransfer
+import NumberTheory.Ostmann.Characters.PivotArithmeticTransfer
 
 namespace OAI
 

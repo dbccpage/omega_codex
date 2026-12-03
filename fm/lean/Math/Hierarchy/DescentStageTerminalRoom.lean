@@ -1,4 +1,4 @@
-import hierarchy.DescentEarnedScalarArguments
+import Hierarchy.DescentEarnedScalarArguments
 
 namespace OAI
 /-! # The terminal lookup tables in one purchased native word -/

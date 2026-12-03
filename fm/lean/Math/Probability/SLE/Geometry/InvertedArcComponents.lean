@@ -1,5 +1,5 @@
-import probability.sle.geometry.InvertedExterior
-import probability.sle.geometry.ReflectedSimpleArc
+import Probability.SLE.Geometry.InvertedExterior
+import Probability.SLE.Geometry.ReflectedSimpleArc
 
 namespace OAI
 

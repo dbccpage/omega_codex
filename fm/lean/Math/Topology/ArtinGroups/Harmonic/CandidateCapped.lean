@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.ProbeRaiseLower
+import Topology.ArtinGroups.Harmonic.ProbeRaiseLower
 
 namespace OAI
 

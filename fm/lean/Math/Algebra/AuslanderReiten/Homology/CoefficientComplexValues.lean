@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.EnvelopingCoefficientComplex
+import Algebra.AuslanderReiten.Tensor.EnvelopingCoefficientComplex
 
 namespace OAI
 

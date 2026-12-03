@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.QuartetTreeData
-import number_theory.ostmann.characters.QuartetLocalBounds
-import number_theory.ostmann.tree.RationalQuartetCut
+import NumberTheory.Ostmann.Characters.QuartetTreeData
+import NumberTheory.Ostmann.Characters.QuartetLocalBounds
+import NumberTheory.Ostmann.Tree.RationalQuartetCut
 
 namespace OAI
 

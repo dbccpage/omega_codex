@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.NegativeTwistModern
-import topology.artin_groups.complexes.PositiveConeIndex
+import Topology.ArtinGroups.Complexes.NegativeTwistModern
+import Topology.ArtinGroups.Complexes.PositiveConeIndex
 
 namespace OAI
 

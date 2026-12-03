@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleInterpreterSlots
-import computability.near_square_root.ScheduleInterpreterSlotCommonBlank
-import computability.near_square_root.ScheduleInterpreterSlotBackground
-import computability.near_square_root.ScheduleMultiplication
+import Computability.NearSquareRoot.ScheduleInterpreterSlots
+import Computability.NearSquareRoot.ScheduleInterpreterSlotCommonBlank
+import Computability.NearSquareRoot.ScheduleInterpreterSlotBackground
+import Computability.NearSquareRoot.ScheduleMultiplication
 
 /-! # Uniform multiplication from one finite indexed candidate interpreter -/
 

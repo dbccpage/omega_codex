@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SupportedExponentCompletion
-import algebraic_geometry.abelian_moduli.hilbert_construction.SparseNonvanishingBalancedMonomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.MonomialExponentExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SupportedExponentCompletion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SparseNonvanishingBalancedMonomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MonomialExponentExtension
 
 /-! # Nonvanishing Monomial Completion -/
 

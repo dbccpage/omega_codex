@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RecursiveJet
+import Geometry.NodalSets.Elliptic.RecursiveJet
 
 namespace OAI
 

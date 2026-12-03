@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.LogCellErrorBound
-import number_theory.ostmann.construction.LogCellPNTUniform
-import number_theory.ostmann.construction.LogCellReindex
-import number_theory.ostmann.construction.LogCellVariation
+import NumberTheory.Ostmann.Construction.LogCellErrorBound
+import NumberTheory.Ostmann.Construction.LogCellPNTUniform
+import NumberTheory.Ostmann.Construction.LogCellReindex
+import NumberTheory.Ostmann.Construction.LogCellVariation
 
 namespace OAI
 

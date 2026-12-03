@@ -1,6 +1,6 @@
-import analysis.matrix_scaling.Expansion
-import geometry.complex_bundle.BundleIncidence
-import geometry.complex_bundle.DirectSum
+import Analysis.MatrixScaling.Expansion
+import Geometry.ComplexBundle.BundleIncidence
+import Geometry.ComplexBundle.DirectSum
 import Mathlib.Basic.Real.Basic
 import Mathlib.Order.Interval.Finset.Nat
 

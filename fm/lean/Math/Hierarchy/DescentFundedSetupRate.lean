@@ -1,5 +1,5 @@
-import hierarchy.DescentFundedSetupLayout
-import hierarchy.DescentDatedOverlapAperture
+import Hierarchy.DescentFundedSetupLayout
+import Hierarchy.DescentDatedOverlapAperture
 
 namespace OAI
 /-! # Address exponent for the paid-group remix and the receiving signed masks -/

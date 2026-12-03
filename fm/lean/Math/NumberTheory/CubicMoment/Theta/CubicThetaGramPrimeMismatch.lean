@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeKloostermanStationary
-import number_theory.cubic_moment.theta.CubicThetaKloostermanHermitian
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeKloostermanStationary
+import NumberTheory.CubicMoment.Theta.CubicThetaKloostermanHermitian
 
 namespace OAI
 

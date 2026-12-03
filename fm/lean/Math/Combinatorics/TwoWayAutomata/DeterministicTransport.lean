@@ -1,5 +1,5 @@
-import combinatorics.two_way_automata.DeterministicCore
-import combinatorics.two_way_automata.Main
+import Combinatorics.TwoWayAutomata.DeterministicCore
+import Combinatorics.TwoWayAutomata.Main
 
 namespace OAI
 

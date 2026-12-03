@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.partitions.RealProgressionCoordinates
-import number_theory.jacobsthal.primes.PrimeFibreInterval
+import NumberTheory.Jacobsthal.Partitions.RealProgressionCoordinates
+import NumberTheory.Jacobsthal.Primes.PrimeFibreInterval
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ShrinkingHitEnergy
+import Analysis.CircleDomains.Sobolev.ShrinkingHitEnergy
 
 namespace OAI
 

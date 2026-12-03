@@ -1,5 +1,5 @@
-import analysis.unitarizability.Masked
-import analysis.unitarizability.SparseMask
+import Analysis.Unitarizability.Masked
+import Analysis.Unitarizability.SparseMask
 
 namespace OAI
 

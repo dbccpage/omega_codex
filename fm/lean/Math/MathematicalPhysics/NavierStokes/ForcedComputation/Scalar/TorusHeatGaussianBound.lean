@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusHeatLattice
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusHeatLattice
 import Mathlib.Analysis.SumIntegralComparisons
 
 namespace OAI

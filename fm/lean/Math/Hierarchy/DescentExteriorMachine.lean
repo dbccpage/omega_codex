@@ -1,6 +1,6 @@
-import hierarchy.DescentExteriorCoefficient
-import hierarchy.ProtocolRAMMachine
-import hierarchy.TaggedShorterClockCost
+import Hierarchy.DescentExteriorCoefficient
+import Hierarchy.ProtocolRAMMachine
+import Hierarchy.TaggedShorterClockCost
 
 namespace OAI
 /-! # A real closed-machine trace and linear bit cost for the exterior service -/

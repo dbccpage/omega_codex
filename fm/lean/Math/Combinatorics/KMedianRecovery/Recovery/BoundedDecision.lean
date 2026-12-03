@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.DataHeight
-import combinatorics.k_median_recovery.recovery.BoundOp
+import Combinatorics.KMedianRecovery.Recovery.DataHeight
+import Combinatorics.KMedianRecovery.Recovery.BoundOp
 
 namespace OAI
 

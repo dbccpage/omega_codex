@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedNormalizedChart
-import hierarchy.DescentTerminalEpochLayoutBill
-import hierarchy.DescentOrdinaryCountDates
+import Hierarchy.DescentNamedNormalizedChart
+import Hierarchy.DescentTerminalEpochLayoutBill
+import Hierarchy.DescentOrdinaryCountDates
 
 namespace OAI
 /-! # Ordinary verdict dates and the source rows of the normalized epoch chart -/

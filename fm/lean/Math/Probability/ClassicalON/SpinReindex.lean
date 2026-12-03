@@ -1,4 +1,4 @@
-import probability.classical_on.ReindexIntegral
+import Probability.ClassicalON.ReindexIntegral
 
 namespace OAI
 

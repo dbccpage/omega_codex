@@ -1,9 +1,9 @@
 import Mathlib
-import topology.artin_groups.complexes.ReducedNegativeAmplitudeTwist
-import topology.artin_groups.quivers.UnitTestVector
-import topology.artin_groups.complexes.MinimalGeneratorDualCycle
-import topology.artin_groups.complexes.CoefficientTopDualRestrict
-import topology.artin_groups.complexes.CoefficientSocleRestrictLayer
+import Topology.ArtinGroups.Complexes.ReducedNegativeAmplitudeTwist
+import Topology.ArtinGroups.Quivers.UnitTestVector
+import Topology.ArtinGroups.Complexes.MinimalGeneratorDualCycle
+import Topology.ArtinGroups.Complexes.CoefficientTopDualRestrict
+import Topology.ArtinGroups.Complexes.CoefficientSocleRestrictLayer
 
 namespace OAI
 

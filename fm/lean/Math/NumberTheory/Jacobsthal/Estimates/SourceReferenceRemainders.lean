@@ -1,7 +1,7 @@
-import number_theory.jacobsthal.analysis.RetainedNormalizedReward
-import number_theory.jacobsthal.estimates.SourceCenteredGap
-import number_theory.jacobsthal.partitions.ReferenceIntervalBound
-import number_theory.jacobsthal.paths.ResidualHistoryGeometry
+import NumberTheory.Jacobsthal.Analysis.RetainedNormalizedReward
+import NumberTheory.Jacobsthal.Estimates.SourceCenteredGap
+import NumberTheory.Jacobsthal.Partitions.ReferenceIntervalBound
+import NumberTheory.Jacobsthal.Paths.ResidualHistoryGeometry
 
 namespace OAI
 

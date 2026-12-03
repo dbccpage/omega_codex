@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.SectionEvaluationIso
-import arithmetic_geometry.ordinary_locus.openness.ReflectsLineBundleIso
-import arithmetic_geometry.ordinary_locus.openness.LiftedTrivializingSection
+import ArithmeticGeometry.OrdinaryLocus.Openness.SectionEvaluationIso
+import ArithmeticGeometry.OrdinaryLocus.Openness.ReflectsLineBundleIso
+import ArithmeticGeometry.OrdinaryLocus.Openness.LiftedTrivializingSection
 
 /-! # Relative Frame Gluing -/
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldGaussianAmplitude
+import Probability.InvariantIsing.Fields.FieldGaussianAmplitude
 
 namespace OAI
 

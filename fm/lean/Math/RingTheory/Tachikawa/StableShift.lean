@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.CompleteTensor
+import RingTheory.Tachikawa.CompleteTensor
 
 namespace OAI
 

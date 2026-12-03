@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.FourFormLocal
+import NumberTheory.TwoPointCorrelations.FourFormLocal
 import Mathlib.Analysis.PSeries
 
 namespace OAI

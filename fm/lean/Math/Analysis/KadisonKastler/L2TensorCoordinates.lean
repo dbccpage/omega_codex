@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularCoreHilbertSum
+import Analysis.KadisonKastler.RegularCoreHilbertSum
 import Mathlib.Analysis.InnerProductSpace.TensorProduct
 import Mathlib.Analysis.Normed.Operator.Extend
 

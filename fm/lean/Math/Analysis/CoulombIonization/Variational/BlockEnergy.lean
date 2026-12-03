@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.BlockWedge
+import Analysis.CoulombIonization.FormDomain.BlockWedge
 
 namespace OAI
 

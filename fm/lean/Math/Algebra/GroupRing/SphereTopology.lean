@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.AttachmentFurther
-import algebra.group_ring.CellularFurther2
+import Algebra.GroupRing.AttachmentFurther
+import Algebra.GroupRing.CellularFurther2
 
 namespace OAI
 

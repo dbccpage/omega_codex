@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.SubmoduleExtension
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.SubmoduleExtension
 
 /-! # Incidence Base Change -/
 

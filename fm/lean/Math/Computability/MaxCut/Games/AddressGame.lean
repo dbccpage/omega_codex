@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.games.AddressTupleLoaded
-import computability.max_cut.machines.MachineRhsLoad
-import computability.max_cut.games.Weighted
+import Computability.MaxCut.Games.AddressTupleLoaded
+import Computability.MaxCut.Machines.MachineRhsLoad
+import Computability.MaxCut.Games.Weighted
 
 namespace OAI
 

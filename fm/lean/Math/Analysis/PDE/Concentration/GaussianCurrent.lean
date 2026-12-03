@@ -1,6 +1,6 @@
-import analysis.pde.concentration.Current
-import analysis.pde.concentration.WaveBounds
-import analysis.pde.concentration.packet.Frequency
+import Analysis.PDE.Concentration.Current
+import Analysis.PDE.Concentration.WaveBounds
+import Analysis.PDE.Concentration.Packet.Frequency
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

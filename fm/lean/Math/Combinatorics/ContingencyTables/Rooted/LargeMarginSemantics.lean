@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.LargeMarginProgram
-import combinatorics.contingency_tables.sampling.PaddedResidualSemantics
-import combinatorics.contingency_tables.transport.ReferenceCompletionBlock
+import Combinatorics.ContingencyTables.Rooted.LargeMarginProgram
+import Combinatorics.ContingencyTables.Sampling.PaddedResidualSemantics
+import Combinatorics.ContingencyTables.Transport.ReferenceCompletionBlock
 
 namespace OAI
 

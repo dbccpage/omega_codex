@@ -1,4 +1,4 @@
-import analysis.henon_emden.MeasureShuffle
+import Analysis.HenonEmden.MeasureShuffle
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.sharp_threshold.FourierBasis
-import combinatorics.sharp_threshold.InfluenceReindex
+import Combinatorics.SharpThreshold.FourierBasis
+import Combinatorics.SharpThreshold.InfluenceReindex
 
 namespace OAI
 

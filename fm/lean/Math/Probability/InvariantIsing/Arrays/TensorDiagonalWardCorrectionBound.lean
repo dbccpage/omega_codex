@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorTruncatedDiagonalWard
-import probability.invariant_ising.arrays.TensorWardCorrectionBound
+import Probability.InvariantIsing.Arrays.TensorTruncatedDiagonalWard
+import Probability.InvariantIsing.Arrays.TensorWardCorrectionBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.AbCochainClasses
-import algebraic_geometry.comparison.betti.HomComplexSingleIso
+import AlgebraicGeometry.Comparison.Betti.AbCochainClasses
+import AlgebraicGeometry.Comparison.Betti.HomComplexSingleIso
 
 /-! # Hom Cocycle Classes -/
 

@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverSeedBudget
-import three_flat.diagonal.CursorSeedSites
+import Hierarchy.TraceReceiverSeedBudget
+import ThreeFlat.Diagonal.CursorSeedSites
 
 namespace OAI
 /-! # Initial physical work and clipped input pairs in the S43 charge table -/

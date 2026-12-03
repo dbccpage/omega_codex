@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.PinchingPairingRestriction
-import geometry.rcd.harmonic.FullMassPinching
+import Geometry.RCD.Harmonic.PinchingPairingRestriction
+import Geometry.RCD.Harmonic.FullMassPinching
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalSignedCandidateCubeWords
-import computability.border_vnp.DiagonalRoutedSourceReports
-import computability.border_vnp.RoutingISASignedPrepOwned
-import computability.border_vnp.DiagonalOneTeamOpenedReports
-import computability.border_vnp.DiagonalFrozenPaddingControls
+import Computability.BorderVNP.DiagonalSignedCandidateCubeWords
+import Computability.BorderVNP.DiagonalRoutedSourceReports
+import Computability.BorderVNP.RoutingISASignedPrepOwned
+import Computability.BorderVNP.DiagonalOneTeamOpenedReports
+import Computability.BorderVNP.DiagonalFrozenPaddingControls
 
 /-! # The native owner read by one returning candidate on its matching route -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorReferenceBounds
-import mathematical_physics.navier_stokes.forced_computation.programs.TorusGeometry
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorReferenceBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.TorusGeometry
 
 namespace OAI
 

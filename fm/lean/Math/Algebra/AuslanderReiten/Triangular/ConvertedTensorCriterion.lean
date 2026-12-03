@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.triangular.ConvertedCriterion
-import algebra.auslander_reiten.triangular.TriangularCochain
-import algebra.auslander_reiten.triangular.ConvertedStructure
-import algebra.auslander_reiten.triangular.TriangularComparisonTransport
+import Algebra.AuslanderReiten.Triangular.ConvertedCriterion
+import Algebra.AuslanderReiten.Triangular.TriangularCochain
+import Algebra.AuslanderReiten.Triangular.ConvertedStructure
+import Algebra.AuslanderReiten.Triangular.TriangularComparisonTransport
 
 namespace OAI
 

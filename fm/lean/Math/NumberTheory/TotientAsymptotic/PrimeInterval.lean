@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.WeightedPrimeWindow
+import NumberTheory.TotientAsymptotic.WeightedPrimeWindow
 
 namespace OAI
 

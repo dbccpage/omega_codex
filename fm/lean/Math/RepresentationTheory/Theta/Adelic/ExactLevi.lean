@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.RationalGraph
-import representation_theory.theta.adelic.LeviConjugation
+import RepresentationTheory.Theta.Adelic.RationalGraph
+import RepresentationTheory.Theta.Adelic.LeviConjugation
 
 /-! # Exact Levi -/
 

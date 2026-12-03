@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.CodimensionTwoPurity
-import algebraic_geometry.divisor_class.chern.open.FlasqueComparison
+import AlgebraicGeometry.DivisorClass.Chern.CodimensionTwoPurity
+import AlgebraicGeometry.DivisorClass.Chern.Open.FlasqueComparison
 
 /-! # Complement Purity -/
 

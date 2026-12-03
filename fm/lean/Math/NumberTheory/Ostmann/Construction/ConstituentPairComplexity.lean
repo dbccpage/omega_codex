@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ConstituentPairFactors
-import number_theory.ostmann.construction.ExpandedPrimeCount
-import number_theory.ostmann.arithmetic.TotalAtomUnits
+import NumberTheory.Ostmann.Construction.ConstituentPairFactors
+import NumberTheory.Ostmann.Construction.ExpandedPrimeCount
+import NumberTheory.Ostmann.Arithmetic.TotalAtomUnits
 
 namespace OAI
 

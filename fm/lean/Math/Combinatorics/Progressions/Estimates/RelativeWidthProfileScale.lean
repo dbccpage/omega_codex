@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.UnconditionedSpatialWidthBudget
+import Combinatorics.Progressions.Geometry.UnconditionedSpatialWidthBudget
 
 namespace OAI
 

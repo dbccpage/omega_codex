@@ -1,8 +1,8 @@
-import combinatorics.progressions.dynamics.SymmetricUnitBudget
-import combinatorics.progressions.fourier.BoundedFrequencyKernel
-import combinatorics.progressions.fourier.NaturalFrequencyMultiples
-import combinatorics.progressions.linear.SplitCoverProjection
-import combinatorics.progressions.polynomial.RaisedDegreeRank
+import Combinatorics.Progressions.Dynamics.SymmetricUnitBudget
+import Combinatorics.Progressions.Fourier.BoundedFrequencyKernel
+import Combinatorics.Progressions.Fourier.NaturalFrequencyMultiples
+import Combinatorics.Progressions.Linear.SplitCoverProjection
+import Combinatorics.Progressions.Polynomial.RaisedDegreeRank
 
 namespace OAI
 

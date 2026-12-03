@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeStoppingLabels
-import number_theory.cubic_moment.estimates.SelectedPrimeCanonical
+import NumberTheory.CubicMoment.Estimates.PrimeStoppingLabels
+import NumberTheory.CubicMoment.Estimates.SelectedPrimeCanonical
 
 namespace OAI
 

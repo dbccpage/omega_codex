@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationTerminalRootGatherCode
-import computability.vpvnp.PairSimulationTerminalRootGatherReads
-import computability.vpvnp.RAMProcessorReportPrefix
+import Computability.VPVNP.PairSimulationTerminalRootGatherCode
+import Computability.VPVNP.PairSimulationTerminalRootGatherReads
+import Computability.VPVNP.RAMProcessorReportPrefix
 
 /-! # Execution of both terminal slot scans
 

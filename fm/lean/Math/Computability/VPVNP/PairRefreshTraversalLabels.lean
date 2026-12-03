@@ -1,4 +1,4 @@
-import computability.vpvnp.PairRefreshTraversalMapBody
+import Computability.VPVNP.PairRefreshTraversalMapBody
 
 /-!
 # Labels of the resident refresh role

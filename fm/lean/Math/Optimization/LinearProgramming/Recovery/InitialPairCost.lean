@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.InitialPairShared
-import optimization.linear_programming.recovery.PairTime
-import optimization.linear_programming.recovery.PairWidth
+import Optimization.LinearProgramming.Recovery.InitialPairShared
+import Optimization.LinearProgramming.Recovery.PairTime
+import Optimization.LinearProgramming.Recovery.PairWidth
 
 /-! Uniform public polynomials for both resources of the actual initial physical fragment. -/
 namespace OAI

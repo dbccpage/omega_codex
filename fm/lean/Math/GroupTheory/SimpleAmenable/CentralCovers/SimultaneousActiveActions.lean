@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.ConcurrentGeometry
-import group_theory.simple_amenable.central_covers.FormalStarTables
-import group_theory.simple_amenable.polygon_geometry.CompactFineGrid
-import group_theory.simple_amenable.central_covers.PrimitiveFormalSectors
+import GroupTheory.SimpleAmenable.PolygonGeometry.ConcurrentGeometry
+import GroupTheory.SimpleAmenable.CentralCovers.FormalStarTables
+import GroupTheory.SimpleAmenable.PolygonGeometry.CompactFineGrid
+import GroupTheory.SimpleAmenable.CentralCovers.PrimitiveFormalSectors
 
 namespace OAI
 

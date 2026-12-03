@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.Phase
-import number_theory.ordinary_correlations.absolute_defect.PrimeCount
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Phase
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeCount
 
 namespace OAI
 

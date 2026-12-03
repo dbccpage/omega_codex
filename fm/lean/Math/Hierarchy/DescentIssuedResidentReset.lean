@@ -1,6 +1,6 @@
-import hierarchy.DescentIssuedEmittedReset
-import hierarchy.DescentMeasuredDepthReceipt
-import hierarchy.DescentResetEstimatorBits
+import Hierarchy.DescentIssuedEmittedReset
+import Hierarchy.DescentMeasuredDepthReceipt
+import Hierarchy.DescentResetEstimatorBits
 
 namespace OAI
 /-! # Native previous measurements through smoothed depths to the exact

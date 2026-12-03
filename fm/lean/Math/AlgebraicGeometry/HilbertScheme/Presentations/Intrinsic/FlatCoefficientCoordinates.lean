@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.flat.SaturationBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.affine.HomogeneousCoordinateBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.SaturationBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.HomogeneousCoordinateBaseChange
 
 /-! # Flat Coefficient Coordinates -/
 

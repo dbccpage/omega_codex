@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedFeedWordRoom
-import hierarchy.ProbeFixedFeedBill
-import hierarchy.ProtocolRAMCalendarHalfBoot
-import hierarchy.ProtocolRAMCalendarFeedStock
-import hierarchy.ProbeFixedNativeStockRun
+import Hierarchy.ProbeFixedFeedWordRoom
+import Hierarchy.ProbeFixedFeedBill
+import Hierarchy.ProtocolRAMCalendarHalfBoot
+import Hierarchy.ProtocolRAMCalendarFeedStock
+import Hierarchy.ProbeFixedNativeStockRun
 
 namespace OAI
 /-! # Actual reserve-slice word, spill, charge and terminal state of a successful purchase -/

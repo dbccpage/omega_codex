@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.FiniteIndependentAverages
+import Combinatorics.ContingencyTables.Transport.FiniteIndependentAverages
 
 namespace OAI
 

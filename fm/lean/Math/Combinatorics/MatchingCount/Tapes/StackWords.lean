@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.complexity.StackCompilerCost
-import combinatorics.matching_count.tapes.FixedAlphabetCompiler
+import Combinatorics.MatchingCount.Complexity.StackCompilerCost
+import Combinatorics.MatchingCount.Tapes.FixedAlphabetCompiler
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitRawInverse
-import probability.sle.loewner.SlitPhysicalTrace
+import Probability.SLE.Loewner.SlitRawInverse
+import Probability.SLE.Loewner.SlitPhysicalTrace
 
 namespace OAI
 

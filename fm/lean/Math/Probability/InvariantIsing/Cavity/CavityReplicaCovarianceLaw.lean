@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityReplicaCutoff
-import probability.ising_perceptron.EnrichedCGF
+import Probability.InvariantIsing.Cavity.CavityReplicaCutoff
+import Probability.IsingPerceptron.EnrichedCGF
 
 namespace OAI
 

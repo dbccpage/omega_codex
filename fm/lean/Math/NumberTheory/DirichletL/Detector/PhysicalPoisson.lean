@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.PhysicalCoefficient
+import NumberTheory.DirichletL.Detector.PhysicalCoefficient
 
 namespace OAI
 

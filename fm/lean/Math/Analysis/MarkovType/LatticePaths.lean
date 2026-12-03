@@ -1,5 +1,5 @@
-import analysis.markov_type.LatticeLift
-import analysis.markov_type.MarkedPaths
+import Analysis.MarkovType.LatticeLift
+import Analysis.MarkovType.MarkedPaths
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

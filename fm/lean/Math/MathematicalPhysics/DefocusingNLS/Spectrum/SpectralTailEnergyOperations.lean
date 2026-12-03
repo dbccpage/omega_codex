@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTailWeightedL2
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTailWeightedL2
 
 namespace OAI
 

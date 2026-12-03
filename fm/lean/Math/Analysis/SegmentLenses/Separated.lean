@@ -1,4 +1,4 @@
-import analysis.segment_lenses.IndexedDual
+import Analysis.SegmentLenses.IndexedDual
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryShrinkSiteExecution
-import three_flat.ram.HistoryShrinkCharges
-import three_flat.ram.HistoryShrinkPartyRecords
+import ThreeFlat.RAM.HistoryShrinkSiteExecution
+import ThreeFlat.RAM.HistoryShrinkCharges
+import ThreeFlat.RAM.HistoryShrinkPartyRecords
 
 namespace OAI
 set_option quotPrecheck false

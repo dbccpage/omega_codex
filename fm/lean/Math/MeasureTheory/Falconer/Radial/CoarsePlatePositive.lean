@@ -1,7 +1,7 @@
-import measure_theory.falconer.radial.DyadicHeavyCover
-import measure_theory.falconer.radial.InitialPlateLoss
-import measure_theory.falconer.radial.LatePlateTail
-import measure_theory.falconer.radial.CoarsePlateLimit
+import MeasureTheory.Falconer.Radial.DyadicHeavyCover
+import MeasureTheory.Falconer.Radial.InitialPlateLoss
+import MeasureTheory.Falconer.Radial.LatePlateTail
+import MeasureTheory.Falconer.Radial.CoarsePlateLimit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.perimeter.regularity.SlabContraction
-import geometry.perimeter.regularity.InitialSlab
-import geometry.perimeter.regularity.HolderGraph
+import Geometry.Perimeter.Regularity.SlabContraction
+import Geometry.Perimeter.Regularity.InitialSlab
+import Geometry.Perimeter.Regularity.HolderGraph
 
 namespace OAI
 

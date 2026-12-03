@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.OppositeKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.Tuples
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Etale
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.OppositeKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.Tuples
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Etale
 
 /-! # Assembly -/
 

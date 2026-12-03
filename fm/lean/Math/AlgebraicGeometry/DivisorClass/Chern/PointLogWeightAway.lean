@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.PointLogMetricSolver
-import algebraic_geometry.divisor_class.chern.RegularizedLogParameterSmooth
+import AlgebraicGeometry.DivisorClass.Chern.PointLogMetricSolver
+import AlgebraicGeometry.DivisorClass.Chern.RegularizedLogParameterSmooth
 
 /-! # Point Log Weight Away -/
 

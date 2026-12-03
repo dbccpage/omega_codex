@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.MixedAccuracyBudget
-import combinatorics.progressions.geometry.SpatialChoiceEnvelope
+import Combinatorics.Progressions.Dynamics.MixedAccuracyBudget
+import Combinatorics.Progressions.Geometry.SpatialChoiceEnvelope
 
 namespace OAI
 

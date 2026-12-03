@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.RealPeriodHomology
-import representation_theory.theta.geometric.HomologyCommutingSquare
+import RepresentationTheory.Theta.Geometric.RealPeriodHomology
+import RepresentationTheory.Theta.Geometric.HomologyCommutingSquare
 
 /-! # Real Period Endomorphisms -/
 

@@ -1,5 +1,5 @@
-import hierarchy.FormulaPartitionRoute
-import hierarchy.FormulaPartitionKernelRun
+import Hierarchy.FormulaPartitionRoute
+import Hierarchy.FormulaPartitionKernelRun
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 
 namespace OAI

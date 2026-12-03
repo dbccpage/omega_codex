@@ -1,7 +1,7 @@
-import combinatorics.progressions.geometry.CoordinateTreeCardBudget
-import combinatorics.progressions.lattices.CountedSlicePrimeStability
-import combinatorics.progressions.lattices.ResidueStableBoxCongruence
-import combinatorics.progressions.lattices.StablePrimeUpperComparison
+import Combinatorics.Progressions.Geometry.CoordinateTreeCardBudget
+import Combinatorics.Progressions.Lattices.CountedSlicePrimeStability
+import Combinatorics.Progressions.Lattices.ResidueStableBoxCongruence
+import Combinatorics.Progressions.Lattices.StablePrimeUpperComparison
 
 namespace OAI
 

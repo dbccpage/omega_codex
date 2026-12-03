@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryRepresentativeSourceSeparationMetadata
-import number_theory.ostmann.arithmetic.HistorySmoothWeightSourceXi
-import number_theory.ostmann.construction.CanonicalSourceLabels
-import number_theory.ostmann.construction.SelectedSourceSupport
+import NumberTheory.Ostmann.Arithmetic.HistoryRepresentativeSourceSeparationMetadata
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightSourceXi
+import NumberTheory.Ostmann.Construction.CanonicalSourceLabels
+import NumberTheory.Ostmann.Construction.SelectedSourceSupport
 
 namespace OAI
 

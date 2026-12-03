@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.BoundedFiniteness
-import number_theory.padic_hodge.integral_comparison.crystalline.RestrictionJointKernel
-import number_theory.padic_hodge.integral_comparison.crystalline.FiniteLevelKernel
-import number_theory.padic_hodge.integral_comparison.global.Crystalline
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.BoundedFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.RestrictionJointKernel
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.FiniteLevelKernel
+import NumberTheory.PadicHodge.IntegralComparison.Global.Crystalline
 
 /-! # Higher Crystalline -/
 

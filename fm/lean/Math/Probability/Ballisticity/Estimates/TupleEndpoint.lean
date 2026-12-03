@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.RawPairLocality
-import probability.ballisticity.walk.CoordinateKernelComp
+import Probability.Ballisticity.Estimates.RawPairLocality
+import Probability.Ballisticity.Walk.CoordinateKernelComp
 
 namespace OAI
 

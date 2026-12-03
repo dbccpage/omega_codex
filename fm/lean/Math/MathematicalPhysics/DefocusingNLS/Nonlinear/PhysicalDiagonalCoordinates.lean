@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalCoordinates
-import mathematical_physics.defocusing_nls.nonlinear.PhysicalCoordinateFrame
-import mathematical_physics.defocusing_nls.nonlinear.DiagonalRealCoordinates
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalCoordinates
+import MathematicalPhysics.DefocusingNLS.Nonlinear.PhysicalCoordinateFrame
+import MathematicalPhysics.DefocusingNLS.Nonlinear.DiagonalRealCoordinates
 
 namespace OAI
 

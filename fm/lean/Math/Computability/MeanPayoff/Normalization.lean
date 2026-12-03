@@ -1,4 +1,4 @@
-import computability.mean_payoff.ArenaParsing
+import Computability.MeanPayoff.ArenaParsing
 
 namespace OAI
 

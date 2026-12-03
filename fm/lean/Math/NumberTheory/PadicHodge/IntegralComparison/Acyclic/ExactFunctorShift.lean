@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.ResolutionShift
-import number_theory.padic_hodge.integral_comparison.augmented.CyclesExactFunctor
-import number_theory.padic_hodge.integral_comparison.ext.MappedSequenceConnecting
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ResolutionShift
+import NumberTheory.PadicHodge.IntegralComparison.Augmented.CyclesExactFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Ext.MappedSequenceConnecting
 
 /-! # Exact Functor Shift -/
 

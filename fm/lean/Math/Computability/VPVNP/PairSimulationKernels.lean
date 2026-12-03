@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationHistory
-import computability.vpvnp.ShrinkMonomialWitness
-import computability.vpvnp.DegreeRefreshEntries
-import computability.vpvnp.StatePassHistory
+import Computability.VPVNP.PairSimulationHistory
+import Computability.VPVNP.ShrinkMonomialWitness
+import Computability.VPVNP.DegreeRefreshEntries
+import Computability.VPVNP.StatePassHistory
 
 /-!
 # Binary readers at the two compression kernels

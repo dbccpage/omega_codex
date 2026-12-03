@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.open.ComplementPurity
-import algebraic_geometry.divisor_class.chern.CodimensionTwoRemoval
-import algebraic_geometry.divisor_class.chern.Support
+import AlgebraicGeometry.CycleClass.Thom.Open.ComplementPurity
+import AlgebraicGeometry.DivisorClass.Chern.CodimensionTwoRemoval
+import AlgebraicGeometry.DivisorClass.Chern.Support
 
 /-! # Divisor Detection -/
 

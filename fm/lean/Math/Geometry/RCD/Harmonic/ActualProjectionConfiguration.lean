@@ -1,7 +1,7 @@
-import geometry.rcd.harmonic.ActualProjectionOuter
-import geometry.rcd.sobolev.SmallBallPoissonQuadratic
-import geometry.rcd.harmonic.ScaledProjectionData
-import geometry.rcd.coordinates.BoundedLocalCoordinates
+import Geometry.RCD.Harmonic.ActualProjectionOuter
+import Geometry.RCD.Sobolev.SmallBallPoissonQuadratic
+import Geometry.RCD.Harmonic.ScaledProjectionData
+import Geometry.RCD.Coordinates.BoundedLocalCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gram.MixedPoisson
+import NumberTheory.CubicGram.MixedPoisson
 
 namespace OAI
 

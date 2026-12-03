@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.nilpotent.IntegralSpecialization
-import geometry.cylinder_covering.nilpotent.ApexBridge
-import geometry.cylinder_covering.convexity.TetrahedronIdentification
+import Geometry.CylinderCovering.Nilpotent.IntegralSpecialization
+import Geometry.CylinderCovering.Nilpotent.ApexBridge
+import Geometry.CylinderCovering.Convexity.TetrahedronIdentification
 
 namespace OAI
 

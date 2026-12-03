@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.CorrugationFirstAxis
-import geometry.nodal_sets.elliptic.CorrugationLeadingVector
-import geometry.nodal_sets.elliptic.CorrugationOldData
+import Geometry.NodalSets.Elliptic.CorrugationFirstAxis
+import Geometry.NodalSets.Elliptic.CorrugationLeadingVector
+import Geometry.NodalSets.Elliptic.CorrugationOldData
 
 namespace OAI
 

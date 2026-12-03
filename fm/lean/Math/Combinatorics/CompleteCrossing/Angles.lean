@@ -1,7 +1,7 @@
-import combinatorics.complete_crossing.Plane
-import combinatorics.crossing.ChordOrientations
-import combinatorics.crossing.RadialBoundaryPorts
-import combinatorics.crossing.SimilarityCoordinates
+import Combinatorics.CompleteCrossing.Plane
+import Combinatorics.Crossing.ChordOrientations
+import Combinatorics.Crossing.RadialBoundaryPorts
+import Combinatorics.Crossing.SimilarityCoordinates
 import Mathlib.Analysis.Complex.Arg
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 import Mathlib.Tactic

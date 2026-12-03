@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.Coercivity
-import analysis.pde.dirichlet.boundary.Coercivity
-import analysis.pde.dirichlet.periodic.Calculus
+import Analysis.PDE.Dirichlet.Coercivity
+import Analysis.PDE.Dirichlet.Boundary.Coercivity
+import Analysis.PDE.Dirichlet.Periodic.Calculus
 
 noncomputable section
 open Set Module

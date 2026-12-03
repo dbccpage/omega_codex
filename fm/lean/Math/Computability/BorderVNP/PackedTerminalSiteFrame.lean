@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenFramedPublicPlacement
-import computability.border_vnp.ShortenPublicRelative
-import computability.border_vnp.ShortenEpochTerminalChoice
+import Computability.BorderVNP.ShortenFramedPublicPlacement
+import Computability.BorderVNP.ShortenPublicRelative
+import Computability.BorderVNP.ShortenEpochTerminalChoice
 
 /-!
 # Computing a moved terminal site's tile from its stored row

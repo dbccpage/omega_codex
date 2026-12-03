@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.FirstFailingDyadicScale
+import Geometry.RCD.Coordinates.FirstFailingDyadicScale
 
 namespace OAI
 

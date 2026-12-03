@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeSiteMean
+import NumberTheory.JointDickman.Arithmetic.PrimeSiteMean
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

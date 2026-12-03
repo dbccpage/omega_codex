@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.recovery.GroupOrbitProjection
+import LinearAlgebra.MatrixMultiplication.Recovery.GroupOrbitProjection
 
 namespace OAI
 

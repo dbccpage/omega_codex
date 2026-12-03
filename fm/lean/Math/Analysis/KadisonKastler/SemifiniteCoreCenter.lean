@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.CornerTracialVector
-import analysis.kadison_kastler.AdjustedCornerState
-import analysis.kadison_kastler.ProperInfiniteProjectionCopies
-import analysis.kadison_kastler.SemifiniteFactor
+import Analysis.KadisonKastler.CornerTracialVector
+import Analysis.KadisonKastler.AdjustedCornerState
+import Analysis.KadisonKastler.ProperInfiniteProjectionCopies
+import Analysis.KadisonKastler.SemifiniteFactor
 
 namespace OAI
 

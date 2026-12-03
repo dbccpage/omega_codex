@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PoincareBundlePolarizationDescent
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalQuotientIntrinsicPullback
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PoincareBundlePolarizationDescent
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalQuotientIntrinsicPullback
 
 /-! # Canonical Quotient Polarization -/
 

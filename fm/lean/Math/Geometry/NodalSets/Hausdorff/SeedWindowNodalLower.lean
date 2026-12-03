@@ -1,4 +1,4 @@
-import geometry.nodal_sets.hausdorff.EnvelopeNodalGain
+import Geometry.NodalSets.Hausdorff.EnvelopeNodalGain
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.LatticeMachine
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.LatticeMachine
 
 namespace OAI
 

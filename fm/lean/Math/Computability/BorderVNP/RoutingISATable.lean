@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISAAddress
+import Computability.BorderVNP.RoutingISAAddress
 
 /-!
 # The sparse physical scheduling program

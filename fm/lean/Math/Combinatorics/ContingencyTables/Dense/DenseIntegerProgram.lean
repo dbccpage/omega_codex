@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.dense.DenseIntegerTable
-import combinatorics.contingency_tables.sampling.ProfileExchangeProgram
-import combinatorics.matching_count.complexity.TreePolynomialSums
+import Combinatorics.ContingencyTables.Dense.DenseIntegerTable
+import Combinatorics.ContingencyTables.Sampling.ProfileExchangeProgram
+import Combinatorics.MatchingCount.Complexity.TreePolynomialSums
 
 namespace OAI
 

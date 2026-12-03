@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.StackInterpreter
-import computability.integer_multiplication.staff.Nat
+import Computability.MultitapeWeakETH.StackInterpreter
+import Computability.IntegerMultiplication.Staff.Nat
 
 /-! # A uniform deterministic tape implementation of native instruction dispatch -/
 

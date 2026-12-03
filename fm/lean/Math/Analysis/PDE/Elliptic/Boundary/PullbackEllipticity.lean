@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.chart.Bounds
+import Analysis.PDE.Elliptic.Boundary.Chart.Bounds
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 noncomputable section

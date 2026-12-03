@@ -1,5 +1,5 @@
-import three_flat.diagonal.ShrinkStageNav
-import three_flat.diagonal.ShrinkTableOrdinal
+import ThreeFlat.Diagonal.ShrinkStageNav
+import ThreeFlat.Diagonal.ShrinkTableOrdinal
 
 namespace OAI
 /-! # Values of the concrete three-word descriptor and eight admitted supply words -/

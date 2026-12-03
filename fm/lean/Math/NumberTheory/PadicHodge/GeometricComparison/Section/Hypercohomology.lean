@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.ConstantSheaf
-import number_theory.padic_hodge.geometric_comparison.LinearAcyclicNaturality
-import number_theory.padic_hodge.geometric_comparison.LinearEquivTrans
-import number_theory.padic_hodge.geometric_comparison.NaturalDerived
+import NumberTheory.PadicHodge.GeometricComparison.ConstantSheaf
+import NumberTheory.PadicHodge.GeometricComparison.LinearAcyclicNaturality
+import NumberTheory.PadicHodge.GeometricComparison.LinearEquivTrans
+import NumberTheory.PadicHodge.GeometricComparison.NaturalDerived
 
 /-! # Hypercohomology -/
 

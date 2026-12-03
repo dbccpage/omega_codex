@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.smoothing.AssignmentSlots
+import Probability.ThorpRouting.Smoothing.AssignmentSlots
 
 namespace OAI
 

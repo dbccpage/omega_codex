@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.affine.QuotientBaseChange
-import algebraic_geometry.resolution.blowups.affine.QuotientKernel
-import algebraic_geometry.resolution.blowups.ideal_sheaf.EqualityGluing
-import algebraic_geometry.resolution.blowups.GeneratedBlowupCover
+import AlgebraicGeometry.Resolution.Blowups.Affine.QuotientBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Affine.QuotientKernel
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.EqualityGluing
+import AlgebraicGeometry.Resolution.Blowups.GeneratedBlowupCover
 
 /-! # Ideal Chart Descent -/
 

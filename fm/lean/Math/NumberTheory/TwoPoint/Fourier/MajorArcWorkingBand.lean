@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MajorArcWorkingLength
-import number_theory.two_point.short_intervals.MRTWorkingBand
+import NumberTheory.TwoPoint.Fourier.MajorArcWorkingLength
+import NumberTheory.TwoPoint.ShortIntervals.MRTWorkingBand
 
 namespace OAI
 

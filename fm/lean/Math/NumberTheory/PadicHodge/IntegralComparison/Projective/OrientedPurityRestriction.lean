@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.affine_principal.OrientedPurity
-import number_theory.padic_hodge.integral_comparison.projective.FrameAdjunctionEvaluation
-import number_theory.padic_hodge.integral_comparison.affine.ProjectiveResolutionFree
-import number_theory.padic_hodge.integral_comparison.affine_principal.QuotientNormalization
-import number_theory.padic_hodge.integral_comparison.affine_principal.LineFrame
-import number_theory.padic_hodge.integral_comparison.IdealSheafPrincipalEquations
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.OrientedPurity
+import NumberTheory.PadicHodge.IntegralComparison.Projective.FrameAdjunctionEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ProjectiveResolutionFree
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.QuotientNormalization
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.LineFrame
+import NumberTheory.PadicHodge.IntegralComparison.IdealSheafPrincipalEquations
 
 /-! # Oriented Purity Restriction -/
 

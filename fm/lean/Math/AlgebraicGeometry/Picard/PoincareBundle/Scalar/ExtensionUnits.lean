@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.ExtensionComposition
+import AlgebraicGeometry.Picard.PoincareBundle.ExtensionComposition
 
 /-! # Extension Units -/
 

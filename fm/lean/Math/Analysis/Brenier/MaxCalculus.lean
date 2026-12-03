@@ -1,4 +1,4 @@
-import analysis.brenier.AffineTies
+import Analysis.Brenier.AffineTies
 
 namespace OAI
 

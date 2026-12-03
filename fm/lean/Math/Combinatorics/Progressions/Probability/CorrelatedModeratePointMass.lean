@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.PrincipalCoefficientResidueSpectrum
+import Combinatorics.Progressions.Fourier.PrincipalCoefficientResidueSpectrum
 
 namespace OAI
 

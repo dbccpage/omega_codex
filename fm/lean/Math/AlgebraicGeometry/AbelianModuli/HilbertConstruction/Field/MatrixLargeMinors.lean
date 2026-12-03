@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.local.FlatMatrixPivotCover
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.FlatMatrixPivotCover
 import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-! # Matrix Large Minors -/

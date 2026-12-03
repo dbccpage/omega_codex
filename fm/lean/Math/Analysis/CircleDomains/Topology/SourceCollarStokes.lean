@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.PrescribedStokesGeometry
-import analysis.circle_domains.rigidity.RegularMaskedStokes
-import analysis.circle_domains.transfer.RegularImageCircuit
+import Analysis.CircleDomains.Selection.PrescribedStokesGeometry
+import Analysis.CircleDomains.Rigidity.RegularMaskedStokes
+import Analysis.CircleDomains.Transfer.RegularImageCircuit
 
 namespace OAI
 

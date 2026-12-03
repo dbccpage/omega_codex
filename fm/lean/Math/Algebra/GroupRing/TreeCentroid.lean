@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.MapEuler
+import Algebra.GroupRing.MapEuler
 
 namespace OAI
 

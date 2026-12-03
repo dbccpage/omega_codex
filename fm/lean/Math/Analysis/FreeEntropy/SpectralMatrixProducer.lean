@@ -1,4 +1,4 @@
-import analysis.free_entropy.SpectralParameters
+import Analysis.FreeEntropy.SpectralParameters
 
 namespace OAI
 

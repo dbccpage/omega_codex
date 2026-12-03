@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CompactParameterEllipticityLemmas
-import geometry.nodal_sets.elliptic.RealTransportQuadratic
+import Geometry.NodalSets.Elliptic.CompactParameterEllipticityLemmas
+import Geometry.NodalSets.Elliptic.RealTransportQuadratic
 
 namespace OAI
 

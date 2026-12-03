@@ -1,6 +1,6 @@
 import Mathlib
-import set_theory.partition_consistency.forcing.EquivariantMixing
-import set_theory.partition_consistency.forcing.ProductForcing
+import SetTheory.PartitionConsistency.Forcing.EquivariantMixing
+import SetTheory.PartitionConsistency.Forcing.ProductForcing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.CompContDiff
+import Probability.SKFluctuations.CompContDiff
 
 namespace OAI
 

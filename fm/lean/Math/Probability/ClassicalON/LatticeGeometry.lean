@@ -1,4 +1,4 @@
-import probability.classical_on.ProfileEstimates
+import Probability.ClassicalON.ProfileEstimates
 
 namespace OAI
 

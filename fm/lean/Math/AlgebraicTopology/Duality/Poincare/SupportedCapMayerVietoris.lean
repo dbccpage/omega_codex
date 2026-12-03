@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.CapMayerVietorisSum
-import algebraic_topology.duality.poincare.SmallSupportRepresentatives
-import algebraic_topology.duality.poincare.OpenMayerVietorisComponents
+import AlgebraicTopology.Duality.Poincare.CapMayerVietorisSum
+import AlgebraicTopology.Duality.Poincare.SmallSupportRepresentatives
+import AlgebraicTopology.Duality.Poincare.OpenMayerVietorisComponents
 
 /-! # Supported Cap Mayer Vietoris -/
 

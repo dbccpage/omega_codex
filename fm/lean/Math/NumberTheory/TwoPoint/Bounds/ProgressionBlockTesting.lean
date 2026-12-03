@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ActualAffineTesting
-import number_theory.two_point.walks.RetainedBlockIdentity
-import number_theory.two_point.bounds.ProgressionPartition
+import NumberTheory.TwoPoint.Bounds.ActualAffineTesting
+import NumberTheory.TwoPoint.Walks.RetainedBlockIdentity
+import NumberTheory.TwoPoint.Bounds.ProgressionPartition
 
 namespace OAI
 

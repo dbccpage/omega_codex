@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseTests
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportPairRows
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseTests
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportPairRows
 
 namespace OAI
 

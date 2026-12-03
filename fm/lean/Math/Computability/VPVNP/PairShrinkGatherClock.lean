@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationShrinkGatherBank
-import computability.vpvnp.PairShrinkGatherWidth
+import Computability.VPVNP.PairSimulationShrinkGatherBank
+import Computability.VPVNP.PairShrinkGatherWidth
 
 /-!
 # Uniform work of the shrinking-party gather

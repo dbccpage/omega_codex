@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ExactTensorCoefficient
-import group_theory.polycyclic_recognition.finiteness.NormalizedProjectiveTower
+import GroupTheory.PolycyclicRecognition.Algebra.ExactTensorCoefficient
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalizedProjectiveTower
 
 namespace OAI
 

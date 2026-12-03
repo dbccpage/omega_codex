@@ -1,5 +1,5 @@
-import algebra.finitistic.rectification.CanonicalArrowCompatibility
-import algebra.finitistic.rectification.TotalFinite
+import Algebra.Finitistic.Rectification.CanonicalArrowCompatibility
+import Algebra.Finitistic.Rectification.TotalFinite
 
 namespace OAI
 noncomputable section

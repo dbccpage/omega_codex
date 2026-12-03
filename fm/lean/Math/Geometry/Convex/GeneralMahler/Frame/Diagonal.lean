@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.LogDet
-import geometry.convex.general_mahler.frame.Selector
+import Geometry.Convex.GeneralMahler.LogDet
+import Geometry.Convex.GeneralMahler.Frame.Selector
 
 namespace OAI
 /-! Borel choice of diagonalizing frame. Everything computed in a

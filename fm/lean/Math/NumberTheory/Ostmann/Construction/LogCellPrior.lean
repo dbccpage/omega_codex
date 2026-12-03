@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.LogCellBounds
-import number_theory.ostmann.construction.WeightedSelection
+import NumberTheory.Ostmann.Construction.LogCellBounds
+import NumberTheory.Ostmann.Construction.WeightedSelection
 
 namespace OAI
 

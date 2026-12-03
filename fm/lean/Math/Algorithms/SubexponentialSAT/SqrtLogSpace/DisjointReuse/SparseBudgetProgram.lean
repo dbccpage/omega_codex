@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseBudget
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.ParameterBank
-import algorithms.subexponential_sat.ModularArithmetic
-import algorithms.subexponential_sat.BitProgramSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseBudget
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.ParameterBank
+import Algorithms.SubexponentialSAT.ModularArithmetic
+import Algorithms.SubexponentialSAT.BitProgramSpace
 
 /-!
 Concrete finite-control construction of the Appendix A dyadic search.

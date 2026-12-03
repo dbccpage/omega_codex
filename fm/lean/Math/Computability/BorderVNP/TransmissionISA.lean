@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISAAddress
+import Computability.BorderVNP.RoutingISAAddress
 
 /-!
 # Physical transmissions and local wire guesses

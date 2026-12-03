@@ -1,4 +1,4 @@
-import computability.vpvnp.StateCount
+import Computability.VPVNP.StateCount
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-!

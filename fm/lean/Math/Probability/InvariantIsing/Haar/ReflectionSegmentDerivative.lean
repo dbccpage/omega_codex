@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.ReflectionSegment
+import Probability.InvariantIsing.Haar.ReflectionSegment
 
 namespace OAI
 

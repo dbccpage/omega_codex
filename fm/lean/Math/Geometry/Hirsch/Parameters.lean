@@ -1,4 +1,4 @@
-import geometry.hirsch.Atlas
+import Geometry.Hirsch.Atlas
 
 noncomputable section
 

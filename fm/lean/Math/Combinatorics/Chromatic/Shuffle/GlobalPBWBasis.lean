@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.GlobalPBWIndependent
-import combinatorics.chromatic.histories.ColorWordReordering
+import Combinatorics.Chromatic.Shuffle.GlobalPBWIndependent
+import Combinatorics.Chromatic.Histories.ColorWordReordering
 
 namespace OAI
 

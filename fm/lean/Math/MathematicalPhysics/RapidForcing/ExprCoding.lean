@@ -1,6 +1,6 @@
-import mathematical_physics.rapid_forcing.RationalProfiles
-import mathematical_physics.rapid_forcing.ComputableAutomation
-import mathematical_physics.rapid_forcing.RatPrimrec
+import MathematicalPhysics.RapidForcing.RationalProfiles
+import MathematicalPhysics.RapidForcing.ComputableAutomation
+import MathematicalPhysics.RapidForcing.RatPrimrec
 
 namespace OAI
 

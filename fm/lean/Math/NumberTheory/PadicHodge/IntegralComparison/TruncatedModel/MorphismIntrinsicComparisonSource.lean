@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismIntrinsicBase
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameGlobalSourceHomology
-import number_theory.padic_hodge.integral_comparison.ExactRefinedGlobal
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismIntrinsicSourceHomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismIntrinsicBase
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameGlobalSourceHomology
+import NumberTheory.PadicHodge.IntegralComparison.ExactRefinedGlobal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismIntrinsicSourceHomology
 
 /-! # Morphism Intrinsic Comparison Source -/
 

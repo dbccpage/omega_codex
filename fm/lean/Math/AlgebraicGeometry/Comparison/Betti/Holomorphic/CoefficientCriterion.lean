@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.pure.CoefficientDerivative
-import analysis.differential_forms.manifold.DolbeaultCoefficientType
+import AlgebraicGeometry.Comparison.Betti.Pure.CoefficientDerivative
+import Analysis.DifferentialForms.Manifold.DolbeaultCoefficientType
 import Mathlib.Analysis.Calculus.FDeriv.RestrictScalars
 
 /-! # Coefficient Criterion -/

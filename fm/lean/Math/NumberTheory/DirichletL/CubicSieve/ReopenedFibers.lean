@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.mean_square.CanonicalTailBounds
+import NumberTheory.DirichletL.MeanSquare.CanonicalTailBounds
 
 namespace OAI
 

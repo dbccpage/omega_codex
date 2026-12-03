@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.OneSidedScaleGapMajorant
-import number_theory.ostmann.characters.PrimeDyadicCoverSource
+import NumberTheory.Ostmann.Characters.OneSidedScaleGapMajorant
+import NumberTheory.Ostmann.Characters.PrimeDyadicCoverSource
 
 namespace OAI
 

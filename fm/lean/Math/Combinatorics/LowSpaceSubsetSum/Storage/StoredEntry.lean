@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationKeys
-import combinatorics.low_space_subset_sum.streams.CountedDictionaryCallback
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationKeys
+import Combinatorics.LowSpaceSubsetSum.Streams.CountedDictionaryCallback
 
 namespace OAI
 

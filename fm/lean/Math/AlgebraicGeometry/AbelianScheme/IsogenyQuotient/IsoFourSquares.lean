@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberPointTransportNaturality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberPointTransportNaturality
 
 /-! # Iso Four Squares -/
 

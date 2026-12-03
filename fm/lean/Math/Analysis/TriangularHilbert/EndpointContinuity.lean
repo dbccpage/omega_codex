@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.CyclicSlice
+import Analysis.TriangularHilbert.CyclicSlice
 
 namespace OAI
 

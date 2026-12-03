@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.AnnularCutoffConstruction
-import analysis.lipschitz_hilbert.fourier.RescaledPartitionedSymbol
+import Analysis.LipschitzHilbert.Fourier.AnnularCutoffConstruction
+import Analysis.LipschitzHilbert.Fourier.RescaledPartitionedSymbol
 
 namespace OAI
 

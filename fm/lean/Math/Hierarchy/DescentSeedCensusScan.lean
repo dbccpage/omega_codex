@@ -1,9 +1,9 @@
-import hierarchy.DescentSeedCensusStamp
+import Hierarchy.DescentSeedCensusStamp
 
-import hierarchy.DescentSeedWideBundleRead
-import hierarchy.DescentPackedCensusRAM
-import hierarchy.DescentPackedZip
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentSeedWideBundleRead
+import Hierarchy.DescentPackedCensusRAM
+import Hierarchy.DescentPackedZip
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # A single fixed packed lookup scan writes all internal primitive seed labels -/

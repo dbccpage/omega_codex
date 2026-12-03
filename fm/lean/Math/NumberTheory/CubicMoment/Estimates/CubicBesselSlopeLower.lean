@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubicBesselSymmetricSlope
+import NumberTheory.CubicMoment.Estimates.CubicBesselSymmetricSlope
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 
 namespace OAI

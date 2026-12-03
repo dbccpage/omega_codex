@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.ResidueDivision
-import number_theory.ostmann.characters.TemplateWords
+import NumberTheory.Ostmann.Characters.ResidueDivision
+import NumberTheory.Ostmann.Characters.TemplateWords
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentProfiledOrdinaryUniformAxes
-import hierarchy.DescentDatedVenueUniformSpace
-import hierarchy.DescentPurchasedOrdinaryVenueRoom
+import Hierarchy.DescentProfiledOrdinaryUniformAxes
+import Hierarchy.DescentDatedVenueUniformSpace
+import Hierarchy.DescentPurchasedOrdinaryVenueRoom
 
 namespace OAI
 /-! # One exponent for every registered successor venue before choosing the cutoff and logarithmic denominator -/

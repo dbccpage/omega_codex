@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.ProjectiveHighCapturedMoment
+import Combinatorics.RamseyFive.Geometry.ProjectiveHighCapturedMoment
 
 namespace OAI
 

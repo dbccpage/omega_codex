@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedScalarQuoteCells
-import hierarchy.ProbeFixedRowPages
-import hierarchy.ProbeFixedFailureWords
+import Hierarchy.ProbeFixedScalarQuoteCells
+import Hierarchy.ProbeFixedRowPages
+import Hierarchy.ProbeFixedFailureWords
 
 namespace OAI
 /-! # Immutable price, tile and stock reads at the native ballot and before the signed commit -/

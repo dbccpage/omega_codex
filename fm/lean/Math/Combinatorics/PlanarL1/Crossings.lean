@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.Fields
+import Combinatorics.PlanarL1.Fields
 
 namespace OAI
 

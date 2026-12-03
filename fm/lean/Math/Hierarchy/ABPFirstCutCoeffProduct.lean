@@ -1,4 +1,4 @@
-import hierarchy.ABPFirstCutCoeff
+import Hierarchy.ABPFirstCutCoeff
 
 namespace OAI
 /-! # Splitting squarefree coefficients across a formula product

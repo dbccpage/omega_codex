@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.product.ProductTracialVector
-import analysis.irrational_rotation.operators.ProjectionAtomOrbit
+import Analysis.IrrationalRotation.Product.ProductTracialVector
+import Analysis.IrrationalRotation.Operators.ProjectionAtomOrbit
 
 namespace OAI
 

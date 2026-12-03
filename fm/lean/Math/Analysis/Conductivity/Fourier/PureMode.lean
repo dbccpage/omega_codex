@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.CrossingGradient
+import Analysis.Conductivity.Variational.CrossingGradient
 
 namespace OAI
 

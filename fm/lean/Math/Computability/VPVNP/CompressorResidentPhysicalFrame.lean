@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorResidentNativeWalk
-import computability.vpvnp.CompressorBlockCapacity
-import computability.vpvnp.CompressorWindowPackets
+import Computability.VPVNP.CompressorResidentNativeWalk
+import Computability.VPVNP.CompressorBlockCapacity
+import Computability.VPVNP.CompressorWindowPackets
 
 /-! # Persistent inputs and succeeding level fields after the resident group
 

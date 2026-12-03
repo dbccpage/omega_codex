@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.SamplingCylinderError
-import analysis.irrational_rotation.product.ProductOrbitTests
+import Analysis.IrrationalRotation.Sampling.SamplingCylinderError
+import Analysis.IrrationalRotation.Product.ProductOrbitTests
 
 namespace OAI
 

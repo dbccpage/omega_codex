@@ -1,6 +1,6 @@
-import hierarchy.DescentProfiledOuterSource
-import hierarchy.DescentProfiledOrdinaryCharges
-import hierarchy.DescentNamedRegisteredSuffix
+import Hierarchy.DescentProfiledOuterSource
+import Hierarchy.DescentProfiledOrdinaryCharges
+import Hierarchy.DescentNamedRegisteredSuffix
 
 namespace OAI
 /-! # Return tariff of the attained venue, metadata, seven final fields and retained pair count -/

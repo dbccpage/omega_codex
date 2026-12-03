@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.StalkResidueFamily
-import algebraic_geometry.divisors.line_bundles.ResidueSupportCoheight
+import AlgebraicGeometry.Divisors.LineBundles.StalkResidueFamily
+import AlgebraicGeometry.Divisors.LineBundles.ResidueSupportCoheight
 
 /-! # Normal Reciprocity -/
 

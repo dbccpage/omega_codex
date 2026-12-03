@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.TreeCentroid
+import Geometry.HyperbolicGroups.TreeCentroid
 
 namespace OAI
 

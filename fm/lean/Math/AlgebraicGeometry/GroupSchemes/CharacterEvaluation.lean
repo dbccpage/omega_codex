@@ -1,4 +1,4 @@
-import algebraic_geometry.group_schemes.LikeCharacters
+import AlgebraicGeometry.GroupSchemes.LikeCharacters
 import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
 
 /-! # Character Evaluation -/

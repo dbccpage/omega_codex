@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkRoleCanonicalReader
-import computability.vpvnp.PairShrinkHookRates
-import computability.vpvnp.PairShrinkResidentBudget
+import Computability.VPVNP.PairShrinkRoleCanonicalReader
+import Computability.VPVNP.PairShrinkHookRates
+import Computability.VPVNP.PairShrinkResidentBudget
 
 /-!
 # Ordinal cost of the canonical shrinking parser

@@ -1,5 +1,5 @@
-import geometry.rcd.metric.MetricLimitBallImage
-import geometry.rcd.metric.PointedMetricInteriorLift
+import Geometry.RCD.Metric.MetricLimitBallImage
+import Geometry.RCD.Metric.PointedMetricInteriorLift
 
 namespace OAI
 

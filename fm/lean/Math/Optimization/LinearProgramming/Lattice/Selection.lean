@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.DirectionLoop
-import optimization.linear_programming.lattice.Precision
-import optimization.linear_programming.lattice.DirichletRational
+import Optimization.LinearProgramming.Lattice.DirectionLoop
+import Optimization.LinearProgramming.Lattice.Precision
+import Optimization.LinearProgramming.Lattice.DirichletRational
 
 /-! Interface between the rational approximation procedure and the sign-oracle digit loop. -/
 

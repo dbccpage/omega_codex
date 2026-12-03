@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.mixed_cech.Resolution
+import AlgebraicGeometry.Crystalline.Cohomology.MixedCech.Resolution
 
 /-! # Sheaf Resolution -/
 

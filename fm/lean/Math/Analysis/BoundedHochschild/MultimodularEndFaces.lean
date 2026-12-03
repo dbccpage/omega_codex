@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.MultimodularCofaces
+import Analysis.BoundedHochschild.MultimodularCofaces
 
 namespace OAI
 

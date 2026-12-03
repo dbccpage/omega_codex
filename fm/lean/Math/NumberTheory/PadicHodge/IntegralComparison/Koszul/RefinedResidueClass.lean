@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.RefinedScalarFraction
-import number_theory.padic_hodge.integral_comparison.koszul.CoefficientResidueClass
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.RefinedScalarFraction
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.CoefficientResidueClass
 
 /-! # Refined Residue Class -/
 

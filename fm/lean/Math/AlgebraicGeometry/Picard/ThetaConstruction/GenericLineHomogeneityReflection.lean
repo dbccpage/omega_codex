@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.DifferenceFiberTriviality
-import algebraic_geometry.picard.theta_construction.GenericFiberLineTriviality
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.Products
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.SchemeProducts
+import AlgebraicGeometry.Picard.ThetaConstruction.DifferenceFiberTriviality
+import AlgebraicGeometry.Picard.ThetaConstruction.GenericFiberLineTriviality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.Products
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.SchemeProducts
 
 /-! # Generic Line Homogeneity Reflection -/
 

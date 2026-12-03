@@ -1,4 +1,4 @@
-import geometry.hirsch.CutSearch
+import Geometry.Hirsch.CutSearch
 
 noncomputable section
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.CMPointsHeckeEvaluation
-import algebraic_geometry.isogenies.neighbor_counting.PointDataSpecialization
+import AlgebraicGeometry.Isogenies.NeighborCounting.CMPointsHeckeEvaluation
+import AlgebraicGeometry.Isogenies.NeighborCounting.PointDataSpecialization
 
 /-! # Lift Construction -/
 

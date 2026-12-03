@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.GlobalFunctions
-import algebraic_geometry.abelian_moduli.hilbert_construction.RigidifiedGlobalFunctions
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.FieldBaseChangeConstants
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.GlobalFunctions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RigidifiedGlobalFunctions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.FieldBaseChangeConstants
 
 /-! # Bundle Normalization -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.NormalizedOpenCoverage
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.BaseChangeCoverage
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.SaturatedEmbeddingCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.NormalizedOpenCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.BaseChangeCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.SaturatedEmbeddingCoverage
 
 /-! # Locally Noetherian Coverage -/
 

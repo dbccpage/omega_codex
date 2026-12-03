@@ -1,6 +1,6 @@
-import measure_theory.falconer.shells.PolicyPositiveRecurrence
-import measure_theory.falconer.estimates.PolicySuffixRecurrence
-import measure_theory.falconer.angular.PolicyAngularBranches
+import MeasureTheory.Falconer.Shells.PolicyPositiveRecurrence
+import MeasureTheory.Falconer.Estimates.PolicySuffixRecurrence
+import MeasureTheory.Falconer.Angular.PolicyAngularBranches
 
 namespace OAI
 

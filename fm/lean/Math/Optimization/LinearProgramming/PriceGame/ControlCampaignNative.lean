@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlCampaignDriver
-import optimization.linear_programming.price_game.TrialQueryTraces
-import optimization.linear_programming.price_game.TrialExecutionComplexity
-import optimization.linear_programming.price_game.Complexity
+import Optimization.LinearProgramming.PriceGame.ControlCampaignDriver
+import Optimization.LinearProgramming.PriceGame.TrialQueryTraces
+import Optimization.LinearProgramming.PriceGame.TrialExecutionComplexity
+import Optimization.LinearProgramming.PriceGame.Complexity
 
 /-! # Exact campaign transcripts on the outer/inner data-only program counter -/
 namespace OAI

@@ -1,5 +1,5 @@
-import hierarchy.DescentColonyLayerRAM
-import hierarchy.DescentColonyCensusRAM
+import Hierarchy.DescentColonyLayerRAM
+import Hierarchy.DescentColonyCensusRAM
 
 namespace OAI
 /-! # A native score word for a complete candidate colony arrangement -/

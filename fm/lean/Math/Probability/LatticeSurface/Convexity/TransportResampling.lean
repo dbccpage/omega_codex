@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.dynamics.IntervalResampling
+import Probability.LatticeSurface.Dynamics.IntervalResampling
 
 namespace OAI
 

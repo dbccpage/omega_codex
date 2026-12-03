@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.stability.FieldIntegralReduction
+import Probability.SKGap.Stability.FieldIntegralReduction
 
 namespace OAI
 

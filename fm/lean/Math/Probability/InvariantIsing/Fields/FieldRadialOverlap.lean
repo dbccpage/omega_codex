@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldScalarSquareOrder
+import Probability.InvariantIsing.Fields.FieldScalarSquareOrder
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.critical_z3.Symmetry
+import Probability.CriticalZ3.Symmetry
 
 namespace OAI
 

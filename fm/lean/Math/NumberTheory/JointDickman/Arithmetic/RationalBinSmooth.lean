@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.BinJointEvents
-import number_theory.joint_dickman.amplification.EmpiricalRangeTransfer
-import number_theory.joint_dickman.amplification.MovingLimit
+import NumberTheory.JointDickman.Amplification.BinJointEvents
+import NumberTheory.JointDickman.Amplification.EmpiricalRangeTransfer
+import NumberTheory.JointDickman.Amplification.MovingLimit
 
 namespace OAI
 

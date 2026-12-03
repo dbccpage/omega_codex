@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HeatMeasureMass
-import geometry.rcd.sobolev.NullCompactCutoff
-import geometry.rcd.sobolev.UniformLipschitzL2Limit
+import Geometry.RCD.Heat.HeatMeasureMass
+import Geometry.RCD.Sobolev.NullCompactCutoff
+import Geometry.RCD.Sobolev.UniformLipschitzL2Limit
 
 namespace OAI
 

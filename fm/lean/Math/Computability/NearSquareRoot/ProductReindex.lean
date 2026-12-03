@@ -1,5 +1,5 @@
-import computability.near_square_root.ProductMatrixLayers
-import computability.near_square_root.PrecisionButterflyMatrix
+import Computability.NearSquareRoot.ProductMatrixLayers
+import Computability.NearSquareRoot.PrecisionButterflyMatrix
 
 /-! # Moving a rounded matrix pass between address layouts -/
 

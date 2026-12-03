@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.rounds.Local
-import linear_algebra.matrix_exponent.packing.Frame
-import linear_algebra.matrix_exponent.sphere.geometry.Exterior
-import linear_algebra.matrix_exponent.sphere.geometry.Boundary
-import linear_algebra.matrix_exponent.sphere.proof.Initial
-import linear_algebra.matrix_exponent.sphere.print.Shows
-import linear_algebra.matrix_exponent.sphere.ledger.Quota
+import LinearAlgebra.MatrixExponent.Rounds.Local
+import LinearAlgebra.MatrixExponent.Packing.Frame
+import LinearAlgebra.MatrixExponent.Sphere.Geometry.Exterior
+import LinearAlgebra.MatrixExponent.Sphere.Geometry.Boundary
+import LinearAlgebra.MatrixExponent.Sphere.Proof.Initial
+import LinearAlgebra.MatrixExponent.Sphere.Print.Shows
+import LinearAlgebra.MatrixExponent.Sphere.Ledger.Quota
 
 /-! # Exterior load is invariant under relabeling the occupied fibers -/
 

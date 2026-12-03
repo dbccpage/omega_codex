@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.InverseBinGeometric
-import number_theory.ordinary_correlations.absolute_defect.HalfGeometricIdentity
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.InverseBinGeometric
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.HalfGeometricIdentity
 
 namespace OAI
 

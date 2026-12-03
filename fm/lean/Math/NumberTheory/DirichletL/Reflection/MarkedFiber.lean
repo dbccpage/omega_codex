@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.MarkedActiveSets
-import number_theory.dirichlet_l.reflection.MarkedLevel
+import NumberTheory.DirichletL.Reflection.MarkedActiveSets
+import NumberTheory.DirichletL.Reflection.MarkedLevel
 
 namespace OAI
 

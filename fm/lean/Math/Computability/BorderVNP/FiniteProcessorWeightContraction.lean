@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteProcessorWeightRun
-import computability.border_vnp.FiniteProductReplay
-import computability.border_vnp.FiniteTeamReplayValue
-import computability.border_vnp.TeamContractionNative
+import Computability.BorderVNP.FiniteProcessorWeightRun
+import Computability.BorderVNP.FiniteProductReplay
+import Computability.BorderVNP.FiniteTeamReplayValue
+import Computability.BorderVNP.TeamContractionNative
 
 /-! # The field processor contraction over the original signed branch tapes
 

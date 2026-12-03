@@ -1,4 +1,4 @@
-import computability.integer_multiplication.net.Schedule
+import Computability.IntegerMultiplication.Net.Schedule
 
 namespace OAI
 namespace Computability

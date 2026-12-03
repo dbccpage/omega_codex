@@ -1,7 +1,7 @@
-import analysis.ancient_flat.evolution.InitialCore
-import analysis.ancient_flat.evolution.SourceEvolution
-import analysis.ancient_flat.regularity.ConstantSchauder
-import analysis.ancient_flat.evolution.TraceFour
+import Analysis.AncientFlat.Evolution.InitialCore
+import Analysis.AncientFlat.Evolution.SourceEvolution
+import Analysis.AncientFlat.Regularity.ConstantSchauder
+import Analysis.AncientFlat.Evolution.TraceFour
 
 namespace OAI
 noncomputable section

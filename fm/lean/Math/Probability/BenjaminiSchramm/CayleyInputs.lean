@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.Cayley
+import Probability.BenjaminiSchramm.Cayley
 
 namespace OAI
 

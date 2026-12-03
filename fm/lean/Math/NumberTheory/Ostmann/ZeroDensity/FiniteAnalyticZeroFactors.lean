@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.CharacterZeroPolynomial
+import NumberTheory.Ostmann.ZeroDensity.CharacterZeroPolynomial
 
 namespace OAI
 

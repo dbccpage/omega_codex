@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationLeafScalarStartup
+import Computability.VPVNP.PairSimulationLeafScalarStartup
 
 /-! # Native computation of the verifier's private port capacity -/
 

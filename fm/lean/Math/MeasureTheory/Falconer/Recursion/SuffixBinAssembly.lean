@@ -1,7 +1,7 @@
-import measure_theory.falconer.recursion.ActualSuffixLocalBins
-import measure_theory.falconer.recursion.SuffixCoarseDomination
-import measure_theory.falconer.recursion.SuffixBinGeometry
-import measure_theory.falconer.geometry.FiniteBinComparison
+import MeasureTheory.Falconer.Recursion.ActualSuffixLocalBins
+import MeasureTheory.Falconer.Recursion.SuffixCoarseDomination
+import MeasureTheory.Falconer.Recursion.SuffixBinGeometry
+import MeasureTheory.Falconer.Geometry.FiniteBinComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import topology.coarse_assembly.PartitionCompactPerturbation
+import Topology.CoarseAssembly.PartitionCompactPerturbation
 
 namespace OAI
 

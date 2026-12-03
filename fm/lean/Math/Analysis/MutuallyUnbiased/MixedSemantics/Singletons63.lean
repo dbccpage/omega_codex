@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.mixed_semantics.Canonical5
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical5
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.slicing.GaussianGram
-import measure_theory.falconer.slicing.GaussianRows
-import measure_theory.falconer.slicing.SliceCoordinates
+import MeasureTheory.Falconer.Slicing.GaussianGram
+import MeasureTheory.Falconer.Slicing.GaussianRows
+import MeasureTheory.Falconer.Slicing.SliceCoordinates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.cech.GlobalSectionsIso
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.GlobalSectionsIso
 
 /-! # Cech -/
 

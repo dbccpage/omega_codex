@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.FiniteJumpSystems
-import analysis.circle_domains.probability.ReversedPhysicalOccupation
-import analysis.circle_domains.topology.AllowedPathReversal
+import Analysis.CircleDomains.Selection.FiniteJumpSystems
+import Analysis.CircleDomains.Probability.ReversedPhysicalOccupation
+import Analysis.CircleDomains.Topology.AllowedPathReversal
 
 namespace OAI
 

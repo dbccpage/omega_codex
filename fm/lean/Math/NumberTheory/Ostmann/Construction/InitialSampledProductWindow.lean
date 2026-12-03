@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InitialDoubledCutoffProduct
+import NumberTheory.Ostmann.Construction.InitialDoubledCutoffProduct
 
 namespace OAI
 

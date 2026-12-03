@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.pcp.GraphTables
-import computability.unique_games.pcp.SourceMachine
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.PCP.GraphTables
+import Computability.UniqueGames.PCP.SourceMachine
 
 namespace OAI
 

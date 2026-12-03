@@ -1,4 +1,4 @@
-import probability.matroid_prophet.FiniteBits
+import Probability.MatroidProphet.FiniteBits
 
 namespace OAI
 

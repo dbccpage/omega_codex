@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.bilinear.HilbertSchmidt
-import number_theory.arithmetic_groups.lattices.StationaryStabilizerAdjoint
+import NumberTheory.ArithmeticGroups.Lattices.Bilinear.HilbertSchmidt
+import NumberTheory.ArithmeticGroups.Lattices.StationaryStabilizerAdjoint
 import Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap
 
 /-! # Euclidean Representation -/

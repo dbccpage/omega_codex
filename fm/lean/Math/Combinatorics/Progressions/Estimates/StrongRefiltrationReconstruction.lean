@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.OptionMarkedSurjective
-import combinatorics.progressions.estimates.RealifiedTopQuotient
+import Combinatorics.Progressions.Estimates.OptionMarkedSurjective
+import Combinatorics.Progressions.Estimates.RealifiedTopQuotient
 
 namespace OAI
 

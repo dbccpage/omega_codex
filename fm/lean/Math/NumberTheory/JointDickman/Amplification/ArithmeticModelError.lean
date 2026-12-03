@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.ArithmeticSquareHits
-import number_theory.joint_dickman.arithmetic.PrimeSiteResidues
+import NumberTheory.JointDickman.Amplification.ArithmeticSquareHits
+import NumberTheory.JointDickman.Arithmetic.PrimeSiteResidues
 
 namespace OAI
 

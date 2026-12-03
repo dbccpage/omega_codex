@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.GeneratingBinExpansion
-import number_theory.joint_dickman.amplification.GeneratingFloorLimit
+import NumberTheory.JointDickman.Amplification.GeneratingBinExpansion
+import NumberTheory.JointDickman.Amplification.GeneratingFloorLimit
 
 namespace OAI
 

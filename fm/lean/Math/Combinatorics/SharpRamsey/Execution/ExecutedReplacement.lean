@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.selection.NullFreeLaw
-import combinatorics.sharp_ramsey.execution.VariableExtraction
-import combinatorics.sharp_ramsey.reciprocal.ReciprocalDomains
+import Combinatorics.SharpRamsey.Selection.NullFreeLaw
+import Combinatorics.SharpRamsey.Execution.VariableExtraction
+import Combinatorics.SharpRamsey.Reciprocal.ReciprocalDomains
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.flows.UniformRichPatchFlow
-import geometry.isometric_immersion.flows.ActualFlowHighEquation
-import geometry.isometric_immersion.caps.CapInteriorEnergy
+import Geometry.IsometricImmersion.Flows.UniformRichPatchFlow
+import Geometry.IsometricImmersion.Flows.ActualFlowHighEquation
+import Geometry.IsometricImmersion.Caps.CapInteriorEnergy
 
 namespace OAI
 

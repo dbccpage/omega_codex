@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.LowerRefilteredCyclicExpansion
+import Combinatorics.Progressions.Estimates.LowerRefilteredCyclicExpansion
 
 namespace OAI
 

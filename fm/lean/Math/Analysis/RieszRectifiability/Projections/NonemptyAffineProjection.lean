@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.LocalPlaneDirectionComparison
+import Analysis.RieszRectifiability.Flatness.LocalPlaneDirectionComparison
 
 namespace OAI
 

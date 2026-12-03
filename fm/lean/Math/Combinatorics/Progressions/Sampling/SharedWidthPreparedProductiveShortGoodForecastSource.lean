@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PreparedShortLateToleranceCertifiedAttachment
-import combinatorics.progressions.sampling.SharedWidthPreparedShortForecastProductiveModelAttachment
+import Combinatorics.Progressions.Estimates.PreparedShortLateToleranceCertifiedAttachment
+import Combinatorics.Progressions.Sampling.SharedWidthPreparedShortForecastProductiveModelAttachment
 
 namespace OAI
 

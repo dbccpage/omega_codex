@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedLeafOrder
-import hierarchy.DescentTerminalBookTokens
+import Hierarchy.DescentNamedLeafOrder
+import Hierarchy.DescentTerminalBookTokens
 
 namespace OAI
 /-! # Rectangles and compact names of the actual paid terminal leaf -/

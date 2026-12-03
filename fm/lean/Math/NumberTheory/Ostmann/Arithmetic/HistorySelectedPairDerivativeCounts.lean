@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantCounterpartBounds
-import number_theory.ostmann.arithmetic.HistorySelectedPairDerivativeCountsBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantCounterpartBounds
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedPairDerivativeCountsBasic
 
 namespace OAI
 

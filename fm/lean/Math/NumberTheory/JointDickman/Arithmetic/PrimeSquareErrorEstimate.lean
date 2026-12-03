@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeLogarithmicReduction
-import number_theory.joint_dickman.probability.CyclicKernelSum
+import NumberTheory.JointDickman.Arithmetic.PrimeLogarithmicReduction
+import NumberTheory.JointDickman.Probability.CyclicKernelSum
 
 namespace OAI
 

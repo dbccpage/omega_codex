@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.trajectories.PathMomentMixed
+import Probability.BinarySweep.Trajectories.PathMomentMixed
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.complete.CompleteResolution
-import algebra.auslander_reiten.Basic
+import Algebra.AuslanderReiten.Complete.CompleteResolution
+import Algebra.AuslanderReiten.Basic
 import Mathlib.RingTheory.Finiteness.Finsupp
 
 namespace OAI

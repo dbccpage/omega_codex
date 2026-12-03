@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.SingularCochainBridge
-import algebraic_topology.de_rham.comparison.SingularPresheaf
-import algebraic_topology.singular.SheafCochain
+import AlgebraicGeometry.ComplexMultiplication.SingularCochainBridge
+import AlgebraicTopology.DeRham.Comparison.SingularPresheaf
+import AlgebraicTopology.Singular.SheafCochain
 
 /-! # Singular Presheaf Bridge -/
 

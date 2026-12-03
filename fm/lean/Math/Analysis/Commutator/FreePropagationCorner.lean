@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FreePropagationEstimate
-import analysis.commutator.RepresentedLocalModule
+import Analysis.Commutator.FreePropagationEstimate
+import Analysis.Commutator.RepresentedLocalModule
 
 namespace OAI
 

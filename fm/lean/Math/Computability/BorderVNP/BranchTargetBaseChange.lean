@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchRelationsBaseChange
-import computability.border_vnp.BranchTarget
+import Computability.BorderVNP.BranchRelationsBaseChange
+import Computability.BorderVNP.BranchTarget
 
 /-! # Applying generic-target avoidance to the deformation component
 

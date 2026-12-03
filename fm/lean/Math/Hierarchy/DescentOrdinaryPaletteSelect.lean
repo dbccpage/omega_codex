@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentStaticTablePages
-import hierarchy.DescentPackedColumnBatch
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentStaticTablePages
+import Hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! Read each successor's original donor number and return the corresponding primitive token. -/

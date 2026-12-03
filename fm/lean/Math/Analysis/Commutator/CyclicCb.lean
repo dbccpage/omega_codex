@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CyclicColumnFactorization
-import analysis.commutator.CyclicMatrix
+import Analysis.Commutator.CyclicColumnFactorization
+import Analysis.Commutator.CyclicMatrix
 
 namespace OAI
 

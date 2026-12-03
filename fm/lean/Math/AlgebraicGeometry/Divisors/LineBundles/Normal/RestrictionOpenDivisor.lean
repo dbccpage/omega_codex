@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.normal.RationalRestrictionNaturality
-import algebraic_geometry.divisors.line_bundles.point.SupportOpenCycle
-import algebraic_geometry.divisors.line_bundles.point.SupportDivisorRestriction
-import algebraic_geometry.divisors.line_bundles.open.FunctionFieldUnits
+import AlgebraicGeometry.Divisors.LineBundles.Normal.RationalRestrictionNaturality
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportOpenCycle
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportDivisorRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Open.FunctionFieldUnits
 
 /-! # Restriction Open Divisor -/
 

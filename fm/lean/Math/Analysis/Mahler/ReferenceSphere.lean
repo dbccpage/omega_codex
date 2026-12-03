@@ -1,5 +1,5 @@
-import analysis.mahler.LevelForms
-import analysis.mahler.WedgeAlgebra
+import Analysis.Mahler.LevelForms
+import Analysis.Mahler.WedgeAlgebra
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.VaryingDualReduction
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.Lifts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.VaryingDualReduction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.Lifts
 import Mathlib.CategoryTheory.Limits.Constructions.EpiMono
 
 /-! # Varying Dual Open Factorization -/

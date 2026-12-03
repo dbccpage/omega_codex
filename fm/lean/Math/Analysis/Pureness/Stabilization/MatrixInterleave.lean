@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.MatrixSystem
+import Analysis.Pureness.Stabilization.MatrixSystem
 
 namespace OAI
 noncomputable section

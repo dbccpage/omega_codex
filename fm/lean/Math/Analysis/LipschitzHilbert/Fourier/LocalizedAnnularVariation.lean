@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.PolynomialLocalization
-import analysis.lipschitz_hilbert.fourier.DyadicAnnularVariation
-import analysis.lipschitz_hilbert.estimates.VariationScalar
+import Analysis.LipschitzHilbert.Estimates.PolynomialLocalization
+import Analysis.LipschitzHilbert.Fourier.DyadicAnnularVariation
+import Analysis.LipschitzHilbert.Estimates.VariationScalar
 
 namespace OAI
 

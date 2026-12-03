@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.closed.PrincipalPushforward
+import AlgebraicGeometry.Divisors.LineBundles.Closed.PrincipalPushforward
 
 /-! # Closed Image -/
 

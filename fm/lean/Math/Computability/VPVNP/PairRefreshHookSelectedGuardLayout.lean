@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshHookFrozenSite
-import computability.vpvnp.PairRefreshGuardLayout
+import Computability.VPVNP.PairRefreshHookFrozenSite
+import Computability.VPVNP.PairRefreshGuardLayout
 
 /-!
 # Guard addresses of a selected refresh job

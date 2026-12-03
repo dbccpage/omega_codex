@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicLocalGaussianValues
-import representation_theory.theta.kernel.IntrinsicGaussianUniqueness
+import RepresentationTheory.Theta.Kernel.IntrinsicLocalGaussianValues
+import RepresentationTheory.Theta.Kernel.IntrinsicGaussianUniqueness
 
 /-! # Intrinsic Gaussian Place Orthogonality -/
 

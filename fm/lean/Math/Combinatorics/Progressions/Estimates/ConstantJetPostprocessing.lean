@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.RandomCoefficientMassComparison
+import Combinatorics.Progressions.Probability.RandomCoefficientMassComparison
 
 namespace OAI
 

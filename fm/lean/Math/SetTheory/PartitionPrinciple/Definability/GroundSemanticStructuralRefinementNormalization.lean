@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundSemanticStructuralFamilyEvaluation
-import set_theory.partition_principle.geometry.GroundSharedRefinementValidity
-import set_theory.partition_principle.transfinite.CrossStageParameterSupports
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticStructuralFamilyEvaluation
+import SetTheory.PartitionPrinciple.Geometry.GroundSharedRefinementValidity
+import SetTheory.PartitionPrinciple.Transfinite.CrossStageParameterSupports
 
 namespace OAI
 

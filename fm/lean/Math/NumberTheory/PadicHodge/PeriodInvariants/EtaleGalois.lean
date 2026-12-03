@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.period_invariants.CohomologyCoherence
-import number_theory.padic_hodge.period_invariants.GeometricGalois
-import number_theory.padic_hodge.period_invariants.GeometricGenericFiber
-import number_theory.padic_hodge.period_invariants.CrystallineScalars
+import NumberTheory.PadicHodge.PeriodInvariants.CohomologyCoherence
+import NumberTheory.PadicHodge.PeriodInvariants.GeometricGalois
+import NumberTheory.PadicHodge.PeriodInvariants.GeometricGenericFiber
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallineScalars
 
 /-! # Etale Galois -/
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.harmonic.WeightedAnomalyConvergence
+import NumberTheory.Jacobsthal.Harmonic.WeightedAnomalyConvergence
 
 namespace OAI
 

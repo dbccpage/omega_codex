@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEpochRoundRecordTree
+import Computability.BorderVNP.ShortenEpochRoundRecordTree
 
 /-! # Total scalar payload from the measured local record counts -/
 

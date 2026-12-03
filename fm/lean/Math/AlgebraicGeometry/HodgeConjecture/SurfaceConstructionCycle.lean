@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.SurfaceConstructionNe
-import algebraic_geometry.hodge_conjecture.Established
-import algebraic_geometry.hodge_conjecture.theta_cycle.AbelianMapsProduct
+import AlgebraicGeometry.HodgeConjecture.SurfaceConstructionNe
+import AlgebraicGeometry.HodgeConjecture.Established
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.AbelianMapsProduct
 
 /-! # Surface Construction Cycle -/
 

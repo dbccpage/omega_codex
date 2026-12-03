@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityCriticalMass
+import NumberTheory.Ostmann.ZeroDensity.DensityCriticalMass
 
 namespace OAI
 

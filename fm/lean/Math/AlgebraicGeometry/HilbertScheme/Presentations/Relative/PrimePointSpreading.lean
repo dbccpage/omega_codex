@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.TargetPrimeSpreading
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.TargetPrimeSpreading
 import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-! # Prime Point Spreading -/

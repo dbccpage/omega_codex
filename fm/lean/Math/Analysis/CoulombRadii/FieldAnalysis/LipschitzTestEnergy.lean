@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.thomas_fermi.TFCountTest
-import analysis.coulomb_radii.field_analysis.PoissonInterior
-import analysis.coulomb_radii.packets.LipschitzMollifier
+import Analysis.CoulombRadii.ThomasFermi.TFCountTest
+import Analysis.CoulombRadii.FieldAnalysis.PoissonInterior
+import Analysis.CoulombRadii.Packets.LipschitzMollifier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.L1Compact
-import analysis.fourier.bochner_riesz.LpStrong
+import Analysis.Fourier.BochnerRiesz.L1Compact
+import Analysis.Fourier.BochnerRiesz.LpStrong
 
 open OAI.Analysis.Fourier.Wave
 

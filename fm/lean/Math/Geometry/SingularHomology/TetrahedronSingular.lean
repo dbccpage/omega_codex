@@ -1,6 +1,6 @@
-import geometry.singular_homology.SimplexCoordinates
-import dynamics.entropy_counterexample.Definitions
-import geometry.singular_homology.SimplicialSphereHomology
+import Geometry.SingularHomology.SimplexCoordinates
+import Dynamics.EntropyCounterexample.Definitions
+import Geometry.SingularHomology.SimplicialSphereHomology
 
 namespace OAI
 

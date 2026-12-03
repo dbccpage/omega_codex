@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.FiniteNormalOrbit
+import Analysis.BoundedHochschild.FiniteNormalOrbit
 
 namespace OAI
 

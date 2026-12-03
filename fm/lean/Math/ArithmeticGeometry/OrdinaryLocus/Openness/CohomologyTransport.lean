@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.CohomologyLifting
-import arithmetic_geometry.ordinary_locus.openness.SectionsFromCohomology
+import ArithmeticGeometry.OrdinaryLocus.Openness.CohomologyLifting
+import ArithmeticGeometry.OrdinaryLocus.Openness.SectionsFromCohomology
 
 /-! # Cohomology Transport -/
 

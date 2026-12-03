@@ -1,5 +1,5 @@
-import computability.vpvnp.GadgetPorts
-import computability.vpvnp.HCForward
+import Computability.VPVNP.GadgetPorts
+import Computability.VPVNP.HCForward
 
 /-!
 # Reading an assignment from a spanning cycle of the exact-one graph

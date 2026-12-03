@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.CheegerClosedQuadraticEnergy
-import geometry.weak_hessian.transport.HopfLpPairingIncrement
-import geometry.weak_hessian.heat_flow.FormGeneratorYoung
+import Geometry.WeakHessian.Sobolev.CheegerClosedQuadraticEnergy
+import Geometry.WeakHessian.Transport.HopfLpPairingIncrement
+import Geometry.WeakHessian.HeatFlow.FormGeneratorYoung
 
 namespace OAI
 

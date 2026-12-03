@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.UltraMultiplier
-import representation_theory.weil.adelic_splitting.Oscillator
+import RepresentationTheory.Weil.UnitarySplitting.UltraMultiplier
+import RepresentationTheory.Weil.AdelicSplitting.Oscillator
 
 /-! # Local Kernel -/
 

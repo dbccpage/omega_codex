@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionComputedInitial
-import combinatorics.contingency_tables.transport.FiniteObservableReindex
+import Combinatorics.ContingencyTables.Counting.CompanionComputedInitial
+import Combinatorics.ContingencyTables.Transport.FiniteObservableReindex
 
 namespace OAI
 

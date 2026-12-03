@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.UniformParameterNet
-import combinatorics.progressions.polynomial.MarkedPolynomialSectionSlow
-import combinatorics.progressions.polynomial.PolynomialGridValues
+import Combinatorics.Progressions.Estimates.UniformParameterNet
+import Combinatorics.Progressions.Polynomial.MarkedPolynomialSectionSlow
+import Combinatorics.Progressions.Polynomial.PolynomialGridValues
 
 namespace OAI
 

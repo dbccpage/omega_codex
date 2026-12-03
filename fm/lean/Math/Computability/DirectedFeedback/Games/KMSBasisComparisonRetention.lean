@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.KMSBasisComparisonFibers
+import Computability.DirectedFeedback.Games.KMSBasisComparisonFibers
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityQuadraticCovariance
-import probability.invariant_ising.cavity.CavityScalarFieldLaw
+import Probability.InvariantIsing.Cavity.CavityQuadraticCovariance
+import Probability.InvariantIsing.Cavity.CavityScalarFieldLaw
 
 namespace OAI
 

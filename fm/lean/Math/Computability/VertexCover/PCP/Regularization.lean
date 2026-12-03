@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.pcp.CloudPadding
-import computability.vertex_cover.pcp.CloudRounding
-import computability.vertex_cover.pcp.SpectralCut
+import Computability.VertexCover.PCP.CloudPadding
+import Computability.VertexCover.PCP.CloudRounding
+import Computability.VertexCover.PCP.SpectralCut
 
 namespace OAI
 

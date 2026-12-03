@@ -1,9 +1,9 @@
-import number_theory.ostmann.arithmetic.MovingPatternLogMixedPrimeSignedBound
-import number_theory.ostmann.arithmetic.MovingPatternWindowPrimeGain
-import number_theory.ostmann.arithmetic.MovingPatternHalfLogCellError
-import number_theory.ostmann.arithmetic.MovingPatternBadEventRate
-import number_theory.ostmann.construction.OriginalHarmonicRate
-import number_theory.ostmann.zero_density.BulkProgressionCutoff
+import NumberTheory.Ostmann.Arithmetic.MovingPatternLogMixedPrimeSignedBound
+import NumberTheory.Ostmann.Arithmetic.MovingPatternWindowPrimeGain
+import NumberTheory.Ostmann.Arithmetic.MovingPatternHalfLogCellError
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBadEventRate
+import NumberTheory.Ostmann.Construction.OriginalHarmonicRate
+import NumberTheory.Ostmann.ZeroDensity.BulkProgressionCutoff
 
 namespace OAI
 

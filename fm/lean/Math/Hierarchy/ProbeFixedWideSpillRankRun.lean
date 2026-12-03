@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSpillMiddleBounds
-import hierarchy.ProtocolRAMDateSpillRankRun
-import hierarchy.TaggedWirePhysicalTerm
+import Hierarchy.ProbeFixedWideSpillMiddleBounds
+import Hierarchy.ProtocolRAMDateSpillRankRun
+import Hierarchy.TaggedWirePhysicalTerm
 
 namespace OAI
 /-! # The actual fixed number of original, funded spill-page executions -/

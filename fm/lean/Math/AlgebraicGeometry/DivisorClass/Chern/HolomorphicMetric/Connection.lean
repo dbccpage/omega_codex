@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Curvature
-import algebraic_geometry.divisor_class.chern.holomorphic.ConnectionLogs
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Change
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Curvature
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ConnectionLogs
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Change
 
 /-! # Connection -/
 

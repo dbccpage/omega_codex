@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularStoppedMixedLogSaving
-import number_theory.cubic_moment.theta.CubicThetaCentralAngularStoppedMixedTypeI
+import NumberTheory.CubicMoment.Angular.AngularStoppedMixedLogSaving
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralAngularStoppedMixedTypeI
 
 namespace OAI
 

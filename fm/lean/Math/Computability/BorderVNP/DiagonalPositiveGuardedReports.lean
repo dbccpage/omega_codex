@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPositiveCoreReceived
-import computability.border_vnp.PackedFinalAssignedRetained
+import Computability.BorderVNP.DiagonalPositiveCoreReceived
+import Computability.BorderVNP.PackedFinalAssignedRetained
 
 /-! # Passing native reports of every genuinely guarded original routed core -/
 

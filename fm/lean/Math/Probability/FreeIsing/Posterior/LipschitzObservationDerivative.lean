@@ -1,4 +1,4 @@
-import probability.free_ising.posterior.GaussianTimeDerivative
+import Probability.FreeIsing.Posterior.GaussianTimeDerivative
 
 namespace OAI
 

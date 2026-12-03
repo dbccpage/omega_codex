@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedMeterCode
-import hierarchy.DescentPrivateNativeDate
-import hierarchy.DescentDatedOrdinaryArea
+import Hierarchy.DescentDatedMeterCode
+import Hierarchy.DescentPrivateNativeDate
+import Hierarchy.DescentDatedOrdinaryArea
 
 namespace OAI
 /-! # The unconditional public machine for a private-meter date -/

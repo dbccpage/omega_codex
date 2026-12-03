@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.PhysicalPosteriorInverse
-import analysis.coulomb_radii.propagation.PropagationAverage
-import analysis.coulomb_radii.propagation.PropagationStepWeak
+import Analysis.CoulombRadii.RandomFields.PhysicalPosteriorInverse
+import Analysis.CoulombRadii.Propagation.PropagationAverage
+import Analysis.CoulombRadii.Propagation.PropagationStepWeak
 
 namespace OAI
 

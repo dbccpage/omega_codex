@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.bfss.OscillatorLimits
-import mathematical_physics.bfss.NormalFields
+import MathematicalPhysics.BFSS.OscillatorLimits
+import MathematicalPhysics.BFSS.NormalFields
 
 namespace OAI
 

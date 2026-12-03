@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSelectedReportRows
-import computability.border_vnp.PackedSeedLiteralMatrix
-import computability.border_vnp.DiagonalGridReportRoom
+import Computability.BorderVNP.DiagonalSelectedReportRows
+import Computability.BorderVNP.PackedSeedLiteralMatrix
+import Computability.BorderVNP.DiagonalGridReportRoom
 
 /-! # Physical word and shift bounds for the marked slots of selected signed reports -/
 

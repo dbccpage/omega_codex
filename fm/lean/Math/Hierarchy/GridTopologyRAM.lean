@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalInputPhases
+import ThreeFlat.RAM.PhysicalInputPhases
 
 namespace OAI
 /-! # A native scan over a row-major cuboid of word addresses -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.flat.LocalSpectra
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.LocalSpectra
 
 /-! # Target Flat Projection -/
 

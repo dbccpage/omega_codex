@@ -1,4 +1,4 @@
-import analysis.ancient_flat.profile.CompactificationDerivative
+import Analysis.AncientFlat.Profile.CompactificationDerivative
 
 namespace OAI
 noncomputable section

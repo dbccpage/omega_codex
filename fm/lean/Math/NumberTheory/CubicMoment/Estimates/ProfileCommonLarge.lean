@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ProfileOuterBound
-import number_theory.cubic_moment.estimates.LargeCommonSaving
+import NumberTheory.CubicMoment.Estimates.ProfileOuterBound
+import NumberTheory.CubicMoment.Estimates.LargeCommonSaving
 
 namespace OAI
 noncomputable section

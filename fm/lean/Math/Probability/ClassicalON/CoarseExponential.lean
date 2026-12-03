@@ -1,4 +1,4 @@
-import probability.classical_on.CoarseTail
+import Probability.ClassicalON.CoarseTail
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.VerifierMachineNetwork
+import Computability.VPVNP.VerifierMachineNetwork
 import Mathlib.Algebra.BigOperators.Fin
 
 /-!

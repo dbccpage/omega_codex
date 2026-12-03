@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.coordinates.TensorTopComparison
-import algebra.auslander_reiten.bar.BarScalarCoordinates
+import Algebra.AuslanderReiten.Coordinates.TensorTopComparison
+import Algebra.AuslanderReiten.Bar.BarScalarCoordinates
 
 namespace OAI
 

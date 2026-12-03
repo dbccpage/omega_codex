@@ -1,11 +1,11 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutBinomialProgramSemantics
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramScalarCacheCell
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramNormalize
-import algorithms.subexponential_sat.subexp.MatrixProgramSupport
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.ArithmeticExpressionSupport
-import algorithms.subexponential_sat.UnaryForPrograms
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutBinomialProgramSemantics
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramScalarCacheCell
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramNormalize
+import Algorithms.SubexponentialSAT.Subexp.MatrixProgramSupport
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.ArithmeticExpressionSupport
+import Algorithms.SubexponentialSAT.UnaryForPrograms
 
 namespace OAI.Algorithms
 

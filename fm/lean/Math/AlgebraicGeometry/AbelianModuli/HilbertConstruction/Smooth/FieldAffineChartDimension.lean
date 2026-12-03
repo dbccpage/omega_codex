@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
 import Mathlib.RingTheory.RingHom.StandardSmooth
 
 /-! # Field Affine Chart Dimension -/

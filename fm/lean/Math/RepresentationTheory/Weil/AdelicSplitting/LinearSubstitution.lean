@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.FourierTools
+import RepresentationTheory.Weil.AdelicSplitting.FourierTools
 
 /-! # Linear Substitution -/
 

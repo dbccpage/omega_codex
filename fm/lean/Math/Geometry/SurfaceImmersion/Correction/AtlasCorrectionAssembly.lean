@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.AtlasFiniteCancellation
-import geometry.surface_immersion.geometry.UnperturbedGeometricSolver
+import Geometry.SurfaceImmersion.Atlas.AtlasFiniteCancellation
+import Geometry.SurfaceImmersion.Geometry.UnperturbedGeometricSolver
 
 namespace OAI
 

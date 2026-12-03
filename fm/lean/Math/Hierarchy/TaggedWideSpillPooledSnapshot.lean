@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideSpillPooledRank
-import hierarchy.ProtocolRAMTurnAuthenticated
+import Hierarchy.TaggedWideSpillPooledRank
+import Hierarchy.ProtocolRAMTurnAuthenticated
 
 namespace OAI
 /-! # The word-addressed neighbor edge and rank in the dated comparison -/

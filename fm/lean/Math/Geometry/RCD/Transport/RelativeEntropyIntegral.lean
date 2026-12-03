@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RelativeEntropyRemainder
+import Geometry.RCD.Transport.RelativeEntropyRemainder
 
 namespace OAI
 

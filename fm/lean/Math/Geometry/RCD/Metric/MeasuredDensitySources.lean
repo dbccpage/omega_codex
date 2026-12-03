@@ -1,6 +1,6 @@
-import geometry.rcd.metric.DensityLawSupport
-import geometry.rcd.coordinates.NormalizedLawCompression
-import geometry.rcd.metric.MeasuredBallLaw
+import Geometry.RCD.Metric.DensityLawSupport
+import Geometry.RCD.Coordinates.NormalizedLawCompression
+import Geometry.RCD.Metric.MeasuredBallLaw
 
 namespace OAI
 

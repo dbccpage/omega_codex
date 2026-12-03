@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityOrientedFamily
-import probability.invariant_ising.pressure.PressureMean
+import Probability.InvariantIsing.Cavity.CavityOrientedFamily
+import Probability.InvariantIsing.Pressure.PressureMean
 
 namespace OAI
 

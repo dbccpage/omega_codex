@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.HermitianAdeles
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.HermitianAdeles
 
 /-! # Local Hermitian Matrix -/
 

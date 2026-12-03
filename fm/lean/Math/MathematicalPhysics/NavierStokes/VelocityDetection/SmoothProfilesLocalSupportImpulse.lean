@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.SmoothProfiles
-import mathematical_physics.navier_stokes.velocity_detection.MildScalarSupportedData
+import MathematicalPhysics.NavierStokes.VelocityDetection.SmoothProfiles
+import MathematicalPhysics.NavierStokes.VelocityDetection.MildScalarSupportedData
 
 namespace OAI
 

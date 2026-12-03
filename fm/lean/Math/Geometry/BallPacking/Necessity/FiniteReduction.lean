@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.fredholm.CompactFredholmAlternative
-import geometry.ball_packing.necessity.LocalCharts
+import Geometry.BallPacking.Fredholm.CompactFredholmAlternative
+import Geometry.BallPacking.Necessity.LocalCharts
 
 namespace OAI
 

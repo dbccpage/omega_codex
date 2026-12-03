@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedCounterRename
-import computability.vpvnp.PrimedInputRAMFlowEval
+import Computability.VPVNP.PrimedCounterRename
+import Computability.VPVNP.PrimedInputRAMFlowEval
 
 /-!
 # Executing embedded parser and assembly programs

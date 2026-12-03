@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpInputBitProgram
-import algorithms.subexponential_sat.SubexpArgumentProducer
-import algorithms.subexponential_sat.SubexpPreparedFactorProgram
-import algorithms.subexponential_sat.SubexpBlockAssembly
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpInputBitProgram
+import Algorithms.SubexponentialSAT.SubexpArgumentProducer
+import Algorithms.SubexponentialSAT.SubexpPreparedFactorProgram
+import Algorithms.SubexponentialSAT.SubexpBlockAssembly
 
 namespace OAI.Algorithms
 

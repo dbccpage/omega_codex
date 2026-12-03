@@ -1,5 +1,5 @@
-import geometry.singular_homology.HomologyConstant
-import geometry.singular_homology.HomologyZero
+import Geometry.SingularHomology.HomologyConstant
+import Geometry.SingularHomology.HomologyZero
 
 namespace OAI
 

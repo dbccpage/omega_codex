@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryBimoduleTotalFunctor
-import algebra.finitistic.bimodule.BimoduleTotalUnderlying
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleTotalFunctor
+import Algebra.Finitistic.Bimodule.BimoduleTotalUnderlying
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.HorosphereDiagonal
+import NumberTheory.DukePrimeDegree.Geometry.HorosphereDiagonal
 
 namespace OAI
 

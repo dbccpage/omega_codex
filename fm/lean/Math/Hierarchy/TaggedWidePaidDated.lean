@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideDatedResources
-import hierarchy.ProbeFixedWideDatedSockets
+import Hierarchy.TaggedWideDatedResources
+import Hierarchy.ProbeFixedWideDatedSockets
 
 namespace OAI
 /-! # Actual resources of the fixed dated part of both native programs -/

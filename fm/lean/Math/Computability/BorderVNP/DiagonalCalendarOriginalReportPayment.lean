@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarOriginalReportSelection
-import computability.border_vnp.DiagonalCalendarOriginalSelectionCharge
+import Computability.BorderVNP.DiagonalCalendarOriginalReportSelection
+import Computability.BorderVNP.DiagonalCalendarOriginalSelectionCharge
 
 /-! # The native paid report operation at an original lookup site -/
 

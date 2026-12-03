@@ -1,7 +1,7 @@
-import computability.border_vnp.CubePairDirectoryModel
-import computability.border_vnp.CubeISAOwnedPacketRank
-import computability.border_vnp.CubeISAOwnedVertexModel
-import computability.border_vnp.DiagonalTallyPacketBank
+import Computability.BorderVNP.CubePairDirectoryModel
+import Computability.BorderVNP.CubeISAOwnedPacketRank
+import Computability.BorderVNP.CubeISAOwnedVertexModel
+import Computability.BorderVNP.DiagonalTallyPacketBank
 
 /-! # The native ordered label-pair address recovers the actual packet end
 

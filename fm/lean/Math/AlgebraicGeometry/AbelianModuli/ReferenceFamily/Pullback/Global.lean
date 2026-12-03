@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.SheafTensorFrames
-import algebraic_geometry.picard.homomorphisms.UnitPullbackScalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SheafTensorFrames
+import AlgebraicGeometry.Picard.Homomorphisms.UnitPullbackScalars
 
 /-! # Global -/
 

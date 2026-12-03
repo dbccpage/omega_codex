@@ -1,4 +1,4 @@
-import analysis.cotype.WalshNorm
+import Analysis.Cotype.WalshNorm
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.rigidity.RadialForm
+import Geometry.BallPacking.Rigidity.RadialForm
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.DistanceSplitting
-import geometry.weak_mtw.coordinates.UnitNormal
-import geometry.weak_mtw.geodesics.MinimizingCorner
+import Geometry.WeakMTW.Geodesics.DistanceSplitting
+import Geometry.WeakMTW.Coordinates.UnitNormal
+import Geometry.WeakMTW.Geodesics.MinimizingCorner
 
 namespace OAI
 

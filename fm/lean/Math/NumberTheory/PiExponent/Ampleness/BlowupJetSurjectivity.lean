@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.SerreSectionLifting
-import number_theory.pi_exponent.cohomology.CechH1Transfer
-import number_theory.pi_exponent.jets.CompactJetIdealCoherent
+import NumberTheory.PiExponent.Approximation.SerreSectionLifting
+import NumberTheory.PiExponent.Cohomology.CechH1Transfer
+import NumberTheory.PiExponent.Jets.CompactJetIdealCoherent
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.spanning_forest.BorelFiniteChoice
-import probability.spanning_forest.ExhaustionExistence
+import Probability.SpanningForest.BorelFiniteChoice
+import Probability.SpanningForest.ExhaustionExistence
 
 namespace OAI
 

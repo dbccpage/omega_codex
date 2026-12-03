@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.UnconditionedSmoothSlopeCap
+import Combinatorics.Progressions.Estimates.UnconditionedSmoothSlopeCap
 
 namespace OAI
 

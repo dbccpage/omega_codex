@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.QuartetFactorizationFrames
+import NumberTheory.Ostmann.Tree.QuartetFactorizationFrames
 
 namespace OAI
 

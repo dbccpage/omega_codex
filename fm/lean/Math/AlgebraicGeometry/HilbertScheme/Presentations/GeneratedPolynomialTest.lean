@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.GeneratorsBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.finite.PolynomialTest
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.GeneratorsBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.PolynomialTest
 
 /-! # Generated Polynomial Test -/
 

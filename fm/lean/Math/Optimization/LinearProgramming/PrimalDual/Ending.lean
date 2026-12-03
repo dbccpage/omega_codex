@@ -1,8 +1,8 @@
-import optimization.linear_programming.primal_dual.EndingCost
-import optimization.linear_programming.primal_dual.SecondRay
-import optimization.linear_programming.primal_dual.SecondOptimum
-import optimization.linear_programming.primal_dual.CodeLayout
-import optimization.linear_programming.primal_dual.InvokeJoint
+import Optimization.LinearProgramming.PrimalDual.EndingCost
+import Optimization.LinearProgramming.PrimalDual.SecondRay
+import Optimization.LinearProgramming.PrimalDual.SecondOptimum
+import Optimization.LinearProgramming.PrimalDual.CodeLayout
+import Optimization.LinearProgramming.PrimalDual.InvokeJoint
 
 /-! The suffix of the ordinary optimization RAM links two actual isolated invocation
 outcomes to the three public halts. No output values are chosen apart from the

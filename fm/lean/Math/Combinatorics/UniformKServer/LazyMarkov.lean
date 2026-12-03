@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.MarkovFlow
-import combinatorics.uniform_k_server.LawSupport
-import combinatorics.uniform_k_server.LazyFinance
+import Combinatorics.UniformKServer.MarkovFlow
+import Combinatorics.UniformKServer.LawSupport
+import Combinatorics.UniformKServer.LazyFinance
 
 namespace OAI
 

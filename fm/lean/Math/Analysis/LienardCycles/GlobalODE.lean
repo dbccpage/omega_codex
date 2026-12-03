@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.SmoothFlow
+import Analysis.LienardCycles.SmoothFlow
 
 namespace OAI
 

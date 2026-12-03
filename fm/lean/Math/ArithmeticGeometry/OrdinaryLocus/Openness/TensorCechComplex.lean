@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.TensorCechDifferentials
-import arithmetic_geometry.ordinary_locus.openness.ModuleBaseChangeComplex
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorCechDifferentials
+import ArithmeticGeometry.OrdinaryLocus.Openness.ModuleBaseChangeComplex
 
 /-! # Tensor Cech Complex -/
 

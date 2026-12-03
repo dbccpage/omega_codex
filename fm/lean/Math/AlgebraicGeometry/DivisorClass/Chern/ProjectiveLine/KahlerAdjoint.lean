@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.projective_line.AdjointCoefficients
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.AdjointCoefficients
 
 /-! # Kahler Adjoint -/
 

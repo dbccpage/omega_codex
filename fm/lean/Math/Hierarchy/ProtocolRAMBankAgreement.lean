@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMRowChoice
-import hierarchy.ProtocolRAMHistogram
+import Hierarchy.ProtocolRAMRowChoice
+import Hierarchy.ProtocolRAMHistogram
 
 namespace OAI
 /-! # Agreement on the banks actually read by a native row expression -/

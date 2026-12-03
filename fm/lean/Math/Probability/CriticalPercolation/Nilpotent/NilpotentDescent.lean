@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.nilpotent.NilpotentSubgroupFG
-import probability.critical_percolation.nilpotent.NilpotentAlternatives
-import probability.critical_percolation.nilpotent.NilpotentCyclicConstruction
-import probability.critical_percolation.nilpotent.FiniteCyclicInheritance
+import Probability.CriticalPercolation.Nilpotent.NilpotentSubgroupFG
+import Probability.CriticalPercolation.Nilpotent.NilpotentAlternatives
+import Probability.CriticalPercolation.Nilpotent.NilpotentCyclicConstruction
+import Probability.CriticalPercolation.Nilpotent.FiniteCyclicInheritance
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import probability.free_ising.conditioning.DiscreteConditioning
-import probability.free_ising.estimates.DependentInfinitePiPair
-import probability.free_ising.spins.Moments
-import probability.free_ising.trees.CutLevelBranchIndependence
+import Probability.FreeIsing.Conditioning.DiscreteConditioning
+import Probability.FreeIsing.Estimates.DependentInfinitePiPair
+import Probability.FreeIsing.Spins.Moments
+import Probability.FreeIsing.Trees.CutLevelBranchIndependence
 
 namespace OAI
 

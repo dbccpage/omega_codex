@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.flows.FlowSetup
-import geometry.cannon.flows.IntervalAvoidingShortRange
+import Geometry.Cannon.Flows.FlowSetup
+import Geometry.Cannon.Flows.IntervalAvoidingShortRange
 
 namespace OAI
 

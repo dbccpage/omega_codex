@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.diffusion.Diffusion
+import Probability.SKSupport.Diffusion.Diffusion
 
 namespace OAI
 

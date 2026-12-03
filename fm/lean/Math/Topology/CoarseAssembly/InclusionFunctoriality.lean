@@ -1,5 +1,5 @@
-import topology.coarse_assembly.RoeInclusion
-import topology.coarse_assembly.RipsMapCalculus
+import Topology.CoarseAssembly.RoeInclusion
+import Topology.CoarseAssembly.RipsMapCalculus
 
 namespace OAI
 

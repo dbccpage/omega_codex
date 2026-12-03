@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.CodimensionTwoPurity
-import algebraic_topology.de_rham.comparison.RegularAmbientCohomology
+import AlgebraicGeometry.DivisorClass.Chern.CodimensionTwoPurity
+import AlgebraicTopology.DeRham.Comparison.RegularAmbientCohomology
 
 /-! # Codimension Two Removal -/
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.WeightedSliceDegree
-import number_theory.pi_exponent.geometry.ProjectiveSectionInterface
+import NumberTheory.PiExponent.Approximation.WeightedSliceDegree
+import NumberTheory.PiExponent.Geometry.ProjectiveSectionInterface
 
 namespace OAI
 

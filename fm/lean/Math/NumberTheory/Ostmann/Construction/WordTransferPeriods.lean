@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.WordTransferFourier
-import number_theory.ostmann.arithmetic.CommonHistoryPeriod
+import NumberTheory.Ostmann.Construction.WordTransferFourier
+import NumberTheory.Ostmann.Arithmetic.CommonHistoryPeriod
 
 namespace OAI
 

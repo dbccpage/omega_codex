@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.ComplexJet
-import geometry.prescribed_ricci.HolderFiniteProduct
+import Geometry.PrescribedRicci.ComplexJet
+import Geometry.PrescribedRicci.HolderFiniteProduct
 
 namespace OAI
 

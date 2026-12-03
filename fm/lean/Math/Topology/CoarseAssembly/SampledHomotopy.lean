@@ -1,5 +1,5 @@
-import topology.coarse_assembly.FiniteCycleSum
-import topology.coarse_assembly.CharacterExtension
+import Topology.CoarseAssembly.FiniteCycleSum
+import Topology.CoarseAssembly.CharacterExtension
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.IteratedCup
-import algebraic_geometry.hodge_conjecture.cm_reduction.ComplexOperations
+import AlgebraicGeometry.HodgeConjecture.CMReduction.IteratedCup
+import AlgebraicGeometry.HodgeConjecture.CMReduction.ComplexOperations
 
 /-! # Cup Permutation -/
 

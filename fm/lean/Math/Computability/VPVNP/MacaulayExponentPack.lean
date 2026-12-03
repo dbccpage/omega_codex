@@ -1,8 +1,8 @@
-import computability.vpvnp.MacaulayExponentQuery
-import computability.vpvnp.RoutineSpace
-import computability.vpvnp.RankQueryStackRegister
-import computability.vpvnp.RAMTapeSuccessorRecord
-import computability.vpvnp.SliceArithmeticLoop
+import Computability.VPVNP.MacaulayExponentQuery
+import Computability.VPVNP.RoutineSpace
+import Computability.VPVNP.RankQueryStackRegister
+import Computability.VPVNP.RAMTapeSuccessorRecord
+import Computability.VPVNP.SliceArithmeticLoop
 
 /-!
 # Packing the exponent input of a scalar equation-coefficient query

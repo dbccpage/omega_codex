@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.Torsion
+import GroupTheory.Hyperbolic.Torsion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.HeckeKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Hecke
+import AlgebraicGeometry.AbelianScheme.TateComparison.HeckeKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Hecke
 
 /-! # Kernel Sum -/
 

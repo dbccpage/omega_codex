@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.HyperplanePullback
-import algebraic_geometry.seshadri.divisors.SectionNaturality
+import AlgebraicGeometry.Seshadri.Projective.HyperplanePullback
+import AlgebraicGeometry.Seshadri.Divisors.SectionNaturality
 
 namespace OAI
 

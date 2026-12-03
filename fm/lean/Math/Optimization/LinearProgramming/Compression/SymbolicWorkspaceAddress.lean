@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.SymbolicAddressLoops
-import optimization.linear_programming.compression.SymbolicAreas
+import Optimization.LinearProgramming.Compression.SymbolicAddressLoops
+import Optimization.LinearProgramming.Compression.SymbolicAreas
 import Mathlib.Tactic.Linarith
 
 /-! Physical initialization of the six persistent workspace pointers. The existing

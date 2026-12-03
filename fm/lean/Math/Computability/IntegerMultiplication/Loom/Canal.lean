@@ -1,4 +1,4 @@
-import computability.integer_multiplication.loom.Cube
+import Computability.IntegerMultiplication.Loom.Cube
 
 namespace OAI
 namespace Computability

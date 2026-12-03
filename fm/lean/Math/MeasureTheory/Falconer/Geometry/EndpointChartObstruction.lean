@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.SelectTransverseChartTriple
-import measure_theory.falconer.slicing.EndpointSliceObstruction
+import MeasureTheory.Falconer.Geometry.SelectTransverseChartTriple
+import MeasureTheory.Falconer.Slicing.EndpointSliceObstruction
 
 namespace OAI
 

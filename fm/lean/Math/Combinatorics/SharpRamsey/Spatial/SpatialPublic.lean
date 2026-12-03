@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.spatial.SpatialRow
-import combinatorics.sharp_ramsey.learning.PublicDecoderCover
+import Combinatorics.SharpRamsey.Spatial.SpatialRow
+import Combinatorics.SharpRamsey.Learning.PublicDecoderCover
 
 namespace OAI
 

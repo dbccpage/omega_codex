@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteCandidateSewHosts
-import computability.border_vnp.DiagonalExternalFreePhysical
-import computability.border_vnp.DiagonalExternalGridInput
-import computability.border_vnp.FiniteDiagonalCubeRawGrid
+import Computability.BorderVNP.FiniteCandidateSewHosts
+import Computability.BorderVNP.DiagonalExternalFreePhysical
+import Computability.BorderVNP.DiagonalExternalGridInput
+import Computability.BorderVNP.FiniteDiagonalCubeRawGrid
 
 /-! # The scalar contraction on the actually sewn enriched terminal history
 

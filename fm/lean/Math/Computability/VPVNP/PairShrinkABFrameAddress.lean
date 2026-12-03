@@ -1,9 +1,9 @@
-import computability.vpvnp.PairResidentFrameColumn
-import computability.vpvnp.PairSimulationNodeFieldSpace
-import computability.vpvnp.PairShrinkABNative
-import computability.vpvnp.PairShrinkOldHalfAddresses
-import computability.vpvnp.CompressorBundleRankedInput
-import computability.vpvnp.CompressorShrinkMotifOrder
+import Computability.VPVNP.PairResidentFrameColumn
+import Computability.VPVNP.PairSimulationNodeFieldSpace
+import Computability.VPVNP.PairShrinkABNative
+import Computability.VPVNP.PairShrinkOldHalfAddresses
+import Computability.VPVNP.CompressorBundleRankedInput
+import Computability.VPVNP.CompressorShrinkMotifOrder
 
 /-!
 # Physical pointers for the AB operand copies

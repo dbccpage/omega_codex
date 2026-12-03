@@ -1,4 +1,4 @@
-import analysis.pde.concentration.InverseSymbol
+import Analysis.PDE.Concentration.InverseSymbol
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

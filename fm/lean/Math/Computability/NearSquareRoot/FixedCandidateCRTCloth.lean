@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedCandidateCRTSweep
-import computability.near_square_root.PhysicalWalshPositionCloth
-import computability.near_square_root.BoundedProductRight
+import Computability.NearSquareRoot.FixedCandidateCRTSweep
+import Computability.NearSquareRoot.PhysicalWalshPositionCloth
+import Computability.NearSquareRoot.BoundedProductRight
 
 /-! # Charged conversion of arbitrary CRT record arrays to and from physical bit rows -/
 

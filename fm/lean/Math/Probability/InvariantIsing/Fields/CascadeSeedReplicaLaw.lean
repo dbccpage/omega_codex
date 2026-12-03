@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.CascadeSeedLeafLaw
+import Probability.InvariantIsing.Fields.CascadeSeedLeafLaw
 
 namespace OAI
 

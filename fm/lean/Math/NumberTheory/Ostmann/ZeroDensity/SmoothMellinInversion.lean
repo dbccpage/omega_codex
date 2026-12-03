@@ -1,6 +1,6 @@
 import Mathlib.Analysis.MellinInversion
 import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
-import number_theory.ostmann.zero_density.SmoothMellinBounds
+import NumberTheory.Ostmann.ZeroDensity.SmoothMellinBounds
 
 namespace OAI
 

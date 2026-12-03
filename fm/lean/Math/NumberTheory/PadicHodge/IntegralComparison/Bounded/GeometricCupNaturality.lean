@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded.GeometricCechCohomology
-import number_theory.padic_hodge.integral_comparison.bounded.CupFamilyRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.GeometricCechCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.CupFamilyRefinement
 
 /-! # Geometric Cup Naturality -/
 

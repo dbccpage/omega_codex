@@ -1,5 +1,5 @@
-import hierarchy.DescentStageCoefficients
-import hierarchy.DescentSplitWires
+import Hierarchy.DescentStageCoefficients
+import Hierarchy.DescentSplitWires
 
 namespace OAI
 /-! # An actual open-network subround at each exposed pin assignment -/

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.EnvelopingBimodule
-import algebra.auslander_reiten.modules.TwistedBimodule
+import Algebra.AuslanderReiten.Tensor.EnvelopingBimodule
+import Algebra.AuslanderReiten.Modules.TwistedBimodule
 
 namespace OAI
 

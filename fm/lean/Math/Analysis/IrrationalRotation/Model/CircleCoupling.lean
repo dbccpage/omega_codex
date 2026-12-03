@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.CircleDigitCoupling
-import analysis.irrational_rotation.model.CircleParameters
-import analysis.irrational_rotation.model.MixedRadixCircle
+import Analysis.IrrationalRotation.Model.CircleDigitCoupling
+import Analysis.IrrationalRotation.Model.CircleParameters
+import Analysis.IrrationalRotation.Model.MixedRadixCircle
 import Mathlib.Probability.ProductMeasure
 
 namespace OAI

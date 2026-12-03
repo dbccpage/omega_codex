@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.GhostField
-import probability.benjamini_schramm.TiltedGhostSusceptibility
+import Probability.BenjaminiSchramm.GhostField
+import Probability.BenjaminiSchramm.TiltedGhostSusceptibility
 
 namespace OAI
 

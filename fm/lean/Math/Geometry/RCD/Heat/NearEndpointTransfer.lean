@@ -1,4 +1,4 @@
-import geometry.rcd.heat.NearbyHeatEndpoint
+import Geometry.RCD.Heat.NearbyHeatEndpoint
 
 namespace OAI
 

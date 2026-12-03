@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineBandedCommutatorEnergy
+import Analysis.LipschitzHilbert.Fourier.LineBandedCommutatorEnergy
 
 namespace OAI
 

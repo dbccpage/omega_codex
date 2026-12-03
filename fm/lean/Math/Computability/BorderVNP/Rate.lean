@@ -1,7 +1,7 @@
-import computability.border_vnp.CrossingRate
-import computability.border_vnp.ModelBaseChange
-import computability.border_vnp.ModelOrdinary
-import computability.border_vnp.TransferRate
+import Computability.BorderVNP.CrossingRate
+import Computability.BorderVNP.ModelBaseChange
+import Computability.BorderVNP.ModelOrdinary
+import Computability.BorderVNP.TransferRate
 
 /-!
 # The rate and characteristic quantifiers in Theorem 1.1

@@ -1,4 +1,4 @@
-import geometry.polar_products.SmoothPaths
+import Geometry.PolarProducts.SmoothPaths
 
 namespace OAI
 

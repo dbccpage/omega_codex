@@ -1,6 +1,6 @@
-import three_flat.TransversePatch
-import three_flat.ProductGradient
-import three_flat.TransverseSlope
+import ThreeFlat.TransversePatch
+import ThreeFlat.ProductGradient
+import ThreeFlat.TransverseSlope
 
 namespace OAI
 /-! # A transverse four-point defect in a parallel set

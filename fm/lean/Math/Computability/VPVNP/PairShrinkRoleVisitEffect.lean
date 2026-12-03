@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkRoleScheduledSuffix
+import Computability.VPVNP.PairShrinkRoleScheduledSuffix
 
 /-!
 # Private memory of a scheduled shrinking visit

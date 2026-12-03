@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PlanarGradientDensity
+import Analysis.CircleDomains.Sobolev.PlanarGradientDensity
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

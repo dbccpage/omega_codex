@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.borsuk.simplicial.SignVector
-import geometry.borsuk.simplicial.CompactAdditiveLocality
-import geometry.borsuk.simplicial.EventuallyFineSphereLabel
+import Geometry.Borsuk.Simplicial.SignVector
+import Geometry.Borsuk.Simplicial.CompactAdditiveLocality
+import Geometry.Borsuk.Simplicial.EventuallyFineSphereLabel
 
 namespace OAI
 

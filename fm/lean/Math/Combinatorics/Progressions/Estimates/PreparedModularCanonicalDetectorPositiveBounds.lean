@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PreparedDetectedCanonicalNativeSource
-import combinatorics.progressions.probability.AllocatedFullBoxPositiveLaw
+import Combinatorics.Progressions.Estimates.PreparedDetectedCanonicalNativeSource
+import Combinatorics.Progressions.Probability.AllocatedFullBoxPositiveLaw
 
 namespace OAI
 

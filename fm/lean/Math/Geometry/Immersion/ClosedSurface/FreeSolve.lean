@@ -1,6 +1,6 @@
-import geometry.immersion.closed_surface.TensorBounds
-import geometry.immersion.closed_surface.FreeAmplitude
-import geometry.immersion.closed_surface.ExtendedCancellation
+import Geometry.Immersion.ClosedSurface.TensorBounds
+import Geometry.Immersion.ClosedSurface.FreeAmplitude
+import Geometry.Immersion.ClosedSurface.ExtendedCancellation
 
 namespace OAI
 

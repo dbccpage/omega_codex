@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.CompactCommonRefinement
+import GroupTheory.SimpleAmenable.PolygonGeometry.CompactCommonRefinement
 
 namespace OAI
 

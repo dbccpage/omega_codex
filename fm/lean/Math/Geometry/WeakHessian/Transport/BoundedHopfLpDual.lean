@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.transport.DensityMeasure
-import geometry.weak_hessian.transport.DualTransportPairing
+import Geometry.WeakHessian.Transport.DensityMeasure
+import Geometry.WeakHessian.Transport.DualTransportPairing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.FiniteSupportWeights
-import analysis.irrational_rotation.rotation.CircleRepresentative
+import Analysis.IrrationalRotation.Rotation.FiniteSupportWeights
+import Analysis.IrrationalRotation.Rotation.CircleRepresentative
 import Mathlib.Dynamics.Ergodic.AddCircle
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 

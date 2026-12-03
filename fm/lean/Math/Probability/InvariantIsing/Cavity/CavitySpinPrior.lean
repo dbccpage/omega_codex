@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySpinIsometry
-import probability.invariant_ising.arrays.NSpinTensorLabeled
+import Probability.InvariantIsing.Cavity.CavitySpinIsometry
+import Probability.InvariantIsing.Arrays.NSpinTensorLabeled
 
 namespace OAI
 

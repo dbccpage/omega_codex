@@ -1,4 +1,4 @@
-import hierarchy.TaggedShorterPacking
+import Hierarchy.TaggedShorterPacking
 
 namespace OAI
 /-! # Immutable slot reservations in the next-fit supergroups -/

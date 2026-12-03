@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.localization.AtomicHistory
-import analysis.coulomb_radii.screening.ScreenUnits
-import analysis.coulomb_radii.random_fields.RawCap
+import Analysis.CoulombRadii.Localization.AtomicHistory
+import Analysis.CoulombRadii.Screening.ScreenUnits
+import Analysis.CoulombRadii.RandomFields.RawCap
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointHorizonStages
+import Probability.SLE.Multipoint.MultipointHorizonStages
 
 namespace OAI
 

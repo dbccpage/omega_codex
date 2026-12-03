@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.FieldMarkingPolarization
-import representation_theory.theta.geometric.family.HermitianTransport
-import representation_theory.theta.geometric.reference.DiagonalHermitian
+import RepresentationTheory.Theta.Geometric.FieldMarkingPolarization
+import RepresentationTheory.Theta.Geometric.Family.HermitianTransport
+import RepresentationTheory.Theta.Geometric.Reference.DiagonalHermitian
 
 /-! # Field Marking Reference Hermitian -/
 

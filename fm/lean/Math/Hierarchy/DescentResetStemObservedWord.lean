@@ -1,4 +1,4 @@
-import hierarchy.DescentResetFieldAssembler
+import Hierarchy.DescentResetFieldAssembler
 
 namespace OAI
 /-! # A receiver's stem descriptor from observed endpoints and distinct neighbors -/

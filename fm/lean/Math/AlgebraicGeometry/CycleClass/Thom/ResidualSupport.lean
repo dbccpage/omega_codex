@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.SupportQuotientCodimension
-import algebraic_geometry.cycle_class.thom.SupportQuotientSectionOrder
-import algebraic_geometry.cycle_class.thom.section.CupPrincipalGeneral
-import algebraic_geometry.cycle_class.thom.tor_algebra.SchemeOrderStep
+import AlgebraicGeometry.CycleClass.Thom.SupportQuotientCodimension
+import AlgebraicGeometry.CycleClass.Thom.SupportQuotientSectionOrder
+import AlgebraicGeometry.CycleClass.Thom.Section.CupPrincipalGeneral
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.SchemeOrderStep
 
 /-! # Residual Support -/
 

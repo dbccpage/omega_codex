@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.CenteringVelocityInterpolationRms
-import probability.log_concave.dynamics.StationaryPath
+import Probability.LogConcave.Sampling.CenteringVelocityInterpolationRms
+import Probability.LogConcave.Dynamics.StationaryPath
 
 namespace OAI
 

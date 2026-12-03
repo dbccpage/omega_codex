@@ -1,7 +1,7 @@
 import Mathlib.Data.Nat.Log
 import Mathlib.Tactic
-import number_theory.jacobsthal.estimates.DisjointBlockExpansion
-import number_theory.jacobsthal.estimates.SquarefreeHarmonic
+import NumberTheory.Jacobsthal.Estimates.DisjointBlockExpansion
+import NumberTheory.Jacobsthal.Estimates.SquarefreeHarmonic
 
 namespace OAI
 

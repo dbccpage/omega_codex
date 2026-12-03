@@ -1,4 +1,4 @@
-import geometry.polar_products.LowerBound
+import Geometry.PolarProducts.LowerBound
 
 namespace OAI
 

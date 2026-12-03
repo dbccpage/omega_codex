@@ -1,4 +1,4 @@
-import probability.sle.stochastic.PlanarDynkin
+import Probability.SLE.Stochastic.PlanarDynkin
 
 namespace OAI
 

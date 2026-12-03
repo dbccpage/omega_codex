@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.OpenPlaneBoxes
-import analysis.riesz_rectifiability.rigidity.HeightTemperedDistribution
+import Analysis.RieszRectifiability.Flatness.OpenPlaneBoxes
+import Analysis.RieszRectifiability.Rigidity.HeightTemperedDistribution
 
 namespace OAI
 

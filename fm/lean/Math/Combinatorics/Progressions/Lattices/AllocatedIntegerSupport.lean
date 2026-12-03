@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedJetSupportBudget
+import Combinatorics.Progressions.Geometry.AllocatedJetSupportBudget
 
 namespace OAI
 

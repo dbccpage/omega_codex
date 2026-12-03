@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.ActualLogBudget
-import number_theory.ostmann.supply.TensorModeReflection
+import NumberTheory.Ostmann.Supply.ActualLogBudget
+import NumberTheory.Ostmann.Supply.TensorModeReflection
 
 namespace OAI
 

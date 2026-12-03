@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.semilattice.DiagonalCone
-import number_theory.padic_hodge.geometric_comparison.BifunctorDiagonalApp
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.DiagonalCone
+import NumberTheory.PadicHodge.GeometricComparison.BifunctorDiagonalApp
 
 /-! # Diagonal Cone Naturality -/
 

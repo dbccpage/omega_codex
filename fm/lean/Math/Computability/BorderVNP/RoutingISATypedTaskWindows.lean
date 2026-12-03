@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATypedTaskAllocation
+import Computability.BorderVNP.RoutingISATypedTaskAllocation
 
 /-! # Explicit length-only allocation of the task producer's output windows
 

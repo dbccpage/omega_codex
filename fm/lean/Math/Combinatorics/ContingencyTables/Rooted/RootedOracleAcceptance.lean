@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedPhaseOracleError
-import combinatorics.contingency_tables.transport.FiniteRationalThreshold
+import Combinatorics.ContingencyTables.Rooted.RootedPhaseOracleError
+import Combinatorics.ContingencyTables.Transport.FiniteRationalThreshold
 
 namespace OAI
 

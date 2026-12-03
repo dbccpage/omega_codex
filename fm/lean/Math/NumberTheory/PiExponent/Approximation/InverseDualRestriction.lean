@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.InverseFrames
-import number_theory.pi_exponent.geometry.LineBundleInverse
+import NumberTheory.PiExponent.Approximation.InverseFrames
+import NumberTheory.PiExponent.Geometry.LineBundleInverse
 
 namespace OAI
 

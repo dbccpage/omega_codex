@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RealWindowRebase
-import number_theory.duke_prime_degree.entropy.ShiftedFactorConditionals
+import NumberTheory.DukePrimeDegree.Geometry.RealWindowRebase
+import NumberTheory.DukePrimeDegree.Entropy.ShiftedFactorConditionals
 
 namespace OAI
 

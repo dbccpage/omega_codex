@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedPublishedMeanRows
-import computability.border_vnp.DiagonalRoutedReceivingOwner
+import Computability.BorderVNP.DiagonalSignedPublishedMeanRows
+import Computability.BorderVNP.DiagonalRoutedReceivingOwner
 
 /-! # The receiver on the true published signed packet
 

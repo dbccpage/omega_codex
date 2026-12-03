@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.TailConditioning2
-import combinatorics.balanced_ryser.probability.TailPrescriptions
+import Combinatorics.BalancedRyser.Probability.TailConditioning2
+import Combinatorics.BalancedRyser.Probability.TailPrescriptions
 
 namespace OAI
 

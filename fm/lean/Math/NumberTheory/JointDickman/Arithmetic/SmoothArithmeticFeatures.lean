@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.PolynomialKernelBounds
-import number_theory.joint_dickman.arithmetic.SmoothArithmeticMassBound
+import NumberTheory.JointDickman.Probability.PolynomialKernelBounds
+import NumberTheory.JointDickman.Arithmetic.SmoothArithmeticMassBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.PairedBlockOrbit
+import NumberTheory.DukePrimeDegree.Dynamics.PairedBlockOrbit
 import Mathlib.Logic.Encodable.Pi
 
 namespace OAI

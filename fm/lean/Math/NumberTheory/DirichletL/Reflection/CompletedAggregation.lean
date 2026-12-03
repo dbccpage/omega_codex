@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.PowerfulBudget
-import number_theory.dirichlet_l.reflection.RowReindex
+import NumberTheory.DirichletL.Reflection.PowerfulBudget
+import NumberTheory.DirichletL.Reflection.RowReindex
 
 namespace OAI
 

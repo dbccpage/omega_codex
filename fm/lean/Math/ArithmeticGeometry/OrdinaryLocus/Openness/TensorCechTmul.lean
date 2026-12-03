@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.TensorCechComplex
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorCechComplex
 
 /-! # Tensor Cech Tmul -/
 

@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.physical.CapFinite
+import Geometry.CylinderCovering.Physical.CapFinite
 
 namespace OAI
 

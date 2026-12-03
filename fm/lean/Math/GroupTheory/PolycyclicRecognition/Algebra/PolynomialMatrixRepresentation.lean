@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.SmoothPolynomialRepresentation
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothPolynomialRepresentation
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 import Mathlib.Analysis.Matrix.Normed

@@ -1,5 +1,5 @@
-import geometry.nikodym.ProjectiveTube
-import measure_theory.kakeya.Geometry
+import Geometry.Nikodym.ProjectiveTube
+import MeasureTheory.Kakeya.Geometry
 
 open OAI.Analysis.Fourier.Wave
 

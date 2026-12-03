@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.TriangleFilling
+import GroupTheory.Hyperbolic.TriangleFilling
 
 namespace OAI
 

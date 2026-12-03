@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.neutral.RowInducingAutomorphism
-import algebraic_geometry.picard.poincare_bundle.FramedTensorContraction
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RightContraction
+import AlgebraicGeometry.Picard.PoincareBundle.Neutral.RowInducingAutomorphism
+import AlgebraicGeometry.Picard.PoincareBundle.FramedTensorContraction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RightContraction
 
 /-! # Row Contraction Formula -/
 

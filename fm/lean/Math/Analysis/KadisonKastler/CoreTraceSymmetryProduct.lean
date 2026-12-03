@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CoreTraceSymmetry
+import Analysis.KadisonKastler.CoreTraceSymmetry
 
 namespace OAI
 

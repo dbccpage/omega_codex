@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_matching.Definitions
+import Combinatorics.HadwigerMatching.Definitions
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 namespace OAI

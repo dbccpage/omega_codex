@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ServiceSlotCursor
-import optimization.linear_programming.compression.ServiceSlotPair
+import Optimization.LinearProgramming.Compression.ServiceSlotCursor
+import Optimization.LinearProgramming.Compression.ServiceSlotPair
 
 /-! Initialize the two reverse scans with a single pass over the ambient dimension. -/
 namespace OAI

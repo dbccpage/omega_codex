@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSortCompare
-import computability.vpvnp.RAMTapeSortRowProgram
-import computability.vpvnp.StructuredStackRuns
+import Computability.VPVNP.RAMTapeSortCompare
+import Computability.VPVNP.RAMTapeSortRowProgram
+import Computability.VPVNP.StructuredStackRuns
 
 /-!
 # Executing a comparator at a local or cross-site sorting row

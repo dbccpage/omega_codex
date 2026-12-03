@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.Multiplier2
-import analysis.coulomb_ionization.localization.ObservationIntegral
-import analysis.coulomb_ionization.localization.ArraySymmetry
+import Analysis.CoulombIonization.Fermionic.Multiplier2
+import Analysis.CoulombIonization.Localization.ObservationIntegral
+import Analysis.CoulombIonization.Localization.ArraySymmetry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.laughlin.spin.Basis2
+import Analysis.Laughlin.Spin.Basis2
 
 namespace OAI
 

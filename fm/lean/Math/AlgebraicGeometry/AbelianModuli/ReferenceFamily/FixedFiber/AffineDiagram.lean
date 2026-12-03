@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.OpenDiagram
-import algebraic_geometry.abelian_moduli.reference_family.affine.BaseChangeCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.OverPullbackCartesianMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.OpenDiagram
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.BaseChangeCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.OverPullbackCartesianMap
 
 /-! # Affine Diagram -/
 

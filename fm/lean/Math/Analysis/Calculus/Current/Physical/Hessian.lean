@@ -1,5 +1,5 @@
-import analysis.calculus.current.physical.Fiber
-import analysis.calculus.current.fiber.Ellipticity
+import Analysis.Calculus.Current.Physical.Fiber
+import Analysis.Calculus.Current.Fiber.Ellipticity
 
 /-! The actual quaternionic Hessian of the physically normalized fixed-time fiber. -/
 

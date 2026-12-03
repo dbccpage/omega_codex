@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarNonporousEntropy
+import MeasureTheory.Falconer.Estimates.ScalarNonporousEntropy
 
 namespace OAI
 

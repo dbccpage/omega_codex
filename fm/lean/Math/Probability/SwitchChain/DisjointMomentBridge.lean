@@ -1,6 +1,6 @@
-import probability.switch_chain.DisjointCellCounting
-import probability.switch_chain.CrossCellMoments
-import probability.switch_chain.PairFibers
+import Probability.SwitchChain.DisjointCellCounting
+import Probability.SwitchChain.CrossCellMoments
+import Probability.SwitchChain.PairFibers
 
 namespace OAI
 

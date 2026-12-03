@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PreparedFamilyCanonicalGeometry
-import combinatorics.progressions.linear.PreparedDeterminingMatrixBudget
+import Combinatorics.Progressions.Estimates.PreparedFamilyCanonicalGeometry
+import Combinatorics.Progressions.Linear.PreparedDeterminingMatrixBudget
 
 namespace OAI
 

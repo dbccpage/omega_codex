@@ -1,7 +1,7 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.GroupBranchDesignation
-import linear_algebra.matrix_fields.entropy.GroupCountRate
-import linear_algebra.matrix_fields.entropy.GroupPairEntropy
+import LinearAlgebra.MatrixFields.Construction.GroupBranchDesignation
+import LinearAlgebra.MatrixFields.Entropy.GroupCountRate
+import LinearAlgebra.MatrixFields.Entropy.GroupPairEntropy
 
 namespace OAI
 

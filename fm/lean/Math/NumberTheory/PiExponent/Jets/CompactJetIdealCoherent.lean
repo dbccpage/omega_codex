@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.approximation.ClosedPushforwardCoherent
-import number_theory.pi_exponent.geometry.LineBundleCoherent
-import number_theory.pi_exponent.jets.CompactJetIdeal
-import number_theory.pi_exponent.local_algebra.IdealModule
+import NumberTheory.PiExponent.Approximation.ClosedPushforwardCoherent
+import NumberTheory.PiExponent.Geometry.LineBundleCoherent
+import NumberTheory.PiExponent.Jets.CompactJetIdeal
+import NumberTheory.PiExponent.LocalAlgebra.IdealModule
 
 namespace OAI
 

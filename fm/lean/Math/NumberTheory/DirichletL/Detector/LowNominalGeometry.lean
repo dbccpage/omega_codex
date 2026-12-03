@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.LowOriginalPools
+import NumberTheory.DirichletL.Detector.LowOriginalPools
 
 namespace OAI
 

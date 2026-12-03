@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Affine
+import Analysis.PDE.Schauder.Calculus.Schauder.Affine
 
 /-! Genuine difference quotients for the weak-to-classical elliptic regularity argument. -/
 

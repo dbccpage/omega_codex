@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.FastCoefficientDimensionBudget
-import combinatorics.progressions.estimates.ControlledRealFastCoefficientAction
+import Combinatorics.Progressions.Dynamics.FastCoefficientDimensionBudget
+import Combinatorics.Progressions.Estimates.ControlledRealFastCoefficientAction
 
 namespace OAI
 

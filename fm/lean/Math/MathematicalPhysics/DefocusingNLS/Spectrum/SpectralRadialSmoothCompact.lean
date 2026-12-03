@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialDominatingWeight
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialDominatingWeight
 
 namespace OAI
 

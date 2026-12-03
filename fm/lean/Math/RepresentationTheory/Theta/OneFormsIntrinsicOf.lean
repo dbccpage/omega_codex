@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.Data
-import representation_theory.theta.IntrinsicHolomorphic
-import representation_theory.theta.OneFormsIntrinsicLattice
+import RepresentationTheory.Theta.Adelic.Data
+import RepresentationTheory.Theta.IntrinsicHolomorphic
+import RepresentationTheory.Theta.OneFormsIntrinsicLattice
 
 /-! # One Forms Intrinsic Of -/
 

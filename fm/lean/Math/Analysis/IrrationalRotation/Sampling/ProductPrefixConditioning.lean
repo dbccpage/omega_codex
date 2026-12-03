@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.product.ProductCoordinateSplit
+import Analysis.IrrationalRotation.Product.ProductCoordinateSplit
 import Mathlib.Probability.ConditionalProbability
 
 namespace OAI

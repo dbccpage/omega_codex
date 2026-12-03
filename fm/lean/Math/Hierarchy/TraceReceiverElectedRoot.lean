@@ -1,7 +1,7 @@
-import hierarchy.TraceReceiverElectedReplay
-import hierarchy.TraceReceiverSelectedRows
-import hierarchy.TraceReceiverCachedDimensions
-import hierarchy.TraceReceiverRootRetain
+import Hierarchy.TraceReceiverElectedReplay
+import Hierarchy.TraceReceiverSelectedRows
+import Hierarchy.TraceReceiverCachedDimensions
+import Hierarchy.TraceReceiverRootRetain
 
 namespace OAI
 /-! # Actual selected S13 and S12 cache in the terminal receiver -/

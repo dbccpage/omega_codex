@@ -1,4 +1,4 @@
-import probability.classical_on.CoarseExponential
+import Probability.ClassicalON.CoarseExponential
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.SobolevCutoffOperator
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SobolevCutoffOperator
 
 /-! # Sobolev Smooth Density -/
 

@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_construction.InitialHistories
-import linear_algebra.matrix_multiplication.field_parameters.Entropy
-import linear_algebra.matrix_multiplication.joint_extraction.OrdinaryPopulationSelection
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.InitialHistories
+import LinearAlgebra.MatrixMultiplication.FieldParameters.Entropy
+import LinearAlgebra.MatrixMultiplication.JointExtraction.OrdinaryPopulationSelection
 
 namespace OAI
 

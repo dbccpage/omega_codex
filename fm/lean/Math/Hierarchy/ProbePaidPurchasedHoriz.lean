@@ -1,6 +1,6 @@
-import hierarchy.ProbeCoreCode
-import hierarchy.ProbePaidPayloadHoriz
-import hierarchy.ProtocolRAMStripPhysicalStep
+import Hierarchy.ProbeCoreCode
+import Hierarchy.ProbePaidPayloadHoriz
+import Hierarchy.ProtocolRAMStripPhysicalStep
 
 namespace OAI
 /-! # Both endpoints of the originally retained DFS candidate's paid horizontals -/

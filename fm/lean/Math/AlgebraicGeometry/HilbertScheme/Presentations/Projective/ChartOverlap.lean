@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.ChartHomogeneousIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.ChartHomogeneousIdeal
 
 /-! # Chart Overlap -/
 

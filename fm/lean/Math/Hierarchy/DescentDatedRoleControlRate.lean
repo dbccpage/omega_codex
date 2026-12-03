@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryRoleControlPrice
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentOrdinaryRoleControlPrice
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # Address size of the original ordinary population and request arrays -/

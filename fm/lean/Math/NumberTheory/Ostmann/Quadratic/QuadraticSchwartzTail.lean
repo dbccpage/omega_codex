@@ -1,5 +1,5 @@
 import Mathlib.Analysis.PSeries
-import number_theory.ostmann.quadratic.QuadraticCoprimePoisson
+import NumberTheory.Ostmann.Quadratic.QuadraticCoprimePoisson
 
 namespace OAI
 

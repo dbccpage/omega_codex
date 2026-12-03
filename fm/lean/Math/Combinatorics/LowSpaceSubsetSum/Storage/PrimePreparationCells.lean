@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationStoredPreparationCells
-import combinatorics.low_space_subset_sum.storage.ScalarStageCells
-import combinatorics.low_space_subset_sum.representation.RepresentationPrimePreparation
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationStoredPreparationCells
+import Combinatorics.LowSpaceSubsetSum.Storage.ScalarStageCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationPrimePreparation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.AnalyzedNeighborhood
-import analysis.lipschitz_hilbert.estimates.GlobalLocalNeighborhood
-import analysis.lipschitz_hilbert.packets.PlanarPacketLocality
+import Analysis.LipschitzHilbert.Packets.AnalyzedNeighborhood
+import Analysis.LipschitzHilbert.Estimates.GlobalLocalNeighborhood
+import Analysis.LipschitzHilbert.Packets.PlanarPacketLocality
 
 namespace OAI
 

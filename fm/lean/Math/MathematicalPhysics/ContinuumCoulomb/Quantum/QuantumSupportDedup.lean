@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumWalkErasure
-import computability.quantum_factoring.BitStackListFold
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumWalkErasure
+import Computability.QuantumFactoring.BitStackListFold
 
 namespace OAI
 

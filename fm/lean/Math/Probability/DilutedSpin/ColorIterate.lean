@@ -1,4 +1,4 @@
-import probability.diluted_spin.ColoredAnchor
+import Probability.DilutedSpin.ColoredAnchor
 
 namespace OAI
 

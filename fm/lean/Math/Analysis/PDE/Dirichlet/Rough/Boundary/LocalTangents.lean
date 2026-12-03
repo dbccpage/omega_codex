@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.boundary.FiniteTangents
-import analysis.pde.dirichlet.rough.boundary.MoorePhysical
+import Analysis.PDE.Dirichlet.Rough.Boundary.FiniteTangents
+import Analysis.PDE.Dirichlet.Rough.Boundary.MoorePhysical
 
 noncomputable section
 open Set Filter Module Metric

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PriorityDerivativeError
-import analysis.circle_domains.topology.ConcentratedCutoffs
+import Analysis.CircleDomains.Sobolev.PriorityDerivativeError
+import Analysis.CircleDomains.Topology.ConcentratedCutoffs
 
 namespace OAI
 

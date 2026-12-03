@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.sieve.HypotheticalCofactorHit
+import NumberTheory.Jacobsthal.Sieve.HypotheticalCofactorHit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.SharedFreeAffineOrbitFamily
+import Combinatorics.Progressions.Lattices.SharedFreeAffineOrbitFamily
 
 namespace OAI
 

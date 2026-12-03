@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.Introreducible
+import Computability.DegreeRigidity.Computability.Introreducible
 
 namespace OAI
 

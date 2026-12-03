@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.DiscreteConditioning
-import probability.free_ising.trees.NoisyBranchIndependence
+import Probability.FreeIsing.Conditioning.DiscreteConditioning
+import Probability.FreeIsing.Trees.NoisyBranchIndependence
 
 namespace OAI
 

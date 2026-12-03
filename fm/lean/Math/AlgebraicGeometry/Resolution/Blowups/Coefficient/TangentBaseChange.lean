@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.coefficient.ComponentBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ComponentBaseChange
 
 /-! # Tangent Base Change -/
 

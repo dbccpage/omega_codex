@@ -1,6 +1,6 @@
 import Mathlib.Probability.Distributions.Uniform
-import combinatorics.progressions.sampling.AllocatedGridNaturalWindow
-import combinatorics.progressions.sampling.AllocatedProbabilityGrid
+import Combinatorics.Progressions.Sampling.AllocatedGridNaturalWindow
+import Combinatorics.Progressions.Sampling.AllocatedProbabilityGrid
 
 namespace OAI
 

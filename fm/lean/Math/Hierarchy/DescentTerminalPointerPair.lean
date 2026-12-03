@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPointerPages
+import Hierarchy.DescentTerminalPointerPages
 
 namespace OAI
 /-! # Sharing all earlier population, pointer, signed and pin pages for both output families -/

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialSourcePromise
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistorySourcePromise
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryRoutedEnergy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialSourcePromise
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistorySourcePromise
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryRoutedEnergy
 
 namespace OAI
 

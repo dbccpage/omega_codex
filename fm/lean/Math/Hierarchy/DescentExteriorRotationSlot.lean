@@ -1,4 +1,4 @@
-import hierarchy.DescentExteriorReelPrograms
+import Hierarchy.DescentExteriorReelPrograms
 
 namespace OAI
 /-! # The saved rotation and its product table at one physical date -/

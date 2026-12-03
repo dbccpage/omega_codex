@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteEndpointArray
-import computability.border_vnp.TeamSiteConsistencyRows
+import Computability.BorderVNP.TeamSiteEndpointArray
+import Computability.BorderVNP.TeamSiteConsistencyRows
 
 /-!
 # Elapsed times recovered from the shared physical frame array

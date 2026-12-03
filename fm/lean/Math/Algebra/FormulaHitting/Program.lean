@@ -1,5 +1,5 @@
-import algebra.formula_hitting.Generator
-import algebra.formula_hitting.BitModel
+import Algebra.FormulaHitting.Generator
+import Algebra.FormulaHitting.BitModel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.InactiveBinGeometry
-import measure_theory.falconer.angular.RotatedScaleNonstationary
+import MeasureTheory.Falconer.Geometry.InactiveBinGeometry
+import MeasureTheory.Falconer.Angular.RotatedScaleNonstationary
 
 namespace OAI
 

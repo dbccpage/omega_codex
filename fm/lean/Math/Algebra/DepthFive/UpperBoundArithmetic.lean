@@ -1,4 +1,4 @@
-import algebra.depth_five.CeilArithmetic
+import Algebra.DepthFive.CeilArithmetic
 
 namespace OAI
 

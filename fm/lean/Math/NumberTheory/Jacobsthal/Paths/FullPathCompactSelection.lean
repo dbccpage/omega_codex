@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.primes.PrimeHistoryCompactCount
-import number_theory.jacobsthal.renewal.NonnegativeOriginalOccupation
+import NumberTheory.Jacobsthal.Primes.PrimeHistoryCompactCount
+import NumberTheory.Jacobsthal.Renewal.NonnegativeOriginalOccupation
 
 namespace OAI
 

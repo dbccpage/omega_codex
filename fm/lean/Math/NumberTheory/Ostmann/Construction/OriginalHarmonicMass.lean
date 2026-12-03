@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.HarmonicBoxMass
-import number_theory.ostmann.construction.RetainedPrimeNormalization
+import NumberTheory.Ostmann.Construction.HarmonicBoxMass
+import NumberTheory.Ostmann.Construction.RetainedPrimeNormalization
 
 namespace OAI
 

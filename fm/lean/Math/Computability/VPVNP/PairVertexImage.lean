@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNodeDispatch
-import computability.vpvnp.PairSimulationCounters
+import Computability.VPVNP.PairNodeDispatch
+import Computability.VPVNP.PairSimulationCounters
 
 /-!
 # The finite native image of a final-vertex call

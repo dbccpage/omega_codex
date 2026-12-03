@@ -1,5 +1,5 @@
-import geometry.nikodym.abstract.Metric
-import geometry.nikodym.SpaceFormChart
+import Geometry.Nikodym.Abstract.Metric
+import Geometry.Nikodym.SpaceFormChart
 
 noncomputable section
 open Set Bundle Manifold Filter

@@ -1,4 +1,4 @@
-import probability.sle.stochastic.GaussianTaylorMean
+import Probability.SLE.Stochastic.GaussianTaylorMean
 
 namespace OAI
 

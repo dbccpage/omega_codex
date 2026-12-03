@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.potential.MovementBudget
+import Analysis.MatrixSigning.Potential.MovementBudget
 
 namespace OAI
 

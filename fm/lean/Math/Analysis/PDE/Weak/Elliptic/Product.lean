@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.LocalDerivative
+import Analysis.PDE.Weak.Elliptic.LocalDerivative
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 noncomputable section

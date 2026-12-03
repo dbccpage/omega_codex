@@ -1,6 +1,6 @@
-import probability.sle.loewner.ActualRadiusStops
-import probability.sle.multipoint.MultipointLogClockTransport
-import probability.sle.multipoint.MultipointRadiusSwitches
+import Probability.SLE.Loewner.ActualRadiusStops
+import Probability.SLE.Multipoint.MultipointLogClockTransport
+import Probability.SLE.Multipoint.MultipointRadiusSwitches
 
 namespace OAI
 

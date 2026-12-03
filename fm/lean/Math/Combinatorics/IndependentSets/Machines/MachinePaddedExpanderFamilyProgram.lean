@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineStateEquiv
-import combinatorics.independent_sets.machines.MachineCloudPadding
-import combinatorics.independent_sets.machines.MachineStateFrame
-import combinatorics.independent_sets.machines.MachineExpanderFamilyLoop
+import Combinatorics.IndependentSets.Machines.MachineStateEquiv
+import Combinatorics.IndependentSets.Machines.MachineCloudPadding
+import Combinatorics.IndependentSets.Machines.MachineStateFrame
+import Combinatorics.IndependentSets.Machines.MachineExpanderFamilyLoop
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.SphereChartInversePairs
-import analysis.circle_domains.uniformization.MobiusConformal
+import Analysis.CircleDomains.Topology.SphereChartInversePairs
+import Analysis.CircleDomains.Uniformization.MobiusConformal
 
 namespace OAI
 

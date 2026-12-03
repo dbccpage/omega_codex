@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.SequenceCartanAccessible
-import group_theory.polycyclic_recognition.analysis.SequenceAccessiblePaths
+import GroupTheory.PolycyclicRecognition.Geometry.SequenceCartanAccessible
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceAccessiblePaths
 
 namespace OAI
 

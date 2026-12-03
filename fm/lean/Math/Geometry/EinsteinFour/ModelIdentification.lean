@@ -1,4 +1,4 @@
-import geometry.einstein_four.FrameOrientation
+import Geometry.EinsteinFour.FrameOrientation
 
 namespace OAI
 

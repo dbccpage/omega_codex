@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTerminalPrefixLinked
-import computability.vpvnp.PairTerminalReachableFrame
-import computability.vpvnp.PairTraversalControllerMemory
+import Computability.VPVNP.PairTerminalPrefixLinked
+import Computability.VPVNP.PairTerminalReachableFrame
+import Computability.VPVNP.PairTraversalControllerMemory
 
 /-!
 # The low-memory frame of the linked bootstrap and width scan

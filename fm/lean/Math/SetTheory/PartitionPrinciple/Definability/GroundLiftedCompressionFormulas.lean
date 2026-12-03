@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundLiftedCompressionGraphs
+import SetTheory.PartitionPrinciple.Geometry.GroundLiftedCompressionGraphs
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine_bundle.ChowBaseChange
-import algebraic_geometry.divisors.line_bundles.DimensionChowTransportLaws
-import algebraic_geometry.divisors.line_bundles.ChowLocalization
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.ChowBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.DimensionChowTransportLaws
+import AlgebraicGeometry.Divisors.LineBundles.ChowLocalization
 
 /-! # Localization -/
 

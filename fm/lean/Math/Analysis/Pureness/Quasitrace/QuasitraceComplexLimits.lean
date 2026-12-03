@@ -1,5 +1,5 @@
-import analysis.pureness.quasitrace.QuasitraceSelfAdjointLimits
-import analysis.pureness.quasitrace.QuasitracePartsCauchy
+import Analysis.Pureness.Quasitrace.QuasitraceSelfAdjointLimits
+import Analysis.Pureness.Quasitrace.QuasitracePartsCauchy
 
 namespace OAI
 noncomputable section

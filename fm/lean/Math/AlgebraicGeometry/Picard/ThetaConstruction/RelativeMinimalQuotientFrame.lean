@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.MinimalQuotientGeometry
-import representation_theory.theta.geometric.normalized.SectionEquations
-import algebraic_geometry.picard.theta_construction.RelativeLocalFrames
-import representation_theory.theta.geometric.SectionAxisBaseChange
+import RepresentationTheory.Theta.Geometric.MinimalQuotientGeometry
+import RepresentationTheory.Theta.Geometric.Normalized.SectionEquations
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeLocalFrames
+import RepresentationTheory.Theta.Geometric.SectionAxisBaseChange
 
 /-! # Relative Minimal Quotient Frame -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CubePhysicalContraction
-import computability.border_vnp.CubePhysicalDeclaration
-import computability.border_vnp.DiagonalPowerWords
+import Computability.BorderVNP.CubePhysicalContraction
+import Computability.BorderVNP.CubePhysicalDeclaration
+import Computability.BorderVNP.DiagonalPowerWords
 
 /-! # Team-owned parameter and gadget tallies for an actual cube path
 

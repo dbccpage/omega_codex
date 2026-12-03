@@ -1,7 +1,7 @@
-import measure_theory.falconer.fourier.RootPairSymbols
-import measure_theory.falconer.angular.RootStationaryScale
-import measure_theory.falconer.shells.HighShellCone
-import measure_theory.falconer.angular.InverseCircleArcLength
+import MeasureTheory.Falconer.Fourier.RootPairSymbols
+import MeasureTheory.Falconer.Angular.RootStationaryScale
+import MeasureTheory.Falconer.Shells.HighShellCone
+import MeasureTheory.Falconer.Angular.InverseCircleArcLength
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetNativeWindows
-import hierarchy.DescentDatedResetOperands
-import hierarchy.DescentResetRetainedCableValue
+import Hierarchy.DescentResetNativeWindows
+import Hierarchy.DescentDatedResetOperands
+import Hierarchy.DescentResetRetainedCableValue
 
 namespace OAI
 /-! Native tag, peer, and serial at the candidate of an actual oriented output grain.

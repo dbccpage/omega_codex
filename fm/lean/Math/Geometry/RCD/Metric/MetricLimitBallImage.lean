@@ -1,4 +1,4 @@
-import geometry.rcd.metric.ConvexImageNoSupport
+import Geometry.RCD.Metric.ConvexImageNoSupport
 import Mathlib.Topology.Connected.Basic
 
 namespace OAI

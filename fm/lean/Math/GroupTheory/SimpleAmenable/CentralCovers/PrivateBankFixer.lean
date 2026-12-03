@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.PrivateBankWord
+import GroupTheory.SimpleAmenable.PolygonGeometry.PrivateBankWord
 
 namespace OAI
 

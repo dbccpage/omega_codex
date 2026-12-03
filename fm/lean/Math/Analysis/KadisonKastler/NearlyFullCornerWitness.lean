@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ModularCornerNormalization
-import analysis.kadison_kastler.UnnormalizedProjectionWitness
-import analysis.kadison_kastler.TypeIIIProjectionComparison
+import Analysis.KadisonKastler.ModularCornerNormalization
+import Analysis.KadisonKastler.UnnormalizedProjectionWitness
+import Analysis.KadisonKastler.TypeIIIProjectionComparison
 
 namespace OAI
 

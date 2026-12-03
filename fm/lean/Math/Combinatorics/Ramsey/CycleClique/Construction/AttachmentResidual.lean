@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.SingleAttachment
-import combinatorics.ramsey.cycle_clique.construction.RestrictedLongest
+import Combinatorics.Ramsey.CycleClique.Construction.SingleAttachment
+import Combinatorics.Ramsey.CycleClique.Construction.RestrictedLongest
 
 namespace OAI
 

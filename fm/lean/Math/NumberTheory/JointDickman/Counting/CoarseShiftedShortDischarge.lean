@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CoarseShiftedShort
-import number_theory.joint_dickman.counting.CoarseDiscreteShortDischarge
+import NumberTheory.JointDickman.Counting.CoarseShiftedShort
+import NumberTheory.JointDickman.Counting.CoarseDiscreteShortDischarge
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.RealifiedTripleCoordinates
-import combinatorics.progressions.nilpotent.SquarefreeBracketHeight
+import Combinatorics.Progressions.Geometry.RealifiedTripleCoordinates
+import Combinatorics.Progressions.Nilpotent.SquarefreeBracketHeight
 
 namespace OAI
 

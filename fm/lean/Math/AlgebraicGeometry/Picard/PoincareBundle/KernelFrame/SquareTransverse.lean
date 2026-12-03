@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.kernel_frame.PullbackSquare
-import algebraic_geometry.picard.poincare_bundle.kernel_frame.CoordinateTransverse
-import algebraic_geometry.picard.poincare_bundle.MultiplicationRestrictionCommutes
+import AlgebraicGeometry.Picard.PoincareBundle.KernelFrame.PullbackSquare
+import AlgebraicGeometry.Picard.PoincareBundle.KernelFrame.CoordinateTransverse
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicationRestrictionCommutes
 
 /-! # Square Transverse -/
 

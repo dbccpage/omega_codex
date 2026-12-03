@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompatibleQuotientTwistingFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.AbsoluteTwistingBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompatibleQuotientTwistingFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.AbsoluteTwistingBundle
 
 /-! # Twisting Restriction -/
 

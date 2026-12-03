@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.OccupiedRadialTree
-import measure_theory.falconer.radial.FiniteRadialPruning
+import MeasureTheory.Falconer.Radial.OccupiedRadialTree
+import MeasureTheory.Falconer.Radial.FiniteRadialPruning
 
 namespace OAI
 

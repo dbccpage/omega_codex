@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.queries.QueryLocalSelectors
+import Combinatorics.EditApproximation.Queries.QueryLocalSelectors
 
 namespace OAI
 

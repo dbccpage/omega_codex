@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.GaussCoordinates
+import Analysis.AffineBernstein.GaussCoordinates
 
 namespace OAI
 

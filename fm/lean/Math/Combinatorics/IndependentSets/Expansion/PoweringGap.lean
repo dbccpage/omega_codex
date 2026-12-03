@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.Gap
-import combinatorics.independent_sets.expansion.PoweringNumeric
+import Combinatorics.IndependentSets.PCP.Gap
+import Combinatorics.IndependentSets.Expansion.PoweringNumeric
 
 namespace OAI
 

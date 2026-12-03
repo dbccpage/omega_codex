@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedRecoveredPreparedFreeze
-import combinatorics.progressions.polynomial.BufferedSampledCurrentGradePhase
+import Combinatorics.Progressions.Estimates.AllocatedRecoveredPreparedFreeze
+import Combinatorics.Progressions.Polynomial.BufferedSampledCurrentGradePhase
 
 namespace OAI
 

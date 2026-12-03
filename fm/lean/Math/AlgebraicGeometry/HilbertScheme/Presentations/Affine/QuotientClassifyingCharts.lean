@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.principal.QuotientMatrices
-import algebraic_geometry.hilbert_scheme.presentations.quotient.ChartClassifyingMap
-import algebraic_geometry.hilbert_scheme.presentations.relative.AffinePoints
+import AlgebraicGeometry.HilbertScheme.Presentations.Principal.QuotientMatrices
+import AlgebraicGeometry.HilbertScheme.Presentations.Quotient.ChartClassifyingMap
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.AffinePoints
 
 /-! # Quotient Classifying Charts -/
 

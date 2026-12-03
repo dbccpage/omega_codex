@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.conormal.ConormalRestriction
-import algebraic_geometry.divisors.line_bundles.normal.ConeSymmetric
-import algebraic_geometry.divisors.line_bundles.deformation.Maps
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.ConormalRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Normal.ConeSymmetric
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.Maps
 
 /-! # Cone Conormal Naturality -/
 

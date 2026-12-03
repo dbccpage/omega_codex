@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceMixedReference
-import analysis.lipschitz_hilbert.trees.SourceReferenceMask
-import analysis.lipschitz_hilbert.fourier.SincMaskedLine
+import Analysis.LipschitzHilbert.Trees.SourceMixedReference
+import Analysis.LipschitzHilbert.Trees.SourceReferenceMask
+import Analysis.LipschitzHilbert.Fourier.SincMaskedLine
 
 namespace OAI
 

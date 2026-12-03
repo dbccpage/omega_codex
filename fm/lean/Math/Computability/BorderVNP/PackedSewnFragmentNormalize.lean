@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSewnFragmentRuns
+import Computability.BorderVNP.PackedSewnFragmentRuns
 
 /-! # Coalescing compatible fragments in one physical site -/
 

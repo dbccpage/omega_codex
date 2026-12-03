@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedHookFrame
+import Computability.BorderVNP.PackedInheritedHookFrame
 
 /-! # The live immutable hook frame writes the physical terminal row
 

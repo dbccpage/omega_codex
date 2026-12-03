@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.FixedSizeFamilyExecution
-import combinatorics.low_space_subset_sum.separators.PreparedSeparatorExpectation
+import Combinatorics.LowSpaceSubsetSum.Storage.FixedSizeFamilyExecution
+import Combinatorics.LowSpaceSubsetSum.Separators.PreparedSeparatorExpectation
 
 namespace OAI
 

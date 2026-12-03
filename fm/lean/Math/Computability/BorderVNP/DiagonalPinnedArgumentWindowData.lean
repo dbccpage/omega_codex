@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalJointSparseInputClock
+import Computability.BorderVNP.DiagonalJointSparseInputClock
 
 /-! # A public schedule and the charge of every sparse source reached on it -/
 

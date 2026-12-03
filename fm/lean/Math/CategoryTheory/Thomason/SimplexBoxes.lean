@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.CubicalRecognition
+import CategoryTheory.Thomason.CubicalRecognition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.loewner.StoppedInverseGreenMean
-import probability.sle.mass.GreenMeasureSupport
+import Probability.SLE.Loewner.StoppedInverseGreenMean
+import Probability.SLE.Mass.GreenMeasureSupport
 
 namespace OAI
 

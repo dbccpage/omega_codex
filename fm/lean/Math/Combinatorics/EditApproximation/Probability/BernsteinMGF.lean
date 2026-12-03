@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.probability.BernsteinEnvelope
+import Combinatorics.EditApproximation.Probability.BernsteinEnvelope
 
 namespace OAI
 

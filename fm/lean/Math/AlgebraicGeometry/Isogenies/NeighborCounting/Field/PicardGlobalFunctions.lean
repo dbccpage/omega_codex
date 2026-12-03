@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line.Bundles
-import algebraic_geometry.quotients.finite_descent.PointedGlobalConstants
-import algebraic_geometry.isogenies.neighbor_counting.field.AbelianIntegral
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Line.Bundles
+import AlgebraicGeometry.Quotients.FiniteDescent.PointedGlobalConstants
+import AlgebraicGeometry.Isogenies.NeighborCounting.Field.AbelianIntegral
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import Mathlib.AlgebraicGeometry.Noetherian
 

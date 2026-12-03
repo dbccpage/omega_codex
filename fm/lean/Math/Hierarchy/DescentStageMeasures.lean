@@ -1,5 +1,5 @@
-import hierarchy.DescentNetworkWorld
-import hierarchy.DescentColonies
+import Hierarchy.DescentNetworkWorld
+import Hierarchy.DescentColonies
 
 namespace OAI
 /-! # Integer site loads and hub incidence before an ordinary step -/

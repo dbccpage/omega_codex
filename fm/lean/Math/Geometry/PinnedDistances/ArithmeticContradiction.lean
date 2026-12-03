@@ -1,4 +1,4 @@
-import geometry.pinned_distances.BoundedContradiction
+import Geometry.PinnedDistances.BoundedContradiction
 
 namespace OAI
 

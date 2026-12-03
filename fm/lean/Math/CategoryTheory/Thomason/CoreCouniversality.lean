@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.FiniteGluing
+import CategoryTheory.Thomason.FiniteGluing
 
 namespace OAI
 

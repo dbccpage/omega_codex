@@ -1,8 +1,8 @@
-import analysis.circle_domains.rigidity.PerturbedMeanFreeTrace
-import analysis.circle_domains.selection.PeriodBandGraph
-import analysis.circle_domains.transfer.LogarithmicCutCharts
-import analysis.circle_domains.selection.LiftedMeanBands
-import analysis.circle_domains.topology.SphereLevels
+import Analysis.CircleDomains.Rigidity.PerturbedMeanFreeTrace
+import Analysis.CircleDomains.Selection.PeriodBandGraph
+import Analysis.CircleDomains.Transfer.LogarithmicCutCharts
+import Analysis.CircleDomains.Selection.LiftedMeanBands
+import Analysis.CircleDomains.Topology.SphereLevels
 
 namespace OAI
 

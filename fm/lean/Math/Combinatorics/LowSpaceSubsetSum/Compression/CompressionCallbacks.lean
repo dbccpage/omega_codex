@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.streams.CountedDictionaryCallback
-import combinatorics.low_space_subset_sum.counting.CountedWeights
-import combinatorics.low_space_subset_sum.streams.StreamWitness
+import Combinatorics.LowSpaceSubsetSum.Streams.CountedDictionaryCallback
+import Combinatorics.LowSpaceSubsetSum.Counting.CountedWeights
+import Combinatorics.LowSpaceSubsetSum.Streams.StreamWitness
 
 namespace OAI
 

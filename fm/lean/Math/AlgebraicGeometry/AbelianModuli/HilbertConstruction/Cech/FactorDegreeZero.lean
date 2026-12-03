@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.SheafTermCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.SheafFactorRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.SheafTermCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.SheafFactorRestriction
 
 /-! # Factor Degree Zero -/
 

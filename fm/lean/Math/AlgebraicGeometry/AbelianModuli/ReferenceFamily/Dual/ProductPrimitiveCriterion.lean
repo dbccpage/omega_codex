@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ChartGaugeGlobalProduct
-import algebraic_geometry.abelian_moduli.reference_family.global.ProductTransitionPrimitive
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ChartGaugeGlobalProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Global.ProductTransitionPrimitive
 
 /-! # Product Primitive Criterion -/
 

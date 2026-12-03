@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.LocalizedPacketSignProbability
-import geometry.smooth_yau.sphere_metric.ScaledThreeAxisEnergy
+import Geometry.SmoothYau.Estimates.LocalizedPacketSignProbability
+import Geometry.SmoothYau.SphereMetric.ScaledThreeAxisEnergy
 
 namespace OAI
 

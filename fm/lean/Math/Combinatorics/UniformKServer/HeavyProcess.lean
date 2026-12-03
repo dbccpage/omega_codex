@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.HeavyRecordGeometry
+import Combinatorics.UniformKServer.HeavyRecordGeometry
 
 namespace OAI
 

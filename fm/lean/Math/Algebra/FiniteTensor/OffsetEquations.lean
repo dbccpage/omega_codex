@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finite_tensor.GermBranches
-import algebra.finite_tensor.PolynomialApproximation
+import Algebra.FiniteTensor.GermBranches
+import Algebra.FiniteTensor.PolynomialApproximation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.crossing.TruncatedChainPath
-import combinatorics.crossing.RadialExterior
+import Combinatorics.Crossing.TruncatedChainPath
+import Combinatorics.Crossing.RadialExterior
 
 namespace OAI
 

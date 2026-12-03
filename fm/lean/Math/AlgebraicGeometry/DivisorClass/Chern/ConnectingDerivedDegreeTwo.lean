@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.ConnectingConeDegreeTwo
+import AlgebraicGeometry.DivisorClass.Chern.ConnectingConeDegreeTwo
 
 /-! # Connecting Derived Degree Two -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.flux.CylinderSeriesGreen
-import analysis.conductivity.sobolev.CylinderSobolevGraph
+import Analysis.Conductivity.Flux.CylinderSeriesGreen
+import Analysis.Conductivity.Sobolev.CylinderSobolevGraph
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.footprints.Polygon
-import geometry.cylinder_covering.radial.ProjectionShapes
+import Geometry.CylinderCovering.Footprints.Polygon
+import Geometry.CylinderCovering.Radial.ProjectionShapes
 
 namespace OAI
 

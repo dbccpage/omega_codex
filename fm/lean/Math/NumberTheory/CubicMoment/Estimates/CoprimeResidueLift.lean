@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ConductorLocal
+import NumberTheory.CubicMoment.Estimates.ConductorLocal
 
 namespace OAI
 

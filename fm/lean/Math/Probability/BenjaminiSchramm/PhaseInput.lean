@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.Cayley
-import probability.critical_percolation.clusters.ClusterNumber
+import Probability.BenjaminiSchramm.Cayley
+import Probability.CriticalPercolation.Clusters.ClusterNumber
 
 namespace OAI
 

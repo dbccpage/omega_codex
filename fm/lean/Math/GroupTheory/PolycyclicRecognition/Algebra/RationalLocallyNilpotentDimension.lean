@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.finiteness.RationalCoefficientDimensionBound
-import group_theory.polycyclic_recognition.algebra.LocallyNilpotentDimension
-import group_theory.polycyclic_recognition.algebra.NilpotentGeneratorRank
-import group_theory.polycyclic_recognition.algebra.CountableUnionDimension
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalCoefficientDimensionBound
+import GroupTheory.PolycyclicRecognition.Algebra.LocallyNilpotentDimension
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentGeneratorRank
+import GroupTheory.PolycyclicRecognition.Algebra.CountableUnionDimension
 
 namespace OAI
 

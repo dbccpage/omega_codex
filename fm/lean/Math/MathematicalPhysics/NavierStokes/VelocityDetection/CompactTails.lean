@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.TailDifferentiability
-import mathematical_physics.navier_stokes.velocity_detection.TailCompleteness
+import MathematicalPhysics.NavierStokes.VelocityDetection.TailDifferentiability
+import MathematicalPhysics.NavierStokes.VelocityDetection.TailCompleteness
 
 namespace OAI
 

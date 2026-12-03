@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.RegularClassRadialIncidence
-import measure_theory.falconer.radial.WeakRadialLocalBudget
+import MeasureTheory.Falconer.Incidence.RegularClassRadialIncidence
+import MeasureTheory.Falconer.Radial.WeakRadialLocalBudget
 
 namespace OAI
 

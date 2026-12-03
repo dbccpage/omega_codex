@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PELTransport
-import algebraic_geometry.abelian_moduli.reference_family.integral.HodgeScalarIsogenies
-import algebraic_geometry.abelian_moduli.reference_family.ScaledMarkedPeriodTransport
-import algebraic_geometry.abelian_moduli.reference_family.paired.PELQuotients
-import algebraic_geometry.abelian_moduli.reference_family.CrossPoincarePeriodMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PELTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.HodgeScalarIsogenies
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ScaledMarkedPeriodTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.PELQuotients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CrossPoincarePeriodMaps
 
 /-! # Scaled PEL Quotients -/
 

@@ -1,14 +1,14 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import Mathlib.Order.Filter.AtTopBot.Field
 import Mathlib.Order.Filter.AtTopBot.Group
-import number_theory.catalan.energy.BarrierChebyshevLogFormula
-import number_theory.catalan.energy.BarrierComplexOctantRange
-import number_theory.catalan.energy.BarrierGlobalMaxReduction
-import number_theory.catalan.energy.BarrierPowerLogFormula
-import number_theory.catalan.energy.BarrierTrialPowerHasSum
-import number_theory.catalan.energy.BarrierTrialUHasSum
-import number_theory.catalan.estimates.RealEnergySupDual
-import number_theory.catalan.second_barrier.BarrierCaseTwoXRootSimplicity
+import NumberTheory.Catalan.Energy.BarrierChebyshevLogFormula
+import NumberTheory.Catalan.Energy.BarrierComplexOctantRange
+import NumberTheory.Catalan.Energy.BarrierGlobalMaxReduction
+import NumberTheory.Catalan.Energy.BarrierPowerLogFormula
+import NumberTheory.Catalan.Energy.BarrierTrialPowerHasSum
+import NumberTheory.Catalan.Energy.BarrierTrialUHasSum
+import NumberTheory.Catalan.Estimates.RealEnergySupDual
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoXRootSimplicity
 
 namespace OAI
 

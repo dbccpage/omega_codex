@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorChoicePreparation
+import Computability.VPVNP.CompressorChoicePreparation
 
 /-!
 # Native lookup of the rounded demand-grid point

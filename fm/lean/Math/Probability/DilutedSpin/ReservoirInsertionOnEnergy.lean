@@ -1,4 +1,4 @@
-import probability.diluted_spin.ReservoirSiteTransport
+import Probability.DilutedSpin.ReservoirSiteTransport
 
 namespace OAI
 

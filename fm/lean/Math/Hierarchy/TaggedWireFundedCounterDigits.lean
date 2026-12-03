@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireFundedBranchWord
-import hierarchy.TaggedWireFundedBallots
-import hierarchy.TaggedWireMeasuredHistogram
-import hierarchy.TaggedWireFundedEarnedAgreement
+import Hierarchy.TaggedWireFundedBranchWord
+import Hierarchy.TaggedWireFundedBallots
+import Hierarchy.TaggedWireMeasuredHistogram
+import Hierarchy.TaggedWireFundedEarnedAgreement
 
 namespace OAI
 /-! # Native ballot digits and recommendation at the priced stage of each funded history -/

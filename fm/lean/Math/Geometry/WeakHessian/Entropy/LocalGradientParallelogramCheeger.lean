@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.GlobalCheegerEnergyMinimal
-import geometry.weak_hessian.sobolev.SobolevCheegerEnergyTop
-import geometry.weak_hessian.sobolev.MulBounded
-import geometry.weak_hessian.local_bounds.Smul
+import Geometry.WeakHessian.Sobolev.GlobalCheegerEnergyMinimal
+import Geometry.WeakHessian.Sobolev.SobolevCheegerEnergyTop
+import Geometry.WeakHessian.Sobolev.MulBounded
+import Geometry.WeakHessian.LocalBounds.Smul
 
 namespace OAI
 

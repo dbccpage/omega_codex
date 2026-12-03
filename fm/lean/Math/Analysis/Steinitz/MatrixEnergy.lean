@@ -1,4 +1,4 @@
-import analysis.steinitz.Model
+import Analysis.Steinitz.Model
 
 namespace OAI
 

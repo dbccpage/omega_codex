@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageRowNative
-import hierarchy.ProbeStageMask
+import Hierarchy.ProbeStageRowNative
+import Hierarchy.ProbeStageMask
 
 namespace OAI
 /-! # Computing the allocator's two block numbers and candidate-string row -/

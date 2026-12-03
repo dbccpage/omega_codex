@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FrameRotations
+import Combinatorics.HadwigerCounterexample.FrameRotations
 
 namespace OAI
 

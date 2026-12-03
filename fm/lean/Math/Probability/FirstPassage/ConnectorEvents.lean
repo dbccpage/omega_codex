@@ -1,5 +1,5 @@
-import probability.first_passage.IntervalTravel
-import probability.first_passage.LocalizedEvents
+import Probability.FirstPassage.IntervalTravel
+import Probability.FirstPassage.LocalizedEvents
 
 namespace OAI
 

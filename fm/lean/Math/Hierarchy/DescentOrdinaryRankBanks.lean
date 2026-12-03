@@ -1,4 +1,4 @@
-import hierarchy.DescentHaloPairRanks
+import Hierarchy.DescentHaloPairRanks
 
 namespace OAI
 /-! The scalar banks shared by the ordinary detector and original dated prior header. -/

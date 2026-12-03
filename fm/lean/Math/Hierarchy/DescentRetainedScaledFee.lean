@@ -1,6 +1,6 @@
-import hierarchy.DescentRetainedSevenBits
-import hierarchy.DescentDatedLocalScale
-import hierarchy.DescentGlobalControlRoom
+import Hierarchy.DescentRetainedSevenBits
+import Hierarchy.DescentDatedLocalScale
+import Hierarchy.DescentGlobalControlRoom
 
 namespace OAI
 /-! # Uniform calendar rates for the retained reset program -/

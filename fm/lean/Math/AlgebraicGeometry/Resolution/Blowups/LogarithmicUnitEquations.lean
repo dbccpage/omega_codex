@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.relative.LogarithmicBoundary
+import AlgebraicGeometry.Resolution.Blowups.Relative.LogarithmicBoundary
 
 /-! # Logarithmic Unit Equations -/
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageRecordROM
-import computability.vpvnp.RAMExecution
+import Hierarchy.ProbeStageRecordROM
+import Computability.VPVNP.RAMExecution
 
 namespace OAI
 /-! # Address arithmetic for the writable counters, masks and fixed lookup tables -/

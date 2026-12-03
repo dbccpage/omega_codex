@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.product_measure.Density
+import Probability.CriticalPercolation.ProductMeasure.Density
 
 namespace OAI
 

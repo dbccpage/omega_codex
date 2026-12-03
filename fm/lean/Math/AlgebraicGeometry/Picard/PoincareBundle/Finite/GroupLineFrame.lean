@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.finite.AffineLineFrame
-import algebraic_geometry.picard.poincare_bundle.FrameRatioPullback
-import algebraic_geometry.picard.homomorphisms.FiniteHopfPresentation
+import AlgebraicGeometry.Picard.PoincareBundle.Finite.AffineLineFrame
+import AlgebraicGeometry.Picard.PoincareBundle.FrameRatioPullback
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteHopfPresentation
 
 /-! # Group Line Frame -/
 

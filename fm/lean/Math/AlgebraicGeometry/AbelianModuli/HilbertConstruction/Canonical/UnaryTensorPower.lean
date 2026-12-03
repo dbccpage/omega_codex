@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Maps
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.Sections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Maps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.Sections
 
 /-! # Unary Tensor Power -/
 

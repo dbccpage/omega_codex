@@ -1,6 +1,6 @@
-import probability.free_ising.trees.InwardCutFields
-import probability.free_ising.trees.PathSideInwardLocality
-import probability.free_ising.trees.SelectedPathAttenuation
+import Probability.FreeIsing.Trees.InwardCutFields
+import Probability.FreeIsing.Trees.PathSideInwardLocality
+import Probability.FreeIsing.Trees.SelectedPathAttenuation
 
 namespace OAI
 

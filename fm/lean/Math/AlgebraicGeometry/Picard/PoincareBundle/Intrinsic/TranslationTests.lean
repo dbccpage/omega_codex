@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.vertical.KernelDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.KernelDescent
 
 /-! # Translation Tests -/
 

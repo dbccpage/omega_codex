@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.EpiOpenCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.EpiOpenCover
 
 /-! # Zero Open Cover -/
 

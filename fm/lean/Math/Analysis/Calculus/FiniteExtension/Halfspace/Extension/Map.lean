@@ -1,4 +1,4 @@
-import analysis.calculus.finite_extension.halfspace.extension.Moments
+import Analysis.Calculus.FiniteExtension.Halfspace.Extension.Moments
 
 /-! Normal dilations of a general complemented coordinate halfspace. -/
 

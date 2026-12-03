@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.ComplexCWBoundary
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialDegenerationComposition
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.ComplexCWBoundary
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialDegenerationComposition
 
 namespace OAI
 

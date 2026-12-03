@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.UniversalSplit
-import computability.quantum_factoring.RetrospectiveStatistics
+import Computability.QuantumFactoring.UniversalSplit
+import Computability.QuantumFactoring.RetrospectiveStatistics
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.GroupedSiteTensor
-import combinatorics.progressions.estimates.MaskedIntervalApproximation
-import combinatorics.progressions.probability.MaskedDensityTranslation
+import Combinatorics.Progressions.Estimates.GroupedSiteTensor
+import Combinatorics.Progressions.Estimates.MaskedIntervalApproximation
+import Combinatorics.Progressions.Probability.MaskedDensityTranslation
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedFrozenEdgeRectangle
-import computability.border_vnp.PackedFrozenTreeWork
-import computability.border_vnp.PackedFrozenNamedKernel
-import computability.border_vnp.PackedFrozenNamedEmitReadback
-import computability.border_vnp.PackedInheritedWorkSelectedNodeCost
+import Computability.BorderVNP.PackedFrozenEdgeRectangle
+import Computability.BorderVNP.PackedFrozenTreeWork
+import Computability.BorderVNP.PackedFrozenNamedKernel
+import Computability.BorderVNP.PackedFrozenNamedEmitReadback
+import Computability.BorderVNP.PackedInheritedWorkSelectedNodeCost
 
 /-! # Sparse work of the selected native kernel including all immutable records -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.encoding.NameCompaction
+import Computability.DirectedFeedback.Encoding.NameCompaction
 
 namespace OAI
 

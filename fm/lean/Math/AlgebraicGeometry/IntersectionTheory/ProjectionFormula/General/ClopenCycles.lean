@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.clopen.Bilinear
-import algebraic_geometry.intersection_theory.projection_formula.clopen.ComponentMaps
-import algebraic_geometry.intersection_theory.projection_formula.smooth.CycleComponents
-import algebraic_geometry.intersection_theory.projection_formula.smooth.IntegralCycleDescent
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Clopen.Bilinear
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Clopen.ComponentMaps
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.CycleComponents
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.IntegralCycleDescent
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 
 /-! # Clopen Cycles -/

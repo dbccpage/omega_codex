@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.SubsequencePositiveEnergy
+import NumberTheory.JointDickman.Counting.SubsequencePositiveEnergy
 
 namespace OAI
 

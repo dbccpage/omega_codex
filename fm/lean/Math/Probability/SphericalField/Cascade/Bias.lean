@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.cascade.TotalLaw
-import probability.spherical_field.cascade.Blocks
+import Probability.SphericalField.Cascade.TotalLaw
+import Probability.SphericalField.Cascade.Blocks
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.OrderedZero
+import Algebra.OddKaplansky.OrderedZero
 
 namespace OAI
 

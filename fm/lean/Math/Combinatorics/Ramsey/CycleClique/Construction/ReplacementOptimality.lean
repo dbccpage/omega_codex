@@ -1,7 +1,7 @@
-import combinatorics.ramsey.cycle_clique.construction.SameChainReplacement
-import combinatorics.ramsey.cycle_clique.construction.RawCliqueCompletion
-import combinatorics.ramsey.cycle_clique.construction.OptimalPathSystem
-import combinatorics.ramsey.cycle_clique.construction.OutsidePathRules
+import Combinatorics.Ramsey.CycleClique.Construction.SameChainReplacement
+import Combinatorics.Ramsey.CycleClique.Construction.RawCliqueCompletion
+import Combinatorics.Ramsey.CycleClique.Construction.OptimalPathSystem
+import Combinatorics.Ramsey.CycleClique.Construction.OutsidePathRules
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.tensor_graphs.History
-import probability.log_concave.oracle_programs.CircuitBoundUpto
+import Probability.LogConcave.TensorGraphs.History
+import Probability.LogConcave.OraclePrograms.CircuitBoundUpto
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.flat_base.AffineCoherentExt
-import algebraic_geometry.crystalline.cohomology.base.ProperOrdinaryFormFiniteness
-import number_theory.padic_hodge.geometric_comparison.OpenForms
-import algebraic_geometry.sheaf_cohomology.Ext
+import AlgebraicGeometry.Crystalline.Cohomology.FlatBase.AffineCoherentExt
+import AlgebraicGeometry.Crystalline.Cohomology.Base.ProperOrdinaryFormFiniteness
+import NumberTheory.PadicHodge.GeometricComparison.OpenForms
+import AlgebraicGeometry.SheafCohomology.Ext
 
 /-! # Ordinary Affine Vanishing -/
 

@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.ModuleSharpGrowth
+import RepresentationTheory.VertexAlgebra.ModuleSharpGrowth
 
 namespace OAI
 

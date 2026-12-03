@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.MedianAeConst
+import Probability.Ballisticity.Estimates.MedianAeConst
 
 namespace OAI
 

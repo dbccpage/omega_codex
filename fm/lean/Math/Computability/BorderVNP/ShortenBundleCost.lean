@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenNetworkBundle
-import computability.border_vnp.ShortenNetworkHost
+import Computability.BorderVNP.ShortenNetworkBundle
+import Computability.BorderVNP.ShortenNetworkHost
 import Mathlib.Data.Sigma.Order
 
 /-!

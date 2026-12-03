@@ -1,7 +1,7 @@
-import hierarchy.TraceReceiverAge
-import hierarchy.GridDyadicScale
-import hierarchy.UniversalTick
-import three_flat.diagonal.TickScratchRegion
+import Hierarchy.TraceReceiverAge
+import Hierarchy.GridDyadicScale
+import Hierarchy.UniversalTick
+import ThreeFlat.Diagonal.TickScratchRegion
 
 namespace OAI
 /-! # Native scope for the receiving machine's physical arrays -/

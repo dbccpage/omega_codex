@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedYYFactors
-import mathematical_physics.continuum_coulomb.quantum.QuantumYYReduction
-import mathematical_physics.continuum_coulomb.quantum.QuantumSubdivisionSites
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedYYFactors
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumYYReduction
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSubdivisionSites
 
 namespace OAI
 

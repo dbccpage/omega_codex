@@ -1,8 +1,8 @@
-import hierarchy.DescentCalendarMatrixOrigins
-import hierarchy.DescentPreparedFinalGather
-import hierarchy.DescentReservedMatrixRow
-import hierarchy.DescentIssuedRootWork
-import hierarchy.DescentOperandPreparedPackets
+import Hierarchy.DescentCalendarMatrixOrigins
+import Hierarchy.DescentPreparedFinalGather
+import Hierarchy.DescentReservedMatrixRow
+import Hierarchy.DescentIssuedRootWork
+import Hierarchy.DescentOperandPreparedPackets
 
 namespace OAI
 /-! # The original matrix payload and signed source rows in the completed root memory -/

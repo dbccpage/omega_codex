@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.FiniteAtlasFreeMetric
-import geometry.surface_immersion.atlas.AtlasQuadraticTargets
-import geometry.surface_immersion.atlas.QuadraticPhaseCatalog
+import Geometry.SurfaceImmersion.Correction.FiniteAtlasFreeMetric
+import Geometry.SurfaceImmersion.Atlas.AtlasQuadraticTargets
+import Geometry.SurfaceImmersion.Atlas.QuadraticPhaseCatalog
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.free_entropy.GaussianScore
+import Analysis.FreeEntropy.GaussianScore
 
 namespace OAI
 

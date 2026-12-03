@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.sphere.Limit
+import Probability.SphericalField.Sphere.Limit
 
 namespace OAI
 

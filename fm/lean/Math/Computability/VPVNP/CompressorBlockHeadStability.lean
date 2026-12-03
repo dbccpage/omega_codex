@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBlockProgram
-import computability.vpvnp.CompressorPublishedHeadsRun
+import Computability.VPVNP.CompressorBlockProgram
+import Computability.VPVNP.CompressorPublishedHeadsRun
 
 /-!
 # Memory read by the published term and DFS heads

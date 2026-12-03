@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.SpatialExpectedSubfactor
-import analysis.kadison_kastler.TypeIIICyclicState
-import analysis.kadison_kastler.TypeIIICountableAmplification
-import analysis.kadison_kastler.FaithfulTensorRange
-import analysis.kadison_kastler.FactorIsomorphism
+import Analysis.KadisonKastler.SpatialExpectedSubfactor
+import Analysis.KadisonKastler.TypeIIICyclicState
+import Analysis.KadisonKastler.TypeIIICountableAmplification
+import Analysis.KadisonKastler.FaithfulTensorRange
+import Analysis.KadisonKastler.FactorIsomorphism
 
 namespace OAI
 

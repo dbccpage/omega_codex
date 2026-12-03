@@ -1,5 +1,5 @@
-import computability.quantum_factoring.BooleanNetworkFurther
-import computability.vpvnp.BooleanTranscript
+import Computability.QuantumFactoring.BooleanNetworkFurther
+import Computability.VPVNP.BooleanTranscript
 
 /-! # Boolean arithmetic networks in the residue-entry interpreter
 

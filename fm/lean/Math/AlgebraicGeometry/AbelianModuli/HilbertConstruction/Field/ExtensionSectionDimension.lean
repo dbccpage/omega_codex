@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.SectionBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.EquivalentDimensions
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.GlobalSectionsFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.SectionBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.EquivalentDimensions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.GlobalSectionsFunctor
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 

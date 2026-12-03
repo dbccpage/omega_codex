@@ -1,6 +1,6 @@
-import hierarchy.DescentResetSignedTokenFees
-import hierarchy.DescentVenueExprTariff
-import hierarchy.DescentResetCanvasIngress
+import Hierarchy.DescentResetSignedTokenFees
+import Hierarchy.DescentVenueExprTariff
+import Hierarchy.DescentResetCanvasIngress
 
 namespace OAI
 namespace Hierarchy

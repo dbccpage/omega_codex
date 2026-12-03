@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.FunctionFieldScalar
+import AlgebraicGeometry.Foundations.Scheme.FunctionFieldScalar
 
 /-! # Spec Scalar Sections -/
 

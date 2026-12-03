@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRobinPlane
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRobinPlane
 
 namespace OAI
 

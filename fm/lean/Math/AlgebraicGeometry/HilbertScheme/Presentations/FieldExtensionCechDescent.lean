@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.CoefficientQuotientRetraction
-import algebraic_geometry.hilbert_scheme.presentations.CoefficientCechRetraction
+import AlgebraicGeometry.HilbertScheme.Presentations.CoefficientQuotientRetraction
+import AlgebraicGeometry.HilbertScheme.Presentations.CoefficientCechRetraction
 
 /-! # Field Extension Cech Descent -/
 

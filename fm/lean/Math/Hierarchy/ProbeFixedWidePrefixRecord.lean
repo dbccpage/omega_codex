@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedWidePrefixReceipt
+import Hierarchy.ProbeFixedWidePrefixReceipt
 
 namespace OAI
 /-! # Prefix replay from the settlement reconciliation and its native execution -/

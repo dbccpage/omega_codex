@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.Sparsification
+import Computability.MultitapeWeakETH.Sparsification
 import Mathlib.Data.Nat.Log
 
 /-! # A dyadic, integer-computable choice of the sparsification budget -/

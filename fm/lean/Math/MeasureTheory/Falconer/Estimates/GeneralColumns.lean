@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.MatrixCofactorBound
-import measure_theory.falconer.slicing.GaussianRowMap
+import MeasureTheory.Falconer.Fourier.MatrixCofactorBound
+import MeasureTheory.Falconer.Slicing.GaussianRowMap
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 namespace OAI

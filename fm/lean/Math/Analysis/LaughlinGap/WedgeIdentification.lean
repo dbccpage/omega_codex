@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_gap.Creation
-import analysis.laughlin_gap.ThreeGram
+import Analysis.LaughlinGap.Creation
+import Analysis.LaughlinGap.ThreeGram
 
 namespace OAI
 

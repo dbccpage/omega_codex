@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.walk.WeakPathEvalTendsto
-import probability.ballisticity.estimates.GaussianPiReal
+import Probability.Ballisticity.Walk.WeakPathEvalTendsto
+import Probability.Ballisticity.Estimates.GaussianPiReal
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import computability.near_square_root.InterchangePredictRun
-import computability.near_square_root.InterchangeBQuestTemplate
-import computability.near_square_root.InterchangeBQuestAddress
-import computability.near_square_root.InterchangeCompiledPivot
-import computability.near_square_root.InterchangePayloadStage
-import computability.near_square_root.InterchangeSpectralFibre
+import Computability.NearSquareRoot.InterchangePredictRun
+import Computability.NearSquareRoot.InterchangeBQuestTemplate
+import Computability.NearSquareRoot.InterchangeBQuestAddress
+import Computability.NearSquareRoot.InterchangeCompiledPivot
+import Computability.NearSquareRoot.InterchangePayloadStage
+import Computability.NearSquareRoot.InterchangeSpectralFibre
 
 /-!
 # Bounded execution of a packed predictor

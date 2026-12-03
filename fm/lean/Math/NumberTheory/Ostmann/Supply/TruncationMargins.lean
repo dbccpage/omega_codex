@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.KernelTruncatedWeight
-import number_theory.ostmann.supply.TruncationScale
+import NumberTheory.Ostmann.Supply.KernelTruncatedWeight
+import NumberTheory.Ostmann.Supply.TruncationScale
 
 namespace OAI
 

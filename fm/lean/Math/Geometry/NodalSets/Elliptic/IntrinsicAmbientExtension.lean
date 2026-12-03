@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereCovectorRestriction
-import geometry.nodal_sets.elliptic.AmbientFormMatrix
+import Geometry.NodalSets.Charts.SphereCovectorRestriction
+import Geometry.NodalSets.Elliptic.AmbientFormMatrix
 
 namespace OAI
 

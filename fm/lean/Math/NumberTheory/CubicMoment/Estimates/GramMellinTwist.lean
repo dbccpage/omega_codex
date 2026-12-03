@@ -1,5 +1,5 @@
-import number_theory.cubic_gram.MellinNorm
-import number_theory.cubic_moment.estimates.FullStructuredMeanValue
+import NumberTheory.CubicGram.MellinNorm
+import NumberTheory.CubicMoment.Estimates.FullStructuredMeanValue
 
 namespace OAI
 

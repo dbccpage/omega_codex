@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceBitRecord
-import three_flat.diagonal.TraceStaticAddressRecord
+import ThreeFlat.Diagonal.TraceBitRecord
+import ThreeFlat.Diagonal.TraceStaticAddressRecord
 
 namespace OAI
 /-! # Source addresses of the physical trace with one open pin per input word -/

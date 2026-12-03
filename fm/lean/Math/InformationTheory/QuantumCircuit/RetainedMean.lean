@@ -1,4 +1,4 @@
-import information_theory.quantum_circuit.HeavyOutcome
+import InformationTheory.QuantumCircuit.HeavyOutcome
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.RegularGraphObstruction
+import MeasureTheory.Falconer.Graphs.RegularGraphObstruction
 
 namespace OAI
 

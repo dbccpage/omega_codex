@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ServiceInspectNative
-import optimization.linear_programming.compression.ServiceInspectProgram
+import Optimization.LinearProgramming.Compression.ServiceInspectNative
+import Optimization.LinearProgramming.Compression.ServiceInspectProgram
 
 namespace OAI
 namespace Optimization

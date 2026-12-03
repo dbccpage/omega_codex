@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.PlaneTransverseGraph
+import Geometry.TamingCompatibility.DifferentialForms.PlaneTransverseGraph
 
 namespace OAI
 

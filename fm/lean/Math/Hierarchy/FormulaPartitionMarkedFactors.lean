@@ -1,4 +1,4 @@
-import hierarchy.FormulaPartitionMarkedRun
+import Hierarchy.FormulaPartitionMarkedRun
 
 namespace OAI
 /-! # The fixed-slot, fixed-gate summand is a pure partition tensor -/

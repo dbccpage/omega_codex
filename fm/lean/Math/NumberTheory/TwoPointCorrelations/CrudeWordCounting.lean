@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.ColumnRepresentatives
-import number_theory.two_point_correlations.FiniteProbability
+import NumberTheory.TwoPointCorrelations.ColumnRepresentatives
+import NumberTheory.TwoPointCorrelations.FiniteProbability
 import Mathlib.SetTheory.Cardinal.Finite
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 

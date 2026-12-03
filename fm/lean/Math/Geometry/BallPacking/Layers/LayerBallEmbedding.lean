@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.layers.SmoothFormTransport
+import Geometry.BallPacking.Layers.SmoothFormTransport
 
 namespace OAI
 

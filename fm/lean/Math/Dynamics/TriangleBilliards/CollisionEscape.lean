@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.RegularRays
+import Dynamics.TriangleBilliards.RegularRays
 
 namespace OAI
 

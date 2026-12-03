@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.ConeTangentF
-import geometry.complex_torus.riemann_projectivity.ConeProjectionOf
-import geometry.complex_torus.riemann_projectivity.FiniteBranchesAt
+import Geometry.ComplexTorus.RiemannProjectivity.ConeTangentF
+import Geometry.ComplexTorus.RiemannProjectivity.ConeProjectionOf
+import Geometry.ComplexTorus.RiemannProjectivity.FiniteBranchesAt
 
 /-! # Regular Cone Of -/
 

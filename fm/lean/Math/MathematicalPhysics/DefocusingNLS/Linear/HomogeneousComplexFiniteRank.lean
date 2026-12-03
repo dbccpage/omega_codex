@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousComplexification
-import mathematical_physics.defocusing_nls.linear.HomogeneousFiniteRankStep
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousComplexification
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFiniteRankStep
 
 namespace OAI
 

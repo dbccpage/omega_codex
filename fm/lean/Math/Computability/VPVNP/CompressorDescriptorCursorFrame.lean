@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorDescriptorParameters
+import Computability.VPVNP.CompressorDescriptorParameters
 
 /-!
 # Persistent cursor parameters from the pair ABI

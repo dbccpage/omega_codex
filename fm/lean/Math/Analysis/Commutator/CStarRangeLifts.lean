@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.KaplanskyRational
+import Analysis.Commutator.KaplanskyRational
 
 namespace OAI
 

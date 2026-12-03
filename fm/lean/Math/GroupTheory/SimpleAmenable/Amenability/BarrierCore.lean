@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.amenability.BarrierSignals
-import group_theory.simple_amenable.polygon_geometry.OrderedSubdivision
+import GroupTheory.SimpleAmenable.Amenability.BarrierSignals
+import GroupTheory.SimpleAmenable.PolygonGeometry.OrderedSubdivision
 
 namespace OAI
 

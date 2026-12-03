@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaSpectralSimplePole
-import number_theory.cubic_moment.theta.CubicThetaArithmeticDistribution
+import NumberTheory.CubicMoment.Theta.CubicThetaSpectralSimplePole
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticDistribution
 
 namespace OAI
 

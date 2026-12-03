@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.PolynomialArithmeticFeatures
-import number_theory.joint_dickman.amplification.GeometricFeatureBounds
+import NumberTheory.JointDickman.Amplification.PolynomialArithmeticFeatures
+import NumberTheory.JointDickman.Amplification.GeometricFeatureBounds
 
 namespace OAI
 

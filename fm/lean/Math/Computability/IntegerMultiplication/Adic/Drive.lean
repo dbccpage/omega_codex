@@ -1,5 +1,5 @@
-import computability.integer_multiplication.strip.Aero
-import computability.integer_multiplication.adic.Grant
+import Computability.IntegerMultiplication.Strip.Aero
+import Computability.IntegerMultiplication.Adic.Grant
 
 namespace OAI
 namespace Computability

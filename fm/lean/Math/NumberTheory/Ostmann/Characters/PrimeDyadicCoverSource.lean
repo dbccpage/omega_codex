@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PrimeDyadicCoverCost
+import NumberTheory.Ostmann.Characters.PrimeDyadicCoverCost
 
 namespace OAI
 

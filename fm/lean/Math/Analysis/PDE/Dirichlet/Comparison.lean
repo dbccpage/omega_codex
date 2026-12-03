@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.Linearized
-import linear_algebra.moore.Monotone
+import Analysis.PDE.Dirichlet.Linearized
+import LinearAlgebra.Moore.Monotone
 
 open Filter Set
 open scoped Topology Matrix ComplexOrder

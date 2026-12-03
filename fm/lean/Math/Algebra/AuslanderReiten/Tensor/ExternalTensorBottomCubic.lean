@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.ExternalTensorBottomDifferential
+import Algebra.AuslanderReiten.Tensor.ExternalTensorBottomDifferential
 
 namespace OAI
 

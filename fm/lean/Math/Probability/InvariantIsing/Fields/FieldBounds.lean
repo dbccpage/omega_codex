@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.Field
-import probability.ising_perceptron.VariationalFiniteness
+import Probability.InvariantIsing.Fields.Field
+import Probability.IsingPerceptron.VariationalFiniteness
 
 namespace OAI
 

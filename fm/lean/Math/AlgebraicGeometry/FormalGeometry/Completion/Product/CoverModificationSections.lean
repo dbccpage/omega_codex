@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.product.CoverFactorChange
-import algebraic_geometry.formal_geometry.completion.ComparisonDescent
-import algebraic_geometry.formal_geometry.completion.StructureSheafBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.Product.CoverFactorChange
+import AlgebraicGeometry.FormalGeometry.Completion.ComparisonDescent
+import AlgebraicGeometry.FormalGeometry.Completion.StructureSheafBaseChange
 
 /-! # Cover Modification Sections -/
 

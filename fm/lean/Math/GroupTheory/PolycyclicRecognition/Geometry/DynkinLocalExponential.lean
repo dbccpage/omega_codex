@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.DynkinLocalParameters
-import group_theory.polycyclic_recognition.algebra.UnitParameterInverse
-import group_theory.polycyclic_recognition.geometry.ExponentialProduct
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinLocalParameters
+import GroupTheory.PolycyclicRecognition.Algebra.UnitParameterInverse
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialProduct
 
 namespace OAI
 

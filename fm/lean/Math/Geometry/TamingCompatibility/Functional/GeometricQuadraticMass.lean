@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.charts.GeometricLocalMass
+import Geometry.TamingCompatibility.Charts.GeometricLocalMass
 
 namespace OAI
 

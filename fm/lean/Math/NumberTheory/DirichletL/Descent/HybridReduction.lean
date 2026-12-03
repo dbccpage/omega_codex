@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.Quadratic
-import number_theory.dirichlet_l.descent.Hybrid
+import NumberTheory.DirichletL.Descent.Quadratic
+import NumberTheory.DirichletL.Descent.Hybrid
 
 namespace OAI
 

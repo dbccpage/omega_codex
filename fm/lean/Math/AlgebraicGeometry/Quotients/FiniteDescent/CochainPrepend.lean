@@ -1,7 +1,7 @@
-import algebraic_geometry.quotients.finite_descent.CochainZero
-import algebraic_geometry.quotients.finite_descent.CochainHeadCohomology
-import algebraic_geometry.quotients.finite_descent.ShortComplexOf
-import algebraic_geometry.quotients.finite_descent.CochainHeadFunctor
+import AlgebraicGeometry.Quotients.FiniteDescent.CochainZero
+import AlgebraicGeometry.Quotients.FiniteDescent.CochainHeadCohomology
+import AlgebraicGeometry.Quotients.FiniteDescent.ShortComplexOf
+import AlgebraicGeometry.Quotients.FiniteDescent.CochainHeadFunctor
 
 /-! # Cochain Prepend -/
 

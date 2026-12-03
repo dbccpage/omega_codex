@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.SmallRadiusPoissonMean
+import Geometry.RCD.Sobolev.SmallRadiusPoissonMean
 
 namespace OAI
 

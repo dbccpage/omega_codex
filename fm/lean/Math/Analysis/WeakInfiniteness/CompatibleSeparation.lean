@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.weak_infiniteness.CompatibleInverse
-import analysis.weak_infiniteness.NonunitalSpectralTools
-import analysis.weak_infiniteness.NonunitalSpectralTools2
-import analysis.weak_infiniteness.UniversePerturbation
+import Analysis.WeakInfiniteness.CompatibleInverse
+import Analysis.WeakInfiniteness.NonunitalSpectralTools
+import Analysis.WeakInfiniteness.NonunitalSpectralTools2
+import Analysis.WeakInfiniteness.UniversePerturbation
 
 namespace OAI
 

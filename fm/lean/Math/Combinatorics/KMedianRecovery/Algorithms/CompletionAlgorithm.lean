@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.CompletionRealize
-import combinatorics.k_median_recovery.recovery.ListSetExtra
+import Combinatorics.KMedianRecovery.Branching.CompletionRealize
+import Combinatorics.KMedianRecovery.Recovery.ListSetExtra
 
 namespace OAI
 

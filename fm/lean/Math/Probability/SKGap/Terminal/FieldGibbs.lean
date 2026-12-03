@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.UniformSquareInduction
-import probability.sk_gap.localization.PrimaryFiniteControl
-import probability.sk_gap.matrix.FixedNormRecipeEvent
+import Probability.SKGap.Localization.UniformSquareInduction
+import Probability.SKGap.Localization.PrimaryFiniteControl
+import Probability.SKGap.Matrix.FixedNormRecipeEvent
 
 namespace OAI
 

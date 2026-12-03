@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.PositiveOrbitRestriction
+import NumberTheory.DukePrimeDegree.Dynamics.PositiveOrbitRestriction
 import Mathlib.Topology.Compactness.Lindelof
 import Mathlib.Topology.Sequences
 

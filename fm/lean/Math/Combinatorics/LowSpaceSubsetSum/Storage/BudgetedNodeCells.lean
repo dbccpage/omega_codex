@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.MeasuredFilterCells
-import combinatorics.low_space_subset_sum.separators.BudgetedSeparatorNode
+import Combinatorics.LowSpaceSubsetSum.Storage.MeasuredFilterCells
+import Combinatorics.LowSpaceSubsetSum.Separators.BudgetedSeparatorNode
 
 namespace OAI
 

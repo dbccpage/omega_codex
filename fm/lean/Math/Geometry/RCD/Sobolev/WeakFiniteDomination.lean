@@ -1,6 +1,6 @@
-import geometry.rcd.metric.FiniteDensityMeasure
+import Geometry.RCD.Metric.FiniteDensityMeasure
 import Mathlib.MeasureTheory.Integral.Regular
-import geometry.rcd.metric.MeasuredBallLaw
+import Geometry.RCD.Metric.MeasuredBallLaw
 
 namespace OAI
 

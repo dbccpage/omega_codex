@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.TensorPolynomialBox
-import combinatorics.chromatic.walls.RefinedTensorDetection
+import Combinatorics.Chromatic.Shuffle.TensorPolynomialBox
+import Combinatorics.Chromatic.Walls.RefinedTensorDetection
 
 namespace OAI
 

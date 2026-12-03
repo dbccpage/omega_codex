@@ -1,4 +1,4 @@
-import probability.sle.geometry.RandomBoundaryTubes
+import Probability.SLE.Geometry.RandomBoundaryTubes
 
 namespace OAI
 

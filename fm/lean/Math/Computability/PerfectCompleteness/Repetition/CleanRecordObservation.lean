@@ -1,5 +1,5 @@
-import computability.perfect_completeness.repetition.CleanRecordChildBlocks
-import computability.perfect_completeness.repetition.CutChildCleanLawLemmas
+import Computability.PerfectCompleteness.Repetition.CleanRecordChildBlocks
+import Computability.PerfectCompleteness.Repetition.CutChildCleanLawLemmas
 
 namespace OAI
 

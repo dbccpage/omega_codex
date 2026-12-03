@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.pure.AddedLevelExistence
-import algebraic_geometry.abelian_moduli.reference_family.PureTorsionRigidity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.AddedLevelExistence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PureTorsionRigidity
 
 /-! # Added Level Classification -/
 

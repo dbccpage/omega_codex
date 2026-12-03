@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.VerticalBinLpEnergy
+import Analysis.LipschitzHilbert.Fourier.VerticalBinLpEnergy
 
 namespace OAI
 

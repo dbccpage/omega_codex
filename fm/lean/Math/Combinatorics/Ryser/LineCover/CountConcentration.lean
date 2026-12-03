@@ -1,5 +1,5 @@
-import combinatorics.ryser.line_cover.Deletion
-import combinatorics.ryser.probability.Concentration
+import Combinatorics.Ryser.LineCover.Deletion
+import Combinatorics.Ryser.Probability.Concentration
 
 namespace OAI
 

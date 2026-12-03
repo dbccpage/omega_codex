@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.FieldUnboundedMultiplier
-import analysis.irrational_rotation.spectral.FieldDiagonalPolar
+import Analysis.IrrationalRotation.Analysis.FieldUnboundedMultiplier
+import Analysis.IrrationalRotation.Spectral.FieldDiagonalPolar
 
 namespace OAI
 

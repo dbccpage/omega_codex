@@ -1,5 +1,5 @@
-import geometry.relativity.cks.SphericalDivergence
-import geometry.relativity.cks.SphericalTensorChart
+import Geometry.Relativity.CKS.SphericalDivergence
+import Geometry.Relativity.CKS.SphericalTensorChart
 
 namespace OAI
 

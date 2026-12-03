@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.variations.MovingTaylor
+import Geometry.WeakMTW.Variations.MovingTaylor
 
 namespace OAI
 

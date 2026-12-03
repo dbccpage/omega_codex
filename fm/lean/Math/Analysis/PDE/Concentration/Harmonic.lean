@@ -1,4 +1,4 @@
-import analysis.pde.concentration.Basic
+import Analysis.PDE.Concentration.Basic
 
 namespace OAI.Analysis.PDE.Concentration
 

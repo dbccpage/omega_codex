@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoverLocalM
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoverLocalM
 
 /-! # Descent Chart Formula -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.GuardProbability
+import Combinatorics.MatchingCount.Algorithm.GuardProbability
 
 namespace OAI
 

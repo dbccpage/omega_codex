@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.GermCoordinateEquiv
-import algebraic_geometry.comparison.betti.MultivariablePolynomialGerms
+import AlgebraicGeometry.Comparison.Betti.GermCoordinateEquiv
+import AlgebraicGeometry.Comparison.Betti.MultivariablePolynomialGerms
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 /-! # Fin Coordinate Germs -/

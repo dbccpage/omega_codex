@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.GraphResolventFunctionalCalculus
+import Analysis.KadisonKastler.GraphResolventFunctionalCalculus
 
 namespace OAI
 

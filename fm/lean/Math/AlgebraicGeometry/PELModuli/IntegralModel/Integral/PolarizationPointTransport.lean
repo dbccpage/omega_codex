@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.Point
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.PointTransport
-import algebraic_geometry.pel_moduli.integral_model.family.PointMorphismTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.Point
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.PointTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.PointMorphismTransport
 
 /-! # Polarization Point Transport -/
 

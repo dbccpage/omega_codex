@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.VelocityJointLip
-import probability.log_concave.sampling.NumericalLayerCount
+import Probability.LogConcave.Sampling.VelocityJointLip
+import Probability.LogConcave.Sampling.NumericalLayerCount
 
 namespace OAI
 

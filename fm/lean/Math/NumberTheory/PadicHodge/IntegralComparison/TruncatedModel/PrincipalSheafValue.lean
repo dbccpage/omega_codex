@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalTopDegree
-import number_theory.padic_hodge.integral_comparison.principal.MappedSingleCoefficients
-import number_theory.padic_hodge.integral_comparison.affine.OrderedInjective
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalTopDegree
+import NumberTheory.PadicHodge.IntegralComparison.Principal.MappedSingleCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.Affine.OrderedInjective
 
 /-! # Principal Sheaf Value -/
 

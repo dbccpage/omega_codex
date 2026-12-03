@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.LLLColumnTrace
-import optimization.linear_programming.lattice.NativeColumnValidity
+import Optimization.LinearProgramming.Lattice.LLLColumnTrace
+import Optimization.LinearProgramming.Lattice.NativeColumnValidity
 
 /-! Invariants over all binary-controller states of one native size-reduction pass,
 including both its incoming and its final state. -/

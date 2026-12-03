@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.PolynomialPatchProductBudget
-import combinatorics.progressions.polynomial.SingleParameterPolynomial
+import Combinatorics.Progressions.Polynomial.PolynomialPatchProductBudget
+import Combinatorics.Progressions.Polynomial.SingleParameterPolynomial
 
 namespace OAI
 

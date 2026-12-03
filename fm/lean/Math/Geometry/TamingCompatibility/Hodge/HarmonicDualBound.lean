@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HarmonicSeminormBound
+import Geometry.TamingCompatibility.Hodge.HarmonicSeminormBound
 
 namespace OAI
 

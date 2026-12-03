@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.SplitSampleLists
-import number_theory.ostmann.arithmetic.SingleHistorySupport
+import NumberTheory.Ostmann.Arithmetic.SplitSampleLists
+import NumberTheory.Ostmann.Arithmetic.SingleHistorySupport
 
 namespace OAI
 

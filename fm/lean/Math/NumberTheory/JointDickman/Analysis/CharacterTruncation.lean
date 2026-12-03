@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.CharacterConvolution
+import NumberTheory.JointDickman.Analysis.CharacterConvolution
 
 namespace OAI
 

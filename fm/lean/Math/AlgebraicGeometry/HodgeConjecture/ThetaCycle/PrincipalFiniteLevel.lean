@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.PrincipalColumnDecomposition
-import algebraic_geometry.hodge_conjecture.theta_cycle.PrincipalLocalIntegrality
-import algebraic_geometry.hodge_conjecture.theta_cycle.RestrictedIntegralNeighborhoods
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PrincipalColumnDecomposition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PrincipalLocalIntegrality
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RestrictedIntegralNeighborhoods
 
 /-! # Principal Finite Level -/
 

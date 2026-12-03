@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveVirtualPairBranchClocks
-import computability.vpvnp.LiveVirtualPairPaperDescriptor
-import computability.vpvnp.LiveVirtualPairSourceAssembly
-import computability.vpvnp.LiveCompressedPairBranchCharge
+import Computability.VPVNP.LiveVirtualPairBranchClocks
+import Computability.VPVNP.LiveVirtualPairPaperDescriptor
+import Computability.VPVNP.LiveVirtualPairSourceAssembly
+import Computability.VPVNP.LiveCompressedPairBranchCharge
 
 /-! # The physical budget on a selected finite-model pair -/
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.LinearPhaseTwoJetBounds
-import geometry.surface_immersion.correction.PolynomialPhaseChartInverse
+import Geometry.SurfaceImmersion.Atlas.LinearPhaseTwoJetBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialPhaseChartInverse
 
 namespace OAI
 

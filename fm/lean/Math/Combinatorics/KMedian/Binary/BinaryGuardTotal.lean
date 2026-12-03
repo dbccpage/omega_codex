@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryGuard
+import Combinatorics.KMedian.Binary.BinaryGuard
 
 namespace OAI
 

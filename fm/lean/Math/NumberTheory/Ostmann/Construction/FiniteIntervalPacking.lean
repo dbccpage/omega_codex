@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.MultiplicativeSieveProof
+import NumberTheory.Ostmann.Preliminaries.MultiplicativeSieveProof
 
 namespace OAI
 

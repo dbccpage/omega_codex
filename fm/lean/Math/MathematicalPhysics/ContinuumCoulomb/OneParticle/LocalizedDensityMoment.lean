@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedCoulombTranslation
-import mathematical_physics.continuum_coulomb.one_particle.PlanarExponentialEnvelope
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedCoulombTranslation
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarExponentialEnvelope
 
 namespace OAI
 

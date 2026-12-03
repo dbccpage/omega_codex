@@ -1,5 +1,5 @@
-import hierarchy.DescentStaticTablePages
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentStaticTablePages
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # A shared rectangular unary ROM with zero padding -/

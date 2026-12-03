@@ -1,6 +1,6 @@
-import mathematical_physics.transonic.profile.ClampedUniqueness
-import mathematical_physics.transonic.profile.FiniteSourceProfile
-import mathematical_physics.transonic.profile.ExteriorCoordinates
+import MathematicalPhysics.Transonic.Profile.ClampedUniqueness
+import MathematicalPhysics.Transonic.Profile.FiniteSourceProfile
+import MathematicalPhysics.Transonic.Profile.ExteriorCoordinates
 
 namespace OAI
 

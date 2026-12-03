@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.repetition.Scalar
-import computability.vertex_cover.repetition.SelectedMarginal
+import Computability.VertexCover.Repetition.Scalar
+import Computability.VertexCover.Repetition.SelectedMarginal
 
 namespace OAI
 

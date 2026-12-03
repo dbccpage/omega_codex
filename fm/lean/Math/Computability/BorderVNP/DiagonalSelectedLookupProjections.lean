@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedLookupWriterLabel
+import Computability.BorderVNP.DiagonalSelectedLookupWriterLabel
 
 /-! # The selected site's physical return and its recorded stages -/
 

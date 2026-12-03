@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.MoebiusSquareRemoval
+import NumberTheory.Ostmann.Preliminaries.MoebiusSquareRemoval
 
 namespace OAI
 

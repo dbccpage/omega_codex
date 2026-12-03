@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.graphs.TreeInitialMatching
-import combinatorics.matching_count.machines.TreeOrderedTransport
-import combinatorics.matching_count.graphs.TreeBags
+import Combinatorics.MatchingCount.Graphs.TreeInitialMatching
+import Combinatorics.MatchingCount.Machines.TreeOrderedTransport
+import Combinatorics.MatchingCount.Graphs.TreeBags
 
 namespace OAI
 

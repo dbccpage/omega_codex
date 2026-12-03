@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ProfileVectorMeasureBounds
-import combinatorics.contingency_tables.machines.ScheduledScalarBounds
+import Combinatorics.ContingencyTables.Sampling.ProfileVectorMeasureBounds
+import Combinatorics.ContingencyTables.Machines.ScheduledScalarBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.free_ising.trees.GibbsMarginal
-import probability.free_ising.trees.PathGibbs
+import Probability.FreeIsing.Trees.GibbsMarginal
+import Probability.FreeIsing.Trees.PathGibbs
 
 namespace OAI
 

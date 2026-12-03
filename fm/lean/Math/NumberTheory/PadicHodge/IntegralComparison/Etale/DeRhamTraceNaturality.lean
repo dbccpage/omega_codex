@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.etale.DeRhamTrace
+import NumberTheory.PadicHodge.IntegralComparison.Etale.DeRhamTrace
 import Mathlib.RingTheory.Localization.NormTrace
 
 /-! # De Rham Trace Naturality -/

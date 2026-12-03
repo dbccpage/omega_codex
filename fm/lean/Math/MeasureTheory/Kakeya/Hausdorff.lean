@@ -1,6 +1,6 @@
-import measure_theory.kakeya.CoverEstimate
-import measure_theory.kakeya.HausdorffCovers
-import measure_theory.kakeya.RestrictionMaximal
+import MeasureTheory.Kakeya.CoverEstimate
+import MeasureTheory.Kakeya.HausdorffCovers
+import MeasureTheory.Kakeya.RestrictionMaximal
 
 open OAI.Analysis.Fourier.Wave
 

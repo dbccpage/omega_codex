@@ -1,5 +1,5 @@
-import probability.sat_computability.RationalHierarchy
-import probability.diluted_spin.QSubtreePotential
+import Probability.SATComputability.RationalHierarchy
+import Probability.DilutedSpin.QSubtreePotential
 
 namespace OAI
 

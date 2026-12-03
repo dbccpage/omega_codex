@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialScalar
-import analysis.matrix_signing.complexity.PolynomialStored
+import Analysis.MatrixSigning.Complexity.PolynomialScalar
+import Analysis.MatrixSigning.Complexity.PolynomialStored
 
 namespace OAI
 

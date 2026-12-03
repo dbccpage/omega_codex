@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.Transport
-import algebraic_geometry.pel_moduli.integral_model.family.PointBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.Transport
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.PointBaseChange
 
 /-! # Point -/
 

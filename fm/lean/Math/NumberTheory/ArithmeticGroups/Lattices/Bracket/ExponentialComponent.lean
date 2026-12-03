@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.OperatorExponentialUnits
-import number_theory.arithmetic_groups.lattices.OrthogonalBracketUnitCompactness
-import number_theory.arithmetic_groups.lattices.bracket.CartanDecomposition
+import NumberTheory.ArithmeticGroups.Lattices.OperatorExponentialUnits
+import NumberTheory.ArithmeticGroups.Lattices.OrthogonalBracketUnitCompactness
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.CartanDecomposition
 import Mathlib.Topology.Connected.Clopen
 
 /-! # Exponential Component -/

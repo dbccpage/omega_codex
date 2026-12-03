@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivatePeerSupport
-import hierarchy.DescentResetPeerPortfolio
+import Hierarchy.DescentPrivatePeerSupport
+import Hierarchy.DescentResetPeerPortfolio
 
 namespace OAI
 /-! # Private reset peer evidence on the same fixed side, root and wire axis as the native catalog -/

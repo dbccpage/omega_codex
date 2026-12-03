@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.SphereChartFluxL2
+import Geometry.NodalSets.Charts.SphereChartFluxL2
 
 namespace OAI
 

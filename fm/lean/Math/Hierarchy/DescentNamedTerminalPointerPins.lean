@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalFrozenLength
-import hierarchy.DescentNamedNativeCaps
-import hierarchy.DescentExteriorLookup
-import hierarchy.DescentExteriorSpinePromotion
+import Hierarchy.DescentTerminalFrozenLength
+import Hierarchy.DescentNamedNativeCaps
+import Hierarchy.DescentExteriorLookup
+import Hierarchy.DescentExteriorSpinePromotion
 
 namespace OAI
 /-! # A packed original copy, matrix and actual host list name the final local port -/

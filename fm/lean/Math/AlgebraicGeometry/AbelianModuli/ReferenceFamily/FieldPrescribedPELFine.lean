@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.relative.PELParameterClassification
-import algebraic_geometry.abelian_moduli.reference_family.pel.Classifying
-import algebraic_geometry.pel_moduli.integral_model.pel.BaseChange
-import algebraic_geometry.abelian_moduli.reference_family.NumberFieldCountability
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.PELParameterClassification
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.Classifying
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.BaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NumberFieldCountability
 
 /-! # Field Prescribed PEL Fine -/
 

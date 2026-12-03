@@ -1,4 +1,4 @@
-import geometry.hirsch.Merge
+import Geometry.Hirsch.Merge
 
 noncomputable section
 

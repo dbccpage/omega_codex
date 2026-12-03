@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.AffineIntegrability
-import group_theory.simple_amenable.random_fields.NoiseContinuity
+import GroupTheory.SimpleAmenable.PolygonGeometry.AffineIntegrability
+import GroupTheory.SimpleAmenable.RandomFields.NoiseContinuity
 
 namespace OAI
 

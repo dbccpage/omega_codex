@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.RegionRepresentativeCharts
+import Analysis.RieszRectifiability.Surfaces.RegionRepresentativeCharts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.CoarseNegativeQuotient
+import GroupTheory.PolycyclicRecognition.Analysis.CoarseNegativeQuotient
 
 namespace OAI
 

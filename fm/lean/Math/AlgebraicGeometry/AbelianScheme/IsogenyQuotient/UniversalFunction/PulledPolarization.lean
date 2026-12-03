@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.PolarizationAdapter
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DualBaseChangeComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.PolarizationAdapter
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DualBaseChangeComparison
 
 /-! # Pulled Polarization -/
 

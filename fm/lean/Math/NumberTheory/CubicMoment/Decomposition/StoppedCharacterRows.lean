@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.StoppedCubeExclusion
-import number_theory.cubic_moment.decomposition.DistinguishedUniform
-import number_theory.cubic_moment.estimates.QuantitativeNoncube
+import NumberTheory.CubicMoment.Decomposition.StoppedCubeExclusion
+import NumberTheory.CubicMoment.Decomposition.DistinguishedUniform
+import NumberTheory.CubicMoment.Estimates.QuantitativeNoncube
 
 namespace OAI
 

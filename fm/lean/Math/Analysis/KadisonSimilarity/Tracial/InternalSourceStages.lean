@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.MatrixStageGrowth
+import Analysis.KadisonSimilarity.Tracial.MatrixStageGrowth
 
 namespace OAI
 

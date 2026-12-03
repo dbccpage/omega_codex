@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.UniformizerPrimeAvoidance
+import AlgebraicGeometry.Divisors.LineBundles.UniformizerPrimeAvoidance
 
 /-! # Prime Uniformizers -/
 

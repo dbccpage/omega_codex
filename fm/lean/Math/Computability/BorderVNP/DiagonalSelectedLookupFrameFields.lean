@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSelectedLookupProjections
-import computability.border_vnp.DiagonalSelectedLookupBuilders
-import computability.border_vnp.DiagonalSelectedLookupHeader
+import Computability.BorderVNP.DiagonalSelectedLookupProjections
+import Computability.BorderVNP.DiagonalSelectedLookupBuilders
+import Computability.BorderVNP.DiagonalSelectedLookupHeader
 
 /-! # The frame and wire extent of the selected lookup -/
 

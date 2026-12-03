@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.SchwartzConjugation
-import analysis.lipschitz_hilbert.estimates.ShortSlopeOperator
-import analysis.lipschitz_hilbert.fourier.SharpKernelComparison
+import Analysis.LipschitzHilbert.Fourier.SchwartzConjugation
+import Analysis.LipschitzHilbert.Estimates.ShortSlopeOperator
+import Analysis.LipschitzHilbert.Fourier.SharpKernelComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.CentralSupportRows
+import Analysis.BoundedHochschild.CentralSupportRows
 
 namespace OAI
 

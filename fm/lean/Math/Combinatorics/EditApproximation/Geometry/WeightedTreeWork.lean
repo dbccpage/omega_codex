@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.TreeParameters
+import Combinatorics.EditApproximation.Geometry.TreeParameters
 
 namespace OAI
 

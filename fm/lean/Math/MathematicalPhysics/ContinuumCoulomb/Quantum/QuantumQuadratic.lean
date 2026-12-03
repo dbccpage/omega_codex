@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryWitness
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryWitness
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 namespace OAI

@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.FiniteChartDerivativeSeminorm
-import geometry.nodal_sets.charts.SupportedFiniteAtlasBounds
-import geometry.nodal_sets.coefficients.IntrinsicCoefficientSmooth
+import Geometry.NodalSets.Charts.FiniteChartDerivativeSeminorm
+import Geometry.NodalSets.Charts.SupportedFiniteAtlasBounds
+import Geometry.NodalSets.Coefficients.IntrinsicCoefficientSmooth
 
 namespace OAI
 

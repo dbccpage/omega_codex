@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.CoalgebraTensorMaps
+import AlgebraicGeometry.Picard.PoincareBundle.CoalgebraTensorMaps
 
 /-! # Cocycle Comultiplication -/
 

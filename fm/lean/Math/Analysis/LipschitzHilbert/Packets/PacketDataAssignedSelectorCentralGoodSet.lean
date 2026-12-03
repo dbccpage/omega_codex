@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceWideLogMass
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedSelectorJointGoodSet
-import analysis.lipschitz_hilbert.trees.SourceWeightPointwiseBudget
+import Analysis.LipschitzHilbert.Trees.SourceWideLogMass
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedSelectorJointGoodSet
+import Analysis.LipschitzHilbert.Trees.SourceWeightPointwiseBudget
 
 namespace OAI
 

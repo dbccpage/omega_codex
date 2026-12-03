@@ -1,7 +1,7 @@
-import three_flat.ram.PhysicalExactRun
-import three_flat.diagonal.PhysicalRefreshBank
-import three_flat.diagonal.RefreshOwnerImage
-import three_flat.ram.AdmissionPost
+import ThreeFlat.RAM.PhysicalExactRun
+import ThreeFlat.Diagonal.PhysicalRefreshBank
+import ThreeFlat.Diagonal.RefreshOwnerImage
+import ThreeFlat.RAM.AdmissionPost
 
 namespace OAI
 /-! # The exact native suffix invoked after the refresh count guard -/

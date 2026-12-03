@@ -1,8 +1,8 @@
-import analysis.kadison_similarity.representation.CommonCentralData
-import analysis.kadison_similarity.representation.CommonFiberRepresentations
-import analysis.kadison_similarity.representation.CommonFiberFactors
-import analysis.kadison_similarity.tracial.CentralCStarSource
-import analysis.kadison_similarity.representation.CentralFactorAssembly
+import Analysis.KadisonSimilarity.Representation.CommonCentralData
+import Analysis.KadisonSimilarity.Representation.CommonFiberRepresentations
+import Analysis.KadisonSimilarity.Representation.CommonFiberFactors
+import Analysis.KadisonSimilarity.Tracial.CentralCStarSource
+import Analysis.KadisonSimilarity.Representation.CentralFactorAssembly
 
 namespace OAI
 

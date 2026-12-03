@@ -1,6 +1,6 @@
 import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
 import Mathlib.Tactic.FieldSimp
-import number_theory.ostmann.quadratic_center.RootResidueSeparation
+import NumberTheory.Ostmann.QuadraticCenter.RootResidueSeparation
 
 namespace OAI
 

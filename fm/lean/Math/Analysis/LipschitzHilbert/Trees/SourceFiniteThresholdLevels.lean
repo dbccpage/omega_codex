@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceThresholdSum
+import Analysis.LipschitzHilbert.Trees.SourceThresholdSum
 
 namespace OAI
 

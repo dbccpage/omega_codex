@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.NumericalAmpleness
-import number_theory.pi_exponent.approximation.LinePullback
-import number_theory.pi_exponent.cohomology.CohomologyIso
+import NumberTheory.PiExponent.Ampleness.NumericalAmpleness
+import NumberTheory.PiExponent.Approximation.LinePullback
+import NumberTheory.PiExponent.Cohomology.CohomologyIso
 
 namespace OAI
 

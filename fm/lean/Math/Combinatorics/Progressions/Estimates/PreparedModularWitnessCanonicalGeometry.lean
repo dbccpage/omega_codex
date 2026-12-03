@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PreparedDetectedCanonicalNativeSourceScaleBudget
-import combinatorics.progressions.dynamics.PreparedSameScaleBadProductBudget
+import Combinatorics.Progressions.Dynamics.PreparedDetectedCanonicalNativeSourceScaleBudget
+import Combinatorics.Progressions.Dynamics.PreparedSameScaleBadProductBudget
 
 namespace OAI
 

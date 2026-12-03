@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundLayerSourceCongruence
-import set_theory.partition_principle.transfinite.GroundMainPrefixFieldFamilies
+import SetTheory.PartitionPrinciple.Geometry.GroundLayerSourceCongruence
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixFieldFamilies
 
 namespace OAI
 

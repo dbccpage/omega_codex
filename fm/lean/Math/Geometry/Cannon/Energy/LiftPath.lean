@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.energy.Square
+import Geometry.Cannon.Energy.Square
 
 namespace OAI
 

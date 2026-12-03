@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedPaidAttemptCeiling
-import hierarchy.ProbeFixedWidePaidRun
-import hierarchy.ProbeFixedWideSpillCases
-import hierarchy.ProbeArchiveRowBound
-import hierarchy.TaggedWideWidthRoom
+import Hierarchy.ProbeFixedPaidAttemptCeiling
+import Hierarchy.ProbeFixedWidePaidRun
+import Hierarchy.ProbeFixedWideSpillCases
+import Hierarchy.ProbeArchiveRowBound
+import Hierarchy.TaggedWideWidthRoom
 
 namespace OAI
 /-! # Natural-number fit of every recorded paid prefix, including the total -/

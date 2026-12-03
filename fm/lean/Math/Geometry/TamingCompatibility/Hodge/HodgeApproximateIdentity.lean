@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.charts.FirstJetGauge
-import geometry.taming_compatibility.heat_flow.FlatHeat
-import geometry.taming_compatibility.elliptic.OperatorCalculus
+import Geometry.TamingCompatibility.Charts.FirstJetGauge
+import Geometry.TamingCompatibility.HeatFlow.FlatHeat
+import Geometry.TamingCompatibility.Elliptic.OperatorCalculus
 
 namespace OAI
 

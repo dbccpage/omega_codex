@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSewnTileSemantic
-import computability.border_vnp.PackedSewnFragmentProjection
-import computability.border_vnp.FiniteSewnTileSourcePartition
+import Computability.BorderVNP.PackedSewnTileSemantic
+import Computability.BorderVNP.PackedSewnFragmentProjection
+import Computability.BorderVNP.FiniteSewnTileSourcePartition
 
 /-! # Decoding the six genuine exterior-sewing probes at an original port
 

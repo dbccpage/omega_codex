@@ -1,5 +1,5 @@
-import analysis.pureness.stabilization.MatrixSums
-import analysis.pureness.stabilization.CuntzClass
+import Analysis.Pureness.Stabilization.MatrixSums
+import Analysis.Pureness.Stabilization.CuntzClass
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import probability.radial_transition.FamilyStep
+import Probability.RadialTransition.FamilyStep
 
 namespace OAI
 

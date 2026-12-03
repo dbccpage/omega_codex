@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.RationalLoops
-import geometry.complex_torus.riemann_projectivity.PeriodsOn
+import Geometry.ComplexTorus.RiemannProjectivity.RationalLoops
+import Geometry.ComplexTorus.RiemannProjectivity.PeriodsOn
 
 /-! # Comparison Field -/
 

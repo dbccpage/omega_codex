@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.FixedSpatialNativeAmbientComparison
+import Combinatorics.Progressions.Geometry.FixedSpatialNativeAmbientComparison
 
 namespace OAI
 

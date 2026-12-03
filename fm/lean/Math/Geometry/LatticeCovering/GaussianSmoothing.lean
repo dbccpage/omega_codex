@@ -1,4 +1,4 @@
-import geometry.lattice_covering.GaussianMoments
+import Geometry.LatticeCovering.GaussianMoments
 
 namespace OAI
 

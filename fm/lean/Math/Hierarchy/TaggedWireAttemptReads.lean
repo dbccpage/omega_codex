@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireMarketReads
+import Hierarchy.TaggedWireMarketReads
 
 namespace OAI
 /-! # The three actual price tests and the fixed-packet admission mask -/

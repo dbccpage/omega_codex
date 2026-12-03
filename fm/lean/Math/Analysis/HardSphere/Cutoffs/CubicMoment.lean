@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.cutoffs.MeshEvents
+import Analysis.HardSphere.Cutoffs.MeshEvents
 
 namespace OAI
 

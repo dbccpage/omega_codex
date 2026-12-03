@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardAdjoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Prescribed
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Isomorphisms
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardAdjoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Prescribed
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Isomorphisms
 
 /-! # Source Transport -/
 

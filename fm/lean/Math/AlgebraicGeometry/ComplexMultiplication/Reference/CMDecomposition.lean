@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.FieldProductComponents
-import algebraic_geometry.complex_multiplication.CoordinateSum
-import algebraic_geometry.complex_multiplication.reference.CanonicalHodgeMaps
-import algebraic_geometry.complex_multiplication.hodge.Endomorphisms
+import AlgebraicGeometry.ComplexMultiplication.FieldProductComponents
+import AlgebraicGeometry.ComplexMultiplication.CoordinateSum
+import AlgebraicGeometry.ComplexMultiplication.Reference.CanonicalHodgeMaps
+import AlgebraicGeometry.ComplexMultiplication.Hodge.Endomorphisms
 
 /-! # CM Decomposition -/
 

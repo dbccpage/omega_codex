@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.DimensionLaw
+import LinearAlgebra.SpectralBooks.DimensionLaw
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 

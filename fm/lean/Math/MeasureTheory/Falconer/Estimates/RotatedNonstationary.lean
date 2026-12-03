@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.SphereNonstationary
-import measure_theory.falconer.geometry.ChartFrame
+import MeasureTheory.Falconer.Angular.SphereNonstationary
+import MeasureTheory.Falconer.Geometry.ChartFrame
 
 namespace OAI
 

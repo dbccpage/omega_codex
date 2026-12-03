@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalNativeContraction
+import Hierarchy.DescentTerminalNativeContraction
 
 namespace OAI
 /-! # Native terminal contraction with shared transpose proposals depending on the payload -/

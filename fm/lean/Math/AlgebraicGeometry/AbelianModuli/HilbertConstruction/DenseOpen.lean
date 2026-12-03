@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DominantOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DominantOpen
 
 /-! # Dense Open -/
 

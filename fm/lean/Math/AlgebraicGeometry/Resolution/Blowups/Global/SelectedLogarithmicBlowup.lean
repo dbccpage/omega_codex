@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.LogarithmicBlowupBound
-import algebraic_geometry.resolution.blowups.global.LogarithmicLe
-import algebraic_geometry.resolution.blowups.global_boundary.Labels
+import AlgebraicGeometry.Resolution.Blowups.Global.LogarithmicBlowupBound
+import AlgebraicGeometry.Resolution.Blowups.Global.LogarithmicLe
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.Labels
 
 /-! # Selected Logarithmic Blowup -/
 

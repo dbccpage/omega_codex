@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.CubeCapacity
+import MeasureTheory.Falconer.Angular.CubeCapacity
 import Mathlib.MeasureTheory.Measure.Dirac.Def
 import Mathlib.MeasureTheory.Measure.Dirac.Basic
 import Mathlib.MeasureTheory.Measure.ProbabilityMeasure

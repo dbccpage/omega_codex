@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.finite.FreeTraceDerivation
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateComplexIso
-import algebraic_geometry.crystalline.cohomology.koszul.TensorMap
-import number_theory.padic_hodge.integral_comparison.OrdinaryFormScalars
-import number_theory.padic_hodge.integral_comparison.OrdinaryDeRhamFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Finite.FreeTraceDerivation
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateComplexIso
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.TensorMap
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryFormScalars
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryDeRhamFunctor
 
 /-! # De Rham Trace -/
 

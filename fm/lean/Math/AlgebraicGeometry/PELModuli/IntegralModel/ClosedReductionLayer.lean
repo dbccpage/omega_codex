@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.CoherentClosedDescent
-import algebraic_geometry.pel_moduli.integral_model.AnnihilatorSubobjects
+import AlgebraicGeometry.PELModuli.IntegralModel.CoherentClosedDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.AnnihilatorSubobjects
 
 /-! # Closed Reduction Layer -/
 

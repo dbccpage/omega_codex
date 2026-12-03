@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.DegreeCodifferential
-import algebraic_geometry.divisor_class.chern.holomorphic.AdjointPointPairs
-import algebraic_geometry.divisor_class.chern.holomorphic.DegreeTests
-import algebraic_geometry.divisor_class.chern.holomorphic.FormIntegralPair
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.DegreeCodifferential
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AdjointPointPairs
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.DegreeTests
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.FormIntegralPair
 
 /-! # Degree Point Pairs -/
 

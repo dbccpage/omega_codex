@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.BoundedMatrixHom
+import Analysis.KadisonSimilarity.Tracial.BoundedMatrixHom
 
 namespace OAI
 

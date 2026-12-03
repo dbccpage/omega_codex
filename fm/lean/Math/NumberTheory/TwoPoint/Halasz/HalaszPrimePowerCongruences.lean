@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszPrimePowerSums
+import NumberTheory.TwoPoint.Halasz.HalaszPrimePowerSums
 
 namespace OAI
 

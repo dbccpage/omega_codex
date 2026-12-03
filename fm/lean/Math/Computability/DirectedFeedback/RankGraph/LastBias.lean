@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.rank_graph.PrefixBit
+import Computability.DirectedFeedback.RankGraph.PrefixBit
 
 namespace OAI
 

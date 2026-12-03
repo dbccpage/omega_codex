@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.SparseChecks
-import analysis.hard_sphere.bridges.PhysicalFactorChecks
+import Analysis.HardSphere.Geometry.SparseChecks
+import Analysis.HardSphere.Bridges.PhysicalFactorChecks
 
 namespace OAI
 

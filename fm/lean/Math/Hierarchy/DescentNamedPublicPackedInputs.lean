@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedFundedPacket
-import hierarchy.DescentNamedEarlierPlacement
-import hierarchy.DescentNamedPackedOperandPointers
+import Hierarchy.DescentNamedFundedPacket
+import Hierarchy.DescentNamedEarlierPlacement
+import Hierarchy.DescentNamedPackedOperandPointers
 
 namespace OAI
 /-! # Both original packed public inputs at the authentic saved root image -/

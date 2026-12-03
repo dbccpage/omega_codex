@@ -1,12 +1,12 @@
-import hierarchy.ProofField
-import hierarchy.DescentNamedCutResolverMemory
-import hierarchy.DescentNamedCutVectorPages
-import hierarchy.DescentRegisteredOperandHeaderRoom
-import hierarchy.DescentNamedCutSignedShelf
-import hierarchy.DescentDatedOriginalTaggedHeads
-import hierarchy.DescentNamedRegisteredBoardVenue
-import hierarchy.DescentRegisteredTicketKeyRoom
-import hierarchy.DescentRegisteredSectionPopulation
+import Hierarchy.ProofField
+import Hierarchy.DescentNamedCutResolverMemory
+import Hierarchy.DescentNamedCutVectorPages
+import Hierarchy.DescentRegisteredOperandHeaderRoom
+import Hierarchy.DescentNamedCutSignedShelf
+import Hierarchy.DescentDatedOriginalTaggedHeads
+import Hierarchy.DescentNamedRegisteredBoardVenue
+import Hierarchy.DescentRegisteredTicketKeyRoom
+import Hierarchy.DescentRegisteredSectionPopulation
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology.PhysicalOrdinary

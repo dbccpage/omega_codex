@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.theta_construction.ReferenceDifferenceFamilyMaps
+import AlgebraicGeometry.Picard.ThetaConstruction.ReferenceDifferenceFamilyMaps
 
 /-! # Difference Parameter Transport -/
 

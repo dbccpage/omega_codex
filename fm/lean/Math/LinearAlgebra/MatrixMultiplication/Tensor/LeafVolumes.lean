@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.tensor.ComplexMatrixTensor
-import linear_algebra.matrix_multiplication.separation.ComplexTypeCounting
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexMatrixTensor
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexTypeCounting
 
 namespace OAI
 

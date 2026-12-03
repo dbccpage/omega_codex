@@ -1,6 +1,6 @@
-import hierarchy.ProbeStageCompactWindow
-import hierarchy.ProbeStageProgramSize
-import hierarchy.ProbeStageCheap
+import Hierarchy.ProbeStageCompactWindow
+import Hierarchy.ProbeStageProgramSize
+import Hierarchy.ProbeStageCheap
 
 namespace OAI
 /-! # Fixed-size row transfers for the compact allocator loop -/

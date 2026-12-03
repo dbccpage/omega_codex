@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.DiagonalVonNeumann
-import analysis.commutator.CyclicSpatialImplementation
+import Analysis.Commutator.DiagonalVonNeumann
+import Analysis.Commutator.CyclicSpatialImplementation
 
 namespace OAI
 

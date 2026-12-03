@@ -1,5 +1,5 @@
 import Mathlib.Probability.Distributions.Uniform
-import combinatorics.progressions.estimates.CoefficientRowReindex
+import Combinatorics.Progressions.Estimates.CoefficientRowReindex
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.BlockActivationInverse
+import Geometry.PeriodicTiling.BlockActivationInverse
 import Mathlib.Tactic.Abel
 
 namespace OAI

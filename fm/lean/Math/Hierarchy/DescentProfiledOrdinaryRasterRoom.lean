@@ -1,8 +1,8 @@
-import hierarchy.DescentProfiledOrdinaryOffer
-import hierarchy.DescentFundedRasterSpace
-import hierarchy.DescentRegisteredOrdinaryGeometry
-import hierarchy.DescentRegisteredVenuePitchBounds
-import hierarchy.DescentDonorCensusFloor
+import Hierarchy.DescentProfiledOrdinaryOffer
+import Hierarchy.DescentFundedRasterSpace
+import Hierarchy.DescentRegisteredOrdinaryGeometry
+import Hierarchy.DescentRegisteredVenuePitchBounds
+import Hierarchy.DescentDonorCensusFloor
 
 namespace OAI
 /-! # Uniform raster room on the actual registered offer of every ordinary date -/

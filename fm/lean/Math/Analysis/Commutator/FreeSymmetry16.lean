@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.HilbertDiagonal
-import analysis.commutator.InvariantSum
+import Analysis.Commutator.HilbertDiagonal
+import Analysis.Commutator.InvariantSum
 
 namespace OAI
 

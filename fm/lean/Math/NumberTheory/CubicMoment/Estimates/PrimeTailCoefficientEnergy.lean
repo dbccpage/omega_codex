@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.PrimeProductPolynomialBounds
+import NumberTheory.CubicMoment.Decomposition.PrimeProductPolynomialBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.TangentScalarEquivalence
-import number_theory.quaternion.arithmetic.PrimeField
-import number_theory.quaternion.arithmetic.LocalTangent
+import NumberTheory.Quaternion.Arithmetic.TangentScalarEquivalence
+import NumberTheory.Quaternion.Arithmetic.PrimeField
+import NumberTheory.Quaternion.Arithmetic.LocalTangent
 
 /-! # Prime Block Local Tangent -/
 

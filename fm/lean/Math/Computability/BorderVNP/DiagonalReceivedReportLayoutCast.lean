@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSourceReportVisitWords
-import computability.border_vnp.CubePhysicalReportReaders
-import computability.border_vnp.CubePhysicalReceivedLedgerOrder
-import computability.border_vnp.DiagonalSignedFinishFromReads
+import Computability.BorderVNP.DiagonalSourceReportVisitWords
+import Computability.BorderVNP.CubePhysicalReportReaders
+import Computability.BorderVNP.CubePhysicalReceivedLedgerOrder
+import Computability.BorderVNP.DiagonalSignedFinishFromReads
 
 /-! # Rewriting the installed processor frame in a physical report ledger -/
 

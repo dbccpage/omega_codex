@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.gaussian.GaussianDomination
+import Probability.SKBarriers.Gaussian.GaussianDomination
 
 namespace OAI
 

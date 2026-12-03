@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.conductivity.flux.AntisymmetricFlux
-import analysis.conductivity.flux.PhysicalEndDifferential
-import analysis.conductivity.variational.PhysicalEndLocalLipschitz
-import analysis.conductivity.fourier.AngularPeriodization
+import Analysis.Conductivity.Flux.AntisymmetricFlux
+import Analysis.Conductivity.Flux.PhysicalEndDifferential
+import Analysis.Conductivity.Variational.PhysicalEndLocalLipschitz
+import Analysis.Conductivity.Fourier.AngularPeriodization
 
 namespace OAI
 

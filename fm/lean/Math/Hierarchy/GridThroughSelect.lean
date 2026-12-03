@@ -1,5 +1,5 @@
-import hierarchy.GridThrough
-import hierarchy.GridPassageSelection
+import Hierarchy.GridThrough
+import Hierarchy.GridPassageSelection
 
 namespace OAI
 /-! # Reserving catalyst passages in a legal programmed setting -/

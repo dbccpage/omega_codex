@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicResidualDifferenceOperator
-import representation_theory.theta.kernel.IntrinsicCompactTensorMatch
+import RepresentationTheory.Theta.Kernel.IntrinsicResidualDifferenceOperator
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactTensorMatch
 
 /-! # Intrinsic Chart Fixed Level -/
 

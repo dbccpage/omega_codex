@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Complex.AbsMax
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.siegel_zeros.structure.AffineFactor
+import NumberTheory.SiegelZeros.Structure.AffineFactor
 
 namespace OAI
 

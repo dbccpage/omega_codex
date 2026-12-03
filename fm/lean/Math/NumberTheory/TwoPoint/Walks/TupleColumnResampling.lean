@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.PatternResampling
-import number_theory.two_point.walks.TupleColumnWords
-import number_theory.two_point.bounds.ReciprocalColumnRank
+import NumberTheory.TwoPoint.Bounds.PatternResampling
+import NumberTheory.TwoPoint.Walks.TupleColumnWords
+import NumberTheory.TwoPoint.Bounds.ReciprocalColumnRank
 
 namespace OAI
 

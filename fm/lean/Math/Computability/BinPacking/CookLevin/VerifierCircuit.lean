@@ -1,8 +1,8 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.List.OfFn
 import Mathlib.Tactic.Linarith
-import computability.bin_packing.cook_levin.Bounds
-import computability.bin_packing.cook_levin.OutputOrder
+import Computability.BinPacking.CookLevin.Bounds
+import Computability.BinPacking.CookLevin.OutputOrder
 
 namespace OAI
 

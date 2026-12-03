@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryGiantGridCellBoundsPrime
-import number_theory.ostmann.arithmetic.HistorySmoothWeightDerivConstants
-import number_theory.ostmann.arithmetic.PrimeCellActualErrorBudgetMixed
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantGridCellBoundsPrime
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightDerivConstants
+import NumberTheory.Ostmann.Arithmetic.PrimeCellActualErrorBudgetMixed
 
 namespace OAI
 

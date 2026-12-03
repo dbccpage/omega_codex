@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.paths.TagCutoffSeparation
-import number_theory.jacobsthal.sieve.TagCRTPeriodicity
+import NumberTheory.Jacobsthal.Paths.TagCutoffSeparation
+import NumberTheory.Jacobsthal.Sieve.TagCRTPeriodicity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.KaplanskyFullRange
-import analysis.commutator.StrongDenseTests
+import Analysis.Commutator.KaplanskyFullRange
+import Analysis.Commutator.StrongDenseTests
 
 namespace OAI
 

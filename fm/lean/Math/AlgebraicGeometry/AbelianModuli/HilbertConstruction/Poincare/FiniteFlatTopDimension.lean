@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.FiniteFlatGlobalCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.RationalFiberQuotient
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FieldCoordinateRank
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.FiniteFlatGlobalCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.RationalFiberQuotient
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FieldCoordinateRank
 
 /-! # Finite Flat Top Dimension -/
 

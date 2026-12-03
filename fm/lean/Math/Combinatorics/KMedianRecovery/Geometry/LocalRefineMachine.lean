@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.geometry.LocalFuel
+import Combinatorics.KMedianRecovery.Geometry.LocalFuel
 
 namespace OAI
 

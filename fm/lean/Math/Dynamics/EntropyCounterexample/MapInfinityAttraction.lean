@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.MapErasure
+import Dynamics.EntropyCounterexample.MapErasure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LowProfilePoissonTotal
-import number_theory.cubic_moment.estimates.SmallBCoprimeDispersion
+import NumberTheory.CubicMoment.Estimates.LowProfilePoissonTotal
+import NumberTheory.CubicMoment.Estimates.SmallBCoprimeDispersion
 
 namespace OAI
 noncomputable section

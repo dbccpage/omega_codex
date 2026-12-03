@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.SmallSimplexCoordinates
-import geometry.hyperbolic_groups.TriangleEdgeIntersection
-import geometry.hyperbolic_groups.VoltagePrismGluing
+import Geometry.HyperbolicGroups.SmallSimplexCoordinates
+import Geometry.HyperbolicGroups.TriangleEdgeIntersection
+import Geometry.HyperbolicGroups.VoltagePrismGluing
 
 namespace OAI
 

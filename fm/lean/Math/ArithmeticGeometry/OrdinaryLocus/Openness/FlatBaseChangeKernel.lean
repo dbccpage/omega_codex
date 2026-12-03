@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.ModuleBaseChangeComplex
+import ArithmeticGeometry.OrdinaryLocus.Openness.ModuleBaseChangeComplex
 import Mathlib.RingTheory.Flat.Basic
 
 /-! # Flat Base Change Kernel -/

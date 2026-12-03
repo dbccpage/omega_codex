@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkScheduledOutput
-import computability.vpvnp.CompressorShrinkScheduledTail
+import Computability.VPVNP.CompressorShrinkScheduledOutput
+import Computability.VPVNP.CompressorShrinkScheduledTail
 
 /-! # The output graph and final history records of a scheduled shrinking step
 

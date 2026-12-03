@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.SplitSardCompact
+import Geometry.SurfaceImmersion.Geometry.SplitSardCompact
 import Mathlib.Analysis.Normed.Ring.Units
 
 namespace OAI

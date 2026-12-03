@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedStockWindow
-import hierarchy.ProbeFixedPostings
-import hierarchy.ProbeFixedStripCounts
-import hierarchy.ProtocolRAMCalendarEconomicPrices
+import Hierarchy.ProbeFixedStockWindow
+import Hierarchy.ProbeFixedPostings
+import Hierarchy.ProbeFixedStripCounts
+import Hierarchy.ProtocolRAMCalendarEconomicPrices
 
 namespace OAI
 /-! # The finite stock and phase cells queried by the real strip tests -/

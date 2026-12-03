@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.angular.GeneralCoverage
-import geometry.cylinder_covering.angular.GeneralCost
-import geometry.cylinder_covering.angular.GeneralVolume
-import geometry.cylinder_covering.angular.GeneralTriangles
+import Geometry.CylinderCovering.Angular.GeneralCoverage
+import Geometry.CylinderCovering.Angular.GeneralCost
+import Geometry.CylinderCovering.Angular.GeneralVolume
+import Geometry.CylinderCovering.Angular.GeneralTriangles
 
 namespace OAI
 

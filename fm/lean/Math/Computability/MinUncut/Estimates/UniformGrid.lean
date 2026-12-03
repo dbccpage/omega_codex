@@ -1,10 +1,10 @@
 import Mathlib
-import computability.min_uncut.search.ParameterFields
-import computability.min_uncut.search.UniformRational
-import computability.min_uncut.games.QuestionExpressions
-import computability.min_uncut.estimates.UniformFaceArray
-import computability.min_uncut.machines.UniformDemandAlphabet
-import computability.min_uncut.estimates.UniformProduct
+import Computability.MinUncut.Search.ParameterFields
+import Computability.MinUncut.Search.UniformRational
+import Computability.MinUncut.Games.QuestionExpressions
+import Computability.MinUncut.Estimates.UniformFaceArray
+import Computability.MinUncut.Machines.UniformDemandAlphabet
+import Computability.MinUncut.Estimates.UniformProduct
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereCotangentCoordinates
-import geometry.nodal_sets.elliptic.IntrinsicAmbientSmooth
+import Geometry.NodalSets.Charts.SphereCotangentCoordinates
+import Geometry.NodalSets.Elliptic.IntrinsicAmbientSmooth
 
 namespace OAI
 

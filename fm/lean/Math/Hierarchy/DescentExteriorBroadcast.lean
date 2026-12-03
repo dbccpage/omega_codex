@@ -1,7 +1,7 @@
-import hierarchy.DescentExteriorReelPrograms
+import Hierarchy.DescentExteriorReelPrograms
 
-import hierarchy.DescentNativeExteriorMatrix
-import hierarchy.DescentExteriorNativeMatrix
+import Hierarchy.DescentNativeExteriorMatrix
+import Hierarchy.DescentExteriorNativeMatrix
 
 namespace OAI
 /-! # One common selected matrix register installs the literal service for all slabs -/

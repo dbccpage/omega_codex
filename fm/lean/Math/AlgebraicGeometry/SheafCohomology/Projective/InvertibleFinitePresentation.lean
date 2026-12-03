@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.Invertible
+import AlgebraicGeometry.SheafCohomology.Projective.Invertible
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.LocallyFree
 import Mathlib.CategoryTheory.Sites.Spaces
 

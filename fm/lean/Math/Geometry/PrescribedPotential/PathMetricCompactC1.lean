@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.PathCoordinateC1
+import Geometry.PrescribedPotential.PathCoordinateC1
 
 namespace OAI
 

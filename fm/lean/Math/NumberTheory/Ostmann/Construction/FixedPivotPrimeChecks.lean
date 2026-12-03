@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.FixedPivotFormulas
-import number_theory.ostmann.construction.FiniteReconstructedCoprimality
-import number_theory.ostmann.construction.WordPrimeCheckBound
+import NumberTheory.Ostmann.Construction.FixedPivotFormulas
+import NumberTheory.Ostmann.Construction.FiniteReconstructedCoprimality
+import NumberTheory.Ostmann.Construction.WordPrimeCheckBound
 
 namespace OAI
 

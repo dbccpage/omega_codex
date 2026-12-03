@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.FiniteRootFibres
-import number_theory.ostmann.construction.ScheduledFinalComparison
+import NumberTheory.Ostmann.Arithmetic.FiniteRootFibres
+import NumberTheory.Ostmann.Construction.ScheduledFinalComparison
 
 namespace OAI
 

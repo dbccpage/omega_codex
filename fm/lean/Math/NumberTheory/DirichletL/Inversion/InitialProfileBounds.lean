@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialPhysicalMeasure
+import NumberTheory.DirichletL.Inversion.InitialPhysicalMeasure
 
 namespace OAI
 

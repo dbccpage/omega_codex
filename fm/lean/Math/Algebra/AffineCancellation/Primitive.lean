@@ -1,5 +1,5 @@
-import algebra.affine_cancellation.FactorDerivation
-import algebra.affine_cancellation.Order
+import Algebra.AffineCancellation.FactorDerivation
+import Algebra.AffineCancellation.Order
 
 namespace OAI
 

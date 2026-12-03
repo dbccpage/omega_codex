@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchPrepared
-import hierarchy.DescentPackedMatchChooserFrame
+import Hierarchy.DescentPackedMatchPrepared
+import Hierarchy.DescentPackedMatchChooserFrame
 
 namespace OAI
 /-! # Exact halt time of the ordinary matcher on arbitrary memory contents -/

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.ContextLoad
-import computability.max_cut.games.Identities
+import Computability.MaxCut.PCP.ContextLoad
+import Computability.MaxCut.Games.Identities
 
 namespace OAI
 

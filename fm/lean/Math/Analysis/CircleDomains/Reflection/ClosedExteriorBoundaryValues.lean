@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.AnalyticJordanClosedExterior
+import Analysis.CircleDomains.Reflection.AnalyticJordanClosedExterior
 
 namespace OAI
 

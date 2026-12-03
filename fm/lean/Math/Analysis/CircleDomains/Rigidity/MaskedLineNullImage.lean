@@ -1,8 +1,8 @@
-import analysis.circle_domains.rigidity.TraceIntegralNull
-import analysis.circle_domains.rigidity.TraceCompressionPayment
-import analysis.circle_domains.rigidity.TraceMaskAEPayment
-import analysis.circle_domains.sobolev.SobolevTypicalLinePayment
-import analysis.circle_domains.rigidity.TraceLineTails
+import Analysis.CircleDomains.Rigidity.TraceIntegralNull
+import Analysis.CircleDomains.Rigidity.TraceCompressionPayment
+import Analysis.CircleDomains.Rigidity.TraceMaskAEPayment
+import Analysis.CircleDomains.Sobolev.SobolevTypicalLinePayment
+import Analysis.CircleDomains.Rigidity.TraceLineTails
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_free.Functor
-import analysis.lipschitz_free.CompactApproximation
-import analysis.lipschitz_free.RetainedWedge
+import Analysis.LipschitzFree.Functor
+import Analysis.LipschitzFree.CompactApproximation
+import Analysis.LipschitzFree.RetainedWedge
 
 namespace OAI
 

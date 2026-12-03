@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.FlatSecondJetBounds
-import geometry.immersion.closed_surface.WeightedBounds
+import Geometry.SurfaceImmersion.Geometry.FlatSecondJetBounds
+import Geometry.Immersion.ClosedSurface.WeightedBounds
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.Data.ZMod.Units
 import Mathlib.Algebra.Group.TypeTags.Hom
 import Mathlib.Algebra.Group.TypeTags.Finite
-import number_theory.ostmann.preliminaries.UniformHomAverage
+import NumberTheory.Ostmann.Preliminaries.UniformHomAverage
 
 namespace OAI
 

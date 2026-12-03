@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.pure.Fine
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.GraphPowerInjectivity
-import algebraic_geometry.pel_moduli.integral_model.UniformStableChartPoint
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.Fine
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.GraphPowerInjectivity
+import AlgebraicGeometry.PELModuli.IntegralModel.UniformStableChartPoint
 
 /-! # Uniform Stable Graph -/
 

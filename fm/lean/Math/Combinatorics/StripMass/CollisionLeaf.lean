@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.BoundaryTree
+import Combinatorics.StripMass.BoundaryTree
 
 namespace OAI
 

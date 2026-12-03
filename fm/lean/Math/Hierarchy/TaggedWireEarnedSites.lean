@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideBallotFields
-import hierarchy.ProtocolRAMPrefixAgreement
-import hierarchy.ProbeFixedRowFaces
-import hierarchy.ProbeFixedWidePaidOperands
+import Hierarchy.ProbeFixedWideBallotFields
+import Hierarchy.ProtocolRAMPrefixAgreement
+import Hierarchy.ProbeFixedRowFaces
+import Hierarchy.ProbeFixedWidePaidOperands
 
 namespace OAI
 /-! # The global physical party of an elected payload or purchased ballot -/

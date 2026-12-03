@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.stability.RootDiagonalTransfer
-import probability.sk_gap.matrix.GOESubmatrix
+import Probability.SKGap.Stability.RootDiagonalTransfer
+import Probability.SKGap.Matrix.GOESubmatrix
 
 namespace OAI
 

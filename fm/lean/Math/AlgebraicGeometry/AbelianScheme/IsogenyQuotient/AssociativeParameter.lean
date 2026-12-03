@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AssociativeParameters
-import algebraic_geometry.picard.homomorphisms.ProperGroupFunctions
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AssociativeParameters
+import AlgebraicGeometry.Picard.Homomorphisms.ProperGroupFunctions
 
 /-! # Associative Parameter -/
 

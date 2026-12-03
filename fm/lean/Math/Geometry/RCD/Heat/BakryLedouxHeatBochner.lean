@@ -1,6 +1,6 @@
-import geometry.rcd.heat.BakryLedouxInput
-import geometry.rcd.sobolev.RightSlopeCorrection
-import geometry.rcd.heat.HeatCutoffIntegral
+import Geometry.RCD.Heat.BakryLedouxInput
+import Geometry.RCD.Sobolev.RightSlopeCorrection
+import Geometry.RCD.Heat.HeatCutoffIntegral
 
 namespace OAI
 

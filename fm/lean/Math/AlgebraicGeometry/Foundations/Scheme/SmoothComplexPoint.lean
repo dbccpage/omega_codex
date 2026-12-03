@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.StandardSmoothJacobian
-import algebraic_geometry.foundations.scheme.LocalizationComplexPoints
+import AlgebraicGeometry.Foundations.Scheme.StandardSmoothJacobian
+import AlgebraicGeometry.Foundations.Scheme.LocalizationComplexPoints
 import Mathlib.RingTheory.Smooth.StandardSmoothOfFree
 import Mathlib.RingTheory.Localization.Away.Basic
 

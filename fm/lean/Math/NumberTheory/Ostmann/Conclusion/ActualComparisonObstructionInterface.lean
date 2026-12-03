@@ -1,13 +1,13 @@
-import number_theory.ostmann.characters.MixedFlatnessSpectatorSelection
-import number_theory.ostmann.conclusion.ActualComparisonObstruction
-import number_theory.ostmann.conclusion.LowLevelBadPairs
-import number_theory.ostmann.conclusion.Scales
-import number_theory.ostmann.conclusion.SelectedPermutation
-import number_theory.ostmann.construction.DiagonalSingleEnergy
-import number_theory.ostmann.construction.SelectedDiagonalGoodNormalizerBasic
-import number_theory.ostmann.construction.SelectedDiagonalSplit
-import number_theory.ostmann.construction.SourceRangeSeparation
-import number_theory.ostmann.supply.Statement
+import NumberTheory.Ostmann.Characters.MixedFlatnessSpectatorSelection
+import NumberTheory.Ostmann.Conclusion.ActualComparisonObstruction
+import NumberTheory.Ostmann.Conclusion.LowLevelBadPairs
+import NumberTheory.Ostmann.Conclusion.Scales
+import NumberTheory.Ostmann.Conclusion.SelectedPermutation
+import NumberTheory.Ostmann.Construction.DiagonalSingleEnergy
+import NumberTheory.Ostmann.Construction.SelectedDiagonalGoodNormalizerBasic
+import NumberTheory.Ostmann.Construction.SelectedDiagonalSplit
+import NumberTheory.Ostmann.Construction.SourceRangeSeparation
+import NumberTheory.Ostmann.Supply.Statement
 
 namespace OAI
 

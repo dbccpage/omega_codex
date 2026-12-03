@@ -1,4 +1,4 @@
-import information_theory.entanglement.FiniteRecovery
+import InformationTheory.Entanglement.FiniteRecovery
 
 namespace OAI
 

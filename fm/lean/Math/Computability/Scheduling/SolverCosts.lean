@@ -1,4 +1,4 @@
-import computability.scheduling.TransitionCosts
+import Computability.Scheduling.TransitionCosts
 
 namespace OAI
 

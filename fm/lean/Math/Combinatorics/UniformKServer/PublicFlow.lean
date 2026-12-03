@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.PublicRounding
-import combinatorics.uniform_k_server.RealFlowMixture
+import Combinatorics.UniformKServer.PublicRounding
+import Combinatorics.UniformKServer.RealFlowMixture
 
 namespace OAI
 

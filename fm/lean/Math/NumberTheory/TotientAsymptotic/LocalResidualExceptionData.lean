@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.LocalExceptionalResidualMass
-import number_theory.totient_asymptotic.LocalResidualWitness
-import number_theory.totient_asymptotic.LocalSuffixFamily
-import number_theory.totient_asymptotic.PPTSeedNormality
+import NumberTheory.TotientAsymptotic.LocalExceptionalResidualMass
+import NumberTheory.TotientAsymptotic.LocalResidualWitness
+import NumberTheory.TotientAsymptotic.LocalSuffixFamily
+import NumberTheory.TotientAsymptotic.PPTSeedNormality
 
 namespace OAI
 

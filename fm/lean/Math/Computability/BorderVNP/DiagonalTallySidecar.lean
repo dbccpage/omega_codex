@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyBitsPack
-import computability.border_vnp.CellPacketSiteTail
+import Computability.BorderVNP.DiagonalTallyBitsPack
+import Computability.BorderVNP.CellPacketSiteTail
 
 /-!
 # Compact immutable metadata for the unary powers at an original site

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryLocalSourceKernel
-import combinatorics.edit_approximation.binary.BinaryPreparedKernelWork
-import combinatorics.edit_approximation.binary.BinaryOuterReadCosts
+import Combinatorics.EditApproximation.Binary.BinaryLocalSourceKernel
+import Combinatorics.EditApproximation.Binary.BinaryPreparedKernelWork
+import Combinatorics.EditApproximation.Binary.BinaryOuterReadCosts
 
 namespace OAI
 

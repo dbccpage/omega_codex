@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.NilpotentRootGenerators
-import group_theory.polycyclic_recognition.geometry.NilpotentUniqueRoots
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentRootGenerators
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentUniqueRoots
 
 namespace OAI
 

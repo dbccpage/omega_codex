@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
-import combinatorics.progressions.probability.RestrictedComplexChartDensityComparison
+import Combinatorics.Progressions.Probability.RestrictedComplexChartDensityComparison
 
 namespace OAI
 

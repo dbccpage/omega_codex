@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.UniformEnergy
+import Dynamics.ConditionalShuffle.UniformEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pureness.group_algebra.FreeGroupTensorTrace
-import analysis.pureness.states.RegularizedStateSpatialFaithful
+import Analysis.Pureness.GroupAlgebra.FreeGroupTensorTrace
+import Analysis.Pureness.States.RegularizedStateSpatialFaithful
 
 namespace OAI
 noncomputable section

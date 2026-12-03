@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.HitConfigurations
+import Analysis.CircleDomains.Selection.HitConfigurations
 import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 
 namespace OAI

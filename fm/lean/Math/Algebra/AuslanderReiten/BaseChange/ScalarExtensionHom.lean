@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.base_change.ScalarExtensionProjective
+import Algebra.AuslanderReiten.BaseChange.ScalarExtensionProjective
 
 namespace OAI
 

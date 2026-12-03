@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.AffineResidualExposure
+import Analysis.CircleDomains.Selection.AffineResidualExposure
 
 namespace OAI
 

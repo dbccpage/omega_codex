@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardSheafRepresentation
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardKernelFiniteness
-import algebraic_geometry.picard.homomorphisms.DualGroupComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.Hom
-import algebraic_geometry.abelian_scheme.cartier_duality.FppfEpimorphisms
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardSheafRepresentation
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardKernelFiniteness
+import AlgebraicGeometry.Picard.Homomorphisms.DualGroupComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.Hom
+import AlgebraicGeometry.AbelianScheme.CartierDuality.FppfEpimorphisms
 
 /-! # Picard Endoisogeny Epi -/
 

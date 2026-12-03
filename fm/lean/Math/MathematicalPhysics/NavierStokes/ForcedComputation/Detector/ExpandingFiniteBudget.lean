@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingDiffusionBudget
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingStageTimes
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingDiffusionBudget
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingStageTimes
 
 namespace OAI
 

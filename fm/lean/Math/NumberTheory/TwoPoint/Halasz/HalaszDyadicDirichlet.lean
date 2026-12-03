@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszLogDirichletBlock
-import number_theory.two_point.halasz.HalaszDyadicPrefix
-import number_theory.two_point.halasz.HalaszWeakStripScale
+import NumberTheory.TwoPoint.Halasz.HalaszLogDirichletBlock
+import NumberTheory.TwoPoint.Halasz.HalaszDyadicPrefix
+import NumberTheory.TwoPoint.Halasz.HalaszWeakStripScale
 
 namespace OAI
 

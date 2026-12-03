@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FreeRepeatedWords
+import Analysis.Commutator.FreeRepeatedWords
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.AbstractFreeCornerFromUnitary
-import analysis.commutator.ConstantSequenceRange
+import Analysis.Commutator.AbstractFreeCornerFromUnitary
+import Analysis.Commutator.ConstantSequenceRange
 
 namespace OAI
 

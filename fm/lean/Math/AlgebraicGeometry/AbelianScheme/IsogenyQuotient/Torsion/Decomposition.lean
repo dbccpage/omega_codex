@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.OrthogonalProjectors
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsProjectorSum
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.OrthogonalProjectors
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsProjectorSum
 
 /-! # Decomposition -/
 

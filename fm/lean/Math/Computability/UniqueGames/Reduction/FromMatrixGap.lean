@@ -1,7 +1,7 @@
-import computability.unique_games.decoding.ActualSeedSamplingLemmas
-import computability.unique_games.machines.MachineSingleOrbitBridgeLemmas
-import computability.unique_games.pcp.BinaryParityReduction
-import computability.unique_games.reduction.FinishReduction
+import Computability.UniqueGames.Decoding.ActualSeedSamplingLemmas
+import Computability.UniqueGames.Machines.MachineSingleOrbitBridgeLemmas
+import Computability.UniqueGames.PCP.BinaryParityReduction
+import Computability.UniqueGames.Reduction.FinishReduction
 
 namespace OAI
 

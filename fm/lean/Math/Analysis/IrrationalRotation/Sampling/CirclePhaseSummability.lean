@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.CircleParameterBlocks
-import analysis.irrational_rotation.rotation.CircleParameterConsequences
+import Analysis.IrrationalRotation.Rotation.CircleParameterBlocks
+import Analysis.IrrationalRotation.Rotation.CircleParameterConsequences
 import Mathlib.Topology.Algebra.InfiniteSum.Real
 
 namespace OAI

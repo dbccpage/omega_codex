@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.GraphDimension
-import algebraic_geometry.divisors.line_bundles.RationalDivisorRestriction
-import algebraic_geometry.divisors.line_bundles.scheme.SupportGoodOpenPurity
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.GraphDimension
+import AlgebraicGeometry.Divisors.LineBundles.RationalDivisorRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportGoodOpenPurity
 
 /-! # Principal Boundary -/
 

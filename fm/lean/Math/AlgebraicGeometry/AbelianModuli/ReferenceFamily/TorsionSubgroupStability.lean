@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.SubgroupStability
-import algebraic_geometry.abelian_scheme.torsion_quotient.Subgroups
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SubgroupStability
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Subgroups
 
 /-! # Torsion Subgroup Stability -/
 

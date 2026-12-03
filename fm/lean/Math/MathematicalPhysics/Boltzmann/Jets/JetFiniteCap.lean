@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.approximation.CapMomentBound
-import mathematical_physics.boltzmann.branching.HotSeedCoreLower
-import mathematical_physics.boltzmann.compactness.PeriodicMildApproximation
-import mathematical_physics.boltzmann.jets.JetCoreMomentBound
-import mathematical_physics.boltzmann.jets.PeriodicJetFamilies
-import mathematical_physics.boltzmann.jets.JetContinuation
+import MathematicalPhysics.Boltzmann.Approximation.CapMomentBound
+import MathematicalPhysics.Boltzmann.Branching.HotSeedCoreLower
+import MathematicalPhysics.Boltzmann.Compactness.PeriodicMildApproximation
+import MathematicalPhysics.Boltzmann.Jets.JetCoreMomentBound
+import MathematicalPhysics.Boltzmann.Jets.PeriodicJetFamilies
+import MathematicalPhysics.Boltzmann.Jets.JetContinuation
 
 namespace OAI
 

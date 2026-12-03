@@ -1,4 +1,4 @@
-import probability.fk_maps.Vervaat
+import Probability.FKMaps.Vervaat
 
 namespace OAI
 

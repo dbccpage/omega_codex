@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryFirstDerivedCompatibility
-import algebra.finitistic.ordinary.OrdinaryFirstComponentExact
+import Algebra.Finitistic.Ordinary.OrdinaryFirstDerivedCompatibility
+import Algebra.Finitistic.Ordinary.OrdinaryFirstComponentExact
 
 namespace OAI
 noncomputable section

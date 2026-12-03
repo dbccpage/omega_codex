@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_value.equations.LipschitzCompMemLpFinite
-import probability.sk_value.evolution.BoundedSmooth
-import probability.sk_value.equations.TestGenerator
-import probability.sk_value.processes.TestExpectation
+import Probability.SKValue.Equations.LipschitzCompMemLpFinite
+import Probability.SKValue.Evolution.BoundedSmooth
+import Probability.SKValue.Equations.TestGenerator
+import Probability.SKValue.Processes.TestExpectation
 
 namespace OAI
 

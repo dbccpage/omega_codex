@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.ObservableCapacity
+import Combinatorics.KMedianRecovery.Branching.ObservableCapacity
 
 namespace OAI
 

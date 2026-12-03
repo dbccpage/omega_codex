@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.CompletedIndex
+import Probability.SKFluctuations.CompletedIndex
 
 namespace OAI
 

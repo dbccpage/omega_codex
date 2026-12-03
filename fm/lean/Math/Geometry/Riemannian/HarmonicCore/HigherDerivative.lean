@@ -1,4 +1,4 @@
-import geometry.riemannian.harmonic_core.DirectionLimits
+import Geometry.Riemannian.HarmonicCore.DirectionLimits
 
 namespace OAI
 

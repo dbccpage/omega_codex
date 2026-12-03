@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorSnapshotSeed
-import hierarchy.DescentExteriorHopTariff
+import Hierarchy.DescentExteriorSnapshotSeed
+import Hierarchy.DescentExteriorHopTariff
 
 namespace OAI
 /-! # Charging the authentic literal and seed initialization of exterior ancestry -/

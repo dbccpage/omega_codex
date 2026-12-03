@@ -1,4 +1,4 @@
-import optimization.linear_programming.contract.AppAnalysis
+import Optimization.LinearProgramming.Contract.AppAnalysis
 import Mathlib.Data.Nat.Size
 import Mathlib.Tactic
 

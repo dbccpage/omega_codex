@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.BranchChecksCorrect
-import combinatorics.k_median_recovery.branching.CompletionFairCorrect
+import Combinatorics.KMedianRecovery.Branching.BranchChecksCorrect
+import Combinatorics.KMedianRecovery.Branching.CompletionFairCorrect
 
 namespace OAI
 

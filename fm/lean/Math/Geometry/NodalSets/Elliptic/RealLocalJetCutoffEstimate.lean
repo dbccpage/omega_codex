@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealLocalCaccioppoli
-import geometry.nodal_sets.elliptic.RealLocalJetErrorEquation
+import Geometry.NodalSets.Elliptic.RealLocalCaccioppoli
+import Geometry.NodalSets.Elliptic.RealLocalJetErrorEquation
 
 namespace OAI
 

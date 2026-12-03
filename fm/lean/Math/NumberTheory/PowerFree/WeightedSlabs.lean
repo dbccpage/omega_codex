@@ -1,4 +1,4 @@
-import number_theory.power_free.AffineCounting
+import NumberTheory.PowerFree.AffineCounting
 
 namespace OAI
 

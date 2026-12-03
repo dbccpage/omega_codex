@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.InitialTransversals
-import combinatorics.contingency_tables.counting.CompanionInitialization
+import Combinatorics.ContingencyTables.Transport.InitialTransversals
+import Combinatorics.ContingencyTables.Counting.CompanionInitialization
 
 namespace OAI
 

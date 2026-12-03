@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.LatticePacking
-import geometry.heilbronn_triangle.SpecialNormals
+import Geometry.HeilbronnTriangle.LatticePacking
+import Geometry.HeilbronnTriangle.SpecialNormals
 
 namespace OAI
 

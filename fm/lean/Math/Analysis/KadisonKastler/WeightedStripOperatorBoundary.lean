@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.WeightedStripCyclic
-import analysis.kadison_kastler.WeightedStripBoundary
-import analysis.kadison_kastler.ResolventSqrtCalculus
+import Analysis.KadisonKastler.WeightedStripCyclic
+import Analysis.KadisonKastler.WeightedStripBoundary
+import Analysis.KadisonKastler.ResolventSqrtCalculus
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.LieRankCharacter
+import AlgebraicGeometry.PELModuli.IntegralModel.LieRankCharacter
 
 /-! # Scheme Character Lie Predicate -/
 

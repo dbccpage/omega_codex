@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CubeProductRightSlice
-import algebraic_geometry.quotients.finite_descent.CubeProductCechOverlaps
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductRightSlice
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductCechOverlaps
 
 /-! # Cube Product Cech Slices -/
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.FourierCorrection
+import NumberTheory.TwoPoint.Circuits.FourierCorrection
 
 namespace OAI
 

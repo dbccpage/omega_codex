@@ -1,5 +1,5 @@
-import hierarchy.DescentArchiveRegisterCoordinates
-import hierarchy.DescentRangeRegisterCore
+import Hierarchy.DescentArchiveRegisterCoordinates
+import Hierarchy.DescentRangeRegisterCore
 
 namespace OAI
 /-! # Reading the original retained operand through its actual public address register -/

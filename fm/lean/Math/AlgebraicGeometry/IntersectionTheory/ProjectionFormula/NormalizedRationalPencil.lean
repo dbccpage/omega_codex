@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.proper.PrincipalParameter
-import algebraic_geometry.intersection_theory.projection_formula.SchemePencilPoles
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Proper.PrincipalParameter
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SchemePencilPoles
 
 /-! # Normalized Rational Pencil -/
 

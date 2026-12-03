@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.OriginFrames
-import algebraic_geometry.picard.poincare_bundle.bilinear.Transport
-import algebraic_geometry.picard.poincare_bundle.bilinear.AlgebraTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.OriginFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.Transport
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.AlgebraTransport
 
 /-! # Bilinear Products -/
 

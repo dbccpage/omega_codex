@@ -1,11 +1,11 @@
-import analysis.planar_endpoint.DualMass
-import analysis.planar_endpoint.Extension
-import analysis.planar_endpoint.Fourier
-import analysis.planar_endpoint.FrequencyWeak
-import analysis.planar_endpoint.GraphTree
-import analysis.planar_endpoint.MaximalBridge
-import analysis.planar_endpoint.SobolevGraph
-import analysis.planar_endpoint.WeightedGraph
+import Analysis.PlanarEndpoint.DualMass
+import Analysis.PlanarEndpoint.Extension
+import Analysis.PlanarEndpoint.Fourier
+import Analysis.PlanarEndpoint.FrequencyWeak
+import Analysis.PlanarEndpoint.GraphTree
+import Analysis.PlanarEndpoint.MaximalBridge
+import Analysis.PlanarEndpoint.SobolevGraph
+import Analysis.PlanarEndpoint.WeightedGraph
 
 namespace OAI
 

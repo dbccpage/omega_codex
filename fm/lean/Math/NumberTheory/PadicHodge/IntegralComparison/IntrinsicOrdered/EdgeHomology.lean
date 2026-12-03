@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_ordered.EdgeAdditive
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicOrdered.EdgeAdditive
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Edge Homology -/
 

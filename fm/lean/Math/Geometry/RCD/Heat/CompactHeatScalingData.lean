@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactScalingActionLimits
-import geometry.rcd.heat.HeatActionSlices
+import Geometry.RCD.Heat.CompactScalingActionLimits
+import Geometry.RCD.Heat.HeatActionSlices
 
 namespace OAI
 

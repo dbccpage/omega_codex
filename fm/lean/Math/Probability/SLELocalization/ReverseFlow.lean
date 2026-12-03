@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle_localization.BoundaryDiffusion
-import probability.sle.StochasticIntegrals
+import Probability.SLELocalization.BoundaryDiffusion
+import Probability.SLE.StochasticIntegrals
 
 namespace OAI
 

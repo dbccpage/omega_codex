@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideFundedAnchors
-import hierarchy.TaggedWideOriginalAnchorWords
+import Hierarchy.TaggedWideFundedAnchors
+import Hierarchy.TaggedWideOriginalAnchorWords
 
 namespace OAI
 /-! # Observing original positive rows in a dense paid gate -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FreeHilbertEntries
-import analysis.commutator.FreeNormalizedColumns
+import Analysis.Commutator.FreeHilbertEntries
+import Analysis.Commutator.FreeNormalizedColumns
 
 namespace OAI
 

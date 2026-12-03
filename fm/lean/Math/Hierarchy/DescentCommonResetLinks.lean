@@ -1,5 +1,5 @@
-import hierarchy.DescentCanonicalFallback
-import hierarchy.DescentGoodPortCoherence
+import Hierarchy.DescentCanonicalFallback
+import Hierarchy.DescentGoodPortCoherence
 
 namespace OAI
 /-! # Directed socket mates for the actual shared reset host -/

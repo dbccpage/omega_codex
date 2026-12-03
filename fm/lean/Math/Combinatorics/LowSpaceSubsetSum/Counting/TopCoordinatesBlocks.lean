@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorEncodedCheck
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorEncodedCheck
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

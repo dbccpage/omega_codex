@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.WeylDiagonalAction
+import NumberTheory.DukePrimeDegree.Geometry.WeylDiagonalAction
 
 namespace OAI
 

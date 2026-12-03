@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceReferenceBounds
-import analysis.lipschitz_hilbert.estimates.PolynomialMomentBound
-import analysis.lipschitz_hilbert.estimates.MomentSuperlevel
+import Analysis.LipschitzHilbert.Trees.SourceReferenceBounds
+import Analysis.LipschitzHilbert.Estimates.PolynomialMomentBound
+import Analysis.LipschitzHilbert.Estimates.MomentSuperlevel
 
 namespace OAI
 

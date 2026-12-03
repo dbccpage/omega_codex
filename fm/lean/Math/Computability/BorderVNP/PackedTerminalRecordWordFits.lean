@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFinalCellFields
-import computability.border_vnp.PackedHistorySewnTagModels
-import computability.border_vnp.FiniteSewnFieldScalarBounds
+import Computability.BorderVNP.PackedFinalCellFields
+import Computability.BorderVNP.PackedHistorySewnTagModels
+import Computability.BorderVNP.FiniteSewnFieldScalarBounds
 
 /-! # Operand bounds of the actual signed sewn and relocated records -/
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.ElementaryDefinableSets
+import Computability.DegreeRigidity.SetModels.ElementaryDefinableSets
 
 namespace OAI
 

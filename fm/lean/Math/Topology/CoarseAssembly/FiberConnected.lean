@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.DiscConnected
-import topology.coarse_assembly.PathFiberOperators
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.DiscConnected
+import Topology.CoarseAssembly.PathFiberOperators
 
 namespace OAI
 

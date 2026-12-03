@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import geometry.nodal_sets.elliptic.SeedCoordinateField
-import geometry.nodal_sets.spectral.CompactOperatorBounds
+import Geometry.NodalSets.Elliptic.SeedCoordinateField
+import Geometry.NodalSets.Spectral.CompactOperatorBounds
 
 namespace OAI
 

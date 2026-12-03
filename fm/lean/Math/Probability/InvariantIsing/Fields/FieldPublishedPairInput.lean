@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldEndpointSampling
-import probability.invariant_ising.arrays.NSpinTensorAncestorInput
+import Probability.InvariantIsing.Fields.FieldEndpointSampling
+import Probability.InvariantIsing.Arrays.NSpinTensorAncestorInput
 
 namespace OAI
 

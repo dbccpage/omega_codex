@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.BinaryUnpackLayout
+import Optimization.LinearProgramming.Compression.BinaryUnpackLayout
 
 namespace OAI
 namespace Optimization

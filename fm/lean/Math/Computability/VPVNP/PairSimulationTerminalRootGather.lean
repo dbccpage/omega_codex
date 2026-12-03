@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationTerminalRootGatherBoot
-import computability.vpvnp.PairSimulationTerminalRootGatherHeader
-import computability.vpvnp.PairSimulationTerminalRootGatherScan
+import Computability.VPVNP.PairSimulationTerminalRootGatherBoot
+import Computability.VPVNP.PairSimulationTerminalRootGatherHeader
+import Computability.VPVNP.PairSimulationTerminalRootGatherScan
 
 /-! # Loading the root packet before the native DFS
 

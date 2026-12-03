@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ChosenKernelTargets
-import algebraic_geometry.hodge_conjecture.hecke_cycles.isogeny.FiberExtension
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyQuotientFibers
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ChosenKernelTargets
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Isogeny.FiberExtension
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyQuotientFibers
 
 /-! # Chosen Branch Targets -/
 

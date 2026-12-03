@@ -1,10 +1,10 @@
-import analysis.mutually_unbiased.mixed_semantics.SingleRules
-import analysis.mutually_unbiased.mixed_semantics.GroupedColumns
-import analysis.mutually_unbiased.mixed_semantics.Nodes0
-import analysis.mutually_unbiased.pair_semantics.Sound0
-import analysis.mutually_unbiased.pair_semantics.Sound3
-import analysis.mutually_unbiased.pair_semantics.Canonical160
-import analysis.mutually_unbiased.pair_semantics.Canonical249
+import Analysis.MutuallyUnbiased.MixedSemantics.SingleRules
+import Analysis.MutuallyUnbiased.MixedSemantics.GroupedColumns
+import Analysis.MutuallyUnbiased.MixedSemantics.Nodes0
+import Analysis.MutuallyUnbiased.PairSemantics.Sound0
+import Analysis.MutuallyUnbiased.PairSemantics.Sound3
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical160
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical249
 
 namespace OAI
 

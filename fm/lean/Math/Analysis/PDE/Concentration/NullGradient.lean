@@ -1,5 +1,5 @@
-import analysis.pde.concentration.NullHessian
-import analysis.pde.concentration.physical.Vector
+import Analysis.PDE.Concentration.NullHessian
+import Analysis.PDE.Concentration.Physical.Vector
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

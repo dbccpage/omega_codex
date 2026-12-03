@@ -1,4 +1,4 @@
-import probability.sle.loewner.InitialInverseJointContinuity
+import Probability.SLE.Loewner.InitialInverseJointContinuity
 import Mathlib.Topology.UniformSpace.HeineCantor
 
 namespace OAI

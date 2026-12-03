@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.operators.TowerBlockAlgebras
-import analysis.irrational_rotation.analysis.TowerRefinement
-import analysis.irrational_rotation.rotation.RotationSetProjections
+import Analysis.IrrationalRotation.Operators.TowerBlockAlgebras
+import Analysis.IrrationalRotation.Analysis.TowerRefinement
+import Analysis.IrrationalRotation.Rotation.RotationSetProjections
 
 namespace OAI
 

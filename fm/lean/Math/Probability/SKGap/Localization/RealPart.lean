@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.SandShiftSpecial
-import probability.sk_gap.matrix.LiftMatrix
+import Probability.SKGap.Localization.SandShiftSpecial
+import Probability.SKGap.Matrix.LiftMatrix
 
 namespace OAI
 

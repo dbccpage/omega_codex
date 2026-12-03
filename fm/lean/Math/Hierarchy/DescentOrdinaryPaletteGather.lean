@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryPaletteProgram
+import Hierarchy.DescentOrdinaryPaletteProgram
 
 namespace OAI
 /-! Gathering a true old scalar or one of the six new primitive tokens for every source origin. -/

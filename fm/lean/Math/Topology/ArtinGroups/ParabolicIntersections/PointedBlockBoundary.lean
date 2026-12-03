@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.PointedTypeComponent
-import topology.artin_groups.parabolic_intersections.PointedCosetExteriorCap
-import topology.artin_groups.harmonic.NeighborhoodProject
+import Topology.ArtinGroups.ParabolicIntersections.PointedTypeComponent
+import Topology.ArtinGroups.ParabolicIntersections.PointedCosetExteriorCap
+import Topology.ArtinGroups.Harmonic.NeighborhoodProject
 
 namespace OAI
 

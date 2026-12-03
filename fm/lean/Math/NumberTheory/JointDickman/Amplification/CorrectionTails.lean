@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.CorrectionMoments
+import NumberTheory.JointDickman.Probability.CorrectionMoments
 
 namespace OAI
 

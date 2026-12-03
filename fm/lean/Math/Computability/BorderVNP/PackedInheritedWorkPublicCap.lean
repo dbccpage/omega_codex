@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedWorkCapacity
-import computability.border_vnp.PackedBankProgramCapacity
+import Computability.BorderVNP.PackedInheritedWorkCapacity
+import Computability.BorderVNP.PackedBankProgramCapacity
 
 /-! # Word room from the public descriptors and separately charged private work -/
 

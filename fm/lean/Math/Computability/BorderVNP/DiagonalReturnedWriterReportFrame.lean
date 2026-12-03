@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalEmittedReportFrame
-import computability.border_vnp.DiagonalSignedFragmentPublication
-import computability.border_vnp.CubeRouteCompleteSchedule
+import Computability.BorderVNP.DiagonalEmittedReportFrame
+import Computability.BorderVNP.DiagonalSignedFragmentPublication
+import Computability.BorderVNP.CubeRouteCompleteSchedule
 
 /-! # Compacted row count of the same returned writer and report -/
 

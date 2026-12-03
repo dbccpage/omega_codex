@@ -1,6 +1,6 @@
-import hierarchy.DescentRotorPrivateFields
-import hierarchy.DescentResetHeaderGeometry
-import hierarchy.DescentReentryCommonBlocks
+import Hierarchy.DescentRotorPrivateFields
+import Hierarchy.DescentResetHeaderGeometry
+import Hierarchy.DescentReentryCommonBlocks
 
 namespace OAI
 /-! # Numerical private rotor headers on the genuine reentered graph -/

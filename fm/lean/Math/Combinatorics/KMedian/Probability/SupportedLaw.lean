@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.probability.FiniteJoint
+import Combinatorics.KMedian.Probability.FiniteJoint
 
 namespace OAI
 

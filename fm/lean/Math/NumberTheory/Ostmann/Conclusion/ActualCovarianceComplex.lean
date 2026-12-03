@@ -1,4 +1,4 @@
-import number_theory.ostmann.conclusion.ActualCovariance
+import NumberTheory.Ostmann.Conclusion.ActualCovariance
 
 namespace OAI
 

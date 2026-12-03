@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular.CupClosedSections
-import algebraic_geometry.abelian_moduli.reference_family.regular.CupRefinement
-import algebraic_geometry.abelian_moduli.reference_family.finite.AlternatingSum
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.CupClosedSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.CupRefinement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.AlternatingSum
 
 /-! # Cup Cech Class -/
 

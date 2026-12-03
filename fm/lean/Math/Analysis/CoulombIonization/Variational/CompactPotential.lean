@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.Radial
-import analysis.coulomb_ionization.variational.SpinFinite
+import Analysis.CoulombIonization.RadialBounds.Radial
+import Analysis.CoulombIonization.Variational.SpinFinite
 
 namespace OAI
 

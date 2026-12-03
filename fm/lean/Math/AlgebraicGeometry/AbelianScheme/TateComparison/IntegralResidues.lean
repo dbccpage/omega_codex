@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.RationalCompletion
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitAction
+import AlgebraicGeometry.AbelianScheme.TateComparison.RationalCompletion
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitAction
 
 /-! # Integral Residues -/
 

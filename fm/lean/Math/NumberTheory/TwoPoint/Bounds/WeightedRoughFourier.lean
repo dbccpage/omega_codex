@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.RoughSieveCounts
+import NumberTheory.TwoPoint.Bounds.RoughSieveCounts
 
 namespace OAI
 

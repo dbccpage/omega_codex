@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.polynomial.RegularSequence
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Polynomial.RegularSequence
 import Mathlib.Algebra.MvPolynomial.Equiv
 
 /-! # Graph Sequence -/

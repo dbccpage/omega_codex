@@ -1,4 +1,4 @@
-import computability.border_vnp.BranchIncidencePowers
+import Computability.BorderVNP.BranchIncidencePowers
 import Mathlib.Algebra.BigOperators.Ring.Finset
 
 /-!

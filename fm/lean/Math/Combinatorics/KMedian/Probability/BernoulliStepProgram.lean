@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.programs.DependentSparseProgram
-import combinatorics.k_median.probability.BernoulliListOperations
+import Combinatorics.KMedian.Programs.DependentSparseProgram
+import Combinatorics.KMedian.Probability.BernoulliListOperations
 
 namespace OAI
 

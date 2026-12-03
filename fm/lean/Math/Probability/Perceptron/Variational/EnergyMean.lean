@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.pressure.KernelEnergyConcentration
-import probability.perceptron.variational.AnnealedIBP
+import Probability.Perceptron.Pressure.KernelEnergyConcentration
+import Probability.Perceptron.Variational.AnnealedIBP
 
 namespace OAI
 

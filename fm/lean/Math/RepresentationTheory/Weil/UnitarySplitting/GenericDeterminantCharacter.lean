@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.Generic
-import representation_theory.weil.unitary_splitting.TensorUnitary
+import RepresentationTheory.Weil.UnitarySplitting.Generic
+import RepresentationTheory.Weil.UnitarySplitting.TensorUnitary
 
 /-! # Generic Determinant Character -/
 

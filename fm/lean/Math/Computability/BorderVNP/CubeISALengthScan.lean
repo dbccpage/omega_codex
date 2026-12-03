@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISALengthCode
+import Computability.BorderVNP.CubeISALengthCode
 
 /-! # Executing the read-only scans at finite word width -/
 

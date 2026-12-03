@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryDegreeRing
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryConstruct
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryDegreeRing
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryConstruct
 
 namespace OAI.Algorithms
 

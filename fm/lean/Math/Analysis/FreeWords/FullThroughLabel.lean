@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.FreeWords
-import analysis.free_words.ThroughLabel
+import Analysis.FreeWords.FreeWords
+import Analysis.FreeWords.ThroughLabel
 
 namespace OAI
 

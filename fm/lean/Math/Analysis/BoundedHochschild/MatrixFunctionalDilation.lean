@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.CompletelyPositiveCompression
-import analysis.bounded_hochschild.MatrixScalarColumns
-import analysis.naimark.Basic
+import Analysis.BoundedHochschild.CompletelyPositiveCompression
+import Analysis.BoundedHochschild.MatrixScalarColumns
+import Analysis.Naimark.Basic
 
 namespace OAI
 

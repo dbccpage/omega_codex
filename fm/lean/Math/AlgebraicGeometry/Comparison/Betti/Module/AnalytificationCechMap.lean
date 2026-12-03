@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.module.AnalytificationAdditiveUnit
-import algebraic_geometry.comparison.betti.AdditiveCechImage
+import AlgebraicGeometry.Comparison.Betti.Module.AnalytificationAdditiveUnit
+import AlgebraicGeometry.Comparison.Betti.AdditiveCechImage
 
 /-! # Analytification Cech Map -/
 

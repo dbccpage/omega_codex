@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.encoding.SparseLaw
-import computability.max_cut.games.RawMapLaw
+import Computability.MaxCut.Encoding.SparseLaw
+import Computability.MaxCut.Games.RawMapLaw
 
 namespace OAI
 

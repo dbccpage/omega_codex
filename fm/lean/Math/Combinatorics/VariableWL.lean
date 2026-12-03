@@ -1,1 +1,1 @@
-import combinatorics.variable_wl.Completeness
+import Combinatorics.VariableWL.Completeness

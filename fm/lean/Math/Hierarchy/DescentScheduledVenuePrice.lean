@@ -1,7 +1,7 @@
-import hierarchy.DescentResetSelectedVenueWork
-import hierarchy.DescentResetVenueDatePrice
-import hierarchy.DescentCalibratedIncomingVolume
-import hierarchy.DescentScheduledResetChart
+import Hierarchy.DescentResetSelectedVenueWork
+import Hierarchy.DescentResetVenueDatePrice
+import Hierarchy.DescentCalibratedIncomingVolume
+import Hierarchy.DescentScheduledResetChart
 
 namespace OAI
 /-! Complete outgoing price at the reset's physical private pitch and its genuine

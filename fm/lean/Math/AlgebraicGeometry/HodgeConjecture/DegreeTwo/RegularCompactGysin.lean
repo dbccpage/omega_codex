@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SourceGysinIntrinsicAdjunction
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicGysinAdjunction
-import algebraic_geometry.hodge_conjecture.degree_two.RegularTopGysin
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SourceGysinIntrinsicAdjunction
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicGysinAdjunction
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RegularTopGysin
 
 /-! # Regular Compact Gysin -/
 

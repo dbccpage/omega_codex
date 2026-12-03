@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.BlockBaseChange
-import algebraic_geometry.isogenies.neighbor_counting.BlockSourceIso
-import algebraic_geometry.isogenies.neighbor_counting.PointDataSpecialization
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OperatorSpecification
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.BlockBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.BlockSourceIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.PointDataSpecialization
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OperatorSpecification
 
 /-! # Geometric Block Iso -/
 

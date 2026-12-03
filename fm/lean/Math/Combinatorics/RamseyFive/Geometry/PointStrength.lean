@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.geometry.LocalLines
-import combinatorics.ramsey_five.probability.OwnFraction
-import combinatorics.ramsey_five.geometry.RadialLabel
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Geometry.LocalLines
+import Combinatorics.RamseyFive.Probability.OwnFraction
+import Combinatorics.RamseyFive.Geometry.RadialLabel
 
 namespace OAI
 

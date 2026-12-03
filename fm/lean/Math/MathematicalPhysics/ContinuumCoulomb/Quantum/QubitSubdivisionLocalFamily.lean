@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitSubdivisionDecomposition
-import mathematical_physics.continuum_coulomb.quantum.QubitThirdLocality
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitSubdivisionDecomposition
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitThirdLocality
 
 namespace OAI
 

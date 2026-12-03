@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.NaturalTotalCoefficient
-import number_theory.padic_hodge.geometric_comparison.TotalCoefficientComposition
+import NumberTheory.PadicHodge.GeometricComparison.NaturalTotalCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.TotalCoefficientComposition
 
 /-! # Natural Total Chain -/
 

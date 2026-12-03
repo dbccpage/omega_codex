@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceCanonicalPair
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceCanonicalPair
 
 namespace OAI
 

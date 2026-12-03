@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.AngularMoment
-import measure_theory.falconer_completion.graphs.GraphFiniteDirectEstimate
+import MeasureTheory.FalconerCompletion.Graphs.AngularMoment
+import MeasureTheory.FalconerCompletion.Graphs.GraphFiniteDirectEstimate
 
 namespace OAI
 

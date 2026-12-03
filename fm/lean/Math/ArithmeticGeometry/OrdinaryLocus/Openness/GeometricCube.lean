@@ -1,11 +1,11 @@
-import arithmetic_geometry.ordinary_locus.openness.ConstantProductPicardDescent
-import arithmetic_geometry.ordinary_locus.openness.PointedConstantProductCube
-import arithmetic_geometry.ordinary_locus.openness.ProperPointLifting
-import arithmetic_geometry.ordinary_locus.openness.PicardModificationDescent
-import algebraic_geometry.quotients.finite_descent.GeometricChowModification
-import algebraic_geometry.quotients.finite_descent.AbelianGeometric
-import algebraic_geometry.quotients.finite_descent.GroupAffine
-import algebraic_geometry.quotients.finite_descent.TensorSection
+import ArithmeticGeometry.OrdinaryLocus.Openness.ConstantProductPicardDescent
+import ArithmeticGeometry.OrdinaryLocus.Openness.PointedConstantProductCube
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProperPointLifting
+import ArithmeticGeometry.OrdinaryLocus.Openness.PicardModificationDescent
+import AlgebraicGeometry.Quotients.FiniteDescent.GeometricChowModification
+import AlgebraicGeometry.Quotients.FiniteDescent.AbelianGeometric
+import AlgebraicGeometry.Quotients.FiniteDescent.GroupAffine
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorSection
 
 /-! # Geometric Cube -/
 

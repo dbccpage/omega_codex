@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.SimultaneousOrthonormalEigenbasis
+import NumberTheory.ArithmeticGroups.Lattices.SimultaneousOrthonormalEigenbasis
 
 /-! # Invariant Symmetric Eigenspaces -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveEvaluatorAdvicePackSweep
+import Computability.VPVNP.LiveEvaluatorAdvicePackSweep
 
 /-!
 # Advice packing as a linkable stage

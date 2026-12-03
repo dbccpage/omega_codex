@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.conclusions.JacobsthalProgressionLength
+import NumberTheory.Jacobsthal.Conclusions.JacobsthalProgressionLength
 
 namespace OAI
 

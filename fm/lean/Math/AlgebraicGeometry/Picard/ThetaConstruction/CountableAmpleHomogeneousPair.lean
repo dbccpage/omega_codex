@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.CountableAmpleLine
-import algebraic_geometry.picard.theta_construction.FieldHomogeneityBaseChange
-import algebraic_geometry.picard.theta_construction.FieldHomogeneityFamilyMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.AffinePullback
+import AlgebraicGeometry.Picard.ThetaConstruction.CountableAmpleLine
+import AlgebraicGeometry.Picard.ThetaConstruction.FieldHomogeneityBaseChange
+import AlgebraicGeometry.Picard.ThetaConstruction.FieldHomogeneityFamilyMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.AffinePullback
 
 /-! # Countable Ample Homogeneous Pair -/
 

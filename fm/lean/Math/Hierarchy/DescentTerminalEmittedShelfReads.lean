@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalEmitterInputFrames
-import hierarchy.DescentTerminalBookedGates
-import hierarchy.DescentTerminalChipTapes
-import hierarchy.DescentTerminalPackedLeafRAM
+import Hierarchy.DescentTerminalEmitterInputFrames
+import Hierarchy.DescentTerminalBookedGates
+import Hierarchy.DescentTerminalChipTapes
+import Hierarchy.DescentTerminalPackedLeafRAM
 
 namespace OAI
 /-! # Projection of real issued banks out of the complete terminal emitter -/

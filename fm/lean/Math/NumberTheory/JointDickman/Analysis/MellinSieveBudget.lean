@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.MellinPrimeSamplingArithmetic
+import NumberTheory.JointDickman.Analysis.MellinPrimeSamplingArithmetic
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

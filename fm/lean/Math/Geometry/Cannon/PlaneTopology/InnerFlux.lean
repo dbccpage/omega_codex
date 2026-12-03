@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.Crossing
-import geometry.cannon.circle_packing.Cycle
+import Geometry.Cannon.PlaneTopology.Crossing
+import Geometry.Cannon.CirclePacking.Cycle
 
 namespace OAI
 

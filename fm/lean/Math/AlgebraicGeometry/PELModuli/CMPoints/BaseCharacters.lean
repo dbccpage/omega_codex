@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.CharacterRetracts
-import algebraic_geometry.abelian_scheme.cartier_duality.AffinePullback
-import algebraic_geometry.group_schemes.LikeCharacters
+import AlgebraicGeometry.PELModuli.CMPoints.CharacterRetracts
+import AlgebraicGeometry.AbelianScheme.CartierDuality.AffinePullback
+import AlgebraicGeometry.GroupSchemes.LikeCharacters
 
 /-! # Base Characters -/
 

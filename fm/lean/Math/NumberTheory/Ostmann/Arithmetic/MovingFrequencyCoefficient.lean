@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingGuardedDirectRecursion
-import number_theory.ostmann.construction.ScheduledFrequencyHistory
+import NumberTheory.Ostmann.Arithmetic.MovingGuardedDirectRecursion
+import NumberTheory.Ostmann.Construction.ScheduledFrequencyHistory
 
 namespace OAI
 

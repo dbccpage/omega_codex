@@ -1,4 +1,4 @@
-import probability.sle.geometry.StableTraceAvoidance
+import Probability.SLE.Geometry.StableTraceAvoidance
 
 namespace OAI
 

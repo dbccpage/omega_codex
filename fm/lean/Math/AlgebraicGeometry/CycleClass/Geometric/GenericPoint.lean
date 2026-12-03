@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.CycleSupports
+import AlgebraicGeometry.Foundations.Scheme.CycleSupports
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
 

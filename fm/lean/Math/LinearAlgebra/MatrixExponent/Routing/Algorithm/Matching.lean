@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.routing.algorithm.Computability
-import linear_algebra.matrix_exponent.routing.algorithm.Split
-import linear_algebra.matrix_exponent.coloring.Edges
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Computability
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Split
+import LinearAlgebra.MatrixExponent.Coloring.Edges
 
 /-!
 # Matching a regular graph by repeated halving

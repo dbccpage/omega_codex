@@ -1,8 +1,8 @@
-import analysis.differential_forms.manifold.SheafDeRham
-import analysis.differential_forms.manifold.CechAugmentation
-import analysis.differential_forms.manifold.CechLocallyFinite
-import algebraic_topology.de_rham.comparison.CechDoubleComplexFunctor
-import algebraic_topology.de_rham.comparison.DoubleComplexComparison
+import Analysis.DifferentialForms.Manifold.SheafDeRham
+import Analysis.DifferentialForms.Manifold.CechAugmentation
+import Analysis.DifferentialForms.Manifold.CechLocallyFinite
+import AlgebraicTopology.DeRham.Comparison.CechDoubleComplexFunctor
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexComparison
 
 /-! # Cech De Rham -/
 

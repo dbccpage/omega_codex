@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.AdelicTensorDensity
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.CoefficientPadic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PadicEmbeddingPlace
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AdelicTensorDensity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.CoefficientPadic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PadicEmbeddingPlace
 
 /-! # Scalar Embedding -/
 

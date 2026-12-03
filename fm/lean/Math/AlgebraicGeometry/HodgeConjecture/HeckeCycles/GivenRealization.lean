@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Realization
-import representation_theory.theta.geometric.TateComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Realization
+import RepresentationTheory.Theta.Geometric.TateComparison
 
 /-! # Given Realization -/
 

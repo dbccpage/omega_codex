@@ -4,15 +4,15 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Chris Birkbeck
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.TwistCechHigher
-import algebraic_geometry.sheaf_cohomology.projective.NegativeQuotient
-import algebraic_geometry.sheaf_cohomology.projective.SingletonTwistFiniteness
-import algebraic_geometry.sheaf_cohomology.projective.FiniteHomologySequence
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechExact
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechFunctor
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechPushforward
-import algebraic_geometry.sheaf_cohomology.projective.Quasicoherent
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleFinitePresentation
+import AlgebraicGeometry.SheafCohomology.Projective.TwistCechHigher
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeQuotient
+import AlgebraicGeometry.SheafCohomology.Projective.SingletonTwistFiniteness
+import AlgebraicGeometry.SheafCohomology.Projective.FiniteHomologySequence
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechExact
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechFunctor
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechPushforward
+import AlgebraicGeometry.SheafCohomology.Projective.Quasicoherent
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleFinitePresentation
 
 /-! # Twist Cech Finite -/
 

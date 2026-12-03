@@ -1,5 +1,5 @@
-import algebraic_geometry.surface_cones.GradedCompletion
-import algebraic_geometry.surface_cones.KummerCompletedBlowup
+import AlgebraicGeometry.SurfaceCones.GradedCompletion
+import AlgebraicGeometry.SurfaceCones.KummerCompletedBlowup
 
 namespace OAI
 

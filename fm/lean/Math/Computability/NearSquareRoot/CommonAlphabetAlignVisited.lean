@@ -1,6 +1,6 @@
-import computability.near_square_root.CommonAlphabetAlignRewind
-import computability.near_square_root.CommonAlphabetAlignRun
-import computability.near_square_root.CommonAlphabetAlignSpace
+import Computability.NearSquareRoot.CommonAlphabetAlignRewind
+import Computability.NearSquareRoot.CommonAlphabetAlignRun
+import Computability.NearSquareRoot.CommonAlphabetAlignSpace
 
 /-! # Distinct physical space for the folded output-position wrapper -/
 

@@ -1,6 +1,6 @@
 import Mathlib.Analysis.InnerProductSpace.Calculus
-import number_theory.ostmann.SharpSieveEnergy
-import number_theory.ostmann.SharpSieveSampling
+import NumberTheory.Ostmann.SharpSieveEnergy
+import NumberTheory.Ostmann.SharpSieveSampling
 
 namespace OAI
 

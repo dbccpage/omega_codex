@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.calculus.NormSmulRightId
-import analysis.matrix_signing.potential.Line
-import analysis.matrix_signing.potential.Energy
-import analysis.matrix_signing.arithmetic.MixedYoungBound
+import Analysis.MatrixSigning.Calculus.NormSmulRightId
+import Analysis.MatrixSigning.Potential.Line
+import Analysis.MatrixSigning.Potential.Energy
+import Analysis.MatrixSigning.Arithmetic.MixedYoungBound
 
 namespace OAI
 

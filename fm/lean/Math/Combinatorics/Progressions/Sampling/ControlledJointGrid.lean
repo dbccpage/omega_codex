@@ -1,6 +1,6 @@
-import combinatorics.progressions.lattices.ResidueCoefficientFamily
-import combinatorics.progressions.probability.CoefficientDeckDensityLawCongruence
-import combinatorics.progressions.probability.SmallTensorDensityError
+import Combinatorics.Progressions.Lattices.ResidueCoefficientFamily
+import Combinatorics.Progressions.Probability.CoefficientDeckDensityLawCongruence
+import Combinatorics.Progressions.Probability.SmallTensorDensityError
 
 namespace OAI
 

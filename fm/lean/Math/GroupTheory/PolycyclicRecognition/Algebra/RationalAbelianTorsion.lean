@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RationalAbelianRank
-import group_theory.polycyclic_recognition.finiteness.RationalZeroCoefficientHomology
+import GroupTheory.PolycyclicRecognition.Algebra.RationalAbelianRank
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalZeroCoefficientHomology
 import Mathlib.RingTheory.Localization.BaseChange
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceTreeVertexMoment
+import Analysis.LipschitzHilbert.Trees.SourceTreeVertexMoment
 
 namespace OAI
 

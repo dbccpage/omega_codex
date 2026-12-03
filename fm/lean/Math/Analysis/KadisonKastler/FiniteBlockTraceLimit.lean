@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteBlockPartition
+import Analysis.KadisonKastler.FiniteBlockPartition
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

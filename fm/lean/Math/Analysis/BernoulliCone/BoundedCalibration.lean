@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.ExteriorCalibration
+import Analysis.BernoulliCone.ExteriorCalibration
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.ProbePositiveWord
-import topology.artin_groups.harmonic.FrameFamilyCapTop
+import Topology.ArtinGroups.Harmonic.ProbePositiveWord
+import Topology.ArtinGroups.Harmonic.FrameFamilyCapTop
 
 namespace OAI
 

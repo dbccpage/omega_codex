@@ -1,4 +1,4 @@
-import algebra.determinantal.SchurLifts
+import Algebra.Determinantal.SchurLifts
 
 namespace OAI
 

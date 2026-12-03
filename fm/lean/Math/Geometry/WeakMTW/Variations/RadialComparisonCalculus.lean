@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.variations.HessianNull
-import geometry.weak_mtw.variations.MajorantHessian
-import geometry.weak_mtw.variations.GeneratingFocalCalculus
+import Geometry.WeakMTW.Variations.HessianNull
+import Geometry.WeakMTW.Variations.MajorantHessian
+import Geometry.WeakMTW.Variations.GeneratingFocalCalculus
 
 namespace OAI
 

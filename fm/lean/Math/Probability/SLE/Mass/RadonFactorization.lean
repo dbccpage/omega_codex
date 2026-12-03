@@ -1,6 +1,6 @@
-import probability.sle.mass.RadonApproximationList
-import probability.sle.mass.RawRadonLimit
-import probability.sle.mass.RadonTestDetermines
+import Probability.SLE.Mass.RadonApproximationList
+import Probability.SLE.Mass.RawRadonLimit
+import Probability.SLE.Mass.RadonTestDetermines
 import Mathlib.MeasureTheory.Function.FactorsThrough
 
 namespace OAI

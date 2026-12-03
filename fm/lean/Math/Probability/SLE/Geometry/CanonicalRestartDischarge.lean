@@ -1,5 +1,5 @@
-import probability.sle.gauge.GaugeGrowthDischarge
-import probability.sle.mass.CanonicalMassImageRestart
+import Probability.SLE.Gauge.GaugeGrowthDischarge
+import Probability.SLE.Mass.CanonicalMassImageRestart
 
 namespace OAI
 

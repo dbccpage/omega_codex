@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveGaussEvaluationPeriodic
+import NumberTheory.Ostmann.QuadraticSieveGaussEvaluationPeriodic
 
 namespace OAI
 

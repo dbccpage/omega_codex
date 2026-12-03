@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.CoefficientCriterion
-import algebraic_geometry.comparison.betti.holomorphic.DeRhamComplex
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.CoefficientCriterion
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.DeRhamComplex
 
 /-! # Chart Coefficients -/
 

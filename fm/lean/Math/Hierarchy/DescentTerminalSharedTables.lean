@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalRowStorage
-import hierarchy.DescentTerminalChronologicalBooks
-import hierarchy.DescentTerminalPositionAlphabet
-import hierarchy.DescentTerminalPrintedFields
+import Hierarchy.DescentTerminalRowStorage
+import Hierarchy.DescentTerminalChronologicalBooks
+import Hierarchy.DescentTerminalPositionAlphabet
+import Hierarchy.DescentTerminalPrintedFields
 
 namespace OAI
 /-! # Literal decoder and scalar-key widths on the common terminal page -/

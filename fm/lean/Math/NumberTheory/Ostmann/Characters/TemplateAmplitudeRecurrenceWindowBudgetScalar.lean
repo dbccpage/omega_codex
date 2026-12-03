@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.HigherBiasSourceGaps
-import number_theory.ostmann.characters.HistoryFrequencyBudgetBasic
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWindowsTargets
+import NumberTheory.Ostmann.Characters.HigherBiasSourceGaps
+import NumberTheory.Ostmann.Characters.HistoryFrequencyBudgetBasic
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWindowsTargets
 
 namespace OAI
 

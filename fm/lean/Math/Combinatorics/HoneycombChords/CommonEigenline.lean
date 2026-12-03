@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.ClosedFusion
-import combinatorics.honeycomb_chords.StripExhaustion
+import Combinatorics.HoneycombChords.ClosedFusion
+import Combinatorics.HoneycombChords.StripExhaustion
 
 namespace OAI
 

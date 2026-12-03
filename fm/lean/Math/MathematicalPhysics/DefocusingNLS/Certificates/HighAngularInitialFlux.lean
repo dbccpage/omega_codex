@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.certificates.HighAngularArcFluxSign
-import mathematical_physics.defocusing_nls.certificates.HighAngularBoundaryFlux
-import mathematical_physics.defocusing_nls.certificates.FreeMatching
+import MathematicalPhysics.DefocusingNLS.Certificates.HighAngularArcFluxSign
+import MathematicalPhysics.DefocusingNLS.Certificates.HighAngularBoundaryFlux
+import MathematicalPhysics.DefocusingNLS.Certificates.FreeMatching
 
 namespace OAI
 

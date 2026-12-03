@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.cartier.IdealBundle
-import algebraic_geometry.divisors.line_bundles.RegularRingEquiv
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealBundle
+import AlgebraicGeometry.Divisors.LineBundles.RegularRingEquiv
 
 /-! # Ideal Affine Cover -/
 

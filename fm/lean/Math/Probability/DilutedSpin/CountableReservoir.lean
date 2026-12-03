@@ -1,4 +1,4 @@
-import probability.diluted_spin.HeterogeneousMarks
+import Probability.DilutedSpin.HeterogeneousMarks
 
 namespace OAI
 

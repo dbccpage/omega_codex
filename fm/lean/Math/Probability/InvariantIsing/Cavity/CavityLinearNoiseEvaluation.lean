@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityLabeledRootPair
-import probability.invariant_ising.cavity.CavityLinearIntegrability
-import probability.invariant_ising.cavity.CavityRootedTestMean
+import Probability.InvariantIsing.Cavity.CavityLabeledRootPair
+import Probability.InvariantIsing.Cavity.CavityLinearIntegrability
+import Probability.InvariantIsing.Cavity.CavityRootedTestMean
 
 namespace OAI
 

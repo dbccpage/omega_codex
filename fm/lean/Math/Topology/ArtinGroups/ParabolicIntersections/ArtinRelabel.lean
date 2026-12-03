@@ -1,6 +1,6 @@
-import topology.artin_groups.harmonic.RestrictedArtinHom
-import topology.artin_groups.coxeter.AltListMap
-import topology.artin_groups.coxeter.AlternatingLiftProd
+import Topology.ArtinGroups.Harmonic.RestrictedArtinHom
+import Topology.ArtinGroups.Coxeter.AltListMap
+import Topology.ArtinGroups.Coxeter.AlternatingLiftProd
 
 namespace OAI
 

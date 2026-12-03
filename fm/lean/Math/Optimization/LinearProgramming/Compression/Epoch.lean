@@ -1,9 +1,9 @@
-import optimization.linear_programming.compression.AffineValue
-import optimization.linear_programming.compression.BitBudget
-import optimization.linear_programming.compression.CommitCap
-import optimization.linear_programming.compression.FiberProjection
-import optimization.linear_programming.compression.ProjectionSmallPoint
-import optimization.linear_programming.compression.Representatives
+import Optimization.LinearProgramming.Compression.AffineValue
+import Optimization.LinearProgramming.Compression.BitBudget
+import Optimization.LinearProgramming.Compression.CommitCap
+import Optimization.LinearProgramming.Compression.FiberProjection
+import Optimization.LinearProgramming.Compression.ProjectionSmallPoint
+import Optimization.LinearProgramming.Compression.Representatives
 
 /-! One generator commitment for every successful request that can occur in a run.
 The budget, and hence the committed vector, are fixed before the choice of the family

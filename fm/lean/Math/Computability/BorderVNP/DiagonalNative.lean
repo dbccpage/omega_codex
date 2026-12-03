@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSubstitution
-import computability.border_vnp.TeamClockedProgram
+import Computability.BorderVNP.DiagonalSubstitution
+import Computability.BorderVNP.TeamClockedProgram
 
 /-!
 # The physical program in the signed contraction

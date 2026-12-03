@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteProcessorRowSupply
-import computability.border_vnp.TeamSiteProcessorRowReadout
+import Computability.BorderVNP.TeamSiteProcessorRowSupply
+import Computability.BorderVNP.TeamSiteProcessorRowReadout
 
 /-! # Native certificates for the complete signed physical processor
 

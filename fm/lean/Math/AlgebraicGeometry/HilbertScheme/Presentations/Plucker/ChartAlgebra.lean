@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.plucker.ChartPoints
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.ChartPresentation
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.QuotientPoints
+import AlgebraicGeometry.HilbertScheme.Presentations.Plucker.ChartPoints
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.ChartPresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.QuotientPoints
 
 /-! # Chart Algebra -/
 

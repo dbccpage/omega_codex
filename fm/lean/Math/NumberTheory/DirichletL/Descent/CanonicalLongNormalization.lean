@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.CanonicalLongSource
-import number_theory.dirichlet_l.descent.GeneratorTransport
-import number_theory.dirichlet_l.descent.SecondNormalizedEnergy
+import NumberTheory.DirichletL.Descent.CanonicalLongSource
+import NumberTheory.DirichletL.Descent.GeneratorTransport
+import NumberTheory.DirichletL.Descent.SecondNormalizedEnergy
 
 namespace OAI
 

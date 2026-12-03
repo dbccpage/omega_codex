@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.augmented.CyclesExactFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Augmented.CyclesExactFunctor
 
 /-! # Short Cycles Exact Functor -/
 

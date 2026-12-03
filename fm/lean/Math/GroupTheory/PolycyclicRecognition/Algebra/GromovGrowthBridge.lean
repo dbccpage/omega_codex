@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.GromovInput
+import GroupTheory.PolycyclicRecognition.Algebra.GromovInput
 import Gromov.PolynomialGrowth
 
 namespace OAI

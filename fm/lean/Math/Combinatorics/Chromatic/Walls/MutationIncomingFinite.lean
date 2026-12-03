@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.IncomingEquality
-import combinatorics.chromatic.walls.MutationSimpleIncoming
+import Combinatorics.Chromatic.Walls.IncomingEquality
+import Combinatorics.Chromatic.Walls.MutationSimpleIncoming
 
 namespace OAI
 

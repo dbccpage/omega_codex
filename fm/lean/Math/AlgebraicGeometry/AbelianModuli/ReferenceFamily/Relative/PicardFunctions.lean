@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.abelian.BaseChangeFunctionSheaf
-import algebraic_geometry.pel_moduli.integral_model.picard.ProductOpenCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.BaseChangeFunctionSheaf
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.ProductOpenCover
 
 /-! # Picard Functions -/
 

@@ -1,5 +1,5 @@
-import probability.sat_computability.DeletionMean
-import probability.sat_computability.DyadicBlocks
+import Probability.SATComputability.DeletionMean
+import Probability.SATComputability.DyadicBlocks
 
 namespace OAI
 

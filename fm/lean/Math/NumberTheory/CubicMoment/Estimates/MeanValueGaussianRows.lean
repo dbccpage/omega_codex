@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.MeanValueGaussianKernel
+import NumberTheory.CubicMoment.Estimates.MeanValueGaussianKernel
 import Mathlib.Algebra.Order.Field.GeomSum
 
 namespace OAI

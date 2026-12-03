@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineVertexPadding
-import combinatorics.independent_sets.machines.PhasePolynomial
+import Combinatorics.IndependentSets.Machines.MachineVertexPadding
+import Combinatorics.IndependentSets.Machines.PhasePolynomial
 
 namespace OAI
 

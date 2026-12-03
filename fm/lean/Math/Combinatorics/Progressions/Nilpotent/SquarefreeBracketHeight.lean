@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.SquarefreeBasisPermutation
+import Combinatorics.Progressions.Linear.SquarefreeBasisPermutation
 
 namespace OAI
 

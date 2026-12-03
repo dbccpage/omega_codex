@@ -1,9 +1,9 @@
 import Mathlib
-import algebraic_geometry.seshadri.configurations.RationalPoint
-import algebraic_geometry.seshadri.nodal.BranchDimension
-import algebraic_geometry.seshadri.intersection.SectionDimension
-import algebraic_geometry.seshadri.divisors.IntegralSectionIdeal
-import algebraic_geometry.seshadri.geometry.EtaleLowerDimension
+import AlgebraicGeometry.Seshadri.Configurations.RationalPoint
+import AlgebraicGeometry.Seshadri.Nodal.BranchDimension
+import AlgebraicGeometry.Seshadri.Intersection.SectionDimension
+import AlgebraicGeometry.Seshadri.Divisors.IntegralSectionIdeal
+import AlgebraicGeometry.Seshadri.Geometry.EtaleLowerDimension
 
 namespace OAI
 

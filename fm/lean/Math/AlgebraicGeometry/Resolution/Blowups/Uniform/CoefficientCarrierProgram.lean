@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.uniform.CarrierCommonAmbientProgram
-import algebraic_geometry.resolution.blowups.global_coefficient.CoefficientSheaf
+import AlgebraicGeometry.Resolution.Blowups.Uniform.CarrierCommonAmbientProgram
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.CoefficientSheaf
 
 /-! # Coefficient Carrier Program -/
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.WeakMatrixLimits
-import analysis.kadison_kastler.CompleteLinearLimits
-import analysis.kadison_kastler.Algebra
+import Analysis.KadisonKastler.WeakMatrixLimits
+import Analysis.KadisonKastler.CompleteLinearLimits
+import Analysis.KadisonKastler.Algebra
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.JoinedSimplex
-import number_theory.totient_asymptotic.PerturbationCost
-import number_theory.totient_asymptotic.CubeBoundary
+import NumberTheory.TotientAsymptotic.JoinedSimplex
+import NumberTheory.TotientAsymptotic.PerturbationCost
+import NumberTheory.TotientAsymptotic.CubeBoundary
 
 namespace OAI
 

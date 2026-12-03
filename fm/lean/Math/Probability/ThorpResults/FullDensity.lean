@@ -1,4 +1,4 @@
-import probability.thorp_results.UniformMoments
+import Probability.ThorpResults.UniformMoments
 
 namespace OAI
 

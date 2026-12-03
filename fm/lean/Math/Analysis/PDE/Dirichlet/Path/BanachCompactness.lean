@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.path.BanachSubsequence
-import analysis.pde.dirichlet.path.LimitData
+import Analysis.PDE.Dirichlet.Path.BanachSubsequence
+import Analysis.PDE.Dirichlet.Path.LimitData
 
 open Set Module Filter
 open scoped Topology BoundedContinuousFunction Matrix.Norms.Elementwise ComplexOrder

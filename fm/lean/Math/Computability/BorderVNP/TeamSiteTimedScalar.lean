@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamSiteTimedDictionary
-import computability.border_vnp.TeamContractionGeneralLeaves
-import computability.border_vnp.TeamSiteTimedNativeValue
+import Computability.BorderVNP.TeamSiteTimedDictionary
+import Computability.BorderVNP.TeamContractionGeneralLeaves
+import Computability.BorderVNP.TeamSiteTimedNativeValue
 
 /-! # Integer contraction of physical timed teams from their local row laws -/
 

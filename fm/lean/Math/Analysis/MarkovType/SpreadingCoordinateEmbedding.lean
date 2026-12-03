@@ -1,5 +1,5 @@
-import analysis.markov_type.SpreadingLimitUniform
-import analysis.markov_type.SpreadingLimitEmbedding
+import Analysis.MarkovType.SpreadingLimitUniform
+import Analysis.MarkovType.SpreadingLimitEmbedding
 import Mathlib.Tactic.Ring
 
 namespace OAI

@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMProcessorLocalResult
-import computability.vpvnp.RAMProcessorCallCredit
-import computability.vpvnp.RAMProcessorSiteTests
-import computability.vpvnp.RAMTapeRecordBuffer
+import Computability.VPVNP.RAMProcessorLocalResult
+import Computability.VPVNP.RAMProcessorCallCredit
+import Computability.VPVNP.RAMProcessorSiteTests
+import Computability.VPVNP.RAMTapeRecordBuffer
 
 /-!
 # Shared stack bank of the physical burst-site controller

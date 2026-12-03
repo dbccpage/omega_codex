@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.MovingZeroFrequency
-import number_theory.ostmann.arithmetic.PairedScheduledNormBound
+import NumberTheory.Ostmann.ZeroDensity.MovingZeroFrequency
+import NumberTheory.Ostmann.Arithmetic.PairedScheduledNormBound
 
 namespace OAI
 

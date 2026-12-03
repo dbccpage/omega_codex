@@ -1,7 +1,7 @@
-import hierarchy.TraceReceiverMapReturn
-import hierarchy.TraceReceiverPreparationRoom
-import hierarchy.TraceReceiverDecodedTask
-import hierarchy.TraceResourceMount
+import Hierarchy.TraceReceiverMapReturn
+import Hierarchy.TraceReceiverPreparationRoom
+import Hierarchy.TraceReceiverDecodedTask
+import Hierarchy.TraceResourceMount
 
 namespace OAI
 /-! # The issued parent, final S18 amount totals and both gather cursor words -/

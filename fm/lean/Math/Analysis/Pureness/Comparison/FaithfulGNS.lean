@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.FaithfulTrace
+import Analysis.Pureness.Comparison.FaithfulTrace
 import Mathlib.Analysis.CStarAlgebra.GelfandNaimarkSegal
 import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 import Mathlib.Analysis.CStarAlgebra.Hom

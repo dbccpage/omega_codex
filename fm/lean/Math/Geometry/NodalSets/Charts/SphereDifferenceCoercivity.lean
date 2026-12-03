@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereFluxDifferenceExpansion
-import geometry.nodal_sets.coefficients.SphereCoefficientDifferenceBound
-import geometry.nodal_sets.elliptic.RealDifferenceCoercivity
+import Geometry.NodalSets.Charts.SphereFluxDifferenceExpansion
+import Geometry.NodalSets.Coefficients.SphereCoefficientDifferenceBound
+import Geometry.NodalSets.Elliptic.RealDifferenceCoercivity
 
 namespace OAI
 

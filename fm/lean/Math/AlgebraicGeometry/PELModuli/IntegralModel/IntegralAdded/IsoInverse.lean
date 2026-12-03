@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_added.Classification
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.Classification
 
 /-! # Iso Inverse -/
 

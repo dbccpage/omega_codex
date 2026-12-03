@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMRankGather
-import hierarchy.ProtocolRAMGeneratedWriteCheap
+import Hierarchy.ProtocolRAMRankGather
+import Hierarchy.ProtocolRAMGeneratedWriteCheap
 
 namespace OAI
 /-! # Work and opcode certificates of the row-gather pass shared by both native rankers -/

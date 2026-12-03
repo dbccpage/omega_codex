@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.ClassifyingSpacesFiniteExtensionGeometricFromProducts
+import GroupTheory.FiniteType.ClassifyingSpacesFiniteExtensionGeometricFromProducts
 
 namespace OAI
 

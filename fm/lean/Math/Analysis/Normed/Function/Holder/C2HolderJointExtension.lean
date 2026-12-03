@@ -1,6 +1,6 @@
-import analysis.normed.function.holder.C2HolderJointClosed
-import analysis.calculus.finite_extension.NormedSublevelExtension
-import analysis.pde.elliptic.boundary.LocalExtension
+import Analysis.Normed.Function.Holder.C2HolderJointClosed
+import Analysis.Calculus.FiniteExtension.NormedSublevelExtension
+import Analysis.PDE.Elliptic.Boundary.LocalExtension
 
 /-! A genuine global C² function representing a parameterized stored-jet
 family near one parameter value, on the entire closed physical domain. -/

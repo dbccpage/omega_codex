@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.CycleCount
+import Geometry.HyperbolicGroups.CycleCount
 
 namespace OAI
 

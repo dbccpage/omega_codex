@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.StationaryOppositePhase
+import MeasureTheory.Falconer.Angular.StationaryOppositePhase
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 
 namespace OAI

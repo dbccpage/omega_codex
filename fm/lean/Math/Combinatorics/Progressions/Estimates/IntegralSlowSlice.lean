@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.IntegerAffineRemainder
-import combinatorics.progressions.polynomial.PolynomialIntegerInputs
+import Combinatorics.Progressions.Lattices.IntegerAffineRemainder
+import Combinatorics.Progressions.Polynomial.PolynomialIntegerInputs
 
 namespace OAI
 

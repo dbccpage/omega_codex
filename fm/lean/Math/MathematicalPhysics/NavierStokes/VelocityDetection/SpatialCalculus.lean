@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.SpatialDTranslate
+import MathematicalPhysics.NavierStokes.VelocityDetection.SpatialDTranslate
 
 namespace OAI
 

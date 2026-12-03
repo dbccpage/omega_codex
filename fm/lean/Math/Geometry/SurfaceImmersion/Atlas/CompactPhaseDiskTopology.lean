@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.CircularDiskTopology
-import geometry.surface_immersion.atlas.SurfacePhaseCharts
+import Geometry.SurfaceImmersion.Primitive.CircularDiskTopology
+import Geometry.SurfaceImmersion.Atlas.SurfacePhaseCharts
 
 namespace OAI
 

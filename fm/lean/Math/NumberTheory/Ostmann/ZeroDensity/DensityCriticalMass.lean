@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityCriticalDetector
-import number_theory.ostmann.zero_density.DensityPackedProduct
+import NumberTheory.Ostmann.ZeroDensity.DensityCriticalDetector
+import NumberTheory.Ostmann.ZeroDensity.DensityPackedProduct
 
 namespace OAI
 

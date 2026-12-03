@@ -1,5 +1,5 @@
-import information_theory.boolean_noise.InverseRegularity
-import information_theory.boolean_noise.CurvatureBounds
+import InformationTheory.BooleanNoise.InverseRegularity
+import InformationTheory.BooleanNoise.CurvatureBounds
 
 namespace OAI
 

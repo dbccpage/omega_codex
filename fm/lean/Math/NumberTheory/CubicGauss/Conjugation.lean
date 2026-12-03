@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gauss.PrimeCharacters
-import number_theory.cubic_gram.Conjugation
+import NumberTheory.CubicGauss.PrimeCharacters
+import NumberTheory.CubicGram.Conjugation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.periodic_tiling.DirectionalLimits
-import geometry.periodic_tiling.DirectionalSlices
-import geometry.periodic_tiling.CosetPeriodicity
-import geometry.periodic_tiling.CosetParts
+import Geometry.PeriodicTiling.DirectionalLimits
+import Geometry.PeriodicTiling.DirectionalSlices
+import Geometry.PeriodicTiling.CosetPeriodicity
+import Geometry.PeriodicTiling.CosetParts
 import Mathlib.Tactic.Choose
 import Mathlib.Tactic.Ring
 

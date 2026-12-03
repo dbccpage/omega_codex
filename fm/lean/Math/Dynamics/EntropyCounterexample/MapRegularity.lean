@@ -1,6 +1,6 @@
-import dynamics.entropy_counterexample.Map
-import dynamics.entropy_counterexample.PredictionInput
-import dynamics.entropy_counterexample.LocalPredictionInput
+import Dynamics.EntropyCounterexample.Map
+import Dynamics.EntropyCounterexample.PredictionInput
+import Dynamics.EntropyCounterexample.LocalPredictionInput
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteMatrixFreeModel
+import Analysis.KadisonKastler.FiniteMatrixFreeModel
 
 namespace OAI
 

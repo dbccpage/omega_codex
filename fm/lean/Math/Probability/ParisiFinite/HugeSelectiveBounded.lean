@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.RotationAccuracy
+import Probability.ParisiFinite.RotationAccuracy
 
 namespace OAI
 

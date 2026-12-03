@@ -1,6 +1,6 @@
-import representation_theory.theta.CosetTests
-import representation_theory.theta.CosetPoisson
-import algebraic_geometry.complex_multiplication.ThetaCompletion
+import RepresentationTheory.Theta.CosetTests
+import RepresentationTheory.Theta.CosetPoisson
+import AlgebraicGeometry.ComplexMultiplication.ThetaCompletion
 
 /-! # Sparse -/
 

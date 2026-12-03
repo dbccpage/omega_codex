@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite.WholeFibers
-import algebraic_geometry.divisors.line_bundles.finite.ParentGraph
+import AlgebraicGeometry.Divisors.LineBundles.Finite.WholeFibers
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ParentGraph
 
 /-! # Parent Open Fibers -/
 

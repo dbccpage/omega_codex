@@ -1,5 +1,5 @@
-import analysis.nonexpansive.TransmittedSubtreeErrors
-import analysis.nonexpansive.TerminalSequence
+import Analysis.Nonexpansive.TransmittedSubtreeErrors
+import Analysis.Nonexpansive.TerminalSequence
 
 namespace OAI
 

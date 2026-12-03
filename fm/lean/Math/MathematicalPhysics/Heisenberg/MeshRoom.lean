@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.PeriodicCount
+import MathematicalPhysics.Heisenberg.PeriodicCount
 
 namespace OAI
 

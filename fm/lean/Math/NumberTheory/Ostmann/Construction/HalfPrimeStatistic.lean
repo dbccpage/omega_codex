@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.RegularInitialAmplitude
-import number_theory.ostmann.construction.BoundedWordStatistic
-import number_theory.ostmann.construction.WordCopyCoordinates
+import NumberTheory.Ostmann.Construction.RegularInitialAmplitude
+import NumberTheory.Ostmann.Construction.BoundedWordStatistic
+import NumberTheory.Ostmann.Construction.WordCopyCoordinates
 
 namespace OAI
 

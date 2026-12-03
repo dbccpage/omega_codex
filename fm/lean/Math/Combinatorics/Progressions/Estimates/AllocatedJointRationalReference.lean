@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.UniformSumCoordinates
-import combinatorics.progressions.lattices.AllocatedActualCRTRationalMarginal
+import Combinatorics.Progressions.Geometry.UniformSumCoordinates
+import Combinatorics.Progressions.Lattices.AllocatedActualCRTRationalMarginal
 
 namespace OAI
 

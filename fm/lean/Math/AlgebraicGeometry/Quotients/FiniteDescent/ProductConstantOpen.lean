@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.DetectedFrame
-import algebraic_geometry.quotients.finite_descent.ProductResidue
+import AlgebraicGeometry.Quotients.FiniteDescent.DetectedFrame
+import AlgebraicGeometry.Quotients.FiniteDescent.ProductResidue
 
 /-! # Product Constant Open -/
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.DoubleGaussianFixed
-import analysis.kadison_kastler.DoubleGaussianCovariance
-import analysis.kadison_kastler.GaussianInjective
+import Analysis.KadisonKastler.DoubleGaussianFixed
+import Analysis.KadisonKastler.DoubleGaussianCovariance
+import Analysis.KadisonKastler.GaussianInjective
 
 namespace OAI
 

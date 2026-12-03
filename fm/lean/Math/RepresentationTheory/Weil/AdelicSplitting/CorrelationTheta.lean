@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.CorrelationFamilies
-import representation_theory.weil.adelic_splitting.WeylMidpoint
+import RepresentationTheory.Weil.AdelicSplitting.CorrelationFamilies
+import RepresentationTheory.Weil.AdelicSplitting.WeylMidpoint
 
 /-! # Correlation Theta -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.HolomorphicExponentialFromLogarithm
-import arithmetic_geometry.descent.cm_variety.ChartEndomorphismDerivative
+import AlgebraicGeometry.PELModuli.CMPoints.HolomorphicExponentialFromLogarithm
+import ArithmeticGeometry.Descent.CMVariety.ChartEndomorphismDerivative
 
 /-! # Holomorphic Exponential Coordinates -/
 

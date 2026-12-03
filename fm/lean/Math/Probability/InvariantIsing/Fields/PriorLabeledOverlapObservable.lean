@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorLabeledDepthMean
-import probability.invariant_ising.cavity.CavityOverlapObservable
+import Probability.InvariantIsing.Fields.PriorLabeledDepthMean
+import Probability.InvariantIsing.Cavity.CavityOverlapObservable
 
 namespace OAI
 noncomputable section

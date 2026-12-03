@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.Geometry
+import RepresentationTheory.Theta.Geometric.Geometry
 import Mathlib.Analysis.Convex.Contractible
 import Mathlib.Topology.Homotopy.Lifting
 

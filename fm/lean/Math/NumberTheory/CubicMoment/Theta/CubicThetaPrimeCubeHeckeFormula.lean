@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeValuationSum
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeOppositeBranch
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeResidueComplement
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeValuationSum
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeOppositeBranch
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeResidueComplement
 
 namespace OAI
 

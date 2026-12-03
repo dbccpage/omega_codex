@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.SampledSurrogate
-import combinatorics.k_median_recovery.branching.SurrogateRealization
+import Combinatorics.KMedianRecovery.Branching.SampledSurrogate
+import Combinatorics.KMedianRecovery.Branching.SurrogateRealization
 
 namespace OAI
 

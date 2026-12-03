@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.godement.TotalQuasiIso
-import algebraic_geometry.comparison.betti.godement.TotalNaturality
-import algebraic_geometry.comparison.betti.FlasqueFiniteCoproduct
+import AlgebraicGeometry.Comparison.Betti.Godement.TotalQuasiIso
+import AlgebraicGeometry.Comparison.Betti.Godement.TotalNaturality
+import AlgebraicGeometry.Comparison.Betti.FlasqueFiniteCoproduct
 
 /-! # Total Flasque -/
 

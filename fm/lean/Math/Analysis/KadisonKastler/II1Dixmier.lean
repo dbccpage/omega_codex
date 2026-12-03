@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.TracialDixmierConclusion
-import analysis.kadison_kastler.FiniteAverageRepresentation
-import analysis.kadison_kastler.ScalarOrbitClosure
-import analysis.kadison_kastler.ConcreteTraceHilbert
-import analysis.factor_generation.TraceTransport
+import Analysis.KadisonKastler.TracialDixmierConclusion
+import Analysis.KadisonKastler.FiniteAverageRepresentation
+import Analysis.KadisonKastler.ScalarOrbitClosure
+import Analysis.KadisonKastler.ConcreteTraceHilbert
+import Analysis.FactorGeneration.TraceTransport
 
 namespace OAI
 

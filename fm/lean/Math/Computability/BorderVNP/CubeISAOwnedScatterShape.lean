@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAOwnedVertexCallback
-import computability.border_vnp.CubeScatterPacket
-import computability.border_vnp.RoutingISATableEvents
+import Computability.BorderVNP.CubeISAOwnedVertexCallback
+import Computability.BorderVNP.CubeScatterPacket
+import Computability.BorderVNP.RoutingISATableEvents
 
 /-! # Reading the selected cube packet and its owner before scattering -/
 

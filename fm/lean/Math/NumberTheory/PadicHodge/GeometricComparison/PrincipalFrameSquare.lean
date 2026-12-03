@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.PrincipalFrameComplex
-import number_theory.padic_hodge.geometric_comparison.crystalline.FrameRingPullback
+import NumberTheory.PadicHodge.GeometricComparison.PrincipalFrameComplex
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.FrameRingPullback
 
 /-! # Principal Frame Square -/
 

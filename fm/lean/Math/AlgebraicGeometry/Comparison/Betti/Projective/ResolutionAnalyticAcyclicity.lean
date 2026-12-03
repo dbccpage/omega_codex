@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective.NegativePowerSums
-import algebraic_geometry.sheaf_cohomology.projective.ComplexResolutionTerminal
+import AlgebraicGeometry.Comparison.Betti.Projective.NegativePowerSums
+import AlgebraicGeometry.SheafCohomology.Projective.ComplexResolutionTerminal
 
 /-! # Resolution Analytic Acyclicity -/
 

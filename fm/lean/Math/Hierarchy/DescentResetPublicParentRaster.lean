@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPublicParentRead
-import hierarchy.DescentResetCompactSourceTicket
-import hierarchy.DescentResetContactShapePayload
+import Hierarchy.DescentResetPublicParentRead
+import Hierarchy.DescentResetCompactSourceTicket
+import Hierarchy.DescentResetContactShapePayload
 
 namespace OAI
 /-! # Active and empty rectangular candidate words on the physical public shelves -/

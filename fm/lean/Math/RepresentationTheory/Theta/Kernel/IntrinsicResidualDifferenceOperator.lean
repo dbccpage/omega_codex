@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicResidualMultiplier
-import representation_theory.theta.kernel.LinearOperatorFixedLevel
-import representation_theory.theta.kernel.IntrinsicQuadraticPhase
+import RepresentationTheory.Theta.Kernel.IntrinsicResidualMultiplier
+import RepresentationTheory.Theta.Kernel.LinearOperatorFixedLevel
+import RepresentationTheory.Theta.Kernel.IntrinsicQuadraticPhase
 
 /-! # Intrinsic Residual Difference Operator -/
 

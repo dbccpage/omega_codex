@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.NormalizedRescaling
-import geometry.nodal_sets.waves.ShiftedLatticeTail
+import Geometry.NodalSets.Elliptic.NormalizedRescaling
+import Geometry.NodalSets.Waves.ShiftedLatticeTail
 
 namespace OAI
 

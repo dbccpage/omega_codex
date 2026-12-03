@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedArchiveWidths
-import hierarchy.DescentScheduledAllResetBounds
+import Hierarchy.DescentDatedArchiveWidths
+import Hierarchy.DescentScheduledAllResetBounds
 
 namespace OAI
 /-! # Uniform complete reset amount on the chronological archive actually returned to the machine -/

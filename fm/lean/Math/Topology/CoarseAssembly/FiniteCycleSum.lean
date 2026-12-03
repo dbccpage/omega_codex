@@ -1,6 +1,6 @@
-import topology.coarse_assembly.CompactBlockSum
-import topology.coarse_assembly.ProjectionBlocks
-import topology.coarse_assembly.AnalyticKHomology
+import Topology.CoarseAssembly.CompactBlockSum
+import Topology.CoarseAssembly.ProjectionBlocks
+import Topology.CoarseAssembly.AnalyticKHomology
 import Mathlib.Analysis.CStarAlgebra.Spectrum
 
 namespace OAI

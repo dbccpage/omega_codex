@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CyclicCutField
-import analysis.kadison_kastler.FourierShiftedFields
-import analysis.kadison_kastler.L2SwapIntertwining
+import Analysis.KadisonKastler.CyclicCutField
+import Analysis.KadisonKastler.FourierShiftedFields
+import Analysis.KadisonKastler.L2SwapIntertwining
 
 namespace OAI
 

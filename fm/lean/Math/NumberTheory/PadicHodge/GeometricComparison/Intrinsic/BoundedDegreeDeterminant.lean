@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.Dimension
-import number_theory.padic_hodge.geometric_comparison.intrinsic.CrystallineDeterminantTransport
-import number_theory.padic_hodge.geometric_comparison.SemilinearFiltrationT
-import number_theory.padic_hodge.integral_comparison.reference.CrystallineBoundedScalar
-import number_theory.padic_hodge.integral_comparison.reference.CrystallineDeterminant
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.Dimension
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.CrystallineDeterminantTransport
+import NumberTheory.PadicHodge.GeometricComparison.SemilinearFiltrationT
+import NumberTheory.PadicHodge.IntegralComparison.Reference.CrystallineBoundedScalar
+import NumberTheory.PadicHodge.IntegralComparison.Reference.CrystallineDeterminant
 
 /-! # Bounded Degree Determinant -/
 

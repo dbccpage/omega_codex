@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.PartialIsometries
+import Analysis.BoundedHochschild.PartialIsometries
 
 namespace OAI
 

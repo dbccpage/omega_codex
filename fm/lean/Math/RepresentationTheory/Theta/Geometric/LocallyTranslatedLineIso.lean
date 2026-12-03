@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.DisjointLineIsoGluing
+import RepresentationTheory.Theta.Geometric.DisjointLineIsoGluing
 
 /-! # Locally Translated Line Iso -/
 

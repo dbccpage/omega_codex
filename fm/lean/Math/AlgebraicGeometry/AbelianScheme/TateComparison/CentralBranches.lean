@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricBranches
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralConvolution
-import algebraic_geometry.abelian_scheme.tate_comparison.Interface
-import algebraic_geometry.abelian_scheme.tate_comparison.SingletonEtaleFibers
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricBranches
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralConvolution
+import AlgebraicGeometry.AbelianScheme.TateComparison.Interface
+import AlgebraicGeometry.AbelianScheme.TateComparison.SingletonEtaleFibers
 
 /-! # Central Branches -/
 

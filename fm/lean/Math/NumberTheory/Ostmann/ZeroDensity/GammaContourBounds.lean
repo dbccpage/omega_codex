@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Gamma.Digamma
-import number_theory.ostmann.zero_density.GammaLogDerivativeBound
+import NumberTheory.Ostmann.ZeroDensity.GammaLogDerivativeBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.fourier_transform.ColumnAddresses
+import Computability.FourierTransform.ColumnAddresses
 
 namespace OAI
 

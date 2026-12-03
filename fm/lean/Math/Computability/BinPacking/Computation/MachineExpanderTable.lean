@@ -1,6 +1,6 @@
 import Mathlib.Tactic.FinCases
-import computability.bin_packing.computation.MachineExpanderRowEmit
-import computability.bin_packing.computation.MachineExpanderTableReverse
+import Computability.BinPacking.Computation.MachineExpanderRowEmit
+import Computability.BinPacking.Computation.MachineExpanderTableReverse
 
 namespace OAI
 

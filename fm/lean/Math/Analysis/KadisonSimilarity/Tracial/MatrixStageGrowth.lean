@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.ConcreteMatrixTower
+import Analysis.KadisonSimilarity.Tracial.ConcreteMatrixTower
 
 namespace OAI
 

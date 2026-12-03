@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.GenericSeparating
-import algebraic_geometry.intersection_theory.projection_formula.ResidualAvoidance
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GenericSeparating
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ResidualAvoidance
 
 /-! # Residual -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentDeclaredOperandEntry
-import hierarchy.DescentPhysicalIssuedOperandColumns
+import Hierarchy.DescentDeclaredOperandEntry
+import Hierarchy.DescentPhysicalIssuedOperandColumns
 
 namespace OAI
 /-! Posted menu slots and the seven-component node ledger use the same public ordinal. -/

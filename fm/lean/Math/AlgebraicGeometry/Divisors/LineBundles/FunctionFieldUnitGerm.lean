@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.RationalBoundary
+import AlgebraicGeometry.Divisors.LineBundles.RationalBoundary
 
 /-! # Function Field Unit Germ -/
 

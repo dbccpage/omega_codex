@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.Encoding
-import algorithms.subexponential_sat.StackEncoding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Encoding
+import Algorithms.SubexponentialSAT.StackEncoding
 
 namespace OAI.Algorithms
 

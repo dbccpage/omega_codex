@@ -1,6 +1,6 @@
-import representation_theory.weil.local.NonarchimedeanNormalFormProduct
-import representation_theory.weil.local.GeneralSchur
-import representation_theory.weil.local.BruhatCosets
+import RepresentationTheory.Weil.Local.NonarchimedeanNormalFormProduct
+import RepresentationTheory.Weil.Local.GeneralSchur
+import RepresentationTheory.Weil.Local.BruhatCosets
 
 /-! # Oscillator Fourier Character -/
 

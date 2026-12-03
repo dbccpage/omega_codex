@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.FramedDescentScalars
+import AlgebraicGeometry.Picard.Homomorphisms.FramedDescentScalars
 
 /-! # Module Hom Transport -/
 

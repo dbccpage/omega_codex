@@ -1,18 +1,18 @@
 import Mathlib
-import probability.ballisticity.walk.PreBrownianGridMartingale
-import probability.ballisticity.walk.RowProductIntegral
-import probability.ballisticity.stationary.EpisodeFresh
-import probability.ballisticity.stationary.BadArraySampling
-import probability.ballisticity.entropy.BadWindowEntropy
-import probability.ballisticity.stationary.BadArrayElliptic
-import probability.ballisticity.estimates.BadStageMoment
-import probability.ballisticity.estimates.BadDropMoment
-import probability.ballisticity.renewal.PositiveLengthMark
-import probability.ballisticity.stationary.BadFiniteArray
-import probability.ballisticity.stationary.ArrayClassProbability
-import probability.ballisticity.stationary.StationaryProfile2
-import probability.ballisticity.estimates.RapidDecayTail
-import probability.ballisticity.renewal.VelocityWords
+import Probability.Ballisticity.Walk.PreBrownianGridMartingale
+import Probability.Ballisticity.Walk.RowProductIntegral
+import Probability.Ballisticity.Stationary.EpisodeFresh
+import Probability.Ballisticity.Stationary.BadArraySampling
+import Probability.Ballisticity.Entropy.BadWindowEntropy
+import Probability.Ballisticity.Stationary.BadArrayElliptic
+import Probability.Ballisticity.Estimates.BadStageMoment
+import Probability.Ballisticity.Estimates.BadDropMoment
+import Probability.Ballisticity.Renewal.PositiveLengthMark
+import Probability.Ballisticity.Stationary.BadFiniteArray
+import Probability.Ballisticity.Stationary.ArrayClassProbability
+import Probability.Ballisticity.Stationary.StationaryProfile2
+import Probability.Ballisticity.Estimates.RapidDecayTail
+import Probability.Ballisticity.Renewal.VelocityWords
 
 namespace OAI
 

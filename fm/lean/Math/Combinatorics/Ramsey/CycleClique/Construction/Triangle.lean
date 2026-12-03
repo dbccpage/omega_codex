@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.TriangleFacts
+import Combinatorics.Ramsey.CycleClique.Construction.TriangleFacts
 
 namespace OAI
 

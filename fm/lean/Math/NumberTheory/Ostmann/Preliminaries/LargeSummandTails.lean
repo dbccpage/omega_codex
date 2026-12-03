@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.PublishedSummandBounds
-import number_theory.ostmann.preliminaries.TailCountingBudget
+import NumberTheory.Ostmann.Preliminaries.PublishedSummandBounds
+import NumberTheory.Ostmann.Preliminaries.TailCountingBudget
 
 namespace OAI
 

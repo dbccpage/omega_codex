@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RationalRealSubgroup
+import Combinatorics.Progressions.Estimates.RationalRealSubgroup
 
 namespace OAI
 

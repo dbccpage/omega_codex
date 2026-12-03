@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.deletion.DeletionAsymptotics
-import combinatorics.balanced_ryser.probability.SlowThreshold
+import Combinatorics.BalancedRyser.Deletion.DeletionAsymptotics
+import Combinatorics.BalancedRyser.Probability.SlowThreshold
 
 namespace OAI
 

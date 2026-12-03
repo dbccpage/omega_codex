@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireTurnHeader
-import hierarchy.ProtocolRAMTurnShelf
+import Hierarchy.TaggedWireTurnHeader
+import Hierarchy.ProtocolRAMTurnShelf
 
 namespace OAI
 /-! # The five gate fields recovered from exact native turn-scatter readback -/

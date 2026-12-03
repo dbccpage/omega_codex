@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepTable
-import computability.near_square_root.ScheduleRegisterLoomROM
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepTable
+import Computability.NearSquareRoot.ScheduleRegisterLoomROM
 
 /-! # Compiling the three spectral inputs over packed variable-width records -/
 

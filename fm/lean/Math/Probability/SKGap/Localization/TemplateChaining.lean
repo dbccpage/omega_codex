@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.brownian.MatrixMeanContinuous
-import probability.sk_gap.gaussian.GaussianMatrixChaining
+import Probability.SKGap.Brownian.MatrixMeanContinuous
+import Probability.SKGap.Gaussian.GaussianMatrixChaining
 
 namespace OAI
 

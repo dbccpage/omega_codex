@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.OverEffectiveDescent
-import algebraic_geometry.picard.homomorphisms.GroupDescent
+import AlgebraicGeometry.FormalGeometry.Completion.OverEffectiveDescent
+import AlgebraicGeometry.Picard.Homomorphisms.GroupDescent
 
 /-! # Group Kernel Power Descent -/
 

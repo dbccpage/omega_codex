@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.reference.ChartCoordinates
+import AlgebraicGeometry.ComplexMultiplication.Reference.ChartCoordinates
 
 /-! # Coordinate One Forms -/
 

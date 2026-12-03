@@ -1,7 +1,7 @@
-import computability.near_square_root.KernelPassEndpointPair
-import computability.near_square_root.KernelEndpointCross
-import linear_algebra.finite_fourier.PrimeEndpointPrograms
-import linear_algebra.finite_fourier.PrimeSpectrumEquiv
+import Computability.NearSquareRoot.KernelPassEndpointPair
+import Computability.NearSquareRoot.KernelEndpointCross
+import LinearAlgebra.FiniteFourier.PrimeEndpointPrograms
+import LinearAlgebra.FiniteFourier.PrimeSpectrumEquiv
 
 /-! # Physical source and target passes of a binary geometric rectangle
 

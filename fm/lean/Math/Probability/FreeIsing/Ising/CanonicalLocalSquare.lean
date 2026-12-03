@@ -1,5 +1,5 @@
-import probability.free_ising.ising.CanonicalArtanh
-import probability.free_ising.ising.CopyVarianceEquation
+import Probability.FreeIsing.Ising.CanonicalArtanh
+import Probability.FreeIsing.Ising.CopyVarianceEquation
 
 namespace OAI
 

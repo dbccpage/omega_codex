@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaCompactIntegralRestriction
-import number_theory.cubic_moment.theta.CubicThetaShiftedUnfold
-import number_theory.cubic_moment.theta.CubicThetaInvertedIncoming
-import number_theory.cubic_moment.theta.CubicThetaArithmeticModelSection
+import NumberTheory.CubicMoment.Theta.CubicThetaCompactIntegralRestriction
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedUnfold
+import NumberTheory.CubicMoment.Theta.CubicThetaInvertedIncoming
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticModelSection
 
 namespace OAI
 

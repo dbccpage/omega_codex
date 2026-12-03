@@ -1,4 +1,4 @@
-import hierarchy.ProbePathScan
+import Hierarchy.ProbePathScan
 import Mathlib.Data.List.ReduceOption
 import Mathlib.Data.List.FinRange
 import Mathlib.Data.Fin.Tuple.Basic

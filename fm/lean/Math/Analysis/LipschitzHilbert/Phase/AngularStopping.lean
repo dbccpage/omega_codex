@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.AngularBoundary
+import Analysis.LipschitzHilbert.Phase.AngularBoundary
 import Mathlib.Algebra.Order.Archimedean.Basic
 
 namespace OAI

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarReturnedMarkers
-import computability.border_vnp.DiagonalSelectedReachedPacket
-import computability.border_vnp.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.DiagonalCalendarReturnedMarkers
+import Computability.BorderVNP.DiagonalSelectedReachedPacket
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
 
 /-! # The issued physical directory's exact enriched private dimension -/
 

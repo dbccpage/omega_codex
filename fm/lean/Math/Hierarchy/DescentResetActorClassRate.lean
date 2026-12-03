@@ -1,5 +1,5 @@
-import hierarchy.DescentResetActorClassShape
-import hierarchy.DescentDatedOverlapAperture
+import Hierarchy.DescentResetActorClassShape
+import Hierarchy.DescentDatedOverlapAperture
 
 namespace OAI
 namespace Hierarchy.DescentResetActorClass.Shape

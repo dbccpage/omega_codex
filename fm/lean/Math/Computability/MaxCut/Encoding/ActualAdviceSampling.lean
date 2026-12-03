@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.encoding.VisibleTransfer
+import Computability.MaxCut.Encoding.VisibleTransfer
 
 namespace OAI
 

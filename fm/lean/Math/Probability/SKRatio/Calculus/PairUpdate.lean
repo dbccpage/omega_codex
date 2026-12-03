@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.calculus.Expectation
+import Probability.SKRatio.Calculus.Expectation
 
 namespace OAI
 

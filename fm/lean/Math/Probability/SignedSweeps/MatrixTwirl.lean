@@ -1,5 +1,5 @@
-import probability.signed_sweeps.ConvexTwirl
-import probability.signed_sweeps.Isotypic
+import Probability.SignedSweeps.ConvexTwirl
+import Probability.SignedSweeps.Isotypic
 
 namespace OAI
 

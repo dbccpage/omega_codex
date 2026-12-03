@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.streams.PrefixCheckList
-import combinatorics.low_space_subset_sum.separators.SeparatorEncodedBounds
+import Combinatorics.LowSpaceSubsetSum.Streams.PrefixCheckList
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorEncodedBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanWordLogarithms
-import group_theory.polycyclic_recognition.analysis.SequenceQuotientVolume
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWordLogarithms
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceQuotientVolume
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalBeforeIssuedCalls
-import computability.border_vnp.DiagonalIssuedFactFamily
-import computability.border_vnp.DiagonalSparsePlacementEvidence
+import Computability.BorderVNP.DiagonalBeforeIssuedCalls
+import Computability.BorderVNP.DiagonalIssuedFactFamily
+import Computability.BorderVNP.DiagonalSparsePlacementEvidence
 
 /-! # Keeping the physical launch in the acquired source family -/
 

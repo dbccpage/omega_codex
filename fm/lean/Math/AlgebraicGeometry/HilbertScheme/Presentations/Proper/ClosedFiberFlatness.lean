@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.closed.PointFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.PointFlatness
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-! # Closed Fiber Flatness -/

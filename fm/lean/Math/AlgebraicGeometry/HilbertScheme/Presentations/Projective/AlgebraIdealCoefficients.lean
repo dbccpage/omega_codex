@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.SectionCoefficientIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.SectionCoefficientIdeal
 import Mathlib.RingTheory.TensorProduct.Basic
 import Mathlib.RingTheory.Noetherian.Basic
 

@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.RoughSieveCounts
-import number_theory.two_point.bounds.SieveBoundaryScale
-import number_theory.two_point.bounds.MertensScale
+import NumberTheory.TwoPoint.Bounds.RoughSieveCounts
+import NumberTheory.TwoPoint.Bounds.SieveBoundaryScale
+import NumberTheory.TwoPoint.Bounds.MertensScale
 
 namespace OAI
 

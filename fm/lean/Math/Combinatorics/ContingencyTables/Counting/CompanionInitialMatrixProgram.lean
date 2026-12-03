@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionLabelMetadataProgram
-import combinatorics.contingency_tables.counting.CompanionMultiplierMatrixProgram
+import Combinatorics.ContingencyTables.Counting.CompanionLabelMetadataProgram
+import Combinatorics.ContingencyTables.Counting.CompanionMultiplierMatrixProgram
 
 namespace OAI
 

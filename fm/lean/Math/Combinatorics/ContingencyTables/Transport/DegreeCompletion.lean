@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.RecursiveSignedTransport
-import combinatorics.contingency_tables.transport.LaminarSignature
+import Combinatorics.ContingencyTables.Transport.RecursiveSignedTransport
+import Combinatorics.ContingencyTables.Transport.LaminarSignature
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.GeometricContractedFamily
-import number_theory.totient_asymptotic.InverseCubeMargin
+import NumberTheory.TotientAsymptotic.GeometricContractedFamily
+import NumberTheory.TotientAsymptotic.InverseCubeMargin
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PositiveRealDeterminantBalance
-import algebraic_geometry.abelian_moduli.hilbert_construction.positive.BalancedNaturalExponents
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PositiveRealDeterminantBalance
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Positive.BalancedNaturalExponents
 
 /-! # Sparse Nonvanishing Balanced Monomial -/
 

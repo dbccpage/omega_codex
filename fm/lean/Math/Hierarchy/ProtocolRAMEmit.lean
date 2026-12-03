@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalInputPhases
+import ThreeFlat.RAM.PhysicalInputPhases
 
 namespace OAI
 /-! # Native emission of triples from accepted protocol descriptors -/

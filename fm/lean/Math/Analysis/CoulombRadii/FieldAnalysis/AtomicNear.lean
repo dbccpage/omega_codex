@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.AtomicPhysicalKinetic
-import analysis.coulomb_radii.field_analysis.FermionicNear
+import Analysis.CoulombRadii.FormDomain.AtomicPhysicalKinetic
+import Analysis.CoulombRadii.FieldAnalysis.FermionicNear
 
 namespace OAI
 

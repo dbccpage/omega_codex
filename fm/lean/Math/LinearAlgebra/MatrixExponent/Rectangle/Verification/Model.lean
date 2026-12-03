@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.integral.Model
+import LinearAlgebra.MatrixExponent.Integral.Model
 import Mathlib.Algebra.MvPolynomial.Eval
 
 /-!

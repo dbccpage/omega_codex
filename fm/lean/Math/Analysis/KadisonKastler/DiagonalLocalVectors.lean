@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.DiagonalLocality
+import Analysis.KadisonKastler.DiagonalLocality
 import Mathlib.MeasureTheory.Function.Floor
 
 namespace OAI

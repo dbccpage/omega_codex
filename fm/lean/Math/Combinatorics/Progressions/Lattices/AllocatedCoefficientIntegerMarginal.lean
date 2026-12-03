@@ -1,5 +1,5 @@
 import Mathlib.Probability.ProbabilityMassFunction.Integrals
-import combinatorics.progressions.sampling.AllocatedCoefficientSampler
+import Combinatorics.Progressions.Sampling.AllocatedCoefficientSampler
 
 namespace OAI
 

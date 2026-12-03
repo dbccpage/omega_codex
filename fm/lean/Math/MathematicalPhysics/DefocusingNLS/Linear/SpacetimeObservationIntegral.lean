@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SpacetimeBallObservation
+import MathematicalPhysics.DefocusingNLS.Linear.SpacetimeBallObservation
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

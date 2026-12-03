@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageOpposite
-import hierarchy.ProbeStageDistinctBlocks
+import Hierarchy.ProbeStageOpposite
+import Hierarchy.ProbeStageDistinctBlocks
 
 namespace OAI
 /-! # One ordinal advances every actual mutable array in both endpoints -/

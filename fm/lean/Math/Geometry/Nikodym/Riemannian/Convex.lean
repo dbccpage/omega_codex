@@ -1,5 +1,5 @@
-import geometry.nikodym.riemannian.Smooth
-import geometry.nikodym.OpenMFDeriv
+import Geometry.Nikodym.Riemannian.Smooth
+import Geometry.Nikodym.OpenMFDeriv
 import Mathlib.Analysis.Convex.Basic
 import Mathlib.Analysis.Calculus.Deriv.AffineMap
 

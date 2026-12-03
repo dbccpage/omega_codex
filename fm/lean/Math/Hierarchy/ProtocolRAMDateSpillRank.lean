@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMDateSpillDirectory
-import hierarchy.ProtocolRAMDateSpillEarlier
-import hierarchy.ProtocolRAMPurchaseInventory
-import hierarchy.ProtocolRAMTurnReplayed
-import hierarchy.TaggedWireCoreSpillLayout
+import Hierarchy.ProtocolRAMDateSpillDirectory
+import Hierarchy.ProtocolRAMDateSpillEarlier
+import Hierarchy.ProtocolRAMPurchaseInventory
+import Hierarchy.ProtocolRAMTurnReplayed
+import Hierarchy.TaggedWireCoreSpillLayout
 
 namespace OAI
 /-! # Native per-date rank of actual weighted spill visits on the original physical wires -/

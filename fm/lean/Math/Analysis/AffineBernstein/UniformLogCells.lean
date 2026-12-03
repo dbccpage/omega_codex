@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.UniformActualCells
+import Analysis.AffineBernstein.UniformActualCells
 
 namespace OAI
 

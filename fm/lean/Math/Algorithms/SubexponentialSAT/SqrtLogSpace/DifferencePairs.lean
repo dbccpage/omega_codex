@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.BooleanDifferences
+import Algorithms.SubexponentialSAT.SqrtLogSpace.BooleanDifferences
 import Mathlib.Data.List.Nodup
 import Mathlib.Data.List.OfFn
 import Mathlib.Algebra.BigOperators.Fin

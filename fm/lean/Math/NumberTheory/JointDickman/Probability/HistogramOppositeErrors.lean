@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.probability.ProjectedHistogramError
-import number_theory.joint_dickman.probability.SampledHistogram
-import number_theory.joint_dickman.probability.OppositeResidueProduct
+import NumberTheory.JointDickman.Probability.ProjectedHistogramError
+import NumberTheory.JointDickman.Probability.SampledHistogram
+import NumberTheory.JointDickman.Probability.OppositeResidueProduct
 
 namespace OAI
 

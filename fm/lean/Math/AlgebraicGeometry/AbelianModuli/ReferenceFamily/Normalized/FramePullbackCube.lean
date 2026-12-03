@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.SquarePullbackGlobalFrames
-import algebraic_geometry.abelian_moduli.reference_family.pullback.SquareComposition
-import algebraic_geometry.abelian_moduli.reference_family.pullback.SquareCongruence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SquarePullbackGlobalFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pullback.SquareComposition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pullback.SquareCongruence
 
 /-! # Frame Pullback Cube -/
 

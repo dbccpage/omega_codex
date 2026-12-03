@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.finite.TotalComparison
-import algebraic_geometry.comparison.betti.TotalComplexDegreeZero
-import algebraic_geometry.sheaf_cohomology.cech.ComplexUpNatComparison
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.TotalComparison
+import AlgebraicGeometry.Comparison.Betti.TotalComplexDegreeZero
+import AlgebraicGeometry.SheafCohomology.Cech.ComplexUpNatComparison
 import Mathlib.Algebra.Category.ModuleCat.AB
 
 /-! # Horizontal Total -/

@@ -1,4 +1,4 @@
-import probability.classical_on.ModeCosts
+import Probability.ClassicalON.ModeCosts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.IndependentProfileLimits
-import group_theory.polycyclic_recognition.geometry.OccupationFlowLimit
+import GroupTheory.PolycyclicRecognition.Analysis.IndependentProfileLimits
+import GroupTheory.PolycyclicRecognition.Geometry.OccupationFlowLimit
 
 namespace OAI
 

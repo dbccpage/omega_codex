@@ -1,6 +1,6 @@
-import geometry.rcd.metric.CompactFactorCenteredCompactness
-import geometry.rcd.metric.CompactFactorDerivative
-import geometry.rcd.metric.MonotoneSpatialMeasurable
+import Geometry.RCD.Metric.CompactFactorCenteredCompactness
+import Geometry.RCD.Metric.CompactFactorDerivative
+import Geometry.RCD.Metric.MonotoneSpatialMeasurable
 
 namespace OAI
 

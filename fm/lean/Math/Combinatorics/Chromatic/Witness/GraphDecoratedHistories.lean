@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.witness.ElementarySingletonCoefficient
-import combinatorics.chromatic.witness.GraphRequiredPackets
-import combinatorics.chromatic.histories.PacketSortedWords
+import Combinatorics.Chromatic.Witness.ElementarySingletonCoefficient
+import Combinatorics.Chromatic.Witness.GraphRequiredPackets
+import Combinatorics.Chromatic.Histories.PacketSortedWords
 
 namespace OAI
 

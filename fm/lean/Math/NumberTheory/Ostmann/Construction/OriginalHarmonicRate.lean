@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PrimeCellMassRate
-import number_theory.ostmann.construction.PrimeLogCellUpper
+import NumberTheory.Ostmann.Construction.PrimeCellMassRate
+import NumberTheory.Ostmann.Construction.PrimeLogCellUpper
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentPhysicalPublicOriginalFrame
-import hierarchy.DescentResetPublicCuts
-import hierarchy.DescentOriginalDonorDenseRead
-import hierarchy.DescentPhysicalNamedOriginals
-import hierarchy.DescentResetOriginalNumberRoom
+import Hierarchy.DescentPhysicalPublicOriginalFrame
+import Hierarchy.DescentResetPublicCuts
+import Hierarchy.DescentOriginalDonorDenseRead
+import Hierarchy.DescentPhysicalNamedOriginals
+import Hierarchy.DescentResetOriginalNumberRoom
 
 namespace OAI
 /-! Authentic compact actor and inverse coordinates at the completed original donor publication. -/

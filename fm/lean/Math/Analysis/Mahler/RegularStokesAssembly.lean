@@ -1,4 +1,4 @@
-import analysis.mahler.InteriorStokes
+import Analysis.Mahler.InteriorStokes
 
 namespace OAI
 

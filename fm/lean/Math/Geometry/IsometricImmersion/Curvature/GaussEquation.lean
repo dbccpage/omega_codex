@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.curvature.GaussFormula
-import geometry.isometric_immersion.metrics.MetricSmoothness
+import Geometry.IsometricImmersion.Curvature.GaussFormula
+import Geometry.IsometricImmersion.Metrics.MetricSmoothness
 import Mathlib.Tactic.LinearCombination
 
 namespace OAI

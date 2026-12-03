@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.SheafOrdered
-import number_theory.padic_hodge.integral_comparison.truncated_model.TopCoefficient
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SheafOrdered
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.TopCoefficient
 
 /-! # Top Ordered -/
 

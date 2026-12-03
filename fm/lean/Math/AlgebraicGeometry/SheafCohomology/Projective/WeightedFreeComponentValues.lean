@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.WeightedFreeDegreeComponents
+import AlgebraicGeometry.SheafCohomology.Projective.WeightedFreeDegreeComponents
 
 /-! # Weighted Free Component Values -/
 

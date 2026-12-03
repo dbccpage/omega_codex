@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.BudgetedPhysicalStackPeriods
-import combinatorics.progressions.geometry.CoordinateTreeBatch
-import combinatorics.progressions.lattices.AffineSampleAlphabet
+import Combinatorics.Progressions.Dynamics.BudgetedPhysicalStackPeriods
+import Combinatorics.Progressions.Geometry.CoordinateTreeBatch
+import Combinatorics.Progressions.Lattices.AffineSampleAlphabet
 
 namespace OAI
 

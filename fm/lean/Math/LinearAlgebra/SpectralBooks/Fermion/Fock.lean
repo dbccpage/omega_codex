@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.fermion.CARSign
+import LinearAlgebra.SpectralBooks.Fermion.CARSign
 import Mathlib.Data.Matrix.Basic
 
 /-! # Finite fermion creation and annihilation matrices

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.LowerCurvatureVolume
+import Geometry.RCD.Metric.LowerCurvatureVolume
 
 namespace OAI
 

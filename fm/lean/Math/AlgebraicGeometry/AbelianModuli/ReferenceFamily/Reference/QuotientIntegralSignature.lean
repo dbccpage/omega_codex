@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.QuotientAction
-import representation_theory.theta.geometric.DiagonalEigen
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.QuotientAction
+import RepresentationTheory.Theta.Geometric.DiagonalEigen
 
 /-! # Quotient Integral Signature -/
 

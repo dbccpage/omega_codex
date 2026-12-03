@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBankInheritedRead
+import Computability.BorderVNP.PackedBankInheritedRead
 
 /-! # Cable and external port widths at an inherited site
 

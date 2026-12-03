@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_radii.screening.PatchComparison
-import analysis.coulomb_radii.thomas_fermi.TFOscillation
-import analysis.coulomb_radii.thomas_fermi.TFNegativeGap
-import analysis.coulomb_radii.screening.NegativeCost
+import Analysis.CoulombRadii.Screening.PatchComparison
+import Analysis.CoulombRadii.ThomasFermi.TFOscillation
+import Analysis.CoulombRadii.ThomasFermi.TFNegativeGap
+import Analysis.CoulombRadii.Screening.NegativeCost
 
 namespace OAI
 

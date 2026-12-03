@@ -1,16 +1,16 @@
-import linear_algebra.matrix_exponent.routing.Partitions
+import LinearAlgebra.MatrixExponent.Routing.Partitions
 import Mathlib.Analysis.SpecificLimits.Basic
-import linear_algebra.matrix_exponent.prices.Finite
-import linear_algebra.matrix_exponent.prices.WireRecovery
-import linear_algebra.matrix_exponent.prices.Chord
-import linear_algebra.matrix_exponent.routing.GeometryComparison
-import linear_algebra.matrix_exponent.routing.PartitionsPlane
+import LinearAlgebra.MatrixExponent.Prices.Finite
+import LinearAlgebra.MatrixExponent.Prices.WireRecovery
+import LinearAlgebra.MatrixExponent.Prices.Chord
+import LinearAlgebra.MatrixExponent.Routing.GeometryComparison
+import LinearAlgebra.MatrixExponent.Routing.PartitionsPlane
 import Mathlib.Algebra.BigOperators.Field
-import linear_algebra.matrix_exponent.routing.GeometryPrices
-import linear_algebra.matrix_exponent.prices.Fields
-import linear_algebra.matrix_exponent.prices.MovingForms
-import linear_algebra.matrix_exponent.sphere.print.Seating
-import linear_algebra.matrix_exponent.valued.Shared
+import LinearAlgebra.MatrixExponent.Routing.GeometryPrices
+import LinearAlgebra.MatrixExponent.Prices.Fields
+import LinearAlgebra.MatrixExponent.Prices.MovingForms
+import LinearAlgebra.MatrixExponent.Sphere.Print.Seating
+import LinearAlgebra.MatrixExponent.Valued.Shared
 
 section
 /-!

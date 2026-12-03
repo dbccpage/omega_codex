@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaHorizontalFourierIntegrability
-import number_theory.cubic_moment.theta.CubicThetaHorizontalPeriodMean
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalFourierIntegrability
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalPeriodMean
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.GlobalWordDetection
-import combinatorics.chromatic.walls.FilteredDualIndependence
+import Combinatorics.Chromatic.Shuffle.GlobalWordDetection
+import Combinatorics.Chromatic.Walls.FilteredDualIndependence
 
 namespace OAI
 

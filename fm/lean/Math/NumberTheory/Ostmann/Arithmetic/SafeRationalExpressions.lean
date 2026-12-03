@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySymbolicStep
-import number_theory.ostmann.arithmetic.MonomialDenominators
+import NumberTheory.Ostmann.Arithmetic.HistorySymbolicStep
+import NumberTheory.Ostmann.Arithmetic.MonomialDenominators
 
 namespace OAI
 

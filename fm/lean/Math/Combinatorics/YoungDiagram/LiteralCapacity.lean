@@ -1,5 +1,5 @@
-import combinatorics.young_diagram.LargeCapacity
-import representation_theory.tensor_squares.Arithmetic
+import Combinatorics.YoungDiagram.LargeCapacity
+import RepresentationTheory.TensorSquares.Arithmetic
 
 namespace OAI
 

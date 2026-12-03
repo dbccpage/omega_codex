@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.BlockExposure
-import probability.critical_percolation.clusters.ClusterObject
-import probability.critical_percolation.clusters.ComponentSelf
+import Probability.BenjaminiSchramm.BlockExposure
+import Probability.CriticalPercolation.Clusters.ClusterObject
+import Probability.CriticalPercolation.Clusters.ComponentSelf
 
 namespace OAI
 

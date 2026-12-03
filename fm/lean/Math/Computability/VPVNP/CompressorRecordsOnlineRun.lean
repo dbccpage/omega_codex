@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsOnline
+import Computability.VPVNP.CompressorRecordsOnline
 
 /-!
 # Chronological execution of the online descriptor program

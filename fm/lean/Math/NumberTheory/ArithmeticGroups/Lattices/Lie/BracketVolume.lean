@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.minkowski.KillingForm
-import number_theory.arithmetic_groups.lattices.minkowski.LieBracketUniformGap
-import number_theory.arithmetic_groups.lattices.AdjointVolume
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.KillingForm
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.LieBracketUniformGap
+import NumberTheory.ArithmeticGroups.Lattices.AdjointVolume
 
 /-! # Bracket Volume -/
 

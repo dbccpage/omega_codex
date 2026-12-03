@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.cone.StalkIdeal
-import algebraic_geometry.intersection_theory.projection_formula.smooth.FiberMultiplicity
-import algebraic_geometry.intersection_theory.projection_formula.EmbeddedEtaleSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Cone.StalkIdeal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.FiberMultiplicity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.EmbeddedEtaleSupport
 
 /-! # Local Multiplicity -/
 

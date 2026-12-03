@@ -14,7 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.sheaf.Constant
+import AlgebraicTopology.Sheaf.Constant
 import Mathlib.Algebra.Category.ModuleCat.Colimits
 import Mathlib.Algebra.Homology.QuasiIso
 import Mathlib.Algebra.Homology.SingleHomology
@@ -23,7 +23,7 @@ import Mathlib.AlgebraicTopology.SingularHomology.Basic
 import Mathlib.Topology.Connected.LocallyPathConnected
 import Mathlib.Topology.Homotopy.Contractible
 import Mathlib.Topology.Sheaves.Abelian
-import algebraic_topology.singular.Contractible
+import AlgebraicTopology.Singular.Contractible
 import Mathlib.AlgebraicTopology.SimplicialSet.Homology.HomologyZero
 import Mathlib.Topology.Homotopy.TopCat.ZerothHomotopy
 import Mathlib.Topology.Sheaves.Sheafify

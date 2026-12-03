@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.polarized.AffineFamilyNeighborhoods
-import algebraic_geometry.pel_moduli.integral_model.affine.NeighborhoodPullback
-import algebraic_geometry.pel_moduli.integral_model.Specialization
+import AlgebraicGeometry.PELModuli.IntegralModel.Polarized.AffineFamilyNeighborhoods
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.NeighborhoodPullback
+import AlgebraicGeometry.PELModuli.IntegralModel.Specialization
 
 /-! # Changed Polarized Total Space -/
 

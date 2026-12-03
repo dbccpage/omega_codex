@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.ClosedSupportedSerre
-import number_theory.pi_exponent.cohomology.IdealPowerCohomology
-import number_theory.pi_exponent.local_algebra.IdealPowerDescent
+import NumberTheory.PiExponent.Approximation.ClosedSupportedSerre
+import NumberTheory.PiExponent.Cohomology.IdealPowerCohomology
+import NumberTheory.PiExponent.LocalAlgebra.IdealPowerDescent
 
 namespace OAI
 

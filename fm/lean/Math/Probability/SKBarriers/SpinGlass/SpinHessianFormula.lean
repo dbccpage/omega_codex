@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.PrefixAlgebra
-import probability.sk_barriers.scalar.PathExponentialAverage
-import probability.sk_barriers.interpolation.PenaltyGradientBound
+import Probability.SKBarriers.Scalar.PrefixAlgebra
+import Probability.SKBarriers.Scalar.PathExponentialAverage
+import Probability.SKBarriers.Interpolation.PenaltyGradientBound
 
 namespace OAI
 

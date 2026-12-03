@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.UnitaryAlgebraicModel
-import representation_theory.theta.adelic.CompactDefinitePlace
-import representation_theory.theta.adelic.UnitaryConnected
-import number_theory.arithmetic_groups.lattices.Realizations
+import RepresentationTheory.Theta.Adelic.UnitaryAlgebraicModel
+import RepresentationTheory.Theta.Adelic.CompactDefinitePlace
+import RepresentationTheory.Theta.Adelic.UnitaryConnected
+import NumberTheory.ArithmeticGroups.Lattices.Realizations
 
 /-! # Intrinsic Algebraic Places -/
 

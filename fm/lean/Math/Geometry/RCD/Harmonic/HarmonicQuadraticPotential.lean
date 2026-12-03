@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.MeasureProductEnergy
-import geometry.rcd.harmonic.LocalCaccioppoli
-import geometry.rcd.sobolev.DirichletPoisson
+import Geometry.RCD.Sobolev.MeasureProductEnergy
+import Geometry.RCD.Harmonic.LocalCaccioppoli
+import Geometry.RCD.Sobolev.DirichletPoisson
 
 namespace OAI
 

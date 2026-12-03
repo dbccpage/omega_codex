@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.gaussian.BlockStein
-import probability.sk_barriers.hierarchy.HierarchyBlockTrace
-import probability.sk_barriers.scalar.CovarianceRegular
+import Probability.SKBarriers.Gaussian.BlockStein
+import Probability.SKBarriers.Hierarchy.HierarchyBlockTrace
+import Probability.SKBarriers.Scalar.CovarianceRegular
 
 namespace OAI
 

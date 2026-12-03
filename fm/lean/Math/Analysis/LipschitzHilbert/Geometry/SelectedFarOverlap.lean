@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.FarGroupEnergy
+import Analysis.LipschitzHilbert.Geometry.FarGroupEnergy
 
 namespace OAI
 

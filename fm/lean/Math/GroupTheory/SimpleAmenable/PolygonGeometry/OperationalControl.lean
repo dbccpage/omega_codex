@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.NestedCutCalculus
-import group_theory.simple_amenable.polygon_geometry.FreshEvenBank
+import GroupTheory.SimpleAmenable.PolygonGeometry.NestedCutCalculus
+import GroupTheory.SimpleAmenable.PolygonGeometry.FreshEvenBank
 
 namespace OAI
 

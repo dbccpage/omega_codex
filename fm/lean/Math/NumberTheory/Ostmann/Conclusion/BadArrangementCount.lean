@@ -1,4 +1,4 @@
-import number_theory.ostmann.conclusion.ComponentFactorials
+import NumberTheory.Ostmann.Conclusion.ComponentFactorials
 
 namespace OAI
 

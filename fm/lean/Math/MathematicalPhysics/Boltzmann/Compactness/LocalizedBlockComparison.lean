@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.branching.BoundedEntryPortion
-import mathematical_physics.boltzmann.branching.DampedBoundedEndpointTransport
-import mathematical_physics.boltzmann.branching.DampedLateBoxPhysicalBlock
-import mathematical_physics.boltzmann.branching.LateBoxAccessMeasure
-import mathematical_physics.boltzmann.compactness.LocalizedDampedBalance
+import MathematicalPhysics.Boltzmann.Branching.BoundedEntryPortion
+import MathematicalPhysics.Boltzmann.Branching.DampedBoundedEndpointTransport
+import MathematicalPhysics.Boltzmann.Branching.DampedLateBoxPhysicalBlock
+import MathematicalPhysics.Boltzmann.Branching.LateBoxAccessMeasure
+import MathematicalPhysics.Boltzmann.Compactness.LocalizedDampedBalance
 
 namespace OAI
 

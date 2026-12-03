@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseWordProgram
-import combinatorics.contingency_tables.dense.DenseBooleanStep
+import Combinatorics.ContingencyTables.Dense.DenseWordProgram
+import Combinatorics.ContingencyTables.Dense.DenseBooleanStep
 
 namespace OAI
 

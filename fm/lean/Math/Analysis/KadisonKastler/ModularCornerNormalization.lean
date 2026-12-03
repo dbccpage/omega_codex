@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PositiveCornerWitness
-import analysis.kadison_kastler.NormalizedCornerGeometry
+import Analysis.KadisonKastler.PositiveCornerWitness
+import Analysis.KadisonKastler.NormalizedCornerGeometry
 
 namespace OAI
 

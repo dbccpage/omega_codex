@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedDonorSpace
-import hierarchy.DescentStaticWordColumn
-import hierarchy.DescentPackedFieldLanePrice
+import Hierarchy.DescentPackedDonorSpace
+import Hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPackedFieldLanePrice
 
 namespace OAI
 /-! # Native installation of both shared lookups and the partial-donor masks -/

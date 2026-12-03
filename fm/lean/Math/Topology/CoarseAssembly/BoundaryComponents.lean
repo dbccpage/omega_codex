@@ -1,5 +1,5 @@
-import topology.coarse_assembly.BoundaryWalks
-import topology.coarse_assembly.RipsFamilyMap
+import Topology.CoarseAssembly.BoundaryWalks
+import Topology.CoarseAssembly.RipsFamilyMap
 
 namespace OAI
 

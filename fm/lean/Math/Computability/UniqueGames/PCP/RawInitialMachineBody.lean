@@ -1,8 +1,8 @@
-import computability.unique_games.pcp.RawInitialMachineCleanup
-import computability.unique_games.pcp.RawInitialMachineLoopData
-import computability.unique_games.pcp.RawInitialMachineReadClause
-import computability.unique_games.pcp.RawInitialMachineRows
-import computability.unique_games.pcp.RawInitialTablesLemmas
+import Computability.UniqueGames.PCP.RawInitialMachineCleanup
+import Computability.UniqueGames.PCP.RawInitialMachineLoopData
+import Computability.UniqueGames.PCP.RawInitialMachineReadClause
+import Computability.UniqueGames.PCP.RawInitialMachineRows
+import Computability.UniqueGames.PCP.RawInitialTablesLemmas
 
 namespace OAI
 

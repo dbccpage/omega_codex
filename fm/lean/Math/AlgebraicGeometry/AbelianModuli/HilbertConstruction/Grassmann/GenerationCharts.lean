@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GenerationOpenIndependence
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.ChartLoci
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GenerationOpenIndependence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.ChartLoci
 
 /-! # Generation Charts -/
 

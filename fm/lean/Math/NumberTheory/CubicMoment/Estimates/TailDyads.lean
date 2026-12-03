@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedTailEnvelope
-import number_theory.cubic_moment.decomposition.StoppedDyadPartition
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedTailEnvelope
+import NumberTheory.CubicMoment.Decomposition.StoppedDyadPartition
 
 namespace OAI
 

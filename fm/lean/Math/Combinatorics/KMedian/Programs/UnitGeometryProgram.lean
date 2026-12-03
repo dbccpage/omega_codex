@@ -1,10 +1,10 @@
 import Mathlib
-import combinatorics.k_median.preparation.SupplierListOperations
-import combinatorics.k_median.programs.BundleGeometryProgram
-import combinatorics.k_median.geometry.RationalAllParameters
-import combinatorics.k_median.geometry.RationalUnitScan
-import combinatorics.k_median.programs.UnitRepresentativeProgram
-import combinatorics.k_median.programs.OriginalMaskProgram
+import Combinatorics.KMedian.Preparation.SupplierListOperations
+import Combinatorics.KMedian.Programs.BundleGeometryProgram
+import Combinatorics.KMedian.Geometry.RationalAllParameters
+import Combinatorics.KMedian.Geometry.RationalUnitScan
+import Combinatorics.KMedian.Programs.UnitRepresentativeProgram
+import Combinatorics.KMedian.Programs.OriginalMaskProgram
 
 namespace OAI
 

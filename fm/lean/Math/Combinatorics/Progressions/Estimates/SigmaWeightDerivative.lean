@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SplitSmoothProductProfile
+import Combinatorics.Progressions.Estimates.SplitSmoothProductProfile
 
 namespace OAI
 

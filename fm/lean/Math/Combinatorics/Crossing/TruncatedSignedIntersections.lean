@@ -1,5 +1,5 @@
-import combinatorics.crossing.UniformTrackPerturbation
-import combinatorics.crossing.RowCrossingCount
+import Combinatorics.Crossing.UniformTrackPerturbation
+import Combinatorics.Crossing.RowCrossingCount
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.SupportCochainVanishing
-import algebraic_geometry.comparison.betti.projective.CechSupportReduction
+import AlgebraicGeometry.Comparison.Betti.SupportCochainVanishing
+import AlgebraicGeometry.Comparison.Betti.Projective.CechSupportReduction
 import Mathlib.Algebra.Homology.ShortComplex.Ab
 
 /-! # Cech Vanishing -/

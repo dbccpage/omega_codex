@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireFundedBoundaryData
-import hierarchy.TaggedWireFundedPreDebit
-import hierarchy.TaggedWireFixedAttemptBalance
-import hierarchy.TaggedWireWidePreDebit
+import Hierarchy.TaggedWireFundedBoundaryData
+import Hierarchy.TaggedWireFundedPreDebit
+import Hierarchy.TaggedWireFixedAttemptBalance
+import Hierarchy.TaggedWireWidePreDebit
 
 namespace OAI
 /-! # The received, spent and clipped quantities of a real chosen histogram -/

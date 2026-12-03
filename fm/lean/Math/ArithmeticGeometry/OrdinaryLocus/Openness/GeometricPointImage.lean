@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.PointDistinct
+import ArithmeticGeometry.OrdinaryLocus.Openness.PointDistinct
 
 /-! # Geometric Point Image -/
 

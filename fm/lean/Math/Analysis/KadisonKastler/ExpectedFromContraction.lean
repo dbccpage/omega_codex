@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.StandardTypeIIIVector
-import analysis.kadison_kastler.ExpectedFromRefinement
-import analysis.kadison_kastler.CentralContractionIteration
+import Analysis.KadisonKastler.StandardTypeIIIVector
+import Analysis.KadisonKastler.ExpectedFromRefinement
+import Analysis.KadisonKastler.CentralContractionIteration
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.interpolation.FiniteCovarianceInterpolation
+import Probability.SKBarriers.Interpolation.FiniteCovarianceInterpolation
 
 namespace OAI
 

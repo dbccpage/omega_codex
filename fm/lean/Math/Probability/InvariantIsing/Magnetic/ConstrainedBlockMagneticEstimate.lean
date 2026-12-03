@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.ConstrainedBlockBias
+import Probability.InvariantIsing.Magnetic.ConstrainedBlockBias
 
 namespace OAI
 

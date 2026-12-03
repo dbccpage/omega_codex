@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeStackControl
+import Computability.VPVNP.RAMTapeStackControl
 
 /-!
 # Seeking an addressed bit stack

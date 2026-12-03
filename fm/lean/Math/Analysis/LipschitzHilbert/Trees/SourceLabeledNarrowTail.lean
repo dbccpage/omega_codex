@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledActiveReference
+import Analysis.LipschitzHilbert.Trees.SourceLabeledActiveReference
 
 namespace OAI
 

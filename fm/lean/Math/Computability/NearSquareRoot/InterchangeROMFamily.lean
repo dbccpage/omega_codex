@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMFrontNode
-import computability.near_square_root.InterchangeTemplateSelect
+import Computability.NearSquareRoot.InterchangeROMFrontNode
+import Computability.NearSquareRoot.InterchangeTemplateSelect
 
 /-! # The selected native interchange codes at every requested exponent -/
 

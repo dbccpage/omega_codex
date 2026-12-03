@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.RealCharacters
-import representation_theory.weil.adelic_splitting.ComplexFourier
+import RepresentationTheory.Weil.AdelicSplitting.RealCharacters
+import RepresentationTheory.Weil.AdelicSplitting.ComplexFourier
 
 /-! # Archimedean Fourier -/
 

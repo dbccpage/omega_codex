@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.LieHomDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.LieHomDifferential
 
 namespace OAI
 

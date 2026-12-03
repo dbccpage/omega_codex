@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.machines.Box
-import combinatorics.k_median.cook_levin.FiniteConstraints
+import Combinatorics.KMedian.Machines.Box
+import Combinatorics.KMedian.CookLevin.FiniteConstraints
 
 namespace OAI
 

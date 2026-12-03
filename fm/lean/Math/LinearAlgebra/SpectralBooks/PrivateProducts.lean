@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.ClassComparison
-import linear_algebra.spectral_books.BookRaw
-import linear_algebra.spectral_books.StretchProducts
-import linear_algebra.spectral_books.TrivialSlots
+import LinearAlgebra.SpectralBooks.ClassComparison
+import LinearAlgebra.SpectralBooks.BookRaw
+import LinearAlgebra.SpectralBooks.StretchProducts
+import LinearAlgebra.SpectralBooks.TrivialSlots
 
 /-! # Private products in the proof of doubling
 

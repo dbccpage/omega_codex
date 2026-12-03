@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.classification.AlgebraicDescent
+import Probability.CriticalPercolation.Classification.AlgebraicDescent
 
 namespace OAI
 

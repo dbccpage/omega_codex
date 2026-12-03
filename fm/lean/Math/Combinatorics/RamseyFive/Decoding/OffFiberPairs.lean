@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.SubspacePointsEquiv
+import Combinatorics.RamseyFive.Geometry.SubspacePointsEquiv
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.LinearizedNormalization
+import Analysis.AffineBernstein.LinearizedNormalization
 
 namespace OAI
 

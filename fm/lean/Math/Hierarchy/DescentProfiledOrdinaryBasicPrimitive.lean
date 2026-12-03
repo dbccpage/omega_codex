@@ -1,9 +1,9 @@
-import hierarchy.DescentCutPrimitiveArchive
-import hierarchy.DescentProfiledOrdinaryArgumentTables
-import hierarchy.DescentProfiledOrdinaryArchiveEntry
-import hierarchy.DescentBoughtRoleRegister
-import hierarchy.DescentProfiledOrdinaryArchivePlaces
-import hierarchy.DescentProfiledAcquireTags
+import Hierarchy.DescentCutPrimitiveArchive
+import Hierarchy.DescentProfiledOrdinaryArgumentTables
+import Hierarchy.DescentProfiledOrdinaryArchiveEntry
+import Hierarchy.DescentBoughtRoleRegister
+import Hierarchy.DescentProfiledOrdinaryArchivePlaces
+import Hierarchy.DescentProfiledAcquireTags
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.SeedNamed.Branch

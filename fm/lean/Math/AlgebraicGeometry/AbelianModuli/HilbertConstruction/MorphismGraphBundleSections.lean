@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.ExternalTensorBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.MorphismGraphFamilies
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.SectionPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.ExternalTensorBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MorphismGraphFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.SectionPolynomial
 
 /-! # Morphism Graph Bundle Sections -/
 

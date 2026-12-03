@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.BalancedSymmetry
-import analysis.commutator.MatrixVectorTrace
+import Analysis.Commutator.BalancedSymmetry
+import Analysis.Commutator.MatrixVectorTrace
 
 namespace OAI
 

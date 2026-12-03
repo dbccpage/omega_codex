@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.MixedIndicator
-import number_theory.ostmann.characters.OneSided
+import NumberTheory.Ostmann.Characters.MixedIndicator
+import NumberTheory.Ostmann.Characters.OneSided
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideInstalledLayout
-import hierarchy.ProtocolRAMPruneText
+import Hierarchy.TaggedWideInstalledLayout
+import Hierarchy.ProtocolRAMPruneText
 
 namespace OAI
 /-! # Fixed pruning code on the shared native parent format -/

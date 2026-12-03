@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.quotient.ModelSectionSurjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.minimal.FirstDifferentialIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quotient.ModelSectionSurjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Minimal.FirstDifferentialIdeal
 
 /-! # Quotient Section Surjectivity -/
 

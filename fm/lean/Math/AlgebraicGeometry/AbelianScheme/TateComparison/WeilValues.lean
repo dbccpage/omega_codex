@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PolarizationWeilCompatibility
-import algebraic_geometry.abelian_scheme.tate_comparison.ResiduePairingCompatibility
-import algebraic_geometry.abelian_scheme.tate_comparison.ResidueCoordinates
-import algebraic_geometry.abelian_scheme.tate_comparison.BilinearResidueLimit
+import AlgebraicGeometry.AbelianScheme.TateComparison.PolarizationWeilCompatibility
+import AlgebraicGeometry.AbelianScheme.TateComparison.ResiduePairingCompatibility
+import AlgebraicGeometry.AbelianScheme.TateComparison.ResidueCoordinates
+import AlgebraicGeometry.AbelianScheme.TateComparison.BilinearResidueLimit
 
 /-! # Weil Values -/
 

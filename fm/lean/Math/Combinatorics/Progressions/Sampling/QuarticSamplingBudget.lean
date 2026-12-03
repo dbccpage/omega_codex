@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.SpectralLogBudget
-import combinatorics.progressions.fourier.LocalSpectrumBudget
+import Combinatorics.Progressions.Dynamics.SpectralLogBudget
+import Combinatorics.Progressions.Fourier.LocalSpectrumBudget
 
 namespace OAI
 

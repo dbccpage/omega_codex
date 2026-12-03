@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.PolydiskAxes
+import Geometry.KahlerSplitting.PolydiskAxes
 
 namespace OAI
 

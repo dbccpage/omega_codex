@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgePairingStar
-import geometry.taming_compatibility.heat_flow.HodgeHeatIdentification
-import geometry.taming_compatibility.heat_flow.HodgePairingHeat
+import Geometry.TamingCompatibility.Hodge.HodgePairingStar
+import Geometry.TamingCompatibility.HeatFlow.HodgeHeatIdentification
+import Geometry.TamingCompatibility.HeatFlow.HodgePairingHeat
 
 namespace OAI
 

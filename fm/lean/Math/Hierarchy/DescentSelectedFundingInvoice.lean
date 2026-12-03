@@ -1,5 +1,5 @@
-import hierarchy.DescentResetFundingCalendar
-import hierarchy.DescentResetSelectedRootRooms
+import Hierarchy.DescentResetFundingCalendar
+import Hierarchy.DescentResetSelectedRootRooms
 
 namespace OAI
 /-! Selected reset funding from true previous and current row volumes, measured independently. -/

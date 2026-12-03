@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.archimedean.ExteriorAction
+import NumberTheory.ArithmeticGroups.Lattices.Archimedean.ExteriorAction
 
 /-! # Integral Discrete -/
 

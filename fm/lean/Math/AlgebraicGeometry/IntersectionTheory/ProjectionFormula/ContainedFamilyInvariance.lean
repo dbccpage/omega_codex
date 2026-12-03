@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.SourceFiberIntersection
-import algebraic_geometry.intersection_theory.projection_formula.ContainedFamilyCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SourceFiberIntersection
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ContainedFamilyCycle
 
 /-! # Contained Family Invariance -/
 

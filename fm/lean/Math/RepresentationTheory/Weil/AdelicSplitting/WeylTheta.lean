@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.WeylFamilies
-import representation_theory.weil.adelic_splitting.CorrelationTheta
-import representation_theory.weil.adelic_splitting.UniformPoisson
+import RepresentationTheory.Weil.AdelicSplitting.WeylFamilies
+import RepresentationTheory.Weil.AdelicSplitting.CorrelationTheta
+import RepresentationTheory.Weil.AdelicSplitting.UniformPoisson
 
 /-! # Weyl Theta -/
 

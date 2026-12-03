@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceDensityRemovalIntegral
-import analysis.lipschitz_hilbert.trees.SourceSizeRemovalIntegral
+import Analysis.LipschitzHilbert.Trees.SourceDensityRemovalIntegral
+import Analysis.LipschitzHilbert.Trees.SourceSizeRemovalIntegral
 
 namespace OAI
 

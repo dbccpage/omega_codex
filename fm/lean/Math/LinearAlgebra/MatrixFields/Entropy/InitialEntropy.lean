@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.parameters.JointOrdinaryPopulationSelection
+import LinearAlgebra.MatrixFields.Parameters.JointOrdinaryPopulationSelection
 
 namespace OAI
 

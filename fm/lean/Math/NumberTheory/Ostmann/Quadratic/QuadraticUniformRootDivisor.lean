@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticRootDivisor
+import NumberTheory.Ostmann.Quadratic.QuadraticRootDivisor
 
 namespace OAI
 

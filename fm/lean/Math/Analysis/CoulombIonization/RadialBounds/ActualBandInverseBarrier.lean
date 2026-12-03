@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.TailInitialEventuallyBarrier
-import analysis.coulomb_ionization.localization.ActualPointInverseBarrier
+import Analysis.CoulombIonization.RadialBounds.TailInitialEventuallyBarrier
+import Analysis.CoulombIonization.Localization.ActualPointInverseBarrier
 
 namespace OAI
 

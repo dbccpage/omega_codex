@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.SourceFrequencyBoundsFamily
-import number_theory.ostmann.construction.SourceFrequencyBoundsNumeric
-import number_theory.ostmann.construction.SourceRangeSeparationPriors
-import number_theory.ostmann.construction.SourceRangeSeparationScales
+import NumberTheory.Ostmann.Construction.SourceFrequencyBoundsFamily
+import NumberTheory.Ostmann.Construction.SourceFrequencyBoundsNumeric
+import NumberTheory.Ostmann.Construction.SourceRangeSeparationPriors
+import NumberTheory.Ostmann.Construction.SourceRangeSeparationScales
 
 namespace OAI
 

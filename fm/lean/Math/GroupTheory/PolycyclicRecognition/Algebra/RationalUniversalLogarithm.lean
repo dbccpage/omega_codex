@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.WeightedWordSubalgebra
+import GroupTheory.PolycyclicRecognition.Geometry.WeightedWordSubalgebra
 
 namespace OAI
 

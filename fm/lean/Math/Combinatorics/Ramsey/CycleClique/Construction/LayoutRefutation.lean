@@ -1,6 +1,6 @@
-import combinatorics.ramsey.cycle_clique.construction.FiniteLayout
-import combinatorics.ramsey.cycle_clique.construction.TemplateMatrix
-import combinatorics.ramsey.cycle_clique.construction.FiniteBad
+import Combinatorics.Ramsey.CycleClique.Construction.FiniteLayout
+import Combinatorics.Ramsey.CycleClique.Construction.TemplateMatrix
+import Combinatorics.Ramsey.CycleClique.Construction.FiniteBad
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.MixedWeightedPolynomialRename
-import combinatorics.progressions.polynomial.PolynomialCoefficientGridDenominator
+import Combinatorics.Progressions.Polynomial.MixedWeightedPolynomialRename
+import Combinatorics.Progressions.Polynomial.PolynomialCoefficientGridDenominator
 
 namespace OAI
 

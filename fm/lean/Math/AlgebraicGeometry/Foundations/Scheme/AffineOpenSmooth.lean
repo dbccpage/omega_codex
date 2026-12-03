@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.SpecScalarTransport
-import algebraic_geometry.complex_points.analytic.SchemeAffineCover
+import AlgebraicGeometry.Foundations.Scheme.SpecScalarTransport
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeAffineCover
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Affine Open Smooth -/

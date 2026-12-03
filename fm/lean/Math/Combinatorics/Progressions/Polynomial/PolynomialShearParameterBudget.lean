@@ -1,10 +1,10 @@
-import combinatorics.progressions.dynamics.ModeThresholdLogBudget
-import combinatorics.progressions.estimates.SeparatedPositiveSum
-import combinatorics.progressions.estimates.UnitRangeLocalLipschitz
-import combinatorics.progressions.geometry.SpatialOutputChoice
-import combinatorics.progressions.geometry.SupportedBoxLipschitz
-import combinatorics.progressions.nilpotent.PolynomialShearNilmanifold
-import combinatorics.progressions.polynomial.PolynomialPatchShearOrbitConverse
+import Combinatorics.Progressions.Dynamics.ModeThresholdLogBudget
+import Combinatorics.Progressions.Estimates.SeparatedPositiveSum
+import Combinatorics.Progressions.Estimates.UnitRangeLocalLipschitz
+import Combinatorics.Progressions.Geometry.SpatialOutputChoice
+import Combinatorics.Progressions.Geometry.SupportedBoxLipschitz
+import Combinatorics.Progressions.Nilpotent.PolynomialShearNilmanifold
+import Combinatorics.Progressions.Polynomial.PolynomialPatchShearOrbitConverse
 
 namespace OAI
 

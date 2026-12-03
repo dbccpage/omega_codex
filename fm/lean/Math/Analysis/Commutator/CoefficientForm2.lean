@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.HilbertTensors
-import analysis.commutator.CoefficientForm
+import Analysis.Commutator.HilbertTensors
+import Analysis.Commutator.CoefficientForm
 
 namespace OAI
 

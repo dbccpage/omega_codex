@@ -1,4 +1,4 @@
-import computability.vpvnp.RankQueryStackPhysical
+import Computability.VPVNP.RankQueryStackPhysical
 
 /-! # Valid tags and row addresses of each Schur descriptor -/
 

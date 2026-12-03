@@ -1,4 +1,4 @@
-import hierarchy.DescentResetTrunkPhases
+import Hierarchy.DescentResetTrunkPhases
 
 namespace OAI
 /-! # Measure the trunk descriptor in the actual compact actor order -/

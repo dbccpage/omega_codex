@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechSingleTopCoordinates
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechCoefficientTop
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechSingleTopCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechCoefficientTop
 import Mathlib.Data.Int.Order.Units
 
 /-! # Single Diagonal Class Image -/

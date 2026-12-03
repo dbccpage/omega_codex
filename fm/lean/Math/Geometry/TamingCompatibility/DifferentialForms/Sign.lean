@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.StarTwoComp
-import geometry.taming_compatibility.functional.GramOrthonormalBasis
+import Geometry.TamingCompatibility.DifferentialForms.StarTwoComp
+import Geometry.TamingCompatibility.Functional.GramOrthonormalBasis
 
 namespace OAI
 

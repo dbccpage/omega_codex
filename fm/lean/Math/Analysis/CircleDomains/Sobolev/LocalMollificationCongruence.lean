@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.CompactMollifierSampling
+import Analysis.CircleDomains.Sobolev.CompactMollifierSampling
 
 namespace OAI
 

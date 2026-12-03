@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.SimultaneousNiltestFactorization
+import Combinatorics.Progressions.Nilpotent.SimultaneousNiltestFactorization
 
 namespace OAI
 

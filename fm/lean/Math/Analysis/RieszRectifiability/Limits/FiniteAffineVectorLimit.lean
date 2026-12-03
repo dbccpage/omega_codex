@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.BoundedPlaneBoxes
-import analysis.riesz_rectifiability.limits.LipschitzSquareWeakLimit
-import analysis.riesz_rectifiability.flatness.AssembledAffineHeight
-import analysis.riesz_rectifiability.kernel.EuclideanCoordinateMoments
+import Analysis.RieszRectifiability.Flatness.BoundedPlaneBoxes
+import Analysis.RieszRectifiability.Limits.LipschitzSquareWeakLimit
+import Analysis.RieszRectifiability.Flatness.AssembledAffineHeight
+import Analysis.RieszRectifiability.Kernel.EuclideanCoordinateMoments
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeSequence
-import computability.border_vnp.RoutingISACallProof
+import Computability.BorderVNP.DiagonalNativeSequence
+import Computability.BorderVNP.RoutingISACallProof
 
 /-! # External state after successful private cell calls
 

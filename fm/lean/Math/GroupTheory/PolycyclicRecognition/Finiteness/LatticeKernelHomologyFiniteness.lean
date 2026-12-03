@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.CyclicKernelHomologyFiniteness
-import group_theory.polycyclic_recognition.finiteness.LatticeExtensionHomologyBound
+import GroupTheory.PolycyclicRecognition.Finiteness.CyclicKernelHomologyFiniteness
+import GroupTheory.PolycyclicRecognition.Finiteness.LatticeExtensionHomologyBound
 
 namespace OAI
 

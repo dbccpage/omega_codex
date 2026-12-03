@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedEpochShelves
-import hierarchy.DescentExteriorShelf
-import hierarchy.DescentDatedAddressRate
-import hierarchy.DescentTerminalRoleTables
+import Hierarchy.DescentPackedEpochShelves
+import Hierarchy.DescentExteriorShelf
+import Hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentTerminalRoleTables
 
 namespace OAI
 /-! # The genuine compact original input and its first mutable calendar address -/

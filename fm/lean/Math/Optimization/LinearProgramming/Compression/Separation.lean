@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.SeparationLogs
-import optimization.linear_programming.compression.SeparationDominance
+import Optimization.LinearProgramming.Compression.SeparationLogs
+import Optimization.LinearProgramming.Compression.SeparationDominance
 import Mathlib.Data.Finset.Powerset
 
 open scoped BigOperators

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.UniversalTangent
-import algebraic_geometry.abelian_moduli.reference_family.affine.TangentIntrinsicObstruction
-import algebraic_geometry.abelian_moduli.reference_family.pel.FineDualObstruction
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.IntrinsicVanishing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.UniversalTangent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.TangentIntrinsicObstruction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.FineDualObstruction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.IntrinsicVanishing
 
 /-! # PEL Affine Tangent Injection -/
 

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.EqualityReindex
-import combinatorics.contingency_tables.transport.NestedPenaltyApplication
-import combinatorics.contingency_tables.transport.ReflectedNested
+import Combinatorics.ContingencyTables.Transport.EqualityReindex
+import Combinatorics.ContingencyTables.Transport.NestedPenaltyApplication
+import Combinatorics.ContingencyTables.Transport.ReflectedNested
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.control_prefix.CenterComparison
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.CenterComparison
 
 /-! # Initial Comparison -/
 

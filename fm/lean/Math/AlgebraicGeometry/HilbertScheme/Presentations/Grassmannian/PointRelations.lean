@@ -1,8 +1,8 @@
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.PointFiniteCharts
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.MatrixOverlap
-import algebraic_geometry.hilbert_scheme.presentations.OverlapMatrixClearing
-import algebraic_geometry.hilbert_scheme.presentations.localized.SubmoduleGluing
-import algebraic_geometry.hilbert_scheme.presentations.localized.QuotientCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.PointFiniteCharts
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.MatrixOverlap
+import AlgebraicGeometry.HilbertScheme.Presentations.OverlapMatrixClearing
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.SubmoduleGluing
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.QuotientCoordinates
 
 /-! # Point Relations -/
 

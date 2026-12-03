@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.ArrayObservation
-import probability.free_ising.brownian.PosteriorField
+import Probability.FreeIsing.Brownian.ArrayObservation
+import Probability.FreeIsing.Brownian.PosteriorField
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumUnaryPrefixCertificate
-import mathematical_physics.continuum_coulomb.quantum.QuantumPolynomialUnary
-import mathematical_physics.continuum_coulomb.quantum.QuantumPreparedCircuit
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumUnaryPrefixCertificate
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPolynomialUnary
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPreparedCircuit
 
 namespace OAI
 

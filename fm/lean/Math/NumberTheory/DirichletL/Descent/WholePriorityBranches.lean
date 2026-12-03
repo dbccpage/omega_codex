@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.WholePriorityCollapse
+import NumberTheory.DirichletL.Descent.WholePriorityCollapse
 
 namespace OAI
 

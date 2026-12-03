@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.analytification.OpenTrivialization
+import AlgebraicGeometry.Comparison.Betti.Analytification.OpenTrivialization
 
 /-! # Pullback Unit Scalars -/
 

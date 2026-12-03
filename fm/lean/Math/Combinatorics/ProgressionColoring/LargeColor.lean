@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.Basic
+import Combinatorics.ProgressionColoring.Basic
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Analysis.SpecialFunctions.Log.Basic

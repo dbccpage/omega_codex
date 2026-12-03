@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.module.ExactProducts
-import number_theory.padic_hodge.integral_comparison.crystalline.ExactRestriction
-import number_theory.padic_hodge.integral_comparison.cech.PresheafExactness
+import NumberTheory.PadicHodge.IntegralComparison.Module.ExactProducts
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ExactRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresheafExactness
 
 /-! # Cech Presheaf Exactness -/
 

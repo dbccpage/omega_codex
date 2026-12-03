@@ -1,4 +1,4 @@
-import dynamics.standard_map.GridWordIntegrals
+import Dynamics.StandardMap.GridWordIntegrals
 
 namespace OAI
 

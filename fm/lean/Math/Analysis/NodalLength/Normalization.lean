@@ -1,4 +1,4 @@
-import analysis.nodal_length.Energy
+import Analysis.NodalLength.Energy
 
 namespace OAI
 

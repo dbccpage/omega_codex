@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.ChargedRandomGlobalQuery
-import combinatorics.edit_approximation.refinement.PhysicalRandomBoundedCost
-import combinatorics.edit_approximation.geometry.ChargedQueryProgress
+import Combinatorics.EditApproximation.Geometry.ChargedRandomGlobalQuery
+import Combinatorics.EditApproximation.Refinement.PhysicalRandomBoundedCost
+import Combinatorics.EditApproximation.Geometry.ChargedQueryProgress
 
 namespace OAI
 

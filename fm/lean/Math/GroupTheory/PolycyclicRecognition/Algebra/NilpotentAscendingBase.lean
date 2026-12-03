@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CentralLayerAscendingBase
-import group_theory.polycyclic_recognition.analysis.AscendingBaseTransport
+import GroupTheory.PolycyclicRecognition.Algebra.CentralLayerAscendingBase
+import GroupTheory.PolycyclicRecognition.Analysis.AscendingBaseTransport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.depth_three.TapeRouting
-import computability.depth_three.TapeUnary
-import computability.depth_three.TapeUnaryCompare
+import Computability.DepthThree.TapeRouting
+import Computability.DepthThree.TapeUnary
+import Computability.DepthThree.TapeUnaryCompare
 import Mathlib.Data.Nat.Init
 import Lean.Elab.Tactic.Omega
 

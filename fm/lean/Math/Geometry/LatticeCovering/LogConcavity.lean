@@ -1,4 +1,4 @@
-import geometry.lattice_covering.GaussianSmoothing
+import Geometry.LatticeCovering.GaussianSmoothing
 
 namespace OAI
 

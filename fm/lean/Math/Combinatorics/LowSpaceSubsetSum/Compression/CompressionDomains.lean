@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.PermutationArray
-import combinatorics.low_space_subset_sum.compression.CompressionArrayBuild
+import Combinatorics.LowSpaceSubsetSum.Storage.PermutationArray
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionArrayBuild
 
 namespace OAI
 

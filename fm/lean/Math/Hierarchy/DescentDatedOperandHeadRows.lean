@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOperandHeadBill
-import hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentDatedOperandHeadBill
+import Hierarchy.DescentPackedChunkWork
 
 namespace OAI
 /-! The five ordinary head readers visit the original signed rows and the acquired resolver

@@ -1,5 +1,5 @@
-import group_theory.thompson.DyadicArithmetic
-import group_theory.thompson.DyadicGapChain
+import GroupTheory.Thompson.DyadicArithmetic
+import GroupTheory.Thompson.DyadicGapChain
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

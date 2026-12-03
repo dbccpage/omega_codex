@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.TripleGram
+import MeasureTheory.Falconer.Estimates.TripleGram
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 namespace OAI

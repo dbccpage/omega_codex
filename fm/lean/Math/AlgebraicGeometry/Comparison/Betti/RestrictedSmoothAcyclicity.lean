@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.RestrictedSmoothGodementExactness
-import algebraic_geometry.comparison.betti.godement.Injective
-import algebraic_geometry.comparison.betti.ConstantSheafSections
-import algebraic_geometry.comparison.betti.InjectiveHomologyExt
+import AlgebraicGeometry.Comparison.Betti.RestrictedSmoothGodementExactness
+import AlgebraicGeometry.Comparison.Betti.Godement.Injective
+import AlgebraicGeometry.Comparison.Betti.ConstantSheafSections
+import AlgebraicGeometry.Comparison.Betti.InjectiveHomologyExt
 
 /-! # Restricted Smooth Acyclicity -/
 

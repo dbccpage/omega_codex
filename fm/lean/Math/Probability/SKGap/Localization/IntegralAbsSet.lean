@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.gaussian.GaussianCoordinateMemLp
+import Probability.SKGap.Gaussian.GaussianCoordinateMemLp
 
 namespace OAI
 

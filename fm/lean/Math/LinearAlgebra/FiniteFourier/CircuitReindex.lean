@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.Circuit
+import LinearAlgebra.FiniteFourier.Circuit
 
 /-! # Free reindexing and diagonal scalings
 

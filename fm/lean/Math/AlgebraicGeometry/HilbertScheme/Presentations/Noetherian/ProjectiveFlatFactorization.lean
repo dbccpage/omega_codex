@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.LocalProjectiveFlatModel
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.IdealTower
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.LocalProjectiveFlatModel
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.IdealTower
 
 /-! # Projective Flat Factorization -/
 

@@ -1,8 +1,8 @@
-import algebraic_topology.de_rham.comparison.CycleExtensionNaturality
-import algebraic_geometry.cycle_class.geometric.DimensionIsomorphism
-import algebraic_geometry.cycle_class.geometric.RegularSupportIsomorphism
-import algebraic_geometry.cycle_class.geometric.SingularBoundaryPurity
-import algebraic_topology.de_rham.comparison.ProjectiveMaps
+import AlgebraicTopology.DeRham.Comparison.CycleExtensionNaturality
+import AlgebraicGeometry.CycleClass.Geometric.DimensionIsomorphism
+import AlgebraicGeometry.CycleClass.Geometric.RegularSupportIsomorphism
+import AlgebraicGeometry.CycleClass.Geometric.SingularBoundaryPurity
+import AlgebraicTopology.DeRham.Comparison.ProjectiveMaps
 
 /-! # Cycle Isomorphism Extension -/
 

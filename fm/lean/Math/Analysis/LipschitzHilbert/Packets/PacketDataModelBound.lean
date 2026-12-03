@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.packets.PacketDataNormalizedRemovalStep
-import analysis.lipschitz_hilbert.packets.PacketDataFiniteSizeBound
-import analysis.lipschitz_hilbert.trees.SourceFiniteThresholdLevels
-import analysis.lipschitz_hilbert.packets.PacketDataZeroDensity
-import analysis.lipschitz_hilbert.estimates.FiniteRemovalIteration
+import Analysis.LipschitzHilbert.Packets.PacketDataNormalizedRemovalStep
+import Analysis.LipschitzHilbert.Packets.PacketDataFiniteSizeBound
+import Analysis.LipschitzHilbert.Trees.SourceFiniteThresholdLevels
+import Analysis.LipschitzHilbert.Packets.PacketDataZeroDensity
+import Analysis.LipschitzHilbert.Estimates.FiniteRemovalIteration
 
 namespace OAI
 

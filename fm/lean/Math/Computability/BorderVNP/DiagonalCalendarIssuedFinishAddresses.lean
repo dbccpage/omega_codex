@@ -1,11 +1,11 @@
-import computability.border_vnp.DiagonalCalendarReportInventory
-import computability.border_vnp.DiagonalCalendarFeasiblePost
-import computability.border_vnp.DiagonalCalendarIssuedPlacement
-import computability.border_vnp.DiagonalCalendarTaskRoom
-import computability.border_vnp.DiagonalCalendarBootChecks
-import computability.border_vnp.DiagonalCalendarFinishSortShape
-import computability.border_vnp.DiagonalCalendarPostRate
-import computability.border_vnp.DiagonalDeployedFeasiblePost
+import Computability.BorderVNP.DiagonalCalendarReportInventory
+import Computability.BorderVNP.DiagonalCalendarFeasiblePost
+import Computability.BorderVNP.DiagonalCalendarIssuedPlacement
+import Computability.BorderVNP.DiagonalCalendarTaskRoom
+import Computability.BorderVNP.DiagonalCalendarBootChecks
+import Computability.BorderVNP.DiagonalCalendarFinishSortShape
+import Computability.BorderVNP.DiagonalCalendarPostRate
+import Computability.BorderVNP.DiagonalDeployedFeasiblePost
 
 /-! # Reader finish addresses on the actual issued report control rectangle -/
 

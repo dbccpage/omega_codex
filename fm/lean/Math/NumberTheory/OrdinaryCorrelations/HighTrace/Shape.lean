@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.GrowsSingleton
-import number_theory.ordinary_correlations.high_trace.SizedSet
+import NumberTheory.OrdinaryCorrelations.HighTrace.GrowsSingleton
+import NumberTheory.OrdinaryCorrelations.HighTrace.SizedSet
 
 namespace OAI
 

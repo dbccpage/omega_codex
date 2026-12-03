@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarMenuROM
+import Hierarchy.ProtocolRAMCalendarMenuROM
 
 namespace OAI
 /-! # Mounting the two actual priced packet catalogues in the shared boot image -/

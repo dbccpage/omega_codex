@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.MultiplicationPullbackSquare
-import algebraic_geometry.picard.poincare_bundle.kernel_frame.CoordinateMap
-import algebraic_geometry.picard.poincare_bundle.kernel_frame.FixedMap
-import algebraic_geometry.picard.poincare_bundle.kernel.FramesPullback
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicationPullbackSquare
+import AlgebraicGeometry.Picard.PoincareBundle.KernelFrame.CoordinateMap
+import AlgebraicGeometry.Picard.PoincareBundle.KernelFrame.FixedMap
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.FramesPullback
 
 /-! # Pullback Square -/
 

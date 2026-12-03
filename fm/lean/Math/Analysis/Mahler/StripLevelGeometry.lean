@@ -1,4 +1,4 @@
-import analysis.mahler.StripMassExhaustion
+import Analysis.Mahler.StripMassExhaustion
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 
 namespace OAI

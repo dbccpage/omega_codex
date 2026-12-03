@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.TupleScaling
-import number_theory.dirichlet_l.detector.SourceIntegrable
+import NumberTheory.DirichletL.Detector.TupleScaling
+import NumberTheory.DirichletL.Detector.SourceIntegrable
 
 namespace OAI
 

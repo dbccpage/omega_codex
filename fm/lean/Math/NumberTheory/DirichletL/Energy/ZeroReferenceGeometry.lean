@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.ReferenceDivisors
-import number_theory.dirichlet_l.energy.ReferenceLowBands
+import NumberTheory.DirichletL.Energy.ReferenceDivisors
+import NumberTheory.DirichletL.Energy.ReferenceLowBands
 
 namespace OAI
 

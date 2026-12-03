@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.LearningAdaptive
-import optimization.linear_programming.price_game.LearningExperts
+import Optimization.LinearProgramming.PriceGame.LearningAdaptive
+import Optimization.LinearProgramming.PriceGame.LearningExperts
 
 /-! # Selecting the actually generated expert for the hidden integer assignment -/
 

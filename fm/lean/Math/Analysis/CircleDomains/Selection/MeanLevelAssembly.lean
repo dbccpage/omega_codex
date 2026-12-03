@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.CountableClosedLevelCount
-import analysis.circle_domains.selection.FiniteFlagIntersections
-import analysis.circle_domains.selection.FiniteLevelAssembly
+import Analysis.CircleDomains.Topology.CountableClosedLevelCount
+import Analysis.CircleDomains.Selection.FiniteFlagIntersections
+import Analysis.CircleDomains.Selection.FiniteLevelAssembly
 
 namespace OAI
 

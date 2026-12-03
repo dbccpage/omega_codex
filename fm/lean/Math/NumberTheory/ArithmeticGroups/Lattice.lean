@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.Trace
-import algebraic_geometry.complex_multiplication.cm.IntegralPolarization
+import NumberTheory.ArithmeticGroups.Trace
+import AlgebraicGeometry.ComplexMultiplication.CM.IntegralPolarization
 
 /-! # Lattice -/
 

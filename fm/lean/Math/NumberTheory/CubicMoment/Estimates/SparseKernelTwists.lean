@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SparseCenteredBilinear
+import NumberTheory.CubicMoment.Estimates.SparseCenteredBilinear
 
 namespace OAI
 

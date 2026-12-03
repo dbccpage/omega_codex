@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMNativeMaskSpace
-import hierarchy.ProtocolRAMCalendarHalfRead
-import hierarchy.ProtocolRAMCommittedPortLayout
+import Hierarchy.ProtocolRAMNativeMaskSpace
+import Hierarchy.ProtocolRAMCalendarHalfRead
+import Hierarchy.ProtocolRAMCommittedPortLayout
 
 namespace OAI
 /-! # The true buy-mode repair mask disables every physical histogram occurrence -/

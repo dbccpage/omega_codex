@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMPortRanks
-import hierarchy.DescentTerminalGraphVolume
-import hierarchy.DescentBundleHistory
-import hierarchy.DescentTerminalBoundaryBasis
-import hierarchy.DescentBitDescription
+import Hierarchy.ProtocolRAMPortRanks
+import Hierarchy.DescentTerminalGraphVolume
+import Hierarchy.DescentBundleHistory
+import Hierarchy.DescentTerminalBoundaryBasis
+import Hierarchy.DescentBitDescription
 
 namespace OAI
 /-! # Terminal argument rows for exactly the aligned blocks used by a retained scalar -/

@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeFlatAtlasTypes
-import computability.near_square_root.InterchangeCompiledAtlas
-import computability.near_square_root.InterchangeFlatPackingList
+import Computability.NearSquareRoot.InterchangeFlatAtlasTypes
+import Computability.NearSquareRoot.InterchangeCompiledAtlas
+import Computability.NearSquareRoot.InterchangeFlatPackingList
 
 /-!
 # Packing the four finite chart families into a flat opcode table

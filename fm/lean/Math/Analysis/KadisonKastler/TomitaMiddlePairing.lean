@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TomitaMiddleCore
+import Analysis.KadisonKastler.TomitaMiddleCore
 
 namespace OAI
 

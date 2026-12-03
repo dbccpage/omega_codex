@@ -1,5 +1,5 @@
-import combinatorics.automata.Network
-import combinatorics.automata.Diagram
+import Combinatorics.Automata.Network
+import Combinatorics.Automata.Diagram
 
 namespace OAI
 

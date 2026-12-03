@@ -1,5 +1,5 @@
-import analysis.calculus.coefficients.Positive
-import analysis.pde.dirichlet.moore.Bilinear
+import Analysis.Calculus.Coefficients.Positive
+import Analysis.PDE.Dirichlet.Moore.Bilinear
 
 open Set Filter Module Metric InnerProductSpace
 open scoped Topology ContDiff Matrix.Norms.Elementwise ComplexOrder

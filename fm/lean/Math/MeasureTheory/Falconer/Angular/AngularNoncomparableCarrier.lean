@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularComparableCarrier
+import MeasureTheory.Falconer.Angular.AngularComparableCarrier
 
 namespace OAI
 

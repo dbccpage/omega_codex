@@ -1,7 +1,7 @@
 import Mathlib
-import number_theory.cubic_gauss.Factorization
-import number_theory.cubic_gauss.PrimeCharacters
-import number_theory.cubic_gram.PrimaryNormalization
+import NumberTheory.CubicGauss.Factorization
+import NumberTheory.CubicGauss.PrimeCharacters
+import NumberTheory.CubicGram.PrimaryNormalization
 
 namespace OAI
 

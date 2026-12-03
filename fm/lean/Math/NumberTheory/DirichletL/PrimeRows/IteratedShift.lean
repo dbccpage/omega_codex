@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.NonprincipalShift
-import number_theory.dirichlet_l.detector.PrincipalSplit
+import NumberTheory.DirichletL.PrimeRows.NonprincipalShift
+import NumberTheory.DirichletL.Detector.PrincipalSplit
 
 namespace OAI
 

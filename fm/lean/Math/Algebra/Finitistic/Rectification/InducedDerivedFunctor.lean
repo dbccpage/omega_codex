@@ -1,4 +1,4 @@
-import algebra.finitistic.bimodule.BimoduleDerivedInterval
+import Algebra.Finitistic.Bimodule.BimoduleDerivedInterval
 
 namespace OAI
 noncomputable section

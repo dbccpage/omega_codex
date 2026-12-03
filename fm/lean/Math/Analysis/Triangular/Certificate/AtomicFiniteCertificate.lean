@@ -1,6 +1,6 @@
-import analysis.triangular.certificate.AtomicResidualPlus
-import analysis.triangular.certificate.AtomicResidualMinus
-import analysis.triangular.certificate.InverseEnclosure
+import Analysis.Triangular.Certificate.AtomicResidualPlus
+import Analysis.Triangular.Certificate.AtomicResidualMinus
+import Analysis.Triangular.Certificate.InverseEnclosure
 
 namespace OAI
 

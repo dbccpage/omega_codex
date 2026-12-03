@@ -1,9 +1,9 @@
-import representation_theory.theta.geometric.SplitLocalLattice
-import representation_theory.theta.geometric.JointRationalCompletion
-import representation_theory.theta.geometric.IntegralRationalBasis
-import representation_theory.theta.geometric.LatticeSaturation
-import representation_theory.theta.geometric.AwayLattice
-import algebraic_geometry.abelian_moduli.reference_family.reference.FixedBasis
+import RepresentationTheory.Theta.Geometric.SplitLocalLattice
+import RepresentationTheory.Theta.Geometric.JointRationalCompletion
+import RepresentationTheory.Theta.Geometric.IntegralRationalBasis
+import RepresentationTheory.Theta.Geometric.LatticeSaturation
+import RepresentationTheory.Theta.Geometric.AwayLattice
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.FixedBasis
 
 /-! # Integral Detection -/
 

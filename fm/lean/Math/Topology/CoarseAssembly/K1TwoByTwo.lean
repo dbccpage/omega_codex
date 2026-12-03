@@ -1,4 +1,4 @@
-import topology.coarse_assembly.TopologicalK1
+import Topology.CoarseAssembly.TopologicalK1
 import Mathlib.Tactic.FinCases
 
 namespace OAI

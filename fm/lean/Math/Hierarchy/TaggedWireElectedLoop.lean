@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireElectedSource
-import hierarchy.TaggedWireEarnedLoop
+import Hierarchy.TaggedWireElectedSource
+import Hierarchy.TaggedWireEarnedLoop
 
 namespace OAI
 /-! # A genuine elected row assigns zero transport to a loop of the terminal catalogue -/

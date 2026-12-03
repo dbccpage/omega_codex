@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.NormalTwoStatePartialIsometry
+import Analysis.KadisonKastler.NormalTwoStatePartialIsometry
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.MinimizerCapture
-import geometry.weak_mtw.potentials.PotentialActiveLogs
-import geometry.weak_mtw.geodesics.CostGeodesicTaylor
+import Geometry.WeakMTW.Geodesics.MinimizerCapture
+import Geometry.WeakMTW.Potentials.PotentialActiveLogs
+import Geometry.WeakMTW.Geodesics.CostGeodesicTaylor
 
 namespace OAI
 

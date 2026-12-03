@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.AcyclicExact
-import algebraic_geometry.comparison.betti.acyclic.LinearHomDerived
+import NumberTheory.PadicHodge.GeometricComparison.AcyclicExact
+import AlgebraicGeometry.Comparison.Betti.Acyclic.LinearHomDerived
 
 /-! # Linear Exact -/
 

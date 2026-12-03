@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.UniformFixedPivotHistoryEnergy
-import number_theory.ostmann.construction.SelectedAnchorDiagonalBound
-import number_theory.ostmann.construction.ScheduledRootIndex
+import NumberTheory.Ostmann.Construction.UniformFixedPivotHistoryEnergy
+import NumberTheory.Ostmann.Construction.SelectedAnchorDiagonalBound
+import NumberTheory.Ostmann.Construction.ScheduledRootIndex
 
 namespace OAI
 

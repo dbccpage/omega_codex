@@ -1,5 +1,5 @@
-import algebraic_geometry.cartier_sections.EtaleDerivatives
-import algebraic_geometry.cartier_sections.WeightIdeals
+import AlgebraicGeometry.CartierSections.EtaleDerivatives
+import AlgebraicGeometry.CartierSections.WeightIdeals
 import Mathlib.RingTheory.AdicCompletion.LocalRing
 import Mathlib.RingTheory.AdicCompletion.AsTensorProduct
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Descent

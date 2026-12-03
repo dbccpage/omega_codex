@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.MarkedComplexCoordinates
-import algebraic_geometry.pel_moduli.cm_points.RationalCoefficientLabels
+import AlgebraicGeometry.PELModuli.CMPoints.MarkedComplexCoordinates
+import AlgebraicGeometry.PELModuli.CMPoints.RationalCoefficientLabels
 
 /-! # Marked Coefficient Label -/
 

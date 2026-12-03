@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.LocallyAffineSpaceDivisor
-import algebraic_geometry.divisors.line_bundles.AffineSpaceBaseChange
-import algebraic_geometry.divisors.line_bundles.integral.PulledSupport
+import AlgebraicGeometry.Divisors.LineBundles.LocallyAffineSpaceDivisor
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpaceBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.Integral.PulledSupport
 
 /-! # Affine Space Principal Relations -/
 

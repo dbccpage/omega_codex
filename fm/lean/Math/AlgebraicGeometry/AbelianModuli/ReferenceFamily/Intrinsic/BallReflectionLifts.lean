@@ -1,5 +1,5 @@
-import geometry.complex_ball.ArithmeticQuotientBoostBall
-import algebraic_geometry.abelian_moduli.reference_family.NegativeCoordinateOpen
+import Geometry.ComplexBall.ArithmeticQuotientBoostBall
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NegativeCoordinateOpen
 
 /-! # Ball Reflection Lifts -/
 

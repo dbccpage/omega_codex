@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.SquarefreeEulerProduct
-import number_theory.joint_dickman.arithmetic.RoughCoefficients
+import NumberTheory.JointDickman.Arithmetic.SquarefreeEulerProduct
+import NumberTheory.JointDickman.Arithmetic.RoughCoefficients
 import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 namespace OAI

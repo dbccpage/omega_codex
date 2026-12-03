@@ -1,4 +1,4 @@
-import analysis.pde.nonlinear.Matrix
+import Analysis.PDE.Nonlinear.Matrix
 import Mathlib.Analysis.Matrix.Order
 
 /-! Strict operator positivity passes to the manuscript's real coordinate matrix. -/

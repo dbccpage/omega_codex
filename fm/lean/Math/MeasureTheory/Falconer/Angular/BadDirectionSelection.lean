@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.BadDirectionEnvelope
+import MeasureTheory.Falconer.Angular.BadDirectionEnvelope
 
 namespace OAI
 

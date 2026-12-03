@@ -1,4 +1,4 @@
-import geometry.einstein_four.HighestVectorSpace
+import Geometry.EinsteinFour.HighestVectorSpace
 
 namespace OAI
 

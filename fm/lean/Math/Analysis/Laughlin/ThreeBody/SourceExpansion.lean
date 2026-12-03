@@ -1,4 +1,4 @@
-import analysis.laughlin.three_body.PhysicalTrace
+import Analysis.Laughlin.ThreeBody.PhysicalTrace
 
 namespace OAI
 

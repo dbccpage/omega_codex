@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.RetardedDifferentiation
-import analysis.vlasov_maxwell.retarded.TransportAngularCore
+import Analysis.VlasovMaxwell.Retarded.RetardedDifferentiation
+import Analysis.VlasovMaxwell.Retarded.TransportAngularCore
 
 namespace OAI
 

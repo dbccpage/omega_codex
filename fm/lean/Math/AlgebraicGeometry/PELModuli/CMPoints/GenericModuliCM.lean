@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.Generic
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicFiber
+import AlgebraicGeometry.PELModuli.CMPoints.Generic
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicFiber
 
 /-! # Generic Moduli CM -/
 

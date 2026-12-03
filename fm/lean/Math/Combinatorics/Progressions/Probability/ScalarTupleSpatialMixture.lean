@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.PrincipalSpatialSiteComparison
-import combinatorics.progressions.lattices.SmoothSpatialResidueMixture
+import Combinatorics.Progressions.Geometry.PrincipalSpatialSiteComparison
+import Combinatorics.Progressions.Lattices.SmoothSpatialResidueMixture
 
 namespace OAI
 

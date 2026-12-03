@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.estimates.CorrectedDispersionTheorem
-import number_theory.cubic_moment.angular.AngularSievedSquarefreeModel
-import number_theory.cubic_moment.angular.AngularMixedModelLogSaving
-import number_theory.cubic_moment.angular.AngularTypeIMixedLogSaving
-import number_theory.cubic_moment.estimates.CorrectedSquareTransfer
+import NumberTheory.CubicMoment.Estimates.CorrectedDispersionTheorem
+import NumberTheory.CubicMoment.Angular.AngularSievedSquarefreeModel
+import NumberTheory.CubicMoment.Angular.AngularMixedModelLogSaving
+import NumberTheory.CubicMoment.Angular.AngularTypeIMixedLogSaving
+import NumberTheory.CubicMoment.Estimates.CorrectedSquareTransfer
 
 namespace OAI
 

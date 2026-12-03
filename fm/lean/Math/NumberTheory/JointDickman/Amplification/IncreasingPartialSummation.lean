@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.IntegerPartialSummation
+import NumberTheory.JointDickman.Amplification.IntegerPartialSummation
 
 namespace OAI
 

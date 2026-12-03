@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereChartDivergenceData
-import geometry.nodal_sets.elliptic.RealDifferenceQuotientTest
-import geometry.nodal_sets.elliptic.RealL2ZeroExtension
+import Geometry.NodalSets.Charts.SphereChartDivergenceData
+import Geometry.NodalSets.Elliptic.RealDifferenceQuotientTest
+import Geometry.NodalSets.Elliptic.RealL2ZeroExtension
 
 namespace OAI
 

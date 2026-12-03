@@ -1,7 +1,7 @@
-import analysis.hodge_theory.decomposition.CodifferentialSupport
-import analysis.hodge_theory.decomposition.LocalAdjointForm
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartTestFunction
-import algebraic_geometry.complex_multiplication.hodge_comparison.NestedCutoffExistence
+import Analysis.HodgeTheory.Decomposition.CodifferentialSupport
+import Analysis.HodgeTheory.Decomposition.LocalAdjointForm
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartTestFunction
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.NestedCutoffExistence
 
 /-! # Chart Test Forms -/
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.adic.Roll
+import Computability.IntegerMultiplication.Adic.Roll
 
 namespace OAI
 namespace Computability

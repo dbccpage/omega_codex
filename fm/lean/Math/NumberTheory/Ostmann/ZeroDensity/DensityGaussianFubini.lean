@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.Prod
-import number_theory.ostmann.zero_density.DensityGaussianHybrid
+import NumberTheory.Ostmann.ZeroDensity.DensityGaussianHybrid
 
 namespace OAI
 

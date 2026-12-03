@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.prime.MultivariableKoszul
+import AlgebraicGeometry.Crystalline.Cohomology.Prime.MultivariableKoszul
 
 /-! # Multivariable Weight Projection -/
 

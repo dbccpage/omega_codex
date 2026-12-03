@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAHeaderInstallGeometry
-import computability.border_vnp.CubeISAHeaderBroadcastRun
+import Computability.BorderVNP.CubeISAHeaderInstallGeometry
+import Computability.BorderVNP.CubeISAHeaderBroadcastRun
 
 /-! # Building the physical cube declaration after geometry reconstruction
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.MetricFolnerMean
+import GroupTheory.PolycyclicRecognition.Analysis.MetricFolnerMean
 import Mathlib.MeasureTheory.Measure.Count
 import Mathlib.Topology.MetricSpace.Thickening
 

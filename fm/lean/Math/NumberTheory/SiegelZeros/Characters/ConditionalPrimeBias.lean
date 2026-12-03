@@ -3,11 +3,11 @@ import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 import Mathlib.Tactic
-import number_theory.siegel_zeros.differentials.ZetaLogDerivative
-import number_theory.siegel_zeros.entire_functions.GammaBound
-import number_theory.siegel_zeros.entire_functions.ZeroContribution
-import number_theory.siegel_zeros.structure.RamifiedMass
-import number_theory.siegel_zeros.structure.RealBridge
+import NumberTheory.SiegelZeros.Differentials.ZetaLogDerivative
+import NumberTheory.SiegelZeros.EntireFunctions.GammaBound
+import NumberTheory.SiegelZeros.EntireFunctions.ZeroContribution
+import NumberTheory.SiegelZeros.Structure.RamifiedMass
+import NumberTheory.SiegelZeros.Structure.RealBridge
 
 namespace OAI
 

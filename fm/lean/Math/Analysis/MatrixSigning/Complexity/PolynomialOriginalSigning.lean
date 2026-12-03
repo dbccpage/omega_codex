@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialFaceRun
-import analysis.matrix_signing.realization.OriginalSignRealization
-import analysis.matrix_signing.complexity.PolynomialOriginalFields
+import Analysis.MatrixSigning.Complexity.PolynomialFaceRun
+import Analysis.MatrixSigning.Realization.OriginalSignRealization
+import Analysis.MatrixSigning.Complexity.PolynomialOriginalFields
 
 namespace OAI
 

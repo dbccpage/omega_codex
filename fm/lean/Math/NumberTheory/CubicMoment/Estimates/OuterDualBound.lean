@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.OuterScale
-import number_theory.cubic_moment.estimates.CoprimeZeroMode
+import NumberTheory.CubicMoment.Estimates.OuterScale
+import NumberTheory.CubicMoment.Estimates.CoprimeZeroMode
 
 namespace OAI
 

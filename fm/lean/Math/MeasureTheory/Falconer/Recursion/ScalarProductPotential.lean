@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.ScalarProductFrostman
-import measure_theory.falconer.recursion.FiniteCountingPotential
+import MeasureTheory.Falconer.Measures.ScalarProductFrostman
+import MeasureTheory.Falconer.Recursion.FiniteCountingPotential
 
 namespace OAI
 

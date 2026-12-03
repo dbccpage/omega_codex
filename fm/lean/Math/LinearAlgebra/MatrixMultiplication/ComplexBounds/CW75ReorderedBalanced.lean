@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.tensor.MatrixBalancing
-import linear_algebra.matrix_multiplication.complex_bounds.CW75ReorderedFinite
+import LinearAlgebra.MatrixMultiplication.Tensor.MatrixBalancing
+import LinearAlgebra.MatrixMultiplication.ComplexBounds.CW75ReorderedFinite
 
 namespace OAI
 

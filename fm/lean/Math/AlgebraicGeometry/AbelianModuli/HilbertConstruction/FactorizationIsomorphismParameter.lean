@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.FactorizationProjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FactorizationProjection
 
 /-! # Factorization Isomorphism Parameter -/
 

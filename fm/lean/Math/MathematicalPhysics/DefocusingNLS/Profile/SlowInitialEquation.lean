@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowIntegralIdentification
+import MathematicalPhysics.DefocusingNLS.Profile.SlowIntegralIdentification
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PolarizationFactor
-import algebraic_geometry.abelian_moduli.reference_family.reference.AlgebraicModel
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.Families
-import representation_theory.theta.geometric.PowerAlgebraization
-import representation_theory.theta.geometric.CanonicalPowerIso
-import representation_theory.theta.geometric.QuotientAmpleness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PolarizationFactor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.AlgebraicModel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.Families
+import RepresentationTheory.Theta.Geometric.PowerAlgebraization
+import RepresentationTheory.Theta.Geometric.CanonicalPowerIso
+import RepresentationTheory.Theta.Geometric.QuotientAmpleness
 
 /-! # Embedding -/
 

@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.analysis.CanonicalBadCompact
-import number_theory.jacobsthal.analysis.SourceBadCompactOccurrence
+import NumberTheory.Jacobsthal.Analysis.CanonicalBadCompact
+import NumberTheory.Jacobsthal.Analysis.SourceBadCompactOccurrence
 
 namespace OAI
 

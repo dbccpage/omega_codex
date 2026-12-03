@@ -1,4 +1,4 @@
-import group_theory.universal_group.BrownConstruction
+import GroupTheory.UniversalGroup.BrownConstruction
 
 namespace OAI
 

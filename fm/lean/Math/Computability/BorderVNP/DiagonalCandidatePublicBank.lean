@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSignedCandidateSiteSelection
+import Computability.BorderVNP.DiagonalSignedCandidateSiteSelection
 
 /-! # The same signed candidate under its observed public registers -/
 

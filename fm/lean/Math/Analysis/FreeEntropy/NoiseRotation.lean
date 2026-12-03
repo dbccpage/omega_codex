@@ -1,4 +1,4 @@
-import analysis.free_entropy.WickBound
+import Analysis.FreeEntropy.WickBound
 
 namespace OAI
 

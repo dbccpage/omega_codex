@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.weak_admissibility.ComparisonB
-import number_theory.padic_hodge.weak_admissibility.TensorFiltration
-import number_theory.padic_hodge.weak_admissibility.FiniteFiltrationConstruction
-import number_theory.padic_hodge.weak_admissibility.ScalarExtension
+import NumberTheory.PadicHodge.WeakAdmissibility.ComparisonB
+import NumberTheory.PadicHodge.WeakAdmissibility.TensorFiltration
+import NumberTheory.PadicHodge.WeakAdmissibility.FiniteFiltrationConstruction
+import NumberTheory.PadicHodge.WeakAdmissibility.ScalarExtension
 
 /-! # Geometric Filtration -/
 

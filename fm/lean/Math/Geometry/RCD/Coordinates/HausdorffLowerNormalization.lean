@@ -1,4 +1,4 @@
-import geometry.rcd.metric.BoundedIsodiametric
+import Geometry.RCD.Metric.BoundedIsodiametric
 
 namespace OAI
 

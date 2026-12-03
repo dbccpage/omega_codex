@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.harmonic.PolynomialLocalGraph
-import number_theory.jacobsthal.partitions.InflectionTransport
-import number_theory.jacobsthal.paths.AffineBranch
+import NumberTheory.Jacobsthal.Harmonic.PolynomialLocalGraph
+import NumberTheory.Jacobsthal.Partitions.InflectionTransport
+import NumberTheory.Jacobsthal.Paths.AffineBranch
 
 namespace OAI
 

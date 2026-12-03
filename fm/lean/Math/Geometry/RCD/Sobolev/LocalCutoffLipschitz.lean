@@ -1,4 +1,4 @@
-import analysis.rcd_heat.HeatFisher
+import Analysis.RCDHeat.HeatFisher
 
 namespace OAI
 

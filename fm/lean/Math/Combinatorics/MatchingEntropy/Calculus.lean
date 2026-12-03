@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.Duality
+import Combinatorics.MatchingEntropy.Duality
 
 namespace OAI
 

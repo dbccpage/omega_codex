@@ -1,6 +1,6 @@
-import three_flat.ram.TickMemoryLayout
-import three_flat.diagonal.TickScratchRegion
-import three_flat.ram.TickReadFields
+import ThreeFlat.RAM.TickMemoryLayout
+import ThreeFlat.Diagonal.TickScratchRegion
+import ThreeFlat.RAM.TickReadFields
 
 namespace OAI
 /-! # Physical memory shared by the compressor navigation and slot preparation -/

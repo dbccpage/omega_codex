@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldPairingError
+import Probability.InvariantIsing.Fields.FieldPairingError
 
 namespace OAI
 

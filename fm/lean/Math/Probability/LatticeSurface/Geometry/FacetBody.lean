@@ -1,17 +1,17 @@
 import Mathlib
-import probability.lattice_surface.convexity.BrunnMinkowski
-import probability.lattice_surface.convexity.CubePrekopa
-import probability.lattice_surface.convexity.FacetDeficitAnalytic
-import probability.lattice_surface.convexity.FacetQuantile
-import probability.lattice_surface.convexity.InteriorQuantile
-import probability.lattice_surface.convexity.QuantileCentroid
-import probability.lattice_surface.convexity.QuantileTransport
-import probability.lattice_surface.convexity.QuantitativeTransport
-import probability.lattice_surface.convexity.SliceDensity
-import probability.lattice_surface.convexity.SliceGeometry
-import probability.lattice_surface.convexity.SliceMoments
-import probability.lattice_surface.convexity.WeightedPrekopa
-import probability.lattice_surface.dynamics.DisplacementInequality
+import Probability.LatticeSurface.Convexity.BrunnMinkowski
+import Probability.LatticeSurface.Convexity.CubePrekopa
+import Probability.LatticeSurface.Convexity.FacetDeficitAnalytic
+import Probability.LatticeSurface.Convexity.FacetQuantile
+import Probability.LatticeSurface.Convexity.InteriorQuantile
+import Probability.LatticeSurface.Convexity.QuantileCentroid
+import Probability.LatticeSurface.Convexity.QuantileTransport
+import Probability.LatticeSurface.Convexity.QuantitativeTransport
+import Probability.LatticeSurface.Convexity.SliceDensity
+import Probability.LatticeSurface.Convexity.SliceGeometry
+import Probability.LatticeSurface.Convexity.SliceMoments
+import Probability.LatticeSurface.Convexity.WeightedPrekopa
+import Probability.LatticeSurface.Dynamics.DisplacementInequality
 
 namespace OAI
 

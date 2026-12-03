@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SemisimpleKernelProjection
-import group_theory.polycyclic_recognition.algebra.PolynomialLangTransversal
+import GroupTheory.PolycyclicRecognition.Algebra.SemisimpleKernelProjection
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialLangTransversal
 
 namespace OAI
 

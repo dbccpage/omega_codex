@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorRetainedClockGeometry
-import computability.border_vnp.FragmentDirectoryInputPublication
+import Computability.BorderVNP.FiniteEvaluatorRetainedClockGeometry
+import Computability.BorderVNP.FragmentDirectoryInputPublication
 
 /-! # Original words at a finite scalar reporter return -/
 

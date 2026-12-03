@@ -1,8 +1,8 @@
-import hierarchy.ProbeCoreWalks
-import hierarchy.ProbePayloadPlacement
-import hierarchy.ProbeChainPlacement
-import hierarchy.ProbePayloadAccounts
-import hierarchy.ProbeStripAccounts
+import Hierarchy.ProbeCoreWalks
+import Hierarchy.ProbePayloadPlacement
+import Hierarchy.ProbeChainPlacement
+import Hierarchy.ProbePayloadAccounts
+import Hierarchy.ProbeStripAccounts
 
 namespace OAI
 /-! # Endpoints of the original commodity held by an elected strip row -/

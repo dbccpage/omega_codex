@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.ContinuousTorusAssembly
-import mathematical_physics.defocusing_nls.nonlinear.DiagonalRealCoordinates
+import MathematicalPhysics.DefocusingNLS.Nonlinear.ContinuousTorusAssembly
+import MathematicalPhysics.DefocusingNLS.Nonlinear.DiagonalRealCoordinates
 
 namespace OAI
 

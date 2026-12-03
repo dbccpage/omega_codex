@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBundleGeometryOperands
-import computability.border_vnp.PackedBundleSortPhysical
-import computability.border_vnp.PackedRoutingPlaced
+import Computability.BorderVNP.PackedBundleGeometryOperands
+import Computability.BorderVNP.PackedBundleSortPhysical
+import Computability.BorderVNP.PackedRoutingPlaced
 
 /-! # Identifying the sorted header source with the actual native placement
 

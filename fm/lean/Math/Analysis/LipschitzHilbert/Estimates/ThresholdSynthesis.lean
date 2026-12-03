@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.HilbertPacketSums
+import Analysis.LipschitzHilbert.Packets.HilbertPacketSums
 
 namespace OAI
 

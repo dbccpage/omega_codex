@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.StoppedCoefficients
-import number_theory.cubic_moment.estimates.SparseStoppingLabels
-import number_theory.cubic_moment.decomposition.StoppedPrimePredicate
+import NumberTheory.CubicMoment.Decomposition.StoppedCoefficients
+import NumberTheory.CubicMoment.Estimates.SparseStoppingLabels
+import NumberTheory.CubicMoment.Decomposition.StoppedPrimePredicate
 
 namespace OAI
 

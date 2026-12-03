@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.reduction.GraphSoundness2
+import Computability.VertexCover.Reduction.GraphSoundness2
 
 namespace OAI
 

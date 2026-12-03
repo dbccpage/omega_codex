@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.L2CoordinateEquiv
-import analysis.kadison_kastler.DirectIntegralConjugacy
-import analysis.kadison_kastler.CanonicalAmplification
+import Analysis.KadisonKastler.L2CoordinateEquiv
+import Analysis.KadisonKastler.DirectIntegralConjugacy
+import Analysis.KadisonKastler.CanonicalAmplification
 
 namespace OAI
 

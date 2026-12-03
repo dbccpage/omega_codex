@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.LineGridMartingale
-import analysis.lipschitz_hilbert.estimates.FiniteMeasureLepingle
-import analysis.lipschitz_hilbert.estimates.PerturbedLepingle
+import Analysis.LipschitzHilbert.Trees.LineGridMartingale
+import Analysis.LipschitzHilbert.Estimates.FiniteMeasureLepingle
+import Analysis.LipschitzHilbert.Estimates.PerturbedLepingle
 
 namespace OAI
 

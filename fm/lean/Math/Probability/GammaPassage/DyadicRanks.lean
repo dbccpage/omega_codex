@@ -1,4 +1,4 @@
-import probability.first_passage.Paths
+import Probability.FirstPassage.Paths
 import Mathlib.Combinatorics.Colex
 import Lean.Elab.Tactic.Omega
 

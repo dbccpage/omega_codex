@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.BiprodLinkColumn
-import analysis.commutator.ProjectionSchroederBernstein
+import Analysis.Commutator.BiprodLinkColumn
+import Analysis.Commutator.ProjectionSchroederBernstein
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PhaseCoefficientLimits
-import analysis.kadison_kastler.PhaseWordDrift
+import Analysis.KadisonKastler.PhaseCoefficientLimits
+import Analysis.KadisonKastler.PhaseWordDrift
 
 namespace OAI
 

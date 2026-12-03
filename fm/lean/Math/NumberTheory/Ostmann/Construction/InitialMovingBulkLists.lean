@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialMovingTreeWeight
-import number_theory.ostmann.arithmetic.MovingBulkCoefficient
+import NumberTheory.Ostmann.Construction.InitialMovingTreeWeight
+import NumberTheory.Ostmann.Arithmetic.MovingBulkCoefficient
 
 namespace OAI
 

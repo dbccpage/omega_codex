@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorChronologicalRate
-import computability.vpvnp.LiveCompressedPairBlockClock
-import computability.vpvnp.LiveCompressedPairSourceCaps
-import computability.vpvnp.PairTraversalControllerSelectedRun
-import computability.vpvnp.PairTraversalTerminalBootstrap
+import Computability.VPVNP.CompressorChronologicalRate
+import Computability.VPVNP.LiveCompressedPairBlockClock
+import Computability.VPVNP.LiveCompressedPairSourceCaps
+import Computability.VPVNP.PairTraversalControllerSelectedRun
+import Computability.VPVNP.PairTraversalTerminalBootstrap
 
 /-! # Simultaneous clocks for a selected physical compression branch -/
 

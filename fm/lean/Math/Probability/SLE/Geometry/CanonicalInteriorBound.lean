@@ -1,5 +1,5 @@
-import probability.sle.gauge.PrescribedCanonicalTransfer
-import probability.sle.gauge.PrescribedUniformGeometry
+import Probability.SLE.Gauge.PrescribedCanonicalTransfer
+import Probability.SLE.Gauge.PrescribedUniformGeometry
 
 namespace OAI
 

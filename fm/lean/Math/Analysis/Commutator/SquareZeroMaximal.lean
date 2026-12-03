@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.PolarExtension
-import analysis.commutator.SquareZeroPolar
-import analysis.commutator.WeakOperatorAlgebra
-import analysis.commutator.WeakOperatorLimit
+import Analysis.Commutator.PolarExtension
+import Analysis.Commutator.SquareZeroPolar
+import Analysis.Commutator.WeakOperatorAlgebra
+import Analysis.Commutator.WeakOperatorLimit
 
 namespace OAI
 

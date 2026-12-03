@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NormalizedJetColumns
-import combinatorics.progressions.estimates.SelectedCoefficientEvaluation
+import Combinatorics.Progressions.Estimates.NormalizedJetColumns
+import Combinatorics.Progressions.Estimates.SelectedCoefficientEvaluation
 
 namespace OAI
 

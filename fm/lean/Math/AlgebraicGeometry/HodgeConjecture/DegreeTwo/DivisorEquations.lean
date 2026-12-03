@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SmoothDVR
-import algebraic_geometry.divisors.line_bundles.DVRNeighborhood
-import algebraic_geometry.divisor_class.chern.rational.Coordinates
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SmoothDVR
+import AlgebraicGeometry.Divisors.LineBundles.DVRNeighborhood
+import AlgebraicGeometry.DivisorClass.Chern.Rational.Coordinates
 
 /-! # Divisor Equations -/
 

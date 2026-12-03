@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeQueryPreparation
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramNativeAddressedQuery
-import algorithms.subexponential_sat.sqrt_log_space.NativeLayoutLoad
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeQueryPreparation
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramNativeAddressedQuery
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLayoutLoad
 
 /-! Actual addressed parked-bank readback from native query preparation. -/
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.NativeQueryPreparation

@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.BochnerGramSource
-import geometry.rcd.harmonic.GramProductMeasure
-import geometry.rcd.sobolev.MeasureLaplacianUniqueness
+import Geometry.RCD.Sobolev.BochnerGramSource
+import Geometry.RCD.Harmonic.GramProductMeasure
+import Geometry.RCD.Sobolev.MeasureLaplacianUniqueness
 
 namespace OAI
 

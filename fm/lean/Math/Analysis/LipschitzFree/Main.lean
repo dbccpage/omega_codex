@@ -1,5 +1,5 @@
-import analysis.lipschitz_free.BlockBAP
-import analysis.lipschitz_free.WedgeApproximation
+import Analysis.LipschitzFree.BlockBAP
+import Analysis.LipschitzFree.WedgeApproximation
 
 namespace OAI
 

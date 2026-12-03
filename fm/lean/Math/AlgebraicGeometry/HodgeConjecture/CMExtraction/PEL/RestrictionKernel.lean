@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.PELRestriction
-import algebraic_geometry.abelian_scheme.tate_comparison.PELKernelTransport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.PELRestriction
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELKernelTransport
 
 /-! # Restriction Kernel -/
 

@@ -1,4 +1,4 @@
-import analysis.pde.green.GreenReal
+import Analysis.PDE.Green.GreenReal
 
 /-! Zero extension and genuine boundary integration by parts.
 The null-boundary hypothesis is the usual measure-theoretic regularity condition. -/

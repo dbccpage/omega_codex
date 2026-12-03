@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.CoupledHaar
-import number_theory.ostmann.tree.CycleProducts
+import NumberTheory.Ostmann.Tree.CoupledHaar
+import NumberTheory.Ostmann.Tree.CycleProducts
 
 namespace OAI
 

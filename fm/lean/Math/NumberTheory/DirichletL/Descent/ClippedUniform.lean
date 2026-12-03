@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.ClippedEnergy
+import NumberTheory.DirichletL.Descent.ClippedEnergy
 
 namespace OAI
 

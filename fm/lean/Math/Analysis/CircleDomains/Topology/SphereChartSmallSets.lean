@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SphereChartDerivativeDecay
+import Analysis.CircleDomains.Sobolev.SphereChartDerivativeDecay
 
 namespace OAI
 

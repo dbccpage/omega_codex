@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.ExtensionAdapter
-import number_theory.padic_hodge.geometric_comparison.FilteredComplexAdapter
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.ExtensionAdapter
+import NumberTheory.PadicHodge.GeometricComparison.FilteredComplexAdapter
 
 /-! # Adapter Naturality -/
 

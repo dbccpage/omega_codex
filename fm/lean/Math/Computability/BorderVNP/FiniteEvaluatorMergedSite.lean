@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteDiagonalCellTraceSite
-import computability.border_vnp.PackedInheritedMergedPacket
-import computability.border_vnp.RoutingISASparseCells
+import Computability.BorderVNP.FiniteDiagonalCellTraceSite
+import Computability.BorderVNP.PackedInheritedMergedPacket
+import Computability.BorderVNP.RoutingISASparseCells
 
 /-! # The actual merged finite cell packet and its bit-major field reports -/
 

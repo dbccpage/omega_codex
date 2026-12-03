@@ -1,8 +1,8 @@
-import hierarchy.ProbePurchaseArchiveCellBound
-import hierarchy.ProtocolRAMCalendarPurchaseTailSafe
-import hierarchy.ProtocolRAMCalendarRemainders
-import hierarchy.ProtocolRAMCalendarMount
-import hierarchy.ProtocolRAMCatalystChargedDates
+import Hierarchy.ProbePurchaseArchiveCellBound
+import Hierarchy.ProtocolRAMCalendarPurchaseTailSafe
+import Hierarchy.ProtocolRAMCalendarRemainders
+import Hierarchy.ProtocolRAMCalendarMount
+import Hierarchy.ProtocolRAMCatalystChargedDates
 
 namespace OAI
 /-! # The original purchased shelf at the finite prefix of a priced inner attempt -/

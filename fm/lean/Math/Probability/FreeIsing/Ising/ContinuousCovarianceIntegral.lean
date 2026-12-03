@@ -1,7 +1,7 @@
-import probability.free_ising.brownian.ContinuousRowCompletion
-import probability.free_ising.gibbs.CovarianceNativeRowCauchy
-import probability.free_ising.ising.InnovationIndependence
-import probability.free_ising.ising.MixedFiltering
+import Probability.FreeIsing.Brownian.ContinuousRowCompletion
+import Probability.FreeIsing.Gibbs.CovarianceNativeRowCauchy
+import Probability.FreeIsing.Ising.InnovationIndependence
+import Probability.FreeIsing.Ising.MixedFiltering
 
 namespace OAI
 

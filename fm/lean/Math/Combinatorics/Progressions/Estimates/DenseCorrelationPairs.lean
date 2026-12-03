@@ -1,6 +1,6 @@
 import Mathlib.Combinatorics.Pigeonhole
-import combinatorics.progressions.estimates.ShiftTestingGowers
-import combinatorics.progressions.probability.FiniteConditionedMass
+import Combinatorics.Progressions.Estimates.ShiftTestingGowers
+import Combinatorics.Progressions.Probability.FiniteConditionedMass
 
 namespace OAI
 

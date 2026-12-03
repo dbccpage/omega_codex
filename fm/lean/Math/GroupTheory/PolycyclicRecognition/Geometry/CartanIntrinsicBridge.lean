@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanBridgeGeometry
-import group_theory.polycyclic_recognition.geometry.CartanBridgeAbsorption
-import group_theory.polycyclic_recognition.geometry.SequenceCartanProducts
-import group_theory.polycyclic_recognition.geometry.ExponentialBridgeComposition
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBridgeGeometry
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBridgeAbsorption
+import GroupTheory.PolycyclicRecognition.Geometry.SequenceCartanProducts
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialBridgeComposition
 
 namespace OAI
 

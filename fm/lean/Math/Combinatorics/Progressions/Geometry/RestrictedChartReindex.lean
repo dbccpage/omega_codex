@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.RestrictedComplexChartDensityComparison
+import Combinatorics.Progressions.Probability.RestrictedComplexChartDensityComparison
 
 namespace OAI
 

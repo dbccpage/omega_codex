@@ -1,4 +1,4 @@
-import algebra.drinfeld.RealBraid
+import Algebra.Drinfeld.RealBraid
 
 namespace OAI
 

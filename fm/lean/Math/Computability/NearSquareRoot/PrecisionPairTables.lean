@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionRotatedPair
-import computability.near_square_root.SynchronizedPair
+import Computability.NearSquareRoot.PrecisionRotatedPair
+import Computability.NearSquareRoot.SynchronizedPair
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Tactic

@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.FiniteProjectionAbsoluteContinuity
+import Analysis.BoundedHochschild.FiniteProjectionAbsoluteContinuity
 
 namespace OAI
 

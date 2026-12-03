@@ -1,4 +1,4 @@
-import analysis.fourier.dispersion.Elliptic
+import Analysis.Fourier.Dispersion.Elliptic
 
 open OAI.Analysis.Fourier.Wave
 

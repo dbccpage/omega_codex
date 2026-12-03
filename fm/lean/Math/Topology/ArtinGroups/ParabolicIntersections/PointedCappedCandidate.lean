@@ -1,10 +1,10 @@
-import topology.artin_groups.parabolic_intersections.PointedWeighted
-import topology.artin_groups.parabolic_intersections.PointedCap
-import topology.artin_groups.parabolic_intersections.PointedGroupProbeEuler
-import topology.artin_groups.harmonic.CappedCandidate
+import Topology.ArtinGroups.ParabolicIntersections.PointedWeighted
+import Topology.ArtinGroups.ParabolicIntersections.PointedCap
+import Topology.ArtinGroups.ParabolicIntersections.PointedGroupProbeEuler
+import Topology.ArtinGroups.Harmonic.CappedCandidate
 import Mathlib
-import topology.artin_groups.harmonic.UnfoldedInclusionRangeMono
-import topology.artin_groups.harmonic.GroupProbeEuler
+import Topology.ArtinGroups.Harmonic.UnfoldedInclusionRangeMono
+import Topology.ArtinGroups.Harmonic.GroupProbeEuler
 
 namespace OAI
 

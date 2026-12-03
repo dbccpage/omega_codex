@@ -1,5 +1,5 @@
-import geometry.rcd.transport.RenyiPerturbationIntegral
-import geometry.rcd.transport.RenyiSemicontinuity
+import Geometry.RCD.Transport.RenyiPerturbationIntegral
+import Geometry.RCD.Transport.RenyiSemicontinuity
 
 namespace OAI
 

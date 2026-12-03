@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.gradient.ClosedLinear
-import geometry.cat0_fillings.gradient.Multiplier
-import geometry.cat0_fillings.calculus.ClosedChain
+import Geometry.CAT0Fillings.Gradient.ClosedLinear
+import Geometry.CAT0Fillings.Gradient.Multiplier
+import Geometry.CAT0Fillings.Calculus.ClosedChain
 
 namespace OAI
 

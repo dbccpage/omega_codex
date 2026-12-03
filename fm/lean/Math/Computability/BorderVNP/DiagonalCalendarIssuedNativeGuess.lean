@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarIssuedBareAt
+import Computability.BorderVNP.DiagonalCalendarIssuedBareAt
 
 /-! # The original native guess at each issued tuple and team -/
 

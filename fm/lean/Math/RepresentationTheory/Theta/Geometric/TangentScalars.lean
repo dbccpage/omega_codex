@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.ExtendedComplexPoints
-import representation_theory.theta.geometric.ChartTangents
-import representation_theory.theta.geometric.intrinsic.TangentCharts
-import representation_theory.theta.geometric.PointCharts
+import RepresentationTheory.Theta.Geometric.ExtendedComplexPoints
+import RepresentationTheory.Theta.Geometric.ChartTangents
+import RepresentationTheory.Theta.Geometric.Intrinsic.TangentCharts
+import RepresentationTheory.Theta.Geometric.PointCharts
 
 /-! # Tangent Scalars -/
 

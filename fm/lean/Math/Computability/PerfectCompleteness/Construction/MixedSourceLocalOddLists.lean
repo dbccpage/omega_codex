@@ -1,4 +1,4 @@
-import computability.perfect_completeness.construction.SourceLocalOddLists
+import Computability.PerfectCompleteness.Construction.SourceLocalOddLists
 
 namespace OAI
 

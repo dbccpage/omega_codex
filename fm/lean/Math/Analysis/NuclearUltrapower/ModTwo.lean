@@ -1,5 +1,5 @@
-import analysis.nuclear_ultrapower.DyadicGroup
-import analysis.nuclear_ultrapower.FiniteRepresentations
+import Analysis.NuclearUltrapower.DyadicGroup
+import Analysis.NuclearUltrapower.FiniteRepresentations
 
 namespace OAI
 

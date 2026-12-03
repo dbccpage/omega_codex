@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.FieldCoverPairing
-import representation_theory.theta.adelic.FieldWeakNormalization
+import RepresentationTheory.Theta.Adelic.FieldCoverPairing
+import RepresentationTheory.Theta.Adelic.FieldWeakNormalization
 
 /-! # Field Cover Normalization -/
 

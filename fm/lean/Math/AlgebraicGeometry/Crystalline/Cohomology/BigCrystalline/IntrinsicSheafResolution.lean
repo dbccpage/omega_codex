@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicSheafTransport
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicSheafTransport
 
 /-! # Intrinsic Sheaf Resolution -/
 

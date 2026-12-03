@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.punctured.DeformationFlat
-import algebraic_geometry.divisors.line_bundles.deformation.Dimension
+import AlgebraicGeometry.Divisors.LineBundles.Punctured.DeformationFlat
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.Dimension
 
 /-! # Function Field -/
 

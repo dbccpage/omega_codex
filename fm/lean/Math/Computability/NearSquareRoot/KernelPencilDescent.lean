@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelCyclotomicCode
+import Computability.NearSquareRoot.KernelCyclotomicCode
 
 /-! # Restriction of binary pencil coefficients to dyadic rows
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticSieveTranspose
-import number_theory.ostmann.quadratic_sieve.SignedSquarefreeRange
+import NumberTheory.Ostmann.Quadratic.QuadraticSieveTranspose
+import NumberTheory.Ostmann.QuadraticSieve.SignedSquarefreeRange
 
 namespace OAI
 

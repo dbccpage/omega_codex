@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.character.Dot
-import linear_algebra.matrix_multiplication.auxiliary_separation.character.Symmetrization
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Character.Dot
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Character.Symmetrization
 
 namespace OAI
 

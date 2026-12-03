@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkPartyNative
-import computability.vpvnp.ShrinkFieldBounds
+import Computability.VPVNP.PairShrinkPartyNative
+import Computability.VPVNP.ShrinkFieldBounds
 
 /-!
 # Width of each row copied by the shrinking-party gather

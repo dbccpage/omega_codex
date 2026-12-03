@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.nearby_lagrangian.CriticalSections
-import geometry.nearby_lagrangian.VerticalChanges
-import geometry.nearby_lagrangian.HomogeneousTails
-import geometry.nearby_lagrangian.SupportedEvolution
-import geometry.nearby_lagrangian.FlatCotangent
+import Geometry.NearbyLagrangian.CriticalSections
+import Geometry.NearbyLagrangian.VerticalChanges
+import Geometry.NearbyLagrangian.HomogeneousTails
+import Geometry.NearbyLagrangian.SupportedEvolution
+import Geometry.NearbyLagrangian.FlatCotangent
 
 namespace OAI
 

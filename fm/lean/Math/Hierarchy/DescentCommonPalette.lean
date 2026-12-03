@@ -1,7 +1,7 @@
 import Mathlib.Data.List.OfFn
 import Mathlib.Data.Finset.Option
-import hierarchy.DescentTrivalentRotor
-import hierarchy.DescentContactDegree
+import Hierarchy.DescentTrivalentRotor
+import Hierarchy.DescentContactDegree
 
 namespace OAI
 /-! # Neighbors of a fixed physical device with named exterior socket mates -/

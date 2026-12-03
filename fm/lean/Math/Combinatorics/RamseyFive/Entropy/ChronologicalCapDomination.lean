@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.TwoPublicCaps
-import combinatorics.ramsey_five.decoding.ProducedCapExclusion
+import Combinatorics.RamseyFive.Geometry.TwoPublicCaps
+import Combinatorics.RamseyFive.Decoding.ProducedCapExclusion
 
 namespace OAI
 

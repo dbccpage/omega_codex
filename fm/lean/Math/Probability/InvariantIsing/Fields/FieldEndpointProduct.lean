@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldCanonicalEndpoint
-import probability.invariant_ising.fields.FieldEndpointSampling
+import Probability.InvariantIsing.Fields.FieldCanonicalEndpoint
+import Probability.InvariantIsing.Fields.FieldEndpointSampling
 import Mathlib.MeasureTheory.Integral.Pi
 
 namespace OAI

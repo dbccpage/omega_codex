@@ -1,8 +1,8 @@
-import hierarchy.DescentClosedReset
-import hierarchy.DescentEpochGrains
-import hierarchy.DescentEpochReset
-import hierarchy.DescentOrdinarySchedule
-import hierarchy.DescentEpochHistory
+import Hierarchy.DescentClosedReset
+import Hierarchy.DescentEpochGrains
+import Hierarchy.DescentEpochReset
+import Hierarchy.DescentOrdinarySchedule
+import Hierarchy.DescentEpochHistory
 
 namespace OAI
 /-! # Closing the common ordinary schedule with its issued reset -/

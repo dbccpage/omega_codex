@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.RealSpecialLinearCoordinates
-import number_theory.arithmetic_groups.lattices.AlgebraTensorForms
-import number_theory.arithmetic_groups.lattices.finite.TensorClosedImage
+import NumberTheory.ArithmeticGroups.Lattices.RealSpecialLinearCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.AlgebraTensorForms
+import NumberTheory.ArithmeticGroups.Lattices.Finite.TensorClosedImage
 
 /-! # Real Closed Image -/
 

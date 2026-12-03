@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.Moduli
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ReferenceFrame
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FiniteCoordinates
-import algebraic_geometry.pel_moduli.cm_points.SplitCoordinates
-import algebraic_geometry.pel_moduli.cm_points.LocalPadic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Moduli
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ReferenceFrame
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FiniteCoordinates
+import AlgebraicGeometry.PELModuli.CMPoints.SplitCoordinates
+import AlgebraicGeometry.PELModuli.CMPoints.LocalPadic
 
 /-! # Prime Bounds -/
 

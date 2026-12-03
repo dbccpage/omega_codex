@@ -1,10 +1,10 @@
-import computability.unique_games.machines.FinalCNFStream
-import computability.unique_games.machines.MachineControlLemmas
-import computability.unique_games.machines.MachineDrain
-import computability.unique_games.machines.MachineFixedDivMod
-import computability.unique_games.machines.MachineProductGatherBoundsLemmas
-import computability.unique_games.pcp.Emitter
-import computability.unique_games.pcp.ExpanderRowControlLemmas
+import Computability.UniqueGames.Machines.FinalCNFStream
+import Computability.UniqueGames.Machines.MachineControlLemmas
+import Computability.UniqueGames.Machines.MachineDrain
+import Computability.UniqueGames.Machines.MachineFixedDivMod
+import Computability.UniqueGames.Machines.MachineProductGatherBoundsLemmas
+import Computability.UniqueGames.PCP.Emitter
+import Computability.UniqueGames.PCP.ExpanderRowControlLemmas
 
 namespace OAI
 

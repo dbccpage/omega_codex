@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedPriorPaidPair
-import hierarchy.ProbePaidNativeSelectors
-import hierarchy.ProtocolRAMCatalystStripDates
-import hierarchy.ProtocolRAMStripParentFlag
+import Hierarchy.ProbeFixedPriorPaidPair
+import Hierarchy.ProbePaidNativeSelectors
+import Hierarchy.ProtocolRAMCatalystStripDates
+import Hierarchy.ProtocolRAMStripParentFlag
 
 namespace OAI
 /-! # The birth date of an acquisition hit by a printed debit -/

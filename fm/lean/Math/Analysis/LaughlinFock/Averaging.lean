@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.AveragedOperators
-import analysis.laughlin_fock.Rotations
+import Analysis.LaughlinFock.AveragedOperators
+import Analysis.LaughlinFock.Rotations
 
 namespace OAI
 

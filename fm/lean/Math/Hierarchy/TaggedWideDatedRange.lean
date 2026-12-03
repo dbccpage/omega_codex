@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideDatedRoleSheets
+import Hierarchy.TaggedWideDatedRoleSheets
 
 namespace OAI
 /-! The first column of each native date table is the exact occupancy test for

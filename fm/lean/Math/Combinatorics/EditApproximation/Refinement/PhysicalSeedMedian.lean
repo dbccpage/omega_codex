@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.probability.Median
-import combinatorics.edit_approximation.geometry.Accuracy
-import combinatorics.edit_approximation.refinement.PhysicalRefinementInvariants
+import Combinatorics.EditApproximation.Probability.Median
+import Combinatorics.EditApproximation.Geometry.Accuracy
+import Combinatorics.EditApproximation.Refinement.PhysicalRefinementInvariants
 
 namespace OAI
 

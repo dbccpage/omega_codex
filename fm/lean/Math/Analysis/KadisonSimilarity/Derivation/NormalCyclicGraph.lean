@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.NormalSpectralTruncation
-import analysis.kadison_similarity.derivation.CyclicGraphSequences
+import Analysis.KadisonSimilarity.Representation.NormalSpectralTruncation
+import Analysis.KadisonSimilarity.Derivation.CyclicGraphSequences
 
 namespace OAI
 

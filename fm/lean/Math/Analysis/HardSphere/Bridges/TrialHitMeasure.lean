@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.bridges.PhysicalLegCollision
+import Analysis.HardSphere.Bridges.PhysicalLegCollision
 
 namespace OAI
 

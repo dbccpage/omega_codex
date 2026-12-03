@@ -1,9 +1,9 @@
-import linear_algebra.matrix_multiplication.field_history.TickCarry
-import linear_algebra.matrix_multiplication.field_history.SourceAssignment
-import linear_algebra.matrix_multiplication.field_history.Produced
-import linear_algebra.matrix_multiplication.field_groups.SelectionCore
-import linear_algebra.matrix_multiplication.field_groups.AssignmentRetention
-import linear_algebra.matrix_multiplication.field_groups.Assignments
+import LinearAlgebra.MatrixMultiplication.FieldHistory.TickCarry
+import LinearAlgebra.MatrixMultiplication.FieldHistory.SourceAssignment
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Produced
+import LinearAlgebra.MatrixMultiplication.FieldGroups.SelectionCore
+import LinearAlgebra.MatrixMultiplication.FieldGroups.AssignmentRetention
+import LinearAlgebra.MatrixMultiplication.FieldGroups.Assignments
 
 namespace OAI
 

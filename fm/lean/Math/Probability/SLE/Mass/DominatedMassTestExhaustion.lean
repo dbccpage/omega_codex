@@ -1,5 +1,5 @@
-import probability.sle.mass.DominatedMassTestContinuity
-import probability.sle.mass.TerminalMassTestLimit
+import Probability.SLE.Mass.DominatedMassTestContinuity
+import Probability.SLE.Mass.TerminalMassTestLimit
 
 namespace OAI
 

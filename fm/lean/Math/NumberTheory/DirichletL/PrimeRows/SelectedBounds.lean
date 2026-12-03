@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.SelectedUnramified
-import number_theory.dirichlet_l.detector.SelectedPrimeSums
+import NumberTheory.DirichletL.PrimeRows.SelectedUnramified
+import NumberTheory.DirichletL.Detector.SelectedPrimeSums
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.geometry.HorizontalStripCover
-import analysis.lipschitz_hilbert.estimates.L2IndicatorAlgebra
-import analysis.lipschitz_hilbert.estimates.ShortHorizontalLocalization
-import analysis.lipschitz_hilbert.estimates.LocalizedSubbandOperator
+import Analysis.LipschitzHilbert.Geometry.HorizontalStripCover
+import Analysis.LipschitzHilbert.Estimates.L2IndicatorAlgebra
+import Analysis.LipschitzHilbert.Estimates.ShortHorizontalLocalization
+import Analysis.LipschitzHilbert.Estimates.LocalizedSubbandOperator
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.QFirstJetFunctions
-import geometry.isometric_immersion.calculus.BoundedClassInitialJet
+import Geometry.IsometricImmersion.Darboux.QFirstJetFunctions
+import Geometry.IsometricImmersion.Calculus.BoundedClassInitialJet
 
 namespace OAI
 

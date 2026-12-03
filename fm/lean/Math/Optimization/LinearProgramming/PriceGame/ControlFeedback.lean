@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlData
-import optimization.linear_programming.price_game.ControlPrefix
-import optimization.linear_programming.price_game.StatesFeedback
+import Optimization.LinearProgramming.PriceGame.ControlData
+import Optimization.LinearProgramming.PriceGame.ControlPrefix
+import Optimization.LinearProgramming.PriceGame.StatesFeedback
 
 /-! Pure first-order price-vector frames for the public PCG controller. -/
 

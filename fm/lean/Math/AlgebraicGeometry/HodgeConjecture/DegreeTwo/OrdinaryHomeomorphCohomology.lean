@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.Functor
+import AlgebraicTopology.Cohomology.Singular.Functor
 
 /-! # Ordinary Homeomorph Cohomology -/
 

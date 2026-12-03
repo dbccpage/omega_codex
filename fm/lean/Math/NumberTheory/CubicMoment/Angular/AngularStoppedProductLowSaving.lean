@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularStoppedProductLogSaving
-import number_theory.cubic_moment.angular.AngularStoppedHeightFactors
-import number_theory.cubic_moment.estimates.CenteredProductHeight
+import NumberTheory.CubicMoment.Angular.AngularStoppedProductLogSaving
+import NumberTheory.CubicMoment.Angular.AngularStoppedHeightFactors
+import NumberTheory.CubicMoment.Estimates.CenteredProductHeight
 
 namespace OAI
 

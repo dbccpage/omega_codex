@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.LocalHessianAction
-import geometry.rcd.sobolev.PoissonHessianInput
+import Geometry.RCD.Sobolev.LocalHessianAction
+import Geometry.RCD.Sobolev.PoissonHessianInput
 
 namespace OAI
 

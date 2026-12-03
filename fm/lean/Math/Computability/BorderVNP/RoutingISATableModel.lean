@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISATableState
-import computability.border_vnp.RoutingISAAddressProof
+import Computability.BorderVNP.RoutingISATableState
+import Computability.BorderVNP.RoutingISAAddressProof
 
 /-! # Allocated arrays and their mathematical scheduling image
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.LimitEnergy
-import analysis.riesz_rectifiability.limits.LocalSingularLimit
+import Analysis.RieszRectifiability.Limits.LimitEnergy
+import Analysis.RieszRectifiability.Limits.LocalSingularLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.real.SchrodingerKernel
-import representation_theory.weil.local.UnitaryInner
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Real.SchrodingerKernel
+import RepresentationTheory.Weil.Local.UnitaryInner
 
 /-! # Real Cover -/
 

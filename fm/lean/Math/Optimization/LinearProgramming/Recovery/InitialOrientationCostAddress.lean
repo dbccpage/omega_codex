@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableScopedRun
-import optimization.linear_programming.ram.CallableOddBase
+import Optimization.LinearProgramming.RAM.CallableScopedRun
+import Optimization.LinearProgramming.RAM.CallableOddBase
 import Mathlib.Algebra.Polynomial.Eval.Defs
 
 /-! Finite register bounds for the parity-packed normal LP entry. -/

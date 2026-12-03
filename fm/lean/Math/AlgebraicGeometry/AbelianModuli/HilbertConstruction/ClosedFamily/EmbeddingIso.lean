@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.FamilyRecognition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.FamilyRecognition
 
 /-! # Embedding Iso -/
 

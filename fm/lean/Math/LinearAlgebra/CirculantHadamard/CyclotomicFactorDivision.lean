@@ -1,5 +1,5 @@
-import linear_algebra.circulant_hadamard.CyclotomicProjection
-import linear_algebra.circulant_hadamard.LocalDVR
+import LinearAlgebra.CirculantHadamard.CyclotomicProjection
+import LinearAlgebra.CirculantHadamard.LocalDVR
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.OriginalShellIntegral
-import measure_theory.falconer.angular.FiniteAngularSquare
+import MeasureTheory.Falconer.Shells.OriginalShellIntegral
+import MeasureTheory.Falconer.Angular.FiniteAngularSquare
 
 namespace OAI
 

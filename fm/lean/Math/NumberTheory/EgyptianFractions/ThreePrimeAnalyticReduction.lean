@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.ThreePrimeMangoldtBridge
-import number_theory.egyptian_fractions.ThreePrimeSingularSeries
+import NumberTheory.EgyptianFractions.ThreePrimeMangoldtBridge
+import NumberTheory.EgyptianFractions.ThreePrimeSingularSeries
 
 namespace OAI
 noncomputable section

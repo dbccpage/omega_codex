@@ -1,8 +1,8 @@
-import representation_theory.hecke.radial_dilation.Prerequisites
-import algebraic_geometry.hodge_conjecture.IntrinsicComposition
-import algebraic_geometry.hodge_conjecture.Lefschetz
-import number_theory.cm_field.NormOneApproximation
-import representation_theory.weil.local.Formulas
+import RepresentationTheory.Hecke.RadialDilation.Prerequisites
+import AlgebraicGeometry.HodgeConjecture.IntrinsicComposition
+import AlgebraicGeometry.HodgeConjecture.Lefschetz
+import NumberTheory.CMField.NormOneApproximation
+import RepresentationTheory.Weil.Local.Formulas
 
 /-! # Established Field -/
 

@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Abel
-import analysis.laughlin.fock.PairNormalization
+import Analysis.Laughlin.Fock.PairNormalization
 
 namespace OAI
 

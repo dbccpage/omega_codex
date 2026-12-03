@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.DirectionAsymptotics
+import Combinatorics.SparsestCut.DirectionAsymptotics
 
 namespace OAI
 

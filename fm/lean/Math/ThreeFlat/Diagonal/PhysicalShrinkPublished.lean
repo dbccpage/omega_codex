@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalShrinkProducer
-import three_flat.diagonal.PhysicalShrinkIncidentReads
+import ThreeFlat.Diagonal.PhysicalShrinkProducer
+import ThreeFlat.Diagonal.PhysicalShrinkIncidentReads
 
 namespace OAI
 namespace ThreeFlat.Diagonal.PhysicalStage

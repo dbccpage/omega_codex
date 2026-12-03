@@ -1,4 +1,4 @@
-import computability.perfect_completeness.foundations.WholeCutGrouping
+import Computability.PerfectCompleteness.Foundations.WholeCutGrouping
 
 namespace OAI
 

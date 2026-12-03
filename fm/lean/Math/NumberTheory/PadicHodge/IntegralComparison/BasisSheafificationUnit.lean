@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.independent.BasisSheafification
-import number_theory.padic_hodge.integral_comparison.independent.LocalizingBasis
+import NumberTheory.PadicHodge.IntegralComparison.Independent.BasisSheafification
+import NumberTheory.PadicHodge.IntegralComparison.Independent.LocalizingBasis
 
 /-! # Basis Sheafification Unit -/
 

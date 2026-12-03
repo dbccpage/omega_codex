@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.trace.SerreTotal
-import number_theory.padic_hodge.integral_comparison.trace.DualityHomologyNaturality
-import number_theory.padic_hodge.integral_comparison.DualTransportNaturality
-import number_theory.padic_hodge.integral_comparison.InternalHomTotalNaturality
-import number_theory.padic_hodge.integral_comparison.CohomologyConcentrationNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Trace.SerreTotal
+import NumberTheory.PadicHodge.IntegralComparison.Trace.DualityHomologyNaturality
+import NumberTheory.PadicHodge.IntegralComparison.DualTransportNaturality
+import NumberTheory.PadicHodge.IntegralComparison.InternalHomTotalNaturality
+import NumberTheory.PadicHodge.IntegralComparison.CohomologyConcentrationNaturality
 
 /-! # Serre Total Naturality -/
 

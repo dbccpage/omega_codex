@@ -1,6 +1,6 @@
-import hierarchy.TaggedWirePacketShiftedMatrix
-import hierarchy.TaggedWirePacketGatheredBit
-import hierarchy.TaggedWirePacketLocalGate
+import Hierarchy.TaggedWirePacketShiftedMatrix
+import Hierarchy.TaggedWirePacketGatheredBit
+import Hierarchy.TaggedWirePacketLocalGate
 
 namespace OAI
 /-! # The selected packet installation on the old bits and the native gathered chord shelf -/

@@ -1,6 +1,6 @@
-import combinatorics.ryser.selection.FeasibleDensity
-import combinatorics.ryser.selection.PoolCounts
-import combinatorics.ryser.selection.UnusedProduct
+import Combinatorics.Ryser.Selection.FeasibleDensity
+import Combinatorics.Ryser.Selection.PoolCounts
+import Combinatorics.Ryser.Selection.UnusedProduct
 
 namespace OAI
 

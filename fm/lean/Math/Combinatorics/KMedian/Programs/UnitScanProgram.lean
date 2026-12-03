@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.geometry.RationalUnitScan
-import combinatorics.k_median.programs.UnitGeometryProgram
-import combinatorics.k_median.preparation.SupplierScanProgram
+import Combinatorics.KMedian.Geometry.RationalUnitScan
+import Combinatorics.KMedian.Programs.UnitGeometryProgram
+import Combinatorics.KMedian.Preparation.SupplierScanProgram
 
 namespace OAI
 

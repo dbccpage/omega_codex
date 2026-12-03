@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceUniformPackets
-import three_flat.diagonal.TracePacketArray
-import three_flat.diagonal.TraceCostFormula
-import three_flat.diagonal.TracePacketCost
+import ThreeFlat.Diagonal.TraceUniformPackets
+import ThreeFlat.Diagonal.TracePacketArray
+import ThreeFlat.Diagonal.TraceCostFormula
+import ThreeFlat.Diagonal.TracePacketCost
 
 namespace OAI
 /-! # An absolute polynomial bound for all gates in a physical trace row -/

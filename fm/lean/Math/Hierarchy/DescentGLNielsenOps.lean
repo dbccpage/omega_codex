@@ -1,4 +1,4 @@
-import hierarchy.DescentGLFiber
+import Hierarchy.DescentGLFiber
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.CharP.Two
 import Mathlib.LinearAlgebra.StdBasis

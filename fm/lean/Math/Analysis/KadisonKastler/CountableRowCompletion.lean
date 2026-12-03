@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CompletedRows
+import Analysis.KadisonKastler.CompletedRows
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.thermal.Shrink
-import analysis.fourier_l_log_l.thermal.Bias
+import Analysis.FourierLLogL.Thermal.Shrink
+import Analysis.FourierLLogL.Thermal.Bias
 
 /-! # Gap of a metric ball -/
 open Function Set Filter

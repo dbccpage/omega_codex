@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.dense.DenseRationalKernel
-import combinatorics.contingency_tables.transport.BoundedOffsetLaw
-import combinatorics.contingency_tables.transport.RationalReindex
+import Combinatorics.ContingencyTables.Dense.DenseRationalKernel
+import Combinatorics.ContingencyTables.Transport.BoundedOffsetLaw
+import Combinatorics.ContingencyTables.Transport.RationalReindex
 
 namespace OAI
 

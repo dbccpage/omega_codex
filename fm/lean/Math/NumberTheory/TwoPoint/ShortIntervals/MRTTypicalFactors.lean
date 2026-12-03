@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTRamareIdentity
-import number_theory.two_point.short_intervals.MRTEulerProducts
+import NumberTheory.TwoPoint.ShortIntervals.MRTRamareIdentity
+import NumberTheory.TwoPoint.ShortIntervals.MRTEulerProducts
 import Mathlib.Algebra.BigOperators.Ring.Finset
 
 namespace OAI

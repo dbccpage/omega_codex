@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.SymbolEllipticity
+import Analysis.HodgeTheory.Decomposition.SymbolEllipticity
 
 /-! # Complex Metric -/
 

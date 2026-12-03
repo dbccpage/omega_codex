@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LineClassComparison
-import algebraic_geometry.picard.poincare_bundle.Functor
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.PicardSheaf
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LineClassComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Functor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.PicardSheaf
 
 /-! # Sheaf Comparison -/
 

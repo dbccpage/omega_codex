@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSchwartzConvolution
-import mathematical_physics.defocusing_nls.linear.HomogeneousFreePhysical
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSchwartzConvolution
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFreePhysical
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPrimePatternProducts
-import number_theory.ostmann.arithmetic.PrimeLineScalar
-import number_theory.ostmann.arithmetic.MovingPatternAveragedSquare
+import NumberTheory.Ostmann.Arithmetic.MovingPrimePatternProducts
+import NumberTheory.Ostmann.Arithmetic.PrimeLineScalar
+import NumberTheory.Ostmann.Arithmetic.MovingPatternAveragedSquare
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedSewnMarkedWords
-import computability.border_vnp.PackedSeedCoreChoices
-import computability.border_vnp.PackedBottomRetainedBudget
+import Computability.BorderVNP.DiagonalSignedSewnMarkedWords
+import Computability.BorderVNP.PackedSeedCoreChoices
+import Computability.BorderVNP.PackedBottomRetainedBudget
 
 /-! # The original wired seed births retained by the selected sewn report program -/
 

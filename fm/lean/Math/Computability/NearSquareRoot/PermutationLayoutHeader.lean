@@ -1,5 +1,5 @@
-import computability.near_square_root.PermutationLayoutSlots
-import computability.near_square_root.CRTTableInputRows
+import Computability.NearSquareRoot.PermutationLayoutSlots
+import Computability.NearSquareRoot.CRTTableInputRows
 
 /-! # Polynomial generation of the prescribed sparse position pairs -/
 

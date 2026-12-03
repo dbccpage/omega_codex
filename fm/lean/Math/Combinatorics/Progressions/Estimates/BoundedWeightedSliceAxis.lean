@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.FourierLawTransport
-import combinatorics.progressions.geometry.FiniteImageSupportTransport
+import Combinatorics.Progressions.Fourier.FourierLawTransport
+import Combinatorics.Progressions.Geometry.FiniteImageSupportTransport
 
 namespace OAI
 

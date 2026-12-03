@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkSlotPacketGroup
-import computability.vpvnp.CompressorShrinkSlotWindow
-import computability.vpvnp.CompressorShrinkOutputAccess
+import Computability.VPVNP.CompressorShrinkSlotPacketGroup
+import Computability.VPVNP.CompressorShrinkSlotWindow
+import Computability.VPVNP.CompressorShrinkOutputAccess
 
 /-! # Memory outside the installed shrinking slot group
 

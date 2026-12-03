@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.mixed_boundary.CenterCharts
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.CenterCharts
 
 /-! # Mixed Center Chart -/
 

@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureMap
-import geometry.hyperbolic_groups.GraphSeparatorTransfer
-import geometry.hyperbolic_groups.SeparatorGrouping
-import geometry.hyperbolic_groups.PictureSqrtSeparator
-import geometry.hyperbolic_groups.PictureStarGraph
+import Geometry.HyperbolicGroups.PictureMap
+import Geometry.HyperbolicGroups.GraphSeparatorTransfer
+import Geometry.HyperbolicGroups.SeparatorGrouping
+import Geometry.HyperbolicGroups.PictureSqrtSeparator
+import Geometry.HyperbolicGroups.PictureStarGraph
 
 namespace OAI
 

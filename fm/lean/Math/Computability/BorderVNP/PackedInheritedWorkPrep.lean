@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedInheritedWorkPrepFrame
-import computability.border_vnp.PackedInheritedWorkPrepTransport
-import computability.border_vnp.PackedBankPublicSubdivisionEpoch
-import computability.border_vnp.PackedBankInheritedScalarCapacity
+import Computability.BorderVNP.PackedInheritedWorkPrepFrame
+import Computability.BorderVNP.PackedInheritedWorkPrepTransport
+import Computability.BorderVNP.PackedBankPublicSubdivisionEpoch
+import Computability.BorderVNP.PackedBankInheritedScalarCapacity
 
 /-! # The work and extent computed at every true leaf of an outer compilation -/
 

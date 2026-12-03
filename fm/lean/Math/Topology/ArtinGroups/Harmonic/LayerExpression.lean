@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.StringAdjacent
-import topology.artin_groups.functors.TruncationIndexEquiv
-import topology.artin_groups.complexes.LowerTruncationSum
+import Topology.ArtinGroups.Harmonic.StringAdjacent
+import Topology.ArtinGroups.Functors.TruncationIndexEquiv
+import Topology.ArtinGroups.Complexes.LowerTruncationSum
 
 namespace OAI
 

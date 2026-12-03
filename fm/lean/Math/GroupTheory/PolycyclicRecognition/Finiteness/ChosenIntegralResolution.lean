@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.FiniteProjectivePresentations
-import group_theory.polycyclic_recognition.finiteness.IntegralAugmentation
-import group_theory.polycyclic_recognition.algebra.RepCofiber
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteProjectivePresentations
+import GroupTheory.PolycyclicRecognition.Finiteness.IntegralAugmentation
+import GroupTheory.PolycyclicRecognition.Algebra.RepCofiber
 
 namespace OAI
 

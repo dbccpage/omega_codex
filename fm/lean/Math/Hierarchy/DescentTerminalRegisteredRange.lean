@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedRegisteredPages
-import hierarchy.DescentResetIssuedRange
-import hierarchy.DescentScheduledResetChart
+import Hierarchy.DescentDatedRegisteredPages
+import Hierarchy.DescentResetIssuedRange
+import Hierarchy.DescentScheduledResetChart
 
 namespace OAI
 /-! # Equality of the final dated operand register and the reset scatter's packed field register -/

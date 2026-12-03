@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.deformation.ConvolutionDeformationBlock
-import linear_algebra.finite_fourier.QuadraticPeriods
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionDeformationBlock
+import LinearAlgebra.FiniteFourier.QuadraticPeriods
 import Mathlib.LinearAlgebra.Matrix.Transvection
 
 /-! # Splitting the scalar factor on a prime cyclic axis

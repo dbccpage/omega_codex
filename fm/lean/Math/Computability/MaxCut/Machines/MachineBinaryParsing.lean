@@ -1,8 +1,8 @@
 import Mathlib
-import computability.max_cut.games.TranslationTarget
-import computability.max_cut.games.Subdivision
-import computability.max_cut.machines.MachineBinaryFormula
-import computability.max_cut.machines.RuntimeSpace
+import Computability.MaxCut.Games.TranslationTarget
+import Computability.MaxCut.Games.Subdivision
+import Computability.MaxCut.Machines.MachineBinaryFormula
+import Computability.MaxCut.Machines.RuntimeSpace
 
 namespace OAI
 

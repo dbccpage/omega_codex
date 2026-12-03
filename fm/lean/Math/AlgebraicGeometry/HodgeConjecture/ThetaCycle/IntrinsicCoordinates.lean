@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallArithmetic
-import representation_theory.theta.adelic.PhaseCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallArithmetic
+import RepresentationTheory.Theta.Adelic.PhaseCoordinates
 
 /-! # Intrinsic Coordinates -/
 

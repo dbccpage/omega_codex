@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.LineFrameAtlas
-import representation_theory.theta.geometric.FrameTransitionUnitCoherence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineFrameAtlas
+import RepresentationTheory.Theta.Geometric.FrameTransitionUnitCoherence
 
 /-! # Frame Coordinates -/
 

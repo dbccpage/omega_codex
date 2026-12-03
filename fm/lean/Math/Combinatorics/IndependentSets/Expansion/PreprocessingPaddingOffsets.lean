@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PreprocessingRegularTables
+import Combinatorics.IndependentSets.Expansion.PreprocessingRegularTables
 
 namespace OAI
 

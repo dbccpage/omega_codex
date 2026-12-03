@@ -1,4 +1,4 @@
-import probability.sle.gauge.BatchEntryOrder
+import Probability.SLE.Gauge.BatchEntryOrder
 
 namespace OAI
 

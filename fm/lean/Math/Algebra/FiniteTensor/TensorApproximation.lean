@@ -1,7 +1,7 @@
 import Mathlib
-import algebra.finite_tensor.JetSolutions
-import algebra.finite_tensor.NilpotentSubstitution
-import algebra.finite_tensor.OffsetEquations
+import Algebra.FiniteTensor.JetSolutions
+import Algebra.FiniteTensor.NilpotentSubstitution
+import Algebra.FiniteTensor.OffsetEquations
 
 namespace OAI
 

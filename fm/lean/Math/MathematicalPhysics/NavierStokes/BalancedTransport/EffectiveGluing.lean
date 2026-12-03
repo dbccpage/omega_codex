@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.balanced_transport.ElementaryJets
-import mathematical_physics.navier_stokes.balanced_transport.TemporalJets
+import MathematicalPhysics.NavierStokes.BalancedTransport.ElementaryJets
+import MathematicalPhysics.NavierStokes.BalancedTransport.TemporalJets
 
 namespace OAI
 

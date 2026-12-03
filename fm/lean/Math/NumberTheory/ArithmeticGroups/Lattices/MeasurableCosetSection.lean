@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.FiniteDomainMeasureRigidity
+import NumberTheory.ArithmeticGroups.Lattices.FiniteDomainMeasureRigidity
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 /-! # Measurable Coset Section -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.JointPlaneGoodSet
+import Analysis.RieszRectifiability.Flatness.JointPlaneGoodSet
 
 namespace OAI
 

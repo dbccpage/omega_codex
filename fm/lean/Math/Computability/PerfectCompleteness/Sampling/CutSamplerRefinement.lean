@@ -1,7 +1,7 @@
-import computability.perfect_completeness.repetition.CleanConditioning
-import computability.perfect_completeness.sampling.RecordSeedSamplingLemmas
-import computability.perfect_completeness.sampling.UniformChildSum
-import computability.unique_games.foundations.SamplingLemmas
+import Computability.PerfectCompleteness.Repetition.CleanConditioning
+import Computability.PerfectCompleteness.Sampling.RecordSeedSamplingLemmas
+import Computability.PerfectCompleteness.Sampling.UniformChildSum
+import Computability.UniqueGames.Foundations.SamplingLemmas
 
 namespace OAI
 

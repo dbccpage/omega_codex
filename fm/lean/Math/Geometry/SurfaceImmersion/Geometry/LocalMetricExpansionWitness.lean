@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.LocalFinitePeriodicExpansion
+import Geometry.SurfaceImmersion.Primitive.LocalFinitePeriodicExpansion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.FiniteTensorFormCompression
-import mathematical_physics.continuum_coulomb.many_body.FockEnergyError
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteTensorFormCompression
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockEnergyError
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.routing.Partitions
+import LinearAlgebra.MatrixExponent.Routing.Partitions
 import Mathlib.Topology.Instances.Real.Lemmas
-import linear_algebra.matrix_exponent.prices.Finite
-import linear_algebra.matrix_exponent.prices.Fields
+import LinearAlgebra.MatrixExponent.Prices.Finite
+import LinearAlgebra.MatrixExponent.Prices.Fields
 
 section
 /-!

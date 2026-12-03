@@ -1,4 +1,4 @@
-import measure_theory.self_similar.SumsetBound
+import MeasureTheory.SelfSimilar.SumsetBound
 
 namespace OAI
 

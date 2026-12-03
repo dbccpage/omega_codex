@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideActiveLedger
-import hierarchy.TaggedWideActivePartition
-import hierarchy.TaggedWideReportedPrice
-import hierarchy.ProbeFixedLinkMenu
-import hierarchy.TaggedDyadicBanks
+import Hierarchy.TaggedWideActiveLedger
+import Hierarchy.TaggedWideActivePartition
+import Hierarchy.TaggedWideReportedPrice
+import Hierarchy.ProbeFixedLinkMenu
+import Hierarchy.TaggedDyadicBanks
 
 namespace OAI
 /-! # A resolution for the actual padded CPU tape, common to all selectors and wide parents -/

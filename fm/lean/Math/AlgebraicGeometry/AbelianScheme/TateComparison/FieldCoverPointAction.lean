@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.IntegralFieldDescent
-import algebraic_geometry.abelian_scheme.tate_comparison.FieldPointTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntegralFieldDescent
+import AlgebraicGeometry.AbelianScheme.TateComparison.FieldPointTransport
 
 /-! # Field Cover Point Action -/
 

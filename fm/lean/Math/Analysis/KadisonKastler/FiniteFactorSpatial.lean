@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PairedFactor
-import analysis.kadison_kastler.ConcreteUCP
+import Analysis.KadisonKastler.PairedFactor
+import Analysis.KadisonKastler.ConcreteUCP
 
 namespace OAI
 

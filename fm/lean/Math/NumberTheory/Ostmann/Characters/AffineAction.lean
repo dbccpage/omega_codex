@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.AffineFourier
-import number_theory.ostmann.preliminaries.Autocorrelation
+import NumberTheory.Ostmann.Characters.AffineFourier
+import NumberTheory.Ostmann.Preliminaries.Autocorrelation
 
 namespace OAI
 

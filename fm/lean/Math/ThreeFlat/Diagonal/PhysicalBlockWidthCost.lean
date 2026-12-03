@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalBlockSchedule
-import three_flat.diagonal.PhysicalProgramWidthCost
+import ThreeFlat.Diagonal.PhysicalBlockSchedule
+import ThreeFlat.Diagonal.PhysicalProgramWidthCost
 
 namespace OAI
 /-! # The width cost of a repeated physical block -/

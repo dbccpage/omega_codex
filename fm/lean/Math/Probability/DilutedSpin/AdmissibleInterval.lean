@@ -1,4 +1,4 @@
-import probability.diluted_spin.VertexContinuity
+import Probability.DilutedSpin.VertexContinuity
 
 namespace OAI
 

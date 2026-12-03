@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.ReciprocalPhase
-import number_theory.egyptian_fractions.DeterministicPhaseWindow
+import NumberTheory.EgyptianFractions.ReciprocalPhase
+import NumberTheory.EgyptianFractions.DeterministicPhaseWindow
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.family.ChartOpenImage
-import arithmetic_geometry.descent.cm_variety.IntrinsicTorsionRigidity
-import arithmetic_geometry.descent.cm_variety.FamilyLevelPeriods
+import RepresentationTheory.Theta.Geometric.Family.ChartOpenImage
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicTorsionRigidity
+import ArithmeticGeometry.Descent.CMVariety.FamilyLevelPeriods
 
 /-! # Frame Level -/
 

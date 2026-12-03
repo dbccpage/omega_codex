@@ -1,7 +1,7 @@
-import probability.invariant_ising.arrays.TensorLeafCoefficients
-import probability.invariant_ising.gaussian.CountableGaussianComparison
-import probability.invariant_ising.gaussian.GaussianBaseComparison
-import probability.invariant_ising.pressure.PressureLipschitz
+import Probability.InvariantIsing.Arrays.TensorLeafCoefficients
+import Probability.InvariantIsing.Gaussian.CountableGaussianComparison
+import Probability.InvariantIsing.Gaussian.GaussianBaseComparison
+import Probability.InvariantIsing.Pressure.PressureLipschitz
 
 namespace OAI
 

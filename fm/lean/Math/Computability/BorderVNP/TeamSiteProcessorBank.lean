@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteProcessorSort
-import computability.border_vnp.TeamSiteWork
+import Computability.BorderVNP.TeamSiteProcessorSort
+import Computability.BorderVNP.TeamSiteWork
 
 /-! # Shared processor stacks after parsing the physical input
 

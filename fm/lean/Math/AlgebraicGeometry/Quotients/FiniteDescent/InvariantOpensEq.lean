@@ -3,7 +3,7 @@ import Mathlib.AlgebraicGeometry.PullbackCarrier
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
-import algebraic_geometry.quotients.finite_descent.Quotient
+import AlgebraicGeometry.Quotients.FiniteDescent.Quotient
 
 /-! # Invariant Opens Eq -/
 

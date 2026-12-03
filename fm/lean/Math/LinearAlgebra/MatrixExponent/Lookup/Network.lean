@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.network.Dense
-import linear_algebra.matrix_exponent.lookup.Single
-import linear_algebra.matrix_exponent.diagram.Substitute
+import LinearAlgebra.MatrixExponent.Network.Dense
+import LinearAlgebra.MatrixExponent.Lookup.Single
+import LinearAlgebra.MatrixExponent.Diagram.Substitute
 
 /-!
 # Substituting batched lookups into a wide network

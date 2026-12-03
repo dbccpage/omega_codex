@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.local.TraceCoordinates
-import representation_theory.theta.geometric.local.MatrixLattice
+import RepresentationTheory.Theta.Geometric.Local.TraceCoordinates
+import RepresentationTheory.Theta.Geometric.Local.MatrixLattice
 
 /-! # Trace Integrality -/
 

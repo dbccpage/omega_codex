@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszBandPartition
+import NumberTheory.TwoPoint.Halasz.HalaszBandPartition
 
 namespace OAI
 

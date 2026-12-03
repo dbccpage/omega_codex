@@ -1,4 +1,4 @@
-import probability.free_ising.spins.Chain
+import Probability.FreeIsing.Spins.Chain
 
 namespace OAI
 

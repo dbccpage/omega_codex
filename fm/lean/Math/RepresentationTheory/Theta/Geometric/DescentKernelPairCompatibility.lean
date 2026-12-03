@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.intrinsic.PullbackCoherence
-import algebraic_geometry.picard.poincare_bundle.ordinary.GlobalLineDescent
-import algebraic_geometry.picard.homomorphisms.CanonicalDescentFrames
+import RepresentationTheory.Theta.Geometric.Intrinsic.PullbackCoherence
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.GlobalLineDescent
+import AlgebraicGeometry.Picard.Homomorphisms.CanonicalDescentFrames
 
 /-! # Descent Kernel Pair Compatibility -/
 

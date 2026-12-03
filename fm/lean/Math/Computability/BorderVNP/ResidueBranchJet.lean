@@ -1,5 +1,5 @@
-import computability.border_vnp.ResidueJetChange
-import computability.border_vnp.ResidueLaurentDerivative
+import Computability.BorderVNP.ResidueJetChange
+import Computability.BorderVNP.ResidueLaurentDerivative
 import Mathlib.RingTheory.AdjoinRoot
 
 /-!

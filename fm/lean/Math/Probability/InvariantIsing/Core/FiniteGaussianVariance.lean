@@ -1,6 +1,6 @@
-import probability.invariant_ising.haar.PublishedInputs
-import probability.ising_perceptron.EnrichedFieldCap
-import probability.ising_perceptron.NormalizedRestrictionPi
+import Probability.InvariantIsing.Haar.PublishedInputs
+import Probability.IsingPerceptron.EnrichedFieldCap
+import Probability.IsingPerceptron.NormalizedRestrictionPi
 
 namespace OAI
 

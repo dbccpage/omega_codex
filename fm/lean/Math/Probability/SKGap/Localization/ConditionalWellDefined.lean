@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.ConditionalEmpiricalNorm
-import probability.sk_gap.localization.SparseShrink
+import Probability.SKGap.Matrix.ConditionalEmpiricalNorm
+import Probability.SKGap.Localization.SparseShrink
 
 namespace OAI
 

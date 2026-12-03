@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.CenteredWordAction
-import probability.free_ising.factors.Observable
+import Probability.FreeIsing.Estimates.CenteredWordAction
+import Probability.FreeIsing.Factors.Observable
 
 namespace OAI
 

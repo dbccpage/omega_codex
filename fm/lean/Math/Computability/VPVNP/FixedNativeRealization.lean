@@ -1,6 +1,6 @@
-import computability.vpvnp.FixedProgramSelection
-import computability.vpvnp.FixedProgramRealization
-import computability.vpvnp.FixedProgramDiagonal
+import Computability.VPVNP.FixedProgramSelection
+import Computability.VPVNP.FixedProgramRealization
+import Computability.VPVNP.FixedProgramDiagonal
 
 /-!
 # Specializing the diagonal to the fixed scalar reader and the native pair table

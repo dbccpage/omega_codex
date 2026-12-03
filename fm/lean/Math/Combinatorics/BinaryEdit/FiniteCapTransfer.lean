@@ -1,5 +1,5 @@
-import combinatorics.binary_edit.Model
-import combinatorics.binary_edit.FiniteParameters
+import Combinatorics.BinaryEdit.Model
+import Combinatorics.BinaryEdit.FiniteParameters
 
 namespace OAI
 

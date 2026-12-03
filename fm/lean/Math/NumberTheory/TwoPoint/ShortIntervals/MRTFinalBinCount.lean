@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTNoSmallCount
-import number_theory.two_point.short_intervals.MRTMaximalBand
+import NumberTheory.TwoPoint.ShortIntervals.MRTNoSmallCount
+import NumberTheory.TwoPoint.ShortIntervals.MRTMaximalBand
 
 namespace OAI
 

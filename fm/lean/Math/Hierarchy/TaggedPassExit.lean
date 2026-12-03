@@ -1,6 +1,6 @@
-import hierarchy.TaggedSortedKeys
-import hierarchy.TaggedPassGeometry
-import hierarchy.TaggedRadixStatic
+import Hierarchy.TaggedSortedKeys
+import Hierarchy.TaggedPassGeometry
+import Hierarchy.TaggedRadixStatic
 
 namespace OAI
 /-! # Outgoing row layout of a packed radix pass -/

@@ -1,5 +1,5 @@
-import analysis.calculus.quaternion.Holomorphic
-import analysis.calculus.quaternion.CurrentOperations
+import Analysis.Calculus.Quaternion.Holomorphic
+import Analysis.Calculus.Quaternion.CurrentOperations
 
 /-! A real cutoff of a holomorphic phase has gradient in its normal row. -/
 

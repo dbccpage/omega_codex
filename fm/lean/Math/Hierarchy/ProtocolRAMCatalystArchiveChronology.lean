@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalystDatedReads
-import hierarchy.ProtocolRAMStockCommitDebit
+import Hierarchy.ProtocolRAMCatalystDatedReads
+import Hierarchy.ProtocolRAMStockCommitDebit
 
 namespace OAI
 /-! # Reading a dated debit from the physical commitment -/

@@ -1,4 +1,4 @@
-import probability.sle.mass.DiskLevelMoments
+import Probability.SLE.Mass.DiskLevelMoments
 
 namespace OAI
 

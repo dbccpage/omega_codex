@@ -1,7 +1,7 @@
-import optimization.linear_programming.lattice.BitTables
-import optimization.linear_programming.lattice.Precision
-import optimization.linear_programming.oracle_spec.PolynomialFuel
-import computability.quantum_factoring.BitStackRationalDivision
+import Optimization.LinearProgramming.Lattice.BitTables
+import Optimization.LinearProgramming.Lattice.Precision
+import Optimization.LinearProgramming.OracleSpec.PolynomialFuel
+import Computability.QuantumFactoring.BitStackRationalDivision
 
 /-! Exact graph-lattice constants from a binary radius and a framed rational vector. -/
 namespace OAI

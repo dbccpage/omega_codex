@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CubeProductSlices
-import algebraic_geometry.quotients.finite_descent.CubeRelativeSectionsPullback
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductSlices
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeRelativeSectionsPullback
 import Mathlib.LinearAlgebra.TensorProduct.Associator
 
 /-! # Cube Product Slice Linear -/

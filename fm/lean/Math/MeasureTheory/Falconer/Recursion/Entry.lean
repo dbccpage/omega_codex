@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.Assembly
+import MeasureTheory.Falconer.Estimates.Assembly
 import Mathlib.Data.Fin.Basic
 import Mathlib.Tactic.FinCases
 

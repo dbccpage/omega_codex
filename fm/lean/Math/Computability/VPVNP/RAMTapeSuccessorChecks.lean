@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSuccessorGuard
-import computability.vpvnp.RAMTapeSuccessorEdgeValues
-import computability.vpvnp.RAMValidatorSuccessor
+import Computability.VPVNP.RAMTapeSuccessorGuard
+import Computability.VPVNP.RAMTapeSuccessorEdgeValues
+import Computability.VPVNP.RAMValidatorSuccessor
 
 /-!
 # The stack successor guard recognizes the shared-bit validator's fields

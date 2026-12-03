@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.LegalOutputLemmas
-import computability.perfect_completeness.sampling.BoundedListSamplingLemmas
+import Computability.PerfectCompleteness.Foundations.LegalOutputLemmas
+import Computability.PerfectCompleteness.Sampling.BoundedListSamplingLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FullBoxConcentration
-import number_theory.totient_asymptotic.TailCutScale
+import NumberTheory.TotientAsymptotic.FullBoxConcentration
+import NumberTheory.TotientAsymptotic.TailCutScale
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.JointScalarLeafCall
-import computability.vpvnp.JointScalarLeafEncoding
+import Computability.VPVNP.JointScalarLeafCall
+import Computability.VPVNP.JointScalarLeafEncoding
 
 /-! # Returning field-scalar query for the grammar and local motif equations
 

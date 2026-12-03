@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.AbelianizationMonoidFiniteness
-import group_theory.polycyclic_recognition.algebra.RepresentationFiniteDescent
+import GroupTheory.PolycyclicRecognition.Finiteness.AbelianizationMonoidFiniteness
+import GroupTheory.PolycyclicRecognition.Algebra.RepresentationFiniteDescent
 import Mathlib.Algebra.Group.Submonoid.Membership
 
 namespace OAI

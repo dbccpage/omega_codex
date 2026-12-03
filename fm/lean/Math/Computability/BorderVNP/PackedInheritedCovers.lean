@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedPieces
-import computability.border_vnp.PackedInheritedStaging
+import Computability.BorderVNP.PackedInheritedPieces
+import Computability.BorderVNP.PackedInheritedStaging
 
 /-! # Exact coverage by the inherited sparse layer
 

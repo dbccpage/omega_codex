@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.RationalLocalPurity
-import algebraic_geometry.cycle_class.geometric.RelativeCochainFunctoriality
+import AlgebraicGeometry.CycleClass.Geometric.RationalLocalPurity
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCochainFunctoriality
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 /-! # Finite Complex Local Purity -/

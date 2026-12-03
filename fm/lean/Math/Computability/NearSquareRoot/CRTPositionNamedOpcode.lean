@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTPositionNamedSum
-import computability.near_square_root.CRTPositionNamedSingleton
-import computability.near_square_root.CRTPositionNamedSwap
-import computability.near_square_root.CRTPositionNamedPacked
+import Computability.NearSquareRoot.CRTPositionNamedSum
+import Computability.NearSquareRoot.CRTPositionNamedSingleton
+import Computability.NearSquareRoot.CRTPositionNamedSwap
+import Computability.NearSquareRoot.CRTPositionNamedPacked
 
 /-! # A single effective source for the native position instruction -/
 

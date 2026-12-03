@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealLocalSmoothDerivativeLemmas
-import geometry.nodal_sets.spectral.SphereEigenSmoothQuantitative
+import Geometry.NodalSets.Elliptic.RealLocalSmoothDerivativeLemmas
+import Geometry.NodalSets.Spectral.SphereEigenSmoothQuantitative
 
 namespace OAI
 

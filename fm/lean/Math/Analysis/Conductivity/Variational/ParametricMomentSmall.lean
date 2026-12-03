@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.walls.ParametricWallTensors
-import analysis.conductivity.variational.RegularVanishingFamily
+import Analysis.Conductivity.Walls.ParametricWallTensors
+import Analysis.Conductivity.Variational.RegularVanishingFamily
 
 namespace OAI
 

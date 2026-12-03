@@ -1,4 +1,4 @@
-import hierarchy.DescentSortedRoster
+import Hierarchy.DescentSortedRoster
 
 namespace OAI
 /-! # Cost of ranking the actual sender IDs in one finite peer roster -/

@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ShiftedRareComparison
-import number_theory.two_point.walks.CanonicalRareDeletion
+import NumberTheory.TwoPoint.Bounds.ShiftedRareComparison
+import NumberTheory.TwoPoint.Walks.CanonicalRareDeletion
 
 namespace OAI
 

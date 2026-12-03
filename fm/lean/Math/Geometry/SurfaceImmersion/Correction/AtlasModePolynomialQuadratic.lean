@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AtlasModeQuadraticExpansion
-import geometry.surface_immersion.correction.AtlasPolynomialLocalModel
+import Geometry.SurfaceImmersion.Correction.AtlasModeQuadraticExpansion
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialLocalModel
 
 namespace OAI
 

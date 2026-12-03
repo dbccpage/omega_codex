@@ -1,4 +1,4 @@
-import computability.integer_multiplication.loom.Thread
+import Computability.IntegerMultiplication.Loom.Thread
 
 namespace OAI
 namespace Computability

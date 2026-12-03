@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.ModelLieRank
-import representation_theory.theta.geometric.TangentAddition
-import representation_theory.theta.geometric.DiagonalExtension
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.ModelLieRank
+import RepresentationTheory.Theta.Geometric.TangentAddition
+import RepresentationTheory.Theta.Geometric.DiagonalExtension
 
 /-! # Geometric Lie Rank -/
 

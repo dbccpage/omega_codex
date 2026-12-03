@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.ComplexPresentationAugmentation
-import algebraic_geometry.sheaf_cohomology.projective.PresentationQuotientCoordinates
-import algebraic_geometry.sheaf_cohomology.projective.GradedMinimalCoverDegree
+import AlgebraicGeometry.SheafCohomology.Projective.ComplexPresentationAugmentation
+import AlgebraicGeometry.SheafCohomology.Projective.PresentationQuotientCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.GradedMinimalCoverDegree
 
 /-! # Complex Presentation Augmentation Sections -/
 

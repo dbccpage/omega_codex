@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeSecondBoundary
-import mathematical_physics.defocusing_nls.spectrum.SpectralEndpointMultiplicity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeSecondBoundary
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralEndpointMultiplicity
 
 namespace OAI
 

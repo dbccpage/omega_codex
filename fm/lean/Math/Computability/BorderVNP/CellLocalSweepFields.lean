@@ -1,5 +1,5 @@
-import computability.border_vnp.CellBoxSpanStatic
-import computability.border_vnp.CellLocalVisitMeter
+import Computability.BorderVNP.CellBoxSpanStatic
+import Computability.BorderVNP.CellLocalVisitMeter
 
 /-! # Scalar fields on the actual resolved box visits
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.BucketTupleProgramConcreteQueryHeads
-import algorithms.subexponential_sat.sqrt_log.PackingIncidenceInputPackingTransport
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.BucketTupleProgramConcreteQueryHeads
+import Algorithms.SubexponentialSAT.SqrtLog.PackingIncidenceInputPackingTransport
 
 namespace OAI.Algorithms
 

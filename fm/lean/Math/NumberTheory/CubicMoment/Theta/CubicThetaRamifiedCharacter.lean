@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedRowInflation
-import number_theory.cubic_moment.estimates.RamifiedCubicValues
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedRowInflation
+import NumberTheory.CubicMoment.Estimates.RamifiedCubicValues
 
 namespace OAI
 

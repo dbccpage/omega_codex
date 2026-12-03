@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedFlowPublication
-import hierarchy.DescentPackedFlowStage
-import hierarchy.DescentPackedResetCensus
+import Hierarchy.DescentPackedFlowPublication
+import Hierarchy.DescentPackedFlowStage
+import Hierarchy.DescentPackedResetCensus
 
 namespace OAI
 /-! # Native signed old-cable and old-site census sources for the measured Walsh reset -/

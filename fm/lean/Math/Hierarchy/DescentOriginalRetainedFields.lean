@@ -1,4 +1,4 @@
-import hierarchy.DescentOriginalFreshFields
+import Hierarchy.DescentOriginalFreshFields
 
 namespace OAI
 /-! The registered retained query and amount on the actual successor candidate bank. -/

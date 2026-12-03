@@ -1,5 +1,5 @@
-import geometry.nikodym.SmoothMetric
-import geometry.nikodym.jacobi.ODE
+import Geometry.Nikodym.SmoothMetric
+import Geometry.Nikodym.Jacobi.ODE
 
 noncomputable section
 namespace OAI.Geometry.Nikodym.SmoothCoordinateMetric

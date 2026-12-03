@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.algebra.ConservativeExtensions
+import SetTheory.PartitionConsistency.Algebra.ConservativeExtensions
 
 namespace OAI
 

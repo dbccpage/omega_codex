@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.CupSlidePolynomial
-import combinatorics.polynomial_vacuum.algebra.LastDegrees
+import Combinatorics.PolynomialVacuum.Algebra.CupSlidePolynomial
+import Combinatorics.PolynomialVacuum.Algebra.LastDegrees
 
 namespace OAI
 

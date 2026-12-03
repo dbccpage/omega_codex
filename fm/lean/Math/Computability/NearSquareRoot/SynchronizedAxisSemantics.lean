@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedAxisWord
-import computability.near_square_root.SynchronizedShortAxis
+import Computability.NearSquareRoot.SynchronizedAxisWord
+import Computability.NearSquareRoot.SynchronizedShortAxis
 
 /-! # Semantics of the encoded short-axis instructions
 

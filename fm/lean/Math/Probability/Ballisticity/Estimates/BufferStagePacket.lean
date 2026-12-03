@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.geometry.PairHeight
-import probability.ballisticity.estimates.RawPair
+import Probability.Ballisticity.Geometry.PairHeight
+import Probability.Ballisticity.Estimates.RawPair
 
 namespace OAI
 

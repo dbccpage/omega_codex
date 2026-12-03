@@ -1,4 +1,4 @@
-import analysis.strict_means.BorelRanks
+import Analysis.StrictMeans.BorelRanks
 
 namespace OAI
 

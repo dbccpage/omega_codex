@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorOnlinePeel
-import computability.vpvnp.CompressorOnlineWorkerSegment
+import Computability.VPVNP.CompressorOnlinePeel
+import Computability.VPVNP.CompressorOnlineWorkerSegment
 
 /-! # Recovering a physical descriptor row on an accepting run
 

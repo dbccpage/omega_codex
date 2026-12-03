@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.ProductSlopePrincipalValue
+import Analysis.LipschitzHilbert.Estimates.ProductSlopePrincipalValue
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
 
 namespace OAI

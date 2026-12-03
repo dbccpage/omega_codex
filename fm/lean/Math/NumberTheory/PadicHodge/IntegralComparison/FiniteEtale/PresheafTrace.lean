@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.HomPresheafDualFrame
-import number_theory.padic_hodge.integral_comparison.finite_etale.LineTrace
+import NumberTheory.PadicHodge.IntegralComparison.HomPresheafDualFrame
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.LineTrace
 
 /-! # Presheaf Trace -/
 

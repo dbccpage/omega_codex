@@ -1,4 +1,4 @@
-import computability.vpvnp.RankQueryStackExpressions
+import Computability.VPVNP.RankQueryStackExpressions
 
 /-!
 # Fixed bit-stack compilation of Schur descriptor and child requests

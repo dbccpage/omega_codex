@@ -1,4 +1,4 @@
-import information_theory.entanglement.MatrixDensityChange
+import InformationTheory.Entanglement.MatrixDensityChange
 
 namespace OAI
 

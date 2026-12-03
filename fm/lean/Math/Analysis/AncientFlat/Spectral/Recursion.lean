@@ -1,5 +1,5 @@
-import analysis.ancient_flat.spectral.ResolventCoefficients
-import analysis.ancient_flat.kernel.GreenConvolution
+import Analysis.AncientFlat.Spectral.ResolventCoefficients
+import Analysis.AncientFlat.Kernel.GreenConvolution
 
 namespace OAI
 noncomputable section

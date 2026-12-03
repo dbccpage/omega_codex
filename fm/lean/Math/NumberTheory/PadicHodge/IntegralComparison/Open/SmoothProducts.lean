@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.open.ManifoldWedge
-import number_theory.padic_hodge.integral_comparison.rational_de_rham.SmoothProduct
-import analysis.differential_forms.manifold.IntrinsicOpenDeRham
+import AlgebraicGeometry.DivisorClass.Chern.Open.ManifoldWedge
+import NumberTheory.PadicHodge.IntegralComparison.RationalDeRham.SmoothProduct
+import Analysis.DifferentialForms.Manifold.IntrinsicOpenDeRham
 
 /-! # Smooth Products -/
 

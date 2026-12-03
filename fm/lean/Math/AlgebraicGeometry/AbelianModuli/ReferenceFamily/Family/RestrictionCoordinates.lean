@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.CommonOpenProductNaturality
-import algebraic_geometry.abelian_moduli.reference_family.product.ChartMorphismCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.BaseTangentTensor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CommonOpenProductNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.ChartMorphismCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.BaseTangentTensor
 
 /-! # Restriction Coordinates -/
 

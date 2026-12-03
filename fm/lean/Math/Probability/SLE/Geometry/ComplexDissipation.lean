@@ -1,4 +1,4 @@
-import probability.sle.geometry.EndpointMonotonicity
+import Probability.SLE.Geometry.EndpointMonotonicity
 
 namespace OAI
 

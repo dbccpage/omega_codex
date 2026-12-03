@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.ScaledWindowFourier
+import Analysis.LipschitzHilbert.Fourier.ScaledWindowFourier
 
 namespace OAI
 

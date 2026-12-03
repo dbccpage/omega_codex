@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.OracleQuerySize
-import optimization.linear_programming.contraction.Dyadic
+import Optimization.LinearProgramming.Lattice.OracleQuerySize
+import Optimization.LinearProgramming.Contraction.Dyadic
 
 /-! The sign-rounding algorithm's actual serial oracle packets and their total bit length. -/
 

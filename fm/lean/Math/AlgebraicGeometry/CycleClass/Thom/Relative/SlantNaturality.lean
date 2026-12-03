@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.relative.Slant
+import AlgebraicGeometry.CycleClass.Thom.Relative.Slant
 
 /-! # Slant Naturality -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.mumford_shah.EnergyLimits
-import analysis.mumford_shah.SobolevAlgebra
+import Analysis.MumfordShah.EnergyLimits
+import Analysis.MumfordShah.SobolevAlgebra
 
 namespace OAI
 

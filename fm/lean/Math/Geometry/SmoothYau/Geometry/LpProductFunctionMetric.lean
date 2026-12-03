@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.LinearPowerDirectional
-import geometry.smooth_yau.smoothness.LpProductLinearMap
+import Geometry.SmoothYau.Smoothness.LinearPowerDirectional
+import Geometry.SmoothYau.Smoothness.LpProductLinearMap
 
 namespace OAI
 

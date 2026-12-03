@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.crossings.TailCuts
+import Probability.Ballisticity.Crossings.TailCuts
 
 namespace OAI
 

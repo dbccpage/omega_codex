@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.WeightedCollarArcs
-import analysis.circle_domains.topology.InitialCollarSplicing
+import Analysis.CircleDomains.Modulus.WeightedCollarArcs
+import Analysis.CircleDomains.Topology.InitialCollarSplicing
 
 namespace OAI
 

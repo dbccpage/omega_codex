@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.TotientAccumulator
+import Computability.QuantumFactoring.TotientAccumulator
 
 namespace OAI
 

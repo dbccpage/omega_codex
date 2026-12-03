@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedGridSeedNativeNames
-import computability.border_vnp.PackedBottomWiredSite
-import computability.border_vnp.PackedBottomInstalledFine
+import Computability.BorderVNP.PackedGridSeedNativeNames
+import Computability.BorderVNP.PackedBottomWiredSite
+import Computability.BorderVNP.PackedBottomInstalledFine
 
 /-! # An original unary operand only addresses the retained private prefix -/
 

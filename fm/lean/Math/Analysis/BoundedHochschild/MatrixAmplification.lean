@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.ProperlyInfiniteMatrixSystems
+import Analysis.BoundedHochschild.ProperlyInfiniteMatrixSystems
 
 namespace OAI
 

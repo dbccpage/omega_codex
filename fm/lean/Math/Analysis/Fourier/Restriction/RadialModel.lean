@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.FarField
+import Analysis.Fourier.Restriction.FarField
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.frobenius.FormMaps
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.FormMaps
 
 /-! # Form Iso -/
 

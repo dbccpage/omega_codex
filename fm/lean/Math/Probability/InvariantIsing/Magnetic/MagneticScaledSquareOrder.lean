@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticSquareInitial
-import probability.invariant_ising.magnetic.MagneticContinuationComparison
+import Probability.InvariantIsing.Magnetic.MagneticSquareInitial
+import Probability.InvariantIsing.Magnetic.MagneticContinuationComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.translative_covering.WitnessBlocks
+import Geometry.TranslativeCovering.WitnessBlocks
 
 namespace OAI
 

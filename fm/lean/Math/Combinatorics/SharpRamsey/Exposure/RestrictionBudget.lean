@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.ActualClassLaw
+import Combinatorics.SharpRamsey.Marking.ActualClassLaw
 
 namespace OAI
 

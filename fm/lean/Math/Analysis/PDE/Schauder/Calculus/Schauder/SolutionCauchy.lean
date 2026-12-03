@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.Stability
-import analysis.pde.schauder.calculus.schauder.DataCauchy
+import Analysis.PDE.Schauder.Calculus.Schauder.Stability
+import Analysis.PDE.Schauder.Calculus.Schauder.DataCauchy
 
 /-! Genuine C²,β Cauchy estimates for Newtonian solutions of mollified C^α data. -/
 

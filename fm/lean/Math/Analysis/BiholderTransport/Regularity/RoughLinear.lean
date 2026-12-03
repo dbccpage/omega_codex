@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.convexity.ShortEnvelopeSemibound
+import Analysis.BiholderTransport.Convexity.ShortEnvelopeSemibound
 
 namespace OAI
 

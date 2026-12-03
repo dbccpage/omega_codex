@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.RelativeExitIntervals
+import Analysis.LipschitzHilbert.Estimates.RelativeExitIntervals
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

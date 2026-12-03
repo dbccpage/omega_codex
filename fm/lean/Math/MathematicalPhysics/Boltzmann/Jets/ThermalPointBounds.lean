@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.jets.CoreDensityTranslation
-import mathematical_physics.boltzmann.collision.AxialJointAnalytic
-import mathematical_physics.boltzmann.branching.SmallFirstGain
-import mathematical_physics.boltzmann.branching.LargeOutput
+import MathematicalPhysics.Boltzmann.Jets.CoreDensityTranslation
+import MathematicalPhysics.Boltzmann.Collision.AxialJointAnalytic
+import MathematicalPhysics.Boltzmann.Branching.SmallFirstGain
+import MathematicalPhysics.Boltzmann.Branching.LargeOutput
 
 namespace OAI
 

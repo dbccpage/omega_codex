@@ -1,4 +1,4 @@
-import probability.matroid_prophet.residual.MaskUnion
+import Probability.MatroidProphet.Residual.MaskUnion
 
 namespace OAI
 

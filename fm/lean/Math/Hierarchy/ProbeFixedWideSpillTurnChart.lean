@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideSpillTurnRun
-import hierarchy.ProbeFixedWideTerminalWalk
-import hierarchy.ProtocolRAMDateSpillTurnEvidence
-import hierarchy.ProbeFixedWideSpillOriginalWords
+import Hierarchy.ProbeFixedWideSpillTurnRun
+import Hierarchy.ProbeFixedWideTerminalWalk
+import Hierarchy.ProtocolRAMDateSpillTurnEvidence
+import Hierarchy.ProbeFixedWideSpillOriginalWords
 
 namespace OAI
 /-! # Calibrating the dated CPU from the original physical route, rank, and class words -/

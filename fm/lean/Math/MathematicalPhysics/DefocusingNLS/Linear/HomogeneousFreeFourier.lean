@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousYNorm
-import mathematical_physics.defocusing_nls.linear.SchwartzSobolevLocalization
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousYNorm
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzSobolevLocalization
 import Mathlib.Analysis.Normed.Operator.Extend
 
 namespace OAI

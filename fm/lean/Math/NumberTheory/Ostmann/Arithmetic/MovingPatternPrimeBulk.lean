@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PrimeBulkInsertion
+import NumberTheory.Ostmann.Construction.PrimeBulkInsertion
 
 namespace OAI
 

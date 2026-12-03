@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PrincipalBlockExponent
+import Combinatorics.Progressions.Estimates.PrincipalBlockExponent
 
 namespace OAI
 

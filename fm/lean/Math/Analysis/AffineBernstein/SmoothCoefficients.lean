@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.HessianDivergence
+import Analysis.AffineBernstein.HessianDivergence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.PartialPairs
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PartialPairs
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 
 /-! # Coordinate Extension -/

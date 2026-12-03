@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.ComplementKernelOrthogonal
-import algebraic_geometry.isogenies.neighbor_counting.ComplementCharacterSquare
-import algebraic_geometry.cartier_duality.PolarizedTorsion
+import AlgebraicGeometry.Isogenies.NeighborCounting.ComplementKernelOrthogonal
+import AlgebraicGeometry.Isogenies.NeighborCounting.ComplementCharacterSquare
+import AlgebraicGeometry.CartierDuality.PolarizedTorsion
 
 /-! # Cartier Duality Kernel Orthogonal -/
 

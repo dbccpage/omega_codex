@@ -1,5 +1,5 @@
-import hierarchy.DescentProgramArgumentKeys
-import hierarchy.DescentLanePortMap
+import Hierarchy.DescentProgramArgumentKeys
+import Hierarchy.DescentLanePortMap
 
 namespace OAI
 namespace Hierarchy.DescentLaneGates.PortMap

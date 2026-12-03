@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.DyadicTree
+import MeasureTheory.Falconer.Estimates.DyadicTree
 import Mathlib.Tactic.Positivity
 
 namespace OAI

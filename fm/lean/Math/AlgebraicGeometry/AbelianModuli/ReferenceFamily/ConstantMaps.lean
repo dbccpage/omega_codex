@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.abelian.Rigidity
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.Rigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Constant Maps -/
 

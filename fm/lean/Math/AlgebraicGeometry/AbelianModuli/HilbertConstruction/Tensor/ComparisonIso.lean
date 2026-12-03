@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.ChangedComparisonIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.NaturalTensorMapCartesian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.ChangedComparisonIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NaturalTensorMapCartesian
 
 /-! # Comparison Iso -/
 

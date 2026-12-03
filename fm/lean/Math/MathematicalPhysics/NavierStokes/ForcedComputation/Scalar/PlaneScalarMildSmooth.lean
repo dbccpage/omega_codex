@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneScalarMildTruncation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneScalarMildTruncation
 
 namespace OAI
 

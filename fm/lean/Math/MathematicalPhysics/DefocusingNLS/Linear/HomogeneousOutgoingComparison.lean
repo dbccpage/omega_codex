@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousOutgoingEstimates
-import mathematical_physics.defocusing_nls.linear.HomogeneousDefectComparison
-import mathematical_physics.defocusing_nls.linear.HomogeneousEulerPhysical
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousOutgoingEstimates
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDefectComparison
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousEulerPhysical
 
 namespace OAI
 

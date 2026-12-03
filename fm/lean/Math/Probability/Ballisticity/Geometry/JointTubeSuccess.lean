@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.geometry.TubePrefixMonoRadius
+import Probability.Ballisticity.Geometry.TubePrefixMonoRadius
 
 namespace OAI
 

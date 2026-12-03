@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.spectrum.ProfileFrequencyEnergy
+import Geometry.SmoothYau.Spectrum.ProfileFrequencyEnergy
 
 namespace OAI
 

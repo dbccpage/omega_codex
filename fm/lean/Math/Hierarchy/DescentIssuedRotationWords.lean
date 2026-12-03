@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarPrintedRotationSlots
-import hierarchy.DescentExternalRotationROM
+import Hierarchy.DescentCalendarPrintedRotationSlots
+import Hierarchy.DescentExternalRotationROM
 
 namespace OAI
 /-! # Recover the exterior interpreter's whole history from the physically saved rotation words -/

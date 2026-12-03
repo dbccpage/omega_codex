@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.IdealMangoldtDyadic
-import number_theory.cubic_moment.estimates.DyadicReconstruction
+import NumberTheory.CubicMoment.Estimates.IdealMangoldtDyadic
+import NumberTheory.CubicMoment.Estimates.DyadicReconstruction
 
 namespace OAI
 

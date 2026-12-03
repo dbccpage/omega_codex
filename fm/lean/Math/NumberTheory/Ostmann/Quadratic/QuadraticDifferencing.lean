@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
-import number_theory.ostmann.quadratic_center.RealQuadraticPhase
+import NumberTheory.Ostmann.QuadraticCenter.RealQuadraticPhase
 
 namespace OAI
 

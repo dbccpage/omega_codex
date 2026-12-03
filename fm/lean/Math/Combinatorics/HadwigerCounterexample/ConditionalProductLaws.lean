@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FiniteConditioning
+import Combinatorics.HadwigerCounterexample.FiniteConditioning
 
 namespace OAI
 

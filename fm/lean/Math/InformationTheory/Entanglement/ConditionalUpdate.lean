@@ -1,4 +1,4 @@
-import information_theory.entanglement.TranscriptLimit
+import InformationTheory.Entanglement.TranscriptLimit
 
 namespace OAI
 

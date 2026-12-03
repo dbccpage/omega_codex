@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.BishopBoundarySolution
-import analysis.symmetric_domains.RealMeanPositive
-import analysis.symmetric_domains.SchwarzRadialExpansion
+import Analysis.SymmetricDomains.BishopBoundarySolution
+import Analysis.SymmetricDomains.RealMeanPositive
+import Analysis.SymmetricDomains.SchwarzRadialExpansion
 
 namespace OAI
 

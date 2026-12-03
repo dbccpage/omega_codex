@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.HomDimensionDual
-import topology.artin_groups.harmonic.PlacementLevelFiberSum
+import Topology.ArtinGroups.Complexes.HomDimensionDual
+import Topology.ArtinGroups.Harmonic.PlacementLevelFiberSum
 
 namespace OAI
 

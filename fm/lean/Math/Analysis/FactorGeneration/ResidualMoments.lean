@@ -1,6 +1,6 @@
 import Mathlib.Logic.Encodable.Basic
-import analysis.factor_generation.HaarPatches
-import analysis.factor_generation.QuotientHilbert
+import Analysis.FactorGeneration.HaarPatches
+import Analysis.FactorGeneration.QuotientHilbert
 
 namespace OAI
 

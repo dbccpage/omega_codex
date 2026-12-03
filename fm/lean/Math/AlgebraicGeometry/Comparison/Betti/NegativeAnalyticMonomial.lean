@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.NormalizedPolynomialCoefficients
-import algebraic_geometry.comparison.betti.algebraic.AnalyticNegativeCoefficients
+import AlgebraicGeometry.Comparison.Betti.NormalizedPolynomialCoefficients
+import AlgebraicGeometry.Comparison.Betti.Algebraic.AnalyticNegativeCoefficients
 
 /-! # Negative Analytic Monomial -/
 

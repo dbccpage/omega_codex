@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.CommonExceptionalSource
-import number_theory.dirichlet_l.moments.CommonHeightEnvelope
-import number_theory.dirichlet_l.moments.HeckeWindowEnergy
+import NumberTheory.DirichletL.Moments.CommonExceptionalSource
+import NumberTheory.DirichletL.Moments.CommonHeightEnvelope
+import NumberTheory.DirichletL.Moments.HeckeWindowEnergy
 
 namespace OAI
 

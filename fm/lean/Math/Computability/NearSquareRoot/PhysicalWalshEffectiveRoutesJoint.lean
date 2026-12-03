@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshEffectiveRoutesNative
-import computability.near_square_root.PhysicalWalshFrontSquareStageJoint
-import computability.near_square_root.PhysicalWalshFlatTotalFibres
+import Computability.NearSquareRoot.PhysicalWalshEffectiveRoutesNative
+import Computability.NearSquareRoot.PhysicalWalshFrontSquareStageJoint
+import Computability.NearSquareRoot.PhysicalWalshFlatTotalFibres
 
 /-! # Coarse and sharp guarantees for the same generated Walsh router -/
 

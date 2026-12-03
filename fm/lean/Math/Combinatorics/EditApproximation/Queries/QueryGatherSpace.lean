@@ -1,12 +1,12 @@
-import combinatorics.edit_approximation.binary.BitQuerySpace
-import combinatorics.edit_approximation.queries.QueryInitialSupportSpace
-import combinatorics.edit_approximation.queries.QueryHistorySpace
-import combinatorics.edit_approximation.queries.QueryGroupSourceSpace
-import combinatorics.edit_approximation.queries.QueryOnlineRangeSpace
-import combinatorics.edit_approximation.queries.QueryBandGather
-import combinatorics.edit_approximation.queries.QueryLocalBuffers
-import combinatorics.edit_approximation.queries.QueryWarmupBuffers
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BitQuerySpace
+import Combinatorics.EditApproximation.Queries.QueryInitialSupportSpace
+import Combinatorics.EditApproximation.Queries.QueryHistorySpace
+import Combinatorics.EditApproximation.Queries.QueryGroupSourceSpace
+import Combinatorics.EditApproximation.Queries.QueryOnlineRangeSpace
+import Combinatorics.EditApproximation.Queries.QueryBandGather
+import Combinatorics.EditApproximation.Queries.QueryLocalBuffers
+import Combinatorics.EditApproximation.Queries.QueryWarmupBuffers
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

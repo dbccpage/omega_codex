@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PadicResidueLimit
+import AlgebraicGeometry.AbelianScheme.TateComparison.PadicResidueLimit
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
 import Mathlib.LinearAlgebra.PerfectPairing.Basic
 

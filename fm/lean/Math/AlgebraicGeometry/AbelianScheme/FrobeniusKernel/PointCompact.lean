@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OperatorSpecification
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointQuotient
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsCompactType
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryComparison
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EquivariantCompact
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OperatorSpecification
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointQuotient
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsCompactType
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EquivariantCompact
 
 /-! # Point Compact -/
 

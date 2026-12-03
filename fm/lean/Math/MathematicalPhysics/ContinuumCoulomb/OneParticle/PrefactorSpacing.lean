@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.PrefactorCalibration
-import mathematical_physics.continuum_coulomb.one_particle.CalibrationMesh
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PrefactorCalibration
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CalibrationMesh
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.FixedSimplexBandCount
-import number_theory.totient_asymptotic.FixedModelTransfer
-import number_theory.totient_asymptotic.FordStructureCount
-import number_theory.totient_asymptotic.TupleCoefficient
+import NumberTheory.TotientAsymptotic.FixedSimplexBandCount
+import NumberTheory.TotientAsymptotic.FixedModelTransfer
+import NumberTheory.TotientAsymptotic.FordStructureCount
+import NumberTheory.TotientAsymptotic.TupleCoefficient
 
 namespace OAI
 

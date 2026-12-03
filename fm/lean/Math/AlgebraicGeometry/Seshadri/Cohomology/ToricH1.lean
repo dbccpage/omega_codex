@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.ToricFreeMap
-import algebraic_geometry.seshadri.geometry.FreePresentation
-import algebraic_geometry.seshadri.cohomology.ToricSpan
+import AlgebraicGeometry.Seshadri.Cohomology.ToricFreeMap
+import AlgebraicGeometry.Seshadri.Geometry.FreePresentation
+import AlgebraicGeometry.Seshadri.Cohomology.ToricSpan
 
 namespace OAI
 

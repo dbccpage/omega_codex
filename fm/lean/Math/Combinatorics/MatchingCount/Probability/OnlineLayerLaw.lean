@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.OutputLengthBound
-import combinatorics.matching_count.algorithm.TreeWeights
-import combinatorics.matching_count.machines.OnlineUniform
+import Combinatorics.MatchingCount.Algorithm.OutputLengthBound
+import Combinatorics.MatchingCount.Algorithm.TreeWeights
+import Combinatorics.MatchingCount.Machines.OnlineUniform
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.contraction.GeneralDetection
-import representation_theory.universal_square.specht.WeightedRestriction
-import representation_theory.universal_square.specht.AlternateColumns
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Contraction.GeneralDetection
+import RepresentationTheory.UniversalSquare.Specht.WeightedRestriction
+import RepresentationTheory.UniversalSquare.Specht.AlternateColumns
 
 namespace OAI
 

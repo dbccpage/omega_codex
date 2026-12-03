@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.CyclePairTrace
+import Analysis.Commutator.CyclePairTrace
 
 namespace OAI
 

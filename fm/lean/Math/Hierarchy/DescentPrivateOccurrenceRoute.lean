@@ -1,4 +1,4 @@
-import hierarchy.DescentPrivateWireOrigin
+import Hierarchy.DescentPrivateWireOrigin
 
 namespace OAI
 /-! # Authentic word references at one unchanged occurrence through both contractions -/

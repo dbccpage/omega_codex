@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentUniqueRootEnergy
-import number_theory.ostmann.construction.SelectedFinalPairReindex
+import NumberTheory.Ostmann.Construction.ConstituentUniqueRootEnergy
+import NumberTheory.Ostmann.Construction.SelectedFinalPairReindex
 
 namespace OAI
 

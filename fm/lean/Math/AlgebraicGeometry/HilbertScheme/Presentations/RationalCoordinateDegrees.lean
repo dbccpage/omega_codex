@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.FunctionFieldValuation
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.FunctionFieldValuation
 
 /-! # Rational Coordinate Degrees -/
 

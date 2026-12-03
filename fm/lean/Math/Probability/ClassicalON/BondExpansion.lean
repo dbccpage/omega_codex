@@ -1,4 +1,4 @@
-import probability.classical_on.DiscreteReference
+import Probability.ClassicalON.DiscreteReference
 
 namespace OAI
 

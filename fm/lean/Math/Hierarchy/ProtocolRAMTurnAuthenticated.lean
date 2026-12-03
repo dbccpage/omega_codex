@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMTurnSnapshotChart
-import hierarchy.ProtocolRAMTurnOperands
-import hierarchy.TaggedWireTurnLive
+import Hierarchy.ProtocolRAMTurnSnapshotChart
+import Hierarchy.ProtocolRAMTurnOperands
+import Hierarchy.TaggedWireTurnLive
 
 namespace OAI
 /-! # Decoding live original and reported catalogue slots from the actual turn-bank memory -/

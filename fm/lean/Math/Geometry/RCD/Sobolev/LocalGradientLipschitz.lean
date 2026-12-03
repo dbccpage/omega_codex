@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BoundedGradientLipschitz
-import geometry.rcd.sobolev.CutoffPointwiseGradient
+import Geometry.RCD.Sobolev.BoundedGradientLipschitz
+import Geometry.RCD.Sobolev.CutoffPointwiseGradient
 
 namespace OAI
 

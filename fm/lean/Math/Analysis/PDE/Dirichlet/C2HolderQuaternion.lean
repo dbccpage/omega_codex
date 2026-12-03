@@ -1,6 +1,6 @@
-import analysis.normed.function.holder.C2HolderOperator
-import analysis.normed.function.holder.banach.Linear
-import analysis.pde.dirichlet.HessianMapNorm
+import Analysis.Normed.Function.Holder.C2HolderOperator
+import Analysis.Normed.Function.Holder.Banach.Linear
+import Analysis.PDE.Dirichlet.HessianMapNorm
 
 open Set
 open scoped Matrix.Norms.Elementwise

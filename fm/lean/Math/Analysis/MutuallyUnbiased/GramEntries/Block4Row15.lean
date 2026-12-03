@@ -1,14 +1,14 @@
-import analysis.mutually_unbiased.gram_entries.Block4Data
-import analysis.mutually_unbiased.gram_functions.Block4
-import analysis.mutually_unbiased.gram_rows.Block134
-import analysis.mutually_unbiased.gram_rows.Block135
-import analysis.mutually_unbiased.gram_rows.Block136
-import analysis.mutually_unbiased.gram_rows.Block137
-import analysis.mutually_unbiased.gram_rows.Block138
-import analysis.mutually_unbiased.gram_rows.Block146
-import analysis.mutually_unbiased.gram_rows.Block147
-import analysis.mutually_unbiased.gram_rows.Block148
-import analysis.mutually_unbiased.gram_rows.Block149
+import Analysis.MutuallyUnbiased.GramEntries.Block4Data
+import Analysis.MutuallyUnbiased.GramFunctions.Block4
+import Analysis.MutuallyUnbiased.GramRows.Block134
+import Analysis.MutuallyUnbiased.GramRows.Block135
+import Analysis.MutuallyUnbiased.GramRows.Block136
+import Analysis.MutuallyUnbiased.GramRows.Block137
+import Analysis.MutuallyUnbiased.GramRows.Block138
+import Analysis.MutuallyUnbiased.GramRows.Block146
+import Analysis.MutuallyUnbiased.GramRows.Block147
+import Analysis.MutuallyUnbiased.GramRows.Block148
+import Analysis.MutuallyUnbiased.GramRows.Block149
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.HistoryRestrictionAlgebra
+import NumberTheory.Jacobsthal.Paths.HistoryRestrictionAlgebra
 
 namespace OAI
 

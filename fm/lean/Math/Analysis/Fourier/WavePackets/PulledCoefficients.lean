@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.TransportExtension
-import analysis.fourier.wave_packets.dirichlet.Descent
+import Analysis.Fourier.WavePackets.TransportExtension
+import Analysis.Fourier.WavePackets.Dirichlet.Descent
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

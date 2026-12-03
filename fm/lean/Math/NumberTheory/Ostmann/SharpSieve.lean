@@ -1,11 +1,11 @@
 import Mathlib.Analysis.InnerProductSpace.Calculus
-import number_theory.ostmann.ExponentialSum
-import number_theory.ostmann.SharpSieveCircle
-import number_theory.ostmann.SharpSieveCoefficients
-import number_theory.ostmann.SharpSieveEnergy
-import number_theory.ostmann.SharpSieveParseval
-import number_theory.ostmann.SharpSieveSampling
-import number_theory.ostmann.SharpSieveSpacing
+import NumberTheory.Ostmann.ExponentialSum
+import NumberTheory.Ostmann.SharpSieveCircle
+import NumberTheory.Ostmann.SharpSieveCoefficients
+import NumberTheory.Ostmann.SharpSieveEnergy
+import NumberTheory.Ostmann.SharpSieveParseval
+import NumberTheory.Ostmann.SharpSieveSampling
+import NumberTheory.Ostmann.SharpSieveSpacing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentMeasuredFallbackSelection
-import hierarchy.DescentMeasuredFallbackLaneClock
+import Hierarchy.DescentMeasuredFallbackSelection
+import Hierarchy.DescentMeasuredFallbackLaneClock
 
 namespace OAI
 /-! # Word counts and addresses of the four actual fallback tree operands -/

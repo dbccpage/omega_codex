@@ -1,4 +1,4 @@
-import group_theory.kervaire.Inversion
+import GroupTheory.Kervaire.Inversion
 
 namespace OAI
 

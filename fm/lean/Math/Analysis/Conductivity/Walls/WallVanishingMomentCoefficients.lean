@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.sources.CriticalWallGap
-import analysis.conductivity.variational.VanishingMomentChoice
-import analysis.conductivity.walls.WallTransferParametric
+import Analysis.Conductivity.Sources.CriticalWallGap
+import Analysis.Conductivity.Variational.VanishingMomentChoice
+import Analysis.Conductivity.Walls.WallTransferParametric
 
 namespace OAI
 

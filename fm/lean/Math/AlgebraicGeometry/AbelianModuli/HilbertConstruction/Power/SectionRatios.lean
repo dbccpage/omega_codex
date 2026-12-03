@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GlobalExtension
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.PowerLocus
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.Naturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GlobalExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.PowerLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.Naturality
 
 /-! # Section Ratios -/
 

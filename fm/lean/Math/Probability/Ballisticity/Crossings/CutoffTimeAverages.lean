@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.crossings.PastCutoffs
-import probability.ballisticity.estimates.UniformRiemannMesh
+import Probability.Ballisticity.Crossings.PastCutoffs
+import Probability.Ballisticity.Estimates.UniformRiemannMesh
 
 namespace OAI
 

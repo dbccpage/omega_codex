@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.crystalline.IntegralComposition
-import number_theory.padic_hodge.geometric_comparison.Geometry
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.IntegralComposition
+import NumberTheory.PadicHodge.GeometricComparison.Geometry
 
 /-! # Composition -/
 

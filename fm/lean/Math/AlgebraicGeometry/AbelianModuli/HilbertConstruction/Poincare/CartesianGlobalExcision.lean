@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.CartesianRestrictionVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.AffineClosedSupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.linear.CohomologyExcision
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.CartesianRestrictionVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.AffineClosedSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Linear.CohomologyExcision
 
 /-! # Cartesian Global Excision -/
 

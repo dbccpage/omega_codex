@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.PhysicalObservation
-import analysis.hard_sphere.allocation.PhysicalMidpointReference
+import Analysis.HardSphere.Conditioning.PhysicalObservation
+import Analysis.HardSphere.Allocation.PhysicalMidpointReference
 
 namespace OAI
 

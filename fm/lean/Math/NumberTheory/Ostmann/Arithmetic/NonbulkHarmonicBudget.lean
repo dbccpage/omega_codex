@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SurvivingSlotCount
-import number_theory.ostmann.construction.SpectatorBulkScale
+import NumberTheory.Ostmann.Construction.SurvivingSlotCount
+import NumberTheory.Ostmann.Construction.SpectatorBulkScale
 
 namespace OAI
 

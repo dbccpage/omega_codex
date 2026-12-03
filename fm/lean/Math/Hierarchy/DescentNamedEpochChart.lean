@@ -1,8 +1,8 @@
-import hierarchy.DescentCanonicalSeedHistory
-import hierarchy.DescentTerminalEpochRoutes
-import hierarchy.DescentTerminalEpochLocalProfiles
-import hierarchy.DescentTerminalSharedProfileROM
-import hierarchy.DescentTerminalSeedChip
+import Hierarchy.DescentCanonicalSeedHistory
+import Hierarchy.DescentTerminalEpochRoutes
+import Hierarchy.DescentTerminalEpochLocalProfiles
+import Hierarchy.DescentTerminalSharedProfileROM
+import Hierarchy.DescentTerminalSeedChip
 
 namespace OAI
 /-! # The original short selector data and dense matched profiles on the actual numbered seed tree -/

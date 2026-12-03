@@ -1,4 +1,4 @@
-import analysis.group_determinants.RegularTrace
+import Analysis.GroupDeterminants.RegularTrace
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.free_ising.ising.CanonicalContinuousFields
-import probability.free_ising.ising.CopyResponseRowPaths
+import Probability.FreeIsing.Ising.CanonicalContinuousFields
+import Probability.FreeIsing.Ising.CopyResponseRowPaths
 
 namespace OAI
 

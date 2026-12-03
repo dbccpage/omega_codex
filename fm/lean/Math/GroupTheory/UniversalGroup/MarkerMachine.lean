@@ -1,4 +1,4 @@
-import group_theory.universal_group.Markers
+import GroupTheory.UniversalGroup.Markers
 
 namespace OAI
 

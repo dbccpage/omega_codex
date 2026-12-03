@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.resolutions.EvaluatedOrdinaryResolution
+import Algebra.AuslanderReiten.Resolutions.EvaluatedOrdinaryResolution
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.cech.AugmentationRestriction
-import algebraic_geometry.crystalline.cohomology.SheafQuasi
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.AugmentationRestriction
+import AlgebraicGeometry.Crystalline.Cohomology.SheafQuasi
 
 /-! # Resolution -/
 

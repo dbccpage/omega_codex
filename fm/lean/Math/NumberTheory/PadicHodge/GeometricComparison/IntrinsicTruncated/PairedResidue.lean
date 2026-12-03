@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PairedParameterRestriction
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PointSupport
-import number_theory.padic_hodge.integral_comparison.projective_point.ParameterSource
-import number_theory.padic_hodge.integral_comparison.affine_open.ParameterRestriction
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedResidueNaturality
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedResidue
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PairedParameterRestriction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PointSupport
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ParameterSource
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.ParameterRestriction
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedResidueNaturality
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedResidue
 
 /-! # Paired Residue -/
 

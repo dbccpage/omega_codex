@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.cech.ExtensionCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.ExtensionCoordinates
 
 /-! # Coface Coordinates -/
 

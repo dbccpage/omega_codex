@@ -1,6 +1,6 @@
-import computability.unique_games.gadgets.NonlinearRecurrenceLemmas
-import computability.unique_games.gadgets.OrientedBlockKernel
-import computability.unique_games.quadratic.BlockKernelLemmas
+import Computability.UniqueGames.Gadgets.NonlinearRecurrenceLemmas
+import Computability.UniqueGames.Gadgets.OrientedBlockKernel
+import Computability.UniqueGames.Quadratic.BlockKernelLemmas
 
 namespace OAI
 

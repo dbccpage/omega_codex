@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.UnaryQueryFrequencies
+import Combinatorics.HadwigerCounterexample.UnaryQueryFrequencies
 
 namespace OAI
 

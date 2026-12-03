@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.LocalSmoothGerm
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothRepresentativeGluing
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalSobolevFaithful
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LocalSmoothGerm
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothRepresentativeGluing
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalSobolevFaithful
 
 /-! # Global Smooth Solution -/
 

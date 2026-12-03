@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.TriangularPeriodTransport
+import Combinatorics.Chromatic.Walls.TriangularPeriodTransport
 
 namespace OAI
 

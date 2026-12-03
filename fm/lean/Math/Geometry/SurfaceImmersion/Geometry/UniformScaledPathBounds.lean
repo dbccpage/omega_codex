@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.UniformMetricPathBounds
-import geometry.surface_immersion.geometry.InitialInputBounds
+import Geometry.SurfaceImmersion.Geometry.UniformMetricPathBounds
+import Geometry.SurfaceImmersion.Geometry.InitialInputBounds
 
 namespace OAI
 

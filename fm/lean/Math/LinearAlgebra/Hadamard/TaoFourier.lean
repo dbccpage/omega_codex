@@ -1,5 +1,5 @@
-import linear_algebra.hadamard.Fourier
-import linear_algebra.hadamard.TaoSymmetry
+import LinearAlgebra.Hadamard.Fourier
+import LinearAlgebra.Hadamard.TaoSymmetry
 
 namespace OAI
 

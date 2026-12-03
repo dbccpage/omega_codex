@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalFrozenPublishedPin
-import computability.border_vnp.DiagonalDeployedFrozenBoots
-import computability.border_vnp.DiagonalDeployedFrameClock
-import computability.border_vnp.DiagonalJointCalibratedClocks
+import Computability.BorderVNP.DiagonalFrozenPublishedPin
+import Computability.BorderVNP.DiagonalDeployedFrozenBoots
+import Computability.BorderVNP.DiagonalDeployedFrameClock
+import Computability.BorderVNP.DiagonalJointCalibratedClocks
 
 /-! # Local front clocks of the native frozen boot dictionary -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.binary.BooleanFinite
-import combinatorics.k_median.binary.BooleanRecode
-import combinatorics.k_median.binary.BinaryWords
+import Combinatorics.KMedian.Binary.BooleanFinite
+import Combinatorics.KMedian.Binary.BooleanRecode
+import Combinatorics.KMedian.Binary.BinaryWords
 
 namespace OAI
 

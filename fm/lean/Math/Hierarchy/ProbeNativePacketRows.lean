@@ -1,7 +1,7 @@
-import hierarchy.ProbeNativePacketAmounts
-import hierarchy.ProbeNativeActivePorts
-import hierarchy.ProbeStripMenu
-import hierarchy.ProbePacketRate
+import Hierarchy.ProbeNativePacketAmounts
+import Hierarchy.ProbeNativeActivePorts
+import Hierarchy.ProbeStripMenu
+import Hierarchy.ProbePacketRate
 
 namespace OAI
 /-! # Both rate and strict quote on the real histogram bytes of a committed packet row -/

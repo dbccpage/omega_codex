@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.CoreMultiplierLiftBarrier
+import Analysis.CoulombIonization.RadialBounds.CoreMultiplierLiftBarrier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSourceTransport
-import computability.vpvnp.PairSimulationSelectorReindex
+import Computability.VPVNP.CompressorSourceTransport
+import Computability.VPVNP.PairSimulationSelectorReindex
 
 /-! # Transport of worker inputs across changes to scheduler memory -/
 

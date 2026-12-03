@@ -1,5 +1,5 @@
-import information_theory.entanglement.WeakLawTrace
-import information_theory.entanglement.SequentialSampling
+import InformationTheory.Entanglement.WeakLawTrace
+import InformationTheory.Entanglement.SequentialSampling
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationLeafStartup
-import computability.vpvnp.PairSimulationPrivateFields
-import computability.vpvnp.PairSimulationStackMemory
-import computability.vpvnp.LiveHeaderBits
+import Computability.VPVNP.PairSimulationLeafStartup
+import Computability.VPVNP.PairSimulationPrivateFields
+import Computability.VPVNP.PairSimulationStackMemory
+import Computability.VPVNP.LiveHeaderBits
 
 /-!
 # Native private writes for the virtual validator's scalar stack fields

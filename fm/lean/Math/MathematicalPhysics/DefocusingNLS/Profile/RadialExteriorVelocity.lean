@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialAmplitudeEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialAmplitudeEquation
 
 namespace OAI
 

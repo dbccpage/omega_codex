@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProgram
+import Computability.VPVNP.RAMProgram
 
 /-!
 # A single burst instruction table at different word widths

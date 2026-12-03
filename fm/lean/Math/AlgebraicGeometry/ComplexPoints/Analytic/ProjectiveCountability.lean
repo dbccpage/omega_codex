@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_points.analytic.ProjectiveZeroLocus
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveZeroLocus
 import Mathlib.Topology.Bases
-import algebraic_geometry.complex_points.analytic.ProjectiveCoordinateChanges
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveCoordinateChanges
 
 /-! # Projective Countability -/
 

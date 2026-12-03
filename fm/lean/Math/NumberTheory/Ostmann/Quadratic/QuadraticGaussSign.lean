@@ -1,6 +1,6 @@
 import Mathlib.Data.Nat.Factorization.Induction
 import BernoulliRegular.GaussSum.QuadraticEndpoint
-import number_theory.ostmann.quadratic.QuadraticGaussMultiplier
+import NumberTheory.Ostmann.Quadratic.QuadraticGaussMultiplier
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentReachedRangeHistory
+import Hierarchy.DescentReachedRangeHistory
 
 namespace OAI
 /-! # The three native range words on cuts of one selected path -/

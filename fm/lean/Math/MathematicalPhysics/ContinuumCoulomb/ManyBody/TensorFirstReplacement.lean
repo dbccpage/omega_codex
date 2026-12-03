@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.CorrectedCrossBound
-import analysis.coulomb_radii.form_domain.OrbitalHilbertBasis
-import analysis.coulomb_radii.field_analysis.TsumFixed
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CorrectedCrossBound
+import Analysis.CoulombRadii.FormDomain.OrbitalHilbertBasis
+import Analysis.CoulombRadii.FieldAnalysis.TsumFixed
 
 namespace OAI
 

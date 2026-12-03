@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.FaithfulNormalRepresentationLinks
-import analysis.commutator.NormalGNSSeparable
-import analysis.commutator.NormalRepresentationColumns
-import analysis.commutator.CountableOrthogonal
-import analysis.commutator.InfiniteLinkColumn
+import Analysis.Commutator.FaithfulNormalRepresentationLinks
+import Analysis.Commutator.NormalGNSSeparable
+import Analysis.Commutator.NormalRepresentationColumns
+import Analysis.Commutator.CountableOrthogonal
+import Analysis.Commutator.InfiniteLinkColumn
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWidthClosure
-import hierarchy.TaggedRadixPrice
-import hierarchy.TaggedGapScale
+import Hierarchy.TaggedWidthClosure
+import Hierarchy.TaggedRadixPrice
+import Hierarchy.TaggedGapScale
 
 namespace OAI
 /-! # The limiting overhead of shorter calls and stable radix packing -/

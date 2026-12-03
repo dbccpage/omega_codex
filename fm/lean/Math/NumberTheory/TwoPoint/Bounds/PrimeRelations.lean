@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.TriangularElimination
+import NumberTheory.TwoPoint.Bounds.TriangularElimination
 
 namespace OAI
 

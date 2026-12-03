@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.SpatialPlancherel
+import MeasureTheory.Falconer.Estimates.SpatialPlancherel
 
 namespace OAI
 

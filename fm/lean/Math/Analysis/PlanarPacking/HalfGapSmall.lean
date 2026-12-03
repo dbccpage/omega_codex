@@ -1,4 +1,4 @@
-import analysis.planar_packing.HalfGapTypes
+import Analysis.PlanarPacking.HalfGapTypes
 
 namespace OAI
 

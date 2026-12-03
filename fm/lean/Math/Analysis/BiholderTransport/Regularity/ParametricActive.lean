@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.MinimizingChartParameters
-import analysis.biholder_transport.regularity.ActiveGraphLimit
-import analysis.biholder_transport.regularity.ActualParameter
+import Analysis.BiholderTransport.Geodesics.MinimizingChartParameters
+import Analysis.BiholderTransport.Regularity.ActiveGraphLimit
+import Analysis.BiholderTransport.Regularity.ActualParameter
 
 namespace OAI
 

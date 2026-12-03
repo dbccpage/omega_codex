@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.BochnerFrameCompletion
+import Geometry.RCD.Coordinates.BochnerFrameCompletion
 
 namespace OAI
 

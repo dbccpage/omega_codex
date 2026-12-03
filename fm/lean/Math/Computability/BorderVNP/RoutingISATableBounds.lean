@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATableModel
+import Computability.BorderVNP.RoutingISATableModel
 
 /-! # Address and width bounds of the physical scheduling arrays -/
 

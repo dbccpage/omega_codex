@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceEndpointSlice
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.Diagonal.TraceEndpointSlice
+import ThreeFlat.RAM.PhysicalPinsNat
 
 namespace OAI
 /-! # Fixed native restriction of a leaf record to its independent endpoint inputs -/

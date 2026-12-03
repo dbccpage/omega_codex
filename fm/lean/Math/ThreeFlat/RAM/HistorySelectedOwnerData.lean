@@ -1,5 +1,5 @@
-import three_flat.ram.HistorySelectedNodes
-import three_flat.ram.TickPhysicalABI
+import ThreeFlat.RAM.HistorySelectedNodes
+import ThreeFlat.RAM.TickPhysicalABI
 
 namespace OAI
 /-! # The six physical directory words used by the selected-node guard -/

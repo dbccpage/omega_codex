@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMWordBits
+import Computability.VPVNP.RAMWordBits
 import Mathlib.Data.Nat.Bitwise
 
 /-!

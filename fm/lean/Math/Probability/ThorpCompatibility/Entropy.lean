@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_compatibility.FiniteLaw
+import Probability.ThorpCompatibility.FiniteLaw
 
 namespace OAI
 

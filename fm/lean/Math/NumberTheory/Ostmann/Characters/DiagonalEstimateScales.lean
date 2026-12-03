@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateExternal
-import number_theory.ostmann.characters.InitialCharacterStatisticScaleBasic
+import NumberTheory.Ostmann.Characters.DiagonalEstimateExternal
+import NumberTheory.Ostmann.Characters.InitialCharacterStatisticScaleBasic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticGcdSecondTotal
-import number_theory.ostmann.quadratic.QuadraticSieveWeight
+import NumberTheory.Ostmann.Quadratic.QuadraticGcdSecondTotal
+import NumberTheory.Ostmann.Quadratic.QuadraticSieveWeight
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataSizeTest
-import analysis.lipschitz_hilbert.geometry.PacketDataSizeSelectionEnergy
-import analysis.lipschitz_hilbert.geometry.PacketDataSizeSelectionOrder
+import Analysis.LipschitzHilbert.Packets.PacketDataSizeTest
+import Analysis.LipschitzHilbert.Geometry.PacketDataSizeSelectionEnergy
+import Analysis.LipschitzHilbert.Geometry.PacketDataSizeSelectionOrder
 
 namespace OAI
 

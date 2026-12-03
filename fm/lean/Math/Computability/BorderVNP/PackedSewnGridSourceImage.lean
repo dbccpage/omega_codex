@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteSewnTileSourcePartition
-import computability.border_vnp.PackedSewnFragmentJoin
-import computability.border_vnp.PackedSewnFragmentMaximal
+import Computability.BorderVNP.FiniteSewnTileSourcePartition
+import Computability.BorderVNP.PackedSewnFragmentJoin
+import Computability.BorderVNP.PackedSewnFragmentMaximal
 
 /-! # Exact old-lane coverage and maximal row image of the joined physical sewing operand -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.RelativeZeroScheme
-import algebraic_geometry.picard.theta_construction.RelativeDifferenceBundle
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeZeroScheme
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeDifferenceBundle
 
 /-! # Relative Difference Zero Scheme -/
 

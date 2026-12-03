@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Frames
+import Computability.WeisfeilerLeman.Frames
 
 namespace OAI
 

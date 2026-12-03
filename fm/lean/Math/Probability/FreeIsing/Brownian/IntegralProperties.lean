@@ -1,6 +1,6 @@
-import probability.free_ising.brownian.UniformIntegral
-import probability.free_ising.factors.ContinuousRecovery
-import probability.free_ising.spectral.KoopmanInvolutions
+import Probability.FreeIsing.Brownian.UniformIntegral
+import Probability.FreeIsing.Factors.ContinuousRecovery
+import Probability.FreeIsing.Spectral.KoopmanInvolutions
 
 namespace OAI
 

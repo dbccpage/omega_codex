@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SymbolCommonCorrections
+import Combinatorics.Progressions.Estimates.SymbolCommonCorrections
 
 namespace OAI
 

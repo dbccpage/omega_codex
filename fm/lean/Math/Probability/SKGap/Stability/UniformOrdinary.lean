@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.ResidualMultiplier
-import probability.sk_gap.matrix.RecipeWordEvent
-import probability.sk_gap.matrix.PrimaryWordControl
+import Probability.SKGap.Localization.ResidualMultiplier
+import Probability.SKGap.Matrix.RecipeWordEvent
+import Probability.SKGap.Matrix.PrimaryWordControl
 
 namespace OAI
 

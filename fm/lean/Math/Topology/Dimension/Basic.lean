@@ -15,7 +15,7 @@ limitations under the License.
 This file has been modified.
 -/
 import Mathlib.Topology.KrullDimension
-import topology.foundations.KrullDimension
+import Topology.Foundations.KrullDimension
 
 /-! # Basic -/
 

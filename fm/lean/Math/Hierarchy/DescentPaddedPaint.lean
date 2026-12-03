@@ -1,6 +1,6 @@
-import hierarchy.DescentPaddedSites
-import hierarchy.DescentColonyWinningSlabRead
-import hierarchy.DescentAffineColors
+import Hierarchy.DescentPaddedSites
+import Hierarchy.DescentColonyWinningSlabRead
+import Hierarchy.DescentAffineColors
 
 namespace OAI
 /-! # Padding the inputs of both physical searches by empty public host slots -/

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.renewal.DurationMoment
+import Probability.Ballisticity.Renewal.DurationMoment
 
 namespace OAI
 

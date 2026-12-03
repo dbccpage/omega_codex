@@ -1,5 +1,5 @@
-import probability.matroid_secretary.labels.LabeledTransportOneSample
-import probability.matroid_secretary.labels.RelabelingProphet
+import Probability.MatroidSecretary.Labels.LabeledTransportOneSample
+import Probability.MatroidSecretary.Labels.RelabelingProphet
 
 namespace OAI
 

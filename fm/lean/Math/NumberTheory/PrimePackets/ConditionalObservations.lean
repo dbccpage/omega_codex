@@ -1,4 +1,4 @@
-import number_theory.prime_packets.ConditionalShannon
+import NumberTheory.PrimePackets.ConditionalShannon
 
 namespace OAI
 

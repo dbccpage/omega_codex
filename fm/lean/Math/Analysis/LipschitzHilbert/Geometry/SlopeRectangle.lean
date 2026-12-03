@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.SlopeOrthonormal
-import analysis.lipschitz_hilbert.geometry.RectangleArea
+import Analysis.LipschitzHilbert.Estimates.SlopeOrthonormal
+import Analysis.LipschitzHilbert.Geometry.RectangleArea
 
 namespace OAI
 

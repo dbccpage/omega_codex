@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.NormFourierSeminorm
+import NumberTheory.CubicMoment.Estimates.NormFourierSeminorm
 
 namespace OAI
 

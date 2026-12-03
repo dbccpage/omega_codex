@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.ModuleOptimalCutoff
+import RepresentationTheory.VertexAlgebra.ModuleOptimalCutoff
 
 namespace OAI
 

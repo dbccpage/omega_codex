@@ -1,6 +1,6 @@
-import analysis.finite_factor.Model
-import analysis.finite_factor.crossed_product.RotationErgodic
-import analysis.finite_factor.crossed_product.CentralScalarField
+import Analysis.FiniteFactor.Model
+import Analysis.FiniteFactor.CrossedProduct.RotationErgodic
+import Analysis.FiniteFactor.CrossedProduct.CentralScalarField
 
 namespace OAI
 

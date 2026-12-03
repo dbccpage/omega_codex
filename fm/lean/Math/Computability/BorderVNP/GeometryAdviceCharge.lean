@@ -1,8 +1,8 @@
-import computability.border_vnp.GeometryAdviceLiteral
-import computability.border_vnp.GeometryOutputModel
-import computability.border_vnp.GeometryAdvicePrepare
-import computability.border_vnp.TransmissionSiteLiteral
-import computability.border_vnp.TeamScales
+import Computability.BorderVNP.GeometryAdviceLiteral
+import Computability.BorderVNP.GeometryOutputModel
+import Computability.BorderVNP.GeometryAdvicePrepare
+import Computability.BorderVNP.TransmissionSiteLiteral
+import Computability.BorderVNP.TeamScales
 
 /-! # Accounting for the actual geometry packet and its native instructions -/
 

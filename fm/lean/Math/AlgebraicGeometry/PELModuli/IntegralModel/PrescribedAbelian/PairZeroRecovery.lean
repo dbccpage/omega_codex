@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairPoincare
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairZeroSquare
-import algebraic_geometry.pel_moduli.integral_model.scalar_poincare.ZeroFrame
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairPoincare
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairZeroSquare
+import AlgebraicGeometry.PELModuli.IntegralModel.ScalarPoincare.ZeroFrame
 
 /-! # Pair Zero Recovery -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixCentralRefinement
-import analysis.kadison_kastler.GeometricCorrectionScale
+import Analysis.KadisonKastler.MatrixCentralRefinement
+import Analysis.KadisonKastler.GeometricCorrectionScale
 
 namespace OAI
 

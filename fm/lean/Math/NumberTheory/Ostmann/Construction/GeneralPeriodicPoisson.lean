@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.FourierScale
-import number_theory.ostmann.construction.PeriodicPoisson
-import number_theory.ostmann.QuadraticSievePoisson
+import NumberTheory.Ostmann.Construction.FourierScale
+import NumberTheory.Ostmann.Construction.PeriodicPoisson
+import NumberTheory.Ostmann.QuadraticSievePoisson
 
 namespace OAI
 

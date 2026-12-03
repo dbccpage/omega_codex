@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.local_algebra.ClosedStalk
-import algebraic_geometry.seshadri.local_algebra.IntegralCurveIdeal
-import algebraic_geometry.seshadri.sheaves.AffineOrderRestriction
+import AlgebraicGeometry.Seshadri.LocalAlgebra.ClosedStalk
+import AlgebraicGeometry.Seshadri.LocalAlgebra.IntegralCurveIdeal
+import AlgebraicGeometry.Seshadri.Sheaves.AffineOrderRestriction
 
 namespace OAI
 

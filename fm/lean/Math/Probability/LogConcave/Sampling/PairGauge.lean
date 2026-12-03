@@ -1,9 +1,9 @@
 import Mathlib
-import probability.log_concave.oracle_programs.CircuitParameters
-import probability.log_concave.oracle_programs.MeanSize
-import probability.log_concave.oracle_programs.MeanCorrect
-import probability.log_concave.sampling.AnchorGauge
-import probability.log_concave.numerics.CenterValuesMono
+import Probability.LogConcave.OraclePrograms.CircuitParameters
+import Probability.LogConcave.OraclePrograms.MeanSize
+import Probability.LogConcave.OraclePrograms.MeanCorrect
+import Probability.LogConcave.Sampling.AnchorGauge
+import Probability.LogConcave.Numerics.CenterValuesMono
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorNativeSweep
-import three_flat.diagonal.CompressorNativeExpr
-import three_flat.diagonal.CompressorTagScan
+import ThreeFlat.Diagonal.CompressorNativeSweep
+import ThreeFlat.Diagonal.CompressorNativeExpr
+import ThreeFlat.Diagonal.CompressorTagScan
 
 namespace OAI
 /-! # Simulation of the chronological descriptor table by the physical word scan -/

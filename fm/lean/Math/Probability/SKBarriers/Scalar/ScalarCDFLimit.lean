@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarOneAtom
-import probability.sk_barriers.scalar.DyadicSpin
-import probability.sk_barriers.scalar.UniformDerivativeLimit
+import Probability.SKBarriers.Scalar.ScalarOneAtom
+import Probability.SKBarriers.Scalar.DyadicSpin
+import Probability.SKBarriers.Scalar.UniformDerivativeLimit
 
 namespace OAI
 

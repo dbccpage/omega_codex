@@ -1,7 +1,7 @@
-import analysis.pure_infiniteness.FiniteRelativeSupport
-import analysis.pure_infiniteness.RelativeCornerSums
-import analysis.nuclearity.PositiveMapAbelianization
-import analysis.pure_infiniteness.RelativeInnerCalculus
+import Analysis.PureInfiniteness.FiniteRelativeSupport
+import Analysis.PureInfiniteness.RelativeCornerSums
+import Analysis.Nuclearity.PositiveMapAbelianization
+import Analysis.PureInfiniteness.RelativeInnerCalculus
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.ScalarLinearPreserver
+import NumberTheory.ArithmeticGroups.Lattices.ScalarLinearPreserver
 
 /-! # Algebra Determinant Preserver -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.ostmann.arithmetic.ReversalCoprimality
+import NumberTheory.Ostmann.Arithmetic.ReversalCoprimality
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PhysicalCircleSmoothing
-import analysis.circle_domains.selection.LogarithmicRectangleCover
+import Analysis.CircleDomains.Sobolev.PhysicalCircleSmoothing
+import Analysis.CircleDomains.Selection.LogarithmicRectangleCover
 
 namespace OAI
 

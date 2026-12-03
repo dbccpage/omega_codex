@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.NormCoprimeMellin
-import number_theory.cubic_moment.estimates.DispersionPoisson
-import number_theory.cubic_moment.estimates.MellinWeights
+import NumberTheory.CubicMoment.Estimates.NormCoprimeMellin
+import NumberTheory.CubicMoment.Estimates.DispersionPoisson
+import NumberTheory.CubicMoment.Estimates.MellinWeights
 
 namespace OAI
 

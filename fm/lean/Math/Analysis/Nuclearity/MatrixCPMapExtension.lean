@@ -1,5 +1,5 @@
-import analysis.nuclearity.MatrixFunctionalCP
-import analysis.nuclearity.PositiveFunctionalExtension
+import Analysis.Nuclearity.MatrixFunctionalCP
+import Analysis.Nuclearity.PositiveFunctionalExtension
 
 namespace OAI
 

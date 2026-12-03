@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.layers.ParametricNestedDisks
+import Geometry.BallPacking.Layers.ParametricNestedDisks
 
 namespace OAI
 

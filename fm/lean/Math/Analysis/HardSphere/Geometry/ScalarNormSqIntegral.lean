@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.cutoffs.Regularize
+import Analysis.HardSphere.Cutoffs.Regularize
 
 namespace OAI
 

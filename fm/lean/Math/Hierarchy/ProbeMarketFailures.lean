@@ -1,5 +1,5 @@
-import hierarchy.ProbeCommittedMenuRead
-import hierarchy.ProbeScoreCeiling
+import Hierarchy.ProbeCommittedMenuRead
+import Hierarchy.ProbeScoreCeiling
 
 namespace OAI
 /-! # Every positive pre-repair discrepancy flag commits its actual selected packet -/

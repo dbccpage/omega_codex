@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.family.HermitianTransport
-import algebraic_geometry.abelian_moduli.reference_family.normalized.HodgeLine
+import RepresentationTheory.Theta.Geometric.Family.HermitianTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Normalized.HodgeLine
 
 /-! # Central Normalizer -/
 

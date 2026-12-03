@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.FunctionsSeparation
-import algebraic_geometry.crystalline.cohomology.SheafInjectives
+import AlgebraicGeometry.Crystalline.Cohomology.FunctionsSeparation
+import AlgebraicGeometry.Crystalline.Cohomology.SheafInjectives
 import Mathlib.CategoryTheory.Sites.EpiMono
 
 /-! # Local Lifts -/

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ShiftedPaddingComparison
+import NumberTheory.TwoPoint.Bounds.ShiftedPaddingComparison
 
 namespace OAI
 

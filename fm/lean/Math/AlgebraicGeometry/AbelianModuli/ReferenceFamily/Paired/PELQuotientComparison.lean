@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.UniversalFunctionQuotientComparison
-import algebraic_geometry.abelian_moduli.reference_family.paired.PELFunctor
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.PELSourceIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.UniversalFunctionQuotientComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.PELFunctor
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.PELSourceIso
 
 /-! # PEL Quotient Comparison -/
 

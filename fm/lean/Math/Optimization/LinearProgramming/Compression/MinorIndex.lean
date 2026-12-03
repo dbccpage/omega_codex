@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.Bound
-import optimization.linear_programming.compression.Counting
-import optimization.linear_programming.compression.Separation
+import Optimization.LinearProgramming.Compression.Bound
+import Optimization.LinearProgramming.Compression.Counting
+import Optimization.LinearProgramming.Compression.Separation
 import Mathlib.Data.Fintype.Pi
 
 /-! The determinant counting bound for the actual minor requests of the two input matrices. -/

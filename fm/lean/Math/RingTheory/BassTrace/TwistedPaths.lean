@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.RelativeExponents
+import RingTheory.BassTrace.RelativeExponents
 
 namespace OAI
 

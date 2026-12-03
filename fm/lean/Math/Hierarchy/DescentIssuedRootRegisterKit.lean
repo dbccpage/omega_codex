@@ -1,6 +1,6 @@
-import hierarchy.DescentMeasuredGuardAddresses
-import hierarchy.DescentReachedRootRegister
-import hierarchy.DescentNamedRootControls
+import Hierarchy.DescentMeasuredGuardAddresses
+import Hierarchy.DescentReachedRootRegister
+import Hierarchy.DescentNamedRootControls
 
 namespace OAI
 /-! # The actual issued root book determines its fresh primitive register -/

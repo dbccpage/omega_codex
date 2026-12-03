@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ReducedFineFiniteType
-import algebraic_geometry.pel_moduli.integral_model.reduced.ActionClassification
-import algebraic_geometry.pel_moduli.integral_model.pel.CommonFrameComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ReducedFineFiniteType
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.ActionClassification
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.CommonFrameComparison
 
 /-! # Models Reduced Common Frames -/
 

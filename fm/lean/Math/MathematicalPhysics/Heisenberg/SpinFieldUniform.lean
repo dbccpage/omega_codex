@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SpinCubeAverage
+import MathematicalPhysics.Heisenberg.SpinCubeAverage
 
 namespace OAI
 

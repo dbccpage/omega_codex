@@ -1,7 +1,7 @@
-import hierarchy.TaggedSlices
-import hierarchy.TaggedPinning
-import hierarchy.TaggedApproximation
-import hierarchy.TaggedSliceBudget
+import Hierarchy.TaggedSlices
+import Hierarchy.TaggedPinning
+import Hierarchy.TaggedApproximation
+import Hierarchy.TaggedSliceBudget
 
 namespace OAI
 /-! # Uniform width changes for feasible tagged approximations -/

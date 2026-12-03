@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.LieExponential
+import GroupTheory.PolycyclicRecognition.Geometry.LieExponential
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
 

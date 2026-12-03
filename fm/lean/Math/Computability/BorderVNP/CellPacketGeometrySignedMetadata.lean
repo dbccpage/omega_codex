@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketGeometrySignedFields
-import computability.border_vnp.CellPacketGeometryOpaqueRuntime
-import computability.border_vnp.CellPacketGeometryPublishedCell
+import Computability.BorderVNP.CellPacketGeometrySignedFields
+import Computability.BorderVNP.CellPacketGeometryOpaqueRuntime
+import Computability.BorderVNP.CellPacketGeometryPublishedCell
 
 /-! # The signed packet's original pointer word on the real native placement
 

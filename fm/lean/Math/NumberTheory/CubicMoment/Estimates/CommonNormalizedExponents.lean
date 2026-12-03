@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.WideLogDenominator
-import number_theory.cubic_moment.estimates.CommonCoordinateExponents
-import number_theory.cubic_moment.estimates.NormalizedCoordinateMoments
+import NumberTheory.CubicMoment.Estimates.WideLogDenominator
+import NumberTheory.CubicMoment.Estimates.CommonCoordinateExponents
+import NumberTheory.CubicMoment.Estimates.NormalizedCoordinateMoments
 
 namespace OAI
 

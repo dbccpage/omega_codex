@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyReportBatchCost
+import Computability.BorderVNP.DiagonalTallyReportBatchCost
 
 /-! # Length-only address reservations for the native report and selected-cube stages -/
 

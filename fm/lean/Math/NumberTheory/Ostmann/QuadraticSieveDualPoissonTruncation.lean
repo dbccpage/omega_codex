@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveDualTruncation
-import number_theory.ostmann.QuadraticSieveGaussNorm
+import NumberTheory.Ostmann.QuadraticSieveDualTruncation
+import NumberTheory.Ostmann.QuadraticSieveGaussNorm
 
 namespace OAI
 

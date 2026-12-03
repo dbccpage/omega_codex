@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingLeafAmplitude
-import number_theory.ostmann.construction.ScheduledHistoryEmbedding
+import NumberTheory.Ostmann.Arithmetic.MovingLeafAmplitude
+import NumberTheory.Ostmann.Construction.ScheduledHistoryEmbedding
 
 namespace OAI
 

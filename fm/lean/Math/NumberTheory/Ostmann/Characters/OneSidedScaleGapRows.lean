@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HistoryArchimedeanVariationData
-import number_theory.ostmann.characters.OneSidedBilinear
+import NumberTheory.Ostmann.Characters.HistoryArchimedeanVariationData
+import NumberTheory.Ostmann.Characters.OneSidedBilinear
 
 namespace OAI
 

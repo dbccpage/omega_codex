@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.BochnerTest
-import algebraic_geometry.divisor_class.chern.holomorphic.EnergyCutoffSource
-import algebraic_geometry.divisor_class.chern.holomorphic.EnergyContinuousExt
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.BochnerTest
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.EnergyCutoffSource
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.EnergyContinuousExt
 
 /-! # Energy Bochner Test -/
 

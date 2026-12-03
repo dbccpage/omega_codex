@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CubicPairFactoredModel
+import Combinatorics.Progressions.Estimates.CubicPairFactoredModel
 
 namespace OAI
 

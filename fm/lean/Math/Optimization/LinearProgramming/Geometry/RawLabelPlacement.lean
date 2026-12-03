@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.RawLabelLayout
-import optimization.linear_programming.geometry.RawLabelCopy
-import optimization.linear_programming.geometry.RawLabelTape
+import Optimization.LinearProgramming.Geometry.RawLabelLayout
+import Optimization.LinearProgramming.Geometry.RawLabelCopy
+import Optimization.LinearProgramming.Geometry.RawLabelTape
 
 /-! Execute the raw scalar-tape placement before the relocatable geometric header call. -/
 namespace OAI

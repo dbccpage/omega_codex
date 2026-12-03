@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.process.ReindexSet
+import Combinatorics.TriangleRemoval.Process.ReindexSet
 
 namespace OAI
 

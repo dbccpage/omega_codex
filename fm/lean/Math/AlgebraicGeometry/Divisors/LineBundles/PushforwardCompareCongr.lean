@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.proper.BirationalPrincipalDivisor
-import algebraic_geometry.divisors.line_bundles.PositiveCycleEq
+import AlgebraicGeometry.Divisors.LineBundles.Proper.BirationalPrincipalDivisor
+import AlgebraicGeometry.Divisors.LineBundles.PositiveCycleEq
 
 /-! # Pushforward Compare Congr -/
 

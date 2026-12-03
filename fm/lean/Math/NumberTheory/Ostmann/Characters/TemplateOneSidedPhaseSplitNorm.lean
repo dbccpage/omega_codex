@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedPhaseSplit
-import number_theory.ostmann.characters.TemplatePivotResidue
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseSplit
+import NumberTheory.Ostmann.Characters.TemplatePivotResidue
 
 namespace OAI
 

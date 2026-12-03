@@ -1,4 +1,4 @@
-import hierarchy.ProbeLedger
+import Hierarchy.ProbeLedger
 
 namespace OAI
 /-! # Applying a local wire histogram to the global stock and cash account -/

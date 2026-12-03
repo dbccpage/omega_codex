@@ -1,7 +1,7 @@
-import hierarchy.DescentFixedHostShell
-import hierarchy.DescentFixedHostFallback
-import hierarchy.DescentNamedEarnedCalendarRates
-import hierarchy.DescentTerminalFundedPreflight
+import Hierarchy.DescentFixedHostShell
+import Hierarchy.DescentFixedHostFallback
+import Hierarchy.DescentNamedEarnedCalendarRates
+import Hierarchy.DescentTerminalFundedPreflight
 
 namespace OAI
 /-! # Identification of the original funded terminal with the purchased shell and its literal input -/

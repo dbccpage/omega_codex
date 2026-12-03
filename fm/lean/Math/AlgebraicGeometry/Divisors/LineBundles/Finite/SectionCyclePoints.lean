@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite.SectionSupportedCycle
-import algebraic_geometry.cycle_class.thom.scheme.PrincipalPointSum
-import algebraic_geometry.cycle_class.thom.ResidueDegree
+import AlgebraicGeometry.Divisors.LineBundles.Finite.SectionSupportedCycle
+import AlgebraicGeometry.CycleClass.Thom.Scheme.PrincipalPointSum
+import AlgebraicGeometry.CycleClass.Thom.ResidueDegree
 
 /-! # Section Cycle Points -/
 

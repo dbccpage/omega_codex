@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.SectionCycles
-import algebraic_geometry.intersection_theory.projection_formula.smooth.IntegralCycleDescent
-import algebraic_geometry.intersection_theory.projection_formula.general.ChowAssociativity
-import algebraic_geometry.intersection_theory.projection_formula.ChowPushforwardMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.SectionCycles
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.IntegralCycleDescent
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ChowAssociativity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ChowPushforwardMap
 
 /-! # Section Chow -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Refinement
-import number_theory.padic_hodge.integral_comparison.functor.SingleTotal
-import algebraic_geometry.crystalline.cohomology.cech.CochainLimits
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Refinement
+import NumberTheory.PadicHodge.IntegralComparison.Functor.SingleTotal
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CochainLimits
 import Mathlib.CategoryTheory.Abelian.FunctorCategory
 
 /-! # Total Projection -/

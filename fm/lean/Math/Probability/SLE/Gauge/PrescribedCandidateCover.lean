@@ -1,8 +1,8 @@
-import probability.sle.gauge.PrescribedCoverGrid
-import probability.sle.gauge.PrescribedGaugeCost
-import probability.sle.gauge.BatchRadiusGaps
-import probability.sle.gauge.GaugeEntrySmallness
-import probability.sle.gauge.FiniteCoverAssembly
+import Probability.SLE.Gauge.PrescribedCoverGrid
+import Probability.SLE.Gauge.PrescribedGaugeCost
+import Probability.SLE.Gauge.BatchRadiusGaps
+import Probability.SLE.Gauge.GaugeEntrySmallness
+import Probability.SLE.Gauge.FiniteCoverAssembly
 
 namespace OAI
 

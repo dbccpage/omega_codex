@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gram.FrequencyGauss
-import number_theory.cubic_gram.PeriodicPoisson
+import NumberTheory.CubicGram.FrequencyGauss
+import NumberTheory.CubicGram.PeriodicPoisson
 
 namespace OAI
 

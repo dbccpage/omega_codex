@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.FourCopyTensor
-import computability.multitape_weak_eth.ProcessorWires
-import computability.multitape_weak_eth.Processor
+import Computability.MultitapeWeakETH.FourCopyTensor
+import Computability.MultitapeWeakETH.ProcessorWires
+import Computability.MultitapeWeakETH.Processor
 
 /-! # Original column tensors inside the common folded graph -/
 

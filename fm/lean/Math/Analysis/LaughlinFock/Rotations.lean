@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.Flow
+import Analysis.LaughlinFock.Flow
 
 namespace OAI
 

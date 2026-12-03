@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.k_median.cook_levin.CookBoundaryProgram
-import combinatorics.k_median.cook_levin.TableauDirectoryProgram
-import combinatorics.k_median.cook_levin.TableauQueryProgram
-import combinatorics.k_median.machines.LocalCompiler
-import combinatorics.k_median.machines.TablePromises
+import Combinatorics.KMedian.CookLevin.CookBoundaryProgram
+import Combinatorics.KMedian.CookLevin.TableauDirectoryProgram
+import Combinatorics.KMedian.CookLevin.TableauQueryProgram
+import Combinatorics.KMedian.Machines.LocalCompiler
+import Combinatorics.KMedian.Machines.TablePromises
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.two_point_correlations.SieveIntersections
-import number_theory.two_point_correlations.SieveBoundary
-import number_theory.two_point_correlations.SieveProducts
+import NumberTheory.TwoPointCorrelations.SieveIntersections
+import NumberTheory.TwoPointCorrelations.SieveBoundary
+import NumberTheory.TwoPointCorrelations.SieveProducts
 
 namespace OAI
 

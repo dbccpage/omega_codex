@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.affine.SiteValues
-import algebraic_geometry.formal_geometry.completion.affine.DescentFiniteEtale
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.SiteValues
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.DescentFiniteEtale
 
 /-! # Affine Descent -/
 

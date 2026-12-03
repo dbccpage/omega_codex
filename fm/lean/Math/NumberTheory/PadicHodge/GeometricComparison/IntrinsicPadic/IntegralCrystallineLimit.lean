@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PrincipalTower
-import number_theory.padic_hodge.geometric_comparison.integral.IntrinsicCechLimit
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CrystallineInverseLimit
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CrystallineTowerCoordinates
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralTowerLimit
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PrincipalTower
+import NumberTheory.PadicHodge.GeometricComparison.Integral.IntrinsicCechLimit
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CrystallineInverseLimit
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CrystallineTowerCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralTowerLimit
 
 /-! # Integral Crystalline Limit -/
 

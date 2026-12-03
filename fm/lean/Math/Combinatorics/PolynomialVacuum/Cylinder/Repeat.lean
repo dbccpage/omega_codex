@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.Lift
+import Combinatorics.PolynomialVacuum.Cylinder.Lift
 
 namespace OAI
 

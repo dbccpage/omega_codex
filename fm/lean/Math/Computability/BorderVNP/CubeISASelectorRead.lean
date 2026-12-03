@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeISALengthScan
-import computability.border_vnp.RoutingISARegisterFrame
-import computability.border_vnp.DiagonalTallyPacketRecipe
-import computability.vpvnp.LiveHeaderBits
+import Computability.BorderVNP.CubeISALengthScan
+import Computability.BorderVNP.RoutingISARegisterFrame
+import Computability.BorderVNP.DiagonalTallyPacketRecipe
+import Computability.VPVNP.LiveHeaderBits
 
 /-! # Reading the little-endian selector of one physical cube packet
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISACubeArena
-import computability.border_vnp.DiagonalJointWords
+import Computability.BorderVNP.RoutingISACubeArena
+import Computability.BorderVNP.DiagonalJointWords
 import Mathlib.Data.Nat.Choose.Bounds
 
 /-! # Word width for the length-only cube and routing allocation -/

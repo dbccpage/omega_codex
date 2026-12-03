@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundCumulativeHierarchyLevels
-import set_theory.partition_principle.geometry.GroundNaturalFamilyShift
+import SetTheory.PartitionPrinciple.Geometry.GroundCumulativeHierarchyLevels
+import SetTheory.PartitionPrinciple.Geometry.GroundNaturalFamilyShift
 
 namespace OAI
 

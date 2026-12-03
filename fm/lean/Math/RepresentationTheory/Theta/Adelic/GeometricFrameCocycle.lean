@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.HodgeBlocks
-import representation_theory.theta.adelic.GeometricFrame
+import RepresentationTheory.Theta.Adelic.HodgeBlocks
+import RepresentationTheory.Theta.Adelic.GeometricFrame
 
 /-! # Geometric Frame Cocycle -/
 

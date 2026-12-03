@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorBump
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorBump
 
 namespace OAI
 

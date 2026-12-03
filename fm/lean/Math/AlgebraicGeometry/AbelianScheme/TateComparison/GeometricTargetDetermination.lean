@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELQuotientDetermination
-import algebraic_geometry.abelian_scheme.tate_comparison.ModuliUniqueness
-import algebraic_geometry.abelian_scheme.tate_comparison.FiberPolarizationType
-import algebraic_geometry.abelian_scheme.tate_comparison.FiberLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELQuotientDetermination
+import AlgebraicGeometry.AbelianScheme.TateComparison.ModuliUniqueness
+import AlgebraicGeometry.AbelianScheme.TateComparison.FiberPolarizationType
+import AlgebraicGeometry.AbelianScheme.TateComparison.FiberLattices
 
 /-! # Geometric Target Determination -/
 

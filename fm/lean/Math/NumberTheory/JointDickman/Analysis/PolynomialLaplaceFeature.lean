@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.FairLaplaceFeature
-import number_theory.joint_dickman.amplification.LogIntervalApproximation
+import NumberTheory.JointDickman.Analysis.FairLaplaceFeature
+import NumberTheory.JointDickman.Amplification.LogIntervalApproximation
 
 namespace OAI
 

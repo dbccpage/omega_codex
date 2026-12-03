@@ -1,7 +1,7 @@
-import analysis.modular_theory.StandardTensorBound
-import analysis.operator_algebra.StandardCommutantOpposite
-import analysis.operator_algebra.HilbertTensorExtension
-import analysis.nuclearity.SubalgebraTensorNorm
+import Analysis.ModularTheory.StandardTensorBound
+import Analysis.OperatorAlgebra.StandardCommutantOpposite
+import Analysis.OperatorAlgebra.HilbertTensorExtension
+import Analysis.Nuclearity.SubalgebraTensorNorm
 
 namespace OAI
 

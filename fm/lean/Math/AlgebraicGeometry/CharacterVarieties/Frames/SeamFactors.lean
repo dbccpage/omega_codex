@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.frames.FramedFlags
+import AlgebraicGeometry.CharacterVarieties.Frames.FramedFlags
 
 namespace OAI
 

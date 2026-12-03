@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalEmittedReportTransport
+import Computability.BorderVNP.DiagonalEmittedReportTransport
 
 /-! # The charged window on the very same relabelled emitter return -/
 

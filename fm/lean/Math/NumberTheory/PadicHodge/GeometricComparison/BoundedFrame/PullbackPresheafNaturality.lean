@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.PullbackDiagramNaturality
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.PullbackComplex
-import number_theory.padic_hodge.geometric_comparison.RelativeComplex
-import number_theory.padic_hodge.integral_comparison.relative.ResolutionFunctor
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
-import number_theory.padic_hodge.geometric_comparison.RelativeDiagram
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.PullbackDiagramNaturality
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.PullbackComplex
+import NumberTheory.PadicHodge.GeometricComparison.RelativeComplex
+import NumberTheory.PadicHodge.IntegralComparison.Relative.ResolutionFunctor
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
+import NumberTheory.PadicHodge.GeometricComparison.RelativeDiagram
 
 /-! # Pullback Presheaf Naturality -/
 

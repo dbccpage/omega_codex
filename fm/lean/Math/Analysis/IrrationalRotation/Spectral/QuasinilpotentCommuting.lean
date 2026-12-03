@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.Analytic
+import Analysis.IrrationalRotation.Model.Analytic
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 import Mathlib.Data.Nat.Choose.Sum
 import Mathlib.Tactic

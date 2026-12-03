@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-import number_theory.pi_exponent.local_algebra.ParameterCombinations
+import NumberTheory.PiExponent.LocalAlgebra.ParameterCombinations
 
 namespace OAI
 

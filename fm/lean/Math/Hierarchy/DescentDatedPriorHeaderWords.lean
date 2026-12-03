@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedPriorHeaderRuns
+import Hierarchy.DescentDatedPriorHeaderRuns
 
 namespace OAI
 /-! Earlier words in the same physical poststate, with the flattened

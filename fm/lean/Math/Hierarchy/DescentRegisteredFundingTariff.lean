@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredFundingRoom
-import hierarchy.DescentRegisteredResetCharges
-import hierarchy.DescentResetRootHeaderScale
-import hierarchy.DescentResetReceiptControls
+import Hierarchy.DescentRegisteredFundingRoom
+import Hierarchy.DescentRegisteredResetCharges
+import Hierarchy.DescentResetRootHeaderScale
+import Hierarchy.DescentResetReceiptControls
 
 namespace OAI
 /-! Charge the original funded reset, from the previous normalized writable

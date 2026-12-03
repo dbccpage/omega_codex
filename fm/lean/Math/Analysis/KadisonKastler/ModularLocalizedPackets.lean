@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.ModularProductState
-import analysis.kadison_kastler.RegularCommutantPackets
-import analysis.kadison_kastler.L2Intertwining
-import analysis.kadison_kastler.FrequencyPacketTensor
-import analysis.kadison_kastler.RegularPacketLocalization
+import Analysis.KadisonKastler.ModularProductState
+import Analysis.KadisonKastler.RegularCommutantPackets
+import Analysis.KadisonKastler.L2Intertwining
+import Analysis.KadisonKastler.FrequencyPacketTensor
+import Analysis.KadisonKastler.RegularPacketLocalization
 
 namespace OAI
 

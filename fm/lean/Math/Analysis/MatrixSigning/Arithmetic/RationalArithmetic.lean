@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.machines.ComplexBridge
+import Analysis.MatrixSigning.Machines.ComplexBridge
 
 namespace OAI
 

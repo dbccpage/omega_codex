@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.ActualRow
+import Probability.GaussianReplacement.ActualRow
 
 namespace OAI
 

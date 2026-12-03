@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.smoothing.ParallelFollow
+import Probability.ThorpRouting.Smoothing.ParallelFollow
 
 namespace OAI
 

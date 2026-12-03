@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierModel
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FiniteOverField
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryBlocks
-import algebraic_geometry.picard.poincare_bundle.kernel.Scheme
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierModel
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FiniteOverField
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryBlocks
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Scheme
 
 /-! # Opposite Annihilator -/
 

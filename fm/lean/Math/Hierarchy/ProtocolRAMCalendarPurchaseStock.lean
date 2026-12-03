@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarFeedPurchase
-import hierarchy.ProtocolRAMCalendarFeedLifetime
+import Hierarchy.ProtocolRAMCalendarFeedPurchase
+import Hierarchy.ProtocolRAMCalendarFeedLifetime
 
 namespace OAI
 /-! # Authenticating the purchased reserve at the chronological account's entry -/

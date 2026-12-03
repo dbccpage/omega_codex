@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.EmbeddingLattice
-import algebraic_geometry.abelian_moduli.reference_family.CMMixedHermitianForm
+import NumberTheory.ArithmeticGroups.EmbeddingLattice
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CMMixedHermitianForm
 
 /-! # CM Selected Mixed -/
 

@@ -1,5 +1,5 @@
-import hierarchy.GridLensContraction
-import hierarchy.GridPrice
+import Hierarchy.GridLensContraction
+import Hierarchy.GridPrice
 
 namespace OAI
 /-! # Applying the lens budget to all settings of a mounted controller -/

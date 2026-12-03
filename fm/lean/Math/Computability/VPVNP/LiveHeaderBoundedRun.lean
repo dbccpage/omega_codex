@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveHeaderBounded
-import computability.vpvnp.PrimedScheduleRAM
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.LiveHeaderBounded
+import Computability.VPVNP.PrimedScheduleRAM
+import Computability.VPVNP.RAMRecords
 import Mathlib.Data.ZMod.Defs
 
 /-!

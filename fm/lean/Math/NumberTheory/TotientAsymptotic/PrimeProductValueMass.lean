@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.FordUnbandedMass
-import number_theory.totient_asymptotic.PrimeExtensionCoverage
-import number_theory.totient_asymptotic.CofactorMass
+import NumberTheory.TotientAsymptotic.FordUnbandedMass
+import NumberTheory.TotientAsymptotic.PrimeExtensionCoverage
+import NumberTheory.TotientAsymptotic.CofactorMass
 
 namespace OAI
 

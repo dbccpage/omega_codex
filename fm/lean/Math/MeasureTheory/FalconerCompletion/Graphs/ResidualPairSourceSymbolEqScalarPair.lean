@@ -1,9 +1,9 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.angular.ComplexRadialNormalization
-import measure_theory.falconer_completion.estimates.EuclideanFarKernelConstMul
-import measure_theory.falconer_completion.graphs.ResidualAngular
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Angular.ComplexRadialNormalization
+import MeasureTheory.FalconerCompletion.Estimates.EuclideanFarKernelConstMul
+import MeasureTheory.FalconerCompletion.Graphs.ResidualAngular
 
 namespace OAI
 

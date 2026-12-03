@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.geometric.IntegralSmoothStratification
-import algebraic_geometry.complex_points.analytic.ProjectiveVarietyRealization
-import algebraic_geometry.complex_points.analytic.FiniteTypeSchemeTopology
-import algebraic_geometry.complex_points.analytic.OpenImmersion
+import AlgebraicGeometry.CycleClass.Geometric.IntegralSmoothStratification
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveVarietyRealization
+import AlgebraicGeometry.ComplexPoints.Analytic.FiniteTypeSchemeTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.OpenImmersion
 
 /-! # Cycle Stratum Realization -/
 

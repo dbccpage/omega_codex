@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.ExponentialChartODE
-import algebraic_geometry.hodge_conjecture.degree_two.ExponentialSmooth
+import ArithmeticGeometry.Descent.CMVariety.ExponentialChartODE
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExponentialSmooth
 
 /-! # Chart Endomorphism Derivative -/
 

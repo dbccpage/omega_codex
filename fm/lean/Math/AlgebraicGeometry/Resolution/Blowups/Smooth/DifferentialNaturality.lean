@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ProjectiveDualIdeal
-import algebraic_geometry.resolution.blowups.relative.DifferentialBlowup
+import AlgebraicGeometry.Resolution.Blowups.ProjectiveDualIdeal
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialBlowup
 import Mathlib.RingTheory.Smooth.Basic
 
 /-! # Differential Naturality -/

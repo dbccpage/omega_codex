@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.CountedRows
+import NumberTheory.Ostmann.Construction.CountedRows
 
 namespace OAI
 

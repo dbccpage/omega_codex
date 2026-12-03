@@ -1,4 +1,4 @@
-import combinatorics.edit_distance.PrimeCharacters
+import Combinatorics.EditDistance.PrimeCharacters
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszDoubleSpecialization
+import NumberTheory.TwoPoint.Halasz.HalaszDoubleSpecialization
 
 namespace OAI
 

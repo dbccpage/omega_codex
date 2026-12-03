@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.principal.OpenCover
+import NumberTheory.PadicHodge.IntegralComparison.Principal.OpenCover
 import Mathlib.RingTheory.Etale.Basic
 import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
 import Mathlib.RingTheory.Spectrum.Prime.FreeLocus

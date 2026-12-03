@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BlockHeightRank
-import algebraic_geometry.isogenies.neighbor_counting.OrdinaryBlockRank
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BlockHeightRank
+import AlgebraicGeometry.Isogenies.NeighborCounting.OrdinaryBlockRank
 
 /-! # Block Factor Heights -/
 

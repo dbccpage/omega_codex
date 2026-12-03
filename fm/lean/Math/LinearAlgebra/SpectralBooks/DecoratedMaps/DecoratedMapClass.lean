@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.uniform_decorations.UniformDecorations
+import LinearAlgebra.SpectralBooks.UniformDecorations.UniformDecorations
 
 /-!
 # Decorations on isomorphism classes of rooted maps

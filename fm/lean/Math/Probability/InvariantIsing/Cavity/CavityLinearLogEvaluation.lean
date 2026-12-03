@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityLogNormalizerTransport
-import probability.invariant_ising.cavity.CavityProjectedLog
-import probability.invariant_ising.cavity.CavityLinearNoiseEvaluation
-import probability.invariant_ising.fields.FieldLogMean
+import Probability.InvariantIsing.Cavity.CavityLogNormalizerTransport
+import Probability.InvariantIsing.Cavity.CavityProjectedLog
+import Probability.InvariantIsing.Cavity.CavityLinearNoiseEvaluation
+import Probability.InvariantIsing.Fields.FieldLogMean
 
 namespace OAI
 

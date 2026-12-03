@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalChipValidity
-import hierarchy.DescentTerminalFromRows
+import Hierarchy.DescentTerminalChipValidity
+import Hierarchy.DescentTerminalFromRows
 
 namespace OAI
 /-! # From the reached terminal descriptor header to the writable host observation columns -/

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.FreeStageAverage
-import analysis.commutator.FreeStageHankel
-import analysis.commutator.MatrixColumnCorner
-import analysis.commutator.NormalCornerExtension
+import Analysis.Commutator.FreeStageAverage
+import Analysis.Commutator.FreeStageHankel
+import Analysis.Commutator.MatrixColumnCorner
+import Analysis.Commutator.NormalCornerExtension
 
 namespace OAI
 

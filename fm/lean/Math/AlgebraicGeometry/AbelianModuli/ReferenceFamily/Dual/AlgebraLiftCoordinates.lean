@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.NumberCoefficients
-import algebraic_geometry.pel_moduli.integral_model.relative.LiftDerivations
-import algebraic_geometry.pel_moduli.integral_model.section.ConormalDerivations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.NumberCoefficients
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.LiftDerivations
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.ConormalDerivations
 import Mathlib.Algebra.DualNumber
 
 /-! # Algebra Lift Coordinates -/

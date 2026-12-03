@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EmbeddedBaseChange
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EmbeddedBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterBaseChange
 
 /-! # Compact Subgroup Base Change -/
 

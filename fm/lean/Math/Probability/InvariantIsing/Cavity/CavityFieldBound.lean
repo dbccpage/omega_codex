@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityFieldPath
+import Probability.InvariantIsing.Cavity.CavityFieldPath
 
 namespace OAI
 

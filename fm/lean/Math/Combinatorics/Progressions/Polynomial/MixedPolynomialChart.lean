@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.MixedCoefficientSmallSupport
-import combinatorics.progressions.polynomial.IntegerPolynomialActiveProfileSupport
+import Combinatorics.Progressions.Geometry.MixedCoefficientSmallSupport
+import Combinatorics.Progressions.Polynomial.IntegerPolynomialActiveProfileSupport
 
 namespace OAI
 

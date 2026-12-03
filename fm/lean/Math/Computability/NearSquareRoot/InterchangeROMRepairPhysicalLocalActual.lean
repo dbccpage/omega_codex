@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalLocalBank
-import computability.near_square_root.InterchangeROMRepairPhysicalLocalCost
-import computability.near_square_root.InterchangeROMRepairPhysicalRealize
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalLocalBank
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalLocalCost
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalRealize
 
 /-! # Executing an ordinary transition on a ragged physical bank -/
 

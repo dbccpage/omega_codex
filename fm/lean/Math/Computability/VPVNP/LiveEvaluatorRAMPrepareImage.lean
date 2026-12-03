@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveEvaluatorAction
-import computability.vpvnp.LiveEvaluatorRAMScratchImage
-import computability.vpvnp.LiveEvaluatorRAMSchedule
+import Computability.VPVNP.LiveEvaluatorAction
+import Computability.VPVNP.LiveEvaluatorRAMScratchImage
+import Computability.VPVNP.LiveEvaluatorRAMSchedule
 
 /-!
 # The scheduled preparing call on configuration images

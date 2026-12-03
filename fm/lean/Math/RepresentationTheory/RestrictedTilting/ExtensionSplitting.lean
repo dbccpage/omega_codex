@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.restricted_tilting.DualSplitting
-import representation_theory.restricted_tilting.RepresentationMaps
+import RepresentationTheory.RestrictedTilting.DualSplitting
+import RepresentationTheory.RestrictedTilting.RepresentationMaps
 
 namespace OAI
 

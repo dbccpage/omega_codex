@@ -1,4 +1,4 @@
-import hierarchy.DescentReachedOldSenderWords
+import Hierarchy.DescentReachedOldSenderWords
 
 namespace OAI
 /-! # Transporting the measured sender board along the reached old grain-count equality -/

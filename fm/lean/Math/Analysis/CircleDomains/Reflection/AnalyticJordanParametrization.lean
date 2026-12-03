@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.AnalyticJordanCap
+import Analysis.CircleDomains.Reflection.AnalyticJordanCap
 
 namespace OAI
 

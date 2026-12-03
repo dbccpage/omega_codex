@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.barycentric.Sector
-import geometry.cylinder_covering.beams.Neighborhood
-import geometry.cylinder_covering.beams.FullDefinitions
-import geometry.cylinder_covering.radial.Riemann
+import Geometry.CylinderCovering.Barycentric.Sector
+import Geometry.CylinderCovering.Beams.Neighborhood
+import Geometry.CylinderCovering.Beams.FullDefinitions
+import Geometry.CylinderCovering.Radial.Riemann
 
 namespace OAI
 

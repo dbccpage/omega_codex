@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.infinitesimal.ChartRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.line.Bundles
-import algebraic_geometry.sheaf_cohomology.cech.SchemeModuleBaseBasic
+import AlgebraicGeometry.FormalGeometry.Completion.Infinitesimal.ChartRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Line.Bundles
+import AlgebraicGeometry.SheafCohomology.Cech.SchemeModuleBaseBasic
 
 /-! # Relative Structure Sections -/
 

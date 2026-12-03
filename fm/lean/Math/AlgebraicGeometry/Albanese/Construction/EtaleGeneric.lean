@@ -1,5 +1,5 @@
-import algebraic_geometry.albanese.construction.GenericFinite
-import algebraic_geometry.albanese.construction.DominantSmooth
+import AlgebraicGeometry.Albanese.Construction.GenericFinite
+import AlgebraicGeometry.Albanese.Construction.DominantSmooth
 import Mathlib.RingTheory.Etale.Kaehler
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 

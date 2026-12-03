@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.module.PullbackStalk
+import AlgebraicGeometry.Comparison.Betti.Module.PullbackStalk
 
 /-! # Stalk Unit Normalization -/
 

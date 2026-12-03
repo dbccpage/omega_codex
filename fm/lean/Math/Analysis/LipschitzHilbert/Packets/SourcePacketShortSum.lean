@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourcePacketOwnDensity
-import analysis.lipschitz_hilbert.trees.SourceShortTreeSum
+import Analysis.LipschitzHilbert.Packets.SourcePacketOwnDensity
+import Analysis.LipschitzHilbert.Trees.SourceShortTreeSum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteTimedRowModel
-import computability.border_vnp.TeamSiteTimedInstalled
+import Computability.BorderVNP.TeamSiteTimedRowModel
+import Computability.BorderVNP.TeamSiteTimedInstalled
 
 /-! # Transport of the physical frame checks and sorter after a timed RAM block -/
 

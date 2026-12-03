@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.PartialLinear
-import algebraic_geometry.intersection_theory.projection_formula.projection.FiberEquations
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PartialLinear
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.FiberEquations
 
 /-! # Partial Pairs -/
 

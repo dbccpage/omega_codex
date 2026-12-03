@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathSchedule
-import mathematical_physics.continuum_coulomb.quantum.QuantumOddPathGeometry
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathSchedule
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOddPathGeometry
 
 namespace OAI
 

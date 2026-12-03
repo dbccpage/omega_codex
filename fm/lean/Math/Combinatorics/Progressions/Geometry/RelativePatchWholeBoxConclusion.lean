@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ResidueBoxSliceCoordinateDisintegration
+import Combinatorics.Progressions.Lattices.ResidueBoxSliceCoordinateDisintegration
 
 namespace OAI
 

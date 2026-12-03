@@ -1,4 +1,4 @@
-import probability.lattice_passage.EdgeInfluence
+import Probability.LatticePassage.EdgeInfluence
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.LineList
-import number_theory.ordinary_correlations.high_trace.RetainedKernel
-import number_theory.ordinary_correlations.high_trace.AffineResidueEquiv
-import number_theory.ordinary_correlations.high_trace.GeometryRetained
+import NumberTheory.OrdinaryCorrelations.HighTrace.LineList
+import NumberTheory.OrdinaryCorrelations.HighTrace.RetainedKernel
+import NumberTheory.OrdinaryCorrelations.HighTrace.AffineResidueEquiv
+import NumberTheory.OrdinaryCorrelations.HighTrace.GeometryRetained
 
 namespace OAI
 

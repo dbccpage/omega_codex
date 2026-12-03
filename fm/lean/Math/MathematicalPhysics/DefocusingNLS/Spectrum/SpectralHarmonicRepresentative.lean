@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialOpenContinuity
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicCoordinates
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialOpenContinuity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicCoordinates
 
 namespace OAI
 

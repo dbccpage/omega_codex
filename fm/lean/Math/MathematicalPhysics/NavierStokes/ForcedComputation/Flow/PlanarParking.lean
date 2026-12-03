@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarRecorder
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarAnisotropic
-import mathematical_physics.navier_stokes.forced_computation.flow.OrderedSweep
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarRecorder
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarAnisotropic
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.OrderedSweep
 
 namespace OAI
 

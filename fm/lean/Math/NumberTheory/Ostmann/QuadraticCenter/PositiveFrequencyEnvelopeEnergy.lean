@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.PositiveFrequencyEnvelope
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencyEnvelope
 
 namespace OAI
 

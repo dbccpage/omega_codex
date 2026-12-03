@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanSectionProbeBox
-import group_theory.polycyclic_recognition.analysis.TiledProbeSamplers
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSectionProbeBox
+import GroupTheory.PolycyclicRecognition.Analysis.TiledProbeSamplers
 
 namespace OAI
 

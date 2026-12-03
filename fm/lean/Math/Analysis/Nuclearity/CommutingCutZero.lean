@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.FiniteJointSubalgebra
-import analysis.c_star_algebra.pure_infiniteness.Cutoffs
+import Analysis.PureInfiniteness.FiniteJointSubalgebra
+import Analysis.CStarAlgebra.PureInfiniteness.Cutoffs
 
 namespace OAI
 

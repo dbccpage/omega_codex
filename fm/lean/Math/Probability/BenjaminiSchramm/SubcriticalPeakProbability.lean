@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.PeakBandProbability
-import probability.benjamini_schramm.PeakSurgeryAverage
-import probability.benjamini_schramm.UpwardFrontierProbability
+import Probability.BenjaminiSchramm.PeakBandProbability
+import Probability.BenjaminiSchramm.PeakSurgeryAverage
+import Probability.BenjaminiSchramm.UpwardFrontierProbability
 
 namespace OAI
 

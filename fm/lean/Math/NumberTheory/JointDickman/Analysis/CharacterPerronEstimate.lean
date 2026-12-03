@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.CharacterContourEstimate
-import number_theory.joint_dickman.analysis.CharacterRectangleBound
+import NumberTheory.JointDickman.Analysis.CharacterContourEstimate
+import NumberTheory.JointDickman.Analysis.CharacterRectangleBound
 
 namespace OAI
 

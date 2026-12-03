@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.PhysicalInstrument
+import Dynamics.ConditionalShuffle.PhysicalInstrument
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterSlotWidth
-import hierarchy.TaggedShorterEmitMachine
+import Hierarchy.TaggedShorterSlotWidth
+import Hierarchy.TaggedShorterEmitMachine
 
 namespace OAI
 /-! # Computing and replaying the original link width for both fixed endpoints -/

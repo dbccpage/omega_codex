@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.cones.CokernelLinearCongr
+import Algebra.AuslanderReiten.Cones.CokernelLinearCongr
 
 namespace OAI
 

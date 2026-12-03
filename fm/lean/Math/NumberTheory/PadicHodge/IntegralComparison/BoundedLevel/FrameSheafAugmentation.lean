@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.sheaf.AugmentationTransport
-import number_theory.padic_hodge.integral_comparison.bounded_level.SheafificationStructure
-import number_theory.padic_hodge.integral_comparison.bounded_level.PulledAugmentation
-import number_theory.padic_hodge.integral_comparison.bounded_level.FrameAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.AugmentationTransport
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.SheafificationStructure
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.PulledAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.FrameAugmentation
 
 /-! # Frame Sheaf Augmentation -/
 

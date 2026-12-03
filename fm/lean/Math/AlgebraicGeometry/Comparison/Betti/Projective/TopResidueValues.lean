@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.HomogeneousSectorSingle
-import algebraic_geometry.comparison.betti.projective_twist.CechConeEvaluation
-import algebraic_geometry.comparison.betti.projective_twist.TopResidue
+import AlgebraicGeometry.Comparison.Betti.HomogeneousSectorSingle
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.CechConeEvaluation
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.TopResidue
 
 /-! # Top Residue Values -/
 

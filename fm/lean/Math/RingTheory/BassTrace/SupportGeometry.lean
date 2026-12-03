@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.FaceFiltration
+import RingTheory.BassTrace.FaceFiltration
 
 namespace OAI
 

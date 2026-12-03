@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalSheafBlockPairing
-import algebraic_geometry.abelian_scheme.frobenius_kernel.RepresentedIntrinsicIso
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SheafPairingValues
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierIntrinsicRepresentation
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsSplittingPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalSheafBlockPairing
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.RepresentedIntrinsicIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SheafPairingValues
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierIntrinsicRepresentation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsSplittingPoints
 
 /-! # Canonical Block Components -/
 

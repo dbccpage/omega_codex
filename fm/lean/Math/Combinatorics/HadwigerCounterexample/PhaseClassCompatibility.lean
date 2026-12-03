@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.PredictionClasses
-import combinatorics.hadwiger_counterexample.PolynomialCompatibility
+import Combinatorics.HadwigerCounterexample.PredictionClasses
+import Combinatorics.HadwigerCounterexample.PolynomialCompatibility
 
 namespace OAI
 

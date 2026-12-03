@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateRowRelease
-import computability.near_square_root.SynchronizedPermutationBudgetDispatch
+import Computability.NearSquareRoot.FixedCandidateRowRelease
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetDispatch
 
 /-! # Combining the actual time and space profiles of the six transport programs
 

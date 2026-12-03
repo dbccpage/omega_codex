@@ -1,5 +1,5 @@
-import computability.bin_packing.arithmetic.GraphTallyMachine
-import computability.bin_packing.packing.PackingTokenAffine
+import Computability.BinPacking.Arithmetic.GraphTallyMachine
+import Computability.BinPacking.Packing.PackingTokenAffine
 
 namespace OAI
 

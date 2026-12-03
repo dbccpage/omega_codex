@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine.FrobeniusLocalization
-import number_theory.padic_hodge.integral_comparison.affine.LocalizingModule
-import number_theory.padic_hodge.integral_comparison.frobenius.DeRhamFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.Affine.FrobeniusLocalization
+import NumberTheory.PadicHodge.IntegralComparison.Affine.LocalizingModule
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.DeRhamFiniteness
 
 /-! # Frobenius Coherence -/
 

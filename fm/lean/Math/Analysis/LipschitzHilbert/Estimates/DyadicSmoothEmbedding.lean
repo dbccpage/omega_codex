@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.DyadicProjectionPacking
-import analysis.lipschitz_hilbert.estimates.CarlesonProductEnergy
+import Analysis.LipschitzHilbert.Geometry.DyadicProjectionPacking
+import Analysis.LipschitzHilbert.Estimates.CarlesonProductEnergy
 
 namespace OAI
 

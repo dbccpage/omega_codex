@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.TailEnergyBudget
+import NumberTheory.DirichletL.Reflection.TailEnergyBudget
 
 namespace OAI
 

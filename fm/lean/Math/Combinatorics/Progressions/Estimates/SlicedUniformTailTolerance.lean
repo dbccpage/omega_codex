@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.PreparedPerturbativeSeedPowerBudget
+import Combinatorics.Progressions.Dynamics.PreparedPerturbativeSeedPowerBudget
 
 namespace OAI
 

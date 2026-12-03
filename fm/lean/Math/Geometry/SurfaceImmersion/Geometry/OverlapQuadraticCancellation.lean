@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.QuadraticOverlapSupports
+import Geometry.SurfaceImmersion.Geometry.QuadraticOverlapSupports
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.Thinning
+import Combinatorics.ListHadwiger.Thinning
 
 namespace OAI
 

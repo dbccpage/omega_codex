@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.MarkedStreamExtraction
-import combinatorics.ramsey_five.geometry.RectangleTransport
-import combinatorics.ramsey_five.marking.DomainTransport
+import Combinatorics.RamseyFive.Marking.MarkedStreamExtraction
+import Combinatorics.RamseyFive.Geometry.RectangleTransport
+import Combinatorics.RamseyFive.Marking.DomainTransport
 
 namespace OAI
 

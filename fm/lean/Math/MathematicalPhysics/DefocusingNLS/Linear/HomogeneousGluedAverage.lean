@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularKernel
-import mathematical_physics.defocusing_nls.profile.RadialIntegralRegularity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularKernel
+import MathematicalPhysics.DefocusingNLS.Profile.RadialIntegralRegularity
 
 namespace OAI
 

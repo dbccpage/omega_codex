@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.slicing.CoordinateCoarea
+import Geometry.CAT0Fillings.Slicing.CoordinateCoarea
 
 namespace OAI
 

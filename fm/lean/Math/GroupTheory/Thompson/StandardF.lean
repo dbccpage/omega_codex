@@ -1,4 +1,4 @@
-import group_theory.thompson.PLRefinement
+import GroupTheory.Thompson.PLRefinement
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleEvaluation
-import algebraic_geometry.sheaf_cohomology.projective.TensorSections
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleEvaluation
+import AlgebraicGeometry.SheafCohomology.Projective.TensorSections
 import Mathlib.CategoryTheory.Equivalence
 
 /-! # Invertible Tensor Equivalence -/

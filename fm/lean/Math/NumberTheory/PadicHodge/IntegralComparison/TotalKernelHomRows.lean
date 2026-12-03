@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cochain.HomAcyclicProducts
-import number_theory.padic_hodge.integral_comparison.TotalComponentLift
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.HomAcyclicProducts
+import NumberTheory.PadicHodge.IntegralComparison.TotalComponentLift
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 
 /-! # Total Kernel Hom Rows -/

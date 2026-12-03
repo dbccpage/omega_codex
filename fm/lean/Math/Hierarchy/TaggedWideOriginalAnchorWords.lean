@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideFrozenSlots
-import hierarchy.TaggedWideFrozenSeries
-import hierarchy.TaggedWideActivePlacement
-import hierarchy.TaggedWideLeafBanks
+import Hierarchy.TaggedWideFrozenSlots
+import Hierarchy.TaggedWideFrozenSeries
+import Hierarchy.TaggedWideActivePlacement
+import Hierarchy.TaggedWideLeafBanks
 
 namespace OAI
 /-! # The native widths and scatter fields of the original positive rows -/

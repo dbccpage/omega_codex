@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceFrozenTreeGlobal
-import analysis.lipschitz_hilbert.packets.SourceSupportedTreeMaximal
+import Analysis.LipschitzHilbert.Packets.SourceFrozenTreeGlobal
+import Analysis.LipschitzHilbert.Packets.SourceSupportedTreeMaximal
 
 namespace OAI
 

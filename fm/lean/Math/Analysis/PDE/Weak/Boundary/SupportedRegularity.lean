@@ -1,4 +1,4 @@
-import analysis.pde.weak.boundary.LocalProduct
+import Analysis.PDE.Weak.Boundary.LocalProduct
 
 noncomputable section
 open Set _root_.MeasureTheory Filter

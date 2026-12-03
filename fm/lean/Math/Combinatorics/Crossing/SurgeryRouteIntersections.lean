@@ -1,4 +1,4 @@
-import combinatorics.crossing.ReconnectedIntersectionCases
+import Combinatorics.Crossing.ReconnectedIntersectionCases
 
 namespace OAI
 

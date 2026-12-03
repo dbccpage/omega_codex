@@ -1,6 +1,6 @@
-import hierarchy.DescentSparseBinLookup
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentPackedFieldGather
+import Hierarchy.DescentSparseBinLookup
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentPackedFieldGather
 
 namespace OAI
 /-! # The return slot of each genuine preceding neighbor, shared across group lanes -/

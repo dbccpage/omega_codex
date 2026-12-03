@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.ConjugationVacuum
+import Analysis.FiniteFactor.CrossedProduct.ConjugationVacuum
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.FactorialSignatures
+import Combinatorics.ContingencyTables.Transport.FactorialSignatures
 
 namespace OAI
 

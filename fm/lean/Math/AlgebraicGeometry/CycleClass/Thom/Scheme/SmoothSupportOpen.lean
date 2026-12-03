@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme.ProperSupport
-import algebraic_geometry.cycle_class.thom.proper_image.Open
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ProperSupport
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.Open
 
 /-! # Smooth Support Open -/
 

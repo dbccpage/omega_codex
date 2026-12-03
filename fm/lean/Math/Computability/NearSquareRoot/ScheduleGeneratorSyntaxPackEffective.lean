@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxPack
-import computability.near_square_root.ScheduleGeneratorSyntaxPackInputEffective
-import computability.near_square_root.ScheduleGeneratorSyntaxPackOutputEffective
-import computability.near_square_root.ScheduleGeneratorSyntaxTransitionEffective
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxPack
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxPackInputEffective
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxPackOutputEffective
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxTransitionEffective
 
 /-! # Numeric transition tables for computably varying P192 programs -/
 

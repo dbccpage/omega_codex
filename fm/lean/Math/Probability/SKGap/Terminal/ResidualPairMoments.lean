@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.terminal.FieldGibbs
+import Probability.SKGap.Terminal.FieldGibbs
 
 namespace OAI
 

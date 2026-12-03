@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.beams.NeighborhoodCoversDefinitions
-import geometry.cylinder_covering.convexity.SimilarityDefinitions
+import Geometry.CylinderCovering.Beams.NeighborhoodCoversDefinitions
+import Geometry.CylinderCovering.Convexity.SimilarityDefinitions
 
 namespace OAI
 

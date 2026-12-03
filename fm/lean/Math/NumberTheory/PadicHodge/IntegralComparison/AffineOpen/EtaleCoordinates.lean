@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine_open.SectionBase
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.SectionBase
 
 /-! # Etale Coordinates -/
 

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.Circuit
+import LinearAlgebra.SpectralBooks.Circuit
 import Mathlib.Algebra.TrivSqZeroExt.Basic
 import Mathlib.RingTheory.Localization.FractionRing
 

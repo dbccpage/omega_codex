@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.PeriodicBoundary
+import Topology.ArtinGroups.ParabolicIntersections.PeriodicBoundary
 
 namespace OAI
 

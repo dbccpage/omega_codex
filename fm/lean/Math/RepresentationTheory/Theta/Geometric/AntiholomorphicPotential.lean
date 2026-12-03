@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.PolarizationConnection
+import RepresentationTheory.Theta.Geometric.PolarizationConnection
 
 /-! # Antiholomorphic Potential -/
 

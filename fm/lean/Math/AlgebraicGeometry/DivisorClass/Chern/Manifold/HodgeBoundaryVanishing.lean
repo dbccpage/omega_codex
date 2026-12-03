@@ -1,8 +1,8 @@
-import algebraic_geometry.divisor_class.chern.manifold.DeRhamSecondQuotient
-import algebraic_geometry.divisor_class.chern.manifold.DolbeaultComparison
-import algebraic_geometry.divisor_class.chern.manifold.DolbeaultSheafOneExact
-import algebraic_geometry.divisor_class.chern.sheaf.TwoStepLocalVanishing
-import analysis.differential_forms.manifold.ManifoldDeRham
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.DeRhamSecondQuotient
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.DolbeaultComparison
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.DolbeaultSheafOneExact
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.TwoStepLocalVanishing
+import Analysis.DifferentialForms.Manifold.ManifoldDeRham
 
 /-! # Hodge Boundary Vanishing -/
 

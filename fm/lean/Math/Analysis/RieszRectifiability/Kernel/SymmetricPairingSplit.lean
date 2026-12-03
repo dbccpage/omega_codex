@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.FiniteRieszPairing
+import Analysis.RieszRectifiability.Kernel.FiniteRieszPairing
 
 namespace OAI
 

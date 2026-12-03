@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.PrimePowerData
-import geometry.heilbronn_triangle.ConditionalSmith
+import Geometry.HeilbronnTriangle.PrimePowerData
+import Geometry.HeilbronnTriangle.ConditionalSmith
 
 namespace OAI
 

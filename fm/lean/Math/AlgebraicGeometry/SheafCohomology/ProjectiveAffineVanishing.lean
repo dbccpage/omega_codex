@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.AffineComparison
-import algebraic_geometry.sheaf_cohomology.AffineVanishing
-import algebraic_geometry.sheaf_cohomology.FinitePresentation
+import AlgebraicGeometry.SheafCohomology.AffineComparison
+import AlgebraicGeometry.SheafCohomology.AffineVanishing
+import AlgebraicGeometry.SheafCohomology.FinitePresentation
 
 /-! # Projective Affine Vanishing -/
 

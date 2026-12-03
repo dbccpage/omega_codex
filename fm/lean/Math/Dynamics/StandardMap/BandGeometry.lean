@@ -1,4 +1,4 @@
-import dynamics.standard_map.ScaleEvaluation
+import Dynamics.StandardMap.ScaleEvaluation
 
 namespace OAI
 

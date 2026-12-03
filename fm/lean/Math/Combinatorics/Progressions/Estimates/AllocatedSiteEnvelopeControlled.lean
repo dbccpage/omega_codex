@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedSiteBufferSampledMass
+import Combinatorics.Progressions.Probability.AllocatedSiteBufferSampledMass
 
 namespace OAI
 

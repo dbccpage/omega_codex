@@ -1,5 +1,5 @@
-import analysis.triangular.construction.ActualInterpolation
-import analysis.triangular.construction.FinitePairBridge
+import Analysis.Triangular.Construction.ActualInterpolation
+import Analysis.Triangular.Construction.FinitePairBridge
 
 namespace OAI
 

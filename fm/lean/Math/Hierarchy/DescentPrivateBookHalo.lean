@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedAtomHalo
-import hierarchy.DescentScannedHost
+import Hierarchy.DescentReachedAtomHalo
+import Hierarchy.DescentScannedHost
 
 namespace OAI
 /-! # The old cable and node donor shelf for any chart of the chosen ordinary stage -/

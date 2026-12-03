@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.transport.CDPlanLeg
-import geometry.weak_hessian.heat_flow.CommonLocalHeatLegs
-import geometry.weak_hessian.geodesics.LocalTwoLegLimit
+import Geometry.WeakHessian.Transport.CDPlanLeg
+import Geometry.WeakHessian.HeatFlow.CommonLocalHeatLegs
+import Geometry.WeakHessian.Geodesics.LocalTwoLegLimit
 
 namespace OAI
 

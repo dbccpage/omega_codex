@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedImage
-import hierarchy.DescentPackedWalshMount
+import Hierarchy.DescentDatedImage
+import Hierarchy.DescentPackedWalshMount
 
 namespace OAI
 /-! # Install the authentic integer estimator's relative tables on the current canvas -/

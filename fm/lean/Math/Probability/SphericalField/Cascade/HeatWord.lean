@@ -1,7 +1,7 @@
 import Mathlib
-import probability.spherical_field.sphere.Heat
-import probability.spherical_field.heat.Backward
-import probability.spherical_field.sphere.AmplitudeConvex
+import Probability.SphericalField.Sphere.Heat
+import Probability.SphericalField.Heat.Backward
+import Probability.SphericalField.Sphere.AmplitudeConvex
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CommutativeSheavesAb
-import algebraic_geometry.abelian_scheme.cartier_duality.Evaluation
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CommutativeSheavesAb
+import AlgebraicGeometry.AbelianScheme.CartierDuality.Evaluation
 
 /-! # Sheaf Evaluation -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.CechModelVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.FiberKernelExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.KernelScalarExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.CechModelVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiberKernelExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.KernelScalarExactness
 
 /-! # Fiber Model Kernel Range -/
 

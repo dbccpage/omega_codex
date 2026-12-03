@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.product.TransportGluing
-import algebraic_geometry.picard.poincare_bundle.recovered.OverSquare
+import AlgebraicGeometry.Picard.PoincareBundle.Product.TransportGluing
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.OverSquare
 
 /-! # Square Transport -/
 

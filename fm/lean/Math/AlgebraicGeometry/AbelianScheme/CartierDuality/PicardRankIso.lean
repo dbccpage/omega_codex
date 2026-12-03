@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.FiniteGroupRankIso
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardMonomorphism
+import AlgebraicGeometry.AbelianScheme.CartierDuality.FiniteGroupRankIso
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardMonomorphism
 
 /-! # Picard Rank Iso -/
 

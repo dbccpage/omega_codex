@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.CoherentCokernelTensor
-import algebraic_geometry.formal_geometry.completion.IntegralProjectiveNumerics
-import algebraic_geometry.formal_geometry.completion.PolynomialTopCoefficient
+import AlgebraicGeometry.FormalGeometry.Completion.CoherentCokernelTensor
+import AlgebraicGeometry.FormalGeometry.Completion.IntegralProjectiveNumerics
+import AlgebraicGeometry.FormalGeometry.Completion.PolynomialTopCoefficient
 
 /-! # Cokernel Tensor Top Coefficient -/
 

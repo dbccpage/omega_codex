@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.CommonEigenline
-import combinatorics.honeycomb_chords.LaurentPolynomials
+import Combinatorics.HoneycombChords.CommonEigenline
+import Combinatorics.HoneycombChords.LaurentPolynomials
 
 namespace OAI
 

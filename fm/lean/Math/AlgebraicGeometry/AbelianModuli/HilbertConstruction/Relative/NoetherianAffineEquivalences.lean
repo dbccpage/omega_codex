@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.NoetherianAffineTests
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.NoetherianAffineTests
 
 /-! # Noetherian Affine Equivalences -/
 

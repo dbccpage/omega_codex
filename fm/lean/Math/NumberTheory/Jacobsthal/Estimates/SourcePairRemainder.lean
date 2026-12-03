@@ -2,9 +2,9 @@ import Mathlib.Data.Nat.Squarefree
 import Mathlib.Data.Nat.Totient
 import Mathlib.Data.ZMod.Units
 import Mathlib.Tactic
-import number_theory.jacobsthal.harmonic.NormalizedSpectralError
-import number_theory.jacobsthal.harmonic.ZeroFrequencyBounds
-import number_theory.jacobsthal.sieve.EulerProductRatio
+import NumberTheory.Jacobsthal.Harmonic.NormalizedSpectralError
+import NumberTheory.Jacobsthal.Harmonic.ZeroFrequencyBounds
+import NumberTheory.Jacobsthal.Sieve.EulerProductRatio
 
 namespace OAI
 

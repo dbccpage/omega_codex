@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.localized.PolynomialParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.EtaleLocalRegularSequences
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Localized.PolynomialParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EtaleLocalRegularSequences
 
 /-! # Unramified Parameters -/
 

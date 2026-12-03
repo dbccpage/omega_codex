@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPhysicalSchedule
-import computability.border_vnp.PackedSelectedHistoryWork
+import Computability.BorderVNP.DiagonalPhysicalSchedule
+import Computability.BorderVNP.PackedSelectedHistoryWork
 
 /-! # Concrete source receipt frames inside the simultaneous stretch schedule -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.ThermodynamicDynamics
+import MathematicalPhysics.Heisenberg.ThermodynamicDynamics
 
 namespace OAI
 

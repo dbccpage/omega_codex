@@ -1,5 +1,5 @@
-import combinatorics.crossing.CycleEndpointSum
-import combinatorics.crossing.WalkVectorSum
+import Combinatorics.Crossing.CycleEndpointSum
+import Combinatorics.Crossing.WalkVectorSum
 
 namespace OAI
 

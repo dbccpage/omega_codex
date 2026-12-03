@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionOracleAcceptance
-import combinatorics.contingency_tables.transport.FiniteLawDecidableEq
-import combinatorics.contingency_tables.machines.FiniteWordWalk
+import Combinatorics.ContingencyTables.Counting.CompanionOracleAcceptance
+import Combinatorics.ContingencyTables.Transport.FiniteLawDecidableEq
+import Combinatorics.ContingencyTables.Machines.FiniteWordWalk
 
 namespace OAI
 

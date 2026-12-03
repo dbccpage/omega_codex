@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.positive.EigenbasisSpan
-import number_theory.arithmetic_groups.lattices.split.ChamberIntegrability
+import NumberTheory.ArithmeticGroups.Lattices.Positive.EigenbasisSpan
+import NumberTheory.ArithmeticGroups.Lattices.Split.ChamberIntegrability
 
 /-! # Inner Derivation Basis -/
 

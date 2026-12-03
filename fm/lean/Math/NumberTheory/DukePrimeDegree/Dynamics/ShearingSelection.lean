@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.dynamics.ShearingTwoAnnuli
-import number_theory.duke_prime_degree.geometry.HorosphereCollision
-import number_theory.duke_prime_degree.dynamics.ShearingLogTime
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingTwoAnnuli
+import NumberTheory.DukePrimeDegree.Geometry.HorosphereCollision
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingLogTime
 
 namespace OAI
 

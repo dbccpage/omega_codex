@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.SelectorDefinitions
+import Combinatorics.ExpectationThreshold.SelectorDefinitions
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.GroupWithZero.Units.Basic
 import Mathlib.Basic.Real.Basic

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.supported.SectionsExcision
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechZero
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Supported.SectionsExcision
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechZero
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechFunctor
 
 /-! # Supported Ordered Cech Edge -/
 

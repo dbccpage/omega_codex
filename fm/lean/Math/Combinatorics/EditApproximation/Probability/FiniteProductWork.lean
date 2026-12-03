@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.probability.RejectionSelectedCost
+import Combinatorics.EditApproximation.Probability.RejectionSelectedCost
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.matrix.BufferedClosedWord
-import probability.sk_gap.posterior.BufferedPosteriorCovariance
-import probability.sk_gap.localization.QuenchedHelpers
+import Probability.SKGap.Matrix.BufferedClosedWord
+import Probability.SKGap.Posterior.BufferedPosteriorCovariance
+import Probability.SKGap.Localization.QuenchedHelpers
 
 namespace OAI
 

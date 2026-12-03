@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISATypedNativeValue
-import computability.border_vnp.CellPrivateCompilePhysical
+import Computability.BorderVNP.RoutingISATypedNativeValue
+import Computability.BorderVNP.CellPrivateCompilePhysical
 
 /-! # Uniform clock of the concrete private machine on genuine sparse cells
 

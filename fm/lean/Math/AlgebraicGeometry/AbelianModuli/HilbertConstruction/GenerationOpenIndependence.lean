@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.GenerationOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.AffinePointDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.GenerationOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.AffinePointDetection
 
 /-! # Generation Open Independence -/
 

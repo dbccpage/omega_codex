@@ -1,6 +1,6 @@
-import probability.free_ising.factors.ObservableFactorRecovery
-import probability.free_ising.ising.ObservationLaw
-import probability.free_ising.ising.ObservationRecovery
+import Probability.FreeIsing.Factors.ObservableFactorRecovery
+import Probability.FreeIsing.Ising.ObservationLaw
+import Probability.FreeIsing.Ising.ObservationRecovery
 
 namespace OAI
 

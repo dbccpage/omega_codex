@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.SplitFlags
+import AlgebraicGeometry.CharacterVarieties.Foundation.SplitFlags
 
 namespace OAI
 

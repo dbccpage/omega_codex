@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMBatch
-import hierarchy.ProtocolRAMScalarCounts
+import Hierarchy.ProtocolRAMBatch
+import Hierarchy.ProtocolRAMScalarCounts
 
 namespace OAI
 /-! # One final acceptance count for all selector fields in a physical batch -/

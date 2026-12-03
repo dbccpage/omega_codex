@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitReciprocalChart
-import probability.sle.DiskHalfPlane
+import Probability.SLE.Loewner.SlitReciprocalChart
+import Probability.SLE.DiskHalfPlane
 
 namespace OAI
 

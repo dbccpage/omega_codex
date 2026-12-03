@@ -1,8 +1,8 @@
-import combinatorics.spherical_ramsey.Ramsey
-import combinatorics.spherical_ramsey.CopyInvariant
-import combinatorics.spherical_ramsey.RealDerivation
-import combinatorics.spherical_ramsey.Parameter
-import combinatorics.spherical_ramsey.WitnessCoordinates
+import Combinatorics.SphericalRamsey.Ramsey
+import Combinatorics.SphericalRamsey.CopyInvariant
+import Combinatorics.SphericalRamsey.RealDerivation
+import Combinatorics.SphericalRamsey.Parameter
+import Combinatorics.SphericalRamsey.WitnessCoordinates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.GraphRowSelection
-import analysis.kadison_kastler.HilbertRows
-import analysis.kadison_kastler.RandomizedRMS
+import Analysis.KadisonKastler.GraphRowSelection
+import Analysis.KadisonKastler.HilbertRows
+import Analysis.KadisonKastler.RandomizedRMS
 
 namespace OAI
 

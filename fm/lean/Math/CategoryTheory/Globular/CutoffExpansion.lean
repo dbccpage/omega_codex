@@ -1,4 +1,4 @@
-import category_theory.globular.ReflectedCylinder
+import CategoryTheory.Globular.ReflectedCylinder
 
 namespace OAI
 

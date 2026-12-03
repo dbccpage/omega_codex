@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.RPCLabelBridge
+import Probability.JammingConcavity.RPCLabelBridge
 
 namespace OAI
 

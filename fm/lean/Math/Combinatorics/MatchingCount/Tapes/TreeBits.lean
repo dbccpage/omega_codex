@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.machines.TableLookup
+import Combinatorics.MatchingCount.Machines.TableLookup
 
 namespace OAI
 

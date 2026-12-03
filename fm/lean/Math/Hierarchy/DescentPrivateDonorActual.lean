@@ -1,6 +1,6 @@
-import hierarchy.DescentSelectedDonorRateNumbers
-import hierarchy.DescentPrivateDonorCalendar
-import hierarchy.DescentPrivateDonorUniform
+import Hierarchy.DescentSelectedDonorRateNumbers
+import Hierarchy.DescentPrivateDonorCalendar
+import Hierarchy.DescentPrivateDonorUniform
 
 namespace OAI
 /-! # Charging the printed ordinary donor programs on every branch of the selected calendar -/

@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeInputPorts
-import computability.vpvnp.StructuredStackLoop
-import computability.vpvnp.StructuredStackRuns
+import Computability.VPVNP.RAMTapeInputPorts
+import Computability.VPVNP.StructuredStackLoop
+import Computability.VPVNP.StructuredStackRuns
 
 /-!
 # Reading fixed-width fields with a finite stack control

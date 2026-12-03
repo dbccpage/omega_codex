@@ -1,5 +1,5 @@
-import analysis.calculus.current.physical.Jacobian
-import analysis.calculus.current.physical.Parameters
+import Analysis.Calculus.Current.Physical.Jacobian
+import Analysis.Calculus.Current.Physical.Parameters
 
 /-! Two-sided small-time bounds for the ordinary real-volume Jacobian. -/
 

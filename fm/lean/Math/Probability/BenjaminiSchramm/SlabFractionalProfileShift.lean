@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.SlabRootShift
-import probability.benjamini_schramm.FractionalSlabGeometry
+import Probability.BenjaminiSchramm.SlabRootShift
+import Probability.BenjaminiSchramm.FractionalSlabGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceBitNetwork
+import ThreeFlat.Diagonal.TraceBitNetwork
 
 namespace OAI
 /-! # The public XOR masks of a compressed self-simulation row layout -/

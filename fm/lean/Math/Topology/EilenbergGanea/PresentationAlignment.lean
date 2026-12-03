@@ -1,4 +1,4 @@
-import topology.eilenberg_ganea.PresentationComparison
+import Topology.EilenbergGanea.PresentationComparison
 
 namespace OAI
 

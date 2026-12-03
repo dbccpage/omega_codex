@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.PhysicalResidueWindowSiteMask
-import combinatorics.progressions.polynomial.CubeMixtureAllDegrees
+import Combinatorics.Progressions.Lattices.PhysicalResidueWindowSiteMask
+import Combinatorics.Progressions.Polynomial.CubeMixtureAllDegrees
 
 namespace OAI
 

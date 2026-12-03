@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateActualPhasePair
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceSamplePairMaps
+import NumberTheory.Ostmann.Characters.TemplateActualPhasePair
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceSamplePairMaps
 
 namespace OAI
 

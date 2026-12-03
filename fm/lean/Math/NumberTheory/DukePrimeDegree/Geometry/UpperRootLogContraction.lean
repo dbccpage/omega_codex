@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.MatrixLogLength
-import number_theory.duke_prime_degree.geometry.UpperRootUniformContraction
-import number_theory.duke_prime_degree.geometry.EliminationMatrixCoordinates
+import NumberTheory.DukePrimeDegree.Geometry.MatrixLogLength
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootUniformContraction
+import NumberTheory.DukePrimeDegree.Geometry.EliminationMatrixCoordinates
 
 namespace OAI
 

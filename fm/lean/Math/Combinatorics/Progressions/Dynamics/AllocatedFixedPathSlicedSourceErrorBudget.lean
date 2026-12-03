@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.FixedPathSlicedSourceErrorScalar
-import combinatorics.progressions.estimates.SlicedUniformTailTolerance
+import Combinatorics.Progressions.Dynamics.FixedPathSlicedSourceErrorScalar
+import Combinatorics.Progressions.Estimates.SlicedUniformTailTolerance
 
 namespace OAI
 

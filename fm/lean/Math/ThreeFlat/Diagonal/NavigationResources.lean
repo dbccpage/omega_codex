@@ -1,10 +1,10 @@
-import three_flat.diagonal.PhysicalNodeHardware
-import three_flat.diagonal.NavigationRepeatedSize
-import three_flat.diagonal.PhysicalNodeChargeWork
-import three_flat.diagonal.NavigationNodeArchive
-import three_flat.diagonal.RefreshStageWork
-import three_flat.diagonal.ShrinkRowScan
-import three_flat.ram.PhysicalProcedureSize
+import ThreeFlat.Diagonal.PhysicalNodeHardware
+import ThreeFlat.Diagonal.NavigationRepeatedSize
+import ThreeFlat.Diagonal.PhysicalNodeChargeWork
+import ThreeFlat.Diagonal.NavigationNodeArchive
+import ThreeFlat.Diagonal.RefreshStageWork
+import ThreeFlat.Diagonal.ShrinkRowScan
+import ThreeFlat.RAM.PhysicalProcedureSize
 
 namespace OAI
 /-! # Fixed native resource bounds for the complete counted navigation program -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.NormalizedQuadraticGrid
+import NumberTheory.Ostmann.QuadraticCenter.NormalizedQuadraticGrid
 
 namespace OAI
 

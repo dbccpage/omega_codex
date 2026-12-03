@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.CenteredAtlasDifferentials
-import geometry.surface_immersion.correction.CircularSmoothingAtlas
+import Geometry.SurfaceImmersion.Atlas.CenteredAtlasDifferentials
+import Geometry.SurfaceImmersion.Correction.CircularSmoothingAtlas
 import Mathlib.Analysis.SpecialFunctions.Complex.Arg
 
 namespace OAI

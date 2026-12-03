@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.separators.BudgetedSeparatorCells
-import combinatorics.low_space_subset_sum.storage.StoredTerminalCells
-import combinatorics.low_space_subset_sum.storage.StoredQueryCells
-import combinatorics.low_space_subset_sum.separators.BudgetedSeparatorArrays
+import Combinatorics.LowSpaceSubsetSum.Separators.BudgetedSeparatorCells
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredTerminalCells
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredQueryCells
+import Combinatorics.LowSpaceSubsetSum.Separators.BudgetedSeparatorArrays
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.HilbertDimension
-import algebraic_geometry.sheaf_cohomology.projective.CoordinateBundleIso
-import algebraic_geometry.sheaf_cohomology.projective.KrullTranscendenceDimension
+import AlgebraicGeometry.SheafCohomology.Projective.HilbertDimension
+import AlgebraicGeometry.SheafCohomology.Projective.CoordinateBundleIso
+import AlgebraicGeometry.SheafCohomology.Projective.KrullTranscendenceDimension
 
 /-! # Intrinsic Degree -/
 

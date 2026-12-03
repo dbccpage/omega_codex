@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.FunctionFieldDifferentials
-import arithmetic_geometry.ordinary_locus.openness.GroupDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.FunctionFieldDifferentials
+import ArithmeticGeometry.OrdinaryLocus.Openness.GroupDimension
 
 /-! # Group Function Field -/
 

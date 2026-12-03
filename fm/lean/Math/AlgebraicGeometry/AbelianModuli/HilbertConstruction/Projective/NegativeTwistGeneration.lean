@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.NegativeTwistMorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuasicoherentFiniteTypeSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.EpimorphismCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.CoproductSectionSurjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.NegativeTwistMorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuasicoherentFiniteTypeSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.EpimorphismCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.CoproductSectionSurjection
 
 /-! # Negative Twist Generation -/
 

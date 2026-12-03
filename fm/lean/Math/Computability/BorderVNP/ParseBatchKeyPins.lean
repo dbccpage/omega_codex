@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchLookupFrame
+import Computability.BorderVNP.ParseBatchLookupFrame
 
 /-! # Physical pins of concatenated binary keys -/
 

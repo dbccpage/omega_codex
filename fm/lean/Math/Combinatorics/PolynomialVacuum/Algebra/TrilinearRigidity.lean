@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.BitCoefficients
-import combinatorics.polynomial_vacuum.algebra.VectorBilinear
+import Combinatorics.PolynomialVacuum.Algebra.BitCoefficients
+import Combinatorics.PolynomialVacuum.Algebra.VectorBilinear
 
 namespace OAI
 

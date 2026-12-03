@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.canonical.GlobalKernelIsotropy
-import algebraic_geometry.picard.poincare_bundle.isotropic.InducingLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.GlobalKernelIsotropy
+import AlgebraicGeometry.Picard.PoincareBundle.Isotropic.InducingLineDescent
 
 /-! # Isotropic Line Descent -/
 

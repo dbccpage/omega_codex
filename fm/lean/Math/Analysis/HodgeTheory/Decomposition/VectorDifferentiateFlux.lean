@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.VectorLocalElliptic
-import algebraic_geometry.complex_multiplication.hodge_comparison.StrongCoefficientProducts
+import Analysis.HodgeTheory.Decomposition.VectorLocalElliptic
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.StrongCoefficientProducts
 
 /-! # Vector Differentiate Flux -/
 

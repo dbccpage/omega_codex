@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.LaplaceProducts
+import Combinatorics.HoneycombChords.LaplaceProducts
 
 namespace OAI
 

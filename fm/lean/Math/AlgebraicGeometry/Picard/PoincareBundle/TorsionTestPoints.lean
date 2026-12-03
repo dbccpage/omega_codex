@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledTranslationBaseChange
-import algebraic_geometry.abelian_scheme.cartier_duality.KernelCharacterBaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledTranslationBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.KernelCharacterBaseChange
 
 /-! # Torsion Test Points -/
 

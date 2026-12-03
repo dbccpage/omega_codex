@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairKernelReplacementBasic
-import number_theory.ostmann.arithmetic.HistoryPairNumerators
+import NumberTheory.Ostmann.Arithmetic.HistoryPairKernelReplacementBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairNumerators
 
 namespace OAI
 

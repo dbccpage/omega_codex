@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.HeightOneTorsion
-import algebraic_geometry.picard.homomorphisms.Diagonalizable
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.HeightOneTorsion
+import AlgebraicGeometry.Picard.Homomorphisms.Diagonalizable
 
 /-! # Height One -/
 

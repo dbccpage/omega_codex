@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.Tail
-import combinatorics.ramsey_five.decoding.Threshold
+import Combinatorics.RamseyFive.Entropy.Tail
+import Combinatorics.RamseyFive.Decoding.Threshold
 
 namespace OAI
 

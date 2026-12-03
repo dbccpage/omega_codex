@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialExponentialInterpolation
-import mathematical_physics.defocusing_nls.profile.RadialPolynomialDerivatives
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExponentialInterpolation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPolynomialDerivatives
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 

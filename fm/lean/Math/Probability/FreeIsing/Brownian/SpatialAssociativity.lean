@@ -1,9 +1,9 @@
-import probability.free_ising.brownian.ArrayFiltrationIntegral
-import probability.free_ising.brownian.ContinuousAssociativity
-import probability.free_ising.brownian.UniformGrid
-import probability.free_ising.martingales.SpatialLimit
-import probability.free_ising.posterior.FilteringRepresentationClosure
-import probability.free_ising.stochastic.IntegralAssociativityLimit
+import Probability.FreeIsing.Brownian.ArrayFiltrationIntegral
+import Probability.FreeIsing.Brownian.ContinuousAssociativity
+import Probability.FreeIsing.Brownian.UniformGrid
+import Probability.FreeIsing.Martingales.SpatialLimit
+import Probability.FreeIsing.Posterior.FilteringRepresentationClosure
+import Probability.FreeIsing.Stochastic.IntegralAssociativityLimit
 
 namespace OAI
 

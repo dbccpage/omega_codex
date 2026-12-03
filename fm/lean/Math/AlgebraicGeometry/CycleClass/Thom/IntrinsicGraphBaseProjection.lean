@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.IntrinsicGraphAmbientOpen
-import algebraic_geometry.cycle_class.thom.open.ImageComplement
+import AlgebraicGeometry.CycleClass.Thom.IntrinsicGraphAmbientOpen
+import AlgebraicGeometry.CycleClass.Thom.Open.ImageComplement
 
 /-! # Intrinsic Graph Base Projection -/
 

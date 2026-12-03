@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.NativeSurfaceArea
-import analysis.riesz_rectifiability.surfaces.SurfaceBallCellMass
-import analysis.riesz_rectifiability.nets.FiniteFamilyRetractionCover
+import Analysis.RieszRectifiability.Surfaces.NativeSurfaceArea
+import Analysis.RieszRectifiability.Surfaces.SurfaceBallCellMass
+import Analysis.RieszRectifiability.Nets.FiniteFamilyRetractionCover
 
 namespace OAI
 

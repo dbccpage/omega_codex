@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedReaderKeepPackets
-import computability.border_vnp.FragmentRowsBucketProgram
+import Computability.BorderVNP.RoutingISASignedReaderKeepPackets
+import Computability.BorderVNP.FragmentRowsBucketProgram
 
 /-! # Reader operands through the emitted fragments and stable cell buckets -/
 

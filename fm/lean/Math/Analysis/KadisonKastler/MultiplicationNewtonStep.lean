@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.HaagerupCochains
-import analysis.kadison_kastler.MatrixCorrection
+import Analysis.KadisonKastler.HaagerupCochains
+import Analysis.KadisonKastler.MatrixCorrection
 
 namespace OAI
 

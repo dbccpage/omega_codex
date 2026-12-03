@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Models
-import algebraic_geometry.pel_moduli.integral_model.GenericOpenEqualityLocalization
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Models
+import AlgebraicGeometry.PELModuli.IntegralModel.GenericOpenEqualityLocalization
 
 /-! # Generic Open Equality -/
 

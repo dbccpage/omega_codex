@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
-import algebraic_geometry.complex_points.analytic.AffinePointSpectrum
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.ComplexPoints.Analytic.AffinePointSpectrum
 
 /-! # Scheme Point Underlying -/
 

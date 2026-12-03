@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.FiniteBlockChart
-import representation_theory.hecke.radial_dilation.FiniteSchur
-import representation_theory.hecke.radial_dilation.PadicTensorCommutant
+import RepresentationTheory.Hecke.RadialDilation.FiniteBlockChart
+import RepresentationTheory.Hecke.RadialDilation.FiniteSchur
+import RepresentationTheory.Hecke.RadialDilation.PadicTensorCommutant
 
 /-! # Finite Block Heisenberg -/
 

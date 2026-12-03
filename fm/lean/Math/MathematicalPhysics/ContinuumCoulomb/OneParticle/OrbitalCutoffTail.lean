@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.OrbitalCutoff
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedGradientMoments
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.OrbitalCutoff
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedGradientMoments
 
 namespace OAI
 

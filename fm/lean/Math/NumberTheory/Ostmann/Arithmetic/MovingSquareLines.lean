@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingClearedRows
-import number_theory.ostmann.arithmetic.SquareLiftExclusions
+import NumberTheory.Ostmann.Arithmetic.MovingClearedRows
+import NumberTheory.Ostmann.Arithmetic.SquareLiftExclusions
 
 namespace OAI
 

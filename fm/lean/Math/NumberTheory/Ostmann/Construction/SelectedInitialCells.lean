@@ -1,8 +1,8 @@
-import number_theory.ostmann.construction.InitialProtectedTarget
-import number_theory.ostmann.construction.SelectedInitialTotal
-import number_theory.ostmann.construction.InitialSmallCellList
-import number_theory.ostmann.construction.TailFourierMass
-import number_theory.ostmann.construction.HarmonicWordPriors
+import NumberTheory.Ostmann.Construction.InitialProtectedTarget
+import NumberTheory.Ostmann.Construction.SelectedInitialTotal
+import NumberTheory.Ostmann.Construction.InitialSmallCellList
+import NumberTheory.Ostmann.Construction.TailFourierMass
+import NumberTheory.Ostmann.Construction.HarmonicWordPriors
 
 namespace OAI
 

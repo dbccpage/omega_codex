@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global.CoordinateSubspaceChart
-import algebraic_geometry.resolution.blowups.affine.KernelZero
-import algebraic_geometry.resolution.blowups.affine.KernelOrderEquiv
-import algebraic_geometry.resolution.blowups.etale.PullbackCenter
+import AlgebraicGeometry.Resolution.Blowups.Global.CoordinateSubspaceChart
+import AlgebraicGeometry.Resolution.Blowups.Affine.KernelZero
+import AlgebraicGeometry.Resolution.Blowups.Affine.KernelOrderEquiv
+import AlgebraicGeometry.Resolution.Blowups.Etale.PullbackCenter
 
 /-! # Subspace Chart Model -/
 

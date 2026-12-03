@@ -1,6 +1,6 @@
-import hierarchy.DescentFallbackOperandBranch
-import hierarchy.DescentTreeLaneAddresses
-import hierarchy.DescentLaneCover
+import Hierarchy.DescentFallbackOperandBranch
+import Hierarchy.DescentTreeLaneAddresses
+import Hierarchy.DescentLaneCover
 
 namespace OAI
 /-! # Physical bit offsets and packed-word bounds for a measured fallback lane -/

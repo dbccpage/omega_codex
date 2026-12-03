@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FieldCoordinateCenters
-import analysis.kadison_kastler.FieldReconstruction
+import Analysis.KadisonKastler.FieldCoordinateCenters
+import Analysis.KadisonKastler.FieldReconstruction
 
 namespace OAI
 

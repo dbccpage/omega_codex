@@ -1,5 +1,5 @@
-import algebra.homology.Notation
-import algebraic_geometry.cycle.TransportCohomologySheaf
+import Algebra.Homology.Notation
+import AlgebraicGeometry.Cycle.TransportCohomologySheaf
 
 /-! # Transport Cohomology Section -/
 

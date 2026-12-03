@@ -1,4 +1,4 @@
-import probability.free_ising.gaussian.TreeResponseObservedPosterior
+import Probability.FreeIsing.Gaussian.TreeResponseObservedPosterior
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorPhysicalField
+import ThreeFlat.Diagonal.CompressorPhysicalField
 
 namespace OAI
 /-! # Word value of the four padding projections in the regular physical layout -/

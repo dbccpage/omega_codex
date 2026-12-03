@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sources.LocalPiola
+import Analysis.Conductivity.Sources.LocalPiola
 
 namespace OAI
 

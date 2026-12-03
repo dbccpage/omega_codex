@@ -1,4 +1,4 @@
-import analysis.free_entropy.CoordinateIBP
+import Analysis.FreeEntropy.CoordinateIBP
 
 namespace OAI
 

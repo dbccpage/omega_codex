@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.affine.CechAugmentation
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChange
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.CechAugmentation
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChange
 
 /-! # Global Sections Iso -/
 

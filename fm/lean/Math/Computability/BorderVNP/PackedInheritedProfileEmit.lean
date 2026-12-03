@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedHookBlock
+import Computability.BorderVNP.PackedInheritedHookBlock
 
 /-! # Immutable profile-site blocks emitted by the intrinsic packet compiler
 

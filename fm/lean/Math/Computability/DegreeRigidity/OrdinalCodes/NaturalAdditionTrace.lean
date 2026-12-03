@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.FiniteNaturalGraph
+import Computability.DegreeRigidity.Effective.FiniteNaturalGraph
 
 namespace OAI
 

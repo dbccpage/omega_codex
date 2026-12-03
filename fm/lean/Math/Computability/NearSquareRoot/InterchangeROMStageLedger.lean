@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageTape
-import computability.near_square_root.InterchangeROMWordLedger
+import Computability.NearSquareRoot.InterchangeROMStageTape
+import Computability.NearSquareRoot.InterchangeROMWordLedger
 
 /-! # The recursive request list of a literal Hamming stage -/
 

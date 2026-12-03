@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ExponentialSampling
-import number_theory.ostmann.preliminaries.SummandSquareComparison
+import NumberTheory.Ostmann.Construction.ExponentialSampling
+import NumberTheory.Ostmann.Preliminaries.SummandSquareComparison
 
 namespace OAI
 

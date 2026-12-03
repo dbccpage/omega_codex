@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.limits.RestrictedPinningPencil
-import geometry.smooth_yau.spectrum.RealHSmulCommClass
-import geometry.smooth_yau.spectrum.VaryingSpectralResolventBase
+import Geometry.SmoothYau.Limits.RestrictedPinningPencil
+import Geometry.SmoothYau.Spectrum.RealHSmulCommClass
+import Geometry.SmoothYau.Spectrum.VaryingSpectralResolventBase
 
 namespace OAI
 

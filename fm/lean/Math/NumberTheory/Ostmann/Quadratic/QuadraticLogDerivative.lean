@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticFourierL1
+import NumberTheory.Ostmann.Quadratic.QuadraticFourierL1
 
 namespace OAI
 

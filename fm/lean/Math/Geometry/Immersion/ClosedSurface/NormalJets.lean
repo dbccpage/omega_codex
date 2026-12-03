@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.JetBounds
-import geometry.immersion.closed_surface.RealModes
+import Geometry.Immersion.ClosedSurface.JetBounds
+import Geometry.Immersion.ClosedSurface.RealModes
 
 namespace OAI
 

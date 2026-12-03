@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryIsogenyAllCharacters
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryFieldExtension
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IsogenyLieBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.BaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryIsogenyAllCharacters
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryFieldExtension
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IsogenyLieBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.BaseChange
 
 /-! # Ordinary Geometric Lie Ranks -/
 

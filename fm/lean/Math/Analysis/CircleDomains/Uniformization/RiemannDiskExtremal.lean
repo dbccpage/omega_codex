@@ -1,6 +1,6 @@
-import analysis.circle_domains.uniformization.RiemannDiskSeed
-import analysis.circle_domains.uniformization.MontelProof
-import analysis.circle_domains.uniformization.HurwitzUnivalentProof
+import Analysis.CircleDomains.Uniformization.RiemannDiskSeed
+import Analysis.CircleDomains.Uniformization.MontelProof
+import Analysis.CircleDomains.Uniformization.HurwitzUnivalentProof
 import Mathlib.Topology.Order.IsLUB
 
 namespace OAI

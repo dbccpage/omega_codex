@@ -1,6 +1,6 @@
-import hierarchy.DescentGLGeometryRAM
-import hierarchy.DescentRealizedBasisPrice
-import hierarchy.DescentMeasuredBaseGeometry
+import Hierarchy.DescentGLGeometryRAM
+import Hierarchy.DescentRealizedBasisPrice
+import Hierarchy.DescentMeasuredBaseGeometry
 
 namespace OAI
 /-! # The actual native GL permutation pays the marked load on its own physical geometry -/

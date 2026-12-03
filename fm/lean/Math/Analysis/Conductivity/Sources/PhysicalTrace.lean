@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.sobolev.OriginalSmoothMultiplier
-import analysis.conductivity.sources.PhysicalGradient
-import analysis.conductivity.variational.PhysicalRealTrace
+import Analysis.Conductivity.Sobolev.OriginalSmoothMultiplier
+import Analysis.Conductivity.Sources.PhysicalGradient
+import Analysis.Conductivity.Variational.PhysicalRealTrace
 
 namespace OAI
 

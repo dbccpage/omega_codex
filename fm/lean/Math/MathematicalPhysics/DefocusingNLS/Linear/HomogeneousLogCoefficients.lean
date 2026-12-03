@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousLogJetOperations
-import mathematical_physics.defocusing_nls.linear.HomogeneousEulerBounds
-import mathematical_physics.defocusing_nls.profile.RadialLogarithmicSymbol
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularField
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLogJetOperations
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousEulerBounds
+import MathematicalPhysics.DefocusingNLS.Profile.RadialLogarithmicSymbol
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularField
 
 namespace OAI
 

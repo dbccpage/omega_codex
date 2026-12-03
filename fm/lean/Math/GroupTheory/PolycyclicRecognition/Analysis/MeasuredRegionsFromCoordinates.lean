@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanProbeCoordinateRegions
-import group_theory.polycyclic_recognition.analysis.MeasuredProbeRegions
+import GroupTheory.PolycyclicRecognition.Geometry.CartanProbeCoordinateRegions
+import GroupTheory.PolycyclicRecognition.Analysis.MeasuredProbeRegions
 
 namespace OAI
 

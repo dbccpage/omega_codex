@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.FormPartition
-import algebraic_geometry.divisor_class.chern.holomorphic_line.HermitianPair
-import algebraic_geometry.divisor_class.chern.manifold.HolomorphicProduct
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.FormPartition
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.HermitianPair
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.HolomorphicProduct
 
 /-! # Frame Forms -/
 

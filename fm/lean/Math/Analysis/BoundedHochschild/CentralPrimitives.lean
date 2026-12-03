@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.CentralHomotopy
-import analysis.bounded_hochschild.PathStages
+import Analysis.BoundedHochschild.CentralHomotopy
+import Analysis.BoundedHochschild.PathStages
 
 namespace OAI
 

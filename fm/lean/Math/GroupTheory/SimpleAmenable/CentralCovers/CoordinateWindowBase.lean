@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.random_fields.PrimitiveCovariance
-import group_theory.simple_amenable.polygon_geometry.CoordinateWindowTarget
+import GroupTheory.SimpleAmenable.RandomFields.PrimitiveCovariance
+import GroupTheory.SimpleAmenable.PolygonGeometry.CoordinateWindowTarget
 
 namespace OAI
 

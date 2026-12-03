@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.QuadraticCommutator
-import representation_theory.hecke.radial_dilation.FiniteSchur
+import RepresentationTheory.Hecke.RadialDilation.QuadraticCommutator
+import RepresentationTheory.Hecke.RadialDilation.FiniteSchur
 
 /-! # Finite Quadratic -/
 

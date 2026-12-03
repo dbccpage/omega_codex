@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PhaseGiantCollision
+import NumberTheory.Ostmann.Construction.PhaseGiantCollision
 
 namespace OAI
 

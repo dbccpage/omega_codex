@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.HighAngularKineticDerivative
+import MathematicalPhysics.DefocusingNLS.Certificates.HighAngularKineticDerivative
 
 namespace OAI
 

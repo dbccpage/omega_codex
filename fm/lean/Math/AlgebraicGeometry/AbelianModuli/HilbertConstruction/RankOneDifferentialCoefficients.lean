@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DifferentialCoefficientIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DifferentialCoefficientIdeal
 
 /-! # Rank One Differential Coefficients -/
 

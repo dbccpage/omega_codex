@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.AffineSidePolynomialBudget
+import Combinatorics.Progressions.Polynomial.AffineSidePolynomialBudget
 
 namespace OAI
 

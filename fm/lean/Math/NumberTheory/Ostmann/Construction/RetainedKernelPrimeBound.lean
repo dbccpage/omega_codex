@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.RetainedCharacterPrimeBound
-import number_theory.ostmann.quadratic_sieve.JacobiPrimeSeries
+import NumberTheory.Ostmann.Construction.RetainedCharacterPrimeBound
+import NumberTheory.Ostmann.QuadraticSieve.JacobiPrimeSeries
 
 namespace OAI
 

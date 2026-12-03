@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.GaussianMarkRecursion
-import probability.perceptron.variational.TensorFeatures
+import Probability.Perceptron.Variational.GaussianMarkRecursion
+import Probability.Perceptron.Variational.TensorFeatures
 
 namespace OAI
 

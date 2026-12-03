@@ -1,8 +1,8 @@
-import analysis.pde.dirichlet.moore.GlobalSchauderGeometry
-import analysis.pde.dirichlet.moore.GlobalSchauderCoefficient
-import analysis.pde.dirichlet.SchauderIsometryEquation
-import analysis.pde.dirichlet.uniform.Schauder
-import analysis.pde.dirichlet.rough.Moore
+import Analysis.PDE.Dirichlet.Moore.GlobalSchauderGeometry
+import Analysis.PDE.Dirichlet.Moore.GlobalSchauderCoefficient
+import Analysis.PDE.Dirichlet.SchauderIsometryEquation
+import Analysis.PDE.Dirichlet.Uniform.Schauder
+import Analysis.PDE.Dirichlet.Rough.Moore
 
 /-! The actual Moore operators satisfy the uniform periodic Schauder
 estimate.  The analytic estimate is proved by the global periodic Schauder

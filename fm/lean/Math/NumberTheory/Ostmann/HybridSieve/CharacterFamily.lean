@@ -1,4 +1,4 @@
-import number_theory.ostmann.hybrid_sieve.IntervalSieve
+import NumberTheory.Ostmann.HybridSieve.IntervalSieve
 
 namespace OAI
 

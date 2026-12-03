@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.AnimalFamily
+import Analysis.HardSphere.Geometry.AnimalFamily
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedSupportSurvivingBudgetFrequency
-import number_theory.ostmann.characters.TemplateOneSidedSupportSurvivingBudgetSource
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSupportSurvivingBudgetFrequency
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSupportSurvivingBudgetSource
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.ShellKernels
+import MeasureTheory.Falconer.Shells.ShellKernels
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

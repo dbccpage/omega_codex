@@ -1,9 +1,9 @@
-import combinatorics.progressions.estimates.CoefficientFamilyLocalization
-import combinatorics.progressions.estimates.CoefficientLengthProduct
-import combinatorics.progressions.estimates.UniformStridedBlockEntry
-import combinatorics.progressions.geometry.EmptyCubeCoordinate
-import combinatorics.progressions.lattices.AffineCubeCoordinates
-import combinatorics.progressions.polynomial.PolynomialScalarCubeLength
+import Combinatorics.Progressions.Estimates.CoefficientFamilyLocalization
+import Combinatorics.Progressions.Estimates.CoefficientLengthProduct
+import Combinatorics.Progressions.Estimates.UniformStridedBlockEntry
+import Combinatorics.Progressions.Geometry.EmptyCubeCoordinate
+import Combinatorics.Progressions.Lattices.AffineCubeCoordinates
+import Combinatorics.Progressions.Polynomial.PolynomialScalarCubeLength
 
 namespace OAI
 

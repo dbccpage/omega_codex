@@ -1,8 +1,8 @@
 import Mathlib.Data.Nat.Log
 import Mathlib.Tactic.NormNum
-import computability.unique_games.pcp.AlphabetRetractionLemmas
-import computability.unique_games.pcp.ExpandersLemmas
-import computability.unique_games.pcp.InitialGraphLemmas
+import Computability.UniqueGames.PCP.AlphabetRetractionLemmas
+import Computability.UniqueGames.PCP.ExpandersLemmas
+import Computability.UniqueGames.PCP.InitialGraphLemmas
 
 namespace OAI
 

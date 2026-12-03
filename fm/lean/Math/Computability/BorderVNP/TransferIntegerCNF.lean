@@ -1,6 +1,6 @@
-import computability.border_vnp.SignedFamily
-import computability.border_vnp.SignedVerifier
-import computability.border_vnp.UnsignedTranscript
+import Computability.BorderVNP.SignedFamily
+import Computability.BorderVNP.SignedVerifier
+import Computability.BorderVNP.UnsignedTranscript
 
 /-!
 # An integral weighted CNF for the signed universal polynomial

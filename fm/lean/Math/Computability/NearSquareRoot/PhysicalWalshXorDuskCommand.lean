@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshXorCodecCommand
-import computability.near_square_root.PhysicalWalshXorFrameCommand
+import Computability.NearSquareRoot.PhysicalWalshXorCodecCommand
+import Computability.NearSquareRoot.PhysicalWalshXorFrameCommand
 
 /-! # Compiling a named packed XOR into the physical Dusk record command -/
 

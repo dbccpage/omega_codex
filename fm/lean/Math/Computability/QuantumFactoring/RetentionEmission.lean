@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.RetentionCircuit
-import computability.quantum_factoring.BitStackPowers
-import computability.quantum_factoring.ArithmeticSyntaxEmission
-import computability.quantum_factoring.NetworkFiniteExpressionEmission
+import Computability.QuantumFactoring.RetentionCircuit
+import Computability.QuantumFactoring.BitStackPowers
+import Computability.QuantumFactoring.ArithmeticSyntaxEmission
+import Computability.QuantumFactoring.NetworkFiniteExpressionEmission
 
 namespace OAI
 

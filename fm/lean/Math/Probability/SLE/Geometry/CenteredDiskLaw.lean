@@ -1,5 +1,5 @@
-import probability.sle.geometry.CanonicalJointDisk
-import probability.sle.gauge.ExactMomentGauge
+import Probability.SLE.Geometry.CanonicalJointDisk
+import Probability.SLE.Gauge.ExactMomentGauge
 
 namespace OAI
 

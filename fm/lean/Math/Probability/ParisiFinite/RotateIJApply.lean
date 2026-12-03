@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.SpinMatrix
+import Probability.ParisiFinite.SpinMatrix
 
 namespace OAI
 

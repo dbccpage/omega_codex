@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FiniteGeneratedCharacterLog
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteGeneratedCharacterLog
 
 namespace OAI
 

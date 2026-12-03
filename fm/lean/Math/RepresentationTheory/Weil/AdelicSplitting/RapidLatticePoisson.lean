@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.RapidPoisson
-import representation_theory.weil.adelic_splitting.RapidFunctions
-import representation_theory.weil.adelic_splitting.LatticePoisson
+import RepresentationTheory.Weil.AdelicSplitting.RapidPoisson
+import RepresentationTheory.Weil.AdelicSplitting.RapidFunctions
+import RepresentationTheory.Weil.AdelicSplitting.LatticePoisson
 
 /-! # Rapid Lattice Poisson -/
 

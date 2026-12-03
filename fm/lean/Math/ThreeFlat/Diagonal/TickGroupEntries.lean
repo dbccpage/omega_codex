@@ -1,4 +1,4 @@
-import three_flat.diagonal.TickPhaseModel
+import ThreeFlat.Diagonal.TickPhaseModel
 
 namespace OAI
 /-! # Physical rows at the canonical AUX states for each scheduled phase -/

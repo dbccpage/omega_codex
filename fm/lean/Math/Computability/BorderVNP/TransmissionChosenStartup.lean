@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionChosenPacket
-import computability.border_vnp.TransmissionJointHeaderBoot
+import Computability.BorderVNP.TransmissionChosenPacket
+import Computability.BorderVNP.TransmissionJointHeaderBoot
 
 /-! # The chosen finite-branch reader in the real signed site and its RAM startup -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.SchemeDualTangent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.SchemeDualTangent
 
 /-! # Scheme Dual Naturality -/
 

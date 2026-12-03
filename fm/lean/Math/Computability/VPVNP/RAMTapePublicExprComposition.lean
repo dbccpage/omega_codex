@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapePublicExprArithmetic
+import Computability.VPVNP.RAMTapePublicExprArithmetic
 
 /-! # Register allocation for nested public expressions
 

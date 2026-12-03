@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.analytification.OpenTrivialization
-import algebraic_geometry.comparison.betti.AdjunctionComplexUniqueness
+import AlgebraicGeometry.Comparison.Betti.Analytification.OpenTrivialization
+import AlgebraicGeometry.Comparison.Betti.AdjunctionComplexUniqueness
 
 /-! # Pullback Normalization -/
 

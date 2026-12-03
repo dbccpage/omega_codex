@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityBaseReplacement
-import probability.invariant_ising.cavity.CavityRetainedStack
+import Probability.InvariantIsing.Cavity.CavityBaseReplacement
+import Probability.InvariantIsing.Cavity.CavityRetainedStack
 
 namespace OAI
 

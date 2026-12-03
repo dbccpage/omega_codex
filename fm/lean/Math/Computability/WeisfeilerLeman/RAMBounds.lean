@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.RAMSimulation
+import Computability.WeisfeilerLeman.RAMSimulation
 
 namespace OAI
 

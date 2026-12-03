@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.angular.TableGeometryDefinitions
-import geometry.cylinder_covering.convexity.CylinderSimilarity
-import geometry.triangular_covering.Main
+import Geometry.CylinderCovering.Angular.TableGeometryDefinitions
+import Geometry.CylinderCovering.Convexity.CylinderSimilarity
+import Geometry.TriangularCovering.Main
 
 namespace OAI
 

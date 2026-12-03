@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.AngleRelations
-import analysis.finite_factor.crossed_product.Rotation
+import Analysis.FiniteFactor.CrossedProduct.AngleRelations
+import Analysis.FiniteFactor.CrossedProduct.Rotation
 
 namespace OAI
 

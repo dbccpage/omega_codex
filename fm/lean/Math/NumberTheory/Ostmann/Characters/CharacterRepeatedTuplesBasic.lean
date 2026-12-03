@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.HigherBiasSelection
-import number_theory.ostmann.construction.RepeatedPeriod
-import number_theory.ostmann.construction.RepeatedPhysical
+import NumberTheory.Ostmann.Characters.HigherBiasSelection
+import NumberTheory.Ostmann.Construction.RepeatedPeriod
+import NumberTheory.Ostmann.Construction.RepeatedPhysical
 
 namespace OAI
 

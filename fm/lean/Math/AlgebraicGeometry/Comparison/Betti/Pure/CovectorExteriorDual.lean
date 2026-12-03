@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.pure.CovectorComplexTopology
+import AlgebraicGeometry.Comparison.Betti.Pure.CovectorComplexTopology
 import Mathlib.LinearAlgebra.ExteriorPower.Basis
 
 /-! # Covector Exterior Dual -/

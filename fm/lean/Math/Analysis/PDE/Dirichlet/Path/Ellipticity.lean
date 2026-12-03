@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.path.C2
-import analysis.pde.dirichlet.periodic.Ellipticity
-import analysis.pde.dirichlet.DensityPath
+import Analysis.PDE.Dirichlet.Path.C2
+import Analysis.PDE.Dirichlet.Periodic.Ellipticity
+import Analysis.PDE.Dirichlet.DensityPath
 
 open Set Module
 open scoped Matrix ComplexOrder Matrix.Norms.Elementwise

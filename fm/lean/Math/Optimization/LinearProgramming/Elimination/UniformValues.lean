@@ -1,7 +1,7 @@
-import optimization.linear_programming.elimination.UniformDecision
-import optimization.linear_programming.elimination.MaskSolve
-import optimization.linear_programming.geometry.UniformInverse
-import optimization.linear_programming.geometry.GramAlgorithm
+import Optimization.LinearProgramming.Elimination.UniformDecision
+import Optimization.LinearProgramming.Elimination.MaskSolve
+import Optimization.LinearProgramming.Geometry.UniformInverse
+import Optimization.LinearProgramming.Geometry.GramAlgorithm
 
 /-! Scalar values used by rectangular solving and polynomial sizes of all determinant,
 cofactor and matrix-vector arithmetic registers. -/

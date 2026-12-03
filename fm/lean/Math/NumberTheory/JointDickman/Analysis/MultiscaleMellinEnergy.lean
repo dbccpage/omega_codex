@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.analysis.MellinAngularEnergy
-import number_theory.two_point_correlations.MRTGeneralSmallEnergy
-import number_theory.two_point_correlations.MRTGeneralWitnessed
-import number_theory.two_point_correlations.MRTFrequencyPartition
+import NumberTheory.JointDickman.Analysis.MellinAngularEnergy
+import NumberTheory.TwoPointCorrelations.MRTGeneralSmallEnergy
+import NumberTheory.TwoPointCorrelations.MRTGeneralWitnessed
+import NumberTheory.TwoPointCorrelations.MRTFrequencyPartition
 
 namespace OAI
 

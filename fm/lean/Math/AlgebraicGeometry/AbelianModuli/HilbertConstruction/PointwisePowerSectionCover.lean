@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.Powers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.Powers
 
 /-! # Pointwise Power Section Cover -/
 

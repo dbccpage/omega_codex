@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRouteDataLayouts
-import computability.border_vnp.CubeISALocalRowGroupLayout
+import Computability.BorderVNP.CubeRouteDataLayouts
+import Computability.BorderVNP.CubeISALocalRowGroupLayout
 
 /-! # Public fields for the cell-bank and pair writers at the checked group return -/
 

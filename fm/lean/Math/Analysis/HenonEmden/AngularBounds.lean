@@ -1,4 +1,4 @@
-import analysis.henon_emden.LocalizationIntegral
+import Analysis.HenonEmden.LocalizationIntegral
 
 namespace OAI
 

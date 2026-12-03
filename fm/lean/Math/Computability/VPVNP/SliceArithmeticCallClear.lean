@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeISAPorts
+import Computability.VPVNP.RAMTapeISAPorts
 
 /-! # Reclaiming the finite workspace of a slice-field multiplication call -/
 

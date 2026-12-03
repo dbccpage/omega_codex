@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.cylinder.SystemTranslation
-import combinatorics.polynomial_vacuum.pairing.FiniteGluing
-import combinatorics.polynomial_vacuum.pairing.MarkedRows
+import Combinatorics.PolynomialVacuum.Cylinder.SystemTranslation
+import Combinatorics.PolynomialVacuum.Pairing.FiniteGluing
+import Combinatorics.PolynomialVacuum.Pairing.MarkedRows
 
 namespace OAI
 

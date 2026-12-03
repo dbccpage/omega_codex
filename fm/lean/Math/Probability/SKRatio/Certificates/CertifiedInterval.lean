@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.certificates.FixedExp
+import Probability.SKRatio.Certificates.FixedExp
 
 namespace OAI
 

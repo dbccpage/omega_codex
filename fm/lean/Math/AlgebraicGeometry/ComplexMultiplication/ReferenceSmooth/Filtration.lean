@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference_smooth.Local
-import algebraic_geometry.comparison.betti.open.ChartEvaluation
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.Local
+import AlgebraicGeometry.Comparison.Betti.Open.ChartEvaluation
 
 /-! # Filtration -/
 

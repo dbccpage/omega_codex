@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.PolynomialTrialAmplitude
-import geometry.surface_immersion.correction.PolynomialMetricFreeBudgets
-import geometry.surface_immersion.correction.ChartedUniformFree
+import Geometry.SurfaceImmersion.Correction.PolynomialTrialAmplitude
+import Geometry.SurfaceImmersion.Correction.PolynomialMetricFreeBudgets
+import Geometry.SurfaceImmersion.Correction.ChartedUniformFree
 
 namespace OAI
 

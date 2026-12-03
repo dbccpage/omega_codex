@@ -1,7 +1,7 @@
 import Mathlib.LinearAlgebra.Dual.Defs
 import Mathlib.RingTheory.LocalRing.ResidueField.Defs
-import number_theory.pi_exponent.local_algebra.FiniteFreeResolutionExt
-import number_theory.pi_exponent.local_algebra.IteratedKoszulExactness
+import NumberTheory.PiExponent.LocalAlgebra.FiniteFreeResolutionExt
+import NumberTheory.PiExponent.LocalAlgebra.IteratedKoszulExactness
 
 namespace OAI
 

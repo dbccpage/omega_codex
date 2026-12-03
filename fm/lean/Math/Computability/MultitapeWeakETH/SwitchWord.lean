@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.SwitchBankReads
+import Computability.MultitapeWeakETH.SwitchBankReads
 
 /-! # Tape lookup of a switch port and its inverse address -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.DominantMonoFlatOpen
-import algebraic_geometry.formal_geometry.completion.finite.GroupHomFlat
+import AlgebraicGeometry.FormalGeometry.Completion.DominantMonoFlatOpen
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.GroupHomFlat
 import Mathlib.AlgebraicGeometry.Morphisms.FlatMono
 
 /-! # Dominant Mono Group Flat -/

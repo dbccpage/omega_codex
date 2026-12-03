@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.HorizontalCoordinateBounds
-import combinatorics.progressions.polynomial.FormalPolynomialCorrectionStep
+import Combinatorics.Progressions.Geometry.HorizontalCoordinateBounds
+import Combinatorics.Progressions.Polynomial.FormalPolynomialCorrectionStep
 
 namespace OAI
 

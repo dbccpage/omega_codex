@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.MovingNode
-import linear_algebra.spectral_books.cube_table.ManyRelocationPricing
-import linear_algebra.spectral_books.Levels
-import linear_algebra.spectral_books.site_tensor.EndpointPrices
-import linear_algebra.spectral_books.site_tensor.Select
+import LinearAlgebra.SpectralBooks.MovingNode
+import LinearAlgebra.SpectralBooks.CubeTable.ManyRelocationPricing
+import LinearAlgebra.SpectralBooks.Levels
+import LinearAlgebra.SpectralBooks.SiteTensor.EndpointPrices
+import LinearAlgebra.SpectralBooks.SiteTensor.Select
 
 /-! # One actual tensor step of the many-index relocation tree
 

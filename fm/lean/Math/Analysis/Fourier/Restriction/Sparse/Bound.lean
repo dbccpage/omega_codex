@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.sparse.FromLocal
-import analysis.fourier.restriction.EpsilonRemoval
+import Analysis.Fourier.Restriction.Sparse.FromLocal
+import Analysis.Fourier.Restriction.EpsilonRemoval
 import Mathlib.Data.Fintype.EquivFin
 
 open OAI.Analysis.Fourier.Wave

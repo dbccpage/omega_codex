@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.AdditiveUnitaryRigidity
-import representation_theory.theta.geometric.HermitianTranslationCharacter
+import RepresentationTheory.Theta.Geometric.AdditiveUnitaryRigidity
+import RepresentationTheory.Theta.Geometric.HermitianTranslationCharacter
 
 /-! # Infinitesimal Polarization Gauge -/
 

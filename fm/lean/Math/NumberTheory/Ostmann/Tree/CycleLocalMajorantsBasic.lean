@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.CycleQuartetActionsClassification
-import number_theory.ostmann.tree.QuartetLocal
-import number_theory.ostmann.tree.QuartetRemainingMeans
+import NumberTheory.Ostmann.Tree.CycleQuartetActionsClassification
+import NumberTheory.Ostmann.Tree.QuartetLocal
+import NumberTheory.Ostmann.Tree.QuartetRemainingMeans
 
 namespace OAI
 

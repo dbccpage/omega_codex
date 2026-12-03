@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalRegisteredRange
-import hierarchy.DescentRegisteredWindow
-import hierarchy.DescentRegisteredFinalEvent
+import Hierarchy.DescentTerminalRegisteredRange
+import Hierarchy.DescentRegisteredWindow
+import Hierarchy.DescentRegisteredFinalEvent
 
 namespace OAI
 /-! # The signed packed register on the same native calendar and its last reset -/

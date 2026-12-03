@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeSwapSpectrum
+import Computability.NearSquareRoot.InterchangeSwapSpectrum
 import Mathlib.LinearAlgebra.Matrix.DotProduct
 import Mathlib.Data.Fintype.Basic
 import Mathlib.Data.Fintype.Pi

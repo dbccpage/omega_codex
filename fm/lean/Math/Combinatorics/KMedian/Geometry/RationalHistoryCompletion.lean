@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalPhysicalHistoryDrift
-import combinatorics.k_median.rounding.RationalPhysicalHistorySurvival
-import combinatorics.k_median.geometry.RationalHistoryValid
-import combinatorics.k_median.geometry.RationalCompletedCost
+import Combinatorics.KMedian.Rounding.RationalPhysicalHistoryDrift
+import Combinatorics.KMedian.Rounding.RationalPhysicalHistorySurvival
+import Combinatorics.KMedian.Geometry.RationalHistoryValid
+import Combinatorics.KMedian.Geometry.RationalCompletedCost
 
 namespace OAI
 

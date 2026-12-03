@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.LowProjection
+import Analysis.CoulombRadii.FieldAnalysis.LowProjection
 
 namespace OAI
 

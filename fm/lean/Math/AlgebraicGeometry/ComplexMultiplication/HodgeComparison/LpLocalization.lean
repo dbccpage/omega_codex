@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
-import algebraic_geometry.complex_multiplication.hodge_comparison.CompactFourier
-import algebraic_geometry.complex_multiplication.hodge_comparison.FrequencyCutoff
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CompactFourier
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.FrequencyCutoff
 
 /-! # Lp Localization -/
 

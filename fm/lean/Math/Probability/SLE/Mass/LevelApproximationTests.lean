@@ -1,4 +1,4 @@
-import probability.sle.mass.CompactLevelMoments
+import Probability.SLE.Mass.CompactLevelMoments
 
 namespace OAI
 

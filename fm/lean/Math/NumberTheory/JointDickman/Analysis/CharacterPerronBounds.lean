@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.CharacterRieszKernel
+import NumberTheory.JointDickman.Analysis.CharacterRieszKernel
 
 namespace OAI
 

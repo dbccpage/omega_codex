@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.CandidateReverseConditional
-import number_theory.joint_dickman.amplification.CandidateForwardMass
+import NumberTheory.JointDickman.Amplification.CandidateReverseConditional
+import NumberTheory.JointDickman.Amplification.CandidateForwardMass
 
 namespace OAI
 

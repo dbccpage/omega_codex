@@ -1,6 +1,6 @@
-import computability.border_vnp.ParseBatchRecordsQuery
-import computability.border_vnp.ParseBatchRecordBits
-import computability.border_vnp.ParseBatchSortCompare
+import Computability.BorderVNP.ParseBatchRecordsQuery
+import Computability.BorderVNP.ParseBatchRecordBits
+import Computability.BorderVNP.ParseBatchSortCompare
 
 /-!
 # Padded leaf keys for a preorder query block

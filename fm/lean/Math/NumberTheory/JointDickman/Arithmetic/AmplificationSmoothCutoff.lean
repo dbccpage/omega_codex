@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.InteriorAmplificationMass
+import NumberTheory.JointDickman.Amplification.InteriorAmplificationMass
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 
 namespace OAI

@@ -1,6 +1,6 @@
-import analysis.pde.nonlinear.HolderComponents
-import analysis.pde.nonlinear.JetComposition
-import analysis.pde.dirichlet.C2HolderQuaternion
+import Analysis.PDE.Nonlinear.HolderComponents
+import Analysis.PDE.Nonlinear.JetComposition
+import Analysis.PDE.Dirichlet.C2HolderQuaternion
 
 /-! The actual differentiated Moore coefficients have a genuine C¹,α local jet. -/
 

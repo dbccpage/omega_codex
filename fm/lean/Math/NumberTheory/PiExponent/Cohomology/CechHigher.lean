@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.CechOne
-import number_theory.pi_exponent.cohomology.ProjectiveMonomialCechHigher
+import NumberTheory.PiExponent.Cohomology.CechOne
+import NumberTheory.PiExponent.Cohomology.ProjectiveMonomialCechHigher
 
 namespace OAI
 

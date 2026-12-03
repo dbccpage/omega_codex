@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.FieldVectorSampling
-import probability.invariant_ising.fields.FieldScalarSampling
-import probability.invariant_ising.fields.FieldCommonDepthLaw
+import Probability.InvariantIsing.Fields.FieldVectorSampling
+import Probability.InvariantIsing.Fields.FieldScalarSampling
+import Probability.InvariantIsing.Fields.FieldCommonDepthLaw
 
 namespace OAI
 

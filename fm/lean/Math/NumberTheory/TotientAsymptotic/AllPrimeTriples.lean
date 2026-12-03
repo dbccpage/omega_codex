@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.TriplePrimeBound
+import NumberTheory.TotientAsymptotic.TriplePrimeBound
 
 namespace OAI
 

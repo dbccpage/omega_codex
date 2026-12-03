@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InitialCoordinatesTemplateState
+import NumberTheory.Ostmann.Construction.InitialCoordinatesTemplateState
 
 namespace OAI
 

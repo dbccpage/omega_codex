@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenEnrichedStages
-import computability.border_vnp.ShortenPublicPaddedWords
+import Computability.BorderVNP.ShortenEnrichedStages
+import Computability.BorderVNP.ShortenPublicPaddedWords
 
 /-!
 # Per-tile record bounds for named dense saves

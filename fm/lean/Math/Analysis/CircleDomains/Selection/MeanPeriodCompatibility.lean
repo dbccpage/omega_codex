@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.MeanPeriodFreeValues
-import analysis.circle_domains.topology.SubarcMeanCircleCompatibility
-import analysis.circle_domains.rigidity.MaskedLevelCompatibility
+import Analysis.CircleDomains.Selection.MeanPeriodFreeValues
+import Analysis.CircleDomains.Topology.SubarcMeanCircleCompatibility
+import Analysis.CircleDomains.Rigidity.MaskedLevelCompatibility
 
 namespace OAI
 

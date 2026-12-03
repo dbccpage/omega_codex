@@ -1,7 +1,7 @@
 import Lean.Elab.Tactic.Omega
 import Mathlib.RingTheory.Ideal.Colon
 import Mathlib.RingTheory.Ideal.MinimalPrime.Localization
-import number_theory.siegel_zeros.structure.GenericCombination
+import NumberTheory.SiegelZeros.Structure.GenericCombination
 
 namespace OAI
 

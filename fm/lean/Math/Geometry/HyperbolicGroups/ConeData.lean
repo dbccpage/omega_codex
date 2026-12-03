@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.TangentCone
+import Geometry.HyperbolicGroups.TangentCone
 
 namespace OAI
 

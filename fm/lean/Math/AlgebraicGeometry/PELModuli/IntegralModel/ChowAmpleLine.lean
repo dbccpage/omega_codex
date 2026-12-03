@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.AmpleOverSeparatedBase
-import algebraic_geometry.quotients.finite_descent.ProjectiveChowModification
+import AlgebraicGeometry.PELModuli.IntegralModel.AmpleOverSeparatedBase
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveChowModification
 
 /-! # Chow Ample Line -/
 

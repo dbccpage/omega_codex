@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.SymmetricEvaluationMetric
+import Combinatorics.Progressions.Geometry.SymmetricEvaluationMetric
 
 namespace OAI
 

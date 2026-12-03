@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.ArithmeticInputs
-import number_theory.joint_dickman.arithmetic.PrimeTupleBounds
+import NumberTheory.JointDickman.Amplification.ArithmeticInputs
+import NumberTheory.JointDickman.Arithmetic.PrimeTupleBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale_line.FamilyCover
-import algebraic_geometry.resolution.blowups.etale_line.HorizontalDerivation
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.FamilyCover
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.HorizontalDerivation
 
 /-! # Generated Frame -/
 

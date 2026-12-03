@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.QuotientRings
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralAlgebra
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.QuotientReductionCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.QuotientRings
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralAlgebra
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.QuotientReductionCoordinates
 
 /-! # Reduction Square -/
 

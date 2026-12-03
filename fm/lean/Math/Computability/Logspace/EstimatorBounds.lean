@@ -1,6 +1,6 @@
-import computability.logspace.AffineSampling
-import computability.logspace.CompressionBounds
-import computability.logspace.ProbabilityAtoms
+import Computability.Logspace.AffineSampling
+import Computability.Logspace.CompressionBounds
+import Computability.Logspace.ProbabilityAtoms
 
 namespace OAI
 

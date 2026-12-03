@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.TranslationInvariantPolynomialIdeal
+import AlgebraicGeometry.Resolution.Blowups.TranslationInvariantPolynomialIdeal
 
 /-! # Subspace Ideal -/
 

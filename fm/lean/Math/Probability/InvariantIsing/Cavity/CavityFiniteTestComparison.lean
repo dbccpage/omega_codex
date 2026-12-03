@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityReplicaComparison
-import probability.invariant_ising.cavity.CavityFiniteIncrement
+import Probability.InvariantIsing.Cavity.CavityReplicaComparison
+import Probability.InvariantIsing.Cavity.CavityFiniteIncrement
 
 namespace OAI
 

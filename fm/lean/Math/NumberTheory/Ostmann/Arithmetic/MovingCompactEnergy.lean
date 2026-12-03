@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingCompactLeaf
-import number_theory.ostmann.arithmetic.MovingTemplateExternalMultiplier
-import number_theory.ostmann.characters.MixedExternalAverage
+import NumberTheory.Ostmann.Arithmetic.MovingCompactLeaf
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateExternalMultiplier
+import NumberTheory.Ostmann.Characters.MixedExternalAverage
 
 namespace OAI
 

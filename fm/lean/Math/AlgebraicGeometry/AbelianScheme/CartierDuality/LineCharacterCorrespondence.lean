@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.EffectiveKernelCharacters
+import AlgebraicGeometry.AbelianScheme.CartierDuality.EffectiveKernelCharacters
 
 /-! # Line Character Correspondence -/
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.ScalarLineVariation
+import Analysis.LipschitzHilbert.Fourier.ScalarLineVariation
 
 namespace OAI
 

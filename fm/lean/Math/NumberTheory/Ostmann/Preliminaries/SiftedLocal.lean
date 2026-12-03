@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.SiftedResidues
-import number_theory.ostmann.supply.CRTPrimitiveEnergy
-import number_theory.ostmann.supply.ResidueTensor
+import NumberTheory.Ostmann.Preliminaries.SiftedResidues
+import NumberTheory.Ostmann.Supply.CRTPrimitiveEnergy
+import NumberTheory.Ostmann.Supply.ResidueTensor
 
 namespace OAI
 

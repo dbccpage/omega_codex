@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.RestrictionSquare
-import algebraic_geometry.picard.poincare_bundle.isotropic.InducingProductSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.RestrictionSquare
+import AlgebraicGeometry.Picard.PoincareBundle.Isotropic.InducingProductSymmetry
 
 /-! # Framed Inducing Formula -/
 

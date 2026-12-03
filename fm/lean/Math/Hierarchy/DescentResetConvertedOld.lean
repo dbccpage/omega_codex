@@ -1,7 +1,7 @@
-import hierarchy.DescentRetainedOperandDateTables
-import hierarchy.DescentPhysicalOperandBounds
-import hierarchy.DescentResetOperandMovedSources
-import hierarchy.ProtocolRAMPrefixAgreement
+import Hierarchy.DescentRetainedOperandDateTables
+import Hierarchy.DescentPhysicalOperandBounds
+import Hierarchy.DescentResetOperandMovedSources
+import Hierarchy.ProtocolRAMPrefixAgreement
 
 namespace OAI
 /-! # The reset's width conversion preserves the original compacted seven-field row -/

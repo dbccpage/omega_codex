@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.InverseTwistDifferential
-import topology.artin_groups.complexes.InverseTwistPlacement
-import topology.artin_groups.diagrams.Index
+import Topology.ArtinGroups.Complexes.InverseTwistDifferential
+import Topology.ArtinGroups.Complexes.InverseTwistPlacement
+import Topology.ArtinGroups.Diagrams.Index
 
 namespace OAI
 

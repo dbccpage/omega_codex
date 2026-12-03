@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.GlobalSphereEquation
-import geometry.nodal_sets.charts.IntrinsicCorrectedChart
-import geometry.nodal_sets.coefficients.IntrinsicCoefficientIncrementBounds
+import Geometry.NodalSets.Charts.GlobalSphereEquation
+import Geometry.NodalSets.Charts.IntrinsicCorrectedChart
+import Geometry.NodalSets.Coefficients.IntrinsicCoefficientIncrementBounds
 
 namespace OAI
 

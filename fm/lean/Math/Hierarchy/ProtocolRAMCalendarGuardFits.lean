@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarPrior
-import hierarchy.ProtocolRAMCalendar
+import Hierarchy.ProtocolRAMCalendarPrior
+import Hierarchy.ProtocolRAMCalendar
 
 namespace OAI
 /-! # Address bounds for the actual stop program's chronological conditionals -/

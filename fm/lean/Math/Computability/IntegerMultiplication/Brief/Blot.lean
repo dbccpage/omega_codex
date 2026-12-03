@@ -1,4 +1,4 @@
-import computability.integer_multiplication.brief.Fraction
+import Computability.IntegerMultiplication.Brief.Fraction
 
 namespace OAI
 namespace Computability

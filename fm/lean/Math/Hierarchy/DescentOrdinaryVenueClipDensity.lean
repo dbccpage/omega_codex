@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryVenueClip
-import hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentOrdinaryVenueClip
+import Hierarchy.DescentPackedChunkWork
 
 namespace OAI
 /-! # Occupancy of the ordinary venue pitches before and after the native gather -/

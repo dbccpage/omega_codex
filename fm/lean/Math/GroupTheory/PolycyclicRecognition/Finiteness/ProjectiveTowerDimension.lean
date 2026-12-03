@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.IntegralProjectiveTower
+import GroupTheory.PolycyclicRecognition.Finiteness.IntegralProjectiveTower
 
 namespace OAI
 

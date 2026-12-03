@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.LocalPeriodicGlobalization
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicGlobalization
 
 namespace OAI
 

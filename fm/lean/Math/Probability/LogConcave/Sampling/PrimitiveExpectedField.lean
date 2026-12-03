@@ -1,8 +1,8 @@
 import Mathlib
-import probability.log_concave.sampling.CenteringOutputLaw
-import probability.log_concave.numerics.DerivSetIntegral
-import probability.log_concave.sampling.TerminalMean
-import probability.log_concave.numerics.GradientBound
+import Probability.LogConcave.Sampling.CenteringOutputLaw
+import Probability.LogConcave.Numerics.DerivSetIntegral
+import Probability.LogConcave.Sampling.TerminalMean
+import Probability.LogConcave.Numerics.GradientBound
 
 namespace OAI
 

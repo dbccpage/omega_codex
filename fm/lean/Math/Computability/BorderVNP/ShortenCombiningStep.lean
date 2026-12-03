@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenAddressQuotient
-import computability.border_vnp.ShortenSeedIntervalsBundles
-import computability.border_vnp.ShortenEpochStep
+import Computability.BorderVNP.ShortenAddressQuotient
+import Computability.BorderVNP.ShortenSeedIntervalsBundles
+import Computability.BorderVNP.ShortenEpochStep
 
 /-!
 # The exact combining operation and its length estimate

@@ -1,8 +1,8 @@
 import Mathlib.Analysis.LocallyConvex.BalancedCoreHull
 import Mathlib.Analysis.Normed.Module.Seminorm.Basic
-import combinatorics.progressions.fourier.WeightedTranslationTwistedCentralFrequency
-import combinatorics.progressions.lattices.NativeIntegerAffinePullbackHom
-import combinatorics.progressions.lattices.ResidueStrideRebase
+import Combinatorics.Progressions.Fourier.WeightedTranslationTwistedCentralFrequency
+import Combinatorics.Progressions.Lattices.NativeIntegerAffinePullbackHom
+import Combinatorics.Progressions.Lattices.ResidueStrideRebase
 
 namespace OAI
 

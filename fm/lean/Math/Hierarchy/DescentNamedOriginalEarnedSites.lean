@@ -1,8 +1,8 @@
-import hierarchy.DescentFinalArgumentCapacity
-import hierarchy.DescentNormalizedTerminalArgumentOrigin
-import hierarchy.DescentTerminalFrozenPointerWords
-import hierarchy.DescentNamedEarnedSiteBanks
-import hierarchy.DescentNamedWideFlightHeight
+import Hierarchy.DescentFinalArgumentCapacity
+import Hierarchy.DescentNormalizedTerminalArgumentOrigin
+import Hierarchy.DescentTerminalFrozenPointerWords
+import Hierarchy.DescentNamedEarnedSiteBanks
+import Hierarchy.DescentNamedWideFlightHeight
 
 namespace OAI
 /-! # Original calibrated site receipt after the full paid preflight and native socket reads -/

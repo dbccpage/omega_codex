@@ -1,5 +1,5 @@
-import algebraic_geometry.group_schemes.CharacterEvaluation
-import algebraic_geometry.group_schemes.CharacterGenerators
+import AlgebraicGeometry.GroupSchemes.CharacterEvaluation
+import AlgebraicGeometry.GroupSchemes.CharacterGenerators
 
 /-! # Multiplicative Classification -/
 

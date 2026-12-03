@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.BatchedProjective
-import linear_algebra.finite_fourier.BatchedDictionary
-import linear_algebra.finite_fourier.BatchedTwoMinors
+import LinearAlgebra.FiniteFourier.BatchedProjective
+import LinearAlgebra.FiniteFourier.BatchedDictionary
+import LinearAlgebra.FiniteFourier.BatchedTwoMinors
 
 /-! # Descent of the sparse dictionary bound through successive row quotients -/
 

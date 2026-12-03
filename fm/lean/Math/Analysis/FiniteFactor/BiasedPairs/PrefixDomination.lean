@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.ReferenceOrdered
-import analysis.finite_factor.biased_pairs.Conull
+import Analysis.FiniteFactor.CrossedProduct.ReferenceOrdered
+import Analysis.FiniteFactor.BiasedPairs.Conull
 
 namespace OAI
 

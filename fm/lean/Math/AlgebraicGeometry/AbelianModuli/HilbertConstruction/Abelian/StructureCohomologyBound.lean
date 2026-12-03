@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.TwistCohomologyBound
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.FieldPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.TwistCohomologyBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.FieldPolynomial
 
 /-! # Structure Cohomology Bound -/
 

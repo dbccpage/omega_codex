@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.ChowToProjectiveChow
-import algebraic_geometry.divisors.line_bundles.point.CycleDimensionDecomposition
+import AlgebraicGeometry.Divisors.LineBundles.ChowToProjectiveChow
+import AlgebraicGeometry.Divisors.LineBundles.Point.CycleDimensionDecomposition
 
 /-! # Dimension Detection -/
 

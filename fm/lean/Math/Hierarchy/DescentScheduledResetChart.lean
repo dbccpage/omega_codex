@@ -1,6 +1,6 @@
-import hierarchy.DescentResetReceiverPitch
-import hierarchy.DescentResetEmissionPalette
-import hierarchy.DescentNextStagePitch
+import Hierarchy.DescentResetReceiverPitch
+import Hierarchy.DescentResetEmissionPalette
+import Hierarchy.DescentNextStagePitch
 
 namespace OAI
 /-! # Public reset locations and register pitches across consecutive dates -/

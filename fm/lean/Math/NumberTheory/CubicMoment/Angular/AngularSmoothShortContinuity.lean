@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularShortTupleMellin
-import number_theory.cubic_moment.estimates.SmoothShortContinuity
-import number_theory.cubic_moment.estimates.MellinMomentTransfer
+import NumberTheory.CubicMoment.Angular.AngularShortTupleMellin
+import NumberTheory.CubicMoment.Estimates.SmoothShortContinuity
+import NumberTheory.CubicMoment.Estimates.MellinMomentTransfer
 
 namespace OAI
 

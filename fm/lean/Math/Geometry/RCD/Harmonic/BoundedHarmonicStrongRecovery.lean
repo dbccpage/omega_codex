@@ -1,8 +1,8 @@
-import geometry.rcd.harmonic.BoundedHarmonicRecoveryStrong
-import geometry.rcd.harmonic.SmoothHarmonicModelCompactness
-import geometry.rcd.metric.EuclideanInteriorSmoothExtension
-import geometry.rcd.sobolev.SharpWeightedTestRecovery
-import geometry.rcd.sobolev.SmoothRecoveryGradientBound
+import Geometry.RCD.Harmonic.BoundedHarmonicRecoveryStrong
+import Geometry.RCD.Harmonic.SmoothHarmonicModelCompactness
+import Geometry.RCD.Metric.EuclideanInteriorSmoothExtension
+import Geometry.RCD.Sobolev.SharpWeightedTestRecovery
+import Geometry.RCD.Sobolev.SmoothRecoveryGradientBound
 
 namespace OAI
 

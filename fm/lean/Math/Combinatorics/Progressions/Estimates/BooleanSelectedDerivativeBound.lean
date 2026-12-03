@@ -1,10 +1,10 @@
-import combinatorics.progressions.estimates.BooleanMinorDimension
-import combinatorics.progressions.estimates.FiniteInversePerturbation
-import combinatorics.progressions.geometry.CutoffBoxImageComparison
-import combinatorics.progressions.geometry.ImageCoordinateDerivative
-import combinatorics.progressions.geometry.LocalCoordinateDivergence
-import combinatorics.progressions.linear.SelectedCoordinateMatrix
-import combinatorics.progressions.polynomial.PolynomialParameterContinuity
+import Combinatorics.Progressions.Estimates.BooleanMinorDimension
+import Combinatorics.Progressions.Estimates.FiniteInversePerturbation
+import Combinatorics.Progressions.Geometry.CutoffBoxImageComparison
+import Combinatorics.Progressions.Geometry.ImageCoordinateDerivative
+import Combinatorics.Progressions.Geometry.LocalCoordinateDivergence
+import Combinatorics.Progressions.Linear.SelectedCoordinateMatrix
+import Combinatorics.Progressions.Polynomial.PolynomialParameterContinuity
 
 namespace OAI
 

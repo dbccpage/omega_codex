@@ -1,7 +1,7 @@
-import computability.border_vnp.CellTeamBitDelivery
-import computability.border_vnp.CubeGroupDirectoryWords
-import computability.border_vnp.PackedCableColumns
-import computability.border_vnp.PackedBundleGroups
+import Computability.BorderVNP.CellTeamBitDelivery
+import Computability.BorderVNP.CubeGroupDirectoryWords
+import Computability.BorderVNP.PackedCableColumns
+import Computability.BorderVNP.PackedBundleGroups
 
 /-! # Physical split live-field and private-source charges on installed delivery words -/
 

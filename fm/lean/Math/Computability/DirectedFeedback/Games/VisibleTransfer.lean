@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.encoding.SelectedPolicies
+import Computability.DirectedFeedback.Encoding.SelectedPolicies
 
 namespace OAI
 

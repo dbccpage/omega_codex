@@ -1,8 +1,8 @@
-import number_theory.totient_asymptotic.WitnessAggregation
-import number_theory.totient_asymptotic.WitnessGrid
-import number_theory.totient_asymptotic.CubeBoundary
-import number_theory.totient_asymptotic.TailCofactor
-import number_theory.totient_asymptotic.CofactorGrowth
+import NumberTheory.TotientAsymptotic.WitnessAggregation
+import NumberTheory.TotientAsymptotic.WitnessGrid
+import NumberTheory.TotientAsymptotic.CubeBoundary
+import NumberTheory.TotientAsymptotic.TailCofactor
+import NumberTheory.TotientAsymptotic.CofactorGrowth
 
 namespace OAI
 

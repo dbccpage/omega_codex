@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.geometry.OrbitHalfspace
+import Topology.ArtinGroups.Geometry.OrbitHalfspace
 
 namespace OAI
 

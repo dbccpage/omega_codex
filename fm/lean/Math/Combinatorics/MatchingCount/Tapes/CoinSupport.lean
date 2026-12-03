@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.tapes.CoinAlphabet
-import combinatorics.matching_count.tapes.CoinStack
+import Combinatorics.MatchingCount.Tapes.CoinAlphabet
+import Combinatorics.MatchingCount.Tapes.CoinStack
 
 namespace OAI
 

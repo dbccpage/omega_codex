@@ -1,4 +1,4 @@
-import three_flat.ram.ProgramEncoding
+import ThreeFlat.RAM.ProgramEncoding
 
 namespace OAI
 /-! # Decoding a ROM row against a finite RAM instruction shape

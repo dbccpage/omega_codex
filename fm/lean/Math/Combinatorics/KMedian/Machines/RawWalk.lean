@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.expanders.PortWalk
-import combinatorics.k_median.machines.FiniteCases
-import combinatorics.k_median.machines.FiniteCoordinates
+import Combinatorics.KMedian.Expanders.PortWalk
+import Combinatorics.KMedian.Machines.FiniteCases
+import Combinatorics.KMedian.Machines.FiniteCoordinates
 
 namespace OAI
 

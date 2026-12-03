@@ -1,7 +1,7 @@
-import number_theory.siegel_zeros.characters.UnconditionalPrimeBias
-import number_theory.siegel_zeros.local_algebra.ParameterChoices
-import number_theory.siegel_zeros.local_algebra.SequenceParameters
-import number_theory.siegel_zeros.selection.EventualSelection
+import NumberTheory.SiegelZeros.Characters.UnconditionalPrimeBias
+import NumberTheory.SiegelZeros.LocalAlgebra.ParameterChoices
+import NumberTheory.SiegelZeros.LocalAlgebra.SequenceParameters
+import NumberTheory.SiegelZeros.Selection.EventualSelection
 
 namespace OAI
 

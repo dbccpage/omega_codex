@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedPhysicalCoveredDensity
+import Combinatorics.Progressions.Probability.AllocatedPhysicalCoveredDensity
 
 namespace OAI
 

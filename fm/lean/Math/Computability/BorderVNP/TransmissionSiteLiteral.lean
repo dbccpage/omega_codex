@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamSiteProcessor
-import computability.border_vnp.TeamContractionWires
-import computability.border_vnp.TransmissionInputEntry
+import Computability.BorderVNP.TeamSiteProcessor
+import Computability.BorderVNP.TeamContractionWires
+import Computability.BorderVNP.TransmissionInputEntry
 
 /-! # The physical literal of the signed processor, including distributed RAM advice -/
 

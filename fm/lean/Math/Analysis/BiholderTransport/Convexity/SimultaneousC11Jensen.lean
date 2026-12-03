@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.Taylor
-import analysis.biholder_transport.convexity.JensenMaximum
-import analysis.biholder_transport.volume.JensenNullPullback
-import analysis.biholder_transport.convexity.ModifiedEnvelopeRegularity
+import Analysis.BiholderTransport.Coordinates.Taylor
+import Analysis.BiholderTransport.Convexity.JensenMaximum
+import Analysis.BiholderTransport.Volume.JensenNullPullback
+import Analysis.BiholderTransport.Convexity.ModifiedEnvelopeRegularity
 
 namespace OAI
 

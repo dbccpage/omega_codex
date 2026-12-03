@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairSourceSupport
-import algebraic_geometry.hodge_conjecture.degree_two.PairSupportedCupIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairSourceSupport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PairSupportedCupIso
 
 /-! # Source Supported Thom Iso -/
 

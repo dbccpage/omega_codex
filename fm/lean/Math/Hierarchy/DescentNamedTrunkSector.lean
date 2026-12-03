@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedStemSector
-import hierarchy.DescentReachedCalendarTrunk
+import Hierarchy.DescentNamedStemSector
+import Hierarchy.DescentReachedCalendarTrunk
 
 namespace OAI
 /-! # The trunk header in the paired rank sheet -/

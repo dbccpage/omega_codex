@@ -1,10 +1,10 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.WeilReindexQuadratic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.WeilReindexLinear
-import algebraic_geometry.hodge_conjecture.hecke_cycles.WeilReindexFourier
-import algebraic_geometry.hodge_conjecture.hecke_cycles.WeilReindexNormalization
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.WeilData
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.OscillatorReindex
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.CoverFields
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.WeilReindexQuadratic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.WeilReindexLinear
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.WeilReindexFourier
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.WeilReindexNormalization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.WeilData
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.OscillatorReindex
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.CoverFields
 
 /-! # Weil Reindex Bare -/
 

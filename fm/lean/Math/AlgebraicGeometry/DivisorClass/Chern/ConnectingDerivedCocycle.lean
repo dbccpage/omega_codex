@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.ConnectingConeBoundary
+import AlgebraicGeometry.DivisorClass.Chern.ConnectingConeBoundary
 import Mathlib.Algebra.Homology.DerivedCategory.ShortExact
 
 /-! # Connecting Derived Cocycle -/

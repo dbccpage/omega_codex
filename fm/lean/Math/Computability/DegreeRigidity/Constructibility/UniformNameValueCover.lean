@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.NameValueCover
+import Computability.DegreeRigidity.SetModels.NameValueCover
 
 namespace OAI
 

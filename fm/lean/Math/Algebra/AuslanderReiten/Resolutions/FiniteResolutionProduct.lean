@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.duality.FiniteStableResolutionIso
-import algebra.auslander_reiten.fibers.FiniteEvaluatedFiber
+import Algebra.AuslanderReiten.Duality.FiniteStableResolutionIso
+import Algebra.AuslanderReiten.Fibers.FiniteEvaluatedFiber
 import Mathlib.CategoryTheory.Preadditive.Biproducts
 
 namespace OAI

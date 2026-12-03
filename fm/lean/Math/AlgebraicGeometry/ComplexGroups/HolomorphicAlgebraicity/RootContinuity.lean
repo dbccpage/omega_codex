@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.MonicRoots
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ContourRemainderAt
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.MonicRoots
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ContourRemainderAt
 
 /-! # Root Continuity -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.CoarsePlateFilter
+import MeasureTheory.Falconer.Radial.CoarsePlateFilter
 
 namespace OAI
 

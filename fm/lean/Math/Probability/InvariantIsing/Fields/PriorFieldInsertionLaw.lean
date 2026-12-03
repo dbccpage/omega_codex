@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorFieldDerivativeLaw
-import probability.invariant_ising.fields.PriorTemperatureCGF
+import Probability.InvariantIsing.Arrays.TensorFieldDerivativeLaw
+import Probability.InvariantIsing.Fields.PriorTemperatureCGF
 
 namespace OAI
 

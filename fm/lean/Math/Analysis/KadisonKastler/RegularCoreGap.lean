@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularCoreCommutant
-import analysis.kadison_kastler.AbelianActionStability
+import Analysis.KadisonKastler.RegularCoreCommutant
+import Analysis.KadisonKastler.AbelianActionStability
 
 namespace OAI
 

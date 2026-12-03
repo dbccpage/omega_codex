@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cavity.CavityFullLog
-import probability.perceptron.cavity.CavityGaussianTransport
-import probability.perceptron.cascade.CascadeConstant
+import Probability.Perceptron.Cavity.CavityFullLog
+import Probability.Perceptron.Cavity.CavityGaussianTransport
+import Probability.Perceptron.Cascade.CascadeConstant
 
 namespace OAI
 

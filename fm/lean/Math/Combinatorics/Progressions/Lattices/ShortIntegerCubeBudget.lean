@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.FourierLawTransport
-import combinatorics.progressions.polynomial.CommonPolynomialScale
+import Combinatorics.Progressions.Fourier.FourierLawTransport
+import Combinatorics.Progressions.Polynomial.CommonPolynomialScale
 
 namespace OAI
 

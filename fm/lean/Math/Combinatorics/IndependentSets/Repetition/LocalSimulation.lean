@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.Scalar
-import combinatorics.independent_sets.repetition.CoordinateCompletion
+import Combinatorics.IndependentSets.Repetition.Scalar
+import Combinatorics.IndependentSets.Repetition.CoordinateCompletion
 
 namespace OAI
 

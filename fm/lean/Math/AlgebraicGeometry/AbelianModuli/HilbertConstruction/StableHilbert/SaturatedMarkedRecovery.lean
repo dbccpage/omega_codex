@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.SaturatedRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.MarkedPointRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.SaturatedRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.MarkedPointRecovery
 
 /-! # Saturated Marked Recovery -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.TruncatedRenormalizedHeightIdentity
-import analysis.riesz_rectifiability.limits.ComplexInteriorCutoffLimit
-import analysis.riesz_rectifiability.rigidity.FractionalTruncatedHeightLimit
+import Analysis.RieszRectifiability.Rigidity.TruncatedRenormalizedHeightIdentity
+import Analysis.RieszRectifiability.Limits.ComplexInteriorCutoffLimit
+import Analysis.RieszRectifiability.Rigidity.FractionalTruncatedHeightLimit
 
 namespace OAI
 

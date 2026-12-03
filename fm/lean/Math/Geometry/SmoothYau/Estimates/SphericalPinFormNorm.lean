@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.SourceSignBox
-import geometry.smooth_yau.spectrum.PinnedMetricContinuousSmoothFamily
-import geometry.smooth_yau.spectrum.ProductFrequencyTop
+import Geometry.SmoothYau.Smoothness.SourceSignBox
+import Geometry.SmoothYau.Spectrum.PinnedMetricContinuousSmoothFamily
+import Geometry.SmoothYau.Spectrum.ProductFrequencyTop
 
 namespace OAI
 

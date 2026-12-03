@@ -1,7 +1,7 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.quotient.QuotientStable
-import analysis.kaplansky.quotient.TracePullback
-import analysis.kaplansky.quotient.Extraction
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Quotient.QuotientStable
+import Analysis.Kaplansky.Quotient.TracePullback
+import Analysis.Kaplansky.Quotient.Extraction
 
 namespace OAI
 

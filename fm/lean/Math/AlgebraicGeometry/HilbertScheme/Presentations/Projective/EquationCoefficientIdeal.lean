@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.SectionCoefficientIdeal
-import algebraic_geometry.hilbert_scheme.presentations.projective.FamilyCoordinateBound
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.SectionCoefficientIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.FamilyCoordinateBound
 
 /-! # Equation Coefficient Ideal -/
 

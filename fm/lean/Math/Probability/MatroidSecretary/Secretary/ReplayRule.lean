@@ -1,6 +1,6 @@
-import probability.matroid_secretary.secretary.Model
-import probability.matroid_secretary.secretary.Observation
-import probability.matroid_secretary.secretary.Replay
+import Probability.MatroidSecretary.Secretary.Model
+import Probability.MatroidSecretary.Secretary.Observation
+import Probability.MatroidSecretary.Secretary.Replay
 
 namespace OAI
 

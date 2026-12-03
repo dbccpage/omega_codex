@@ -1,4 +1,4 @@
-import linear_algebra.hadamard.CubeFibers
+import LinearAlgebra.Hadamard.CubeFibers
 
 namespace OAI
 

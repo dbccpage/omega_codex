@@ -1,4 +1,4 @@
-import hierarchy.DescentOriginalPublicOperandBoard
+import Hierarchy.DescentOriginalPublicOperandBoard
 
 namespace OAI
 namespace Hierarchy.DescentResetPublicOperandBook.Config

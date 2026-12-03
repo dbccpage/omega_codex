@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.ModFiveLowZeros
-import number_theory.two_point.fourier.ModFiveZeroCount
+import NumberTheory.TwoPoint.Fourier.ModFiveLowZeros
+import NumberTheory.TwoPoint.Fourier.ModFiveZeroCount
 
 namespace OAI
 

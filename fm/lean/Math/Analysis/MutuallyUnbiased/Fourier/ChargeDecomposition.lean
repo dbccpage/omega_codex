@@ -1,7 +1,7 @@
 import Mathlib.Data.Multiset.Replicate
 import Mathlib.Data.Multiset.AddSub
 import Lean.Elab.Tactic.Omega
-import analysis.mutually_unbiased.matrix.Hadamard
+import Analysis.MutuallyUnbiased.Matrix.Hadamard
 
 namespace OAI
 

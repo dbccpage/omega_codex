@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMSumScores
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMSumScores
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Allowed opcodes of the native sum-and-threshold scan -/

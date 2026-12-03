@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.evaluation.EvaluatedBaseQuotient
+import Algebra.AuslanderReiten.Evaluation.EvaluatedBaseQuotient
 import Mathlib.Algebra.Homology.Single
 
 namespace OAI

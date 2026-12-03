@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.UnitCyclicBounds
-import number_theory.jacobsthal.primes.PrimePowerGrowth
+import NumberTheory.Jacobsthal.Estimates.UnitCyclicBounds
+import NumberTheory.Jacobsthal.Primes.PrimePowerGrowth
 
 namespace OAI
 

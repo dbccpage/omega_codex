@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.ManifoldHolomorphicStalk
-import algebraic_geometry.comparison.betti.holomorphic.StructureMorphism
+import AlgebraicGeometry.Comparison.Betti.ManifoldHolomorphicStalk
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.StructureMorphism
 
 /-! # Concrete Holomorphic Stalk Map -/
 

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.calculus.QuotientLowBounds
-import geometry.isometric_immersion.darboux.ActualDriftCoefficients
+import Geometry.IsometricImmersion.Calculus.QuotientLowBounds
+import Geometry.IsometricImmersion.Darboux.ActualDriftCoefficients
 
 namespace OAI
 

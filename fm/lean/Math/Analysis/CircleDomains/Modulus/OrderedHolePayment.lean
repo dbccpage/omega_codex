@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.OpenGapPayment
-import analysis.circle_domains.selection.FiniteLineGaps
+import Analysis.CircleDomains.Modulus.OpenGapPayment
+import Analysis.CircleDomains.Selection.FiniteLineGaps
 
 namespace OAI
 

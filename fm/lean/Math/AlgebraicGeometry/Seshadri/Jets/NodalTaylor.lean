@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.jets.LocalQuotients
-import algebraic_geometry.seshadri.nodal.NodalIntersection
+import AlgebraicGeometry.Seshadri.Jets.LocalQuotients
+import AlgebraicGeometry.Seshadri.Nodal.NodalIntersection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.AffineObstructionFlatness
-import algebraic_geometry.hilbert_scheme.presentations.affine.ChartPresentation
-import algebraic_geometry.hilbert_scheme.presentations.projective.Properness
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.AffineObstructionFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.ChartPresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Properness
 
 /-! # Chart Obstruction Flatness -/
 

@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedPacketAtom
-import hierarchy.ProbeFixedNativeBoards
-import hierarchy.ProbeStripSizeGuard
+import Hierarchy.ProbeFixedPacketAtom
+import Hierarchy.ProbeFixedNativeBoards
+import Hierarchy.ProbeStripSizeGuard
 
 namespace OAI
 /-! # Literal payload and purchase strip capacities on the calibrated native boards -/

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.GateSemantics
+import Computability.QuantumFactoring.GateSemantics
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.ConcreteMatrixTower
-import analysis.bounded_hochschild.MatrixSystems
+import Analysis.KadisonSimilarity.Tracial.ConcreteMatrixTower
+import Analysis.BoundedHochschild.MatrixSystems
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.GlobalSupportPurity
-import algebraic_geometry.complex_points.analytic.RegularLocusComplement
+import AlgebraicGeometry.CycleClass.Geometric.GlobalSupportPurity
+import AlgebraicGeometry.ComplexPoints.Analytic.RegularLocusComplement
 import Mathlib.Topology.LocalAtTarget
 import Mathlib.Topology.Metrizable.Basic
 

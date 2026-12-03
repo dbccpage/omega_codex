@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.InitialCharacterStatisticScale
-import number_theory.ostmann.characters.InitialCharacterStatisticScaleGeometry
+import NumberTheory.Ostmann.Characters.InitialCharacterStatisticScale
+import NumberTheory.Ostmann.Characters.InitialCharacterStatisticScaleGeometry
 
 namespace OAI
 

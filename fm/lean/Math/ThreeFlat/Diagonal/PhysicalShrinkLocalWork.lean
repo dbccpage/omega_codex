@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalShrinkElectedPrice
-import three_flat.diagonal.PhysicalShrinkAssembly
-import three_flat.diagonal.ShrinkTableOrdinal
+import ThreeFlat.Diagonal.PhysicalShrinkElectedPrice
+import ThreeFlat.Diagonal.PhysicalShrinkAssembly
+import ThreeFlat.Diagonal.ShrinkTableOrdinal
 
 namespace OAI
 /-! # Typed fresh cost of the canonical binary shrink -/

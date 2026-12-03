@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.evaluation.CanonicalRegularEndpoint
-import algebra.auslander_reiten.tensor.EnvelopingEvaluationCoefficient
+import Algebra.AuslanderReiten.Evaluation.CanonicalRegularEndpoint
+import Algebra.AuslanderReiten.Tensor.EnvelopingEvaluationCoefficient
 
 namespace OAI
 

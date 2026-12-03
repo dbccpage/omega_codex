@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.GramCounting
-import analysis.free_words.WeightedInverse
+import Analysis.FreeWords.GramCounting
+import Analysis.FreeWords.WeightedInverse
 
 namespace OAI
 

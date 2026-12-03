@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.LatticeGaussianDilation
+import Combinatorics.Progressions.Lattices.LatticeGaussianDilation
 
 namespace OAI
 

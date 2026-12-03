@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.TM0FiniteTable
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.TM0FiniteTable
 
 namespace OAI
 

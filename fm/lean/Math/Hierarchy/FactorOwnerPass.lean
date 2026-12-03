@@ -1,5 +1,5 @@
-import hierarchy.FactorPrefixOwner
-import hierarchy.FactorBucketPass
+import Hierarchy.FactorPrefixOwner
+import Hierarchy.FactorBucketPass
 
 namespace OAI
 /-! # The actual native owner table in physical factor order -/

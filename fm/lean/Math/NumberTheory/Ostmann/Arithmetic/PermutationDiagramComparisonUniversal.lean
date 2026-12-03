@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.PermutationDiagramComparison
+import NumberTheory.Ostmann.Arithmetic.PermutationDiagramComparison
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.euclidean_ramsey.NineGeometry
-import combinatorics.euclidean_ramsey.NineField
-import combinatorics.euclidean_ramsey.NineRationalDeterminant
-import combinatorics.euclidean_ramsey.NineLinearObstruction
+import Combinatorics.EuclideanRamsey.NineGeometry
+import Combinatorics.EuclideanRamsey.NineField
+import Combinatorics.EuclideanRamsey.NineRationalDeterminant
+import Combinatorics.EuclideanRamsey.NineLinearObstruction
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

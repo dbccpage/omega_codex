@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzCompactContinuity
-import mathematical_physics.defocusing_nls.linear.SchwartzSamplingContinuity
-import mathematical_physics.defocusing_nls.nonlinear.CutoffResidualSampling
-import mathematical_physics.defocusing_nls.linear.SchwartzDyadicCutoff
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzCompactContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzSamplingContinuity
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffResidualSampling
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzDyadicCutoff
 
 namespace OAI
 

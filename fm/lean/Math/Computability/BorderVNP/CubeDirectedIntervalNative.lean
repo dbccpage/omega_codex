@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeLabelNative
-import computability.border_vnp.CubeDirectedIntervalTables
-import computability.border_vnp.CubeDirectedIntervalPrepare
+import Computability.BorderVNP.CubeLabelNative
+import Computability.BorderVNP.CubeDirectedIntervalTables
+import Computability.BorderVNP.CubeDirectedIntervalPrepare
 
 /-! # From the native label chooser to the physical directed cable intervals
 

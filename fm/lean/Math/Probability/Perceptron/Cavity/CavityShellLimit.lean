@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.CavityDisintegration
+import Probability.Perceptron.Cavity.CavityDisintegration
 
 namespace OAI
 

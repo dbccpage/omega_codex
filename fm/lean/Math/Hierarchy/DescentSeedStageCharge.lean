@@ -1,5 +1,5 @@
-import hierarchy.DescentStageLedger
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentStageLedger
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # A single initial charge at the original group's true zero-date price -/

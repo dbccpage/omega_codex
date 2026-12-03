@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProfileUniformIterationBudget
-import measure_theory.falconer.incidence.BlockCellPower
+import MeasureTheory.Falconer.Recursion.ProfileUniformIterationBudget
+import MeasureTheory.Falconer.Incidence.BlockCellPower
 
 namespace OAI
 

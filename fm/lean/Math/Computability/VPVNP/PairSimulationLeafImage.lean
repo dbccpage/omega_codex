@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationLeafFront
-import computability.vpvnp.PairSimulationLeafBootHandoff
-import computability.vpvnp.PairSimulationRouteBank
+import Computability.VPVNP.PairSimulationLeafFront
+import Computability.VPVNP.PairSimulationLeafBootHandoff
+import Computability.VPVNP.PairSimulationRouteBank
 
 /-!
 # Native instruction image of a descriptor leaf

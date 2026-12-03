@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionLimitEmbedding
-import analysis.riesz_rectifiability.restart.ActiveRegionChartLift
+import Analysis.RieszRectifiability.Restart.ActiveRegionLimitEmbedding
+import Analysis.RieszRectifiability.Restart.ActiveRegionChartLift
 
 namespace OAI
 

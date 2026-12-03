@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.blowup.ChartSpecifiedMap
-import algebraic_geometry.resolution.blowups.smooth.DifferentialMap
+import AlgebraicGeometry.Resolution.Blowups.Blowup.ChartSpecifiedMap
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialMap
 
 /-! # Specified Blowup Chart Point -/
 

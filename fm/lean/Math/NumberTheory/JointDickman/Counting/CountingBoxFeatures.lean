@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CountingTensorProfile
+import NumberTheory.JointDickman.Counting.CountingTensorProfile
 
 namespace OAI
 

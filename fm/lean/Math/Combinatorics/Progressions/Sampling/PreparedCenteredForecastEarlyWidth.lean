@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PreparedCenteredModelMarginalData
-import combinatorics.progressions.sampling.ActualFixedSpatialCenteredForecastModel
+import Combinatorics.Progressions.Estimates.PreparedCenteredModelMarginalData
+import Combinatorics.Progressions.Sampling.ActualFixedSpatialCenteredForecastModel
 
 namespace OAI
 

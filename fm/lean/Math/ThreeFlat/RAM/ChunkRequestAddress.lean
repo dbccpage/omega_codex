@@ -1,4 +1,4 @@
-import three_flat.ram.ChunkRequestCursor
+import ThreeFlat.RAM.ChunkRequestCursor
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
 

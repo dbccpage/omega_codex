@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.PositiveQuadraticUniformBound
+import NumberTheory.Ostmann.QuadraticCenter.PositiveQuadraticUniformBound
 
 namespace OAI
 

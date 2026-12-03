@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CompactnessWeight
-import analysis.riesz_rectifiability.kernel.TailBounds
+import Analysis.RieszRectifiability.Limits.CompactnessWeight
+import Analysis.RieszRectifiability.Kernel.TailBounds
 
 namespace OAI
 

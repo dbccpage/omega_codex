@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialPhaseSpectralMode
-import mathematical_physics.defocusing_nls.profile.RadialTimeSpectralMode
-import mathematical_physics.defocusing_nls.profile.RadialTranslationSpectralMode
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPhaseSpectralMode
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTimeSpectralMode
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTranslationSpectralMode
 
 namespace OAI
 

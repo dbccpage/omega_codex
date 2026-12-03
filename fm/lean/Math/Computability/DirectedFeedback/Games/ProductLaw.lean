@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.probability.RepeatedGameBounds
+import Computability.DirectedFeedback.Probability.RepeatedGameBounds
 
 namespace OAI
 

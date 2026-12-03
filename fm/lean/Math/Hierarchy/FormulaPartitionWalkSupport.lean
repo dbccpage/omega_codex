@@ -1,5 +1,5 @@
-import hierarchy.FormulaPartitionWalkFactors
-import hierarchy.FormulaPartitionCount
+import Hierarchy.FormulaPartitionWalkFactors
+import Hierarchy.FormulaPartitionCount
 
 namespace OAI
 /-! # Restricting marked-walk sums to the admissible halving partitions -/

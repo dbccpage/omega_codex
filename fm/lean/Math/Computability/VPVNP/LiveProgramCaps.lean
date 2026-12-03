@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveProgram
-import computability.vpvnp.LiveOutsideBudget
+import Computability.VPVNP.LiveProgram
+import Computability.VPVNP.LiveOutsideBudget
 
 /-!
 # Combining the auxiliary pair charge with the outer live program

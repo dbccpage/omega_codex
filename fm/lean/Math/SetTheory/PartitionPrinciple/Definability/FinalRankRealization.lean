@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundGeometry
+import SetTheory.PartitionPrinciple.Geometry.GroundGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.third.Subtract
-import analysis.pde.elliptic.boundary.fourth.Tensor
+import Analysis.PDE.Elliptic.Boundary.Third.Subtract
+import Analysis.PDE.Elliptic.Boundary.Fourth.Tensor
 
 noncomputable section
 namespace OAI.Analysis.PDE.Elliptic

@@ -1,7 +1,7 @@
-import probability.sle.loewner.ActualDiskGrowth
-import probability.sle.gauge.GaugeTraceDischarge
-import probability.sle.multipoint.MultipointOrdinaryProbability
-import probability.sle.mass.CanonicalMassConstruction
+import Probability.SLE.Loewner.ActualDiskGrowth
+import Probability.SLE.Gauge.GaugeTraceDischarge
+import Probability.SLE.Multipoint.MultipointOrdinaryProbability
+import Probability.SLE.Mass.CanonicalMassConstruction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log.TotalOrderArray
+import Algorithms.SubexponentialSAT.SqrtLog.TotalOrderArray
 import Mathlib.Algebra.Ring.InjSurj
 
 /-!

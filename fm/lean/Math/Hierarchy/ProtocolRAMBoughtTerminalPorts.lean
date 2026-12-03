@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPricedMarketFrame
-import hierarchy.ProtocolRAMBoughtTerminal
+import Hierarchy.ProtocolRAMPricedMarketFrame
+import Hierarchy.ProtocolRAMBoughtTerminal
 
 namespace OAI
 /-! # The final calendar memory contains each outer event's actual DFS paths -/

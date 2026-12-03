@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.rough.packet.DescendedSlice
+import Analysis.Fourier.WavePackets.Rough.Packet.DescendedSlice
 
 noncomputable section
 open Set Filter Module

@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.CenterBandReindex
-import number_theory.two_point.bounds.NonrawRoughData
+import NumberTheory.TwoPoint.Bounds.CenterBandReindex
+import NumberTheory.TwoPoint.Bounds.NonrawRoughData
 import Mathlib.Data.Nat.GCD.BigOperators
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.HilbertCutoffDerivative
+import Analysis.LipschitzHilbert.Fourier.HilbertCutoffDerivative
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 namespace OAI

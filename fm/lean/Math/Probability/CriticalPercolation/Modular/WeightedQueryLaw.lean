@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.product_measure.BitMeasure
-import probability.critical_percolation.modular.WeightedQuery
-import probability.critical_percolation.modular.WeightedIntegralBand
+import Probability.CriticalPercolation.ProductMeasure.BitMeasure
+import Probability.CriticalPercolation.Modular.WeightedQuery
+import Probability.CriticalPercolation.Modular.WeightedIntegralBand
 
 namespace OAI
 

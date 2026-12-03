@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.IntrinsicSchemeLevelRigidity
-import arithmetic_geometry.descent.cm_variety.CanonicalIdentity
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicSchemeLevelRigidity
+import ArithmeticGeometry.Descent.CMVariety.CanonicalIdentity
 
 /-! # Intrinsic Base Level Rigidity -/
 

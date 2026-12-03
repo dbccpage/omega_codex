@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.BoundedMeasurableField
-import analysis.kadison_similarity.representation.VectorL2Representation
+import Analysis.KadisonSimilarity.Representation.BoundedMeasurableField
+import Analysis.KadisonSimilarity.Representation.VectorL2Representation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.polynomial.ComplexPrefixSeparationPolynomialStage
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPrefixSeparationPolynomialStage
 
 namespace OAI
 

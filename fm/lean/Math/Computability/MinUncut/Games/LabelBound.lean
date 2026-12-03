@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.games.Basic
+import Computability.MinUncut.Games.Basic
 
 namespace OAI
 

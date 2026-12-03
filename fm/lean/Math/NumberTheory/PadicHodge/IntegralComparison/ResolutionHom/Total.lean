@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.resolution_hom.InjectiveRow
-import number_theory.padic_hodge.integral_comparison.module.HorizontalTotal
-import number_theory.padic_hodge.integral_comparison.InjectiveSectionCohomology
+import NumberTheory.PadicHodge.IntegralComparison.ResolutionHom.InjectiveRow
+import NumberTheory.PadicHodge.IntegralComparison.Module.HorizontalTotal
+import NumberTheory.PadicHodge.IntegralComparison.InjectiveSectionCohomology
 
 /-! # Total -/
 

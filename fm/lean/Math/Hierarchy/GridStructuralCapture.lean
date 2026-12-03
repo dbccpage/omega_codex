@@ -1,6 +1,6 @@
-import hierarchy.GridStructuralHeader
-import hierarchy.GridSelfHeader
-import three_flat.diagonal.NavigationTerminalWindow
+import Hierarchy.GridStructuralHeader
+import Hierarchy.GridSelfHeader
+import ThreeFlat.Diagonal.NavigationTerminalWindow
 
 namespace OAI
 /-! # Public directory words and the selector in the controller input -/

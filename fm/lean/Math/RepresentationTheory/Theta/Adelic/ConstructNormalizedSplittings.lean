@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.UniformUnramifiedSplitting
-import representation_theory.theta.adelic.AllPlacesLocalSplitting
+import RepresentationTheory.Theta.Adelic.UniformUnramifiedSplitting
+import RepresentationTheory.Theta.Adelic.AllPlacesLocalSplitting
 
 /-! # Construct Normalized Splittings -/
 

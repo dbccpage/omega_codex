@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.PacketAngularModel
-import analysis.lipschitz_hilbert.estimates.IntegerSlopeMultiplicity
+import Analysis.LipschitzHilbert.Phase.PacketAngularModel
+import Analysis.LipschitzHilbert.Estimates.IntegerSlopeMultiplicity
 
 namespace OAI
 

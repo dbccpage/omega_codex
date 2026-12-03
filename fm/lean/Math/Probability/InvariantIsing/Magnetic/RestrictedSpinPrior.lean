@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedSpinBias
-import probability.invariant_ising.fields.PriorSpinLeafConditioning
+import Probability.InvariantIsing.Magnetic.RestrictedSpinBias
+import Probability.InvariantIsing.Fields.PriorSpinLeafConditioning
 
 namespace OAI
 

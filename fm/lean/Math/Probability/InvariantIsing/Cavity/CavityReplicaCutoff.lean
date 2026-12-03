@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCutoffTests
-import probability.invariant_ising.cavity.CavityDisorderMean
+import Probability.InvariantIsing.Cavity.CavityCutoffTests
+import Probability.InvariantIsing.Cavity.CavityDisorderMean
 
 namespace OAI
 

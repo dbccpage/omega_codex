@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CanonicalNilpotentLogarithm
+import GroupTheory.PolycyclicRecognition.Algebra.CanonicalNilpotentLogarithm
 import Mathlib.Algebra.Polynomial.Smeval
 
 namespace OAI

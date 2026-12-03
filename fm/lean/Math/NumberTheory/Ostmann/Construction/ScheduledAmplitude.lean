@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialScheduledAmplitude
-import number_theory.ostmann.zero_density.CompletedCompensationPrior
+import NumberTheory.Ostmann.Construction.InitialScheduledAmplitude
+import NumberTheory.Ostmann.ZeroDensity.CompletedCompensationPrior
 
 namespace OAI
 

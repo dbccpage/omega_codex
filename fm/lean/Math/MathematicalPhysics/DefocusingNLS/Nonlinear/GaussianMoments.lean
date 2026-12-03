@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.FiniteGaussian
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FiniteGaussian
 import Mathlib.Probability.Moments.Variance
 
 namespace OAI

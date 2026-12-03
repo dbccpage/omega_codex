@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Normalization
+import Analysis.PDE.Schauder.Calculus.Schauder.Normalization
 import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
 
 /-! Elliptic normalization that preserves a prescribed flat boundary.  The

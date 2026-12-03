@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ConvexGradientBound
-import analysis.affine_bernstein.OrthantGeometry
+import Analysis.AffineBernstein.ConvexGradientBound
+import Analysis.AffineBernstein.OrthantGeometry
 
 namespace OAI
 

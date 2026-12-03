@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.AbsoluteLinearCoordinateAction
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.BaseMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProjectiveBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.AbsoluteLinearCoordinateAction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.BaseMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProjectiveBaseChange
 
 /-! # Section Linear Coordinate Action -/
 

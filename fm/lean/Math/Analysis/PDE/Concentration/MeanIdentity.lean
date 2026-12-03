@@ -1,4 +1,4 @@
-import analysis.pde.concentration.MeanKernel
+import Analysis.PDE.Concentration.MeanKernel
 
 namespace OAI.Analysis.PDE.Concentration
 

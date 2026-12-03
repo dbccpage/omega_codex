@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedAffineRecenteredSource
+import Combinatorics.Progressions.Lattices.AllocatedAffineRecenteredSource
 
 namespace OAI
 

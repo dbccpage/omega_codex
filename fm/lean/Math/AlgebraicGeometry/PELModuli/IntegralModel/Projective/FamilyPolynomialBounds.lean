@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.NoetherianHilbertPolynomialBounds
-import algebraic_geometry.pel_moduli.integral_model.projective.FieldBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.NoetherianHilbertPolynomialBounds
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.FieldBaseChange
 
 /-! # Family Polynomial Bounds -/
 

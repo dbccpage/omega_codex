@@ -1,4 +1,4 @@
-import measure_theory.falconer.DistanceSet
+import MeasureTheory.Falconer.DistanceSet
 import Mathlib.MeasureTheory.Measure.Prod
 import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.LocalTruncation
-import algebraic_geometry.resolution.blowups.PolynomialMultiplicativeOrder
+import AlgebraicGeometry.Resolution.Blowups.Etale.LocalTruncation
+import AlgebraicGeometry.Resolution.Blowups.PolynomialMultiplicativeOrder
 
 /-! # Multiplicative Order -/
 

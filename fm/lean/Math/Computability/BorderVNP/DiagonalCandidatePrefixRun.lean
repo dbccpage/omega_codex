@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalOwnedPrefixAssembly
-import computability.border_vnp.DiagonalFrozenCutHeader
+import Computability.BorderVNP.DiagonalOwnedPrefixAssembly
+import Computability.BorderVNP.DiagonalFrozenCutHeader
 
 /-! # Finishing the original positive prefix from a returned candidate’s frozen controls -/
 

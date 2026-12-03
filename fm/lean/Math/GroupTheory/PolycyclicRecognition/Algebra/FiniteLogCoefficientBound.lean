@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.FiniteExponentialLogarithm
-import group_theory.polycyclic_recognition.algebra.WordPowerCoefficientBound
+import GroupTheory.PolycyclicRecognition.Geometry.FiniteExponentialLogarithm
+import GroupTheory.PolycyclicRecognition.Algebra.WordPowerCoefficientBound
 import Mathlib.Data.Nat.Choose.Sum
 import Mathlib.Algebra.Order.Field.Basic
 

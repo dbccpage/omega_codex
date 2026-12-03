@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningNegativeErrorLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningActionLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningOuterNegative
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningNegativeErrorLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningActionLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningOuterNegative
 
 namespace OAI
 

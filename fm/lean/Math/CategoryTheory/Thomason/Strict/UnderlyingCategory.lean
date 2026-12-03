@@ -1,7 +1,7 @@
-import category_theory.thomason.simplicial.FaceSimplexLift
-import category_theory.thomason.strict.StrictCompositeListReplacement
-import category_theory.thomason.strict.StrictIsomorphisms
-import category_theory.thomason.transfer.WeakFactorizationRecognition
+import CategoryTheory.Thomason.Simplicial.FaceSimplexLift
+import CategoryTheory.Thomason.Strict.StrictCompositeListReplacement
+import CategoryTheory.Thomason.Strict.StrictIsomorphisms
+import CategoryTheory.Thomason.Transfer.WeakFactorizationRecognition
 import Mathlib.AlgebraicTopology.SimplicialSet.SubcomplexColimits
 import Mathlib.CategoryTheory.Category.Cat
 import Mathlib.CategoryTheory.Comma.Over.Basic

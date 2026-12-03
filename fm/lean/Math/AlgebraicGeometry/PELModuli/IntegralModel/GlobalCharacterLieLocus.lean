@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.SchemeCharacterLieLocus
-import algebraic_geometry.pel_moduli.integral_model.reduced.LocusGluing
+import AlgebraicGeometry.PELModuli.IntegralModel.SchemeCharacterLieLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.LocusGluing
 
 /-! # Global Character Lie Locus -/
 

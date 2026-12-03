@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.point.SupportResidue
-import algebraic_geometry.divisors.line_bundles.DVRResidueNaturality
-import algebraic_geometry.divisors.line_bundles.DimensionChow
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportResidue
+import AlgebraicGeometry.Divisors.LineBundles.DVRResidueNaturality
+import AlgebraicGeometry.Divisors.LineBundles.DimensionChow
 
 /-! # Residue Function -/
 

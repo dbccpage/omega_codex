@@ -1,9 +1,9 @@
 import Mathlib
-import computability.quantum_factoring.ChildQueueBounds
-import computability.quantum_factoring.VerifiedTreeBounds
-import computability.quantum_factoring.TreeQuarterPhysical
-import computability.quantum_factoring.QuarterConstantResources
-import computability.quantum_factoring.NodePreparationPolynomial
+import Computability.QuantumFactoring.ChildQueueBounds
+import Computability.QuantumFactoring.VerifiedTreeBounds
+import Computability.QuantumFactoring.TreeQuarterPhysical
+import Computability.QuantumFactoring.QuarterConstantResources
+import Computability.QuantumFactoring.NodePreparationPolynomial
 
 namespace OAI
 

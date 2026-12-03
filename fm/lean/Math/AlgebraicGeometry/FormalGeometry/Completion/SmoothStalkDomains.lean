@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.SmoothLocalDomains
+import AlgebraicGeometry.FormalGeometry.Completion.SmoothLocalDomains
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Smooth Stalk Domains -/

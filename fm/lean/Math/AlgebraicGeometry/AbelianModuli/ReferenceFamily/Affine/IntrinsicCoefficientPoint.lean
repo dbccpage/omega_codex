@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.SelfLiftDerivations
-import algebraic_geometry.abelian_moduli.reference_family.constructed.IdentityConormal
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.SelfLiftDerivations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.IdentityConormal
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
 
 /-! # Intrinsic Coefficient Point -/
 

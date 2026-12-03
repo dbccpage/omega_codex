@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.EquivariantLangTransversal
-import group_theory.polycyclic_recognition.algebra.PolynomialInnerUnipotence
+import GroupTheory.PolycyclicRecognition.Algebra.EquivariantLangTransversal
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialInnerUnipotence
 
 namespace OAI
 

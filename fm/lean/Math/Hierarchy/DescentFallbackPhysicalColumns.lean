@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPublicOperandBook
-import hierarchy.DescentFallbackOperandShape
-import hierarchy.DescentFallbackFlatRead
+import Hierarchy.DescentResetPublicOperandBook
+import Hierarchy.DescentFallbackOperandShape
+import Hierarchy.DescentFallbackFlatRead
 
 namespace OAI
 /-! # The joint operand menu dispatches its measured tree and public tap rows -/

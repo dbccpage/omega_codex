@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.ReindexOpens
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.Dehomogenization
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.ReindexOpens
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.Dehomogenization
 
 /-! # Reindex Sections -/
 

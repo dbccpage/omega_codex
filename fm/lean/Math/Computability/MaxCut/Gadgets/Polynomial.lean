@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.estimates.Degree
+import Computability.MaxCut.Estimates.Degree
 
 namespace OAI
 

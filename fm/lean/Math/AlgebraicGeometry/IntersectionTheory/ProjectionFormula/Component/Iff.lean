@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.component.Image
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportTor
-import algebraic_geometry.intersection_theory.projection_formula.Truncation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.Image
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Truncation
 
 /-! # Iff -/
 

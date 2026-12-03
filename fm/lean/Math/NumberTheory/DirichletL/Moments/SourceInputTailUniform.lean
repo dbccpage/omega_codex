@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.SourceSupportedTailUniform
-import number_theory.dirichlet_l.moments.OriginalCommonHarmonic
-import number_theory.dirichlet_l.moments.NaturalRadialCutoff
-import number_theory.dirichlet_l.moments.ExceptionalAmplitudePair
+import NumberTheory.DirichletL.Moments.SourceSupportedTailUniform
+import NumberTheory.DirichletL.Moments.OriginalCommonHarmonic
+import NumberTheory.DirichletL.Moments.NaturalRadialCutoff
+import NumberTheory.DirichletL.Moments.ExceptionalAmplitudePair
 
 namespace OAI
 

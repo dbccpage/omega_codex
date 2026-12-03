@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.UnitaryBorelSelection
-import analysis.kadison_kastler.InfiniteFactorStability
-import analysis.kadison_kastler.FactorStability
+import Analysis.KadisonKastler.UnitaryBorelSelection
+import Analysis.KadisonKastler.InfiniteFactorStability
+import Analysis.KadisonKastler.FactorStability
 
 namespace OAI
 

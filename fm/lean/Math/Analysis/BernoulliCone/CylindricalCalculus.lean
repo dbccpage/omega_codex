@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.ScalarLaplacian
+import Analysis.BernoulliCone.ScalarLaplacian
 
 namespace OAI
 

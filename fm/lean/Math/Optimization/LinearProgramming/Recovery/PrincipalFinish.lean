@@ -1,7 +1,7 @@
-import optimization.linear_programming.recovery.FinalPrimal
-import optimization.linear_programming.recovery.FinalDual
-import optimization.linear_programming.recovery.PrincipalWitnessReady
-import optimization.linear_programming.recovery.Output
+import Optimization.LinearProgramming.Recovery.FinalPrimal
+import Optimization.LinearProgramming.Recovery.FinalDual
+import Optimization.LinearProgramming.Recovery.PrincipalWitnessReady
+import Optimization.LinearProgramming.Recovery.Output
 
 namespace OAI
 namespace Optimization

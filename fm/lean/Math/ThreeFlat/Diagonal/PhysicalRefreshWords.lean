@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalRefreshWordStage
-import three_flat.diagonal.PhysicalStageBinary
+import ThreeFlat.Diagonal.PhysicalRefreshWordStage
+import ThreeFlat.Diagonal.PhysicalStageBinary
 
 namespace OAI
 /-! # Word assembly for a single physical refresh -/

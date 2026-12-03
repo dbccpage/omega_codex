@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.GaussLemma
-import geometry.weak_mtw.coordinates.NormalNeighborhood
+import Geometry.WeakMTW.Geodesics.GaussLemma
+import Geometry.WeakMTW.Coordinates.NormalNeighborhood
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.WordBallLeftShift
-import group_theory.polycyclic_recognition.analysis.EventualSupportedSampling
+import GroupTheory.PolycyclicRecognition.Analysis.WordBallLeftShift
+import GroupTheory.PolycyclicRecognition.Analysis.EventualSupportedSampling
 
 namespace OAI
 

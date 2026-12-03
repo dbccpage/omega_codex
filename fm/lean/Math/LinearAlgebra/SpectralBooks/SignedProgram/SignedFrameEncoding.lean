@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.signed_program.SignedTapeWindow
-import computability.quantum_factoring.BooleanVector
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedTapeWindow
+import Computability.QuantumFactoring.BooleanVector
 
 /-! # Boolean wires for a signed-machine frame
 

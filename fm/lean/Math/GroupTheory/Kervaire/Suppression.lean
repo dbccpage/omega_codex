@@ -1,4 +1,4 @@
-import group_theory.kervaire.Components
+import GroupTheory.Kervaire.Components
 
 namespace OAI
 

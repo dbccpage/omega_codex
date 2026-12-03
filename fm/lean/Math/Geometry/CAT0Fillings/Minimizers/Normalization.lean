@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.minimizers.Geometric
-import geometry.cat0_fillings.minimizers.Nonnegative
+import Geometry.CAT0Fillings.Minimizers.Geometric
+import Geometry.CAT0Fillings.Minimizers.Nonnegative
 
 namespace OAI
 

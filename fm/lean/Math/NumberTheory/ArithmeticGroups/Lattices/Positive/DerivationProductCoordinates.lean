@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.positive.DerivationInvariantComplement
-import number_theory.arithmetic_groups.lattices.weight.RaisingProductCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Positive.DerivationInvariantComplement
+import NumberTheory.ArithmeticGroups.Lattices.Weight.RaisingProductCoordinates
 
 /-! # Derivation Product Coordinates -/
 

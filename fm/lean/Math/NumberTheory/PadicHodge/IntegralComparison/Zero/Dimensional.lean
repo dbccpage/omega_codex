@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.QuasiFiniteSmoothProper
+import NumberTheory.PadicHodge.IntegralComparison.QuasiFiniteSmoothProper
 
 /-! # Dimensional -/
 

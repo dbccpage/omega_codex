@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective.LaurentSourceFactors
-import algebraic_geometry.comparison.betti.projective.LaurentBaseScalarNormalization
-import algebraic_geometry.comparison.betti.projective_twist.Monomial
+import AlgebraicGeometry.Comparison.Betti.Projective.LaurentSourceFactors
+import AlgebraicGeometry.Comparison.Betti.Projective.LaurentBaseScalarNormalization
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.Monomial
 
 /-! # Laurent Model Monomial -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.First
-import algebraic_geometry.divisor_class.chern.MixedAnalyticFrames
+import AlgebraicGeometry.DivisorClass.Chern.First
+import AlgebraicGeometry.DivisorClass.Chern.MixedAnalyticFrames
 
 /-! # Iso -/
 

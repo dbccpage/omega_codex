@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.immersion.GlobalTrace
-import algebraic_geometry.cycle_class.thom.immersion.CompactProperCup
+import AlgebraicGeometry.CycleClass.Thom.Immersion.GlobalTrace
+import AlgebraicGeometry.CycleClass.Thom.Immersion.CompactProperCup
 
 /-! # Trace -/
 

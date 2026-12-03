@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.transform.MetaplecticBilinearMellin
-import number_theory.cubic_moment.estimates.MellinHeckeContour
-import number_theory.cubic_moment.estimates.MellinWeightFamily
+import NumberTheory.CubicMoment.Transform.MetaplecticBilinearMellin
+import NumberTheory.CubicMoment.Estimates.MellinHeckeContour
+import NumberTheory.CubicMoment.Estimates.MellinWeightFamily
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseRational
-import combinatorics.contingency_tables.transport.FirstSuccess
+import Combinatorics.ContingencyTables.Dense.DenseRational
+import Combinatorics.ContingencyTables.Transport.FirstSuccess
 
 namespace OAI
 

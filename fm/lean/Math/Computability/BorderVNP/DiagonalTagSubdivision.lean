@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTaggedProgramModels
-import computability.border_vnp.PackedSubdivisionPrivatePrograms
-import computability.border_vnp.DiagonalExternalSewEnriched
+import Computability.BorderVNP.DiagonalTaggedProgramModels
+import Computability.BorderVNP.PackedSubdivisionPrivatePrograms
+import Computability.BorderVNP.DiagonalExternalSewEnriched
 
 /-! # Tagged observations through the true endpoint subdivision and relay programs -/
 

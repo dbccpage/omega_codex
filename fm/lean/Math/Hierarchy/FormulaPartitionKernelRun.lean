@@ -1,4 +1,4 @@
-import hierarchy.FormulaPartitionKernel
+import Hierarchy.FormulaPartitionKernel
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Data.Fintype.BigOperators

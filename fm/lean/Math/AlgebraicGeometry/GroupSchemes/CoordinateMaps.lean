@@ -1,4 +1,4 @@
-import algebraic_geometry.group_schemes.AffineHopf
+import AlgebraicGeometry.GroupSchemes.AffineHopf
 
 /-! # Coordinate Maps -/
 

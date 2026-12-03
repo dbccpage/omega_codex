@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteTimedBoundary
-import computability.border_vnp.TransmissionSiteProcessor
+import Computability.BorderVNP.TeamSiteTimedBoundary
+import Computability.BorderVNP.TransmissionSiteProcessor
 
 /-! # The timed processor on its real wired slot input -/
 

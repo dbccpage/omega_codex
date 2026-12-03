@@ -1,5 +1,5 @@
-import algebraic_geometry.abhyankar_sathaye.Fiber
-import algebraic_geometry.abhyankar_sathaye.NonCoordinate
+import AlgebraicGeometry.AbhyankarSathaye.Fiber
+import AlgebraicGeometry.AbhyankarSathaye.NonCoordinate
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.RingTheory.Polynomial.Quotient
 

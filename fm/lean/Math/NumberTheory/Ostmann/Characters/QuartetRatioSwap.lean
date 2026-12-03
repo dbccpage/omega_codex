@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.SamePairHeldAverage
+import NumberTheory.Ostmann.Tree.SamePairHeldAverage
 
 namespace OAI
 

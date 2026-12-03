@@ -1,5 +1,5 @@
-import group_theory.thompson.IntervalHomeomorph
-import group_theory.thompson.DyadicArithmetic
+import GroupTheory.Thompson.IntervalHomeomorph
+import GroupTheory.Thompson.DyadicArithmetic
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith

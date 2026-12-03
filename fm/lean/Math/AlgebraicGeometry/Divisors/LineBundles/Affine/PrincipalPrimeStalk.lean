@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.polynomial.ZeroPrime
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.ZeroPrime
 
 /-! # Principal Prime Stalk -/
 

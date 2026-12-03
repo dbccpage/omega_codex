@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.fourth.Jet
+import Analysis.PDE.Elliptic.Boundary.Fourth.Jet
 
 open Set
 noncomputable section

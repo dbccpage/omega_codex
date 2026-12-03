@@ -1,5 +1,5 @@
-import combinatorics.matrix_removal.Host
-import combinatorics.matrix_removal.ThreeSeedSampling
+import Combinatorics.MatrixRemoval.Host
+import Combinatorics.MatrixRemoval.ThreeSeedSampling
 
 namespace OAI
 

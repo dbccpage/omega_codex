@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.numerics.CompositeAngle
-import probability.log_concave.complexity.HarmonicCorrectionBudget
+import Probability.LogConcave.Numerics.CompositeAngle
+import Probability.LogConcave.Complexity.HarmonicCorrectionBudget
 
 namespace OAI
 

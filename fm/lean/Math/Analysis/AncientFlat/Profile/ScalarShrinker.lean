@@ -1,5 +1,5 @@
-import analysis.ancient_flat.profile.RadialBilaplacian
-import analysis.ancient_flat.profile.AnnularProfileCore
+import Analysis.AncientFlat.Profile.RadialBilaplacian
+import Analysis.AncientFlat.Profile.AnnularProfileCore
 
 namespace OAI
 noncomputable section

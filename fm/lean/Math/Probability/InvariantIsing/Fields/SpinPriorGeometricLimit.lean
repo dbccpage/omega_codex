@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.SpinPriorLimitingDiagonal
-import probability.invariant_ising.spectral.SpectralGGGeometry
+import Probability.InvariantIsing.Fields.SpinPriorLimitingDiagonal
+import Probability.InvariantIsing.Spectral.SpectralGGGeometry
 
 namespace OAI
 

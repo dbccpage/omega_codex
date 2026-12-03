@@ -1,4 +1,4 @@
-import geometry.lattice_covering.PrimeKernels
+import Geometry.LatticeCovering.PrimeKernels
 
 namespace OAI
 

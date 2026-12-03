@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.IteratedBarMaps
-import group_theory.simple_amenable.homology.CanonicalProduct
-import group_theory.simple_amenable.simplicial.SimplicialH0
+import GroupTheory.SimpleAmenable.Simplicial.IteratedBarMaps
+import GroupTheory.SimpleAmenable.Homology.CanonicalProduct
+import GroupTheory.SimpleAmenable.Simplicial.SimplicialH0
 
 namespace OAI
 

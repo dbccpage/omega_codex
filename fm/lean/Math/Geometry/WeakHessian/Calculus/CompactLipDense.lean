@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.Model
-import geometry.weak_hessian.calculus.CompactThickenedIndicator
+import Geometry.WeakHessian.Model
+import Geometry.WeakHessian.Calculus.CompactThickenedIndicator
 
 namespace OAI
 

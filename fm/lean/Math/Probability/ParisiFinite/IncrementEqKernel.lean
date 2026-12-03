@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.VarianceProdDecomposition
+import Probability.ParisiFinite.VarianceProdDecomposition
 
 namespace OAI
 

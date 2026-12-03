@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.DensitySizeLeTestSize
-import number_theory.ordinary_correlations.high_trace.GoodGapTemplate
-import number_theory.ordinary_correlations.high_trace.PackedGapPrefactor
-import number_theory.ordinary_correlations.high_trace.DivisorPathFilling
+import NumberTheory.OrdinaryCorrelations.HighTrace.DensitySizeLeTestSize
+import NumberTheory.OrdinaryCorrelations.HighTrace.GoodGapTemplate
+import NumberTheory.OrdinaryCorrelations.HighTrace.PackedGapPrefactor
+import NumberTheory.OrdinaryCorrelations.HighTrace.DivisorPathFilling
 
 namespace OAI
 

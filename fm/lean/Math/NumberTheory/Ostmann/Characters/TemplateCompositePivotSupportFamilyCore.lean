@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateCompositePivotSupportFamily
+import NumberTheory.Ostmann.Characters.TemplateCompositePivotSupportFamily
 
 namespace OAI
 

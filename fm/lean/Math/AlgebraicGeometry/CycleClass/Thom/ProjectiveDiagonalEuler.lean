@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.product.SupportOpen
-import algebraic_geometry.cycle_class.thom.affine.DiagonalEuler
-import algebraic_geometry.cycle_class.thom.open.SupportEuler
-import algebraic_geometry.cycle_class.thom.diagonal.OpenEquations
+import AlgebraicGeometry.CycleClass.Thom.Product.SupportOpen
+import AlgebraicGeometry.CycleClass.Thom.Affine.DiagonalEuler
+import AlgebraicGeometry.CycleClass.Thom.Open.SupportEuler
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.OpenEquations
 
 /-! # Projective Diagonal Euler -/
 

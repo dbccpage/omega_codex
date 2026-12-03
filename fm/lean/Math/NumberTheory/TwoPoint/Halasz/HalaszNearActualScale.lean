@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszBandNearEnergy
-import number_theory.two_point.halasz.HalaszNearRestriction
+import NumberTheory.TwoPoint.Halasz.HalaszBandNearEnergy
+import NumberTheory.TwoPoint.Halasz.HalaszNearRestriction
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

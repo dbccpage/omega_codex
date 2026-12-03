@@ -1,7 +1,7 @@
-import analysis.mahler.PairTransgression
-import analysis.mahler.WedgeUnit
-import analysis.mahler.HomogeneousVariationCoefficient
-import analysis.mahler.HomogeneousSmoothForms
+import Analysis.Mahler.PairTransgression
+import Analysis.Mahler.WedgeUnit
+import Analysis.Mahler.HomogeneousVariationCoefficient
+import Analysis.Mahler.HomogeneousSmoothForms
 
 namespace OAI
 

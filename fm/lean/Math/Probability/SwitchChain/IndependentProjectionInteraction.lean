@@ -1,6 +1,6 @@
-import probability.switch_chain.IndependentCell
-import probability.switch_chain.FiniteEventVectors
-import probability.switch_chain.RankOneCentering
+import Probability.SwitchChain.IndependentCell
+import Probability.SwitchChain.FiniteEventVectors
+import Probability.SwitchChain.RankOneCentering
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.PackingReorder
-import algorithms.subexponential_sat.subexp.GlobalBasisMetadata
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.PackingReorder
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisMetadata
 
 namespace OAI.Algorithms
 

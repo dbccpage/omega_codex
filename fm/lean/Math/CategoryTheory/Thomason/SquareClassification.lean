@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.GraySquares
+import CategoryTheory.Thomason.GraySquares
 
 namespace OAI
 

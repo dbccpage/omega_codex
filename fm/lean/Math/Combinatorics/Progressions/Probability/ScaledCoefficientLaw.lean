@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.IntegerPolynomialActiveProfileSupport
+import Combinatorics.Progressions.Polynomial.IntegerPolynomialActiveProfileSupport
 
 namespace OAI
 

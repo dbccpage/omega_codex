@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.Normalization
+import RepresentationTheory.Weil.AdelicSplitting.Normalization
 
 /-! # Quadratic Hilbert -/
 

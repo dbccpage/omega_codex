@@ -1,5 +1,5 @@
-import algebraic_geometry.stable_coordinate.GradedRelation
-import algebraic_geometry.stable_coordinate.HomogeneousQuotient
+import AlgebraicGeometry.StableCoordinate.GradedRelation
+import AlgebraicGeometry.StableCoordinate.HomogeneousQuotient
 import Mathlib.Tactic.Ring
 
 namespace OAI

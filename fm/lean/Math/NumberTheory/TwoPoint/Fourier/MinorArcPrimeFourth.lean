@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MinorArcFourthExpansion
+import NumberTheory.TwoPoint.Fourier.MinorArcFourthExpansion
 
 namespace OAI
 

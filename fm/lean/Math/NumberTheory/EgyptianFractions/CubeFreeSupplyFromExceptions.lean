@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.CubeFreeRationalSupply
-import number_theory.egyptian_fractions.CubeFreeDensity
+import NumberTheory.EgyptianFractions.CubeFreeRationalSupply
+import NumberTheory.EgyptianFractions.CubeFreeDensity
 
 namespace OAI
 noncomputable section

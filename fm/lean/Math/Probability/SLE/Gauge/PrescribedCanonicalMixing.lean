@@ -1,5 +1,5 @@
-import probability.sle.gauge.PrescribedBatchMixing
-import probability.sle.angle.RadiusAngleBounds
+import Probability.SLE.Gauge.PrescribedBatchMixing
+import Probability.SLE.Angle.RadiusAngleBounds
 
 namespace OAI
 

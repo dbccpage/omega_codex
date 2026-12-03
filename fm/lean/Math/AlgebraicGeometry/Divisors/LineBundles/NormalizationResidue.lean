@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.ResidueBoundaryAddition
-import algebraic_geometry.intersection_theory.projection_formula.normalization.Fields
+import AlgebraicGeometry.Divisors.LineBundles.ResidueBoundaryAddition
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.Fields
 
 /-! # Normalization Residue -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.exterior.BarrierCoeff
-import mathematical_physics.transonic.exterior.BarrierTrace
+import MathematicalPhysics.Transonic.Exterior.BarrierCoeff
+import MathematicalPhysics.Transonic.Exterior.BarrierTrace
 
 namespace OAI
 

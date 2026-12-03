@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafPortTable
-import computability.vpvnp.PairSimulationDFSDecode
+import Computability.VPVNP.PairSimulationLeafPortTable
+import Computability.VPVNP.PairSimulationDFSDecode
 
 /-!
 # Exact private workspace after initializing a virtual validator

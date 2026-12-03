@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireWidePaidRead
-import hierarchy.TaggedWireRolesAfterReplay
-import hierarchy.ProbeFixedWideReplayedTurn
+import Hierarchy.TaggedWireWidePaidRead
+import Hierarchy.TaggedWireRolesAfterReplay
+import Hierarchy.ProbeFixedWideReplayedTurn
 
 namespace OAI
 /-! # The native live turn after the signed chronological paid-width replay -/

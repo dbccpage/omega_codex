@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ComplexRotationDerivation
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexRotationDerivation
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTGeneralTypical
-import number_theory.two_point.short_intervals.MRTWitnessedEnergy
+import NumberTheory.TwoPoint.ShortIntervals.MRTGeneralTypical
+import NumberTheory.TwoPoint.ShortIntervals.MRTWitnessedEnergy
 
 namespace OAI
 

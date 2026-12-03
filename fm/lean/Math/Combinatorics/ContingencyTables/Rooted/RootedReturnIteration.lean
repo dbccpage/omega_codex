@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedWarmReturn
-import combinatorics.contingency_tables.rooted.RootedTargetMixing
-import combinatorics.contingency_tables.transport.WarmKernelIteration
+import Combinatorics.ContingencyTables.Rooted.RootedWarmReturn
+import Combinatorics.ContingencyTables.Rooted.RootedTargetMixing
+import Combinatorics.ContingencyTables.Transport.WarmKernelIteration
 
 namespace OAI
 

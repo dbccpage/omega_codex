@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.Analytic
+import Analysis.IrrationalRotation.Model.Analytic
 
 namespace OAI
 

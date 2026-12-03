@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.HeatLogBCF
+import Probability.Perceptron.Variational.HeatLogBCF
 
 namespace OAI
 

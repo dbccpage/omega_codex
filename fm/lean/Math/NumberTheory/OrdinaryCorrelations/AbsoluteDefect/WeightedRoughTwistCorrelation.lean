@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.absolute_defect.EventualSourceLarge
-import number_theory.ordinary_correlations.absolute_defect.EnergyComplexLe
-import number_theory.ordinary_correlations.absolute_defect.EventualShortTwists
-import number_theory.ordinary_correlations.absolute_defect.ExponentBudget
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.EventualSourceLarge
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.EnergyComplexLe
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.EventualShortTwists
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ExponentBudget
 
 namespace OAI
 

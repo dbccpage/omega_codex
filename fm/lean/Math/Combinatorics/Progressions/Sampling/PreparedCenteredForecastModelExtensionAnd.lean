@@ -1,5 +1,5 @@
-import combinatorics.progressions.sampling.PreparedCenteredForecastEarlyWidth
-import combinatorics.progressions.sampling.PreparedForecastRequiredPowerBudget
+import Combinatorics.Progressions.Sampling.PreparedCenteredForecastEarlyWidth
+import Combinatorics.Progressions.Sampling.PreparedForecastRequiredPowerBudget
 
 namespace OAI
 

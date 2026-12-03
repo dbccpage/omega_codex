@@ -1,4 +1,4 @@
-import analysis.integral_means.CriticalMap
+import Analysis.IntegralMeans.CriticalMap
 
 namespace OAI
 

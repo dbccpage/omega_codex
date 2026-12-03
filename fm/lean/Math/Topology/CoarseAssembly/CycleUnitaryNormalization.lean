@@ -1,5 +1,5 @@
-import topology.coarse_assembly.RegularizedCycle
-import topology.coarse_assembly.BoundedTransformNaturality
+import Topology.CoarseAssembly.RegularizedCycle
+import Topology.CoarseAssembly.BoundedTransformNaturality
 
 namespace OAI
 

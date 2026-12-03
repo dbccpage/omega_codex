@@ -1,8 +1,8 @@
-import algebraic_geometry.intersection_theory.projection_formula.support.DivisorPrime
-import algebraic_geometry.intersection_theory.projection_formula.general.LocalEquation
-import algebraic_geometry.intersection_theory.projection_formula.divisor.SupportCycle
-import algebraic_geometry.intersection_theory.projection_formula.principal.OrderPositive
-import algebraic_geometry.intersection_theory.projection_formula.support.EquationRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.DivisorPrime
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.LocalEquation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.SupportCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.OrderPositive
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.EquationRestriction
 
 /-! # Support Multiplicity -/
 

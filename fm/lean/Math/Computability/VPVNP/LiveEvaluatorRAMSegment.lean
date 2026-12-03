@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveEvaluatorRAMTranscript
-import computability.vpvnp.LiveEvaluatorRAMPrepareImage
-import computability.vpvnp.LiveEvaluatorCells
-import computability.vpvnp.RAMChain
+import Computability.VPVNP.LiveEvaluatorRAMTranscript
+import Computability.VPVNP.LiveEvaluatorRAMPrepareImage
+import Computability.VPVNP.LiveEvaluatorCells
+import Computability.VPVNP.RAMChain
 
 /-!
 # Accepting paths of a complete live evaluator group

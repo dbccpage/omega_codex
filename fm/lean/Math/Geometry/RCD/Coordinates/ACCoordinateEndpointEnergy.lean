@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.ACFrameEnergyPairing
+import Geometry.RCD.Coordinates.ACFrameEnergyPairing
 
 namespace OAI
 

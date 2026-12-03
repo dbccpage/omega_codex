@@ -1,9 +1,9 @@
-import probability.diluted_spin.FunctionalContinuity
-import probability.diluted_spin.PatternComparison
-import probability.diluted_spin.QSubsetDeviation
-import probability.diluted_spin.QTopologyBound
-import probability.diluted_spin.RootEncoding
-import probability.diluted_spin.SpinLogContinuous
+import Probability.DilutedSpin.FunctionalContinuity
+import Probability.DilutedSpin.PatternComparison
+import Probability.DilutedSpin.QSubsetDeviation
+import Probability.DilutedSpin.QTopologyBound
+import Probability.DilutedSpin.RootEncoding
+import Probability.DilutedSpin.SpinLogContinuous
 
 namespace OAI
 

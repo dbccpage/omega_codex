@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedOwnerWord
-import hierarchy.DescentDonorShape
-import hierarchy.DescentPackedActorOwners
-import hierarchy.DescentPackedCensusRAM
+import Hierarchy.DescentPackedOwnerWord
+import Hierarchy.DescentDonorShape
+import Hierarchy.DescentPackedActorOwners
+import Hierarchy.DescentPackedCensusRAM
 
 namespace OAI
 /-! # Native register of root, dyadic leaf and slot for all previous sites -/

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.affine.TestMaps
-import algebraic_geometry.pel_moduli.integral_model.picard.ProductOpenCover
+import RepresentationTheory.Theta.Geometric.Affine.TestMaps
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.ProductOpenCover
 
 /-! # Algebra Parameter Map -/
 

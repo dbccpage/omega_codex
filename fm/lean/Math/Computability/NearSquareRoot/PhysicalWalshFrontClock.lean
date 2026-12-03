@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshRouterClock
-import computability.near_square_root.PhysicalWalshXorThreshold
-import computability.near_square_root.PhysicalWalshSwapPrefix
-import computability.near_square_root.PhysicalWalshElementaryRouter
+import Computability.NearSquareRoot.PhysicalWalshRouterClock
+import Computability.NearSquareRoot.PhysicalWalshXorThreshold
+import Computability.NearSquareRoot.PhysicalWalshSwapPrefix
+import Computability.NearSquareRoot.PhysicalWalshElementaryRouter
 
 /-! # The clock of the width-dependent front XOR
 

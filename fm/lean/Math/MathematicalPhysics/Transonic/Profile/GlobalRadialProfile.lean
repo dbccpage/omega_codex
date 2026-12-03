@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.profile.FiniteRadialProfile
-import mathematical_physics.transonic.profile.Existence
+import MathematicalPhysics.Transonic.Profile.FiniteRadialProfile
+import MathematicalPhysics.Transonic.Profile.Existence
 
 namespace OAI
 

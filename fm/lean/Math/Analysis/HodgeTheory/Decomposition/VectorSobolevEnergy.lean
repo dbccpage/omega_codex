@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.FourierEnergy
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.FourierEnergy
 
 /-! # Vector Sobolev Energy -/
 

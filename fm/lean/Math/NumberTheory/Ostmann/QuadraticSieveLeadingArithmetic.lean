@@ -1,7 +1,7 @@
 import Mathlib.Data.Finset.NatDivisors
 import Mathlib.NumberTheory.ArithmeticFunction.Moebius
-import number_theory.ostmann.QuadraticSieveGaussEvaluation
-import number_theory.ostmann.QuadraticSieveSignedSupport
+import NumberTheory.Ostmann.QuadraticSieveGaussEvaluation
+import NumberTheory.Ostmann.QuadraticSieveSignedSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageDirectoryWords
-import hierarchy.ProbeStageEndpoint
+import Hierarchy.ProbeStageDirectoryWords
+import Hierarchy.ProbeStageEndpoint
 
 namespace OAI
 /-! # The literal occurrence descriptors address the actual private mask words -/

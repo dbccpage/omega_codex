@@ -1,4 +1,4 @@
-import geometry.nodal_sets.coefficients.SphereCoefficientAtlasInclusionLemmas
+import Geometry.NodalSets.Coefficients.SphereCoefficientAtlasInclusionLemmas
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.GeneratedGNSModels
+import Analysis.KadisonSimilarity.Tracial.GeneratedGNSModels
 
 namespace OAI
 

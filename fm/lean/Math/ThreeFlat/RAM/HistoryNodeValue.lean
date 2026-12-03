@@ -1,5 +1,5 @@
-import three_flat.diagonal.TickScratchRegion
-import three_flat.ram.HistoryGeneratedStore
+import ThreeFlat.Diagonal.TickScratchRegion
+import ThreeFlat.RAM.HistoryGeneratedStore
 
 namespace OAI
 /-! # The six-word result and its stored compiled factor at an issued chronology node -/

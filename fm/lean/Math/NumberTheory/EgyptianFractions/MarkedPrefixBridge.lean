@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.MarkedReduction
-import number_theory.egyptian_fractions.MarkedGreedyDensity
-import number_theory.egyptian_fractions.MarkedGreedyLength
+import NumberTheory.EgyptianFractions.MarkedReduction
+import NumberTheory.EgyptianFractions.MarkedGreedyDensity
+import NumberTheory.EgyptianFractions.MarkedGreedyLength
 
 namespace OAI
 noncomputable section

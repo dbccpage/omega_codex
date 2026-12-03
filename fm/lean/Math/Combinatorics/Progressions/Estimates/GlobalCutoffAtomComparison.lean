@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AffineMaskedInitialShell
-import combinatorics.progressions.lattices.GlobalCutoffAffineComparison
+import Combinatorics.Progressions.Lattices.AffineMaskedInitialShell
+import Combinatorics.Progressions.Lattices.GlobalCutoffAffineComparison
 
 namespace OAI
 

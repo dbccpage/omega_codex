@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialShearRationalFiltration
+import Combinatorics.Progressions.Polynomial.PolynomialShearRationalFiltration
 
 namespace OAI
 

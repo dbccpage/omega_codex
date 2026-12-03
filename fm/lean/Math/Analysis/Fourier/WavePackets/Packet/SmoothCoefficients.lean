@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.packet.CoefficientExtensions
-import analysis.fourier.wave_packets.TransportExtension
+import Analysis.Fourier.WavePackets.Packet.CoefficientExtensions
+import Analysis.Fourier.WavePackets.TransportExtension
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

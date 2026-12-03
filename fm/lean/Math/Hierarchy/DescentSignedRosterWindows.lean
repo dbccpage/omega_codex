@@ -1,4 +1,4 @@
-import hierarchy.DescentSignedCoverage
+import Hierarchy.DescentSignedCoverage
 
 namespace OAI
 /-! # Normalized-parent windows at both genuine signed receiver roles -/

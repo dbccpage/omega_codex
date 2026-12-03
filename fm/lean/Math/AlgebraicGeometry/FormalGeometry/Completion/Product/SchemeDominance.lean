@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.projective.ConstantFamily
-import algebraic_geometry.formal_geometry.completion.SchemeImageDominance
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.ConstantFamily
+import AlgebraicGeometry.FormalGeometry.Completion.SchemeImageDominance
 
 /-! # Scheme Dominance -/
 

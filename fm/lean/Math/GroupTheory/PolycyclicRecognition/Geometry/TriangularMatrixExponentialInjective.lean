@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.TriangularExponentialInjective
-import group_theory.polycyclic_recognition.geometry.AlgebraExponential
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularExponentialInjective
+import GroupTheory.PolycyclicRecognition.Geometry.AlgebraExponential
 
 namespace OAI
 

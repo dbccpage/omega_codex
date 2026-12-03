@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.RepresentedMorphisms
-import algebraic_geometry.abelian_scheme.cartier_duality.IntrinsicQuotients
+import AlgebraicGeometry.AbelianScheme.CartierDuality.RepresentedMorphisms
+import AlgebraicGeometry.AbelianScheme.CartierDuality.IntrinsicQuotients
 import Mathlib.CategoryTheory.Sites.LocallySurjective
 
 /-! # Fppf Epimorphisms -/

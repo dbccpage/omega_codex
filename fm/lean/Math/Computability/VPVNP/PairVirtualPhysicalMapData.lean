@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkPhysicalMapData
-import computability.vpvnp.PairVirtualShrinkCapacity
+import Computability.VPVNP.PairShrinkPhysicalMapData
+import Computability.VPVNP.PairVirtualShrinkCapacity
 
 /-!
 # Virtual-pair packet capacities at the physical map bank

@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedLowerSemantics
-import computability.near_square_root.PrecisionOuterChirp
+import Computability.NearSquareRoot.SynchronizedLowerSemantics
+import Computability.NearSquareRoot.PrecisionOuterChirp
 
 /-! # Coefficients actually addressed by the expanded short-axis word -/
 

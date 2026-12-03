@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.BoxMeans
+import NumberTheory.PrimeGaps.BoxMeans
 
 namespace OAI
 

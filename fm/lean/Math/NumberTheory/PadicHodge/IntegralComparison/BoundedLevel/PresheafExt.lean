@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded_level.Ext
-import number_theory.padic_hodge.integral_comparison.sheaf.ExtRestrictionCoordinates
-import number_theory.padic_hodge.integral_comparison.bounded_level.FramePresheafRestriction
-import number_theory.padic_hodge.integral_comparison.sheaf.SectionCohomologyCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.Ext
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.ExtRestrictionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.FramePresheafRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.SectionCohomologyCoordinates
 
 /-! # Presheaf Ext -/
 

@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.LocalizedL2Bound
+import Analysis.KadisonSimilarity.Representation.LocalizedL2Bound
 import Mathlib.MeasureTheory.Function.ContinuousMapDense
 
 namespace OAI

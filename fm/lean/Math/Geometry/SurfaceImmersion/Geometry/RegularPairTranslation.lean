@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.PairChartSard
+import Geometry.SurfaceImmersion.Atlas.PairChartSard
 
 namespace OAI
 

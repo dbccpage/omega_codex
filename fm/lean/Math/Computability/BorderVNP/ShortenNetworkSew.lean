@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingNetwork
+import Computability.BorderVNP.CrossingNetwork
 
 /-!
 # Replacing subnetworks with arbitrary exterior factors

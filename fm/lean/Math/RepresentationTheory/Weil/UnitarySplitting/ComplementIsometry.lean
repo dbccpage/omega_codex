@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.DualPair
-import representation_theory.weil.unitary_splitting.SymplecticPlane
+import RepresentationTheory.Weil.UnitarySplitting.DualPair
+import RepresentationTheory.Weil.UnitarySplitting.SymplecticPlane
 
 /-! # Complement Isometry -/
 

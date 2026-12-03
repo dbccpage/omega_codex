@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.Brutal
-import algebraic_geometry.comparison.betti.holomorphic.FilteredComplex
+import AlgebraicGeometry.Comparison.Betti.Brutal
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FilteredComplex
 
 /-! # Below -/
 

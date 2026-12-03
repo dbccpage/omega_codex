@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineFiniteAlphabet
-import combinatorics.independent_sets.machines.GraphCounterFinish
+import Combinatorics.IndependentSets.Machines.MachineFiniteAlphabet
+import Combinatorics.IndependentSets.Machines.GraphCounterFinish
 
 namespace OAI
 

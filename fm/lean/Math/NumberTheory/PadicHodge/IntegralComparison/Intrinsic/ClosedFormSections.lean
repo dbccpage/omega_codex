@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.SmoothClosedSections
-import number_theory.padic_hodge.integral_comparison.etale.FormSections
-import number_theory.padic_hodge.integral_comparison.exterior.FormTransport
-import number_theory.padic_hodge.integral_comparison.affine.ModuleExactSections
-import number_theory.padic_hodge.integral_comparison.quotient.FormSectionIso
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.SmoothClosedSections
+import NumberTheory.PadicHodge.IntegralComparison.Etale.FormSections
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.FormTransport
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ModuleExactSections
+import NumberTheory.PadicHodge.IntegralComparison.Quotient.FormSectionIso
 
 /-! # Closed Form Sections -/
 

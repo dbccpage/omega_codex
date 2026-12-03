@@ -1,7 +1,7 @@
-import geometry.complex_ball.Semisimple
-import geometry.complex_ball.PolynomialCurves
-import geometry.complex_ball.Curves
-import geometry.complex_ball.ArithmeticQuotientSplitUnitary
+import Geometry.ComplexBall.Semisimple
+import Geometry.ComplexBall.PolynomialCurves
+import Geometry.ComplexBall.Curves
+import Geometry.ComplexBall.ArithmeticQuotientSplitUnitary
 
 /-! # Connected -/
 

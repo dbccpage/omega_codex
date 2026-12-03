@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.balanced_transport.ElementaryMotion
+import MathematicalPhysics.NavierStokes.BalancedTransport.ElementaryMotion
 
 namespace OAI
 

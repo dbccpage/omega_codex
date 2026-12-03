@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.VectorCauchyLocalNaturality
-import analysis.differential_forms.manifold.Bidegree
+import AlgebraicGeometry.Comparison.Betti.VectorCauchyLocalNaturality
+import Analysis.DifferentialForms.Manifold.Bidegree
 
 /-! # Vector Cauchy -/
 

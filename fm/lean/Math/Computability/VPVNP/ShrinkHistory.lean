@@ -1,6 +1,6 @@
-import computability.vpvnp.ShrinkFieldBounds
-import computability.vpvnp.CompressionHistory
-import computability.vpvnp.PackingPreimages
+import Computability.VPVNP.ShrinkFieldBounds
+import Computability.VPVNP.CompressionHistory
+import Computability.VPVNP.PackingPreimages
 
 /-!
 # Resident map and field occurrences for shrinking histories

@@ -1,6 +1,6 @@
-import measure_theory.falconer.slicing.AffineSliceCoordinates
-import measure_theory.falconer.shells.PublishedClassicalDistance
-import measure_theory.falconer.shells.PositiveRestriction
+import MeasureTheory.Falconer.Slicing.AffineSliceCoordinates
+import MeasureTheory.Falconer.Shells.PublishedClassicalDistance
+import MeasureTheory.Falconer.Shells.PositiveRestriction
 
 namespace OAI
 

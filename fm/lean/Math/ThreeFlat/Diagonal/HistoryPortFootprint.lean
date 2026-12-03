@@ -1,6 +1,6 @@
-import three_flat.diagonal.HistoryPartyTrees
-import three_flat.diagonal.HistoryPostorder
-import three_flat.diagonal.HistogramPartyBudget
+import ThreeFlat.Diagonal.HistoryPartyTrees
+import ThreeFlat.Diagonal.HistoryPostorder
+import ThreeFlat.Diagonal.HistogramPartyBudget
 
 namespace OAI
 /-! # Footprint of the postorder histogram party tree

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalSheafBlockRetraction
-import algebraic_geometry.pel_moduli.cm_points.ConjugateProjectors
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalSheafBlockRetraction
+import AlgebraicGeometry.PELModuli.CMPoints.ConjugateProjectors
 
 /-! # Canonical Sheaf Block Points -/
 

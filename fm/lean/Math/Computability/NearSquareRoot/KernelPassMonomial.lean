@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelPassAxes
+import Computability.NearSquareRoot.KernelPassAxes
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 

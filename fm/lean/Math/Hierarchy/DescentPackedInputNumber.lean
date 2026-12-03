@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchSourceChart
-import hierarchy.DescentMatchedRosterCount
+import Hierarchy.DescentPackedMatchSourceChart
+import Hierarchy.DescentMatchedRosterCount
 
 namespace OAI
 /-! # Rank every input profile by its actual pre-profile key, host, group and local unit -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FactorGeneratedSpace
+import Analysis.Commutator.FactorGeneratedSpace
 
 namespace OAI
 

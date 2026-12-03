@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticRoughPowerGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticRoughPowerGrowth
 
 namespace OAI
 

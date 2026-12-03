@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.FiniteExponentialLogarithm
-import group_theory.polycyclic_recognition.geometry.AnalyticNilpotentExponential
+import GroupTheory.PolycyclicRecognition.Geometry.FiniteExponentialLogarithm
+import GroupTheory.PolycyclicRecognition.Geometry.AnalyticNilpotentExponential
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.sle.gauge.RestrictedConformalSausage
-import probability.sle.geometry.NormalizedConformalBounds
-import probability.sle.gauge.SerpentineLayout
+import Probability.SLE.Gauge.RestrictedConformalSausage
+import Probability.SLE.Geometry.NormalizedConformalBounds
+import Probability.SLE.Gauge.SerpentineLayout
 
 namespace OAI
 

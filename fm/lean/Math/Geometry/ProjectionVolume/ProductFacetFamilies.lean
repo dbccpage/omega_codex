@@ -1,4 +1,4 @@
-import geometry.projection_volume.ProductFacets
+import Geometry.ProjectionVolume.ProductFacets
 import Mathlib.Analysis.InnerProductSpace.Dual
 
 namespace OAI

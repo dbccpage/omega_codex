@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PositivePolarUnitary
-import analysis.kadison_kastler.PolarConjugationComparison
-import analysis.kadison_kastler.CanonicalPositiveCone
+import Analysis.KadisonKastler.PositivePolarUnitary
+import Analysis.KadisonKastler.PolarConjugationComparison
+import Analysis.KadisonKastler.CanonicalPositiveCone
 
 namespace OAI
 

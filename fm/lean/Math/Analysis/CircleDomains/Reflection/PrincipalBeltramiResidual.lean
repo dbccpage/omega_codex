@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PrincipalSmoothApproximation
+import Analysis.CircleDomains.Sobolev.PrincipalSmoothApproximation
 
 namespace OAI
 

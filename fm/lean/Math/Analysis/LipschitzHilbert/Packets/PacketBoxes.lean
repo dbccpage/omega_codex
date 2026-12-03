@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.EnvelopeSynthesis
+import Analysis.LipschitzHilbert.Estimates.EnvelopeSynthesis
 import Mathlib.Algebra.Order.Floor.Ring
 
 namespace OAI

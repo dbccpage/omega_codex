@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.Helmholtz
+import Geometry.TamingCompatibility.DifferentialForms.Helmholtz
 
 namespace OAI
 

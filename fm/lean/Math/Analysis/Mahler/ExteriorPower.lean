@@ -1,4 +1,4 @@
-import analysis.mahler.CovectorVolume
+import Analysis.Mahler.CovectorVolume
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.GroupTheory.Perm.Sign
 

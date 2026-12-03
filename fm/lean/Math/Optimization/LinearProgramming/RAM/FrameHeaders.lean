@@ -1,4 +1,4 @@
-import optimization.linear_programming.primal_dual.RAMBudget
+import Optimization.LinearProgramming.PrimalDual.RAMBudget
 import Mathlib.Algebra.Polynomial.Eval.Degree
 
 /-! Assemble fixed address-header assignments without charging any scalar arithmetic to a

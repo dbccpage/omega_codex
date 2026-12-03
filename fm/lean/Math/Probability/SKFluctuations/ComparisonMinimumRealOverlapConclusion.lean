@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.PhysicalTerminalPairLaw
+import Probability.SKFluctuations.PhysicalTerminalPairLaw
 
 namespace OAI
 

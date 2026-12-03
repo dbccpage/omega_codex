@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointsGeometricPointData
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsReductionAdapter
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointData
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointsGeometricPointData
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsReductionAdapter
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointData
 
 /-! # Points Point Source Comparison -/
 

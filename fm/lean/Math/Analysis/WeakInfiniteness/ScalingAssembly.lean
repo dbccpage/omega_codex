@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.CuntzComparison
+import Analysis.WeakInfiniteness.CuntzComparison
 
 namespace OAI
 

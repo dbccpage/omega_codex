@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ComplexUniversal
-import algebraic_geometry.abelian_moduli.reference_family.family.KernelPELIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ComplexUniversal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.KernelPELIso
 
 /-! # Complex Kernel Faithfulness -/
 

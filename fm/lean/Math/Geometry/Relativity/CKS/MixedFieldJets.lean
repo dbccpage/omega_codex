@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CKSMetricInput
-import geometry.relativity.cks.MixedMassCoefficient
+import Geometry.Relativity.CKS.CKSMetricInput
+import Geometry.Relativity.CKS.MixedMassCoefficient
 
 namespace OAI
 

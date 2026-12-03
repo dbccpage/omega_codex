@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.MultiplicationIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.GraphFormula
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.MultiplicationIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.GraphFormula
 
 /-! # Tensor Formula -/
 

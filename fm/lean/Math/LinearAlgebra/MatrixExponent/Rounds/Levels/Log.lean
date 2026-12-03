@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.rounds.Scale
-import linear_algebra.matrix_exponent.rounds.Sweep
+import LinearAlgebra.MatrixExponent.Rounds.Scale
+import LinearAlgebra.MatrixExponent.Rounds.Sweep
 
 /-!
 # Sizes that can be absorbed by the grouping parameter

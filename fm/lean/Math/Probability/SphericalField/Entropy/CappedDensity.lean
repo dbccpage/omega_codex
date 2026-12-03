@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.entropy.Distribution
+import Probability.SphericalField.Entropy.Distribution
 
 namespace OAI
 

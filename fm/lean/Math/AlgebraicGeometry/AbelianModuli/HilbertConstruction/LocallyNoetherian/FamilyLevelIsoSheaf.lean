@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.LevelIsoForget
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.IsoSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.locally_noetherian.IsoCoveringSieveLocality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.LevelIsoForget
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.IsoSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocallyNoetherian.IsoCoveringSieveLocality
 
 /-! # Family Level Iso Sheaf -/
 

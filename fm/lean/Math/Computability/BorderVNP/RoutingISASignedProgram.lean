@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedAssembly
-import computability.border_vnp.CubeTeamOwnedGroups
+import Computability.BorderVNP.RoutingISASignedAssembly
+import Computability.BorderVNP.CubeTeamOwnedGroups
 
 /-! # The fixed signed team program of Sections 8 and 11 -/
 

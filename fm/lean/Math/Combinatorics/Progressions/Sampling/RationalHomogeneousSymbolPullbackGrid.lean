@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.IntegerHomogeneousSymbolPullbackGrid
+import Combinatorics.Progressions.Lattices.IntegerHomogeneousSymbolPullbackGrid
 
 namespace OAI
 

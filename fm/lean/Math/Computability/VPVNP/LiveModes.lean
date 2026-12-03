@@ -1,6 +1,6 @@
-import computability.vpvnp.EvaluatorTail
-import computability.vpvnp.ExponentTrace
-import computability.vpvnp.Diagonal
+import Computability.VPVNP.EvaluatorTail
+import Computability.VPVNP.ExponentTrace
+import Computability.VPVNP.Diagonal
 
 /-!
 # First-half and tail paths in the live chain

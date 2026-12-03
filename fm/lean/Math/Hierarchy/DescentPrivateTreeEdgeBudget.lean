@@ -1,4 +1,4 @@
-import hierarchy.DescentPrivateTreeGeometry
+import Hierarchy.DescentPrivateTreeGeometry
 
 namespace OAI
 /-! Number of edge positions in the actual public fallback-tree catalogue. -/

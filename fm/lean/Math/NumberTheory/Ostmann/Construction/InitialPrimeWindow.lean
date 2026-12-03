@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterPrimeFrequency
+import NumberTheory.Ostmann.Characters.CharacterPrimeFrequency
 
 namespace OAI
 

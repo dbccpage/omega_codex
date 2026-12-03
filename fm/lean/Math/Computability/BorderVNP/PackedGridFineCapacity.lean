@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGridBoxBudget
-import computability.border_vnp.PackedGridSlotBounds
+import Computability.BorderVNP.PackedGridBoxBudget
+import Computability.BorderVNP.PackedGridSlotBounds
 
 /-! # Public per-copy capacity for the initial site's private bank
 

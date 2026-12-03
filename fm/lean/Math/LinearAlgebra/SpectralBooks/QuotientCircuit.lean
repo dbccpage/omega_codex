@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.DivisionModel
-import linear_algebra.spectral_books.RationalDerivative
+import LinearAlgebra.SpectralBooks.DivisionModel
+import LinearAlgebra.SpectralBooks.RationalDerivative
 
 /-! # Tensor rank from straight-line circuits with division
 

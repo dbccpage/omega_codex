@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.NormalizedProjectiveTower
-import group_theory.polycyclic_recognition.algebra.RepCofiber
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalizedProjectiveTower
+import GroupTheory.PolycyclicRecognition.Algebra.RepCofiber
 
 namespace OAI
 

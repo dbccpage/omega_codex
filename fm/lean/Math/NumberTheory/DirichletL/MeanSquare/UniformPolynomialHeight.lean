@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.mean_square.PolynomialHeight
-import number_theory.dirichlet_l.cubic_sieve.RankMargins
+import NumberTheory.DirichletL.MeanSquare.PolynomialHeight
+import NumberTheory.DirichletL.CubicSieve.RankMargins
 
 namespace OAI
 

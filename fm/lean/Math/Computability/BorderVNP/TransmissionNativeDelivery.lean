@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionRouteFactory
-import computability.border_vnp.TransmissionReceivedPrivate
+import Computability.BorderVNP.TransmissionRouteFactory
+import Computability.BorderVNP.TransmissionReceivedPrivate
 
 /-! # Assembling the placed delivery from actual complete four-stage native routes -/
 

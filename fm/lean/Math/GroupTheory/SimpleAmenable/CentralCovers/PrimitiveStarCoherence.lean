@@ -1,9 +1,9 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.IndividualGridSplits
-import group_theory.simple_amenable.central_covers.CrossingCellActions
-import group_theory.simple_amenable.central_covers.FormalLaws
-import group_theory.simple_amenable.central_covers.InitialGridActions
-import group_theory.simple_amenable.polygon_geometry.InwardPlanarGerms
+import GroupTheory.SimpleAmenable.CentralCovers.IndividualGridSplits
+import GroupTheory.SimpleAmenable.CentralCovers.CrossingCellActions
+import GroupTheory.SimpleAmenable.CentralCovers.FormalLaws
+import GroupTheory.SimpleAmenable.CentralCovers.InitialGridActions
+import GroupTheory.SimpleAmenable.PolygonGeometry.InwardPlanarGerms
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.encoding.AdviceLaw
-import computability.max_cut.encoding.TransferredDecoding
-import computability.max_cut.games.IncidenceGap
+import Computability.MaxCut.Encoding.AdviceLaw
+import Computability.MaxCut.Encoding.TransferredDecoding
+import Computability.MaxCut.Games.IncidenceGap
 
 namespace OAI
 

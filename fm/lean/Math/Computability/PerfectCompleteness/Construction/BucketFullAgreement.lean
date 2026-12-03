@@ -1,4 +1,4 @@
-import computability.perfect_completeness.construction.BucketQuotientAgreement
+import Computability.PerfectCompleteness.Construction.BucketQuotientAgreement
 
 namespace OAI
 

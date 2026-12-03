@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.profile.RadialCartesianEquation
-import mathematical_physics.defocusing_nls.profile.RadialCartesianDeformation
-import mathematical_physics.defocusing_nls.profile.RadialWeightComparison
-import mathematical_physics.defocusing_nls.profile.RadialExteriorPressureTransport
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCartesianEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCartesianDeformation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialWeightComparison
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorPressureTransport
 
 namespace OAI
 

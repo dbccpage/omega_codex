@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisterTimelineCore
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentRegisterTimelineCore
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # One word width for every floor of the actual register timeline -/

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.WeakCPDescent
+import Analysis.KadisonKastler.WeakCPDescent
 
 namespace OAI
 

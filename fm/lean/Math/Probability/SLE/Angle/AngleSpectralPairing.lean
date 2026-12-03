@@ -1,5 +1,5 @@
-import probability.sle.angle.AngleStationaryPairing
-import probability.sle.angle.AngleSpectralBounds
+import Probability.SLE.Angle.AngleStationaryPairing
+import Probability.SLE.Angle.AngleSpectralBounds
 
 namespace OAI
 

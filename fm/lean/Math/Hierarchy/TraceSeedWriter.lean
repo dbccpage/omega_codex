@@ -1,7 +1,7 @@
-import three_flat.diagonal.InitialSeedMount
-import three_flat.ram.PhysicalExactRun
-import three_flat.diagonal.NavigationArchiveVisit
-import three_flat.diagonal.SeedNodeRows
+import ThreeFlat.Diagonal.InitialSeedMount
+import ThreeFlat.RAM.PhysicalExactRun
+import ThreeFlat.Diagonal.NavigationArchiveVisit
+import ThreeFlat.Diagonal.SeedNodeRows
 
 namespace OAI
 /-! # Initial cursor graph, native seed rows and repetition counter at trace word width -/

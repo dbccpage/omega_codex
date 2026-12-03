@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.ExcessSequenceLeftBound
-import algebraic_geometry.cycle_class.thom.regular.QuotientProjectiveDimension
-import algebraic_geometry.cycle_class.thom.tor_algebra.EulerCutoff
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.ExcessSequenceLeftBound
+import AlgebraicGeometry.CycleClass.Thom.Regular.QuotientProjectiveDimension
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.EulerCutoff
 import Mathlib.RingTheory.KrullDimension.Module
 
 /-! # Zero Dimensional Euler -/

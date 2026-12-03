@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceOrdinaryModelBound
-import analysis.lipschitz_hilbert.trees.SourceModelDegenerateCases
+import Analysis.LipschitzHilbert.Trees.SourceOrdinaryModelBound
+import Analysis.LipschitzHilbert.Trees.SourceModelDegenerateCases
 
 namespace OAI
 

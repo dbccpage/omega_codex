@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.LogarithmicChange
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothScalarConstruction
-import algebraic_geometry.complex_multiplication.hodge_comparison.ManifoldMetric
-import analysis.differential_forms.manifold.LocalPullback
-import analysis.differential_forms.manifold.Holomorphic
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.LogarithmicChange
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothScalarConstruction
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ManifoldMetric
+import Analysis.DifferentialForms.Manifold.LocalPullback
+import Analysis.DifferentialForms.Manifold.Holomorphic
 
 /-! # Connection Pullback Change -/
 

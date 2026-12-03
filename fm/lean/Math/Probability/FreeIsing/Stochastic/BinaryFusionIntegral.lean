@@ -1,4 +1,4 @@
-import probability.free_ising.gaussian.BinaryFusion
+import Probability.FreeIsing.Gaussian.BinaryFusion
 
 namespace OAI
 

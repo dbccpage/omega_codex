@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.HomogeneousZeroPiece
-import ring_theory.multiplicity.ReesRootBundle
+import RingTheory.Multiplicity.HomogeneousZeroPiece
+import RingTheory.Multiplicity.ReesRootBundle
 
 namespace OAI
 

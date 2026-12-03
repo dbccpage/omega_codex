@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.LpCoefficients
-import algebraic_geometry.complex_multiplication.hodge_comparison.CoerciveEnergy
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LpCoefficients
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CoerciveEnergy
 
 /-! # Coercive Kernel Solver -/
 

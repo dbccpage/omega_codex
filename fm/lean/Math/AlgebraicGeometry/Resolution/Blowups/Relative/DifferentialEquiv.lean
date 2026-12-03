@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.relative.DifferentialBlowup
-import algebraic_geometry.resolution.blowups.ControlledTransform
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialBlowup
+import AlgebraicGeometry.Resolution.Blowups.ControlledTransform
 
 /-! # Differential Equiv -/
 

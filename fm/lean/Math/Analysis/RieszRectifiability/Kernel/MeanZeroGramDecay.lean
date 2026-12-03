@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.WeightedGramBessel
-import analysis.riesz_rectifiability.foundations.PlanarPullbackMeasure
+import Analysis.RieszRectifiability.Packing.WeightedGramBessel
+import Analysis.RieszRectifiability.Foundations.PlanarPullbackMeasure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.LocalDistance
+import Geometry.WeakMTW.Coordinates.LocalDistance
 
 namespace OAI
 

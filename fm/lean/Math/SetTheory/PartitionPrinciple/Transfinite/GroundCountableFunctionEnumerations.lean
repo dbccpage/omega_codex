@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundNaturalFamilyShift
+import SetTheory.PartitionPrinciple.Geometry.GroundNaturalFamilyShift
 
 namespace OAI
 

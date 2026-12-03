@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.StandardModuli
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicProductMaps
-import algebraic_geometry.complex_points.analytic.ProjectiveVarietyCompactness
+import ArithmeticGeometry.Descent.CMVariety.StandardModuli
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicProductMaps
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveVarietyCompactness
 
 /-! # Intrinsic Fiber Lie Group -/
 

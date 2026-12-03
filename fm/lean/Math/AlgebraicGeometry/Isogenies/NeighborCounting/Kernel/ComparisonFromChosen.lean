@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.kernel.FromChosen
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.FromChosen
 
 /-! # Comparison From Chosen -/
 

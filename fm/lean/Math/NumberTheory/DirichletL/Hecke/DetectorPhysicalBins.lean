@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DetectorPrimeFamily
-import number_theory.dirichlet_l.hecke.PrimeAmplitudeActual
+import NumberTheory.DirichletL.Hecke.DetectorPrimeFamily
+import NumberTheory.DirichletL.Hecke.PrimeAmplitudeActual
 
 namespace OAI
 

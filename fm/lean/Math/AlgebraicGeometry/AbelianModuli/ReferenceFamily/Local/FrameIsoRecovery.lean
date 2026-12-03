@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular.CechFrame
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.CechFrame
 
 /-! # Frame Iso Recovery -/
 

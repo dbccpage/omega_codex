@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.FiniteIndependentAverages
-import combinatorics.contingency_tables.transport.FirstSuccess
+import Combinatorics.ContingencyTables.Transport.FiniteIndependentAverages
+import Combinatorics.ContingencyTables.Transport.FirstSuccess
 
 namespace OAI
 

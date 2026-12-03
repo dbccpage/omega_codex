@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.global.RelativePELAction
-import algebraic_geometry.abelian_moduli.reference_family.pure.Fine
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Global.RelativePELAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.Fine
 
 /-! # Field Relative PEL Action -/
 

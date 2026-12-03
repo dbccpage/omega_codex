@@ -1,6 +1,6 @@
-import computability.near_square_root.KernelPassCorrectedBatch
-import computability.near_square_root.KernelPassSaving
-import computability.near_square_root.KernelFrequencyStage
+import Computability.NearSquareRoot.KernelPassCorrectedBatch
+import Computability.NearSquareRoot.KernelPassSaving
+import Computability.NearSquareRoot.KernelFrequencyStage
 
 /-! # Fixed normalized binary Walsh templates with strict call savings
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.PrimedCounterResourcesSpace
-import computability.vpvnp.PrimedCounterResourcesWork
-import computability.vpvnp.PrimedInputRAMResources
-import computability.vpvnp.PrimedCounterCursor
+import Computability.VPVNP.PrimedCounterResourcesSpace
+import Computability.VPVNP.PrimedCounterResourcesWork
+import Computability.VPVNP.PrimedInputRAMResources
+import Computability.VPVNP.PrimedCounterCursor
 
 /-!
 # Simultaneous resource bounds for the scheduled primed pair parser

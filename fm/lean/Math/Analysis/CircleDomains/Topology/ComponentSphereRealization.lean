@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.ComponentShrinkingSequence
-import analysis.circle_domains.uniformization.UniformLimitFibers
+import Analysis.CircleDomains.Topology.ComponentShrinkingSequence
+import Analysis.CircleDomains.Uniformization.UniformLimitFibers
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HigherBiasSourceCells
-import number_theory.ostmann.characters.ShellPrior
+import NumberTheory.Ostmann.Characters.HigherBiasSourceCells
+import NumberTheory.Ostmann.Characters.ShellPrior
 
 namespace OAI
 

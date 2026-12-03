@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.WitnessCatalogCost
-import number_theory.two_point.bounds.SingletonDecay
+import NumberTheory.TwoPoint.Walks.WitnessCatalogCost
+import NumberTheory.TwoPoint.Bounds.SingletonDecay
 
 namespace OAI
 

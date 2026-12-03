@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernPairing
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.LineBundles
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Coherence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernPairing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.LineBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Coherence
 
 /-! # Biextension Formula Transport -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_psd.PSDDuality
-import combinatorics.matching_psd.AffineSums
+import Combinatorics.MatchingPSD.PSDDuality
+import Combinatorics.MatchingPSD.AffineSums
 
 namespace OAI
 

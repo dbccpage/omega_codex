@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.realization.NaturalRealization
-import analysis.matrix_signing.machines.SchurCounters
+import Analysis.MatrixSigning.Realization.NaturalRealization
+import Analysis.MatrixSigning.Machines.SchurCounters
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.VerifierMachine
-import computability.border_vnp.SignedPaths
+import Computability.VPVNP.VerifierMachine
+import Computability.BorderVNP.SignedPaths
 
 /-!
 # Verifying the sign of a universal path

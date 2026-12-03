@@ -1,5 +1,5 @@
-import analysis.tracial_splitting.GNSRepresentations
-import analysis.operator_algebra.CyclicStateNorm
+import Analysis.TracialSplitting.GNSRepresentations
+import Analysis.OperatorAlgebra.CyclicStateNorm
 
 namespace OAI
 

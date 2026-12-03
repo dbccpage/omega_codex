@@ -1,4 +1,4 @@
-import algebra.depth_five.FourPathLocal
+import Algebra.DepthFive.FourPathLocal
 
 namespace OAI
 

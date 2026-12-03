@@ -1,7 +1,7 @@
-import three_flat.diagonal.ShrinkScoreWord
-import three_flat.diagonal.ShrinkNavigationExecution
-import three_flat.diagonal.RefreshImageScan
-import three_flat.ram.HeaderScanLayout
+import ThreeFlat.Diagonal.ShrinkScoreWord
+import ThreeFlat.Diagonal.ShrinkNavigationExecution
+import ThreeFlat.Diagonal.RefreshImageScan
+import ThreeFlat.RAM.HeaderScanLayout
 
 namespace OAI
 /-! # The actual two score scans on a physical shrinking-stage header -/

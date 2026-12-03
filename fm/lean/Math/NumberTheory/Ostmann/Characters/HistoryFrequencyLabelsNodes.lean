@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.FrequencyExposure
-import number_theory.ostmann.characters.HistoryFrequencyLabelsModulus
+import NumberTheory.Ostmann.Characters.FrequencyExposure
+import NumberTheory.Ostmann.Characters.HistoryFrequencyLabelsModulus
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentBundlePrivateRelabel
-import hierarchy.DescentBundleQuotient
+import Hierarchy.DescentBundlePrivateRelabel
+import Hierarchy.DescentBundleQuotient
 
 namespace OAI
 /-! # Actual source wires and donor slots of the two ordinary captures -/

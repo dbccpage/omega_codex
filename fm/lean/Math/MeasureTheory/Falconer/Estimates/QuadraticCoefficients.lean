@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.QuadraticNormalization
-import measure_theory.falconer.radial.RadialTaylor
-import measure_theory.falconer.fourier.PublishedQuadraticStationary
+import MeasureTheory.Falconer.Geometry.QuadraticNormalization
+import MeasureTheory.Falconer.Radial.RadialTaylor
+import MeasureTheory.Falconer.Fourier.PublishedQuadraticStationary
 
 namespace OAI
 

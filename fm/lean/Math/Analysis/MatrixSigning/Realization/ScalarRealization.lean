@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.matrix_signing.realization.Realization
-import analysis.matrix_signing.realization.ArithmeticRoutine
-import analysis.matrix_signing.realization.CompareRoutine
-import analysis.matrix_signing.realization.FloorCleanRoutine
-import analysis.matrix_signing.realization.ConditionalRoutine
+import Analysis.MatrixSigning.Realization.Realization
+import Analysis.MatrixSigning.Realization.ArithmeticRoutine
+import Analysis.MatrixSigning.Realization.CompareRoutine
+import Analysis.MatrixSigning.Realization.FloorCleanRoutine
+import Analysis.MatrixSigning.Realization.ConditionalRoutine
 
 namespace OAI
 

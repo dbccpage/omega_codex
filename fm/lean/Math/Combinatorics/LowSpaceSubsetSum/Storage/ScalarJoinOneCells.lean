@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.BudgetedReplayCells
-import combinatorics.low_space_subset_sum.search.BudgetedJoinOne
+import Combinatorics.LowSpaceSubsetSum.Storage.BudgetedReplayCells
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedJoinOne
 
 namespace OAI
 

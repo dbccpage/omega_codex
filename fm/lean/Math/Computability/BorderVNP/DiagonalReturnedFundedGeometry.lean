@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCandidateReportTaskImage
-import computability.border_vnp.DiagonalReturnedPreparedOriginalRows
+import Computability.BorderVNP.DiagonalCandidateReportTaskImage
+import Computability.BorderVNP.DiagonalReturnedPreparedOriginalRows
 
 /-! # The native geometry of the actually returned and reported candidate -/
 

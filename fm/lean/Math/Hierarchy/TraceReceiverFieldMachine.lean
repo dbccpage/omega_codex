@@ -1,5 +1,5 @@
-import hierarchy.TraceFactorReceiver
-import hierarchy.TraceReceiverGather
+import Hierarchy.TraceFactorReceiver
+import Hierarchy.TraceReceiverGather
 
 namespace OAI
 /-! # The common field machine and its product on the selected chronological sites -/

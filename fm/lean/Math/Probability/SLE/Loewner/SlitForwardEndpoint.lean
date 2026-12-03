@@ -1,6 +1,6 @@
-import probability.sle.loewner.SlitForwardBoundaryHeight
-import probability.sle.geometry.ComplexEndpointLimit
-import probability.sle.loewner.SlitBoundaryFiber
+import Probability.SLE.Loewner.SlitForwardBoundaryHeight
+import Probability.SLE.Geometry.ComplexEndpointLimit
+import Probability.SLE.Loewner.SlitBoundaryFiber
 
 namespace OAI
 

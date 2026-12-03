@@ -1,5 +1,5 @@
-import hierarchy.CheapISATranslatedClock
-import hierarchy.CheapISAStep
+import Hierarchy.CheapISATranslatedClock
+import Hierarchy.CheapISAStep
 
 namespace OAI
 /-! # The fixed instruction interpreter reaches the shifted outputs for every original header -/

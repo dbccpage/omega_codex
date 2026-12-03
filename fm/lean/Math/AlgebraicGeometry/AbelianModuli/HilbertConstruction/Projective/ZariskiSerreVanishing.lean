@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ZariskiCohomologyFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SerreCechVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ZariskiCohomologyFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SerreCechVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorCoherence
 
 /-! # Zariski Serre Vanishing -/
 

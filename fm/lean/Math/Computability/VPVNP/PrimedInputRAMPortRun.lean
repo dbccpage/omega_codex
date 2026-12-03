@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMPortCode
-import computability.vpvnp.PrimedInputRAMFlowEval
+import Computability.VPVNP.PrimedInputRAMPortCode
+import Computability.VPVNP.PrimedInputRAMFlowEval
 
 /-!
 # Private register execution of the primed transcript port block

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.BlocksProjectors
-import algebraic_geometry.pel_moduli.cm_points.RankSpecialization
+import AlgebraicGeometry.PELModuli.CMPoints.BlocksProjectors
+import AlgebraicGeometry.PELModuli.CMPoints.RankSpecialization
 
 /-! # Block Rank Base Change -/
 

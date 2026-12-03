@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCompiledSeedPathUse
-import computability.border_vnp.DiagonalFrozenSignedModels
-import computability.border_vnp.DiagonalCheckedBirthWindow
-import computability.border_vnp.PackedSeedCoreChoices
-import computability.border_vnp.PackedSeedUseBankPrefix
+import Computability.BorderVNP.DiagonalCompiledSeedPathUse
+import Computability.BorderVNP.DiagonalFrozenSignedModels
+import Computability.BorderVNP.DiagonalCheckedBirthWindow
+import Computability.BorderVNP.PackedSeedCoreChoices
+import Computability.BorderVNP.PackedSeedUseBankPrefix
 
 /-! # The source record of each original verifier on a genuine routed core -/
 

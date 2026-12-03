@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalExternalFragmentStream
-import computability.border_vnp.PackedDirectoryBudget
-import computability.border_vnp.PrivatePlacementNetwork
+import Computability.BorderVNP.DiagonalExternalFragmentStream
+import Computability.BorderVNP.PackedDirectoryBudget
+import Computability.BorderVNP.PrivatePlacementNetwork
 
 /-! # The exact private and live candidate positions in the sparse fragment stream -/
 

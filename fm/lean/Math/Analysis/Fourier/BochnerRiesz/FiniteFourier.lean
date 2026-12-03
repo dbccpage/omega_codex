@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.FourierLimit
+import Analysis.Fourier.BochnerRiesz.FourierLimit
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.adic.Divide
+import Computability.IntegerMultiplication.Adic.Divide
 
 namespace OAI
 namespace Computability

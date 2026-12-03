@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.SphereSimplicityInNeighborhood
-import geometry.nodal_sets.elliptic.IntrinsicPackedQuantitativeCertificateGain
-import geometry.nodal_sets.elliptic.QuantitativeCertificateNormalization
-import geometry.nodal_sets.persistence.SphereReferenceNodalPersistence
+import Geometry.NodalSets.Charts.SphereSimplicityInNeighborhood
+import Geometry.NodalSets.Elliptic.IntrinsicPackedQuantitativeCertificateGain
+import Geometry.NodalSets.Elliptic.QuantitativeCertificateNormalization
+import Geometry.NodalSets.Persistence.SphereReferenceNodalPersistence
 
 namespace OAI
 

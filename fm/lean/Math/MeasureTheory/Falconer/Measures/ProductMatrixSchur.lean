@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.ActualProductDegrees
-import measure_theory.falconer.graphs.FinsetSchur
+import MeasureTheory.Falconer.Graphs.ActualProductDegrees
+import MeasureTheory.Falconer.Graphs.FinsetSchur
 
 namespace OAI
 

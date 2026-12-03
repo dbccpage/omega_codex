@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Basic
+import Optimization.LinearProgramming.RAM.Basic
 import Mathlib.Algebra.Polynomial.Eval.Defs
 import Mathlib.Algebra.Polynomial.Degree.Support
 import Mathlib.Algebra.Order.BigOperators.Group.Finset

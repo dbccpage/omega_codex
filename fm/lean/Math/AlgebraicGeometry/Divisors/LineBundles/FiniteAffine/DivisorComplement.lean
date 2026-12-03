@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.DivisorGysinThom
-import algebraic_geometry.cycle_class.thom.open.ImageComplement
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.DivisorGysinThom
+import AlgebraicGeometry.CycleClass.Thom.Open.ImageComplement
 
 /-! # Divisor Complement -/
 

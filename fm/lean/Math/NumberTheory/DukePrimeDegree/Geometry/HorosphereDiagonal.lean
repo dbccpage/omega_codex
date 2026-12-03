@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RootHorosphereGroup
-import number_theory.duke_prime_degree.dynamics.ShearingDiagonal
+import NumberTheory.DukePrimeDegree.Geometry.RootHorosphereGroup
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingDiagonal
 
 namespace OAI
 

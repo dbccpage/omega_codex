@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.UniformSigmaDefinability
-import computability.degree_rigidity.constructibility.UniformHierarchyStage
+import Computability.DegreeRigidity.Constructibility.UniformSigmaDefinability
+import Computability.DegreeRigidity.Constructibility.UniformHierarchyStage
 
 namespace OAI
 

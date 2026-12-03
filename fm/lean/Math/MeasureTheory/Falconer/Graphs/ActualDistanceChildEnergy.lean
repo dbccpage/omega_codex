@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.ActualDistanceHFGraph
-import measure_theory.falconer.graphs.DistanceGraphIntegral
-import measure_theory.falconer.graphs.ProductEnergyTransfer
+import MeasureTheory.Falconer.Graphs.ActualDistanceHFGraph
+import MeasureTheory.Falconer.Graphs.DistanceGraphIntegral
+import MeasureTheory.Falconer.Graphs.ProductEnergyTransfer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ThinAnnulusCount
-import number_theory.cubic_moment.estimates.IdealLogDirichlet
+import NumberTheory.CubicMoment.Estimates.ThinAnnulusCount
+import NumberTheory.CubicMoment.Estimates.IdealLogDirichlet
 
 namespace OAI
 

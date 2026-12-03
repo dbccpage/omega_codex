@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.pd.InverseLimit
+import AlgebraicGeometry.Crystalline.Cohomology.PD.InverseLimit
 import Mathlib.Algebra.Category.ModuleCat.Limits
 
 /-! # Inverse Limit Universal -/

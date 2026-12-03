@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.angular.CubicScaledFamily
-import geometry.cylinder_covering.angular.CubicCost
-import geometry.cylinder_covering.cubic.Similarity
+import Geometry.CylinderCovering.Angular.CubicScaledFamily
+import Geometry.CylinderCovering.Angular.CubicCost
+import Geometry.CylinderCovering.Cubic.Similarity
 
 namespace OAI
 

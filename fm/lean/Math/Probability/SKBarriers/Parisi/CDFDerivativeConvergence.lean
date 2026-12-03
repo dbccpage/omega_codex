@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFOverlap
+import Probability.SKBarriers.Parisi.CDFOverlap
 
 namespace OAI
 

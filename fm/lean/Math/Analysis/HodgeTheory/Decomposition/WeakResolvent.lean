@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.EnergyDomain
+import Analysis.HodgeTheory.Decomposition.EnergyDomain
 
 /-! # Weak Resolvent -/
 

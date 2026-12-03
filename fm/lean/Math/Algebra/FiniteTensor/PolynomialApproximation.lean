@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finite_tensor.MinorReduction
+import Algebra.FiniteTensor.MinorReduction
 
 namespace OAI
 

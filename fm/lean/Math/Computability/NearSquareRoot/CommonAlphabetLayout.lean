@@ -1,5 +1,5 @@
-import computability.near_square_root.CommonAlphabetCode
-import computability.integer_multiplication.TMModel
+import Computability.NearSquareRoot.CommonAlphabetCode
+import Computability.IntegerMultiplication.TMModel
 import Mathlib.Tactic
 
 /-! # Block contents on a bi-infinite physical tape -/

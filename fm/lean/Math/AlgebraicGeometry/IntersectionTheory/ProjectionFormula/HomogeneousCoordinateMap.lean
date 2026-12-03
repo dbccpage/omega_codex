@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.LinearChart
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.LinearChart
 
 /-! # Homogeneous Coordinate Map -/
 

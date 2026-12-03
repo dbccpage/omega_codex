@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FieldCompositionBase
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PrimeFieldPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FieldCompositionBase
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PrimeFieldPoints
 
 /-! # Generic Field Test -/
 

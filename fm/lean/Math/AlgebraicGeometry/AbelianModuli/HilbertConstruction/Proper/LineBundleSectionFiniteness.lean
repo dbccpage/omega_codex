@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.chow.LineBundleSectionFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.common.OpenPullbackSectionInjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chow.LineBundleSectionFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Common.OpenPullbackSectionInjectivity
 
 /-! # Line Bundle Section Finiteness -/
 

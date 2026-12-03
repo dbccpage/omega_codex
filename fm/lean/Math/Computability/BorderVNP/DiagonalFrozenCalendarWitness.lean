@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalChosenSignedCalendar
-import computability.border_vnp.DiagonalFixedSignedWitness
-import computability.border_vnp.PackedLocatedFrozenTable
+import Computability.BorderVNP.DiagonalChosenSignedCalendar
+import Computability.BorderVNP.DiagonalFixedSignedWitness
+import Computability.BorderVNP.PackedLocatedFrozenTable
 
 /-! # The original verifier and terminal source selected before all live pins -/
 

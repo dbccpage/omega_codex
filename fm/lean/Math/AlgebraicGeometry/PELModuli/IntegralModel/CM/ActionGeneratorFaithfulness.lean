@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.cm.GeneratorIsogeny
-import algebraic_geometry.pel_moduli.integral_model.finite.Actions
+import AlgebraicGeometry.PELModuli.IntegralModel.CM.GeneratorIsogeny
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.Actions
 
 /-! # Action Generator Faithfulness -/
 

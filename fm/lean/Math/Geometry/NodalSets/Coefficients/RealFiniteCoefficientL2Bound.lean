@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
-import geometry.nodal_sets.elliptic.RealLocalWeakDifferenceQuadratic
+import Geometry.NodalSets.Elliptic.RealLocalWeakDifferenceQuadratic
 
 namespace OAI
 

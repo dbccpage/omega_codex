@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TotalAlbaneseMap
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SpecialOrdinaryFrobenius
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TotalAlbaneseMap
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SpecialOrdinaryFrobenius
 
 /-! # Albanese Image -/
 

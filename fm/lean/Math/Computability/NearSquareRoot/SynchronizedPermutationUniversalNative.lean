@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedPermutationUniversal
-import computability.near_square_root.SynchronizedPermutationSweepPhysical
-import computability.near_square_root.SynchronizedPermutationBudgetMask
+import Computability.NearSquareRoot.SynchronizedPermutationUniversal
+import Computability.NearSquareRoot.SynchronizedPermutationSweepPhysical
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetMask
 
 /-! # Uniform physical batch sweep with the reserve degree selected after compilation -/
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ScalarNonflatCriticalValues
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Geometry.ScalarNonflatCriticalValues
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
 
 namespace OAI
 

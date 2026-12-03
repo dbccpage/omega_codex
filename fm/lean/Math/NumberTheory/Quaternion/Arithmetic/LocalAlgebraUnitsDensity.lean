@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.NoncommutativeLocalModel
-import number_theory.quaternion.arithmetic.FiniteAlgebraApproximation
-import number_theory.quaternion.arithmetic.LocalCompletion
+import NumberTheory.Quaternion.Arithmetic.NoncommutativeLocalModel
+import NumberTheory.Quaternion.Arithmetic.FiniteAlgebraApproximation
+import NumberTheory.Quaternion.Arithmetic.LocalCompletion
 
 /-! # Local Algebra Units Density -/
 

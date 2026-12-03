@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.GeometricFredholm
-import geometry.taming_compatibility.elliptic.GlobalSmoothRegularity
+import Geometry.TamingCompatibility.DifferentialForms.GeometricFredholm
+import Geometry.TamingCompatibility.Elliptic.GlobalSmoothRegularity
 
 namespace OAI
 

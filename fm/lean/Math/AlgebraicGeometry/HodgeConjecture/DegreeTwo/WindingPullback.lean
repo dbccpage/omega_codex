@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CechPullbackF
-import algebraic_geometry.divisor_class.chern.WindingCech
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CechPullbackF
+import AlgebraicGeometry.DivisorClass.Chern.WindingCech
 
 /-! # Winding Pullback -/
 

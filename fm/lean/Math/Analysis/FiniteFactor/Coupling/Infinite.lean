@@ -1,4 +1,4 @@
-import analysis.finite_factor.coupling.Marginals
+import Analysis.FiniteFactor.Coupling.Marginals
 import Mathlib.Probability.ProductMeasure
 
 namespace OAI

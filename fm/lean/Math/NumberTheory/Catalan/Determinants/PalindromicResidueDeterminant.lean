@@ -1,5 +1,5 @@
 import Mathlib.Logic.Equiv.Fin.Basic
-import number_theory.catalan.finite_matrices.FixedDeterminantGoodPrimes
+import NumberTheory.Catalan.FiniteMatrices.FixedDeterminantGoodPrimes
 
 namespace OAI
 

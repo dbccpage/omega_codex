@@ -1,6 +1,6 @@
-import analysis.fourier.bochner_riesz.Dilation
-import analysis.fourier.bochner_riesz.Kernel
-import analysis.fourier.wave_packets.ConvolutionIdentity
+import Analysis.Fourier.BochnerRiesz.Dilation
+import Analysis.Fourier.BochnerRiesz.Kernel
+import Analysis.Fourier.WavePackets.ConvolutionIdentity
 
 open OAI.Analysis.Fourier.Wave
 

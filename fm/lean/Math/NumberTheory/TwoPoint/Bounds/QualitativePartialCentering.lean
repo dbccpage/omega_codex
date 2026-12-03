@@ -1,7 +1,7 @@
-import number_theory.two_point.bounds.DilatedRoughBins
-import number_theory.two_point.bounds.ComplexPartialBounds
-import number_theory.two_point.bounds.ComplexBinWindows
-import number_theory.two_point.walks.TupleSmoothCost
+import NumberTheory.TwoPoint.Bounds.DilatedRoughBins
+import NumberTheory.TwoPoint.Bounds.ComplexPartialBounds
+import NumberTheory.TwoPoint.Bounds.ComplexBinWindows
+import NumberTheory.TwoPoint.Walks.TupleSmoothCost
 
 namespace OAI
 

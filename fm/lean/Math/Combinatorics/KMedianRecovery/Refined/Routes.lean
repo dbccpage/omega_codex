@@ -1,4 +1,4 @@
-import combinatorics.k_median_recovery.refined.Endpoint
+import Combinatorics.KMedianRecovery.Refined.Endpoint
 
 namespace OAI
 

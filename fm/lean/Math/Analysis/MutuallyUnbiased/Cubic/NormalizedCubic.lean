@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.cubic.CubicGraph
-import analysis.mutually_unbiased.cubic.NormalizedCodes
+import Analysis.MutuallyUnbiased.Cubic.CubicGraph
+import Analysis.MutuallyUnbiased.Cubic.NormalizedCodes
 
 namespace OAI
 

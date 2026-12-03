@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairKernelReplacementPointwise
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagExpectationMatchedReference
+import NumberTheory.Ostmann.Arithmetic.HistoryPairKernelReplacementPointwise
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagExpectationMatchedReference
 
 namespace OAI
 

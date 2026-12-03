@@ -1,5 +1,5 @@
-import analysis.ancient_flat.energy.EnergyCoercive
-import analysis.ancient_flat.energy.EnergyTime
+import Analysis.AncientFlat.Energy.EnergyCoercive
+import Analysis.AncientFlat.Energy.EnergyTime
 
 namespace OAI
 noncomputable section

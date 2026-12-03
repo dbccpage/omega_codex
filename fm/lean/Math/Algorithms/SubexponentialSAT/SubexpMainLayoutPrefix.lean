@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainLayout
-import algorithms.subexponential_sat.SubexpMainAssignment
-import algorithms.subexponential_sat.SubexpMainUniversalTypes
-import algorithms.subexponential_sat.SubexpLayoutScopeOrder
-import algorithms.subexponential_sat.SubexpProcedureCompose
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainLayout
+import Algorithms.SubexponentialSAT.SubexpMainAssignment
+import Algorithms.SubexponentialSAT.SubexpMainUniversalTypes
+import Algorithms.SubexponentialSAT.SubexpLayoutScopeOrder
+import Algorithms.SubexponentialSAT.SubexpProcedureCompose
 
 namespace OAI.Algorithms
 

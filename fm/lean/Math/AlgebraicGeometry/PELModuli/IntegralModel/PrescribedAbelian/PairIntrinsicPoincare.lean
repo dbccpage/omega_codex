@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairDualData
-import algebraic_geometry.pel_moduli.integral_model.DualPoincareIntrinsicIsos
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairDualData
+import AlgebraicGeometry.PELModuli.IntegralModel.DualPoincareIntrinsicIsos
 
 /-! # Pair Intrinsic Poincare -/
 

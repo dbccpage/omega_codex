@@ -1,5 +1,5 @@
-import algebraic_geometry.cartier_sections.ExpansionValuation
-import algebraic_geometry.cartier_sections.ClosedCharts
+import AlgebraicGeometry.CartierSections.ExpansionValuation
+import AlgebraicGeometry.CartierSections.ClosedCharts
 
 namespace OAI
 

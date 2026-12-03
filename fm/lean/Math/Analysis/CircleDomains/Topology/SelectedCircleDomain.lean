@@ -1,8 +1,8 @@
-import analysis.circle_domains.selection.SelectedMarkedEndEquality
-import analysis.circle_domains.transfer.RetainedSmallTests
-import analysis.circle_domains.selection.SelectedRealCollapse
-import analysis.circle_domains.topology.BoundedRoundDisks
-import analysis.circle_domains.transfer.RoundOuterCore
+import Analysis.CircleDomains.Selection.SelectedMarkedEndEquality
+import Analysis.CircleDomains.Transfer.RetainedSmallTests
+import Analysis.CircleDomains.Selection.SelectedRealCollapse
+import Analysis.CircleDomains.Topology.BoundedRoundDisks
+import Analysis.CircleDomains.Transfer.RoundOuterCore
 
 namespace OAI
 

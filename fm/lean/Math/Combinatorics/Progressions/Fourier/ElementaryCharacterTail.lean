@@ -1,7 +1,7 @@
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Tactic
-import combinatorics.progressions.estimates.FiniteReciprocalTenthTail
+import Combinatorics.Progressions.Estimates.FiniteReciprocalTenthTail
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshGatherProgram
-import computability.near_square_root.PrecisionEffectiveCutoff
-import computability.near_square_root.SynchronizedGatherWalsh
+import Computability.NearSquareRoot.PhysicalWalshGatherProgram
+import Computability.NearSquareRoot.PrecisionEffectiveCutoff
+import Computability.NearSquareRoot.SynchronizedGatherWalsh
 
 /-! # Fixed-point accuracy of a Walsh pass on arbitrary selected address bits
 

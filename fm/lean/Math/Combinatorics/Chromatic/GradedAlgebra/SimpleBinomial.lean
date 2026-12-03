@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.SimpleIncomingData
-import combinatorics.chromatic.walls.FiniteElementaryAdjoint
+import Combinatorics.Chromatic.Walls.SimpleIncomingData
+import Combinatorics.Chromatic.Walls.FiniteElementaryAdjoint
 
 namespace OAI
 

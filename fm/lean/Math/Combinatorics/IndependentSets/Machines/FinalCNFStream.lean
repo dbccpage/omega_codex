@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.FinalCNFHeader
-import combinatorics.independent_sets.machines.FinalCNFRow
+import Combinatorics.IndependentSets.Machines.FinalCNFHeader
+import Combinatorics.IndependentSets.Machines.FinalCNFRow
 
 namespace OAI
 

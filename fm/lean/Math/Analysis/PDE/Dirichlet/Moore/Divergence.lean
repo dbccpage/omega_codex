@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.moore.RealOperator
-import analysis.pde.dirichlet.CoordinateTransport
-import analysis.pde.green.GreenCofactor
+import Analysis.PDE.Dirichlet.Moore.RealOperator
+import Analysis.PDE.Dirichlet.CoordinateTransport
+import Analysis.PDE.Green.GreenCofactor
 
 open Set InnerProductSpace _root_.MeasureTheory
 open scoped Matrix.Norms.Elementwise MatrixOrder ComplexOrder

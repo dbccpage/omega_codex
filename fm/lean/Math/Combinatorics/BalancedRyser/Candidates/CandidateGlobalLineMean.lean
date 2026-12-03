@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.candidates.CandidateFirstMoment
-import combinatorics.balanced_ryser.candidates.CandidateLineGate
-import combinatorics.balanced_ryser.incidence.CandidateConditionalFreshIncidence
-import combinatorics.balanced_ryser.incidence.CandidatePartialPointIncidence
+import Combinatorics.BalancedRyser.Candidates.CandidateFirstMoment
+import Combinatorics.BalancedRyser.Candidates.CandidateLineGate
+import Combinatorics.BalancedRyser.Incidence.CandidateConditionalFreshIncidence
+import Combinatorics.BalancedRyser.Incidence.CandidatePartialPointIncidence
 
 namespace OAI
 

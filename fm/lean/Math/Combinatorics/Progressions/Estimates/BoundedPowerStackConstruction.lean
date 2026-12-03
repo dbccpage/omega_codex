@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.ScheduledPhysicalEpochStack
+import Combinatorics.Progressions.Dynamics.ScheduledPhysicalEpochStack
 
 namespace OAI
 

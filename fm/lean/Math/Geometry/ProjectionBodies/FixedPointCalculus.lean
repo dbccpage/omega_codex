@@ -1,4 +1,4 @@
-import geometry.projection_bodies.VariationalRepresentation
+import Geometry.ProjectionBodies.VariationalRepresentation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import mathematical_physics.peps_filters.LocalOperators
-import mathematical_physics.peps_subvolume.ContourEnergy
-import mathematical_physics.peps_subvolume.GroundTilt
+import MathematicalPhysics.PEPSFilters.LocalOperators
+import MathematicalPhysics.PEPSSubvolume.ContourEnergy
+import MathematicalPhysics.PEPSSubvolume.GroundTilt
 
 namespace OAI
 

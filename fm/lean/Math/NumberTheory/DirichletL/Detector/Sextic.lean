@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GaussValuation
-import number_theory.dirichlet_l.moments.Canonical
+import NumberTheory.DirichletL.Detector.GaussValuation
+import NumberTheory.DirichletL.Moments.Canonical
 
 namespace OAI
 

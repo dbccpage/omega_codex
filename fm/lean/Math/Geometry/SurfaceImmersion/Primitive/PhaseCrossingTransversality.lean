@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.PhaseTransitionRegularity
-import geometry.surface_immersion.geometry.CovectorPullbackParameters
+import Geometry.SurfaceImmersion.Atlas.PhaseTransitionRegularity
+import Geometry.SurfaceImmersion.Geometry.CovectorPullbackParameters
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.DenominatorNeighborhoodLe
-import algebraic_geometry.quotients.finite_descent.StalkIdealFrame
+import AlgebraicGeometry.Quotients.FiniteDescent.DenominatorNeighborhoodLe
+import AlgebraicGeometry.Quotients.FiniteDescent.StalkIdealFrame
 
 /-! # Denominator Line -/
 

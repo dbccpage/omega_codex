@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ActualLogInequality
-import analysis.affine_bernstein.LogTubeMeasure
+import Analysis.AffineBernstein.ActualLogInequality
+import Analysis.AffineBernstein.LogTubeMeasure
 
 namespace OAI
 

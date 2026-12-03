@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.HistoryRefreshQuery
-import computability.multitape_weak_eth.RefreshRole
-import computability.vpvnp.CompressorRefreshHookRetained
+import Computability.MultitapeWeakETH.HistoryRefreshQuery
+import Computability.MultitapeWeakETH.RefreshRole
+import Computability.VPVNP.CompressorRefreshHookRetained
 
 /-! # The refresh role at any selected occurrence in the actual chronological log -/
 

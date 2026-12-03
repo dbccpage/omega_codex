@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlPrefix
-import optimization.linear_programming.oracle_spec.Dialogue
-import optimization.linear_programming.oracle_spec.PriceEncoding
+import Optimization.LinearProgramming.PriceGame.ControlPrefix
+import Optimization.LinearProgramming.OracleSpec.Dialogue
+import Optimization.LinearProgramming.OracleSpec.PriceEncoding
 
 /-! External continuation of the price-game dispatcher. The first frame is the reverse
 reply tape. Its terminating zero is the initial dialogue tag; each incoming tagged answer

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.lea.Crops
+import Computability.IntegerMultiplication.Lea.Crops
 
 namespace OAI
 namespace Computability

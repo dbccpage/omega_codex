@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankInheritedDenseReplay
-import computability.border_vnp.PackedDenseEpochRecords
+import Computability.BorderVNP.PackedBankInheritedDenseReplay
+import Computability.BorderVNP.PackedDenseEpochRecords
 
 /-! # Cumulative bank records on complete normalized physical epochs
 

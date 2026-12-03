@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SmallBPoissonTail
+import NumberTheory.CubicMoment.Estimates.SmallBPoissonTail
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MaskedLevelData
-import analysis.circle_domains.sobolev.SmoothMeanPeriodConsequences
+import Analysis.CircleDomains.Rigidity.MaskedLevelData
+import Analysis.CircleDomains.Sobolev.SmoothMeanPeriodConsequences
 
 namespace OAI
 

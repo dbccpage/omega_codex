@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.cohomology.GradedH0
-import number_theory.pi_exponent.cohomology.ProjectiveLaurentVertex
-import number_theory.pi_exponent.geometry.ProjectiveCharts
+import NumberTheory.PiExponent.Cohomology.GradedH0
+import NumberTheory.PiExponent.Cohomology.ProjectiveLaurentVertex
+import NumberTheory.PiExponent.Geometry.ProjectiveCharts
 
 namespace OAI
 

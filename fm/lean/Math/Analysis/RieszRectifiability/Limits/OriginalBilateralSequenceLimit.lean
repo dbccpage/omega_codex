@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.ExcessSourcePlaneMoments
-import analysis.riesz_rectifiability.limits.DyadicFullPlanarMeasureLimit
-import analysis.riesz_rectifiability.limits.BilateralFlatLimit
+import Analysis.RieszRectifiability.Flatness.ExcessSourcePlaneMoments
+import Analysis.RieszRectifiability.Limits.DyadicFullPlanarMeasureLimit
+import Analysis.RieszRectifiability.Limits.BilateralFlatLimit
 
 namespace OAI
 

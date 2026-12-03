@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.central_action.FunctionDescent
-import algebraic_geometry.abelian_scheme.central_action.LineEndRigidity
-import algebraic_geometry.quotients.finite_descent.PullbackScalarsValue
+import AlgebraicGeometry.AbelianScheme.CentralAction.FunctionDescent
+import AlgebraicGeometry.AbelianScheme.CentralAction.LineEndRigidity
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackScalarsValue
 
 /-! # Framed Line Iso -/
 

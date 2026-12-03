@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.ColorBoundary
+import Topology.ArtinGroups.Complexes.ColorBoundary
 
 namespace OAI
 

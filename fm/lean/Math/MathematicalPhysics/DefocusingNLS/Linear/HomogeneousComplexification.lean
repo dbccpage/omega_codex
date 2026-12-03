@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousComplexCoordinates
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousComplexCoordinates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.dynamics.ConditionalHarmonicFlow
-import probability.log_concave.complexity.KernelValueRmsBudget
+import Probability.LogConcave.Dynamics.ConditionalHarmonicFlow
+import Probability.LogConcave.Complexity.KernelValueRmsBudget
 
 namespace OAI
 

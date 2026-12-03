@@ -1,5 +1,5 @@
-import analysis.pde.green.CellFaces
-import analysis.pde.green.CellFirstGreen
+import Analysis.PDE.Green.CellFaces
+import Analysis.PDE.Green.CellFirstGreen
 
 noncomputable section
 namespace OAI.Analysis.PDE.Green

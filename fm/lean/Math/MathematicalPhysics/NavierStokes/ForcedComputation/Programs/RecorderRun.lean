@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.Recorder
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.Recorder
 
 namespace OAI
 

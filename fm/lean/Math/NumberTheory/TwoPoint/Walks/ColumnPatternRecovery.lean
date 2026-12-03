@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.BoundedColumnCodes
+import NumberTheory.TwoPoint.Bounds.BoundedColumnCodes
 
 namespace OAI
 

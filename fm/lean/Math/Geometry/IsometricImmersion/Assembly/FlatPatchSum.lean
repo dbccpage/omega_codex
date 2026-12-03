@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.assembly.AccumulatingDisks
+import Geometry.IsometricImmersion.Assembly.AccumulatingDisks
 import Mathlib.Analysis.Calculus.SmoothSeries
 import Mathlib.Analysis.Normed.Group.Bounded
 

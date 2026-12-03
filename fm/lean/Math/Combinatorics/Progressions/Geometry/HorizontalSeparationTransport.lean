@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.ControlledKernelSplitTransport
+import Combinatorics.Progressions.Linear.ControlledKernelSplitTransport
 
 namespace OAI
 

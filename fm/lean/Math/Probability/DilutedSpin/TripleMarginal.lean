@@ -1,8 +1,8 @@
-import probability.diluted_spin.ActualNegligible
-import probability.diluted_spin.HistorySelector
-import probability.diluted_spin.LabeledColorHistory
-import probability.diluted_spin.SelectorPolarization
-import probability.diluted_spin.ShapeCharging
+import Probability.DilutedSpin.ActualNegligible
+import Probability.DilutedSpin.HistorySelector
+import Probability.DilutedSpin.LabeledColorHistory
+import Probability.DilutedSpin.SelectorPolarization
+import Probability.DilutedSpin.ShapeCharging
 
 namespace OAI
 

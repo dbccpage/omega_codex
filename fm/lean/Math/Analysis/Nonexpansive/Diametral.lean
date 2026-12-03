@@ -1,4 +1,4 @@
-import analysis.nonexpansive.Basic
+import Analysis.Nonexpansive.Basic
 import Mathlib.Analysis.Normed.Module.Convex
 import Mathlib.Topology.Compactness.Compact
 import Mathlib.Topology.ClusterPt

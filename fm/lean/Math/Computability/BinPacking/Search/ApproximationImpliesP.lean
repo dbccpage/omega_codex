@@ -1,8 +1,8 @@
 import Mathlib.Tactic.DeriveFintype
 import Mathlib.Tactic.Linarith
-import computability.bin_packing.arithmetic.BinaryOrderMachine
-import computability.bin_packing.machines.DropPackingBoundMachine
-import computability.bin_packing.packing.PackingGapDefinitions
+import Computability.BinPacking.Arithmetic.BinaryOrderMachine
+import Computability.BinPacking.Machines.DropPackingBoundMachine
+import Computability.BinPacking.Packing.PackingGapDefinitions
 
 namespace OAI
 

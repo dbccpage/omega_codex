@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic.TwistOverFrames
-import algebraic_geometry.sheaf_cohomology.projective.OpenRestrictionComposition
+import RepresentationTheory.Theta.Geometric.Intrinsic.TwistOverFrames
+import AlgebraicGeometry.SheafCohomology.Projective.OpenRestrictionComposition
 
 /-! # Frame Global Iso Restriction -/
 

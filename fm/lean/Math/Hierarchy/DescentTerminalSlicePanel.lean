@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalSliceRaw
-import hierarchy.DescentTerminalSliceDigits
+import Hierarchy.DescentTerminalSliceRaw
+import Hierarchy.DescentTerminalSliceDigits
 
 namespace OAI
 /-! # Issuing each of the six authentic printed fields in its little-endian node lane -/

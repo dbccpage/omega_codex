@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.DominantNeighborhood
+import NumberTheory.CubicMoment.Estimates.DominantNeighborhood
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMOuterNative
-import computability.near_square_root.InterchangeROMBankCompose
+import Computability.NearSquareRoot.InterchangeROMOuterNative
+import Computability.NearSquareRoot.InterchangeROMBankCompose
 
 /-! # Unbanking the selected main-field swap on native center values -/
 

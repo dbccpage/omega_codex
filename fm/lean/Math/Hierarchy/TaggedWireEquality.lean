@@ -1,4 +1,4 @@
-import hierarchy.TaggedRadixPins
+import Hierarchy.TaggedRadixPins
 
 namespace OAI
 /-! # Masked equality cells for named bit turns at a physical site -/

@@ -1,4 +1,4 @@
-import computability.matching_count.BinaryAlgorithm
+import Computability.MatchingCount.BinaryAlgorithm
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.RecoveredTestEnergy
+import Geometry.RCD.Sobolev.RecoveredTestEnergy
 
 namespace OAI
 

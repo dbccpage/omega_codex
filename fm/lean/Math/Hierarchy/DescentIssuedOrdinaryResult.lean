@@ -1,6 +1,6 @@
-import hierarchy.DescentPrintedOrdinaryResult
-import hierarchy.DescentDatedOperandNativePreparation
-import hierarchy.DescentOrdinaryBooksAtDate
+import Hierarchy.DescentPrintedOrdinaryResult
+import Hierarchy.DescentDatedOperandNativePreparation
+import Hierarchy.DescentOrdinaryBooksAtDate
 
 namespace OAI
 /-! # The ordinary successor with the physical sources of all eight routed fields -/

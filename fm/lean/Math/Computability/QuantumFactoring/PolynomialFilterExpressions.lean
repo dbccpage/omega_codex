@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.FilterExpressionSyntax
-import computability.quantum_factoring.ProgressionExpressions
+import Computability.QuantumFactoring.FilterExpressionSyntax
+import Computability.QuantumFactoring.ProgressionExpressions
 
 namespace OAI
 

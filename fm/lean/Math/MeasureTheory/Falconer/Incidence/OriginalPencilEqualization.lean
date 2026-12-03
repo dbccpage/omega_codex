@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.TubeUniformization
-import measure_theory.falconer.estimates.Packing
-import measure_theory.falconer.geometry.TwoPointTubeGeometry
+import MeasureTheory.Falconer.Estimates.TubeUniformization
+import MeasureTheory.Falconer.Estimates.Packing
+import MeasureTheory.Falconer.Geometry.TwoPointTubeGeometry
 
 namespace OAI
 

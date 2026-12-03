@@ -1,5 +1,5 @@
 import Mathlib
-import computability.deterministic_sum.ModularInverses
+import Computability.DeterministicSum.ModularInverses
 
 namespace OAI
 

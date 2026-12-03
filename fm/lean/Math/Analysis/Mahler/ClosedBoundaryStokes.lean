@@ -1,4 +1,4 @@
-import analysis.mahler.PunctureCutoff
+import Analysis.Mahler.PunctureCutoff
 
 namespace OAI
 

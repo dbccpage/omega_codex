@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.BooleanCubeProduct
+import Combinatorics.Progressions.Estimates.BooleanCubeProduct
 
 namespace OAI
 

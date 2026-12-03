@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.BirationalStructure
-import algebraic_geometry.quotients.finite_descent.BirationalGeneric
+import AlgebraicGeometry.Quotients.FiniteDescent.BirationalStructure
+import AlgebraicGeometry.Quotients.FiniteDescent.BirationalGeneric
 
 /-! # Proper Modification -/
 

@@ -1,8 +1,8 @@
-import computability.border_vnp.RoutingISAScheduleClockArgumentVisits
-import computability.border_vnp.RoutingISAScheduleClockControls
-import computability.border_vnp.RoutingISAScheduleClockReports
-import computability.border_vnp.RoutingISASignedPrepReportRows
-import computability.border_vnp.CellSparseExteriorProgramCharge
+import Computability.BorderVNP.RoutingISAScheduleClockArgumentVisits
+import Computability.BorderVNP.RoutingISAScheduleClockControls
+import Computability.BorderVNP.RoutingISAScheduleClockReports
+import Computability.BorderVNP.RoutingISASignedPrepReportRows
+import Computability.BorderVNP.CellSparseExteriorProgramCharge
 
 /-! # Actual sparse report sources and the native cell clock
 

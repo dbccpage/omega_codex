@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.LowerIneligibleLater
+import Topology.ArtinGroups.Harmonic.LowerIneligibleLater
 
 namespace OAI
 

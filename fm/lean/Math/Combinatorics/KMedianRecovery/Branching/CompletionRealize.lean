@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.RationalSurrogate
-import combinatorics.k_median_recovery.branching.CategoricalRawPrep
-import combinatorics.k_median_recovery.branching.CompletionRealizeMath
+import Combinatorics.KMedianRecovery.Branching.RationalSurrogate
+import Combinatorics.KMedianRecovery.Branching.CategoricalRawPrep
+import Combinatorics.KMedianRecovery.Branching.CompletionRealizeMath
 
 namespace OAI
 

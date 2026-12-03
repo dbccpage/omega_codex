@@ -1,4 +1,4 @@
-import algebra.finitistic.iteration.BinomialVanishing
+import Algebra.Finitistic.Iteration.BinomialVanishing
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits

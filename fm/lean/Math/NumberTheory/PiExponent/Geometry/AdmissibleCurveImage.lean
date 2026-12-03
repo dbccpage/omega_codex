@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.AdmissibleBlowupGeometry
-import number_theory.pi_exponent.ampleness.CurveBlowupImage
+import NumberTheory.PiExponent.Ampleness.AdmissibleBlowupGeometry
+import NumberTheory.PiExponent.Ampleness.CurveBlowupImage
 
 namespace OAI
 

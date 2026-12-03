@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Equivalence
-import algebraic_geometry.divisor_class.chern.holomorphic.AntiOneHilbert
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Equivalence
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AntiOneHilbert
 
 /-! # Anti One Source Pair -/
 

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.ext.ExternalEvaluationDifferential
-import algebra.auslander_reiten.ext.ExternalComplexIso
+import Algebra.AuslanderReiten.Ext.ExternalEvaluationDifferential
+import Algebra.AuslanderReiten.Ext.ExternalComplexIso
 
 namespace OAI
 

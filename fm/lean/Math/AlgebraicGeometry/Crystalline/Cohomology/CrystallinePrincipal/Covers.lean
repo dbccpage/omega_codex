@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Opens
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Opens
 
 /-! # Covers -/
 

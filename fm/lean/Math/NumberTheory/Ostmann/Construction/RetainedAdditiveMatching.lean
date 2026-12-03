@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.TransferCompletePhase
-import number_theory.ostmann.characters.PermutedAdditiveCancellation
+import NumberTheory.Ostmann.Construction.TransferCompletePhase
+import NumberTheory.Ostmann.Characters.PermutedAdditiveCancellation
 
 namespace OAI
 

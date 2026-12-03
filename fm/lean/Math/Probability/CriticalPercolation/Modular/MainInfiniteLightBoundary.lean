@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.modular.CriticalHeavyUniqueness
-import probability.critical_percolation.modular.LightClusterNumber
-import probability.critical_percolation.modular.MainLightBoundary
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.Modular.CriticalHeavyUniqueness
+import Probability.CriticalPercolation.Modular.LightClusterNumber
+import Probability.CriticalPercolation.Modular.MainLightBoundary
 
 namespace OAI
 

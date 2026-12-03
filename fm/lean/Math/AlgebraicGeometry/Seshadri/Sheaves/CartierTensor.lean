@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.Sections
-import algebraic_geometry.seshadri.divisors.SectionMono
+import AlgebraicGeometry.Seshadri.Sheaves.Sections
+import AlgebraicGeometry.Seshadri.Divisors.SectionMono
 
 namespace OAI
 

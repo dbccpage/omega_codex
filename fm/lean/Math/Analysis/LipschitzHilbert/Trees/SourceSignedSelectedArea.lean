@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceSignedSelectedSynthesis
-import analysis.lipschitz_hilbert.trees.SourceSelectedArea
-import analysis.lipschitz_hilbert.trees.SourceSelectedCoefficientBound
+import Analysis.LipschitzHilbert.Trees.SourceSignedSelectedSynthesis
+import Analysis.LipschitzHilbert.Trees.SourceSelectedArea
+import Analysis.LipschitzHilbert.Trees.SourceSelectedCoefficientBound
 
 namespace OAI
 

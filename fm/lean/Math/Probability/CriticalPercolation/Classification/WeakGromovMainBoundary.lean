@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.classification.RawClassificationBoundary
-import probability.critical_percolation.graph_geometry.GraphQuotientPolynomial
+import Probability.CriticalPercolation.Classification.RawClassificationBoundary
+import Probability.CriticalPercolation.GraphGeometry.GraphQuotientPolynomial
 
 namespace OAI
 

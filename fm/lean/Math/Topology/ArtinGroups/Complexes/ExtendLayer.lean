@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.quivers.LinearMatrix
+import Topology.ArtinGroups.Quivers.LinearMatrix
 
 namespace OAI
 

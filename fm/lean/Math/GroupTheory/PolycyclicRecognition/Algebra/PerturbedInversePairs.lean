@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.LipschitzInversePairBounds
+import GroupTheory.PolycyclicRecognition.Analysis.LipschitzInversePairBounds
 
 namespace OAI
 

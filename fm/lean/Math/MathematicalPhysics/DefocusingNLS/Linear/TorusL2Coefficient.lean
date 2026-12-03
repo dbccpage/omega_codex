@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.TorusL2Product
+import MathematicalPhysics.DefocusingNLS.Linear.TorusL2Product
 
 namespace OAI
 

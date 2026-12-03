@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.ForwardInventoryRotation
+import Combinatorics.Chromatic.Walls.ForwardInventoryRotation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.CommonAlphabetAlignRun
-import computability.near_square_root.CommonAlphabetAlignRewind
-import computability.near_square_root.ShortWordStack
+import Computability.NearSquareRoot.CommonAlphabetAlignRun
+import Computability.NearSquareRoot.CommonAlphabetAlignRewind
+import Computability.NearSquareRoot.ShortWordStack
 
 /-! # Returning a halted output head to zero on the same public alphabet -/
 

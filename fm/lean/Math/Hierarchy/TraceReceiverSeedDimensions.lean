@@ -1,9 +1,9 @@
-import hierarchy.PairedCursor
-import hierarchy.TraceNativeScale
-import three_flat.diagonal.TraceCursorState
-import three_flat.diagonal.TraceBitSourceOwner
-import three_flat.diagonal.PhysicalIncidentWidth
-import three_flat.diagonal.TraceSeedPriceTerm
+import Hierarchy.PairedCursor
+import Hierarchy.TraceNativeScale
+import ThreeFlat.Diagonal.TraceCursorState
+import ThreeFlat.Diagonal.TraceBitSourceOwner
+import ThreeFlat.Diagonal.PhysicalIncidentWidth
+import ThreeFlat.Diagonal.TraceSeedPriceTerm
 
 namespace OAI
 /-! # The initial occupied bit count and the work word for each native cursor site -/

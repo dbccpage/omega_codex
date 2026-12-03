@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.FirstRepresentationSum
-import number_theory.joint_dickman.amplification.EndpointConditionalMean
+import NumberTheory.JointDickman.Amplification.FirstRepresentationSum
+import NumberTheory.JointDickman.Amplification.EndpointConditionalMean
 
 namespace OAI
 

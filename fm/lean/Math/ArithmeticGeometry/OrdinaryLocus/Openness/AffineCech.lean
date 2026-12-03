@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.AffineSectionCoordinates
+import ArithmeticGeometry.OrdinaryLocus.Openness.AffineSectionCoordinates
 
 /-! # Affine Cech -/
 

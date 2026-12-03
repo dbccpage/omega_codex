@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.SphereCapBox
-import measure_theory.falconer.angular.NorthRotation
+import MeasureTheory.Falconer.Angular.SphereCapBox
+import MeasureTheory.Falconer.Angular.NorthRotation
 
 namespace OAI
 

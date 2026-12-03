@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.charts.FiniteCharts
+import Geometry.TamingCompatibility.Charts.FiniteCharts
 
 namespace OAI
 

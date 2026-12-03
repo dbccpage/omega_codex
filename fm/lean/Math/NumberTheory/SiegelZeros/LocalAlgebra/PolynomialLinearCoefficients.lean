@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.differentials.DerivationJet
+import NumberTheory.SiegelZeros.Differentials.DerivationJet
 
 namespace OAI
 

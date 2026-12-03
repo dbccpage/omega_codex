@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramUniversalEntry
-import algorithms.subexponential_sat.sqrt_log.LayoutTriplePreparationProgramEntrySemantics
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramUniversalEntry
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutTriplePreparationProgramEntrySemantics
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.CartierPicardKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RepresentedKernelCharacterMap
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.CartierPicardKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RepresentedKernelCharacterMap
 
 /-! # Kernel Embedding -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryPaidBoxShape
-import computability.border_vnp.PackedPaidBoxWordLimit
-import computability.border_vnp.PackedFinalReportSpare
+import Computability.BorderVNP.PackedHistoryPaidBoxShape
+import Computability.BorderVNP.PackedPaidBoxWordLimit
+import Computability.BorderVNP.PackedFinalReportSpare
 
 /-! # Public volume of the actual selected terminal box directory
 

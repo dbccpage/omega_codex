@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SourceUnitCover
+import Combinatorics.Progressions.Estimates.SourceUnitCover
 
 namespace OAI
 

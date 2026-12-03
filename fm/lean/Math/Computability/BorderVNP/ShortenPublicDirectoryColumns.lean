@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicDirectoryPadding
-import computability.border_vnp.ShortenPublicPopulationJointKeys
+import Computability.BorderVNP.ShortenPublicDirectoryPadding
+import Computability.BorderVNP.ShortenPublicPopulationJointKeys
 
 /-! # All fields required by the checked old-cable directory
 

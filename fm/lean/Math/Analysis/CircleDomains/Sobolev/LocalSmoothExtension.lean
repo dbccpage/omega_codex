@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.LocalizedSmallPerturbation
+import Analysis.CircleDomains.Selection.LocalizedSmallPerturbation
 
 namespace OAI
 

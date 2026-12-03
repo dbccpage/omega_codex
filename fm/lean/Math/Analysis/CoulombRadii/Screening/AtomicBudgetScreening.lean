@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.GeometricRecursion
-import analysis.coulomb_radii.screening.AtomicBudgetHistory
+import Analysis.CoulombRadii.FieldAnalysis.GeometricRecursion
+import Analysis.CoulombRadii.Screening.AtomicBudgetHistory
 
 namespace OAI
 

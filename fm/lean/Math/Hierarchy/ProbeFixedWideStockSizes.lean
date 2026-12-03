@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedWideTestWordRoom
-import hierarchy.ProbeFixedWideFrozenReady
-import hierarchy.ProbeFixedWideStockOrigin
-import hierarchy.ProbeFixedDiscrepancyCeilings
-import hierarchy.ProbeFixedStripCounts
+import Hierarchy.ProbeFixedWideTestWordRoom
+import Hierarchy.ProbeFixedWideFrozenReady
+import Hierarchy.ProbeFixedWideStockOrigin
+import Hierarchy.ProbeFixedDiscrepancyCeilings
+import Hierarchy.ProbeFixedStripCounts
 
 namespace OAI
 /-! # Scalar capacities and both initial stock banks for the wide signed run -/

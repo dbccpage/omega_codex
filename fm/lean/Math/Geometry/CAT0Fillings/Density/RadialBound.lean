@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.density.InverseCutoff
-import geometry.cat0_fillings.density.Normalized
+import Geometry.CAT0Fillings.Density.InverseCutoff
+import Geometry.CAT0Fillings.Density.Normalized
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundMainTransitionValidity
-import set_theory.partition_principle.transfinite.GroundChronologyFieldAppend
+import SetTheory.PartitionPrinciple.Geometry.GroundMainTransitionValidity
+import SetTheory.PartitionPrinciple.Transfinite.GroundChronologyFieldAppend
 
 namespace OAI
 

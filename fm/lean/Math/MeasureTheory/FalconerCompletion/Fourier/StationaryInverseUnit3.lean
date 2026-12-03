@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.fourier.StationaryInverseUnit2
-import measure_theory.falconer_completion.sphere.AngularDerivativeEventuallyEq2
+import MeasureTheory.FalconerCompletion.Fourier.StationaryInverseUnit2
+import MeasureTheory.FalconerCompletion.Sphere.AngularDerivativeEventuallyEq2
 
 namespace OAI
 

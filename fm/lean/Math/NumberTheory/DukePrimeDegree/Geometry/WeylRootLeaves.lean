@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.WeylRootBoxes
+import NumberTheory.DukePrimeDegree.Geometry.WeylRootBoxes
 
 namespace OAI
 

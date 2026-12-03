@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.AnchorTruncation
-import analysis.circle_domains.selection.CollapsingJunctionChain
+import Analysis.CircleDomains.Selection.AnchorTruncation
+import Analysis.CircleDomains.Selection.CollapsingJunctionChain
 
 namespace OAI
 

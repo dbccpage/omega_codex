@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.IntegerFiberCount
-import combinatorics.progressions.lattices.ShortIntegerDifference
+import Combinatorics.Progressions.Lattices.IntegerFiberCount
+import Combinatorics.Progressions.Lattices.ShortIntegerDifference
 
 namespace OAI
 

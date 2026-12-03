@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.AddedClassifierRigidity
-import algebraic_geometry.pel_moduli.integral_model.finite.EtaleReduced
-import algebraic_geometry.pel_moduli.integral_model.integral.PrimeLevelCover
-import algebraic_geometry.pel_moduli.integral_model.integral.TwoLevelExistence
+import AlgebraicGeometry.PELModuli.IntegralModel.AddedClassifierRigidity
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.EtaleReduced
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.PrimeLevelCover
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.TwoLevelExistence
 import Mathlib.AlgebraicGeometry.Morphisms.FlatDescent
 
 /-! # Characteristic Zero Family Rigidity -/

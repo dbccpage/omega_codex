@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedSelectedCableKey
-import hierarchy.DescentIssuedOrdinaryPaletteBirth
-import hierarchy.DescentOrdinaryPrimitiveWords
-import hierarchy.DescentSelectedPaletteChipRead
+import Hierarchy.DescentDatedSelectedCableKey
+import Hierarchy.DescentIssuedOrdinaryPaletteBirth
+import Hierarchy.DescentOrdinaryPrimitiveWords
+import Hierarchy.DescentSelectedPaletteChipRead
 
 namespace OAI
 /-! # Birth palette rows of the actual selected board -/

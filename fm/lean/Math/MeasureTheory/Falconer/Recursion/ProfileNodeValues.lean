@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ProfileLipschitz
+import MeasureTheory.Falconer.Recursion.ProfileLipschitz
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.CorrectedNormalization
-import representation_theory.weil.unitary_splitting.Weak
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedNormalization
+import RepresentationTheory.Weil.UnitarySplitting.Weak
 
 /-! # Vacuum Pairing -/
 

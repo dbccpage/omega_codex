@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.LocalPoissonCompactExtension
-import geometry.rcd.coordinates.RegularDirichletCore
+import Geometry.RCD.Sobolev.LocalPoissonCompactExtension
+import Geometry.RCD.Coordinates.RegularDirichletCore
 
 namespace OAI
 

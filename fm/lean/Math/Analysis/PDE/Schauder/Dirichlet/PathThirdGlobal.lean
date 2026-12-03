@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.interior.PathThird
-import analysis.pde.dirichlet.PointwiseHolderAbsorption
-import analysis.pde.dirichlet.periodic.HigherJet
+import Analysis.PDE.Schauder.Calculus.Interior.PathThird
+import Analysis.PDE.Dirichlet.PointwiseHolderAbsorption
+import Analysis.PDE.Dirichlet.Periodic.HigherJet
 
 open Set Metric Module
 noncomputable section

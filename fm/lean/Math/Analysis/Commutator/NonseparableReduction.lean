@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CommutatorBicommutant
-import analysis.commutator.ReducingMatrix
-import analysis.commutator.SeparableReducingHull
+import Analysis.Commutator.CommutatorBicommutant
+import Analysis.Commutator.ReducingMatrix
+import Analysis.Commutator.SeparableReducingHull
 
 namespace OAI
 

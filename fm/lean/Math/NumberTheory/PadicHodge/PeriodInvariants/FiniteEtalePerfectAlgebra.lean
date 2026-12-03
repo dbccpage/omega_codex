@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.period_invariants.FrobeniusBasis
-import number_theory.padic_hodge.period_invariants.FiniteFreeFiberSurjectivity
-import number_theory.padic_hodge.period_invariants.FiniteEtalePerfectField
-import number_theory.padic_hodge.period_invariants.PerfectQuotient
-import number_theory.padic_hodge.period_invariants.EtaleDomainReduced
+import NumberTheory.PadicHodge.PeriodInvariants.FrobeniusBasis
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteFreeFiberSurjectivity
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteEtalePerfectField
+import NumberTheory.PadicHodge.PeriodInvariants.PerfectQuotient
+import NumberTheory.PadicHodge.PeriodInvariants.EtaleDomainReduced
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 
 /-! # Finite Etale Perfect Algebra -/

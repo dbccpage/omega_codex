@@ -1,6 +1,6 @@
 import Mathlib.Data.ZMod.Basic
-import combinatorics.progressions.dynamics.ConjugationDenominatorBudget
-import combinatorics.progressions.nilpotent.RealPolynomialBCH
+import Combinatorics.Progressions.Dynamics.ConjugationDenominatorBudget
+import Combinatorics.Progressions.Nilpotent.RealPolynomialBCH
 
 namespace OAI
 

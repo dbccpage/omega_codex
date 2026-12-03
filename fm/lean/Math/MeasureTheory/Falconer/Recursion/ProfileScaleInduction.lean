@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.BudgetedEndpointProduct
+import MeasureTheory.Falconer.Measures.BudgetedEndpointProduct
 
 namespace OAI
 

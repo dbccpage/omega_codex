@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.BiasedTailSelection
-import number_theory.ostmann.preliminaries.UniformTailStability
-import number_theory.ostmann.zero_density.TailDensityMask
+import NumberTheory.Ostmann.Construction.BiasedTailSelection
+import NumberTheory.Ostmann.Preliminaries.UniformTailStability
+import NumberTheory.Ostmann.ZeroDensity.TailDensityMask
 
 namespace OAI
 

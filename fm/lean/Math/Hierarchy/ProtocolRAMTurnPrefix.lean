@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMTurnRankProgram
-import hierarchy.ProtocolRAMPackedCommon
-import hierarchy.TaggedWireNativeOrder
+import Hierarchy.ProtocolRAMTurnRankProgram
+import Hierarchy.ProtocolRAMPackedCommon
+import Hierarchy.TaggedWireNativeOrder
 
 namespace OAI
 /-! # Chronological per-edge bit offsets of the installed and terminal route occurrences -/

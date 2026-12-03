@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.SheafAugmentation
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Change
-import number_theory.padic_hodge.integral_comparison.single.ComplexTransportNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.SheafAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Change
+import NumberTheory.PadicHodge.IntegralComparison.Single.ComplexTransportNaturality
 
 /-! # Geometric Map -/
 

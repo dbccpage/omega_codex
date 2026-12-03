@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.quotient.ClassifyingAffineFormula
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.PointBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.GrassmannianBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Quotient.ClassifyingAffineFormula
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.PointBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.GrassmannianBaseChange
 
 /-! # Classifying Naturality -/
 

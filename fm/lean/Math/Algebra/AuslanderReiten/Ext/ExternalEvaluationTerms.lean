@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.tensor.EnvelopingEvaluationFunctor
-import algebra.auslander_reiten.tensor.ExternalBalancedNaturality
-import algebra.auslander_reiten.tensor.ExternalTensorDifferential
+import Algebra.AuslanderReiten.Tensor.EnvelopingEvaluationFunctor
+import Algebra.AuslanderReiten.Tensor.ExternalBalancedNaturality
+import Algebra.AuslanderReiten.Tensor.ExternalTensorDifferential
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 
 namespace OAI

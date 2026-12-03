@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateOperandDateTables
-import hierarchy.DescentPhysicalOperandSelection
+import Hierarchy.DescentPrivateOperandDateTables
+import Hierarchy.DescentPhysicalOperandSelection
 
 namespace OAI
 /-! The retained stem or trunk selector and both chronology corrections in actual operand memory. -/

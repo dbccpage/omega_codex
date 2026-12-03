@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.LieBaseChange
-import algebraic_geometry.abelian_moduli.reference_family.RosatiBaseChange
-import algebraic_geometry.abelian_moduli.reference_family.Models
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LieBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RosatiBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Models
 
 /-! # Base Change -/
 

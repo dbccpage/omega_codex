@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.Archimedean
-import representation_theory.hecke.radial_dilation.ThetaFirst
+import RepresentationTheory.Hecke.RadialDilation.Archimedean
+import RepresentationTheory.Hecke.RadialDilation.ThetaFirst
 
 /-! # Siegel Frame -/
 

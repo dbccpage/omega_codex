@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.FinitePathPerturbation
-import combinatorics.chromatic.walls.SectionRayTransition
+import Combinatorics.Chromatic.Walls.FinitePathPerturbation
+import Combinatorics.Chromatic.Walls.SectionRayTransition
 
 namespace OAI
 

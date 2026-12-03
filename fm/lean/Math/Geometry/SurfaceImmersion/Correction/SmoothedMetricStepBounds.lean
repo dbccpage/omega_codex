@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.SmoothedMetricStep
+import Geometry.SurfaceImmersion.Correction.SmoothedMetricStep
 
 namespace OAI
 

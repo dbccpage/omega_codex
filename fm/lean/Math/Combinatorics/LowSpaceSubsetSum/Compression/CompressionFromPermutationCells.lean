@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.compression.CompressionScheduleCells
-import combinatorics.low_space_subset_sum.compression.CompressionArrayCells
-import combinatorics.low_space_subset_sum.compression.CompressionDomainCells
-import combinatorics.low_space_subset_sum.compression.CompressionFromPermutation
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionScheduleCells
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionArrayCells
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionDomainCells
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionFromPermutation
 
 namespace OAI
 

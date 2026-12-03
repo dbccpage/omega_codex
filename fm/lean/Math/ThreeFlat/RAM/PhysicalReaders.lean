@@ -1,6 +1,6 @@
-import three_flat.ram.PhysicalGuardRoute
-import three_flat.ram.PhysicalPinsFit
-import three_flat.ram.GuardedDescriptorRecord
+import ThreeFlat.RAM.PhysicalGuardRoute
+import ThreeFlat.RAM.PhysicalPinsFit
+import ThreeFlat.RAM.GuardedDescriptorRecord
 
 namespace OAI
 /-! # Native source lookups for the generated approximating network -/

@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.StretchOrdinary
-import linear_algebra.spectral_books.site_price_eval.StretchWordPrice
-import linear_algebra.spectral_books.StretchCollapse
-import linear_algebra.spectral_books.permutation_stretch.StretchDiagonals
+import LinearAlgebra.SpectralBooks.StretchOrdinary
+import LinearAlgebra.SpectralBooks.SitePriceEval.StretchWordPrice
+import LinearAlgebra.SpectralBooks.StretchCollapse
+import LinearAlgebra.SpectralBooks.PermutationStretch.StretchDiagonals
 
 /-! # Permutation stretch at two collapsed placements
 

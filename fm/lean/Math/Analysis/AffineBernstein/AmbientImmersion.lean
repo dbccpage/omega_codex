@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.ImmersionStationary
+import Analysis.AffineBernstein.ImmersionStationary
 
 namespace OAI
 

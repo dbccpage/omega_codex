@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.numerics.VelocityWorkCoefficient
+import Probability.LogConcave.Numerics.VelocityWorkCoefficient
 
 namespace OAI
 

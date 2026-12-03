@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverLorentzIndex
+import Computability.BorderVNP.CoverLorentzIndex
 import Mathlib.Topology.Algebra.Group.Matrix
 import Mathlib.Analysis.Real.Sqrt
 

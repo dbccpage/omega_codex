@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.proper.BirationalPrincipalDivisor
-import algebraic_geometry.divisors.line_bundles.line_bundle.ChowIntersection
-import algebraic_geometry.divisors.line_bundles.point.DimensionBound
+import AlgebraicGeometry.Divisors.LineBundles.Proper.BirationalPrincipalDivisor
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ChowIntersection
+import AlgebraicGeometry.Divisors.LineBundles.Point.DimensionBound
 
 /-! # Pushforward Dimension Drop -/
 

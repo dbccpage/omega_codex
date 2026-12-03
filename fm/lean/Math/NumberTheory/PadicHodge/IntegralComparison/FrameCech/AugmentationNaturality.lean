@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.frame_cech.ExtCoefficientEdge
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.ExtCoefficientEdge
 
 /-! # Augmentation Naturality -/
 

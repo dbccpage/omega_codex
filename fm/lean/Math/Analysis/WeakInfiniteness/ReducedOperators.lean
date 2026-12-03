@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.weak_infiniteness.NonUnitalGroupTensor
-import analysis.weak_infiniteness.ReducedGroupAlgebra
-import analysis.weak_infiniteness.ScalarDiagonal
-import analysis.weak_infiniteness.TensorCompression
-import analysis.weak_infiniteness.ULiftCStar
+import Analysis.WeakInfiniteness.NonUnitalGroupTensor
+import Analysis.WeakInfiniteness.ReducedGroupAlgebra
+import Analysis.WeakInfiniteness.ScalarDiagonal
+import Analysis.WeakInfiniteness.TensorCompression
+import Analysis.WeakInfiniteness.ULiftCStar
 
 namespace OAI
 

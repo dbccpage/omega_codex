@@ -1,7 +1,7 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.abelian_moduli.reference_family.integral.Loop
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.PeriodLoopClasses
-import algebraic_geometry.abelian_variety.DoublingDifference
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.Loop
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.PeriodLoopClasses
+import AlgebraicGeometry.AbelianVariety.DoublingDifference
 
 /-! # Integral Loop Triangles -/
 

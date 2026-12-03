@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.WrapperWords
-import combinatorics.uniform_k_server.WrapperInterpreter
+import Combinatorics.UniformKServer.WrapperWords
+import Combinatorics.UniformKServer.WrapperInterpreter
 
 namespace OAI
 

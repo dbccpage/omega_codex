@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.CoordinateEquiv
+import NumberTheory.OrdinaryCorrelations.HighTrace.CoordinateEquiv
 
 namespace OAI
 

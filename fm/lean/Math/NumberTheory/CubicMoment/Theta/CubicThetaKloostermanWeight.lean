@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaGramRowPeriodicity
+import NumberTheory.CubicMoment.Theta.CubicThetaGramRowPeriodicity
 
 namespace OAI
 

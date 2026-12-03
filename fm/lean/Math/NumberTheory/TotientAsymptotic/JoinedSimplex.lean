@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.TailArray
-import number_theory.totient_asymptotic.TailBoxCoordinates
-import number_theory.totient_asymptotic.UnbandedLower
-import number_theory.totient_asymptotic.SimplexCube
+import NumberTheory.TotientAsymptotic.TailArray
+import NumberTheory.TotientAsymptotic.TailBoxCoordinates
+import NumberTheory.TotientAsymptotic.UnbandedLower
+import NumberTheory.TotientAsymptotic.SimplexCube
 
 namespace OAI
 

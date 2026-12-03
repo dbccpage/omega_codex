@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.GridOccupation
+import Probability.Ballisticity.Estimates.GridOccupation
 
 namespace OAI
 

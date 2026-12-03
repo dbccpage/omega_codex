@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedCanonicalFluxIdentity
-import mathematical_physics.defocusing_nls.profile.RadialSpectralPhysicalSourceChain
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedCanonicalFluxIdentity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralPhysicalSourceChain
 
 namespace OAI
 

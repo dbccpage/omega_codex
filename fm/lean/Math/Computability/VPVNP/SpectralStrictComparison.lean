@@ -1,6 +1,6 @@
-import computability.vpvnp.SpectralCompactGap
-import computability.vpvnp.SpectralStateHom
-import computability.vpvnp.SpectralCatalyst
+import Computability.VPVNP.SpectralCompactGap
+import Computability.VPVNP.SpectralStateHom
+import Computability.VPVNP.SpectralCatalyst
 
 /-!
 # Uniform comparison of powers from spectral separation

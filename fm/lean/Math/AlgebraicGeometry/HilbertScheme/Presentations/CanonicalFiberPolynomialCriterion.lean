@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.IntrinsicProjectiveEmbedding
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.ProjectivePresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.IntrinsicProjectiveEmbedding
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.ProjectivePresentation
 
 /-! # Canonical Fiber Polynomial Criterion -/
 

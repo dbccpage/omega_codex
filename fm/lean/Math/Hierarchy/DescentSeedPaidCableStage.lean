@@ -1,8 +1,8 @@
-import hierarchy.DescentSeedOriginalCables
-import hierarchy.DescentSeedAtomBudget
-import hierarchy.DescentSeedInitialWidths
-import hierarchy.DescentStateBounds
-import hierarchy.DescentStageNumbers
+import Hierarchy.DescentSeedOriginalCables
+import Hierarchy.DescentSeedAtomBudget
+import Hierarchy.DescentSeedInitialWidths
+import Hierarchy.DescentStateBounds
+import Hierarchy.DescentStageNumbers
 
 namespace OAI
 /-! # The initial paid group stage on the original signed cable rows -/

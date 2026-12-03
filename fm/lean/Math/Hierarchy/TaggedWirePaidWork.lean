@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireSocketWork
-import hierarchy.TaggedWirePaidOperands
-import hierarchy.ProtocolRAMBoughtCatalogueCost
-import hierarchy.ProtocolRAMCatalogueRowBounds
+import Hierarchy.TaggedWireSocketWork
+import Hierarchy.TaggedWirePaidOperands
+import Hierarchy.ProtocolRAMBoughtCatalogueCost
+import Hierarchy.ProtocolRAMCatalogueRowBounds
 
 namespace OAI
 /-! # Native paid and purchased socket costs, uniform in the permutation height -/

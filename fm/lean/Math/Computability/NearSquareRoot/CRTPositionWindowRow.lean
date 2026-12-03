@@ -1,8 +1,8 @@
-import computability.near_square_root.CRTControlledReservePack
-import computability.near_square_root.CRTControlledReserveNative
-import computability.near_square_root.CRTPositionProgramTableBreeze
-import computability.near_square_root.CRTPositionClock
-import computability.near_square_root.CRTControlledRowControls
+import Computability.NearSquareRoot.CRTControlledReservePack
+import Computability.NearSquareRoot.CRTControlledReserveNative
+import Computability.NearSquareRoot.CRTPositionProgramTableBreeze
+import Computability.NearSquareRoot.CRTPositionClock
+import Computability.NearSquareRoot.CRTControlledRowControls
 
 /-! # A uniform physical permutation of the interior bits of one row -/
 

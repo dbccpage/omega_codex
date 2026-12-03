@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.GroupRigidity
-import algebraic_geometry.quotients.finite_descent.ProperFunctionsEq
+import AlgebraicGeometry.Picard.Homomorphisms.GroupRigidity
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperFunctionsEq
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! # Proper Group Functions -/

@@ -4,10 +4,10 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.TensorFrameRestriction
-import algebraic_geometry.sheaf_cohomology.projective.HyperplaneTransitions
-import algebraic_geometry.sheaf_cohomology.projective.TwistFrameScalar
-import algebraic_geometry.sheaf_cohomology.projective.FrameTransitionTransport
+import AlgebraicGeometry.SheafCohomology.Projective.TensorFrameRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.HyperplaneTransitions
+import AlgebraicGeometry.SheafCohomology.Projective.TwistFrameScalar
+import AlgebraicGeometry.SheafCohomology.Projective.FrameTransitionTransport
 
 /-! # Power Frame Restriction -/
 

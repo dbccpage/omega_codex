@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedLayerInputs
-import computability.border_vnp.PackedInheritedEndpointViews
-import computability.border_vnp.PackedInheritedLayerFilter
+import Computability.BorderVNP.PackedInheritedLayerInputs
+import Computability.BorderVNP.PackedInheritedEndpointViews
+import Computability.BorderVNP.PackedInheritedLayerFilter
 
 /-! # Exact enable and owner bits of inherited sparse rows
 

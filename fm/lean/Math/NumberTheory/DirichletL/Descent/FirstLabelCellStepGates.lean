@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.FirstDyadicCell
-import number_theory.dirichlet_l.descent.GlobalRetainedGatesBudget
-import number_theory.dirichlet_l.descent.GlobalRetainedGatesRank
+import NumberTheory.DirichletL.Descent.FirstDyadicCell
+import NumberTheory.DirichletL.Descent.GlobalRetainedGatesBudget
+import NumberTheory.DirichletL.Descent.GlobalRetainedGatesRank
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.WeightedRoughTwistCorrelation
-import number_theory.ordinary_correlations.absolute_defect.Cutoff
-import number_theory.ordinary_correlations.absolute_defect.FourierMass
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.WeightedRoughTwistCorrelation
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Cutoff
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.FourierMass
 
 namespace OAI
 

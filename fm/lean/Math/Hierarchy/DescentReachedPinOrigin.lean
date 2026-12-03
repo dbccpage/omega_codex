@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedSourceOperand
-import hierarchy.DescentPrivateBookTransport
+import Hierarchy.DescentReachedSourceOperand
+import Hierarchy.DescentPrivateBookTransport
 
 namespace OAI
 /-! Endpoint and word offset of a final public-pin operand on the original matched geometry. -/

@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.CanonicalDictionaryMachine
-import computability.perfect_completeness.machines.CanonicalKeyShapeMachineLemmas
+import Computability.PerfectCompleteness.Machines.CanonicalDictionaryMachine
+import Computability.PerfectCompleteness.Machines.CanonicalKeyShapeMachineLemmas
 
 namespace OAI
 

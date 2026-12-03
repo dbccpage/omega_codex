@@ -1,4 +1,4 @@
-import analysis.free_group_factor.FiniteMoments
+import Analysis.FreeGroupFactor.FiniteMoments
 
 namespace OAI
 

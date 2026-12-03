@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.BalancedWidths
-import combinatorics.edit_approximation.geometry.Parameters
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.BalancedWidths
+import Combinatorics.EditApproximation.Geometry.Parameters
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

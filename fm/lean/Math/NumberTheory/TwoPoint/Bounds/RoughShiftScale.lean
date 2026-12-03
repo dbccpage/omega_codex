@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.RoughShiftAverage
-import number_theory.two_point.short_intervals.MRTScale
+import NumberTheory.TwoPoint.Bounds.RoughShiftAverage
+import NumberTheory.TwoPoint.ShortIntervals.MRTScale
 
 namespace OAI
 

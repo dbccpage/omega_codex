@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.representations.IrrepTransport
-import probability.binary_sweep.young_theory.YoungInducedMap
+import Probability.BinarySweep.Representations.IrrepTransport
+import Probability.BinarySweep.YoungTheory.YoungInducedMap
 
 namespace OAI
 

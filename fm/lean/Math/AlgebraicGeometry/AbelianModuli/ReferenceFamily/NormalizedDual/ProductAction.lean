@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.ProductGroupIso
-import algebraic_geometry.abelian_moduli.reference_family.normalized_product.EndomorphismReduction
-import algebraic_geometry.abelian_moduli.reference_family.ActionData
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.ProductGroupIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedProduct.EndomorphismReduction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ActionData
 
 /-! # Product Action -/
 

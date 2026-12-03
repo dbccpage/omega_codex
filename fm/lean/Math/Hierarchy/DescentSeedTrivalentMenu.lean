@@ -1,4 +1,4 @@
-import computability.border_vnp.BitVolume
+import Computability.BorderVNP.BitVolume
 import Mathlib.Tactic
 
 namespace OAI

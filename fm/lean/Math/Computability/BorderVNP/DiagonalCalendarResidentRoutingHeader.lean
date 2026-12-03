@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarPublicationRoom
-import computability.border_vnp.DiagonalCalendarPublishOperands
+import Computability.BorderVNP.DiagonalCalendarPublicationRoom
+import Computability.BorderVNP.DiagonalCalendarPublishOperands
 
 /-! # The six installed routing words in the original candidate geometry return -/
 

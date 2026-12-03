@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationShrinkRouteOrdinal
-import computability.vpvnp.PairSimulationShrinkGatherMatrix
-import computability.vpvnp.PairSimulationShrinkRouteReads
+import Computability.VPVNP.PairSimulationShrinkRouteOrdinal
+import Computability.VPVNP.PairSimulationShrinkGatherMatrix
+import Computability.VPVNP.PairSimulationShrinkRouteReads
 
 /-!
 # Trace and acceptance of one shrinking resident map row

@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.LatticeTheta
+import NumberTheory.PrimePackets.LatticeTheta
 
 namespace OAI
 

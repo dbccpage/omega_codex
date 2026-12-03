@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.EnclosedCircleChords
-import analysis.circle_domains.rigidity.AxialBandFlux
+import Analysis.CircleDomains.Rigidity.EnclosedCircleChords
+import Analysis.CircleDomains.Rigidity.AxialBandFlux
 
 namespace OAI
 

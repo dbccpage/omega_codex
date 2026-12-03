@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.Valuation
+import Computability.MultitapeWeakETH.Valuation
 import Mathlib.Data.Nat.ModEq
 import Mathlib.Data.ZMod.Defs
 

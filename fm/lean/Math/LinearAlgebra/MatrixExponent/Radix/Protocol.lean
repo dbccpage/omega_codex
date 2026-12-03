@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.radix.WideTag
+import LinearAlgebra.MatrixExponent.Radix.WideTag
 
 /-! # Cost of installing the smaller tagged-permutation calls -/
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.PrincipalHeight
-import optimization.linear_programming.recovery.InitialOrientation
-import optimization.linear_programming.ram.SafeRun
+import Optimization.LinearProgramming.Recovery.PrincipalHeight
+import Optimization.LinearProgramming.Recovery.InitialOrientation
+import Optimization.LinearProgramming.RAM.SafeRun
 
 /-! The numerator/denominator width and all instruction clocks are fixed before
 both dimensions and coefficients. The public trace begins with the ordinary RAM

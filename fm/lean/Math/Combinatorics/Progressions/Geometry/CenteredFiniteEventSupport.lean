@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.JointProductiveMeasure
+import Combinatorics.Progressions.Probability.JointProductiveMeasure
 
 namespace OAI
 

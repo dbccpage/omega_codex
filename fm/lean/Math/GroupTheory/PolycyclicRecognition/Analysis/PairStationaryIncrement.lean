@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.L2LabelDistance
-import group_theory.polycyclic_recognition.analysis.PairMeasureScaling
-import group_theory.polycyclic_recognition.algebra.CocycleGrowth
+import GroupTheory.PolycyclicRecognition.Algebra.L2LabelDistance
+import GroupTheory.PolycyclicRecognition.Analysis.PairMeasureScaling
+import GroupTheory.PolycyclicRecognition.Algebra.CocycleGrowth
 
 namespace OAI
 

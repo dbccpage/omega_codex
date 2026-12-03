@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.PhysicalPartition
-import number_theory.dirichlet_l.prime_rows.PhysicalSmallTail
+import NumberTheory.DirichletL.PrimeRows.PhysicalPartition
+import NumberTheory.DirichletL.PrimeRows.PhysicalSmallTail
 
 namespace OAI
 

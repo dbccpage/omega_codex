@@ -1,4 +1,4 @@
-import probability.switch_chain.DisjointIndicators
+import Probability.SwitchChain.DisjointIndicators
 
 namespace OAI
 

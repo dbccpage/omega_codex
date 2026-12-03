@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QadicSpecialLinear
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SplitMatrixTopology
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SpecialLinearFieldEquiv
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QadicSpecialLinear
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SplitMatrixTopology
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SpecialLinearFieldEquiv
 
 /-! # Qadic Topology -/
 

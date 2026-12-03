@@ -1,4 +1,4 @@
-import analysis.planar_packing.DirectBounds
+import Analysis.PlanarPacking.DirectBounds
 
 namespace OAI
 

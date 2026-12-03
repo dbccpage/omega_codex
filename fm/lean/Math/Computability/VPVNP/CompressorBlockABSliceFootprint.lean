@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBlockABSliceRun
-import computability.vpvnp.CompressorShrinkABSliceFootprint
+import Computability.VPVNP.CompressorBlockABSliceRun
+import Computability.VPVNP.CompressorShrinkABSliceFootprint
 
 /-!
 # Physical footprint of the AB interval calendar inside a block

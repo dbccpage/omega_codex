@@ -1,5 +1,5 @@
-import analysis.pde.weak.PeriodicDirichletData
-import analysis.pde.dirichlet.boundary.Normal
+import Analysis.PDE.Weak.PeriodicDirichletData
+import Analysis.PDE.Dirichlet.Boundary.Normal
 
 open Set Filter _root_.MeasureTheory
 open scoped Topology ContDiff

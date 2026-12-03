@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitProbe
-import optimization.linear_programming.lattice.QuerySize
+import Optimization.LinearProgramming.Lattice.BitProbe
+import Optimization.LinearProgramming.Lattice.QuerySize
 
 /-! Exact finite traces of the residual-probe row interpreter. -/
 namespace OAI

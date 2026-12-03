@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleRegisterTable
+import Computability.NearSquareRoot.ScheduleRegisterTable
 
 /-! # Computability of the finite spelling-table compiler -/
 

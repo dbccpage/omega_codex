@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.machines.MachineLookup
-import computability.min_uncut.machines.Addresses
+import Computability.MinUncut.Machines.MachineLookup
+import Computability.MinUncut.Machines.Addresses
 
 namespace OAI
 

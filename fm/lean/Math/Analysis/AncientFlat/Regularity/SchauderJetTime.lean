@@ -1,5 +1,5 @@
-import analysis.ancient_flat.regularity.SchauderJet
-import analysis.ancient_flat.regularity.SchauderCancel
+import Analysis.AncientFlat.Regularity.SchauderJet
+import Analysis.AncientFlat.Regularity.SchauderCancel
 
 namespace OAI
 noncomputable section

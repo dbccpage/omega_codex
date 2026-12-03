@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalResetPeers
+import Hierarchy.DescentPhysicalResetPeers
 
 namespace OAI
 /-! # The four sorted raw peers on the completed reset aperture -/

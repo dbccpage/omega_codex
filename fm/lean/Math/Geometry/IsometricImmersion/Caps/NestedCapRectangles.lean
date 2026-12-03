@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.estimates.RemainderAreaBudget
-import geometry.isometric_immersion.caps.CapCutoffRectangle
+import Geometry.IsometricImmersion.Estimates.RemainderAreaBudget
+import Geometry.IsometricImmersion.Caps.CapCutoffRectangle
 
 namespace OAI
 

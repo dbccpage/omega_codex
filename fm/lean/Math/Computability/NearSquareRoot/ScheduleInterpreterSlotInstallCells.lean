@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleInterpreterInit
+import Computability.NearSquareRoot.ScheduleInterpreterInit
 
 /-! # Absolute cell contents during installation of the shared raw tape fences -/
 

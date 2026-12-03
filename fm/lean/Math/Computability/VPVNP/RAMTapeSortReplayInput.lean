@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSortReplay
-import computability.vpvnp.RAMTapeRecordBuffer
+import Computability.VPVNP.RAMTapeSortReplay
+import Computability.VPVNP.RAMTapeRecordBuffer
 
 /-! # Initial physical records of the sorting replay
 

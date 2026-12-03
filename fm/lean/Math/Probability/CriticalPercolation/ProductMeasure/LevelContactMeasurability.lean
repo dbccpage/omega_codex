@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.VertexBall
-import probability.critical_percolation.gluing.LevelContactGeometry
-import probability.critical_percolation.product_measure.TailProduct
+import Probability.CriticalPercolation.GraphGeometry.VertexBall
+import Probability.CriticalPercolation.Gluing.LevelContactGeometry
+import Probability.CriticalPercolation.ProductMeasure.TailProduct
 
 namespace OAI
 

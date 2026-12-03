@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.ObservedBudget
+import Probability.Ballisticity.Estimates.ObservedBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.period.Ne
+import RepresentationTheory.Theta.Geometric.Period.Ne
 
 /-! # Coefficient Transport -/
 

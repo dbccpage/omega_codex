@@ -1,5 +1,5 @@
-import probability.sle.mass.RationalTraceMassAdapted
-import probability.sle.mass.SubSigmaRadonLimit
+import Probability.SLE.Mass.RationalTraceMassAdapted
+import Probability.SLE.Mass.SubSigmaRadonLimit
 
 namespace OAI
 

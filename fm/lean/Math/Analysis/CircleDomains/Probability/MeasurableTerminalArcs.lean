@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.PathSelectionInput
-import analysis.circle_domains.topology.SimpleSubarcRelation
-import analysis.circle_domains.topology.TerminalSimpleArc
+import Analysis.CircleDomains.Topology.PathSelectionInput
+import Analysis.CircleDomains.Topology.SimpleSubarcRelation
+import Analysis.CircleDomains.Topology.TerminalSimpleArc
 
 namespace OAI
 

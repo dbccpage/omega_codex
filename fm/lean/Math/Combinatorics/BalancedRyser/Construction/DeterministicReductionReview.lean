@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.construction.DeterministicReduction
+import Combinatorics.BalancedRyser.Construction.DeterministicReduction
 
 namespace OAI
 

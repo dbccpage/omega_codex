@@ -1,8 +1,8 @@
-import computability.bin_packing.inventory.IntegralSpeciesCounts
-import computability.bin_packing.inventory.PhysicalPoolLift
-import computability.bin_packing.packing.ConstructLocalState
-import computability.bin_packing.packing.ExtractedCover
-import computability.bin_packing.packing.LocalTemplateBases
+import Computability.BinPacking.Inventory.IntegralSpeciesCounts
+import Computability.BinPacking.Inventory.PhysicalPoolLift
+import Computability.BinPacking.Packing.ConstructLocalState
+import Computability.BinPacking.Packing.ExtractedCover
+import Computability.BinPacking.Packing.LocalTemplateBases
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.OneFormsIntrinsicLattice
-import representation_theory.theta.kernel.IntrinsicExterior
+import RepresentationTheory.Theta.OneFormsIntrinsicLattice
+import RepresentationTheory.Theta.Kernel.IntrinsicExterior
 
 /-! # Intrinsic One Smooth -/
 

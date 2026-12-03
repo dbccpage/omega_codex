@@ -1,5 +1,5 @@
-import hierarchy.DescentResetScalarChart
-import hierarchy.DescentResetPaddedStencil
+import Hierarchy.DescentResetScalarChart
+import Hierarchy.DescentResetPaddedStencil
 
 namespace OAI
 /-! # The old host depth, last legal prefix level and hub bit in each packed output row -/

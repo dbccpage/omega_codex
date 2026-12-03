@@ -2,7 +2,7 @@ import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
-import computability.bin_packing.arithmetic.BinaryTallyMachine
+import Computability.BinPacking.Arithmetic.BinaryTallyMachine
 
 namespace OAI
 

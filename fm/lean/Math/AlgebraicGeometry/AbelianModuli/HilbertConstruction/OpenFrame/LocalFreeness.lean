@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.SectionGenerators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.SectionGenerators
 
 /-! # Local Freeness -/
 

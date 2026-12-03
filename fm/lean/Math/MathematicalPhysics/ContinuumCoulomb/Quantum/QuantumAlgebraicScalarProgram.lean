@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumAlgebraicScalar
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumAlgebraicScalar
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawProgram
 
 namespace OAI
 

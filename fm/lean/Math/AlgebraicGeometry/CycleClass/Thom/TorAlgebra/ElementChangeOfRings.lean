@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.IndependentLength
-import algebraic_geometry.cycle_class.thom.tor.RegularSequence
-import algebraic_geometry.cycle_class.thom.tor_algebra.EulerTransport
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.IndependentLength
+import AlgebraicGeometry.CycleClass.Thom.Tor.RegularSequence
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.EulerTransport
 
 /-! # Element Change Of Rings -/
 

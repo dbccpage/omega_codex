@@ -1,5 +1,5 @@
 import Mathlib.Data.Fin.Tuple.Basic
-import geometry.nodal_sets.elliptic.FiniteFamilyNonzeroComplement
+import Geometry.NodalSets.Elliptic.FiniteFamilyNonzeroComplement
 
 namespace OAI
 

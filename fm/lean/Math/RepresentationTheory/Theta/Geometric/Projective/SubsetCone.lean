@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.projective.OpenImageCharts
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ConeNormalization
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.AlgebraicCone
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.HolomorphicDimension
+import RepresentationTheory.Theta.Geometric.Projective.OpenImageCharts
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ConeNormalization
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.AlgebraicCone
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.HolomorphicDimension
 
 /-! # Subset Cone -/
 

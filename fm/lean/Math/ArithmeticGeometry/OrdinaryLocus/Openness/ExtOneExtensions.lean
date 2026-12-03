@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.ShortExactPullback
+import ArithmeticGeometry.OrdinaryLocus.Openness.ShortExactPullback
 
 /-! # Ext One Extensions -/
 

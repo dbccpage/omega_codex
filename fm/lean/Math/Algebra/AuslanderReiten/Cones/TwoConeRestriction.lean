@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cones.TwoConeProjective
-import algebra.auslander_reiten.homology.RestrictKernelCokernel
+import Algebra.AuslanderReiten.Cones.TwoConeProjective
+import Algebra.AuslanderReiten.Homology.RestrictKernelCokernel
 
 namespace OAI
 

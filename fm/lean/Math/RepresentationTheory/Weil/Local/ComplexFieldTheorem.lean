@@ -1,9 +1,9 @@
-import representation_theory.weil.local.ComplexTheorem
-import representation_theory.weil.local.ComplexFieldAnalytic
-import representation_theory.weil.local.FieldOscillator
-import representation_theory.weil.local.FieldCoordinates
-import representation_theory.weil.local.FieldGeneratorMatrices
-import representation_theory.weil.local.ArchimedeanKernel
+import RepresentationTheory.Weil.Local.ComplexTheorem
+import RepresentationTheory.Weil.Local.ComplexFieldAnalytic
+import RepresentationTheory.Weil.Local.FieldOscillator
+import RepresentationTheory.Weil.Local.FieldCoordinates
+import RepresentationTheory.Weil.Local.FieldGeneratorMatrices
+import RepresentationTheory.Weil.Local.ArchimedeanKernel
 
 /-! # Complex Field Theorem -/
 

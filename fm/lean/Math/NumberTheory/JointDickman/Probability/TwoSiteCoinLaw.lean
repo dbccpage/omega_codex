@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.ConditionalCoinReindex
+import NumberTheory.JointDickman.Probability.ConditionalCoinReindex
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.RetainedDeletionBridge
+import NumberTheory.TwoPoint.Walks.RetainedDeletionBridge
 
 namespace OAI
 

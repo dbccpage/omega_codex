@@ -1,5 +1,5 @@
-import analysis.ancient_flat.kernel.AdjointKernel
-import analysis.ancient_flat.kernel.SymbolDecay
+import Analysis.AncientFlat.Kernel.AdjointKernel
+import Analysis.AncientFlat.Kernel.SymbolDecay
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWirePhysicalMatrix
-import hierarchy.ProbePlacedPacket
-import hierarchy.ProbeBroadcastMatrix
+import Hierarchy.TaggedWirePhysicalMatrix
+import Hierarchy.ProbePlacedPacket
+import Hierarchy.ProbeBroadcastMatrix
 
 namespace OAI
 /-! # Literal signed packet matrices on native demand, installed, and broadcast rows -/

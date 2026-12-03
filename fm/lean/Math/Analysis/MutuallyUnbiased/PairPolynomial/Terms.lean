@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.pair_targets.Data
-import analysis.mutually_unbiased.pair_moments.PairCharges
+import Analysis.MutuallyUnbiased.PairTargets.Data
+import Analysis.MutuallyUnbiased.PairMoments.PairCharges
 
 namespace OAI
 

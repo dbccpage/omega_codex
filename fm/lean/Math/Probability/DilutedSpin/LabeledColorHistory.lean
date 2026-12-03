@@ -1,6 +1,6 @@
-import probability.diluted_spin.ActualTreeSelector
-import probability.diluted_spin.ColorPolarization
-import probability.diluted_spin.ShapeEmbedding
+import Probability.DilutedSpin.ActualTreeSelector
+import Probability.DilutedSpin.ColorPolarization
+import Probability.DilutedSpin.ShapeEmbedding
 
 namespace OAI
 

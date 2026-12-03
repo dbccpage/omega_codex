@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatVarianceBounded
+import Geometry.RCD.Heat.HeatVarianceBounded
 
 namespace OAI
 

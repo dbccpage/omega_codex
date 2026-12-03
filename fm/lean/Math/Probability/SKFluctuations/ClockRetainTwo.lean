@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_fluctuations.ComparisonCapTravel
-import probability.sk_fluctuations.InverseConstraintNonempty
+import Probability.SKFluctuations.ComparisonCapTravel
+import Probability.SKFluctuations.InverseConstraintNonempty
 
 namespace OAI
 

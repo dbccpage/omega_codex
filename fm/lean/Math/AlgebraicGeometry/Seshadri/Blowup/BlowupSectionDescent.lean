@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.blowup.SchemeHartogs
-import algebraic_geometry.seshadri.blowup.PointBlowupExistence
-import algebraic_geometry.seshadri.blowup.BlowupHartogsCharts
+import AlgebraicGeometry.Seshadri.Blowup.SchemeHartogs
+import AlgebraicGeometry.Seshadri.Blowup.PointBlowupExistence
+import AlgebraicGeometry.Seshadri.Blowup.BlowupHartogsCharts
 
 namespace OAI
 

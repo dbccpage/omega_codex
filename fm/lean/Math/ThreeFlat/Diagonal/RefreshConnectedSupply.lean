@@ -1,6 +1,6 @@
-import three_flat.diagonal.DoublePorts
-import three_flat.ExpanderCloudConnected
-import computability.vpvnp.MotifSelector
+import ThreeFlat.Diagonal.DoublePorts
+import ThreeFlat.ExpanderCloudConnected
+import Computability.VPVNP.MotifSelector
 
 namespace OAI
 /-! # Connected selector ports from a real Poincaré bound -/

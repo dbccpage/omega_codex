@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.HighRankBudgets
+import Combinatorics.SharpRamsey.Marking.HighRankBudgets
 
 namespace OAI
 

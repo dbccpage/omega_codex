@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAOwnedRows
-import computability.border_vnp.CubeISAOwnedVertexCallback
-import computability.border_vnp.CubeISAOwnedVertexCapacity
+import Computability.BorderVNP.CubeISAOwnedRows
+import Computability.BorderVNP.CubeISAOwnedVertexCallback
+import Computability.BorderVNP.CubeISAOwnedVertexCapacity
 
 /-! # A full native directory of all vertices incident to one packet row
 

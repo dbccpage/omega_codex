@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedEpochCountReads
-import hierarchy.DescentPackedEpochOldAdmit
-import hierarchy.DescentPackedEpochSeedImage
-import hierarchy.DescentTerminalSharedProfileROM
+import Hierarchy.DescentPackedEpochCountReads
+import Hierarchy.DescentPackedEpochOldAdmit
+import Hierarchy.DescentPackedEpochSeedImage
+import Hierarchy.DescentTerminalSharedProfileROM
 
 namespace OAI
 /-! # Publish the genuine packed seed and profile verdict after the measured native stage trace -/

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PhaseGiantCollision
-import number_theory.ostmann.construction.BoundedWordStatistic
+import NumberTheory.Ostmann.Construction.PhaseGiantCollision
+import NumberTheory.Ostmann.Construction.BoundedWordStatistic
 
 namespace OAI
 

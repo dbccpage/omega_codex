@@ -1,10 +1,10 @@
-import computability.vpvnp.PairVertexRoleHandlers
-import computability.vpvnp.PairVertexRoleDomains
-import computability.vpvnp.PairVertexSelectedRoles
-import computability.vpvnp.PairVertexSelectedDesc
-import computability.vpvnp.PairVertexSelectedRoleLayout
-import computability.vpvnp.PairVertexOrdinalRoleCost
-import computability.vpvnp.PairTerminalNativeTable
+import Computability.VPVNP.PairVertexRoleHandlers
+import Computability.VPVNP.PairVertexRoleDomains
+import Computability.VPVNP.PairVertexSelectedRoles
+import Computability.VPVNP.PairVertexSelectedDesc
+import Computability.VPVNP.PairVertexSelectedRoleLayout
+import Computability.VPVNP.PairVertexOrdinalRoleCost
+import Computability.VPVNP.PairTerminalNativeTable
 
 /-!
 # Selecting the actual vertex role at each chronological pass

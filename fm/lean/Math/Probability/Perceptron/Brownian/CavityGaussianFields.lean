@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.sphere.SphereHeat
-import probability.perceptron.cavity.CavityGaussianQuadratic
+import Probability.Perceptron.Sphere.SphereHeat
+import Probability.Perceptron.Cavity.CavityGaussianQuadratic
 
 namespace OAI
 

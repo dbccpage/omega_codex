@@ -1,5 +1,5 @@
-import computability.vpvnp.ParseGrammar
-import computability.vpvnp.GradedComponents
+import Computability.VPVNP.ParseGrammar
+import Computability.VPVNP.GradedComponents
 import Mathlib.RingTheory.Ideal.Operations
 
 /-! # Balanced degree factors of a graded circuit grammar

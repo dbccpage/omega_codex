@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.sphere.surface.Accounting
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Accounting
 
 /-!
 # Interpolation space along a motion

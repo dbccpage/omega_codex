@@ -1,4 +1,4 @@
-import probability.switch_chain.IndependentCell
+import Probability.SwitchChain.IndependentCell
 
 namespace OAI
 

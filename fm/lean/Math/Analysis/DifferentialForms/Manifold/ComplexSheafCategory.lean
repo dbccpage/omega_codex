@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.SmoothFormD
+import Analysis.DifferentialForms.Manifold.SmoothFormD
 import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 import Mathlib.CategoryTheory.Sites.LeftExact
 import Mathlib.Topology.Sheaves.Abelian

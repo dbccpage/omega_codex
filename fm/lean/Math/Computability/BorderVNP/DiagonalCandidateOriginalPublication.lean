@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPublishedSlottedReadback
-import computability.border_vnp.DiagonalSignedCandidateSite
-import computability.border_vnp.RoutingISASignedPrepCoupling
+import Computability.BorderVNP.DiagonalPublishedSlottedReadback
+import Computability.BorderVNP.DiagonalSignedCandidateSite
+import Computability.BorderVNP.RoutingISASignedPrepCoupling
 
 /-! # The native placement recovered for any selected signed candidate -/
 

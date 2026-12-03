@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.finite.TotalFunctor
-import algebraic_geometry.comparison.betti.complex.Extension
+import AlgebraicGeometry.Comparison.Betti.Finite.TotalFunctor
+import AlgebraicGeometry.Comparison.Betti.Complex.Extension
 
 /-! # Total Extension -/
 

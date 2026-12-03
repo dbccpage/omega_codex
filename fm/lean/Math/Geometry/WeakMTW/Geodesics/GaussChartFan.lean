@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.GlobalFirstVariation
+import Geometry.WeakMTW.Geodesics.GlobalFirstVariation
 
 namespace OAI
 

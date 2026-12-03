@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaEisensteinConvergence
-import number_theory.cubic_moment.theta.CubicThetaBottomRowAction
+import NumberTheory.CubicMoment.Theta.CubicThetaEisensteinConvergence
+import NumberTheory.CubicMoment.Theta.CubicThetaBottomRowAction
 
 namespace OAI
 

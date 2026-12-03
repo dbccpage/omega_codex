@@ -1,7 +1,7 @@
-import hierarchy.DescentResetSelectedNewbornRange
-import hierarchy.DescentRotorPhysicalRangePrefix
-import hierarchy.DescentInstalledLaneRange
-import hierarchy.DescentRotorPublicSelectorNone
+import Hierarchy.DescentResetSelectedNewbornRange
+import Hierarchy.DescentRotorPhysicalRangePrefix
+import Hierarchy.DescentInstalledLaneRange
+import Hierarchy.DescentRotorPublicSelectorNone
 
 namespace OAI
 /-! # Argument counts in the physical fresh-operation range register -/

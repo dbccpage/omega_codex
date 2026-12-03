@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.gaussian.BrownianCoordinates
-import probability.sk_value.equations.AestronglyMeasurableInitialMax
+import Probability.SKValue.Gaussian.BrownianCoordinates
+import Probability.SKValue.Equations.AestronglyMeasurableInitialMax
 
 namespace OAI
 

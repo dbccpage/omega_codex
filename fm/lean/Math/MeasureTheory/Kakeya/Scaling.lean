@@ -1,5 +1,5 @@
-import measure_theory.kakeya.CapReduction
-import analysis.fourier.restriction.Geometry
+import MeasureTheory.Kakeya.CapReduction
+import Analysis.Fourier.Restriction.Geometry
 
 open OAI.Analysis.Fourier.Wave
 

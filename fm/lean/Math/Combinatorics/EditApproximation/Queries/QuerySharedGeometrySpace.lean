@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.queries.QuerySharedGeometry
-import combinatorics.edit_approximation.binary.BinaryRoundingSpace
-import combinatorics.edit_approximation.binary.BinaryWideSpace
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QuerySharedGeometry
+import Combinatorics.EditApproximation.Binary.BinaryRoundingSpace
+import Combinatorics.EditApproximation.Binary.BinaryWideSpace
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

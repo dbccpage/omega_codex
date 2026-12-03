@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.PhysicalBoxPartition
-import combinatorics.progressions.lattices.CommonStrideResidueGeometry
-import combinatorics.progressions.probability.AuxiliaryBoxLaws
+import Combinatorics.Progressions.Geometry.PhysicalBoxPartition
+import Combinatorics.Progressions.Lattices.CommonStrideResidueGeometry
+import Combinatorics.Progressions.Probability.AuxiliaryBoxLaws
 
 namespace OAI
 

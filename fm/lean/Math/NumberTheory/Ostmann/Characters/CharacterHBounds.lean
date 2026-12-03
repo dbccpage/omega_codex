@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterHCoordinates
-import number_theory.ostmann.construction.RoundedScheduleRanges
+import NumberTheory.Ostmann.Characters.CharacterHCoordinates
+import NumberTheory.Ostmann.Construction.RoundedScheduleRanges
 
 namespace OAI
 

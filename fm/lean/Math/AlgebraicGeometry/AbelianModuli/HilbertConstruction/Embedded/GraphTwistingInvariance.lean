@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.EmbeddingFieldCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.GraphHilbertBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.EmbeddingIntrinsic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.EmbeddingFieldCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.GraphHilbertBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.EmbeddingIntrinsic
 
 /-! # Graph Twisting Invariance -/
 

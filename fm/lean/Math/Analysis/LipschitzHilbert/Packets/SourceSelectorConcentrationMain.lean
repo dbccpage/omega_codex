@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationMainSlots
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationActive
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationMainSlots
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationActive
 
 namespace OAI
 

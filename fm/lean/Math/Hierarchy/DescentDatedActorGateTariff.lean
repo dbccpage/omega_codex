@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedActorGate
-import hierarchy.DescentPaidSweepBill
+import Hierarchy.DescentDatedActorGate
+import Hierarchy.DescentPaidSweepBill
 
 namespace OAI
 /-! # Clock and printed instruction count for the dated actor gate -/

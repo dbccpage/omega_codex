@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairCover
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.LevelRelation
-import algebraic_geometry.pel_moduli.integral_model.family.QuotientOf
-import algebraic_geometry.pel_moduli.integral_model.BaseChangedKernelPair
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairCover
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.LevelRelation
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.QuotientOf
+import AlgebraicGeometry.PELModuli.IntegralModel.BaseChangedKernelPair
 
 /-! # Pair Level Sections -/
 

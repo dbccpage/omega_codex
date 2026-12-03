@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.boundary.RetractionUnitComparison
-import algebraic_geometry.resolution.blowups.boundary.CoordinateLineFiber
-import algebraic_geometry.resolution.blowups.MvPolynomialRetraction
-import algebraic_geometry.resolution.blowups.coordinate.RetractionCoverage
+import AlgebraicGeometry.Resolution.Blowups.Boundary.RetractionUnitComparison
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CoordinateLineFiber
+import AlgebraicGeometry.Resolution.Blowups.MvPolynomialRetraction
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.RetractionCoverage
 
 /-! # Coordinate Retraction -/
 

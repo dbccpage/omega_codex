@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingSelectCorrectness
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingSelectCorrectness
 
 namespace OAI
 

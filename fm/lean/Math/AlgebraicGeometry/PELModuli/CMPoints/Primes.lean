@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.cm_points.OrdinaryReduction
-import arithmetic_geometry.ordinary_locus.openness.Open
-import number_theory.splitting.SplitPrimes
-import algebraic_geometry.hilbert_scheme.presentations.relative.Hom
-import algebraic_geometry.hilbert_scheme.presentations.EndomorphismEquationLoci
+import AlgebraicGeometry.PELModuli.CMPoints.OrdinaryReduction
+import ArithmeticGeometry.OrdinaryLocus.Openness.Open
+import NumberTheory.Splitting.SplitPrimes
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.Hom
+import AlgebraicGeometry.HilbertScheme.Presentations.EndomorphismEquationLoci
 
 /-! # Primes -/
 

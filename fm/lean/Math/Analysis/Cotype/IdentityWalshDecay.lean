@@ -1,6 +1,6 @@
-import analysis.cotype.UniformDecay
-import analysis.cotype.CompactDomainSource
-import analysis.cotype.WalshMainEstimates
+import Analysis.Cotype.UniformDecay
+import Analysis.Cotype.CompactDomainSource
+import Analysis.Cotype.WalshMainEstimates
 
 namespace OAI
 

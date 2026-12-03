@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.GroupRigidity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.GlobalFunctions
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.GroupRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.GlobalFunctions
 
 /-! # Group Rigidity -/
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.CrosscapOrderedArc
-import geometry.surface_immersion.whitney.ClosedDoubleArcLift
-import geometry.surface_immersion.whitney.SimplePreparedCrosscaps
+import Geometry.SurfaceImmersion.Whitney.CrosscapOrderedArc
+import Geometry.SurfaceImmersion.Whitney.ClosedDoubleArcLift
+import Geometry.SurfaceImmersion.Whitney.SimplePreparedCrosscaps
 
 namespace OAI
 

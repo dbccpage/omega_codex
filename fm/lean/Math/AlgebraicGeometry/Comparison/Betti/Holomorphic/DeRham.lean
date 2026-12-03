@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.Hypercohomology
-import algebraic_geometry.comparison.betti.algebraic.Map
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.Hypercohomology
+import AlgebraicGeometry.Comparison.Betti.Algebraic.Map
 
 /-! # De Rham -/
 

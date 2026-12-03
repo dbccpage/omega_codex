@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.ParameterSpecialization
-import algebraic_geometry.hilbert_scheme.presentations.global.PolynomialInclusion
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.ProjectiveFunctoriality
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.ParameterSpecialization
+import AlgebraicGeometry.HilbertScheme.Presentations.Global.PolynomialInclusion
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.ProjectiveFunctoriality
 
 /-! # Specialization Embedding -/
 

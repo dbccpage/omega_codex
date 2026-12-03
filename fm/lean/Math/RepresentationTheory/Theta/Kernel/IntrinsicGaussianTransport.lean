@@ -1,4 +1,4 @@
-import representation_theory.weil.local.RealStandardBareKernel
+import RepresentationTheory.Weil.Local.RealStandardBareKernel
 
 /-! # Intrinsic Gaussian Transport -/
 

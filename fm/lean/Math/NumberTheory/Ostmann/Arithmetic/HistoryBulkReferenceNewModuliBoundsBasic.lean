@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceNewModuliBasic
-import number_theory.ostmann.arithmetic.HistoryCRTIntegrationModulusBoundCost
-import number_theory.ostmann.arithmetic.HistoryGiantIndependentModulusBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceNewModuliBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryCRTIntegrationModulusBoundCost
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantIndependentModulusBasic
 
 namespace OAI
 

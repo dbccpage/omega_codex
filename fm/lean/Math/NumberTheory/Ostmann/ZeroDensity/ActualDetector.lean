@@ -1,8 +1,8 @@
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import number_theory.ostmann.dirichlet.Tail
-import number_theory.ostmann.zero_density.DetectorLength
+import NumberTheory.Ostmann.Dirichlet.Tail
+import NumberTheory.Ostmann.ZeroDensity.DetectorLength
 
 namespace OAI
 

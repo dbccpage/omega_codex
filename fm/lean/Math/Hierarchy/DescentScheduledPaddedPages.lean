@@ -1,6 +1,6 @@
-import hierarchy.DescentScheduledPaddedReceipt
-import hierarchy.DescentResetPriorFieldCases
-import hierarchy.DescentResetOperandMovedSources
+import Hierarchy.DescentScheduledPaddedReceipt
+import Hierarchy.DescentResetPriorFieldCases
+import Hierarchy.DescentResetOperandMovedSources
 
 namespace OAI
 /-! # All prior source banks at the numeric input of the reset operand mover -/

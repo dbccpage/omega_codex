@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.HubbardSpin
-import mathematical_physics.continuum_coulomb.many_body.ChargeTransfer
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.HubbardSpin
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.ChargeTransfer
 
 namespace OAI
 

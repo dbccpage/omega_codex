@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePacketFaces
-import hierarchy.TaggedWireInstalls
+import Hierarchy.TaggedWirePacketFaces
+import Hierarchy.TaggedWireInstalls
 
 namespace OAI
 /-! # The signed strip installation on the original paid and virtual stock directories -/

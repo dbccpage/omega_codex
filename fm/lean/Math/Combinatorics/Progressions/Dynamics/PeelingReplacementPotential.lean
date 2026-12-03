@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PeelingCost
+import Combinatorics.Progressions.Estimates.PeelingCost
 
 namespace OAI
 

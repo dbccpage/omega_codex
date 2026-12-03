@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.field_quotient.Rosati
+import AlgebraicGeometry.Isogenies.NeighborCounting.FieldQuotient.Rosati
 
 /-! # Rosati Condition -/
 

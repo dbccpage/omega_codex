@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealDifferentiatedEquation
+import Geometry.NodalSets.Elliptic.RealDifferentiatedEquation
 
 namespace OAI
 

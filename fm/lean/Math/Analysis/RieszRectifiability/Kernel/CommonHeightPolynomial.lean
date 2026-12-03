@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.PointFourierPolynomial
-import analysis.riesz_rectifiability.kernel.CommonHeightLocalIntegrability
+import Analysis.RieszRectifiability.Rigidity.PointFourierPolynomial
+import Analysis.RieszRectifiability.Kernel.CommonHeightLocalIntegrability
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedCoulomb
-import mathematical_physics.continuum_coulomb.one_particle.CoulombGram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedCoulomb
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombGram
 
 namespace OAI
 

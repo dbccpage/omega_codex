@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.rational.SphereBoundaryInjective
-import algebraic_geometry.divisor_class.chern.rational.OrthantSphere
-import algebraic_geometry.cycle_class.geometric.SimplexFillings
+import AlgebraicGeometry.DivisorClass.Chern.Rational.SphereBoundaryInjective
+import AlgebraicGeometry.DivisorClass.Chern.Rational.OrthantSphere
+import AlgebraicGeometry.CycleClass.Geometric.SimplexFillings
 
 /-! # Disk Product Sphere Generator -/
 

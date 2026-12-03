@@ -1,4 +1,4 @@
-import three_flat.ram.SelfAdvice
+import ThreeFlat.RAM.SelfAdvice
 
 namespace OAI
 /-! # A reserved slice of self advice for the folded X header suffix -/

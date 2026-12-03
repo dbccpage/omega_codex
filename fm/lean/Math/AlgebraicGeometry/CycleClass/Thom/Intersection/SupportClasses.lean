@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.integral.SerreIntersection
-import algebraic_geometry.cycle_class.thom.ComponentSerre
-import algebraic_geometry.cycle_class.thom.ComponentRestriction
+import AlgebraicGeometry.CycleClass.Thom.Integral.SerreIntersection
+import AlgebraicGeometry.CycleClass.Thom.ComponentSerre
+import AlgebraicGeometry.CycleClass.Thom.ComponentRestriction
 
 /-! # Support Classes -/
 

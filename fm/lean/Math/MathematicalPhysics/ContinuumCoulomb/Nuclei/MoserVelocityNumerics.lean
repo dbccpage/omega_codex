@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.MoserFlux
-import mathematical_physics.continuum_coulomb.programs.PiProgram
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserFlux
+import MathematicalPhysics.ContinuumCoulomb.Programs.PiProgram
 
 namespace OAI
 

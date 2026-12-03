@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.FieldPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.PointSectionGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.FieldPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.PointSectionGeneration
 
 /-! # Nonzero Section -/
 

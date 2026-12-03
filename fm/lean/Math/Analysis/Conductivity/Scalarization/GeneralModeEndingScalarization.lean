@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.scalarization.ConcreteFluxH1Scalarization
-import analysis.conductivity.fourier.AngularPhaseTranslation
+import Analysis.Conductivity.Scalarization.ConcreteFluxH1Scalarization
+import Analysis.Conductivity.Fourier.AngularPhaseTranslation
 
 namespace OAI
 

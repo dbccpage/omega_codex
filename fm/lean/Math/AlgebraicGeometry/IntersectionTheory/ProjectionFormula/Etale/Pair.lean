@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.support.FiberCycle
-import algebraic_geometry.intersection_theory.projection_formula.etale.SupportMultiplicity
-import algebraic_geometry.intersection_theory.projection_formula.integral.FiberCycles
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.FiberCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Etale.SupportMultiplicity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.FiberCycles
 
 /-! # Pair -/
 

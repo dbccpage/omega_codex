@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalJointSparseWindow
-import computability.border_vnp.DiagonalNativeBootPinStart
-import computability.border_vnp.DiagonalSignedReferenceCalibration
-import computability.border_vnp.DiagonalSignedWriterReceipt
-import computability.border_vnp.RoutingISASignedPrepWriterFrame
+import Computability.BorderVNP.DiagonalJointSparseWindow
+import Computability.BorderVNP.DiagonalNativeBootPinStart
+import Computability.BorderVNP.DiagonalSignedReferenceCalibration
+import Computability.BorderVNP.DiagonalSignedWriterReceipt
+import Computability.BorderVNP.RoutingISASignedPrepWriterFrame
 
 /-! # Calibrating the signed route on the joint prefix's own exterior -/
 

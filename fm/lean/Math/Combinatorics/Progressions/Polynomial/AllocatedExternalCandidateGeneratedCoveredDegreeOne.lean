@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateGeneratedFreezingSuccessor
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateGeneratedFreezingSuccessor
 
 namespace OAI
 

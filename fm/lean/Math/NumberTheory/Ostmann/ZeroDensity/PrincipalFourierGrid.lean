@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.OriginalKernelDecomposition
-import number_theory.ostmann.quadratic_center.SmallKernelFamily
-import number_theory.ostmann.quadratic_center.LargeKernelFamily
+import NumberTheory.Ostmann.Construction.OriginalKernelDecomposition
+import NumberTheory.Ostmann.QuadraticCenter.SmallKernelFamily
+import NumberTheory.Ostmann.QuadraticCenter.LargeKernelFamily
 
 namespace OAI
 

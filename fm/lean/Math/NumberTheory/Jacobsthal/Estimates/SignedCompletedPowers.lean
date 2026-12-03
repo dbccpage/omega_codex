@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.analysis.CompactTestMeasurable
-import number_theory.jacobsthal.renewal.ContinuousCompletedOccupation
+import NumberTheory.Jacobsthal.Analysis.CompactTestMeasurable
+import NumberTheory.Jacobsthal.Renewal.ContinuousCompletedOccupation
 
 namespace OAI
 

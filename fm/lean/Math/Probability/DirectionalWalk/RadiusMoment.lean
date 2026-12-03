@@ -1,4 +1,4 @@
-import probability.directional_walk.RadiusLaunch
+import Probability.DirectionalWalk.RadiusLaunch
 
 namespace OAI
 

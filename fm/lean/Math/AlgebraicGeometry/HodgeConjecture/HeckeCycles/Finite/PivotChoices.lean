@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.IntegralMatrixUnit
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SubringBigCellDeterminant
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.IntegralMatrixUnit
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SubringBigCellDeterminant
 
 /-! # Pivot Choices -/
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.local.FunctionsMetaplectic
-import representation_theory.weil.adelic_splitting.Integral
+import RepresentationTheory.Weil.Local.FunctionsMetaplectic
+import RepresentationTheory.Weil.AdelicSplitting.Integral
 
 /-! # Integral Modulus -/
 

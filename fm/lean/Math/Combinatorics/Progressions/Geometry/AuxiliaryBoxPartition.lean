@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AuxiliaryIntervalCells
+import Combinatorics.Progressions.Estimates.AuxiliaryIntervalCells
 
 namespace OAI
 

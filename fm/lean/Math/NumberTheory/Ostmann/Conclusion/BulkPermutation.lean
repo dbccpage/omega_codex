@@ -1,6 +1,6 @@
-import number_theory.ostmann.conclusion.SourcePermutation
-import number_theory.ostmann.construction.InitialSourceFamily
-import number_theory.ostmann.construction.SourceAssignmentSupport
+import NumberTheory.Ostmann.Conclusion.SourcePermutation
+import NumberTheory.Ostmann.Construction.InitialSourceFamily
+import NumberTheory.Ostmann.Construction.SourceAssignmentSupport
 
 namespace OAI
 

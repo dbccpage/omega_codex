@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.LowerRestartConditionalAllKappa
+import Probability.SLE.LowerRestartConditionalAllKappa
 
 namespace OAI
 

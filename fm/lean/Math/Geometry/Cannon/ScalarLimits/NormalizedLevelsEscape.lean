@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.scalar_limits.EscapingLevelsAlong
-import geometry.cannon.flows.FarDiam
+import Geometry.Cannon.ScalarLimits.EscapingLevelsAlong
+import Geometry.Cannon.Flows.FarDiam
 
 namespace OAI
 

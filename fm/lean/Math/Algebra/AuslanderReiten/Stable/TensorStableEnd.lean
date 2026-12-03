@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.evaluation.TensorBeta
-import algebra.auslander_reiten.stable.StableHomEquiv
+import Algebra.AuslanderReiten.Evaluation.TensorBeta
+import Algebra.AuslanderReiten.Stable.StableHomEquiv
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.NormalFactorBands
-import number_theory.totient_asymptotic.SurvivingCollision
+import NumberTheory.TotientAsymptotic.NormalFactorBands
+import NumberTheory.TotientAsymptotic.SurvivingCollision
 
 namespace OAI
 

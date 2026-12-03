@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.GroupUnitLaws
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.GroupUnitLaws
 
 /-! # Unit Parameters -/
 

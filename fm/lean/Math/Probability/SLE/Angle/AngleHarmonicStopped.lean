@@ -1,5 +1,5 @@
-import probability.sle.angle.AnglePolynomialLogGenerator
-import probability.sle.StoppedPower
+import Probability.SLE.Angle.AnglePolynomialLogGenerator
+import Probability.SLE.StoppedPower
 
 namespace OAI
 

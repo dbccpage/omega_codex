@@ -1,4 +1,4 @@
-import probability.sle.mass.SignedLevelTests
+import Probability.SLE.Mass.SignedLevelTests
 
 namespace OAI
 

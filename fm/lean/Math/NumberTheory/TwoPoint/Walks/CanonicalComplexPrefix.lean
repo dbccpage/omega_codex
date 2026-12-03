@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.CanonicalComplexTesting
-import number_theory.two_point.bounds.ComplexPrefixBound
+import NumberTheory.TwoPoint.Walks.CanonicalComplexTesting
+import NumberTheory.TwoPoint.Bounds.ComplexPrefixBound
 
 namespace OAI
 

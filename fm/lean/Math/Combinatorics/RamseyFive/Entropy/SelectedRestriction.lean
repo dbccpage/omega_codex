@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.WindowPosterior
+import Combinatorics.RamseyFive.Entropy.WindowPosterior
 
 namespace OAI
 

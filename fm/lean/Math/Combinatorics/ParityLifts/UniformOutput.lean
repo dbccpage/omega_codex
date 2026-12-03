@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.UniformVertices
+import Combinatorics.ParityLifts.UniformVertices
 
 namespace OAI
 

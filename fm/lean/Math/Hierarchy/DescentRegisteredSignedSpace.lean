@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedSignedReturn
-import hierarchy.DescentRegisteredOrdinaryStep
-import hierarchy.DescentDatedSignedSpace
+import Hierarchy.DescentNamedSignedReturn
+import Hierarchy.DescentRegisteredOrdinaryStep
+import Hierarchy.DescentDatedSignedSpace
 
 namespace OAI
 /-! # Space for the registered ordinary signed return and its earlier geometry tables -/

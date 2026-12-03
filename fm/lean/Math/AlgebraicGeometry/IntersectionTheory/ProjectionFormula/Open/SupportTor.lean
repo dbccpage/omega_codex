@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.open.StalkSupport
-import algebraic_geometry.intersection_theory.projection_formula.QuotientTorBaseChange
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.StalkSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.QuotientTorBaseChange
 
 /-! # Support Tor -/
 

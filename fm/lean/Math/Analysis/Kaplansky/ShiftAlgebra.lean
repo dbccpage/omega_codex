@@ -1,5 +1,5 @@
-import analysis.kaplansky.Products
-import analysis.kaplansky.Shift
+import Analysis.Kaplansky.Products
+import Analysis.Kaplansky.Shift
 import Mathlib.Analysis.InnerProductSpace.StarOrder
 
 namespace OAI

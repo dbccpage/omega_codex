@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTraversalReferenceFootprint
-import computability.vpvnp.PairTraversalSiteReads
+import Computability.VPVNP.PairTraversalReferenceFootprint
+import Computability.VPVNP.PairTraversalSiteReads
 
 /-!
 # Raw input addresses of the selected traversal passes

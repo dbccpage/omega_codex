@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.fourier.ThreeBitTest
+import Computability.VertexCover.Fourier.ThreeBitTest
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.finite_factor.orbit_sampling.TestedMarginals
-import analysis.finite_factor.orbit_sampling.FirstMarginal
+import Analysis.FiniteFactor.OrbitSampling.TestedMarginals
+import Analysis.FiniteFactor.OrbitSampling.FirstMarginal
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.queries.QueryInputCodes
+import Combinatorics.EditApproximation.Queries.QueryInputCodes
 
 namespace OAI
 

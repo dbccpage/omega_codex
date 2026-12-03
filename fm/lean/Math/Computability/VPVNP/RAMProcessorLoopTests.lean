@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProcessorGraphRuns
+import Computability.VPVNP.RAMProcessorGraphRuns
 
 /-! # Physical dispatch of the bucket entry, loop, and final checks -/
 

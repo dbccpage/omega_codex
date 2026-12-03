@@ -1,4 +1,4 @@
-import three_flat.diagonal.TickGroupRegister
+import ThreeFlat.Diagonal.TickGroupRegister
 
 namespace OAI
 /-! # Exact phase transitions between canonical group boundary and working states -/

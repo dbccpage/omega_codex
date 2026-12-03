@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.small.PDIntrinsicCoordinates
-import number_theory.padic_hodge.integral_comparison.small.PDPointSymbols
-import number_theory.padic_hodge.integral_comparison.crystalline.FrameSymbols
+import NumberTheory.PadicHodge.IntegralComparison.Small.PDIntrinsicCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Small.PDPointSymbols
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.FrameSymbols
 
 /-! # PD Intrinsic Symbols -/
 

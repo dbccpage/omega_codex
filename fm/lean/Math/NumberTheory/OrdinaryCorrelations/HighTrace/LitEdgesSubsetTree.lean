@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.ActiveReachable
-import number_theory.ordinary_correlations.high_trace.ConnectedSetPath
-import number_theory.ordinary_correlations.high_trace.EdgeGraphMono
-import number_theory.ordinary_correlations.high_trace.WalkSupportConnected
+import NumberTheory.OrdinaryCorrelations.HighTrace.ActiveReachable
+import NumberTheory.OrdinaryCorrelations.HighTrace.ConnectedSetPath
+import NumberTheory.OrdinaryCorrelations.HighTrace.EdgeGraphMono
+import NumberTheory.OrdinaryCorrelations.HighTrace.WalkSupportConnected
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteProcessorWeightEvents
-import computability.border_vnp.TeamSiteRun
+import Computability.BorderVNP.FiniteProcessorWeightEvents
+import Computability.BorderVNP.TeamSiteRun
 
 /-! # Field-augmented elementary instruction loop
 

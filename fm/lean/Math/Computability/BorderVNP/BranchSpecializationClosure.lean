@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchSpecializationBoundedClosure
-import computability.border_vnp.BranchDegree
+import Computability.BorderVNP.BranchSpecializationBoundedClosure
+import Computability.BorderVNP.BranchDegree
 
 /-!
 # Characteristic-zero specialization of polynomial image closure

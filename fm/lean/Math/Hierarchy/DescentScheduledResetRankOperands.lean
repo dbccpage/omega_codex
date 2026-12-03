@@ -1,8 +1,8 @@
-import hierarchy.DescentPostedResetRankOperands
-import hierarchy.DescentRegisteredWindow
-import hierarchy.DescentRegisteredSnapshotDirectory
-import hierarchy.DescentChosenRotorMenu
-import hierarchy.DescentPhysicalSnapshotRanks
+import Hierarchy.DescentPostedResetRankOperands
+import Hierarchy.DescentRegisteredWindow
+import Hierarchy.DescentRegisteredSnapshotDirectory
+import Hierarchy.DescentChosenRotorMenu
+import Hierarchy.DescentPhysicalSnapshotRanks
 
 namespace OAI
 /-! # Rank operands of the selected register instruction -/

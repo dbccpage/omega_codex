@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedWindowRegularity
+import NumberTheory.Ostmann.Characters.TemplateOneSidedWindowRegularity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.LineBundleTensor
+import AlgebraicGeometry.Picard.Homomorphisms.LineBundleTensor
 
 /-! # Line Bundle Classes -/
 

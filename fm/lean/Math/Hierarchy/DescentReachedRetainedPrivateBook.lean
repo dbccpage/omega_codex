@@ -1,5 +1,5 @@
-import hierarchy.DescentRetainedPrivateSlotBook
-import hierarchy.DescentInstalledPrivateDonors
+import Hierarchy.DescentRetainedPrivateSlotBook
+import Hierarchy.DescentInstalledPrivateDonors
 
 namespace OAI
 /-! Original private words at an occupied primary of the normalized reset. -/

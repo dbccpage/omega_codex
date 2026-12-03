@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.storage.PartitionLabelCells
+import Combinatorics.LowSpaceSubsetSum.Storage.PartitionLabelCells
 
 namespace OAI
 

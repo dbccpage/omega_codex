@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.ExceptionalRecoveryTwist
-import number_theory.pi_exponent.ampleness.FiniteAffineFrames
-import number_theory.pi_exponent.approximation.PushforwardSectionComparison
+import NumberTheory.PiExponent.Ampleness.ExceptionalRecoveryTwist
+import NumberTheory.PiExponent.Ampleness.FiniteAffineFrames
+import NumberTheory.PiExponent.Approximation.PushforwardSectionComparison
 
 namespace OAI
 

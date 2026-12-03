@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSuccessorSharedValues
-import computability.vpvnp.RAMSortIncident
+import Computability.VPVNP.RAMTapeSuccessorSharedValues
+import Computability.VPVNP.RAMSortIncident
 
 /-!
 # From physical successor registers to the site's RAM cuts

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.TransformedGaussProgram
-import mathematical_physics.continuum_coulomb.one_particle.TransformedGaussSeparation
+import MathematicalPhysics.ContinuumCoulomb.Programs.TransformedGaussProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.TransformedGaussSeparation
 
 namespace OAI
 

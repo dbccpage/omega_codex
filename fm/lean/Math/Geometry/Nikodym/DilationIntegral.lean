@@ -1,4 +1,4 @@
-import geometry.nikodym.FullStrip
+import Geometry.Nikodym.FullStrip
 
 open OAI.Analysis.Fourier.Wave
 

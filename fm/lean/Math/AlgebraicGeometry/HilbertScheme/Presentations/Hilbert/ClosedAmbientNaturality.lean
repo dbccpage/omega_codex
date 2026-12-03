@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.ClosedAmbientMap
-import algebraic_geometry.hilbert_scheme.presentations.closed.ImmersionIdealEmbedding
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.ClosedAmbientMap
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.ImmersionIdealEmbedding
 
 /-! # Closed Ambient Naturality -/
 

@@ -1,7 +1,7 @@
-import representation_theory.hecke.radial_dilation.SplitPrimeSupport
-import representation_theory.hecke.radial_dilation.ConcreteFinite
-import representation_theory.hecke.radial_dilation.RationalCoordinates
-import representation_theory.hecke.radial_dilation.PairingTransport
+import RepresentationTheory.Hecke.RadialDilation.SplitPrimeSupport
+import RepresentationTheory.Hecke.RadialDilation.ConcreteFinite
+import RepresentationTheory.Hecke.RadialDilation.RationalCoordinates
+import RepresentationTheory.Hecke.RadialDilation.PairingTransport
 
 /-! # Geometric Finite -/
 

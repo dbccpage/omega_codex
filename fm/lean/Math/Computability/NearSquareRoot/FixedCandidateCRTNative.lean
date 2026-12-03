@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateCRTCloth
-import computability.near_square_root.SynchronizedPermutationSweepBatches
+import Computability.NearSquareRoot.FixedCandidateCRTCloth
+import Computability.NearSquareRoot.SynchronizedPermutationSweepBatches
 
 /-! # Running complete CRT passes from native record-permutation kernels -/
 

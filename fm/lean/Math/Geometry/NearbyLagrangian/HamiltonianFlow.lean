@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.GeneratingAction
-import geometry.nearby_lagrangian.Evolution
+import Geometry.NearbyLagrangian.GeneratingAction
+import Geometry.NearbyLagrangian.Evolution
 
 namespace OAI
 

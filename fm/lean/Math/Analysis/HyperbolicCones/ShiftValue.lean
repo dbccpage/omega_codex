@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.ConeMatrix
-import analysis.hyperbolic_cones.PolynomialEvaluation
+import Analysis.HyperbolicCones.ConeMatrix
+import Analysis.HyperbolicCones.PolynomialEvaluation
 
 namespace OAI
 

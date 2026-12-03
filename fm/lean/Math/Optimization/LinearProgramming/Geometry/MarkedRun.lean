@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.OracleSegments
+import Optimization.LinearProgramming.Geometry.OracleSegments
 
 /-! Actual scalar-oracle runs carrying an additional precondition only at a genuine
 query instruction. Ordinary arithmetic, control flow, costs, bounds and states are unchanged. -/

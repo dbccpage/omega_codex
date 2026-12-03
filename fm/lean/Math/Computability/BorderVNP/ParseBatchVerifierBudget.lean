@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchVerifierKeys
-import computability.border_vnp.TeamSorting
+import Computability.BorderVNP.ParseBatchVerifierKeys
+import Computability.BorderVNP.TeamSorting
 
 /-!
 # Near-linear resources of the batched histogram in Lemma 2.3

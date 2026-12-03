@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal_residue.ResidueRestriction
-import number_theory.padic_hodge.integral_comparison.augmented_cech.TopClassMap
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalResidue.ResidueRestriction
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.TopClassMap
 
 /-! # Open Top Class -/
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorIncidentVisits
-import three_flat.diagonal.ShrinkActiveSites
+import ThreeFlat.Diagonal.CompressorIncidentVisits
+import ThreeFlat.Diagonal.ShrinkActiveSites
 
 namespace OAI
 /-! # The selected shrink-node order is independent of the RAM word size -/

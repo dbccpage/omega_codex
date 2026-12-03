@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ClosedCarrierCenters
+import AlgebraicGeometry.Resolution.Blowups.ClosedCarrierCenters
 
 /-! # Carrier Center Base Change -/
 

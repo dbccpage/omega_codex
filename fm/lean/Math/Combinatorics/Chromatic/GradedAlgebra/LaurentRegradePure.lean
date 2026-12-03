@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.QuantumTorusRaySeries
-import combinatorics.chromatic.graded_algebra.LaurentRegrade
+import Combinatorics.Chromatic.Walls.QuantumTorusRaySeries
+import Combinatorics.Chromatic.GradedAlgebra.LaurentRegrade
 
 namespace OAI
 

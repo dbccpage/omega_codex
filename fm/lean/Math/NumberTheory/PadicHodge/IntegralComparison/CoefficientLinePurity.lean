@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.finite.FreeCoefficientPurity
+import NumberTheory.PadicHodge.IntegralComparison.Finite.FreeCoefficientPurity
 
 /-! # Coefficient Line Purity -/
 

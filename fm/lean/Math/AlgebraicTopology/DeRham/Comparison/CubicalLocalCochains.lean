@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.CubicalSupport
+import AlgebraicTopology.DeRham.Comparison.CubicalSupport
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex

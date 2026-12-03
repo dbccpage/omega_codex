@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedOperandHeadTransfer
-import hierarchy.DescentOrdinaryHeadRetilePrice
-import hierarchy.DescentDatedOrdinarySignedInvoice
-import hierarchy.DescentPhysicalSignedLayout
+import Hierarchy.DescentDatedOperandHeadTransfer
+import Hierarchy.DescentOrdinaryHeadRetilePrice
+import Hierarchy.DescentDatedOrdinarySignedInvoice
+import Hierarchy.DescentPhysicalSignedLayout
 
 namespace OAI
 /-! # Word and instruction bounds for the original five ordinary routing inputs -/

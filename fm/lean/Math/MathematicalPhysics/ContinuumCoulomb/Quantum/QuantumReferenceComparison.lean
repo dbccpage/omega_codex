@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumReferenceLower
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumReferenceLower
 
 namespace OAI
 

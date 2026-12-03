@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityRandomTiltMoment
-import probability.invariant_ising.cavity.CavityCappedLogIntegrable
-import probability.invariant_ising.cavity.CavityFiniteLabeledMoment
-import probability.invariant_ising.cavity.CavityFinitePriorMoment
+import Probability.InvariantIsing.Cavity.CavityRandomTiltMoment
+import Probability.InvariantIsing.Cavity.CavityCappedLogIntegrable
+import Probability.InvariantIsing.Cavity.CavityFiniteLabeledMoment
+import Probability.InvariantIsing.Cavity.CavityFinitePriorMoment
 
 namespace OAI
 

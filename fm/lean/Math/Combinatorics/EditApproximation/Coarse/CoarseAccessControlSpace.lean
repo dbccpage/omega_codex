@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.numerics.ScalarControlSpace
-import combinatorics.edit_approximation.coarse.CoarseReadAccess
-import combinatorics.edit_approximation.coarse.CoarseReadLeafWork
+import Combinatorics.EditApproximation.Numerics.ScalarControlSpace
+import Combinatorics.EditApproximation.Coarse.CoarseReadAccess
+import Combinatorics.EditApproximation.Coarse.CoarseReadLeafWork
 
 namespace OAI
 

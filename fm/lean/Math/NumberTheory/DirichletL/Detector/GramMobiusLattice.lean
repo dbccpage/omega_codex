@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GramIdealDilation
-import number_theory.dirichlet_l.detector.GramLatticeSource
+import NumberTheory.DirichletL.Detector.GramIdealDilation
+import NumberTheory.DirichletL.Detector.GramLatticeSource
 
 namespace OAI
 

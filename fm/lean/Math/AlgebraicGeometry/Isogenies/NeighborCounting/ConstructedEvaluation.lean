@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.EvaluationDVRLifts
-import algebraic_geometry.isogenies.neighbor_counting.LiftBaseChange
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.ParameterPoints
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.Reduction
+import AlgebraicGeometry.Isogenies.NeighborCounting.EvaluationDVRLifts
+import AlgebraicGeometry.Isogenies.NeighborCounting.LiftBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.ParameterPoints
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.Reduction
 
 /-! # Constructed Evaluation -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.fixed_density.RankwiseBundleEnvelopeSelection
-import combinatorics.progressions.fixed_density.SourceFullCoarseTargetRegularity
+import Combinatorics.Progressions.FixedDensity.RankwiseBundleEnvelopeSelection
+import Combinatorics.Progressions.FixedDensity.SourceFullCoarseTargetRegularity
 
 namespace OAI
 

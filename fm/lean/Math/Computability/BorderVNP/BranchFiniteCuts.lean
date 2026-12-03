@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchMixture
-import computability.border_vnp.BranchIncidenceBits
+import Computability.BorderVNP.BranchMixture
+import Computability.BorderVNP.BranchIncidenceBits
 
 /-!
 # The retained point and the short weighted slices of Proposition 9.2

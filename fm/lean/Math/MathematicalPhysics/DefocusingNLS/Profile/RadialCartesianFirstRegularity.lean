@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialShootingSquare
-import mathematical_physics.defocusing_nls.profile.RadialMatchedSmooth
+import MathematicalPhysics.DefocusingNLS.Profile.RadialShootingSquare
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedSmooth
 import Mathlib.Analysis.InnerProductSpace.Calculus
 
 namespace OAI

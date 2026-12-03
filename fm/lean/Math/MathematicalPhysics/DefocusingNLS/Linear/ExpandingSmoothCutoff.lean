@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingSmoothFilter
-import mathematical_physics.defocusing_nls.linear.SchwartzFrequencyCutoff
-import mathematical_physics.defocusing_nls.linear.ExpandingFrequencyCutoff
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingSmoothFilter
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzFrequencyCutoff
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFrequencyCutoff
 
 namespace OAI
 

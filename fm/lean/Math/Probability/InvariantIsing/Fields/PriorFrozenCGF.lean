@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorFrozenReference
-import probability.invariant_ising.pressure.PressureDifferenceConcentration
+import Probability.InvariantIsing.Fields.PriorFrozenReference
+import Probability.InvariantIsing.Pressure.PressureDifferenceConcentration
 
 namespace OAI
 

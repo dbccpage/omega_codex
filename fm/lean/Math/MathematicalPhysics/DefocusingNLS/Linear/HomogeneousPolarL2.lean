@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalDerivative
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalDerivative
 import Mathlib.MeasureTheory.Constructions.HaarToSphere
 
 namespace OAI

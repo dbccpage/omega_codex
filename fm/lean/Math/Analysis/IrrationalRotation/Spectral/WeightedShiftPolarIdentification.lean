@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.WeightedShiftDiagonal
-import analysis.irrational_rotation.spectral.PolarFactor
+import Analysis.IrrationalRotation.Rotation.WeightedShiftDiagonal
+import Analysis.IrrationalRotation.Spectral.PolarFactor
 
 namespace OAI
 

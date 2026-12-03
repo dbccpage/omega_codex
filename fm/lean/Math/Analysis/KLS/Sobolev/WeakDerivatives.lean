@@ -1,5 +1,5 @@
-import analysis.kls.sobolev.Foundations
-import analysis.kls.sobolev.WholeSpace
+import Analysis.KLS.Sobolev.Foundations
+import Analysis.KLS.Sobolev.WholeSpace
 import Mathlib.Analysis.Calculus.BumpFunction.Convolution
 import Mathlib.Analysis.Calculus.BumpFunction.Normed
 import Mathlib.Analysis.Calculus.ContDiff.Convolution

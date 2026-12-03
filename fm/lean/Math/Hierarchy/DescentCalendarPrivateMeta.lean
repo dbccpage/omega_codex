@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarRankValues
-import hierarchy.DescentPhysicalPrivateMeta
-import hierarchy.DescentResetWindowEmittedSources
+import Hierarchy.DescentCalendarRankValues
+import Hierarchy.DescentPhysicalPrivateMeta
+import Hierarchy.DescentResetWindowEmittedSources
 
 namespace OAI
 /-! # Numeric private reset fields at each reached compact actor -/

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.CotangentIdentityEvaluation
-import representation_theory.theta.geometric.PointCotangentPairing
+import RepresentationTheory.Theta.Geometric.CotangentIdentityEvaluation
+import RepresentationTheory.Theta.Geometric.PointCotangentPairing
 
 /-! # Invariant Forms Faithfulness -/
 

@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.convexity.SquaredCapCoverDefinitions
-import geometry.cylinder_covering.convexity.SquaredCapData
-import geometry.cylinder_covering.angular.OrdinaryCaps
-import geometry.cylinder_covering.angular.GeneralTheorem
+import Geometry.CylinderCovering.Convexity.SquaredCapCoverDefinitions
+import Geometry.CylinderCovering.Convexity.SquaredCapData
+import Geometry.CylinderCovering.Angular.OrdinaryCaps
+import Geometry.CylinderCovering.Angular.GeneralTheorem
 
 namespace OAI
 

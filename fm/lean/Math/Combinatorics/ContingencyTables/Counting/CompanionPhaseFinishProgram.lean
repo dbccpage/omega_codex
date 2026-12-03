@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionMultiplierMatrixProgram
-import combinatorics.contingency_tables.machines.FractionAggregateProgram
+import Combinatorics.ContingencyTables.Counting.CompanionMultiplierMatrixProgram
+import Combinatorics.ContingencyTables.Machines.FractionAggregateProgram
 
 namespace OAI
 

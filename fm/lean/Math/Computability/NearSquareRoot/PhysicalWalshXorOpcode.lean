@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshXorReserve
-import computability.near_square_root.PhysicalWalshXorSweep
-import computability.near_square_root.CRTPositionOpcodeStage
-import computability.near_square_root.CRTPositionGuardRuler
+import Computability.NearSquareRoot.PhysicalWalshXorReserve
+import Computability.NearSquareRoot.PhysicalWalshXorSweep
+import Computability.NearSquareRoot.CRTPositionOpcodeStage
+import Computability.NearSquareRoot.CRTPositionGuardRuler
 
 /-! # Executing native address instructions between two spectator fields -/
 

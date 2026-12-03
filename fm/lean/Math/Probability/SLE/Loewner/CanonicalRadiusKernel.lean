@@ -1,5 +1,5 @@
-import probability.sle.geometry.JointRadiusKernel
-import probability.sle.geometry.CanonicalRestartWitness
+import Probability.SLE.Geometry.JointRadiusKernel
+import Probability.SLE.Geometry.CanonicalRestartWitness
 
 namespace OAI
 

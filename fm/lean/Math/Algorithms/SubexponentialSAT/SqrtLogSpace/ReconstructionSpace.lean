@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log.ReconstructionProgramCorrect
-import algorithms.subexponential_sat.sqrt_log.ReconstructionProgramPolynomialCost
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryReadback
-import algorithms.subexponential_sat.sqrt_log_space.StructuredSpace
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.CanonicalWordProgram
+import Algorithms.SubexponentialSAT.SqrtLog.ReconstructionProgramCorrect
+import Algorithms.SubexponentialSAT.SqrtLog.ReconstructionProgramPolynomialCost
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryReadback
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StructuredSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.CanonicalWordProgram
 
 /-! Concrete CRT reconstruction and full-word modular readback. The same actual
 native traces satisfy correctness, polynomial local time, and every-prefix

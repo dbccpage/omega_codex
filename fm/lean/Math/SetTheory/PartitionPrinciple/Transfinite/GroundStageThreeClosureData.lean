@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundMainFinalStageTwoNameLifting
+import SetTheory.PartitionPrinciple.Forcing.GroundMainFinalStageTwoNameLifting
 
 namespace OAI
 

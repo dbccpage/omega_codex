@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOperandNativePreparation
-import hierarchy.DescentOrdinaryDatedEntry
-import hierarchy.DescentNativePhaseInvoice
+import Hierarchy.DescentDatedOperandNativePreparation
+import Hierarchy.DescentOrdinaryDatedEntry
+import Hierarchy.DescentNativePhaseInvoice
 
 namespace OAI
 /-! # Immutable previous-node, newborn-mouth, and common-digit conversion tables -/

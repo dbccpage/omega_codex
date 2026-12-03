@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.Polynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.Polynomial
 
 /-! # Eventual Saturated Equality -/
 

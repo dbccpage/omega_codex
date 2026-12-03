@@ -1,7 +1,7 @@
-import combinatorics.ramsey.cycle_clique.construction.CertificateCoverage
-import combinatorics.ramsey.cycle_clique.construction.CanonicalRawCoverage
-import combinatorics.ramsey.cycle_clique.construction.FiniteRangeReduction
-import combinatorics.ramsey.cycle_clique.construction.RamseyMainReduction
+import Combinatorics.Ramsey.CycleClique.Construction.CertificateCoverage
+import Combinatorics.Ramsey.CycleClique.Construction.CanonicalRawCoverage
+import Combinatorics.Ramsey.CycleClique.Construction.FiniteRangeReduction
+import Combinatorics.Ramsey.CycleClique.Construction.RamseyMainReduction
 
 namespace OAI
 

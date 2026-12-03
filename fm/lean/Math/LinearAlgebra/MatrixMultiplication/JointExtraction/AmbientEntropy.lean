@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.joint_extraction.AmbientDegree
-import linear_algebra.matrix_multiplication.joint_extraction.GibbsApproximation
-import linear_algebra.matrix_multiplication.recovery.InheritedStatisticWindows
+import LinearAlgebra.MatrixMultiplication.JointExtraction.AmbientDegree
+import LinearAlgebra.MatrixMultiplication.JointExtraction.GibbsApproximation
+import LinearAlgebra.MatrixMultiplication.Recovery.InheritedStatisticWindows
 
 namespace OAI
 

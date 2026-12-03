@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.MacroCertificate
+import Geometry.HyperbolicGroups.MacroCertificate
 
 namespace OAI
 

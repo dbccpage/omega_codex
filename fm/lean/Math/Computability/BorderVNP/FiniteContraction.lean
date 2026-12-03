@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalSubstitution
-import computability.border_vnp.FiniteOutputProduct
-import computability.border_vnp.PackedProfiles
-import computability.border_vnp.PackedCells
-import computability.border_vnp.RoutingMessages
+import Computability.BorderVNP.DiagonalSubstitution
+import Computability.BorderVNP.FiniteOutputProduct
+import Computability.BorderVNP.PackedProfiles
+import Computability.BorderVNP.PackedCells
+import Computability.BorderVNP.RoutingMessages
 
 /-! # Exact finite-field contractions in §§7–8
 

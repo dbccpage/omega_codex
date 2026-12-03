@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.backward.BackwardComparison
+import Probability.SKSupport.Backward.BackwardComparison
 
 namespace OAI
 

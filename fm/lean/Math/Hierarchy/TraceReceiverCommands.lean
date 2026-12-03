@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryCommandTable
-import three_flat.ram.HeaderScan
-import three_flat.ram.PhysicalProcedure
+import ThreeFlat.RAM.HistoryCommandTable
+import ThreeFlat.RAM.HeaderScan
+import ThreeFlat.RAM.PhysicalProcedure
 
 namespace OAI
 /-! # Constructing the terminal gather commands from short tasks in RAM

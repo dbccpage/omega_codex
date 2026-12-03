@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteRouteNumberedImage
-import computability.border_vnp.DiagonalSharedDeclarationCapacity
-import computability.border_vnp.CubeTeamOwnedGroupImage
+import Computability.BorderVNP.FiniteRouteNumberedImage
+import Computability.BorderVNP.DiagonalSharedDeclarationCapacity
+import Computability.BorderVNP.CubeTeamOwnedGroupImage
 
 /-! # The fixed signed network's capacity predicate on arbitrary copied declarations -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cannon.flows.FlowSetup
-import geometry.cannon.boundary.BoundaryBasedRay
-import geometry.cannon.boundary.VisualSynchronousPrefix
-import geometry.cannon.flows.NearProbabilityBound
+import Geometry.Cannon.Flows.FlowSetup
+import Geometry.Cannon.Boundary.BoundaryBasedRay
+import Geometry.Cannon.Boundary.VisualSynchronousPrefix
+import Geometry.Cannon.Flows.NearProbabilityBound
 
 namespace OAI
 

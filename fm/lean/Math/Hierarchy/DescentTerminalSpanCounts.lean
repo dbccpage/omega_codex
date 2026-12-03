@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalRecipeRows
+import Hierarchy.DescentTerminalRecipeRows
 
 namespace OAI
 /-! # One marker per charged site identifies both occupied and unused rows -/

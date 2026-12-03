@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.completion.Conditioning
-import linear_algebra.matrix_multiplication.duality.Information
+import LinearAlgebra.MatrixMultiplication.Completion.Conditioning
+import LinearAlgebra.MatrixMultiplication.Duality.Information
 
 namespace OAI
 

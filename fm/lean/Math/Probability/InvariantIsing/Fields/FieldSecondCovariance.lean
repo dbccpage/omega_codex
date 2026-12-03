@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldAffineAverageDerivative
+import Probability.InvariantIsing.Fields.FieldAffineAverageDerivative
 
 namespace OAI
 

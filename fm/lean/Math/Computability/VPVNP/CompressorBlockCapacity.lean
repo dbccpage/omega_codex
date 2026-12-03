@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorBlockGroups
-import computability.vpvnp.CompressorDescriptorBranchSpace
-import computability.vpvnp.CompressorDescriptorSquare
+import Computability.VPVNP.CompressorBlockGroups
+import Computability.VPVNP.CompressorDescriptorBranchSpace
+import Computability.VPVNP.CompressorDescriptorSquare
 
 /-!
 # Capacity of the concrete online program

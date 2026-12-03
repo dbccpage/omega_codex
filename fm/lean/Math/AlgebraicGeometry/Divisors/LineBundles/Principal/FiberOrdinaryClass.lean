@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.principal.FiberClassPullback
-import algebraic_geometry.divisors.line_bundles.closed.SupportedClassForget
+import AlgebraicGeometry.Divisors.LineBundles.Principal.FiberClassPullback
+import AlgebraicGeometry.Divisors.LineBundles.Closed.SupportedClassForget
 
 /-! # Fiber Ordinary Class -/
 

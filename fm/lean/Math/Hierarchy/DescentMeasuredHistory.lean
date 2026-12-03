@@ -1,5 +1,5 @@
-import hierarchy.DescentScannedShrink
-import hierarchy.DescentNormalize
+import Hierarchy.DescentScannedShrink
+import Hierarchy.DescentNormalize
 
 namespace OAI
 /-! # Finite weighted histories of successive measured physical subrounds -/

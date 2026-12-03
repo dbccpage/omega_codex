@@ -1,4 +1,4 @@
-import geometry.plane_coloring.GraphRealization
+import Geometry.PlaneColoring.GraphRealization
 
 namespace OAI
 

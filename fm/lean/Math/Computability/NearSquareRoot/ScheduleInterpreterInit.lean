@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleInterpreter
-import computability.near_square_root.ShortWordStack
-import computability.near_square_root.VisitedCells
+import Computability.NearSquareRoot.ScheduleInterpreter
+import Computability.NearSquareRoot.ShortWordStack
+import Computability.NearSquareRoot.VisitedCells
 import Mathlib.Data.Fintype.Option
 import Mathlib.Data.Fintype.Sum
 import Mathlib.Tactic.DeriveFintype

@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverLorentzFrames
-import computability.border_vnp.CoverFrameOperator
-import computability.border_vnp.CoverHeckeRotation
+import Computability.BorderVNP.CoverLorentzFrames
+import Computability.BorderVNP.CoverFrameOperator
+import Computability.BorderVNP.CoverHeckeRotation
 import Mathlib.Topology.Compactness.CompactlyGeneratedSpace
 import Mathlib.Topology.Metrizable.Urysohn
 import Mathlib.MeasureTheory.Constructions.Polish.EmbeddingReal

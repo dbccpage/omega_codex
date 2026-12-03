@@ -1,4 +1,4 @@
-import hierarchy.DescentNativeColumns
+import Hierarchy.DescentNativeColumns
 
 namespace OAI
 /-! # Physical costs of computing and aggregating the collision data -/

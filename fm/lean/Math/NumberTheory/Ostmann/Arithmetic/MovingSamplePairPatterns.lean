@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingCompensationWeight
-import number_theory.ostmann.tree.SampleEqualityPatterns
+import NumberTheory.Ostmann.Arithmetic.MovingCompensationWeight
+import NumberTheory.Ostmann.Tree.SampleEqualityPatterns
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.biholder_transport.regularity.OriginalCenterLimit
-import analysis.biholder_transport.volume.DensityOriginalJets
-import analysis.biholder_transport.regularity.CenterTrueRayCompact
-import analysis.biholder_transport.regularity.CenterRegularCompact
-import analysis.biholder_transport.calculus.ScalarSecond
+import Analysis.BiholderTransport.Regularity.OriginalCenterLimit
+import Analysis.BiholderTransport.Volume.DensityOriginalJets
+import Analysis.BiholderTransport.Regularity.CenterTrueRayCompact
+import Analysis.BiholderTransport.Regularity.CenterRegularCompact
+import Analysis.BiholderTransport.Calculus.ScalarSecond
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.UnipotentConjugationFlow
-import group_theory.polycyclic_recognition.geometry.SemidirectIntegration
+import GroupTheory.PolycyclicRecognition.Geometry.UnipotentConjugationFlow
+import GroupTheory.PolycyclicRecognition.Geometry.SemidirectIntegration
 
 namespace OAI
 

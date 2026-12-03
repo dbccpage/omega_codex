@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.Star
+import Geometry.TamingCompatibility.DifferentialForms.Star
 
 namespace OAI
 

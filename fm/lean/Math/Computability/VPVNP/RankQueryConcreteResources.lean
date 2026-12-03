@@ -1,6 +1,6 @@
-import computability.vpvnp.RankCoordinateCost
-import computability.vpvnp.RankQueryPlainBounds
-import computability.vpvnp.RankQueryGramExecution
+import Computability.VPVNP.RankCoordinateCost
+import Computability.VPVNP.RankQueryPlainBounds
+import Computability.VPVNP.RankQueryGramExecution
 
 /-!
 # Uniform bounds on the concrete determinant and rank programs

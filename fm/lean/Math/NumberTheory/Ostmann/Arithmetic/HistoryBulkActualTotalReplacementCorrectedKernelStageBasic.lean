@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementCorrectedKernelDefs
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementCorrectedKernelFinite
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementCorrectedKernelDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementCorrectedKernelFinite
 
 namespace OAI
 

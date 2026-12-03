@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AtlasSupportedPolynomialVariation
-import geometry.surface_immersion.atlas.SupportedAtlasDifferential
+import Geometry.SurfaceImmersion.Correction.AtlasSupportedPolynomialVariation
+import Geometry.SurfaceImmersion.Atlas.SupportedAtlasDifferential
 
 namespace OAI
 

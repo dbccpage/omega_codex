@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ColumnHarmonicSum
-import number_theory.two_point.bounds.NumericalColumnCover
+import NumberTheory.TwoPoint.Walks.ColumnHarmonicSum
+import NumberTheory.TwoPoint.Bounds.NumericalColumnCover
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentStageCopyRoom
-import hierarchy.DescentPrivateMeterNumbers
-import hierarchy.DescentPrivateClockScale
+import Hierarchy.DescentStageCopyRoom
+import Hierarchy.DescentPrivateMeterNumbers
+import Hierarchy.DescentPrivateClockScale
 
 namespace OAI
 /-! # A fixed native word width holds the whole private counter at every compiler age -/

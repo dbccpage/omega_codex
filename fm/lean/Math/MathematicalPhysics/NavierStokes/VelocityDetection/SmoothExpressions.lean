@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.velocity_detection.Expanding
-import mathematical_physics.navier_stokes.velocity_detection.CenterPaths
-import mathematical_physics.navier_stokes.velocity_detection.TailDifferentiability
+import MathematicalPhysics.NavierStokes.VelocityDetection.Expanding
+import MathematicalPhysics.NavierStokes.VelocityDetection.CenterPaths
+import MathematicalPhysics.NavierStokes.VelocityDetection.TailDifferentiability
 
 namespace OAI
 

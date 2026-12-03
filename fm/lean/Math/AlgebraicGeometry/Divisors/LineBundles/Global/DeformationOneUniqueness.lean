@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine.DeformationOneUniqueness
-import algebraic_geometry.divisors.line_bundles.global.Specialization
+import AlgebraicGeometry.Divisors.LineBundles.Affine.DeformationOneUniqueness
+import AlgebraicGeometry.Divisors.LineBundles.Global.Specialization
 
 /-! # Deformation One Uniqueness -/
 

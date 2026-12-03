@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeHarmonicWeights
-import number_theory.joint_dickman.arithmetic.RoughHarmonicLaw
+import NumberTheory.JointDickman.Arithmetic.PrimeHarmonicWeights
+import NumberTheory.JointDickman.Arithmetic.RoughHarmonicLaw
 
 namespace OAI
 

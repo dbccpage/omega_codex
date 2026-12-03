@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallablePrepareBase
-import optimization.linear_programming.ram.CallableOddBase
+import Optimization.LinearProgramming.RAM.CallablePrepareBase
+import Optimization.LinearProgramming.RAM.CallableOddBase
 
 /-! Ordinary native input tapes staged as two logical arrays in a live caller. -/
 namespace OAI

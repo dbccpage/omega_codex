@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.ManifoldOpenIntegration
-import analysis.differential_forms.manifold.DeRhamDiffeomorph
-import algebraic_topology.cohomology.singular.ChartSmoothComparison
+import AlgebraicTopology.DeRham.Comparison.ManifoldOpenIntegration
+import Analysis.DifferentialForms.Manifold.DeRhamDiffeomorph
+import AlgebraicTopology.Cohomology.Singular.ChartSmoothComparison
 
 /-! # Smooth Simplex Diffeomorph -/
 

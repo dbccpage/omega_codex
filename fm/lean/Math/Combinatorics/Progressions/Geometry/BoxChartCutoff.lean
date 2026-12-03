@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Normed.Group.Constructions
-import combinatorics.progressions.estimates.SmoothSublevelCutoff
-import combinatorics.progressions.estimates.UniformProductAccuracy
-import combinatorics.progressions.geometry.ChartCutoff
+import Combinatorics.Progressions.Estimates.SmoothSublevelCutoff
+import Combinatorics.Progressions.Estimates.UniformProductAccuracy
+import Combinatorics.Progressions.Geometry.ChartCutoff
 
 namespace OAI
 

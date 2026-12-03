@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.RapidBounds
+import Analysis.PeriodicLattice.RapidBounds
 
 namespace OAI
 

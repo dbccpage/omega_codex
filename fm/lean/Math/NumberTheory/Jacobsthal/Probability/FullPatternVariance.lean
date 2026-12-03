@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.ConditionalPatternCounts
-import number_theory.jacobsthal.primes.StableSourceChebyshev
+import NumberTheory.Jacobsthal.Estimates.ConditionalPatternCounts
+import NumberTheory.Jacobsthal.Primes.StableSourceChebyshev
 
 namespace OAI
 

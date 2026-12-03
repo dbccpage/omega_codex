@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gram.CommonFactors
+import NumberTheory.CubicGram.CommonFactors
 
 namespace OAI
 

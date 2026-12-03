@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.ExternalQuotient
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.ExternalQuotient
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Product Quotient Ring -/

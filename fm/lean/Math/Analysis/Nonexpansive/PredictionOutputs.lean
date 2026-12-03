@@ -1,6 +1,6 @@
-import analysis.nonexpansive.Basic
-import analysis.nonexpansive.TreeEvaluation
-import analysis.nonexpansive.PredictionCompact
+import Analysis.Nonexpansive.Basic
+import Analysis.Nonexpansive.TreeEvaluation
+import Analysis.Nonexpansive.PredictionCompact
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaBorelInversion
-import number_theory.cubic_moment.theta.CubicThetaBaseScalarNonzero
-import number_theory.cubic_moment.theta.CubicThetaResidueInversion
+import NumberTheory.CubicMoment.Theta.CubicThetaBorelInversion
+import NumberTheory.CubicMoment.Theta.CubicThetaBaseScalarNonzero
+import NumberTheory.CubicMoment.Theta.CubicThetaResidueInversion
 
 namespace OAI
 

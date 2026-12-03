@@ -1,4 +1,4 @@
-import geometry.hirsch.LocalBits
+import Geometry.Hirsch.LocalBits
 
 noncomputable section
 

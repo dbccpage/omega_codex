@@ -1,5 +1,5 @@
-import computability.border_vnp.CellFieldDecoder
-import computability.border_vnp.CellFragments
+import Computability.BorderVNP.CellFieldDecoder
+import Computability.BorderVNP.CellFragments
 
 /-!
 # Decoding a word-padded private bitstream

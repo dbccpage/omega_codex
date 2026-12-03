@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.UpNatLowDegrees
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatLowDegrees
 
 /-! # Total Projection Naturality -/
 

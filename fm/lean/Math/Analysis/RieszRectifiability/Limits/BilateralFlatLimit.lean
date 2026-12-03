@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.BilateralBeta
-import analysis.riesz_rectifiability.limits.BilateralSupportConvergence
+import Analysis.RieszRectifiability.Flatness.BilateralBeta
+import Analysis.RieszRectifiability.Limits.BilateralSupportConvergence
 
 namespace OAI
 

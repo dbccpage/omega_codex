@@ -1,5 +1,5 @@
-import probability.signed_sweeps.DensityComparison
-import probability.signed_sweeps.PairTwirlLift
+import Probability.SignedSweeps.DensityComparison
+import Probability.SignedSweeps.PairTwirlLift
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedCounterFold
+import Computability.VPVNP.PrimedCounterFold
 import Mathlib.Data.List.OfFn
 
 /-!

@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarInstalledCharge
+import Hierarchy.ProtocolRAMCalendarInstalledCharge
 
 namespace OAI
 /-! # An installed strip is charged at its direct, tree and stock prices -/

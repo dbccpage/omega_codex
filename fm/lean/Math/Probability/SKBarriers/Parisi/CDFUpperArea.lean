@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.SuffixPartitionSusceptibility
-import probability.sk_barriers.parisi.CDFSupportContact
+import Probability.SKBarriers.Scalar.SuffixPartitionSusceptibility
+import Probability.SKBarriers.Parisi.CDFSupportContact
 
 namespace OAI
 

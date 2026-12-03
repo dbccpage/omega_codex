@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceCapacity
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceInternal
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceCapacity
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceInternal
 
 namespace OAI
 

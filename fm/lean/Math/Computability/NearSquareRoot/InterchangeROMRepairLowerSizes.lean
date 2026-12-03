@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelComputableAddress
-import computability.near_square_root.InterchangeROMRepairLowerWitness
+import Computability.NearSquareRoot.KernelComputableAddress
+import Computability.NearSquareRoot.InterchangeROMRepairLowerWitness
 
 /-! # Integer sizes of the binary repair tables
 

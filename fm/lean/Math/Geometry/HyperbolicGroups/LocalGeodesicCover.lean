@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.IndexedFillingValue
-import geometry.hyperbolic_groups.LocalSegmentTools
-import geometry.hyperbolic_groups.LocalSegmentContinuation
-import geometry.hyperbolic_groups.UniformMetricCover
+import Geometry.HyperbolicGroups.IndexedFillingValue
+import Geometry.HyperbolicGroups.LocalSegmentTools
+import Geometry.HyperbolicGroups.LocalSegmentContinuation
+import Geometry.HyperbolicGroups.UniformMetricCover
 
 namespace OAI
 

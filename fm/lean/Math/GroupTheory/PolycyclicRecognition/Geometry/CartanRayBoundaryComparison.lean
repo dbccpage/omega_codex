@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.BoundaryVolumeComparison
-import group_theory.polycyclic_recognition.geometry.CartanRayBoundaryHaar
-import group_theory.polycyclic_recognition.geometry.CartanRayBoundaryMass
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryVolumeComparison
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRayBoundaryHaar
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRayBoundaryMass
 
 namespace OAI
 

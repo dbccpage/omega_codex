@@ -1,4 +1,4 @@
-import geometry.nodal_sets.coefficients.RoundCorrectionDenominator
+import Geometry.NodalSets.Coefficients.RoundCorrectionDenominator
 
 namespace OAI
 

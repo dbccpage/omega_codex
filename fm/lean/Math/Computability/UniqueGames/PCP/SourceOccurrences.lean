@@ -1,9 +1,9 @@
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.List.FinRange
-import computability.unique_games.pcp.ClauseVerifierLemmas
-import computability.unique_games.pcp.FoldedEquationLemmas
-import computability.unique_games.pcp.HonestTestLemmas
-import computability.unique_games.reduction.CanonicalBodyTemplateLemmas
+import Computability.UniqueGames.PCP.ClauseVerifierLemmas
+import Computability.UniqueGames.PCP.FoldedEquationLemmas
+import Computability.UniqueGames.PCP.HonestTestLemmas
+import Computability.UniqueGames.Reduction.CanonicalBodyTemplateLemmas
 
 namespace OAI
 

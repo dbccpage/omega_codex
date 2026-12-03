@@ -1,7 +1,7 @@
 import Mathlib.Algebra.MvPolynomial.Equiv
 import Mathlib.RingTheory.Polynomial.Pochhammer
-import combinatorics.progressions.estimates.FiniteDifferenceStability
-import combinatorics.progressions.polynomial.MixedWeightedPolynomialRename
+import Combinatorics.Progressions.Estimates.FiniteDifferenceStability
+import Combinatorics.Progressions.Polynomial.MixedWeightedPolynomialRename
 
 namespace OAI
 

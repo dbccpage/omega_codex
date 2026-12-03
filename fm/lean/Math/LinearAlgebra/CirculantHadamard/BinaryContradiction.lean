@@ -1,7 +1,7 @@
-import linear_algebra.circulant_hadamard.CyclicNorm
-import linear_algebra.circulant_hadamard.BinaryEvaluation
-import linear_algebra.circulant_hadamard.BinaryLocalFamily
-import linear_algebra.circulant_hadamard.AlternatingTorsion
+import LinearAlgebra.CirculantHadamard.CyclicNorm
+import LinearAlgebra.CirculantHadamard.BinaryEvaluation
+import LinearAlgebra.CirculantHadamard.BinaryLocalFamily
+import LinearAlgebra.CirculantHadamard.AlternatingTorsion
 
 namespace OAI
 

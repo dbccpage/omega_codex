@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.BinQ
-import number_theory.ordinary_correlations.absolute_defect.BinErrorWidth
-import number_theory.ordinary_correlations.absolute_defect.SampledBudget
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BinQ
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BinErrorWidth
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SampledBudget
 
 namespace OAI
 

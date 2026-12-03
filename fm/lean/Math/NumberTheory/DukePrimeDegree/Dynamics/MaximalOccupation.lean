@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.HopfMaximal
-import number_theory.prime_packets.InverseEntropy
+import NumberTheory.DukePrimeDegree.Dynamics.HopfMaximal
+import NumberTheory.PrimePackets.InverseEntropy
 
 namespace OAI
 

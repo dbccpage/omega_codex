@@ -1,7 +1,7 @@
-import probability.diluted_spin.JointRootParam
-import probability.diluted_spin.PerturbedSizeCoupling
-import probability.diluted_spin.RootAE
-import probability.diluted_spin.SelectedRegularity
+import Probability.DilutedSpin.JointRootParam
+import Probability.DilutedSpin.PerturbedSizeCoupling
+import Probability.DilutedSpin.RootAE
+import Probability.DilutedSpin.SelectedRegularity
 
 namespace OAI
 

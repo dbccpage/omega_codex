@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamGlobal
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamGlobal
 
 /-! # De Rham Complex Map -/
 

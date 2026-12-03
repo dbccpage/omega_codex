@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.CrudeHarmonicMass
+import NumberTheory.TwoPoint.Bounds.CrudeHarmonicMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.pcp.GenericGraphTables
+import Computability.VertexCover.PCP.GenericGraphTables
 
 namespace OAI
 

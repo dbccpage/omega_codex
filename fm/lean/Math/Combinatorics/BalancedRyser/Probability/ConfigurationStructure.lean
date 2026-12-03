@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.balanced_ryser.construction.Construction
+import Combinatorics.BalancedRyser.Construction.Construction
 
 namespace OAI
 

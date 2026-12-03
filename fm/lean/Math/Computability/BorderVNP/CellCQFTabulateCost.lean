@@ -1,6 +1,6 @@
-import computability.border_vnp.CellCQFTabStepCost
-import computability.border_vnp.CellCQFIterationCost
-import computability.border_vnp.CellCQFPrimitiveCosts
+import Computability.BorderVNP.CellCQFTabStepCost
+import Computability.BorderVNP.CellCQFIterationCost
+import Computability.BorderVNP.CellCQFPrimitiveCosts
 
 /-! # Pointwise cost of the native indexed table generator
 

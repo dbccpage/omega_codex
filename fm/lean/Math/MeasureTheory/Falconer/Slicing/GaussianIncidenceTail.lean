@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianIncidenceAverage
-import measure_theory.falconer.slicing.GaussianSliceTail
+import MeasureTheory.Falconer.Slicing.GaussianIncidenceAverage
+import MeasureTheory.Falconer.Slicing.GaussianSliceTail
 
 namespace OAI
 

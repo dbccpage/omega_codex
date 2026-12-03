@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpNodeWorkerExecution
-import algorithms.subexponential_sat.SubexpConcreteSourceProvenance
-import algorithms.subexponential_sat.subexp.RawTemplateSupports
-import algorithms.subexponential_sat.SubexpLagrangeCacheAlgebra
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpNodeWorkerExecution
+import Algorithms.SubexponentialSAT.SubexpConcreteSourceProvenance
+import Algorithms.SubexponentialSAT.Subexp.RawTemplateSupports
+import Algorithms.SubexponentialSAT.SubexpLagrangeCacheAlgebra
 
 namespace OAI.Algorithms
 

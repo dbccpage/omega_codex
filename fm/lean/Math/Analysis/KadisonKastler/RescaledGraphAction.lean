@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RescaledGraphSignal
-import analysis.kadison_kastler.ProductBoundaryCocycle
+import Analysis.KadisonKastler.RescaledGraphSignal
+import Analysis.KadisonKastler.ProductBoundaryCocycle
 
 namespace OAI
 

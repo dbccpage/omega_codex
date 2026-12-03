@@ -1,5 +1,5 @@
-import mathematical_physics.critical_sk.GaussianMatrices
-import mathematical_physics.critical_sk.Resolvent
+import MathematicalPhysics.CriticalSK.GaussianMatrices
+import MathematicalPhysics.CriticalSK.Resolvent
 
 namespace OAI
 

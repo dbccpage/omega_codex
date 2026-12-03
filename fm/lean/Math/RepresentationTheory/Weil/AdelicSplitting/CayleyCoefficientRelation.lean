@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.CayleyCoefficientWord
-import representation_theory.weil.adelic_splitting.CayleyCoefficientFourier
-import representation_theory.weil.adelic_splitting.CayleyScaleProducts
+import RepresentationTheory.Weil.AdelicSplitting.CayleyCoefficientWord
+import RepresentationTheory.Weil.AdelicSplitting.CayleyCoefficientFourier
+import RepresentationTheory.Weil.AdelicSplitting.CayleyScaleProducts
 
 /-! # Cayley Coefficient Relation -/
 

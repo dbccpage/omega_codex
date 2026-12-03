@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.ruled.LocalDefinitions
-import geometry.cylinder_covering.convexity.CompactEigenframes
-import geometry.cylinder_covering.convexity.EigenframeBounds
+import Geometry.CylinderCovering.Ruled.LocalDefinitions
+import Geometry.CylinderCovering.Convexity.CompactEigenframes
+import Geometry.CylinderCovering.Convexity.EigenframeBounds
 
 namespace OAI
 

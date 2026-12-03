@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.gauss_sum.GlobalScales
+import NumberTheory.DirichletL.GaussSum.GlobalScales
 
 namespace OAI
 

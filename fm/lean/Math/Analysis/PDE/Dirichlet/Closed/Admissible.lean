@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.SublevelClosure
-import analysis.pde.dirichlet.periodic.Domain
-import analysis.pde.dirichlet.RealOperator
-import analysis.pde.elliptic.CompactOperators
+import Analysis.PDE.Dirichlet.SublevelClosure
+import Analysis.PDE.Dirichlet.Periodic.Domain
+import Analysis.PDE.Dirichlet.RealOperator
+import Analysis.PDE.Elliptic.CompactOperators
 
 open Set
 open scoped ComplexOrder

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.CompactCurveEndpoint
-import geometry.surface_immersion.whitney.OrderedArcEndpointUnique
-import geometry.surface_immersion.whitney.CrosscapArcEndpoint
+import Geometry.SurfaceImmersion.Geometry.CompactCurveEndpoint
+import Geometry.SurfaceImmersion.Whitney.OrderedArcEndpointUnique
+import Geometry.SurfaceImmersion.Whitney.CrosscapArcEndpoint
 
 namespace OAI
 

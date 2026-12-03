@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.NormalMultimodularity
+import Analysis.BoundedHochschild.NormalMultimodularity
 
 namespace OAI
 

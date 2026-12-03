@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialFamilies
+import Analysis.MatrixSigning.Complexity.PolynomialFamilies
 
 namespace OAI
 

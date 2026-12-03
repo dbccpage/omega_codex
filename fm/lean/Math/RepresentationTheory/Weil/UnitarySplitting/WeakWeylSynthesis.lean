@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.WeylSynthesis
-import representation_theory.weil.unitary_splitting.WeakWeylGaussian
+import RepresentationTheory.Weil.UnitarySplitting.WeylSynthesis
+import RepresentationTheory.Weil.UnitarySplitting.WeakWeylGaussian
 
 /-! # Weak Weyl Synthesis -/
 

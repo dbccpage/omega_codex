@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageRecordContract
-import hierarchy.ProbeStagePublish
+import Hierarchy.ProbeStageRecordContract
+import Hierarchy.ProbeStagePublish
 
 namespace OAI
 /-! # Immutable operands and persistent outputs of an ordinal visit -/

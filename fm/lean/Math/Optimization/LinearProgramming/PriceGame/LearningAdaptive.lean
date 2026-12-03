@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.LearningRepresentatives
-import optimization.linear_programming.price_game.LearningCount
+import Optimization.LinearProgramming.PriceGame.LearningRepresentatives
+import Optimization.LinearProgramming.PriceGame.LearningCount
 
 /-! # Adaptive disagreements in a nested sequence of true cells -/
 

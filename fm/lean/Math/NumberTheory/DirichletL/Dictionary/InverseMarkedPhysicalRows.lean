@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.dictionary.InverseMarkedReferenceDeleted
-import number_theory.dirichlet_l.dictionary.InverseMarkedUniform
-import number_theory.dirichlet_l.dictionary.InverseMarkedReferenceShift
+import NumberTheory.DirichletL.Dictionary.InverseMarkedReferenceDeleted
+import NumberTheory.DirichletL.Dictionary.InverseMarkedUniform
+import NumberTheory.DirichletL.Dictionary.InverseMarkedReferenceShift
 
 namespace OAI
 

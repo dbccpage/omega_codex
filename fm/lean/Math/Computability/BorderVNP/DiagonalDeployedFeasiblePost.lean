@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalFrozenSignedPostWindows
-import computability.border_vnp.DiagonalTallyAllocatedReportFrame
+import Computability.BorderVNP.DiagonalFrozenSignedPostWindows
+import Computability.BorderVNP.DiagonalTallyAllocatedReportFrame
 
 /-! # Numerical inputs of the native post on the selected frozen signed task -/
 

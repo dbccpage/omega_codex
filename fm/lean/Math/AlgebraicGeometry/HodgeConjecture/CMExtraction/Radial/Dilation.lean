@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.Cyclicity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.Cyclicity
 
 /-! # Dilation -/
 

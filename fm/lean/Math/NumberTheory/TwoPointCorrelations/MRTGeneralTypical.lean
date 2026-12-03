@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTGeneralFactorization
-import number_theory.two_point_correlations.MRTRestrictedEnergy
+import NumberTheory.TwoPointCorrelations.MRTGeneralFactorization
+import NumberTheory.TwoPointCorrelations.MRTRestrictedEnergy
 
 namespace OAI
 

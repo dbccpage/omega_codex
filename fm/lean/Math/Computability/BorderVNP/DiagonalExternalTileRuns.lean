@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExternalTileFree
+import Computability.BorderVNP.DiagonalExternalTileFree
 
 /-! # A bounded list of physical source intervals for one retained team tile
 

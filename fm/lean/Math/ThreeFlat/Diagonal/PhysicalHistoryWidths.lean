@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalPrefixBudget
-import three_flat.diagonal.PhysicalTerminalWidths
+import ThreeFlat.Diagonal.PhysicalPrefixBudget
+import ThreeFlat.Diagonal.PhysicalTerminalWidths
 import Mathlib.Data.List.Forall2
 
 namespace OAI

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ConnectedScalarCommutators
-import group_theory.polycyclic_recognition.algebra.SeparateDerivedClosure
+import GroupTheory.PolycyclicRecognition.Algebra.ConnectedScalarCommutators
+import GroupTheory.PolycyclicRecognition.Algebra.SeparateDerivedClosure
 
 namespace OAI
 

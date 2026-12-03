@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.CoarseData
+import Combinatorics.UniformKServer.CoarseData
 
 namespace OAI
 

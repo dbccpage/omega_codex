@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceCompose
-import three_flat.diagonal.TraceFetchCircuit
+import ThreeFlat.Diagonal.TraceCompose
+import ThreeFlat.Diagonal.TraceFetchCircuit
 
 namespace OAI
 /-! # Compiling a single Boolean formula to a transcript -/

@@ -1,4 +1,4 @@
-import analysis.pureness.quasitrace.NormalizedQuasitraceCarrier
+import Analysis.Pureness.Quasitrace.NormalizedQuasitraceCarrier
 import Mathlib.Analysis.Convex.KreinMilman
 
 namespace OAI

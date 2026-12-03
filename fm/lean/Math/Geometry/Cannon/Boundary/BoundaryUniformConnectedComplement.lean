@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.boundary.ExpansionGlobalUpper
-import geometry.cannon.plane_topology.Lift
-import geometry.cannon.plane_topology.IntersectionCountEmbedding
+import Geometry.Cannon.Boundary.ExpansionGlobalUpper
+import Geometry.Cannon.PlaneTopology.Lift
+import Geometry.Cannon.PlaneTopology.IntersectionCountEmbedding
 
 namespace OAI
 

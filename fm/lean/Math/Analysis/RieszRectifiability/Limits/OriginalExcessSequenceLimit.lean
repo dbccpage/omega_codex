@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.ExcessSourcePlaneMoments
-import analysis.riesz_rectifiability.limits.DyadicSourceExcessLimit
+import Analysis.RieszRectifiability.Flatness.ExcessSourcePlaneMoments
+import Analysis.RieszRectifiability.Limits.DyadicSourceExcessLimit
 
 namespace OAI
 

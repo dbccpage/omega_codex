@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.ZetaPoleFactor
-import number_theory.joint_dickman.analysis.AnalyticLogBranch
+import NumberTheory.JointDickman.Analysis.ZetaPoleFactor
+import NumberTheory.JointDickman.Analysis.AnalyticLogBranch
 
 namespace OAI
 

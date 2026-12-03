@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.IndexedHolderApprox
-import analysis.pde.dirichlet.closed.BanachCompactness
-import analysis.pde.dirichlet.linear.CompactLimit
+import Analysis.PDE.Dirichlet.IndexedHolderApprox
+import Analysis.PDE.Dirichlet.Closed.BanachCompactness
+import Analysis.PDE.Dirichlet.Linear.CompactLimit
 
 open Set Module Filter
 open scoped Topology ContDiff BoundedContinuousFunction

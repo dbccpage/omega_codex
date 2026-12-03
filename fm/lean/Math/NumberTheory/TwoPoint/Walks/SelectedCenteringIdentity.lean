@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.SelectedBinEligibility
-import number_theory.two_point.walks.SelectedRawComparison
+import NumberTheory.TwoPoint.Walks.SelectedBinEligibility
+import NumberTheory.TwoPoint.Walks.SelectedRawComparison
 
 namespace OAI
 

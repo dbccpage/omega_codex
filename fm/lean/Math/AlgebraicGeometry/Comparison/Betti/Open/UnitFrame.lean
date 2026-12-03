@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.OpenRestriction
-import algebraic_geometry.comparison.betti.ManifoldHolomorphicModuleSheaf
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.OpenRestriction
+import AlgebraicGeometry.Comparison.Betti.ManifoldHolomorphicModuleSheaf
 import Mathlib.Topology.Sheaves.Module
 
 /-! # Unit Frame -/

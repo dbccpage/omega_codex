@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanTiledProbeChains
-import group_theory.polycyclic_recognition.geometry.CartanSamplingParameters
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTiledProbeChains
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSamplingParameters
 
 namespace OAI
 

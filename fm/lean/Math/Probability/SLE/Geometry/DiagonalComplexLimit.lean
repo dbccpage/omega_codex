@@ -1,4 +1,4 @@
-import probability.sle.stochastic.DrivingEndpointUniqueness
+import Probability.SLE.Stochastic.DrivingEndpointUniqueness
 
 namespace OAI
 

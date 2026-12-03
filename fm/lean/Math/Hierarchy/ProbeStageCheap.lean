@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageProgram
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProbeStageProgram
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # The subdivision machine uses the linear-cost word instructions -/

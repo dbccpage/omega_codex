@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GlobalFormFaithfulness
-import algebraic_geometry.hodge_conjecture.cm_extraction.KaehlerClasses
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicPrimitive
+import AlgebraicGeometry.AbelianScheme.TateComparison.GlobalFormFaithfulness
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.KaehlerClasses
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicPrimitive
 
 /-! # Projective Form Faithfulness -/
 

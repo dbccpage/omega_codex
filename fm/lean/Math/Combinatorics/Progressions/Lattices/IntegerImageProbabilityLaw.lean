@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.PointwiseNormalization
-import combinatorics.progressions.probability.PivotDensityCap
-import combinatorics.progressions.probability.ScaledInputProbability
+import Combinatorics.Progressions.Estimates.PointwiseNormalization
+import Combinatorics.Progressions.Probability.PivotDensityCap
+import Combinatorics.Progressions.Probability.ScaledInputProbability
 
 namespace OAI
 

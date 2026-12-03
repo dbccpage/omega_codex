@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.QuarticCyclicErrorBudget
-import combinatorics.progressions.estimates.CubicResidualCrossGowers
-import combinatorics.progressions.estimates.QuarticFrozenRows
-import combinatorics.progressions.estimates.QuarticPairPartitionedModel
+import Combinatorics.Progressions.Dynamics.QuarticCyclicErrorBudget
+import Combinatorics.Progressions.Estimates.CubicResidualCrossGowers
+import Combinatorics.Progressions.Estimates.QuarticFrozenRows
+import Combinatorics.Progressions.Estimates.QuarticPairPartitionedModel
 
 namespace OAI
 

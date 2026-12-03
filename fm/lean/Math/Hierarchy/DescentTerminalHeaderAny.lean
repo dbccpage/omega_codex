@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalHeaderPrefixAny
-import hierarchy.DescentTerminalDenseHeaderRAM
+import Hierarchy.DescentTerminalHeaderPrefixAny
+import Hierarchy.DescentTerminalDenseHeaderRAM
 
 namespace OAI
 /-! # The four native scans on a complete dense header -/

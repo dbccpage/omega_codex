@@ -1,5 +1,5 @@
-import probability.diluted_spin.FullTreeScore
-import probability.diluted_spin.GeneralRootArrayLaw
+import Probability.DilutedSpin.FullTreeScore
+import Probability.DilutedSpin.GeneralRootArrayLaw
 
 namespace OAI
 

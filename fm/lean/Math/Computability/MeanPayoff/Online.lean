@@ -1,4 +1,4 @@
-import computability.mean_payoff.Decoding
+import Computability.MeanPayoff.Decoding
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevMultiplication
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevMultiplication
 
 namespace OAI
 

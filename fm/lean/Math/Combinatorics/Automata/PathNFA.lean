@@ -1,4 +1,4 @@
-import combinatorics.automata.Normalization
+import Combinatorics.Automata.Normalization
 
 namespace OAI
 

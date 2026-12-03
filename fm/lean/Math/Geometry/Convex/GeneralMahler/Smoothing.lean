@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Density
+import Geometry.Convex.GeneralMahler.Density
 
 namespace OAI
 /-! Gaussian smoothing and an integration by parts formula. -/

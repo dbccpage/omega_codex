@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundStageOneDataBoundFixation
-import set_theory.partition_principle.forcing.GroundStageOneFlatConditions
+import SetTheory.PartitionPrinciple.Forcing.GroundStageOneDataBoundFixation
+import SetTheory.PartitionPrinciple.Forcing.GroundStageOneFlatConditions
 
 namespace OAI
 

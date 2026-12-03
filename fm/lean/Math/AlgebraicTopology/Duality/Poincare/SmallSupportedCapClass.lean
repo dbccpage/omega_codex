@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.SmallSupportedCap
-import algebraic_topology.duality.poincare.SupportCapNaturality
+import AlgebraicTopology.Duality.Poincare.SmallSupportedCap
+import AlgebraicTopology.Duality.Poincare.SupportCapNaturality
 import Mathlib.CategoryTheory.Abelian.DiagramLemmas.Four
 
 /-! # Small Supported Cap Class -/

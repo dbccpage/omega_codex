@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.HolderApprox
+import Analysis.PDE.Dirichlet.HolderApprox
 
 open Set Filter _root_.MeasureTheory
 open scoped Topology ContDiff Convolution

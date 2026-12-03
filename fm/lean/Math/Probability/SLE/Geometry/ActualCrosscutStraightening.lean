@@ -1,8 +1,8 @@
-import probability.sle.geometry.PublishedCrosscutStraightening
-import probability.sle.geometry.DiskCrosscutHomeomorph
-import probability.sle.geometry.HalfPlaneDiskTransport
-import probability.sle.geometry.ClosedHalfPlaneExtension
-import probability.sle.geometry.CrosscutParameterInverse
+import Probability.SLE.Geometry.PublishedCrosscutStraightening
+import Probability.SLE.Geometry.DiskCrosscutHomeomorph
+import Probability.SLE.Geometry.HalfPlaneDiskTransport
+import Probability.SLE.Geometry.ClosedHalfPlaneExtension
+import Probability.SLE.Geometry.CrosscutParameterInverse
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.switch_chain.PairTradeSwitch
+import Probability.SwitchChain.PairTradeSwitch
 
 namespace OAI
 

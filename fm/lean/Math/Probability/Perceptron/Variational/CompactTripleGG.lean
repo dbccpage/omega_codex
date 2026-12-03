@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.sphere.SphereKernel
-import probability.perceptron.variational.CovarianceMatrix
+import Probability.Perceptron.Sphere.SphereKernel
+import Probability.Perceptron.Variational.CovarianceMatrix
 
 namespace OAI
 

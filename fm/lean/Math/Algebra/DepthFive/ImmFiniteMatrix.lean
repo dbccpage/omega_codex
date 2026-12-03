@@ -1,8 +1,8 @@
-import algebra.depth_five.FiniteOperator
-import algebra.depth_five.ImmFockMatrix
-import algebra.depth_five.FockBidegreeBasis
-import algebra.depth_five.TraceExpansion
-import algebra.depth_five.PathInjectivity
+import Algebra.DepthFive.FiniteOperator
+import Algebra.DepthFive.ImmFockMatrix
+import Algebra.DepthFive.FockBidegreeBasis
+import Algebra.DepthFive.TraceExpansion
+import Algebra.DepthFive.PathInjectivity
 
 namespace OAI
 

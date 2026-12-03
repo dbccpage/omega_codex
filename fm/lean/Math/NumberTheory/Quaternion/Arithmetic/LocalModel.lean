@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.ConjugationQuaternion
+import NumberTheory.Quaternion.Arithmetic.ConjugationQuaternion
 
 /-! # Local Model -/
 

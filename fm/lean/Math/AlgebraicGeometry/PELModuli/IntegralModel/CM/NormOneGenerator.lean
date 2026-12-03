@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.NormOneGenerator
+import AlgebraicGeometry.PELModuli.IntegralModel.NormOneGenerator
 
 /-! # Norm One Generator -/
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.LowerDimensionalImage
-import geometry.surface_immersion.geometry.LinearEquivNullImage
-import geometry.surface_immersion.atlas.SurfaceChartRepresentative
+import Geometry.SurfaceImmersion.Geometry.LowerDimensionalImage
+import Geometry.SurfaceImmersion.Geometry.LinearEquivNullImage
+import Geometry.SurfaceImmersion.Atlas.SurfaceChartRepresentative
 
 namespace OAI
 

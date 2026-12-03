@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.rigidity.CurveArea
+import Geometry.BallPacking.Rigidity.CurveArea
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SelectedJointLifts
+import Combinatorics.Progressions.Estimates.SelectedJointLifts
 
 namespace OAI
 

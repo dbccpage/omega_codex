@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.CompactFrameCover
-import geometry.nodal_sets.elliptic.CorrugationOldData
-import geometry.nodal_sets.elliptic.UniformTripleBounds
+import Geometry.NodalSets.Charts.CompactFrameCover
+import Geometry.NodalSets.Elliptic.CorrugationOldData
+import Geometry.NodalSets.Elliptic.UniformTripleBounds
 
 namespace OAI
 

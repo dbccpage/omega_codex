@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeTemplateData
-import computability.near_square_root.InterchangeTemplateGeometry
-import computability.near_square_root.InterchangeFlatAtlasTransfer
-import computability.near_square_root.InterchangeMinorPacking
+import Computability.NearSquareRoot.InterchangeTemplateData
+import Computability.NearSquareRoot.InterchangeTemplateGeometry
+import Computability.NearSquareRoot.InterchangeFlatAtlasTransfer
+import Computability.NearSquareRoot.InterchangeMinorPacking
 
 /-!
 # Existence of a passing interchange ROM

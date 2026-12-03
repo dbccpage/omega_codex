@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.IndexedTupleNames
+import SetTheory.PartitionPrinciple.Forcing.IndexedTupleNames
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireMatrixTrace
+import Hierarchy.TaggedWireMatrixTrace
 
 namespace OAI
 /-! # A single physical site's signed product over all of its chronological states -/

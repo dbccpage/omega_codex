@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.trees.PivotAlphabetCost
-import combinatorics.sharp_ramsey.trees.ChronologicalExecution
-import combinatorics.sharp_ramsey.execution.ExecutedOverhead
+import Combinatorics.SharpRamsey.Trees.PivotAlphabetCost
+import Combinatorics.SharpRamsey.Trees.ChronologicalExecution
+import Combinatorics.SharpRamsey.Execution.ExecutedOverhead
 
 namespace OAI
 

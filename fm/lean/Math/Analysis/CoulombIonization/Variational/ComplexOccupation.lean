@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.OrbitalPole
+import Analysis.CoulombIonization.Variational.OrbitalPole
 
 namespace OAI
 

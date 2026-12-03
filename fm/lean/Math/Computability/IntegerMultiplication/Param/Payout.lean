@@ -1,5 +1,5 @@
-import computability.integer_multiplication.param.Wage
-import computability.integer_multiplication.grid.Stage
+import Computability.IntegerMultiplication.Param.Wage
+import Computability.IntegerMultiplication.Grid.Stage
 
 namespace OAI
 namespace Computability

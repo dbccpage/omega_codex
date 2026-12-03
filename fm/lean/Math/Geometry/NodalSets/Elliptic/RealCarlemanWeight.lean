@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealConvexifiedQuadraticLemmas
+import Geometry.NodalSets.Elliptic.RealConvexifiedQuadraticLemmas
 
 namespace OAI
 

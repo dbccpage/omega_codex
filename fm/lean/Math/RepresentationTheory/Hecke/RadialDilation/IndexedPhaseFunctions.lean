@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.FunctionSumMap
-import representation_theory.hecke.radial_dilation.PositionReindex
+import RepresentationTheory.Hecke.RadialDilation.FunctionSumMap
+import RepresentationTheory.Hecke.RadialDilation.PositionReindex
 
 /-! # Indexed Phase Functions -/
 

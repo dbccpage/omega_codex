@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.geometry.CurveLocalOrder
+import NumberTheory.PiExponent.Geometry.CurveLocalOrder
 
 namespace OAI
 

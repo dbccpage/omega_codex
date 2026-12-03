@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointProductGenerator
+import Probability.SLE.Multipoint.MultipointProductGenerator
 
 namespace OAI
 

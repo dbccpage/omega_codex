@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedCommonChart
-import hierarchy.DescentReachedOrdinaryBook
+import Hierarchy.DescentIssuedCommonChart
+import Hierarchy.DescentReachedOrdinaryBook
 
 namespace OAI
 /-! # Live private occurrences in the two genuine contractions of an issued ordinary step -/

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.geometry.GreedyPacking
-import combinatorics.k_median.optimization.ComputedNearest
-import combinatorics.k_median.rounding.RationalPhysicalKernel
+import Combinatorics.KMedian.Geometry.GreedyPacking
+import Combinatorics.KMedian.Optimization.ComputedNearest
+import Combinatorics.KMedian.Rounding.RationalPhysicalKernel
 
 namespace OAI
 

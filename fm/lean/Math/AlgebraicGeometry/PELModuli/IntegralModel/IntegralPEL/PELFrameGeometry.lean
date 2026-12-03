@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.FrameExistence
-import algebraic_geometry.pel_moduli.integral_model.integral.PrimeLevelCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.ReducedFibers
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.FrameExistence
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.PrimeLevelCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.ReducedFibers
 
 /-! # PEL Frame Geometry -/
 

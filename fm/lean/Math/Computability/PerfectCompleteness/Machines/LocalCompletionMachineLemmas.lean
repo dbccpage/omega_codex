@@ -1,8 +1,8 @@
 import Mathlib.Data.List.OfFn
-import computability.perfect_completeness.construction.LocalCompletionFamily
-import computability.perfect_completeness.decoding.Projection
-import computability.perfect_completeness.machines.EncodingLemmas
-import computability.perfect_completeness.machines.FiniteBlockMachineLemmas
+import Computability.PerfectCompleteness.Construction.LocalCompletionFamily
+import Computability.PerfectCompleteness.Decoding.Projection
+import Computability.PerfectCompleteness.Machines.EncodingLemmas
+import Computability.PerfectCompleteness.Machines.FiniteBlockMachineLemmas
 
 namespace OAI
 

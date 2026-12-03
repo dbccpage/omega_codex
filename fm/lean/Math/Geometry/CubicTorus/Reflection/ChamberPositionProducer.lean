@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.SliceJensenWeight
+import Geometry.CubicTorus.Estimates.SliceJensenWeight
 
 namespace OAI
 

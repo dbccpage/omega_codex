@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphNonedgeIntegralErrors
-import measure_theory.falconer.graphs.GraphNonedgeAmplitude
+import MeasureTheory.Falconer.Graphs.GraphNonedgeIntegralErrors
+import MeasureTheory.Falconer.Graphs.GraphNonedgeAmplitude
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.GroupUnitLaws
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ParameterRightUnitLaw
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.GroupUnitLaws
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ParameterRightUnitLaw
 
 /-! # Group Right Units -/
 

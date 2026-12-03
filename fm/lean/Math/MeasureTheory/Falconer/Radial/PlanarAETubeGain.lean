@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.PlanarUnitTubeGain
-import measure_theory.falconer.geometry.PlanarChartRepair
+import MeasureTheory.Falconer.Radial.PlanarUnitTubeGain
+import MeasureTheory.Falconer.Geometry.PlanarChartRepair
 
 namespace OAI
 

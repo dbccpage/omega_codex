@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.ProductSphereFstPower
+import Geometry.SmoothYau.Smoothness.ProductSphereFstPower
 
 namespace OAI
 

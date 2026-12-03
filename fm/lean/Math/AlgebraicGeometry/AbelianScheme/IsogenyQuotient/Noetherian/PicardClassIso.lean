@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.BundleIsoDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.ClassIsoDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.BundleIsoDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.ClassIsoDescent
 
 /-! # Picard Class Iso -/
 

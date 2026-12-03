@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.LocalizedComplex
-import algebraic_geometry.crystalline.cohomology.LocalizationInjectivityEq
+import AlgebraicGeometry.Crystalline.Cohomology.LocalizedComplex
+import AlgebraicGeometry.Crystalline.Cohomology.LocalizationInjectivityEq
 
 /-! # Localized Left -/
 

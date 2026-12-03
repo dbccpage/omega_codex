@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.InverseMaskJets
-import measure_theory.falconer.fourier.DescriptorJetProduct
+import MeasureTheory.Falconer.Fourier.InverseMaskJets
+import MeasureTheory.Falconer.Fourier.DescriptorJetProduct
 
 namespace OAI
 

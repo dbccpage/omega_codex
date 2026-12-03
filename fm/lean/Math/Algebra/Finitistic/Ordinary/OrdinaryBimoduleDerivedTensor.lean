@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryBimoduleTotalFunctor
-import algebra.finitistic.ordinary.OrdinaryBimoduleResolutionProjective
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleTotalFunctor
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleResolutionProjective
 import Mathlib.Algebra.Homology.DerivedCategory.Basic
 
 namespace OAI

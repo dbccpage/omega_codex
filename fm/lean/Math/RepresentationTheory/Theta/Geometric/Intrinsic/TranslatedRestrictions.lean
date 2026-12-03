@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic.PullbackCoherence
-import representation_theory.theta.geometric.TranslatedLineIsoPullback
+import RepresentationTheory.Theta.Geometric.Intrinsic.PullbackCoherence
+import RepresentationTheory.Theta.Geometric.TranslatedLineIsoPullback
 
 /-! # Translated Restrictions -/
 

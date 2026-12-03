@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.NativeMixedCoordinateSlices
-import combinatorics.progressions.geometry.QuarticCoordinateSlices
+import Combinatorics.Progressions.Geometry.NativeMixedCoordinateSlices
+import Combinatorics.Progressions.Geometry.QuarticCoordinateSlices
 
 namespace OAI
 

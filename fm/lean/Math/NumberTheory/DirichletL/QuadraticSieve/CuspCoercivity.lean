@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.PrincipalDensity
+import NumberTheory.DirichletL.CubicSieve.PrincipalDensity
 
 namespace OAI
 

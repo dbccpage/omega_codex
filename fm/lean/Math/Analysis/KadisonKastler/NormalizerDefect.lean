@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CommutatorRangeError
-import analysis.kadison_kastler.UnitaryExponentialBounds
+import Analysis.KadisonKastler.CommutatorRangeError
+import Analysis.KadisonKastler.UnitaryExponentialBounds
 
 namespace OAI
 

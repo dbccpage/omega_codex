@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.graded.Exactness
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.Exactness
 
 /-! # Graded Linear Equiv -/
 

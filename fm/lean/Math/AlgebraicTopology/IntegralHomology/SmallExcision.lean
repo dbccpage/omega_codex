@@ -1,6 +1,6 @@
-import algebraic_topology.integral_homology.Equivalence
-import algebraic_topology.integral_homology.Quotient
-import algebraic_topology.integral_homology.SmallChains
+import AlgebraicTopology.IntegralHomology.Equivalence
+import AlgebraicTopology.IntegralHomology.Quotient
+import AlgebraicTopology.IntegralHomology.SmallChains
 
 namespace OAI
 

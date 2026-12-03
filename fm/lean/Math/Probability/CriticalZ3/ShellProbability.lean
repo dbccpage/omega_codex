@@ -1,4 +1,4 @@
-import probability.critical_z3.TrialCounts
+import Probability.CriticalZ3.TrialCounts
 
 namespace OAI
 

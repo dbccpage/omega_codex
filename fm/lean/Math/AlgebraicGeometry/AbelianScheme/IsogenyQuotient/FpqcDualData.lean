@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FpqcParameterClassification
-import algebraic_geometry.abelian_moduli.reference_family.DescendedPicardCoverBijection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FpqcParameterClassification
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DescendedPicardCoverBijection
 
 /-! # Fpqc Dual Data -/
 

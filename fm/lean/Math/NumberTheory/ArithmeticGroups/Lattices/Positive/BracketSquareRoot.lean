@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.positive.BracketSpectralFunctions
-import number_theory.arithmetic_groups.lattices.positive.Killing
+import NumberTheory.ArithmeticGroups.Lattices.Positive.BracketSpectralFunctions
+import NumberTheory.ArithmeticGroups.Lattices.Positive.Killing
 import Mathlib.Analysis.InnerProductSpace.Spectrum
 
 /-! # Bracket Square Root -/

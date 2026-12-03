@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedNativeBudget
-import hierarchy.ProbeFixedReserveTotal
-import hierarchy.ProbeFixedReleasedSupply
+import Hierarchy.ProbeFixedNativeBudget
+import Hierarchy.ProbeFixedReserveTotal
+import Hierarchy.ProbeFixedReleasedSupply
 
 namespace OAI
 /-! # The real used-reserve bank and dated signed releases in the native protocol bound -/

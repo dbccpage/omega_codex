@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.port_graph.ReplacementChoiceTag
-import linear_algebra.spectral_books.port_graph.ReplacementSmallIso
-import linear_algebra.spectral_books.port_graph.ReplacementRecoveredPairing
-import linear_algebra.spectral_books.port_graph.ReplacementDecodedChoices
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceTag
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementSmallIso
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecoveredPairing
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementDecodedChoices
 
 /-! # The recovered list positions and their forward boundary pairing -/
 

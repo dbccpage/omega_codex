@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.bar.ModuleBarAutomorphism
-import algebra.auslander_reiten.algebras.TSimpleTwist
+import Algebra.AuslanderReiten.Bar.ModuleBarAutomorphism
+import Algebra.AuslanderReiten.Algebras.TSimpleTwist
 
 namespace OAI
 

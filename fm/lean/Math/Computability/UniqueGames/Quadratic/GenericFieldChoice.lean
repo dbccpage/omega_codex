@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Order.Archimedean.Basic
 import Mathlib.Tactic.Linarith
-import computability.unique_games.quadratic.BlockSpanLemmas
-import computability.unique_games.quadratic.GenericSubspaceProbability
+import Computability.UniqueGames.Quadratic.BlockSpanLemmas
+import Computability.UniqueGames.Quadratic.GenericSubspaceProbability
 
 namespace OAI
 

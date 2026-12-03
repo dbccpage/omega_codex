@@ -1,6 +1,6 @@
-import combinatorics.ryser.domination.TraceDefinitions
-import combinatorics.ryser.domination.Exchange
-import combinatorics.ryser.domination.Seed
+import Combinatorics.Ryser.Domination.TraceDefinitions
+import Combinatorics.Ryser.Domination.Exchange
+import Combinatorics.Ryser.Domination.Seed
 
 namespace OAI
 

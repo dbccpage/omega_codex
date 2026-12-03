@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Homology.HomologySequence
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-import algebraic_geometry.divisors.line_bundles.CyclicExactLength
+import AlgebraicGeometry.Divisors.LineBundles.CyclicExactLength
 
 /-! # Periodic Complex -/
 

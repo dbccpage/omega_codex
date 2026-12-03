@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPinnedSignedReportSource
-import computability.border_vnp.DiagonalFrozenPaddingControls
-import computability.border_vnp.DiagonalSignedPhysicalReportData
+import Computability.BorderVNP.DiagonalPinnedSignedReportSource
+import Computability.BorderVNP.DiagonalFrozenPaddingControls
+import Computability.BorderVNP.DiagonalSignedPhysicalReportData
 
 /-! # Private reports on one genuine returned owned tuple -/
 

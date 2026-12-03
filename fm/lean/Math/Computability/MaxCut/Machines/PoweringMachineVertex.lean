@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.PoweringMachineRowHeaders
-import computability.max_cut.pcp.PoweringTableLayout
+import Computability.MaxCut.Machines.PoweringMachineRowHeaders
+import Computability.MaxCut.PCP.PoweringTableLayout
 
 namespace OAI
 

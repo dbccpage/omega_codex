@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordRefreshArgumentAddress
-import computability.vpvnp.CompressorRecordRefreshArgumentSite
-import computability.vpvnp.CompressorRecordRefreshReadback
+import Computability.VPVNP.CompressorRecordRefreshArgumentAddress
+import Computability.VPVNP.CompressorRecordRefreshArgumentSite
+import Computability.VPVNP.CompressorRecordRefreshReadback
 
 /-!
 # Operand addresses for a selected refresh site

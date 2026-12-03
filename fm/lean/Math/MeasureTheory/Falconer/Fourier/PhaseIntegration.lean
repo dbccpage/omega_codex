@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularIntegrationByParts
-import measure_theory.falconer.angular.ScaledAngularTransport
+import MeasureTheory.Falconer.Angular.AngularIntegrationByParts
+import MeasureTheory.Falconer.Angular.ScaledAngularTransport
 
 namespace OAI
 

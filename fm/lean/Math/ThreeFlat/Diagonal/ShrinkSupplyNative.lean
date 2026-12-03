@@ -1,4 +1,4 @@
-import three_flat.diagonal.ShrinkChoiceNative
+import ThreeFlat.Diagonal.ShrinkChoiceNative
 
 namespace OAI
 /-! # Issued natural widths, including selector bits, in the physical supply stream -/

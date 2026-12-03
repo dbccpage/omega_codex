@@ -1,4 +1,4 @@
-import measure_theory.self_similar.GlobalCount
+import MeasureTheory.SelfSimilar.GlobalCount
 
 namespace OAI
 

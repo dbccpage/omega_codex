@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.QuadraticTower
+import Algebra.OddKaplansky.QuadraticTower
 
 namespace OAI
 

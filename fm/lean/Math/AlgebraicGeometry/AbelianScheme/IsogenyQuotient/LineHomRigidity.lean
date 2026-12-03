@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LineEndRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LineEndRigidity
 
 /-! # Line Hom Rigidity -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.ExteriorCoefficientBounds
+import Analysis.CircleDomains.Uniformization.ExteriorCoefficientBounds
 
 namespace OAI
 

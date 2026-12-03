@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundCompressionBirthData
+import SetTheory.PartitionPrinciple.Transfinite.GroundCompressionBirthData
 
 namespace OAI
 

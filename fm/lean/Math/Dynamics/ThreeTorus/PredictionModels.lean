@@ -1,4 +1,4 @@
-import dynamics.three_torus.BlockMoments
+import Dynamics.ThreeTorus.BlockMoments
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.RootCoulomb
-import analysis.coulomb_ionization.form_domain.WeakChangeVariables
+import Analysis.CoulombIonization.Variational.RootCoulomb
+import Analysis.CoulombIonization.FormDomain.WeakChangeVariables
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.NonlinearHessianCommutator
+import Geometry.PrescribedPotential.NonlinearHessianCommutator
 
 namespace OAI
 

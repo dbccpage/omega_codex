@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.SmallScaleGaussianMass
+import Probability.Ballisticity.Estimates.SmallScaleGaussianMass
 
 namespace OAI
 

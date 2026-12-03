@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.rotation.CircleMeasurableObstruction
-import analysis.irrational_rotation.analysis.ParameterOrbitIdentity
-import analysis.irrational_rotation.rotation.RotationHilbert
+import Analysis.IrrationalRotation.Rotation.CircleMeasurableObstruction
+import Analysis.IrrationalRotation.Analysis.ParameterOrbitIdentity
+import Analysis.IrrationalRotation.Rotation.RotationHilbert
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.fourier_transform.ChunkPrograms
-import computability.fourier_transform.ToeplitzPreparation
-import computability.fourier_transform.MeasuredFit
+import Computability.FourierTransform.ChunkPrograms
+import Computability.FourierTransform.ToeplitzPreparation
+import Computability.FourierTransform.MeasuredFit
 
 namespace OAI
 

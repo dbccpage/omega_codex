@@ -1,7 +1,7 @@
-import algebraic_geometry.foundations.scheme.SmoothProjectiveDecomposition
-import algebraic_geometry.complex_points.analytic.ProjectiveComponent
-import algebraic_topology.cohomology.singular.FiniteCoproduct
-import algebraic_geometry.betti.Scheme
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjectiveDecomposition
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveComponent
+import AlgebraicTopology.Cohomology.Singular.FiniteCoproduct
+import AlgebraicGeometry.Betti.Scheme
 
 /-! # Components -/
 

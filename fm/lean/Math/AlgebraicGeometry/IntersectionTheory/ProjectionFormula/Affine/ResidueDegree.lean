@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.CyclePushforward
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CyclePushforward
 import Mathlib.RingTheory.RamificationInertia.Inertia
 
 /-! # Residue Degree -/

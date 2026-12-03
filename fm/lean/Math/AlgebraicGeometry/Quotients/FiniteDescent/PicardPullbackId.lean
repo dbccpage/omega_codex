@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.LineBundleDual
-import algebraic_geometry.sheaf_cohomology.projective.PullbackTensorObj
+import AlgebraicGeometry.Quotients.FiniteDescent.LineBundleDual
+import AlgebraicGeometry.SheafCohomology.Projective.PullbackTensorObj
 
 /-! # Picard Pullback Id -/
 

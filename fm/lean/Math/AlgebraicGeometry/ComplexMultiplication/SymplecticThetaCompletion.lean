@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.CMSymplecticSiegel
-import algebraic_geometry.complex_multiplication.ThetaCovariance
+import AlgebraicGeometry.ComplexMultiplication.CMSymplecticSiegel
+import AlgebraicGeometry.ComplexMultiplication.ThetaCovariance
 
 /-! # Symplectic Theta Completion -/
 

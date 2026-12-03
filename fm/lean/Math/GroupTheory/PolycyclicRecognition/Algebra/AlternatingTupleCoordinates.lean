@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.LinearHaarCoordinates
-import group_theory.polycyclic_recognition.analysis.FlatSwitchSamples
+import GroupTheory.PolycyclicRecognition.Analysis.LinearHaarCoordinates
+import GroupTheory.PolycyclicRecognition.Analysis.FlatSwitchSamples
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.first_three.ThreeComplex
-import number_theory.padic_hodge.geometric_comparison.integral_affine.OpenFormsUnit
-import number_theory.padic_hodge.geometric_comparison.SheafificationComplex
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.ThreeComplex
+import NumberTheory.PadicHodge.GeometricComparison.IntegralAffine.OpenFormsUnit
+import NumberTheory.PadicHodge.GeometricComparison.SheafificationComplex
 
 /-! # Three Sheaf Unit -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.ClosedWeightedOrder
-import algebraic_geometry.resolution.blowups.EulerOrderCriterion
-import algebraic_geometry.resolution.blowups.etale.CoordinateCenterReduced
-import algebraic_geometry.resolution.blowups.etale.CoefficientStep
+import AlgebraicGeometry.Resolution.Blowups.ClosedWeightedOrder
+import AlgebraicGeometry.Resolution.Blowups.EulerOrderCriterion
+import AlgebraicGeometry.Resolution.Blowups.Etale.CoordinateCenterReduced
+import AlgebraicGeometry.Resolution.Blowups.Etale.CoefficientStep
 
 /-! # Center Permissibility -/
 

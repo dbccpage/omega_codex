@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.CMComparisonTo
-import algebraic_geometry.cohomology.SingularComparison
-import algebra.homology.Notation
+import AlgebraicGeometry.ComplexMultiplication.CMComparisonTo
+import AlgebraicGeometry.Cohomology.SingularComparison
+import Algebra.Homology.Notation
 
 /-! # Scalars -/
 

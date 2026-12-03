@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.SparseLeafProgram
-import computability.multitape_weak_eth.SparsePreparation
-import computability.multitape_weak_eth.Sparsification
+import Computability.MultitapeWeakETH.SparseLeafProgram
+import Computability.MultitapeWeakETH.SparsePreparation
+import Computability.MultitapeWeakETH.Sparsification
 
 /-! # The finite-cost disjoint worklist on sparse counting tapes -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.RootSplitPrimeMassBasic
+import NumberTheory.Ostmann.QuadraticCenter.RootSplitPrimeMassBasic
 
 namespace OAI
 

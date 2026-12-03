@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCubeTripleStages
-import computability.border_vnp.CubeTeamOwnedPhysicalRun
-import computability.border_vnp.FiniteEvaluatorCubeDeck
+import Computability.BorderVNP.FiniteEvaluatorCubeTripleStages
+import Computability.BorderVNP.CubeTeamOwnedPhysicalRun
+import Computability.BorderVNP.FiniteEvaluatorCubeDeck
 
 /-! # The field lookup directory returned by the complete native team traversal
 

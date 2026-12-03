@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAOwnedPacketStage
-import computability.border_vnp.CubeISAOwnedDoubleStage
-import computability.border_vnp.CubeScatterCommonPrepared
+import Computability.BorderVNP.CubeISAOwnedPacketStage
+import Computability.BorderVNP.CubeISAOwnedDoubleStage
+import Computability.BorderVNP.CubeScatterCommonPrepared
 
 /-! # All three scatters at one incident side of a strict group row
 

@@ -1,6 +1,6 @@
-import probability.diluted_spin.MatrixPair
-import probability.diluted_spin.ParameterRate
-import probability.diluted_spin.UniformRootDecorrelation
+import Probability.DilutedSpin.MatrixPair
+import Probability.DilutedSpin.ParameterRate
+import Probability.DilutedSpin.UniformRootDecorrelation
 
 namespace OAI
 

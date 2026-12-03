@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecClauseFiltersProgram
-import algorithms.subexponential_sat.ExecClauseRelationScanEncoding
-import algorithms.subexponential_sat.ExecLiteralDedupProgram
-import algorithms.subexponential_sat.ExecClauseFilterReverse
-import algorithms.subexponential_sat.ExecCNFCodeTransport
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecClauseFiltersProgram
+import Algorithms.SubexponentialSAT.ExecClauseRelationScanEncoding
+import Algorithms.SubexponentialSAT.ExecLiteralDedupProgram
+import Algorithms.SubexponentialSAT.ExecClauseFilterReverse
+import Algorithms.SubexponentialSAT.ExecCNFCodeTransport
 
 namespace OAI.Algorithms
 

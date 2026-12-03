@@ -1,5 +1,5 @@
-import geometry.relativity.cks.SchwarzschildSpacetimeDerivatives
-import geometry.relativity.cks.SchwarzschildNormalDerivative
+import Geometry.Relativity.CKS.SchwarzschildSpacetimeDerivatives
+import Geometry.Relativity.CKS.SchwarzschildNormalDerivative
 
 namespace OAI
 

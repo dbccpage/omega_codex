@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.CoefficientSchemeTests
-import algebraic_geometry.abelian_moduli.reference_family.affine.OverMorphismAlgebra
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CoefficientSchemeTests
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.OverMorphismAlgebra
 
 /-! # Dual Lift Reduction -/
 

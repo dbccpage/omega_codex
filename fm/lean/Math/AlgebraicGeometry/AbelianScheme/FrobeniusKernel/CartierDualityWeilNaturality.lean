@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicWeilNaturality
-import algebraic_geometry.cartier_duality.PolarizedTorsion
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicWeilNaturality
+import AlgebraicGeometry.CartierDuality.PolarizedTorsion
 
 /-! # Cartier Duality Weil Naturality -/
 

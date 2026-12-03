@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.UniformSumCoordinates
-import combinatorics.progressions.sampling.RationalInactiveGridIntegralComparison
+import Combinatorics.Progressions.Geometry.UniformSumCoordinates
+import Combinatorics.Progressions.Sampling.RationalInactiveGridIntegralComparison
 
 namespace OAI
 

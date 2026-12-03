@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.surface.LogarithmicFiniteFamily
-import algebraic_geometry.resolution.blowups.surface.LogarithmicProgramNaturality
-import algebraic_geometry.resolution.blowups.uniform.AuxiliaryPrefixBoundary
+import AlgebraicGeometry.Resolution.Blowups.Surface.LogarithmicFiniteFamily
+import AlgebraicGeometry.Resolution.Blowups.Surface.LogarithmicProgramNaturality
+import AlgebraicGeometry.Resolution.Blowups.Uniform.AuxiliaryPrefixBoundary
 import Mathlib.Logic.Equiv.Option
 
 /-! # Auxiliary Program -/

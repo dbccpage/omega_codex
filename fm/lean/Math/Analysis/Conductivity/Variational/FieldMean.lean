@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.SmoothDirectionIntegral
-import analysis.conductivity.variational.FieldVectorCLM
+import Analysis.Conductivity.Variational.SmoothDirectionIntegral
+import Analysis.Conductivity.Variational.FieldVectorCLM
 
 namespace OAI
 

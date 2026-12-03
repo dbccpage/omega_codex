@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.probability.RationalKernelProgressions
-import number_theory.joint_dickman.arithmetic.TotientWeightedKernel
-import number_theory.joint_dickman.amplification.GcdReciprocalMean
+import NumberTheory.JointDickman.Probability.RationalKernelProgressions
+import NumberTheory.JointDickman.Arithmetic.TotientWeightedKernel
+import NumberTheory.JointDickman.Amplification.GcdReciprocalMean
 
 namespace OAI
 

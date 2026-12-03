@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SmallCoefficientLevel
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FirstThreeSourceLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SmallCoefficientLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FirstThreeSourceLevel
 
 /-! # Principal Coefficient Level -/
 

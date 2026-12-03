@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.VariableTimeCancellation
-import analysis.ancient_flat.regularity.SchauderJet
+import Analysis.AncientFlat.Evolution.VariableTimeCancellation
+import Analysis.AncientFlat.Regularity.SchauderJet
 
 namespace OAI
 noncomputable section

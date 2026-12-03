@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointsPointLieRanks
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointsPointLieRanks
 
 /-! # CM Points Fixed Point -/
 

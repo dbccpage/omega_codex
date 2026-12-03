@@ -1,11 +1,11 @@
-import hierarchy.DescentPostedRetainedSpans
-import hierarchy.DescentScheduledPrimaryCensus
-import hierarchy.DescentNamedRangeAtPublicActor
-import hierarchy.DescentRegisteredSevenSpans
-import hierarchy.DescentNamedRangeFields
-import hierarchy.DescentRegisteredRetainedArgumentFit
-import hierarchy.DescentScheduledPrimaryDonorRead
-import hierarchy.DescentMatchedFreshPanelsAt
+import Hierarchy.DescentPostedRetainedSpans
+import Hierarchy.DescentScheduledPrimaryCensus
+import Hierarchy.DescentNamedRangeAtPublicActor
+import Hierarchy.DescentRegisteredSevenSpans
+import Hierarchy.DescentNamedRangeFields
+import Hierarchy.DescentRegisteredRetainedArgumentFit
+import Hierarchy.DescentScheduledPrimaryDonorRead
+import Hierarchy.DescentMatchedFreshPanelsAt
 
 namespace OAI
 /-! The preserved source words for the three chronological reset range fields. -/

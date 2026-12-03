@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CompactImageOpenRestriction
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactImageOpenRestriction
 
 /-! # Open Compact Stage Descent -/
 

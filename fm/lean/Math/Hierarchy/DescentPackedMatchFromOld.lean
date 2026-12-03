@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedMatchPrepareROM
+import Hierarchy.DescentPackedMatchPrepareROM
 
 namespace OAI
 /-! # From true previous-stage words to a single installed native matcher input -/

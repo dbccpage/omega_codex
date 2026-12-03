@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.PullbackPreservationCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.MorphismEqualityParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ConstantScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.PullbackPreservationCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.MorphismEqualityParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ConstantScheme
 
 /-! # Morphism Preservation Parameters -/
 

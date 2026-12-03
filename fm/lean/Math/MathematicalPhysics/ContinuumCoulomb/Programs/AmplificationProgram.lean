@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.reduction.ComputableAmplification
-import mathematical_physics.continuum_coulomb.reduction.BinaryEncoding
-import computability.quantum_factoring.BitStackUnary
-import computability.quantum_factoring.BitStackDivision
+import MathematicalPhysics.ContinuumCoulomb.Reduction.ComputableAmplification
+import MathematicalPhysics.ContinuumCoulomb.Reduction.BinaryEncoding
+import Computability.QuantumFactoring.BitStackUnary
+import Computability.QuantumFactoring.BitStackDivision
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealOneSidedPropagation
-import geometry.nodal_sets.elliptic.RealSphericalPhase
+import Geometry.NodalSets.Elliptic.RealOneSidedPropagation
+import Geometry.NodalSets.Elliptic.RealSphericalPhase
 
 namespace OAI
 

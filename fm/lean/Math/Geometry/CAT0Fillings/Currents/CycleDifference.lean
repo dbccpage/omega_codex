@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.currents.CycleCalculus
+import Geometry.CAT0Fillings.Currents.CycleCalculus
 
 namespace OAI
 

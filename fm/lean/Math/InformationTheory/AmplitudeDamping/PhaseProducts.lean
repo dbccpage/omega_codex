@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.PhaseStates
+import InformationTheory.AmplitudeDamping.PhaseStates
 
 namespace OAI
 

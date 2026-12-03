@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix.Holder
+import Analysis.Matrix.Holder
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.metric_entropy.Basic
-import analysis.metric_entropy.GraphProfile
-import analysis.metric_entropy.CompressionLevels
+import Analysis.MetricEntropy.Basic
+import Analysis.MetricEntropy.GraphProfile
+import Analysis.MetricEntropy.CompressionLevels
 import Mathlib.Data.Fintype.BigOperators
 
 namespace OAI

@@ -1,8 +1,8 @@
-import analysis.kadison_similarity.derivation.CyclicColumnTests
-import analysis.kadison_similarity.derivation.CyclicDecomposition
-import analysis.kadison_similarity.derivation.DerivationEndgame
-import analysis.kadison_similarity.similarity.PaulsenDischarge
-import analysis.kadison_similarity.representation.KaplanskyColumns
+import Analysis.KadisonSimilarity.Derivation.CyclicColumnTests
+import Analysis.KadisonSimilarity.Derivation.CyclicDecomposition
+import Analysis.KadisonSimilarity.Derivation.DerivationEndgame
+import Analysis.KadisonSimilarity.Similarity.PaulsenDischarge
+import Analysis.KadisonSimilarity.Representation.KaplanskyColumns
 
 namespace OAI
 

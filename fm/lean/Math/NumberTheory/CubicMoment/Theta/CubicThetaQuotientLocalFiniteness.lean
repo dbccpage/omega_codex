@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaLocalQuotientMeasure
-import number_theory.cubic_moment.theta.CubicThetaPointMeasureLocallyFinite
+import NumberTheory.CubicMoment.Theta.CubicThetaLocalQuotientMeasure
+import NumberTheory.CubicMoment.Theta.CubicThetaPointMeasureLocallyFinite
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedSewnTileRoster
-import computability.border_vnp.PackedSewnTileEnumeration
-import computability.border_vnp.PackedSewnTilePhysicalSemantic
-import computability.border_vnp.PackedSewnTileItemFits
+import Computability.BorderVNP.PackedSewnTileRoster
+import Computability.BorderVNP.PackedSewnTileEnumeration
+import Computability.BorderVNP.PackedSewnTilePhysicalSemantic
+import Computability.BorderVNP.PackedSewnTileItemFits
 
 /-! # Exact positive fragment list of each old physical port directory
 

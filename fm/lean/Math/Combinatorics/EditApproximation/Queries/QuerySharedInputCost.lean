@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QuerySharedCellCost
-import combinatorics.edit_approximation.queries.QueryGroupSourceCost
-import combinatorics.edit_approximation.queries.QueryActionInputCost
+import Combinatorics.EditApproximation.Queries.QuerySharedCellCost
+import Combinatorics.EditApproximation.Queries.QueryGroupSourceCost
+import Combinatorics.EditApproximation.Queries.QueryActionInputCost
 
 namespace OAI
 

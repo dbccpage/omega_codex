@@ -1,4 +1,4 @@
-import three_flat.RawTickNumbering
+import ThreeFlat.RawTickNumbering
 
 namespace OAI
 /-! # Chronological order of uses of each raw template address -/

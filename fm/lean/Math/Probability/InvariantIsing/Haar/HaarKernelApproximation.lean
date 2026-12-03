@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.HaarKernelMass
+import Probability.InvariantIsing.Haar.HaarKernelMass
 
 namespace OAI
 

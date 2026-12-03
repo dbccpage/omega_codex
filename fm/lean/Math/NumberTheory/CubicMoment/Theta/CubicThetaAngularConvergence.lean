@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaAngularPowers
-import number_theory.cubic_moment.theta.CubicThetaExponential
+import NumberTheory.CubicMoment.Theta.CubicThetaAngularPowers
+import NumberTheory.CubicMoment.Theta.CubicThetaExponential
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.WeakCPDescent
-import analysis.kadison_kastler.ConjugateFactor
+import Analysis.KadisonKastler.WeakCPDescent
+import Analysis.KadisonKastler.ConjugateFactor
 
 namespace OAI
 

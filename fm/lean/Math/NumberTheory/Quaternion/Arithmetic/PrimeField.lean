@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.RationalNormComparison
+import NumberTheory.Quaternion.Arithmetic.RationalNormComparison
 import Mathlib.Topology.Algebra.UniformRing
 
 /-! # Prime Field -/

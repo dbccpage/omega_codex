@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.EpochPartition
-import combinatorics.uniform_k_server.OffsetEpoch
+import Combinatorics.UniformKServer.EpochPartition
+import Combinatorics.UniformKServer.OffsetEpoch
 
 namespace OAI
 

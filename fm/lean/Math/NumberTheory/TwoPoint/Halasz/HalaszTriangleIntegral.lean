@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszOscillationBounds
+import NumberTheory.TwoPoint.Halasz.HalaszOscillationBounds
 
 namespace OAI
 

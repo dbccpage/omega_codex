@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.PrincipalCoefficientConvergence
-import geometry.cannon.beltrami.Mollifier
+import Analysis.CircleDomains.Uniformization.PrincipalCoefficientConvergence
+import Geometry.Cannon.Beltrami.Mollifier
 
 namespace OAI
 

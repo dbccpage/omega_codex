@@ -1,5 +1,5 @@
-import analysis.finite_factor.sampling.IntervalError
-import analysis.finite_factor.crossed_product.PhaseMarginal
+import Analysis.FiniteFactor.Sampling.IntervalError
+import Analysis.FiniteFactor.CrossedProduct.PhaseMarginal
 
 namespace OAI
 

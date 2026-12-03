@@ -1,8 +1,8 @@
-import computability.border_vnp.FiniteDiagonalCellTraceUnsigned
-import computability.border_vnp.FiniteDiagonalCellTraceUnique
-import computability.border_vnp.FiniteEvaluatorPrepareReports
-import computability.border_vnp.PackedInheritedStaging
-import computability.border_vnp.PackedInheritedFieldWeight
+import Computability.BorderVNP.FiniteDiagonalCellTraceUnsigned
+import Computability.BorderVNP.FiniteDiagonalCellTraceUnique
+import Computability.BorderVNP.FiniteEvaluatorPrepareReports
+import Computability.BorderVNP.PackedInheritedStaging
+import Computability.BorderVNP.PackedInheritedFieldWeight
 
 /-! # Actual typed scalar reports on local packed site banks
 

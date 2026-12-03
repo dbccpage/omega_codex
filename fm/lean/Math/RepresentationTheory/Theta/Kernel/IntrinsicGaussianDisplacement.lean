@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicGaussianUniqueness
-import representation_theory.theta.kernel.IntrinsicJacobiSchwartz
+import RepresentationTheory.Theta.Kernel.IntrinsicGaussianUniqueness
+import RepresentationTheory.Theta.Kernel.IntrinsicJacobiSchwartz
 
 /-! # Intrinsic Gaussian Displacement -/
 

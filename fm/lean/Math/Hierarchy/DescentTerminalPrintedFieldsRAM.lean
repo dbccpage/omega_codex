@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalFieldPart
-import hierarchy.DescentTerminalWeightWords
-import hierarchy.DescentTerminalPrintedFields
-import hierarchy.DescentTerminalScanReads
+import Hierarchy.DescentTerminalFieldPart
+import Hierarchy.DescentTerminalWeightWords
+import Hierarchy.DescentTerminalPrintedFields
+import Hierarchy.DescentTerminalScanReads
 
 namespace OAI
 /-! # Printing a scalar header from six reached local field columns in one RAM pass -/

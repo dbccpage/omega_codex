@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.FixedArithmeticDiagrams
-import algebraic_geometry.pel_moduli.cm_points.GroupMapReflection
+import AlgebraicGeometry.PELModuli.CMPoints.FixedArithmeticDiagrams
+import AlgebraicGeometry.PELModuli.CMPoints.GroupMapReflection
 
 /-! # Generic Projection Maps -/
 

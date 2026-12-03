@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealJetSuccessorCutoff
-import geometry.nodal_sets.elliptic.RealNestedCutoffWeight
+import Geometry.NodalSets.Elliptic.RealJetSuccessorCutoff
+import Geometry.NodalSets.Elliptic.RealNestedCutoffWeight
 
 namespace OAI
 

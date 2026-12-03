@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.PrimitiveBound
+import Analysis.BernoulliCone.PrimitiveBound
 
 namespace OAI
 

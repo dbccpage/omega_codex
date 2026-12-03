@@ -1,5 +1,5 @@
-import representation_theory.row_column.Postselection
-import representation_theory.row_column.CopyOverlap
+import RepresentationTheory.RowColumn.Postselection
+import RepresentationTheory.RowColumn.CopyOverlap
 
 namespace OAI
 

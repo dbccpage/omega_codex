@@ -1,4 +1,4 @@
-import computability.integer_multiplication.olive.Roll
+import Computability.IntegerMultiplication.Olive.Roll
 
 namespace OAI
 namespace Computability

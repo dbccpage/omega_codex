@@ -1,4 +1,4 @@
-import geometry.rcd.transport.TiltPowerVariation
+import Geometry.RCD.Transport.TiltPowerVariation
 
 namespace OAI
 

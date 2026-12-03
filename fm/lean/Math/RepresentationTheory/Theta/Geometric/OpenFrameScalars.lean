@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.intrinsic.TwistOverFrames
+import RepresentationTheory.Theta.Geometric.Intrinsic.TwistOverFrames
 
 /-! # Open Frame Scalars -/
 

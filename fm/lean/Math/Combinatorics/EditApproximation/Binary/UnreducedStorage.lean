@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.UnreducedOptimizer
+import Combinatorics.EditApproximation.Binary.UnreducedOptimizer
 
 namespace OAI
 

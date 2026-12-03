@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.InvertibleSections
-import algebraic_geometry.sheaf_cohomology.cech.SchemeModuleBaseBasic
+import AlgebraicGeometry.Quotients.FiniteDescent.InvertibleSections
+import AlgebraicGeometry.SheafCohomology.Cech.SchemeModuleBaseBasic
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! # Base Sections -/

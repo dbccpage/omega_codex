@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.EndpointSignModel
+import Geometry.SurfaceImmersion.Whitney.EndpointSignModel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ScheduleInheritedCoprime
+import NumberTheory.Ostmann.Construction.ScheduleInheritedCoprime
 
 namespace OAI
 

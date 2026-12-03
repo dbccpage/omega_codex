@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.NormalityComplement
-import number_theory.totient_asymptotic.NormalityLargeScale
-import number_theory.totient_asymptotic.NormalityBoundedEndpoint
-import number_theory.totient_asymptotic.NormalityThreshold
+import NumberTheory.TotientAsymptotic.NormalityComplement
+import NumberTheory.TotientAsymptotic.NormalityLargeScale
+import NumberTheory.TotientAsymptotic.NormalityBoundedEndpoint
+import NumberTheory.TotientAsymptotic.NormalityThreshold
 
 namespace OAI
 

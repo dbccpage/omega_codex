@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkSliceTable
-import computability.vpvnp.CompressorShrinkMotifAbsolute
+import Computability.VPVNP.CompressorShrinkSliceTable
+import Computability.VPVNP.CompressorShrinkMotifAbsolute
 
 /-!
 # Computing the physical ports of a shrinking supply row

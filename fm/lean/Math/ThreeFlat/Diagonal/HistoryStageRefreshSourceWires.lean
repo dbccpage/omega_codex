@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalRefreshPreparedStage
-import three_flat.ram.HistoryStageChartAddresses
+import ThreeFlat.Diagonal.PhysicalRefreshPreparedStage
+import ThreeFlat.RAM.HistoryStageChartAddresses
 
 namespace OAI
 /-! # Numerical wires of the selected refresh before physical installation -/

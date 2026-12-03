@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowEulerDerivative
+import MathematicalPhysics.DefocusingNLS.Profile.SlowEulerDerivative
 import Mathlib.Analysis.Complex.RealDeriv
 
 namespace OAI

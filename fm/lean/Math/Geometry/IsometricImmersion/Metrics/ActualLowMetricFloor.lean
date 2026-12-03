@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.metrics.ActualLowMetricBudget
-import geometry.isometric_immersion.pulses.PulseEdgeReferenceDistance
+import Geometry.IsometricImmersion.Metrics.ActualLowMetricBudget
+import Geometry.IsometricImmersion.Pulses.PulseEdgeReferenceDistance
 
 namespace OAI
 

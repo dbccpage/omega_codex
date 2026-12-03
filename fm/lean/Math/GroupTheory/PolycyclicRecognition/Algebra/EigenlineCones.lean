@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.EigenlineConeEstimates
+import GroupTheory.PolycyclicRecognition.Algebra.EigenlineConeEstimates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.ResidueEntryCircuit
-import computability.border_vnp.ResidueEntryCircuitIndex
+import Computability.BorderVNP.ResidueEntryCircuit
+import Computability.BorderVNP.ResidueEntryCircuitIndex
 
 /-! # Residue evaluation from the raw binary pin exponents
 

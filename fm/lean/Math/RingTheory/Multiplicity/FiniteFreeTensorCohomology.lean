@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.FiniteComplexTopInclusion
+import RingTheory.Multiplicity.FiniteComplexTopInclusion
 
 namespace OAI
 

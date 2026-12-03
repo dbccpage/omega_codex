@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.PacketDataFarGram
-import analysis.lipschitz_hilbert.packets.PacketDataWeightedMaximal
+import Analysis.LipschitzHilbert.Geometry.PacketDataFarGram
+import Analysis.LipschitzHilbert.Packets.PacketDataWeightedMaximal
 
 namespace OAI
 

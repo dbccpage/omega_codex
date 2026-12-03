@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.HomologyScalarExtension
-import number_theory.padic_hodge.geometric_comparison.ExtensionTensorEquivalence
+import NumberTheory.PadicHodge.GeometricComparison.HomologyScalarExtension
+import NumberTheory.PadicHodge.GeometricComparison.ExtensionTensorEquivalence
 
 /-! # Homology Base Change -/
 

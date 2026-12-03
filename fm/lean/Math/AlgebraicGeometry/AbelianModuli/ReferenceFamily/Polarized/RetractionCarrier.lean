@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarized.PullbackRetraction
-import algebraic_geometry.abelian_moduli.reference_family.pullback.RetractionIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.PullbackRetraction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pullback.RetractionIso
 
 /-! # Retraction Carrier -/
 

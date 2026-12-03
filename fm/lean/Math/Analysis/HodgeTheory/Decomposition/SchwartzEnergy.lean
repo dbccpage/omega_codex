@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.GradientCoefficient
-import analysis.hodge_theory.decomposition.HodgeFrozenGradient
+import Analysis.HodgeTheory.Decomposition.GradientCoefficient
+import Analysis.HodgeTheory.Decomposition.HodgeFrozenGradient
 
 /-! # Schwartz Energy -/
 

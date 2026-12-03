@@ -1,5 +1,5 @@
-import topology.eilenberg_ganea.SeedHolonomy
-import group_theory.right_angled_artin.Basic
+import Topology.EilenbergGanea.SeedHolonomy
+import GroupTheory.RightAngledArtin.Basic
 
 namespace OAI
 

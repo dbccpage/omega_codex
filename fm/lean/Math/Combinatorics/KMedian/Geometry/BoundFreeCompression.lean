@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.compression.ComputedCompression
-import combinatorics.k_median.compression.IntegerRationalCompression
+import Combinatorics.KMedian.Compression.ComputedCompression
+import Combinatorics.KMedian.Compression.IntegerRationalCompression
 
 namespace OAI
 

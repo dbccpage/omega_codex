@@ -1,4 +1,4 @@
-import analysis.calculus.coefficients.Isometry
+import Analysis.Calculus.Coefficients.Isometry
 
 open Set Filter Module
 open scoped Topology ContDiff

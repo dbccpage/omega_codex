@@ -1,6 +1,6 @@
-import hierarchy.ProbeStripMenu
-import hierarchy.ProtocolRAMHistogram
-import hierarchy.ProtocolRAMRowChoiceFits
+import Hierarchy.ProbeStripMenu
+import Hierarchy.ProtocolRAMHistogram
+import Hierarchy.ProtocolRAMRowChoiceFits
 
 namespace OAI
 /-! # Read the elected packet's installed role quantities from the archived histogram -/

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Fold
+import Computability.IntegerMultiplication.Code.Fold
 import Mathlib.Tactic.Linarith
 
 /-! # Encoded volumes of Cartesian-product rows

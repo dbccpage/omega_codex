@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SupportedComplexRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CochainTruncation
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.FieldSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SupportedComplexRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CochainTruncation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.FieldSupport
 
 /-! # Negative Interval Complex -/
 

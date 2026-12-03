@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.jets.NormalBasisProducts
+import NumberTheory.PiExponent.Jets.NormalBasisProducts
 
 namespace OAI
 

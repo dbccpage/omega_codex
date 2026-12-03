@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatDensityGaussianTail
-import geometry.rcd.heat.GaussianDensityTailMoments
+import Geometry.RCD.Heat.CompactHeatDensityGaussianTail
+import Geometry.RCD.Heat.GaussianDensityTailMoments
 
 namespace OAI
 

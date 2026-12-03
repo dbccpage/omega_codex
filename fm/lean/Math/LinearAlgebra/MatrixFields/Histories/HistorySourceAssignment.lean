@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.histories.HistoryGroupCore
-import linear_algebra.matrix_fields.histories.HistoryRecovery
+import LinearAlgebra.MatrixFields.Histories.HistoryGroupCore
+import LinearAlgebra.MatrixFields.Histories.HistoryRecovery
 
 namespace OAI
 

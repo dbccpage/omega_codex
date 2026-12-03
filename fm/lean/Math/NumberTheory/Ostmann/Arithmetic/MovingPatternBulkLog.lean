@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingPatternBulkBudgets
-import number_theory.ostmann.arithmetic.FrozenMovingSamples
-import number_theory.ostmann.arithmetic.RealBulkKernelPair
-import number_theory.ostmann.arithmetic.BulkCoordinateInsertion
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkBudgets
+import NumberTheory.Ostmann.Arithmetic.FrozenMovingSamples
+import NumberTheory.Ostmann.Arithmetic.RealBulkKernelPair
+import NumberTheory.Ostmann.Arithmetic.BulkCoordinateInsertion
 
 namespace OAI
 

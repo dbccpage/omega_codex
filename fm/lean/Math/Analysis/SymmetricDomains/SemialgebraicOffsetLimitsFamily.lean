@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.SemialgebraicSelectionAnalyticPath
-import analysis.symmetric_domains.PolynomialSignSetChoice2
-import analysis.symmetric_domains.PolynomialSignSetOffset
+import Analysis.SymmetricDomains.SemialgebraicSelectionAnalyticPath
+import Analysis.SymmetricDomains.PolynomialSignSetChoice2
+import Analysis.SymmetricDomains.PolynomialSignSetOffset
 
 namespace OAI
 

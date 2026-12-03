@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.MeanGeometricIndex
-import analysis.circle_domains.probability.PathHitLaws
+import Analysis.CircleDomains.Selection.MeanGeometricIndex
+import Analysis.CircleDomains.Probability.PathHitLaws
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.core.PositiveRationalApproximation
-import probability.invariant_ising.core.FiniteFieldLabels
+import Probability.InvariantIsing.Core.PositiveRationalApproximation
+import Probability.InvariantIsing.Core.FiniteFieldLabels
 
 namespace OAI
 

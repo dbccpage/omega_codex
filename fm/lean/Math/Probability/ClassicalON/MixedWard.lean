@@ -1,4 +1,4 @@
-import probability.classical_on.RotationWork
+import Probability.ClassicalON.RotationWork
 
 namespace OAI
 

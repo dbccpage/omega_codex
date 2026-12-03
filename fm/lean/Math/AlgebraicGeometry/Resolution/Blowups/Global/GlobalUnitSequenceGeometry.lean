@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.UnitSequence
-import algebraic_geometry.resolution.blowups.ideal_sheaf.ProductPullback
+import AlgebraicGeometry.Resolution.Blowups.Global.UnitSequence
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.ProductPullback
 
 /-! # Global Unit Sequence Geometry -/
 

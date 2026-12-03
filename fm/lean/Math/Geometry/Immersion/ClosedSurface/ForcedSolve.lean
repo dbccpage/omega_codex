@@ -1,7 +1,7 @@
-import geometry.immersion.closed_surface.JetBounds
-import geometry.immersion.closed_surface.TensorBounds
-import geometry.immersion.closed_surface.ExtendedCancellation
-import geometry.immersion.closed_surface.QuadraticSupport
+import Geometry.Immersion.ClosedSurface.JetBounds
+import Geometry.Immersion.ClosedSurface.TensorBounds
+import Geometry.Immersion.ClosedSurface.ExtendedCancellation
+import Geometry.Immersion.ClosedSurface.QuadraticSupport
 
 namespace OAI
 

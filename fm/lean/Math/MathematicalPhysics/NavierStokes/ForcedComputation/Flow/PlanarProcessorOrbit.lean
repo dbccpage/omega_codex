@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarObservation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarObservation
 
 namespace OAI
 

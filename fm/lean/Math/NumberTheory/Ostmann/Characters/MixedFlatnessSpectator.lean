@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.MixedFlatnessSpectatorSelection
+import NumberTheory.Ostmann.Characters.MixedFlatnessSpectatorSelection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.AnalyticReparameterization
+import Analysis.SymmetricDomains.AnalyticReparameterization
 
 namespace OAI
 

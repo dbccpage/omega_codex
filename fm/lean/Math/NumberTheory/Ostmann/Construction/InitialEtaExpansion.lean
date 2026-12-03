@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialEtaPhysical
-import number_theory.ostmann.construction.InitialEtaPrior
+import NumberTheory.Ostmann.Construction.InitialEtaPhysical
+import NumberTheory.Ostmann.Construction.InitialEtaPrior
 
 namespace OAI
 

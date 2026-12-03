@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.ProductLocal
+import Geometry.KahlerSplitting.ProductLocal
 
 namespace OAI
 

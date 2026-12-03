@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.CostSmooth
-import analysis.biholder_transport.regularity.ContDiffParametricQuadratic
+import Analysis.BiholderTransport.CostGeometry.CostSmooth
+import Analysis.BiholderTransport.Regularity.ContDiffParametricQuadratic
 
 namespace OAI
 

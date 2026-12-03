@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FormConstants
+import AlgebraicGeometry.AbelianScheme.TateComparison.FormConstants
 
 /-! # Branches -/
 

@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.MapOrbitLift
-import dynamics.entropy_counterexample.ClockPassage
+import Dynamics.EntropyCounterexample.MapOrbitLift
+import Dynamics.EntropyCounterexample.ClockPassage
 
 namespace OAI
 

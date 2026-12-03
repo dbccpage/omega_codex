@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalWarmup
-import combinatorics.edit_approximation.geometry.RepresentativeBands
+import Combinatorics.EditApproximation.Refinement.PhysicalWarmup
+import Combinatorics.EditApproximation.Geometry.RepresentativeBands
 
 namespace OAI
 

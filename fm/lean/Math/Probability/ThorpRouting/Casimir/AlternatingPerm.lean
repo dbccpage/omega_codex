@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.casimir.ParallelFollow
+import Probability.ThorpRouting.Casimir.ParallelFollow
 
 namespace OAI
 

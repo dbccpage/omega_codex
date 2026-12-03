@@ -1,7 +1,7 @@
-import number_theory.two_point.halasz.HalaszMeanValue
-import number_theory.two_point.halasz.HalaszCorrectionTransfer
-import number_theory.two_point.halasz.HalaszCorrectionScale
-import number_theory.two_point.halasz.HalaszDistanceDecay
+import NumberTheory.TwoPoint.Halasz.HalaszMeanValue
+import NumberTheory.TwoPoint.Halasz.HalaszCorrectionTransfer
+import NumberTheory.TwoPoint.Halasz.HalaszCorrectionScale
+import NumberTheory.TwoPoint.Halasz.HalaszDistanceDecay
 
 namespace OAI
 

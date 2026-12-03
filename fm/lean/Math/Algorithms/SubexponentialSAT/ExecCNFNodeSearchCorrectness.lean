@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecCNFNodeSearch
-import algorithms.subexponential_sat.ExecCNFWidthCorrectness
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecCNFNodeSearch
+import Algorithms.SubexponentialSAT.ExecCNFWidthCorrectness
 
 namespace OAI.Algorithms
 

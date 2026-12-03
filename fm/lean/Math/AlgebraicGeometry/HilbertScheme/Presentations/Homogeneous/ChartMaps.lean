@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.ChartRatios
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.LocalizationFlat
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.ChartRatios
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.LocalizationFlat
 
 /-! # Chart Maps -/
 

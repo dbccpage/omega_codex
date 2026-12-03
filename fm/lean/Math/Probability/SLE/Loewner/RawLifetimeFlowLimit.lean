@@ -1,6 +1,6 @@
-import probability.sle.loewner.RawLifetimeHeightLimit
-import probability.sle.loewner.RawForwardCoordinates
-import probability.sle.loewner.VanishingHeightRealLimit
+import Probability.SLE.Loewner.RawLifetimeHeightLimit
+import Probability.SLE.Loewner.RawForwardCoordinates
+import Probability.SLE.Loewner.VanishingHeightRealLimit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.selection.SelectionOccupancyBound
+import Combinatorics.BalancedRyser.Selection.SelectionOccupancyBound
 
 namespace OAI
 

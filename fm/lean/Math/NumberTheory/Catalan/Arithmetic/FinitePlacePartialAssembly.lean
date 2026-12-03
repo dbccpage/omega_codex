@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Base
-import number_theory.catalan.arithmetic.SmallOddPrimePartition
-import number_theory.catalan.determinants.RawMinorCoefficientNorm
+import NumberTheory.Catalan.Arithmetic.SmallOddPrimePartition
+import NumberTheory.Catalan.Determinants.RawMinorCoefficientNorm
 
 namespace OAI
 

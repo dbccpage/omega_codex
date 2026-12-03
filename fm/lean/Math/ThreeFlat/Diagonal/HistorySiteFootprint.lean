@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistoryOccupiedTrees
-import three_flat.diagonal.HistoryPortFootprint
+import ThreeFlat.Diagonal.HistoryOccupiedTrees
+import ThreeFlat.Diagonal.HistoryPortFootprint
 
 namespace OAI
 /-! # Accounting for the occupied and active joins of each history site -/

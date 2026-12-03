@@ -1,7 +1,7 @@
-import geometry.rcd.transport.LengthComponentDyadic
-import geometry.rcd.transport.CompressedSubplanNode
-import geometry.rcd.transport.MaximalTreeScalarChord
-import geometry.rcd.coordinates.RenyiChordNormalization
+import Geometry.RCD.Transport.LengthComponentDyadic
+import Geometry.RCD.Transport.CompressedSubplanNode
+import Geometry.RCD.Transport.MaximalTreeScalarChord
+import Geometry.RCD.Coordinates.RenyiChordNormalization
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.IntegralPositiveTopProduct
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.PositiveProductNonvanishing
-import number_theory.padic_hodge.geometric_comparison.SpecialFiberProjectivity
+import NumberTheory.PadicHodge.GeometricComparison.IntegralPositiveTopProduct
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.PositiveProductNonvanishing
+import NumberTheory.PadicHodge.GeometricComparison.SpecialFiberProjectivity
 
 /-! # Balanced Top Nonvanishing -/
 

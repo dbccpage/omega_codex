@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedTrimmedVectorSite
+import Combinatorics.Progressions.Estimates.AllocatedTrimmedVectorSite
 
 namespace OAI
 

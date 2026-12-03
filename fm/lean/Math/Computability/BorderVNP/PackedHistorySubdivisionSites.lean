@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistorySubdivisionSiteInput
-import computability.border_vnp.ShortenEpochRoundInputGeometry
+import Computability.BorderVNP.PackedHistorySubdivisionSiteInput
+import Computability.BorderVNP.ShortenEpochRoundInputGeometry
 
 /-! # All actual geometric site rows of the geodesically subdivided pack -/
 

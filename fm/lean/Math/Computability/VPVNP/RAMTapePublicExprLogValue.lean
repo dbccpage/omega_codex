@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeUnaryWordValue
+import Computability.VPVNP.RAMTapeUnaryWordValue
 import Mathlib.Data.Nat.Log
 
 /-! # Logarithms of a padded binary word

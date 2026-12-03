@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.SubgroupFunctor
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SubgroupFunctor
 import Mathlib.CategoryTheory.Monoidal.Cartesian.CommGrp_
 
 /-! # Subgroup -/

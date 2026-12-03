@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalHonestDeclarationBudget
-import computability.border_vnp.PackedNativeDemandPacket
-import computability.border_vnp.CubeLabelProducerVolumes
+import Computability.BorderVNP.DiagonalHonestDeclarationBudget
+import Computability.BorderVNP.PackedNativeDemandPacket
+import Computability.BorderVNP.CubeLabelProducerVolumes
 
 /-! # Every honest declaration of the signed seven-word packet is admitted -/
 

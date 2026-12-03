@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzSampleContinuity
-import mathematical_physics.defocusing_nls.nonlinear.SampledSchwartzFrame
-import mathematical_physics.defocusing_nls.linear.HomogeneousLocalizationContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzSampleContinuity
+import MathematicalPhysics.DefocusingNLS.Nonlinear.SampledSchwartzFrame
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLocalizationContinuity
 
 namespace OAI
 

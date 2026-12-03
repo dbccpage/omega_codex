@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.PrimalChannelDecomposition
+import Combinatorics.HadwigerCounterexample.PrimalChannelDecomposition
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.log_kodaira.Adjunction
-import algebraic_geometry.log_kodaira.BaseChange
+import AlgebraicGeometry.LogKodaira.Adjunction
+import AlgebraicGeometry.LogKodaira.BaseChange
 
 namespace OAI
 

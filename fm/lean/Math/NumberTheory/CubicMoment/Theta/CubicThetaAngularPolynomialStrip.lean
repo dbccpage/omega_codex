@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaAngularLeftBound
-import number_theory.cubic_moment.theta.CubicThetaAngularFiniteOrder
+import NumberTheory.CubicMoment.Theta.CubicThetaAngularLeftBound
+import NumberTheory.CubicMoment.Theta.CubicThetaAngularFiniteOrder
 
 namespace OAI
 

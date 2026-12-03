@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingCompensationTargets
-import number_theory.ostmann.arithmetic.ArithmeticErrorRates
+import NumberTheory.Ostmann.Arithmetic.MovingCompensationTargets
+import NumberTheory.Ostmann.Arithmetic.ArithmeticErrorRates
 
 namespace OAI
 

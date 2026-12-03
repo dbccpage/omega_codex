@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.TranslationCover
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.NowhereZeroUnit
+import AlgebraicGeometry.Picard.ThetaConstruction.TranslationCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.NowhereZeroUnit
 
 /-! # Translation Gauges -/
 

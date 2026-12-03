@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRetainedPlacementChart
-import hierarchy.DescentDatedOverlapAperture
+import Hierarchy.DescentResetRetainedPlacementChart
+import Hierarchy.DescentDatedOverlapAperture
 
 namespace OAI
 /-! # The address cost of one honest projected, reindexed retained slab -/

@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseIndependentReference
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseSpectatorDecoded
-import number_theory.ostmann.arithmetic.HistoryFrequencyRealizationLeaves
-import number_theory.ostmann.arithmetic.HistorySmoothWeightSourceXi
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseIndependentReference
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseSpectatorDecoded
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyRealizationLeaves
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightSourceXi
 
 namespace OAI
 

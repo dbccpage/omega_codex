@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorReference
-import mathematical_physics.navier_stokes.shear_flows.EffectiveProfiles
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorReference
+import MathematicalPhysics.NavierStokes.ShearFlows.EffectiveProfiles
 
 namespace OAI
 

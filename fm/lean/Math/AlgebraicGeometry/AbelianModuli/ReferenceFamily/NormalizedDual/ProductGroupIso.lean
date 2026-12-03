@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.DualPullbackMorphismRigidity
-import algebraic_geometry.abelian_moduli.reference_family.TransportedMultiplicationIdentity
-import algebraic_geometry.abelian_moduli.reference_family.PointedNormalizedDualProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualPullbackMorphismRigidity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TransportedMultiplicationIdentity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PointedNormalizedDualProduct
 
 /-! # Product Group Iso -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySymbolicSlots
-import number_theory.ostmann.construction.ReorderNaturalityIndex
+import NumberTheory.Ostmann.Arithmetic.HistorySymbolicSlots
+import NumberTheory.Ostmann.Construction.ReorderNaturalityIndex
 
 namespace OAI
 

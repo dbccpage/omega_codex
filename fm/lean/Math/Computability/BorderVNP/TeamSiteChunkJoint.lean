@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteChunkSchedule
+import Computability.BorderVNP.TeamSiteChunkSchedule
 
 /-!
 # Finite-PC charged rows of the unique native execution transcript

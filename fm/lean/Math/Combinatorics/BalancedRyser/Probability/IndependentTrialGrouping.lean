@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.IndependentTrialKernel
+import Combinatorics.BalancedRyser.Probability.IndependentTrialKernel
 
 namespace OAI
 

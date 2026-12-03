@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.MaskDiagonalPrice
-import linear_algebra.spectral_books.site_tensor.Diagonal
-import combinatorics.sunflower.Control
-import combinatorics.sunflower.Tensor
-import combinatorics.sunflower.Rules
+import LinearAlgebra.SpectralBooks.MaskDiagonalPrice
+import LinearAlgebra.SpectralBooks.SiteTensor.Diagonal
+import Combinatorics.Sunflower.Control
+import Combinatorics.Sunflower.Tensor
+import Combinatorics.Sunflower.Rules
 import Mathlib.Basic.Complex.Basic
 
 /-! # Comparing a word family with the full diagonal

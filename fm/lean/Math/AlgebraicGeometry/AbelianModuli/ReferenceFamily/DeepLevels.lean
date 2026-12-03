@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.integral.LevelMatrices
-import algebraic_geometry.abelian_moduli.reference_family.DeterminantCongruence
-import number_theory.arithmetic_groups.TorsionFreeLevel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.LevelMatrices
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DeterminantCongruence
+import NumberTheory.ArithmeticGroups.TorsionFreeLevel
 
 /-! # Deep Levels -/
 

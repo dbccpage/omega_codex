@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.JumpEnergy
-import probability.sk_gap.localization.LinearObservable
+import Probability.SKGap.Localization.JumpEnergy
+import Probability.SKGap.Localization.LinearObservable
 
 namespace OAI
 

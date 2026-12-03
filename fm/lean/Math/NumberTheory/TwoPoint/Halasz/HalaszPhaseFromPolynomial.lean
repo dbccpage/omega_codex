@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszLogShiftBound
-import number_theory.two_point.halasz.HalaszTaylorScale
+import NumberTheory.TwoPoint.Halasz.HalaszLogShiftBound
+import NumberTheory.TwoPoint.Halasz.HalaszTaylorScale
 
 namespace OAI
 

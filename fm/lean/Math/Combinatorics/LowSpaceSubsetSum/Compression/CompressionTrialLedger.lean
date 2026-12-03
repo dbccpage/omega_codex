@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.compression.CompressionQueryBounds
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionQueryBounds
 
 namespace OAI
 

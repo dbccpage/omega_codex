@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.PlaceCenteredBranch
-import number_theory.pi_exponent.jets.CompactLogJetIdeal
+import NumberTheory.PiExponent.Geometry.PlaceCenteredBranch
+import NumberTheory.PiExponent.Jets.CompactLogJetIdeal
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import arithmetic_geometry.ordinary_locus.openness.LineBundle
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundle
 import Mathlib.CategoryTheory.Sites.Whiskering
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
-import arithmetic_geometry.ordinary_locus.openness.SchemeAbelianCohomology
-import arithmetic_geometry.ordinary_locus.openness.OpenCechHomologyIso
+import ArithmeticGeometry.OrdinaryLocus.Openness.SchemeAbelianCohomology
+import ArithmeticGeometry.OrdinaryLocus.Openness.OpenCechHomologyIso
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import Mathlib.Algebra.Category.CommAlgCat.Basic
 

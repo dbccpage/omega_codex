@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.DuttaData
-import ring_theory.multiplicity.ProjectiveGhost
+import RingTheory.Multiplicity.DuttaData
+import RingTheory.Multiplicity.ProjectiveGhost
 
 namespace OAI
 

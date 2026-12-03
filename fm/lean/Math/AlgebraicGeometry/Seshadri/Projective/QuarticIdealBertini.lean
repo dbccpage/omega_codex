@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.divisors.PrincipalSectionIdeal
-import algebraic_geometry.seshadri.projective.QuarticBertini
-import algebraic_geometry.seshadri.projective.GlobalQuartic
+import AlgebraicGeometry.Seshadri.Divisors.PrincipalSectionIdeal
+import AlgebraicGeometry.Seshadri.Projective.QuarticBertini
+import AlgebraicGeometry.Seshadri.Projective.GlobalQuartic
 
 namespace OAI
 

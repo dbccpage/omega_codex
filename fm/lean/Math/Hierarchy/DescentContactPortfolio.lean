@@ -1,6 +1,6 @@
-import hierarchy.DescentReachedContactDonor
-import hierarchy.DescentResetPeerCodes
-import hierarchy.DescentResetStemHostRank
+import Hierarchy.DescentReachedContactDonor
+import Hierarchy.DescentResetPeerCodes
+import Hierarchy.DescentResetStemHostRank
 
 namespace OAI
 /-! # Raw contact peer incidence from old signed tickets on the bounded receiver grid -/

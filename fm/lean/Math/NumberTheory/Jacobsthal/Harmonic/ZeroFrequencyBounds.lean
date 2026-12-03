@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.DilationCoordinates
+import NumberTheory.Jacobsthal.Partitions.DilationCoordinates
 
 namespace OAI
 

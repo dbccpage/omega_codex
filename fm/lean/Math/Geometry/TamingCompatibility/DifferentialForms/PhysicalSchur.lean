@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.HermitianShellIntegral
-import geometry.taming_compatibility.functional.PhysicalProfile
-import geometry.taming_compatibility.concentration.SchurVanishing
+import Geometry.TamingCompatibility.DifferentialForms.HermitianShellIntegral
+import Geometry.TamingCompatibility.Functional.PhysicalProfile
+import Geometry.TamingCompatibility.Concentration.SchurVanishing
 
 namespace OAI
 

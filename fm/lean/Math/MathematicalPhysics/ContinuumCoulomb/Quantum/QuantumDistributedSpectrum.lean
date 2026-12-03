@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumDistributedMatrix
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumDistributedMatrix
 
 namespace OAI
 

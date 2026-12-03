@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.OriginalProfile
+import Analysis.LienardCycles.OriginalProfile
 
 namespace OAI
 

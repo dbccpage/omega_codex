@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.WeakTraceTransfer
-import analysis.factor_generation.OperatorLimits
+import Analysis.KadisonKastler.WeakTraceTransfer
+import Analysis.FactorGeneration.OperatorLimits
 
 namespace OAI
 

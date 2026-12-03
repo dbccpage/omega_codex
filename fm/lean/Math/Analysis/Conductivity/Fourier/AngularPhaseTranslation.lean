@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.fourier.AngularFourierConjugacy
+import Analysis.Conductivity.Fourier.AngularFourierConjugacy
 
 namespace OAI
 

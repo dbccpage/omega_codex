@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.jet_estimates.PolyC1
-import probability.log_concave.analysis.GaussianProposalPotential
+import Probability.LogConcave.JetEstimates.PolyC1
+import Probability.LogConcave.Analysis.GaussianProposalPotential
 
 namespace OAI
 

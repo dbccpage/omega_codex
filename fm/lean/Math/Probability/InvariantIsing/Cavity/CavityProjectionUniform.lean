@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityHaarProjection
+import Probability.InvariantIsing.Cavity.CavityHaarProjection
 
 namespace OAI
 

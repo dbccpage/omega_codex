@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.ProductBaseOpens
-import algebraic_geometry.quotients.finite_descent.TrivialProduct
-import algebraic_geometry.quotients.finite_descent.CechShort
+import AlgebraicGeometry.Quotients.FiniteDescent.ProductBaseOpens
+import AlgebraicGeometry.Quotients.FiniteDescent.TrivialProduct
+import AlgebraicGeometry.Quotients.FiniteDescent.CechShort
 
 /-! # Product Family Cover -/
 

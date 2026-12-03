@@ -1,6 +1,6 @@
 import Mathlib.Probability.Distributions.Uniform
-import combinatorics.progressions.geometry.ProductChartReference
-import combinatorics.progressions.probability.OrthonormalMixedLaw
+import Combinatorics.Progressions.Geometry.ProductChartReference
+import Combinatorics.Progressions.Probability.OrthonormalMixedLaw
 
 namespace OAI
 

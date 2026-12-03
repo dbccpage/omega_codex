@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.ComplexTensorComparison
-import ring_theory.multiplicity.PrimeFiltrationSupport
+import RingTheory.Multiplicity.ComplexTensorComparison
+import RingTheory.Multiplicity.PrimeFiltrationSupport
 
 namespace OAI
 

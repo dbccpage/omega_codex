@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.projections.ProjectionPieceParameterization
+import Analysis.RieszRectifiability.Projections.ProjectionPieceParameterization
 
 namespace OAI
 

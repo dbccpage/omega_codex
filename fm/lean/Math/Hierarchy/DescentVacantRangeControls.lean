@@ -1,6 +1,6 @@
-import hierarchy.DescentResetActorPlanes
-import hierarchy.DescentResetSpanDispatch
-import hierarchy.DescentPaidResidentCensus
+import Hierarchy.DescentResetActorPlanes
+import Hierarchy.DescentResetSpanDispatch
+import Hierarchy.DescentPaidResidentCensus
 
 namespace OAI
 /-! # Control bits and retained words in empty reset operand cells -/

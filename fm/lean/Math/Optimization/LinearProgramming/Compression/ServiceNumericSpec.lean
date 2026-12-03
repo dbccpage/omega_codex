@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.NativeCache
-import optimization.linear_programming.compression.ProxyFuel
-import optimization.linear_programming.oracle_spec.Compression
+import Optimization.LinearProgramming.Compression.NativeCache
+import Optimization.LinearProgramming.Compression.ProxyFuel
+import Optimization.LinearProgramming.OracleSpec.Compression
 
 /-! Interface of the closed numerical subroutine. It is given only a list of the
 positive generator/request magnitudes, the ambient dimension, and a membership/rank

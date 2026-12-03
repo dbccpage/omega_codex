@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.DegreeSectionsEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.SectionsFinite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.DegreeSectionsEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.SectionsFinite
 
 /-! # Eventual Projective Twist Sections -/
 

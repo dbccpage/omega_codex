@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.encoding.FormulaEncoding
-import computability.max_cut.machines.MachineFieldTemplate
+import Computability.MaxCut.Encoding.FormulaEncoding
+import Computability.MaxCut.Machines.MachineFieldTemplate
 
 namespace OAI
 

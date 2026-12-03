@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.exploration.PrefixScoreNonneg
-import probability.critical_percolation.entropy.BinaryWords
-import probability.critical_percolation.entropy.BinaryMarks
+import Probability.CriticalPercolation.Exploration.PrefixScoreNonneg
+import Probability.CriticalPercolation.Entropy.BinaryWords
+import Probability.CriticalPercolation.Entropy.BinaryMarks
 
 namespace OAI
 

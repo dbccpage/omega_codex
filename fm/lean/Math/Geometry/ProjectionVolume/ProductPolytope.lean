@@ -1,7 +1,7 @@
-import geometry.projection_volume.PolytopeDefinitions
-import geometry.projection_volume.ProductDefinition
-import geometry.projection_volume.ProductFacetAreas
-import geometry.projection_volume.Brightness
+import Geometry.ProjectionVolume.PolytopeDefinitions
+import Geometry.ProjectionVolume.ProductDefinition
+import Geometry.ProjectionVolume.ProductFacetAreas
+import Geometry.ProjectionVolume.Brightness
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CubePhysicalReportReaders
+import Computability.BorderVNP.CubePhysicalReportReaders
 
 /-! # The operand readers on the native report tape for a single path -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.DivisionFormula
-import algebraic_geometry.comparison.betti.ParametricCauchyIntegral
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.DivisionFormula
+import AlgebraicGeometry.Comparison.Betti.ParametricCauchyIntegral
 
 /-! # Division Parameters -/
 

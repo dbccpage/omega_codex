@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TypeIIIPositiveCorner
-import analysis.kadison_kastler.MatrixStrictContraction
-import analysis.kadison_kastler.MatrixDiagonalAverage
+import Analysis.KadisonKastler.TypeIIIPositiveCorner
+import Analysis.KadisonKastler.MatrixStrictContraction
+import Analysis.KadisonKastler.MatrixDiagonalAverage
 
 namespace OAI
 

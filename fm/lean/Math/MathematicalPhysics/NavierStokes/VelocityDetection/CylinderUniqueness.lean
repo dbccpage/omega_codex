@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.Stacks
-import mathematical_physics.navier_stokes.velocity_detection.CylinderEnergy
+import MathematicalPhysics.NavierStokes.VelocityDetection.Stacks
+import MathematicalPhysics.NavierStokes.VelocityDetection.CylinderEnergy
 
 namespace OAI
 

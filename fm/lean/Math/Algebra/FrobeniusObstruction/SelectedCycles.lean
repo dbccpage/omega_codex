@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.frobenius_obstruction.ActualBlocks
+import Algebra.FrobeniusObstruction.ActualBlocks
 
 namespace OAI
 

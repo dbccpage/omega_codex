@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.RationalLocalTangent
-import number_theory.quaternion.arithmetic.FiniteProductOpenness
-import number_theory.quaternion.arithmetic.FiniteScalarDensity
+import NumberTheory.Quaternion.Arithmetic.RationalLocalTangent
+import NumberTheory.Quaternion.Arithmetic.FiniteProductOpenness
+import NumberTheory.Quaternion.Arithmetic.FiniteScalarDensity
 
 /-! # Openness Of Volume -/
 

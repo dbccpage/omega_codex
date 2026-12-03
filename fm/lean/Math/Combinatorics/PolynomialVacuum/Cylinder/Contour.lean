@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.Flow
+import Combinatorics.PolynomialVacuum.Cylinder.Flow
 
 namespace OAI
 

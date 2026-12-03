@@ -1,6 +1,6 @@
-import computability.border_vnp.GeometryOutputTable
-import computability.border_vnp.GeometryAdvicePrepare
-import computability.border_vnp.DiagonalResidueRAMReplay
+import Computability.BorderVNP.GeometryOutputTable
+import Computability.BorderVNP.GeometryAdvicePrepare
+import Computability.BorderVNP.DiagonalResidueRAMReplay
 
 /-! # Complete native geometry frame evaluation
 

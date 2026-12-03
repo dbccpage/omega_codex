@@ -1,6 +1,6 @@
-import representation_theory.foulkes_howe.SpanningAgreement
-import representation_theory.foulkes_howe.SymmetricLift
-import representation_theory.foulkes_howe.Spanning
+import RepresentationTheory.FoulkesHowe.SpanningAgreement
+import RepresentationTheory.FoulkesHowe.SymmetricLift
+import RepresentationTheory.FoulkesHowe.Spanning
 
 namespace OAI
 

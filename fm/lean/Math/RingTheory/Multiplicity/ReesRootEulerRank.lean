@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.CechCopies
-import ring_theory.multiplicity.ReesRootEulerConstant
+import RingTheory.Multiplicity.CechCopies
+import RingTheory.Multiplicity.ReesRootEulerConstant
 
 namespace OAI
 

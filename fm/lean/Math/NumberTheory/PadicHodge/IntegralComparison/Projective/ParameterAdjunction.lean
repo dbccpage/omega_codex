@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective.LocalAdjunction
-import number_theory.padic_hodge.integral_comparison.affine.ParameterAdjunctionCoordinates
-import number_theory.padic_hodge.integral_comparison.projective.ParameterAmbientCoordinates
-import number_theory.padic_hodge.integral_comparison.intrinsic.ClosedFormSymbols
+import NumberTheory.PadicHodge.IntegralComparison.Projective.LocalAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ParameterAdjunctionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Projective.ParameterAmbientCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.ClosedFormSymbols
 
 /-! # Parameter Adjunction -/
 

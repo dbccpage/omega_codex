@@ -1,4 +1,4 @@
-import combinatorics.crossing.GeneralOrderAveraging
+import Combinatorics.Crossing.GeneralOrderAveraging
 
 namespace OAI
 

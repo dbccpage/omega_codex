@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.analysis.CompactTestMeasurable
+import NumberTheory.Jacobsthal.Analysis.CompactTestMeasurable
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedPassState
-import hierarchy.TaggedDigitHistory
-import hierarchy.TaggedRadixStages
+import Hierarchy.TaggedPassState
+import Hierarchy.TaggedDigitHistory
+import Hierarchy.TaggedRadixStages
 
 namespace OAI
 /-! # Consecutive physical arrays in the low-digit-first radix schedule -/

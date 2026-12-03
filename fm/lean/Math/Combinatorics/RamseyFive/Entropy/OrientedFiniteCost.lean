@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.ThreeFinitePredictor
+import Combinatorics.RamseyFive.Geometry.ThreeFinitePredictor
 
 namespace OAI
 

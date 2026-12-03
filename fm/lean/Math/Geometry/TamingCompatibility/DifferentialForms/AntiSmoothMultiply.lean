@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.taming_compatibility.functional.NormalPatch
-import geometry.taming_compatibility.functional.WeakNormalEquation
-import geometry.taming_compatibility.functional.CompactCutoff
-import geometry.taming_compatibility.charts.ChartReconstruction
+import Geometry.TamingCompatibility.Functional.NormalPatch
+import Geometry.TamingCompatibility.Functional.WeakNormalEquation
+import Geometry.TamingCompatibility.Functional.CompactCutoff
+import Geometry.TamingCompatibility.Charts.ChartReconstruction
 
 namespace OAI
 

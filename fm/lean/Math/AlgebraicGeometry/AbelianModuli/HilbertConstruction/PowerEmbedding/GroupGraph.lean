@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AdditionGraphFieldPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.InversionBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AdditionGraphFieldPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.InversionBundle
 
 /-! # Group Graph -/
 

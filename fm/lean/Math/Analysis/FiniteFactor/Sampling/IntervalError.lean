@@ -1,4 +1,4 @@
-import analysis.finite_factor.sampling.Smoothing
+import Analysis.FiniteFactor.Sampling.Smoothing
 
 namespace OAI
 

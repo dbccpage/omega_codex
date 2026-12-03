@@ -1,4 +1,4 @@
-import analysis.segment_lenses.Components
+import Analysis.SegmentLenses.Components
 
 namespace OAI
 

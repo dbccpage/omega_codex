@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointSeedStorage
-import computability.border_vnp.PackedHistorySeedWord
+import Computability.BorderVNP.DiagonalJointSeedStorage
+import Computability.BorderVNP.PackedHistorySeedWord
 
 /-! # The scaled immutable program mass in the chosen diagonal schedule -/
 

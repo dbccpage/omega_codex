@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.RelativeCochainTriple
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCochainTriple
 import Mathlib.Topology.Sets.Closeds
 import Mathlib.Data.Fin.SuccPred
 import Mathlib.Topology.LocallyClosed

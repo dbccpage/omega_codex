@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gauss.Eisenstein
+import NumberTheory.CubicGauss.Eisenstein
 
 namespace OAI
 

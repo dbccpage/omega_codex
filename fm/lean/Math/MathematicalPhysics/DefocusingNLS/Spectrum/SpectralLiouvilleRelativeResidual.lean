@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleResidualContinuity
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBWeightedPrimitives
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningDerivativeBounds
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleResidualContinuity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBWeightedPrimitives
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningDerivativeBounds
 
 namespace OAI
 

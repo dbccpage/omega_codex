@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityPhysicalEnergy
-import probability.invariant_ising.cavity.CavityPhysicalCoordinates
+import Probability.InvariantIsing.Cavity.CavityPhysicalEnergy
+import Probability.InvariantIsing.Cavity.CavityPhysicalCoordinates
 
 namespace OAI
 

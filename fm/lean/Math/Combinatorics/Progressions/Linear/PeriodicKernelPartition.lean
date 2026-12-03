@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.FlatPatchReset
-import combinatorics.progressions.estimates.NormalizedCutoffs
+import Combinatorics.Progressions.Dynamics.FlatPatchReset
+import Combinatorics.Progressions.Estimates.NormalizedCutoffs
 
 namespace OAI
 

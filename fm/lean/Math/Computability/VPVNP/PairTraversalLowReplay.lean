@@ -1,7 +1,7 @@
-import computability.vpvnp.PairTraversalControllerSelectedRun
-import computability.vpvnp.PairTraversalControllerTerminal
-import computability.vpvnp.PairTerminalQuietFrame
-import computability.vpvnp.PairTerminalFootprint
+import Computability.VPVNP.PairTraversalControllerSelectedRun
+import Computability.VPVNP.PairTraversalControllerTerminal
+import Computability.VPVNP.PairTerminalQuietFrame
+import Computability.VPVNP.PairTerminalFootprint
 
 /-!
 # Low-address preservation in each selected traversal report

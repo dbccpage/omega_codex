@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.DerivLine
-import analysis.matrix_signing.potential.QuadraticRemainder
+import Analysis.MatrixSigning.Potential.DerivLine
+import Analysis.MatrixSigning.Potential.QuadraticRemainder
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenNativePreRead
-import computability.border_vnp.PackedFrozenNamedRead
-import computability.border_vnp.PackedInheritedWorkHorizon
+import Computability.BorderVNP.PackedFrozenNativePreRead
+import Computability.BorderVNP.PackedFrozenNamedRead
+import Computability.BorderVNP.PackedInheritedWorkHorizon
 
 /-! # Complete named read at every actually subdivided leaf
 

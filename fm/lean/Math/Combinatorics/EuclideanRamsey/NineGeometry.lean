@@ -1,5 +1,5 @@
-import combinatorics.euclidean_ramsey.CircleExtension
-import combinatorics.euclidean_ramsey.CircleSpan
+import Combinatorics.EuclideanRamsey.CircleExtension
+import Combinatorics.EuclideanRamsey.CircleSpan
 import Mathlib.RingTheory.AlgebraicIndependent.Basic
 
 namespace OAI

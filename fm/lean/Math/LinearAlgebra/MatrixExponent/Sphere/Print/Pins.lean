@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.sphere.surface.Pull
-import linear_algebra.matrix_exponent.transcript.route.Choices
-import linear_algebra.matrix_exponent.coloring.Vector
-import linear_algebra.matrix_exponent.sphere.order.Hub
-import linear_algebra.matrix_exponent.sphere.print.Seating
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Pull
+import LinearAlgebra.MatrixExponent.Transcript.Route.Choices
+import LinearAlgebra.MatrixExponent.Coloring.Vector
+import LinearAlgebra.MatrixExponent.Sphere.Order.Hub
+import LinearAlgebra.MatrixExponent.Sphere.Print.Seating
 
 /-!
 # One selector word per global profile

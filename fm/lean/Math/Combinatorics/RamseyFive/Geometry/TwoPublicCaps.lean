@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.PredictorReverseCap
-import combinatorics.ramsey_five.probability.PublicCapLaw
+import Combinatorics.RamseyFive.Geometry.PredictorReverseCap
+import Combinatorics.RamseyFive.Probability.PublicCapLaw
 
 namespace OAI
 

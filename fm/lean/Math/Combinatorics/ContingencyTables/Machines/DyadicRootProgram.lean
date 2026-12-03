@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.transport.DyadicRootBisection
-import combinatorics.contingency_tables.machines.BinaryPowerProgram
-import combinatorics.matching_count.machines.TreeFiniteOps
-import combinatorics.matching_count.complexity.TreePolyTactic
+import Combinatorics.ContingencyTables.Transport.DyadicRootBisection
+import Combinatorics.ContingencyTables.Machines.BinaryPowerProgram
+import Combinatorics.MatchingCount.Machines.TreeFiniteOps
+import Combinatorics.MatchingCount.Complexity.TreePolyTactic
 
 namespace OAI
 

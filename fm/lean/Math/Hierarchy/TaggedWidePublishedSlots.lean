@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideDatedLayout
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.TaggedWideDatedLayout
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # The two scaled original socket columns used once by all frozen formats -/

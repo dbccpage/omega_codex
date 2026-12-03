@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.UniformGraphCover
+import Analysis.CircleDomains.Uniformization.UniformGraphCover
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.RelativeEntropy
+import Combinatorics.HadwigerCounterexample.RelativeEntropy
 
 namespace OAI
 

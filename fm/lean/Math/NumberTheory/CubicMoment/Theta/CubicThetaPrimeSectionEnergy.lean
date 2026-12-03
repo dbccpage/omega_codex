@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeArithmeticResidue
-import number_theory.cubic_moment.theta.CubicThetaFunctionEnergyTransport
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeArithmeticResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaFunctionEnergyTransport
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.cubic.RescalingDefinitions
-import geometry.cylinder_covering.cubic.Rescaling
-import geometry.cylinder_covering.angular.CubicFamily
-import geometry.cylinder_covering.convexity.CylinderSimilarity
+import Geometry.CylinderCovering.Cubic.RescalingDefinitions
+import Geometry.CylinderCovering.Cubic.Rescaling
+import Geometry.CylinderCovering.Angular.CubicFamily
+import Geometry.CylinderCovering.Convexity.CylinderSimilarity
 
 namespace OAI
 

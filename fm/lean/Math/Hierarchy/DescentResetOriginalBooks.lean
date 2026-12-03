@@ -1,5 +1,5 @@
-import hierarchy.DescentResetMixedWordIssued
-import hierarchy.DescentResetOriginalSlots
+import Hierarchy.DescentResetMixedWordIssued
+import Hierarchy.DescentResetOriginalSlots
 
 namespace OAI
 /-! # One twelve-page dictionary for the full public original-word sheet -/

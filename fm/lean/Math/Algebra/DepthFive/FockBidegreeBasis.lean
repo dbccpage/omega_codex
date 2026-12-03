@@ -1,6 +1,6 @@
-import algebra.depth_five.BidegreeBasis
-import algebra.depth_five.FockMonomials
-import algebra.depth_five.MatrixNormalization
+import Algebra.DepthFive.BidegreeBasis
+import Algebra.DepthFive.FockMonomials
+import Algebra.DepthFive.MatrixNormalization
 
 namespace OAI
 

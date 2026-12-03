@@ -1,5 +1,5 @@
-import three_flat.ram.DescriptorExpr
-import three_flat.diagonal.CompressorOrderedScan
+import ThreeFlat.RAM.DescriptorExpr
+import ThreeFlat.Diagonal.CompressorOrderedScan
 
 namespace OAI
 /-! # Native first-available color and tag computation

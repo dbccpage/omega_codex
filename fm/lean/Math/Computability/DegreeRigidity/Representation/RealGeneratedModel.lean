@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.BooleanFilterReconstruction
+import Computability.DegreeRigidity.Syntax.BooleanFilterReconstruction
 
 namespace OAI
 

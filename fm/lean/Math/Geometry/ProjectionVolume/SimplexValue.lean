@@ -1,7 +1,7 @@
-import geometry.projection_volume.SimplexBrightness
-import geometry.projection_volume.SimplexZonotope
-import geometry.projection_volume.ProjectionReconstruction
-import geometry.projection_volume.ProductVolume
+import Geometry.ProjectionVolume.SimplexBrightness
+import Geometry.ProjectionVolume.SimplexZonotope
+import Geometry.ProjectionVolume.ProjectionReconstruction
+import Geometry.ProjectionVolume.ProductVolume
 
 namespace OAI
 

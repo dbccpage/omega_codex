@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.FiniteProjectiveHomotopy
+import Algebra.Finitistic.Localization.FiniteProjectiveHomotopy
 import Mathlib.Algebra.Homology.DerivedCategory.KProjective
 import Mathlib.CategoryTheory.EssentialImage
 

@@ -1,4 +1,4 @@
-import computability.perfect_completeness.foundations.CutSlotAssembly
+import Computability.PerfectCompleteness.Foundations.CutSlotAssembly
 
 namespace OAI
 

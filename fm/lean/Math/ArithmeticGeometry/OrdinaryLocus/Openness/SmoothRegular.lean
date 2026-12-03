@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.EtaleRegular
+import ArithmeticGeometry.OrdinaryLocus.Openness.EtaleRegular
 import Mathlib.RingTheory.Unramified.LocalStructure
 
 /-! # Smooth Regular -/

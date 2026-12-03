@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.FieldPointCount
-import arithmetic_geometry.ordinary_locus.openness.GenericFiberAlgebra
-import arithmetic_geometry.ordinary_locus.openness.GenericPointCount
+import ArithmeticGeometry.OrdinaryLocus.Openness.FieldPointCount
+import ArithmeticGeometry.OrdinaryLocus.Openness.GenericFiberAlgebra
+import ArithmeticGeometry.OrdinaryLocus.Openness.GenericPointCount
 import Mathlib.AlgebraicGeometry.FunctionField
 
 /-! # Affine Generic Point Count -/

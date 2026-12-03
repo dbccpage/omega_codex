@@ -1,4 +1,4 @@
-import analysis.cotype.PatternNormalization
+import Analysis.Cotype.PatternNormalization
 
 namespace OAI
 

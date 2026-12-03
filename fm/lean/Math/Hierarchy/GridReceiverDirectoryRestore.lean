@@ -1,7 +1,7 @@
-import hierarchy.GridReceiverTickDirectory
-import hierarchy.TraceReceiverEntryTables
-import three_flat.ram.HistorySelectedLedger
-import three_flat.ram.TickSlotKeep
+import Hierarchy.GridReceiverTickDirectory
+import Hierarchy.TraceReceiverEntryTables
+import ThreeFlat.RAM.HistorySelectedLedger
+import ThreeFlat.RAM.TickSlotKeep
 
 namespace OAI
 /-! # Restoring the true elected terminal directory after descendant compilation -/

@@ -1,5 +1,5 @@
-import probability.matroid_prophet.ProductSplit
-import probability.matroid_prophet.Thinning
+import Probability.MatroidProphet.ProductSplit
+import Probability.MatroidProphet.Thinning
 
 namespace OAI
 

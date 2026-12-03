@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.blowup.TangentComparisonCongruence
+import AlgebraicGeometry.Resolution.Blowups.Blowup.TangentComparisonCongruence
 
 /-! # Center Preserving Comparison -/
 

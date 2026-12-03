@@ -1,5 +1,5 @@
-import analysis.pureness.states.QuotientAWStar
-import analysis.pureness.states.NormalizedStateQuotientQuasitrace
+import Analysis.Pureness.States.QuotientAWStar
+import Analysis.Pureness.States.NormalizedStateQuotientQuasitrace
 
 namespace OAI
 noncomputable section

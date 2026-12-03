@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveEvaluatorCells
-import computability.vpvnp.LiveEvaluatorRAMPrepareImage
+import Computability.VPVNP.LiveEvaluatorCells
+import Computability.VPVNP.LiveEvaluatorRAMPrepareImage
 
 /-!
 # Exact choice multiplicity of one native live evaluator group

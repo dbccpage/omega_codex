@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.RegularPairCommutator
-import geometry.rcd.coordinates.ProjectionCoordinateValues
-import geometry.rcd.coordinates.LinearNormalization
-import geometry.rcd.coordinates.NormalizedPairing
+import Geometry.RCD.Coordinates.RegularPairCommutator
+import Geometry.RCD.Coordinates.ProjectionCoordinateValues
+import Geometry.RCD.Coordinates.LinearNormalization
+import Geometry.RCD.Coordinates.NormalizedPairing
 
 namespace OAI
 

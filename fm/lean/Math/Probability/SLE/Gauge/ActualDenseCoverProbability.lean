@@ -1,5 +1,5 @@
-import probability.sle.gauge.ActualMissedCell
-import probability.sle.SausagePointBound
+import Probability.SLE.Gauge.ActualMissedCell
+import Probability.SLE.SausagePointBound
 
 namespace OAI
 

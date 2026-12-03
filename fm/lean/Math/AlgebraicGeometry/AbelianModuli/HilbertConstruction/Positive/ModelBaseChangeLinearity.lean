@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.ChangeHomologyScalarCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.common.CoverPushforwardCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.ChangeHomologyScalarCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Common.CoverPushforwardCohomology
 
 /-! # Model Base Change Linearity -/
 

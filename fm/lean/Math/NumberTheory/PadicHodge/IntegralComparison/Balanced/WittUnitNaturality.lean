@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.balanced_bounded.UnitNaturality
-import number_theory.padic_hodge.integral_comparison.balanced.WittCupUnit
-import number_theory.padic_hodge.integral_comparison.balanced.WittGeometricCup
+import NumberTheory.PadicHodge.IntegralComparison.BalancedBounded.UnitNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.WittCupUnit
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.WittGeometricCup
 
 /-! # Witt Unit Naturality -/
 

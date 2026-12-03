@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTerminalSiteDirectories
+import Computability.VPVNP.PairTerminalSiteDirectories
 
 /-! # The shrinking locator on the current linked vertex memory -/
 

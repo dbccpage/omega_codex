@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ConcreteDivisorNeighborhood
-import algebraic_geometry.divisor_class.chern.SupportedDivisorSum
-import algebraic_geometry.divisor_class.chern.PlaneWindingComparison
-import algebraic_geometry.divisor_class.chern.PrimitiveNormalWinding
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ConcreteDivisorNeighborhood
+import AlgebraicGeometry.DivisorClass.Chern.SupportedDivisorSum
+import AlgebraicGeometry.DivisorClass.Chern.PlaneWindingComparison
+import AlgebraicGeometry.DivisorClass.Chern.PrimitiveNormalWinding
 
 /-! # Thom -/
 

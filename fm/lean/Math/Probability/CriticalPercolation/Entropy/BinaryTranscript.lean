@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.entropy.BinaryConfiguration
-import probability.critical_percolation.entropy.BinaryCosts
+import Probability.CriticalPercolation.Entropy.BinaryConfiguration
+import Probability.CriticalPercolation.Entropy.BinaryCosts
 
 namespace OAI
 

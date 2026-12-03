@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.beams.FullDefinitions
+import Geometry.CylinderCovering.Beams.FullDefinitions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRouteCalibratedTable
-import computability.border_vnp.CubeRouteCompletedPreparation
+import Computability.BorderVNP.CubeRouteCalibratedTable
+import Computability.BorderVNP.CubeRouteCompletedPreparation
 
 /-! # The physical wire layout obtained from the genuine guarded schedule -/
 

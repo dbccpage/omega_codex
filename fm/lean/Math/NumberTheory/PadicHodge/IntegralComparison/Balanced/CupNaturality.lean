@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.balanced.CrystallineCup
-import number_theory.padic_hodge.integral_comparison.balanced.WittGeometricCup
-import number_theory.padic_hodge.integral_comparison.integral.CrystallineCupNaturality
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.PullbackRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.CrystallineCup
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.WittGeometricCup
+import NumberTheory.PadicHodge.IntegralComparison.Integral.CrystallineCupNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.PullbackRestriction
 
 /-! # Cup Naturality -/
 

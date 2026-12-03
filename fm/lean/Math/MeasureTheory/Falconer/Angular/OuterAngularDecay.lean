@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.OuterEntryGain
+import MeasureTheory.Falconer.Recursion.OuterEntryGain
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.modules.FiniteModuleNaturality
+import Algebra.AuslanderReiten.Modules.FiniteModuleNaturality
 
 namespace OAI
 

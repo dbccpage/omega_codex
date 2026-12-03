@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.OffsetEnergy
+import Combinatorics.HadwigerCounterexample.OffsetEnergy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.gauge.RibbonCoordinateLimit
+import Probability.SLE.Gauge.RibbonCoordinateLimit
 
 namespace OAI
 

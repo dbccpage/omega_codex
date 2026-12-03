@@ -1,6 +1,6 @@
-import set_theory.partition_principle.forcing.ExternalWordInverseEvaluation
-import set_theory.partition_principle.models.GroundQuotientBinaryOperations
-import set_theory.partition_principle.models.GroundQuotientUnaryOperations
+import SetTheory.PartitionPrinciple.Forcing.ExternalWordInverseEvaluation
+import SetTheory.PartitionPrinciple.Models.GroundQuotientBinaryOperations
+import SetTheory.PartitionPrinciple.Models.GroundQuotientUnaryOperations
 
 namespace OAI
 

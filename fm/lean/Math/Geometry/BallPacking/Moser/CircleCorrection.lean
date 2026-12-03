@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.moser.PlanarCorrection
+import Geometry.BallPacking.Moser.PlanarCorrection
 
 namespace OAI
 

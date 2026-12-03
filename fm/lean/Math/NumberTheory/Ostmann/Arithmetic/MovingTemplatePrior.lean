@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingRegularTemplate
-import number_theory.ostmann.construction.SelectedPrimeFubini
-import number_theory.ostmann.arithmetic.MovingSampleCoordinates
+import NumberTheory.Ostmann.Arithmetic.MovingRegularTemplate
+import NumberTheory.Ostmann.Construction.SelectedPrimeFubini
+import NumberTheory.Ostmann.Arithmetic.MovingSampleCoordinates
 
 namespace OAI
 

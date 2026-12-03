@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.CompactFiberPrimitive
+import Analysis.Conductivity.Variational.CompactFiberPrimitive
 
 namespace OAI
 

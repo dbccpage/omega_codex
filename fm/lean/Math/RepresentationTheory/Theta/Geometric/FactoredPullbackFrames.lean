@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.pullback.Associativity
+import RepresentationTheory.Theta.Geometric.Pullback.Associativity
 
 /-! # Factored Pullback Frames -/
 

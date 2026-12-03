@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.Compression
+import Algebra.OddKaplansky.Compression
 
 namespace OAI
 

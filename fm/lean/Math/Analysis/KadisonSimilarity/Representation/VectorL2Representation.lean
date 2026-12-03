@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.VectorL2Multiplication
+import Analysis.KadisonSimilarity.Representation.VectorL2Multiplication
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 namespace OAI

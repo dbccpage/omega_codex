@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.TraceMaskRectangle
-import analysis.circle_domains.sobolev.SobolevRepresentative
+import Analysis.CircleDomains.Rigidity.TraceMaskRectangle
+import Analysis.CircleDomains.Sobolev.SobolevRepresentative
 
 namespace OAI
 

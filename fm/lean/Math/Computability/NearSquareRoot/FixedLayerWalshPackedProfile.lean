@@ -1,4 +1,4 @@
-import computability.near_square_root.FixedLayerWalshSharp
+import Computability.NearSquareRoot.FixedLayerWalshSharp
 
 /-! # The effective Walsh row profile from named packed programs -/
 

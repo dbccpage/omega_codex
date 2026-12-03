@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.TurnEvolution
+import Combinatorics.StripMass.TurnEvolution
 
 namespace OAI
 

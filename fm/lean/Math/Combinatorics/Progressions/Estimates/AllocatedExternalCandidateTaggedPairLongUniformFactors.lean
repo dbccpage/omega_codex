@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateTaggedPairUniformFactors
-import combinatorics.progressions.geometry.AllocatedExternalCandidateAxisChartOrbit
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateTaggedPairUniformFactors
+import Combinatorics.Progressions.Geometry.AllocatedExternalCandidateAxisChartOrbit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.MotifIntegerChoice
-import three_flat.diagonal.MotifHistogram
+import ThreeFlat.Diagonal.MotifIntegerChoice
+import ThreeFlat.Diagonal.MotifHistogram
 
 namespace OAI
 /-! # Energy of the integer-selected histogram motif

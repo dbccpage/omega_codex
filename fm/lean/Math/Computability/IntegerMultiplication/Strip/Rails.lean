@@ -1,4 +1,4 @@
-import computability.integer_multiplication.strip.Bearing
+import Computability.IntegerMultiplication.Strip.Bearing
 
 namespace OAI
 namespace Computability

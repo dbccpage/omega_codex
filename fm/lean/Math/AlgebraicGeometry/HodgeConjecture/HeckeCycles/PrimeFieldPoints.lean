@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FiberGeneration
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FiberGeneration
 
 /-! # Prime Field Points -/
 

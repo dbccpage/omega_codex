@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.SmoothEquationSupport
-import algebraic_geometry.pel_moduli.integral_model.reduced.ClosedSubscheme
-import algebraic_geometry.quotients.finite_descent.SchemeSmooth
+import AlgebraicGeometry.PELModuli.IntegralModel.SmoothEquationSupport
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.ClosedSubscheme
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeSmooth
 
 /-! # Smooth Equation Locus -/
 

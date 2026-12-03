@@ -1,6 +1,6 @@
-import analysis.fourier.bochner_riesz.Kernel
-import analysis.fourier.bochner_riesz.Dilation
-import analysis.fourier.bochner_riesz.Multiplier
+import Analysis.Fourier.BochnerRiesz.Kernel
+import Analysis.Fourier.BochnerRiesz.Dilation
+import Analysis.Fourier.BochnerRiesz.Multiplier
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 
 open OAI.Analysis.Fourier.Wave

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.holder.HolderTaylor
-import geometry.ball_packing.rigidity.RadialForm
+import Geometry.BallPacking.Holder.HolderTaylor
+import Geometry.BallPacking.Rigidity.RadialForm
 
 namespace OAI
 

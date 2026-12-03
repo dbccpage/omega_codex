@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.RealRotationTorus
+import GroupTheory.PolycyclicRecognition.Geometry.RealRotationTorus
 
 namespace OAI
 

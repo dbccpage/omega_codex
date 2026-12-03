@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.regularity.ActualParameter
-import analysis.biholder_transport.geodesics.RayAdvance
+import Analysis.BiholderTransport.Regularity.ActualParameter
+import Analysis.BiholderTransport.Geodesics.RayAdvance
 
 namespace OAI
 

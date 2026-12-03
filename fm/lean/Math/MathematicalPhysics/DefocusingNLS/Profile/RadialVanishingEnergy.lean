@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialWeightedMassLimit
-import mathematical_physics.defocusing_nls.profile.RadialComplexEnergySplit
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialGaugeEnergyUpper
+import MathematicalPhysics.DefocusingNLS.Profile.RadialWeightedMassLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialComplexEnergySplit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialGaugeEnergyUpper
 
 namespace OAI
 

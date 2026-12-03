@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.ContinuationDischargedMains
-import number_theory.cubic_moment.estimates.GammaInverseGrowth
-import number_theory.cubic_moment.estimates.GammaQuotientGrowth
-import number_theory.cubic_moment.estimates.CubicSupplementaryPeriodicityProof
+import NumberTheory.CubicMoment.Estimates.ContinuationDischargedMains
+import NumberTheory.CubicMoment.Estimates.GammaInverseGrowth
+import NumberTheory.CubicMoment.Estimates.GammaQuotientGrowth
+import NumberTheory.CubicMoment.Estimates.CubicSupplementaryPeriodicityProof
 
 namespace OAI
 

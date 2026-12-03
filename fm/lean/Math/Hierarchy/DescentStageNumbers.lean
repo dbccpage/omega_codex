@@ -1,4 +1,4 @@
-import hierarchy.DescentCompilerSlack
+import Hierarchy.DescentCompilerSlack
 
 namespace OAI
 /-! # Uniform common-position and per-site root invoices including the final stage -/

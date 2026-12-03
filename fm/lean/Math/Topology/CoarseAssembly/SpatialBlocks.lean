@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.ControlledMatrices
-import topology.coarse_assembly.FiberEmbedding
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.ControlledMatrices
+import Topology.CoarseAssembly.FiberEmbedding
 
 namespace OAI
 

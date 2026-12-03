@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.FrequencyGeometry
+import MeasureTheory.Falconer.Geometry.FrequencyGeometry
 
 namespace OAI
 

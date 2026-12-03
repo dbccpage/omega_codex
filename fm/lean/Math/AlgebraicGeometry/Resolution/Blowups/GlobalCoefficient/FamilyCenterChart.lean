@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.smooth.CoefficientFamilyCenter
-import algebraic_geometry.resolution.blowups.global_coefficient.CoefficientSheaf
-import algebraic_geometry.resolution.blowups.global.SmoothCenterBlowup
-import algebraic_geometry.resolution.blowups.global_coefficient.AffineCharts
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CoefficientFamilyCenter
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.CoefficientSheaf
+import AlgebraicGeometry.Resolution.Blowups.Global.SmoothCenterBlowup
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.AffineCharts
 import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-! # Family Center Chart -/

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.Augmentation
-import algebraic_geometry.comparison.betti.TotalExists
-import algebraic_geometry.sheaf_cohomology.cech.UpNatHorizontalEdge
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.Augmentation
+import AlgebraicGeometry.Comparison.Betti.TotalExists
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatHorizontalEdge
 import Mathlib.Algebra.Homology.HomologicalComplexLimits
 
 /-! # Total -/

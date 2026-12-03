@@ -1,4 +1,4 @@
-import analysis.strict_means.GreenIdentity
+import Analysis.StrictMeans.GreenIdentity
 
 namespace OAI
 

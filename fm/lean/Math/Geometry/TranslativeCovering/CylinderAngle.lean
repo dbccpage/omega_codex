@@ -1,4 +1,4 @@
-import geometry.translative_covering.CylinderVolume
+import Geometry.TranslativeCovering.CylinderVolume
 
 namespace OAI
 

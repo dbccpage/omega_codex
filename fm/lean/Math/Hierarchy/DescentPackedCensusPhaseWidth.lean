@@ -1,7 +1,7 @@
-import hierarchy.DescentMatcherRatePolynomials
-import hierarchy.DescentCensusLaneNumbers
-import hierarchy.DescentPackedPhasePrice
-import hierarchy.DescentPackedCensusRAM
+import Hierarchy.DescentMatcherRatePolynomials
+import Hierarchy.DescentCensusLaneNumbers
+import Hierarchy.DescentPackedPhasePrice
+import Hierarchy.DescentPackedCensusRAM
 
 namespace OAI
 /-! # The same vector lanes for the predecessor census and the ordinary chooser -/

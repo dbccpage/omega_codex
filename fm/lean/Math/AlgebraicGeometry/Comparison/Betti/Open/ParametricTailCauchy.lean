@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.open.ParametricSeriesConvergence
+import AlgebraicGeometry.Comparison.Betti.Open.ParametricSeriesConvergence
 import Mathlib.Analysis.Calculus.UniformLimitsDeriv
 
 /-! # Parametric Tail Cauchy -/

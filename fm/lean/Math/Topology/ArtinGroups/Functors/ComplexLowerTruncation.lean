@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.functors.Placement
-import topology.artin_groups.functors.ReversibleQuiverMap
-import topology.artin_groups.complexes.LowerTruncation
+import Topology.ArtinGroups.Functors.Placement
+import Topology.ArtinGroups.Functors.ReversibleQuiverMap
+import Topology.ArtinGroups.Complexes.LowerTruncation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.DiagramNativeExternalNetMonotone
+import Combinatorics.Progressions.Estimates.DiagramNativeExternalNetMonotone
 
 namespace OAI
 

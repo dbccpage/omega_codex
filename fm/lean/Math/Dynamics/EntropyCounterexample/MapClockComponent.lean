@@ -1,6 +1,6 @@
-import dynamics.entropy_counterexample.MapData
-import dynamics.entropy_counterexample.ClockLiftBridge
-import dynamics.entropy_counterexample.SphereCharts
+import Dynamics.EntropyCounterexample.MapData
+import Dynamics.EntropyCounterexample.ClockLiftBridge
+import Dynamics.EntropyCounterexample.SphereCharts
 
 namespace OAI
 

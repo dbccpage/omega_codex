@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.LeadingProfileMap
-import geometry.surface_immersion.primitive.CircularFamilyProfile
+import Geometry.SurfaceImmersion.Primitive.LeadingProfileMap
+import Geometry.SurfaceImmersion.Primitive.CircularFamilyProfile
 
 namespace OAI
 

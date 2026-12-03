@@ -1,4 +1,4 @@
-import probability.diluted_spin.ShiftedTree
+import Probability.DilutedSpin.ShiftedTree
 
 namespace OAI
 

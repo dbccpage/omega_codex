@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.EnumeratedBest
-import combinatorics.k_median_recovery.recovery.RawCount
+import Combinatorics.KMedianRecovery.Recovery.EnumeratedBest
+import Combinatorics.KMedianRecovery.Recovery.RawCount
 
 namespace OAI
 

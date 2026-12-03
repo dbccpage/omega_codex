@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeDirectedInterval
-import computability.border_vnp.CubeMeanPacked
+import Computability.BorderVNP.CubeDirectedInterval
+import Computability.BorderVNP.CubeMeanPacked
 import Mathlib.Data.Finset.Sort
 
 /-! # Physical addresses recovered by the directed interval pass

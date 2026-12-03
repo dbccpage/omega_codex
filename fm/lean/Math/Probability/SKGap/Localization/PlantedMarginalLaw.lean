@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.stability.GaugeStabilityLaw
-import probability.sk_gap.stability.DiagonalStability
+import Probability.SKGap.Stability.GaugeStabilityLaw
+import Probability.SKGap.Stability.DiagonalStability
 
 namespace OAI
 

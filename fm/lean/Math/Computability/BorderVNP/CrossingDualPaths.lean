@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingSignedModes
+import Computability.BorderVNP.CrossingSignedModes
 
 /-!
 # Signed paths for the dual fermion field

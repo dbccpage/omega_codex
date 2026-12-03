@@ -1,6 +1,6 @@
-import algebraic_topology.kunneth.ManifoldWedge
-import algebraic_topology.kunneth.WedgeAlgebra
-import analysis.differential_forms.manifold.OpenDerivative
+import AlgebraicTopology.Kunneth.ManifoldWedge
+import AlgebraicTopology.Kunneth.WedgeAlgebra
+import Analysis.DifferentialForms.Manifold.OpenDerivative
 
 /-! # Manifold Wedge -/
 

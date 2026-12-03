@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSelectedNativeRoles
-import computability.vpvnp.PairVertexRatedRoles
+import Computability.VPVNP.PairSelectedNativeRoles
+import Computability.VPVNP.PairVertexRatedRoles
 
 /-! # Native shrinking-role contracts at a selected physical vertex -/
 

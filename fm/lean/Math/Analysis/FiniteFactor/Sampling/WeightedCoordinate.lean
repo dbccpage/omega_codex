@@ -1,4 +1,4 @@
-import analysis.finite_factor.orbit_sampling.Measures
+import Analysis.FiniteFactor.OrbitSampling.Measures
 import Mathlib.Probability.Independence.Integration
 
 namespace OAI

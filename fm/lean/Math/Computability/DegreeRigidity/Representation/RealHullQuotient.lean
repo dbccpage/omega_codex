@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.RealGeneratedModel
-import computability.degree_rigidity.set_models.InternalQuotientExtension
+import Computability.DegreeRigidity.Representation.RealGeneratedModel
+import Computability.DegreeRigidity.SetModels.InternalQuotientExtension
 
 namespace OAI
 

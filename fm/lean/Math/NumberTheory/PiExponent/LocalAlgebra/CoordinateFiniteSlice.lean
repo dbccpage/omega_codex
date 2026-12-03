@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.pi_exponent.approximation.WeightedSliceDegree
-import number_theory.pi_exponent.local_algebra.PrimeResidueAlgebraEquiv
+import NumberTheory.PiExponent.Approximation.WeightedSliceDegree
+import NumberTheory.PiExponent.LocalAlgebra.PrimeResidueAlgebraEquiv
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.sheafified.BilinearDifferential
-import number_theory.padic_hodge.integral_comparison.presheaf.CechProduct
+import NumberTheory.PadicHodge.IntegralComparison.Sheafified.BilinearDifferential
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.CechProduct
 
 /-! # Cochain Pairing -/
 

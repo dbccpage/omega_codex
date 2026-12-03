@@ -1,7 +1,7 @@
-import analysis.pde.concentration.lattice.Scale
-import analysis.pde.concentration.physical.Periodicity
-import analysis.pde.concentration.EuclideanLattice
-import analysis.pde.green.TimeTest
+import Analysis.PDE.Concentration.Lattice.Scale
+import Analysis.PDE.Concentration.Physical.Periodicity
+import Analysis.PDE.Concentration.EuclideanLattice
+import Analysis.PDE.Green.TimeTest
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

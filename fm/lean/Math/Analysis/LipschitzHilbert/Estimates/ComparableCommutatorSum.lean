@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ComparableDerivativeSum
-import analysis.lipschitz_hilbert.estimates.SmoothCarlesonSynthesis
+import Analysis.LipschitzHilbert.Estimates.ComparableDerivativeSum
+import Analysis.LipschitzHilbert.Estimates.SmoothCarlesonSynthesis
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.coupling.StoppedFreshField
+import Probability.Ballisticity.Coupling.StoppedFreshField
 
 namespace OAI
 

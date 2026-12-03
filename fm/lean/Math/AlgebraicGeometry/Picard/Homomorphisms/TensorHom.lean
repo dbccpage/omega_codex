@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.InternalHom
-import algebraic_geometry.abelian_moduli.hilbert_construction.bilinear.Sheaves
+import AlgebraicGeometry.Picard.Homomorphisms.InternalHom
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bilinear.Sheaves
 
 /-! # Tensor Hom -/
 

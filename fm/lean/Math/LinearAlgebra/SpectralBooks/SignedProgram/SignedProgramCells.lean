@@ -1,5 +1,5 @@
 import Mathlib.Tactic.IntervalCases
-import linear_algebra.spectral_books.signed_program.SignedProgramLocal
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramLocal
 import Mathlib.Tactic.DeriveFintype
 
 /-! # Scalar coordinates of a padded program -/

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.SourceMarginalRate
+import NumberTheory.Jacobsthal.Estimates.SourceMarginalRate
 
 namespace OAI
 

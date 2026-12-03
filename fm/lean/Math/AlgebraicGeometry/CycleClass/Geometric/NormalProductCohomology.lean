@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.NormalProductPair
-import algebraic_geometry.cycle_class.geometric.RelativeCochainHomotopy
+import AlgebraicGeometry.CycleClass.Geometric.NormalProductPair
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCochainHomotopy
 import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
 
 /-! # Normal Product Cohomology -/

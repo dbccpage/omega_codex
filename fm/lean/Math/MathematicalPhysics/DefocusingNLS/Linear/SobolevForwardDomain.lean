@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevFlowNeighborhood
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevFlowNeighborhood
 
 namespace OAI
 

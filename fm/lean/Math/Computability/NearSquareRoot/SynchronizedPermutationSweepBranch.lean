@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationSweepRow
-import computability.near_square_root.FixedLayerDispatch
+import Computability.NearSquareRoot.SynchronizedPermutationSweepRow
+import Computability.NearSquareRoot.FixedLayerDispatch
 
 /-! # Exact permutation branch of the framed Fourier interpreter -/
 

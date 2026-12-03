@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticDilationPowerCost
+import NumberTheory.Ostmann.Quadratic.QuadraticDilationPowerCost
 
 namespace OAI
 

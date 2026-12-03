@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BinaryCellGrid
-import combinatorics.edit_approximation.binary.BinaryMedianKernel
-import combinatorics.edit_approximation.geometry.Accuracy
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryCellGrid
+import Combinatorics.EditApproximation.Binary.BinaryMedianKernel
+import Combinatorics.EditApproximation.Geometry.Accuracy
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

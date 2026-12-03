@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.poisson.LogMoments
+import Probability.SphericalField.Poisson.LogMoments
 
 namespace OAI
 

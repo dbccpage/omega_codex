@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.ActualCurveAvoidance
+import Geometry.SurfaceImmersion.Geometry.ActualCurveAvoidance
 
 namespace OAI
 

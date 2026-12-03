@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.TensorCoordinateNaturality
-import number_theory.padic_hodge.period_invariants.AdicFiniteModules
+import NumberTheory.PadicHodge.PeriodInvariants.TensorCoordinateNaturality
+import NumberTheory.PadicHodge.PeriodInvariants.AdicFiniteModules
 import Mathlib.RingTheory.AdicCompletion.Completeness
 
 /-! # Finite Tensor Completion -/

@@ -1,4 +1,4 @@
-import probability.classical_on.PinComparison
+import Probability.ClassicalON.PinComparison
 
 namespace OAI
 

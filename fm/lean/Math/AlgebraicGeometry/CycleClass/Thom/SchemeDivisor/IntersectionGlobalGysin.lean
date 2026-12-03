@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme_divisor.IntersectionGysin
-import algebraic_geometry.cycle_class.thom.scheme_divisor.SupportEnlargement
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.IntersectionGysin
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.SupportEnlargement
 
 /-! # Intersection Global Gysin -/
 

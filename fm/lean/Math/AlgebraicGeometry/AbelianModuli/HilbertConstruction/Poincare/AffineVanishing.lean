@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.AffineClosedSupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.FiniteCechModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.GeometricMinimalModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.AffineClosedSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.FiniteCechModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.GeometricMinimalModel
 
 /-! # Affine Vanishing -/
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWirePacketNeighbor
-import hierarchy.TaggedWideControlOperands
-import hierarchy.TaggedWideChordAperture
+import Hierarchy.TaggedWirePacketNeighbor
+import Hierarchy.TaggedWideControlOperands
+import Hierarchy.TaggedWideChordAperture
 
 namespace OAI
 /-! # Native width, start and length fields for each fixed per-site comparison -/

@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.FiniteRecorder
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.FiniteRecorder
 
 namespace OAI
 

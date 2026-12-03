@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
-import algebraic_geometry.crystalline.cohomology.cech.CochainLimits
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CochainLimits
 import Mathlib.Algebra.Category.ModuleCat.AB
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor

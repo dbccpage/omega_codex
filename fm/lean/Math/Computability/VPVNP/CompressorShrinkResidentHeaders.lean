@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkResidentsPlan
-import computability.vpvnp.CompressorSourceWalk
+import Computability.VPVNP.CompressorShrinkResidentsPlan
+import Computability.VPVNP.CompressorSourceWalk
 
 /-! # Publishing the six resident-directory heads of a shrinking level -/
 

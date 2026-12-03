@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.DolbeaultBoundary
+import RepresentationTheory.Theta.Geometric.DolbeaultBoundary
 
 /-! # Global Dolbeault Forms -/
 

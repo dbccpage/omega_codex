@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.ObstructionProduct
-import algebraic_geometry.abelian_moduli.reference_family.abelian.Tangent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.ObstructionProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.Tangent
 
 /-! # Intrinsic Vanishing -/
 

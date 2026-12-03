@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.rational.UncenteredField
-import geometry.cylinder_covering.rational.CostDictionary
-import geometry.ruled_covering.Main
+import Geometry.CylinderCovering.Rational.UncenteredField
+import Geometry.CylinderCovering.Rational.CostDictionary
+import Geometry.RuledCovering.Main
 
 namespace OAI
 

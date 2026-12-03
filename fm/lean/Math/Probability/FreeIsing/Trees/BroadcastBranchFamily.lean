@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.InfiniteBlockIndependence
-import probability.free_ising.estimates.LatentFamilyIndependence
-import probability.free_ising.trees.BroadcastBranchLabels
+import Probability.FreeIsing.Estimates.InfiniteBlockIndependence
+import Probability.FreeIsing.Estimates.LatentFamilyIndependence
+import Probability.FreeIsing.Trees.BroadcastBranchLabels
 
 namespace OAI
 

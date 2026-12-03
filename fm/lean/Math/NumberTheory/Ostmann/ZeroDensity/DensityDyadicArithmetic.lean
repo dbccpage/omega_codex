@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityTailBlock
+import NumberTheory.Ostmann.ZeroDensity.DensityTailBlock
 
 namespace OAI
 

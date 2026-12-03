@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.LaguerreTails
+import Combinatorics.StripMass.LaguerreTails
 
 namespace OAI
 

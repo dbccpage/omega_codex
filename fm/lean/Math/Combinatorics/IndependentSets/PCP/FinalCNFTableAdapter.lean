@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.FinalCNFPattern
-import combinatorics.independent_sets.pcp.Ambient
+import Combinatorics.IndependentSets.PCP.FinalCNFPattern
+import Combinatorics.IndependentSets.PCP.Ambient
 
 namespace OAI
 

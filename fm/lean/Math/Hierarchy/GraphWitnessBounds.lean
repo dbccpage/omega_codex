@@ -1,7 +1,7 @@
-import hierarchy.FixedPathFormula
-import hierarchy.TreeABPSeparation
-import hierarchy.PathABP
-import hierarchy.BinaryTreeWitnessCircuit
+import Hierarchy.FixedPathFormula
+import Hierarchy.TreeABPSeparation
+import Hierarchy.PathABP
+import Hierarchy.BinaryTreeWitnessCircuit
 
 namespace OAI
 /-! # The explicit arithmetic witnesses on homogeneous spectral flats

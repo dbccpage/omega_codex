@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.FramedSectionEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.GeometricMatrixSplitting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.FramedSectionEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.GeometricMatrixSplitting
 
 /-! # Framed Section Evaluation -/
 

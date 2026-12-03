@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.FineSmearingPotential
-import analysis.coulomb_ionization.radial_bounds.TranslatedShortRange
+import Analysis.CoulombIonization.FieldAnalysis.FineSmearingPotential
+import Analysis.CoulombIonization.RadialBounds.TranslatedShortRange
 
 namespace OAI
 

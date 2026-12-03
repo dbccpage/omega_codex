@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.probability.Amplification
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Probability.Amplification
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

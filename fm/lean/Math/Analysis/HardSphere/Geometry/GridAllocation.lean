@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.kernels.FiniteKernelPi
-import analysis.hard_sphere.allocation.WeightedExpose
+import Analysis.HardSphere.Kernels.FiniteKernelPi
+import Analysis.HardSphere.Allocation.WeightedExpose
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TupleCRTFourier
-import number_theory.ostmann.characters.TensorRamanujanExpansion
+import NumberTheory.Ostmann.Characters.TupleCRTFourier
+import NumberTheory.Ostmann.Characters.TensorRamanujanExpansion
 
 namespace OAI
 

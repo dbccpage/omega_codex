@@ -1,5 +1,5 @@
-import hierarchy.GridPinNativeNatural
-import hierarchy.GridPinScanPrefix
+import Hierarchy.GridPinNativeNatural
+import Hierarchy.GridPinScanPrefix
 
 namespace OAI
 /-! # Physical prefix cursors from the genuine key, owner and resource words -/

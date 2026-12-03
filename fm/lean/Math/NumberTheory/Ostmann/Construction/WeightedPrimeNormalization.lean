@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.OrdinaryPrimeIntervals
-import number_theory.ostmann.arithmetic.WeightedPrimeIntervals
+import NumberTheory.Ostmann.ZeroDensity.OrdinaryPrimeIntervals
+import NumberTheory.Ostmann.Arithmetic.WeightedPrimeIntervals
 
 namespace OAI
 

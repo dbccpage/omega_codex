@@ -1,6 +1,6 @@
-import representation_theory.weil.local.PlanarRadialIntegral
-import representation_theory.weil.local.PlanarQuadraticPhase
-import representation_theory.weil.local.RealPower
+import RepresentationTheory.Weil.Local.PlanarRadialIntegral
+import RepresentationTheory.Weil.Local.PlanarQuadraticPhase
+import RepresentationTheory.Weil.Local.RealPower
 
 /-! # Planar Power Damping -/
 

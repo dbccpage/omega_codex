@@ -1,11 +1,11 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryLoop
-import algorithms.subexponential_sat.sqrt_log_space.HighQuerySetup
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryPreparedSource
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryRankCount
-import algorithms.subexponential_sat.sqrt_log_space.QueryNodeEvaluation
-import algorithms.subexponential_sat.sqrt_log_space.QueryHeadBudgets
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryTraversal
-import algorithms.subexponential_sat.sqrt_log_space.QueryStreamCorrect
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryLoop
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQuerySetup
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryPreparedSource
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryRankCount
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryNodeEvaluation
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryHeadBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryTraversal
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryStreamCorrect
 
 /-! The persistent physical boundary for the actual high-assignment loop.
 The ring, source and parked layout words are produced once for this query and

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMomentPhase
-import algorithms.subexponential_sat.SubexpDenseEvaluation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMomentPhase
+import Algorithms.SubexponentialSAT.SubexpDenseEvaluation
 
 namespace OAI.Algorithms
 

@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideFundedHardware
-import hierarchy.TaggedWideParentSiteFee
-import hierarchy.TaggedWideOriginalEntryPrice
-import hierarchy.TaggedWideTerminalSiteTariff
+import Hierarchy.TaggedWideFundedHardware
+import Hierarchy.TaggedWideParentSiteFee
+import Hierarchy.TaggedWideOriginalEntryPrice
+import Hierarchy.TaggedWideTerminalSiteTariff
 
 namespace OAI
 /-! # The three original signed site tariffs and the complete installed site fee -/

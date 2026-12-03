@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternAveragedSquare
-import number_theory.ostmann.arithmetic.MovingPatternLineComparison
-import number_theory.ostmann.arithmetic.MovingOriginalPatternSum
+import NumberTheory.Ostmann.Arithmetic.MovingPatternAveragedSquare
+import NumberTheory.Ostmann.Arithmetic.MovingPatternLineComparison
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalPatternSum
 
 namespace OAI
 

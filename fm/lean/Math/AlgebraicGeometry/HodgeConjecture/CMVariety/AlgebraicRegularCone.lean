@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicCone
-import geometry.complex_torus.riemann_projectivity.ConeTangentF
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicConeProjection
-import geometry.complex_torus.riemann_projectivity.FiniteBranchesAt
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicCone
+import Geometry.ComplexTorus.RiemannProjectivity.ConeTangentF
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicConeProjection
+import Geometry.ComplexTorus.RiemannProjectivity.FiniteBranchesAt
 
 /-! # Algebraic Regular Cone -/
 

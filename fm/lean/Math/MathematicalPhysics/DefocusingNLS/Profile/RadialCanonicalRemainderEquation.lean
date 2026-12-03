@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialCanonicalParameterCombination
-import mathematical_physics.defocusing_nls.profile.RadialCanonicalParameterEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCanonicalParameterCombination
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCanonicalParameterEquation
 
 namespace OAI
 

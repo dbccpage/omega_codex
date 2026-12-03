@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeEndpointBases
+import Computability.NearSquareRoot.InterchangeEndpointBases
 
 /-!
 # Label coordinates and the commuting rectangle address maps

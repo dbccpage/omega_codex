@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LevelParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.FramePointBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LevelParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.FramePointBaseChange
 
 /-! # Marked Point Naturality -/
 

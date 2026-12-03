@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.RieszCauchy
+import NumberTheory.Jacobsthal.Estimates.RieszCauchy
 
 namespace OAI
 

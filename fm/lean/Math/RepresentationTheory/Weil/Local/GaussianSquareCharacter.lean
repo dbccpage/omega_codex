@@ -1,6 +1,6 @@
-import representation_theory.weil.local.GaussianNormInvariance
-import representation_theory.weil.local.QuadraticNormIndex
-import representation_theory.weil.local.IndexTwoPhaseCharacter
+import RepresentationTheory.Weil.Local.GaussianNormInvariance
+import RepresentationTheory.Weil.Local.QuadraticNormIndex
+import RepresentationTheory.Weil.Local.IndexTwoPhaseCharacter
 
 /-! # Gaussian Square Character -/
 

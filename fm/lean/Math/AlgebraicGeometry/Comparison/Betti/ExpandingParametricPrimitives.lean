@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.ExpandingCauchyPrimitives
-import algebraic_geometry.comparison.betti.VectorCauchyLocalDirections
+import AlgebraicGeometry.Comparison.Betti.ExpandingCauchyPrimitives
+import AlgebraicGeometry.Comparison.Betti.VectorCauchyLocalDirections
 
 /-! # Expanding Parametric Primitives -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.CechConstants
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.CechEvaluation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.CechConstants
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.CechEvaluation
 
 /-! # Model Global Functions -/
 

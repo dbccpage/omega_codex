@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.DecomposableOperator
-import analysis.commutator.L2InfiniteSum
+import Analysis.Commutator.DecomposableOperator
+import Analysis.Commutator.L2InfiniteSum
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.self_similar.ErgodicAverages
+import MeasureTheory.SelfSimilar.ErgodicAverages
 
 namespace OAI
 

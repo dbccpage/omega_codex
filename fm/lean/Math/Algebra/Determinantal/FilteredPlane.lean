@@ -1,4 +1,4 @@
-import algebra.determinantal.PlaneHilbert
+import Algebra.Determinantal.PlaneHilbert
 
 namespace OAI
 

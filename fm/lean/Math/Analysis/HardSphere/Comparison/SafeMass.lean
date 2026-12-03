@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.TorusLiftBox
+import Analysis.HardSphere.Geometry.TorusLiftBox
 
 namespace OAI
 

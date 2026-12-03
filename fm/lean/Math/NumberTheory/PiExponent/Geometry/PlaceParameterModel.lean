@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.geometry.CurveParameterFinite
-import number_theory.pi_exponent.geometry.CurveProductFormula
-import number_theory.pi_exponent.geometry.PlaceValuationRing
-import number_theory.pi_exponent.local_algebra.ParameterResidueField
-import number_theory.pi_exponent.local_algebra.WeightedLocalLattice
+import NumberTheory.PiExponent.Geometry.CurveParameterFinite
+import NumberTheory.PiExponent.Geometry.CurveProductFormula
+import NumberTheory.PiExponent.Geometry.PlaceValuationRing
+import NumberTheory.PiExponent.LocalAlgebra.ParameterResidueField
+import NumberTheory.PiExponent.LocalAlgebra.WeightedLocalLattice
 
 namespace OAI
 

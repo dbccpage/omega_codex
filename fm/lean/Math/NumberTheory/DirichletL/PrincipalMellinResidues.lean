@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.ContinuationContour
-import number_theory.dirichlet_l.hecke.Origin
-import number_theory.dirichlet_l.hecke.RayFamily
-import number_theory.dirichlet_l.detector.Physical
-import number_theory.dirichlet_l.detector.RadialMellin
+import NumberTheory.DirichletL.ContinuationContour
+import NumberTheory.DirichletL.Hecke.Origin
+import NumberTheory.DirichletL.Hecke.RayFamily
+import NumberTheory.DirichletL.Detector.Physical
+import NumberTheory.DirichletL.Detector.RadialMellin
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

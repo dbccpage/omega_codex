@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstFamily
-import number_theory.dirichlet_l.moments.AddedZero
+import NumberTheory.DirichletL.Moments.FirstFamily
+import NumberTheory.DirichletL.Moments.AddedZero
 
 namespace OAI
 

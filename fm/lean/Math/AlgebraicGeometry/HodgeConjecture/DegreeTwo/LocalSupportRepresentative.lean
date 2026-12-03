@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.LocalSupportNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalSupportNaturality
 
 /-! # Local Support Representative -/
 

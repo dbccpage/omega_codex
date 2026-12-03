@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.EndpointContinuity
+import Analysis.TriangularHilbert.EndpointContinuity
 
 namespace OAI
 

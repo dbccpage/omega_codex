@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.BlockFibers
+import Probability.ThorpShuffle.BlockFibers
 
 namespace OAI
 

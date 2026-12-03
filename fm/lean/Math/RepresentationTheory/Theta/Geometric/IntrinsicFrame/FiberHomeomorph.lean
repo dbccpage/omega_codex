@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.intrinsic_frame.TorusMap
-import representation_theory.theta.geometric.LinearQuotientHomeomorph
-import arithmetic_geometry.descent.cm_variety.IntrinsicDerivativeConjugation
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.TorusMap
+import RepresentationTheory.Theta.Geometric.LinearQuotientHomeomorph
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicDerivativeConjugation
 
 /-! # Fiber Homeomorph -/
 

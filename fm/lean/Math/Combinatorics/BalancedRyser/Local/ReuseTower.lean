@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.ReuseGlobalExtension
-import combinatorics.balanced_ryser.probability.PatternMoments
+import Combinatorics.BalancedRyser.Local.ReuseGlobalExtension
+import Combinatorics.BalancedRyser.Probability.PatternMoments
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.GlobalKahlerIntegral
-import geometry.prescribed_ricci.PowerDual
+import Geometry.PrescribedRicci.GlobalKahlerIntegral
+import Geometry.PrescribedRicci.PowerDual
 
 namespace OAI
 

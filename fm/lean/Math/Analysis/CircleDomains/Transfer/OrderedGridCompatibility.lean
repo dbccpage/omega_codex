@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.GridFamilies
-import analysis.circle_domains.topology.CompatibleFillingDisks
+import Analysis.CircleDomains.Transfer.GridFamilies
+import Analysis.CircleDomains.Topology.CompatibleFillingDisks
 
 namespace OAI
 

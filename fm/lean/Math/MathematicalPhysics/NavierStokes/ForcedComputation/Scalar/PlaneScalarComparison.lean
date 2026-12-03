@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneMaximumPrinciple
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneMaximumPrinciple
 
 namespace OAI
 

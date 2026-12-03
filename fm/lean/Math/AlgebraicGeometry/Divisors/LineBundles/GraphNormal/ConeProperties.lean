@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.graph.AffineSpaceCharts
-import algebraic_geometry.divisors.line_bundles.affine_space.ChartProperties
+import AlgebraicGeometry.Divisors.LineBundles.Graph.AffineSpaceCharts
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.ChartProperties
 
 /-! # Cone Properties -/
 

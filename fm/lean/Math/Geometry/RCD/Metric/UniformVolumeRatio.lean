@@ -1,4 +1,4 @@
-import geometry.rcd.metric.ComparisonModel
+import Geometry.RCD.Metric.ComparisonModel
 
 namespace OAI
 

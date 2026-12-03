@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.ampleness.NoetherianAmpleProjectiveSections
-import number_theory.pi_exponent.approximation.SerrePowerDescent
-import number_theory.pi_exponent.geometry.ProjectiveCoordinatePullback
-import number_theory.pi_exponent.geometry.ProjectiveSerreTransfer
-import number_theory.pi_exponent.geometry.ProjectiveSpaceSerre
+import NumberTheory.PiExponent.Ampleness.NoetherianAmpleProjectiveSections
+import NumberTheory.PiExponent.Approximation.SerrePowerDescent
+import NumberTheory.PiExponent.Geometry.ProjectiveCoordinatePullback
+import NumberTheory.PiExponent.Geometry.ProjectiveSerreTransfer
+import NumberTheory.PiExponent.Geometry.ProjectiveSpaceSerre
 
 namespace OAI
 

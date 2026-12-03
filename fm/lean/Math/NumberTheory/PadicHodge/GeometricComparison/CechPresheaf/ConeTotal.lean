@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.AugmentationNaturality
-import algebraic_geometry.crystalline.cohomology.cech.CochainLimits
-import algebraic_geometry.comparison.betti.TotalExists
-import algebraic_geometry.sheaf_cohomology.cech.UpNatHorizontalEdge
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.AugmentationNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CochainLimits
+import AlgebraicGeometry.Comparison.Betti.TotalExists
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatHorizontalEdge
 
 /-! # Cone Total -/
 

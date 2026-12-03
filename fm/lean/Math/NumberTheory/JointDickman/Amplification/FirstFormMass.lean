@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.FirstFormDiagonal
-import number_theory.joint_dickman.amplification.ArithmeticProfilePreservation
+import NumberTheory.JointDickman.Amplification.FirstFormDiagonal
+import NumberTheory.JointDickman.Amplification.ArithmeticProfilePreservation
 
 namespace OAI
 

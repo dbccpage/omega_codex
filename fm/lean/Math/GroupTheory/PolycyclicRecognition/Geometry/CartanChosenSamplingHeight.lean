@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanPublishedBoundedHeight
-import group_theory.polycyclic_recognition.geometry.CartanFixedSamplingGeometry
-import group_theory.polycyclic_recognition.algebra.NilpotentBasisWordChoices
-import group_theory.polycyclic_recognition.geometry.CartanSamplingNonzero
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPublishedBoundedHeight
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFixedSamplingGeometry
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentBasisWordChoices
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSamplingNonzero
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.MorphismEqualityLocus
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.GroupDivisionOverBase
-import algebraic_geometry.abelian_scheme.frobenius_kernel.TorsionBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Multiplication
-import algebraic_geometry.abelian_scheme.torsion_quotient.Etale
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.MorphismEqualityLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.GroupDivisionOverBase
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.TorsionBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Multiplication
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Etale
 
 /-! # Group Division Locus -/
 

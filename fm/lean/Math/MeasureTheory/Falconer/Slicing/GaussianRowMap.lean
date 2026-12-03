@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianPointBand
-import measure_theory.falconer.slicing.GaussianCloseMass
+import MeasureTheory.Falconer.Slicing.GaussianPointBand
+import MeasureTheory.Falconer.Slicing.GaussianCloseMass
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 namespace OAI

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkGatherExterior
-import computability.vpvnp.PairShrinkResidentMemory
-import computability.vpvnp.PairShrinkVertexImage
+import Computability.VPVNP.PairShrinkGatherExterior
+import Computability.VPVNP.PairShrinkResidentMemory
+import Computability.VPVNP.PairShrinkVertexImage
 
 /-!
 # Exterior scratch of a scheduled shrinking job

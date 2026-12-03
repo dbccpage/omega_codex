@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMFamilyGeometry
-import computability.near_square_root.InterchangeROMOuterCompile
-import computability.near_square_root.InterchangeROMRepairPhysicalSelected
+import Computability.NearSquareRoot.InterchangeROMFamilyGeometry
+import Computability.NearSquareRoot.InterchangeROMOuterCompile
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSelected
 
 /-! # Binding the three physical center operations to the selected template -/
 

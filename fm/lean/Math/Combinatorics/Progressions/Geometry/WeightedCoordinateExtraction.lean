@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Module.Submodule.Map
-import combinatorics.progressions.estimates.ReindexedDerivativePoints
-import combinatorics.progressions.lattices.FirstCoefficientLatticeCoordinates
-import combinatorics.progressions.lattices.UniformDerivativeLatticeExtraction
+import Combinatorics.Progressions.Estimates.ReindexedDerivativePoints
+import Combinatorics.Progressions.Lattices.FirstCoefficientLatticeCoordinates
+import Combinatorics.Progressions.Lattices.UniformDerivativeLatticeExtraction
 
 namespace OAI
 

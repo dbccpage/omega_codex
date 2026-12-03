@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CoulombTestCharge
+import Analysis.CoulombIonization.Variational.CoulombTestCharge
 
 namespace OAI
 

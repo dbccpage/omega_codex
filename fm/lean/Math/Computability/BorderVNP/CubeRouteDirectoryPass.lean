@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeRouteDataFields
-import computability.border_vnp.CubeTeamOwnedPublicPrefix
-import computability.border_vnp.CubeISALocalRowGroupLayout
-import computability.border_vnp.CubeRouteScheduledWriters
+import Computability.BorderVNP.CubeRouteDataFields
+import Computability.BorderVNP.CubeTeamOwnedPublicPrefix
+import Computability.BorderVNP.CubeISALocalRowGroupLayout
+import Computability.BorderVNP.CubeRouteScheduledWriters
 
 /-! # Native assignment of each receiving cell followed by the complete label-pair directory -/
 

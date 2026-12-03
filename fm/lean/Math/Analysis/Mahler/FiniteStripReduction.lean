@@ -1,5 +1,5 @@
-import analysis.mahler.StripVolume
-import analysis.mahler.PlanarErrorRate
+import Analysis.Mahler.StripVolume
+import Analysis.Mahler.PlanarErrorRate
 import Mathlib.Data.Nat.Factorial.Basic
 
 namespace OAI

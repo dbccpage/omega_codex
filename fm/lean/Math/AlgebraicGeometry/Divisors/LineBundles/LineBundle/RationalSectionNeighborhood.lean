@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.RationalUnitNeighborhood
-import algebraic_geometry.divisors.line_bundles.line_bundle.MovedSectionNeighborhood
-import algebraic_geometry.divisors.line_bundles.line_bundle.LocalUnitTrivialization
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.RationalUnitNeighborhood
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.MovedSectionNeighborhood
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.LocalUnitTrivialization
 
 /-! # Rational Section Neighborhood -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.PlaneProjectionModule
-import algebraic_geometry.seshadri.cohomology.ToricPresentation
+import AlgebraicGeometry.Seshadri.Sheaves.PlaneProjectionModule
+import AlgebraicGeometry.Seshadri.Cohomology.ToricPresentation
 
 namespace OAI
 

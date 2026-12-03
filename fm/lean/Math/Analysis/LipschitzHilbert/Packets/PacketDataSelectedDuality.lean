@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceSelectedDuality
-import analysis.lipschitz_hilbert.packets.PacketDataSelectedGram
+import Analysis.LipschitzHilbert.Trees.SourceSelectedDuality
+import Analysis.LipschitzHilbert.Packets.PacketDataSelectedGram
 
 namespace OAI
 

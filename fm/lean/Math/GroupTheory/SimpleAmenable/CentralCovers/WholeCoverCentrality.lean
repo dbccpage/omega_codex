@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.FiniteSlotRefinement
-import group_theory.simple_amenable.central_covers.PrimitiveCentralLaws
-import group_theory.simple_amenable.random_fields.RecoveredConstantCovariance
-import group_theory.simple_amenable.configurations.SlotInputGeneration
+import GroupTheory.SimpleAmenable.CentralCovers.FiniteSlotRefinement
+import GroupTheory.SimpleAmenable.CentralCovers.PrimitiveCentralLaws
+import GroupTheory.SimpleAmenable.RandomFields.RecoveredConstantCovariance
+import GroupTheory.SimpleAmenable.Configurations.SlotInputGeneration
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngleBumpScaling
+import MeasureTheory.Falconer.Angular.AngleBumpScaling
 import Mathlib.Analysis.Calculus.Deriv.Support
 
 namespace OAI

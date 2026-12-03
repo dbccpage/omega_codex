@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalRolePairFields
-import hierarchy.DescentTerminalActorRepack
-import hierarchy.DescentTerminalPopulationIssue
+import Hierarchy.DescentTerminalRolePairFields
+import Hierarchy.DescentTerminalActorRepack
+import Hierarchy.DescentTerminalPopulationIssue
 
 namespace OAI
 /-! # Retain physical actor presence and paid node population across the two scalar-book scans -/

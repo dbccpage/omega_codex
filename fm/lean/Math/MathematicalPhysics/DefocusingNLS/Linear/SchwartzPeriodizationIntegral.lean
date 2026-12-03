@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzPeriodizationFunction
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzPeriodizationFunction
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 

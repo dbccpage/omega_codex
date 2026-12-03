@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.ProjectiveComponentCycles
-import algebraic_geometry.cycle_class.geometric.SupportFiniteType
+import AlgebraicGeometry.CycleClass.Geometric.ProjectiveComponentCycles
+import AlgebraicGeometry.CycleClass.Geometric.SupportFiniteType
 import Mathlib.AlgebraicGeometry.OrderOfVanishing
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Category.ModuleCat.Projective

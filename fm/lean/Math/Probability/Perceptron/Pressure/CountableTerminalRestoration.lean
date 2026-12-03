@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.pressure.TerminalRestorationLaw
-import probability.perceptron.variational.TripleRootRegroup
+import Probability.Perceptron.Pressure.TerminalRestorationLaw
+import Probability.Perceptron.Variational.TripleRootRegroup
 
 namespace OAI
 

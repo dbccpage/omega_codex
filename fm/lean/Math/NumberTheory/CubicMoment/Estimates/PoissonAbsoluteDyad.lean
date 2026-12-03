@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PoissonEntryDecay
-import number_theory.cubic_gram.DyadicRecurrence
+import NumberTheory.CubicMoment.Estimates.PoissonEntryDecay
+import NumberTheory.CubicGram.DyadicRecurrence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedTerminalRetainedEmitter
+import Computability.BorderVNP.PackedTerminalRetainedEmitter
 
 /-! # Actual retained-terminal execution, original routing fields, and the compact packet address -/
 

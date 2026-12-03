@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.SectionVolume
+import GroupTheory.PolycyclicRecognition.Analysis.SectionVolume
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.Topology.MetricSpace.ProperSpace
 

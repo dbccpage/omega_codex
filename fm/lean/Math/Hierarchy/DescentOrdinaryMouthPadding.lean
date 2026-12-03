@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryMouthStamp
+import Hierarchy.DescentOrdinaryMouthStamp
 
 namespace OAI
 /-! # Empty and missing rows of the physically returned newborn mouth fields -/

@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedCensusFromSigned
-import hierarchy.DescentStaticWordColumn
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentPackedCensusFromSigned
+import Hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # Broadcast an actual scalar host flag across only the active group lanes -/

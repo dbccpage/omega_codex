@@ -1,6 +1,6 @@
-import hierarchy.DescentParentFilterFused
-import hierarchy.DescentOrdinarySignedRanks
-import hierarchy.DescentOrdinaryRawTests
+import Hierarchy.DescentParentFilterFused
+import Hierarchy.DescentOrdinarySignedRanks
+import Hierarchy.DescentOrdinaryRawTests
 
 namespace OAI
 /-! # Both endpoint tests and the multiplicity of the actual eleven-word old donor -/

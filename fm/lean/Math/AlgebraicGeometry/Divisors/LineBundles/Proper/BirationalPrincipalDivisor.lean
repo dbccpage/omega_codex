@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.BirationalValuationPrincipal
-import algebraic_geometry.divisors.line_bundles.finite.GenericDimension
-import algebraic_geometry.divisors.line_bundles.CodimensionOneDimensionConverse
+import AlgebraicGeometry.Divisors.LineBundles.BirationalValuationPrincipal
+import AlgebraicGeometry.Divisors.LineBundles.Finite.GenericDimension
+import AlgebraicGeometry.Divisors.LineBundles.CodimensionOneDimensionConverse
 
 /-! # Birational Principal Divisor -/
 

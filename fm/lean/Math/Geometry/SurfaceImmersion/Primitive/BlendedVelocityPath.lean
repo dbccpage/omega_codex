@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.VelocityAngleInterpolation
-import geometry.surface_immersion.whitney.ArcDensityLocal
+import Geometry.SurfaceImmersion.Primitive.VelocityAngleInterpolation
+import Geometry.SurfaceImmersion.Whitney.ArcDensityLocal
 
 namespace OAI
 

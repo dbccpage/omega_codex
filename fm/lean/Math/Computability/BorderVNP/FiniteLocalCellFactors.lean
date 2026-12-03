@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteLocalCell
+import Computability.BorderVNP.FiniteLocalCell
 
 /-! # The actual finite-field sparse entries of a local cell component -/
 

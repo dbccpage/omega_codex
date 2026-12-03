@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointsBlockPointsTransport
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ActiveBlock
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Action
-import algebraic_geometry.picard.homomorphisms.FrobeniusPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointsBlockPointsTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ActiveBlock
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Action
+import AlgebraicGeometry.Picard.Homomorphisms.FrobeniusPoints
 
 /-! # CM Points Transport -/
 

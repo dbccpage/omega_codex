@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.IndependentRecenterMap
+import Probability.Ballisticity.Estimates.IndependentRecenterMap
 
 namespace OAI
 

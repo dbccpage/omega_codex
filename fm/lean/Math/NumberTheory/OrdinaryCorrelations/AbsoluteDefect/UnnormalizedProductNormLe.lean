@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.CoefficientHom
-import number_theory.ordinary_correlations.absolute_defect.RealPowerHom
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CoefficientHom
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.RealPowerHom
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentCanonicalFrontSources
-import hierarchy.DescentPreparedSenderPrior
-import hierarchy.DescentResetPeerRootPages
-import hierarchy.DescentResetActorDirectoryCode
+import Hierarchy.DescentCanonicalFrontSources
+import Hierarchy.DescentPreparedSenderPrior
+import Hierarchy.DescentResetPeerRootPages
+import Hierarchy.DescentResetActorDirectoryCode
 
 namespace OAI
 /-! # Original physical operands of the dated peer, contact and stem scans -/

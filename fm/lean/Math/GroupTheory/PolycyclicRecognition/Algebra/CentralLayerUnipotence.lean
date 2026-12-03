@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.UpperCentralLayerMap
+import GroupTheory.PolycyclicRecognition.Algebra.UpperCentralLayerMap
 
 namespace OAI
 

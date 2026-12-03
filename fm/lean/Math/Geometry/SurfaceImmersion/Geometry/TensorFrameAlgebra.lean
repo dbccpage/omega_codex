@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.TensorOperatorFrame
-import geometry.surface_immersion.primitive.PrimitiveOperatorConjugation
-import geometry.surface_immersion.correction.TensorSmoothingSymmetry
+import Geometry.SurfaceImmersion.Geometry.TensorOperatorFrame
+import Geometry.SurfaceImmersion.Primitive.PrimitiveOperatorConjugation
+import Geometry.SurfaceImmersion.Correction.TensorSmoothingSymmetry
 
 namespace OAI
 

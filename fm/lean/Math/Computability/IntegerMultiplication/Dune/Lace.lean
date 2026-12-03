@@ -1,5 +1,5 @@
-import computability.integer_multiplication.dune.Channel
-import computability.integer_multiplication.atoll.Opera
+import Computability.IntegerMultiplication.Dune.Channel
+import Computability.IntegerMultiplication.Atoll.Opera
 
 namespace OAI
 namespace Computability

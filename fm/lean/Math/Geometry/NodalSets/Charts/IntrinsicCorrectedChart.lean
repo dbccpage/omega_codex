@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.PositiveSphereCorrection
-import geometry.nodal_sets.elliptic.RoundPerturbationFlux
+import Geometry.NodalSets.Coefficients.PositiveSphereCorrection
+import Geometry.NodalSets.Elliptic.RoundPerturbationFlux
 
 namespace OAI
 

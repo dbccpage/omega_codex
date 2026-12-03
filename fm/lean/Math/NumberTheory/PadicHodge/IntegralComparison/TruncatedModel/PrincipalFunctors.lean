@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalSections
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalSections
 
 /-! # Principal Functors -/
 

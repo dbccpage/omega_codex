@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldHeightRegularization
+import Probability.InvariantIsing.Fields.FieldHeightRegularization
 
 namespace OAI
 

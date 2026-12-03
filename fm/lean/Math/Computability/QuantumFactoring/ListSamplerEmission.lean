@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.NetworkSequenceEmission
-import computability.quantum_factoring.BitStackPowers
+import Computability.QuantumFactoring.NetworkSequenceEmission
+import Computability.QuantumFactoring.BitStackPowers
 
 namespace OAI
 

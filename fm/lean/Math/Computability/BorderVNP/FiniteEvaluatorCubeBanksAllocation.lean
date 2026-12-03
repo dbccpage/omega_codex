@@ -1,8 +1,8 @@
-import computability.border_vnp.FiniteEvaluatorCubeTripleFold
-import computability.border_vnp.FiniteEvaluatorCubeDeck
-import computability.border_vnp.CubeTeamOwnedArenaFacts
-import computability.border_vnp.RoutingISATypedTaskWindows
-import computability.border_vnp.DiagonalTallyReportAllocation
+import Computability.BorderVNP.FiniteEvaluatorCubeTripleFold
+import Computability.BorderVNP.FiniteEvaluatorCubeDeck
+import Computability.BorderVNP.CubeTeamOwnedArenaFacts
+import Computability.BorderVNP.RoutingISATypedTaskWindows
+import Computability.BorderVNP.DiagonalTallyReportAllocation
 
 /-! # Joint physical allocation for the finite-field cube lookup
 

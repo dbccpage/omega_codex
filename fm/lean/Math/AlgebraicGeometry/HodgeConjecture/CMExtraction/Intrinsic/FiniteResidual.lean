@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.LocalSymplectic
-import algebraic_geometry.hodge_conjecture.cm_extraction.BlockFamilyLift
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.Sl
-import representation_theory.hecke.radial_dilation.FinitePadicCommutation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.LocalSymplectic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.BlockFamilyLift
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.Sl
+import RepresentationTheory.Hecke.RadialDilation.FinitePadicCommutation
 
 /-! # Finite Residual -/
 

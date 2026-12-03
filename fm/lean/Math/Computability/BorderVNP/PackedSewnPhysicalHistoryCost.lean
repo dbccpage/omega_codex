@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSewnPhysicalOperandCost
-import computability.border_vnp.PackedSewnTerminalHistory
-import computability.border_vnp.PackedSewnRecordCost
+import Computability.BorderVNP.PackedSewnPhysicalOperandCost
+import Computability.BorderVNP.PackedSewnTerminalHistory
+import Computability.BorderVNP.PackedSewnRecordCost
 
 /-! # Charged chronological source of the signed terminal emitter -/
 

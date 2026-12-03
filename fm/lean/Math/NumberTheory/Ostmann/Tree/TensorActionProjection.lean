@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.IndependentMajorants
-import number_theory.ostmann.tree.TensorProjection
+import NumberTheory.Ostmann.Tree.IndependentMajorants
+import NumberTheory.Ostmann.Tree.TensorProjection
 
 namespace OAI
 

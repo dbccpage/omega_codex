@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.CohenColumnRealValue
+import Computability.DegreeRigidity.CohenForcing.CohenColumnRealValue
 
 namespace OAI
 

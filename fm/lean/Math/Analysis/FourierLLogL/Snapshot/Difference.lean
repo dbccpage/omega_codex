@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.snapshot.Display
+import Analysis.FourierLLogL.Snapshot.Display
 /-! # An unnormalized divergence paying for changes of portrait -/
 
 open Function Set Filter

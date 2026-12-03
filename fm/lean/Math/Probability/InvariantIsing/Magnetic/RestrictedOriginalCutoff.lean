@@ -1,8 +1,8 @@
-import probability.invariant_ising.magnetic.RestrictedCutoffMap
-import probability.invariant_ising.magnetic.RestrictedRotationProbability
-import probability.invariant_ising.cavity.CavityCutoffZero
-import probability.invariant_ising.cavity.CavityOriginalFactor
-import probability.invariant_ising.cavity.CavityDisorderTestComparison
+import Probability.InvariantIsing.Magnetic.RestrictedCutoffMap
+import Probability.InvariantIsing.Magnetic.RestrictedRotationProbability
+import Probability.InvariantIsing.Cavity.CavityCutoffZero
+import Probability.InvariantIsing.Cavity.CavityOriginalFactor
+import Probability.InvariantIsing.Cavity.CavityDisorderTestComparison
 
 namespace OAI
 

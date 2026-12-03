@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoefficientIntrinsicArithmetic
-import algebraic_geometry.hodge_conjecture.theta_cycle.QuadraticMultiplicityBasis
-import algebraic_geometry.hodge_conjecture.theta_cycle.PeriodTotal
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicComparison
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoefficientIntrinsicArithmetic
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.QuadraticMultiplicityBasis
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PeriodTotal
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicComparison
 
 /-! # Concrete Approximation Intrinsic Arithmetic -/
 

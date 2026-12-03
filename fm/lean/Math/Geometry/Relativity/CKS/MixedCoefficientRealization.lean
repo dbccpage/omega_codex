@@ -1,4 +1,4 @@
-import geometry.relativity.cks.MixedMassFields
+import Geometry.Relativity.CKS.MixedMassFields
 
 namespace OAI
 

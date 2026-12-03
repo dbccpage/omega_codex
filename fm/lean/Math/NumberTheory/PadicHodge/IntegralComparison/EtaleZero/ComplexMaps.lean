@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.etale_zero.DeRham
-import number_theory.padic_hodge.integral_comparison.zero_level.DeRhamMaps
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.DeRham
+import NumberTheory.PadicHodge.IntegralComparison.ZeroLevel.DeRhamMaps
 
 /-! # Complex Maps -/
 

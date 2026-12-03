@@ -1,5 +1,5 @@
-import computability.integer_multiplication.halo.Prism
-import computability.integer_multiplication.grid.Comp
+import Computability.IntegerMultiplication.Halo.Prism
+import Computability.IntegerMultiplication.Grid.Comp
 
 namespace OAI
 namespace Computability

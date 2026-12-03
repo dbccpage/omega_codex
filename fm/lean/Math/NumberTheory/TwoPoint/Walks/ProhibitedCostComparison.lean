@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.ProhibitedWordCircuit
-import number_theory.two_point.bounds.PositivePrimeCostComparison
-import number_theory.two_point.bounds.PrimeDegreeCircuit
+import NumberTheory.TwoPoint.Walks.ProhibitedWordCircuit
+import NumberTheory.TwoPoint.Bounds.PositivePrimeCostComparison
+import NumberTheory.TwoPoint.Bounds.PrimeDegreeCircuit
 
 namespace OAI
 

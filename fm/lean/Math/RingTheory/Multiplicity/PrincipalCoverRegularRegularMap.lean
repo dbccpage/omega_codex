@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.AlternatingCechPost
+import RingTheory.Multiplicity.AlternatingCechPost
 
 namespace OAI
 

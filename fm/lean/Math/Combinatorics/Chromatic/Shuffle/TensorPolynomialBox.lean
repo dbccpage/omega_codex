@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.DegreeIdeals
-import combinatorics.chromatic.shuffle.TensorFiltration
+import Combinatorics.Chromatic.Shuffle.DegreeIdeals
+import Combinatorics.Chromatic.Shuffle.TensorFiltration
 
 namespace OAI
 

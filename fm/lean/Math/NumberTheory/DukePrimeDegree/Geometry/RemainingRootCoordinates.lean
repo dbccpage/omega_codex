@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.LexicographicRootWeights
-import number_theory.duke_prime_degree.geometry.UpperRootGlobalCoordinates
+import NumberTheory.DukePrimeDegree.Geometry.LexicographicRootWeights
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootGlobalCoordinates
 
 namespace OAI
 

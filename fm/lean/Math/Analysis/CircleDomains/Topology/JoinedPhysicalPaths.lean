@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.JoinedPaths
-import analysis.circle_domains.modulus.CountablePhysicalCost
+import Analysis.CircleDomains.Topology.JoinedPaths
+import Analysis.CircleDomains.Modulus.CountablePhysicalCost
 
 namespace OAI
 

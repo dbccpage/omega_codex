@@ -1,4 +1,4 @@
-import computability.fourier_circuit.SignedPrice
+import Computability.FourierCircuit.SignedPrice
 
 namespace OAI
 

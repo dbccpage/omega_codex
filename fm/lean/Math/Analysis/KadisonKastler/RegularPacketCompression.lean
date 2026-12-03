@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RegularLocalizationNormal
-import analysis.kadison_kastler.CanonicalMatrixCorner
-import analysis.kadison_kastler.InflatedConjugacy
+import Analysis.KadisonKastler.RegularLocalizationNormal
+import Analysis.KadisonKastler.CanonicalMatrixCorner
+import Analysis.KadisonKastler.InflatedConjugacy
 
 namespace OAI
 

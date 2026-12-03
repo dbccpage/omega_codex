@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.selection.LineOccupancyConcentration
+import Combinatorics.BalancedRyser.Selection.LineOccupancyConcentration
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.sle.gauge.SerpentineParameters
-import probability.sle.gauge.SerpentineUpperHalfPlane
-import probability.sle.gauge.SerpentineRetainedStrips
+import Probability.SLE.Gauge.SerpentineParameters
+import Probability.SLE.Gauge.SerpentineUpperHalfPlane
+import Probability.SLE.Gauge.SerpentineRetainedStrips
 
 namespace OAI
 

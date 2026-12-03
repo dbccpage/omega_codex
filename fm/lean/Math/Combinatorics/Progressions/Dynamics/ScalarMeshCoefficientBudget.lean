@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.IndexedComparableScalarGeometryData
+import Combinatorics.Progressions.Estimates.IndexedComparableScalarGeometryData
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.RefreshGraphWork
-import three_flat.diagonal.RefreshFormulaWork
-import three_flat.diagonal.RefreshKernelRecords
+import ThreeFlat.Diagonal.RefreshGraphWork
+import ThreeFlat.Diagonal.RefreshFormulaWork
+import ThreeFlat.Diagonal.RefreshKernelRecords
 
 namespace OAI
 /-! # A fixed static instruction bound for the nine native refresh passes -/

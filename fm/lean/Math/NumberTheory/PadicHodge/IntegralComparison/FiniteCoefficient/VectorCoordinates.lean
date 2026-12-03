@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.finite_coefficient.QuotientAction
-import number_theory.padic_hodge.integral_comparison.finite_coefficient.RestrictionNormalization
-import number_theory.padic_hodge.integral_comparison.koszul.CoefficientPointFraction
-import number_theory.padic_hodge.integral_comparison.principal.OrientedResidue
-import number_theory.padic_hodge.integral_comparison.affine.IntrinsicCoefficientHom
+import NumberTheory.PadicHodge.IntegralComparison.FiniteCoefficient.QuotientAction
+import NumberTheory.PadicHodge.IntegralComparison.FiniteCoefficient.RestrictionNormalization
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.CoefficientPointFraction
+import NumberTheory.PadicHodge.IntegralComparison.Principal.OrientedResidue
+import NumberTheory.PadicHodge.IntegralComparison.Affine.IntrinsicCoefficientHom
 
 /-! # Vector Coordinates -/
 

@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationReaderWork
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationReaderWork
 
 namespace OAI
 

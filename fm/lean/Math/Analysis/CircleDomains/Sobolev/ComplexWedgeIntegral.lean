@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ComplexCovectorWedge
-import analysis.circle_domains.selection.ParallelLineIntegration
+import Analysis.CircleDomains.Sobolev.ComplexCovectorWedge
+import Analysis.CircleDomains.Selection.ParallelLineIntegration
 
 namespace OAI
 

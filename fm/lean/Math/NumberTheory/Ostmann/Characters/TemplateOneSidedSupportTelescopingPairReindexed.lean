@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedSupportTransportEstimateReindexed
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSupportTransportEstimateReindexed
 
 namespace OAI
 

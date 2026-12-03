@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.energy.BandMonotonicity
-import number_theory.dirichlet_l.energy.ReferenceLowBands
-import number_theory.dirichlet_l.energy.PositiveHighSourceBound
-import number_theory.dirichlet_l.energy.ZeroGrowth
+import NumberTheory.DirichletL.Energy.BandMonotonicity
+import NumberTheory.DirichletL.Energy.ReferenceLowBands
+import NumberTheory.DirichletL.Energy.PositiveHighSourceBound
+import NumberTheory.DirichletL.Energy.ZeroGrowth
 
 namespace OAI
 

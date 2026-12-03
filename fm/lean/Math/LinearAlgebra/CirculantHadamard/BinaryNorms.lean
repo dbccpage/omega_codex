@@ -1,7 +1,7 @@
-import linear_algebra.circulant_hadamard.CyclicRing
-import linear_algebra.circulant_hadamard.BinaryBlocks
-import linear_algebra.circulant_hadamard.BinaryCoefficients
-import linear_algebra.circulant_hadamard.CyclotomicRings
+import LinearAlgebra.CirculantHadamard.CyclicRing
+import LinearAlgebra.CirculantHadamard.BinaryBlocks
+import LinearAlgebra.CirculantHadamard.BinaryCoefficients
+import LinearAlgebra.CirculantHadamard.CyclotomicRings
 import Mathlib.Algebra.MonoidAlgebra.Basic
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring

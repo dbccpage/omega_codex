@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredResetSum
-import hierarchy.DescentResetMetadataChargeBits
-import hierarchy.DescentResetReceiverDensity
-import hierarchy.DescentResetReceiptControls
+import Hierarchy.DescentRegisteredResetSum
+import Hierarchy.DescentResetMetadataChargeBits
+import Hierarchy.DescentResetReceiverDensity
+import Hierarchy.DescentResetReceiptControls
 
 namespace OAI
 /-! # The arity and occupancy checkpoint on the selected chronological reset -/

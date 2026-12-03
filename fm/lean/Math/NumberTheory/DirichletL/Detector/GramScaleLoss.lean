@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GramInfiniteEstimate
+import NumberTheory.DirichletL.Detector.GramInfiniteEstimate
 
 namespace OAI
 

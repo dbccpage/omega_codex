@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMHistogram
-import hierarchy.ProtocolRAMStripTableTypes
-import hierarchy.ProtocolRAMFailureWords
+import Hierarchy.ProtocolRAMHistogram
+import Hierarchy.ProtocolRAMStripTableTypes
+import Hierarchy.ProtocolRAMFailureWords
 
 namespace OAI
 /-! # The native failure bank, threshold and price lookup of the strip test -/

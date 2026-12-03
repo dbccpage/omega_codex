@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.ComplexGaussianFourier
+import RepresentationTheory.Weil.UnitarySplitting.ComplexGaussianFourier
 
 /-! # Gaussian Regularization Transport -/
 

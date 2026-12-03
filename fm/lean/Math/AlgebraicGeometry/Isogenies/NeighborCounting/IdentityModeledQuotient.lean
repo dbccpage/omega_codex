@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ModeledQuotient
-import algebraic_geometry.isogenies.neighbor_counting.kernel.KernelIsoTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.BaseChangeCoherence
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ModeledQuotient
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.KernelIsoTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.BaseChangeCoherence
 
 /-! # Identity Modeled Quotient -/
 

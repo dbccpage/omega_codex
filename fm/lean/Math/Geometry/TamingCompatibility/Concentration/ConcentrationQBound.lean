@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.concentration.ConcentrationTest
-import geometry.taming_compatibility.differential_forms.PhysicalSchur
+import Geometry.TamingCompatibility.Concentration.ConcentrationTest
+import Geometry.TamingCompatibility.DifferentialForms.PhysicalSchur
 
 namespace OAI
 

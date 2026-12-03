@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CompactCoordinateTest
-import analysis.circle_domains.rigidity.MatchedRealMaskData
+import Analysis.CircleDomains.Topology.CompactCoordinateTest
+import Analysis.CircleDomains.Rigidity.MatchedRealMaskData
 
 namespace OAI
 

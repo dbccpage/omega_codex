@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.ConstantComplexEvaluated
-import number_theory.padic_hodge.geometric_comparison.BifunctorDiagonalApp
+import NumberTheory.PadicHodge.GeometricComparison.ConstantComplexEvaluated
+import NumberTheory.PadicHodge.GeometricComparison.BifunctorDiagonalApp
 
 /-! # Constant Complex Diagonal -/
 

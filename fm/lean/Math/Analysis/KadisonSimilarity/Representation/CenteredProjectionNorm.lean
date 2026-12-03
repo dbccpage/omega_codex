@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.DihedralArcProjection
+import Analysis.KadisonSimilarity.FreeProduct.DihedralArcProjection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingRootReconstruction
-import number_theory.ostmann.construction.TransferOutputSupport
-import number_theory.ostmann.arithmetic.MovingSmallFrequencyUnits
+import NumberTheory.Ostmann.Arithmetic.MovingRootReconstruction
+import NumberTheory.Ostmann.Construction.TransferOutputSupport
+import NumberTheory.Ostmann.Arithmetic.MovingSmallFrequencyUnits
 
 namespace OAI
 

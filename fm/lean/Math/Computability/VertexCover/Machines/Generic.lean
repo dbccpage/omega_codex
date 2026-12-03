@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.machines.Serialization
-import computability.vertex_cover.machines.TableBase
-import computability.vertex_cover.machines.FixedOps
+import Computability.VertexCover.Machines.Serialization
+import Computability.VertexCover.Machines.TableBase
+import Computability.VertexCover.Machines.FixedOps
 
 namespace OAI
 

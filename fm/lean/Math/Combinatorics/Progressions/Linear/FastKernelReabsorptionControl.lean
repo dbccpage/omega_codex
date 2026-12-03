@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ExtractedInitialState
+import Combinatorics.Progressions.Estimates.ExtractedInitialState
 
 namespace OAI
 

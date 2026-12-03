@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.GraphEquiv
+import RepresentationTheory.VertexAlgebra.GraphEquiv
 
 namespace OAI
 

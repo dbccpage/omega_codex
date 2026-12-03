@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.OneHead
+import Combinatorics.VariableWL.OneHead
 
 namespace OAI
 

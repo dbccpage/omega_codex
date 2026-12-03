@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.geometry.GroundPathWeight
-import analysis.hard_sphere.bridges.TorusLocalBridge
-import analysis.hard_sphere.geometry.LocalAE
+import Analysis.HardSphere.Geometry.GroundPathWeight
+import Analysis.HardSphere.Bridges.TorusLocalBridge
+import Analysis.HardSphere.Geometry.LocalAE
 
 namespace OAI
 

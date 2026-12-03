@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleInterpreterSlotLayout
+import Computability.NearSquareRoot.ScheduleInterpreterSlotLayout
 
 /-! # Physical preparation and retraction of both unary slot parameters -/
 

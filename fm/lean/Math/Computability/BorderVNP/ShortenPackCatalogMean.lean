@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPackHeckeLaw
+import Computability.BorderVNP.ShortenPackHeckeLaw
 
 /-!
 # Half-mean coverage from a finite catalog of segment types

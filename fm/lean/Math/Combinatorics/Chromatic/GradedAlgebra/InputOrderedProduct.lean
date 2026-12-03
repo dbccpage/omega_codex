@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.WeightedRay
-import combinatorics.chromatic.graded_algebra.HNSeries
-import combinatorics.chromatic.shuffle.InputOrderedEnergy
+import Combinatorics.Chromatic.Walls.WeightedRay
+import Combinatorics.Chromatic.GradedAlgebra.HNSeries
+import Combinatorics.Chromatic.Shuffle.InputOrderedEnergy
 
 namespace OAI
 

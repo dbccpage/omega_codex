@@ -1,4 +1,4 @@
-import algebra.formula_hitting.Model
+import Algebra.FormulaHitting.Model
 import Mathlib.Data.Finsupp.Basic
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.Finset.Lattice.Fold

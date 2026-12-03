@@ -1,6 +1,6 @@
-import computability.degree_rigidity.representation.CommonIdealSearch
-import computability.degree_rigidity.computability.ArithmeticTables
-import computability.degree_rigidity.cohen_forcing.EncodedForcing
+import Computability.DegreeRigidity.Representation.CommonIdealSearch
+import Computability.DegreeRigidity.Computability.ArithmeticTables
+import Computability.DegreeRigidity.CohenForcing.EncodedForcing
 
 namespace OAI
 

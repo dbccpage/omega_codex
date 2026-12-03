@@ -1,5 +1,5 @@
-import linear_algebra.symplectic.BigCell
-import representation_theory.theta.PoissonAutomorphyNormalizationData
+import LinearAlgebra.Symplectic.BigCell
+import RepresentationTheory.Theta.PoissonAutomorphyNormalizationData
 
 /-! # Generators -/
 

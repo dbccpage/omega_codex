@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.Formulas
-import algebraic_topology.de_rham.comparison.LocallyConstantSheaf
-import algebraic_topology.de_rham.comparison.SingularPresheaf
+import AlgebraicTopology.Cohomology.Singular.Formulas
+import AlgebraicTopology.DeRham.Comparison.LocallyConstantSheaf
+import AlgebraicTopology.DeRham.Comparison.SingularPresheaf
 import Mathlib.Topology.Homotopy.TopCat.ZerothHomotopy
 import Mathlib.Topology.Connected.LocallyPathConnected
 import Mathlib.Topology.Sheaves.Abelian

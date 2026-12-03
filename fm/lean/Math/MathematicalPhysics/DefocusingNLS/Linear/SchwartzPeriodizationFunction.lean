@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzPeriodization
-import mathematical_physics.defocusing_nls.linear.TorusDerivatives
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzPeriodization
+import MathematicalPhysics.DefocusingNLS.Linear.TorusDerivatives
 import Mathlib.Analysis.Fourier.AddCircleMulti
 
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.excision.ExcisionUpperCut
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Excision.ExcisionUpperCut
 
 namespace OAI
 

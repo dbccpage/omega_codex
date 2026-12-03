@@ -1,4 +1,4 @@
-import analysis.free_entropy.NoiseTensor
+import Analysis.FreeEntropy.NoiseTensor
 
 namespace OAI
 

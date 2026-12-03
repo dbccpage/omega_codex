@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.DualPointLifts
-import representation_theory.theta.geometric.DescendedInfinitesimalComparison
+import AlgebraicGeometry.Picard.ThetaConstruction.DualPointLifts
+import RepresentationTheory.Theta.Geometric.DescendedInfinitesimalComparison
 
 /-! # Infinitesimal Lift -/
 

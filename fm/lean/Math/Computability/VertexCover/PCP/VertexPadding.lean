@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.PortTables
-import computability.vertex_cover.pcp.ExpanderFamily
+import Computability.VertexCover.PCP.PortTables
+import Computability.VertexCover.PCP.ExpanderFamily
 
 namespace OAI
 

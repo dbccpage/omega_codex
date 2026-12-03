@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.quantization.BinPartition
-import probability.sk_ratio.quantization.IntervalBins
+import Probability.SKRatio.Quantization.BinPartition
+import Probability.SKRatio.Quantization.IntervalBins
 
 namespace OAI
 

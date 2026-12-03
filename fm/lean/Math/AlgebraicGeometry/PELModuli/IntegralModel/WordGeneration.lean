@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.WordBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.WordBaseChange
 
 /-! # Word Generation -/
 

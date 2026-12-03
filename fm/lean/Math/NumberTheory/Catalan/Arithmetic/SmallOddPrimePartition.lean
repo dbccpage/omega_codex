@@ -2,10 +2,10 @@ import Mathlib.Algebra.Order.Floor.Semiring
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Order.Interval.Finset.Nat
-import number_theory.catalan.arithmetic.OddPrimeLoss
-import number_theory.catalan.arithmetic.OddPrimePairedColumnIntegrality
-import number_theory.catalan.determinants.OddPhysicalMinorCounts
-import number_theory.catalan.polynomial.RationalProductFormula
+import NumberTheory.Catalan.Arithmetic.OddPrimeLoss
+import NumberTheory.Catalan.Arithmetic.OddPrimePairedColumnIntegrality
+import NumberTheory.Catalan.Determinants.OddPhysicalMinorCounts
+import NumberTheory.Catalan.Polynomial.RationalProductFormula
 
 namespace OAI
 

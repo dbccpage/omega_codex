@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternDiagonalMaskedPriors
-import number_theory.ostmann.arithmetic.MovingTemplateDiagonalRate
-import number_theory.ostmann.arithmetic.MovingPatternEnumeration
+import NumberTheory.Ostmann.Arithmetic.MovingPatternDiagonalMaskedPriors
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateDiagonalRate
+import NumberTheory.Ostmann.Arithmetic.MovingPatternEnumeration
 
 namespace OAI
 

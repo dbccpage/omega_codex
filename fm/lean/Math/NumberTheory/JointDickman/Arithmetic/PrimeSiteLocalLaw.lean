@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeSiteBridge
-import number_theory.joint_dickman.arithmetic.PrimeProductResidueLaw
+import NumberTheory.JointDickman.Arithmetic.PrimeSiteBridge
+import NumberTheory.JointDickman.Arithmetic.PrimeProductResidueLaw
 
 namespace OAI
 

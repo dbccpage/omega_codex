@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledEffectiveSelection
-import computability.near_square_root.CRTControlledCross
+import Computability.NearSquareRoot.CRTControlledEffectiveSelection
+import Computability.NearSquareRoot.CRTControlledCross
 
 /-! # The occupied residue of a cross-chunk XOR as a command template -/
 

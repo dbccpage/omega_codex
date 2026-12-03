@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CountingCoefficientRegularity
-import number_theory.joint_dickman.counting.TermCoefficientBound
+import NumberTheory.JointDickman.Counting.CountingCoefficientRegularity
+import NumberTheory.JointDickman.Counting.TermCoefficientBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.integral_fillings.charts.Differentiability
-import geometry.integral_fillings.differentiation.HilbertCharts
+import Geometry.IntegralFillings.Charts.Differentiability
+import Geometry.IntegralFillings.Differentiation.HilbertCharts
 
 namespace OAI
 

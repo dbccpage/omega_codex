@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISASignedPhysicalRoomParameters
+import Computability.BorderVNP.RoutingISASignedPhysicalRoomParameters
 
 /-! # Uniform polynomial size of the chosen signed report and task windows -/
 

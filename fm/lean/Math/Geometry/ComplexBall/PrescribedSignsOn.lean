@@ -1,6 +1,6 @@
-import geometry.complex_ball.NormalizationAdapter
-import geometry.complex_ball.DualTransport
-import geometry.complex_ball.PrescribedSignsTransportHolomorphic
+import Geometry.ComplexBall.NormalizationAdapter
+import Geometry.ComplexBall.DualTransport
+import Geometry.ComplexBall.PrescribedSignsTransportHolomorphic
 
 /-! # Prescribed Signs On -/
 

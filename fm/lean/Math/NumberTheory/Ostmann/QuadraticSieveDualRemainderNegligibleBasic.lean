@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveDualCorrelationsPairError
-import number_theory.ostmann.QuadraticSieveDualWindows
+import NumberTheory.Ostmann.QuadraticSieveDualCorrelationsPairError
+import NumberTheory.Ostmann.QuadraticSieveDualWindows
 
 namespace OAI
 

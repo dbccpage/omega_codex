@@ -1,10 +1,10 @@
-import hierarchy.DescentPrivateMaskShape
-import hierarchy.DescentNativeBankLookup
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentResetStemProjectExpr
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentResetLocalRoster
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentPrivateMaskShape
+import Hierarchy.DescentNativeBankLookup
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentResetStemProjectExpr
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentResetLocalRoster
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # Extracting the original private width and both endpoint shapes in the successor pitch -/

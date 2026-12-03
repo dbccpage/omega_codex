@@ -1,6 +1,6 @@
-import hierarchy.DiscrepancyPaddedCap
-import hierarchy.ProtocolRAMCalendarChargePages
-import hierarchy.TaggedWireCausalTape
+import Hierarchy.DiscrepancyPaddedCap
+import Hierarchy.ProtocolRAMCalendarChargePages
+import Hierarchy.TaggedWireCausalTape
 
 namespace OAI
 /-! # Alphabet bounds on every physical packet word, including every padded address -/

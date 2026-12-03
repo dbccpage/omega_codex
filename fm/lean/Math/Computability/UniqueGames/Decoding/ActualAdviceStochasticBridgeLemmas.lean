@@ -1,11 +1,11 @@
-import computability.unique_games.decoding.ActualAdviceBridgeLemmas
-import computability.unique_games.decoding.AdviceImageLaw
-import computability.unique_games.decoding.PaddedLaw
-import computability.unique_games.decoding.StochasticBound
-import computability.unique_games.decoding.TableKeysLemmas
-import computability.unique_games.foundations.MixtureLemmas
-import computability.unique_games.soundness.RawTargetLawLemmas
-import computability.unique_games.soundness.SubsetIntersectionLemmas
+import Computability.UniqueGames.Decoding.ActualAdviceBridgeLemmas
+import Computability.UniqueGames.Decoding.AdviceImageLaw
+import Computability.UniqueGames.Decoding.PaddedLaw
+import Computability.UniqueGames.Decoding.StochasticBound
+import Computability.UniqueGames.Decoding.TableKeysLemmas
+import Computability.UniqueGames.Foundations.MixtureLemmas
+import Computability.UniqueGames.Soundness.RawTargetLawLemmas
+import Computability.UniqueGames.Soundness.SubsetIntersectionLemmas
 
 namespace OAI
 

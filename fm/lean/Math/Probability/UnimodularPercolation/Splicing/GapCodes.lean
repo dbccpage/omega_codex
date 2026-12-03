@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.splicing.Geometry
+import Probability.UnimodularPercolation.Splicing.Geometry
 
 namespace OAI
 

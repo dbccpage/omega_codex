@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.replicas.PairGibbsGap
-import probability.sk_barriers.parisi.CDFMinimizer
-import probability.sk_barriers.coverage.FiniteCoverageMixing
+import Probability.SKBarriers.Replicas.PairGibbsGap
+import Probability.SKBarriers.Parisi.CDFMinimizer
+import Probability.SKBarriers.Coverage.FiniteCoverageMixing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lp_dimension.CompoundPoisson
+import Analysis.LpDimension.CompoundPoisson
 
 namespace OAI
 

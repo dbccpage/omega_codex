@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.support.Map
-import algebraic_geometry.cycles.functoriality.FunctionFields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.Map
+import AlgebraicGeometry.Cycles.Functoriality.FunctionFields
 import Mathlib.RingTheory.Norm.Basic
 
 /-! # Fields -/

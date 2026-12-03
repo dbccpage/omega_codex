@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.MetricChainWords
-import group_theory.polycyclic_recognition.analysis.PairSublinear
+import GroupTheory.PolycyclicRecognition.Analysis.MetricChainWords
+import GroupTheory.PolycyclicRecognition.Analysis.PairSublinear
 
 namespace OAI
 

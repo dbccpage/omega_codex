@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.ReopenedFibers
+import NumberTheory.DirichletL.CubicSieve.ReopenedFibers
 
 namespace OAI
 

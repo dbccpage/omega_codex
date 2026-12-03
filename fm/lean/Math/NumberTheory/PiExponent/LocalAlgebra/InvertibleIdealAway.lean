@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.approximation.PushforwardTensor
-import number_theory.pi_exponent.approximation.SectionOpens
-import number_theory.pi_exponent.jets.CompactJetIdeal
-import number_theory.pi_exponent.local_algebra.GlobalInvertibleIdeal
+import NumberTheory.PiExponent.Approximation.PushforwardTensor
+import NumberTheory.PiExponent.Approximation.SectionOpens
+import NumberTheory.PiExponent.Jets.CompactJetIdeal
+import NumberTheory.PiExponent.LocalAlgebra.GlobalInvertibleIdeal
 
 namespace OAI
 

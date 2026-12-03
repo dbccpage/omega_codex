@@ -1,8 +1,8 @@
-import analysis.circle_domains.selection.SmallMeanCoordinateConstruction
-import analysis.circle_domains.rigidity.MaskIndependentMeanLowerBound
-import analysis.circle_domains.rigidity.InnerPeriodMask
-import analysis.circle_domains.topology.InnerCollarCoordinate
-import analysis.circle_domains.selection.MeanCircuitExclusion
+import Analysis.CircleDomains.Selection.SmallMeanCoordinateConstruction
+import Analysis.CircleDomains.Rigidity.MaskIndependentMeanLowerBound
+import Analysis.CircleDomains.Rigidity.InnerPeriodMask
+import Analysis.CircleDomains.Topology.InnerCollarCoordinate
+import Analysis.CircleDomains.Selection.MeanCircuitExclusion
 
 namespace OAI
 

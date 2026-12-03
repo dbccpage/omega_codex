@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.probability.FiniteQueryWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Probability.FiniteQueryWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ModularVectorCoefficientExceptions
+import Combinatorics.Progressions.Estimates.ModularVectorCoefficientExceptions
 
 namespace OAI
 

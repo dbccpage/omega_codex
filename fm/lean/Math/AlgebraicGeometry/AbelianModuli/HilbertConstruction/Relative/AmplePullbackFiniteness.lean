@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.AmplePullbackFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.GeometricFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.Isomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.AmplePullbackFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.GeometricFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.Isomorphisms
 
 /-! # Ample Pullback Finiteness -/
 

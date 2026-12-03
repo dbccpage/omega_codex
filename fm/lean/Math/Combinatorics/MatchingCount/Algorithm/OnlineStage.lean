@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.tapes.TreeSparseStage
-import combinatorics.matching_count.probability.OnlineSampleLaw
+import Combinatorics.MatchingCount.Tapes.TreeSparseStage
+import Combinatorics.MatchingCount.Probability.OnlineSampleLaw
 
 namespace OAI
 

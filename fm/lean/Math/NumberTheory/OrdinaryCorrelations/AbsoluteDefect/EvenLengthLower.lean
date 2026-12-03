@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.PrimeWindow
-import number_theory.ordinary_correlations.absolute_defect.BinQ
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeWindow
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BinQ
 
 namespace OAI
 

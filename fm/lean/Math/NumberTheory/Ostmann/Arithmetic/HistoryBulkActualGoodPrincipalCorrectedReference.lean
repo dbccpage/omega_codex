@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualGoodPrincipalCorrectedReferenceFrame
-import number_theory.ostmann.arithmetic.HistoryDiagonalRemainingRootMatchingActual
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualGoodPrincipalCorrectedReferenceFrame
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalRemainingRootMatchingActual
 
 namespace OAI
 

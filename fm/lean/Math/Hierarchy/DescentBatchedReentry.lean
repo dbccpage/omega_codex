@@ -1,6 +1,6 @@
-import hierarchy.DescentBatchedBank
-import hierarchy.DescentResetWorldHistory
-import hierarchy.DescentResetQuantum
+import Hierarchy.DescentBatchedBank
+import Hierarchy.DescentResetWorldHistory
+import Hierarchy.DescentResetQuantum
 
 namespace OAI
 /-! # The installed reset's unit-width receipt yields its actual powered bit history -/

@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelPassFrequency
+import Computability.NearSquareRoot.KernelPassFrequency
 
 /-! # Local row operations on many independently indexed labels
 The row mixes and finite value tables are gathered and scattered by label.

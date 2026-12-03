@@ -1,4 +1,4 @@
-import analysis.triangular.envelope.KernelBounds
+import Analysis.Triangular.Envelope.KernelBounds
 
 namespace OAI
 

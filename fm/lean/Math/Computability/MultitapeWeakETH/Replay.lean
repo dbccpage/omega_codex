@@ -1,7 +1,7 @@
-import computability.multitape_weak_eth.PhysicalPaths
-import computability.multitape_weak_eth.ReaderEnumeration
-import computability.vpvnp.CompressorExecutionTrace
-import computability.multitape_weak_eth.FrameDecoding
+import Computability.MultitapeWeakETH.PhysicalPaths
+import Computability.MultitapeWeakETH.ReaderEnumeration
+import Computability.VPVNP.CompressorExecutionTrace
+import Computability.MultitapeWeakETH.FrameDecoding
 
 /-! # Deterministic replay of the outer sum from binary branch tapes -/
 

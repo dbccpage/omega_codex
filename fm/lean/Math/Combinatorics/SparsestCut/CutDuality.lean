@@ -1,5 +1,5 @@
-import combinatorics.sparsest_cut.Semimetrics
-import combinatorics.sparsest_cut.FiniteDuality
+import Combinatorics.SparsestCut.Semimetrics
+import Combinatorics.SparsestCut.FiniteDuality
 
 namespace OAI
 

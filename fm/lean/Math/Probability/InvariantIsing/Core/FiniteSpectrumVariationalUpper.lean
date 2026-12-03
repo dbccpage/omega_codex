@@ -1,5 +1,5 @@
-import probability.invariant_ising.core.FiniteSpectrumUpper
-import probability.invariant_ising.core.FiniteVariationalBounds
+import Probability.InvariantIsing.Core.FiniteSpectrumUpper
+import Probability.InvariantIsing.Core.FiniteVariationalBounds
 
 namespace OAI
 

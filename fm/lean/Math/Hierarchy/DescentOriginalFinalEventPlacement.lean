@@ -1,6 +1,6 @@
-import hierarchy.DescentOriginalWordReplay
-import hierarchy.DescentOriginalLastBankPlacement
-import hierarchy.DescentTerminalMaskWordFromReadout
+import Hierarchy.DescentOriginalWordReplay
+import Hierarchy.DescentOriginalLastBankPlacement
+import Hierarchy.DescentTerminalMaskWordFromReadout
 
 namespace OAI
 /-! # The registered final event and the terminal census on the original paid addresses -/

@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.RealSquarePolynomialFactors
+import Combinatorics.Progressions.Polynomial.RealSquarePolynomialFactors
 
 namespace OAI
 

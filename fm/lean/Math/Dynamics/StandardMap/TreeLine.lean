@@ -1,4 +1,4 @@
-import dynamics.standard_map.HalfDecomposition
+import Dynamics.StandardMap.HalfDecomposition
 
 namespace OAI
 

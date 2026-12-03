@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.RationalComplex
-import algebraic_topology.cohomology.singular.EvaluationNaturality
+import AlgebraicTopology.Cohomology.Singular.RationalComplex
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
 
 /-! # Coefficient Restriction -/
 

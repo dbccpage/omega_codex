@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedLayerCircuit
+import Computability.BorderVNP.PackedInheritedLayerCircuit
 
 /-! # Freezing the nine scalar words of an inherited sparse tie
 

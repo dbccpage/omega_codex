@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalControlValues
-import hierarchy.DescentTerminalControlProgram
+import Hierarchy.DescentTerminalControlValues
+import Hierarchy.DescentTerminalControlProgram
 
 namespace OAI
 /-! # The eight primitive-header control banks acquired before computing the row spans -/

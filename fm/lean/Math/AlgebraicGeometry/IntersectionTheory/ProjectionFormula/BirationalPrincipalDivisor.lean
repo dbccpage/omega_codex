@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.BirationalDivisor
-import algebraic_geometry.intersection_theory.projection_formula.divisor.ImageDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BirationalDivisor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.ImageDimension
 
 /-! # Birational Principal Divisor -/
 

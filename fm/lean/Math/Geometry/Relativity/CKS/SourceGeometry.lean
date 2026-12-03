@@ -1,6 +1,6 @@
-import geometry.relativity.cks.ConstraintCanonical
-import geometry.relativity.cks.SourceExteriorDefinitions
-import geometry.relativity.cks.SchwarzschildCKSAlgebra
+import Geometry.Relativity.CKS.ConstraintCanonical
+import Geometry.Relativity.CKS.SourceExteriorDefinitions
+import Geometry.Relativity.CKS.SchwarzschildCKSAlgebra
 
 namespace OAI
 

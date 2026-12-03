@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalBottomReportHost
-import computability.border_vnp.DiagonalNumberedReportUses
-import computability.border_vnp.DiagonalSewnTrackedPowerRead
-import computability.border_vnp.DiagonalEnrichedTape
+import Computability.BorderVNP.DiagonalBottomReportHost
+import Computability.BorderVNP.DiagonalNumberedReportUses
+import Computability.BorderVNP.DiagonalSewnTrackedPowerRead
+import Computability.BorderVNP.DiagonalEnrichedTape
 
 /-! # The actual numbered processor of each reported original power slot -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.SmallControlCalculus
+import GroupTheory.SimpleAmenable.PolygonGeometry.SmallControlCalculus
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverMapForward
-import hierarchy.TraceReceiverFramedRoot
+import Hierarchy.TraceReceiverMapForward
+import Hierarchy.TraceReceiverFramedRoot
 
 namespace OAI
 /-! # Chronological replay from the genuine selected records and physical cache -/

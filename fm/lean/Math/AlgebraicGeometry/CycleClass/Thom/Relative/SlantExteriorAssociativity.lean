@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.relative.CrossAssociateForward
-import algebraic_geometry.cycle_class.thom.relative.CrossSpanning
-import algebraic_geometry.cycle_class.thom.relative.ExteriorCrossDegrees
+import AlgebraicGeometry.CycleClass.Thom.Relative.CrossAssociateForward
+import AlgebraicGeometry.CycleClass.Thom.Relative.CrossSpanning
+import AlgebraicGeometry.CycleClass.Thom.Relative.ExteriorCrossDegrees
 
 /-! # Slant Exterior Associativity -/
 

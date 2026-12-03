@@ -1,5 +1,5 @@
-import computability.border_vnp.CellBranchDispatch
-import computability.border_vnp.CellCompactSize
+import Computability.BorderVNP.CellBranchDispatch
+import Computability.BorderVNP.CellCompactSize
 
 /-! # Length of padded binary address descriptors
 

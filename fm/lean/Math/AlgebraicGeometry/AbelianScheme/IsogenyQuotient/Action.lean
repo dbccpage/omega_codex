@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IsogenyComplement
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.Product
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IsogenyComplement
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.Product
 
 /-! # Action -/
 

@@ -1,4 +1,4 @@
-import computability.depth_three.TapeWord
+import Computability.DepthThree.TapeWord
 
 namespace OAI
 

@@ -2,7 +2,7 @@ import Mathlib.RingTheory.Ideal.AssociatedPrime.Finiteness
 import Mathlib.RingTheory.Ideal.MinimalPrime.Localization
 import Mathlib.RingTheory.Length
 import Mathlib.RingTheory.SimpleModule.Basic
-import number_theory.pi_exponent.local_algebra.FiltrationLength
+import NumberTheory.PiExponent.LocalAlgebra.FiltrationLength
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.product_measure.ProductConditioning
-import probability.critical_percolation.criticality.FiniteEnergy
+import Probability.CriticalPercolation.ProductMeasure.ProductConditioning
+import Probability.CriticalPercolation.Criticality.FiniteEnergy
 
 namespace OAI
 

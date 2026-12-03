@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.ModelDegreeOrder
-import computability.degree_rigidity.set_models.CountableSetReal
-import computability.degree_rigidity.set_models.PresentedDegreeEmbedding
+import Computability.DegreeRigidity.SetModels.ModelDegreeOrder
+import Computability.DegreeRigidity.SetModels.CountableSetReal
+import Computability.DegreeRigidity.SetModels.PresentedDegreeEmbedding
 
 namespace OAI
 

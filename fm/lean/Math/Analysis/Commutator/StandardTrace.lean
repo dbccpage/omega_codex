@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.FactorCorner
-import analysis.commutator.NormalGNS
-import analysis.commutator.TracialSequenceTrace
+import Analysis.Commutator.FactorCorner
+import Analysis.Commutator.NormalGNS
+import Analysis.Commutator.TracialSequenceTrace
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszResidueQuotient
-import number_theory.two_point.halasz.HalaszResidueAveraging
+import NumberTheory.TwoPoint.Halasz.HalaszResidueQuotient
+import NumberTheory.TwoPoint.Halasz.HalaszResidueAveraging
 
 namespace OAI
 

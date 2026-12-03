@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.CircleDigitMarginals
-import analysis.irrational_rotation.model.ParameterCircleOperator
-import analysis.irrational_rotation.model.CircleRationalGraphs
+import Analysis.IrrationalRotation.Model.CircleDigitMarginals
+import Analysis.IrrationalRotation.Model.ParameterCircleOperator
+import Analysis.IrrationalRotation.Model.CircleRationalGraphs
 
 namespace OAI
 

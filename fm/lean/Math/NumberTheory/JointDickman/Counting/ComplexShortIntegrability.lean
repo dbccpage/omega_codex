@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.ComplexFiniteShortAverages
+import NumberTheory.JointDickman.Counting.ComplexFiniteShortAverages
 
 namespace OAI
 

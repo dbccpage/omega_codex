@@ -1,6 +1,6 @@
-import number_theory.siegel_zeros.entire_functions.Hadamard
-import number_theory.siegel_zeros.selection.RowReplacement
-import number_theory.siegel_zeros.structure.ArchimedeanTheta
+import NumberTheory.SiegelZeros.EntireFunctions.Hadamard
+import NumberTheory.SiegelZeros.Selection.RowReplacement
+import NumberTheory.SiegelZeros.Structure.ArchimedeanTheta
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CountingPhaseScalarProgram
-import combinatorics.contingency_tables.counting.CountingOracleScheduleProgram
+import Combinatorics.ContingencyTables.Counting.CountingPhaseScalarProgram
+import Combinatorics.ContingencyTables.Counting.CountingOracleScheduleProgram
 
 namespace OAI
 

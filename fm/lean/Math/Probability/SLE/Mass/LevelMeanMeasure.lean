@@ -1,6 +1,6 @@
-import probability.sle.mass.HalfPlaneLevelMeasures
-import probability.sle.mass.LevelApproximationMean
-import probability.sle.mass.RadonKernelIntegral
+import Probability.SLE.Mass.HalfPlaneLevelMeasures
+import Probability.SLE.Mass.LevelApproximationMean
+import Probability.SLE.Mass.RadonKernelIntegral
 
 namespace OAI
 

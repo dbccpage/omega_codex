@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.MonoidalTensorNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.MonoidalTensorNaturality
 
 /-! # Pairing Retraction -/
 

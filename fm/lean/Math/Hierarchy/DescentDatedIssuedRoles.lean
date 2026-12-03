@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedIssuedOperands
-import hierarchy.DescentIssuedRoleChoice
-import hierarchy.DescentIssuedHeadZeros
+import Hierarchy.DescentDatedIssuedOperands
+import Hierarchy.DescentIssuedRoleChoice
+import Hierarchy.DescentIssuedHeadZeros
 
 namespace OAI
 /-! The source of every ordinal and the source of its kept field at the actual reset receiver. -/

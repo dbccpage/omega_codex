@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.splicing.GapCodes
+import Probability.UnimodularPercolation.Splicing.GapCodes
 
 namespace OAI
 

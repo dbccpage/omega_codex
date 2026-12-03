@@ -1,6 +1,6 @@
-import information_theory.entanglement.CombinatorialNumbers
-import information_theory.entanglement.FiberBound
-import information_theory.entanglement.ProjectionData
+import InformationTheory.Entanglement.CombinatorialNumbers
+import InformationTheory.Entanglement.FiberBound
+import InformationTheory.Entanglement.ProjectionData
 
 namespace OAI
 

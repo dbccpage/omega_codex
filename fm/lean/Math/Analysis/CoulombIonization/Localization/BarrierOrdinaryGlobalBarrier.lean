@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.OrdinaryDensity
-import analysis.coulomb_ionization.variational.AllSectorEnergy
+import Analysis.CoulombIonization.Localization.OrdinaryDensity
+import Analysis.CoulombIonization.Variational.AllSectorEnergy
 
 namespace OAI
 

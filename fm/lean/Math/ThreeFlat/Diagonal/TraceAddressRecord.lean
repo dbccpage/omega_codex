@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceUniformAddress
-import three_flat.ram.ContractionMemory
+import ThreeFlat.Diagonal.TraceUniformAddress
+import ThreeFlat.RAM.ContractionMemory
 
 namespace OAI
 /-! # Constant-size descriptions of physical trace addresses

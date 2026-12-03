@@ -1,4 +1,4 @@
-import representation_theory.weil.local.OscillatoryTailTools
+import RepresentationTheory.Weil.Local.OscillatoryTailTools
 
 /-! # Real Power -/
 

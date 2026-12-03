@@ -1,4 +1,4 @@
-import computability.degree_rigidity.Model
+import Computability.DegreeRigidity.Model
 import Mathlib.Computability.TuringDegree
 import Mathlib.Order.Hom.Basic
 

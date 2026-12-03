@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.RefreshRecipe
+import Computability.MultitapeWeakETH.RefreshRecipe
 
 /-! # Reading actual refresh operand locations and widths from the selected pass -/
 

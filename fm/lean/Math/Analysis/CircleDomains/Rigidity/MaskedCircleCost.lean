@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MaskedGridSelection
-import analysis.circle_domains.modulus.CircleWedgeCost
+import Analysis.CircleDomains.Rigidity.MaskedGridSelection
+import Analysis.CircleDomains.Modulus.CircleWedgeCost
 
 namespace OAI
 

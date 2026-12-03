@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedBatchDecode
-import computability.near_square_root.SynchronizedBatchRoutingProgram
+import Computability.NearSquareRoot.SynchronizedBatchDecode
+import Computability.NearSquareRoot.SynchronizedBatchRoutingProgram
 
 /-! # Numeric rows for the decoded outward and return block permutations -/
 

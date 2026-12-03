@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireTurnBoundaries
-import hierarchy.TaggedWireTurnMatrix
+import Hierarchy.TaggedWireTurnBoundaries
+import Hierarchy.TaggedWireTurnMatrix
 
 namespace OAI
 /-! # The fixed local circuit on canonical visits of the original word walks -/

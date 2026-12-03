@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceMeanSelected
-import number_theory.ostmann.construction.DiagonalExternalMeasure
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceMeanSelected
+import NumberTheory.Ostmann.Construction.DiagonalExternalMeasure
 
 namespace OAI
 

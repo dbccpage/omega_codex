@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.compactness.FiniteEntryPhaseBound
-import mathematical_physics.boltzmann.compactness.LocalizedBlockComparison
-import mathematical_physics.boltzmann.compactness.PhysicalEvolution
+import MathematicalPhysics.Boltzmann.Compactness.FiniteEntryPhaseBound
+import MathematicalPhysics.Boltzmann.Compactness.LocalizedBlockComparison
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalEvolution
 
 namespace OAI
 

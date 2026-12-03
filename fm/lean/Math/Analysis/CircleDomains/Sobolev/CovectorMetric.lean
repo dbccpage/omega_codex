@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CircleCovectors
-import analysis.circle_domains.rigidity.MaskedMetric
+import Analysis.CircleDomains.Topology.CircleCovectors
+import Analysis.CircleDomains.Rigidity.MaskedMetric
 
 namespace OAI
 

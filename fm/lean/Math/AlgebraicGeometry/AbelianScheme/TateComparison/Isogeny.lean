@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FiniteKernelDivision
+import AlgebraicGeometry.AbelianScheme.TateComparison.FiniteKernelDivision
 import Mathlib.RingTheory.Flat.TorsionFree
 
 /-! # Isogeny -/

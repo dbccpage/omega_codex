@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.PowerRangeRAM
-import optimization.linear_programming.geometry.TaylorSetup
+import Optimization.LinearProgramming.Geometry.PowerRangeRAM
+import Optimization.LinearProgramming.Geometry.TaylorSetup
 
 /-! Composition of the bounded range scan and the two actual Taylor kernels. -/
 namespace OAI

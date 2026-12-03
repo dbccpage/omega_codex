@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.geometric.AffineDivisorPullback
-import algebraic_geometry.divisors.line_bundles.integral.FiberOpen
-import algebraic_geometry.divisors.line_bundles.principal.DivisorOpenRestriction
-import algebraic_geometry.divisors.line_bundles.integral.FiberFieldNaturality
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.AffineDivisorPullback
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberOpen
+import AlgebraicGeometry.Divisors.LineBundles.Principal.DivisorOpenRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberFieldNaturality
 
 /-! # Affine Scheme Divisor -/
 

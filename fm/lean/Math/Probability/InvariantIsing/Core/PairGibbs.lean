@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.ReplicaContractions
+import Probability.InvariantIsing.Arrays.ReplicaContractions
 
 namespace OAI
 

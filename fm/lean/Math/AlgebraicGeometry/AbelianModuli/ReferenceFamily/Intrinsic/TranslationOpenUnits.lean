@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.TranslationAffineChart
-import algebraic_geometry.abelian_moduli.reference_family.affine.PresentationSectionMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.TranslationAffineChart
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.PresentationSectionMorphism
 
 /-! # Translation Open Units -/
 

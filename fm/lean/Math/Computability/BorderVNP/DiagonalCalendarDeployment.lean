@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalFrozenCalendarWitness
-import computability.border_vnp.DiagonalLocatedSignedGrid
-import computability.border_vnp.DiagonalFrozenSignedDeployment
+import Computability.BorderVNP.DiagonalFrozenCalendarWitness
+import Computability.BorderVNP.DiagonalLocatedSignedGrid
+import Computability.BorderVNP.DiagonalFrozenSignedDeployment
 
 /-! # The physical signed deployment on the selected calendar -/
 

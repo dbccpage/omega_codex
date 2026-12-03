@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.KloostermanFourthMoment
+import NumberTheory.Jacobsthal.Probability.KloostermanFourthMoment
 
 namespace OAI
 

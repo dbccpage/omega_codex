@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.ChildBlockProjection
-import computability.perfect_completeness.foundations.OriginalPrefixContinuation
-import computability.perfect_completeness.sampling.CommonProductVariationLemmas
+import Computability.PerfectCompleteness.Decoding.ChildBlockProjection
+import Computability.PerfectCompleteness.Foundations.OriginalPrefixContinuation
+import Computability.PerfectCompleteness.Sampling.CommonProductVariationLemmas
 
 namespace OAI
 

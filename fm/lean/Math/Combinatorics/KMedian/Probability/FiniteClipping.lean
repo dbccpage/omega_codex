@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.probability.FiniteLaws
-import combinatorics.k_median.preparation.PreparationMoments
+import Combinatorics.KMedian.Probability.FiniteLaws
+import Combinatorics.KMedian.Preparation.PreparationMoments
 
 namespace OAI
 

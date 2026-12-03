@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.FiniteSymmetryCoordinates
-import mathematical_physics.defocusing_nls.linear.HomogeneousGeneratorEigenvector
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FiniteSymmetryCoordinates
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousGeneratorEigenvector
 
 namespace OAI
 

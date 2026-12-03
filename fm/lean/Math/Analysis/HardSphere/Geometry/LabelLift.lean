@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.SmoothMultiplier
-import analysis.hard_sphere.geometry.HeadLift
+import Analysis.HardSphere.Geometry.SmoothMultiplier
+import Analysis.HardSphere.Geometry.HeadLift
 
 namespace OAI
 

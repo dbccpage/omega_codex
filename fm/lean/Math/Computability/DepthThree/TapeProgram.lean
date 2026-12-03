@@ -1,4 +1,4 @@
-import computability.depth_three.TapeEncoding
+import Computability.DepthThree.TapeEncoding
 import Mathlib.Computability.TuringMachine.PostTuringMachine
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.arithmetic.ClassFieldKernel
-import number_theory.duke_prime_degree.arithmetic.ConductorModulus
+import NumberTheory.DukePrimeDegree.Arithmetic.ClassFieldKernel
+import NumberTheory.DukePrimeDegree.Arithmetic.ConductorModulus
 
 namespace OAI
 

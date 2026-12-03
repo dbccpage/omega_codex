@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.GlobalQueryCost
+import Combinatorics.EditApproximation.Geometry.GlobalQueryCost
 
 namespace OAI
 

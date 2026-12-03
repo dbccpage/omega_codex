@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.CompactFamilyIntegral
-import mathematical_physics.defocusing_nls.nonlinear.CutoffMovingPath
+import MathematicalPhysics.DefocusingNLS.Certificates.CompactFamilyIntegral
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffMovingPath
 
 namespace OAI
 

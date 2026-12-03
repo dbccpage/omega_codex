@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.LocalKernelBlocks
+import NumberTheory.Ostmann.Supply.LocalKernelBlocks
 
 namespace OAI
 

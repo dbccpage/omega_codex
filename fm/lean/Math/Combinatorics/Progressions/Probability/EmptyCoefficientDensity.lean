@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.EuclideanCoefficientTorus
-import combinatorics.progressions.geometry.MixedArraySourceSupport
+import Combinatorics.Progressions.Fourier.EuclideanCoefficientTorus
+import Combinatorics.Progressions.Geometry.MixedArraySourceSupport
 
 namespace OAI
 

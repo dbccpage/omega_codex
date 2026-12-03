@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamBlocks
-import computability.border_vnp.TeamSorting
-import computability.border_vnp.TeamScales
+import Computability.BorderVNP.TeamBlocks
+import Computability.BorderVNP.TeamSorting
+import Computability.BorderVNP.TeamScales
 import Mathlib.Data.List.FinRange
 
 /-!

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.LocalPDNaturality
-import number_theory.padic_hodge.integral_comparison.truncated_model.IncomingSectionReindex
-import number_theory.padic_hodge.integral_comparison.bounded_section.FamilyCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.LocalPDNaturality
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IncomingSectionReindex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSection.FamilyCoordinates
 
 /-! # Local Coordinates -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.singular.CechDescent
-import algebraic_topology.de_rham.comparison.DoubleComplexDifferential
+import AlgebraicGeometry.DivisorClass.Chern.Singular.CechDescent
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexDifferential
 
 /-! # Descent -/
 

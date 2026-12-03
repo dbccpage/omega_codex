@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_regression.Main
+import Probability.GaussianRegression.Main
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.beams.StripDefinitions
+import Geometry.CylinderCovering.Beams.StripDefinitions
 
 namespace OAI
 

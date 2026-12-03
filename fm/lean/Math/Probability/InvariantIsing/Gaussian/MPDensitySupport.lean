@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.MPDensityProbability
+import Probability.InvariantIsing.Gaussian.MPDensityProbability
 
 namespace OAI
 

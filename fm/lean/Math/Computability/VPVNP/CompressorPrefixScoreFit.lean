@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorPrefixWorkerFit
+import Computability.VPVNP.CompressorPrefixWorkerFit
 
 /-!
 # Both selected layout scores fit at every reachable shrinking state

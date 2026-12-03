@@ -1,5 +1,5 @@
-import analysis.pureness.states.ScalarTracialUltraproductTrace
-import analysis.pureness.comparison.FaithfulGNS
+import Analysis.Pureness.States.ScalarTracialUltraproductTrace
+import Analysis.Pureness.Comparison.FaithfulGNS
 
 namespace OAI
 noncomputable section

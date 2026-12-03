@@ -1,5 +1,5 @@
-import hierarchy.DescentPublicDegreeNumbers
-import hierarchy.DescentNativeBases
+import Hierarchy.DescentPublicDegreeNumbers
+import Hierarchy.DescentNativeBases
 
 namespace OAI
 /-! # The degree-dependent quota of an original period -/

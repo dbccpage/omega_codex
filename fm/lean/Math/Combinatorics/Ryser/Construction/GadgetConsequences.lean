@@ -1,4 +1,4 @@
-import combinatorics.ryser.construction.GadgetCover
+import Combinatorics.Ryser.Construction.GadgetCover
 
 namespace OAI
 

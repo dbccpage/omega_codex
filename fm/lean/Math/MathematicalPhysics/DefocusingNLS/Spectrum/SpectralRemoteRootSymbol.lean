@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteRootBlocks
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteSymbolComposition
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteRootBlocks
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteSymbolComposition
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 namespace OAI

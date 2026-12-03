@@ -1,4 +1,4 @@
-import hierarchy.DescentSignedChartAddress
+import Hierarchy.DescentSignedChartAddress
 
 namespace OAI
 /-! # The native previous-host score returned for a concrete old signed slot -/

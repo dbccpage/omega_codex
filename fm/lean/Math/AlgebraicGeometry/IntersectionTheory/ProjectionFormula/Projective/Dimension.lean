@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.Grading
-import algebraic_geometry.foundations.scheme.ProjectiveChart
-import algebraic_geometry.foundations.scheme.ClosedImmersionDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Grading
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveChart
+import AlgebraicGeometry.Foundations.Scheme.ClosedImmersionDimension
 import Mathlib.RingTheory.Smooth.StandardSmoothOfFree
 import Mathlib.RingTheory.Kaehler.Polynomial
 

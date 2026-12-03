@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.SevenInputsMain
-import measure_theory.falconer.estimates.StartingDescent
+import MeasureTheory.Falconer.Estimates.SevenInputsMain
+import MeasureTheory.Falconer.Estimates.StartingDescent
 
 namespace OAI
 

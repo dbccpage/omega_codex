@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.UnramifiedTest
-import algebraic_geometry.hodge_conjecture.cm_extraction.ActiveLocalLift
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.Hecke
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.UnramifiedTest
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ActiveLocalLift
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.Hecke
 
 /-! # Unramified Fixed -/
 

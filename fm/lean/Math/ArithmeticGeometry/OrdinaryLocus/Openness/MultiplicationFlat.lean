@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.FiberwiseFlatness
-import arithmetic_geometry.ordinary_locus.openness.FieldMultiplicationFlat
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiberwiseFlatness
+import ArithmeticGeometry.OrdinaryLocus.Openness.FieldMultiplicationFlat
 
 /-! # Multiplication Flat -/
 

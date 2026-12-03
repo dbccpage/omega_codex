@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.nilpotent.ApexPhysicalDefinitions
-import geometry.cylinder_covering.nilpotent.ApexNet
-import geometry.cylinder_covering.ruled.Projection
+import Geometry.CylinderCovering.Nilpotent.ApexPhysicalDefinitions
+import Geometry.CylinderCovering.Nilpotent.ApexNet
+import Geometry.CylinderCovering.Ruled.Projection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeRequestBody
-import computability.near_square_root.InterchangePayloadBank
-import computability.near_square_root.InterchangeBatchFrame
+import Computability.NearSquareRoot.InterchangeRequestBody
+import Computability.NearSquareRoot.InterchangePayloadBank
+import Computability.NearSquareRoot.InterchangeBatchFrame
 
 /-! # Recursive requests over the same packed alphabet at every level -/
 

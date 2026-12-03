@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BlockBaseChangePoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FieldBaseChangePoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BlockBaseChangePoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FieldBaseChangePoints
 
 /-! # Block Field Base Change -/
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryGiantWeightedPriorReplacementMixed
-import number_theory.ostmann.arithmetic.HistoryGiantWeightedPriorReplacementSamples
-import number_theory.ostmann.arithmetic.HistoryGiantXiPriorReplacementSamples
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantWeightedPriorReplacementMixed
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantWeightedPriorReplacementSamples
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiPriorReplacementSamples
 
 namespace OAI
 

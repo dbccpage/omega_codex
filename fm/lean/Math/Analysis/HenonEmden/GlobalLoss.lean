@@ -1,4 +1,4 @@
-import analysis.henon_emden.LayerIntegration
+import Analysis.HenonEmden.LayerIntegration
 
 namespace OAI
 

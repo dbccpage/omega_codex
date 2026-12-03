@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMExpose
-import computability.near_square_root.InterchangeBatchFrame
+import Computability.NearSquareRoot.InterchangeROMExpose
+import Computability.NearSquareRoot.InterchangeBatchFrame
 
 /-! # The three unary rulers for batching a split interchange request -/
 

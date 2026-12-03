@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketLatticeRestriction
-import analysis.lipschitz_hilbert.packets.PacketDataReferenceConditions
+import Analysis.LipschitzHilbert.Packets.PacketLatticeRestriction
+import Analysis.LipschitzHilbert.Packets.PacketDataReferenceConditions
 
 namespace OAI
 

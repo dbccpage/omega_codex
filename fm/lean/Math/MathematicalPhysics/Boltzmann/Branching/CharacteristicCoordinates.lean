@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.approximation.PositiveIntegralBound
-import mathematical_physics.boltzmann.branching.EuclideanKineticMap
+import MathematicalPhysics.Boltzmann.Approximation.PositiveIntegralBound
+import MathematicalPhysics.Boltzmann.Branching.EuclideanKineticMap
 
 namespace OAI
 

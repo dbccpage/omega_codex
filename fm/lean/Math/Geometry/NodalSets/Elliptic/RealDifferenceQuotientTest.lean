@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.RealFinCubeFubini
-import geometry.nodal_sets.elliptic.RealL2DifferenceQuotient
-import geometry.nodal_sets.elliptic.RealTransportDerivatives
+import Geometry.NodalSets.Elliptic.RealFinCubeFubini
+import Geometry.NodalSets.Elliptic.RealL2DifferenceQuotient
+import Geometry.NodalSets.Elliptic.RealTransportDerivatives
 
 namespace OAI
 

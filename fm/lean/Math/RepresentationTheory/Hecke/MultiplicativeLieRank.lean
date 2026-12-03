@@ -1,5 +1,5 @@
-import representation_theory.hecke.OrdinaryCharacterDiagonalizableTangents
-import representation_theory.hecke.LieRankZero
+import RepresentationTheory.Hecke.OrdinaryCharacterDiagonalizableTangents
+import RepresentationTheory.Hecke.LieRankZero
 
 /-! # Multiplicative Lie Rank -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.linear_groups.FgMatrixRing
+import Probability.CriticalPercolation.LinearGroups.FgMatrixRing
 
 namespace OAI
 

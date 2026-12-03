@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorRecordRefreshArgumentAddress
-import computability.vpvnp.CompressorRefreshTraversalChild
-import computability.vpvnp.CompressorShrinkHistoryDirectory
-import computability.vpvnp.PairNodeChildPackets
-import computability.vpvnp.PairSimulationMapResidentRows
+import Computability.VPVNP.CompressorRecordRefreshArgumentAddress
+import Computability.VPVNP.CompressorRefreshTraversalChild
+import Computability.VPVNP.CompressorShrinkHistoryDirectory
+import Computability.VPVNP.PairNodeChildPackets
+import Computability.VPVNP.PairSimulationMapResidentRows
 
 /-! # The ordered child addresses stored at a selected shrinking site -/
 

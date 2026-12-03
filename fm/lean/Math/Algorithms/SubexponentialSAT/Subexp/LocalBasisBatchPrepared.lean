@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.LocalBasisBatchBoundary
-import algorithms.subexponential_sat.subexp.LocalBasisBatchInputs
-import algorithms.subexponential_sat.subexp.CoefficientPascalProgram
-import algorithms.subexponential_sat.subexp.BlockSearchPredicate
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchBoundary
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchInputs
+import Algorithms.SubexponentialSAT.Subexp.CoefficientPascalProgram
+import Algorithms.SubexponentialSAT.Subexp.BlockSearchPredicate
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BilinearFlip
-import algebraic_geometry.picard.poincare_bundle.bilinear.ActionLaws
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BilinearFlip
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.ActionLaws
 
 /-! # Right Contraction -/
 

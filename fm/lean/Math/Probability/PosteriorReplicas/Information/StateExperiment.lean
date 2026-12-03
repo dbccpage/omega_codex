@@ -1,5 +1,5 @@
-import probability.posterior_replicas.information.FiniteConditionalEntropy
-import probability.posterior_replicas.information.HaarInformationEq
+import Probability.PosteriorReplicas.Information.FiniteConditionalEntropy
+import Probability.PosteriorReplicas.Information.HaarInformationEq
 
 namespace OAI
 

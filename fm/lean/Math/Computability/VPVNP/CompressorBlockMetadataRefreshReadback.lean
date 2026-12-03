@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorBlockMetadataWindows
-import computability.vpvnp.CompressorRefreshTraversalHeaders
-import computability.vpvnp.LiveHeaderProtectedCore
+import Computability.VPVNP.CompressorBlockMetadataWindows
+import Computability.VPVNP.CompressorRefreshTraversalHeaders
+import Computability.VPVNP.LiveHeaderProtectedCore
 
 /-! # Refresh DFS geometry on the installed metadata packet's actual memory -/
 

@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.flows.PatchFlowCoercivity
+import Geometry.IsometricImmersion.Flows.PatchFlowCoercivity
 
 namespace OAI
 

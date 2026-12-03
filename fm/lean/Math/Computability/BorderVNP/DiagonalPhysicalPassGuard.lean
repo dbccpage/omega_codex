@@ -1,6 +1,6 @@
-import computability.border_vnp.CubePhysicalTally
-import computability.border_vnp.CubePhysicalNativeAssignments
-import computability.border_vnp.PackedInheritedMergedEnds
+import Computability.BorderVNP.CubePhysicalTally
+import Computability.BorderVNP.CubePhysicalNativeAssignments
+import Computability.BorderVNP.PackedInheritedMergedEnds
 
 /-! # Native zero-padding and original site checks for a physical cube path -/
 

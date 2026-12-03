@@ -1,5 +1,5 @@
-import combinatorics.crossing.OddCrossingLowerBound
-import combinatorics.crossing.DeletionCount
+import Combinatorics.Crossing.OddCrossingLowerBound
+import Combinatorics.Crossing.DeletionCount
 
 namespace OAI
 

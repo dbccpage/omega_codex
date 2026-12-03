@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine.OrientedPurity
+import NumberTheory.PadicHodge.IntegralComparison.Affine.OrientedPurity
 
 /-! # Oriented Purity Transport -/
 

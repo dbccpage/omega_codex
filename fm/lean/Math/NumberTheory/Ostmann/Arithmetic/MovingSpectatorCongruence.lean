@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingSlotSpectator
-import number_theory.ostmann.arithmetic.MovingSupportWeight
-import number_theory.ostmann.arithmetic.MovingPeriodBound
+import NumberTheory.Ostmann.Arithmetic.MovingSlotSpectator
+import NumberTheory.Ostmann.Arithmetic.MovingSupportWeight
+import NumberTheory.Ostmann.Arithmetic.MovingPeriodBound
 
 namespace OAI
 

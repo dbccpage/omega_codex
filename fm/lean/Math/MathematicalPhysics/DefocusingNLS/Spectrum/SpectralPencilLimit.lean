@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCompactPencil
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCompactPencil
 
 namespace OAI
 

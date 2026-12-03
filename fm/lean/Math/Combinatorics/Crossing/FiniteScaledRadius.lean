@@ -1,4 +1,4 @@
-import combinatorics.crossing.FiniteSeparation
+import Combinatorics.Crossing.FiniteSeparation
 import Mathlib.Tactic.FieldSimp
 
 namespace OAI

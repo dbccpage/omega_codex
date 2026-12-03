@@ -1,8 +1,8 @@
-import computability.border_vnp.RoutingISASignedProgram
-import computability.border_vnp.CubeISAOwnedStrictSideInverse
-import computability.border_vnp.CubeISALocalRowFrame
-import computability.border_vnp.DiagonalNativeExpansionValue
-import computability.border_vnp.DiagonalNativeUnitStartup
+import Computability.BorderVNP.RoutingISASignedProgram
+import Computability.BorderVNP.CubeISAOwnedStrictSideInverse
+import Computability.BorderVNP.CubeISALocalRowFrame
+import Computability.BorderVNP.DiagonalNativeExpansionValue
+import Computability.BorderVNP.DiagonalNativeUnitStartup
 
 /-! # The actual evaluation body and its ordinary memory probes -/
 

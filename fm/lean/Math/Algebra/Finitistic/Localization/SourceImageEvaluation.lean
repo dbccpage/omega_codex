@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.SourceActionEvaluation
-import algebra.finitistic.localization.FormalSummandAction
+import Algebra.Finitistic.Localization.SourceActionEvaluation
+import Algebra.Finitistic.Localization.FormalSummandAction
 
 namespace OAI
 noncomputable section

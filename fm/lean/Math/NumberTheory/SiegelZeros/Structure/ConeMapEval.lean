@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.local_algebra.CoeffPolynomialEvalMul
+import NumberTheory.SiegelZeros.LocalAlgebra.CoeffPolynomialEvalMul
 
 namespace OAI
 

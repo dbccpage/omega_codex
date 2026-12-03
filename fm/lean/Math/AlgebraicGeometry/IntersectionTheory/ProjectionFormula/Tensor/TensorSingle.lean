@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.tensor.SingleZero
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.SingleZero
 import Mathlib.Algebra.Homology.HomotopyCategory.SingleFunctors
 import Mathlib.Algebra.Homology.HomotopyCategory.ShiftSequence
 import Mathlib.RingTheory.Flat.CategoryTheory

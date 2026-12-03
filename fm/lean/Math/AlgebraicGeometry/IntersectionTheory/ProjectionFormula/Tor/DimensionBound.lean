@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.BoundedResolution
-import algebraic_geometry.intersection_theory.projection_formula.etale.DimensionBound
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BoundedResolution
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Etale.DimensionBound
 
 /-! # Dimension Bound -/
 

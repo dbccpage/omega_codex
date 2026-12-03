@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryDiagonalRemainingRootMatchingPositions
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalRemainingRootMatchingPositions
 
 namespace OAI
 

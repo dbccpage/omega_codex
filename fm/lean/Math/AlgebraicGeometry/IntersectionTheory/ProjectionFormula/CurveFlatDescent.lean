@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.CurveFlatPrincipal
-import algebraic_geometry.intersection_theory.projection_formula.component.Principal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CurveFlatPrincipal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.Principal
 
 /-! # Curve Flat Descent -/
 

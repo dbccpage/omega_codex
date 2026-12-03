@@ -1,5 +1,5 @@
 import Mathlib
-import computability.interspersed.Rules
+import Computability.Interspersed.Rules
 
 namespace OAI
 

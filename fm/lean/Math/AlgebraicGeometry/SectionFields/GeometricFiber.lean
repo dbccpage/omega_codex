@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.section_fields.AlgebraicDescent
-import algebraic_geometry.section_fields.TensorDomains
+import AlgebraicGeometry.SectionFields.AlgebraicDescent
+import AlgebraicGeometry.SectionFields.TensorDomains
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.CohenBorelForcing
-import computability.degree_rigidity.cohen_forcing.ForcingSymmetry
+import Computability.DegreeRigidity.CohenForcing.CohenBorelForcing
+import Computability.DegreeRigidity.CohenForcing.ForcingSymmetry
 
 namespace OAI
 

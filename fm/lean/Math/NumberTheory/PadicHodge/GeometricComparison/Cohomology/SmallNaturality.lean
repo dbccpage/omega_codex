@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cohomology.CrystallineComparison
-import number_theory.padic_hodge.geometric_comparison.cohomology.SmallPullbackDefinition
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.CrystallineComparison
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.SmallPullbackDefinition
 
 /-! # Small Naturality -/
 

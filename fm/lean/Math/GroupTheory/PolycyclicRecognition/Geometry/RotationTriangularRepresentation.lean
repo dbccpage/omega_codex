@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.RotationRepresentationFaithful
-import group_theory.polycyclic_recognition.algebra.ChooseFaithfulMatrixRepresentation
+import GroupTheory.PolycyclicRecognition.Geometry.RotationRepresentationFaithful
+import GroupTheory.PolycyclicRecognition.Algebra.ChooseFaithfulMatrixRepresentation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryScheduleBudget
-import computability.border_vnp.PackedCellAddressCircuit
+import Computability.BorderVNP.PackedHistoryScheduleBudget
+import Computability.BorderVNP.PackedCellAddressCircuit
 
 /-! # Size of the final cable, placement and cell address directories
 

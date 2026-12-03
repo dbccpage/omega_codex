@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularCoreIntersection
+import Analysis.KadisonKastler.RegularCoreIntersection
 
 namespace OAI
 

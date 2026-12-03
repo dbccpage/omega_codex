@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.MainDigitLaw
-import geometry.heilbronn_triangle.AuxiliarySamplingLaw
-import geometry.heilbronn_triangle.PrimeLiftParameters
+import Geometry.HeilbronnTriangle.MainDigitLaw
+import Geometry.HeilbronnTriangle.AuxiliarySamplingLaw
+import Geometry.HeilbronnTriangle.PrimeLiftParameters
 
 namespace OAI
 

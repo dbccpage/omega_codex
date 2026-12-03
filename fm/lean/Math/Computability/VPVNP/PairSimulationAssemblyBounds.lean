@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationAssembly
+import Computability.VPVNP.PairSimulationAssembly
 
 /-!
 # Per-vertex bit bounds on the actual repeated compressor

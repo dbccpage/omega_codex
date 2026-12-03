@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateSourceEnergy
-import number_theory.ostmann.characters.TemplateSourceAmplitude
-import number_theory.ostmann.characters.TemplateTerminalNorm
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSourceEnergy
+import NumberTheory.Ostmann.Characters.TemplateSourceAmplitude
+import NumberTheory.Ostmann.Characters.TemplateTerminalNorm
 
 namespace OAI
 

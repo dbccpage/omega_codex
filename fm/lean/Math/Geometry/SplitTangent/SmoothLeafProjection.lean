@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.Basic
-import geometry.split_tangent.SmoothLeafManifold
-import geometry.split_tangent.SmoothLeafQuotient
-import geometry.split_tangent.QuotientSubmersions
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.SmoothLeafManifold
+import Geometry.SplitTangent.SmoothLeafQuotient
+import Geometry.SplitTangent.QuotientSubmersions
 
 namespace OAI
 

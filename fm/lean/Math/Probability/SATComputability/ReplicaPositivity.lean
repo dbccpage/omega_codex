@@ -1,6 +1,6 @@
-import probability.sat_computability.SignMoment
-import probability.sat_computability.InterpolationInputs
-import probability.diluted_spin.RawPatternIdentity
+import Probability.SATComputability.SignMoment
+import Probability.SATComputability.InterpolationInputs
+import Probability.DilutedSpin.RawPatternIdentity
 
 namespace OAI
 

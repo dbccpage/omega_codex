@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.RealHullQuotient
-import computability.degree_rigidity.representation.OriginalRealGeneratedModel
+import Computability.DegreeRigidity.Representation.RealHullQuotient
+import Computability.DegreeRigidity.Representation.OriginalRealGeneratedModel
 
 namespace OAI
 

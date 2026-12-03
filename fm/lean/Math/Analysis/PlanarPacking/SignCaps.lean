@@ -1,5 +1,5 @@
-import analysis.planar_packing.SignBounds
-import analysis.planar_packing.DerivativeEnvelope
+import Analysis.PlanarPacking.SignBounds
+import Analysis.PlanarPacking.DerivativeEnvelope
 
 namespace OAI
 

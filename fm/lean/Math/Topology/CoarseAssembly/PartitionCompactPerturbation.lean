@@ -1,5 +1,5 @@
-import topology.coarse_assembly.RipsLocalization
-import topology.coarse_assembly.AmpleRipsFamily
+import Topology.CoarseAssembly.RipsLocalization
+import Topology.CoarseAssembly.AmpleRipsFamily
 
 namespace OAI
 

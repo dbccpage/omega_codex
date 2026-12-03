@@ -1,4 +1,4 @@
-import combinatorics.gotsman_linial.Walsh
+import Combinatorics.GotsmanLinial.Walsh
 import Mathlib.Basic.Complex.BigOperators
 
 namespace OAI

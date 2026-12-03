@@ -1,5 +1,5 @@
-import probability.sle.stochastic.ProgressiveStoppedTime
-import probability.sle.gauge.ExtendedExperimentStop
+import Probability.SLE.Stochastic.ProgressiveStoppedTime
+import Probability.SLE.Gauge.ExtendedExperimentStop
 
 namespace OAI
 

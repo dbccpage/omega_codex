@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.Abelian
-import group_theory.polycyclic_recognition.algebra.PolycyclicFiniteGeneration
+import GroupTheory.PolycyclicRecognition.Algebra.Abelian
+import GroupTheory.PolycyclicRecognition.Algebra.PolycyclicFiniteGeneration
 import Mathlib.GroupTheory.FinitelyPresentedGroup
 import Mathlib.GroupTheory.Abelianization.Defs
 

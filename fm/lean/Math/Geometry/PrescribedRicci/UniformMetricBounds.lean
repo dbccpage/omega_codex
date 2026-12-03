@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.prescribed_ricci.GlobalKahlerIntegral
-import geometry.prescribed_potential.GlobalSobolev
-import geometry.prescribed_ricci.MatrixCompactBounds
-import geometry.prescribed_ricci.TraceEntryBounds
-import geometry.prescribed_ricci.TraceMaximum
-import geometry.prescribed_potential.VolumePath
+import Geometry.PrescribedRicci.GlobalKahlerIntegral
+import Geometry.PrescribedPotential.GlobalSobolev
+import Geometry.PrescribedRicci.MatrixCompactBounds
+import Geometry.PrescribedRicci.TraceEntryBounds
+import Geometry.PrescribedRicci.TraceMaximum
+import Geometry.PrescribedPotential.VolumePath
 
 namespace OAI
 

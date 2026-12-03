@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealNestedWeakDerivative
-import geometry.nodal_sets.spectral.SphereEigenHessianDifferenceBound
+import Geometry.NodalSets.Elliptic.RealNestedWeakDerivative
+import Geometry.NodalSets.Spectral.SphereEigenHessianDifferenceBound
 
 namespace OAI
 

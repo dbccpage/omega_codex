@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PreparedPairCorrection
+import Analysis.KadisonKastler.PreparedPairCorrection
 
 namespace OAI
 

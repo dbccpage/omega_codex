@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.MeshNilpotence
-import topology.artin_groups.complexes.ScalarKernel
+import Topology.ArtinGroups.ParabolicIntersections.MeshNilpotence
+import Topology.ArtinGroups.Complexes.ScalarKernel
 
 namespace OAI
 

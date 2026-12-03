@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalTaperAffine
+import Combinatorics.KMedian.Rounding.RationalTaperAffine
 
 namespace OAI
 

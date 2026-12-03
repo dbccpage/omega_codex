@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective.TotalUnitMap
-import number_theory.padic_hodge.integral_comparison.projective_tower.ConcentrationTrace
-import number_theory.padic_hodge.integral_comparison.projective.PureTrace
+import NumberTheory.PadicHodge.IntegralComparison.Projective.TotalUnitMap
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveTower.ConcentrationTrace
+import NumberTheory.PadicHodge.IntegralComparison.Projective.PureTrace
 
 /-! # Unit Pure Class -/
 

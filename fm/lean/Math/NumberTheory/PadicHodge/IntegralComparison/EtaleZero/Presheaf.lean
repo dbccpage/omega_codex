@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.etale_zero.GlobalSections
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Presheaf
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.GlobalSections
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Presheaf
 
 /-! # Presheaf -/
 

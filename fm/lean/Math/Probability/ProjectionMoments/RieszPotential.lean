@@ -1,4 +1,4 @@
-import probability.projection_moments.FrameMoments
+import Probability.ProjectionMoments.FrameMoments
 
 namespace OAI
 

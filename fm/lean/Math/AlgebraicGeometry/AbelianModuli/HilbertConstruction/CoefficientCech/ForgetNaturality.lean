@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.ScalarMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.ScalarMaps
 
 /-! # Forget Naturality -/
 

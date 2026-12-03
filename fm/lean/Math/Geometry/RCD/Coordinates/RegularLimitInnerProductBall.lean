@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularLimitMidpointGeometry
-import geometry.rcd.transport.LocalHilbertEmbedding
+import Geometry.RCD.Coordinates.RegularLimitMidpointGeometry
+import Geometry.RCD.Transport.LocalHilbertEmbedding
 
 namespace OAI
 

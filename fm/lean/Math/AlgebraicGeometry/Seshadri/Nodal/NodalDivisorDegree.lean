@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.nodal.NodalDivisor
-import algebraic_geometry.seshadri.nodal.NodalIdealDegree
-import algebraic_geometry.seshadri.local_algebra.LocalContainment
+import AlgebraicGeometry.Seshadri.Nodal.NodalDivisor
+import AlgebraicGeometry.Seshadri.Nodal.NodalIdealDegree
+import AlgebraicGeometry.Seshadri.LocalAlgebra.LocalContainment
 
 namespace OAI
 

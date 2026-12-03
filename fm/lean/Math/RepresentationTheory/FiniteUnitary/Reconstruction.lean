@@ -1,5 +1,5 @@
-import representation_theory.finite_unitary.Frames
-import representation_theory.row_column.Basic
+import RepresentationTheory.FiniteUnitary.Frames
+import RepresentationTheory.RowColumn.Basic
 
 namespace OAI
 

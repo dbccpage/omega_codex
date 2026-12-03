@@ -1,6 +1,6 @@
-import computability.vpvnp.HardnessQuery
-import computability.vpvnp.HardnessWeights
-import computability.border_vnp.SignedFamily
+import Computability.VPVNP.HardnessQuery
+import Computability.VPVNP.HardnessWeights
+import Computability.BorderVNP.SignedFamily
 
 /-!
 # Signed universal projections of weighted Boolean query programs

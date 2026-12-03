@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.AngularStateSuccessor
-import measure_theory.falconer.angular.CommonProfileAngularNear
-import measure_theory.falconer.estimates.ActualFarSourceEquation24
+import MeasureTheory.Falconer.Angular.AngularStateSuccessor
+import MeasureTheory.Falconer.Angular.CommonProfileAngularNear
+import MeasureTheory.Falconer.Estimates.ActualFarSourceEquation24
 
 namespace OAI
 

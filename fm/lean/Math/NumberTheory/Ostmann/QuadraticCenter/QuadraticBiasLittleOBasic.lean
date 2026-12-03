@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.BiasBandSelectionBasic
+import NumberTheory.Ostmann.QuadraticCenter.BiasBandSelectionBasic
 
 namespace OAI
 

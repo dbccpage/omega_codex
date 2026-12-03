@@ -1,5 +1,5 @@
-import hierarchy.DescentProfiledOrdinaryBookRooms
-import hierarchy.DescentProfiledOrdinaryUniformAxes
+import Hierarchy.DescentProfiledOrdinaryBookRooms
+import Hierarchy.DescentProfiledOrdinaryUniformAxes
 
 namespace OAI
 /-! Uniform address bounds for registered ordinary operand books use the same family of

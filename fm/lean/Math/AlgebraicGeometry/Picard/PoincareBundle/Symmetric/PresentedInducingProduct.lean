@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.InducingFiberContractionSymmetry
-import algebraic_geometry.picard.poincare_bundle.ExternalTensorPointSymmetry
-import algebraic_geometry.picard.poincare_bundle.FixedFiberPointSymmetry
-import algebraic_geometry.picard.poincare_bundle.FramedProductPresentation
+import AlgebraicGeometry.Picard.PoincareBundle.InducingFiberContractionSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.ExternalTensorPointSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.FixedFiberPointSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.FramedProductPresentation
 
 /-! # Presented Inducing Product -/
 

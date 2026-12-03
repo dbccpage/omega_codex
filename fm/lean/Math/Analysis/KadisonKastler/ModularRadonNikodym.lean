@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.CommutantPolarSupport
-import analysis.kadison_kastler.SelfAdjointVectorCompactness
-import analysis.kadison_kastler.SelfAdjointVectorSpace
-import analysis.kadison_kastler.DenseSupportSeparation
+import Analysis.KadisonKastler.CommutantPolarSupport
+import Analysis.KadisonKastler.SelfAdjointVectorCompactness
+import Analysis.KadisonKastler.SelfAdjointVectorSpace
+import Analysis.KadisonKastler.DenseSupportSeparation
 
 namespace OAI
 

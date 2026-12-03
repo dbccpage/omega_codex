@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.CMAbelianVariety
-import algebraic_geometry.complex_multiplication.WeightOne
-import algebraic_geometry.complex_multiplication.CohomologyBaseChange
-import algebraic_topology.de_rham.comparison.Projective
+import AlgebraicGeometry.ComplexMultiplication.CMAbelianVariety
+import AlgebraicGeometry.ComplexMultiplication.WeightOne
+import AlgebraicGeometry.ComplexMultiplication.CohomologyBaseChange
+import AlgebraicTopology.DeRham.Comparison.Projective
 
 /-! # Definitions -/
 

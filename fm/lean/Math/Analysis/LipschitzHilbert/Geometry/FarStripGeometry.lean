@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.PopularGroups
+import Analysis.LipschitzHilbert.Estimates.PopularGroups
 
 namespace OAI
 

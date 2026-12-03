@@ -1,5 +1,5 @@
-import combinatorics.ryser.line_cover.HighSamples
-import combinatorics.ryser.line_cover.Overlap
+import Combinatorics.Ryser.LineCover.HighSamples
+import Combinatorics.Ryser.LineCover.Overlap
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 namespace OAI

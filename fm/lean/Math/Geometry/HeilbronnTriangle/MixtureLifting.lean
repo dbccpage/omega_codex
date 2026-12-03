@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.FiniteMixtures
-import geometry.heilbronn_triangle.LiftingProbability
+import Geometry.HeilbronnTriangle.FiniteMixtures
+import Geometry.HeilbronnTriangle.LiftingProbability
 
 namespace OAI
 

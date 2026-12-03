@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.LocalizedScaling
-import geometry.weak_hessian.geodesics.TwoLegLimit
+import Geometry.WeakHessian.LocalBounds.LocalizedScaling
+import Geometry.WeakHessian.Geodesics.TwoLegLimit
 
 namespace OAI
 

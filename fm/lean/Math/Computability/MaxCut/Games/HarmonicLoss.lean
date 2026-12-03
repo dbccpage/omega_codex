@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.BlockRestriction
+import Computability.MaxCut.Games.BlockRestriction
 
 namespace OAI
 

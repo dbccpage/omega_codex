@@ -1,5 +1,5 @@
-import hierarchy.DescentPurchasedRotorStage
-import hierarchy.DescentPurchasedFinalSiteArguments
+import Hierarchy.DescentPurchasedRotorStage
+import Hierarchy.DescentPurchasedFinalSiteArguments
 
 namespace OAI
 /-! # Fixed spectral rotors produce the original dyadic hosts

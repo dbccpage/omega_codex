@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.ProductLocalCoordinates
-import group_theory.polycyclic_recognition.analysis.ConnectedHomCovering
-import group_theory.polycyclic_recognition.algebra.SimplyConnectedRetraction
+import GroupTheory.PolycyclicRecognition.Algebra.ProductLocalCoordinates
+import GroupTheory.PolycyclicRecognition.Analysis.ConnectedHomCovering
+import GroupTheory.PolycyclicRecognition.Algebra.SimplyConnectedRetraction
 
 namespace OAI
 

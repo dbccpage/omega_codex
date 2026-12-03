@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SparseCrossings
+import MathematicalPhysics.Heisenberg.SparseCrossings
 
 namespace OAI
 

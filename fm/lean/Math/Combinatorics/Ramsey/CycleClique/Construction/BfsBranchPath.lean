@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.BfsBranches
-import combinatorics.ramsey.cycle_clique.construction.CycleTwoPaths
+import Combinatorics.Ramsey.CycleClique.Construction.BfsBranches
+import Combinatorics.Ramsey.CycleClique.Construction.CycleTwoPaths
 
 namespace OAI
 

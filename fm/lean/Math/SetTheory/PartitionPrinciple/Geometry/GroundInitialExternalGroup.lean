@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundInitialCompressionPrefix
+import SetTheory.PartitionPrinciple.Transfinite.GroundInitialCompressionPrefix
 
 namespace OAI
 

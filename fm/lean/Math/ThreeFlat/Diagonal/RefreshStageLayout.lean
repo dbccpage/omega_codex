@@ -1,4 +1,4 @@
-import computability.vpvnp.SlotPacking
+import Computability.VPVNP.SlotPacking
 
 namespace OAI
 /-! # Branch-independent field lengths in the native refresh stage directory -/

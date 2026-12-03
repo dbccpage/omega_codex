@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.geometry.CoordinateLine
-import analysis.hard_sphere.geometry.NormSqLpIntegral
-import analysis.hard_sphere.operators.Regularize
+import Analysis.HardSphere.Geometry.CoordinateLine
+import Analysis.HardSphere.Geometry.NormSqLpIntegral
+import Analysis.HardSphere.Operators.Regularize
 
 namespace OAI
 

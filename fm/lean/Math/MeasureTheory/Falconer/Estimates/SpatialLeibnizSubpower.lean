@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.SpatialFourierSeparation
-import measure_theory.falconer.shells.HighShellSubpower
+import MeasureTheory.Falconer.Fourier.SpatialFourierSeparation
+import MeasureTheory.Falconer.Shells.HighShellSubpower
 
 namespace OAI
 

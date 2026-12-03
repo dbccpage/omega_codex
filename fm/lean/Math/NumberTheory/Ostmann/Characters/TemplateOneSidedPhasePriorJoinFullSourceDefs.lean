@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateSourceHistory
-import number_theory.ostmann.characters.TemplateOneSidedPhasePriorJoinFullDefs
-import number_theory.ostmann.characters.TemplateOneSidedPhasePriorJoinFullDisintegrationSum
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSourceHistory
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhasePriorJoinFullDefs
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhasePriorJoinFullDisintegrationSum
 
 namespace OAI
 

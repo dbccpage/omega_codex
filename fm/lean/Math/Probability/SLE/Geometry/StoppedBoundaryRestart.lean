@@ -1,8 +1,8 @@
-import probability.sle.StoppedMeasures
-import probability.sle.LowerPositivity
-import probability.sle.geometry.BoundaryNull
-import probability.sle.geometry.PublishedBoundaryExtension
-import probability.sle.geometry.GeometricTubeSupport
+import Probability.SLE.StoppedMeasures
+import Probability.SLE.LowerPositivity
+import Probability.SLE.Geometry.BoundaryNull
+import Probability.SLE.Geometry.PublishedBoundaryExtension
+import Probability.SLE.Geometry.GeometricTubeSupport
 
 namespace OAI
 

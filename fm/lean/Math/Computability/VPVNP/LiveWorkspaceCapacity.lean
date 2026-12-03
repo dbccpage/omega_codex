@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveLayoutWordFit
+import Computability.VPVNP.LiveLayoutWordFit
 
 /-!
 # Word space for the live buffers and the auxiliary workspace

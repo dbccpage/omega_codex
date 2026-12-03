@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.pel.CommonFrameComparison
-import algebraic_geometry.pel_moduli.integral_model.integral_added.IsoInverse
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.CommonFrameComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.IsoInverse
 
 /-! # Common Frame Projection -/
 

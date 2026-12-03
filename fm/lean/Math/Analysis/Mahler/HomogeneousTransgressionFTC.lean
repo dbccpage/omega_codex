@@ -1,7 +1,7 @@
-import analysis.mahler.SourcePrimitiveStokes
-import analysis.mahler.HomogeneousFluxFTC
-import analysis.mahler.SphereDensityBridge
-import analysis.mahler.HomogeneousCircleIntegral
+import Analysis.Mahler.SourcePrimitiveStokes
+import Analysis.Mahler.HomogeneousFluxFTC
+import Analysis.Mahler.SphereDensityBridge
+import Analysis.Mahler.HomogeneousCircleIntegral
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarStripForestHeader
-import hierarchy.ProtocolRAMStripTreeFinalFits
+import Hierarchy.ProtocolRAMCalendarStripForestHeader
+import Hierarchy.ProtocolRAMStripTreeFinalFits
 
 namespace OAI
 /-! # Address and catalogue bounds for catalyst operands at the mounted directory -/

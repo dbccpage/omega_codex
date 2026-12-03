@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.BasicOpenSectionNonvanishing
-import algebraic_geometry.pel_moduli.integral_model.open.ImageAmpleness
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.AffinePullback
+import AlgebraicGeometry.PELModuli.IntegralModel.BasicOpenSectionNonvanishing
+import AlgebraicGeometry.PELModuli.IntegralModel.Open.ImageAmpleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.AffinePullback
 
 /-! # Base Ampleness -/
 

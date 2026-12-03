@@ -1,7 +1,7 @@
-import hierarchy.DescentCalendarCandidateCapture
-import hierarchy.DescentPhysicalContactInputs
-import hierarchy.DescentCalendarOriginalContact
-import hierarchy.DescentReachedContactFrame
+import Hierarchy.DescentCalendarCandidateCapture
+import Hierarchy.DescentPhysicalContactInputs
+import Hierarchy.DescentCalendarOriginalContact
+import Hierarchy.DescentReachedContactFrame
 
 namespace OAI
 /-! # The original contact emitter on the actual calendar's donor and trunk state -/

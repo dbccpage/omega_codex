@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech.StructureUnit
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ArtinianGlobalFunctions
+import NumberTheory.PadicHodge.IntegralComparison.Cech.StructureUnit
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ArtinianGlobalFunctions
 
 /-! # Artinian Cech Structure Unit -/
 

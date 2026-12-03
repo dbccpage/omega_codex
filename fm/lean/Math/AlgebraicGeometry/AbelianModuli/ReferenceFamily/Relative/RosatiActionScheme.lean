@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.relative.IntegralActionAmbient
-import algebraic_geometry.abelian_moduli.reference_family.relative.RosatiActionCutdown
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.IntegralActionAmbient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.RosatiActionCutdown
 
 /-! # Rosati Action Scheme -/
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.WordBallGramOrder
-import group_theory.polycyclic_recognition.analysis.HarmonicGoodScales
+import GroupTheory.PolycyclicRecognition.Analysis.WordBallGramOrder
+import GroupTheory.PolycyclicRecognition.Analysis.HarmonicGoodScales
 
 namespace OAI
 

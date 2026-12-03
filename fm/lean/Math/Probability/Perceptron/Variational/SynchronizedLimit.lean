@@ -1,8 +1,8 @@
 import Mathlib
-import probability.perceptron.interpolation.ArrayLimitGeometry
-import probability.perceptron.variational.LabelResponse
-import probability.perceptron.variational.CompactGGDensity
-import probability.perceptron.variational.CompactGGEvents
+import Probability.Perceptron.Interpolation.ArrayLimitGeometry
+import Probability.Perceptron.Variational.LabelResponse
+import Probability.Perceptron.Variational.CompactGGDensity
+import Probability.Perceptron.Variational.CompactGGEvents
 
 namespace OAI
 

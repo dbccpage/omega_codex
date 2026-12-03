@@ -1,6 +1,6 @@
-import algebraic_geometry.stable_coordinate.ChartIntersection
-import algebraic_geometry.stable_coordinate.DeterminantCharts
-import algebraic_geometry.stable_coordinate.ObstructionDomains
+import AlgebraicGeometry.StableCoordinate.ChartIntersection
+import AlgebraicGeometry.StableCoordinate.DeterminantCharts
+import AlgebraicGeometry.StableCoordinate.ObstructionDomains
 
 namespace OAI
 

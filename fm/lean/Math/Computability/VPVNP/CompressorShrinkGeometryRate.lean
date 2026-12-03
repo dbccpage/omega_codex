@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkScheduledGeometry
-import computability.vpvnp.CompressorShrinkPrefixCharge
+import Computability.VPVNP.CompressorShrinkScheduledGeometry
+import Computability.VPVNP.CompressorShrinkPrefixCharge
 
 /-! # Charging the selected group after a common shrinking prefix -/
 

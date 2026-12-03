@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteInitialFrame
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteMatrixOperator
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteRootBlocks
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteInitialFrame
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteMatrixOperator
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteRootBlocks
 
 namespace OAI
 

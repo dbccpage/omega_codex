@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.BigOperators
-import number_theory.ostmann.construction.SpectatorNorm
+import NumberTheory.Ostmann.Construction.SpectatorNorm
 
 namespace OAI
 

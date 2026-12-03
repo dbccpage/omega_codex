@@ -1,4 +1,4 @@
-import analysis.laughlin.spin.OscillatorHighest
+import Analysis.Laughlin.Spin.OscillatorHighest
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.nodal_length.Conductivity
+import Analysis.NodalLength.Conductivity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.OriginRampShift
-import number_theory.joint_dickman.probability.CutNormParameter
+import NumberTheory.JointDickman.Counting.OriginRampShift
+import NumberTheory.JointDickman.Probability.CutNormParameter
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.SpinAveraging
+import Analysis.LaughlinGap.SpinAveraging
 
 namespace OAI
 

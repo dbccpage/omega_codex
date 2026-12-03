@@ -1,5 +1,5 @@
-import information_theory.entanglement.SpectralCut
-import information_theory.entanglement.CPBlocks
+import InformationTheory.Entanglement.SpectralCut
+import InformationTheory.Entanglement.CPBlocks
 
 namespace OAI
 

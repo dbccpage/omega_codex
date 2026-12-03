@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.FiniteGroupBarOperators
-import analysis.bounded_hochschild.UnitInsertionFaces
-import analysis.bounded_hochschild.UnitaryPrefixDeletion
+import Analysis.BoundedHochschild.FiniteGroupBarOperators
+import Analysis.BoundedHochschild.UnitInsertionFaces
+import Analysis.BoundedHochschild.UnitaryPrefixDeletion
 
 namespace OAI
 

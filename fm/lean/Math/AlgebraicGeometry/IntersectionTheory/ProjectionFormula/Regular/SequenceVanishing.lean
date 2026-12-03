@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.regular.SequencePrimeReduction
-import algebraic_geometry.intersection_theory.projection_formula.regular.SequenceFiniteSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Regular.SequencePrimeReduction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Regular.SequenceFiniteSupport
 
 /-! # Sequence Vanishing -/
 

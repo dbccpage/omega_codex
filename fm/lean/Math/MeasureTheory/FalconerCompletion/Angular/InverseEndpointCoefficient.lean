@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.IntegrableListSum
-import measure_theory.falconer_completion.graphs.SmoothEval
-import measure_theory.falconer_completion.sphere.InverseWeightCancellation
+import MeasureTheory.FalconerCompletion.Graphs.IntegrableListSum
+import MeasureTheory.FalconerCompletion.Graphs.SmoothEval
+import MeasureTheory.FalconerCompletion.Sphere.InverseWeightCancellation
 
 namespace OAI
 

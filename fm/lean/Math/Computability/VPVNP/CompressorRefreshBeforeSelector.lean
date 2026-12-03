@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRefreshVerifiedStages
-import computability.vpvnp.CompressorRecordRefreshResult
+import Computability.VPVNP.CompressorRefreshVerifiedStages
+import Computability.VPVNP.CompressorRecordRefreshResult
 
 /-!
 # Choice-independent native refresh preparation

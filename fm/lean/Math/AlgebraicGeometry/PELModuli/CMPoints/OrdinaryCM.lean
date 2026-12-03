@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.BlockBigPresentation
-import algebraic_geometry.pel_moduli.cm_points.OrdinaryFromFactors
-import algebraic_geometry.pel_moduli.cm_points.CoefficientBlockCard
+import AlgebraicGeometry.PELModuli.CMPoints.BlockBigPresentation
+import AlgebraicGeometry.PELModuli.CMPoints.OrdinaryFromFactors
+import AlgebraicGeometry.PELModuli.CMPoints.CoefficientBlockCard
 
 /-! # Ordinary CM -/
 

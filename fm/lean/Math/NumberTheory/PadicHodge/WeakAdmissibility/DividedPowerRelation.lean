@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.weak_admissibility.RestrictedCoefficients
+import NumberTheory.PadicHodge.WeakAdmissibility.RestrictedCoefficients
 
 /-! # Divided Power Relation -/
 

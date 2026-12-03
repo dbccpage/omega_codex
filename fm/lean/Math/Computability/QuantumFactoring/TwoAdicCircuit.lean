@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.AKSNetworks
+import Computability.QuantumFactoring.AKSNetworks
 
 namespace OAI
 

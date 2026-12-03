@@ -1,5 +1,5 @@
-import algebraic_geometry.group_schemes.AffineHopf
-import algebraic_geometry.abelian_scheme.cartier_duality.DualAlgebra
+import AlgebraicGeometry.GroupSchemes.AffineHopf
+import AlgebraicGeometry.AbelianScheme.CartierDuality.DualAlgebra
 
 /-! # Cartier -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.SourceGraphRestriction
-import algebraic_geometry.intersection_theory.projection_formula.general.ClopenChow
-import algebraic_geometry.intersection_theory.projection_formula.general.GraphChowValue
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SourceGraphRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ClopenChow
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.GraphChowValue
 
 /-! # Pullback Component Sum -/
 

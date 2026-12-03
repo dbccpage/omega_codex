@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.PointAtomVanishing
-import combinatorics.hadwiger_counterexample.UnaryPositivityBounds
+import Combinatorics.HadwigerCounterexample.PointAtomVanishing
+import Combinatorics.HadwigerCounterexample.UnaryPositivityBounds
 
 namespace OAI
 

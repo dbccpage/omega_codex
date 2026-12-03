@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.VectorAverage
-import probability.sk_barriers.spin_glass.FinitePenalty
-import probability.sk_barriers.replicas.TripleRecursiveExpansion
+import Probability.SKBarriers.Scalar.VectorAverage
+import Probability.SKBarriers.SpinGlass.FinitePenalty
+import Probability.SKBarriers.Replicas.TripleRecursiveExpansion
 
 namespace OAI
 

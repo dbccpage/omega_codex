@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScaleUniformNonstationary
+import MeasureTheory.Falconer.Estimates.ScaleUniformNonstationary
 
 namespace OAI
 

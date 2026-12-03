@@ -1,5 +1,5 @@
-import analysis.markov_type.LatticePaths
-import analysis.markov_type.MarkovTransport
+import Analysis.MarkovType.LatticePaths
+import Analysis.MarkovType.MarkovTransport
 
 namespace OAI
 

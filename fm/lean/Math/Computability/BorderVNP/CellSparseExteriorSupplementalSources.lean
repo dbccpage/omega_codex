@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketSupplementalPrepare
+import Computability.BorderVNP.CellPacketSupplementalPrepare
 
 /-! # Original chunk sources on the memory between the supplemental and exterior passes -/
 

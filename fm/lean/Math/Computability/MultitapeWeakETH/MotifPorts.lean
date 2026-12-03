@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.MotifTable
-import computability.near_square_root.CRTControlledWord
+import Computability.MultitapeWeakETH.MotifTable
+import Computability.NearSquareRoot.CRTControlledWord
 
 /-! # Synchronized selector sequences on the incident supply wires -/
 

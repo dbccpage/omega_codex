@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationMapEntryProgram
-import computability.vpvnp.PairSimulationMapSelectorBank
+import Computability.VPVNP.PairSimulationMapEntryProgram
+import Computability.VPVNP.PairSimulationMapSelectorBank
 
 /-!
 # Complete private instruction table for a grouped motif entry

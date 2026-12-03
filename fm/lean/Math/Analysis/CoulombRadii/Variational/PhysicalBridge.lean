@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.limit_theory.UniformGroundStateCountControl
-import analysis.coulomb_radii.propagation.NuclearPotential
+import Analysis.CoulombRadii.LimitTheory.UniformGroundStateCountControl
+import Analysis.CoulombRadii.Propagation.NuclearPotential
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.TruncatedFunctorIso
-import number_theory.padic_hodge.geometric_comparison.ComplexMap
-import number_theory.padic_hodge.integral_comparison.InverseCoordinateHomology
-import algebraic_geometry.comparison.betti.finite.TotalFunctor
+import NumberTheory.PadicHodge.GeometricComparison.TruncatedFunctorIso
+import NumberTheory.PadicHodge.GeometricComparison.ComplexMap
+import NumberTheory.PadicHodge.IntegralComparison.InverseCoordinateHomology
+import AlgebraicGeometry.Comparison.Betti.Finite.TotalFunctor
 
 /-! # Natural Total Iso -/
 

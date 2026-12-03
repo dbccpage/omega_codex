@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.HilbertSumCorners
-import analysis.kadison_kastler.CountableConjugacyAssembly
+import Analysis.KadisonKastler.HilbertSumCorners
+import Analysis.KadisonKastler.CountableConjugacyAssembly
 
 namespace OAI
 

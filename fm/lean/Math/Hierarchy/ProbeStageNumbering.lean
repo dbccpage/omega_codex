@@ -1,5 +1,5 @@
-import hierarchy.ProbeStagePrefixMemory
-import hierarchy.ProbeStageRowNative
+import Hierarchy.ProbeStagePrefixMemory
+import Hierarchy.ProbeStageRowNative
 
 namespace OAI
 /-! # The mixed-radix group numbering is independent of the routed permutation -/

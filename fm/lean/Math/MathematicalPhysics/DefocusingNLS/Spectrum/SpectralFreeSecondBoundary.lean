@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeSlowBoundary
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeSecondColumn
-import mathematical_physics.defocusing_nls.profile.SlowConjugation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeSlowBoundary
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeSecondColumn
+import MathematicalPhysics.DefocusingNLS.Profile.SlowConjugation
 
 namespace OAI
 

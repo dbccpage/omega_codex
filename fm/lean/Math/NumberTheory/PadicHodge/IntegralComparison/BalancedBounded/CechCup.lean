@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.CechCup
-import number_theory.padic_hodge.integral_comparison.balanced.ResolutionCohomology
-import number_theory.padic_hodge.integral_comparison.frame_cech.ExtCoefficientEdge
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.CechCup
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.ResolutionCohomology
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.ExtCoefficientEdge
 
 /-! # Cech Cup -/
 

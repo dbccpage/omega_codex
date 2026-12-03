@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.HistogramProductIntegral
-import number_theory.joint_dickman.counting.HistogramOverlapEnergy
+import NumberTheory.JointDickman.Probability.HistogramProductIntegral
+import NumberTheory.JointDickman.Counting.HistogramOverlapEnergy
 
 namespace OAI
 

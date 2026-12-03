@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normal.OpenStage
-import algebraic_geometry.cycle_class.thom.FixedNormalComparison
+import AlgebraicGeometry.CycleClass.Thom.Normal.OpenStage
+import AlgebraicGeometry.CycleClass.Thom.FixedNormalComparison
 
 /-! # Global Trace -/
 

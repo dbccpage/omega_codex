@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarClusterPathTree
+import MeasureTheory.Falconer.Estimates.ScalarClusterPathTree
 
 namespace OAI
 

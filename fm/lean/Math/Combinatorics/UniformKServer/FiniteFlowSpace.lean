@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.RealFlowBounds
-import combinatorics.uniform_k_server.RealFlowConvex
+import Combinatorics.UniformKServer.RealFlowBounds
+import Combinatorics.UniformKServer.RealFlowConvex
 
 namespace OAI
 

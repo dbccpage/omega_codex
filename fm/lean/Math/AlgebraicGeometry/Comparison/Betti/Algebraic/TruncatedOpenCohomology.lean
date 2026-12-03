@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.algebraic.TruncatedPullback
-import algebraic_geometry.comparison.betti.algebraic.OpenCohomology
-import algebraic_geometry.comparison.betti.DisjointHypercohomologyNaturality
+import AlgebraicGeometry.Comparison.Betti.Algebraic.TruncatedPullback
+import AlgebraicGeometry.Comparison.Betti.Algebraic.OpenCohomology
+import AlgebraicGeometry.Comparison.Betti.DisjointHypercohomologyNaturality
 
 /-! # Truncated Open Cohomology -/
 

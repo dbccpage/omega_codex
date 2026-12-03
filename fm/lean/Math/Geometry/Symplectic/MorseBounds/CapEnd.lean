@@ -1,5 +1,5 @@
-import geometry.symplectic.morse_bounds.Conjugacy
-import geometry.symplectic.morse_bounds.CapHamiltonian
+import Geometry.Symplectic.MorseBounds.Conjugacy
+import Geometry.Symplectic.MorseBounds.CapHamiltonian
 
 namespace OAI
 

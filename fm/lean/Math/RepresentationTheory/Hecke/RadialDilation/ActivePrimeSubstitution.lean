@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.DiagonalUnits
-import representation_theory.hecke.radial_dilation.IndexedPrimeSubstitution
-import representation_theory.hecke.radial_dilation.CanonicalVacuumTensor
+import RepresentationTheory.Hecke.RadialDilation.DiagonalUnits
+import RepresentationTheory.Hecke.RadialDilation.IndexedPrimeSubstitution
+import RepresentationTheory.Hecke.RadialDilation.CanonicalVacuumTensor
 
 /-! # Active Prime Substitution -/
 

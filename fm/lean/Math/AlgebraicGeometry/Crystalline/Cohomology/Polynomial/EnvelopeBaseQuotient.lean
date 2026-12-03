@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.polynomial.EnvelopeForms
-import algebraic_geometry.crystalline.cohomology.base.IdealQuotient
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.EnvelopeForms
+import AlgebraicGeometry.Crystalline.Cohomology.Base.IdealQuotient
 import Mathlib.RingTheory.DividedPowers.SubDPIdeal
 
 /-! # Envelope Base Quotient -/

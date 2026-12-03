@@ -1,4 +1,4 @@
-import dynamics.three_torus.CyclicPrediction
+import Dynamics.ThreeTorus.CyclicPrediction
 
 namespace OAI
 

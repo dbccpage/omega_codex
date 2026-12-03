@@ -1,4 +1,4 @@
-import computability.integer_multiplication.fourier.Phase
+import Computability.IntegerMultiplication.Fourier.Phase
 
 namespace OAI
 namespace Computability

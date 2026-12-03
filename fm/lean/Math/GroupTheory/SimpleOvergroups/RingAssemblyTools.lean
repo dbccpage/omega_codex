@@ -1,10 +1,10 @@
 import Mathlib
-import group_theory.boone_higman.Basic
-import group_theory.boone_higman.Contracted
-import group_theory.boone_higman.Corners
-import group_theory.boone_higman.MonoidAlgebras
-import group_theory.boone_higman.PartialAffine
-import group_theory.finite_type.Steinberg
+import GroupTheory.BooneHigman.Basic
+import GroupTheory.BooneHigman.Contracted
+import GroupTheory.BooneHigman.Corners
+import GroupTheory.BooneHigman.MonoidAlgebras
+import GroupTheory.BooneHigman.PartialAffine
+import GroupTheory.FiniteType.Steinberg
 
 namespace OAI
 

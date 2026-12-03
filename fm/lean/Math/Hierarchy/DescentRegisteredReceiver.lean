@@ -1,8 +1,8 @@
-import hierarchy.DescentRegisteredOldCableOrigin
-import hierarchy.DescentDatedOriginalOldSocket
-import hierarchy.DescentDepotReceiver
-import hierarchy.DescentIssuedChartAgreement
-import hierarchy.DescentReachedScalarReshape
+import Hierarchy.DescentRegisteredOldCableOrigin
+import Hierarchy.DescentDatedOriginalOldSocket
+import Hierarchy.DescentDepotReceiver
+import Hierarchy.DescentIssuedChartAgreement
+import Hierarchy.DescentReachedScalarReshape
 
 namespace OAI
 /-! The registered node and the selected end of its original cable use the same physical group and receiver. -/

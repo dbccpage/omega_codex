@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.MajorantRelativeDensityTimeFar
+import Analysis.VlasovMaxwell.Population.MajorantRelativeDensityTimeFar
 
 namespace OAI
 

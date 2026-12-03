@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.Commensurability
-import number_theory.quaternion.arithmetic.CompactQuotientProjection
+import NumberTheory.Quaternion.Arithmetic.Commensurability
+import NumberTheory.Quaternion.Arithmetic.CompactQuotientProjection
 
 /-! # Closure Commensurability -/
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.LowEntropyCollision
-import number_theory.duke_prime_degree.geometry.HorosphereSeparation
+import NumberTheory.DukePrimeDegree.Entropy.LowEntropyCollision
+import NumberTheory.DukePrimeDegree.Geometry.HorosphereSeparation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.ancient_flat.regularity.LowerOrderHolder
-import analysis.ancient_flat.regularity.UnitInterpolation
+import Analysis.AncientFlat.Regularity.LowerOrderHolder
+import Analysis.AncientFlat.Regularity.UnitInterpolation
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundCompressionStampBounds
+import SetTheory.PartitionPrinciple.Geometry.GroundCompressionStampBounds
 
 namespace OAI
 

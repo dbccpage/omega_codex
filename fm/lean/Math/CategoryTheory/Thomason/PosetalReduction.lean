@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.PosetalColimits
+import CategoryTheory.Thomason.PosetalColimits
 
 namespace OAI
 

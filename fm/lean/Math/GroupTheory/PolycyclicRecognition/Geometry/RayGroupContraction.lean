@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.RayQuotientContraction
-import group_theory.polycyclic_recognition.analysis.ConeQuotientHaarAction
+import GroupTheory.PolycyclicRecognition.Geometry.RayQuotientContraction
+import GroupTheory.PolycyclicRecognition.Analysis.ConeQuotientHaarAction
 
 namespace OAI
 

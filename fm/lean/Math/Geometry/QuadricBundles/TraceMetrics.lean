@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.Compactness
+import Geometry.QuadricBundles.Compactness
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.BoundaryPolynomial
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryPolynomial
 import Mathlib.Algebra.Polynomial.Eval.Degree
 
 namespace OAI

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.ReceiverQ
-import analysis.vlasov_maxwell.regularity.RealJointEnergyBudget
-import analysis.vlasov_maxwell.continuation.PrefixParticle
+import Analysis.VlasovMaxwell.Retarded.ReceiverQ
+import Analysis.VlasovMaxwell.Regularity.RealJointEnergyBudget
+import Analysis.VlasovMaxwell.Continuation.PrefixParticle
 
 namespace OAI
 

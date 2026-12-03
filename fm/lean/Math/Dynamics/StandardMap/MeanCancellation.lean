@@ -1,4 +1,4 @@
-import dynamics.standard_map.MeanDeficit
+import Dynamics.StandardMap.MeanDeficit
 
 namespace OAI
 

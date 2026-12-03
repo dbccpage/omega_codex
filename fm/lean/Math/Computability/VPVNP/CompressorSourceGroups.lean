@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSourceSequence
-import computability.vpvnp.CompressorScriptWindow
+import Computability.VPVNP.CompressorSourceSequence
+import Computability.VPVNP.CompressorScriptWindow
 
 /-!
 # Joining contiguous groups of online descriptor packets

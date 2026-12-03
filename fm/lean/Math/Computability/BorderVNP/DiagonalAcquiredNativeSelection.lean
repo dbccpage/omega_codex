@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalAcquiredRosterIssuance
-import computability.border_vnp.DiagonalOwnerTablesOnNativeCalls
-import computability.border_vnp.DiagonalNativeSelectedContinuation
+import Computability.BorderVNP.DiagonalAcquiredRosterIssuance
+import Computability.BorderVNP.DiagonalOwnerTablesOnNativeCalls
+import Computability.BorderVNP.DiagonalNativeSelectedContinuation
 
 /-! # Original tables and issued cells on a measured native call -/
 

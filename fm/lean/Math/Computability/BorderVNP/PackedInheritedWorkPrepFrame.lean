@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedInheritedWorkBoundary
-import computability.border_vnp.PackedInheritedWorkTransport
-import computability.border_vnp.PackedInheritedWorkReturn
-import computability.border_vnp.PackedInheritedWorkPorts
-import computability.border_vnp.PackedInheritedWorkJoint
+import Computability.BorderVNP.PackedInheritedWorkBoundary
+import Computability.BorderVNP.PackedInheritedWorkTransport
+import Computability.BorderVNP.PackedInheritedWorkReturn
+import Computability.BorderVNP.PackedInheritedWorkPorts
+import Computability.BorderVNP.PackedInheritedWorkJoint
 
 /-! # Compiling the subdivision's two width columns for a whole tuple of children -/
 

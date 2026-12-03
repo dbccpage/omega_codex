@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.TensorPairwiseLimits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.TensorPairwiseLimits
 
 /-! # Cover Tensor Comparison -/
 

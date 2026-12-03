@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.TruncationIntegral
+import Analysis.PDE.Schauder.Calculus.Schauder.TruncationIntegral
 
 /-! Differentiating a scalar convolution on either its compact data or its smooth kernel. -/
 

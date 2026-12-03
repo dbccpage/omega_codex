@@ -1,5 +1,5 @@
-import computability.border_vnp.FragmentBucketOrder
-import hierarchy.DescentTerminalPacketHomeRAM
+import Computability.BorderVNP.FragmentBucketOrder
+import Hierarchy.DescentTerminalPacketHomeRAM
 
 namespace OAI
 /-! # Per-home public row ranks from the smaller frozen roster -/

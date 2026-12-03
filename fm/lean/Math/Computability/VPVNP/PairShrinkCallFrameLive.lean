@@ -1,7 +1,7 @@
-import computability.vpvnp.PairNativeFrameDescriptor
-import computability.vpvnp.PairNativeFrameRun
-import computability.vpvnp.PairShrinkCallABI
-import computability.vpvnp.PairShrinkRoleHandoff
+import Computability.VPVNP.PairNativeFrameDescriptor
+import Computability.VPVNP.PairNativeFrameRun
+import Computability.VPVNP.PairShrinkCallABI
+import Computability.VPVNP.PairShrinkRoleHandoff
 
 /-!
 # Shrink-map operands from the native private geometry

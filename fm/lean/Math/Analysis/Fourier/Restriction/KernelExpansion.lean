@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.RadialModel
+import Analysis.Fourier.Restriction.RadialModel
 
 open OAI.Analysis.Fourier.Wave
 

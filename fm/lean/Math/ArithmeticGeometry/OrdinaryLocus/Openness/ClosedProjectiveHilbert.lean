@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.SectionsHilbertDegreeBound
-import algebraic_geometry.sheaf_cohomology.projective.ClosedTwistSections
+import AlgebraicGeometry.SheafCohomology.Projective.SectionsHilbertDegreeBound
+import AlgebraicGeometry.SheafCohomology.Projective.ClosedTwistSections
 
 /-! # Closed Projective Hilbert -/
 

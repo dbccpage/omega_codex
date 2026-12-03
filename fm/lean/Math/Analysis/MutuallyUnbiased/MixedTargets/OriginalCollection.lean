@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.mixed_targets.OriginalMerge5
-import analysis.mutually_unbiased.gram_assembly.Combined
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalMerge5
+import Analysis.MutuallyUnbiased.GramAssembly.Combined
 
 namespace OAI
 

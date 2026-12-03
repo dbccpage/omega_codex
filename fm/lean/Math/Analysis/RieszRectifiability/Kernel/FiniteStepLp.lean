@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.FiniteStepMoments
+import Analysis.RieszRectifiability.Kernel.FiniteStepMoments
 
 namespace OAI
 

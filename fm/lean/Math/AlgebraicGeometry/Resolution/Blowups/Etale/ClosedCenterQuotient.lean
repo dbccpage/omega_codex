@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.PointedSmoothCenter
-import algebraic_geometry.resolution.blowups.ClosedCarrierCenters
+import AlgebraicGeometry.Resolution.Blowups.Global.PointedSmoothCenter
+import AlgebraicGeometry.Resolution.Blowups.ClosedCarrierCenters
 
 /-! # Closed Center Quotient -/
 

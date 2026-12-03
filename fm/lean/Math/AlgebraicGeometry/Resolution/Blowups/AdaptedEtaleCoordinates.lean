@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.smooth.CoordinateMap
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CoordinateMap
 import Mathlib.RingTheory.Unramified.LocalStructure
 import Mathlib.Algebra.MvPolynomial.Equiv
 

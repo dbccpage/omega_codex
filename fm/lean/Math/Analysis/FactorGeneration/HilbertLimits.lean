@@ -1,8 +1,8 @@
 import Mathlib.Analysis.CStarAlgebra.Hom
 import Mathlib.Analysis.LocallyConvex.WeakSpace
 import Mathlib.Topology.Semicontinuity.Basic
-import analysis.factor_generation.Bicommutant
-import analysis.factor_generation.CornerTrace
+import Analysis.FactorGeneration.Bicommutant
+import Analysis.FactorGeneration.CornerTrace
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.PolarizationAutomorphy
-import analysis.differential_forms.manifold.ComplexDerivativeParts
+import RepresentationTheory.Theta.Geometric.PolarizationAutomorphy
+import Analysis.DifferentialForms.Manifold.ComplexDerivativeParts
 import Mathlib.Analysis.Calculus.FDeriv.Bilinear
 
 /-! # Polarization Connection -/

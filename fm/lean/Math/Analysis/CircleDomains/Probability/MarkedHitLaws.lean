@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.HitNormTopology
+import Analysis.CircleDomains.Modulus.HitNormTopology
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.WideSplitCircuit
-import computability.quantum_factoring.NodeControlBounds
-import computability.quantum_factoring.NetworkAtArithmetic
+import Computability.QuantumFactoring.WideSplitCircuit
+import Computability.QuantumFactoring.NodeControlBounds
+import Computability.QuantumFactoring.NetworkAtArithmetic
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.FiniteActiveGrowth
-import analysis.biholder_transport.linear_algebra.LowerTaylor
-import analysis.biholder_transport.calculus.SecondTaylorComposition
+import Analysis.BiholderTransport.Coordinates.FiniteActiveGrowth
+import Analysis.BiholderTransport.LinearAlgebra.LowerTaylor
+import Analysis.BiholderTransport.Calculus.SecondTaylorComposition
 
 namespace OAI
 

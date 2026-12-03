@@ -1,6 +1,6 @@
-import combinatorics.sensitivity.LabelingEvents
-import combinatorics.sensitivity.LabelingEstimate
-import combinatorics.sensitivity.TournamentCyclic
+import Combinatorics.Sensitivity.LabelingEvents
+import Combinatorics.Sensitivity.LabelingEstimate
+import Combinatorics.Sensitivity.TournamentCyclic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.MatrixCodeEquality
+import Combinatorics.ContingencyTables.Machines.MatrixCodeEquality
 
 namespace OAI
 

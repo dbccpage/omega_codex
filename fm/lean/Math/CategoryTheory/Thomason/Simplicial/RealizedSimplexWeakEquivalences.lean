@@ -1,7 +1,7 @@
-import category_theory.thomason.chains.SimplexBasisHeight
-import category_theory.thomason.gray.DirectedGlobeUniversal
-import category_theory.thomason.simplicial.LoopDimensionShift
-import category_theory.thomason.strict.StrictCompositeListReplacement
+import CategoryTheory.Thomason.Chains.SimplexBasisHeight
+import CategoryTheory.Thomason.Gray.DirectedGlobeUniversal
+import CategoryTheory.Thomason.Simplicial.LoopDimensionShift
+import CategoryTheory.Thomason.Strict.StrictCompositeListReplacement
 import Mathlib.CategoryTheory.MorphismProperty.Retract
 import Mathlib.Data.List.OfFn
 import Mathlib.Data.Nat.Find

@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.AffineSectionIs
-import algebraic_geometry.sheaf_cohomology.cech.SchemeModuleBaseBasic
-import algebraic_geometry.sheaf_cohomology.projective.CanonicalAffineFrame
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineSectionIs
+import AlgebraicGeometry.SheafCohomology.Cech.SchemeModuleBaseBasic
+import AlgebraicGeometry.SheafCohomology.Projective.CanonicalAffineFrame
 
 /-! # Base Open -/
 

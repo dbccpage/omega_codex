@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanUniformAction
-import group_theory.polycyclic_recognition.geometry.WordChartHeight
+import GroupTheory.PolycyclicRecognition.Geometry.CartanUniformAction
+import GroupTheory.PolycyclicRecognition.Geometry.WordChartHeight
 
 namespace OAI
 

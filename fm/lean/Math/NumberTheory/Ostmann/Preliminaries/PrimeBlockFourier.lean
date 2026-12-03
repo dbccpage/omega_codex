@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.ProjectedMass
-import number_theory.ostmann.SharpSieve
-import number_theory.ostmann.supply.FiniteParseval
+import NumberTheory.Ostmann.Preliminaries.ProjectedMass
+import NumberTheory.Ostmann.SharpSieve
+import NumberTheory.Ostmann.Supply.FiniteParseval
 
 namespace OAI
 

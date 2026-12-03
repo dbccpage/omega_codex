@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticDivisorMomentBound
+import NumberTheory.Ostmann.Quadratic.QuadraticDivisorMomentBound
 
 namespace OAI
 

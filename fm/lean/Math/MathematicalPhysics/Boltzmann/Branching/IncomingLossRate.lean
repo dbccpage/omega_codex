@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.collision.AngularPairTests
-import mathematical_physics.boltzmann.compactness.PairRepresentative
+import MathematicalPhysics.Boltzmann.Collision.AngularPairTests
+import MathematicalPhysics.Boltzmann.Compactness.PairRepresentative
 
 namespace OAI
 

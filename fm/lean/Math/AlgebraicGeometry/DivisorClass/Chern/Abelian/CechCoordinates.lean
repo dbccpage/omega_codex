@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.cech.Differential
-import algebraic_geometry.divisor_class.chern.cech.Obj
+import AlgebraicGeometry.SheafCohomology.Cech.Differential
+import AlgebraicGeometry.DivisorClass.Chern.Cech.Obj
 
 /-! # Cech Coordinates -/
 

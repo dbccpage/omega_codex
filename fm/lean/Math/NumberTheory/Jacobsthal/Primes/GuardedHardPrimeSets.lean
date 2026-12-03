@@ -1,8 +1,8 @@
-import number_theory.jacobsthal.estimates.FullEndpointData
-import number_theory.jacobsthal.estimates.FullPatternSurvivors
-import number_theory.jacobsthal.estimates.SourceFullPatternDomination
-import number_theory.jacobsthal.probability.FullPatternVariance
-import number_theory.jacobsthal.probability.StableModelMoments
+import NumberTheory.Jacobsthal.Estimates.FullEndpointData
+import NumberTheory.Jacobsthal.Estimates.FullPatternSurvivors
+import NumberTheory.Jacobsthal.Estimates.SourceFullPatternDomination
+import NumberTheory.Jacobsthal.Probability.FullPatternVariance
+import NumberTheory.Jacobsthal.Probability.StableModelMoments
 
 namespace OAI
 

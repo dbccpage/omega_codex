@@ -1,6 +1,6 @@
-import group_theory.congruence.CongruenceFrames
-import group_theory.congruence.Resolution
-import group_theory.congruence.HomologyEdge
+import GroupTheory.Congruence.CongruenceFrames
+import GroupTheory.Congruence.Resolution
+import GroupTheory.Congruence.HomologyEdge
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicCartierNaturality
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardSheaf
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Intertwining
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicCartierNaturality
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardSheaf
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Intertwining
 
 /-! # Intrinsic Cartier Sheaf Source -/
 

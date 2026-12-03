@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.CountableProductHomology
-import number_theory.padic_hodge.integral_comparison.AllBoundedSectionsFunctor
-import number_theory.padic_hodge.integral_comparison.bounded_section.ComplexExact
+import NumberTheory.PadicHodge.IntegralComparison.CountableProductHomology
+import NumberTheory.PadicHodge.IntegralComparison.AllBoundedSectionsFunctor
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSection.ComplexExact
 
 /-! # Family -/
 

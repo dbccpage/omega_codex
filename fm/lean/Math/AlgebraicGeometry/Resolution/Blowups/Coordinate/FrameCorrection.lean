@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.smooth.DifferentialHypersurface
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialHypersurface
 import Mathlib.Data.Finset.Insert
 
 /-! # Frame Correction -/

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ExactDifferentialBasis
+import NumberTheory.PadicHodge.IntegralComparison.ExactDifferentialBasis
 import Mathlib.RingTheory.Etale.Kaehler
 import Mathlib.RingTheory.Kaehler.Polynomial
 import Mathlib.LinearAlgebra.TensorProduct.Basis

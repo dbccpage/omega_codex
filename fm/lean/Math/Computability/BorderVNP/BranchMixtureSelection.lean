@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchGrid
-import computability.border_vnp.BranchIncidenceCount
+import Computability.BorderVNP.BranchGrid
+import Computability.BorderVNP.BranchIncidenceCount
 import Mathlib.Algebra.MvPolynomial.Equiv
 import Mathlib.Algebra.Polynomial.Roots
 

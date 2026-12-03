@@ -1,5 +1,5 @@
 import Mathlib.CategoryTheory.Sites.Equivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.AdditiveSheafRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.AdditiveSheafRestriction
 
 /-! # Scheme Isomorphism Additive Sheaves -/
 

@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Data.Finset.Card
 import Mathlib.MeasureTheory.Measure.FiniteMeasure
-import combinatorics.balanced_ryser.deletion.Deletion
+import Combinatorics.BalancedRyser.Deletion.Deletion
 
 namespace OAI
 

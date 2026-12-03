@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverLorentzSitePack
+import Computability.BorderVNP.CoverLorentzSitePack
 
 /-!
 # Oriented segment templates and the transition back to site packs

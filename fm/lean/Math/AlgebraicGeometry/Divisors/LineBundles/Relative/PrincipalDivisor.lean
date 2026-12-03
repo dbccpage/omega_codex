@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.relative.CurveZeros
-import algebraic_geometry.divisors.line_bundles.relative.Divisor
-import algebraic_geometry.divisors.line_bundles.ParameterInversionInv
-import algebraic_geometry.divisors.line_bundles.NormalizationDivisorPushforward
+import AlgebraicGeometry.Divisors.LineBundles.Relative.CurveZeros
+import AlgebraicGeometry.Divisors.LineBundles.Relative.Divisor
+import AlgebraicGeometry.Divisors.LineBundles.ParameterInversionInv
+import AlgebraicGeometry.Divisors.LineBundles.NormalizationDivisorPushforward
 
 /-! # Principal Divisor -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.ParameterRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.GraphPowerParameterRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.universal.TestPolarizationGraphRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.MorphismSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.ParameterRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.GraphPowerParameterRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Universal.TestPolarizationGraphRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.MorphismSheaf
 
 /-! # Dual Graph Power Gluing -/
 

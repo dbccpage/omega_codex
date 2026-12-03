@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNodeChildHeader
-import computability.vpvnp.PairNodeChildScan
+import Computability.VPVNP.PairNodeChildHeader
+import Computability.VPVNP.PairNodeChildScan
 
 /-!
 # A finite instruction table for a parent's child scan

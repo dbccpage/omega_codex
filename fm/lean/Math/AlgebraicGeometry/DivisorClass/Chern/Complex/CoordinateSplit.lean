@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.OneFormCauchyElimination
+import AlgebraicGeometry.DivisorClass.Chern.OneFormCauchyElimination
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 /-! # Coordinate Split -/

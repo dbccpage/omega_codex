@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.ReferenceWeightedEnergy
-import number_theory.dirichlet_l.energy.ReferenceDeletionBudget
+import NumberTheory.DirichletL.Energy.ReferenceWeightedEnergy
+import NumberTheory.DirichletL.Energy.ReferenceDeletionBudget
 
 namespace OAI
 

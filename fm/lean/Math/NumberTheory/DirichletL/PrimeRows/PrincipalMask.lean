@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.prime_rows.Principal
-import number_theory.dirichlet_l.prime_rows.MarkedHolomorphic
-import number_theory.dirichlet_l.detector.CalibrationSupport
+import NumberTheory.DirichletL.PrimeRows.Principal
+import NumberTheory.DirichletL.PrimeRows.MarkedHolomorphic
+import NumberTheory.DirichletL.Detector.CalibrationSupport
 
 namespace OAI
 

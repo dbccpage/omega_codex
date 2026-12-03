@@ -1,6 +1,6 @@
-import hierarchy.ConditionalGrid
-import hierarchy.FlatFieldTransfer
-import hierarchy.Flat
+import Hierarchy.ConditionalGrid
+import Hierarchy.FlatFieldTransfer
+import Hierarchy.Flat
 
 namespace OAI
 /-! # The paper's arithmetic separations and square matrix multiplication bound -/

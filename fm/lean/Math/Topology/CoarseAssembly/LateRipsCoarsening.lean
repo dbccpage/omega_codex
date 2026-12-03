@@ -1,6 +1,6 @@
-import topology.coarse_assembly.SeparatedRipsIndex
-import topology.coarse_assembly.ClopenNaturality
-import topology.coarse_assembly.RipsScaleCompatibility
+import Topology.CoarseAssembly.SeparatedRipsIndex
+import Topology.CoarseAssembly.ClopenNaturality
+import Topology.CoarseAssembly.RipsScaleCompatibility
 
 namespace OAI
 

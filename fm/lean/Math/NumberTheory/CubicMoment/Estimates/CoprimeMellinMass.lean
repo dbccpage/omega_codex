@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.GramMellinTwist
+import NumberTheory.CubicMoment.Estimates.GramMellinTwist
 
 namespace OAI
 

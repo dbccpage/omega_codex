@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.FocusedVisit
-import probability.perceptron.variational.DecoratedFocus
+import Probability.Perceptron.Variational.FocusedVisit
+import Probability.Perceptron.Variational.DecoratedFocus
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.shells.InverseEnvelopeShell
-import measure_theory.falconer.estimates.MaskedInverseRemainder
-import measure_theory.falconer.shells.MaskedDistanceBounds
+import MeasureTheory.Falconer.Shells.InverseEnvelopeShell
+import MeasureTheory.Falconer.Estimates.MaskedInverseRemainder
+import MeasureTheory.Falconer.Shells.MaskedDistanceBounds
 
 namespace OAI
 

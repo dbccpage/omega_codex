@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereC1EnergyConvergence
-import geometry.nodal_sets.charts.SphereEnergyL2Map
-import geometry.nodal_sets.charts.SphereUniformDensityPairingLimit
+import Geometry.NodalSets.Charts.SphereC1EnergyConvergence
+import Geometry.NodalSets.Charts.SphereEnergyL2Map
+import Geometry.NodalSets.Charts.SphereUniformDensityPairingLimit
 
 namespace OAI
 

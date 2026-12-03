@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.OrthogonalBaseChange
-import algebraic_geometry.picard.poincare_bundle.field.WeilCanonicalComparison
-import algebraic_geometry.picard.poincare_bundle.kernel.ContainmentMap
+import AlgebraicGeometry.Picard.PoincareBundle.OrthogonalBaseChange
+import AlgebraicGeometry.Picard.PoincareBundle.Field.WeilCanonicalComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.ContainmentMap
 
 /-! # Orthogonal Representation -/
 

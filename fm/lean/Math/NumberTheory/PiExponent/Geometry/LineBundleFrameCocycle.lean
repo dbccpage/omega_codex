@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.approximation.FrameSubopensCoherence
-import number_theory.pi_exponent.approximation.SectionOpens
-import number_theory.pi_exponent.geometry.LineBundleGluing
-import number_theory.pi_exponent.polynomials.FrameCoefficientLaws
+import NumberTheory.PiExponent.Approximation.FrameSubopensCoherence
+import NumberTheory.PiExponent.Approximation.SectionOpens
+import NumberTheory.PiExponent.Geometry.LineBundleGluing
+import NumberTheory.PiExponent.Polynomials.FrameCoefficientLaws
 
 namespace OAI
 

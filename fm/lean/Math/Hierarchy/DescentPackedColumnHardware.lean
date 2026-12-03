@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedColumnBatch
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Hardware size of a fixed list of contiguous physical array passes -/

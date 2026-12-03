@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.BoundaryCycles
+import RingTheory.DirectFiniteness.BoundaryCycles
 
 namespace OAI
 

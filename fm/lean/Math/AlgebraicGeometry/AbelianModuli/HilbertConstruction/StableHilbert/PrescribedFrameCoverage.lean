@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PresentationCompleteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.PrescribedLevelAmbientParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PresentationCompleteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PrescribedLevelAmbientParameter
 
 /-! # Prescribed Frame Coverage -/
 

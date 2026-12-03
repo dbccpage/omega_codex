@@ -1,4 +1,4 @@
-import algebra.determinantal.Model
+import Algebra.Determinantal.Model
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.LocalMap
-import number_theory.padic_hodge.integral_comparison.bounded_open.IncomingMap
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.LocalMap
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.IncomingMap
 
 /-! # Family Coordinates -/
 

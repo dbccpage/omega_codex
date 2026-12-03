@@ -1,5 +1,5 @@
-import analysis.pureness.operators.FiniteRegularMatrixModel
-import analysis.pureness.group_algebra.GroupTraceReconstruction
+import Analysis.Pureness.Operators.FiniteRegularMatrixModel
+import Analysis.Pureness.GroupAlgebra.GroupTraceReconstruction
 
 namespace OAI
 noncomputable section

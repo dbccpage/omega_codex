@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.RepresentationKilling
+import GroupTheory.FiniteType.RepresentationKilling
 
 namespace OAI
 

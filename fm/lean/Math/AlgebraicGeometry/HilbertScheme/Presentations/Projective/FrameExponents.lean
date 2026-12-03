@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.OverlapExponents
-import algebraic_geometry.hilbert_scheme.presentations.FrameTransitionCocycles
-import algebraic_geometry.hilbert_scheme.presentations.projective.LineTransitionPowers
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.OverlapExponents
+import AlgebraicGeometry.HilbertScheme.Presentations.FrameTransitionCocycles
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.LineTransitionPowers
 
 /-! # Frame Exponents -/
 

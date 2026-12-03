@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.InheritedCircleRegularity
-import measure_theory.falconer.fourier.InheritedSymbolMeasurability
-import measure_theory.falconer.fourier.InheritedSymbolSupport
+import MeasureTheory.Falconer.Angular.InheritedCircleRegularity
+import MeasureTheory.Falconer.Fourier.InheritedSymbolMeasurability
+import MeasureTheory.Falconer.Fourier.InheritedSymbolSupport
 
 namespace OAI
 

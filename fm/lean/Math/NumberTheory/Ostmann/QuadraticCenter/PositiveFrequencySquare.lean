@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.PositiveFrequencyCutoff
-import number_theory.ostmann.quadratic_center.PositiveFrequencyNormalization
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencyCutoff
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencyNormalization
 
 namespace OAI
 

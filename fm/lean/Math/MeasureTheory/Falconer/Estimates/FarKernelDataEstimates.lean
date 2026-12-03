@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.FarData
+import MeasureTheory.Falconer.Estimates.FarData
 
 namespace OAI
 

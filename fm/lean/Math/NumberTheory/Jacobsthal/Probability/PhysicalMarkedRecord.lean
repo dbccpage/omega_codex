@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.renewal.LastCycleRecord
+import NumberTheory.Jacobsthal.Renewal.LastCycleRecord
 
 namespace OAI
 

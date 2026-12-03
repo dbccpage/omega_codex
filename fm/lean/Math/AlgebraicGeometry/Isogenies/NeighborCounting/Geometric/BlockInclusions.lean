@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.lifted.GeometricBlockIso
-import algebraic_geometry.isogenies.neighbor_counting.geometric.SourceAction
-import algebraic_geometry.isogenies.neighbor_counting.BaseChangeSourceInclusion
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.GeometricBlockIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.SourceAction
+import AlgebraicGeometry.Isogenies.NeighborCounting.BaseChangeSourceInclusion
 
 /-! # Block Inclusions -/
 

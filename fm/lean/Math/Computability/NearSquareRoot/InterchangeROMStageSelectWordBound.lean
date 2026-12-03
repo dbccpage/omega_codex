@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageSelectWord
-import computability.near_square_root.InterchangeROMAddressWordBound
+import Computability.NearSquareRoot.InterchangeROMStageSelectWord
+import Computability.NearSquareRoot.InterchangeROMAddressWordBound
 
 /-! # Computed local costs of selected native movement words -/
 

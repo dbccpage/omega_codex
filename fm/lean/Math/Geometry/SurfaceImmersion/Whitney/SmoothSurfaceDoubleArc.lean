@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.SmoothRegularZeroArc
-import geometry.surface_immersion.whitney.SurfaceDoublePairChart
-import geometry.surface_immersion.atlas.PairCurveChartDerivative
+import Geometry.SurfaceImmersion.Whitney.SmoothRegularZeroArc
+import Geometry.SurfaceImmersion.Whitney.SurfaceDoublePairChart
+import Geometry.SurfaceImmersion.Atlas.PairCurveChartDerivative
 
 namespace OAI
 

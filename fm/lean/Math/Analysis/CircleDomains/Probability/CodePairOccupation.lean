@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.OccupationProduct
-import analysis.circle_domains.topology.BallPairKernel
+import Analysis.CircleDomains.Probability.OccupationProduct
+import Analysis.CircleDomains.Topology.BallPairKernel
 
 namespace OAI
 

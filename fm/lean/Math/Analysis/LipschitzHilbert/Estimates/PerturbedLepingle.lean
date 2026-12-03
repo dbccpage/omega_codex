@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.ComplexVariation
-import analysis.lipschitz_hilbert.estimates.VariationPerturbation
-import analysis.lipschitz_hilbert.estimates.VariationMeasurable
+import Analysis.LipschitzHilbert.Estimates.ComplexVariation
+import Analysis.LipschitzHilbert.Estimates.VariationPerturbation
+import Analysis.LipschitzHilbert.Estimates.VariationMeasurable
 
 namespace OAI
 

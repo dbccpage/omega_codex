@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.CoordinateReplicaAncestry
-import probability.invariant_ising.arrays.TensorLabeledTerminal
+import Probability.InvariantIsing.Arrays.CoordinateReplicaAncestry
+import Probability.InvariantIsing.Arrays.TensorLabeledTerminal
 
 namespace OAI
 

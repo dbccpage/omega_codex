@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.puncture.AnalyticObligations
+import Combinatorics.PolynomialVacuum.Puncture.AnalyticObligations
 
 namespace OAI
 

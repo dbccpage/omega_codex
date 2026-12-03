@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.de_rham.ScalarCohomologyNaturality
-import number_theory.padic_hodge.geometric_comparison.ScalarFormsChange
-import number_theory.padic_hodge.geometric_comparison.de_rham.Functor
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.ScalarCohomologyNaturality
+import NumberTheory.PadicHodge.GeometricComparison.ScalarFormsChange
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.Functor
 
 /-! # Equivalent Fiber Naturality -/
 

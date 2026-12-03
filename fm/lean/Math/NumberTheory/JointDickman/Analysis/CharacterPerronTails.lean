@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.CharacterPerronBounds
+import NumberTheory.JointDickman.Analysis.CharacterPerronBounds
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 
 namespace OAI

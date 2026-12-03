@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.RelativeAbelianDimension
-import algebraic_geometry.abelian_moduli.reference_family.abelian.IntrinsicAdapter
+import AlgebraicGeometry.PELModuli.CMPoints.RelativeAbelianDimension
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.IntrinsicAdapter
 
 /-! # Abelian Model Dimension -/
 

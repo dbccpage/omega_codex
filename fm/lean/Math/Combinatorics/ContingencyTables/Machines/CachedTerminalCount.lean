@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.PreparedTransitionCache
-import combinatorics.contingency_tables.machines.MatrixCodeEquality
-import combinatorics.contingency_tables.sampling.OuterTrialProgram
+import Combinatorics.ContingencyTables.Machines.PreparedTransitionCache
+import Combinatorics.ContingencyTables.Machines.MatrixCodeEquality
+import Combinatorics.ContingencyTables.Sampling.OuterTrialProgram
 
 namespace OAI
 

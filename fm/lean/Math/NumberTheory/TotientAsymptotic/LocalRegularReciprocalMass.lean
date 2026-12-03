@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.LocalExceptionalResidualMass
+import NumberTheory.TotientAsymptotic.LocalExceptionalResidualMass
 
 namespace OAI
 

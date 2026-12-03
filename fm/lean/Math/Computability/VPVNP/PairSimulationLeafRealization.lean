@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafFrame
-import computability.vpvnp.PairSimulationLeafJobReadback
+import Computability.VPVNP.PairSimulationLeafFrame
+import Computability.VPVNP.PairSimulationLeafJobReadback
 
 /-! # Physical realization of each actual compressed cursor-leaf occurrence -/
 

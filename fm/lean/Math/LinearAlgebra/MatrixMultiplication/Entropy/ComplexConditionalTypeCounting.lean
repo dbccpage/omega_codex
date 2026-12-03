@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.separation.ComplexTypeCounting
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexTypeCounting
 
 namespace OAI
 

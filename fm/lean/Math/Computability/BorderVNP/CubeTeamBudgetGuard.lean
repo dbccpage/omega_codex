@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeTeamBudgetFrame
+import Computability.BorderVNP.CubeTeamBudgetFrame
 
 /-! # Exact native rejection of team schedules exceeding their physical budgets -/
 

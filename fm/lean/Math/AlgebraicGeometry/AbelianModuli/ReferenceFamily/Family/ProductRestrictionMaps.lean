@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.DifferenceNaturality
-import algebraic_geometry.abelian_moduli.reference_family.TangentDualScalarTowers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.DifferenceNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TangentDualScalarTowers
 
 /-! # Product Restriction Maps -/
 

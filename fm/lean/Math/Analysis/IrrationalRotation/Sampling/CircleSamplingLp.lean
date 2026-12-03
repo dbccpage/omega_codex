@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.sampling.CircleSamplingKernelBridge
+import Analysis.IrrationalRotation.Sampling.CircleSamplingKernelBridge
 
 namespace OAI
 

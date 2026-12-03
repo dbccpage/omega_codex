@@ -1,7 +1,7 @@
-import analysis.circle_domains.sobolev.SmoothPlaneEnergyTransport
-import analysis.circle_domains.sobolev.SmoothEnergyLimit
-import analysis.circle_domains.sobolev.MollificationEnergy
-import analysis.circle_domains.sobolev.UniformLocalMollification
+import Analysis.CircleDomains.Sobolev.SmoothPlaneEnergyTransport
+import Analysis.CircleDomains.Sobolev.SmoothEnergyLimit
+import Analysis.CircleDomains.Sobolev.MollificationEnergy
+import Analysis.CircleDomains.Sobolev.UniformLocalMollification
 
 namespace OAI
 

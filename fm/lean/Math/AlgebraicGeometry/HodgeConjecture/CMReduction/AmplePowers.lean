@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.Cup
-import algebraic_geometry.hodge_conjecture.cm_reduction.Descent
-import algebraic_geometry.cycles.functoriality.SupportClass
-import algebraic_geometry.complex_multiplication.hodge_comparison.Powers
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Cup
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Descent
+import AlgebraicGeometry.Cycles.Functoriality.SupportClass
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Powers
 
 /-! # Ample Powers -/
 

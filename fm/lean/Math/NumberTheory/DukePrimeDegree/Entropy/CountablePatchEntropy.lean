@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.FinitePatchEntropy
+import NumberTheory.DukePrimeDegree.Entropy.FinitePatchEntropy
 
 namespace OAI
 

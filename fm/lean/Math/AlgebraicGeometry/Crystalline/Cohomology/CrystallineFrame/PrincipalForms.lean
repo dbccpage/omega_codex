@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.ModuleLocalization
-import algebraic_geometry.crystalline.cohomology.affine.CechAugmentation
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.ModuleLocalization
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.CechAugmentation
 
 /-! # Principal Forms -/
 

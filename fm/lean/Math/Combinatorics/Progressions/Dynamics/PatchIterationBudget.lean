@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.SubquadraticRankPayment
-import combinatorics.progressions.polynomial.PolynomialProductReset
+import Combinatorics.Progressions.Linear.SubquadraticRankPayment
+import Combinatorics.Progressions.Polynomial.PolynomialProductReset
 
 namespace OAI
 

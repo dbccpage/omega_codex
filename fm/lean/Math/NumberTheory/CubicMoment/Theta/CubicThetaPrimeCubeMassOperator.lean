@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeSelfAdjoint
-import number_theory.cubic_moment.theta.CubicThetaPrimeEnergyValue
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeSelfAdjoint
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeEnergyValue
 
 namespace OAI
 

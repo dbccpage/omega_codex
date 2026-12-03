@@ -1,6 +1,6 @@
-import hierarchy.TraceCompactSeed
-import hierarchy.TraceReceiverSelectorWindow
-import hierarchy.GridPhysicalAdmission
+import Hierarchy.TraceCompactSeed
+import Hierarchy.TraceReceiverSelectorWindow
+import Hierarchy.GridPhysicalAdmission
 
 namespace OAI
 /-! # Actual relocated journal of a receiver tick, from its own native pin tape -/

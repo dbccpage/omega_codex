@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.Faber
+import Analysis.Crouzeix.Faber
 
 namespace OAI
 

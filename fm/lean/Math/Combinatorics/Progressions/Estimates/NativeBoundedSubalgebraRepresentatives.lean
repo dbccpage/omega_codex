@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.LieSubalgebraRepresentativeBudget
-import combinatorics.progressions.lattices.LieSubalgebraLatticeInnerGrid
-import combinatorics.progressions.linear.RefilteredKernelConstantBounds
+import Combinatorics.Progressions.Dynamics.LieSubalgebraRepresentativeBudget
+import Combinatorics.Progressions.Lattices.LieSubalgebraLatticeInnerGrid
+import Combinatorics.Progressions.Linear.RefilteredKernelConstantBounds
 
 namespace OAI
 

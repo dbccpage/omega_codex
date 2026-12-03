@@ -1,5 +1,5 @@
 import Mathlib.Analysis.CStarAlgebra.GelfandNaimarkSegal
-import analysis.pureness.comparison.TraceAlgebra
+import Analysis.Pureness.Comparison.TraceAlgebra
 
 namespace OAI
 open scoped ComplexOrder

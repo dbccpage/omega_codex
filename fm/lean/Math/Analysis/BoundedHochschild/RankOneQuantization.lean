@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.CommutantQuantization
-import analysis.bounded_hochschild.FinitePhases
+import Analysis.BoundedHochschild.CommutantQuantization
+import Analysis.BoundedHochschild.FinitePhases
 
 namespace OAI
 

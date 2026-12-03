@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RepresentationDirectSum
-import group_theory.polycyclic_recognition.algebra.RepCofiber
+import GroupTheory.PolycyclicRecognition.Algebra.RepresentationDirectSum
+import GroupTheory.PolycyclicRecognition.Algebra.RepCofiber
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CentralCorner
-import analysis.commutator.InfiniteDiagonalRange
+import Analysis.Commutator.CentralCorner
+import Analysis.Commutator.InfiniteDiagonalRange
 
 namespace OAI
 

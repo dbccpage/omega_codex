@@ -1,9 +1,9 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ComplexCover
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.FiniteAffineCover
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.RigidityScalarChange
-import algebraic_geometry.pel_moduli.integral_model.integral_added.FineBaseChange
-import algebraic_geometry.pel_moduli.integral_model.affine.NeighborhoodPullback
-import algebraic_geometry.pel_moduli.integral_model.finite.EtaleReduced
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ComplexCover
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.FiniteAffineCover
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.RigidityScalarChange
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.FineBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.NeighborhoodPullback
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.EtaleReduced
 
 /-! # Complex Affine Cover -/
 

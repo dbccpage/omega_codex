@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.PeriodicAverages
-import number_theory.joint_dickman.counting.CountingShift
+import NumberTheory.JointDickman.Counting.PeriodicAverages
+import NumberTheory.JointDickman.Counting.CountingShift
 
 namespace OAI
 

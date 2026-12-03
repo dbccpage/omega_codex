@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.PiIntegrate
-import combinatorics.uniform_k_server.TierInner
-import combinatorics.uniform_k_server.TierFrozen
+import Combinatorics.UniformKServer.PiIntegrate
+import Combinatorics.UniformKServer.TierInner
+import Combinatorics.UniformKServer.TierFrozen
 
 namespace OAI
 

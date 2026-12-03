@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Functor
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.PrincipalForms
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Functor
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.PrincipalForms
 
 /-! # Frame Maps -/
 

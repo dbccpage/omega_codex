@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemHalo
-import hierarchy.DescentGenuineRosterDistinct
+import Hierarchy.DescentResetStemHalo
+import Hierarchy.DescentGenuineRosterDistinct
 
 namespace OAI
 /-! The actual sparse and compact reset IDs and the earlier measured host roster. -/

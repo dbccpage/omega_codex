@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.PolySchemaPoly
+import Computability.QuantumFactoring.PolySchemaPoly
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.MultidegreeIntegerTranslation
-import combinatorics.progressions.lattices.NativeIntegerHalving
+import Combinatorics.Progressions.Lattices.MultidegreeIntegerTranslation
+import Combinatorics.Progressions.Lattices.NativeIntegerHalving
 
 namespace OAI
 

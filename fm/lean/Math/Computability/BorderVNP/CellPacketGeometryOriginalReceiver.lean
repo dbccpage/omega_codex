@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryOriginalInputs
-import computability.border_vnp.PackedFrozenOriginalCellOwner
+import Computability.BorderVNP.CellPacketGeometryOriginalInputs
+import Computability.BorderVNP.PackedFrozenOriginalCellOwner
 
 /-! # Cell ownership in the directory of original inputs -/
 

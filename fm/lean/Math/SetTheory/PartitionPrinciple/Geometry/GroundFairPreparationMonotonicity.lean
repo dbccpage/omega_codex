@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundVaryingPreparationRelations
-import set_theory.partition_principle.transfinite.GroundFiniteBirthHistories
-import set_theory.partition_principle.transfinite.RefinementBirthEnumerationFairness
+import SetTheory.PartitionPrinciple.Definability.GroundVaryingPreparationRelations
+import SetTheory.PartitionPrinciple.Transfinite.GroundFiniteBirthHistories
+import SetTheory.PartitionPrinciple.Transfinite.RefinementBirthEnumerationFairness
 
 namespace OAI
 

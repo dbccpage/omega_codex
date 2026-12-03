@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.IntrinsicFiberCharts
-import arithmetic_geometry.descent.cm_variety.AnalyticSchemeFamilies
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicFiberCharts
+import ArithmeticGeometry.Descent.CMVariety.AnalyticSchemeFamilies
 import Mathlib.CategoryTheory.MorphismProperty.Limits
 
 /-! # Fiber Chart Projection -/

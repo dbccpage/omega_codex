@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.harmonic.AuxiliaryPolynomialLifting
+import NumberTheory.Jacobsthal.Harmonic.AuxiliaryPolynomialLifting
 
 namespace OAI
 

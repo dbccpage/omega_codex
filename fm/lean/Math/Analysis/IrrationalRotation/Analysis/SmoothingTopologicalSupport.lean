@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.rotation.CircleSmoothing
+import Analysis.IrrationalRotation.Rotation.CircleSmoothing
 
 namespace OAI
 

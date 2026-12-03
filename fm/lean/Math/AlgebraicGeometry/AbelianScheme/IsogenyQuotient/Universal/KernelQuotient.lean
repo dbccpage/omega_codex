@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ChoiceKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ChoiceKernel
 
 /-! # Kernel Quotient -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.AdelicTrace
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TracePhaseCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.AdelicTrace
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TracePhaseCoordinates
 
 /-! # Trace Pairing -/
 

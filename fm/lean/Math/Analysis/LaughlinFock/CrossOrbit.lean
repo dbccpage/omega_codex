@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.FockRotations
-import analysis.laughlin_fock.RectangularOrbit
+import Analysis.LaughlinFock.FockRotations
+import Analysis.LaughlinFock.RectangularOrbit
 
 namespace OAI
 

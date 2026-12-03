@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.Overlay
-import combinatorics.independent_sets.expansion.LazySmoothing
+import Combinatorics.IndependentSets.Expansion.Overlay
+import Combinatorics.IndependentSets.Expansion.LazySmoothing
 
 namespace OAI
 

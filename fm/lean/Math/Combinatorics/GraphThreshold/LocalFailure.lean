@@ -1,8 +1,8 @@
-import combinatorics.graph_threshold.LocalFailureNumerics
-import combinatorics.graph_threshold.ResamplingEvents
-import combinatorics.graph_threshold.SpreadCounting
-import combinatorics.graph_threshold.FiniteProbability
-import combinatorics.graph_threshold.ResamplingDensity
+import Combinatorics.GraphThreshold.LocalFailureNumerics
+import Combinatorics.GraphThreshold.ResamplingEvents
+import Combinatorics.GraphThreshold.SpreadCounting
+import Combinatorics.GraphThreshold.FiniteProbability
+import Combinatorics.GraphThreshold.ResamplingDensity
 
 namespace OAI
 

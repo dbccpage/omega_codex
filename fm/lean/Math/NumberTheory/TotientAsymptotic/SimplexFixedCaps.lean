@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.SimplexExponential
-import number_theory.totient_asymptotic.ConcentrationExponents
+import NumberTheory.TotientAsymptotic.SimplexExponential
+import NumberTheory.TotientAsymptotic.ConcentrationExponents
 
 namespace OAI
 

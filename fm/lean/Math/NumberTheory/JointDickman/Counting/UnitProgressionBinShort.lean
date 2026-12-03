@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.UnitProgressionBinAverage
-import number_theory.joint_dickman.counting.ComplexShortIntegrability
+import NumberTheory.JointDickman.Amplification.UnitProgressionBinAverage
+import NumberTheory.JointDickman.Counting.ComplexShortIntegrability
 
 namespace OAI
 

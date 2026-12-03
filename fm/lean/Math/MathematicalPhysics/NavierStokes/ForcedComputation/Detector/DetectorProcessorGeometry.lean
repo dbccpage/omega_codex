@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarProcessorMain
-import mathematical_physics.navier_stokes.forced_computation.programs.TorusGeometry
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarProcessorMain
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.TorusGeometry
 
 namespace OAI
 

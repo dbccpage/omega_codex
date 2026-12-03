@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalSliceExecution
-import hierarchy.DescentTerminalSlicePanel
-import hierarchy.DescentTerminalPointerPairPrice
+import Hierarchy.DescentTerminalSliceExecution
+import Hierarchy.DescentTerminalSlicePanel
+import Hierarchy.DescentTerminalPointerPairPrice
 
 namespace OAI
 /-! # Original physical gather, six shared ROMs and authentic word readback -/

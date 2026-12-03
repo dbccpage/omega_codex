@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkPackedParent
+import Computability.VPVNP.PairShrinkPackedParent
 
 /-!
 # Disjoint child and parent rows at a selected shrinking occurrence

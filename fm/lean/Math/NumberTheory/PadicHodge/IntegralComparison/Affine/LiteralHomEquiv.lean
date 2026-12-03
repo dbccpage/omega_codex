@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine.HomEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Affine.HomEvaluation
 
 /-! # Literal Hom Equiv -/
 

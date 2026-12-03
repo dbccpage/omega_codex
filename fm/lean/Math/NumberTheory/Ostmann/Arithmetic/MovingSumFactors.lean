@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingRegularTransfer
+import NumberTheory.Ostmann.Arithmetic.MovingRegularTransfer
 
 namespace OAI
 

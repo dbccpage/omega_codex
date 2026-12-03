@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.prism.Mass
-import geometry.cat0_fillings.prism.TimeCoordinate
+import Geometry.CAT0Fillings.Prism.Mass
+import Geometry.CAT0Fillings.Prism.TimeCoordinate
 
 namespace OAI
 

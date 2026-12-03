@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceGramGeometry
+import Analysis.LipschitzHilbert.Trees.SourceGramGeometry
 
 namespace OAI
 

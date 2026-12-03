@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialExpectations
-import analysis.kadison_similarity.free_product.DihedralFourier
+import Analysis.KadisonSimilarity.Tracial.TracialExpectations
+import Analysis.KadisonSimilarity.FreeProduct.DihedralFourier
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.SobolevVector
-import analysis.coulomb_ionization.radial_bounds.StripAveraging
+import Analysis.CoulombIonization.FormDomain.SobolevVector
+import Analysis.CoulombIonization.RadialBounds.StripAveraging
 
 namespace OAI
 

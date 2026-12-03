@@ -1,5 +1,5 @@
-import hierarchy.DescentResetFieldReturn
-import hierarchy.DescentResetDatedControls
+import Hierarchy.DescentResetFieldReturn
+import Hierarchy.DescentResetDatedControls
 
 namespace OAI
 /-! # The measured reset permutes the individual old signed-port words

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.FlatJetWeightedBound
+import Geometry.SurfaceImmersion.Atlas.FlatJetWeightedBound
 
 namespace OAI
 

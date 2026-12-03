@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.PELScalar
-import algebraic_geometry.hodge_conjecture.hecke_cycles.UnitaryFormHomeomorph
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.RationalLocal
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.UnitaryHomeomorph
-import algebraic_geometry.hodge_conjecture.cm_extraction.SpecialUnitaryBaseChange
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.PELScalar
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.UnitaryFormHomeomorph
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.RationalLocal
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.UnitaryHomeomorph
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SpecialUnitaryBaseChange
 
 /-! # PEL Finite Group -/
 

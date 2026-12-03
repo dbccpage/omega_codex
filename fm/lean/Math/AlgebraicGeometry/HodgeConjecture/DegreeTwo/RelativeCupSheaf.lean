@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SheafComplexLift
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCupPresheaf
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SheafComplexLift
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCupPresheaf
 
 /-! # Relative Cup Sheaf -/
 

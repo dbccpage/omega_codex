@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.SidePins
+import Algebra.GroupRing.SidePins
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryPadDriver
-import three_flat.ram.LiteralTable
-import three_flat.ram.PhysicalInputPhases
+import ThreeFlat.RAM.HistoryPadDriver
+import ThreeFlat.RAM.LiteralTable
+import ThreeFlat.RAM.PhysicalInputPhases
 
 namespace OAI
 /-! # Publishing the selected forest's final row and hidden-bit counts -/

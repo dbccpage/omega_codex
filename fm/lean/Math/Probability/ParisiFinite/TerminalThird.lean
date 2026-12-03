@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.OrderPointIntegrable
+import Probability.ParisiFinite.OrderPointIntegrable
 
 namespace OAI
 

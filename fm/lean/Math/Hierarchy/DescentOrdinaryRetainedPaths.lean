@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryRawSeatWords
-import hierarchy.DescentOrdinaryDonorPathDepot
-import hierarchy.DescentDonorNativeParts
+import Hierarchy.DescentOrdinaryRawSeatWords
+import Hierarchy.DescentOrdinaryDonorPathDepot
+import Hierarchy.DescentDonorNativeParts
 
 namespace OAI
 /-! # Both numeric path sheets at the original outgoing seat of each retained wire -/

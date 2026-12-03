@@ -1,4 +1,4 @@
-import probability.strong_rayleigh.CharacteristicLaw
+import Probability.StrongRayleigh.CharacteristicLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.IntegerCellReplacement
+import NumberTheory.Ostmann.Arithmetic.IntegerCellReplacement
 
 namespace OAI
 

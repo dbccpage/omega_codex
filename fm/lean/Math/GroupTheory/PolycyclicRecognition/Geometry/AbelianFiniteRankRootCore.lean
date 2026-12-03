@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.AbelianRootGenerators
-import group_theory.polycyclic_recognition.algebra.FinitelyGeneratedLift
-import group_theory.polycyclic_recognition.algebra.NilpotentQuotientRank
-import group_theory.polycyclic_recognition.algebra.ScalarExtendedH2CrossProduct
+import GroupTheory.PolycyclicRecognition.Geometry.AbelianRootGenerators
+import GroupTheory.PolycyclicRecognition.Algebra.FinitelyGeneratedLift
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentQuotientRank
+import GroupTheory.PolycyclicRecognition.Algebra.ScalarExtendedH2CrossProduct
 import Mathlib.GroupTheory.Torsion
 
 namespace OAI

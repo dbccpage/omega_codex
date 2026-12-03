@@ -1,8 +1,8 @@
-import algebraic_geometry.formal_geometry.completion.affine.ModuleMono
-import algebraic_geometry.formal_geometry.completion.TensorSectionRestriction
-import algebraic_geometry.formal_geometry.completion.frame.CoefficientLinear
-import algebraic_geometry.sheaf_cohomology.projective.FrameSectionComparison
-import algebraic_geometry.sheaf_cohomology.projective.CanonicalAffineFrame
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.ModuleMono
+import AlgebraicGeometry.FormalGeometry.Completion.TensorSectionRestriction
+import AlgebraicGeometry.FormalGeometry.Completion.Frame.CoefficientLinear
+import AlgebraicGeometry.SheafCohomology.Projective.FrameSectionComparison
+import AlgebraicGeometry.SheafCohomology.Projective.CanonicalAffineFrame
 
 /-! # Tensor Section Mono -/
 

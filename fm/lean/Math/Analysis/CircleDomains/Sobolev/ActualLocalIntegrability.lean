@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SphereScalarLineSmooth
-import analysis.circle_domains.sobolev.TargetArea
+import Analysis.CircleDomains.Sobolev.SphereScalarLineSmooth
+import Analysis.CircleDomains.Sobolev.TargetArea
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.ram.SelectedPadHeader
+import ThreeFlat.RAM.SelectedPadHeader
 
 namespace OAI
 /-! # Exact physical dimensions of the four-word terminal header writer -/

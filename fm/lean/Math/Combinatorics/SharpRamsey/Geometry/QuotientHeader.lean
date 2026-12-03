@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.GeometricCover
+import Combinatorics.SharpRamsey.Geometry.GeometricCover
 
 namespace OAI
 

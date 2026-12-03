@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.ProjectionEquivalence
+import Analysis.Commutator.ProjectionEquivalence
 
 namespace OAI
 

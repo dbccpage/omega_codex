@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-import combinatorics.progressions.estimates.AllocatedReferenceJetWindow
-import combinatorics.progressions.fourier.AllocatedJetFourierData
-import combinatorics.progressions.lattices.CoefficientLatticeCompact
+import Combinatorics.Progressions.Estimates.AllocatedReferenceJetWindow
+import Combinatorics.Progressions.Fourier.AllocatedJetFourierData
+import Combinatorics.Progressions.Lattices.CoefficientLatticeCompact
 
 namespace OAI
 

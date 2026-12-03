@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.PolygonMatchingLaw
+import GroupTheory.SimpleAmenable.PolygonGeometry.PolygonMatchingLaw
 
 namespace OAI
 

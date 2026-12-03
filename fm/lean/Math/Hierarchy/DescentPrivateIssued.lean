@@ -1,6 +1,6 @@
-import hierarchy.DescentActorDestination
-import hierarchy.DescentChronologicalFee
-import hierarchy.DescentPrivateOwnerRows
+import Hierarchy.DescentActorDestination
+import Hierarchy.DescentChronologicalFee
+import Hierarchy.DescentPrivateOwnerRows
 
 namespace OAI
 /-! # Exact same-owner charge on the physical rows of an issued ordinary stage -/

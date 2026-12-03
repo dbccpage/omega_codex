@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.Closure
+import NumberTheory.Quaternion.Arithmetic.Closure
 
 /-! # Tangent Cone -/
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeafPreparation
-import algorithms.subexponential_sat.sqrt_log_space.CodeAssemblyBudgets
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeafRun
-import algorithms.subexponential_sat.sqrt_log_space.ResourceBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeafPreparation
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CodeAssemblyBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeafRun
+import Algorithms.SubexponentialSAT.SqrtLogSpace.ResourceBudgets
 
 /-! Numerical resources of the actual full leaf-preparation command. -/
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.LeafPreparationBudgets

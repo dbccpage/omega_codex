@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRecordIncidenceLayout
-import computability.vpvnp.CompressorRecordsOrdinalFootprint
-import computability.vpvnp.RAMChoicePrefix
-import computability.vpvnp.CompressorRecordsShrink
+import Computability.VPVNP.CompressorRecordIncidenceLayout
+import Computability.VPVNP.CompressorRecordsOrdinalFootprint
+import Computability.VPVNP.RAMChoicePrefix
+import Computability.VPVNP.CompressorRecordsShrink
 
 /-!
 # Extracting the shrinking tag increments from the displacement column

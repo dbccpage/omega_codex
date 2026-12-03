@@ -1,5 +1,5 @@
-import computability.vpvnp.SliceArithmeticCallClear
-import computability.vpvnp.RAMTapeRoutinePorts
+import Computability.VPVNP.SliceArithmeticCallClear
+import Computability.VPVNP.RAMTapeRoutinePorts
 
 /-! # Reclaiming the private stacks at a team validator return
 

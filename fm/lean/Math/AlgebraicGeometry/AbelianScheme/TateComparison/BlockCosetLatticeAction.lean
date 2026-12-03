@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.RelativePositionChoices
+import AlgebraicGeometry.AbelianScheme.TateComparison.RelativePositionChoices
 
 /-! # Block Coset Lattice Action -/
 

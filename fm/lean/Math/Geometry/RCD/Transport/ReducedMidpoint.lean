@@ -1,6 +1,6 @@
-import geometry.rcd.transport.FullReducedMidpoint
-import geometry.rcd.transport.RenyiMidpointInequality
-import geometry.rcd.transport.RenyiMidpointShort
+import Geometry.RCD.Transport.FullReducedMidpoint
+import Geometry.RCD.Transport.RenyiMidpointInequality
+import Geometry.RCD.Transport.RenyiMidpointShort
 
 namespace OAI
 

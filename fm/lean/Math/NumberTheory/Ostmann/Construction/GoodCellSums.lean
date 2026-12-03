@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.CellDifferenceGCD
-import number_theory.ostmann.preliminaries.IntegerSumsetCover
+import NumberTheory.Ostmann.Arithmetic.CellDifferenceGCD
+import NumberTheory.Ostmann.Preliminaries.IntegerSumsetCover
 
 namespace OAI
 

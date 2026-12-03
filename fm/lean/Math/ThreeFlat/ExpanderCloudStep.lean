@@ -1,6 +1,6 @@
-import three_flat.ExpanderCloudGraph
-import three_flat.ExpanderCloudNumerator
-import three_flat.ExpanderCesaro
+import ThreeFlat.ExpanderCloudGraph
+import ThreeFlat.ExpanderCloudNumerator
+import ThreeFlat.ExpanderCesaro
 
 namespace OAI
 /-! # One bounded-degree amplification step -/

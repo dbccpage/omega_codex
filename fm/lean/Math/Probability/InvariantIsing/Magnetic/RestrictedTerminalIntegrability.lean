@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.VectorTerminalLabeled
-import probability.invariant_ising.fields.FieldEnergyCoordinates
-import probability.invariant_ising.magnetic.RestrictedFieldTerminal
+import Probability.InvariantIsing.Fields.VectorTerminalLabeled
+import Probability.InvariantIsing.Fields.FieldEnergyCoordinates
+import Probability.InvariantIsing.Magnetic.RestrictedFieldTerminal
 
 namespace OAI
 

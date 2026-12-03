@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledDualGroupComparison
-import algebraic_geometry.picard.homomorphisms.UnbundledIsogenyCount
-import algebraic_geometry.picard.homomorphisms.UnbundledKernelTransport
-import algebraic_geometry.picard.homomorphisms.OrdinaryKernelCharacters
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualGroupComparison
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledIsogenyCount
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledKernelTransport
+import AlgebraicGeometry.Picard.Homomorphisms.OrdinaryKernelCharacters
 
 /-! # Unbundled Ordinary Kernel -/
 

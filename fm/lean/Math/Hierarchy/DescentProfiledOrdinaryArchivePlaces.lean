@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedProfiledCalendarRate
-import hierarchy.DescentNamedAllRegisterMoves
-import hierarchy.DescentRegisteredHeaderPlaces
+import Hierarchy.DescentNamedProfiledCalendarRate
+import Hierarchy.DescentNamedAllRegisterMoves
+import Hierarchy.DescentRegisteredHeaderPlaces
 
 namespace OAI
 /-! # The original data coordinates of the next ordinary archive on the selected calendar -/

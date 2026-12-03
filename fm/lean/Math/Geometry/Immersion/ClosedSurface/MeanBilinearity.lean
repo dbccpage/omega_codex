@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.TensorCoordinates
-import geometry.immersion.closed_surface.CrossModes
+import Geometry.Immersion.ClosedSurface.TensorCoordinates
+import Geometry.Immersion.ClosedSurface.CrossModes
 
 namespace OAI
 

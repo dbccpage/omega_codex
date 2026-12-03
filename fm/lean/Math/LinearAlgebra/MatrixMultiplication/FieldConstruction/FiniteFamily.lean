@@ -1,8 +1,8 @@
-import linear_algebra.matrix_multiplication.field_construction.Source
-import linear_algebra.matrix_multiplication.joint_extraction.Extraction
-import linear_algebra.matrix_multiplication.recovery.InverseLinearRecovery
-import linear_algebra.matrix_multiplication.tensor.Replication
-import linear_algebra.matrix_multiplication.tensor.TerminalProducts
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.Source
+import LinearAlgebra.MatrixMultiplication.JointExtraction.Extraction
+import LinearAlgebra.MatrixMultiplication.Recovery.InverseLinearRecovery
+import LinearAlgebra.MatrixMultiplication.Tensor.Replication
+import LinearAlgebra.MatrixMultiplication.Tensor.TerminalProducts
 
 namespace OAI
 

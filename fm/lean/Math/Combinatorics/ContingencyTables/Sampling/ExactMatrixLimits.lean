@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.ExactMatrixTrial
+import Combinatorics.ContingencyTables.Sampling.ExactMatrixTrial
 
 namespace OAI
 

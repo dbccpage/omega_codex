@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.LineCoordinateCounts
+import NumberTheory.Jacobsthal.Partitions.LineCoordinateCounts
 
 namespace OAI
 

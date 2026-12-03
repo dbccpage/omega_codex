@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.packet.FixedData
-import analysis.fourier.wave_packets.dirichlet.Descent
+import Analysis.Fourier.WavePackets.Packet.FixedData
+import Analysis.Fourier.WavePackets.Dirichlet.Descent
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

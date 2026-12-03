@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.RationalSheafIs
-import algebraic_geometry.quotients.finite_descent.SubmoduleSheafIs
+import AlgebraicGeometry.Quotients.FiniteDescent.RationalSheafIs
+import AlgebraicGeometry.Quotients.FiniteDescent.SubmoduleSheafIs
 
 /-! # Fractional Ideal Is -/
 

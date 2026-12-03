@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.boundary.BoundaryModulusBounded
-import geometry.cannon.energy.ApproxSelfSimilar
+import Geometry.Cannon.Boundary.BoundaryModulusBounded
+import Geometry.Cannon.Energy.ApproxSelfSimilar
 
 namespace OAI
 

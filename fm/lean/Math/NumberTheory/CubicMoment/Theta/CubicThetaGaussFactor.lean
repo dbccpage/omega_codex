@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaFourierCRT
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierCRT
 
 namespace OAI
 

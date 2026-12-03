@@ -1,4 +1,4 @@
-import hierarchy.DescentMatcherRateNumbers
+import Hierarchy.DescentMatcherRateNumbers
 import Mathlib.Data.Nat.Log
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Linarith

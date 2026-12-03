@@ -1,9 +1,9 @@
-import combinatorics.progressions.estimates.AllocatedEnormousProfiles
-import combinatorics.progressions.estimates.FiniteFiberPMF
-import combinatorics.progressions.geometry.UniformDependentSubtypeCoordinates
-import combinatorics.progressions.geometry.UniformDependentSumCoordinates
-import combinatorics.progressions.probability.RelativeSliceFiniteLaw
-import combinatorics.progressions.probability.RelativeSliceParameterCellLaw
+import Combinatorics.Progressions.Estimates.AllocatedEnormousProfiles
+import Combinatorics.Progressions.Estimates.FiniteFiberPMF
+import Combinatorics.Progressions.Geometry.UniformDependentSubtypeCoordinates
+import Combinatorics.Progressions.Geometry.UniformDependentSumCoordinates
+import Combinatorics.Progressions.Probability.RelativeSliceFiniteLaw
+import Combinatorics.Progressions.Probability.RelativeSliceParameterCellLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.IntrinsicFamilyLogarithm
-import algebraic_geometry.pel_moduli.cm_points.ContinuousFamilyPeriods
-import algebraic_geometry.pel_moduli.cm_points.ConstructedHolomorphicLogarithm
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicFamilyLogarithm
+import AlgebraicGeometry.PELModuli.CMPoints.ContinuousFamilyPeriods
+import AlgebraicGeometry.PELModuli.CMPoints.ConstructedHolomorphicLogarithm
 
 /-! # Intrinsic Holomorphic Logarithm -/
 

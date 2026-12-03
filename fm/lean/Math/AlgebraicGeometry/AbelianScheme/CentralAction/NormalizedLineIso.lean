@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.central_action.LineEndRigidity
+import AlgebraicGeometry.AbelianScheme.CentralAction.LineEndRigidity
 
 /-! # Normalized Line Iso -/
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Footprint
+import Optimization.LinearProgramming.RAM.Footprint
 
 /-! Finite initialization of an address register representation whose ideal zero has a
 nonzero encoding. A bounded RAM execution cannot observe the truncated address tail. -/

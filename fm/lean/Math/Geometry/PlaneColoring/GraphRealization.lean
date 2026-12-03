@@ -1,5 +1,5 @@
-import geometry.plane_coloring.CyclicCore
-import geometry.plane_coloring.PlanarCovers
+import Geometry.PlaneColoring.CyclicCore
+import Geometry.PlaneColoring.PlanarCovers
 
 namespace OAI
 

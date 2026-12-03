@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.GenericModuliCM
-import algebraic_geometry.pel_moduli.cm_points.EmbeddedComplexComparison
-import algebraic_geometry.pel_moduli.cm_points.IntegralComponent
-import algebraic_geometry.pel_moduli.cm_points.ComplexGenericNaturality
+import AlgebraicGeometry.PELModuli.CMPoints.GenericModuliCM
+import AlgebraicGeometry.PELModuli.CMPoints.EmbeddedComplexComparison
+import AlgebraicGeometry.PELModuli.CMPoints.IntegralComponent
+import AlgebraicGeometry.PELModuli.CMPoints.ComplexGenericNaturality
 
 /-! # Component Comparison -/
 

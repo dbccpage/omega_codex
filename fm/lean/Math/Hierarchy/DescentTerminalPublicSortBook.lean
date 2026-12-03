@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPublicIdentity
-import hierarchy.DescentTerminalMeterSuffix
-import hierarchy.DescentTerminalAddressPlan
+import Hierarchy.DescentTerminalPublicIdentity
+import Hierarchy.DescentTerminalMeterSuffix
+import Hierarchy.DescentTerminalAddressPlan
 
 namespace OAI
 /-! # The inverse permutation in the actual resident suffix and its five public gather controls -/

@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.ampleness.ExceptionalTypedTransportNaturality
-import number_theory.pi_exponent.ampleness.ReesFixedPowerRestriction
-import number_theory.pi_exponent.approximation.AddEquivSignedSum
-import number_theory.pi_exponent.cohomology.ReesSheafCechBase
+import NumberTheory.PiExponent.Ampleness.ExceptionalTypedTransportNaturality
+import NumberTheory.PiExponent.Ampleness.ReesFixedPowerRestriction
+import NumberTheory.PiExponent.Approximation.AddEquivSignedSum
+import NumberTheory.PiExponent.Cohomology.ReesSheafCechBase
 
 namespace OAI
 

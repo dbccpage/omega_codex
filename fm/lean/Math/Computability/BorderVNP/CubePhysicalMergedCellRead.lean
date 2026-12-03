@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalOperandLedger
-import computability.border_vnp.PackedBankBoxTags
+import Computability.BorderVNP.CubePhysicalOperandLedger
+import Computability.BorderVNP.PackedBankBoxTags
 
 /-! # Constructing a routed cell readout from its actual original site directories
 

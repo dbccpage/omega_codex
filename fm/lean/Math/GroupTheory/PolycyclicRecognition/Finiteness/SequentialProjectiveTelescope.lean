@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.RepresentationDirectSum
-import group_theory.polycyclic_recognition.algebra.SequentialRepresentationDescent
-import group_theory.polycyclic_recognition.algebra.RepCofiber
+import GroupTheory.PolycyclicRecognition.Algebra.RepresentationDirectSum
+import GroupTheory.PolycyclicRecognition.Algebra.SequentialRepresentationDescent
+import GroupTheory.PolycyclicRecognition.Algebra.RepCofiber
 
 namespace OAI
 

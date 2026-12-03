@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanErgodicLabel
-import group_theory.polycyclic_recognition.analysis.PairStationaryIncrement
-import group_theory.polycyclic_recognition.algebra.PairLabelFunctions
+import GroupTheory.PolycyclicRecognition.Geometry.CartanErgodicLabel
+import GroupTheory.PolycyclicRecognition.Analysis.PairStationaryIncrement
+import GroupTheory.PolycyclicRecognition.Algebra.PairLabelFunctions
 
 namespace OAI
 

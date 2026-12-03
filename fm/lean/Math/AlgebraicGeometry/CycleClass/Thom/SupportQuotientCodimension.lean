@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.StalkPrimeQuotient
-import algebraic_geometry.cycle_class.thom.FromStalkOrder
-import algebraic_geometry.cycle_class.thom.integral.MapDimension
-import algebraic_geometry.divisor_class.chern.SupportCodimension
+import AlgebraicGeometry.CycleClass.Thom.StalkPrimeQuotient
+import AlgebraicGeometry.CycleClass.Thom.FromStalkOrder
+import AlgebraicGeometry.CycleClass.Thom.Integral.MapDimension
+import AlgebraicGeometry.DivisorClass.Chern.SupportCodimension
 
 /-! # Support Quotient Codimension -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.ordinary.KernelPairRestriction
-import algebraic_geometry.picard.poincare_bundle.ordinary.AffineEffectivity
-import algebraic_geometry.picard.poincare_bundle.IsoDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.KernelPairRestriction
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.AffineEffectivity
+import AlgebraicGeometry.Picard.PoincareBundle.IsoDescent
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import Mathlib.AlgebraicGeometry.Noetherian
 

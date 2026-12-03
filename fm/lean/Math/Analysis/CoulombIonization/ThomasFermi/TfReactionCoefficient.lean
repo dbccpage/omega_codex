@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.SquareCompletion
-import analysis.coulomb_ionization.thomas_fermi.TfEulerDensity
-import analysis.coulomb_ionization.radial_bounds.RadialPotentialSqrtDeriv
-import analysis.coulomb_ionization.field_analysis.FiniteProfile
+import Analysis.CoulombIonization.RadialBounds.SquareCompletion
+import Analysis.CoulombIonization.ThomasFermi.TfEulerDensity
+import Analysis.CoulombIonization.RadialBounds.RadialPotentialSqrtDeriv
+import Analysis.CoulombIonization.FieldAnalysis.FiniteProfile
 
 namespace OAI
 

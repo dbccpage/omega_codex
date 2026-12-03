@@ -1,6 +1,6 @@
-import hierarchy.DescentStarKeys
-import hierarchy.DescentHostDirectory
-import hierarchy.DescentMergedCableCost
+import Hierarchy.DescentStarKeys
+import Hierarchy.DescentHostDirectory
+import Hierarchy.DescentMergedCableCost
 
 namespace OAI
 /-! # Eight directory hops for each actual surviving motif cable -/

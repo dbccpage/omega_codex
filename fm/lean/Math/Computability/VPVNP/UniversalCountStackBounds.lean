@@ -1,4 +1,4 @@
-import computability.vpvnp.UniversalCountStack
+import Computability.VPVNP.UniversalCountStack
 
 /-!
 # Time and space for the witness enumerator

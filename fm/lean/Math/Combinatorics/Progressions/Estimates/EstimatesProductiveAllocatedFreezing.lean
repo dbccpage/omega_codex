@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedScoredFreezing
+import Combinatorics.Progressions.Sampling.AllocatedScoredFreezing
 
 namespace OAI
 

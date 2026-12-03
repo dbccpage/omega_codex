@@ -1,6 +1,6 @@
-import computability.border_vnp.BranchParseFamily
-import computability.border_vnp.ResidueDiagonalRow
-import computability.border_vnp.ResidueOutputAtPlace
+import Computability.BorderVNP.BranchParseFamily
+import Computability.BorderVNP.ResidueDiagonalRow
+import Computability.BorderVNP.ResidueOutputAtPlace
 
 /-!
 # The signed row on the numbered coefficient table

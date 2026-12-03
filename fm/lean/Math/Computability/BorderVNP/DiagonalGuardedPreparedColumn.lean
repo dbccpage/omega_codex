@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalIssuedDecoderPackets
+import Computability.BorderVNP.DiagonalIssuedDecoderPackets
 
 /-! # The checked packet after fixing the actual prepared equivalence -/
 

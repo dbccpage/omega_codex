@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.IntervalAction
+import Analysis.LiebThirring.IntervalAction
 
 namespace OAI
 

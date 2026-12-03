@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.Distortion
+import Combinatorics.FiniteCircle.Distortion
 
 namespace OAI
 

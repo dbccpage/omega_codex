@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.GenericPolynomialParameterFactor
+import Analysis.SymmetricDomains.GenericPolynomialParameterFactor
 
 namespace OAI
 

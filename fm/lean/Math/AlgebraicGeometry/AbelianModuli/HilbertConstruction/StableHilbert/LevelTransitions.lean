@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.AffineMarkedTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.ChartPullbacks
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.AffineCoverLifts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.AffineMarkedTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.ChartPullbacks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.AffineCoverLifts
 
 /-! # Level Transitions -/
 

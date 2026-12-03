@@ -1,4 +1,4 @@
-import analysis.free_entropy.FisherResidual
+import Analysis.FreeEntropy.FisherResidual
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.LocalFourEventWitnesses
-import combinatorics.balanced_ryser.local.LocalTwoReuseUsedEvents
+import Combinatorics.BalancedRyser.Local.LocalFourEventWitnesses
+import Combinatorics.BalancedRyser.Local.LocalTwoReuseUsedEvents
 
 namespace OAI
 

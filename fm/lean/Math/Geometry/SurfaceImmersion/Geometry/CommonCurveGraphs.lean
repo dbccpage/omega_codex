@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.PlaneCommonCoordinate
+import Geometry.SurfaceImmersion.Atlas.PlaneCommonCoordinate
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.binary_edit.BinaryLowerBound
+import Combinatorics.BinaryEdit.BinaryLowerBound
 
 /-!
 # Binary edit-distance distortion from a finite tree

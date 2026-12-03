@@ -1,8 +1,8 @@
-import geometry.isometric_immersion.comparison.ActualComparisonSource
-import geometry.isometric_immersion.darboux.QSegmentAveraging
-import geometry.isometric_immersion.darboux.QStripJetControl
-import geometry.isometric_immersion.energy.MovingSlabEnergy
-import geometry.isometric_immersion.coordinates.ActualShearHyperbolicity
+import Geometry.IsometricImmersion.Comparison.ActualComparisonSource
+import Geometry.IsometricImmersion.Darboux.QSegmentAveraging
+import Geometry.IsometricImmersion.Darboux.QStripJetControl
+import Geometry.IsometricImmersion.Energy.MovingSlabEnergy
+import Geometry.IsometricImmersion.Coordinates.ActualShearHyperbolicity
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideDatedControls
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.ProtocolRAMCheapCode
-import hierarchy.ProtocolRAMSchedule
-import hierarchy.ProbeStageProgramSize
+import Hierarchy.TaggedWideDatedControls
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMSchedule
+import Hierarchy.ProbeStageProgramSize
 
 namespace OAI
 /-! # Dated spill-only prefix tables in the order of the original rows -/

@@ -1,5 +1,5 @@
-import topology.coarse_assembly.CompactBlockSum
-import topology.coarse_assembly.CountableAdditivity
+import Topology.CoarseAssembly.CompactBlockSum
+import Topology.CoarseAssembly.CountableAdditivity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.normalization_divisor.AffineGraphClosed
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.AffineGraphClosed
 
 /-! # Affine Graph -/
 

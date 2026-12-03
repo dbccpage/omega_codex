@@ -1,5 +1,5 @@
-import combinatorics.progressions.nilpotent.FreeNilpotentLieAlgebra
-import combinatorics.progressions.nilpotent.WordTruncationBracket
+import Combinatorics.Progressions.Nilpotent.FreeNilpotentLieAlgebra
+import Combinatorics.Progressions.Nilpotent.WordTruncationBracket
 
 namespace OAI
 

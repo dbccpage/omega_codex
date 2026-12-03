@@ -1,6 +1,6 @@
-import hierarchy.DescentOutgoingLoad
-import hierarchy.DescentStarRoster
-import hierarchy.DescentNativeNeighbors
+import Hierarchy.DescentOutgoingLoad
+import Hierarchy.DescentStarRoster
+import Hierarchy.DescentNativeNeighbors
 
 namespace OAI
 /-! # The paid-gain bound at each genuine occupied star -/

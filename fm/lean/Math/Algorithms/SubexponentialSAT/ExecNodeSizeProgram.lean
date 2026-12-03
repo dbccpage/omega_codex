@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpSunflowerProgram
-import algorithms.subexponential_sat.SubexpParameterProgram
-import algorithms.subexponential_sat.FrontendProgram
-import algorithms.subexponential_sat.ListRegisterProgram
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.DyadicWidth
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpSunflowerProgram
+import Algorithms.SubexponentialSAT.SubexpParameterProgram
+import Algorithms.SubexponentialSAT.FrontendProgram
+import Algorithms.SubexponentialSAT.ListRegisterProgram
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.DyadicWidth
 
 namespace OAI.Algorithms
 

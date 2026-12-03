@@ -1,5 +1,5 @@
-import hierarchy.DescentResetTrunkPalette
-import hierarchy.DescentResetTrunkRaster
+import Hierarchy.DescentResetTrunkPalette
+import Hierarchy.DescentResetTrunkRaster
 
 namespace OAI
 /-! # The physically mounted pointer is the genuine opposite terminal at every old host -/

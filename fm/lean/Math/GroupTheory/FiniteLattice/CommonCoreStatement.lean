@@ -1,4 +1,4 @@
-import group_theory.finite_lattice.SectionAction
+import GroupTheory.FiniteLattice.SectionAction
 import Mathlib.GroupTheory.Subgroup.Simple
 
 namespace OAI

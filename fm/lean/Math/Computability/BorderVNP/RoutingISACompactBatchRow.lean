@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISACompactBatchModel
-import computability.border_vnp.RoutingISAExternalSeed
-import computability.border_vnp.RoutingISARegisterFrame
+import Computability.BorderVNP.RoutingISACompactBatchModel
+import Computability.BorderVNP.RoutingISAExternalSeed
+import Computability.BorderVNP.RoutingISARegisterFrame
 
 /-! # Reading and executing one packed cell-preparation task -/
 

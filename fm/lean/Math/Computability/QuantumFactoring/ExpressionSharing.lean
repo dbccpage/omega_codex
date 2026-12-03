@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.ExpressionTemplateCircuit
-import computability.quantum_factoring.RetentionExpressions
+import Computability.QuantumFactoring.ExpressionTemplateCircuit
+import Computability.QuantumFactoring.RetentionExpressions
 
 namespace OAI
 

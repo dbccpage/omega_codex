@@ -1,6 +1,6 @@
-import geometry.rcd.metric.EuclideanFineBallCover
-import geometry.rcd.metric.EuclideanBallHausdorffCost
-import geometry.rcd.metric.HausdorffAlmostCover
+import Geometry.RCD.Metric.EuclideanFineBallCover
+import Geometry.RCD.Metric.EuclideanBallHausdorffCost
+import Geometry.RCD.Metric.HausdorffAlmostCover
 
 namespace OAI
 

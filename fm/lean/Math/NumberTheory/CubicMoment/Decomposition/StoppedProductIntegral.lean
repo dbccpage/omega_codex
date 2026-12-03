@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedProductGaussMellin
+import NumberTheory.CubicMoment.Decomposition.StoppedProductGaussMellin
 
 namespace OAI
 

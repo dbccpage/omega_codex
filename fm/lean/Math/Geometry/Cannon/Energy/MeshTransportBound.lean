@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.modulus.RadialCellEnergy
-import geometry.cannon.energy.MeshEnergySumFilter
+import Geometry.Cannon.Modulus.RadialCellEnergy
+import Geometry.Cannon.Energy.MeshEnergySumFilter
 
 namespace OAI
 

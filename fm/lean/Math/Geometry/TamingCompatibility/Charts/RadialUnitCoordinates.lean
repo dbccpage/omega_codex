@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.PositiveTestMass
-import geometry.taming_compatibility.concentration.RadialDefect
+import Geometry.TamingCompatibility.DifferentialForms.PositiveTestMass
+import Geometry.TamingCompatibility.Concentration.RadialDefect
 
 namespace OAI
 

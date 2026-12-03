@@ -1,6 +1,6 @@
-import analysis.kls.spectral.BrascampLiebPerturbation
-import analysis.kls.spectral.BrascampLiebMoments
-import analysis.kls.convexity.PrekopaReal
+import Analysis.KLS.Spectral.BrascampLiebPerturbation
+import Analysis.KLS.Spectral.BrascampLiebMoments
+import Analysis.KLS.Convexity.PrekopaReal
 
 namespace OAI
 

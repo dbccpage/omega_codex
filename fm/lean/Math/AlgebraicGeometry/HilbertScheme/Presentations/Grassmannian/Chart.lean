@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.CoordinateCharts
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.CoordinateCharts
 import Mathlib.AlgebraicGeometry.AffineSpace
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import Mathlib.CategoryTheory.NatIso

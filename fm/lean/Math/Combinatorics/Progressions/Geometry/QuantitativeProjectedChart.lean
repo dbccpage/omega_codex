@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.ProjectedAxisBudgets
-import combinatorics.progressions.fourier.QuarticBohrProgression
+import Combinatorics.Progressions.Dynamics.ProjectedAxisBudgets
+import Combinatorics.Progressions.Fourier.QuarticBohrProgression
 
 namespace OAI
 

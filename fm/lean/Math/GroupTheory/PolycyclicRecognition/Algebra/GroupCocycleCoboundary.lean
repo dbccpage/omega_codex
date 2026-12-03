@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.CentralCocycleHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.CentralCocycleHomology
 
 namespace OAI
 

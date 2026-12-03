@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.MatrixRotation
+import Probability.InvariantIsing.Haar.MatrixRotation
 
 namespace OAI
 

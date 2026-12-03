@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireTerminalPorts
-import hierarchy.ProtocolRAMCatalogueAlignment
+import Hierarchy.TaggedWireTerminalPorts
+import Hierarchy.ProtocolRAMCatalogueAlignment
 
 namespace OAI
 /-! # Original chronological rows determine the old-state half-bit locations -/

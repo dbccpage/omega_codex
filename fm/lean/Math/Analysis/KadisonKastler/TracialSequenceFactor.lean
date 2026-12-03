@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TracialQuotientDiffuse
-import analysis.kadison_kastler.ConcreteTraceUniqueness
+import Analysis.KadisonKastler.TracialQuotientDiffuse
+import Analysis.KadisonKastler.ConcreteTraceUniqueness
 
 namespace OAI
 

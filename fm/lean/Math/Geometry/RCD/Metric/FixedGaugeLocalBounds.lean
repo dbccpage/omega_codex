@@ -1,5 +1,5 @@
-import geometry.rcd.metric.FixedGaugeScaledPotential
-import geometry.rcd.heat.ScaledCompactSpacetimeBound
+import Geometry.RCD.Metric.FixedGaugeScaledPotential
+import Geometry.RCD.Heat.ScaledCompactSpacetimeBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.GeometricQuotient
-import algebraic_geometry.abelian_scheme.cartier_duality.QuotientRepresentability
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.GeometricQuotient
+import AlgebraicGeometry.AbelianScheme.CartierDuality.QuotientRepresentability
 
 /-! # Geometric Quotient Sheaf Cokernel -/
 

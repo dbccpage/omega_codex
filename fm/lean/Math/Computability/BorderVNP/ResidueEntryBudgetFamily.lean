@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueEntryBudgetJoint
+import Computability.BorderVNP.ResidueEntryBudgetJoint
 
 /-! # Singly exponential coefficient and exponent bounds suffice for short matrix entries
 

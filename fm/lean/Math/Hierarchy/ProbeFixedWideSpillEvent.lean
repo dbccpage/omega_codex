@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideFunded
-import hierarchy.ProbeFixedWideSpillCases
-import hierarchy.ProbeFixedWideSpillRank
-import hierarchy.ProtocolRAMDateSpillBilled
+import Hierarchy.ProbeFixedWideFunded
+import Hierarchy.ProbeFixedWideSpillCases
+import Hierarchy.ProbeFixedWideSpillRank
+import Hierarchy.ProtocolRAMDateSpillBilled
 
 namespace OAI
 /-! # The complete original dated paid list funds every occurrence of its spill -/

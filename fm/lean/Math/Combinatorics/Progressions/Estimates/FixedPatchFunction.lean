@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.FixedKernelPatchFunction
-import combinatorics.progressions.sampling.PatchKernelGridBudget
+import Combinatorics.Progressions.Linear.FixedKernelPatchFunction
+import Combinatorics.Progressions.Sampling.PatchKernelGridBudget
 
 namespace OAI
 

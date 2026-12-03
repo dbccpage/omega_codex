@@ -1,9 +1,9 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.ConeMapEval
-import number_theory.jacobsthal.siegel.FinrankDerivationCardTranscendenceBasis
-import number_theory.jacobsthal.siegel.GradedIdealQuotient
-import number_theory.jacobsthal.siegel.LinearVariableBasis
+import NumberTheory.Jacobsthal.Siegel.ConeMapEval
+import NumberTheory.Jacobsthal.Siegel.FinrankDerivationCardTranscendenceBasis
+import NumberTheory.Jacobsthal.Siegel.GradedIdealQuotient
+import NumberTheory.Jacobsthal.Siegel.LinearVariableBasis
 
 namespace OAI
 

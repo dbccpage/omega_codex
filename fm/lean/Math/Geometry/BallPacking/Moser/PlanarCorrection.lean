@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.flows.TimeSteps
+import Geometry.BallPacking.Flows.TimeSteps
 
 namespace OAI
 

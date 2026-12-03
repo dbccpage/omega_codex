@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.TailPointwise
+import Analysis.PDE.Elliptic.TailPointwise
 
 open Filter
 open scoped Topology

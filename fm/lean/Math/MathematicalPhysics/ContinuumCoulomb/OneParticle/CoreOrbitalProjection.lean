@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.H1FiniteProjection
-import analysis.coulomb_radii.form_domain.CoreKinetic
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.H1FiniteProjection
+import Analysis.CoulombRadii.FormDomain.CoreKinetic
 
 namespace OAI
 

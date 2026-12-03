@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryLiveRun
+import Computability.BorderVNP.CellPacketGeometryLiveRun
 
 /-! # One additional stable sort of public record fields by final owning site -/
 

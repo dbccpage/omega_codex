@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousFreeJointContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFreeJointContinuity
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 

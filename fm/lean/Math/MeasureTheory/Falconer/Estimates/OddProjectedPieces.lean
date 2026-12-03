@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.TwoProjectedLaws
-import measure_theory.falconer.geometry.TwoProjectionPieces
+import MeasureTheory.Falconer.Estimates.TwoProjectedLaws
+import MeasureTheory.Falconer.Geometry.TwoProjectionPieces
 
 namespace OAI
 

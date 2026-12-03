@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumParallelGraph
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingCalibration
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumParallelGraph
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingCalibration
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.branching.GainEntropyTail
-import mathematical_physics.boltzmann.branching.MarginalUniformIntegrability
-import mathematical_physics.boltzmann.branching.PublishedInputs
-import mathematical_physics.boltzmann.collision.CollisionWeakMarginals
-import mathematical_physics.boltzmann.compactness.UniformIntegrability
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Branching.GainEntropyTail
+import MathematicalPhysics.Boltzmann.Branching.MarginalUniformIntegrability
+import MathematicalPhysics.Boltzmann.Branching.PublishedInputs
+import MathematicalPhysics.Boltzmann.Collision.CollisionWeakMarginals
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
 
 namespace OAI
 

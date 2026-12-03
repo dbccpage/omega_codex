@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.PartialDecomposition
-import analysis.commutator.ProperIsometryReplicas
-import analysis.commutator.ProperlyInfiniteMain
-import analysis.commutator.PartialDecompositionCountable
-import analysis.commutator.ReplicaPacking
+import Analysis.Commutator.PartialDecomposition
+import Analysis.Commutator.ProperIsometryReplicas
+import Analysis.Commutator.ProperlyInfiniteMain
+import Analysis.Commutator.PartialDecompositionCountable
+import Analysis.Commutator.ReplicaPacking
 
 namespace OAI
 

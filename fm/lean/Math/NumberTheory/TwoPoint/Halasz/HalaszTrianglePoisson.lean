@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszTriangleFourier
+import NumberTheory.TwoPoint.Halasz.HalaszTriangleFourier
 
 namespace OAI
 

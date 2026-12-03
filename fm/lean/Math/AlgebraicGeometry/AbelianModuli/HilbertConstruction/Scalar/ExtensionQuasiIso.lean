@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.ScalarExtensionKernel
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.ScalarExtensionKernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorFunctor
 
 /-! # Extension Quasi Iso -/
 

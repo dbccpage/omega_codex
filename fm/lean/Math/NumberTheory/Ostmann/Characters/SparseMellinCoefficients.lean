@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.SparseKernelMeans
-import number_theory.ostmann.characters.MellinParseval
+import NumberTheory.Ostmann.Characters.SparseKernelMeans
+import NumberTheory.Ostmann.Characters.MellinParseval
 
 namespace OAI
 

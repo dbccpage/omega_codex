@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteSewnFieldStaging
-import computability.border_vnp.PackedCompilerFields
-import computability.border_vnp.PackedInheritedPlacementBoxes
+import Computability.BorderVNP.FiniteSewnFieldStaging
+import Computability.BorderVNP.PackedCompilerFields
+import Computability.BorderVNP.PackedInheritedPlacementBoxes
 
 /-! # Exterior sewing preserves the site's private compiler formats -/
 

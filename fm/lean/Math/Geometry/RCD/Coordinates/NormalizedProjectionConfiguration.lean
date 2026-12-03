@@ -1,8 +1,8 @@
-import geometry.rcd.harmonic.ActualProjectionConfiguration
-import geometry.rcd.coordinates.ProjectionAffineNormalization
-import geometry.rcd.coordinates.ProjectionCoordinateValues
-import geometry.rcd.coordinates.LinearRadialFits
-import geometry.rcd.harmonic.RadialLinearRepresentatives
+import Geometry.RCD.Harmonic.ActualProjectionConfiguration
+import Geometry.RCD.Coordinates.ProjectionAffineNormalization
+import Geometry.RCD.Coordinates.ProjectionCoordinateValues
+import Geometry.RCD.Coordinates.LinearRadialFits
+import Geometry.RCD.Harmonic.RadialLinearRepresentatives
 
 namespace OAI
 

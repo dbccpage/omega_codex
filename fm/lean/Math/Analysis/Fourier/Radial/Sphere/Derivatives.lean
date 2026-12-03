@@ -1,5 +1,5 @@
-import analysis.fourier.radial.sphere.Kernel
-import analysis.fourier.radial.TrigIntegral
+import Analysis.Fourier.Radial.Sphere.Kernel
+import Analysis.Fourier.Radial.TrigIntegral
 
 open OAI.Analysis.Fourier.Wave
 

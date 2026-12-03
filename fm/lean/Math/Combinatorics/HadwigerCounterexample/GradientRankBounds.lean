@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.RealizationConditions
-import combinatorics.hadwiger_counterexample.MomentLabelSupport
+import Combinatorics.HadwigerCounterexample.RealizationConditions
+import Combinatorics.HadwigerCounterexample.MomentLabelSupport
 
 namespace OAI
 

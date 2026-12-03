@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMProcessorProbeFields
-import computability.vpvnp.SliceArithmeticCallClear
+import Computability.VPVNP.RAMProcessorProbeFields
+import Computability.VPVNP.SliceArithmeticCallClear
 
 /-!
 # Probe record payloads and call returns

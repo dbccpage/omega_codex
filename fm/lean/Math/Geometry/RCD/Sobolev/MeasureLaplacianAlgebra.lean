@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.MeasureLaplacianProduct
-import geometry.rcd.sobolev.SupportedEnergyLocality
+import Geometry.RCD.Sobolev.MeasureLaplacianProduct
+import Geometry.RCD.Sobolev.SupportedEnergyLocality
 
 namespace OAI
 

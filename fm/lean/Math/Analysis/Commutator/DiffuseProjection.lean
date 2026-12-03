@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.ProjectionChains
+import Analysis.Commutator.ProjectionChains
 
 namespace OAI
 

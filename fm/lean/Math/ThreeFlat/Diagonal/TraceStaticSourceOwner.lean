@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceSourceOwner
-import three_flat.diagonal.TraceSourceFibers
-import three_flat.diagonal.TraceStaticLayout
+import ThreeFlat.Diagonal.TraceSourceOwner
+import ThreeFlat.Diagonal.TraceSourceFibers
+import ThreeFlat.Diagonal.TraceStaticLayout
 
 namespace OAI
 /-! # Source owner and local hidden reservation on the assembled static gate layout -/

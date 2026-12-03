@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.FrequencyBulkNorm
-import number_theory.ostmann.arithmetic.MovingPrimePageCRT
+import NumberTheory.Ostmann.Arithmetic.FrequencyBulkNorm
+import NumberTheory.Ostmann.Arithmetic.MovingPrimePageCRT
 
 namespace OAI
 

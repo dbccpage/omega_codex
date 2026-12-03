@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.Card
+import Combinatorics.SharpRamsey.Geometry.Card
 
 namespace OAI
 

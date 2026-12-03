@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.OuterMaskFailure
-import measure_theory.falconer.estimates.ActualClassFamilies
+import MeasureTheory.Falconer.Estimates.OuterMaskFailure
+import MeasureTheory.Falconer.Estimates.ActualClassFamilies
 
 namespace OAI
 

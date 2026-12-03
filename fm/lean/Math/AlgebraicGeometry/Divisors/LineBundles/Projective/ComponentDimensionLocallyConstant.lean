@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.projective.PointComponentDimension
+import AlgebraicGeometry.Divisors.LineBundles.Projective.PointComponentDimension
 import Mathlib.Topology.LocallyConstant.Basic
 
 /-! # Component Dimension Locally Constant -/

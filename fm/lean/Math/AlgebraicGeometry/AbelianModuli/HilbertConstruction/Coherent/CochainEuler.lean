@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.ExactEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.ExactEuler
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 
 /-! # Cochain Euler -/

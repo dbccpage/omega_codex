@@ -1,5 +1,5 @@
-import geometry.rcd.transport.LengthComponentCompression
-import geometry.rcd.transport.ReducedInterpolation
+import Geometry.RCD.Transport.LengthComponentCompression
+import Geometry.RCD.Transport.ReducedInterpolation
 
 namespace OAI
 

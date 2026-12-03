@@ -1,6 +1,6 @@
-import analysis.o_infinity.FockRangeProjection
-import analysis.nuclearity.CPMultiplicativeDefect
-import analysis.weak_infiniteness.CentralOInfinityCopies
+import Analysis.OInfinity.FockRangeProjection
+import Analysis.Nuclearity.CPMultiplicativeDefect
+import Analysis.WeakInfiniteness.CentralOInfinityCopies
 
 namespace OAI
 

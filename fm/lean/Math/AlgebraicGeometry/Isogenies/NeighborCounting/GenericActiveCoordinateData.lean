@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.GenericActiveKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.GenericActiveKernel
 
 /-! # Generic Active Coordinate Data -/
 

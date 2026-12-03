@@ -1,4 +1,4 @@
-import geometry.hirsch.Occurrences
+import Geometry.Hirsch.Occurrences
 
 noncomputable section
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeCountDischargedMains
-import number_theory.cubic_moment.estimates.HuxleyProof
+import NumberTheory.CubicMoment.Estimates.PrimeCountDischargedMains
+import NumberTheory.CubicMoment.Estimates.HuxleyProof
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import hierarchy.DescentResetAreaPoint
-import hierarchy.DescentUniformRootSpace
-import hierarchy.DescentUniformMiddleRegions
-import hierarchy.DescentUniformFundedRoom
-import hierarchy.DescentUniformOperandSetup
-import hierarchy.DescentUniformResetVenue
-import hierarchy.DescentUniformPublishedRegisters
+import Hierarchy.DescentResetAreaPoint
+import Hierarchy.DescentUniformRootSpace
+import Hierarchy.DescentUniformMiddleRegions
+import Hierarchy.DescentUniformFundedRoom
+import Hierarchy.DescentUniformOperandSetup
+import Hierarchy.DescentUniformResetVenue
+import Hierarchy.DescentUniformPublishedRegisters
 
 namespace OAI
 namespace Hierarchy.DescentDatedAddressBook.ResetOutput

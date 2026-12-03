@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataSizeStopping
+import Analysis.LipschitzHilbert.Packets.PacketDataSizeStopping
 
 namespace OAI
 

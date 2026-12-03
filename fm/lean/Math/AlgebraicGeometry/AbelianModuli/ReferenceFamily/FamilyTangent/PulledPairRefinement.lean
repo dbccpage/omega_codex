@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_morphism.RegularSections
-import algebraic_geometry.abelian_moduli.reference_family.family.CommonOpenRegularDifference
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.Refinement
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.PairPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyMorphism.RegularSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CommonOpenRegularDifference
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.Refinement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.PairPullback
 
 /-! # Pulled Pair Refinement -/
 

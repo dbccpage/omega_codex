@@ -1,10 +1,10 @@
-import computability.border_vnp.PackedInheritedWorkHorizon
-import computability.border_vnp.PackedFrozenNativeTransport
-import computability.border_vnp.PackedFrozenNamedSteps
-import computability.border_vnp.PackedFrozenEdgeRectangle
-import computability.border_vnp.PackedFrozenPrepHeader
-import computability.border_vnp.PackedFrozenSelectedPre
-import computability.border_vnp.PackedFrozenSelectedReturn
+import Computability.BorderVNP.PackedInheritedWorkHorizon
+import Computability.BorderVNP.PackedFrozenNativeTransport
+import Computability.BorderVNP.PackedFrozenNamedSteps
+import Computability.BorderVNP.PackedFrozenEdgeRectangle
+import Computability.BorderVNP.PackedFrozenPrepHeader
+import Computability.BorderVNP.PackedFrozenSelectedPre
+import Computability.BorderVNP.PackedFrozenSelectedReturn
 
 /-! # Complete physical steps on the original public port coordinates -/
 

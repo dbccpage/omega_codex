@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
-import number_theory.padic_hodge.integral_comparison.intrinsic.ModuleCechTrace
-import number_theory.padic_hodge.integral_comparison.module_cech.PushforwardNaturality
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.ModuleCechTrace
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.PushforwardNaturality
 
 /-! # Module Trace Homology -/
 

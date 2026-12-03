@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.modular.CappedDiscrepancy
+import Probability.CriticalPercolation.Modular.CappedDiscrepancy
 
 namespace OAI
 

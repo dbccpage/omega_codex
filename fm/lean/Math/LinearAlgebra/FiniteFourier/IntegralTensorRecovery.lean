@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.TensorGrouping
-import linear_algebra.finite_fourier.ProtectedScalarDescent
-import linear_algebra.finite_fourier.ProtectedCyclotomicRoots
-import linear_algebra.finite_fourier.IntegerCircuitAction
+import LinearAlgebra.FiniteFourier.TensorGrouping
+import LinearAlgebra.FiniteFourier.ProtectedScalarDescent
+import LinearAlgebra.FiniteFourier.ProtectedCyclotomicRoots
+import LinearAlgebra.FiniteFourier.IntegerCircuitAction
 
 /-! # Recovering bounded-width integral tensor circuits
 

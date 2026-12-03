@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteMatrixInjectivity
+import Analysis.KadisonKastler.FiniteMatrixInjectivity
 
 namespace OAI
 

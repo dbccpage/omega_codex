@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.local.Frames
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Local.Frames
 
 /-! # Framed Ordinary -/
 

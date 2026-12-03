@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.CentralTorusEndomorphism
-import representation_theory.theta.geometric.intrinsic_frame.TorusMap
-import representation_theory.theta.geometric.intrinsic.FamilyFrameActions
+import RepresentationTheory.Theta.Geometric.CentralTorusEndomorphism
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.TorusMap
+import RepresentationTheory.Theta.Geometric.Intrinsic.FamilyFrameActions
 
 /-! # Endomorphism Transport -/
 

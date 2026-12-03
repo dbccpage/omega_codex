@@ -1,5 +1,5 @@
-import three_flat.diagonal.ShrinkSupplyNative
-import three_flat.ram.TerminalWireArchive
+import ThreeFlat.Diagonal.ShrinkSupplyNative
+import ThreeFlat.RAM.TerminalWireArchive
 
 namespace OAI
 /-! # The interleaved integer score prefix and its native two-way layout comparison -/

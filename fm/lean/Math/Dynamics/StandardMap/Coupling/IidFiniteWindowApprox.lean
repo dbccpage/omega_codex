@@ -1,6 +1,6 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.coding.FullEntropyCopySequence
-import dynamics.standard_map.coupling.RelativeFiniteRealization
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Coding.FullEntropyCopySequence
+import Dynamics.StandardMap.Coupling.RelativeFiniteRealization
 
 namespace OAI
 

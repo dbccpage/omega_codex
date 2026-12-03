@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationPrepare
-import computability.near_square_root.CRTControlledRowControls
+import Computability.NearSquareRoot.SynchronizedPermutationPrepare
+import Computability.NearSquareRoot.CRTControlledRowControls
 
 /-! # Literal compiled switch controls and their action on every native Fourier record -/
 

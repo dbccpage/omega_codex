@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.geometry.ActualMetricSuperpositionCompleteSupported
-import geometry.smooth_yau.geometry.MetricCenterPolynomialNetCoverage
-import geometry.smooth_yau.smoothness.ExistsSmoothComplexCutoff
+import Geometry.SmoothYau.Geometry.ActualMetricSuperpositionCompleteSupported
+import Geometry.SmoothYau.Geometry.MetricCenterPolynomialNetCoverage
+import Geometry.SmoothYau.Smoothness.ExistsSmoothComplexCutoff
 
 namespace OAI
 

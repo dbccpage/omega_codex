@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.CanonicalIsotropy
-import algebraic_geometry.isogenies.neighbor_counting.ModeledFieldPolarization
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.CanonicalIsotropy
+import AlgebraicGeometry.Isogenies.NeighborCounting.ModeledFieldPolarization
 
 /-! # Positive Neighbors -/
 

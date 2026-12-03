@@ -1,5 +1,5 @@
-import computability.bin_packing.computation.PoweringMachineRowBody
-import computability.bin_packing.pcp.PoweringTableLayout
+import Computability.BinPacking.Computation.PoweringMachineRowBody
+import Computability.BinPacking.PCP.PoweringTableLayout
 
 namespace OAI
 

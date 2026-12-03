@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.PhysicalLargeProfiles
-import combinatorics.contingency_tables.transport.CompletionCounts
+import Combinatorics.ContingencyTables.Sampling.PhysicalLargeProfiles
+import Combinatorics.ContingencyTables.Transport.CompletionCounts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.HomogeneousLinePowers
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.FamilyMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HomogeneousLinePowers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.FamilyMaps
 
 /-! # Field Homogeneity Family Maps -/
 

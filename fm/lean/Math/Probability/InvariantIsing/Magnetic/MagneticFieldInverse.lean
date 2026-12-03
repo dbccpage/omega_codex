@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticFieldCurvature
+import Probability.InvariantIsing.Magnetic.MagneticFieldCurvature
 
 namespace OAI
 

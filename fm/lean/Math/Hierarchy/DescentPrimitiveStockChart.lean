@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryPaletteGather
+import Hierarchy.DescentOrdinaryPaletteGather
 
 namespace OAI
 /-! Coordinate readback when the reached calendar identifies the primitive host and socket layouts. -/

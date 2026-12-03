@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CubePointEvaluation
-import algebraic_geometry.quotients.finite_descent.CubeProductSections
+import AlgebraicGeometry.Quotients.FiniteDescent.CubePointEvaluation
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductSections
 
 /-! # Cube Product Slices -/
 

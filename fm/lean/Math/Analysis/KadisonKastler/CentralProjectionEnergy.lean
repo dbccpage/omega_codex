@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProjectionCommutatorEnergy
+import Analysis.KadisonKastler.ProjectionCommutatorEnergy
 
 namespace OAI
 

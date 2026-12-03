@@ -1,5 +1,5 @@
-import analysis.pureness.completion.CompletedRankExhaustion
-import analysis.pureness.traces.UniformTraceBounds
+import Analysis.Pureness.Completion.CompletedRankExhaustion
+import Analysis.Pureness.Traces.UniformTraceBounds
 
 namespace OAI
 noncomputable section

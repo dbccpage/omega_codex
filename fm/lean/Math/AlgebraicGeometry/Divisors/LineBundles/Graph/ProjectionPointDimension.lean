@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.ProductFiberSupportDimension
-import algebraic_geometry.divisors.line_bundles.graph.ProjectionComponents
+import AlgebraicGeometry.Divisors.LineBundles.ProductFiberSupportDimension
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ProjectionComponents
 
 /-! # Projection Point Dimension -/
 

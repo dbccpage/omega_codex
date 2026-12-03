@@ -1,9 +1,9 @@
-import geometry.periodic_tiling.ConstituentAssembly
-import geometry.periodic_tiling.MarkedCell
-import geometry.periodic_tiling.GridRigidity
-import geometry.periodic_tiling.LatticeDescent
-import geometry.periodic_tiling.QuotientTiling
-import geometry.periodic_tiling.TilingTransport
+import Geometry.PeriodicTiling.ConstituentAssembly
+import Geometry.PeriodicTiling.MarkedCell
+import Geometry.PeriodicTiling.GridRigidity
+import Geometry.PeriodicTiling.LatticeDescent
+import Geometry.PeriodicTiling.QuotientTiling
+import Geometry.PeriodicTiling.TilingTransport
 
 namespace OAI
 

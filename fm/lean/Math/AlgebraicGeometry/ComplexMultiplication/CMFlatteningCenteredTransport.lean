@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.CenteredFlatteningNormalPair
+import AlgebraicGeometry.ComplexMultiplication.CenteredFlatteningNormalPair
 import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import Mathlib.Analysis.Complex.Basic

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.convolution.Basic
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convolution.Basic
 import Mathlib.LinearAlgebra.Lagrange
 
 namespace OAI

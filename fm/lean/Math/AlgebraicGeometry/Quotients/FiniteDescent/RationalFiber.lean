@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.RationalPoint
-import algebraic_geometry.abelian_moduli.hilbert_construction.line.Bundles
+import AlgebraicGeometry.Quotients.FiniteDescent.RationalPoint
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Line.Bundles
 import Mathlib.AlgebraicGeometry.Pullbacks
 import Mathlib.AlgebraicGeometry.Fiber
 

@@ -1,4 +1,4 @@
-import topology.coarse_assembly.MultiplicativeIndexPairing
+import Topology.CoarseAssembly.MultiplicativeIndexPairing
 
 namespace OAI
 

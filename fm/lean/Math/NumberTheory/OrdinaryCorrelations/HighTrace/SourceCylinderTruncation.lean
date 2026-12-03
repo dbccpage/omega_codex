@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.RankBot
+import NumberTheory.OrdinaryCorrelations.HighTrace.RankBot
 
 namespace OAI
 

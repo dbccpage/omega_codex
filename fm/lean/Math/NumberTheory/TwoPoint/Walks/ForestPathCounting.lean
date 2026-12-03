@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ForestPathCode
-import number_theory.two_point.walks.ColumnCode
+import NumberTheory.TwoPoint.Walks.ForestPathCode
+import NumberTheory.TwoPoint.Walks.ColumnCode
 
 namespace OAI
 

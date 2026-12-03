@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.CycleSupports
+import AlgebraicGeometry.Foundations.Scheme.CycleSupports
 
 /-! # Support Isomorphism -/
 

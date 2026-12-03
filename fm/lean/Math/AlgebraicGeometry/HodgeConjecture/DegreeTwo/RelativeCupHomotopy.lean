@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CupConnectingComponent
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CupConnectingComponent
 import Mathlib.Algebra.Homology.Embedding.TruncGEHomology
 
 /-! # Relative Cup Homotopy -/

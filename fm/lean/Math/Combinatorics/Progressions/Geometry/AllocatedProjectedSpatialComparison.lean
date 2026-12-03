@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.SharedWidthNormalizedTupleSideBudget
-import combinatorics.progressions.estimates.AllocatedProjectedNormalizedComparison
+import Combinatorics.Progressions.Dynamics.SharedWidthNormalizedTupleSideBudget
+import Combinatorics.Progressions.Estimates.AllocatedProjectedNormalizedComparison
 
 namespace OAI
 

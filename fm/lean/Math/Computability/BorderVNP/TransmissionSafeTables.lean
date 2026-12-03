@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISATableAddressImage
-import computability.border_vnp.RoutingISAPaddingSchedule
-import computability.border_vnp.TransmissionReadPreservation
+import Computability.BorderVNP.RoutingISATableAddressImage
+import Computability.BorderVNP.RoutingISAPaddingSchedule
+import Computability.BorderVNP.TransmissionReadPreservation
 
 /-!
 # Immutable words of the physical endpoint schedule

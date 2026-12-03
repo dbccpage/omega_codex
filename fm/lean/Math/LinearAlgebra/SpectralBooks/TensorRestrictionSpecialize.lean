@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.AbsoluteTensorRank
-import linear_algebra.spectral_books.ScalarExtensionSpectrum
+import LinearAlgebra.SpectralBooks.AbsoluteTensorRank
+import LinearAlgebra.SpectralBooks.ScalarExtensionSpectrum
 
 /-! # Finite fields of definition of tensor restrictions -/
 

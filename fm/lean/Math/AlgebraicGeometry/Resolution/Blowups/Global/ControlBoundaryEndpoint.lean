@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global_boundary.ResidualUpdate
-import algebraic_geometry.resolution.blowups.global_boundary.SequenceCompatibility
-import algebraic_geometry.resolution.blowups.global_controlled.Identities
-import algebraic_geometry.resolution.blowups.global.SequenceHypersurface
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.ResidualUpdate
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.SequenceCompatibility
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Identities
+import AlgebraicGeometry.Resolution.Blowups.Global.SequenceHypersurface
 
 /-! # Control Boundary Endpoint -/
 

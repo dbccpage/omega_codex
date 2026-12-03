@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.EvaluationDVRLifts
+import AlgebraicGeometry.Isogenies.NeighborCounting.EvaluationDVRLifts
 import Mathlib.RingTheory.IntegralClosure.IntegralRestrict
 
 /-! # Evaluation DVR Map -/

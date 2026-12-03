@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.PresentedGroupCodes
+import SetTheory.PartitionPrinciple.Definability.PresentedGroupCodes
 
 namespace OAI
 

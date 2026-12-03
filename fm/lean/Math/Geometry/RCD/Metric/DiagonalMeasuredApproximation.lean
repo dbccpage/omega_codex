@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.EventualDiagonalLevel
-import geometry.rcd.metric.MeasuredApproximation
+import Geometry.RCD.Sobolev.EventualDiagonalLevel
+import Geometry.RCD.Metric.MeasuredApproximation
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

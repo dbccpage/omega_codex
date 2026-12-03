@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.KernelBaseChange
-import algebraic_geometry.picard.homomorphisms.FrobeniusBaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.KernelBaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.FrobeniusBaseChange
 
 /-! # Frobenius Kernel Base Change -/
 

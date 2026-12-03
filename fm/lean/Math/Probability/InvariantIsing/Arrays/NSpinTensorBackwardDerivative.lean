@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.NSpinTensorTerminalDerivative
+import Probability.InvariantIsing.Arrays.NSpinTensorTerminalDerivative
 
 namespace OAI
 

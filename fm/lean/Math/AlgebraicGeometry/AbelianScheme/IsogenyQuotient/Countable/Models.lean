@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.countable.CoefficientFields
-import algebraic_geometry.abelian_moduli.reference_family.geometric.AbelianModel
-import algebraic_geometry.pel_moduli.integral_model.group.BaseChangeComparisons
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Countable.CoefficientFields
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Geometric.AbelianModel
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.BaseChangeComparisons
 
 /-! # Models -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.PrimeLift
-import algebraic_geometry.hilbert_scheme.presentations.principal.LocalizationZeroDescent
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.PrimeLift
+import AlgebraicGeometry.HilbertScheme.Presentations.Principal.LocalizationZeroDescent
 import Mathlib.RingTheory.FinitePresentation
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 

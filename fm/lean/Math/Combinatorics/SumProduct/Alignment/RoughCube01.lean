@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.CubeParameter01
-import combinatorics.sum_product.alignment.DenseBoolean01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.CubeParameter01
+import Combinatorics.SumProduct.Alignment.DenseBoolean01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

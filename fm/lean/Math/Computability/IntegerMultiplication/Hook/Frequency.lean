@@ -1,4 +1,4 @@
-import computability.integer_multiplication.hook.Epos
+import Computability.IntegerMultiplication.Hook.Epos
 
 namespace OAI
 namespace Computability

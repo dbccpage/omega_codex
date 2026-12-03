@@ -1,8 +1,8 @@
-import hierarchy.DescentContactJointGeometry
-import hierarchy.DescentPrivateCandidateShelf
-import hierarchy.DescentResetPeerActorChart
-import hierarchy.DescentResetPeerJointRead
-import hierarchy.DescentGenuineRosterDistinct
+import Hierarchy.DescentContactJointGeometry
+import Hierarchy.DescentPrivateCandidateShelf
+import Hierarchy.DescentResetPeerActorChart
+import Hierarchy.DescentResetPeerJointRead
+import Hierarchy.DescentGenuineRosterDistinct
 
 namespace OAI
 /-! # The four current peer slots and the old signed endpoint use the same code -/

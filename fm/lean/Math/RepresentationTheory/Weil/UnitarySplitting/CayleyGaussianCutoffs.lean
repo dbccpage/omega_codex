@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.GaussianFormula
-import representation_theory.weil.unitary_splitting.CayleyMatrixCoordinates
+import RepresentationTheory.Weil.UnitarySplitting.GaussianFormula
+import RepresentationTheory.Weil.UnitarySplitting.CayleyMatrixCoordinates
 
 /-! # Cayley Gaussian Cutoffs -/
 

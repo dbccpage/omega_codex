@@ -1,6 +1,6 @@
-import set_theory.partition_principle.geometry.GroundExternalRectangleFulfillment
-import set_theory.partition_principle.geometry.GroundLinkedTransitionRetarget
-import set_theory.partition_principle.geometry.GroundMainCompressionActorCode
+import SetTheory.PartitionPrinciple.Geometry.GroundExternalRectangleFulfillment
+import SetTheory.PartitionPrinciple.Geometry.GroundLinkedTransitionRetarget
+import SetTheory.PartitionPrinciple.Geometry.GroundMainCompressionActorCode
 
 namespace OAI
 

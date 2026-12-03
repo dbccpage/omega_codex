@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.coordinate.SubspaceTranslationMap
-import algebraic_geometry.resolution.blowups.coordinate.SubspaceIdeal
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.SubspaceTranslationMap
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.SubspaceIdeal
 
 /-! # Coordinate Subspace Chart -/
 

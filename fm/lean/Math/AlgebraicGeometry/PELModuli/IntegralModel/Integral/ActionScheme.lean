@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.ActionLoci
-import algebraic_geometry.pel_moduli.integral_model.EndomorphismFamiliesId
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.ActionLoci
+import AlgebraicGeometry.PELModuli.IntegralModel.EndomorphismFamiliesId
 
 /-! # Action Scheme -/
 

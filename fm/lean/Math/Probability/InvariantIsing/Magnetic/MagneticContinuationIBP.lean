@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticContinuationEndpoint
-import probability.invariant_ising.fields.FieldGaussianIntegrability
+import Probability.InvariantIsing.Magnetic.MagneticContinuationEndpoint
+import Probability.InvariantIsing.Fields.FieldGaussianIntegrability
 
 namespace OAI
 

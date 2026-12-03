@@ -1,4 +1,4 @@
-import number_theory.single_fold.Pell
+import NumberTheory.SingleFold.Pell
 
 namespace OAI
 

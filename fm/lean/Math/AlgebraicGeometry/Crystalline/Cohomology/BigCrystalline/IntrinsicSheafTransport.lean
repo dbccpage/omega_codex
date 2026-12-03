@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameSheafResolution
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicAugmentation
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.SheafResolution
-import number_theory.padic_hodge.integral_comparison.small.CrystallineContinuous
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameSheafResolution
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicAugmentation
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.SheafResolution
+import NumberTheory.PadicHodge.IntegralComparison.Small.CrystallineContinuous
 
 /-! # Intrinsic Sheaf Transport -/
 

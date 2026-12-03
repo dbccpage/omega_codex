@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.functional.PhysicalProfile
-import geometry.taming_compatibility.charts.HermitianChartControl
-import geometry.taming_compatibility.concentration.ConcentrationChart
+import Geometry.TamingCompatibility.Functional.PhysicalProfile
+import Geometry.TamingCompatibility.Charts.HermitianChartControl
+import Geometry.TamingCompatibility.Concentration.ConcentrationChart
 
 namespace OAI
 

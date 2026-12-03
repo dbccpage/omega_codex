@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.TrimmedPresentation
+import Computability.DegreeRigidity.OrdinalCodes.TrimmedPresentation
 
 namespace OAI
 

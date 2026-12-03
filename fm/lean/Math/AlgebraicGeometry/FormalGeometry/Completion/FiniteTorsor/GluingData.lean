@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.AffineSlices
-import algebraic_geometry.formal_geometry.completion.SliceRepresentativePullback
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.AffineSlices
+import AlgebraicGeometry.FormalGeometry.Completion.SliceRepresentativePullback
 import Mathlib.AlgebraicGeometry.RelativeGluing
 
 /-! # Gluing Data -/

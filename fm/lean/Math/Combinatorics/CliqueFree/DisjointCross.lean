@@ -1,5 +1,5 @@
-import combinatorics.clique_free.EdgeState
-import combinatorics.clique_free.VariationalCross
+import Combinatorics.CliqueFree.EdgeState
+import Combinatorics.CliqueFree.VariationalCross
 
 namespace OAI
 

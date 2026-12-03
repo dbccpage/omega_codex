@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_construction.NativeCapacity
-import linear_algebra.matrix_multiplication.joint_extraction.CompatibilityIncidence
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.NativeCapacity
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CompatibilityIncidence
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

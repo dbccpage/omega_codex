@@ -1,6 +1,6 @@
-import hierarchy.GridChosenReceiverInstalledPrefix
-import hierarchy.TraceReceiverDescendantExecution
-import hierarchy.TraceReceiverSlotRows
+import Hierarchy.GridChosenReceiverInstalledPrefix
+import Hierarchy.TraceReceiverDescendantExecution
+import Hierarchy.TraceReceiverSlotRows
 
 namespace OAI
 /-! # Running a paid receiving tick through its native instruction sequence -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativePublishedBroadcastChecks
-import computability.border_vnp.DiagonalReturnedWriterScan
+import Computability.BorderVNP.DiagonalNativePublishedBroadcastChecks
+import Computability.BorderVNP.DiagonalReturnedWriterScan
 
 /-! # Range and capacity checks on the signed directory scan of a returning pin -/
 

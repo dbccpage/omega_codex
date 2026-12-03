@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.PolynomialTranslation
+import AlgebraicGeometry.Resolution.Blowups.PolynomialTranslation
 import Mathlib.RingTheory.Nullstellensatz
 import Mathlib.Algebra.MvPolynomial.Funext
 

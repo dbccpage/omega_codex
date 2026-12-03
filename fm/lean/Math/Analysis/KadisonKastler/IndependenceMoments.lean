@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PublishedIndependence
-import analysis.kadison_kastler.ReducedExpectation
+import Analysis.KadisonKastler.PublishedIndependence
+import Analysis.KadisonKastler.ReducedExpectation
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.clusters.ExpectedCluster
-import probability.critical_percolation.product_measure.FiniteMarkovAvg
-import probability.critical_percolation.clusters.ClusterUpdate
-import probability.critical_percolation.clusters.DeleteBot
-import probability.critical_percolation.product_measure.DensityMulExpect
+import Probability.CriticalPercolation.Clusters.ExpectedCluster
+import Probability.CriticalPercolation.ProductMeasure.FiniteMarkovAvg
+import Probability.CriticalPercolation.Clusters.ClusterUpdate
+import Probability.CriticalPercolation.Clusters.DeleteBot
+import Probability.CriticalPercolation.ProductMeasure.DensityMulExpect
 
 namespace OAI
 

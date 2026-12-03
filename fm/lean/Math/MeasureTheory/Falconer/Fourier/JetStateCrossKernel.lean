@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.JetStateOriginalEnergy
-import measure_theory.falconer.angular.DyadicCapTerms
-import measure_theory.falconer.estimates.CrossOriginalKernel
+import MeasureTheory.Falconer.Fourier.JetStateOriginalEnergy
+import MeasureTheory.Falconer.Angular.DyadicCapTerms
+import MeasureTheory.Falconer.Estimates.CrossOriginalKernel
 
 namespace OAI
 

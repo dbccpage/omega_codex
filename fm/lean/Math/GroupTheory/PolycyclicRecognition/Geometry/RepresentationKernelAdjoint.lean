@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.RepresentedAdjoint
+import GroupTheory.PolycyclicRecognition.Geometry.RepresentedAdjoint
 
 namespace OAI
 

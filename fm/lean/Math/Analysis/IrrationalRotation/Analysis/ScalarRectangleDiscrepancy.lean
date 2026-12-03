@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.analysis.FejerApproximation
-import analysis.irrational_rotation.analysis.IntervalIndicatorTranslation
-import analysis.irrational_rotation.analysis.UniformIntervalFourier
-import analysis.irrational_rotation.sampling.UniformIntervalPhase
+import Analysis.IrrationalRotation.Analysis.FejerApproximation
+import Analysis.IrrationalRotation.Analysis.IntervalIndicatorTranslation
+import Analysis.IrrationalRotation.Analysis.UniformIntervalFourier
+import Analysis.IrrationalRotation.Sampling.UniformIntervalPhase
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.group_schemes.CoordinatePoints
-import algebraic_geometry.group_schemes.KernelIdeal
-import algebraic_geometry.group_schemes.Tower
+import AlgebraicGeometry.GroupSchemes.CoordinatePoints
+import AlgebraicGeometry.GroupSchemes.KernelIdeal
+import AlgebraicGeometry.GroupSchemes.Tower
 
 /-! # Geometric Kernel -/
 

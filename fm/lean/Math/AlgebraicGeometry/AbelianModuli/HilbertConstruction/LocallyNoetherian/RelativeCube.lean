@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.BundleIsoOpenDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.AffineDifferenceHomogeneity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.BundleIsoOpenDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.AffineDifferenceHomogeneity
 
 /-! # Relative Cube -/
 

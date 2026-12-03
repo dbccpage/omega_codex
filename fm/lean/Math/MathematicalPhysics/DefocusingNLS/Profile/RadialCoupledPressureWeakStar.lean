@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialPressureWeakStar
-import mathematical_physics.defocusing_nls.profile.RadialCoupledPressureTesting
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPressureWeakStar
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCoupledPressureTesting
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinarySignedActorHeaders
-import hierarchy.DescentOrdinarySourceArchive
-import hierarchy.DescentDatePortArchiveWidths
-import hierarchy.DescentRegisteredArgumentInletRoom
+import Hierarchy.DescentOrdinarySignedActorHeaders
+import Hierarchy.DescentOrdinarySourceArchive
+import Hierarchy.DescentDatePortArchiveWidths
+import Hierarchy.DescentRegisteredArgumentInletRoom
 
 namespace OAI
 /-! Previous argument words and one-based primitive tokens at the registered ordinary signed cut. -/

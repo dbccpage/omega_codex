@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.assembly.FlatPatchSum
+import Geometry.IsometricImmersion.Assembly.FlatPatchSum
 
 namespace OAI
 

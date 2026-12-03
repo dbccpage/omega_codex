@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.lookup.Defs
-import linear_algebra.matrix_exponent.CompareExchange
+import LinearAlgebra.MatrixExponent.Lookup.Defs
+import LinearAlgebra.MatrixExponent.CompareExchange
 
 /-!
 # Stable radix passes with spare slots

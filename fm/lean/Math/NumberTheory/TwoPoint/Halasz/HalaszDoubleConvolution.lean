@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszPrimeTruncation
-import number_theory.two_point.halasz.HalaszInnerApproximation
+import NumberTheory.TwoPoint.Halasz.HalaszPrimeTruncation
+import NumberTheory.TwoPoint.Halasz.HalaszInnerApproximation
 
 namespace OAI
 

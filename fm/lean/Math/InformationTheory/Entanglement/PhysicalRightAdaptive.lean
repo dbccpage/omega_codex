@@ -1,4 +1,4 @@
-import information_theory.entanglement.PhysicalRightStep
+import InformationTheory.Entanglement.PhysicalRightStep
 
 namespace OAI
 

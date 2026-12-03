@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.coordinates.OrientedCenterNets
-import geometry.isometric_immersion.coordinates.AffinePullback
+import Geometry.IsometricImmersion.Coordinates.OrientedCenterNets
+import Geometry.IsometricImmersion.Coordinates.AffinePullback
 
 namespace OAI
 

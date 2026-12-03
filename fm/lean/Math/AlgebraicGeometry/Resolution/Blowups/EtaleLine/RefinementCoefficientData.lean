@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale_line.RefinementReferenceBase
-import algebraic_geometry.resolution.blowups.smooth.DifferentialMap
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.RefinementReferenceBase
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialMap
 
 /-! # Refinement Coefficient Data -/
 

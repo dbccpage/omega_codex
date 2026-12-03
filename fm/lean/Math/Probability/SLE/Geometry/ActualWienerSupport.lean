@@ -1,4 +1,4 @@
-import probability.sle.stochastic.WienerRealSupport
+import Probability.SLE.Stochastic.WienerRealSupport
 
 namespace OAI
 

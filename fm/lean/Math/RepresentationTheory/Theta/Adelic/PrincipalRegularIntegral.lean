@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.UnitaryAlgebraicModel
-import number_theory.arithmetic_groups.lattices.integral.Matrices
+import RepresentationTheory.Theta.Adelic.UnitaryAlgebraicModel
+import NumberTheory.ArithmeticGroups.Lattices.Integral.Matrices
 
 /-! # Principal Regular Integral -/
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentIssuedMenuRotorVolume
-import hierarchy.DescentCalendarPublicValues
-import hierarchy.DescentNamedPacketRankRead
-import hierarchy.DescentNamedVenueControlSources
+import Hierarchy.DescentIssuedMenuRotorVolume
+import Hierarchy.DescentCalendarPublicValues
+import Hierarchy.DescentNamedPacketRankRead
+import Hierarchy.DescentNamedVenueControlSources
 
 namespace OAI
 /-! # The public reset menu at the original posted memory -/

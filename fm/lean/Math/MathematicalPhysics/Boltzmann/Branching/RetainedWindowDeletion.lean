@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.compactness.SelectedWindowDeletion
-import mathematical_physics.boltzmann.branching.RetainedAxialDecay
+import MathematicalPhysics.Boltzmann.Compactness.SelectedWindowDeletion
+import MathematicalPhysics.Boltzmann.Branching.RetainedAxialDecay
 
 namespace OAI
 

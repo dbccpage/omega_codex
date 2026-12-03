@@ -1,5 +1,5 @@
-import hierarchy.DescentRecordedRootSnapshot
-import hierarchy.DescentStageVenuePeers
+import Hierarchy.DescentRecordedRootSnapshot
+import Hierarchy.DescentStageVenuePeers
 
 namespace OAI
 /-! # Previous host and neighbor words for the prepared reset roots -/

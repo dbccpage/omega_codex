@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteCompact
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteComplex
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteCompact
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteComplex
 
 /-! # Locally Finite Comparison -/
 

@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalIssuedCandidateReportsOnReplay
-import computability.border_vnp.DiagonalCalendarIssuedReportGeometry
-import computability.border_vnp.DiagonalCalendarFrozenBoots
-import computability.border_vnp.DiagonalCalendarFrozenRealization
-import computability.border_vnp.DiagonalDeployedIssuedAddresses
-import computability.border_vnp.DiagonalSelectedPreCallSources
+import Computability.BorderVNP.DiagonalIssuedCandidateReportsOnReplay
+import Computability.BorderVNP.DiagonalCalendarIssuedReportGeometry
+import Computability.BorderVNP.DiagonalCalendarFrozenBoots
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.DiagonalDeployedIssuedAddresses
+import Computability.BorderVNP.DiagonalSelectedPreCallSources
 
 /-! # The actual report-writer predicate retained by the admitted calendar frame -/
 

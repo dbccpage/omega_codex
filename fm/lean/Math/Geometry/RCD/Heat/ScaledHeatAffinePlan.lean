@@ -1,6 +1,6 @@
-import geometry.rcd.heat.ScaledHeatPlanVariation
-import geometry.rcd.coordinates.NormalizedHeatMeanLimit
-import geometry.rcd.harmonic.ScaledAffineMeanLimit
+import Geometry.RCD.Heat.ScaledHeatPlanVariation
+import Geometry.RCD.Coordinates.NormalizedHeatMeanLimit
+import Geometry.RCD.Harmonic.ScaledAffineMeanLimit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.transport.MetricLocalMidpointLaw
-import geometry.rcd.transport.CurvatureMidpointLimit
-import geometry.rcd.transport.WeakMidpointMass
+import Geometry.RCD.Transport.MetricLocalMidpointLaw
+import Geometry.RCD.Transport.CurvatureMidpointLimit
+import Geometry.RCD.Transport.WeakMidpointMass
 
 namespace OAI
 

@@ -1,11 +1,11 @@
 import Mathlib.Algebra.BigOperators.Pi
 import Mathlib.LinearAlgebra.BilinearMap
 import Mathlib.SetTheory.Cardinal.Finite
-import computability.perfect_completeness.algebra.UniformLinearImage
-import computability.perfect_completeness.sampling.BucketSampler
-import computability.perfect_completeness.sampling.RationalFiniteLawLemmas
-import computability.perfect_completeness.sampling.RecordSeedSamplingLemmas
-import computability.unique_games.games.FinishBoundsLemmas
+import Computability.PerfectCompleteness.Algebra.UniformLinearImage
+import Computability.PerfectCompleteness.Sampling.BucketSampler
+import Computability.PerfectCompleteness.Sampling.RationalFiniteLawLemmas
+import Computability.PerfectCompleteness.Sampling.RecordSeedSamplingLemmas
+import Computability.UniqueGames.Games.FinishBoundsLemmas
 
 namespace OAI
 

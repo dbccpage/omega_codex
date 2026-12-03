@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.learning.TestPointTail
+import Combinatorics.SharpRamsey.Learning.TestPointTail
 
 namespace OAI
 

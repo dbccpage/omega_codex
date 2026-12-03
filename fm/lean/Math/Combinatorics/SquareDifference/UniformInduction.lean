@@ -1,4 +1,4 @@
-import combinatorics.square_difference.UniformBase
+import Combinatorics.SquareDifference.UniformBase
 
 namespace OAI
 

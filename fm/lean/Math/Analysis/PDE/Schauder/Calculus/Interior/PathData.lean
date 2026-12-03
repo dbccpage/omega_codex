@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.DensityGradientHolder
-import analysis.pde.dirichlet.path.BanachBound
-import analysis.pde.dirichlet.moore.RealOperator
+import Analysis.PDE.Schauder.Calculus.DensityGradientHolder
+import Analysis.PDE.Dirichlet.Path.BanachBound
+import Analysis.PDE.Dirichlet.Moore.RealOperator
 
 noncomputable section
 open Set Module

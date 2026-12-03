@@ -1,5 +1,5 @@
-import hierarchy.DescentResetReceiverCPU
-import hierarchy.DescentTerminalExecUnique
+import Hierarchy.DescentResetReceiverCPU
+import Hierarchy.DescentTerminalExecUnique
 
 namespace OAI
 /-! # Physical window and private-root reads in the unique output of the public reset CPU -/

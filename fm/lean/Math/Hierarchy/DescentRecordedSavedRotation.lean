@@ -1,5 +1,5 @@
-import hierarchy.DescentRecordedSignedRemix
-import hierarchy.DescentExteriorRotationWord
+import Hierarchy.DescentRecordedSignedRemix
+import Hierarchy.DescentExteriorRotationWord
 
 namespace OAI
 /-! # The physical reset word is saved from the same selected and remixed execution -/

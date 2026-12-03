@@ -1,5 +1,5 @@
-import hierarchy.DescentProfiledResetArea
-import hierarchy.DescentResetCanvasIngressRate
+import Hierarchy.DescentProfiledResetArea
+import Hierarchy.DescentResetCanvasIngressRate
 
 namespace OAI
 /-! The signed-token and amount collectors share the measured pitch of the preceding reset venue. -/

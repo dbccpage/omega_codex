@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.BorderCandidate
-import optimization.linear_programming.geometry.BorderBatchCore
+import Optimization.LinearProgramming.Geometry.BorderCandidate
+import Optimization.LinearProgramming.Geometry.BorderBatchCore
 
 /-! Shared geometric candidate loop and complete determinant/scan ROM, together
 with their dimension-only instruction budgets. -/

@@ -1,4 +1,4 @@
-import probability.continuum_transition.PhysicalMoments
+import Probability.ContinuumTransition.PhysicalMoments
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.compactness.KineticDilationIntegral
-import mathematical_physics.boltzmann.branching.SeparationBoxContainment
+import MathematicalPhysics.Boltzmann.Compactness.KineticDilationIntegral
+import MathematicalPhysics.Boltzmann.Branching.SeparationBoxContainment
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStencilReaders
-import hierarchy.DescentResetStencilGather
-import hierarchy.DescentResetMeasuredFields
+import Hierarchy.DescentResetStencilReaders
+import Hierarchy.DescentResetStencilGather
+import Hierarchy.DescentResetMeasuredFields
 
 namespace OAI
 /-! # Decoding every terminal stencil slot from the physical primitive banks -/

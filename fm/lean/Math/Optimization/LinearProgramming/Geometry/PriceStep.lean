@@ -1,8 +1,8 @@
-import optimization.linear_programming.geometry.MinorQueryExecute
-import optimization.linear_programming.geometry.MinorQuery
-import optimization.linear_programming.geometry.BorderServiceHistory
-import optimization.linear_programming.geometry.QueryKeys
-import optimization.linear_programming.price_game.Model
+import Optimization.LinearProgramming.Geometry.MinorQueryExecute
+import Optimization.LinearProgramming.Geometry.MinorQuery
+import Optimization.LinearProgramming.Geometry.BorderServiceHistory
+import Optimization.LinearProgramming.Geometry.QueryKeys
+import Optimization.LinearProgramming.PriceGame.Model
 
 /-! A deterministic price oracle derived from the online minor service and the
 geometric query tree. Its state is exactly the scalar minor transcript. -/

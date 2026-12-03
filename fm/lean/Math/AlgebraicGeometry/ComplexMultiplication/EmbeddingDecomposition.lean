@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.WeightOne
+import AlgebraicGeometry.ComplexMultiplication.WeightOne
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.FieldTheory.PrimitiveElement
 import Mathlib.LinearAlgebra.Dual.Basis

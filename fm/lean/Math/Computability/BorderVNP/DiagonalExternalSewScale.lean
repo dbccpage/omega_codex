@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalExternalSewPhysicalVolume
-import computability.border_vnp.PackedCoverScale
-import computability.border_vnp.PackedInitialLayout
-import computability.border_vnp.PackedPotential
+import Computability.BorderVNP.DiagonalExternalSewPhysicalVolume
+import Computability.BorderVNP.PackedCoverScale
+import Computability.BorderVNP.PackedInitialLayout
+import Computability.BorderVNP.PackedPotential
 
 /-! # Exterior interval widths for the actual initial product cover
 

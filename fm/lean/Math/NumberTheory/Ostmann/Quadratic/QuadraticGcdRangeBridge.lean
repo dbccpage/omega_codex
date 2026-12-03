@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Order.Floor.Ring
-import number_theory.ostmann.quadratic.QuadraticGcdCoefficientBridge
-import number_theory.ostmann.quadratic.QuadraticDivisorMomentBound
+import NumberTheory.Ostmann.Quadratic.QuadraticGcdCoefficientBridge
+import NumberTheory.Ostmann.Quadratic.QuadraticDivisorMomentBound
 
 namespace OAI
 

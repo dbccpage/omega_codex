@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DetectorDyadicGeometry
-import number_theory.dirichlet_l.hecke.DetectorDyadicLengths
+import NumberTheory.DirichletL.Hecke.DetectorDyadicGeometry
+import NumberTheory.DirichletL.Hecke.DetectorDyadicLengths
 
 namespace OAI
 

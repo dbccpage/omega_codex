@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryFactorMemory
-import three_flat.ram.HistoryFactorPadding
+import ThreeFlat.RAM.HistoryFactorMemory
+import ThreeFlat.RAM.HistoryFactorPadding
 
 namespace OAI
 /-! # One weighted history interpreter for every selected slot of bounded size -/

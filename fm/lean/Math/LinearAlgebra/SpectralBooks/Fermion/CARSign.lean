@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.fermion.WickModes
+import LinearAlgebra.SpectralBooks.Fermion.WickModes
 
 /-! # Signs of the ordered fermion basis
 

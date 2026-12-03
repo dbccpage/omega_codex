@@ -1,4 +1,4 @@
-import hierarchy.ProbeStagePorts
+import Hierarchy.ProbeStagePorts
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 namespace OAI

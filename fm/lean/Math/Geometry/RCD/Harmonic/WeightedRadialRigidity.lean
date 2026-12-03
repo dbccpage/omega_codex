@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RadialMidpointRigidity
+import Geometry.RCD.Transport.RadialMidpointRigidity
 
 namespace OAI
 

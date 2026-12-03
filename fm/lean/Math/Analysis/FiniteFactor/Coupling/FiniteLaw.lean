@@ -1,4 +1,4 @@
-import analysis.finite_factor.coupling.Products
+import Analysis.FiniteFactor.Coupling.Products
 
 namespace OAI
 

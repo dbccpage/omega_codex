@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicGaussianCocycle
-import algebraic_geometry.hodge_conjecture.theta_cycle.GaussianCoefficientContinuity
-import representation_theory.theta.adelic.LocalPeriodHolomorphic
-import representation_theory.theta.adelic.GeometricAutomorphy
-import representation_theory.theta.adelic.PerfectCocycleComparison
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicGaussianCocycle
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.GaussianCoefficientContinuity
+import RepresentationTheory.Theta.Adelic.LocalPeriodHolomorphic
+import RepresentationTheory.Theta.Adelic.GeometricAutomorphy
+import RepresentationTheory.Theta.Adelic.PerfectCocycleComparison
 
 /-! # Intrinsic Oscillator Branch -/
 

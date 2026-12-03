@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkScoreBounds
-import computability.vpvnp.CompressorBlockHeaderPacket
-import computability.vpvnp.CompressorHeaderOperands
+import Computability.VPVNP.CompressorShrinkScoreBounds
+import Computability.VPVNP.CompressorBlockHeaderPacket
+import Computability.VPVNP.CompressorHeaderOperands
 
 /-! # Typed planner launches for the score workers -/
 

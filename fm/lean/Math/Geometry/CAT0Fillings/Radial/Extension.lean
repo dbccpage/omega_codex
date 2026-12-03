@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.gradient.ClosedLinear
-import geometry.cat0_fillings.minimizers.SpatialVariation
-import geometry.cat0_fillings.radial.ClosedInequality
+import Geometry.CAT0Fillings.Gradient.ClosedLinear
+import Geometry.CAT0Fillings.Minimizers.SpatialVariation
+import Geometry.CAT0Fillings.Radial.ClosedInequality
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.unitarizability.FrameSelection
-import analysis.unitarizability.ComplexFrames
+import Analysis.Unitarizability.FrameSelection
+import Analysis.Unitarizability.ComplexFrames
 
 namespace OAI
 

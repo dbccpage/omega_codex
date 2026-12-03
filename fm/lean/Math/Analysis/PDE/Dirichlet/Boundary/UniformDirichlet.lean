@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.boundary.UniformInverse
-import analysis.pde.dirichlet.boundary.InverseEstimate
+import Analysis.PDE.Dirichlet.Boundary.UniformInverse
+import Analysis.PDE.Dirichlet.Boundary.InverseEstimate
 
 noncomputable section
 open Set Module Filter

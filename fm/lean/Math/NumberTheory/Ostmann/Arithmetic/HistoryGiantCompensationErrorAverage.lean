@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantChoiceMass
-import number_theory.ostmann.arithmetic.HistoryGiantCompensationErrorFrequencies
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantChoiceMass
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantCompensationErrorFrequencies
 
 namespace OAI
 

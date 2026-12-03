@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.GlobalFunctionsIdentityModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_coordinate.ConnectedFieldCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.MatrixAlgebraModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.CoefficientRetraction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.GlobalFunctionsIdentityModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveCoordinate.ConnectedFieldCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.MatrixAlgebraModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.CoefficientRetraction
 
 /-! # Projective Global Functions -/
 

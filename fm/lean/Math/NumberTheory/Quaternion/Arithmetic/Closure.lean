@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.ClosureCommensurability
+import NumberTheory.Quaternion.Arithmetic.ClosureCommensurability
 
 /-! # Closure -/
 

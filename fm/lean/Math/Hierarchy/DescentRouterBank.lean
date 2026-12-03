@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedContact
-import hierarchy.DescentNetworkSubstitution
+import Hierarchy.DescentNamedContact
+import Hierarchy.DescentNetworkSubstitution
 
 namespace OAI
 /-! # Coarse physical contacts between the two banks of actual reset routers -/

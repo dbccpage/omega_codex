@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NormalAbelianizationModule
-import group_theory.polycyclic_recognition.algebra.RepresentationFiniteDescent
+import GroupTheory.PolycyclicRecognition.Algebra.NormalAbelianizationModule
+import GroupTheory.PolycyclicRecognition.Algebra.RepresentationFiniteDescent
 
 namespace OAI
 

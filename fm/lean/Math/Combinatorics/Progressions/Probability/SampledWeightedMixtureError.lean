@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedRecenteredIdealError
+import Combinatorics.Progressions.Estimates.AllocatedRecenteredIdealError
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PPTHeadResidualFamily
+import NumberTheory.TotientAsymptotic.PPTHeadResidualFamily
 
 namespace OAI
 

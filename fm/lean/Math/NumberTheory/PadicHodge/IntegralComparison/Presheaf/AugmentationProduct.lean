@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.presheaf.TotalComponents
-import number_theory.padic_hodge.integral_comparison.cech.PairingNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.TotalComponents
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PairingNaturality
 
 /-! # Augmentation Product -/
 

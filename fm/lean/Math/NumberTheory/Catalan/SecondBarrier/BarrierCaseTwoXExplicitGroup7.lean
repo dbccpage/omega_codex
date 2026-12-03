@@ -2,8 +2,8 @@ import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.Data.List.GetD
 import Mathlib.Tactic.ComputeDegree
 import Mathlib.Tactic.IntervalCases
-import number_theory.catalan.energy.BarrierRationalSumNumerator
-import number_theory.catalan.first_barrier.BarrierCaseOneDescartesX0
+import NumberTheory.Catalan.Energy.BarrierRationalSumNumerator
+import NumberTheory.Catalan.FirstBarrier.BarrierCaseOneDescartesX0
 
 namespace OAI
 

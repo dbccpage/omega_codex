@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedWorkNames
+import Computability.BorderVNP.PackedInheritedWorkNames
 
 /-! # Saved endpoint provenance on the named node's literal input histogram -/
 

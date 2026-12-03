@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TupleCRTFourier
-import number_theory.ostmann.arithmetic.PeriodicWeightPoisson
-import number_theory.ostmann.characters.GaussFourier
+import NumberTheory.Ostmann.Characters.TupleCRTFourier
+import NumberTheory.Ostmann.Arithmetic.PeriodicWeightPoisson
+import NumberTheory.Ostmann.Characters.GaussFourier
 
 namespace OAI
 

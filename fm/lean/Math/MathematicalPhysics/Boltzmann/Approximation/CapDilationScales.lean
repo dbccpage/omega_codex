@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.PhaseDecompositionNorm
-import mathematical_physics.boltzmann.compactness.EntropyUniformIntegrability
-import mathematical_physics.boltzmann.jets.JetFamilyBounds
+import MathematicalPhysics.Boltzmann.Branching.PhaseDecompositionNorm
+import MathematicalPhysics.Boltzmann.Compactness.EntropyUniformIntegrability
+import MathematicalPhysics.Boltzmann.Jets.JetFamilyBounds
 
 namespace OAI
 

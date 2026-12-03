@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ResolventTransfer
+import NumberTheory.TwoPoint.Bounds.ResolventTransfer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.LineSamplingInverseDerivative
-import analysis.lipschitz_hilbert.fourier.LineSamplingEnergy
+import Analysis.LipschitzHilbert.Fourier.LineSamplingInverseDerivative
+import Analysis.LipschitzHilbert.Fourier.LineSamplingEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPrimitiveReceivedVolume
-import hierarchy.DescentResetClippedDatePrice
+import Hierarchy.DescentResetPrimitiveReceivedVolume
+import Hierarchy.DescentResetClippedDatePrice
 
 namespace OAI
 /-! # Uniform bit price for the registered reset primitive checkpoint -/

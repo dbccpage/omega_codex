@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.RankinBand
+import NumberTheory.EgyptianFractions.RankinBand
 
 namespace OAI
 noncomputable section

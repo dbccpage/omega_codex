@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.recovery.InverseLinearRecovery
-import linear_algebra.matrix_multiplication.recovery.OrbitLoss
-import linear_algebra.matrix_multiplication.recovery.RecoverySupport
-import linear_algebra.matrix_multiplication.recovery.EquivOrbitTransport
+import LinearAlgebra.MatrixMultiplication.Recovery.InverseLinearRecovery
+import LinearAlgebra.MatrixMultiplication.Recovery.OrbitLoss
+import LinearAlgebra.MatrixMultiplication.Recovery.RecoverySupport
+import LinearAlgebra.MatrixMultiplication.Recovery.EquivOrbitTransport
 
 namespace OAI
 

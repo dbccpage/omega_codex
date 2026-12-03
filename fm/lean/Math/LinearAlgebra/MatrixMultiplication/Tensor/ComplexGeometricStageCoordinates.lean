@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.tensor.ComplexExecutionPairingBudget
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexExecutionPairingBudget
 
 namespace OAI
 

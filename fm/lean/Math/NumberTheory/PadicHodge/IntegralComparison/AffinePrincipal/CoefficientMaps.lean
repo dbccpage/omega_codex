@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine.CoefficientLifts
-import number_theory.padic_hodge.integral_comparison.affine_principal.Augmentation
+import NumberTheory.PadicHodge.IntegralComparison.Affine.CoefficientLifts
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Augmentation
 
 /-! # Coefficient Maps -/
 

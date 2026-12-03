@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.SourceCoreEquiv
-import number_theory.ordinary_correlations.high_trace.RecordPacket
-import number_theory.ordinary_correlations.high_trace.ExceptionalCodeSlot
-import number_theory.ordinary_correlations.high_trace.CodeEntropyMass
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceCoreEquiv
+import NumberTheory.OrdinaryCorrelations.HighTrace.RecordPacket
+import NumberTheory.OrdinaryCorrelations.HighTrace.ExceptionalCodeSlot
+import NumberTheory.OrdinaryCorrelations.HighTrace.CodeEntropyMass
 
 namespace OAI
 

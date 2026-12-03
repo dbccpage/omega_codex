@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalFractionGlobal
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalSheafValue
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalFractionGlobal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalSheafValue
 
 /-! # Principal Sheaf Fraction -/
 

@@ -1,4 +1,4 @@
-import computability.wl_identification.PolynomialArithmetic
+import Computability.WLIdentification.PolynomialArithmetic
 
 namespace OAI
 

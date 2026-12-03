@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cech.LevelMapCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.Cech.LevelMapCoefficients
 
 /-! # Level Source Coordinates -/
 

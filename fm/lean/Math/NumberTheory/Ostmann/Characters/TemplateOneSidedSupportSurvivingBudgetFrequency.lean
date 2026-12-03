@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateFrequencyScales
-import number_theory.ostmann.characters.DiagonalEstimateSupportRemovalPriorProperties
-import number_theory.ostmann.characters.TemplateOneSidedSupportSurvivingBudgetDivisors
+import NumberTheory.Ostmann.Characters.DiagonalEstimateFrequencyScales
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSupportRemovalPriorProperties
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSupportSurvivingBudgetDivisors
 
 namespace OAI
 

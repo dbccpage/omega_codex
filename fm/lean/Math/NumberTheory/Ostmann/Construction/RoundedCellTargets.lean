@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.GoodCellTargets
+import NumberTheory.Ostmann.Construction.GoodCellTargets
 
 namespace OAI
 

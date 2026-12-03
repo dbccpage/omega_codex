@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTCoarseFactorization
-import number_theory.two_point.short_intervals.MRTTypicalRamare
+import NumberTheory.TwoPoint.ShortIntervals.MRTCoarseFactorization
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalRamare
 
 namespace OAI
 

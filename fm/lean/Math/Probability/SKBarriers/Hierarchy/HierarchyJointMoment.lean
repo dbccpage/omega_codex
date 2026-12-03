@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.calculus.CoordinateSigns
+import Probability.SKBarriers.Calculus.CoordinateSigns
 
 namespace OAI
 

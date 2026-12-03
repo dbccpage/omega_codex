@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.general.family.Geometry
-import analysis.fourier.wave_packets.dirichlet.MovingBarriers
-import analysis.fourier.wave_packets.FamilyHessianContinuity
+import Analysis.Fourier.WavePackets.General.Family.Geometry
+import Analysis.Fourier.WavePackets.Dirichlet.MovingBarriers
+import Analysis.Fourier.WavePackets.FamilyHessianContinuity
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

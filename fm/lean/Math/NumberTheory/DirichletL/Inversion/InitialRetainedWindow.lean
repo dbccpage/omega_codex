@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.inversion.InitialRetainedPhysical
-import number_theory.dirichlet_l.inversion.InitialCanonicalDomains
-import number_theory.dirichlet_l.inversion.InitialCanonicalStateWindow
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerFixedWindows
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerEmpty
+import NumberTheory.DirichletL.Inversion.InitialRetainedPhysical
+import NumberTheory.DirichletL.Inversion.InitialCanonicalDomains
+import NumberTheory.DirichletL.Inversion.InitialCanonicalStateWindow
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerFixedWindows
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerEmpty
 
 namespace OAI
 

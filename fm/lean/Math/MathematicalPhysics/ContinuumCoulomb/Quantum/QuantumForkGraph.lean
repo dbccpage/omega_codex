@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumParallelGraph
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumParallelGraph
 
 namespace OAI
 

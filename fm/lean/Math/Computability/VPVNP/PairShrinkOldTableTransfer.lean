@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkCallHeader
-import computability.vpvnp.CompressorSourceTransport
+import Computability.VPVNP.PairShrinkCallHeader
+import Computability.VPVNP.CompressorSourceTransport
 
 /-!
 # Retaining the old tables used by shrink map calls

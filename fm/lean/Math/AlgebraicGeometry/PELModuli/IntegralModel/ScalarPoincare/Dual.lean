@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.scalar_poincare.DualFrame
-import algebraic_geometry.pel_moduli.integral_model.scalar_poincare.NormalizedIso
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.DualFrameInvariance
+import AlgebraicGeometry.PELModuli.IntegralModel.ScalarPoincare.DualFrame
+import AlgebraicGeometry.PELModuli.IntegralModel.ScalarPoincare.NormalizedIso
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.DualFrameInvariance
 
 /-! # Dual -/
 

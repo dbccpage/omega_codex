@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundMainFinalPreparedPrefixBounds
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainFinalPreparedPrefixBounds
 
 namespace OAI
 

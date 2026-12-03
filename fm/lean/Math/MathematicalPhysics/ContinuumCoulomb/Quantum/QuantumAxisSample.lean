@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.RationalSquareRoot
-import mathematical_physics.continuum_coulomb.quantum.QuantumBlockCoefficientBounds
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalSquareRoot
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBlockCoefficientBounds
 
 namespace OAI
 

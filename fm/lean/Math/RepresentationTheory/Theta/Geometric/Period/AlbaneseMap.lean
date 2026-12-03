@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.ComponentAlbaneseBetti
-import representation_theory.theta.geometric.Geometry
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplexAlbaneseCoordinates
+import RepresentationTheory.Theta.Geometric.ComponentAlbaneseBetti
+import RepresentationTheory.Theta.Geometric.Geometry
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplexAlbaneseCoordinates
 
 /-! # Albanese Map -/
 

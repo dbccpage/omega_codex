@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.FirstOriginalProfileLiveCount
-import number_theory.dirichlet_l.descent.FirstOriginalProfileLiveAggregate
-import number_theory.dirichlet_l.descent.FirstLiveNorms
+import NumberTheory.DirichletL.Descent.FirstOriginalProfileLiveCount
+import NumberTheory.DirichletL.Descent.FirstOriginalProfileLiveAggregate
+import NumberTheory.DirichletL.Descent.FirstLiveNorms
 
 namespace OAI
 

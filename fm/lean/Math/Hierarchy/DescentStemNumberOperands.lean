@@ -1,6 +1,6 @@
-import hierarchy.DescentStemCoordinateBook
-import hierarchy.DescentZipBook
-import hierarchy.DescentStaticUnary
+import Hierarchy.DescentStemCoordinateBook
+import Hierarchy.DescentZipBook
+import Hierarchy.DescentStaticUnary
 
 namespace OAI
 /-! # The six numbered-stem operands at one physical memory snapshot -/

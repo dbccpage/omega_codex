@@ -1,4 +1,4 @@
-import geometry.relativity.cks.SphericalFrame
+import Geometry.Relativity.CKS.SphericalFrame
 
 namespace OAI
 

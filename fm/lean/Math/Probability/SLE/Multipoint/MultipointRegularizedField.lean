@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointLogAngular
+import Probability.SLE.Multipoint.MultipointLogAngular
 
 namespace OAI
 

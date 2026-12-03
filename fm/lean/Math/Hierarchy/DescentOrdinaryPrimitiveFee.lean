@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryPalettePaidRows
-import hierarchy.DescentOrdinaryPaletteBirthFee
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentOrdinaryPalettePaidRows
+import Hierarchy.DescentOrdinaryPaletteBirthFee
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! The complete ordinary immutable-label update in the common per-date paper tariff. -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafBlocks
-import algebraic_geometry.abelian_scheme.cartier_duality.RepresentedMorphisms
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafBlocks
+import AlgebraicGeometry.AbelianScheme.CartierDuality.RepresentedMorphisms
 
 /-! # Sheaf Kernel Annihilator -/
 

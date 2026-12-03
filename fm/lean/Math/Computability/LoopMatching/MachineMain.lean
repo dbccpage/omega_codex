@@ -1,7 +1,7 @@
-import computability.loop_matching.LoopParser
-import computability.loop_matching.RawAccumulator
-import computability.loop_matching.BitNormalize
-import computability.loop_matching.Approximation
+import Computability.LoopMatching.LoopParser
+import Computability.LoopMatching.RawAccumulator
+import Computability.LoopMatching.BitNormalize
+import Computability.LoopMatching.Approximation
 
 namespace OAI
 

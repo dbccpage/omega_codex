@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationMapRowExact
+import Computability.VPVNP.PairSimulationMapRowExact
 
 /-! # Uniformly bounded native evaluation of one decoded motif row -/
 

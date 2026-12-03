@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitMediatorTargetGround
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitMediatorTargetGround
 
 namespace OAI
 

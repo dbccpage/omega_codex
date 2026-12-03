@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.CycleEmbeddings
+import Analysis.Commutator.CycleEmbeddings
 
 namespace OAI
 

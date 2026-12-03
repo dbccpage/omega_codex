@@ -1,4 +1,4 @@
-import probability.sle.mass.SubSigmaRadonLimit
+import Probability.SLE.Mass.SubSigmaRadonLimit
 
 namespace OAI
 

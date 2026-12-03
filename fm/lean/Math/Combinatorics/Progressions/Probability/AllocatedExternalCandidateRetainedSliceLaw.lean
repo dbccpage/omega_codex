@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedExternalCandidatePhysicalScore
+import Combinatorics.Progressions.Sampling.AllocatedExternalCandidatePhysicalScore
 
 namespace OAI
 

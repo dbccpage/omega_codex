@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.FiniteGapPayment
+import Analysis.CircleDomains.Modulus.FiniteGapPayment
 
 namespace OAI
 

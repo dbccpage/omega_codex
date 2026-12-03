@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.FiniteTransferEnergy
-import analysis.circle_domains.transfer.CoreGeometry
+import Analysis.CircleDomains.Sobolev.FiniteTransferEnergy
+import Analysis.CircleDomains.Transfer.CoreGeometry
 
 namespace OAI
 

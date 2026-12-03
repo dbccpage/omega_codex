@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.CayleyPoincare
-import group_theory.polycyclic_recognition.algebra.FiniteGraphCaccioppoli
+import GroupTheory.PolycyclicRecognition.Finiteness.CayleyPoincare
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteGraphCaccioppoli
 
 namespace OAI
 

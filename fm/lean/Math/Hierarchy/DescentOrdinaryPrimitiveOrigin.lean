@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryPrimitivePrior
-import hierarchy.DescentDatedTicketPreparationTotal
+import Hierarchy.DescentOrdinaryPrimitivePrior
+import Hierarchy.DescentDatedTicketPreparationTotal
 
 namespace OAI
 /-! The returned W census is retained across the remaining instructions of the ordinary date. -/

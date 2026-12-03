@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.CouplingLabelEvents
+import NumberTheory.Jacobsthal.Probability.CouplingLabelEvents
 
 namespace OAI
 

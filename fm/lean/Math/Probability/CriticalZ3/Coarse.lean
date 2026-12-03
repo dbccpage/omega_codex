@@ -1,4 +1,4 @@
-import probability.critical_z3.Peierls
+import Probability.CriticalZ3.Peierls
 
 namespace OAI
 

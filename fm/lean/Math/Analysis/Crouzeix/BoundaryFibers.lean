@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.DensityCompatibility
+import Analysis.Crouzeix.DensityCompatibility
 
 namespace OAI
 

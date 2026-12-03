@@ -1,4 +1,4 @@
-import hierarchy.TaggedWidePadding
+import Hierarchy.TaggedWidePadding
 
 namespace OAI
 /-! # Unique data-dependent compaction mask from the true width field of every role -/

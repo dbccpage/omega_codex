@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_support.moments.NormalFirstMoment
-import probability.sk_support.regularity.BoundedSmoothFamily
-import probability.sk_support.regularity.FamilyDifferentiation
+import Probability.SKSupport.Moments.NormalFirstMoment
+import Probability.SKSupport.Regularity.BoundedSmoothFamily
+import Probability.SKSupport.Regularity.FamilyDifferentiation
 
 namespace OAI
 

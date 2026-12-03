@@ -1,7 +1,7 @@
-import geometry.surface_immersion.geometry.SurfaceRegularPairLocus
-import geometry.surface_immersion.geometry.CompactPairAvoidance
-import geometry.surface_immersion.whitney.CompactSurfacePairStability
-import geometry.surface_immersion.geometry.FrozenPairGeometry
+import Geometry.SurfaceImmersion.Geometry.SurfaceRegularPairLocus
+import Geometry.SurfaceImmersion.Geometry.CompactPairAvoidance
+import Geometry.SurfaceImmersion.Whitney.CompactSurfacePairStability
+import Geometry.SurfaceImmersion.Geometry.FrozenPairGeometry
 
 namespace OAI
 

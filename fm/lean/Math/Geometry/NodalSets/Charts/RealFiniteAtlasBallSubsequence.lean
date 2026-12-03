@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.FiniteSubsequenceSelection
-import geometry.nodal_sets.smooth_limit.RealFiniteBallSmoothLimit
+import Geometry.NodalSets.Elliptic.FiniteSubsequenceSelection
+import Geometry.NodalSets.SmoothLimit.RealFiniteBallSmoothLimit
 
 namespace OAI
 

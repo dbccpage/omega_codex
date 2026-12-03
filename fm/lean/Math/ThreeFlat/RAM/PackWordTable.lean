@@ -1,5 +1,5 @@
-import three_flat.ram.ReadPackedWord
-import three_flat.ram.WordSegment
+import ThreeFlat.RAM.ReadPackedWord
+import ThreeFlat.RAM.WordSegment
 import Mathlib.Tactic.FinCases
 
 namespace OAI

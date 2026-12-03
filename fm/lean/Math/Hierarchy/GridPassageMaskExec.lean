@@ -1,6 +1,6 @@
-import hierarchy.GridPassageRAMMaskDecode
-import hierarchy.GridPassageMaskHistory
-import hierarchy.GridPassageMaskSelection
+import Hierarchy.GridPassageRAMMaskDecode
+import Hierarchy.GridPassageMaskHistory
+import Hierarchy.GridPassageMaskSelection
 
 namespace OAI
 /-! # Execution of the native variable-width mark correction -/

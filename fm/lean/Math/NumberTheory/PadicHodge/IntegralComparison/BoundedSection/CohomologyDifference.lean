@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_section.FamilyDifference
-import number_theory.padic_hodge.integral_comparison.finite.ProductCohomology
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSection.FamilyDifference
+import NumberTheory.PadicHodge.IntegralComparison.Finite.ProductCohomology
 
 /-! # Cohomology Difference -/
 

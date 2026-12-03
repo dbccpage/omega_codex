@@ -1,6 +1,6 @@
-import analysis.pde.weak.PeriodicDirichletSmooth
-import analysis.pde.weak.PeriodicDirichletWeakExistence
-import analysis.pde.weak.boundary.PeriodicRegularity
+import Analysis.PDE.Weak.PeriodicDirichletSmooth
+import Analysis.PDE.Weak.PeriodicDirichletWeakExistence
+import Analysis.PDE.Weak.Boundary.PeriodicRegularity
 
 open Set Filter _root_.MeasureTheory
 open scoped Topology ContDiff

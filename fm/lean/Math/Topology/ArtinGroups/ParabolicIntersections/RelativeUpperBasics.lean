@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.RelativeActive
-import topology.artin_groups.parabolic_intersections.PointedRows
-import topology.artin_groups.parabolic_intersections.PointedResidueActive
+import Topology.ArtinGroups.ParabolicIntersections.RelativeActive
+import Topology.ArtinGroups.ParabolicIntersections.PointedRows
+import Topology.ArtinGroups.ParabolicIntersections.PointedResidueActive
 
 namespace OAI
 

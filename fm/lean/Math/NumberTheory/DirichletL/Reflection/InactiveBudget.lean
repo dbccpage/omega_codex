@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.SlotMass
+import NumberTheory.DirichletL.Reflection.SlotMass
 
 namespace OAI
 

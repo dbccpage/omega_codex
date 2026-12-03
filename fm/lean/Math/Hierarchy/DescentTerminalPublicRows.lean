@@ -1,11 +1,11 @@
-import hierarchy.DescentSixPartyGadget
-import hierarchy.DescentResetPublicDepth
-import hierarchy.DescentResetSplicePrice
-import hierarchy.DescentGrainCalendar
-import hierarchy.DescentTerminalCalibratedRowArithmetic
-import hierarchy.DescentPublicDegreeNumbers
-import hierarchy.Catalyst
-import three_flat.routing.CallPoolBudget
+import Hierarchy.DescentSixPartyGadget
+import Hierarchy.DescentResetPublicDepth
+import Hierarchy.DescentResetSplicePrice
+import Hierarchy.DescentGrainCalendar
+import Hierarchy.DescentTerminalCalibratedRowArithmetic
+import Hierarchy.DescentPublicDegreeNumbers
+import Hierarchy.Catalyst
+import ThreeFlat.Routing.CallPoolBudget
 
 namespace OAI
 /-! # Public sizes of the purchased terminal wire and bin banks -/

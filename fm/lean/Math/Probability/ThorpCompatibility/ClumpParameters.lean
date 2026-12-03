@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_compatibility.MomentBound
+import Probability.ThorpCompatibility.MomentBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.LastPolynomial
+import Combinatorics.PolynomialVacuum.Algebra.LastPolynomial
 
 namespace OAI
 

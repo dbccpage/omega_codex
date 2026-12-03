@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.PairSelfNode
+import Combinatorics.StripMass.PairSelfNode
 
 namespace OAI
 

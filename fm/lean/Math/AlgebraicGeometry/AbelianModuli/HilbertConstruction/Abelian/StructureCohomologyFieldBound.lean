@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.StructureCohomologyBound
-import algebraic_geometry.abelian_moduli.hilbert_construction.FaithfulFlatCohomologyVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.StructureCohomologyBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FaithfulFlatCohomologyVanishing
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Structure Cohomology Field Bound -/

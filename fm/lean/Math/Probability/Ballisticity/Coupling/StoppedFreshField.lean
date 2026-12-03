@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.GlobalProfile
-import probability.ballisticity.estimates.StoppedSplice
+import Probability.Ballisticity.Estimates.GlobalProfile
+import Probability.Ballisticity.Estimates.StoppedSplice
 
 namespace OAI
 

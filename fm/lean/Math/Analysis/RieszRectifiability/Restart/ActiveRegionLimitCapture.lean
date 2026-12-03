@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionUniformLimit
-import analysis.riesz_rectifiability.restart.ActiveRegionSurfaceApproximation
-import analysis.riesz_rectifiability.foundations.BoundedDisplacementProperMap
+import Analysis.RieszRectifiability.Restart.ActiveRegionUniformLimit
+import Analysis.RieszRectifiability.Restart.ActiveRegionSurfaceApproximation
+import Analysis.RieszRectifiability.Foundations.BoundedDisplacementProperMap
 
 namespace OAI
 

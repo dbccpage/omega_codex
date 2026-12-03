@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticGaussSign
-import number_theory.ostmann.quadratic.QuadraticFresnelMain
-import number_theory.ostmann.quadratic.QuadraticEulerAtTwo
+import NumberTheory.Ostmann.Quadratic.QuadraticGaussSign
+import NumberTheory.Ostmann.Quadratic.QuadraticFresnelMain
+import NumberTheory.Ostmann.Quadratic.QuadraticEulerAtTwo
 
 namespace OAI
 

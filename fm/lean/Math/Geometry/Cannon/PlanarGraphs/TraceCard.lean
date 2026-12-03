@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cannon.boundary.BoundaryLocallyConnected
-import geometry.cannon.plane_topology.PullChartUnionCompl
-import geometry.cannon.topology.ComponentRegionConnected
-import geometry.cannon.topology.Plane
+import Geometry.Cannon.Boundary.BoundaryLocallyConnected
+import Geometry.Cannon.PlaneTopology.PullChartUnionCompl
+import Geometry.Cannon.Topology.ComponentRegionConnected
+import Geometry.Cannon.Topology.Plane
 
 namespace OAI
 

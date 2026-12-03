@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.FilteredModuleFg
-import algebraic_geometry.sheaf_cohomology.projective.FilteredModuleMaps
-import arithmetic_geometry.ordinary_locus.openness.FiniteModuleSandwich
+import AlgebraicGeometry.SheafCohomology.Projective.FilteredModuleFg
+import AlgebraicGeometry.SheafCohomology.Projective.FilteredModuleMaps
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiniteModuleSandwich
 
 /-! # Filtered Module Finite Frame -/
 

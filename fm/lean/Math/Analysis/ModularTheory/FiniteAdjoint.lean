@@ -1,4 +1,4 @@
-import analysis.modular_theory.NormalAdjointMap
+import Analysis.ModularTheory.NormalAdjointMap
 
 namespace OAI
 

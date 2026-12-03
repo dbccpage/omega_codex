@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedFinalPermutation
-import number_theory.ostmann.construction.ScheduledFullFinalPermutation
+import NumberTheory.Ostmann.Construction.SelectedFinalPermutation
+import NumberTheory.Ostmann.Construction.ScheduledFullFinalPermutation
 
 namespace OAI
 

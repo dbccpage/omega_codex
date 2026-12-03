@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.OffsetFieldPressure
-import probability.invariant_ising.cavity.ConsecutiveGroupProfile
+import Probability.InvariantIsing.Cavity.OffsetFieldPressure
+import Probability.InvariantIsing.Cavity.ConsecutiveGroupProfile
 
 namespace OAI
 

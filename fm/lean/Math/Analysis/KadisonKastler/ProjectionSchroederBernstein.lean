@@ -1,4 +1,4 @@
-import analysis.factor_generation.NormalDimension
+import Analysis.FactorGeneration.NormalDimension
 
 namespace OAI
 

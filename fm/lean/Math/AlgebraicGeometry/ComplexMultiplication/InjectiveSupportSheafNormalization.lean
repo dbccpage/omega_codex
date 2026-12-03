@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.SupportedSingularSheafNormalization
-import algebraic_geometry.complex_multiplication.SectionCohomologySheafNaturality
-import algebraic_geometry.cycle.FundamentalClass
+import AlgebraicGeometry.ComplexMultiplication.SupportedSingularSheafNormalization
+import AlgebraicGeometry.ComplexMultiplication.SectionCohomologySheafNaturality
+import AlgebraicGeometry.Cycle.FundamentalClass
 
 /-! # Injective Support Sheaf Normalization -/
 

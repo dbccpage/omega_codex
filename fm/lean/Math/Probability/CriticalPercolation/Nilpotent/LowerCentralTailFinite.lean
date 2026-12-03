@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.nilpotent.LowerCentralFG
-import probability.critical_percolation.nilpotent.CentralCommutatorFinite
+import Probability.CriticalPercolation.Nilpotent.LowerCentralFG
+import Probability.CriticalPercolation.Nilpotent.CentralCommutatorFinite
 
 namespace OAI
 

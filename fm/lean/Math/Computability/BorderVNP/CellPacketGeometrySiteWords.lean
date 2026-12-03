@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketSources
+import Computability.BorderVNP.CellPacketSources
 
 /-! # Public site and cell words in their stable geometry order -/
 

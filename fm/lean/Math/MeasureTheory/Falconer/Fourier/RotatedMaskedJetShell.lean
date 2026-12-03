@@ -1,7 +1,7 @@
-import measure_theory.falconer.estimates.RotatedInverseScalar
-import measure_theory.falconer.fourier.BaseJetAmplitude
-import measure_theory.falconer.estimates.RotatedMaskedRemainder
-import measure_theory.falconer.shells.MaskedDistanceBounds
+import MeasureTheory.Falconer.Estimates.RotatedInverseScalar
+import MeasureTheory.Falconer.Fourier.BaseJetAmplitude
+import MeasureTheory.Falconer.Estimates.RotatedMaskedRemainder
+import MeasureTheory.Falconer.Shells.MaskedDistanceBounds
 
 namespace OAI
 

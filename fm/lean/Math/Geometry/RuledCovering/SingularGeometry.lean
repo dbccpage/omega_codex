@@ -1,4 +1,4 @@
-import geometry.ruled_covering.SingularOverlap
+import Geometry.RuledCovering.SingularOverlap
 
 namespace OAI
 

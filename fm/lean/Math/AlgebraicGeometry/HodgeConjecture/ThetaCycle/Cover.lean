@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.Cm
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoverDegree
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Cm
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoverDegree
 
 /-! # Cover -/
 

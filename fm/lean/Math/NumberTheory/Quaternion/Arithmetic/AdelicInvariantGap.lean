@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.MinkowskiLocalProjections
-import number_theory.arithmetic_groups.lattices.InvariantGap
+import NumberTheory.Quaternion.Arithmetic.MinkowskiLocalProjections
+import NumberTheory.ArithmeticGroups.Lattices.InvariantGap
 
 /-! # Adelic Invariant Gap -/
 

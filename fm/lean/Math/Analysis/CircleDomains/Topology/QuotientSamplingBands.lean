@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PatchBandPreservation
-import analysis.circle_domains.topology.EuclideanPlaneCoordinates
+import Analysis.CircleDomains.Sobolev.PatchBandPreservation
+import Analysis.CircleDomains.Topology.EuclideanPlaneCoordinates
 
 namespace OAI
 

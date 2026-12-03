@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.StrictDividedAction
-import analysis.biholder_transport.calculus.FiniteSmoothTransverseGrowth
-import analysis.biholder_transport.regularity.SecondScaled
+import Analysis.BiholderTransport.CostGeometry.StrictDividedAction
+import Analysis.BiholderTransport.Calculus.FiniteSmoothTransverseGrowth
+import Analysis.BiholderTransport.Regularity.SecondScaled
 
 namespace OAI
 

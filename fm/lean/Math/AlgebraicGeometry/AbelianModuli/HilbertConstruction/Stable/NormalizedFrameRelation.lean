@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.ProjectiveTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_intersection.PolynomialRank
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.ProjectiveTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableIntersection.PolynomialRank
 
 /-! # Normalized Frame Relation -/
 

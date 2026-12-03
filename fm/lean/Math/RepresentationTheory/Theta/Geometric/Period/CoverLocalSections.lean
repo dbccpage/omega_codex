@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.holomorphic.CoverSheets
-import representation_theory.theta.geometric.SmoothFormLocalSections
-import analysis.differential_forms.manifold.Holomorphic
+import RepresentationTheory.Theta.Geometric.Holomorphic.CoverSheets
+import RepresentationTheory.Theta.Geometric.SmoothFormLocalSections
+import Analysis.DifferentialForms.Manifold.Holomorphic
 
 /-! # Cover Local Sections -/
 

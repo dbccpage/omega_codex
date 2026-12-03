@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.SignedLagMass
+import NumberTheory.JointDickman.Counting.SignedLagMass
 
 namespace OAI
 

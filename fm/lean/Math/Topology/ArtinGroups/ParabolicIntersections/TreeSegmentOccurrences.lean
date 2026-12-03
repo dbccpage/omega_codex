@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.TreeActionDefinitions
+import Topology.ArtinGroups.ParabolicIntersections.TreeActionDefinitions
 
 namespace OAI
 

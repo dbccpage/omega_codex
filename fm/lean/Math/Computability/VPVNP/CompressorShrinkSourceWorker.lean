@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSelectorSitePacket
-import computability.vpvnp.CompressorShrinkPhysicalWorkerInput
-import computability.vpvnp.CompressorShrinkTermForward
+import Computability.VPVNP.CompressorSelectorSitePacket
+import Computability.VPVNP.CompressorShrinkPhysicalWorkerInput
+import Computability.VPVNP.CompressorShrinkTermForward
 
 /-! # Installing the actual shrinking term worker
 

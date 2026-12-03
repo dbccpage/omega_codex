@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.coordinates.BoundedClassSlabSmallness
+import Geometry.IsometricImmersion.Coordinates.BoundedClassSlabSmallness
 
 namespace OAI
 

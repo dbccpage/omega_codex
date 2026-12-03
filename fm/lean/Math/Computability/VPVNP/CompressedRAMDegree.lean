@@ -1,5 +1,5 @@
-import computability.vpvnp.ExpandedMonomialDegree
-import computability.vpvnp.CompressionDegreeAssembly
+import Computability.VPVNP.ExpandedMonomialDegree
+import Computability.VPVNP.CompressionDegreeAssembly
 
 /-!
 # Total exponent of each compressed RAM path

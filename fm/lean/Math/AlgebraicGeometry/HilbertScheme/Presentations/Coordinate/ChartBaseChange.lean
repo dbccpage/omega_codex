@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.quotient.TensorPolynomialEquiv
-import algebraic_geometry.hilbert_scheme.presentations.TensorLocalizedDegrees
-import algebraic_geometry.hilbert_scheme.presentations.localized.ModuleEquivalences
-import algebraic_geometry.hilbert_scheme.presentations.CoefficientChartDegrees
+import AlgebraicGeometry.HilbertScheme.Presentations.Quotient.TensorPolynomialEquiv
+import AlgebraicGeometry.HilbertScheme.Presentations.TensorLocalizedDegrees
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.ModuleEquivalences
+import AlgebraicGeometry.HilbertScheme.Presentations.CoefficientChartDegrees
 
 /-! # Chart Base Change -/
 

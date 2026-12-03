@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataSpatialTree
-import analysis.lipschitz_hilbert.packets.PacketDataDropTreeTransport
-import analysis.lipschitz_hilbert.packets.PacketDataEnclosingScale
+import Analysis.LipschitzHilbert.Packets.PacketDataSpatialTree
+import Analysis.LipschitzHilbert.Packets.PacketDataDropTreeTransport
+import Analysis.LipschitzHilbert.Packets.PacketDataEnclosingScale
 
 namespace OAI
 

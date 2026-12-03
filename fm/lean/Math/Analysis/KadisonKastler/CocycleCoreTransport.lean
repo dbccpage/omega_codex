@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularActionCocycle
-import analysis.kadison_kastler.RegularCoreSpatialTransport
+import Analysis.KadisonKastler.ModularActionCocycle
+import Analysis.KadisonKastler.RegularCoreSpatialTransport
 
 namespace OAI
 

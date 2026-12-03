@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeSharedRowsPhysical
-import computability.border_vnp.CubePhysicalScheduleBudget
+import Computability.BorderVNP.CubeSharedRowsPhysical
+import Computability.BorderVNP.CubePhysicalScheduleBudget
 
 /-! # Total group charge for the emitted strict-pair records of Section 8.2 -/
 

@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyProgram
-import algorithms.subexponential_sat.sqrt_log_space.HashCandidateRank
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashCandidateRank
 
 /-! Concrete streamed greedy rounds. The query seam below consists of actual
 executions of the fixed attempt command; it must be instantiated by the native

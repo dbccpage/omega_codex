@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.currents.ProductRule
-import geometry.cat0_fillings.currents.AffineCalculus
+import Geometry.CAT0Fillings.Currents.ProductRule
+import Geometry.CAT0Fillings.Currents.AffineCalculus
 
 namespace OAI
 

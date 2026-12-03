@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.GraphChart
+import Geometry.Perimeter.Regularity.GraphChart
 
 namespace OAI
 

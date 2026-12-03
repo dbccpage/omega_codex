@@ -1,6 +1,6 @@
-import linear_algebra.endomorphisms.Commuting
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ScalarConjugate
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ChosenCharacters
+import LinearAlgebra.Endomorphisms.Commuting
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ScalarConjugate
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ChosenCharacters
 
 /-! # Occurrence -/
 

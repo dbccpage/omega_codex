@@ -1,4 +1,4 @@
-import computability.depth_three.TapeConvolutionRows
+import Computability.DepthThree.TapeConvolutionRows
 
 namespace OAI
 

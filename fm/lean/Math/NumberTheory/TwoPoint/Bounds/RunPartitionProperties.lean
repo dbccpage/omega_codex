@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.RunPartition
+import NumberTheory.TwoPoint.Bounds.RunPartition
 import Mathlib.Data.List.Chain
 import Mathlib.Data.List.Infix
 

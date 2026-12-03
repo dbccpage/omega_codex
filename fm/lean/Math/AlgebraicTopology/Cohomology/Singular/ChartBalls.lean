@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.Contractible
+import AlgebraicTopology.Cohomology.Singular.Contractible
 import Mathlib.Geometry.Manifold.ChartedSpace
 
 /-! # Chart Balls -/

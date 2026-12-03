@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.IntegralSemisimpleDirections
+import NumberTheory.Quaternion.Arithmetic.IntegralSemisimpleDirections
 
 /-! # Conjugate Eigenbasis -/
 

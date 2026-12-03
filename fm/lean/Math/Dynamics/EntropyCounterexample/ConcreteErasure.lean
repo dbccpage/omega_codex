@@ -1,6 +1,6 @@
-import dynamics.entropy_counterexample.MapErasure
-import dynamics.entropy_counterexample.MapData
-import dynamics.entropy_counterexample.MapOrbitLift
+import Dynamics.EntropyCounterexample.MapErasure
+import Dynamics.EntropyCounterexample.MapData
+import Dynamics.EntropyCounterexample.MapOrbitLift
 
 namespace OAI
 

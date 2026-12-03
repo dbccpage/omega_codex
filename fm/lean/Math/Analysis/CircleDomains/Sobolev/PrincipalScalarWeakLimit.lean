@@ -1,9 +1,9 @@
-import analysis.circle_domains.sobolev.PrincipalSmoothLimit
-import analysis.circle_domains.sobolev.SmoothScalarWeakLimit
-import analysis.circle_domains.sobolev.SmoothPhysicalPullbackBounds
-import analysis.circle_domains.sobolev.MollificationMovingPoint
-import analysis.circle_domains.sobolev.MollificationEnergy
-import analysis.circle_domains.topology.CompactMapContainment
+import Analysis.CircleDomains.Sobolev.PrincipalSmoothLimit
+import Analysis.CircleDomains.Sobolev.SmoothScalarWeakLimit
+import Analysis.CircleDomains.Sobolev.SmoothPhysicalPullbackBounds
+import Analysis.CircleDomains.Sobolev.MollificationMovingPoint
+import Analysis.CircleDomains.Sobolev.MollificationEnergy
+import Analysis.CircleDomains.Topology.CompactMapContainment
 
 namespace OAI
 

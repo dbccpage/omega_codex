@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.realization.OriginalFieldsRealization
-import analysis.matrix_signing.encoding.DenseCanonicalParser
+import Analysis.MatrixSigning.Realization.OriginalFieldsRealization
+import Analysis.MatrixSigning.Encoding.DenseCanonicalParser
 
 namespace OAI
 

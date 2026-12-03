@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ReducedDeRhamLevelMap
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameSourceLevelMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ReducedDeRhamLevelMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameSourceLevelMap
 
 /-! # Integral Source Assembly Level -/
 

@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.LocalResidualLayers
-import number_theory.totient_asymptotic.LocalNormalityReciprocalMass
-import number_theory.totient_asymptotic.LocalSquareReciprocalMass
-import number_theory.totient_asymptotic.LocalResidualDecay
+import NumberTheory.TotientAsymptotic.LocalResidualLayers
+import NumberTheory.TotientAsymptotic.LocalNormalityReciprocalMass
+import NumberTheory.TotientAsymptotic.LocalSquareReciprocalMass
+import NumberTheory.TotientAsymptotic.LocalResidualDecay
 
 namespace OAI
 

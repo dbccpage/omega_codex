@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.selection.SelectionAuxiliaryMeanBounds
+import Combinatorics.BalancedRyser.Selection.SelectionAuxiliaryMeanBounds
 
 namespace OAI
 

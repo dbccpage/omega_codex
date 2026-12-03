@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCoreEdgeLookup
+import Hierarchy.ProtocolRAMCoreEdgeLookup
 
 namespace OAI
 /-! All entries of the padded native ROM carry a true core ordinal or its sentinel. -/

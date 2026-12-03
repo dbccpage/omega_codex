@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.FourierEnergy
+import MeasureTheory.Falconer.Fourier.FourierEnergy
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 import Mathlib.MeasureTheory.Integral.MeanInequalities
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedDistinguishedLogSaving
-import number_theory.cubic_moment.decomposition.StoppedEmptyTuple
+import NumberTheory.CubicMoment.Decomposition.StoppedDistinguishedLogSaving
+import NumberTheory.CubicMoment.Decomposition.StoppedEmptyTuple
 
 namespace OAI
 

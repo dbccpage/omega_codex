@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanBasepointBoxes
-import group_theory.polycyclic_recognition.geometry.CartanFactorHeight
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBasepointBoxes
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorHeight
 
 namespace OAI
 

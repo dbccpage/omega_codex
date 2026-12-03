@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionInputRecords
-import computability.border_vnp.TeamTapeInputEntry
+import Computability.BorderVNP.TransmissionInputRecords
+import Computability.BorderVNP.TeamTapeInputEntry
 
 /-! # Pinned processor startup from the signed contraction word and empty workspace -/
 

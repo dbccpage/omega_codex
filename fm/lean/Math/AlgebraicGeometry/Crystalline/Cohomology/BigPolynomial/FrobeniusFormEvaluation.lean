@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_polynomial.FrobeniusEvaluation
-import algebraic_geometry.crystalline.cohomology.free_relative.GradedEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.BigPolynomial.FrobeniusEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.GradedEvaluation
 
 /-! # Frobenius Form Evaluation -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.TensorRestrictionSemiring
+import Computability.VPVNP.TensorRestrictionSemiring
 
 /-!
 # From a restriction by a direct sum to an ordinary sum of images

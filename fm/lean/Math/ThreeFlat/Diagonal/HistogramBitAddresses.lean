@@ -1,7 +1,7 @@
-import three_flat.diagonal.MotifBinaryPacking
-import three_flat.diagonal.MotifDemandPadding
-import three_flat.diagonal.SlotRefinement
-import three_flat.diagonal.ShrinkDemands
+import ThreeFlat.Diagonal.MotifBinaryPacking
+import ThreeFlat.Diagonal.MotifDemandPadding
+import ThreeFlat.Diagonal.SlotRefinement
+import ThreeFlat.Diagonal.ShrinkDemands
 
 namespace OAI
 /-! # Actual bit addresses of selector fields, balanced slices and bundled demands -/

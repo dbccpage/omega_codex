@@ -1,6 +1,6 @@
-import hierarchy.PointwiseCollapse
-import hierarchy.CorrectionFrame
-import three_flat.bit_network.PinMap
+import Hierarchy.PointwiseCollapse
+import Hierarchy.CorrectionFrame
+import ThreeFlat.BitNetwork.PinMap
 
 namespace OAI
 /-! # Literal tick arities in a replicated approximation -/

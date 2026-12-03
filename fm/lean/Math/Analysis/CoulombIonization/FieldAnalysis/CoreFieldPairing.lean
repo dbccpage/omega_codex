@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.PacketDensity
-import analysis.coulomb_ionization.variational.CompactPotential
+import Analysis.CoulombIonization.Localization.PacketDensity
+import Analysis.CoulombIonization.Variational.CompactPotential
 
 namespace OAI
 

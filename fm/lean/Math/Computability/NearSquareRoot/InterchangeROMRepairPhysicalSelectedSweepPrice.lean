@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSelectedSweep
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepBankPrice
-import computability.near_square_root.InterchangeROMStageVolume
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSelectedSweep
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepBankPrice
+import Computability.NearSquareRoot.InterchangeROMStageVolume
 
 /-! # Recursive charges and uniform time/space for the two selected sweep leaves -/
 

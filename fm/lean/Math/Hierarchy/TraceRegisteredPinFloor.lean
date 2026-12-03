@@ -1,8 +1,8 @@
-import hierarchy.TraceAdmittedFactor
-import three_flat.diagonal.TraceFactorPins
-import hierarchy.TracePhysicalTileCaps
-import hierarchy.TraceReceiverSeedBudget
-import three_flat.diagonal.PhysicalProgramAssembly
+import Hierarchy.TraceAdmittedFactor
+import ThreeFlat.Diagonal.TraceFactorPins
+import Hierarchy.TracePhysicalTileCaps
+import Hierarchy.TraceReceiverSeedBudget
+import ThreeFlat.Diagonal.PhysicalProgramAssembly
 
 namespace OAI
 /-! # Pin room of a terminal factor in its registered physical archive -/

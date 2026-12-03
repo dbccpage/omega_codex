@@ -1,7 +1,7 @@
-import category_theory.thomason.chains.NormalizedTuples
-import category_theory.thomason.gray.DirectedGlobeUniversal
-import category_theory.thomason.strict.StrictTerminalConeCategory
-import category_theory.thomason.strict.UnderlyingCategory
+import CategoryTheory.Thomason.Chains.NormalizedTuples
+import CategoryTheory.Thomason.Gray.DirectedGlobeUniversal
+import CategoryTheory.Thomason.Strict.StrictTerminalConeCategory
+import CategoryTheory.Thomason.Strict.UnderlyingCategory
 import Mathlib.CategoryTheory.Adjunction.Limits
 import Mathlib.Order.UpperLower.Basic
 

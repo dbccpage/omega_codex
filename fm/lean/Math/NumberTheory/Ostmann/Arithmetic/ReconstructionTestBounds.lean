@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.ReconstructionFrequencyPeriod
+import NumberTheory.Ostmann.Arithmetic.ReconstructionFrequencyPeriod
 
 namespace OAI
 

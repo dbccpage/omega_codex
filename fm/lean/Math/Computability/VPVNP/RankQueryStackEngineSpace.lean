@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryStackEngineRun
-import computability.vpvnp.RoutineSpace
+import Computability.VPVNP.RankQueryStackEngineRun
+import Computability.VPVNP.RoutineSpace
 
 /-! # Polynomial stack space with expensive scalar-entry calls
 

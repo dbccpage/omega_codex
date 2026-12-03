@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.FactorArithmeticFrames
-import algorithms.subexponential_sat.sqrt_log_space.CommandStackFrames
-import algorithms.subexponential_sat.sqrt_log_space.FactorAssignmentProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorArithmeticFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CommandStackFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorAssignmentProgram
 
 /-! The actual accepted-assignment implementation writes only the lower sixteen
 Boolean registers. This is a static fact about every concrete called table,

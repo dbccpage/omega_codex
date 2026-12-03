@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.SeparateCut
-import probability.sk_gap.matrix.InverseDiagram
+import Probability.SKGap.Localization.SeparateCut
+import Probability.SKGap.Matrix.InverseDiagram
 
 namespace OAI
 

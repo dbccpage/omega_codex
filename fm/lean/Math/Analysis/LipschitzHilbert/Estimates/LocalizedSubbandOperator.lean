@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.LocalizedBandOperator
-import analysis.lipschitz_hilbert.fourier.VerticalHorizontalCutoff
-import analysis.lipschitz_hilbert.fourier.VerticalProjectionAlgebra
+import Analysis.LipschitzHilbert.Fourier.LocalizedBandOperator
+import Analysis.LipschitzHilbert.Fourier.VerticalHorizontalCutoff
+import Analysis.LipschitzHilbert.Fourier.VerticalProjectionAlgebra
 
 namespace OAI
 

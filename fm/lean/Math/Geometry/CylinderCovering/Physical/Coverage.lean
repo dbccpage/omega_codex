@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.physical.Paired
-import geometry.cylinder_covering.radial.SqrtCap
-import geometry.cylinder_covering.radial.CapCoverage
+import Geometry.CylinderCovering.Physical.Paired
+import Geometry.CylinderCovering.Radial.SqrtCap
+import Geometry.CylinderCovering.Radial.CapCoverage
 
 namespace OAI
 

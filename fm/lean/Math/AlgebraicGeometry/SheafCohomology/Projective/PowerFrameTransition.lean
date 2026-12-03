@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.PowerFrameOverlap
-import algebraic_geometry.sheaf_cohomology.projective.DualFrameTransition
+import AlgebraicGeometry.SheafCohomology.Projective.PowerFrameOverlap
+import AlgebraicGeometry.SheafCohomology.Projective.DualFrameTransition
 
 /-! # Power Frame Transition -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.BaseFactors
+import NumberTheory.Ostmann.Construction.BaseFactors
 
 namespace OAI
 

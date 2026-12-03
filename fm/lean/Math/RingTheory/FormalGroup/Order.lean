@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.formal_group.Endomorphism
+import RingTheory.FormalGroup.Endomorphism
 
 namespace OAI
 

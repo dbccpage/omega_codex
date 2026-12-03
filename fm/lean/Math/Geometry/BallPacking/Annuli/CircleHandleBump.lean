@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.annuli.BaseHorizontalForms
+import Geometry.BallPacking.Annuli.BaseHorizontalForms
 
 namespace OAI
 

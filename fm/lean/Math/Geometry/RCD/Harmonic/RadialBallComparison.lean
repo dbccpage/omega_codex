@@ -1,5 +1,5 @@
-import geometry.rcd.transport.AnnularTransportComparison
-import geometry.rcd.transport.RadialDistortionContinuity
+import Geometry.RCD.Transport.AnnularTransportComparison
+import Geometry.RCD.Transport.RadialDistortionContinuity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.GlobalBundleSmoothing
+import Geometry.SurfaceImmersion.Correction.GlobalBundleSmoothing
 
 namespace OAI
 

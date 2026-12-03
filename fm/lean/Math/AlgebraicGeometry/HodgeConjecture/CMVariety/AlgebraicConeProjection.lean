@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.GenericProjectionOn
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicCone
+import Geometry.ComplexTorus.RiemannProjectivity.GenericProjectionOn
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicCone
 
 /-! # Algebraic Cone Projection -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.first_three.Quotient
-import number_theory.padic_hodge.geometric_comparison.ExtendShort
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.Quotient
+import NumberTheory.PadicHodge.GeometricComparison.ExtendShort
 import Mathlib.Algebra.Homology.DerivedCategory.ShortExact
 
 /-! # One Equivalence -/

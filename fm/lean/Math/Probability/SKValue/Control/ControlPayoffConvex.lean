@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.equations.AdmissibleZero
+import Probability.SKValue.Equations.AdmissibleZero
 
 namespace OAI
 

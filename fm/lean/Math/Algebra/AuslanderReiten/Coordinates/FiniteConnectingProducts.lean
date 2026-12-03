@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.coordinates.FiniteConnectingCoordinates
-import algebra.auslander_reiten.homology.ShortExactConnectingProducts
-import algebra.auslander_reiten.hom_complex.FullHomComposition
-import algebra.auslander_reiten.hom_complex.FullHomDegreeProducts
+import Algebra.AuslanderReiten.Coordinates.FiniteConnectingCoordinates
+import Algebra.AuslanderReiten.Homology.ShortExactConnectingProducts
+import Algebra.AuslanderReiten.HomComplex.FullHomComposition
+import Algebra.AuslanderReiten.HomComplex.FullHomDegreeProducts
 
 namespace OAI
 

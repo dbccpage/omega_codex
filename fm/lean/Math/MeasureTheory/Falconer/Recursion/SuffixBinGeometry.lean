@@ -1,6 +1,6 @@
-import measure_theory.falconer.recursion.SuffixRetainedPairs
-import measure_theory.falconer.estimates.PositiveDistanceWeight
-import measure_theory.falconer.geometry.PositiveDistanceBins
+import MeasureTheory.Falconer.Recursion.SuffixRetainedPairs
+import MeasureTheory.Falconer.Estimates.PositiveDistanceWeight
+import MeasureTheory.Falconer.Geometry.PositiveDistanceBins
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedCohortFiber
-import hierarchy.DescentTerminalCohortRanks
+import Hierarchy.DescentNamedCohortFiber
+import Hierarchy.DescentTerminalCohortRanks
 
 namespace OAI
 /-! # Exact per-vertex row ranks on the named physical epoch -/

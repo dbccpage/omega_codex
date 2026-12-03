@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.DistancePoissonRepresentative
-import geometry.rcd.sobolev.SmallRadiusPoissonMean
+import Geometry.RCD.Sobolev.DistancePoissonRepresentative
+import Geometry.RCD.Sobolev.SmallRadiusPoissonMean
 
 namespace OAI
 

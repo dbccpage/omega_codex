@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.LineDerivatives
+import Probability.SKFluctuations.LineDerivatives
 
 namespace OAI
 

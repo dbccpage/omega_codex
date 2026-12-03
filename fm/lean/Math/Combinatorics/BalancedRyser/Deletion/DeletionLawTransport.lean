@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.deletion.DeletionDomination2
-import combinatorics.balanced_ryser.deletion.DeletionLawPMF
+import Combinatorics.BalancedRyser.Deletion.DeletionDomination2
+import Combinatorics.BalancedRyser.Deletion.DeletionLawPMF
 
 namespace OAI
 

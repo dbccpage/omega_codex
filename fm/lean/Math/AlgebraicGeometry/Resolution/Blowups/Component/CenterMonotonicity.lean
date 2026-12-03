@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.component.CenterChoice
-import algebraic_geometry.resolution.blowups.coefficient.Bound
-import algebraic_geometry.resolution.blowups.HomogenizationIdempotence
+import AlgebraicGeometry.Resolution.Blowups.Component.CenterChoice
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.Bound
+import AlgebraicGeometry.Resolution.Blowups.HomogenizationIdempotence
 
 /-! # Center Monotonicity -/
 

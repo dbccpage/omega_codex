@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealDifferenceCoercivity
-import geometry.nodal_sets.elliptic.RealL2PairingRepresentatives
+import Geometry.NodalSets.Elliptic.RealDifferenceCoercivity
+import Geometry.NodalSets.Elliptic.RealL2PairingRepresentatives
 
 namespace OAI
 

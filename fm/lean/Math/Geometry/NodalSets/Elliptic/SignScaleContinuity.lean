@@ -1,5 +1,5 @@
 import Mathlib.Topology.UniformSpace.HeineCantor
-import geometry.nodal_sets.elliptic.SignScaleSeed
+import Geometry.NodalSets.Elliptic.SignScaleSeed
 
 namespace OAI
 

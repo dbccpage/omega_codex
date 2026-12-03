@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.FirstCoverBinAeCover
+import MeasureTheory.FalconerCompletion.Graphs.FirstCoverBinAeCover
 
 namespace OAI
 

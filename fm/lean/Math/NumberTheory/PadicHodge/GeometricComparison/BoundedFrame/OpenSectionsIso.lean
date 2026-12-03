@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.ImageSectionsIso
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.ImageSectionsIso
 
 /-! # Open Sections Iso -/
 

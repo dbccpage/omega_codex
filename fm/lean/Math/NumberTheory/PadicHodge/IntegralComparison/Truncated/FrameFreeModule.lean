@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated.FrameFormBasis
-import number_theory.padic_hodge.integral_comparison.bounded_truncated.FormPresheaf
-import number_theory.padic_hodge.integral_comparison.relative_frame.FormMap
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.FrameFormBasis
+import NumberTheory.PadicHodge.IntegralComparison.BoundedTruncated.FormPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.RelativeFrame.FormMap
 
 /-! # Frame Free Module -/
 

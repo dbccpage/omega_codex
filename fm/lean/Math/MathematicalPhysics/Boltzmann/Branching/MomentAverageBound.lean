@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.collision.VelocityPolynomialBounds
-import mathematical_physics.boltzmann.jets.JetSupersolutions
+import MathematicalPhysics.Boltzmann.Collision.VelocityPolynomialBounds
+import MathematicalPhysics.Boltzmann.Jets.JetSupersolutions
 
 namespace OAI
 

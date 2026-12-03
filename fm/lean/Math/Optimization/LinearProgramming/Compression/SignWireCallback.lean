@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.SignWireRead
-import optimization.linear_programming.compression.SignWireReply
-import optimization.linear_programming.native_price.BitRAM
-import optimization.linear_programming.bit_ram.ServiceRaw
+import Optimization.LinearProgramming.Compression.SignWireRead
+import Optimization.LinearProgramming.Compression.SignWireReply
+import Optimization.LinearProgramming.NativePrice.BitRAM
+import Optimization.LinearProgramming.BitRAM.ServiceRaw
 
 /-! Decode a BitRAM lattice query and return its three-way sign through the
 public scalar-bit packet interface. -/

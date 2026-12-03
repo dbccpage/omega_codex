@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.poincare_bundle.MultiplicationSquareProducts
-import algebraic_geometry.picard.poincare_bundle.pulled.KernelFrameIsotropy
-import algebraic_geometry.picard.poincare_bundle.pulled.UnitContraction
-import algebraic_geometry.picard.poincare_bundle.vertical.DescentTranslation
-import algebraic_geometry.picard.poincare_bundle.intrinsic.PullbackLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicationSquareProducts
+import AlgebraicGeometry.Picard.PoincareBundle.Pulled.KernelFrameIsotropy
+import AlgebraicGeometry.Picard.PoincareBundle.Pulled.UnitContraction
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.DescentTranslation
+import AlgebraicGeometry.Picard.PoincareBundle.Intrinsic.PullbackLineDescent
 
 /-! # Vertical Unit Descent -/
 

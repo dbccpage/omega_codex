@@ -1,4 +1,4 @@
-import geometry.arnold.Kernel
+import Geometry.Arnold.Kernel
 
 namespace OAI
 

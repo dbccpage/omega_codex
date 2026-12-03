@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.EquationData
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ArithmeticGroupEquation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.EquationData
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ArithmeticGroupEquation
 
 /-! # Equation Points -/
 

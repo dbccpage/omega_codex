@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteCoefficientFactorization
+import Analysis.KadisonKastler.FiniteCoefficientFactorization
 import Mathlib.Analysis.LocallyConvex.WeakOperatorTopology
 import Mathlib.Analysis.LocallyConvex.WeakDual
 

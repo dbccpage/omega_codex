@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.ReplacementRoundSpherical
-import linear_algebra.spectral_books.port_graph.ReplacementAcceptedRep
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundSpherical
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementAcceptedRep
 
 /-! # The certified map produced by a round of replacement -/
 

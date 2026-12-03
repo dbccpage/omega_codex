@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryCeilingWork
-import combinatorics.edit_approximation.geometry.Grid
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryCeilingWork
+import Combinatorics.EditApproximation.Geometry.Grid
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

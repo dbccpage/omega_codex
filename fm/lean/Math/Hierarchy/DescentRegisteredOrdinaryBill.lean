@@ -1,8 +1,8 @@
-import hierarchy.DescentRegisteredOrdinaryStep
-import hierarchy.DescentOrdinaryDateBillExact
-import hierarchy.DescentIssuedOrdinaryInvoice
-import hierarchy.DescentRegisteredReturnInvoice
-import hierarchy.DescentOrdinaryReturnBill
+import Hierarchy.DescentRegisteredOrdinaryStep
+import Hierarchy.DescentOrdinaryDateBillExact
+import Hierarchy.DescentIssuedOrdinaryInvoice
+import Hierarchy.DescentRegisteredReturnInvoice
+import Hierarchy.DescentOrdinaryReturnBill
 
 namespace OAI
 /-! # Literal breakdown of the dated word tariff executed by the public register -/

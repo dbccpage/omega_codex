@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ScheduledPhaseNorm
-import number_theory.ostmann.construction.FullAtomFourierEnergy
-import number_theory.ostmann.construction.InitialConstituentPoisson
+import NumberTheory.Ostmann.Construction.ScheduledPhaseNorm
+import NumberTheory.Ostmann.Construction.FullAtomFourierEnergy
+import NumberTheory.Ostmann.Construction.InitialConstituentPoisson
 
 namespace OAI
 

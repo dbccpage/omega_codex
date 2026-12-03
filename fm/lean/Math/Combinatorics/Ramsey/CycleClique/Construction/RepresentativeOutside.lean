@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.RepresentativeCuts
+import Combinatorics.Ramsey.CycleClique.Construction.RepresentativeCuts
 
 namespace OAI
 

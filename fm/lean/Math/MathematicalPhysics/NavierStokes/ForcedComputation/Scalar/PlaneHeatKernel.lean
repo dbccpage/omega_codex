@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.shear_flows.Model
+import MathematicalPhysics.NavierStokes.ShearFlows.Model
 import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Measure.Lebesgue.Integral

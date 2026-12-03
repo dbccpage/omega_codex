@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MatchedMaskContinuity
-import analysis.circle_domains.rigidity.MatchedResidualDust
+import Analysis.CircleDomains.Rigidity.MatchedMaskContinuity
+import Analysis.CircleDomains.Rigidity.MatchedResidualDust
 import Mathlib.Topology.Connected.LocallyConnected
 import Mathlib.Analysis.Normed.Module.Connected
 

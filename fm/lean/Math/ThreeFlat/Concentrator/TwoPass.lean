@@ -1,6 +1,6 @@
-import three_flat.concentrator.Greedy
-import three_flat.concentrator.ReserveAssignment
-import three_flat.concentrator.Halving
+import ThreeFlat.Concentrator.Greedy
+import ThreeFlat.Concentrator.ReserveAssignment
+import ThreeFlat.Concentrator.Halving
 
 namespace OAI
 /-! # Combining the greedy and reserve assignments -/

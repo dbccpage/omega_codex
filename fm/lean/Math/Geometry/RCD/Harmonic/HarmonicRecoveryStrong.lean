@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.RadialCutoffStrongComparison
-import geometry.rcd.harmonic.LocalUniformDifference
-import geometry.rcd.sobolev.WeightedBallEnergyLiminf
+import Geometry.RCD.Sobolev.RadialCutoffStrongComparison
+import Geometry.RCD.Harmonic.LocalUniformDifference
+import Geometry.RCD.Sobolev.WeightedBallEnergyLiminf
 
 namespace OAI
 

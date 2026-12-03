@@ -1,4 +1,4 @@
-import probability.posterior_replicas.information.ParametricKernel
+import Probability.PosteriorReplicas.Information.ParametricKernel
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import number_theory.ordinary_correlations.absolute_defect.CompleteIsComplete
-import number_theory.ordinary_correlations.absolute_defect.DerivativeConstant
-import number_theory.ordinary_correlations.absolute_defect.Twist
-import number_theory.ordinary_correlations.absolute_defect.BandPowerLower
-import number_theory.ordinary_correlations.absolute_defect.InverseBandBound
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CompleteIsComplete
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DerivativeConstant
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Twist
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BandPowerLower
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.InverseBandBound
 
 namespace OAI
 

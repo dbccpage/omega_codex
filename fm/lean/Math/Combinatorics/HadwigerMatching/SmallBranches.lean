@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_matching.Definitions
-import combinatorics.hadwiger_matching.BranchCounting
+import Combinatorics.HadwigerMatching.Definitions
+import Combinatorics.HadwigerMatching.BranchCounting
 
 namespace OAI
 

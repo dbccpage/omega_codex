@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicOscillatorIdentification
-import representation_theory.theta.adelic.GaussianEvaluation
-import representation_theory.theta.adelic.Covariance
-import representation_theory.theta.adelic.GeometricTensorCovariance
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicOscillatorIdentification
+import RepresentationTheory.Theta.Adelic.GaussianEvaluation
+import RepresentationTheory.Theta.Adelic.Covariance
+import RepresentationTheory.Theta.Adelic.GeometricTensorCovariance
 
 /-! # Intrinsic Fixed Covariance -/
 

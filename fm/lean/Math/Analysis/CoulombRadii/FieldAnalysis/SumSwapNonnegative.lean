@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.HilbertBasisSumSqInner
+import Analysis.CoulombRadii.FormDomain.HilbertBasisSumSqInner
 
 namespace OAI
 

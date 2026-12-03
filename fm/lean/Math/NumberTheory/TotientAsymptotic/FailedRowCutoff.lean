@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FailedRowCountBound
+import NumberTheory.TotientAsymptotic.FailedRowCountBound
 
 namespace OAI
 

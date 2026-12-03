@@ -1,4 +1,4 @@
-import analysis.separable_quotients.TreeCharges
+import Analysis.SeparableQuotients.TreeCharges
 
 namespace OAI
 

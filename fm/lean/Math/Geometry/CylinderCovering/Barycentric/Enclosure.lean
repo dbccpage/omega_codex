@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.barycentric.EnclosureDefinitions
-import geometry.cylinder_covering.barycentric.CanonicalEnclosure
+import Geometry.CylinderCovering.Barycentric.EnclosureDefinitions
+import Geometry.CylinderCovering.Barycentric.CanonicalEnclosure
 
 namespace OAI
 

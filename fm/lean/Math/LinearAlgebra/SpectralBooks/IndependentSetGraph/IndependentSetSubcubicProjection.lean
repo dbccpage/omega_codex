@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.independent_set_cubic.IndependentSetCubic
-import linear_algebra.spectral_books.independent_set_graph.IndependentSetIncidence
-import linear_algebra.spectral_books.IndependentSetPadding
+import LinearAlgebra.SpectralBooks.IndependentSetCubic.IndependentSetCubic
+import LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetIncidence
+import LinearAlgebra.SpectralBooks.IndependentSetPadding
 
 /-! # Projection from a prescribed-size bipartite subcubic graph
 

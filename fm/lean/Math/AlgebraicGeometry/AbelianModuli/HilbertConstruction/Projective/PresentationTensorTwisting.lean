@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical.ProjectiveSectionData
-import algebraic_geometry.abelian_moduli.hilbert_construction.external.TensorBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Canonical.ProjectiveSectionData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.External.TensorBaseChange
 
 /-! # Presentation Tensor Twisting -/
 

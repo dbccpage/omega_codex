@@ -1,5 +1,5 @@
 import Mathlib.Data.Finsupp.Weight
-import geometry.nodal_sets.elliptic.UniformPolynomial
+import Geometry.NodalSets.Elliptic.UniformPolynomial
 
 namespace OAI
 

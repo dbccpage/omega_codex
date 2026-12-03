@@ -1,7 +1,7 @@
-import hierarchy.DescentUniformMetadataRoom
-import hierarchy.DescentProfiledOrdinaryOffer
-import hierarchy.DescentPurchasedOrdinaryVenueRoom
-import hierarchy.DescentProfiledOrdinaryRasterRoom
+import Hierarchy.DescentUniformMetadataRoom
+import Hierarchy.DescentProfiledOrdinaryOffer
+import Hierarchy.DescentPurchasedOrdinaryVenueRoom
+import Hierarchy.DescentProfiledOrdinaryRasterRoom
 
 namespace OAI
 /-! # Operand, metadata and venue address bounds at the offered ordinary date -/

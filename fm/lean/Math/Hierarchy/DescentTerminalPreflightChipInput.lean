@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPreflightRooms
-import hierarchy.DescentTerminalNativePlacedPorts
+import Hierarchy.DescentTerminalPreflightRooms
+import Hierarchy.DescentTerminalNativePlacedPorts
 
 namespace OAI
 /-! # The terminal input descriptor built from the preflight's actual output banks -/

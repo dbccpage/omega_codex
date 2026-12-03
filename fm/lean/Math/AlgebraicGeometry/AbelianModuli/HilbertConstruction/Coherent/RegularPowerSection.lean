@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.PullbackIsoFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.FrameAssociatedPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.SectionMultiplicationPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.PointSectionAvoidance
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.FiniteMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.PullbackIsoFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.FrameAssociatedPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.SectionMultiplicationPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.PointSectionAvoidance
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.FiniteMorphism
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Regular Power Section -/

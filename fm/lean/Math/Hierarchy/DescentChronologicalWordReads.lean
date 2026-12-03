@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedRotationWords
-import hierarchy.DescentOrdinaryCountDates
+import Hierarchy.DescentIssuedRotationWords
+import Hierarchy.DescentOrdinaryCountDates
 
 namespace OAI
 /-! # Recover every surviving count and change of basis from its dated native store -/

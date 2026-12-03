@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.LocalizedNormalGreen
+import Analysis.CircleDomains.Modulus.LocalizedNormalGreen
 import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 

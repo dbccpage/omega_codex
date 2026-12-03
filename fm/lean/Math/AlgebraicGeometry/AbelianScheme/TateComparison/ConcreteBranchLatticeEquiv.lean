@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ChosenBranchInjectivity
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyQuotientConstructedPosition
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricBranches
-import algebraic_geometry.abelian_scheme.tate_comparison.RelativePositionChoices
+import AlgebraicGeometry.AbelianScheme.TateComparison.ChosenBranchInjectivity
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyQuotientConstructedPosition
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricBranches
+import AlgebraicGeometry.AbelianScheme.TateComparison.RelativePositionChoices
 
 /-! # Concrete Branch Lattice Equiv -/
 

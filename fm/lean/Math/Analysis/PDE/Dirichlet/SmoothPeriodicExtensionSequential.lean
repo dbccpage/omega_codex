@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.SmoothPeriodicExtensionPath
-import analysis.pde.dirichlet.path.FourthRegularity
-import analysis.pde.dirichlet.path.ClosedBanachLimit
+import Analysis.PDE.Dirichlet.SmoothPeriodicExtensionPath
+import Analysis.PDE.Dirichlet.Path.FourthRegularity
+import Analysis.PDE.Dirichlet.Path.ClosedBanachLimit
 
 /-! Sequential closedness of the actual smooth solution family. The
 only extra higher-regularity input is an explicit uniform D³/D⁴ bound. -/

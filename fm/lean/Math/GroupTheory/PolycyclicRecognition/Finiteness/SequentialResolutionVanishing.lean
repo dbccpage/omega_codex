@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.finiteness.FinitePresentationSyzygies
-import group_theory.polycyclic_recognition.algebra.SequentialHomLimit
-import group_theory.polycyclic_recognition.algebra.FiniteFinsuppHom
-import group_theory.polycyclic_recognition.finiteness.RepCochainMaps
-import group_theory.polycyclic_recognition.finiteness.CoefficientNaturalCohomology
+import GroupTheory.PolycyclicRecognition.Finiteness.FinitePresentationSyzygies
+import GroupTheory.PolycyclicRecognition.Algebra.SequentialHomLimit
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteFinsuppHom
+import GroupTheory.PolycyclicRecognition.Finiteness.RepCochainMaps
+import GroupTheory.PolycyclicRecognition.Finiteness.CoefficientNaturalCohomology
 
 namespace OAI
 

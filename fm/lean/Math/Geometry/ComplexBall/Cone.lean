@@ -1,6 +1,6 @@
-import geometry.complex_ball.Free
-import geometry.complex_ball.CoveringAtlas
-import geometry.complex_ball.NormalizeSubmersion
+import Geometry.ComplexBall.Free
+import Geometry.ComplexBall.CoveringAtlas
+import Geometry.ComplexBall.NormalizeSubmersion
 
 /-! # Cone -/
 

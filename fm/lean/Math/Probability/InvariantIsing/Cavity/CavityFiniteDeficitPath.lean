@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteFieldVariance
-import probability.invariant_ising.fields.FieldPublishedEvaluation
+import Probability.InvariantIsing.Cavity.CavityFiniteFieldVariance
+import Probability.InvariantIsing.Fields.FieldPublishedEvaluation
 
 namespace OAI
 

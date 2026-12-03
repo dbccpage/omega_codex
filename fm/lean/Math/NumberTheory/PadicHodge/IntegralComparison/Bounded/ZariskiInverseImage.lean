@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.NeighborhoodInverseImage
-import number_theory.padic_hodge.integral_comparison.bounded.NeighborhoodValues
-import number_theory.padic_hodge.integral_comparison.bounded_open.SectionSheaf
+import NumberTheory.PadicHodge.IntegralComparison.NeighborhoodInverseImage
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.NeighborhoodValues
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.SectionSheaf
 
 /-! # Zariski Inverse Image -/
 

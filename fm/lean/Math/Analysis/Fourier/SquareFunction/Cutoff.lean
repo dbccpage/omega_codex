@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.Cutoff
+import Analysis.Fourier.BochnerRiesz.Cutoff
 
 open OAI.Analysis.Fourier.Wave
 

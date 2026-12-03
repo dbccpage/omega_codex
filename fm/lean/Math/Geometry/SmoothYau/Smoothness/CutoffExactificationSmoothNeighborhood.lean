@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.CompactMetricAllJets
+import Geometry.SmoothYau.Smoothness.CompactMetricAllJets
 
 namespace OAI
 

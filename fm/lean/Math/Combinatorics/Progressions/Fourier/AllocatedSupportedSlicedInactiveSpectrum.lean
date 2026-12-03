@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.AllocatedSupportedSlicedInactiveSource
-import combinatorics.progressions.lattices.AllocatedSupportedSlicedResidueGrid
+import Combinatorics.Progressions.Geometry.AllocatedSupportedSlicedInactiveSource
+import Combinatorics.Progressions.Lattices.AllocatedSupportedSlicedResidueGrid
 
 namespace OAI
 

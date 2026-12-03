@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.InputQuadraticCancellation
-import geometry.surface_immersion.atlas.AtlasAmplitudeReadBounds
-import geometry.surface_immersion.atlas.AtlasAmplitudeSupport
+import Geometry.SurfaceImmersion.Geometry.InputQuadraticCancellation
+import Geometry.SurfaceImmersion.Atlas.AtlasAmplitudeReadBounds
+import Geometry.SurfaceImmersion.Atlas.AtlasAmplitudeSupport
 
 namespace OAI
 

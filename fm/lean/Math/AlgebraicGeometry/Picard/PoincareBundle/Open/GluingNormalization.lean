@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.open.CechInvariant
-import algebraic_geometry.picard.poincare_bundle.open.SquareNormalization
-import algebraic_geometry.picard.poincare_bundle.ordinary.SquareGluing
+import AlgebraicGeometry.Picard.PoincareBundle.Open.CechInvariant
+import AlgebraicGeometry.Picard.PoincareBundle.Open.SquareNormalization
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.SquareGluing
 
 /-! # Gluing Normalization -/
 

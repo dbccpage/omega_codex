@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.ConditionalRetainedGap
-import analysis.coulomb_ionization.thomas_fermi.OutCutAntisymmetry
+import Analysis.CoulombIonization.Localization.ConditionalRetainedGap
+import Analysis.CoulombIonization.ThomasFermi.OutCutAntisymmetry
 
 namespace OAI
 

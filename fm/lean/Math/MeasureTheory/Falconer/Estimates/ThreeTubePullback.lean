@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.ThreeTubeMass
+import MeasureTheory.Falconer.Radial.ThreeTubeMass
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.ancient_flat.kernel.ClassicalBase
+import Analysis.AncientFlat.Kernel.ClassicalBase
 
 namespace OAI
 noncomputable section

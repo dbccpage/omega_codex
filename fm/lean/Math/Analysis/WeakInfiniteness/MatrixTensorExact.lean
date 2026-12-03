@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.MatrixTensorCoordinates
+import Analysis.WeakInfiniteness.MatrixTensorCoordinates
 
 namespace OAI
 

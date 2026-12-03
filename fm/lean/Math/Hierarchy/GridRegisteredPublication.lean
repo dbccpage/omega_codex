@@ -1,5 +1,5 @@
-import hierarchy.GridRegisteredOrder
-import hierarchy.GridSimulationPublish
+import Hierarchy.GridRegisteredOrder
+import Hierarchy.GridSimulationPublish
 
 namespace OAI
 /-! # Publishing the scheduled wiring from a registered physical trace

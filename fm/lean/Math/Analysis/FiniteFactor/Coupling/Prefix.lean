@@ -1,5 +1,5 @@
-import analysis.finite_factor.coupling.FiniteLaw
-import analysis.finite_factor.ProductDensityLimit
+import Analysis.FiniteFactor.Coupling.FiniteLaw
+import Analysis.FiniteFactor.ProductDensityLimit
 
 namespace OAI
 

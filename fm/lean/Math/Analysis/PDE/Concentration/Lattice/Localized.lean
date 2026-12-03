@@ -1,5 +1,5 @@
-import analysis.pde.concentration.WeightedLattice
-import analysis.pde.green.localized.Green
+import Analysis.PDE.Concentration.WeightedLattice
+import Analysis.PDE.Green.Localized.Green
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

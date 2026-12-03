@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshXorNativeCommand
-import computability.near_square_root.PhysicalWalshXorOpcodeTotal
-import computability.near_square_root.PhysicalWalshXorGateTotal
+import Computability.NearSquareRoot.PhysicalWalshXorNativeCommand
+import Computability.NearSquareRoot.PhysicalWalshXorOpcodeTotal
+import Computability.NearSquareRoot.PhysicalWalshXorGateTotal
 
 /-! # Total execution of the canonical native XOR gate
 

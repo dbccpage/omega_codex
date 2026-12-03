@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QadicSpecialLinear
-import algebraic_geometry.hodge_conjecture.hecke_cycles.RestrictedPlaceProduct
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QadicSpecialLinear
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.RestrictedPlaceProduct
 
 /-! # Product -/
 

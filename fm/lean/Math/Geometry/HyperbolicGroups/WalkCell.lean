@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.FaceWalk
-import geometry.hyperbolic_groups.PictureMap
+import Geometry.HyperbolicGroups.FaceWalk
+import Geometry.HyperbolicGroups.PictureMap
 
 namespace OAI
 

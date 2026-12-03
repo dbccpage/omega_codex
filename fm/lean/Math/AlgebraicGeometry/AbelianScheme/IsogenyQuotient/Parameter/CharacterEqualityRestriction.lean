@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.CharacterEqualityOpen
-import algebraic_geometry.abelian_scheme.isogeny_quotient.OpenLineClassPullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.CharacterEqualityOpen
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.OpenLineClassPullback
 
 /-! # Character Equality Restriction -/
 

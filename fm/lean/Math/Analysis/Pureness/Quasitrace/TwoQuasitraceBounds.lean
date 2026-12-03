@@ -1,5 +1,5 @@
-import analysis.pureness.quasitrace.ComplexQuasitraceBounds
-import analysis.pureness.projections.FiniteSpectralTwoQuasitrace
+import Analysis.Pureness.Quasitrace.ComplexQuasitraceBounds
+import Analysis.Pureness.Projections.FiniteSpectralTwoQuasitrace
 
 namespace OAI
 noncomputable section

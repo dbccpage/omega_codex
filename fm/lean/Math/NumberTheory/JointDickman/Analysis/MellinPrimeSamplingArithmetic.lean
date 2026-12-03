@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.MellinSieveUniform
-import number_theory.joint_dickman.analysis.MellinPrimeSampling
+import NumberTheory.JointDickman.Analysis.MellinSieveUniform
+import NumberTheory.JointDickman.Analysis.MellinPrimeSampling
 
 namespace OAI
 

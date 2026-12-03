@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.LogPhaseDerivatives
-import number_theory.joint_dickman.amplification.SecondDerivativeTest
+import NumberTheory.JointDickman.Analysis.LogPhaseDerivatives
+import NumberTheory.JointDickman.Amplification.SecondDerivativeTest
 
 namespace OAI
 

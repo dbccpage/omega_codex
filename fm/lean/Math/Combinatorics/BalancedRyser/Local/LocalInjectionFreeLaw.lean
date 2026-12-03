@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.AlignedUsedTestTransport
-import combinatorics.balanced_ryser.local.LocalInjectionLaw
+import Combinatorics.BalancedRyser.Local.AlignedUsedTestTransport
+import Combinatorics.BalancedRyser.Local.LocalInjectionLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.ChunkScan
-import three_flat.diagonal.TickChronology
+import ThreeFlat.Diagonal.ChunkScan
+import ThreeFlat.Diagonal.TickChronology
 import Mathlib.Data.List.FinRange
 
 namespace OAI

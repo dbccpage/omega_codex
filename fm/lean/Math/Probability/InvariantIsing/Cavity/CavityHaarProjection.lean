@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityConditionedFrame
-import probability.invariant_ising.cavity.CavityFrameHaar
-import probability.invariant_ising.cavity.CavityConditionedProjection
+import Probability.InvariantIsing.Cavity.CavityConditionedFrame
+import Probability.InvariantIsing.Cavity.CavityFrameHaar
+import Probability.InvariantIsing.Cavity.CavityConditionedProjection
 
 namespace OAI
 

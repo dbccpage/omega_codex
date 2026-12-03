@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.ClosedPaddingCertificates
+import Computability.DegreeRigidity.SetModels.ClosedPaddingCertificates
 
 namespace OAI
 

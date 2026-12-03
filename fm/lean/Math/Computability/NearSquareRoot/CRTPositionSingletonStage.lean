@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTControlledFlatSwaps
-import computability.near_square_root.CRTPositionProgram
-import computability.near_square_root.CRTPositionGuardRuler
-import computability.near_square_root.BoundedProgramForget
+import Computability.NearSquareRoot.CRTControlledFlatSwaps
+import Computability.NearSquareRoot.CRTPositionProgram
+import Computability.NearSquareRoot.CRTPositionGuardRuler
+import Computability.NearSquareRoot.BoundedProgramForget
 
 /-! # Singleton position opcodes from a shared physical descriptor -/
 

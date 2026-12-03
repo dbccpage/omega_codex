@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.compress.Observe
+import Analysis.FourierLLogL.Compress.Observe
 /-! # Partial refinements -/
 
 open Set Function Filter

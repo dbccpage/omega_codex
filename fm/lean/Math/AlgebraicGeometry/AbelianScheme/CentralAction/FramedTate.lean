@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.SplitScalar
-import algebraic_geometry.abelian_scheme.tate_comparison.Rational
+import AlgebraicGeometry.AbelianScheme.CentralAction.SplitScalar
+import AlgebraicGeometry.AbelianScheme.TateComparison.Rational
 
 /-! # Framed Tate -/
 

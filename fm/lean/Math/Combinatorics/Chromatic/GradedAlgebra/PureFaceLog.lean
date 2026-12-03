@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.SimpleIncomingData
-import combinatorics.chromatic.quantum_torus.PureFaceProjection
+import Combinatorics.Chromatic.Walls.SimpleIncomingData
+import Combinatorics.Chromatic.QuantumTorus.PureFaceProjection
 
 namespace OAI
 

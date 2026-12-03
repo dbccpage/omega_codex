@@ -1,7 +1,7 @@
-import computability.depth_three.RestrictionCylinders
-import computability.depth_three.RestrictionKeepClause
-import computability.depth_three.RestrictionProbability
-import computability.depth_three.CylinderProbability
+import Computability.DepthThree.RestrictionCylinders
+import Computability.DepthThree.RestrictionKeepClause
+import Computability.DepthThree.RestrictionProbability
+import Computability.DepthThree.CylinderProbability
 
 namespace OAI
 

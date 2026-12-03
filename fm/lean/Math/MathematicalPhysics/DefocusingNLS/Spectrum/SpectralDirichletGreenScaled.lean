@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarReverseTransfer
-import mathematical_physics.defocusing_nls.spectrum.SpectralGreenScaledFrame
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarReverseTransfer
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGreenScaledFrame
 
 namespace OAI
 

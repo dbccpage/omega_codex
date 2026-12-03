@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.CorrugationRotatingFrame
-import geometry.nodal_sets.charts.MetricNormalizationBounds
+import Geometry.NodalSets.Charts.CorrugationRotatingFrame
+import Geometry.NodalSets.Charts.MetricNormalizationBounds
 
 namespace OAI
 

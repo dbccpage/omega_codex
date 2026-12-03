@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.ResidueQuotient
+import NumberTheory.GaussianMoat.ResidueQuotient
 
 namespace OAI
 

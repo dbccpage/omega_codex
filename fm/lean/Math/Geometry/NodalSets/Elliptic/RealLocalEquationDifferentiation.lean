@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealCutoffIntegralsLemmas
+import Geometry.NodalSets.Elliptic.RealCutoffIntegralsLemmas
 
 namespace OAI
 

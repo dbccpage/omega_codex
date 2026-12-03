@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ElementaryAmenable
+import GroupTheory.PolycyclicRecognition.Analysis.ElementaryAmenable
 import Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic
 import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 import Mathlib.CategoryTheory.Abelian.Projective.Ext

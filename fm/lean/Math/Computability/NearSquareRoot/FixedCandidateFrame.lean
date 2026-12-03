@@ -1,10 +1,10 @@
-import computability.near_square_root.PrecisionDigitGridTask
-import computability.near_square_root.PrecisionProductPass
-import computability.near_square_root.BoundedProduct
-import computability.near_square_root.BoundedProductRight
-import computability.near_square_root.CRTControlledElementaryRun
-import computability.near_square_root.UniformMultiplicationRelease
-import computability.near_square_root.ProductCanonical
+import Computability.NearSquareRoot.PrecisionDigitGridTask
+import Computability.NearSquareRoot.PrecisionProductPass
+import Computability.NearSquareRoot.BoundedProduct
+import Computability.NearSquareRoot.BoundedProductRight
+import Computability.NearSquareRoot.CRTControlledElementaryRun
+import Computability.NearSquareRoot.UniformMultiplicationRelease
+import Computability.NearSquareRoot.ProductCanonical
 
 /-! # Data packets and resource accounting for a fixed multiplication candidate -/
 

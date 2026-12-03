@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireSideSites
+import Hierarchy.TaggedWireSideSites
 
 namespace OAI
 /-! # Computing the literal sites and signed references of one- and two-hop packet turns -/

@@ -8,10 +8,10 @@ import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import Mathlib.Tactic.Ring
-import computability.unique_games.inverse.AffineWitnessLemmas
-import computability.unique_games.inverse.AffineWitnessNormalizationLemmas
-import computability.unique_games.inverse.MatrixChartIntervalsLemmas
-import computability.unique_games.inverse.MatrixChartLemmas
+import Computability.UniqueGames.Inverse.AffineWitnessLemmas
+import Computability.UniqueGames.Inverse.AffineWitnessNormalizationLemmas
+import Computability.UniqueGames.Inverse.MatrixChartIntervalsLemmas
+import Computability.UniqueGames.Inverse.MatrixChartLemmas
 
 namespace OAI
 

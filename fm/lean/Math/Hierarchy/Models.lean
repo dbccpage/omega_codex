@@ -1,5 +1,5 @@
-import computability.vpvnp.Classes
-import linear_algebra.spectral_books.FormalCircuit
+import Computability.VPVNP.Classes
+import LinearAlgebra.SpectralBooks.FormalCircuit
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 
 namespace OAI

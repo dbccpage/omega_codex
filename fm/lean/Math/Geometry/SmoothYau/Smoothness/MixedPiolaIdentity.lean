@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.differential_eq.MixedJacobianMatrix
+import Geometry.SmoothYau.DifferentialEq.MixedJacobianMatrix
 
 namespace OAI
 

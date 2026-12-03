@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMStages
-import hierarchy.ProtocolRAMAdmission
+import Hierarchy.ProtocolRAMStages
+import Hierarchy.ProtocolRAMAdmission
 
 namespace OAI
 /-! # Chronological admission of each replacement at the inventory it consumes -/

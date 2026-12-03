@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.InteriorDepth
-import analysis.pde.elliptic.boundary.RemainderOscillation
+import Analysis.PDE.Elliptic.Boundary.InteriorDepth
+import Analysis.PDE.Elliptic.Boundary.RemainderOscillation
 
 /-! Interior scaled Hölder control of the actual flattened Dirichlet
 remainder, with constants uniform down to the boundary. -/

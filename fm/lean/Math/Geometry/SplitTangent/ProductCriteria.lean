@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.split_tangent.EmbeddedHolomorphicAtlas
-import geometry.split_tangent.TensorVanishing
-import geometry.split_tangent.HolomorphicLocalDiffeomorph
-import geometry.split_tangent.Basic
+import Geometry.SplitTangent.EmbeddedHolomorphicAtlas
+import Geometry.SplitTangent.TensorVanishing
+import Geometry.SplitTangent.HolomorphicLocalDiffeomorph
+import Geometry.SplitTangent.Basic
 
 namespace OAI
 

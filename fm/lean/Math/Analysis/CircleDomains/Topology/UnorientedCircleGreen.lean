@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RegularJordanParametrization
-import analysis.circle_domains.topology.FiniteCircleStokes
+import Analysis.CircleDomains.Topology.RegularJordanParametrization
+import Analysis.CircleDomains.Topology.FiniteCircleStokes
 
 namespace OAI
 

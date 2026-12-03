@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.balanced.WittCechLevel
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechCupNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.WittCechLevel
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechCupNaturality
 
 /-! # Witt Cup Level -/
 

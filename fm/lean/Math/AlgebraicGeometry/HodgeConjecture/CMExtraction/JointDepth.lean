@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.ChosenProjectiveDepth
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.ReferenceDepth
-import algebraic_geometry.hodge_conjecture.cm_extraction.JointDepthTest
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.ChosenProjectiveDepth
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.ReferenceDepth
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.JointDepthTest
 
 /-! # Joint Depth -/
 

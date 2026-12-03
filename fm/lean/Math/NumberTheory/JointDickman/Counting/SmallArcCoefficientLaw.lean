@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.SmallArcModel
-import number_theory.joint_dickman.counting.CoefficientFourierContinuity
+import NumberTheory.JointDickman.Amplification.SmallArcModel
+import NumberTheory.JointDickman.Counting.CoefficientFourierContinuity
 
 namespace OAI
 

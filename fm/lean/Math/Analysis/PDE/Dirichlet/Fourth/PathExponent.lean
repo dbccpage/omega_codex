@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.fourth.PathBackground
-import analysis.normed.function.holder.DirichletFourthExponent
+import Analysis.PDE.Dirichlet.Fourth.PathBackground
+import Analysis.Normed.Function.Holder.DirichletFourthExponent
 
 noncomputable section
 open Set Module

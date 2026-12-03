@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.ActualSafeBoxMass
+import NumberTheory.Jacobsthal.Partitions.ActualSafeBoxMass
 
 namespace OAI
 

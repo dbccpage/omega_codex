@@ -1,6 +1,6 @@
-import computability.perfect_completeness.algebra.BucketMatrixResampling
-import computability.perfect_completeness.foundations.OriginalWholeCut
-import computability.perfect_completeness.foundations.WholeArrayInteriorExteriorLemmas
+import Computability.PerfectCompleteness.Algebra.BucketMatrixResampling
+import Computability.PerfectCompleteness.Foundations.OriginalWholeCut
+import Computability.PerfectCompleteness.Foundations.WholeArrayInteriorExteriorLemmas
 
 namespace OAI
 

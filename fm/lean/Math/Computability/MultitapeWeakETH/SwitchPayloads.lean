@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.PackedSwitches
+import Computability.MultitapeWeakETH.PackedSwitches
 
 /-! # Encoding independent stage registers in the actual lifted wire payloads -/
 

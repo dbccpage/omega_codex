@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationMapDriver
+import Computability.VPVNP.PairSimulationMapDriver
 
 /-!
 # Relocatable instruction text for the streamed row driver

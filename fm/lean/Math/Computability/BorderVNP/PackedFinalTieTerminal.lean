@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFinalTieSewn
-import computability.border_vnp.PackedFinalTieFrozen
+import Computability.BorderVNP.PackedFinalTieSewn
+import Computability.BorderVNP.PackedFinalTieFrozen
 
 /-! # Uniform final binding tape on the original terminal output pins
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.crossings.OccupationCutoffs
-import probability.ballisticity.crossings.PhysicalExit
-import probability.ballisticity.estimates.AllLayerOccupation
+import Probability.Ballisticity.Crossings.OccupationCutoffs
+import Probability.Ballisticity.Crossings.PhysicalExit
+import Probability.Ballisticity.Estimates.AllLayerOccupation
 
 namespace OAI
 

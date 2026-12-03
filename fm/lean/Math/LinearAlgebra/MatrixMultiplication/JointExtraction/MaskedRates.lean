@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.joint_extraction.MaskedAssignment
-import linear_algebra.matrix_multiplication.joint_extraction.OrdinarySelection
+import LinearAlgebra.MatrixMultiplication.JointExtraction.MaskedAssignment
+import LinearAlgebra.MatrixMultiplication.JointExtraction.OrdinarySelection
 
 namespace OAI
 

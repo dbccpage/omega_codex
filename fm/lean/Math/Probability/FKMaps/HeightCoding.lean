@@ -1,5 +1,5 @@
-import probability.fk_maps.LadderRecords
-import probability.fk_maps.Model
+import Probability.FKMaps.LadderRecords
+import Probability.FKMaps.Model
 
 namespace OAI
 

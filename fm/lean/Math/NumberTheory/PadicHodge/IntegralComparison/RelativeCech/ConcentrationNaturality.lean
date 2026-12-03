@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.relative_cech.Concentration
-import number_theory.padic_hodge.integral_comparison.cech.ConcentrationNaturality
-import number_theory.padic_hodge.integral_comparison.ConcentrationLocalRecovery
-import number_theory.padic_hodge.integral_comparison.intrinsic_ordered.CechTotalCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.Concentration
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ConcentrationNaturality
+import NumberTheory.PadicHodge.IntegralComparison.ConcentrationLocalRecovery
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicOrdered.CechTotalCoordinates
 
 /-! # Concentration Naturality -/
 

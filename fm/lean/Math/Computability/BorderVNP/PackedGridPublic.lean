@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedGridInitial
+import Computability.BorderVNP.PackedGridInitial
 
 /-! # A public width and topology independent of the batch network
 

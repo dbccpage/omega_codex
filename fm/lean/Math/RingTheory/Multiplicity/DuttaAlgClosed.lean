@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.CyclicDutta
-import ring_theory.multiplicity.PrimeFiltrationMultiplicity
+import RingTheory.Multiplicity.CyclicDutta
+import RingTheory.Multiplicity.PrimeFiltrationMultiplicity
 
 namespace OAI
 

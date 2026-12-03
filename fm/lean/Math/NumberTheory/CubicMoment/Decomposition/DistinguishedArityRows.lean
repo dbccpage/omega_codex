@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.BoundedDistinguishedCoefficient
-import number_theory.cubic_moment.estimates.CentralStoppingDecomposition
+import NumberTheory.CubicMoment.Estimates.BoundedDistinguishedCoefficient
+import NumberTheory.CubicMoment.Estimates.CentralStoppingDecomposition
 
 namespace OAI
 

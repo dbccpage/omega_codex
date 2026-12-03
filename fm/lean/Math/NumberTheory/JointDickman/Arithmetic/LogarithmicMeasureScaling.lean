@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.LogarithmicMeasureCalculus
+import NumberTheory.JointDickman.Arithmetic.LogarithmicMeasureCalculus
 import Mathlib.MeasureTheory.Group.Measure
 
 namespace OAI

@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.flows.FlowExistence
+import Geometry.IsometricImmersion.Flows.FlowExistence
 
 namespace OAI
 

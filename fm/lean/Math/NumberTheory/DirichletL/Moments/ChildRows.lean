@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FixedRay
-import number_theory.dirichlet_l.CenteredExceptionalProfile
+import NumberTheory.DirichletL.Moments.FixedRay
+import NumberTheory.DirichletL.CenteredExceptionalProfile
 
 namespace OAI
 

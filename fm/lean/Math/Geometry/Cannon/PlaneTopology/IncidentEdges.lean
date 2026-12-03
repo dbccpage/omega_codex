@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.Plane
-import geometry.cannon.plane_topology.Consecutive
+import Geometry.Cannon.PlaneTopology.Plane
+import Geometry.Cannon.PlaneTopology.Consecutive
 
 namespace OAI
 

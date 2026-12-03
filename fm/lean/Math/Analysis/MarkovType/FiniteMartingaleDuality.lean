@@ -1,7 +1,7 @@
-import analysis.markov_type.FiniteMartingalePairing
-import analysis.markov_type.FiniteDualNorming
-import analysis.markov_type.FiniteWeightedHolder
-import analysis.markov_type.FiniteL2
+import Analysis.MarkovType.FiniteMartingalePairing
+import Analysis.MarkovType.FiniteDualNorming
+import Analysis.MarkovType.FiniteWeightedHolder
+import Analysis.MarkovType.FiniteL2
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity

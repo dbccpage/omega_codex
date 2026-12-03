@@ -1,6 +1,6 @@
-import three_flat.diagonal.RefreshTies
-import three_flat.diagonal.CompressorRefreshGraph
-import three_flat.diagonal.SlotEnergy
+import ThreeFlat.Diagonal.RefreshTies
+import ThreeFlat.Diagonal.CompressorRefreshGraph
+import ThreeFlat.Diagonal.SlotEnergy
 
 namespace OAI
 /-! # Incidences and segment order of the refresh bundles -/

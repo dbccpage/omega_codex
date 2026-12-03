@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCech
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCech
 
 /-! # Ordered Cech Square -/
 

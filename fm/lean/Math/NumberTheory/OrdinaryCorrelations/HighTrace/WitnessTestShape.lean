@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.Symbolic
-import number_theory.ordinary_correlations.high_trace.WitnessConfiguration
-import number_theory.ordinary_correlations.high_trace.SpecSegment
-import number_theory.ordinary_correlations.high_trace.RelabelAppend
+import NumberTheory.OrdinaryCorrelations.HighTrace.Symbolic
+import NumberTheory.OrdinaryCorrelations.HighTrace.WitnessConfiguration
+import NumberTheory.OrdinaryCorrelations.HighTrace.SpecSegment
+import NumberTheory.OrdinaryCorrelations.HighTrace.RelabelAppend
 
 namespace OAI
 

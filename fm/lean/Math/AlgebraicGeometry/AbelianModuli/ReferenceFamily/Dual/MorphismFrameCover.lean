@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.MorphismOpenReductionSquare
-import algebraic_geometry.abelian_moduli.reference_family.normalized.FramePullbackCube
-import algebraic_geometry.abelian_moduli.reference_family.dual.NormalizedFrameCover
-import algebraic_geometry.abelian_moduli.reference_family.ReducedOpenFrameConverse
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.MorphismOpenReductionSquare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Normalized.FramePullbackCube
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.NormalizedFrameCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReducedOpenFrameConverse
 
 /-! # Morphism Frame Cover -/
 

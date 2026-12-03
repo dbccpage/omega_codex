@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedGridPublic
+import Computability.BorderVNP.PackedGridPublic
 
 /-! # The paper's padded block width for the live external slots
 

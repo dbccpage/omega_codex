@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCatalystStripLedger
-import hierarchy.ProtocolRAMColumnReaderBounds
-import hierarchy.ProtocolRAMCatalogueRowBounds
+import Hierarchy.ProtocolRAMCatalystStripLedger
+import Hierarchy.ProtocolRAMColumnReaderBounds
+import Hierarchy.ProtocolRAMCatalogueRowBounds
 
 namespace OAI
 /-! # Uniform native expression cost of reading a dated reserve owner -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.canonical_poincare.Homomorphism
-import algebraic_geometry.picard.poincare_bundle.canonical_poincare.PoincarePullback
-import algebraic_geometry.picard.poincare_bundle.PullbackInjective
+import AlgebraicGeometry.Picard.PoincareBundle.CanonicalPoincare.Homomorphism
+import AlgebraicGeometry.Picard.PoincareBundle.CanonicalPoincare.PoincarePullback
+import AlgebraicGeometry.Picard.PoincareBundle.PullbackInjective
 
 /-! # Uniqueness -/
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleInterpreterSlotBackground
+import Computability.NearSquareRoot.ScheduleInterpreterSlotBackground
 
 /-! # Installing an initial scheduler frame from a fenced-tape computation
 

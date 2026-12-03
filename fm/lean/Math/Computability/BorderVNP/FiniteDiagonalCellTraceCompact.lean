@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteDiagonalCellTraceNative
-import computability.border_vnp.FiniteProcessorWeightPrivate
-import computability.border_vnp.RoutingISACompactDirectory
+import Computability.BorderVNP.FiniteDiagonalCellTraceNative
+import Computability.BorderVNP.FiniteProcessorWeightPrivate
+import Computability.BorderVNP.RoutingISACompactDirectory
 
 /-! # Private choice tapes of the compact sparse cell evaluator
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.CommonCenterConcreteMoments
+import NumberTheory.Ostmann.Quadratic.CommonCenterConcreteMoments
 
 namespace OAI
 

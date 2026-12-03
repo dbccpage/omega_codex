@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageLedger
-import computability.near_square_root.InterchangeROMStageVolumeNative
+import Computability.NearSquareRoot.InterchangeROMStageLedger
+import Computability.NearSquareRoot.InterchangeROMStageVolumeNative
 
 /-! # The exact open-recursion contract of the generated rectangle stage -/
 

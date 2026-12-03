@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedOrdinaryLayout
-import hierarchy.DescentReadyGeometryPhase
-import hierarchy.DescentStageResidentGeometry
+import Hierarchy.DescentPackedOrdinaryLayout
+import Hierarchy.DescentReadyGeometryPhase
+import Hierarchy.DescentStageResidentGeometry
 
 namespace OAI
 /-! # The same measured matcher output produces the geometrical donor registers -/

@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionPinsInput
+import Computability.BorderVNP.TransmissionPinsInput
 
 /-! # Physical exterior reads from the initialized processor tapes -/
 

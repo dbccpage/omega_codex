@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.CenteredCopyDifference
-import probability.free_ising.gaussian.BernoulliSpectral
+import Probability.FreeIsing.Conditioning.CenteredCopyDifference
+import Probability.FreeIsing.Gaussian.BernoulliSpectral
 
 namespace OAI
 

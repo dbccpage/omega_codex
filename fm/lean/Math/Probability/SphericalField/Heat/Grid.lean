@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.heat.Backward
+import Probability.SphericalField.Heat.Backward
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.TorsionPointAction
-import algebraic_geometry.quotients.finite_descent.SchemeSmooth
+import AlgebraicGeometry.FormalGeometry.Completion.TorsionPointAction
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeSmooth
 
 /-! # Torsion Point Detection -/
 

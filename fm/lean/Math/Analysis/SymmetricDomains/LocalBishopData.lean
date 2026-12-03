@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.BishopBoundarySolutionConstants
-import analysis.symmetric_domains.BishopDiscRadialExpansion
+import Analysis.SymmetricDomains.BishopBoundarySolutionConstants
+import Analysis.SymmetricDomains.BishopDiscRadialExpansion
 
 namespace OAI
 

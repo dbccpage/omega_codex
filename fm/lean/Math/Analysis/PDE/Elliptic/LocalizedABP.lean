@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.NegativeABP
+import Analysis.PDE.Elliptic.NegativeABP
 
 open Set _root_.MeasureTheory _root_.MeasureTheory.Measure
 noncomputable section

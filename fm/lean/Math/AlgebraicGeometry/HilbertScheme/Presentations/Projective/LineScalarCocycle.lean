@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.LineCommonExponent
-import algebraic_geometry.hilbert_scheme.presentations.RationalCoordinateMonomials
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.LineCommonExponent
+import AlgebraicGeometry.HilbertScheme.Presentations.RationalCoordinateMonomials
 
 /-! # Line Scalar Cocycle -/
 

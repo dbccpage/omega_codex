@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.TilingBasic
+import Geometry.PeriodicTiling.TilingBasic
 import Mathlib.Data.Int.GCD
 import Mathlib.Data.ZMod.QuotientGroup
 import Mathlib.Data.Set.Finite.Basic

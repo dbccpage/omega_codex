@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.RejectionSamplerCoupling
-import combinatorics.low_space_subset_sum.storage.PermutationSampling
+import Combinatorics.LowSpaceSubsetSum.Counting.RejectionSamplerCoupling
+import Combinatorics.LowSpaceSubsetSum.Storage.PermutationSampling
 import Mathlib.GroupTheory.Perm.Fin
 
 namespace OAI

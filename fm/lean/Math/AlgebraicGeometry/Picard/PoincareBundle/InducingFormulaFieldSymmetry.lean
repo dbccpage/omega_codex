@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.InducingFormulaSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.InducingFormulaSymmetry
 
 /-! # Inducing Formula Field Symmetry -/
 

@@ -1,5 +1,5 @@
-import probability.sle.stochastic.BrownianGerm
-import probability.sle.mass.CanonicalMassConstruction
+import Probability.SLE.Stochastic.BrownianGerm
+import Probability.SLE.Mass.CanonicalMassConstruction
 
 namespace OAI
 

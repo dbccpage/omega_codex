@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.PilotPersistence
+import Combinatorics.UniformKServer.PilotPersistence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkSelectedPlan
-import computability.vpvnp.CompressorSourceWalk
+import Computability.VPVNP.CompressorShrinkSelectedPlan
+import Computability.VPVNP.CompressorSourceWalk
 
 /-! # The ten selected-score visits as a chronological native walk
 

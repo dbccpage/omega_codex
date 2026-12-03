@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.ManifoldCubeIntegration
+import AlgebraicTopology.DeRham.Comparison.ManifoldCubeIntegration
 import Mathlib.Topology.Order.DenselyOrdered
 
 /-! # Cube Pullback Locality -/

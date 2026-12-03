@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.ProjectionGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_projective.CoordinatesOver
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.ProjectionGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineProjective.CoordinatesOver
 
 /-! # Product Comparison -/
 

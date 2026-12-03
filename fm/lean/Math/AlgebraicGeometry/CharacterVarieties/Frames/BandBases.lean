@@ -1,6 +1,6 @@
-import algebraic_geometry.character_varieties.frames.AtomicFlags
-import algebraic_geometry.character_varieties.cutting.Grafting
-import algebraic_geometry.character_varieties.foundation.VertexGauge
+import AlgebraicGeometry.CharacterVarieties.Frames.AtomicFlags
+import AlgebraicGeometry.CharacterVarieties.Cutting.Grafting
+import AlgebraicGeometry.CharacterVarieties.Foundation.VertexGauge
 
 namespace OAI
 

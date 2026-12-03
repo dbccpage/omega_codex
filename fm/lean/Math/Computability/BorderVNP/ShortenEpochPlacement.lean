@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenEpochDirections
-import computability.border_vnp.ShortenEpochProduct
-import computability.border_vnp.CrossingNetwork
+import Computability.BorderVNP.ShortenEpochDirections
+import Computability.BorderVNP.ShortenEpochProduct
+import Computability.BorderVNP.CrossingNetwork
 
 /-!
 # Placing a profiled crossing at the representative center

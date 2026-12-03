@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.FinitePointAvoidance
-import analysis.circle_domains.sobolev.FiniteHitSquareEnergy
+import Analysis.CircleDomains.Selection.FinitePointAvoidance
+import Analysis.CircleDomains.Sobolev.FiniteHitSquareEnergy
 
 namespace OAI
 

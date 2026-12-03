@@ -1,4 +1,4 @@
-import algebra.finitistic.dimension.PDMinimalData
+import Algebra.Finitistic.Dimension.PDMinimalData
 import Mathlib.CategoryTheory.Abelian.Projective.Resolution
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 

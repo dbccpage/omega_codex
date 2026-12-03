@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.Model
+import Combinatorics.MatchingEntropy.Model
 
 namespace OAI
 

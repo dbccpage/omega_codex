@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Offsets
+import Computability.WeisfeilerLeman.Offsets
 
 namespace OAI
 

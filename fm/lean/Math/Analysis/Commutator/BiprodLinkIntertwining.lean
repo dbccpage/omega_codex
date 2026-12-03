@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.BicommutantRange
-import analysis.commutator.BiprodLinkColumn
+import Analysis.Commutator.BicommutantRange
+import Analysis.Commutator.BiprodLinkColumn
 
 namespace OAI
 

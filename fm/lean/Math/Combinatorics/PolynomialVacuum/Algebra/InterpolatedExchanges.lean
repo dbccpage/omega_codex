@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.FirstExchanges
-import combinatorics.polynomial_vacuum.algebra.NaturalCandidateEndpoints
+import Combinatorics.PolynomialVacuum.Algebra.FirstExchanges
+import Combinatorics.PolynomialVacuum.Algebra.NaturalCandidateEndpoints
 
 namespace OAI
 

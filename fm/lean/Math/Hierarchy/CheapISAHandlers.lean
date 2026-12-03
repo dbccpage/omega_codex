@@ -1,4 +1,4 @@
-import hierarchy.CheapISAMachine
+import Hierarchy.CheapISAMachine
 
 namespace OAI
 /-! # Native execution of all ten continuing instruction handlers -/

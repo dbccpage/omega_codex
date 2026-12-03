@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.ProjectiveAmbientModels
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AmbientClosedModels
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ModelAmbientFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubalgebraRecoverySpec
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.ProjectiveClosedModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.ProjectiveAmbientModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AmbientClosedModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ModelAmbientFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubalgebraRecoverySpec
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.ProjectiveClosedModel
 
 /-! # Ambient Projective Models -/
 

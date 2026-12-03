@@ -1,4 +1,4 @@
-import group_theory.thompson.UnitBall
+import GroupTheory.Thompson.UnitBall
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic

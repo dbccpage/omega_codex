@@ -1,4 +1,4 @@
-import geometry.hirsch.Screening
+import Geometry.Hirsch.Screening
 
 noncomputable section
 

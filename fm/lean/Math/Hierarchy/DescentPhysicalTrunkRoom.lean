@@ -1,4 +1,4 @@
-import hierarchy.DescentResetTrunkOperand
+import Hierarchy.DescentResetTrunkOperand
 
 namespace OAI
 /-! # Address bounds for the actual trunk query on arbitrary tapes -/

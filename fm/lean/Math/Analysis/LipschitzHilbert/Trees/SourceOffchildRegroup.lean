@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.SourcePacketRegroup
+import Analysis.LipschitzHilbert.Packets.SourcePacketRegroup
 
 namespace OAI
 

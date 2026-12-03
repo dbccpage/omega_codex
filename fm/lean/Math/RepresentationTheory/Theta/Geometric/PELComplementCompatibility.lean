@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.PELComplementDual
+import RepresentationTheory.Theta.Geometric.PELComplementDual
 
 /-! # PEL Complement Compatibility -/
 

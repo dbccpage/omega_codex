@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.CompactLocalPathConnectivity
-import analysis.circle_domains.topology.LooplessSeparatingCoordinate
-import analysis.circle_domains.topology.RealCoordinateSimplePath
-import analysis.circle_domains.probability.ArcNullImage
+import Analysis.CircleDomains.Topology.CompactLocalPathConnectivity
+import Analysis.CircleDomains.Topology.LooplessSeparatingCoordinate
+import Analysis.CircleDomains.Topology.RealCoordinateSimplePath
+import Analysis.CircleDomains.Probability.ArcNullImage
 
 namespace OAI
 

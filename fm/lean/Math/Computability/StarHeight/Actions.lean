@@ -1,4 +1,4 @@
-import computability.star_height.Episodes
+import Computability.StarHeight.Episodes
 
 namespace OAI
 

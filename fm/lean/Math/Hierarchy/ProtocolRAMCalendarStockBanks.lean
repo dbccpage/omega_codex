@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarPrevious
+import Hierarchy.ProtocolRAMCalendarPrevious
 
 namespace OAI
 /-! # Active and saved bank addresses on the original calendar -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.rational.HolomorphicPeriod
+import AlgebraicGeometry.DivisorClass.Chern.Rational.HolomorphicPeriod
 import Mathlib.Data.Rat.Floor
 
 /-! # Integral Scaling -/

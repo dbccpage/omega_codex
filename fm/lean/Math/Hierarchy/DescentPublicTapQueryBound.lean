@@ -1,5 +1,5 @@
-import hierarchy.DescentFallbackQueryBounds
-import hierarchy.DescentPhysicalOperandLaws
+import Hierarchy.DescentFallbackQueryBounds
+import Hierarchy.DescentPhysicalOperandLaws
 
 namespace OAI
 /-! # Original public tap and fallback stem tickets lie inside the native lookup -/

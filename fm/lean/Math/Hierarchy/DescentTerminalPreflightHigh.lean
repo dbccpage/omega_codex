@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPreflightChronology
-import hierarchy.DescentTerminalRowArenaHigh
-import hierarchy.DescentTerminalWeightShelf
+import Hierarchy.DescentTerminalPreflightChronology
+import Hierarchy.DescentTerminalRowArenaHigh
+import Hierarchy.DescentTerminalWeightShelf
 
 namespace OAI
 /-! # Upper memory frames for the six book lookups and the native header preflight -/

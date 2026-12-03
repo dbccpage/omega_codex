@@ -1,4 +1,4 @@
-import probability.sle.geometry.GuideLimitIdentification
+import Probability.SLE.Geometry.GuideLimitIdentification
 import Mathlib.Topology.ContinuousMap.Bounded.ArzelaAscoli
 
 namespace OAI

@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.BoundedElimination
-import linear_algebra.finite_fourier.ProtectedCyclotomicRoots
-import linear_algebra.finite_fourier.SemilocalPivot
+import LinearAlgebra.FiniteFourier.BoundedElimination
+import LinearAlgebra.FiniteFourier.ProtectedCyclotomicRoots
+import LinearAlgebra.FiniteFourier.SemilocalPivot
 
 /-! # Bounded factorization by invertible-coefficient shears
 

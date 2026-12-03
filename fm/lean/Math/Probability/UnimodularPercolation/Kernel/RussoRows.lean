@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.kernel.ContactTrace
+import Probability.UnimodularPercolation.Kernel.ContactTrace
 
 namespace OAI
 

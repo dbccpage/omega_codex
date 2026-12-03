@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingBadHarmonicScale
+import NumberTheory.Ostmann.Arithmetic.MovingBadHarmonicScale
 
 namespace OAI
 

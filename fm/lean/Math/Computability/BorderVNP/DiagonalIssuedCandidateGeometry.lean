@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCandidateReportedMarkers
-import computability.border_vnp.DiagonalReachedOpenFields
-import computability.border_vnp.DiagonalCandidateStartupWords
+import Computability.BorderVNP.DiagonalCandidateReportedMarkers
+import Computability.BorderVNP.DiagonalReachedOpenFields
+import Computability.BorderVNP.DiagonalCandidateStartupWords
 
 /-! # The reached control words and typed geometry on an issued report -/
 

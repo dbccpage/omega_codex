@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRefreshPassSegments
-import computability.vpvnp.CompressorRefreshEmit
-import computability.vpvnp.CompressorPrefixWorkerFit
+import Computability.VPVNP.CompressorRefreshPassSegments
+import Computability.VPVNP.CompressorRefreshEmit
+import Computability.VPVNP.CompressorPrefixWorkerFit
 
 /-! # Executing every native packet of the refresh pass -/
 

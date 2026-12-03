@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTraversalControllerReference
-import computability.vpvnp.PairTraversalControllerPersistence
+import Computability.VPVNP.PairTraversalControllerReference
+import Computability.VPVNP.PairTraversalControllerPersistence
 
 /-!
 # Memory preserved by every prefix of the native traversal passes

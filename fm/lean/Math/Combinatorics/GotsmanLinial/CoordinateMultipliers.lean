@@ -1,5 +1,5 @@
-import combinatorics.gotsman_linial.Statement
-import combinatorics.gotsman_linial.HilbertSchmidt
+import Combinatorics.GotsmanLinial.Statement
+import Combinatorics.GotsmanLinial.HilbertSchmidt
 import Mathlib.Analysis.CStarAlgebra.Matrix
 import Mathlib.LinearAlgebra.Matrix.Hermitian
 

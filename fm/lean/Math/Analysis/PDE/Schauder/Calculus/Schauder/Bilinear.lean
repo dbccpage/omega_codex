@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Sharp
+import Analysis.PDE.Schauder.Calculus.Schauder.Sharp
 
 /-! Coordinate estimates imply a genuine operator-norm Schauder estimate. -/
 

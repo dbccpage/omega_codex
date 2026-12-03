@@ -1,4 +1,4 @@
-import hierarchy.Catalyst
+import Hierarchy.Catalyst
 
 namespace OAI
 /-! # Changing the length unit for an arbitrary spectral price -/

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundIndexedMixedOperationLifts
-import set_theory.partition_principle.transfinite.GroundMainPrefixLimitBottom
+import SetTheory.PartitionPrinciple.Geometry.GroundIndexedMixedOperationLifts
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixLimitBottom
 
 namespace OAI
 

@@ -5,7 +5,7 @@ import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import number_theory.siegel_zeros.entire_functions.IndexedProduct
+import NumberTheory.SiegelZeros.EntireFunctions.IndexedProduct
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.VertexBall
-import probability.critical_percolation.graph_geometry.OpenGraphIso
-import probability.critical_percolation.criticality.FiniteEnergy
-import probability.critical_percolation.clusters.InfiniteUniquenessGeometry
-import probability.critical_percolation.modular.HeavyClusterNumber
+import Probability.CriticalPercolation.GraphGeometry.VertexBall
+import Probability.CriticalPercolation.GraphGeometry.OpenGraphIso
+import Probability.CriticalPercolation.Criticality.FiniteEnergy
+import Probability.CriticalPercolation.Clusters.InfiniteUniquenessGeometry
+import Probability.CriticalPercolation.Modular.HeavyClusterNumber
 
 namespace OAI
 

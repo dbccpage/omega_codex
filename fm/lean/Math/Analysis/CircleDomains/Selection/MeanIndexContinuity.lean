@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.MeanArcIndex
+import Analysis.CircleDomains.Topology.MeanArcIndex
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

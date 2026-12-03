@@ -1,7 +1,7 @@
-import analysis.pureness.tensor.SpatialTensorQuotient
-import analysis.pureness.quasitrace.QuasitraceQuotientOrder
-import analysis.pureness.quasitrace.QuasitraceQuotientRealImag
-import analysis.pureness.group_algebra.FreeGroupMatrixApproximation
+import Analysis.Pureness.Tensor.SpatialTensorQuotient
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientOrder
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientRealImag
+import Analysis.Pureness.GroupAlgebra.FreeGroupMatrixApproximation
 
 namespace OAI
 noncomputable section

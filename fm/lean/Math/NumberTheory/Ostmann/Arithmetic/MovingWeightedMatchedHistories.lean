@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingWeightedMatchedCorrelation
+import NumberTheory.Ostmann.Arithmetic.MovingWeightedMatchedCorrelation
 
 namespace OAI
 

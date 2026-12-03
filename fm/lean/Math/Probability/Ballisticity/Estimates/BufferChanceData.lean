@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.coupling.CountableFreshBuffer
-import probability.ballisticity.estimates.BufferTree
-import probability.ballisticity.coupling.FreshBufferAE
+import Probability.Ballisticity.Coupling.CountableFreshBuffer
+import Probability.Ballisticity.Estimates.BufferTree
+import Probability.Ballisticity.Coupling.FreshBufferAE
 
 namespace OAI
 

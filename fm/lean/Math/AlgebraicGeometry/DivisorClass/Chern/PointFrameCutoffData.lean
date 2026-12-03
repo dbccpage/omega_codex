@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.FormPartition
-import algebraic_geometry.divisor_class.chern.ConnectionChartDerivative
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.FormPartition
+import AlgebraicGeometry.DivisorClass.Chern.ConnectionChartDerivative
 
 /-! # Point Frame Cutoff Data -/
 

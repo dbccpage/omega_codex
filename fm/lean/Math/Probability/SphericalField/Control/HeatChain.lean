@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.control.Backward
+import Probability.SphericalField.Control.Backward
 
 namespace OAI
 

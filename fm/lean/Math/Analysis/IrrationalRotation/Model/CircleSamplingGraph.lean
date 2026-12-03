@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.CircleParameters
+import Analysis.IrrationalRotation.Model.CircleParameters
 import Mathlib.MeasureTheory.Measure.WithDensity
 
 namespace OAI

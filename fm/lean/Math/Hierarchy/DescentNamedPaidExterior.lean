@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedPublishedExterior
-import hierarchy.DescentTerminalPaidSourceRows
-import hierarchy.DescentTerminalPlacedChipInit
+import Hierarchy.DescentNamedPublishedExterior
+import Hierarchy.DescentTerminalPaidSourceRows
+import Hierarchy.DescentTerminalPlacedChipInit
 
 namespace OAI
 /-! # Both original input streams in the same mounted terminal memory -/

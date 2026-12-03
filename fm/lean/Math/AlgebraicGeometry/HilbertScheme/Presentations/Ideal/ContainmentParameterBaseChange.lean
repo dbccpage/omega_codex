@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.ideal.ContainmentParameterFunctor
+import AlgebraicGeometry.HilbertScheme.Presentations.Ideal.ContainmentParameterFunctor
 
 /-! # Containment Parameter Base Change -/
 

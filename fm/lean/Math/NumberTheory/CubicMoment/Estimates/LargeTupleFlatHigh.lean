@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.FlatTripleGeometry
-import number_theory.cubic_moment.estimates.LargeTupleTripleKernel
+import NumberTheory.CubicMoment.Estimates.FlatTripleGeometry
+import NumberTheory.CubicMoment.Estimates.LargeTupleTripleKernel
 
 namespace OAI
 

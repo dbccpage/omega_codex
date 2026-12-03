@@ -1,9 +1,9 @@
-import analysis.nuclearity.ProductStateFunctional
-import analysis.pure_infiniteness.FiniteTensorApproximation
-import analysis.nuclearity.TensorExcisionEstimate
-import analysis.nuclearity.TensorIdealExcisionCut
-import analysis.pure_infiniteness.StateCutMass
-import analysis.pure_infiniteness.FinitePureStateExcision
+import Analysis.Nuclearity.ProductStateFunctional
+import Analysis.PureInfiniteness.FiniteTensorApproximation
+import Analysis.Nuclearity.TensorExcisionEstimate
+import Analysis.Nuclearity.TensorIdealExcisionCut
+import Analysis.PureInfiniteness.StateCutMass
+import Analysis.PureInfiniteness.FinitePureStateExcision
 
 namespace OAI
 

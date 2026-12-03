@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.volume.Measurable
-import analysis.biholder_transport.coordinates.ChartLipschitz
-import analysis.biholder_transport.coordinates.Inner
-import analysis.biholder_transport.convexity.CoordinateSemiconvex
+import Analysis.BiholderTransport.Volume.Measurable
+import Analysis.BiholderTransport.Coordinates.ChartLipschitz
+import Analysis.BiholderTransport.Coordinates.Inner
+import Analysis.BiholderTransport.Convexity.CoordinateSemiconvex
 
 namespace OAI
 

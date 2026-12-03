@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.EmbeddingKernelIso
-import algebraic_geometry.hilbert_scheme.presentations.affine.IntrinsicHomogeneousCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.ProjectiveFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.EmbeddingKernelIso
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.IntrinsicHomogeneousCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.ProjectiveFamilies
 
 /-! # Affine Family Transport -/
 

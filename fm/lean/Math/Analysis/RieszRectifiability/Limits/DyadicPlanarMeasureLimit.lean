@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CompactLimitOrigin
-import analysis.riesz_rectifiability.limits.OriginalADLimit
-import analysis.riesz_rectifiability.kernel.DyadicMomentAllRadii
-import analysis.riesz_rectifiability.limits.MovingTubeSupportLimit
-import analysis.riesz_rectifiability.foundations.BoundedPlanarDensity
+import Analysis.RieszRectifiability.Limits.CompactLimitOrigin
+import Analysis.RieszRectifiability.Limits.OriginalADLimit
+import Analysis.RieszRectifiability.Kernel.DyadicMomentAllRadii
+import Analysis.RieszRectifiability.Limits.MovingTubeSupportLimit
+import Analysis.RieszRectifiability.Foundations.BoundedPlanarDensity
 
 namespace OAI
 

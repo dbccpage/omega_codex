@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.blowup.BlowupForbiddenSection
-import algebraic_geometry.seshadri.local_algebra.TwistedIdealPower
+import AlgebraicGeometry.Seshadri.Blowup.BlowupForbiddenSection
+import AlgebraicGeometry.Seshadri.LocalAlgebra.TwistedIdealPower
 
 namespace OAI
 

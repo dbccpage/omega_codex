@@ -1,6 +1,6 @@
-import analysis.circle_domains.uniformization.ScalarModelCoefficients
-import analysis.circle_domains.topology.QuotientCollarJordan
-import analysis.circle_domains.sobolev.TargetArea
+import Analysis.CircleDomains.Uniformization.ScalarModelCoefficients
+import Analysis.CircleDomains.Topology.QuotientCollarJordan
+import Analysis.CircleDomains.Sobolev.TargetArea
 
 namespace OAI
 

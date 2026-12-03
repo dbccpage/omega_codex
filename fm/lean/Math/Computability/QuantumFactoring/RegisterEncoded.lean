@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.RegisterBasis
-import computability.quantum_factoring.EncodedStates
+import Computability.QuantumFactoring.RegisterBasis
+import Computability.QuantumFactoring.EncodedStates
 
 namespace OAI
 

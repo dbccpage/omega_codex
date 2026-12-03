@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceWeightedTreeEnergy
-import analysis.lipschitz_hilbert.packets.SourceFrozenCoefficientEnergy
-import analysis.lipschitz_hilbert.packets.SourceLabeledPacketRestriction
+import Analysis.LipschitzHilbert.Trees.SourceWeightedTreeEnergy
+import Analysis.LipschitzHilbert.Packets.SourceFrozenCoefficientEnergy
+import Analysis.LipschitzHilbert.Packets.SourceLabeledPacketRestriction
 
 namespace OAI
 

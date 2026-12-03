@@ -1,4 +1,4 @@
-import analysis.markov_type.OrderedNorm
+import Analysis.MarkovType.OrderedNorm
 
 namespace OAI
 

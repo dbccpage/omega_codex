@@ -1,4 +1,4 @@
-import hierarchy.TickResourceBounds
+import Hierarchy.TickResourceBounds
 
 namespace OAI
 /-! # Paying for the actual header, paired endpoint pins and remaining advice -/

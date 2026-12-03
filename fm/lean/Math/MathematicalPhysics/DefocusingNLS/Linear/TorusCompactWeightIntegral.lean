@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzNormSquare
-import mathematical_physics.defocusing_nls.linear.SchwartzPeriodizationWeighted
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzNormSquare
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzPeriodizationWeighted
 
 namespace OAI
 

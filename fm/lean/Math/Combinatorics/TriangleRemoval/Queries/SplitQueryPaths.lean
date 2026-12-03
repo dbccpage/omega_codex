@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.DivergentArms
-import combinatorics.triangle_removal.queries.CallPath
+import Combinatorics.TriangleRemoval.Process.DivergentArms
+import Combinatorics.TriangleRemoval.Queries.CallPath
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.GeometricRestriction
-import linear_algebra.spectral_books.IncrementRestriction
+import LinearAlgebra.SpectralBooks.GeometricRestriction
+import LinearAlgebra.SpectralBooks.IncrementRestriction
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # The common-label comparison over arbitrary ground fields

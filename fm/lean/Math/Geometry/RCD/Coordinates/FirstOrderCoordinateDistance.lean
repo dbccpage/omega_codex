@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.NearbyGramColumn
-import geometry.rcd.harmonic.NearColumnDistance
-import geometry.rcd.coordinates.SplittingCoordinateLipschitz
+import Geometry.RCD.Harmonic.NearbyGramColumn
+import Geometry.RCD.Harmonic.NearColumnDistance
+import Geometry.RCD.Coordinates.SplittingCoordinateLipschitz
 
 namespace OAI
 

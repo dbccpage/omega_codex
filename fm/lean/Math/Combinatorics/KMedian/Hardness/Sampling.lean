@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.hardness.Lists
-import combinatorics.k_median.hardness.SamplingCounts
+import Combinatorics.KMedian.Hardness.Lists
+import Combinatorics.KMedian.Hardness.SamplingCounts
 
 namespace OAI
 

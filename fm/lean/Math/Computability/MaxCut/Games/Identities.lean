@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.RankAdditivity
-import computability.max_cut.games.Restriction
+import Computability.MaxCut.Games.RankAdditivity
+import Computability.MaxCut.Games.Restriction
 
 namespace OAI
 

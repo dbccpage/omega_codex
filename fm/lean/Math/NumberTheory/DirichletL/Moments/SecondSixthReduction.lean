@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondMovingSupport
-import number_theory.dirichlet_l.moments.FixedRowMask
+import NumberTheory.DirichletL.Moments.SecondMovingSupport
+import NumberTheory.DirichletL.Moments.FixedRowMask
 
 namespace OAI
 

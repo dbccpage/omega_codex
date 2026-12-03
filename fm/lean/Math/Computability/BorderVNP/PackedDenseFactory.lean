@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSiteEpochs
-import computability.border_vnp.ShortenDenseSiteEpoch
+import Computability.BorderVNP.PackedSiteEpochs
+import Computability.BorderVNP.ShortenDenseSiteEpoch
 
 /-! # Public packing factory for the actual sorted cable directories -/
 

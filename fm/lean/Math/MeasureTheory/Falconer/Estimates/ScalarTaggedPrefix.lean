@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.ScalarPrefixPruning
-import measure_theory.falconer.measures.ScalarTaggedPruning
+import MeasureTheory.Falconer.Measures.ScalarPrefixPruning
+import MeasureTheory.Falconer.Measures.ScalarTaggedPruning
 
 namespace OAI
 

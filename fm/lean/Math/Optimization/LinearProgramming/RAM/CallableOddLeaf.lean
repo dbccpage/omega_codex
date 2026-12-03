@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableOddBlock
-import optimization.linear_programming.ram.CallableBase
+import Optimization.LinearProgramming.RAM.CallableOddBlock
+import Optimization.LinearProgramming.RAM.CallableBase
 
 namespace OAI
 namespace Optimization

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.TwistCoordinateForms
-import algebraic_geometry.crystalline.cohomology.big_crystalline.AffineFrobeniusCoordinateForms
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.TwistCoordinateForms
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.AffineFrobeniusCoordinateForms
 
 /-! # Frobenius Frame Coordinates -/
 

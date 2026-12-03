@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightBins
-import number_theory.ostmann.arithmetic.HistorySmoothWeightLeaf
-import number_theory.ostmann.construction.InitialCoordinatesTemplateIndex
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightBins
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightLeaf
+import NumberTheory.Ostmann.Construction.InitialCoordinatesTemplateIndex
 
 namespace OAI
 

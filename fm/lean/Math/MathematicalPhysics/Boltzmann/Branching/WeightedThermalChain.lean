@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.ControlledParameterPath
-import mathematical_physics.boltzmann.branching.SupportedTensorConvergence
-import mathematical_physics.boltzmann.jets.ThermalParameterChain
+import MathematicalPhysics.Boltzmann.Branching.ControlledParameterPath
+import MathematicalPhysics.Boltzmann.Branching.SupportedTensorConvergence
+import MathematicalPhysics.Boltzmann.Jets.ThermalParameterChain
 
 namespace OAI
 

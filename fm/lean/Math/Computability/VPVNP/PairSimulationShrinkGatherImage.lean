@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationShrinkMapImage
-import computability.vpvnp.PairSimulationShrinkGatherBank
-import computability.vpvnp.PairSimulationShrinkLayoutBranch
+import Computability.VPVNP.PairSimulationShrinkMapImage
+import Computability.VPVNP.PairSimulationShrinkGatherBank
+import Computability.VPVNP.PairSimulationShrinkLayoutBranch
 
 /-!
 # The shrinking map image with both physical layout gathers

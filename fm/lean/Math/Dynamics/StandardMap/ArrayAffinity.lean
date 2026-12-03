@@ -1,4 +1,4 @@
-import dynamics.standard_map.ArrayGrid
+import Dynamics.StandardMap.ArrayGrid
 
 namespace OAI
 

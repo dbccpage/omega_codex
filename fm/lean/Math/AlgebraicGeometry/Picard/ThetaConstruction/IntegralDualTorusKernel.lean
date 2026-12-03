@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.MarkedDiscriminant
-import algebraic_geometry.picard.theta_construction.IntegralDualModel
+import AlgebraicGeometry.Picard.ThetaConstruction.MarkedDiscriminant
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualModel
 
 /-! # Integral Dual Torus Kernel -/
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashQueryEntry
-import algorithms.subexponential_sat.sqrt_log.OuterQueryCountCore
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedSpec
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcreteSpecTarget
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashQueryEntry
+import Algorithms.SubexponentialSAT.SqrtLog.OuterQueryCountCore
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedSpec
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcreteSpecTarget
 
 /-! The actual query's ternary count is the selector's exact natural score.
 Literal source occurrences and the entire ambient assignment type are retained. -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankPacketCharges
-import computability.border_vnp.CellPacketInputSize
+import Computability.BorderVNP.PackedBankPacketCharges
+import Computability.BorderVNP.CellPacketInputSize
 
 /-! # Raw field and stored factor bounds for the seed-site packets
 

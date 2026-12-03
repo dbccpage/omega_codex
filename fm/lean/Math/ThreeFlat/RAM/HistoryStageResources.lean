@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryStageArmResources
-import three_flat.ram.HistoryStageSelectedResources
+import ThreeFlat.RAM.HistoryStageArmResources
+import ThreeFlat.RAM.HistoryStageSelectedResources
 
 namespace OAI
 /-! # Static resources of the actual selected history-node program -/

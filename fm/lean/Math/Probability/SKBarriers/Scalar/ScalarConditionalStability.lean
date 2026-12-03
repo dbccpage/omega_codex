@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarJointLoss
+import Probability.SKBarriers.Scalar.ScalarJointLoss
 
 namespace OAI
 

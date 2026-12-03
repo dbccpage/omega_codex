@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.ForwardConeMonotonicity
-import mathematical_physics.defocusing_nls.certificates.MatchingBoundary
+import MathematicalPhysics.DefocusingNLS.Certificates.ForwardConeMonotonicity
+import MathematicalPhysics.DefocusingNLS.Certificates.MatchingBoundary
 
 namespace OAI
 

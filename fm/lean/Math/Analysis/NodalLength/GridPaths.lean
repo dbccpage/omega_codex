@@ -1,4 +1,4 @@
-import analysis.nodal_length.ScaledWaves
+import Analysis.NodalLength.ScaledWaves
 
 namespace OAI
 

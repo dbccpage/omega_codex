@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Factorial.Basic
-import number_theory.ostmann.quadratic.CommonCenter
+import NumberTheory.Ostmann.Quadratic.CommonCenter
 
 namespace OAI
 

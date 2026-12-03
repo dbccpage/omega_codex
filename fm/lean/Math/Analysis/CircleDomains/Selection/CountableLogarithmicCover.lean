@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.LogarithmicCutCharts
-import analysis.circle_domains.topology.SphereLevels
+import Analysis.CircleDomains.Transfer.LogarithmicCutCharts
+import Analysis.CircleDomains.Topology.SphereLevels
 import Mathlib.Topology.Compactness.Lindelof
 
 namespace OAI

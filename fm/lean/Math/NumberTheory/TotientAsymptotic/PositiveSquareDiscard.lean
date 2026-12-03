@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SquareInternalDiscard
+import NumberTheory.TotientAsymptotic.SquareInternalDiscard
 
 namespace OAI
 

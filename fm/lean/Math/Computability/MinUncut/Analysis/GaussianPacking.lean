@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.LiftedVectors
+import Computability.MinUncut.Estimates.LiftedVectors
 
 namespace OAI
 

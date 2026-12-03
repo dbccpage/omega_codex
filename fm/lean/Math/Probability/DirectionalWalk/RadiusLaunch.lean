@@ -1,4 +1,4 @@
-import probability.directional_walk.RadiusTails
+import Probability.DirectionalWalk.RadiusTails
 
 namespace OAI
 

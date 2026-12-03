@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.WeightedPhysicalChart
-import analysis.circle_domains.topology.CompactLevelCount
-import analysis.circle_domains.probability.PhysicalOccupationCost
+import Analysis.CircleDomains.Modulus.WeightedPhysicalChart
+import Analysis.CircleDomains.Topology.CompactLevelCount
+import Analysis.CircleDomains.Probability.PhysicalOccupationCost
 
 namespace OAI
 

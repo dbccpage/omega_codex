@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.ShearingDiagonal
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingDiagonal
 
 namespace OAI
 

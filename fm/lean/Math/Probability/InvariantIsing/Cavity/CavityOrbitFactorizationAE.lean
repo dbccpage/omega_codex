@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityOrbitFactorization
+import Probability.InvariantIsing.Cavity.CavityOrbitFactorization
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.ComplexSquare
-import geometry.taming_compatibility.elliptic.SquarePrincipal
-import geometry.taming_compatibility.functional.NormalPatch
+import Geometry.TamingCompatibility.DifferentialForms.ComplexSquare
+import Geometry.TamingCompatibility.Elliptic.SquarePrincipal
+import Geometry.TamingCompatibility.Functional.NormalPatch
 
 namespace OAI
 

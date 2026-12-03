@@ -1,4 +1,4 @@
-import dynamics.three_torus.RetainedPackets
+import Dynamics.ThreeTorus.RetainedPackets
 
 namespace OAI
 

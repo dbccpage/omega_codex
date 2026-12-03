@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlTrialStepFeedback
-import optimization.linear_programming.oracle_spec.BitStack
+import Optimization.LinearProgramming.PriceGame.ControlTrialStepFeedback
+import Optimization.LinearProgramming.OracleSpec.BitStack
 
 /-! A uniform binary-stack compiler for the recursive scheduling transition. -/
 namespace OAI

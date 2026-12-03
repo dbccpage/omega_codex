@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialMellin
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRadialPairing
-import number_theory.cubic_moment.theta.CubicThetaThetaObservation
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialMellin
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRadialPairing
+import NumberTheory.CubicMoment.Theta.CubicThetaThetaObservation
 
 namespace OAI
 

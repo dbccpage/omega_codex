@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverProductSamplesCount
-import computability.border_vnp.ShortenPackHeckeLaw
+import Computability.BorderVNP.CoverProductSamplesCount
+import Computability.BorderVNP.ShortenPackHeckeLaw
 
 /-!
 # Spatial norm of the mean of whole-pack samples

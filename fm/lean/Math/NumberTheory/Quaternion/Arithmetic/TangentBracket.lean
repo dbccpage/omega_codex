@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.AlgebraicDifferential
-import number_theory.arithmetic_groups.lattices.CharZeroTangent
+import NumberTheory.Quaternion.Arithmetic.AlgebraicDifferential
+import NumberTheory.ArithmeticGroups.Lattices.CharZeroTangent
 
 /-! # Tangent Bracket -/
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedInheritedNamedWidthRead
-import computability.border_vnp.PackedInheritedWorkNames
-import computability.border_vnp.PackedHistoryPrivateNamedRows
-import computability.border_vnp.PackedNamedPortHeaders
+import Computability.BorderVNP.PackedInheritedNamedWidthRead
+import Computability.BorderVNP.PackedInheritedWorkNames
+import Computability.BorderVNP.PackedHistoryPrivateNamedRows
+import Computability.BorderVNP.PackedNamedPortHeaders
 
 /-! # The fixed work-augmented inner compiler on the actual named schedule -/
 

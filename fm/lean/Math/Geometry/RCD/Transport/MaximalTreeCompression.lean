@@ -1,5 +1,5 @@
-import geometry.rcd.transport.MaximalCompressionChildren
-import geometry.rcd.transport.RenyiTreeCompression
+import Geometry.RCD.Transport.MaximalCompressionChildren
+import Geometry.RCD.Transport.RenyiTreeCompression
 
 namespace OAI
 

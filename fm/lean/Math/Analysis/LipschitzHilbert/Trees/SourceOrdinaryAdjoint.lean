@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.AnalyzingBilinear
-import analysis.lipschitz_hilbert.trees.SourceOrdinaryModelEstimate
-import analysis.lipschitz_hilbert.trees.SourceLabeledCoefficientSplit
+import Analysis.LipschitzHilbert.Packets.AnalyzingBilinear
+import Analysis.LipschitzHilbert.Trees.SourceOrdinaryModelEstimate
+import Analysis.LipschitzHilbert.Trees.SourceLabeledCoefficientSplit
 
 namespace OAI
 

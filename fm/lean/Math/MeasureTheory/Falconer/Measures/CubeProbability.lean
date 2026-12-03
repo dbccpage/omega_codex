@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.CubeMass
+import MeasureTheory.Falconer.Measures.CubeMass
 
 namespace OAI
 

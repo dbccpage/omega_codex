@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTCountMean
+import NumberTheory.TwoPoint.ShortIntervals.MRTCountMean
 import Mathlib.Algebra.BigOperators.Module
 
 namespace OAI

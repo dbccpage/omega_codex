@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.RestrictionCohomologyBoundary
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.RestrictionCohomologyBoundary
 
 /-! # Restriction Degree One Killing -/
 

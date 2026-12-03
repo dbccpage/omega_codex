@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.balanced_ryser.probability.FiniteKernelPotential
-import combinatorics.balanced_ryser.selection.SelectionProcessLaw
-import combinatorics.balanced_ryser.selection.SelectionScales
+import Combinatorics.BalancedRyser.Probability.FiniteKernelPotential
+import Combinatorics.BalancedRyser.Selection.SelectionProcessLaw
+import Combinatorics.BalancedRyser.Selection.SelectionScales
 
 namespace OAI
 

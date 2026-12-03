@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.OuterDivisorNorm
+import NumberTheory.Ostmann.QuadraticCenter.OuterDivisorNorm
 
 namespace OAI
 

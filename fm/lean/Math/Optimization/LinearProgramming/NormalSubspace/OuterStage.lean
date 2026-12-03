@@ -1,10 +1,10 @@
-import optimization.linear_programming.ram.CallableControl
-import optimization.linear_programming.normal_subspace.OuterHeader
-import optimization.linear_programming.ram.CallableOddLeaf
-import optimization.linear_programming.ram.CallablePrepare
-import optimization.linear_programming.ram.CallableTwoBoot
-import optimization.linear_programming.ram.CallableLocalRun
-import optimization.linear_programming.recovery.NumericCall
+import Optimization.LinearProgramming.RAM.CallableControl
+import Optimization.LinearProgramming.NormalSubspace.OuterHeader
+import Optimization.LinearProgramming.RAM.CallableOddLeaf
+import Optimization.LinearProgramming.RAM.CallablePrepare
+import Optimization.LinearProgramming.RAM.CallableTwoBoot
+import Optimization.LinearProgramming.RAM.CallableLocalRun
+import Optimization.LinearProgramming.Recovery.NumericCall
 
 /-! Install a second finite subspace frame and retain the outer VM's original
 input. Each copy and both register-bank crossings are ordinary RAM operations. -/

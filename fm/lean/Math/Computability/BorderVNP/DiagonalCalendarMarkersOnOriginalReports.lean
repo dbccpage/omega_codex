@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalCalendarMarkersAtReportedExterior
-import computability.border_vnp.DiagonalCalendarRouteInputsOnOriginalReports
-import computability.border_vnp.DiagonalCheckedFieldNativeWriter
-import computability.border_vnp.DiagonalCalendarOriginalOwnership
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalCalendarOwnerAdmission
+import Computability.BorderVNP.DiagonalCalendarMarkersAtReportedExterior
+import Computability.BorderVNP.DiagonalCalendarRouteInputsOnOriginalReports
+import Computability.BorderVNP.DiagonalCheckedFieldNativeWriter
+import Computability.BorderVNP.DiagonalCalendarOriginalOwnership
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalCalendarOwnerAdmission
 
 /-! # The issued marker packet on every original reported field and receiving team -/
 

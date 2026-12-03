@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.PowerNumerators
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.SectionTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.PowerNumerators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.SectionTransport
 
 /-! # Affine Chart Extension -/
 

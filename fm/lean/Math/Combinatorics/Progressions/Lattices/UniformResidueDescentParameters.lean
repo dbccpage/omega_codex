@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialResidueDescentSize
+import Combinatorics.Progressions.Polynomial.PolynomialResidueDescentSize
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite.PointSupport
-import algebraic_geometry.intersection_theory.projection_formula.CyclePushforward
+import AlgebraicGeometry.Divisors.LineBundles.Finite.PointSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CyclePushforward
 
 /-! # Cycle Pushforward -/
 

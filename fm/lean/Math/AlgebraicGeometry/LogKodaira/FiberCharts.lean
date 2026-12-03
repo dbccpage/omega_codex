@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.log_kodaira.Basic
-import algebraic_geometry.log_kodaira.Specialization
-import algebraic_geometry.log_kodaira.LocalCanonical
+import AlgebraicGeometry.LogKodaira.Basic
+import AlgebraicGeometry.LogKodaira.Specialization
+import AlgebraicGeometry.LogKodaira.LocalCanonical
 
 namespace OAI
 

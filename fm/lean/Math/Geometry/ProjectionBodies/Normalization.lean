@@ -1,4 +1,4 @@
-import geometry.projection_bodies.BilinearEquality
+import Geometry.ProjectionBodies.BilinearEquality
 
 namespace OAI
 

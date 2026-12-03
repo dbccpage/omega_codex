@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.StationaryRadialSum
+import MeasureTheory.Falconer.Radial.StationaryRadialSum
 
 namespace OAI
 

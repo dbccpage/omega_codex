@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.sparsification.GraphicHalf
+import Combinatorics.ThinTrees.Sparsification.GraphicHalf
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.nikodym.riemannian.Smooth
+import Geometry.Nikodym.Riemannian.Smooth
 
 noncomputable section
 open Set

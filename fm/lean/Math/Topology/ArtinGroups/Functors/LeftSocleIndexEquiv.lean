@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.quivers.UnitTestVector
-import topology.artin_groups.functors.LeftHomPlacement
-import topology.artin_groups.functors.HomSupportedCyclesEquiv
+import Topology.ArtinGroups.Quivers.UnitTestVector
+import Topology.ArtinGroups.Functors.LeftHomPlacement
+import Topology.ArtinGroups.Functors.HomSupportedCyclesEquiv
 
 namespace OAI
 

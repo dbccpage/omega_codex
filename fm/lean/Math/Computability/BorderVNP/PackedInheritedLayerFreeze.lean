@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedLayerPhysical
-import computability.border_vnp.PackedInheritedLayerCuts
-import computability.border_vnp.PackedBankInheritedScalarBounds
+import Computability.BorderVNP.PackedInheritedLayerPhysical
+import Computability.BorderVNP.PackedInheritedLayerCuts
+import Computability.BorderVNP.PackedBankInheritedScalarBounds
 
 /-! # Fixed circuit freezing every retained interval on a physical branch
 

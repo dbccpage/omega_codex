@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.FiniteAdelicComparison
-import number_theory.quaternion.arithmetic.SpecialLinearAdeles
+import NumberTheory.Quaternion.Arithmetic.FiniteAdelicComparison
+import NumberTheory.Quaternion.Arithmetic.SpecialLinearAdeles
 
 /-! # Finite Special Linear Correction -/
 

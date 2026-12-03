@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.FullGroupAlgebra
+import Analysis.WeakInfiniteness.FullGroupAlgebra
 
 namespace OAI
 

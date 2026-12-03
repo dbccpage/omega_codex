@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.IntegralLattice
-import number_theory.arithmetic_groups.lattices.Realizations
+import NumberTheory.ArithmeticGroups.Lattices.IntegralLattice
+import NumberTheory.ArithmeticGroups.Lattices.Realizations
 
 /-! # Discrete -/
 

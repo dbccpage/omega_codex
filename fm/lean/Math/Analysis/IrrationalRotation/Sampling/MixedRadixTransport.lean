@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.MixedRadixCircle
-import analysis.irrational_rotation.sampling.MixedRadix
-import analysis.irrational_rotation.analysis.DensityTransport
+import Analysis.IrrationalRotation.Model.MixedRadixCircle
+import Analysis.IrrationalRotation.Sampling.MixedRadix
+import Analysis.IrrationalRotation.Analysis.DensityTransport
 
 namespace OAI
 

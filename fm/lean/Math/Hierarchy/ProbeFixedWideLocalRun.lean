@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideOriginalDates
-import hierarchy.ProbeFixedFundedShelfContents
-import hierarchy.TaggedWideTerminalROM
+import Hierarchy.ProbeFixedWideOriginalDates
+import Hierarchy.ProbeFixedFundedShelfContents
+import Hierarchy.TaggedWideTerminalROM
 
 namespace OAI
 /-! # Running original dates followed by the paid five-field terminal in the installed CPU -/

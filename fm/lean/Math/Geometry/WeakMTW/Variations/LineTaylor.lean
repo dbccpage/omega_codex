@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.variations.SecondCurveChain
+import Geometry.WeakMTW.Variations.SecondCurveChain
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeSlowPolynomial
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeSlowPolynomial
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.perfect_matching.Separable
+import Combinatorics.PerfectMatching.Separable
 
 namespace OAI
 

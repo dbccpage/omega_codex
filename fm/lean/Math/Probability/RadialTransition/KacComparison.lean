@@ -1,4 +1,4 @@
-import probability.radial_transition.KacPressure
+import Probability.RadialTransition.KacPressure
 
 namespace OAI
 

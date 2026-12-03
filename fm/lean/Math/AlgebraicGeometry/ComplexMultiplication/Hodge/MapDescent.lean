@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.HomBaseChange
-import algebraic_geometry.complex_multiplication.EmbeddingCoefficientField
+import AlgebraicGeometry.ComplexMultiplication.HomBaseChange
+import AlgebraicGeometry.ComplexMultiplication.EmbeddingCoefficientField
 
 /-! # Map Descent -/
 

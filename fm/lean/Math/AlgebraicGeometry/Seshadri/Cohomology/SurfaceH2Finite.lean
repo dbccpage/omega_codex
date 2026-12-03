@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.SurfaceProjection
-import algebraic_geometry.seshadri.cohomology.PlanePairs
+import AlgebraicGeometry.Seshadri.Geometry.SurfaceProjection
+import AlgebraicGeometry.Seshadri.Cohomology.PlanePairs
 
 namespace OAI
 

@@ -1,13 +1,13 @@
-import hierarchy.DescentPrivateDonorDateLedger
-import hierarchy.DescentPrivateDonorInstallBill
-import hierarchy.DescentPrivateInstalledWidth
-import hierarchy.DescentResidentDonorClock
-import hierarchy.DescentTerminalEpochBits
-import hierarchy.DescentPrivateWholeDonorEnd
-import hierarchy.DescentResidentGeometryPrice
-import hierarchy.DescentPrivateDonorUniform
-import hierarchy.DescentPrivateGatherPhase
-import hierarchy.DescentPrivateNativeReplay
+import Hierarchy.DescentPrivateDonorDateLedger
+import Hierarchy.DescentPrivateDonorInstallBill
+import Hierarchy.DescentPrivateInstalledWidth
+import Hierarchy.DescentResidentDonorClock
+import Hierarchy.DescentTerminalEpochBits
+import Hierarchy.DescentPrivateWholeDonorEnd
+import Hierarchy.DescentResidentGeometryPrice
+import Hierarchy.DescentPrivateDonorUniform
+import Hierarchy.DescentPrivateGatherPhase
+import Hierarchy.DescentPrivateNativeReplay
 
 namespace OAI
 /-! # Dating the actual ordinary donor instructions in the selected physical RAM history -/

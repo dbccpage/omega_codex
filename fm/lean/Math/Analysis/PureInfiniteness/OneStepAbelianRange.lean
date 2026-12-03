@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.FiniteOneStepReduction
-import analysis.pure_infiniteness.DoubledCorner
+import Analysis.PureInfiniteness.FiniteOneStepReduction
+import Analysis.PureInfiniteness.DoubledCorner
 
 namespace OAI
 

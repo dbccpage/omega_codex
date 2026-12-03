@@ -1,6 +1,6 @@
-import hierarchy.DescentRetainedArity
-import hierarchy.DescentCalendarNodeWidths
-import hierarchy.DescentNormalizedEpochs
+import Hierarchy.DescentRetainedArity
+import Hierarchy.DescentCalendarNodeWidths
+import Hierarchy.DescentNormalizedEpochs
 
 namespace OAI
 namespace Hierarchy.DescentSixParty

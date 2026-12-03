@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueEntryFieldBudget
+import Computability.BorderVNP.ResidueEntryFieldBudget
 
 /-! # The combined AND/NOT verifier of a residue summand
 

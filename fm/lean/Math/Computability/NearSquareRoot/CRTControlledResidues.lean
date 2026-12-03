@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTControlledMask
-import computability.near_square_root.CRTControlledPositions
-import computability.near_square_root.CRTControlledWord
+import Computability.NearSquareRoot.CRTControlledMask
+import Computability.NearSquareRoot.CRTControlledPositions
+import Computability.NearSquareRoot.CRTControlledWord
 
 /-! # Packing a scattered group of cross-chunk XORs
 

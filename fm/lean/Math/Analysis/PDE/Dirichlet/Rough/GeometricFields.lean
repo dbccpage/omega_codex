@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.GeometricCurves
-import analysis.pde.schauder.calculus.deformation.Periodic
+import Analysis.PDE.Dirichlet.Rough.GeometricCurves
+import Analysis.PDE.Schauder.Calculus.Deformation.Periodic
 
 noncomputable section
 open Set Module

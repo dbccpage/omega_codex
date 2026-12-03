@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.HomFinitePoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.IntrinsicMonoidHom
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.HomFinitePoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.IntrinsicMonoidHom
 
 /-! # Intrinsic Hom Finite -/
 

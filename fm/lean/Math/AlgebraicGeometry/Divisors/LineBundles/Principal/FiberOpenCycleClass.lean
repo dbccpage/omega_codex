@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.principal.FiberOrdinaryClass
-import algebraic_geometry.divisors.line_bundles.support.SectionNonzero
+import AlgebraicGeometry.Divisors.LineBundles.Principal.FiberOrdinaryClass
+import AlgebraicGeometry.Divisors.LineBundles.Support.SectionNonzero
 
 /-! # Fiber Open Cycle Class -/
 

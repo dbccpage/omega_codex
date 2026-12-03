@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.branching.FiniteEndingRegularity
-import analysis.conductivity.branching.AlignedEndingData
-import analysis.conductivity.geometry.RegularPatchLinear
+import Analysis.Conductivity.Branching.FiniteEndingRegularity
+import Analysis.Conductivity.Branching.AlignedEndingData
+import Analysis.Conductivity.Geometry.RegularPatchLinear
 
 namespace OAI
 

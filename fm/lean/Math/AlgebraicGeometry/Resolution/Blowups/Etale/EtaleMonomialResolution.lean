@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.MonomialLeaves
-import algebraic_geometry.resolution.blowups.etale.Monomial
+import AlgebraicGeometry.Resolution.Blowups.Etale.MonomialLeaves
+import AlgebraicGeometry.Resolution.Blowups.Etale.Monomial
 
 /-! # Etale Monomial Resolution -/
 

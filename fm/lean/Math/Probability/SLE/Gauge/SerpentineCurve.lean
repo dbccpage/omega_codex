@@ -1,5 +1,5 @@
-import probability.sle.gauge.SerpentinePieces
-import probability.sle.gauge.SerpentineStepCount
+import Probability.SLE.Gauge.SerpentinePieces
+import Probability.SLE.Gauge.SerpentineStepCount
 
 namespace OAI
 

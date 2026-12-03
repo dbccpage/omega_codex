@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.field_groups.DegreeLaws
-import linear_algebra.matrix_multiplication.field_groups.PairWindows
-import linear_algebra.matrix_multiplication.joint_extraction.CompatibilityCountProducer
-import linear_algebra.matrix_multiplication.joint_extraction.PairMixtureControls
+import LinearAlgebra.MatrixMultiplication.FieldGroups.DegreeLaws
+import LinearAlgebra.MatrixMultiplication.FieldGroups.PairWindows
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CompatibilityCountProducer
+import LinearAlgebra.MatrixMultiplication.JointExtraction.PairMixtureControls
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.ext.ExternalComplexIso
-import algebra.auslander_reiten.ext.ExternalCubicInclusion
+import Algebra.AuslanderReiten.Ext.ExternalComplexIso
+import Algebra.AuslanderReiten.Ext.ExternalCubicInclusion
 
 namespace OAI
 

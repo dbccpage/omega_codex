@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedRoutingCompiled
-import computability.border_vnp.PackedRoutingPlaced
+import Computability.BorderVNP.PackedRoutingCompiled
+import Computability.BorderVNP.PackedRoutingPlaced
 
 /-! # Export of the genuine final sewn network from its measured public history
 

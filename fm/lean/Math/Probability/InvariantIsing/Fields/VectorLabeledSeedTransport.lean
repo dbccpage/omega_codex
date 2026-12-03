@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.VectorLabeledNoiseTransport
-import probability.invariant_ising.fields.VectorTerminalSeed
-import probability.invariant_ising.arrays.ReplicaPushforward
+import Probability.InvariantIsing.Fields.VectorLabeledNoiseTransport
+import Probability.InvariantIsing.Fields.VectorTerminalSeed
+import Probability.InvariantIsing.Arrays.ReplicaPushforward
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.PartitionAnchors
-import combinatorics.uniform_k_server.HiddenRegion
-import combinatorics.uniform_k_server.KeySizePosterior
+import Combinatorics.UniformKServer.PartitionAnchors
+import Combinatorics.UniformKServer.HiddenRegion
+import Combinatorics.UniformKServer.KeySizePosterior
 
 namespace OAI
 

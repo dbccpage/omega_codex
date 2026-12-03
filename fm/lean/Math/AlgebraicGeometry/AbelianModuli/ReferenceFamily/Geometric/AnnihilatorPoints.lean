@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.finite.EtaleSubgroupContainment
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SheafPairing
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Multiplicative
-import algebraic_geometry.albanese.construction.ClosedPoints
-import arithmetic_geometry.ordinary_locus.openness.SmoothReduced
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.EtaleSubgroupContainment
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SheafPairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Multiplicative
+import AlgebraicGeometry.Albanese.Construction.ClosedPoints
+import ArithmeticGeometry.OrdinaryLocus.Openness.SmoothReduced
 
 /-! # Annihilator Points -/
 

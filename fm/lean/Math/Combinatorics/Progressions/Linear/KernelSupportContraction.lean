@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PartialProductDifference
-import combinatorics.progressions.probability.ProductMixedLaws
+import Combinatorics.Progressions.Estimates.PartialProductDifference
+import Combinatorics.Progressions.Probability.ProductMixedLaws
 
 namespace OAI
 

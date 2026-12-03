@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.sheaf.OrientationCoefficients
-import algebraic_geometry.divisor_class.chern.cech.Obj
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.OrientationCoefficients
+import AlgebraicGeometry.DivisorClass.Chern.Cech.Obj
 
 /-! # Sheaf Orientation Coefficients -/
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.PriorGGMinimum
-import probability.invariant_ising.fields.PriorMinimumCoordinates
-import probability.invariant_ising.fields.PriorNamespacedVariance
+import Probability.InvariantIsing.Fields.PriorGGMinimum
+import Probability.InvariantIsing.Fields.PriorMinimumCoordinates
+import Probability.InvariantIsing.Fields.PriorNamespacedVariance
 
 namespace OAI
 

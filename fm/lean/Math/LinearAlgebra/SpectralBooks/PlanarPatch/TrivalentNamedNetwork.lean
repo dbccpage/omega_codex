@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.planar_patch.TrivalentNamedRead
-import linear_algebra.spectral_books.planar_patch.TrivalentOpenNetwork
-import linear_algebra.spectral_books.port_graph.BoundedPatchReplacementClosure
+import LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentNamedRead
+import LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentOpenNetwork
+import LinearAlgebra.SpectralBooks.PortGraph.BoundedPatchReplacementClosure
 
 /-! # Boundary names and external widths in a trivalent replacement
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.AEColumnOperator
-import analysis.kadison_similarity.representation.L2Localization
+import Analysis.KadisonSimilarity.Representation.AEColumnOperator
+import Analysis.KadisonSimilarity.Representation.L2Localization
 
 namespace OAI
 

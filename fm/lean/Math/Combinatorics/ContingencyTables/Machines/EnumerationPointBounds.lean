@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ExactPrintCost
-import combinatorics.contingency_tables.sampling.ProfileBoxEnumeration
+import Combinatorics.ContingencyTables.Sampling.ExactPrintCost
+import Combinatorics.ContingencyTables.Sampling.ProfileBoxEnumeration
 
 namespace OAI
 

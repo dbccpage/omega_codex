@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.EntropyWassersteinGeodesic
+import Analysis.RCDHeat.EntropyWassersteinGeodesic
 
 namespace OAI
 

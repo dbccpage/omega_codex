@@ -1,4 +1,4 @@
-import computability.finite_compiler.Validator
+import Computability.FiniteCompiler.Validator
 
 namespace OAI
 

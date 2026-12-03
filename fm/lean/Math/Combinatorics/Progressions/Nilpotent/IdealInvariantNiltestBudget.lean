@@ -1,6 +1,6 @@
 import Mathlib.Topology.MetricSpace.Lipschitz
-import combinatorics.progressions.estimates.RepresentativeWindowPatch
-import combinatorics.progressions.polynomial.PolynomialShearParameterBudget
+import Combinatorics.Progressions.Estimates.RepresentativeWindowPatch
+import Combinatorics.Progressions.Polynomial.PolynomialShearParameterBudget
 
 namespace OAI
 

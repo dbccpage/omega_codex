@@ -1,4 +1,4 @@
-import analysis.hot_spots.Helmholtz
+import Analysis.HotSpots.Helmholtz
 
 namespace OAI
 

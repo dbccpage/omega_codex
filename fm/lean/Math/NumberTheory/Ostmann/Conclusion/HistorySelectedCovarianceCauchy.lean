@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.HistorySelectedCovarianceCauchyActual
-import number_theory.ostmann.conclusion.SelectedPermutation
+import NumberTheory.Ostmann.Conclusion.HistorySelectedCovarianceCauchyActual
+import NumberTheory.Ostmann.Conclusion.SelectedPermutation
 
 namespace OAI
 

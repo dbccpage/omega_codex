@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.WeightedHilbert
+import Analysis.RCDHeat.WeightedHilbert
 
 namespace OAI
 

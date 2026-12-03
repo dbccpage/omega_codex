@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedOppositePoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalBlockOrthogonality
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicBlockComponents
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ChosenAnnihilatorAtLevel
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedOppositePoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalBlockOrthogonality
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicBlockComponents
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ChosenAnnihilatorAtLevel
 
 /-! # Prescribed Maximality -/
 

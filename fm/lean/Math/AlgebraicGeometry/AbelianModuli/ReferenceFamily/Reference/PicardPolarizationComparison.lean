@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PolarizedConstruction
-import algebraic_geometry.abelian_moduli.reference_family.dual.PoincareIso
-import algebraic_geometry.abelian_moduli.reference_family.finite.ComplexFibers
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernPeriod
-import representation_theory.theta.geometric.LinePeriodPairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PolarizedConstruction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.PoincareIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.ComplexFibers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernPeriod
+import RepresentationTheory.Theta.Geometric.LinePeriodPairing
 
 /-! # Picard Polarization Comparison -/
 

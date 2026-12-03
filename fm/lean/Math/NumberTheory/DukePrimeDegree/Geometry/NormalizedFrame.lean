@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.FrameWeightRigidity
+import NumberTheory.DukePrimeDegree.Geometry.FrameWeightRigidity
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 namespace OAI

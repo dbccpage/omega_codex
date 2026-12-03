@@ -1,5 +1,5 @@
-import geometry.rcd.metric.ApproximatePacking
-import geometry.rcd.metric.ApproximationRestriction
+import Geometry.RCD.Metric.ApproximatePacking
+import Geometry.RCD.Metric.ApproximationRestriction
 
 namespace OAI
 

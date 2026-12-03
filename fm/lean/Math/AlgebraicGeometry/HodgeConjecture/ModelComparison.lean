@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.ModelComparisonConclusion
-import algebraic_geometry.hodge_conjecture.FixedPrincipalComparison
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Polynomial
-import algebraic_geometry.hodge_conjecture.cm_extraction.HeckeSeed
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TateComparison
-import algebraic_geometry.hodge_conjecture.cm_extraction.TateComparison
+import AlgebraicGeometry.HodgeConjecture.ModelComparisonConclusion
+import AlgebraicGeometry.HodgeConjecture.FixedPrincipalComparison
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Polynomial
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HeckeSeed
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TateComparison
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.TateComparison
 
 /-! # Model Comparison -/
 

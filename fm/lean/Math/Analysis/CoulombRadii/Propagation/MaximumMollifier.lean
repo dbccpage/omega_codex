@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.PoissonInterior
-import analysis.coulomb_radii.propagation.SmoothMaximum
+import Analysis.CoulombRadii.FieldAnalysis.PoissonInterior
+import Analysis.CoulombRadii.Propagation.SmoothMaximum
 
 namespace OAI
 

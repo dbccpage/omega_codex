@@ -1,5 +1,5 @@
-import probability.sle.geometry.ShrinkingPhysicalSegments
-import probability.sle.loewner.SlitBoundaryFiber
+import Probability.SLE.Geometry.ShrinkingPhysicalSegments
+import Probability.SLE.Loewner.SlitBoundaryFiber
 
 namespace OAI
 

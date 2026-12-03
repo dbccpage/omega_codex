@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceSignedBoxSeparation
+import Analysis.LipschitzHilbert.Trees.SourceSignedBoxSeparation
 
 namespace OAI
 

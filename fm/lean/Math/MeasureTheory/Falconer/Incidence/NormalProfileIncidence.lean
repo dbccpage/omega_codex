@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.RetainedProfileBounds
-import measure_theory.falconer.incidence.CriticalPencilIncidence
+import MeasureTheory.Falconer.Recursion.RetainedProfileBounds
+import MeasureTheory.Falconer.Incidence.CriticalPencilIncidence
 
 namespace OAI
 

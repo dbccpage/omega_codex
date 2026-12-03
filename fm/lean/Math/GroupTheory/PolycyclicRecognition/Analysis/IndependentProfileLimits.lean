@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.CompactProbabilityProduct
-import group_theory.polycyclic_recognition.analysis.ProfileIncrementLimits
+import GroupTheory.PolycyclicRecognition.Analysis.CompactProbabilityProduct
+import GroupTheory.PolycyclicRecognition.Analysis.ProfileIncrementLimits
 
 namespace OAI
 

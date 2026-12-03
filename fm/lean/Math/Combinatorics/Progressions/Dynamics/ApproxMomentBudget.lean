@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ApproxMomentEnvelope
+import Combinatorics.Progressions.Estimates.ApproxMomentEnvelope
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.ComplexIteratedDerivTsupport
+import MeasureTheory.FalconerCompletion.Estimates.ComplexIteratedDerivTsupport
 
 namespace OAI
 

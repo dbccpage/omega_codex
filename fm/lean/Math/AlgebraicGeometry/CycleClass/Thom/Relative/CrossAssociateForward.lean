@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.relative.CrossAssociativity
-import algebraic_geometry.cycle_class.thom.HomologyProductAssociativity
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCrossNonvanishing
-import algebraic_geometry.cycle_class.geometric.RelativeScalarChains
+import AlgebraicGeometry.CycleClass.Thom.Relative.CrossAssociativity
+import AlgebraicGeometry.CycleClass.Thom.HomologyProductAssociativity
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCrossNonvanishing
+import AlgebraicGeometry.CycleClass.Geometric.RelativeScalarChains
 
 /-! # Cross Associate Forward -/
 

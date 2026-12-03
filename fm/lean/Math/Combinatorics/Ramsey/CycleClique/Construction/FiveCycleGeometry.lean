@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.SmallCycleGeometry
+import Combinatorics.Ramsey.CycleClique.Construction.SmallCycleGeometry
 
 namespace OAI
 

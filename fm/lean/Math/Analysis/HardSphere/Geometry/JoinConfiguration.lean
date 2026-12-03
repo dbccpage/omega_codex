@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.ConfigurationPath
+import Analysis.HardSphere.Geometry.ConfigurationPath
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.SupportIsomorphism
+import AlgebraicGeometry.CycleClass.Geometric.SupportIsomorphism
 
 /-! # Irreducible Support Isomorphism -/
 

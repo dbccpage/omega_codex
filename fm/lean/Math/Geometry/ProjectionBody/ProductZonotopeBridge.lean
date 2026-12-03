@@ -1,5 +1,5 @@
-import geometry.projection_body.ZonotopeBridge
-import geometry.zonotope.Product
+import Geometry.ProjectionBody.ZonotopeBridge
+import Geometry.Zonotope.Product
 
 namespace OAI
 

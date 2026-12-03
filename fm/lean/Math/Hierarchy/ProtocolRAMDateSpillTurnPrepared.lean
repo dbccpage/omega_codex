@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMDateSpillTurnPage
-import hierarchy.ProtocolRAMDateSpillPublish
+import Hierarchy.ProtocolRAMDateSpillTurnPage
+import Hierarchy.ProtocolRAMDateSpillPublish
 
 namespace OAI
 /-! # The two offset scans and relocated public shelf on the actual tape -/

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.reflection.CanonicalFrozenEnergy
-import number_theory.dirichlet_l.reflection.CompletedFiberSource
-import number_theory.dirichlet_l.reflection.CanonicalCellArithmetic
+import NumberTheory.DirichletL.Reflection.CanonicalFrozenEnergy
+import NumberTheory.DirichletL.Reflection.CompletedFiberSource
+import NumberTheory.DirichletL.Reflection.CanonicalCellArithmetic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverLorentzMatrix
+import Computability.BorderVNP.CoverLorentzMatrix
 import Mathlib.NumberTheory.Niven
 import Mathlib.Topology.Instances.AddCircle.DenseSubgroup
 

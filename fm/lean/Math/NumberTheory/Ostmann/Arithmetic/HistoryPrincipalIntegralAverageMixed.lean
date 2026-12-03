@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPrincipalIntegralAverageBasic
-import number_theory.ostmann.arithmetic.MixedCellGridReplacementBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPrincipalIntegralAverageBasic
+import NumberTheory.Ostmann.Arithmetic.MixedCellGridReplacementBasic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.TerminalRepresentative
-import combinatorics.ramsey.cycle_clique.construction.RepresentativePacking
+import Combinatorics.Ramsey.CycleClique.Construction.TerminalRepresentative
+import Combinatorics.Ramsey.CycleClique.Construction.RepresentativePacking
 
 namespace OAI
 

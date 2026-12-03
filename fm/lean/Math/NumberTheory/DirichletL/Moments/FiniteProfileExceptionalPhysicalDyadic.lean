@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalPhysicalRows
-import number_theory.dirichlet_l.moments.SecondDyadicRowSupport
-import number_theory.dirichlet_l.moments.SecondPhysicalBlock
-import number_theory.dirichlet_l.moments.SecondExceptionalKernel
-import number_theory.dirichlet_l.moments.SecondDivisorSupport
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalPhysicalRows
+import NumberTheory.DirichletL.Moments.SecondDyadicRowSupport
+import NumberTheory.DirichletL.Moments.SecondPhysicalBlock
+import NumberTheory.DirichletL.Moments.SecondExceptionalKernel
+import NumberTheory.DirichletL.Moments.SecondDivisorSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.product.Multiplication
-import algebraic_geometry.pel_moduli.cm_points.RealizedIsogenies
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.Multiplication
+import AlgebraicGeometry.PELModuli.CMPoints.RealizedIsogenies
 
 /-! # Additivity -/
 

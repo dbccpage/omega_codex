@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.open.BaseFunctorRepresentation
-import algebraic_geometry.abelian_moduli.reference_family.open.Representations
+import AlgebraicGeometry.PELModuli.IntegralModel.Open.BaseFunctorRepresentation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.Representations
 
 /-! # Base Functor Representation -/
 

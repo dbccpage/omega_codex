@@ -1,4 +1,4 @@
-import analysis.finite_factor.orbit_sampling.RectangleError
+import Analysis.FiniteFactor.OrbitSampling.RectangleError
 
 namespace OAI
 

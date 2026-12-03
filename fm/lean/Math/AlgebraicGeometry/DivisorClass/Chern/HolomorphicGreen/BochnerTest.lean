@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.BochnerTransport
-import algebraic_geometry.divisor_class.chern.holomorphic.SchwartzBochnerIntegral
-import algebraic_geometry.divisor_class.chern.holomorphic.LocalizedGreenSchwartz
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.BochnerTransport
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.SchwartzBochnerIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.LocalizedGreenSchwartz
 
 /-! # Bochner Test -/
 

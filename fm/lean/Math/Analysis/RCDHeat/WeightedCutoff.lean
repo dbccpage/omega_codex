@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.RelaxedSlope
+import Analysis.RCDHeat.RelaxedSlope
 
 namespace OAI
 

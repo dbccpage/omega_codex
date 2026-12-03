@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.SmoothingSubsequence
-import analysis.commutator.SpectralThresholdBounds
+import Analysis.Commutator.SmoothingSubsequence
+import Analysis.Commutator.SpectralThresholdBounds
 
 namespace OAI
 

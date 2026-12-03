@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.derivation.CyclicCommutativeModel
-import analysis.kadison_similarity.representation.StandardEmbeddingAssembly
+import Analysis.KadisonSimilarity.Derivation.CyclicCommutativeModel
+import Analysis.KadisonSimilarity.Representation.StandardEmbeddingAssembly
 
 namespace OAI
 

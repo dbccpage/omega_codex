@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceSeedCapacity
-import three_flat.ram.TraceRawOverlay
-import three_flat.ram.HistoryInitialTraceFrame
+import ThreeFlat.Diagonal.TraceSeedCapacity
+import ThreeFlat.RAM.TraceRawOverlay
+import ThreeFlat.RAM.HistoryInitialTraceFrame
 
 namespace OAI
 /-! # Only the small physically mounted banks are needed by the logical H trace -/

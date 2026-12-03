@@ -1,6 +1,6 @@
-import hierarchy.DescentRecordedControlSources
-import hierarchy.DescentDatedControlFrame
-import hierarchy.DescentRecordedVenueGeometry
+import Hierarchy.DescentRecordedControlSources
+import Hierarchy.DescentDatedControlFrame
+import Hierarchy.DescentRecordedVenueGeometry
 
 namespace OAI
 /-! # The reset's measured operand registers in the completed calendar date -/

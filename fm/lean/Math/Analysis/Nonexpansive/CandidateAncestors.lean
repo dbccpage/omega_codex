@@ -1,5 +1,5 @@
-import analysis.nonexpansive.CandidateStages
-import analysis.nonexpansive.BlockBefore
+import Analysis.Nonexpansive.CandidateStages
+import Analysis.Nonexpansive.BlockBefore
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

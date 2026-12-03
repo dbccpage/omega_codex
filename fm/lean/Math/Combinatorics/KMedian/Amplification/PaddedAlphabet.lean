@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.machines.VertexMap
-import combinatorics.k_median.pcp.BinaryReduction
+import Combinatorics.KMedian.Machines.VertexMap
+import Combinatorics.KMedian.PCP.BinaryReduction
 
 namespace OAI
 

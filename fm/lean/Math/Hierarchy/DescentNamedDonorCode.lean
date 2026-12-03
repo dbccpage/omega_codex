@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedPublicDonor
-import hierarchy.DescentNamedOrdinaryCode
+import Hierarchy.DescentIssuedPublicDonor
+import Hierarchy.DescentNamedOrdinaryCode
 
 namespace OAI
 /-! # A single static donor program across the different honest choices of a date -/

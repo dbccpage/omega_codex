@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.calculus.SecondJetExtraction
+import Geometry.IsometricImmersion.Calculus.SecondJetExtraction
 
 namespace OAI
 

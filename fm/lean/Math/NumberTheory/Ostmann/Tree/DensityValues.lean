@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.DensityAlgebra
+import NumberTheory.Ostmann.Tree.DensityAlgebra
 
 namespace OAI
 

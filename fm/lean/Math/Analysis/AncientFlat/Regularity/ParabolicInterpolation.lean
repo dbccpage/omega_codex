@@ -1,6 +1,6 @@
-import analysis.ancient_flat.regularity.JetSpaceHolder
-import analysis.ancient_flat.regularity.JetTimeHolder
-import analysis.ancient_flat.geometry.InteriorCore
+import Analysis.AncientFlat.Regularity.JetSpaceHolder
+import Analysis.AncientFlat.Regularity.JetTimeHolder
+import Analysis.AncientFlat.Geometry.InteriorCore
 
 namespace OAI
 noncomputable section

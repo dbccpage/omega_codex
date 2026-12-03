@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.CharacterContourShift
-import number_theory.joint_dickman.analysis.CharacterContourEdges
-import number_theory.joint_dickman.analysis.CharacterPerronTruncation
+import NumberTheory.JointDickman.Analysis.CharacterContourShift
+import NumberTheory.JointDickman.Analysis.CharacterContourEdges
+import NumberTheory.JointDickman.Analysis.CharacterPerronTruncation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentBundleLanes
-import hierarchy.DescentBundleTerminal
+import Hierarchy.DescentBundleLanes
+import Hierarchy.DescentBundleTerminal
 
 namespace OAI
 namespace Hierarchy.DescentBundleHistory

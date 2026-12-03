@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCellTranslate
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCellTranslate
 
 namespace OAI
 

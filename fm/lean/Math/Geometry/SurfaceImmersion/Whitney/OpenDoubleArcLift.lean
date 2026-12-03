@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.UnorderedPairCovering
+import Geometry.SurfaceImmersion.Geometry.UnorderedPairCovering
 import Mathlib.Analysis.Convex.Contractible
 
 namespace OAI

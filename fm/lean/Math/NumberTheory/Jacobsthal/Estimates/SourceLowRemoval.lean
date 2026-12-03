@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.analysis.CorrectedCompactTransfer
+import NumberTheory.Jacobsthal.Analysis.CorrectedCompactTransfer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.support.MixedHomotopy
+import Geometry.Borsuk.Support.MixedHomotopy
 
 namespace OAI
 

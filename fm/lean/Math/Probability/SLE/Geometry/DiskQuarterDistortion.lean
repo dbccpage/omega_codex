@@ -1,5 +1,5 @@
-import probability.sle.geometry.DiskRecentering
-import probability.sle.geometry.PhysicalCellDisk
+import Probability.SLE.Geometry.DiskRecentering
+import Probability.SLE.Geometry.PhysicalCellDisk
 
 namespace OAI
 

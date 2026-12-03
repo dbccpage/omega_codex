@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PreprocessingInternalRows
-import combinatorics.independent_sets.expansion.PreprocessingPaddingWords
+import Combinatorics.IndependentSets.Expansion.PreprocessingInternalRows
+import Combinatorics.IndependentSets.Expansion.PreprocessingPaddingWords
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.BorderStream
+import Optimization.LinearProgramming.Geometry.BorderStream
 
 /-! Streaming the six address words of a bordered-minor descriptor. -/
 namespace OAI

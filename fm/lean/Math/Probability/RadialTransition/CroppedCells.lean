@@ -1,4 +1,4 @@
-import probability.radial_transition.MultisetEnergy
+import Probability.RadialTransition.MultisetEnergy
 
 namespace OAI
 

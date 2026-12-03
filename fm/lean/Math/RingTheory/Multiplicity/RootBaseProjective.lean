@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.HomogeneousZeroPiece
-import ring_theory.multiplicity.RootOverlap
+import RingTheory.Multiplicity.HomogeneousZeroPiece
+import RingTheory.Multiplicity.RootOverlap
 
 namespace OAI
 

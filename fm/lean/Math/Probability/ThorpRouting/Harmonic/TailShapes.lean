@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.harmonic.InsertionPerm
+import Probability.ThorpRouting.Harmonic.InsertionPerm
 
 namespace OAI
 

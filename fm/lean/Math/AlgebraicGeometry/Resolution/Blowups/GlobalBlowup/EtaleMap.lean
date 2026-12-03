@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_blowup.SpecifiedMap
-import algebraic_geometry.resolution.blowups.blowup.FlatBaseChange
-import algebraic_geometry.resolution.blowups.smooth.GlobalCoefficientEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.SpecifiedMap
+import AlgebraicGeometry.Resolution.Blowups.Blowup.FlatBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Smooth.GlobalCoefficientEtalePullback
 
 /-! # Etale Map -/
 

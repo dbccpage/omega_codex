@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.FreePresheafTensor
+import AlgebraicGeometry.Picard.Homomorphisms.FreePresheafTensor
 
 /-! # Presheaf Generators -/
 

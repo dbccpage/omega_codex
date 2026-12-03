@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.trees.PivotValidation
+import Combinatorics.SharpRamsey.Trees.PivotValidation
 
 namespace OAI
 

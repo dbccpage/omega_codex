@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LineEndRigidity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberBilinearRigidity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FramedProductLaws
-import algebraic_geometry.abelian_scheme.isogeny_quotient.NormalizedProductOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LineEndRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberBilinearRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FramedProductLaws
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.NormalizedProductOrigin
 
 /-! # Group Parameter Unit Law -/
 

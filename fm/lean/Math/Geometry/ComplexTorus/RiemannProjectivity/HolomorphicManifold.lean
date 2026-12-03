@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.HolomorphicContourF
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicContourF
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import Mathlib.Geometry.Manifold.Diffeomorph
 

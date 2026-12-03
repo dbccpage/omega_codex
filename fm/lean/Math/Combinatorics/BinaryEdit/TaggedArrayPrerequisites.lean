@@ -1,6 +1,6 @@
-import combinatorics.binary_edit.TaggedExtraction
-import combinatorics.binary_edit.BlockExtraction
-import combinatorics.binary_edit.TaggedRowLCS
+import Combinatorics.BinaryEdit.TaggedExtraction
+import Combinatorics.BinaryEdit.BlockExtraction
+import Combinatorics.BinaryEdit.TaggedRowLCS
 
 namespace OAI
 

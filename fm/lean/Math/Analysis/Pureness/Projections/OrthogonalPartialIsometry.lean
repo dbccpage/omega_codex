@@ -1,4 +1,4 @@
-import analysis.pureness.projections.PartialIsometryExtension
+import Analysis.Pureness.Projections.PartialIsometryExtension
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.JordanIntersectionConnectivity
+import Analysis.CircleDomains.Topology.JordanIntersectionConnectivity
 import Mathlib.Topology.Connected.LocallyConnected
 
 namespace OAI

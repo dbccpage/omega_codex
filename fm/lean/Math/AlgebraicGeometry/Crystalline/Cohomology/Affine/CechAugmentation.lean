@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.affine.CechExactness
-import algebraic_geometry.crystalline.cohomology.cech.AugmentedSections
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.CechExactness
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.AugmentedSections
 
 /-! # Cech Augmentation -/
 

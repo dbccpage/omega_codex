@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.IntegralProjective
+import AlgebraicGeometry.Foundations.Scheme.IntegralProjective
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
 

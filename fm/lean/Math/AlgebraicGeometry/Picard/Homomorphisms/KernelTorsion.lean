@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.KernelGroup
-import algebraic_geometry.picard.homomorphisms.FiniteFrobeniusTorsion
+import AlgebraicGeometry.Picard.Homomorphisms.KernelGroup
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteFrobeniusTorsion
 
 /-! # Kernel Torsion -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.eisenstein.BesselMellinTransform
-import number_theory.dirichlet_l.eisenstein.TranslatedFourierResidues
+import NumberTheory.DirichletL.Eisenstein.BesselMellinTransform
+import NumberTheory.DirichletL.Eisenstein.TranslatedFourierResidues
 
 namespace OAI
 

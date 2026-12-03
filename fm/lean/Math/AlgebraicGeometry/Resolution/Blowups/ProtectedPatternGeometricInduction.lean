@@ -1,9 +1,9 @@
-import algebraic_geometry.resolution.blowups.ProtectedPatternChartStep
-import algebraic_geometry.resolution.blowups.ProtectedPatternHeadDichotomy
-import algebraic_geometry.resolution.blowups.ControlledIdealProtectedOpen
-import algebraic_geometry.resolution.blowups.smooth.StrictImageOpenRestriction
-import algebraic_geometry.resolution.blowups.global_blowup.Projectivity
-import algebraic_geometry.resolution.blowups.integral.SchemeImage
+import AlgebraicGeometry.Resolution.Blowups.ProtectedPatternChartStep
+import AlgebraicGeometry.Resolution.Blowups.ProtectedPatternHeadDichotomy
+import AlgebraicGeometry.Resolution.Blowups.ControlledIdealProtectedOpen
+import AlgebraicGeometry.Resolution.Blowups.Smooth.StrictImageOpenRestriction
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Projectivity
+import AlgebraicGeometry.Resolution.Blowups.Integral.SchemeImage
 
 /-! # Protected Pattern Geometric Induction -/
 

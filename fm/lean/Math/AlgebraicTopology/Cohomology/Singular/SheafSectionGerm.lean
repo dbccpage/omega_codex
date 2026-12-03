@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.SheafSectionStalk
-import algebraic_topology.cohomology.singular.LeftExactHomologyComposition
+import AlgebraicTopology.Cohomology.Singular.SheafSectionStalk
+import AlgebraicTopology.Cohomology.Singular.LeftExactHomologyComposition
 
 /-! # Sheaf Section Germ -/
 

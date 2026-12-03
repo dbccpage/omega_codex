@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySignedResiduesModulusBoundBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesModulusBoundBasic
 
 namespace OAI
 

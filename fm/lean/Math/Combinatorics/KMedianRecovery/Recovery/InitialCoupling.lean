@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.Model
-import combinatorics.k_median_recovery.recovery.Claim
-import combinatorics.k_median_recovery.recovery.InitialRows
+import Combinatorics.KMedianRecovery.Model
+import Combinatorics.KMedianRecovery.Recovery.Claim
+import Combinatorics.KMedianRecovery.Recovery.InitialRows
 
 namespace OAI
 

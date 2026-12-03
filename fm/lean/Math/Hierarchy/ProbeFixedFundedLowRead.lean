@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedElectedLowRead
-import hierarchy.ProbeFixedFundedPartyTag
-import hierarchy.TaggedWireFundedElectedReads
-import hierarchy.TaggedWireFundedElectedEntry
-import hierarchy.TaggedWideActiveBits
+import Hierarchy.ProbeFixedElectedLowRead
+import Hierarchy.ProbeFixedFundedPartyTag
+import Hierarchy.TaggedWireFundedElectedReads
+import Hierarchy.TaggedWireFundedElectedEntry
+import Hierarchy.TaggedWideActiveBits
 
 namespace OAI
 /-! # Both genuine posted low widths on every funded histogram branch -/

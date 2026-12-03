@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.scheme.PrincipalDivisorComparison
-import algebraic_geometry.cycle_class.thom.PrimeDivisorTrace
-import algebraic_geometry.cycle_class.thom.open.CompactPairing
+import AlgebraicGeometry.CycleClass.Thom.Scheme.PrincipalDivisorComparison
+import AlgebraicGeometry.CycleClass.Thom.PrimeDivisorTrace
+import AlgebraicGeometry.CycleClass.Thom.Open.CompactPairing
 
 /-! # Trace -/
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalResidueRAMScan
-import computability.border_vnp.RoutingISANatural
-import computability.border_vnp.RoutingISABlockAppend
-import computability.border_vnp.RoutingISADeterministic
+import Computability.BorderVNP.DiagonalResidueRAMScan
+import Computability.BorderVNP.RoutingISANatural
+import Computability.BorderVNP.RoutingISABlockAppend
+import Computability.BorderVNP.RoutingISADeterministic
 
 /-! # Scattering routed and locally chosen bits to one physical packet
 

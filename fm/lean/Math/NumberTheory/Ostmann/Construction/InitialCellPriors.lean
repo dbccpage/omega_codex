@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedInitialCells
-import number_theory.ostmann.construction.FixedInitialCutoffMass
+import NumberTheory.Ostmann.Construction.SelectedInitialCells
+import NumberTheory.Ostmann.Construction.FixedInitialCutoffMass
 
 namespace OAI
 

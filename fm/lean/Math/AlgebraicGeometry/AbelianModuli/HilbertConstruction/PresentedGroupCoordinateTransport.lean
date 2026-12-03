@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PresentedGroupGraphBounds
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.GraphBundleTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.power_embedding.LinearCoordinateChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical.ProjectiveSectionData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PresentedGroupGraphBounds
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.GraphBundleTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PowerEmbedding.LinearCoordinateChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Canonical.ProjectiveSectionData
 
 /-! # Presented Group Coordinate Transport -/
 

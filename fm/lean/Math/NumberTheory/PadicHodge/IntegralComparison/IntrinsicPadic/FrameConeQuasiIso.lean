@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.FrameSectionQuasiIso
-import number_theory.padic_hodge.integral_comparison.balanced.SectionMapQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.FrameSectionQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.SectionMapQuasiIso
 
 /-! # Frame Cone Quasi Iso -/
 

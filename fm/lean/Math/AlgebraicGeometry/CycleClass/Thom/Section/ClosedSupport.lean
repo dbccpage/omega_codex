@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.affine.SectionFunction
-import algebraic_geometry.cycle_class.thom.SupportSectionGerm
-import algebraic_geometry.cycle_class.thom.scheme.RegularOrder
-import algebraic_geometry.cycle_class.thom.cycle.MeetingOpen
-import algebraic_geometry.cycle_class.thom.intersection.Supports
+import AlgebraicGeometry.CycleClass.Thom.Affine.SectionFunction
+import AlgebraicGeometry.CycleClass.Thom.SupportSectionGerm
+import AlgebraicGeometry.CycleClass.Thom.Scheme.RegularOrder
+import AlgebraicGeometry.CycleClass.Thom.Cycle.MeetingOpen
+import AlgebraicGeometry.CycleClass.Thom.Intersection.Supports
 
 /-! # Closed Support -/
 

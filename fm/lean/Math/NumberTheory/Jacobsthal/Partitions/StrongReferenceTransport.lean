@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.partitions.CrossingBandGeometry
-import number_theory.jacobsthal.paths.ReferenceHistoryAdmission
+import NumberTheory.Jacobsthal.Partitions.CrossingBandGeometry
+import NumberTheory.Jacobsthal.Paths.ReferenceHistoryAdmission
 
 namespace OAI
 

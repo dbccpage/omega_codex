@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.total_complex.CycleCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TotalComplex.CycleCoordinates
 import Mathlib.Algebra.Category.Grp.Abelian
 import Mathlib.Algebra.Homology.ShortComplex.Ab
 

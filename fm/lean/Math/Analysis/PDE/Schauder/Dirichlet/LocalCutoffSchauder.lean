@@ -1,5 +1,5 @@
-import analysis.pde.schauder.dirichlet.CutoffInterpolation
-import analysis.pde.schauder.calculus.boundary.CutoffSchauder
+import Analysis.PDE.Schauder.Dirichlet.CutoffInterpolation
+import Analysis.PDE.Schauder.Calculus.Boundary.CutoffSchauder
 
 open Set Metric
 open scoped Topology Matrix.Norms.Elementwise

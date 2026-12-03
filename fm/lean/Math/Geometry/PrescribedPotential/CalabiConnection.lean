@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.KaehlerSecondDerivatives
+import Geometry.PrescribedPotential.KaehlerSecondDerivatives
 
 namespace OAI
 

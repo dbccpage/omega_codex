@@ -1,5 +1,5 @@
-import analysis.nonexpansive.SubtreeErrors
-import analysis.nonexpansive.SwitchingScalar
+import Analysis.Nonexpansive.SubtreeErrors
+import Analysis.Nonexpansive.SwitchingScalar
 
 namespace OAI
 

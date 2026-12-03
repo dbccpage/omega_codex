@@ -1,8 +1,8 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.EvalOneInvariantJetMonomial
-import number_theory.jacobsthal.siegel.TorusQuotientDimensionPosCotangentFinrankThree
-import number_theory.jacobsthal.siegel.WeightedJetIndices
+import NumberTheory.Jacobsthal.Siegel.EvalOneInvariantJetMonomial
+import NumberTheory.Jacobsthal.Siegel.TorusQuotientDimensionPosCotangentFinrankThree
+import NumberTheory.Jacobsthal.Siegel.WeightedJetIndices
 
 namespace OAI
 

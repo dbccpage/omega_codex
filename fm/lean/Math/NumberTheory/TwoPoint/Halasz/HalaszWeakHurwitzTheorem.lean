@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszHurwitzGrowth
-import number_theory.two_point.short_intervals.MRTWeakHurwitzGrowth
+import NumberTheory.TwoPoint.Halasz.HalaszHurwitzGrowth
+import NumberTheory.TwoPoint.ShortIntervals.MRTWeakHurwitzGrowth
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

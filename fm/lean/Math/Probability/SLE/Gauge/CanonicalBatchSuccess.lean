@@ -1,4 +1,4 @@
-import probability.sle.gauge.CanonicalDiskMomentTails
+import Probability.SLE.Gauge.CanonicalDiskMomentTails
 
 namespace OAI
 

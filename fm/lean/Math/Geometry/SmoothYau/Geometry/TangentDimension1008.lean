@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.estimates.QuadraticInnerSpace
-import geometry.smooth_yau.Model
-import geometry.smooth_yau.smoothness.TestDerivativeComm
+import Geometry.SmoothYau.Estimates.QuadraticInnerSpace
+import Geometry.SmoothYau.Model
+import Geometry.SmoothYau.Smoothness.TestDerivativeComm
 
 namespace OAI
 

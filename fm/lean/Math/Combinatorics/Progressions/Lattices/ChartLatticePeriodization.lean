@@ -1,5 +1,5 @@
 import Mathlib.GroupTheory.Coset.Basic
-import combinatorics.progressions.linear.NativeChartKernel
+import Combinatorics.Progressions.Linear.NativeChartKernel
 
 namespace OAI
 

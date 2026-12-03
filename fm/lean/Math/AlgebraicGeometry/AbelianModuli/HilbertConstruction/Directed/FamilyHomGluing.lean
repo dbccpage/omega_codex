@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.directed.RefinementChartRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.HomOpenCoverDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Directed.RefinementChartRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.HomOpenCoverDetection
 
 /-! # Family Hom Gluing -/
 

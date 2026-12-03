@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.ComputedFuelCells
-import combinatorics.low_space_subset_sum.representation.RepresentationAllocationExecution
+import Combinatorics.LowSpaceSubsetSum.Storage.ComputedFuelCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationAllocationExecution
 
 namespace OAI
 

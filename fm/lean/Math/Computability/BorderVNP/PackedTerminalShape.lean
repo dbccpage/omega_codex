@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedTerminalEmitterCost
-import computability.border_vnp.PackedTerminalRoutingCapacity
-import computability.border_vnp.PackedHistoryNormalizedOuter
+import Computability.BorderVNP.PackedTerminalEmitterCost
+import Computability.BorderVNP.PackedTerminalRoutingCapacity
+import Computability.BorderVNP.PackedHistoryNormalizedOuter
 
 /-! # Length-only dimensions of the terminal native geometry
 

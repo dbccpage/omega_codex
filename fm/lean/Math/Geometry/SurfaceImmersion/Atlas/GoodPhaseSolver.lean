@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.GoodPhaseCover
-import geometry.surface_immersion.geometry.UnperturbedGeometricSolver
+import Geometry.SurfaceImmersion.Atlas.GoodPhaseCover
+import Geometry.SurfaceImmersion.Geometry.UnperturbedGeometricSolver
 
 namespace OAI
 

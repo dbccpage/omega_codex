@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedModularRankIntegerDecay
+import Combinatorics.Progressions.Lattices.AllocatedModularRankIntegerDecay
 
 namespace OAI
 

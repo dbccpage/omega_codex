@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.machines.ResolveResources
-import combinatorics.k_median_recovery.machines.CorrectionSize
+import Combinatorics.KMedianRecovery.Machines.ResolveResources
+import Combinatorics.KMedianRecovery.Machines.CorrectionSize
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentPairFactors
-import number_theory.ostmann.construction.ConstituentInvariantFourier
+import NumberTheory.Ostmann.Construction.ConstituentPairFactors
+import NumberTheory.Ostmann.Construction.ConstituentInvariantFourier
 
 namespace OAI
 

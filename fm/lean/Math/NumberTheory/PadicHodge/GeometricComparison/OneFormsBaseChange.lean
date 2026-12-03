@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.FormsEquivalenceD
+import AlgebraicGeometry.Crystalline.Cohomology.FormsEquivalenceD
 import Mathlib.RingTheory.Kaehler.TensorProduct
 
 /-! # One Forms Base Change -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentStaticTablePages
-import hierarchy.DescentPackedSumWords
+import Hierarchy.DescentStaticTablePages
+import Hierarchy.DescentPackedSumWords
 
 namespace OAI
 /-! # Looking up the reached candidate selected by each packed rotor or retained operand -/

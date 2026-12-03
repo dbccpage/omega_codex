@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.SemidirectPolynomialMaps
-import group_theory.polycyclic_recognition.algebra.PolynomialCoordinateAction
+import GroupTheory.PolycyclicRecognition.Geometry.SemidirectPolynomialMaps
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialCoordinateAction
 
 namespace OAI
 

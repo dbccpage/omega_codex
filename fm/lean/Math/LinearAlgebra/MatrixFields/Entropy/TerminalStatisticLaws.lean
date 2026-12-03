@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.histories.HistoryChildLaws
+import LinearAlgebra.MatrixFields.Histories.HistoryChildLaws
 
 namespace OAI
 

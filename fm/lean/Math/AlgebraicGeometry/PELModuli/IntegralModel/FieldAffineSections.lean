@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.FieldSectionModules
-import arithmetic_geometry.ordinary_locus.openness.TensorPushoutCoordinates
+import AlgebraicGeometry.PELModuli.IntegralModel.FieldSectionModules
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorPushoutCoordinates
 
 /-! # Field Affine Sections -/
 

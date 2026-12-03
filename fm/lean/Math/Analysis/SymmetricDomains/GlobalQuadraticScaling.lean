@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.symmetric_domains.NoncollapsedSupportedBoundary
-import analysis.symmetric_domains.Cutoff
-import analysis.symmetric_domains.Local
-import analysis.symmetric_domains.IndependentSupportRows
-import analysis.symmetric_domains.GlobalTwoSided
+import Analysis.SymmetricDomains.NoncollapsedSupportedBoundary
+import Analysis.SymmetricDomains.Cutoff
+import Analysis.SymmetricDomains.Local
+import Analysis.SymmetricDomains.IndependentSupportRows
+import Analysis.SymmetricDomains.GlobalTwoSided
 
 namespace OAI
 

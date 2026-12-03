@@ -1,4 +1,4 @@
-import computability.integer_multiplication.Goal
+import Computability.IntegerMultiplication.Goal
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring

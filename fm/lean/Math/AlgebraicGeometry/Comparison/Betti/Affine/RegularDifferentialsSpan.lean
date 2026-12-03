@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.SeparatingCovectorsSpan
-import algebraic_geometry.comparison.betti.SpanningFamilyBasis
-import algebraic_geometry.cycles.functoriality.EtaleDifferential
+import AlgebraicGeometry.Comparison.Betti.SeparatingCovectorsSpan
+import AlgebraicGeometry.Comparison.Betti.SpanningFamilyBasis
+import AlgebraicGeometry.Cycles.Functoriality.EtaleDifferential
 
 /-! # Regular Differentials Span -/
 

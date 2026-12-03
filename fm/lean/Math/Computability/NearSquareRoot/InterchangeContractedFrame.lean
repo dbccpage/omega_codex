@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeCompiledAtlas
-import computability.near_square_root.InterchangeStagePhysicalCost
-import computability.near_square_root.InterchangeBatchIndices
+import Computability.NearSquareRoot.InterchangeCompiledAtlas
+import Computability.NearSquareRoot.InterchangeStagePhysicalCost
+import Computability.NearSquareRoot.InterchangeBatchIndices
 
 /-!
 # A single physical atlas and radix satisfying the recursion contraction

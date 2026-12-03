@@ -1,6 +1,6 @@
-import geometry.perimeter.regularity.LinearBaseGain
-import geometry.perimeter.regularity.LinearLocalGain
-import geometry.perimeter.regularity.LinearWeakDerivative
+import Geometry.Perimeter.Regularity.LinearBaseGain
+import Geometry.Perimeter.Regularity.LinearLocalGain
+import Geometry.Perimeter.Regularity.LinearWeakDerivative
 
 namespace OAI
 

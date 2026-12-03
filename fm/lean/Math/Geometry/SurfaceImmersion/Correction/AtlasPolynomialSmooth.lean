@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AtlasPolynomialMetric
-import geometry.surface_immersion.geometry.PerturbedIncrementEstimate
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialMetric
+import Geometry.SurfaceImmersion.Geometry.PerturbedIncrementEstimate
 
 namespace OAI
 

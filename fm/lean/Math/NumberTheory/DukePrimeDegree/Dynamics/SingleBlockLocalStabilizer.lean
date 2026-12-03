@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.SingleBlockProjection
-import number_theory.duke_prime_degree.dynamics.SingleBlockShell
+import NumberTheory.DukePrimeDegree.Dynamics.SingleBlockProjection
+import NumberTheory.DukePrimeDegree.Dynamics.SingleBlockShell
 
 namespace OAI
 

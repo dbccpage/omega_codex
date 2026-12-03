@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PointBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PointFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PointBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PointFaithfulness
 
 /-! # Point Bundle Faithfulness -/
 

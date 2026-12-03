@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.PullbackIso
-import algebraic_geometry.divisors.line_bundles.line_bundle.IsoDivisor
-import algebraic_geometry.divisors.line_bundles.line_bundle.GlobalDivisor
-import algebraic_geometry.divisors.line_bundles.line_bundle.Intersection
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.PullbackIso
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.IsoDivisor
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.GlobalDivisor
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.Intersection
 
 /-! # Support Comparison -/
 

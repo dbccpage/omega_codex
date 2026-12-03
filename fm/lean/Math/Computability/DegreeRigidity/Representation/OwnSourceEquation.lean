@@ -1,6 +1,6 @@
-import computability.degree_rigidity.representation.OwnProgramValue
-import computability.degree_rigidity.representation.OwnDegreeExtensionMeaning
-import computability.degree_rigidity.effective.LocalSourceEquation
+import Computability.DegreeRigidity.Representation.OwnProgramValue
+import Computability.DegreeRigidity.Representation.OwnDegreeExtensionMeaning
+import Computability.DegreeRigidity.Effective.LocalSourceEquation
 
 namespace OAI
 

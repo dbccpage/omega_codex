@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedIdealRefinedPointwise
-import combinatorics.progressions.estimates.AllocatedProfileErrorLogBounds
+import Combinatorics.Progressions.Estimates.AllocatedIdealRefinedPointwise
+import Combinatorics.Progressions.Estimates.AllocatedProfileErrorLogBounds
 
 namespace OAI
 

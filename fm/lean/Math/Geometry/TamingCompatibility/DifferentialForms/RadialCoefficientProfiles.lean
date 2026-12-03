@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.RadialGradientBridge
+import Geometry.TamingCompatibility.DifferentialForms.RadialGradientBridge
 
 namespace OAI
 

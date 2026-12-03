@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.encoding.GraphRealization
+import Combinatorics.ThinTrees.Encoding.GraphRealization
 
 namespace OAI
 

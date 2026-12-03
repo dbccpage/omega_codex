@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CountablePathConcatenation
-import analysis.circle_domains.modulus.PathVariation
+import Analysis.CircleDomains.Topology.CountablePathConcatenation
+import Analysis.CircleDomains.Modulus.PathVariation
 
 namespace OAI
 

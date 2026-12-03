@@ -1,6 +1,6 @@
-import geometry.rcd.transport.PairedEntropyDeficit
-import geometry.rcd.transport.ResolvedBranchSelection
-import geometry.rcd.transport.BranchMeshObstruction
+import Geometry.RCD.Transport.PairedEntropyDeficit
+import Geometry.RCD.Transport.ResolvedBranchSelection
+import Geometry.RCD.Transport.BranchMeshObstruction
 
 namespace OAI
 

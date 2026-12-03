@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.TracialGeneratedNormalClosure
+import Analysis.KadisonSimilarity.Tracial.TracialGeneratedNormalClosure
 
 namespace OAI
 

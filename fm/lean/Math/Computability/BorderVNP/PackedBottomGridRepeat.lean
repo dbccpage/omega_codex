@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBottomReports
-import computability.border_vnp.PackedInheritedAddresses
-import computability.border_vnp.PackedGridExternal
+import Computability.BorderVNP.PackedBottomReports
+import Computability.BorderVNP.PackedInheritedAddresses
+import Computability.BorderVNP.PackedGridExternal
 
 /-! # Public strided incidence ties at an original bottom box
 

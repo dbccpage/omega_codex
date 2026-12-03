@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MatrixOrbitAverage
+import Analysis.KadisonKastler.MatrixOrbitAverage
 
 namespace OAI
 

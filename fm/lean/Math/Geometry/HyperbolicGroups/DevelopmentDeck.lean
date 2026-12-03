@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.DevelopmentRadial
+import Geometry.HyperbolicGroups.DevelopmentRadial
 
 namespace OAI
 

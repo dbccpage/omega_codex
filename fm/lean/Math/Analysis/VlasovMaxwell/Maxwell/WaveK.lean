@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.geometry.BallCutoff
+import Analysis.VlasovMaxwell.Geometry.BallCutoff
 
 namespace OAI
 

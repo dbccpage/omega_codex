@@ -1,6 +1,6 @@
-import analysis.normed.function.holder.ScalarExtension
-import analysis.normed.function.holder.banach.Construct
-import analysis.pde.dirichlet.HolderCompactness
+import Analysis.Normed.Function.Holder.ScalarExtension
+import Analysis.Normed.Function.Holder.Banach.Construct
+import Analysis.PDE.Dirichlet.HolderCompactness
 
 open Set
 open scoped BoundedContinuousFunction

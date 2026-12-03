@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.ConeIdealMeasuredTiling
-import group_theory.polycyclic_recognition.geometry.ExponentialAutomorphismTopology
-import group_theory.polycyclic_recognition.algebra.ConeIdealStrictWidth
+import GroupTheory.PolycyclicRecognition.Analysis.ConeIdealMeasuredTiling
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialAutomorphismTopology
+import GroupTheory.PolycyclicRecognition.Algebra.ConeIdealStrictWidth
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine.PuncturedDeformation
-import algebraic_geometry.divisors.line_bundles.deformation.ChowLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Affine.PuncturedDeformation
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.ChowLocalization
 
 /-! # Punctured Laurent Chart -/
 

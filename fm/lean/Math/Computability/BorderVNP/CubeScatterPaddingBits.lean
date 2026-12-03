@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeCableHostScatterRun
-import computability.border_vnp.RoutingISACheckLoop
-import computability.border_vnp.RoutingISAPaddingScan
+import Computability.BorderVNP.CubeCableHostScatterRun
+import Computability.BorderVNP.RoutingISACheckLoop
+import Computability.BorderVNP.RoutingISAPaddingScan
 
 /-! # Physical verification of a directed bin's unused bits
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.affine_space.SourceRank
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.SourceRank
 
 /-! # Rank Common Open -/
 

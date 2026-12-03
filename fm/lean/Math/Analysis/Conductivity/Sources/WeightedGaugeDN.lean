@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.SobolevGaugeTransform
-import analysis.conductivity.sobolev.SobolevOuterTests
+import Analysis.Conductivity.Sobolev.SobolevGaugeTransform
+import Analysis.Conductivity.Sobolev.SobolevOuterTests
 
 namespace OAI
 

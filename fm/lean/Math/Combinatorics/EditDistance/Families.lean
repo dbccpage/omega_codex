@@ -1,5 +1,5 @@
-import combinatorics.edit_distance.Metric
-import combinatorics.edit_distance.PrimeDisplacement
+import Combinatorics.EditDistance.Metric
+import Combinatorics.EditDistance.PrimeDisplacement
 
 namespace OAI
 

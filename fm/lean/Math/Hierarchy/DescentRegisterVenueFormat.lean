@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredWindow
-import hierarchy.DescentSeedChosenLayout
+import Hierarchy.DescentRegisteredWindow
+import Hierarchy.DescentSeedChosenLayout
 
 namespace OAI
 /-! # The actual block width, paid precision and packed input pitch at each date -/

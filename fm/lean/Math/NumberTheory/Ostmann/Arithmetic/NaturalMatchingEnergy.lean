@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentEnergyMarginal
-import number_theory.ostmann.construction.NaturalFixedPivotEnergy
+import NumberTheory.Ostmann.Construction.ConstituentEnergyMarginal
+import NumberTheory.Ostmann.Construction.NaturalFixedPivotEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.ParameterSquareDescent
-import algebraic_geometry.picard.poincare_bundle.DescentSquareIsomorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.ParameterSquareDescent
+import AlgebraicGeometry.Picard.PoincareBundle.DescentSquareIsomorphisms
 
 /-! # Parameter Line Recovery -/
 

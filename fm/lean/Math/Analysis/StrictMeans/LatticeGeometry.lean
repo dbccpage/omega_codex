@@ -1,4 +1,4 @@
-import analysis.strict_means.SmoothGridRegular
+import Analysis.StrictMeans.SmoothGridRegular
 
 namespace OAI
 

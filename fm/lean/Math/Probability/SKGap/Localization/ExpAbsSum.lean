@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.JumpEnergy
-import probability.sk_gap.stability.FieldSquareSum
+import Probability.SKGap.Localization.JumpEnergy
+import Probability.SKGap.Stability.FieldSquareSum
 
 namespace OAI
 

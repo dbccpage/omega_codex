@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledGoodEvents
-import analysis.lipschitz_hilbert.trees.SourceLabeledVariationTail
+import Analysis.LipschitzHilbert.Trees.SourceLabeledGoodEvents
+import Analysis.LipschitzHilbert.Trees.SourceLabeledVariationTail
 
 namespace OAI
 

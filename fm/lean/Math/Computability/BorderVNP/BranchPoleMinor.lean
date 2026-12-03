@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchPoleBidegree
-import computability.vpvnp.SliceGeometryPencil
+import Computability.BorderVNP.BranchPoleBidegree
+import Computability.VPVNP.SliceGeometryPencil
 
 /-! # A bounded polynomial vanishing on finite rank jumps
 

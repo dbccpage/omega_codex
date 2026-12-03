@@ -1,4 +1,4 @@
-import hierarchy.DescentObservedReservations
+import Hierarchy.DescentObservedReservations
 
 namespace OAI
 /-! # The populated direct-link matrices configure the actual selected devices -/

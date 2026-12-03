@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.LaurentNumerator
+import Combinatorics.StripMass.LaurentNumerator
 
 namespace OAI
 

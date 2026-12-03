@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.FlatStableGraphIntersection
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FlatStableGraphIntersection
 
 namespace OAI
 

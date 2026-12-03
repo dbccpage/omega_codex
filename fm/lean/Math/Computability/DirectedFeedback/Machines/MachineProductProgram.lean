@@ -1,7 +1,7 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineProductField
-import computability.directed_feedback.machines.MachineProductPower
-import computability.directed_feedback.machines.TupleOrder
+import Computability.DirectedFeedback.Machines.MachineProductField
+import Computability.DirectedFeedback.Machines.MachineProductPower
+import Computability.DirectedFeedback.Machines.TupleOrder
 
 namespace OAI
 

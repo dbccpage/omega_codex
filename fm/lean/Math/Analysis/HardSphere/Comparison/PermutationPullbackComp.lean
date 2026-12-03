@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.FirstVariation
-import analysis.hard_sphere.form_domain.EnergyParallelogram
+import Analysis.HardSphere.Geometry.FirstVariation
+import Analysis.HardSphere.FormDomain.EnergyParallelogram
 
 namespace OAI
 

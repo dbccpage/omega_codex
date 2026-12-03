@@ -1,4 +1,4 @@
-import analysis.nonexpansive.OrderedTree
+import Analysis.Nonexpansive.OrderedTree
 import Mathlib.Order.KonigLemma
 import Mathlib.Basic.Real.Basic
 

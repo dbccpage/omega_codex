@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionMultiplicity
-import computability.border_vnp.TransmissionTableSafety
-import computability.border_vnp.TransmissionBudget
+import Computability.BorderVNP.TransmissionMultiplicity
+import Computability.BorderVNP.TransmissionTableSafety
+import Computability.BorderVNP.TransmissionBudget
 
 /-! # Multiplicity and runtime after scheduling the transmission directory -/
 

@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWidePayloadRows
-import hierarchy.ProbeFixedWideBirthRows
-import hierarchy.ProbeFixedPurchasedRowWitness
+import Hierarchy.ProbeFixedWidePayloadRows
+import Hierarchy.ProbeFixedWideBirthRows
+import Hierarchy.ProbeFixedPurchasedRowWitness
 
 namespace OAI
 /-! # Purchased repair coordinates at every bounded inner date of the original wide run -/

@@ -1,5 +1,5 @@
-import analysis.cotype.GrowthTheorem
-import analysis.cotype.SlowDrop
+import Analysis.Cotype.GrowthTheorem
+import Analysis.Cotype.SlowDrop
 
 namespace OAI
 

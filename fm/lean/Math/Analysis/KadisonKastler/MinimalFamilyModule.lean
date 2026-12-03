@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MinimalFamilyDiagonalNorm
+import Analysis.KadisonKastler.MinimalFamilyDiagonalNorm
 
 namespace OAI
 

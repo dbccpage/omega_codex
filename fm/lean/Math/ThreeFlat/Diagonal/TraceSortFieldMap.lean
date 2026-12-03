@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceSortStages
-import computability.vpvnp.RAMMemoryMessages
+import ThreeFlat.Diagonal.TraceSortStages
+import Computability.VPVNP.RAMMemoryMessages
 
 namespace OAI
 /-! # Identifying the gate program's physical send addresses with the replay model -/

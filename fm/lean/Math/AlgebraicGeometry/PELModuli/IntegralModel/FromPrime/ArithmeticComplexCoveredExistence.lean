@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ArithmeticRigidComparedExistence
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ComplexAffineCover
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ReducedFineComplexAffine
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ArithmeticRigidComparedExistence
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ComplexAffineCover
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ReducedFineComplexAffine
 
 /-! # Arithmetic Complex Covered Existence -/
 

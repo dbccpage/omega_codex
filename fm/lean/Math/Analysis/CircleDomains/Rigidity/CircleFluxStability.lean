@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.RoundCircleParametrization
+import Analysis.CircleDomains.Topology.RoundCircleParametrization
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.WindowLevels
-import combinatorics.ramsey_five.entropy.OrderedWindowVariation
+import Combinatorics.RamseyFive.Marking.WindowLevels
+import Combinatorics.RamseyFive.Entropy.OrderedWindowVariation
 
 namespace OAI
 

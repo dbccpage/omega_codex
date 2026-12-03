@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.ShearingSelection
-import number_theory.duke_prime_degree.geometry.LeafLusin
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingSelection
+import NumberTheory.DukePrimeDegree.Geometry.LeafLusin
 
 namespace OAI
 

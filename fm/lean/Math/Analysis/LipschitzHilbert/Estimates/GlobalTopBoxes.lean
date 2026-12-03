@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.TopBoxDecay
+import Analysis.LipschitzHilbert.Estimates.TopBoxDecay
 
 namespace OAI
 

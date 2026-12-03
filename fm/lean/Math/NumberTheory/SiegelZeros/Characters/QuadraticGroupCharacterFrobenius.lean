@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.structure.ArithFrobIntegerGlobalCongruence
-import number_theory.siegel_zeros.structure.QuadraticEigencharacter
+import NumberTheory.SiegelZeros.Structure.ArithFrobIntegerGlobalCongruence
+import NumberTheory.SiegelZeros.Structure.QuadraticEigencharacter
 
 namespace OAI
 

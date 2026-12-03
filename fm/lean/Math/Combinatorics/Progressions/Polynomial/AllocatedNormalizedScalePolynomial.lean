@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedCoverLogBounds
-import combinatorics.progressions.estimates.AllocatedNormalizedScaleChoice
+import Combinatorics.Progressions.Estimates.AllocatedCoverLogBounds
+import Combinatorics.Progressions.Estimates.AllocatedNormalizedScaleChoice
 
 namespace OAI
 

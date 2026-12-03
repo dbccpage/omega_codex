@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.BidualSeparation
+import Analysis.LipschitzEquivalence.BidualSeparation
 
 namespace OAI
 

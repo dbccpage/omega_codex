@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.IdealEuler
+import NumberTheory.DirichletL.IdealEuler
 import PrimeNumberTheoremAnd.Wiener
 
 namespace OAI

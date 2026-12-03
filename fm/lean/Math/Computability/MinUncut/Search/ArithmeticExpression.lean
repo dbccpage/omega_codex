@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.IterationMagnitude
+import Computability.MinUncut.Estimates.IterationMagnitude
 
 namespace OAI
 

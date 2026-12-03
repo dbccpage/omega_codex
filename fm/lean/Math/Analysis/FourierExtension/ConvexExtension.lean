@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.fourier_extension.SmoothCharts
-import analysis.fourier_extension.LocalizedFourier
+import Analysis.FourierExtension.SmoothCharts
+import Analysis.FourierExtension.LocalizedFourier
 
 namespace OAI
 

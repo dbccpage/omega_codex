@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.Powers
-import algebraic_geometry.complex_multiplication.hodge_comparison.KahlerCohomologyFunctional
-import algebraic_geometry.complex_multiplication.hodge_comparison.PositiveBettiConjugation
-import analysis.differential_forms.manifold.ClassRepresentatives
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Powers
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.KahlerCohomologyFunctional
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PositiveBettiConjugation
+import Analysis.DifferentialForms.Manifold.ClassRepresentatives
 
 /-! # Real Kahler Functional -/
 

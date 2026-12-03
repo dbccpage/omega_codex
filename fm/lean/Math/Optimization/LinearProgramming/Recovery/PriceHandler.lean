@@ -1,7 +1,7 @@
-import optimization.linear_programming.recovery.GeometricCall
-import optimization.linear_programming.recovery.PriceReturn
-import optimization.linear_programming.ram.SafeRun
-import optimization.linear_programming.geometry.VMPacketCopy
+import Optimization.LinearProgramming.Recovery.GeometricCall
+import Optimization.LinearProgramming.Recovery.PriceReturn
+import Optimization.LinearProgramming.RAM.SafeRun
+import Optimization.LinearProgramming.Geometry.VMPacketCopy
 
 /-! The native callback for one canonical learner packet, from its scalar bits to
 its literal Boolean or restart at the actual physical boundary. -/

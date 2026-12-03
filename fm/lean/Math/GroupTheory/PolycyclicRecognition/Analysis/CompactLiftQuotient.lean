@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanFactorModel
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorModel
 import Mathlib.Topology.Compactness.CompactlyGeneratedSpace
 
 namespace OAI

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.WeakRowEnergy
-import analysis.kadison_kastler.MinimalRowDynamics
+import Analysis.KadisonKastler.WeakRowEnergy
+import Analysis.KadisonKastler.MinimalRowDynamics
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularStateFamily
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularCoefficients
-import mathematical_physics.defocusing_nls.spectrum.SpectralAngularRank
-import mathematical_physics.defocusing_nls.spectrum.SpectralAngularAnalytic
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularStateFamily
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularCoefficients
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralAngularRank
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralAngularAnalytic
 
 namespace OAI
 

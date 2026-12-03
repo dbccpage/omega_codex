@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FaithfulCyclicConstruction
-import analysis.kadison_kastler.NormalRepresentationRange
+import Analysis.KadisonKastler.FaithfulCyclicConstruction
+import Analysis.KadisonKastler.NormalRepresentationRange
 
 namespace OAI
 

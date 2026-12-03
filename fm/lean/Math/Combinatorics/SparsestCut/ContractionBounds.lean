@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.Mollifier
+import Combinatorics.SparsestCut.Mollifier
 
 namespace OAI
 

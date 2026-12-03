@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.GrowsSingleton
+import NumberTheory.OrdinaryCorrelations.HighTrace.GrowsSingleton
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.canonical.MixedCompact
-import algebraic_geometry.abelian_scheme.frobenius_kernel.GeometricMarking
+import AlgebraicGeometry.Isogenies.NeighborCounting.Canonical.MixedCompact
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.GeometricMarking
 
 /-! # Composite Bound -/
 

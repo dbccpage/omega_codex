@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.DenominatorBase
+import AlgebraicGeometry.Quotients.FiniteDescent.DenominatorBase
 import Mathlib.AlgebraicGeometry.FunctionField
 import Mathlib.AlgebraicGeometry.IdealSheaf.Basic
 import Mathlib.RingTheory.Flat.Localization

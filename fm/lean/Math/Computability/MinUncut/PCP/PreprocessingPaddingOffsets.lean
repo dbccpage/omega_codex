@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.PreprocessingRegularTables
+import Computability.MinUncut.PCP.PreprocessingRegularTables
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.phase.Stamp
+import Computability.IntegerMultiplication.Phase.Stamp
 
 namespace OAI
 namespace Computability

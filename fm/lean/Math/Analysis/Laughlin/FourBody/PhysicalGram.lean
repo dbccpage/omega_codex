@@ -1,6 +1,6 @@
-import analysis.laughlin.four_body.ErrorMatrix
-import analysis.laughlin.four_body.OccupationCoefficient
-import analysis.laughlin.operators.FourOccupationEquiv
+import Analysis.Laughlin.FourBody.ErrorMatrix
+import Analysis.Laughlin.FourBody.OccupationCoefficient
+import Analysis.Laughlin.Operators.FourOccupationEquiv
 
 namespace OAI
 

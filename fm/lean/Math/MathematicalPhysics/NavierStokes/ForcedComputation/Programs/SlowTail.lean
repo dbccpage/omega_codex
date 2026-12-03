@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.SlowForce
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.SlowForce
 
 namespace OAI
 

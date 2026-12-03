@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.finite.CocycleSchemeValues
+import AlgebraicGeometry.Picard.PoincareBundle.Finite.CocycleSchemeValues
 
 /-! # Cocycle Scheme Equation -/
 

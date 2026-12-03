@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureMap
-import geometry.hyperbolic_groups.BFSTree
-import geometry.hyperbolic_groups.TreeSubpairingLift
-import geometry.hyperbolic_groups.PictureRadiusSeparator
+import Geometry.HyperbolicGroups.PictureMap
+import Geometry.HyperbolicGroups.BFSTree
+import Geometry.HyperbolicGroups.TreeSubpairingLift
+import Geometry.HyperbolicGroups.PictureRadiusSeparator
 
 namespace OAI
 

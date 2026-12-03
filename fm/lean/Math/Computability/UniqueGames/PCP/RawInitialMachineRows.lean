@@ -1,4 +1,4 @@
-import computability.unique_games.pcp.RawInitialMachinePhases
+import Computability.UniqueGames.PCP.RawInitialMachinePhases
 
 namespace OAI
 

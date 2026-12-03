@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.NestedRectangleRestriction
-import number_theory.duke_prime_degree.geometry.ShiftedRealWindow
+import NumberTheory.DukePrimeDegree.Geometry.NestedRectangleRestriction
+import NumberTheory.DukePrimeDegree.Geometry.ShiftedRealWindow
 
 namespace OAI
 

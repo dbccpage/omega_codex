@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.path_selection.PerturbativeInverses
-import analysis.path_selection.RealClocks
+import Analysis.PathSelection.PerturbativeInverses
+import Analysis.PathSelection.RealClocks
 
 namespace OAI
 

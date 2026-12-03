@@ -1,7 +1,7 @@
-import optimization.linear_programming.oracle_spec.PriceGame
+import Optimization.LinearProgramming.OracleSpec.PriceGame
 import Mathlib.Data.Fintype.Basic
-import optimization.linear_programming.oracle_spec.CompilerProof
-import optimization.linear_programming.price_game.Computation
+import Optimization.LinearProgramming.OracleSpec.CompilerProof
+import Optimization.LinearProgramming.PriceGame.Computation
 
 /-! Relate the paper's typed, adaptive PCG strategy to the independent wire specification.
 A separate program proof is required to obtain a bit-time bound from a strategy. -/

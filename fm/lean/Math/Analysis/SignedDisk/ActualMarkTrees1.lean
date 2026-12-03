@@ -1,4 +1,4 @@
-import analysis.signed_disk.FiniteLabels2
+import Analysis.SignedDisk.FiniteLabels2
 
 namespace OAI
 

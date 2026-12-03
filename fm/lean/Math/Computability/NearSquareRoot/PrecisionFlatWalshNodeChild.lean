@@ -1,7 +1,7 @@
-import computability.near_square_root.PrecisionFlatWalshNodeIndex
-import computability.near_square_root.PrecisionFlatWalshWindowRows
-import computability.near_square_root.PrecisionFlatWalshWindowMatrix
-import computability.near_square_root.PrecisionFlatWalshChildKernel
+import Computability.NearSquareRoot.PrecisionFlatWalshNodeIndex
+import Computability.NearSquareRoot.PrecisionFlatWalshWindowRows
+import Computability.NearSquareRoot.PrecisionFlatWalshWindowMatrix
+import Computability.NearSquareRoot.PrecisionFlatWalshChildKernel
 
 /-! # The selected-lane matrix executed by a contiguous recursive child -/
 

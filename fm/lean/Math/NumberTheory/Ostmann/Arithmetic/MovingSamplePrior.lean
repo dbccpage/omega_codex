@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSampleValues
-import number_theory.ostmann.construction.FiniteEnumeration
+import NumberTheory.Ostmann.Arithmetic.MovingSampleValues
+import NumberTheory.Ostmann.Construction.FiniteEnumeration
 
 namespace OAI
 

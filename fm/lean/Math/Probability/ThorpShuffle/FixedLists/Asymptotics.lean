@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.fixed_lists.Energy
+import Probability.ThorpShuffle.FixedLists.Energy
 
 namespace OAI
 

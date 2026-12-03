@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.localized.BasisTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Localized.BasisTransport
 
 /-! # Rank One Basis Transport -/
 

@@ -1,4 +1,4 @@
-import analysis.numerical_range.FourierExtension
+import Analysis.NumericalRange.FourierExtension
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.schauder.boundary.jet.LiftCompact
-import analysis.pde.schauder.calculus.boundary.Laplacian
+import Analysis.PDE.Schauder.Boundary.Jet.LiftCompact
+import Analysis.PDE.Schauder.Calculus.Boundary.Laplacian
 
 noncomputable section
 open Set Metric InnerProductSpace Laplacian
