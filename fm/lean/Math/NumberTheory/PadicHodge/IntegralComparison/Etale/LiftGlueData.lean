@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.etale.LiftCocycle
+import NumberTheory.PadicHodge.IntegralComparison.Etale.LiftCocycle
 import Mathlib.AlgebraicGeometry.Gluing
 
 /-! # Lift Glue Data -/

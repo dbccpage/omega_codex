@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterGroupOf
-import algebraic_geometry.abelian_scheme.cartier_duality.BidualCriterionEq
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterGroupOf
+import AlgebraicGeometry.AbelianScheme.CartierDuality.BidualCriterionEq
 
 /-! # Evaluation Base Change -/
 

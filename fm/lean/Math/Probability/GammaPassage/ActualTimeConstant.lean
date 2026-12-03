@@ -1,6 +1,6 @@
-import probability.gamma_passage.ASMeanBridge
-import probability.gamma_passage.RealDirectionBridge
-import probability.gamma_passage.SequenceSummability
+import Probability.GammaPassage.ASMeanBridge
+import Probability.GammaPassage.RealDirectionBridge
+import Probability.GammaPassage.SequenceSummability
 
 namespace OAI
 

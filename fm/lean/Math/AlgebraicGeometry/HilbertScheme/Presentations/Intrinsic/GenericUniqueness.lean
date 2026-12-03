@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.SaturatedFlatGenericUniqueness
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.HomogeneousFamilyConstruction
+import AlgebraicGeometry.HilbertScheme.Presentations.SaturatedFlatGenericUniqueness
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.HomogeneousFamilyConstruction
 
 /-! # Generic Uniqueness -/
 

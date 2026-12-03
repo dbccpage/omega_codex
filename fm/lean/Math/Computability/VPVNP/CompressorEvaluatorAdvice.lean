@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorLabelEvaluator
-import computability.vpvnp.EvaluatorAdviceSerialization
+import Computability.VPVNP.CompressorLabelEvaluator
+import Computability.VPVNP.EvaluatorAdviceSerialization
 
 /-!
 # Polynomial-length slice advice for the joint compressor labels

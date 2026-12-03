@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.ClassTwoScalarBracket
-import group_theory.polycyclic_recognition.geometry.AbelianFiniteRankRootCore
-import group_theory.polycyclic_recognition.geometry.CentralExtensionRootCore
-import group_theory.polycyclic_recognition.geometry.NilpotentRootDimension
+import GroupTheory.PolycyclicRecognition.Algebra.ClassTwoScalarBracket
+import GroupTheory.PolycyclicRecognition.Geometry.AbelianFiniteRankRootCore
+import GroupTheory.PolycyclicRecognition.Geometry.CentralExtensionRootCore
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentRootDimension
 
 namespace OAI
 

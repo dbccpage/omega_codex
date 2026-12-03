@@ -1,7 +1,7 @@
-import computability.perfect_completeness.algebra.EvaluationMatrix
-import computability.perfect_completeness.algebra.LowerAffineSliceRank
-import computability.perfect_completeness.algebra.ProductEvaluationRank
-import computability.perfect_completeness.foundations.OddListExtraction
+import Computability.PerfectCompleteness.Algebra.EvaluationMatrix
+import Computability.PerfectCompleteness.Algebra.LowerAffineSliceRank
+import Computability.PerfectCompleteness.Algebra.ProductEvaluationRank
+import Computability.PerfectCompleteness.Foundations.OddListExtraction
 
 namespace OAI
 

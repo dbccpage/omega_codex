@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.DiscreteBoundAuxiliary
-import combinatorics.independent_sets.reduction.SubchainBase
-import combinatorics.independent_sets.geometry.DeletedLayerEquiv
+import Combinatorics.IndependentSets.Reduction.DiscreteBoundAuxiliary
+import Combinatorics.IndependentSets.Reduction.SubchainBase
+import Combinatorics.IndependentSets.Geometry.DeletedLayerEquiv
 
 namespace OAI
 

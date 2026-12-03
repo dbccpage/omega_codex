@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicObservation
-import mathematical_physics.defocusing_nls.spectrum.SpectralL2Multiplier
-import mathematical_physics.defocusing_nls.spectrum.SpectralCoerciveInverse
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicObservation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralL2Multiplier
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCoerciveInverse
 
 namespace OAI
 

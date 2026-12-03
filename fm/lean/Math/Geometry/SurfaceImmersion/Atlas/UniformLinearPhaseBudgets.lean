@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.LinearPhaseBudgets
-import geometry.surface_immersion.atlas.UniformPhaseChartBounds
+import Geometry.SurfaceImmersion.Atlas.LinearPhaseBudgets
+import Geometry.SurfaceImmersion.Atlas.UniformPhaseChartBounds
 
 namespace OAI
 

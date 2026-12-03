@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.estimates.PhaseFormMatrix
+import Geometry.SmoothYau.Estimates.PhaseFormMatrix
 
 namespace OAI
 

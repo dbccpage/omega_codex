@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.bracket.ConjugationAction
-import number_theory.arithmetic_groups.lattices.integral.BracketAmbientCover
-import number_theory.arithmetic_groups.lattices.ambient.SiegelQRBounds
-import number_theory.arithmetic_groups.lattices.QRTranslateClosed
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.ConjugationAction
+import NumberTheory.ArithmeticGroups.Lattices.Integral.BracketAmbientCover
+import NumberTheory.ArithmeticGroups.Lattices.Ambient.SiegelQRBounds
+import NumberTheory.ArithmeticGroups.Lattices.QRTranslateClosed
 
 /-! # Bracket QR Finite Cover -/
 

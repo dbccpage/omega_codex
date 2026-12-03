@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.NearPairEnergy
-import analysis.lipschitz_hilbert.geometry.FarPairEnergy
+import Analysis.LipschitzHilbert.Geometry.NearPairEnergy
+import Analysis.LipschitzHilbert.Geometry.FarPairEnergy
 
 namespace OAI
 

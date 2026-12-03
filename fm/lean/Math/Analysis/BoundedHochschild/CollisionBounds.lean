@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.CatalanWords
-import analysis.bounded_hochschild.Haagerup
+import Analysis.BoundedHochschild.CatalanWords
+import Analysis.BoundedHochschild.Haagerup
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.ModuleCechPullbackShort
-import algebraic_geometry.quotients.finite_descent.CechCoefficient
-import algebraic_geometry.quotients.finite_descent.StructureSections
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleCechPullbackShort
+import AlgebraicGeometry.Quotients.FiniteDescent.CechCoefficient
+import AlgebraicGeometry.Quotients.FiniteDescent.StructureSections
 
 /-! # Structure Cech -/
 

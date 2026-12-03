@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingBielecki
-import mathematical_physics.defocusing_nls.linear.ExpandingPotentialContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingBielecki
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPotentialContinuity
 
 namespace OAI
 

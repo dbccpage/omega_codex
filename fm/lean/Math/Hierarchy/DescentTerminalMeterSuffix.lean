@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalSuffixFits
-import hierarchy.DescentTerminalSuffixData
-import hierarchy.DescentTerminalMaskedAdmission
+import Hierarchy.DescentTerminalSuffixFits
+import Hierarchy.DescentTerminalSuffixData
+import Hierarchy.DescentTerminalMaskedAdmission
 
 namespace OAI
 /-! # Running the terminal allocation and both physical flights after the reached private meter -/

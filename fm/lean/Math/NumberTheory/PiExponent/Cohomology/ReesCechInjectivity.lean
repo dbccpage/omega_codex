@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.ReesGradedModule
-import number_theory.pi_exponent.cohomology.GradedCech
+import NumberTheory.PiExponent.Ampleness.ReesGradedModule
+import NumberTheory.PiExponent.Cohomology.GradedCech
 
 namespace OAI
 

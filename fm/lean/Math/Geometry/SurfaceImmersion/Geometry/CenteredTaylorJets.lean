@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CenteredCrosscapPreparation
+import Geometry.SurfaceImmersion.Whitney.CenteredCrosscapPreparation
 
 namespace OAI
 

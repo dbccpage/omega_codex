@@ -1,5 +1,5 @@
-import projection_obstruction.curvature.CurvedDerivation
-import projection_obstruction.curvature.ReggeBianchi
+import ProjectionObstruction.Curvature.CurvedDerivation
+import ProjectionObstruction.Curvature.ReggeBianchi
 
 /-!
   # Curvature.CurvatureCochain

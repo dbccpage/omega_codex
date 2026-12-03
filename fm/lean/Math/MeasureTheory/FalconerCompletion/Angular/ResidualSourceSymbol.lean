@@ -1,9 +1,9 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.graphs.AngularMomentBoundedFactor
-import measure_theory.falconer_completion.graphs.SpherePlaneWaveSub2
-import measure_theory.falconer_completion.recursion.SourceSymbol
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Graphs.AngularMomentBoundedFactor
+import MeasureTheory.FalconerCompletion.Graphs.SpherePlaneWaveSub2
+import MeasureTheory.FalconerCompletion.Recursion.SourceSymbol
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.frobenius.DeRhamFiniteness
-import number_theory.padic_hodge.integral_comparison.global.DeRhamCoefficientComplex
-import number_theory.padic_hodge.integral_comparison.etale_zero.DeRham
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.DeRhamFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.Global.DeRhamCoefficientComplex
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.DeRham
 
 /-! # Finite Model -/
 

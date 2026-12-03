@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.JointLossCounts
-import linear_algebra.matrix_fields.entropy.JointExtractionRates
+import LinearAlgebra.MatrixFields.Construction.JointLossCounts
+import LinearAlgebra.MatrixFields.Entropy.JointExtractionRates
 
 namespace OAI
 

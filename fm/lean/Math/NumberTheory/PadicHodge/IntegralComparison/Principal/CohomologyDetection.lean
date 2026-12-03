@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.CochainQuotientCohomology
-import algebraic_geometry.crystalline.cohomology.finite.ModuleAdicCompleteness
+import NumberTheory.PadicHodge.GeometricComparison.CochainQuotientCohomology
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.ModuleAdicCompleteness
 
 /-! # Cohomology Detection -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedCountedPostPrice
-import hierarchy.DescentMountedCountedPostPrice
-import hierarchy.DescentOriginalRoleReelCharge
+import Hierarchy.DescentNamedCountedPostPrice
+import Hierarchy.DescentMountedCountedPostPrice
+import Hierarchy.DescentOriginalRoleReelCharge
 
 namespace OAI
 /-! Two exact single-height invoices for the mounted original terminal replay. -/

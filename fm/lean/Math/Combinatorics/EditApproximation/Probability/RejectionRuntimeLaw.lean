@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.probability.ExactSampling
+import Combinatorics.EditApproximation.Probability.ExactSampling
 import Mathlib.Probability.Distributions.Geometric
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

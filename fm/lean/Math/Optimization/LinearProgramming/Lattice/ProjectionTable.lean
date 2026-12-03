@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.ProjectionMatrix
+import Optimization.LinearProgramming.Lattice.ProjectionMatrix
 
 /-! Eager evaluation of rational residual matrices on dense vectors. -/
 

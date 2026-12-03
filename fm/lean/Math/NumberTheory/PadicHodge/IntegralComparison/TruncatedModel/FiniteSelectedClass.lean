@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.SelectedSourceRecovery
-import number_theory.padic_hodge.integral_comparison.projective.SelectedFractionCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.SelectedFractionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.SelectedSourceRecovery
+import NumberTheory.PadicHodge.IntegralComparison.Projective.SelectedFractionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SelectedFractionRestriction
 
 /-! # Finite Selected Class -/
 

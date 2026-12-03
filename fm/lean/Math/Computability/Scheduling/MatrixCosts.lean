@@ -1,4 +1,4 @@
-import computability.scheduling.TableCosts
+import Computability.Scheduling.TableCosts
 
 namespace OAI
 

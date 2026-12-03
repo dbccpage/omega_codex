@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGiantIntegerReferenceCutoff
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantIntegerReferenceCutoff
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.OrdinalSetCodes
+import SetTheory.PartitionPrinciple.Transfinite.OrdinalSetCodes
 
 namespace OAI
 

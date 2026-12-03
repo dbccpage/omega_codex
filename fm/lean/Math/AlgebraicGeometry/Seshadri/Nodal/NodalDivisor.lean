@@ -1,11 +1,11 @@
 import Mathlib
-import algebraic_geometry.seshadri.jets.AnalyticFullRank
-import algebraic_geometry.seshadri.nodal.BranchDimension
-import algebraic_geometry.seshadri.intersection.SectionDimension
-import algebraic_geometry.seshadri.projective.OrdinaryQuadraticQuartic
-import algebraic_geometry.seshadri.configurations.CenterPrime
-import algebraic_geometry.seshadri.nodal.EtaleNode
-import algebraic_geometry.seshadri.divisors.IntegralSectionIdeal
+import AlgebraicGeometry.Seshadri.Jets.AnalyticFullRank
+import AlgebraicGeometry.Seshadri.Nodal.BranchDimension
+import AlgebraicGeometry.Seshadri.Intersection.SectionDimension
+import AlgebraicGeometry.Seshadri.Projective.OrdinaryQuadraticQuartic
+import AlgebraicGeometry.Seshadri.Configurations.CenterPrime
+import AlgebraicGeometry.Seshadri.Nodal.EtaleNode
+import AlgebraicGeometry.Seshadri.Divisors.IntegralSectionIdeal
 
 namespace OAI
 

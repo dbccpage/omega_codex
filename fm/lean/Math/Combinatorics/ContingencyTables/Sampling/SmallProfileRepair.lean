@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.PhysicalGraphVertices
-import combinatorics.contingency_tables.sampling.RepairResiduals
+import Combinatorics.ContingencyTables.Sampling.PhysicalGraphVertices
+import Combinatorics.ContingencyTables.Sampling.RepairResiduals
 
 namespace OAI
 

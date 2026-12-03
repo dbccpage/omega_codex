@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTraversalArena
-import computability.vpvnp.PairTraversalControllerFormula
+import Computability.VPVNP.PairTraversalArena
+import Computability.VPVNP.PairTraversalControllerFormula
 
 /-!
 # Memory and call accounting for the two traversal-directory passes

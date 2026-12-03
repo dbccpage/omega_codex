@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBSquareRoot
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBPotentialResidual
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBSquareRoot
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBPotentialResidual
 
 namespace OAI
 

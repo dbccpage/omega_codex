@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedSortedPathSocket
-import hierarchy.DescentSharedLeafImage
-import hierarchy.DescentDepotReceiver
-import hierarchy.DescentDatedSortedOperandAdapter
+import Hierarchy.DescentDatedSortedPathSocket
+import Hierarchy.DescentSharedLeafImage
+import Hierarchy.DescentDepotReceiver
+import Hierarchy.DescentDatedSortedOperandAdapter
 
 namespace OAI
 /-! # Broadcast a physically decoded old walk to the live lanes of each resolver row -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.Splitting
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Splitting
 import Mathlib.CategoryTheory.EffectiveEpi.Basic
 
 /-! # Complementary Isogeny -/

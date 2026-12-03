@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CubeProductSections
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductSections
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 /-! # Cube Product Cech Coordinates -/

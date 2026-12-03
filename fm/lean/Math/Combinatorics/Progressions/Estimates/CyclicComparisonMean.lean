@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.LocalMajorDenseSliceNiltest
+import Combinatorics.Progressions.Nilpotent.LocalMajorDenseSliceNiltest
 
 namespace OAI
 

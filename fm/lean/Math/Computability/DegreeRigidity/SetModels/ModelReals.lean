@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.ModelNaturalNumbers
-import computability.degree_rigidity.set_models.Degrees
+import Computability.DegreeRigidity.SetModels.ModelNaturalNumbers
+import Computability.DegreeRigidity.SetModels.Degrees
 
 namespace OAI
 

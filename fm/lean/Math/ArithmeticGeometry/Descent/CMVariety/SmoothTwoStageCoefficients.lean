@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.AbelianEndomorphism
-import arithmetic_geometry.descent.cm_variety.SmoothCoefficientParameter
+import ArithmeticGeometry.Descent.CMVariety.AbelianEndomorphism
+import ArithmeticGeometry.Descent.CMVariety.SmoothCoefficientParameter
 
 /-! # Smooth Two Stage Coefficients -/
 

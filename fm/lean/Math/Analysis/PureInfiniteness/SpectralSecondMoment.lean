@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.JointSpectralEstimates
+import Analysis.PureInfiniteness.JointSpectralEstimates
 
 namespace OAI
 

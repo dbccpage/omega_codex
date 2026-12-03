@@ -1,5 +1,5 @@
-import optimization.linear_programming.bit_ram.NativeMetadataEffect
-import optimization.linear_programming.bit_ram.ConfiguredEntry
+import Optimization.LinearProgramming.BitRAM.NativeMetadataEffect
+import Optimization.LinearProgramming.BitRAM.ConfiguredEntry
 
 /-! Install a native-generated metadata packet directly into the initial configuration
 of a fixed bit program. The external arithmetic caller supplies only its native registers. -/

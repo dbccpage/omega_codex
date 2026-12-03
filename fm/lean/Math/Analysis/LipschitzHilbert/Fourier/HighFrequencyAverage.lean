@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.LineGridPrimitive
-import analysis.lipschitz_hilbert.estimates.SeparatedSampling
+import Analysis.LipschitzHilbert.Trees.LineGridPrimitive
+import Analysis.LipschitzHilbert.Estimates.SeparatedSampling
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarFrozen
-import hierarchy.ProtocolRAMPurchaseMarketCost
+import Hierarchy.ProtocolRAMCalendarFrozen
+import Hierarchy.ProtocolRAMPurchaseMarketCost
 
 namespace OAI
 /-! # Separating row extents from the text of the actual native adaptive controller -/

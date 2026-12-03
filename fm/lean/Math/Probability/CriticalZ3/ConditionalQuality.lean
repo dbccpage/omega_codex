@@ -1,4 +1,4 @@
-import probability.critical_z3.Conditioning
+import Probability.CriticalZ3.Conditioning
 
 namespace OAI
 

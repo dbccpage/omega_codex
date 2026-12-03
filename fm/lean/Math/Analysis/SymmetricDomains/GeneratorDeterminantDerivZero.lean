@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.GeneratorAdjointContinuous
+import Analysis.SymmetricDomains.GeneratorAdjointContinuous
 
 namespace OAI
 

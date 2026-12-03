@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionObservationPadding
-import combinatorics.contingency_tables.counting.CompanionCodeBounds
+import Combinatorics.ContingencyTables.Counting.CompanionObservationPadding
+import Combinatorics.ContingencyTables.Counting.CompanionCodeBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.BoundaryGateSets
+import NumberTheory.Jacobsthal.Estimates.BoundaryGateSets
 
 namespace OAI
 

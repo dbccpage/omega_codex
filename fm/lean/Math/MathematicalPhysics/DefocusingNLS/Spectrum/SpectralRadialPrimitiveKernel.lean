@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialEnergySpace
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialEnergySpace
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

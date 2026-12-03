@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedZip
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPackedZip
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # A finite collection of physically mounted, typed short lookup tables -/

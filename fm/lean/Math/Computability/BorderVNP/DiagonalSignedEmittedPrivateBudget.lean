@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalReceivedSparseCall
-import computability.border_vnp.DiagonalSignedMeasuredField
-import computability.border_vnp.CellSparseExteriorTeamCost
+import Computability.BorderVNP.DiagonalReceivedSparseCall
+import Computability.BorderVNP.DiagonalSignedMeasuredField
+import Computability.BorderVNP.CellSparseExteriorTeamCost
 
 /-! # Exact signed call budgets on the true stable fragment rows -/
 

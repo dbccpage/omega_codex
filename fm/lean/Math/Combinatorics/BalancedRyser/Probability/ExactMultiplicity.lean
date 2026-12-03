@@ -1,5 +1,5 @@
 import Mathlib.Probability.Distributions.Binomial
-import combinatorics.balanced_ryser.candidates.CandidateMultiplicity
+import Combinatorics.BalancedRyser.Candidates.CandidateMultiplicity
 
 namespace OAI
 

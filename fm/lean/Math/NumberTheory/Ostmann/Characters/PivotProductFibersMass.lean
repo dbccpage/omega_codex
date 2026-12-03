@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterRepeatedTuplesPrior
-import number_theory.ostmann.characters.PivotProductFibersCount
+import NumberTheory.Ostmann.Characters.CharacterRepeatedTuplesPrior
+import NumberTheory.Ostmann.Characters.PivotProductFibersCount
 
 namespace OAI
 

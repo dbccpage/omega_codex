@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedInputRAMRunEquiv
+import Computability.VPVNP.PrimedInputRAMRunEquiv
 
 /-!
 # A single burst-RAM program for both primed input passes

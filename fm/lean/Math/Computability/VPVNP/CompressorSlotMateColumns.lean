@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSlotOutputLayout
-import computability.vpvnp.CompressorSlotIncidence
+import Computability.VPVNP.CompressorSlotOutputLayout
+import Computability.VPVNP.CompressorSlotIncidence
 
 /-!
 # The three remaining incidence permutations

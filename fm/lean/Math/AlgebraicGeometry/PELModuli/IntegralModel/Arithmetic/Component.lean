@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.LocalizedComponentComparison
-import algebraic_geometry.pel_moduli.integral_model.ComponentCoproduct
+import AlgebraicGeometry.PELModuli.IntegralModel.LocalizedComponentComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.ComponentCoproduct
 
 /-! # Component -/
 

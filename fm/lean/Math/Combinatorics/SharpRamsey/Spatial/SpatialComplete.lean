@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.spatial.SpatialCostsActual
+import Combinatorics.SharpRamsey.Spatial.SpatialCostsActual
 
 namespace OAI
 

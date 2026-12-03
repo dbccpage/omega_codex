@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.AssignmentPairFrontend
-import algorithms.subexponential_sat.SubexpVertexPairComplexity
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.AssignmentPairFrontend
+import Algorithms.SubexponentialSAT.SubexpVertexPairComplexity
 
 namespace OAI.Algorithms
 

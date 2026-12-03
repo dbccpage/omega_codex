@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterRowCrossKeys
-import computability.border_vnp.CubeScatterSelectorPrefix
+import Computability.BorderVNP.CubeScatterRowCrossKeys
+import Computability.BorderVNP.CubeScatterSelectorPrefix
 
 /-! # The complete shared lists of one advertised declaration
 

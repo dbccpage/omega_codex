@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteDiagonalCubeDirectories
-import computability.border_vnp.PackedHistoryPrivateModels
-import computability.border_vnp.PackedInheritedFlatValue
+import Computability.BorderVNP.FiniteDiagonalCubeDirectories
+import Computability.BorderVNP.PackedHistoryPrivateModels
+import Computability.BorderVNP.PackedInheritedFlatValue
 
 /-! # Reading the actual modeled site programs as field directories
 

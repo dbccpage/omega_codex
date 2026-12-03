@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.FiniteGraphPoincareBudget
+import Combinatorics.ContingencyTables.Transport.FiniteGraphPoincareBudget
 
 namespace OAI
 

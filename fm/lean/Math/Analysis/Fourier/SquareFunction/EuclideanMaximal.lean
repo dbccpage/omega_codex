@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.HardyLittlewood
-import analysis.fourier.wave.Basic
+import Analysis.Fourier.SquareFunction.HardyLittlewood
+import Analysis.Fourier.Wave.Basic
 
 open OAI.Analysis.Fourier.Wave
 

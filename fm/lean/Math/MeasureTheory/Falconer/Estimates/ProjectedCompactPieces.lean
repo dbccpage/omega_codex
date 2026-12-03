@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.ProjectedSupportPoints
-import measure_theory.falconer.geometry.ProjectedSeparation
+import MeasureTheory.Falconer.Measures.ProjectedSupportPoints
+import MeasureTheory.Falconer.Geometry.ProjectedSeparation
 
 namespace OAI
 

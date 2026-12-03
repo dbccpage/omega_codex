@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.InverseMetric
-import analysis.hodge_theory.decomposition.KahlerMetric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.InverseMetric
+import Analysis.HodgeTheory.Decomposition.KahlerMetric
 
 /-! # Koszul Connection -/
 

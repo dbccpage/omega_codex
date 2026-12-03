@@ -1,5 +1,5 @@
-import hierarchy.DescentGLScoreRAM
-import hierarchy.DescentGLPermutationRAM
+import Hierarchy.DescentGLScoreRAM
+import Hierarchy.DescentGLPermutationRAM
 
 namespace OAI
 /-! # Assemble the current common-kernel numerator from previous physical rows -/

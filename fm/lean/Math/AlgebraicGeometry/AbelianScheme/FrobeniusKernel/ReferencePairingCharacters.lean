@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DualityIntrinsicPointValues
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PolarizationPointBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DualityIntrinsicPointValues
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PolarizationPointBaseChange
 
 /-! # Reference Pairing Characters -/
 

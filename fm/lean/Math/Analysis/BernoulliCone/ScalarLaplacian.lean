@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.LowerSupport
+import Analysis.BernoulliCone.LowerSupport
 
 namespace OAI
 

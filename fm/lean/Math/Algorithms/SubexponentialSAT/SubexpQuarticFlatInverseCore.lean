@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpInverseProgram
-import algorithms.subexponential_sat.SubexpConstantPrograms
-import algorithms.subexponential_sat.FourWordPrograms
-import algorithms.subexponential_sat.BankRoutines
-import algorithms.subexponential_sat.SubexpFlatAdd
-import algorithms.subexponential_sat.ProgramStateFrames
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpInverseProgram
+import Algorithms.SubexponentialSAT.SubexpConstantPrograms
+import Algorithms.SubexponentialSAT.FourWordPrograms
+import Algorithms.SubexponentialSAT.BankRoutines
+import Algorithms.SubexponentialSAT.SubexpFlatAdd
+import Algorithms.SubexponentialSAT.ProgramStateFrames
 
 namespace OAI.Algorithms
 

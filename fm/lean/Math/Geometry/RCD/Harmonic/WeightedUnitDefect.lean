@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.PositiveEnergyExcess
+import Geometry.RCD.Sobolev.PositiveEnergyExcess
 
 namespace OAI
 

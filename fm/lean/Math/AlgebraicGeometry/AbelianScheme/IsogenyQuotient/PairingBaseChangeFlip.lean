@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingBaseChangeValues
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingBaseChangeValues
 
 /-! # Pairing Base Change Flip -/
 

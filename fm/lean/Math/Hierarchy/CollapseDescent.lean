@@ -1,7 +1,7 @@
-import hierarchy.CollapseOracle
-import hierarchy.CollapseIteration
-import hierarchy.CollapseTagHeight
-import hierarchy.CollapseStagePrice
+import Hierarchy.CollapseOracle
+import Hierarchy.CollapseIteration
+import Hierarchy.CollapseTagHeight
+import Hierarchy.CollapseStagePrice
 
 namespace OAI
 /-! # Collapse by a fixed number of descent, substitution and reuse steps -/

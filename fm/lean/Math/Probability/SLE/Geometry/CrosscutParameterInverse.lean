@@ -1,6 +1,6 @@
-import probability.sle.geometry.CompactifiedCrosscut
-import probability.sle.geometry.DiskUpperStraightening
-import probability.sle.geometry.HalfPlaneCayleyInverse
+import Probability.SLE.Geometry.CompactifiedCrosscut
+import Probability.SLE.Geometry.DiskUpperStraightening
+import Probability.SLE.Geometry.HalfPlaneCayleyInverse
 
 namespace OAI
 

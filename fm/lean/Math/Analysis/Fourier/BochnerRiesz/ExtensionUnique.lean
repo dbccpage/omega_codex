@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.FullSummability
+import Analysis.Fourier.BochnerRiesz.FullSummability
 
 open OAI.Analysis.Fourier.Wave
 

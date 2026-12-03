@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.TrieCells
-import combinatorics.low_space_subset_sum.streams.CountedDictionaryCallback
+import Combinatorics.LowSpaceSubsetSum.Storage.TrieCells
+import Combinatorics.LowSpaceSubsetSum.Streams.CountedDictionaryCallback
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryNodeReverseCode
-import three_flat.ram.HistoryNodeDirectory
+import ThreeFlat.RAM.HistoryNodeReverseCode
+import ThreeFlat.RAM.HistoryNodeDirectory
 import Mathlib.Data.ZMod.Defs
 import Mathlib.Tactic
 

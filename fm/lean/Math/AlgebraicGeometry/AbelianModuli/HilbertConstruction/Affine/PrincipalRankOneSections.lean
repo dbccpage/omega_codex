@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_open.QuasicoherentLocalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.localized.RankOneBasisTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineOpen.QuasicoherentLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Localized.RankOneBasisTransport
 
 /-! # Principal Rank One Sections -/
 

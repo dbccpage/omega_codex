@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.PointTopology
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.PointIntegral
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.UnitaryPresentation
-import representation_theory.theta.adelic.IntegralTopology
-import number_theory.quaternion.arithmetic.LocalAdeles
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.PointTopology
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.PointIntegral
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.UnitaryPresentation
+import RepresentationTheory.Theta.Adelic.IntegralTopology
+import NumberTheory.Quaternion.Arithmetic.LocalAdeles
 
 /-! # Local Unitary -/
 

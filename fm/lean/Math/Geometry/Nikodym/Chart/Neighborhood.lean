@@ -1,5 +1,5 @@
-import geometry.nikodym.SpaceFormChart
-import geometry.nikodym.chart.Segments
+import Geometry.Nikodym.SpaceFormChart
+import Geometry.Nikodym.Chart.Segments
 
 open OAI.Analysis.Fourier.Wave
 

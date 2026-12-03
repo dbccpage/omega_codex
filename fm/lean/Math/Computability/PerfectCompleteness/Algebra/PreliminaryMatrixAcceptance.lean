@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.HierarchicalPrediction
-import computability.perfect_completeness.reduction.HierarchicalFixedAdviceFamilyLemmas
+import Computability.PerfectCompleteness.Foundations.HierarchicalPrediction
+import Computability.PerfectCompleteness.Reduction.HierarchicalFixedAdviceFamilyLemmas
 
 namespace OAI
 

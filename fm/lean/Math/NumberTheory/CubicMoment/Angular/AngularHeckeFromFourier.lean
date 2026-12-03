@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularHeatNormalization
-import number_theory.cubic_moment.angular.AngularHeckeFromHeat
+import NumberTheory.CubicMoment.Angular.AngularHeatNormalization
+import NumberTheory.CubicMoment.Angular.AngularHeckeFromHeat
 
 namespace OAI
 

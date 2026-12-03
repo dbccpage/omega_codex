@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.gaussian.SteinRecipeRegularity
-import probability.sk_gap.localization.ResidualMultiplier
+import Probability.SKGap.Gaussian.SteinRecipeRegularity
+import Probability.SKGap.Localization.ResidualMultiplier
 
 namespace OAI
 

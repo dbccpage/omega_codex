@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.BinaryJointConvexity
-import linear_algebra.spectral_books.CharacteristicAlternative
-import linear_algebra.spectral_books.GridCubeExtension
-import linear_algebra.spectral_books.PlacedSpectralWires
-import linear_algebra.spectral_books.SpectralFlatLaw
+import LinearAlgebra.SpectralBooks.BinaryJointConvexity
+import LinearAlgebra.SpectralBooks.CharacteristicAlternative
+import LinearAlgebra.SpectralBooks.GridCubeExtension
+import LinearAlgebra.SpectralBooks.PlacedSpectralWires
+import LinearAlgebra.SpectralBooks.SpectralFlatLaw
 
 /-! # The finite Student test from a spectral book -/
 

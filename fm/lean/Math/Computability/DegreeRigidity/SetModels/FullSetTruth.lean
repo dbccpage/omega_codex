@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.FullSetForcing
+import Computability.DegreeRigidity.CohenForcing.FullSetForcing
 
 namespace OAI
 

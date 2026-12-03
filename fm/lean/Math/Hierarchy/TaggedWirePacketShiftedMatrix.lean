@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePacketShiftedRows
-import hierarchy.TaggedWirePacketTurnMatrix
+import Hierarchy.TaggedWirePacketShiftedRows
+import Hierarchy.TaggedWirePacketTurnMatrix
 
 namespace OAI
 /-! # Read the reached party's gathered chord directly at its original row's cumulative shift -/

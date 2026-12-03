@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.BridgeLaplace
+import Combinatorics.HoneycombChords.BridgeLaplace
 
 /-!
 # Critical honeycomb bridge mass

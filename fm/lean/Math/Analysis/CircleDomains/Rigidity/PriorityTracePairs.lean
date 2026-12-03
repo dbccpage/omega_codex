@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.CountableConstantPairs
-import analysis.circle_domains.modulus.PriorityWeights
+import Analysis.CircleDomains.Selection.CountableConstantPairs
+import Analysis.CircleDomains.Modulus.PriorityWeights
 
 namespace OAI
 

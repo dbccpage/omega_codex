@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.LineExponentSymmetry
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.LineExponentSymmetry
 
 /-! # Line Common Exponent -/
 

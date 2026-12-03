@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.exploration.LocalNode
-import probability.critical_percolation.modular.OrderMass
+import Probability.CriticalPercolation.Exploration.LocalNode
+import Probability.CriticalPercolation.Modular.OrderMass
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.JAction
-import geometry.taming_compatibility.differential_forms.MetricCoords
-import geometry.taming_compatibility.functional.ContinuousBundleNorm
+import Geometry.TamingCompatibility.DifferentialForms.JAction
+import Geometry.TamingCompatibility.DifferentialForms.MetricCoords
+import Geometry.TamingCompatibility.Functional.ContinuousBundleNorm
 
 namespace OAI
 

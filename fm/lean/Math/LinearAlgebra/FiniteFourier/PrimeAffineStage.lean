@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeMatrixRoot
+import LinearAlgebra.FiniteFourier.PrimeMatrixRoot
 import Mathlib.Data.Finsupp.Weight
 
 /-! # Coefficient matrices for the predictor's pencil stages -/

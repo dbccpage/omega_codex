@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.PolynomialComparison
+import Probability.JammingConcavity.PolynomialComparison
 
 namespace OAI
 

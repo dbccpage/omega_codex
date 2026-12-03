@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.TracialBaseSpace
+import Analysis.KadisonSimilarity.Tracial.TracialBaseSpace
 
 namespace OAI
 

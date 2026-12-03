@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedGoodControlRegisters
-import hierarchy.DescentReachedMountedRotorSpan
-import hierarchy.DescentNamedPublicSocketConfig
-import hierarchy.DescentMeasuredBankLocation
+import Hierarchy.DescentNamedGoodControlRegisters
+import Hierarchy.DescentReachedMountedRotorSpan
+import Hierarchy.DescentNamedPublicSocketConfig
+import Hierarchy.DescentMeasuredBankLocation
 
 namespace OAI
 /-! # The named public operand span at each true postreset rotor node -/

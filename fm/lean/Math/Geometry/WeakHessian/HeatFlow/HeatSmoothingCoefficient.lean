@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.HeatBoundedRegularization
+import Geometry.WeakHessian.HeatFlow.HeatBoundedRegularization
 
 namespace OAI
 

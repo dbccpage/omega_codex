@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarPublishOperands
-import computability.border_vnp.DiagonalCalendarPublicationRoom
-import computability.border_vnp.DiagonalSignedPublicationFields
+import Computability.BorderVNP.DiagonalCalendarPublishOperands
+import Computability.BorderVNP.DiagonalCalendarPublicationRoom
+import Computability.BorderVNP.DiagonalSignedPublicationFields
 
 /-! # Routing header at the actual returned geometry of the calendar machine -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.EnvelopeThickeningP
-import algebraic_geometry.crystalline.cohomology.pd.EnvelopeFactor
+import AlgebraicGeometry.Crystalline.Cohomology.EnvelopeThickeningP
+import AlgebraicGeometry.Crystalline.Cohomology.PD.EnvelopeFactor
 
 /-! # Lifting -/
 

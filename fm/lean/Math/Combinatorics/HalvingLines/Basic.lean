@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Model
+import Combinatorics.HalvingLines.Model
 
 namespace OAI
 

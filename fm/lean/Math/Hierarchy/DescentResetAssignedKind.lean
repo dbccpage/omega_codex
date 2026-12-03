@@ -1,5 +1,5 @@
-import hierarchy.DescentRetainedAssignedDigits
-import hierarchy.DescentRetainedCompactBounds
+import Hierarchy.DescentRetainedAssignedDigits
+import Hierarchy.DescentRetainedCompactBounds
 
 namespace OAI
 /-! # The physical retained reset kind at every output socket -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentWidePhysicalInitialBill
-import hierarchy.DescentWideInitialDimensions
+import Hierarchy.DescentWidePhysicalInitialBill
+import Hierarchy.DescentWideInitialDimensions
 
 namespace OAI
 /-! # Cofinal startup cost of the original marked circuit, its selector tape and its external ports -/

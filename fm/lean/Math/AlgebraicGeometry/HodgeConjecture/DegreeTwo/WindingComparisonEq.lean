@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CechTransgression
-import algebraic_geometry.hodge_conjecture.degree_two.ExponentialCocycleQ
-import algebraic_geometry.divisor_class.chern.WindingCech
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CechTransgression
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExponentialCocycleQ
+import AlgebraicGeometry.DivisorClass.Chern.WindingCech
 
 /-! # Winding Comparison Eq -/
 

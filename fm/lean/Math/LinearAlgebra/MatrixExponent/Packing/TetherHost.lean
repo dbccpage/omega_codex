@@ -3,12 +3,12 @@ import Mathlib.Data.Fintype.Card
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Data.Fintype.Sum
-import linear_algebra.matrix_exponent.packing.Reservations
-import linear_algebra.matrix_exponent.spectral.Rule
-import linear_algebra.matrix_exponent.diagram.Present
-import linear_algebra.matrix_exponent.diagram.Replacement
-import linear_algebra.matrix_exponent.spectral.Path
-import linear_algebra.matrix_exponent.packing.Delivery
+import LinearAlgebra.MatrixExponent.Packing.Reservations
+import LinearAlgebra.MatrixExponent.Spectral.Rule
+import LinearAlgebra.MatrixExponent.Diagram.Present
+import LinearAlgebra.MatrixExponent.Diagram.Replacement
+import LinearAlgebra.MatrixExponent.Spectral.Path
+import LinearAlgebra.MatrixExponent.Packing.Delivery
 
 section
 /-!

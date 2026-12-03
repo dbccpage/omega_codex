@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.Iso
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.TotalFunctor
-import number_theory.padic_hodge.geometric_comparison.functor.InverseSquare
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.Iso
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.TotalFunctor
+import NumberTheory.PadicHodge.GeometricComparison.Functor.InverseSquare
 
 /-! # Assembly Iso Naturality -/
 

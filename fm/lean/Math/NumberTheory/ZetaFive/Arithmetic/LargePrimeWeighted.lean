@@ -1,6 +1,6 @@
-import number_theory.zeta_five.arithmetic.LargePrimeIntegral
-import number_theory.zeta_five.identities.Endpoints
-import number_theory.zeta_five.identities.RiemannSqueeze
+import NumberTheory.ZetaFive.Arithmetic.LargePrimeIntegral
+import NumberTheory.ZetaFive.Identities.Endpoints
+import NumberTheory.ZetaFive.Identities.RiemannSqueeze
 
 namespace OAI
 

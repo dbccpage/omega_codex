@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.MixedPrimitiveGowers
+import Combinatorics.Progressions.Estimates.MixedPrimitiveGowers
 
 namespace OAI
 

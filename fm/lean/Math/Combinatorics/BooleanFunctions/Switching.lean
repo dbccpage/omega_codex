@@ -1,6 +1,6 @@
-import combinatorics.boolean_functions.FiniteCLT
-import combinatorics.boolean_functions.Projection
-import combinatorics.boolean_functions.SoftEvent
+import Combinatorics.BooleanFunctions.FiniteCLT
+import Combinatorics.BooleanFunctions.Projection
+import Combinatorics.BooleanFunctions.SoftEvent
 
 namespace OAI
 

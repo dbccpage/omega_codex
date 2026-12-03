@@ -1,5 +1,5 @@
-import topology.artin_groups.cancellation.SphericalPositiveCancelMonoid
-import topology.artin_groups.harmonic.PositivePrefix
+import Topology.ArtinGroups.Cancellation.SphericalPositiveCancelMonoid
+import Topology.ArtinGroups.Harmonic.PositivePrefix
 
 namespace OAI
 

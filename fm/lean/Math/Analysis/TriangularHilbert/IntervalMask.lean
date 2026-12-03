@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.SignedCenter
+import Analysis.TriangularHilbert.SignedCenter
 
 namespace OAI
 

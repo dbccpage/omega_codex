@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedPhysicalOrdinary
-import hierarchy.DescentDatedOperandAny
-import hierarchy.DescentDatedOperandPrice
+import Hierarchy.DescentDatedPhysicalOrdinary
+import Hierarchy.DescentDatedOperandAny
+import Hierarchy.DescentDatedOperandPrice
 
 namespace OAI
 /-! # The physical ordinary date's seven-field operand suffix at its genuine paid address -/

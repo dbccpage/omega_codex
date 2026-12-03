@@ -1,7 +1,7 @@
-import analysis.circle_domains.sobolev.PotentialPhysicalSmoothing
-import analysis.circle_domains.sobolev.RefinedPhysicalSampling
-import analysis.circle_domains.sobolev.PhysicalPartitionBands
-import analysis.circle_domains.topology.RelativePlateauNeighborhoods
+import Analysis.CircleDomains.Sobolev.PotentialPhysicalSmoothing
+import Analysis.CircleDomains.Sobolev.RefinedPhysicalSampling
+import Analysis.CircleDomains.Sobolev.PhysicalPartitionBands
+import Analysis.CircleDomains.Topology.RelativePlateauNeighborhoods
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeTeamNativeFrame
-import computability.border_vnp.CubeISALengthScan
+import Computability.BorderVNP.CubeTeamNativeFrame
+import Computability.BorderVNP.CubeISALengthScan
 
 /-! # Exact word limits for the team budgets in Section 8.2 -/
 

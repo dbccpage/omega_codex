@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.intervals.Elem
+import Geometry.Convex.GeneralMahler.Intervals.Elem
 
 namespace OAI
 namespace GeneralMahler.Cert.IV

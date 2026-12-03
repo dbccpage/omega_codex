@@ -1,6 +1,6 @@
-import hierarchy.ProbeChainPlacement
-import hierarchy.ProbePayloadStrip
-import hierarchy.ProbeSiteOrder
+import Hierarchy.ProbeChainPlacement
+import Hierarchy.ProbePayloadStrip
+import Hierarchy.ProbeSiteOrder
 
 namespace OAI
 /-! # Physical placement of every payload strip on its advised permutation route -/

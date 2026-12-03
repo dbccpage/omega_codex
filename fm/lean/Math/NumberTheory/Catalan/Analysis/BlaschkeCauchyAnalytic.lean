@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.Analysis.Complex.CauchyIntegral
-import number_theory.catalan.estimates.CauchyKernel
+import NumberTheory.Catalan.Estimates.CauchyKernel
 
 namespace OAI
 

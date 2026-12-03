@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.DcrisMem
-import number_theory.padic_hodge.period_invariants.EtaleNaturality
+import NumberTheory.PadicHodge.PeriodInvariants.DcrisMem
+import NumberTheory.PadicHodge.PeriodInvariants.EtaleNaturality
 
 /-! # Dcris Pullback -/
 

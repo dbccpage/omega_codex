@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.InternalFunctionOrbit
-import computability.degree_rigidity.set_models.InternalSerialSelection
-import computability.degree_rigidity.representation.SourceTWellFounded
+import Computability.DegreeRigidity.SetModels.InternalFunctionOrbit
+import Computability.DegreeRigidity.SetModels.InternalSerialSelection
+import Computability.DegreeRigidity.Representation.SourceTWellFounded
 
 namespace OAI
 

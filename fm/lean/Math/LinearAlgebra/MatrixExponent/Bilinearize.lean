@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.rectangle.Model
-import linear_algebra.matrix_exponent.Derivatives
+import LinearAlgebra.MatrixExponent.Rectangle.Model
+import LinearAlgebra.MatrixExponent.Derivatives
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 
 /-!

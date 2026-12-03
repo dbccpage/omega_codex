@@ -1,6 +1,6 @@
-import computability.border_vnp.BranchCurvePoleBound
-import computability.border_vnp.ResiduePinsFinite
-import computability.border_vnp.ResidueJetJacobian
+import Computability.BorderVNP.BranchCurvePoleBound
+import Computability.BorderVNP.ResiduePinsFinite
+import Computability.BorderVNP.ResidueJetJacobian
 import Mathlib.Data.Nat.Size
 
 /-! # Pole and bit bounds for the box tests of §10.2

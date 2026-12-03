@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryListExtras
-import combinatorics.k_median.preparation.SupplierListOperations
-import combinatorics.k_median.preparation.PreparedLawProgram
+import Combinatorics.KMedian.Binary.BinaryListExtras
+import Combinatorics.KMedian.Preparation.SupplierListOperations
+import Combinatorics.KMedian.Preparation.PreparedLawProgram
 
 namespace OAI
 

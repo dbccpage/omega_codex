@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ProjectedMajorIntegral
+import NumberTheory.JointDickman.Amplification.ProjectedMajorIntegral
 
 namespace OAI
 

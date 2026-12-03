@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.MeasuredRadialCutoff
-import geometry.rcd.sobolev.InteriorBoundedGradientRepresentative
+import Geometry.RCD.Sobolev.MeasuredRadialCutoff
+import Geometry.RCD.Sobolev.InteriorBoundedGradientRepresentative
 
 namespace OAI
 

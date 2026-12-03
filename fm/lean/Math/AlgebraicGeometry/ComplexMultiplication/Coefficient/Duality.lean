@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.UniversalCoefficient
-import algebraic_topology.cohomology.singular.EvaluationNaturality
+import AlgebraicTopology.Cohomology.Singular.UniversalCoefficient
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
 import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import Mathlib.LinearAlgebra.Dual.Basis

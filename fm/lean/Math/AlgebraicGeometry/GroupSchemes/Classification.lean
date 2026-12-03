@@ -1,5 +1,5 @@
-import algebraic_geometry.group_schemes.EtaleClassification
-import algebraic_geometry.group_schemes.MultiplicativeClassification
+import AlgebraicGeometry.GroupSchemes.EtaleClassification
+import AlgebraicGeometry.GroupSchemes.MultiplicativeClassification
 
 /-! # Classification -/
 

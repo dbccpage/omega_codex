@@ -1,5 +1,5 @@
-import combinatorics.ryser.incidence.RatioSet
-import combinatorics.ryser.incidence.ScalarCollisionCount
+import Combinatorics.Ryser.Incidence.RatioSet
+import Combinatorics.Ryser.Incidence.ScalarCollisionCount
 import Mathlib.Algebra.Group.Pointwise.Finset.Scalar
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Basic.Real.Basic

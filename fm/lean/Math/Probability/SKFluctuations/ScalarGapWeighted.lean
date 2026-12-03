@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.WeightedClockPDE
+import Probability.SKFluctuations.WeightedClockPDE
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline_principal.Cocontinuous
-import number_theory.padic_hodge.integral_comparison.module.KanExtensionUniverses
+import NumberTheory.PadicHodge.IntegralComparison.CrystallinePrincipal.Cocontinuous
+import NumberTheory.PadicHodge.IntegralComparison.Module.KanExtensionUniverses
 
 /-! # Extension -/
 

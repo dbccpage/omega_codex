@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.transport.CompactBounded
+import Geometry.WeakHessian.Transport.CompactBounded
 
 namespace OAI
 

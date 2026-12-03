@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceOrdinarySizeTest
+import Analysis.LipschitzHilbert.Trees.SourceOrdinarySizeTest
 
 namespace OAI
 

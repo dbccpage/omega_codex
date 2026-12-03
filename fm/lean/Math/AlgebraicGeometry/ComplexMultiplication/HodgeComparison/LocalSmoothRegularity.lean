@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.HigherCutoffRegularity
-import algebraic_geometry.complex_multiplication.hodge_comparison.NestedCutoffExistence
-import algebraic_geometry.complex_multiplication.hodge_comparison.NestedCutoffIdentities
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HigherCutoffRegularity
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.NestedCutoffExistence
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.NestedCutoffIdentities
 
 /-! # Local Smooth Regularity -/
 

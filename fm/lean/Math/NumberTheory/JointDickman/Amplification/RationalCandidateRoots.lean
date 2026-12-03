@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.BlockCandidates
+import NumberTheory.JointDickman.Counting.BlockCandidates
 import Mathlib.Data.Rat.Lemmas
 
 namespace OAI

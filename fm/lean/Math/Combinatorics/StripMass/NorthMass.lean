@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.NorthBijection
+import Combinatorics.StripMass.NorthBijection
 
 namespace OAI
 

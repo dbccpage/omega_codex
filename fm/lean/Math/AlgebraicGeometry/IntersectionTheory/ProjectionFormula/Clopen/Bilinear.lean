@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.clopen.PairCycle
-import algebraic_geometry.intersection_theory.projection_formula.component.Bilinear
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Clopen.PairCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.Bilinear
 
 /-! # Bilinear -/
 

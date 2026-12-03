@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.WeightRotationDerivation
+import GroupTheory.PolycyclicRecognition.Geometry.WeightRotationDerivation
 import Mathlib.Algebra.Lie.SemiDirect
 
 namespace OAI

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.countable.Models
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceBaseChange
-import algebraic_geometry.picard.homomorphisms.GroupRigidity
-import algebraic_geometry.abelian_scheme.tate_comparison.CountableComplexEmbedding
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Countable.Models
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceBaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.GroupRigidity
+import AlgebraicGeometry.AbelianScheme.TateComparison.CountableComplexEmbedding
 
 /-! # Countable Projective Abelian Model -/
 

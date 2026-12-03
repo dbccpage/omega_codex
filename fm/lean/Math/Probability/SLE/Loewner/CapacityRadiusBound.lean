@@ -1,5 +1,5 @@
-import probability.sle.loewner.InitialCapacity
-import probability.sle.loewner.RadiusHullInverse
+import Probability.SLE.Loewner.InitialCapacity
+import Probability.SLE.Loewner.RadiusHullInverse
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPrimePatternFrozenMultiplier
-import number_theory.ostmann.arithmetic.MovingPatternBulkFubini
+import NumberTheory.Ostmann.Arithmetic.MovingPrimePatternFrozenMultiplier
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkFubini
 
 namespace OAI
 

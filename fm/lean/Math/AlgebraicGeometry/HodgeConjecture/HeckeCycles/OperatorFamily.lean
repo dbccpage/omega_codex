@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PrimeIntertwiner
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PrimeQuadratic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.CommutingProduct
-import representation_theory.hecke.radial_dilation.PositionReindex
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PrimeIntertwiner
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PrimeQuadratic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.CommutingProduct
+import RepresentationTheory.Hecke.RadialDilation.PositionReindex
 
 /-! # Operator Family -/
 

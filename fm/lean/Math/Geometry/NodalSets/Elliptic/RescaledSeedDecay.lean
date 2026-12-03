@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import geometry.nodal_sets.elliptic.RescaledCoordinates
-import geometry.nodal_sets.elliptic.RescaledSeedBounds
-import geometry.nodal_sets.waves.LatticeVarianceComparison
+import Geometry.NodalSets.Elliptic.RescaledCoordinates
+import Geometry.NodalSets.Elliptic.RescaledSeedBounds
+import Geometry.NodalSets.Waves.LatticeVarianceComparison
 
 namespace OAI
 

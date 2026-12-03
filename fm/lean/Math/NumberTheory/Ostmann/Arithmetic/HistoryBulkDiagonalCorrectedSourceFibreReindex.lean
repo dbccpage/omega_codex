@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkIndependentFibreReferenceDisintegration
-import number_theory.ostmann.arithmetic.HistoryDiagonalCorrectedOriginalMeanEnergySum
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIndependentFibreReferenceDisintegration
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalCorrectedOriginalMeanEnergySum
 
 namespace OAI
 

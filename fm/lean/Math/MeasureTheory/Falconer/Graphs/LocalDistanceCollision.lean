@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.PairCollisionTonelli
-import measure_theory.falconer.radial.ProjectionShiftedBand
+import MeasureTheory.Falconer.Graphs.PairCollisionTonelli
+import MeasureTheory.Falconer.Radial.ProjectionShiftedBand
 
 namespace OAI
 

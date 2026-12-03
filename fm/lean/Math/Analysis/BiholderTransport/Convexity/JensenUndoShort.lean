@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.convexity.JensenPhase
-import analysis.biholder_transport.calculus.PhaseJet
+import Analysis.BiholderTransport.Convexity.JensenPhase
+import Analysis.BiholderTransport.Calculus.PhaseJet
 
 namespace OAI
 

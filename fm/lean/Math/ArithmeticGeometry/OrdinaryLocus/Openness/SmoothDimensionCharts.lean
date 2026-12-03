@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.SmoothRelativeDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.SmoothRelativeDimension
 
 /-! # Smooth Dimension Charts -/
 

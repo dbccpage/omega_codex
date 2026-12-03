@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth_hilbert.DataUniqueness
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.AffinePointIdeal
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth_hilbert.AffineExistence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SmoothHilbert.DataUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.AffinePointIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SmoothHilbert.AffineExistence
 
 /-! # Affine Uniqueness -/
 

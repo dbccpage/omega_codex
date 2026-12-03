@@ -1,4 +1,4 @@
-import probability.sle.gauge.SerpentineMarkedClearance
+import Probability.SLE.Gauge.SerpentineMarkedClearance
 
 namespace OAI
 

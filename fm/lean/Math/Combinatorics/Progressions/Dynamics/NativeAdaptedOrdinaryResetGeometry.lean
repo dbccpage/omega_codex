@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeOptionFixedSourceQuotientMarkStrong
+import Combinatorics.Progressions.Estimates.NativeOptionFixedSourceQuotientMarkStrong
 
 namespace OAI
 

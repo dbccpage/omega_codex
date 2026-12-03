@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.UniformSharpProjection
+import Geometry.RCD.Harmonic.UniformSharpProjection
 
 namespace OAI
 

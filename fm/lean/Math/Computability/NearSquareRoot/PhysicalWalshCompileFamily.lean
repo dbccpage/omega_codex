@@ -1,8 +1,8 @@
-import computability.near_square_root.PhysicalWalshCompileEffective
-import computability.near_square_root.PhysicalWalshCompileSound
-import computability.near_square_root.PhysicalWalshCompileRegisters
-import computability.near_square_root.PhysicalWalshCompileBank
-import computability.near_square_root.KernelUniformBinaryTemplate
+import Computability.NearSquareRoot.PhysicalWalshCompileEffective
+import Computability.NearSquareRoot.PhysicalWalshCompileSound
+import Computability.NearSquareRoot.PhysicalWalshCompileRegisters
+import Computability.NearSquareRoot.PhysicalWalshCompileBank
+import Computability.NearSquareRoot.KernelUniformBinaryTemplate
 
 /-! # Compiling the selected family to effective, register-bounded commands -/
 

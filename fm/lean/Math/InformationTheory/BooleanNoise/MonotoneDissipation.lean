@@ -1,13 +1,13 @@
-import information_theory.boolean_noise.InverseScalars
-import information_theory.boolean_noise.LambdaScalars
-import information_theory.boolean_noise.PerspectiveJensen
-import information_theory.boolean_noise.EntropyScalars
-import information_theory.boolean_noise.EntropyBounds
-import information_theory.boolean_noise.CubeSplits
-import information_theory.boolean_noise.JensenGaps
-import information_theory.boolean_noise.LShape
-import information_theory.boolean_noise.NormalizedPair
-import information_theory.boolean_noise.PerspectiveInequality
+import InformationTheory.BooleanNoise.InverseScalars
+import InformationTheory.BooleanNoise.LambdaScalars
+import InformationTheory.BooleanNoise.PerspectiveJensen
+import InformationTheory.BooleanNoise.EntropyScalars
+import InformationTheory.BooleanNoise.EntropyBounds
+import InformationTheory.BooleanNoise.CubeSplits
+import InformationTheory.BooleanNoise.JensenGaps
+import InformationTheory.BooleanNoise.LShape
+import InformationTheory.BooleanNoise.NormalizedPair
+import InformationTheory.BooleanNoise.PerspectiveInequality
 import Mathlib.Tactic
 
 namespace OAI

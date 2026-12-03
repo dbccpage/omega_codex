@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.VectorCauchyLocalPrimitive
-import algebraic_geometry.comparison.betti.ParametricVectorCauchy
+import AlgebraicGeometry.Comparison.Betti.VectorCauchyLocalPrimitive
+import AlgebraicGeometry.Comparison.Betti.ParametricVectorCauchy
 
 /-! # Vector Cauchy Local Directions -/
 

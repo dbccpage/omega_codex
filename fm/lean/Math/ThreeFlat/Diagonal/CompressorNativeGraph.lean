@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorNativeArc
-import three_flat.diagonal.CompressorNativeRank
-import three_flat.diagonal.CompressorPackedAddress
+import ThreeFlat.Diagonal.CompressorNativeArc
+import ThreeFlat.Diagonal.CompressorNativeRank
+import ThreeFlat.Diagonal.CompressorPackedAddress
 
 namespace OAI
 /-! # Native output-slot descriptors of the shrinking compressor

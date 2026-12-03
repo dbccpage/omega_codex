@@ -1,4 +1,4 @@
-import geometry.einstein_four.JacobiMeshInverse
+import Geometry.EinsteinFour.JacobiMeshInverse
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import dynamics.entropy_counterexample.NormalizedPrediction
-import dynamics.entropy_counterexample.SphereAngularInput
-import dynamics.entropy_counterexample.LocalPredictionInput
-import dynamics.entropy_counterexample.PredictionModelBridge
+import Dynamics.EntropyCounterexample.NormalizedPrediction
+import Dynamics.EntropyCounterexample.SphereAngularInput
+import Dynamics.EntropyCounterexample.LocalPredictionInput
+import Dynamics.EntropyCounterexample.PredictionModelBridge
 
 namespace OAI
 

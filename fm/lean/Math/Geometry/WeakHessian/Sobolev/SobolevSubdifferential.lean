@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.entropy.SobolevFisher
-import geometry.weak_hessian.local_bounds.StrongRoots
-import geometry.weak_hessian.entropy.EntropyPairingLimits
-import geometry.weak_hessian.calculus.DualLimits
+import Geometry.WeakHessian.Entropy.SobolevFisher
+import Geometry.WeakHessian.LocalBounds.StrongRoots
+import Geometry.WeakHessian.Entropy.EntropyPairingLimits
+import Geometry.WeakHessian.Calculus.DualLimits
 
 namespace OAI
 

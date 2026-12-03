@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionInitializedRestartLaw
-import combinatorics.contingency_tables.transport.FiniteSameLawSupport
-import combinatorics.contingency_tables.counting.CompanionStoredRepresentation
+import Combinatorics.ContingencyTables.Counting.CompanionInitializedRestartLaw
+import Combinatorics.ContingencyTables.Transport.FiniteSameLawSupport
+import Combinatorics.ContingencyTables.Counting.CompanionStoredRepresentation
 
 namespace OAI
 

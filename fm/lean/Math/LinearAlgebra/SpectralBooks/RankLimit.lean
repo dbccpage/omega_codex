@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.Tensor
+import LinearAlgebra.SpectralBooks.Tensor
 import Mathlib.Analysis.Subadditive
 
 /-! # The limit defining asymptotic tensor rank

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.CanonicalLongCoefficient
+import NumberTheory.DirichletL.Descent.CanonicalLongCoefficient
 
 namespace OAI
 

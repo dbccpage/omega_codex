@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialUltrapowerCorners
-import analysis.kadison_similarity.tracial.TracialUltrapowerHom
+import Analysis.KadisonSimilarity.Tracial.TracialUltrapowerCorners
+import Analysis.KadisonSimilarity.Tracial.TracialUltrapowerHom
 
 namespace OAI
 

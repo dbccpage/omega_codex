@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.ModuleHomology
-import number_theory.padic_hodge.integral_comparison.principal.AtOne
-import number_theory.padic_hodge.integral_comparison.ComposedHomologyNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ModuleHomology
+import NumberTheory.PadicHodge.IntegralComparison.Principal.AtOne
+import NumberTheory.PadicHodge.IntegralComparison.ComposedHomologyNaturality
 import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 
 /-! # At One Homology -/

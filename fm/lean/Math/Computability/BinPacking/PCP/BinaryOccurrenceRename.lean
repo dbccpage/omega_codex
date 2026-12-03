@@ -1,4 +1,4 @@
-import computability.bin_packing.reductions.BinaryTokenMachine
+import Computability.BinPacking.Reductions.BinaryTokenMachine
 
 namespace OAI
 

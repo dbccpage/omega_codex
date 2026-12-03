@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.reconstruction.Uniqueness
-import geometry.cat0_fillings.reconstruction.GraphCharts
+import Geometry.CAT0Fillings.Reconstruction.Uniqueness
+import Geometry.CAT0Fillings.Reconstruction.GraphCharts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.ProjectiveQuotient
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.ProjectiveQuotient
 import Mathlib.RingTheory.Localization.Away.Basic
 
 /-! # Chart Ratios -/

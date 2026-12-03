@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.SmoothingKernel
-import geometry.taming_compatibility.heat_flow.HodgeHeatEvaluation
-import geometry.taming_compatibility.hodge.HodgeGammaSplit
-import geometry.taming_compatibility.hodge.HodgeSmoothSpatial
+import Geometry.TamingCompatibility.DifferentialForms.SmoothingKernel
+import Geometry.TamingCompatibility.HeatFlow.HodgeHeatEvaluation
+import Geometry.TamingCompatibility.Hodge.HodgeGammaSplit
+import Geometry.TamingCompatibility.Hodge.HodgeSmoothSpatial
 
 namespace OAI
 

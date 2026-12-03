@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.quadratic_sieve.DivisorBlocks
-import number_theory.dirichlet_l.cubic_sieve.IntegratedTransfer
+import NumberTheory.DirichletL.QuadraticSieve.DivisorBlocks
+import NumberTheory.DirichletL.CubicSieve.IntegratedTransfer
 
 namespace OAI
 

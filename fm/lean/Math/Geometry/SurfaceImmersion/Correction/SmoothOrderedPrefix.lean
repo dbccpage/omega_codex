@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.InitialSmoothTail
-import geometry.surface_immersion.geometry.ResolvedPrefixAppend
-import geometry.surface_immersion.geometry.OrderedNodeIntervals
+import Geometry.SurfaceImmersion.Correction.InitialSmoothTail
+import Geometry.SurfaceImmersion.Geometry.ResolvedPrefixAppend
+import Geometry.SurfaceImmersion.Geometry.OrderedNodeIntervals
 
 namespace OAI
 

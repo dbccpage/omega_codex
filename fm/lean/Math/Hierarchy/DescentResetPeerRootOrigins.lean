@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPeerRootPages
-import hierarchy.DescentResetPrivateOrigins
-import hierarchy.DescentResetPeerCalibration
+import Hierarchy.DescentResetPeerRootPages
+import Hierarchy.DescentResetPrivateOrigins
+import Hierarchy.DescentResetPeerCalibration
 
 namespace OAI
 /-! # The private raw neighbor origins from the recorded reset and its actual root pages -/

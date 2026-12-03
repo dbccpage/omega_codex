@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.LineProducts
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.BilinearProducts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.LineProducts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.BilinearProducts
 
 /-! # Horizontal Product -/
 

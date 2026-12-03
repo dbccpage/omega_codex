@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphDensity
-import measure_theory.falconer.geometry.ScalarBallCandidates
+import MeasureTheory.Falconer.Graphs.GraphDensity
+import MeasureTheory.Falconer.Geometry.ScalarBallCandidates
 
 namespace OAI
 

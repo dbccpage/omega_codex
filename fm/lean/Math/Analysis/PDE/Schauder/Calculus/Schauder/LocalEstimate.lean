@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.JetForcing
+import Analysis.PDE.Schauder.Calculus.Schauder.JetForcing
 
 /-! A local Schauder bound with a constant independent of the solution's Hessian. -/
 

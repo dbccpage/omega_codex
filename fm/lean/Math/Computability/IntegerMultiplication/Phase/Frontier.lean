@@ -1,4 +1,4 @@
-import computability.integer_multiplication.phase.Guild
+import Computability.IntegerMultiplication.Phase.Guild
 
 namespace OAI
 namespace Computability

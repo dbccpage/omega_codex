@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMTapeSortClock
-import computability.vpvnp.RAMTapeSortOneStage
-import computability.vpvnp.RAMTapeSortReplay
-import computability.vpvnp.RAMTapeSortStream
+import Computability.VPVNP.RAMTapeSortClock
+import Computability.VPVNP.RAMTapeSortOneStage
+import Computability.VPVNP.RAMTapeSortReplay
+import Computability.VPVNP.RAMTapeSortStream
 
 /-!
 # Executable local sorting of the transcript records

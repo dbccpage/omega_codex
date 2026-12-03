@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.differentiation.LargePieces
-import geometry.cat0_fillings.differentiation.Parallelogram
+import Geometry.CAT0Fillings.Differentiation.LargePieces
+import Geometry.CAT0Fillings.Differentiation.Parallelogram
 
 namespace OAI
 

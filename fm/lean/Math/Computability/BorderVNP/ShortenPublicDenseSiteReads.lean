@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenDenseCatalog
-import computability.border_vnp.ShortenPublicPreBatchSample
-import computability.border_vnp.ShortenPublicRelativeCharged
+import Computability.BorderVNP.ShortenDenseCatalog
+import Computability.BorderVNP.ShortenPublicPreBatchSample
+import Computability.BorderVNP.ShortenPublicRelativeCharged
 
 /-!
 # The site preparation reads for the actual stable-order allocator

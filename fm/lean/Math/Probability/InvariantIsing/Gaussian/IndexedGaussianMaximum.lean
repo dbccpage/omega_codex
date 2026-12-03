@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianMaximumComparison
+import Probability.InvariantIsing.Gaussian.GaussianMaximumComparison
 
 namespace OAI
 

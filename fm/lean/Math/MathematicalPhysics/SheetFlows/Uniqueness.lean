@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.sheet_flows.EnergyIdentities
+import MathematicalPhysics.SheetFlows.EnergyIdentities
 
 namespace OAI
 

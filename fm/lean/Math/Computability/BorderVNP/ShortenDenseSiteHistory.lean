@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryDenseProgram
-import computability.border_vnp.ShortenEpochRoundClosure
+import Computability.BorderVNP.PackedHistoryDenseProgram
+import Computability.BorderVNP.ShortenEpochRoundClosure
 
 /-!
 # Exact terminal histograms after dense storage

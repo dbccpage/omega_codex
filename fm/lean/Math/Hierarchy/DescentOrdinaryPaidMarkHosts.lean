@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryPaidMarkKnown
-import hierarchy.DescentDatedSignedHome
+import Hierarchy.DescentOrdinaryPaidMarkKnown
+import Hierarchy.DescentDatedSignedHome
 
 namespace OAI
 /-! The core bit at an original measured parent ordinal on the normalized host and group chart. -/

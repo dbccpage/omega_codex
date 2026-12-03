@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitChartDisplacement
-import probability.sle.loewner.InitialCapacityAtZero
+import Probability.SLE.Loewner.SlitChartDisplacement
+import Probability.SLE.Loewner.InitialCapacityAtZero
 
 namespace OAI
 

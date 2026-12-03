@@ -1,8 +1,8 @@
 import Mathlib.GroupTheory.GroupAction.Quotient
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Fintype.BigOperators
-import linear_algebra.spectral_books.PermutationCoverBound
-import linear_algebra.spectral_books.BalancedWords
+import LinearAlgebra.SpectralBooks.PermutationCoverBound
+import LinearAlgebra.SpectralBooks.BalancedWords
 import Mathlib.Tactic
 
 /-! # Covering ordered pairs by permutations

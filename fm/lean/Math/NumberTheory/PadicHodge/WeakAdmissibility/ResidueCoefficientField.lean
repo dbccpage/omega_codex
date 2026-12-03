@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.FiniteFieldResidue
-import number_theory.padic_hodge.weak_admissibility.CoefficientGalois
+import NumberTheory.PadicHodge.WeakAdmissibility.FiniteFieldResidue
+import NumberTheory.PadicHodge.WeakAdmissibility.CoefficientGalois
 
 /-! # Residue Coefficient Field -/
 

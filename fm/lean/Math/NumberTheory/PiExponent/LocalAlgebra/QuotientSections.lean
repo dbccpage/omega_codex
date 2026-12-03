@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Regular.Defs
 import Mathlib.RingTheory.Ideal.Quotient.Operations
-import number_theory.pi_exponent.polynomials.HomogeneousSections
+import NumberTheory.PiExponent.Polynomials.HomogeneousSections
 
 namespace OAI
 

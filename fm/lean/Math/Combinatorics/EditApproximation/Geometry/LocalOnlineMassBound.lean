@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalLocalOnlineKeys
-import combinatorics.edit_approximation.geometry.BandDimension
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalLocalOnlineKeys
+import Combinatorics.EditApproximation.Geometry.BandDimension
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

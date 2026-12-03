@@ -1,5 +1,5 @@
-import three_flat.ram.LiteralTable
-import three_flat.ram.ContractionMemory
+import ThreeFlat.RAM.LiteralTable
+import ThreeFlat.RAM.ContractionMemory
 
 namespace OAI
 /-! # Native generation of the field multiplication table -/

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HistorySymbolicTrace
-import number_theory.ostmann.characters.ZeroVariable
+import NumberTheory.Ostmann.Characters.HistorySymbolicTrace
+import NumberTheory.Ostmann.Characters.ZeroVariable
 
 namespace OAI
 

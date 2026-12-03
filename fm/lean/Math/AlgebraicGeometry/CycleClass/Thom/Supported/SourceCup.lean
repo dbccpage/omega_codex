@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SupportedSourcePullback
-import algebraic_geometry.cycle_class.thom.SupportSheafCupCohomology
-import algebraic_geometry.cycle_class.thom.supported.SourceIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportedSourcePullback
+import AlgebraicGeometry.CycleClass.Thom.SupportSheafCupCohomology
+import AlgebraicGeometry.CycleClass.Thom.Supported.SourceIso
 
 /-! # Source Cup -/
 

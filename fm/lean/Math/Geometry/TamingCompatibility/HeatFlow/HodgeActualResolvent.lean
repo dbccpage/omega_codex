@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.heat_flow.HodgeSmoothResolvent
-import geometry.taming_compatibility.hodge.HodgeActualGram
+import Geometry.TamingCompatibility.HeatFlow.HodgeSmoothResolvent
+import Geometry.TamingCompatibility.Hodge.HodgeActualGram
 
 namespace OAI
 

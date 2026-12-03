@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedSuppliedOffsetPhysical
-import computability.border_vnp.PackedBankBoxOrdinal
-import computability.border_vnp.PackedFrozenCarryCost
-import computability.border_vnp.PrivatePlacementPass
+import Computability.BorderVNP.PackedSuppliedOffsetPhysical
+import Computability.BorderVNP.PackedBankBoxOrdinal
+import Computability.BorderVNP.PackedFrozenCarryCost
+import Computability.BorderVNP.PrivatePlacementPass
 
 /-! # Original description addresses from public terminal geometry
 

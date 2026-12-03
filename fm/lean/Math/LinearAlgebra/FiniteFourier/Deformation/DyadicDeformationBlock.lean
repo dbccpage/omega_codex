@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.deformation.DyadicDeformationProduct
-import linear_algebra.finite_fourier.deformation.ConvolutionDeformationBlock
+import LinearAlgebra.FiniteFourier.Deformation.DyadicDeformationProduct
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionDeformationBlock
 
 /-! # Correctness in the tensor product of binomial algebras
 

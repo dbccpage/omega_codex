@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.DescendedHolomorphicUniversality
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicFaithfulness
+import AlgebraicGeometry.Picard.ThetaConstruction.DescendedHolomorphicUniversality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicFaithfulness
 
 /-! # Points -/
 

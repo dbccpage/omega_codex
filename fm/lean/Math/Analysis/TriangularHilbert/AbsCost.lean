@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.PlaneDom
+import Analysis.TriangularHilbert.PlaneDom
 
 namespace OAI
 

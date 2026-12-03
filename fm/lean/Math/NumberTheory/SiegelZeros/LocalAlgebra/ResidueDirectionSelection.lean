@@ -1,9 +1,9 @@
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.LinearIndependent.BaseChange
-import number_theory.siegel_zeros.determinants.NormalSelection
-import number_theory.siegel_zeros.selection.Directions
-import number_theory.siegel_zeros.structure.OmegaIndependence
+import NumberTheory.SiegelZeros.Determinants.NormalSelection
+import NumberTheory.SiegelZeros.Selection.Directions
+import NumberTheory.SiegelZeros.Structure.OmegaIndependence
 
 namespace OAI
 

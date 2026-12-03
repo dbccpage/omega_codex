@@ -1,6 +1,6 @@
-import three_flat.diagonal.ShrinkSelectedGeometry
-import three_flat.diagonal.ShrinkSupplyNativeWords
-import three_flat.diagonal.ShrinkSupplyRequestFields
+import ThreeFlat.Diagonal.ShrinkSelectedGeometry
+import ThreeFlat.Diagonal.ShrinkSupplyNativeWords
+import ThreeFlat.Diagonal.ShrinkSupplyRequestFields
 
 namespace OAI
 /-! # The compiled supply lookup at the selected history's thirteen-register frame -/

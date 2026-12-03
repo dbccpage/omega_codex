@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.RationalDiscreteness
-import representation_theory.theta.adelic.IdeleClassInjection
+import RepresentationTheory.Weil.AdelicSplitting.RationalDiscreteness
+import RepresentationTheory.Theta.Adelic.IdeleClassInjection
 
 /-! # Rational Closed -/
 

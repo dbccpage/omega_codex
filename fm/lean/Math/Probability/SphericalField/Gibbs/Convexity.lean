@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.gibbs.Tilting
+import Probability.SphericalField.Gibbs.Tilting
 
 namespace OAI
 

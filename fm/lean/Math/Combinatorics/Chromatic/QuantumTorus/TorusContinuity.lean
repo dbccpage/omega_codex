@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.IncomingSystem
-import combinatorics.chromatic.graded_algebra.LaurentContinuity
+import Combinatorics.Chromatic.Walls.IncomingSystem
+import Combinatorics.Chromatic.GradedAlgebra.LaurentContinuity
 
 namespace OAI
 

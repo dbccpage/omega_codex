@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.NetAncestors
-import analysis.riesz_rectifiability.foundations.GeometricGramRows
+import Analysis.RieszRectifiability.Nets.NetAncestors
+import Analysis.RieszRectifiability.Foundations.GeometricGramRows
 
 namespace OAI
 

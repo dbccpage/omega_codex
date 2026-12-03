@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.UnipotentExtensionNilpotence
-import group_theory.polycyclic_recognition.algebra.FactorExtensionConjugation
+import GroupTheory.PolycyclicRecognition.Algebra.UnipotentExtensionNilpotence
+import GroupTheory.PolycyclicRecognition.Algebra.FactorExtensionConjugation
 
 namespace OAI
 

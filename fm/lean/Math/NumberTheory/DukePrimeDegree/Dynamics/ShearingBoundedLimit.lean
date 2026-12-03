@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.ShearingCollision
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingCollision
 
 namespace OAI
 

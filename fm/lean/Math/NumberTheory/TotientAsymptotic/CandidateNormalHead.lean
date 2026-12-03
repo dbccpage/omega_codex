@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.CandidateUpperCount
-import number_theory.totient_asymptotic.SubpowerCandidate
-import number_theory.totient_asymptotic.NormalHeadCount
-import number_theory.totient_asymptotic.NormalityInput
+import NumberTheory.TotientAsymptotic.CandidateUpperCount
+import NumberTheory.TotientAsymptotic.SubpowerCandidate
+import NumberTheory.TotientAsymptotic.NormalHeadCount
+import NumberTheory.TotientAsymptotic.NormalityInput
 
 namespace OAI
 

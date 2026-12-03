@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine_principal.Chart
-import algebraic_geometry.crystalline.cohomology.base.SmoothProperEtaleCover
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateReindex
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Chart
+import AlgebraicGeometry.Crystalline.Cohomology.Base.SmoothProperEtaleCover
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateReindex
 import Mathlib.RingTheory.Unramified.LocalStructure
 
 /-! # Smooth Proper Standard Basis -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.SectionMorphism
-import algebraic_geometry.abelian_moduli.reference_family.ProjectiveChartPoints
-import algebraic_geometry.abelian_moduli.reference_family.AnalyticFrameTransitions
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.Preimages
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.SectionMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ProjectiveChartPoints
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AnalyticFrameTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.Preimages
 
 /-! # Section Coordinates -/
 

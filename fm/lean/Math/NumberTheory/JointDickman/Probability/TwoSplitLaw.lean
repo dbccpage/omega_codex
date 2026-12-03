@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ProductComparison
+import NumberTheory.JointDickman.Amplification.ProductComparison
 
 namespace OAI
 

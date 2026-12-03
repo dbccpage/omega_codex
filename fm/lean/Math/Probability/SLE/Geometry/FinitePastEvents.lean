@@ -1,4 +1,4 @@
-import probability.sle.geometry.FirstSuccessfulPast
+import Probability.SLE.Geometry.FirstSuccessfulPast
 
 namespace OAI
 

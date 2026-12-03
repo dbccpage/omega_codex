@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.FrameCurvature
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.FrameCurvature
 
 /-! # Torus Connection -/
 

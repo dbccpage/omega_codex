@@ -1,5 +1,5 @@
-import algebraic_topology.products.CupBoundaries
-import algebraic_topology.cohomology.singular.Representatives
+import AlgebraicTopology.Products.CupBoundaries
+import AlgebraicTopology.Cohomology.Singular.Representatives
 import Mathlib.LinearAlgebra.Quotient.Bilinear
 
 /-! # Cup Cohomology -/

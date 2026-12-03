@@ -1,4 +1,4 @@
-import analysis.disk_maximal.Telescoping
+import Analysis.DiskMaximal.Telescoping
 
 namespace OAI
 

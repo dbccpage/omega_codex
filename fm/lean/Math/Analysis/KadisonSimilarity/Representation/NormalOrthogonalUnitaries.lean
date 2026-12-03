@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.NormalSmallCorners
+import Analysis.KadisonSimilarity.Tracial.NormalSmallCorners
 
 namespace OAI
 

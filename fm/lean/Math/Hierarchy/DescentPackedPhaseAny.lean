@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedCensusRAM
-import hierarchy.DescentPackedMinimumAny
-import hierarchy.DescentPackedPhase
+import Hierarchy.DescentPackedCensusRAM
+import Hierarchy.DescentPackedMinimumAny
+import Hierarchy.DescentPackedPhase
 
 namespace OAI
 /-! # Fixed execution time of the five chooser phases on arbitrary packed words -/

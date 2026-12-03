@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorServices
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorFinish
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramCost
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramPolynomial
-import algorithms.subexponential_sat.sqrt_log.IdempotentApplyProgramBoundsPolynomial
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorServices
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorFinish
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramCost
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramPolynomial
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentApplyProgramBoundsPolynomial
 
 namespace OAI.Algorithms
 

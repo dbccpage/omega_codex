@@ -1,5 +1,5 @@
-import hierarchy.DescentGLPackedBlocks
-import hierarchy.DescentResetPackedOrder
+import Hierarchy.DescentGLPackedBlocks
+import Hierarchy.DescentResetPackedOrder
 
 namespace OAI
 /-! # Direct reuse of the selected GL bank for the reset's high and low fields -/

@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.SplitCoordinates
-import representation_theory.theta.adelic.SplitTensor
-import representation_theory.theta.adelic.FrameChange
+import RepresentationTheory.Theta.Adelic.SplitCoordinates
+import RepresentationTheory.Theta.Adelic.SplitTensor
+import RepresentationTheory.Theta.Adelic.FrameChange
 
 /-! # Construct Split Polarization -/
 

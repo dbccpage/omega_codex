@@ -1,5 +1,5 @@
-import probability.sle.mass.RadonPathCertificates
-import probability.sle.StoppedMeasures
+import Probability.SLE.Mass.RadonPathCertificates
+import Probability.SLE.StoppedMeasures
 
 namespace OAI
 

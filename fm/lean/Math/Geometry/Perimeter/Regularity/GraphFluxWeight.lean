@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.GraphNormal
-import geometry.perimeter.regularity.GraphTestLift
+import Geometry.Perimeter.Regularity.GraphNormal
+import Geometry.Perimeter.Regularity.GraphTestLift
 
 namespace OAI
 

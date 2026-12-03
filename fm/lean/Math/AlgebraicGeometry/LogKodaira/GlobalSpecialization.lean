@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.log_kodaira.FiberCharts
-import algebraic_geometry.log_kodaira.BoundaryPullback
-import algebraic_geometry.log_kodaira.SmoothCharts
-import algebraic_geometry.log_kodaira.LogLattice
+import AlgebraicGeometry.LogKodaira.FiberCharts
+import AlgebraicGeometry.LogKodaira.BoundaryPullback
+import AlgebraicGeometry.LogKodaira.SmoothCharts
+import AlgebraicGeometry.LogKodaira.LogLattice
 
 namespace OAI
 

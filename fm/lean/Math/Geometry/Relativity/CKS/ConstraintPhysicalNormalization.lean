@@ -1,4 +1,4 @@
-import geometry.relativity.cks.IntrinsicReplacementDefinitions
+import Geometry.Relativity.CKS.IntrinsicReplacementDefinitions
 
 namespace OAI
 

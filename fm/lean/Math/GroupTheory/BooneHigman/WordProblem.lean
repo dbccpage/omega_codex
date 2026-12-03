@@ -1,4 +1,4 @@
-import group_theory.boone_higman.Basic
+import GroupTheory.BooneHigman.Basic
 
 namespace OAI
 

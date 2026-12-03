@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.LogCellPartitionGrid
-import number_theory.ostmann.arithmetic.PrimeCellIntegralFreezing
+import NumberTheory.Ostmann.Arithmetic.LogCellPartitionGrid
+import NumberTheory.Ostmann.Arithmetic.PrimeCellIntegralFreezing
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import geometry.nodal_sets.elliptic.CorrugationDirectionEvaluations
-import geometry.nodal_sets.elliptic.CorrugationLowGradient
-import geometry.nodal_sets.elliptic.CorrugationProjectedDirections
-import geometry.nodal_sets.elliptic.CorrugationStrictMargin
-import geometry.nodal_sets.elliptic.WeightedHessianStability
+import Geometry.NodalSets.Elliptic.CorrugationDirectionEvaluations
+import Geometry.NodalSets.Elliptic.CorrugationLowGradient
+import Geometry.NodalSets.Elliptic.CorrugationProjectedDirections
+import Geometry.NodalSets.Elliptic.CorrugationStrictMargin
+import Geometry.NodalSets.Elliptic.WeightedHessianStability
 
 namespace OAI
 

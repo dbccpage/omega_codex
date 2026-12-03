@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.weak_infiniteness.ChoiFactor
-import analysis.weak_infiniteness.NonunitalCoefficients
-import analysis.weak_infiniteness.NonunitalGram
-import analysis.weak_infiniteness.NuclearExact
+import Analysis.WeakInfiniteness.ChoiFactor
+import Analysis.WeakInfiniteness.NonunitalCoefficients
+import Analysis.WeakInfiniteness.NonunitalGram
+import Analysis.WeakInfiniteness.NuclearExact
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.CorrectedCollisionMean
+import NumberTheory.Ostmann.Arithmetic.CorrectedCollisionMean
 
 namespace OAI
 

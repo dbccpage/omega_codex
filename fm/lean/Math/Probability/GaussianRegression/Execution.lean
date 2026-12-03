@@ -1,4 +1,4 @@
-import probability.gaussian_regression.Stream
+import Probability.GaussianRegression.Stream
 
 namespace OAI
 

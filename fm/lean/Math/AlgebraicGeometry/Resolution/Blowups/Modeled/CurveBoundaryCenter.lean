@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.curve.BoundaryCenterLocalEquality
-import algebraic_geometry.resolution.blowups.UnitBoundaryNormalCenter
-import algebraic_geometry.resolution.blowups.UnitBoundaryPrincipalNeighborhood
-import algebraic_geometry.resolution.blowups.LocalContainmentNeighborhood
-import algebraic_geometry.resolution.blowups.boundary_model.Smooth
+import AlgebraicGeometry.Resolution.Blowups.Curve.BoundaryCenterLocalEquality
+import AlgebraicGeometry.Resolution.Blowups.UnitBoundaryNormalCenter
+import AlgebraicGeometry.Resolution.Blowups.UnitBoundaryPrincipalNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.LocalContainmentNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.Smooth
 
 /-! # Curve Boundary Center -/
 

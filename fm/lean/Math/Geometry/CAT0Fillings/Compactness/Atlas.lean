@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.gradient.ClosedLinear
-import geometry.cat0_fillings.compactness.ChartDensity
-import geometry.cat0_fillings.compactness.Tails
-import geometry.cat0_fillings.compactness.Borel
+import Geometry.CAT0Fillings.Gradient.ClosedLinear
+import Geometry.CAT0Fillings.Compactness.ChartDensity
+import Geometry.CAT0Fillings.Compactness.Tails
+import Geometry.CAT0Fillings.Compactness.Borel
 
 namespace OAI
 

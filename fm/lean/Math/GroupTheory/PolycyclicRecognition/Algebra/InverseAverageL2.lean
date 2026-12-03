@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CouplingLocalL2
-import group_theory.polycyclic_recognition.algebra.FiberAverageL2
+import GroupTheory.PolycyclicRecognition.Algebra.CouplingLocalL2
+import GroupTheory.PolycyclicRecognition.Algebra.FiberAverageL2
 
 namespace OAI
 

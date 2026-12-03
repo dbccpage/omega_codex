@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainMomentPorts
-import algorithms.subexponential_sat.SubexpNodeWideInitialization
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainMomentPorts
+import Algorithms.SubexponentialSAT.SubexpNodeWideInitialization
 
 namespace OAI.Algorithms
 

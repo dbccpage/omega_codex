@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorLinearLogEvaluation
-import probability.invariant_ising.cavity.CavityRootedReplicaTransport
+import Probability.InvariantIsing.Fields.PriorLinearLogEvaluation
+import Probability.InvariantIsing.Cavity.CavityRootedReplicaTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SieveEulerProduct
+import NumberTheory.TotientAsymptotic.SieveEulerProduct
 
 namespace OAI
 

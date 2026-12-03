@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.SupportStalk
-import algebraic_geometry.intersection_theory.projection_formula.SemilinearLength
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.SupportStalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SemilinearLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportTor
 
 /-! # Support Tor -/
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.CompactSpectralPartition
-import probability.invariant_ising.spectral.MeasureVariationalContinuity
+import Probability.InvariantIsing.Spectral.CompactSpectralPartition
+import Probability.InvariantIsing.Spectral.MeasureVariationalContinuity
 
 namespace OAI
 

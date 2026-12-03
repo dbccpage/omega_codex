@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.scalar_poincare.NormalizedIso
+import AlgebraicGeometry.PELModuli.IntegralModel.ScalarPoincare.NormalizedIso
 
 /-! # Iso Normalization -/
 

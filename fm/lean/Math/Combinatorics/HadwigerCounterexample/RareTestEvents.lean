@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.CompatibleOptionRealization
+import Combinatorics.HadwigerCounterexample.CompatibleOptionRealization
 
 namespace OAI
 

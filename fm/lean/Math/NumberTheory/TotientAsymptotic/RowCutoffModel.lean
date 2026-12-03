@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.QuarterPowerBudget
+import NumberTheory.TotientAsymptotic.QuarterPowerBudget
 
 namespace OAI
 

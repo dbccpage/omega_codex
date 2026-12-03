@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.LeftDecoder
-import computability.perfect_completeness.foundations.TupleIndexEmitterLemmas
+import Computability.PerfectCompleteness.Decoding.LeftDecoder
+import Computability.PerfectCompleteness.Foundations.TupleIndexEmitterLemmas
 
 namespace OAI
 

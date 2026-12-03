@@ -1,5 +1,5 @@
-import analysis.laughlin.three_body.LevelTrace
-import analysis.laughlin.three_body.TraceCertificate
+import Analysis.Laughlin.ThreeBody.LevelTrace
+import Analysis.Laughlin.ThreeBody.TraceCertificate
 
 namespace OAI
 

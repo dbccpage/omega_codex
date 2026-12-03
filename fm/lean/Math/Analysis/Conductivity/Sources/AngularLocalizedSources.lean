@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.fourier.AngularPeriodization
-import analysis.conductivity.fourier.SmoothAngularCutoff
+import Analysis.Conductivity.Fourier.AngularPeriodization
+import Analysis.Conductivity.Fourier.SmoothAngularCutoff
 
 namespace OAI
 

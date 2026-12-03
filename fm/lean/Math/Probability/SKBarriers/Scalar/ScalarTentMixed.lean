@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.gaussian.FiberLipschitzLinear
-import probability.sk_barriers.scalar.ScalarLocalTentMoments
-import probability.sk_barriers.scalar.ScalarGradientComposition
+import Probability.SKBarriers.Gaussian.FiberLipschitzLinear
+import Probability.SKBarriers.Scalar.ScalarLocalTentMoments
+import Probability.SKBarriers.Scalar.ScalarGradientComposition
 
 namespace OAI
 

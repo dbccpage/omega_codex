@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.sphere.print.children.Traces
-import linear_algebra.matrix_exponent.sphere.print.Pins
-import linear_algebra.matrix_exponent.sphere.order.History
+import LinearAlgebra.MatrixExponent.Sphere.Print.Children.Traces
+import LinearAlgebra.MatrixExponent.Sphere.Print.Pins
+import LinearAlgebra.MatrixExponent.Sphere.Order.History
 
 /-! # A directed, unit-width presentation of the full ordered diagram -/
 

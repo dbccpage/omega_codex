@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.UnconditionalStepDrop
+import Combinatorics.Progressions.Estimates.UnconditionalStepDrop
 
 namespace OAI
 

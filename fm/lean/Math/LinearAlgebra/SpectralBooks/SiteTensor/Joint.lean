@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.site_tensor.MovingTensorStep
-import linear_algebra.spectral_books.MovingIndependent
-import linear_algebra.spectral_books.site_tensor.Padding
+import LinearAlgebra.SpectralBooks.SiteTensor.MovingTensorStep
+import LinearAlgebra.SpectralBooks.MovingIndependent
+import LinearAlgebra.SpectralBooks.SiteTensor.Padding
 
 /-! # Joint convexity of arbitrary placed tensors
 

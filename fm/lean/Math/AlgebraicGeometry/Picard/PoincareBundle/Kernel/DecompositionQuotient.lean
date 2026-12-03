@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.EffectiveQuotientFactor
-import algebraic_geometry.picard.poincare_bundle.kernel.PreimageQuotient
+import AlgebraicGeometry.Picard.PoincareBundle.EffectiveQuotientFactor
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.PreimageQuotient
 
 /-! # Decomposition Quotient -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedOrdinaryBookedHeaders
-import hierarchy.DescentDatedBookedChip
+import Hierarchy.DescentNamedOrdinaryBookedHeaders
+import Hierarchy.DescentDatedBookedChip
 
 namespace OAI
 /-! # Measured native header fields on the physically registered ordinary date -/

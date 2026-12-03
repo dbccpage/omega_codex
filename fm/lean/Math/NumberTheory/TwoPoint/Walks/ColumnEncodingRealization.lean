@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ColumnBoundaryEncoding
-import number_theory.two_point.bounds.PaddedListCode
+import NumberTheory.TwoPoint.Walks.ColumnBoundaryEncoding
+import NumberTheory.TwoPoint.Bounds.PaddedListCode
 
 namespace OAI
 

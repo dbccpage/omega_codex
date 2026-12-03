@@ -1,7 +1,7 @@
-import probability.free_ising.ising.CopyEdgeVariance
-import probability.free_ising.ising.CopyPathVector
-import probability.free_ising.trees.ColoredPathCoefficients
-import probability.free_ising.trees.PathPrefix
+import Probability.FreeIsing.Ising.CopyEdgeVariance
+import Probability.FreeIsing.Ising.CopyPathVector
+import Probability.FreeIsing.Trees.ColoredPathCoefficients
+import Probability.FreeIsing.Trees.PathPrefix
 
 namespace OAI
 

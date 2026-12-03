@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HeightEndpointProfile
+import NumberTheory.CubicMoment.Estimates.HeightEndpointProfile
 
 namespace OAI
 

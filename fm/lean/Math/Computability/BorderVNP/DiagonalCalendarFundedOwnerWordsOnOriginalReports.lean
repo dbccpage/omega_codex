@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalCalendarCandidateOnOriginalReports
-import computability.border_vnp.DiagonalCheckedFieldNativeWriter
-import computability.border_vnp.DiagonalAttainedReportOperands
-import computability.border_vnp.DiagonalCandidateIssuedEmission
-import computability.border_vnp.DiagonalFundedRawOwner
-import computability.border_vnp.DiagonalCalendarOwnerReadTransport
+import Computability.BorderVNP.DiagonalCalendarCandidateOnOriginalReports
+import Computability.BorderVNP.DiagonalCheckedFieldNativeWriter
+import Computability.BorderVNP.DiagonalAttainedReportOperands
+import Computability.BorderVNP.DiagonalCandidateIssuedEmission
+import Computability.BorderVNP.DiagonalFundedRawOwner
+import Computability.BorderVNP.DiagonalCalendarOwnerReadTransport
 
 /-! # The funded owner words on the original report family -/
 

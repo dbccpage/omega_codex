@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.bfss.NormalPotential
-import mathematical_physics.bfss.SpinCoupling
+import MathematicalPhysics.BFSS.NormalPotential
+import MathematicalPhysics.BFSS.SpinCoupling
 
 namespace OAI
 

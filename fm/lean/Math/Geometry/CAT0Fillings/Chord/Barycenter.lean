@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.geometry.Comparison
-import geometry.cat0_fillings.tangent.CurrentDensity
+import Geometry.CAT0Fillings.Geometry.Comparison
+import Geometry.CAT0Fillings.Tangent.CurrentDensity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.numerics.OrdinaryDerivativeWeight
-import probability.log_concave.sampling.TerminalActionChainQuotient
+import Probability.LogConcave.Numerics.OrdinaryDerivativeWeight
+import Probability.LogConcave.Sampling.TerminalActionChainQuotient
 
 namespace OAI
 

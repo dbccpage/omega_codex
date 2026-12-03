@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.ClosedFactorizationLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.ClosedFactorizationLocus
 
 /-! # Factorization Ideal -/
 

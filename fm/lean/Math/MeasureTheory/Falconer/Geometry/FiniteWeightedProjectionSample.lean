@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.SamplingScales
-import measure_theory.falconer.geometry.ProjectionRows
+import MeasureTheory.Falconer.Estimates.SamplingScales
+import MeasureTheory.Falconer.Geometry.ProjectionRows
 import Mathlib.Probability.Distributions.Uniform
 
 namespace OAI

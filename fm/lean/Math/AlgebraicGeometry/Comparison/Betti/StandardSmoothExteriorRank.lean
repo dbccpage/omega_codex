@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.AnalytificationFree
-import algebraic_geometry.betti.SmoothDimension
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.AnalytificationFree
+import AlgebraicGeometry.Betti.SmoothDimension
 
 /-! # Standard Smooth Exterior Rank -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeSortRowBranch
+import Computability.VPVNP.RAMTapeSortRowBranch
 
 /-!
 # The local branch of a physical sorting row

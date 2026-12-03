@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataSignedSizeTest
+import Analysis.LipschitzHilbert.Packets.PacketDataSignedSizeTest
 
 namespace OAI
 

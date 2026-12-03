@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.RationalPhaseColumn
-import representation_theory.hecke.radial_dilation.RationalCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RationalPhaseColumn
+import RepresentationTheory.Hecke.RadialDilation.RationalCoordinates
 
 /-! # Arch Unitary Coordinates -/
 

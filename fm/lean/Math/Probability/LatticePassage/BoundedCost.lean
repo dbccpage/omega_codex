@@ -1,4 +1,4 @@
-import probability.lattice_passage.UniformCheapPaths
+import Probability.LatticePassage.UniformCheapPaths
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

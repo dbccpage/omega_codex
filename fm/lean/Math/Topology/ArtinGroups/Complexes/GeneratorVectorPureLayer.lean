@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.GeneratorArray2
-import topology.artin_groups.complexes.MinimalModel
-import topology.artin_groups.complexes.GeneratorVector
+import Topology.ArtinGroups.Complexes.GeneratorArray2
+import Topology.ArtinGroups.Complexes.MinimalModel
+import Topology.ArtinGroups.Complexes.GeneratorVector
 
 namespace OAI
 

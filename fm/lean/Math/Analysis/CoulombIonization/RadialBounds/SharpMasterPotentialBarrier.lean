@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.EventLawSelectedMaster
-import analysis.coulomb_ionization.radial_bounds.SharpLocalPotentialBarrier
+import Analysis.CoulombIonization.Localization.EventLawSelectedMaster
+import Analysis.CoulombIonization.RadialBounds.SharpLocalPotentialBarrier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteDiagonalUnitTraceProduct
-import computability.border_vnp.DiagonalNativeUnitPacket
+import Computability.BorderVNP.FiniteDiagonalUnitTraceProduct
+import Computability.BorderVNP.DiagonalNativeUnitPacket
 
 /-! # Reindexing the bounded unit traces of one physical processor
 

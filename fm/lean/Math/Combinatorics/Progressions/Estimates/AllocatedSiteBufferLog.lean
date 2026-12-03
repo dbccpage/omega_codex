@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PreparedScalarStructuralBasePower
-import combinatorics.progressions.geometry.AllocatedPhysicalLongBoxVolume
+import Combinatorics.Progressions.Estimates.PreparedScalarStructuralBasePower
+import Combinatorics.Progressions.Geometry.AllocatedPhysicalLongBoxVolume
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceGiantDerivativeBasic
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceGiantDerivativeWindow
-import number_theory.ostmann.arithmetic.HistorySelectedPairDerivativeBoundsAmplitude
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceGiantDerivativeBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceGiantDerivativeWindow
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedPairDerivativeBoundsAmplitude
 
 namespace OAI
 

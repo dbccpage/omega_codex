@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.ProjectiveMapAlgebraization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ProjectiveMapAlgebraization
 import Mathlib.Topology.ContinuousMap.Basic
 import Mathlib.Geometry.Manifold.Algebra.Structures
 

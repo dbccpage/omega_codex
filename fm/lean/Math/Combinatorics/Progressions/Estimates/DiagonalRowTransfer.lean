@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CorrelatingVerticalPair
-import combinatorics.progressions.estimates.OriginalDiagonalComparison
-import combinatorics.progressions.linear.AntisymmetricPairProjectionBounds
+import Combinatorics.Progressions.Estimates.CorrelatingVerticalPair
+import Combinatorics.Progressions.Estimates.OriginalDiagonalComparison
+import Combinatorics.Progressions.Linear.AntisymmetricPairProjectionBounds
 
 namespace OAI
 

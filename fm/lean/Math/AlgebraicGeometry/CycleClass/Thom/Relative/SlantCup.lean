@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.relative.SlantProjection
-import algebraic_geometry.cycle_class.thom.relative.ExteriorPairPullback
+import AlgebraicGeometry.CycleClass.Thom.Relative.SlantProjection
+import AlgebraicGeometry.CycleClass.Thom.Relative.ExteriorPairPullback
 
 /-! # Slant Cup -/
 

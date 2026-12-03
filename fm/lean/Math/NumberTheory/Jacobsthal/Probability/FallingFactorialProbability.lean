@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.FiniteSampleSpace
+import NumberTheory.Jacobsthal.Estimates.FiniteSampleSpace
 
 namespace OAI
 

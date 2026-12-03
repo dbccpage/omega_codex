@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamTapeHandoffStep
+import Computability.BorderVNP.TeamTapeHandoffStep
 
 /-!
 # Starting a time block from the predecessor's elapsed-tick word

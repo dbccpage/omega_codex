@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.EuclideanForms
-import analysis.differential_forms.manifold.LocalDerivative
+import Analysis.HodgeTheory.Decomposition.EuclideanForms
+import Analysis.DifferentialForms.Manifold.LocalDerivative
 
 /-! # Supported Coordinates -/
 

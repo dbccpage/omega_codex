@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMAddressPivot
-import computability.near_square_root.InterchangeROMAddressAffineWidthClock
-import computability.near_square_root.InterchangeROMWordLedger
+import Computability.NearSquareRoot.InterchangeROMAddressPivot
+import Computability.NearSquareRoot.InterchangeROMAddressAffineWidthClock
+import Computability.NearSquareRoot.InterchangeROMWordLedger
 
 /-! # Open recursive semantics of every generated address opcode -/
 

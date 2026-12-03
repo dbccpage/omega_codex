@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.CanonicalDualChartCoefficients
-import algebraic_geometry.abelian_moduli.reference_family.dual.CechCoefficient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CanonicalDualChartCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CechCoefficient
 
 /-! # Dual Open Chart Coefficients -/
 

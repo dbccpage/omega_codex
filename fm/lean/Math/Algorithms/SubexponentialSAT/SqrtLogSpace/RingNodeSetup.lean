@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log.LeafNodeSamplesProgram
-import algorithms.subexponential_sat.sqrt_log_space.StructuredSpace
+import Algorithms.SubexponentialSAT.SqrtLog.LeafNodeSamplesProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StructuredSpace
 
 /-! Paid traversal of the actual framed node table. The remaining cursor and
 unary index are physical stacks, and the decoded node is transferred to the

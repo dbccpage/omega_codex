@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.PositiveResolventSpectrum
+import Probability.InvariantIsing.Spectral.PositiveResolventSpectrum
 import Mathlib.Analysis.InnerProductSpace.Trace
 
 namespace OAI

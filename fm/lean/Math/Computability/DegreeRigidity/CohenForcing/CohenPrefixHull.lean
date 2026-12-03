@@ -1,6 +1,6 @@
-import computability.degree_rigidity.cohen_forcing.CohenPrefixReconstruction
-import computability.degree_rigidity.representation.RealGeneratedModel
-import computability.degree_rigidity.set_models.RegularTreeExtension
+import Computability.DegreeRigidity.CohenForcing.CohenPrefixReconstruction
+import Computability.DegreeRigidity.Representation.RealGeneratedModel
+import Computability.DegreeRigidity.SetModels.RegularTreeExtension
 
 namespace OAI
 

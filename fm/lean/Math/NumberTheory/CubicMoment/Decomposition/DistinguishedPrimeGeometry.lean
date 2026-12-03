@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedDistinguishedFull
-import number_theory.cubic_moment.estimates.SelectedPrimeGeometry
+import NumberTheory.CubicMoment.Decomposition.StoppedDistinguishedFull
+import NumberTheory.CubicMoment.Estimates.SelectedPrimeGeometry
 
 namespace OAI
 

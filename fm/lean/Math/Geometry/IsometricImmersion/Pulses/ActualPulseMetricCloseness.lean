@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.metrics.ActualLowMetricBudget
-import geometry.isometric_immersion.pulses.PulseEdgeReferenceDistance
-import geometry.isometric_immersion.calculus.ShearMetricFullJets
+import Geometry.IsometricImmersion.Metrics.ActualLowMetricBudget
+import Geometry.IsometricImmersion.Pulses.PulseEdgeReferenceDistance
+import Geometry.IsometricImmersion.Calculus.ShearMetricFullJets
 
 namespace OAI
 

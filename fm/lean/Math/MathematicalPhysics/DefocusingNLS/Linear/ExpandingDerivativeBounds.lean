@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingNonlinearity
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingNonlinearity
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import Mathlib.Analysis.Calculus.MeanValue
 

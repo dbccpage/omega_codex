@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.CyclicOrbitBasis
+import LinearAlgebra.FiniteFourier.CyclicOrbitBasis
 import Mathlib.Algebra.DirectSum.Module
 
 /-! # Frequency blocks in the two-orbit prime-axis change of basis

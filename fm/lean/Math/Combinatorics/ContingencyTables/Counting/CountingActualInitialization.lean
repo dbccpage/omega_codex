@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CountingPositiveSemantics
-import combinatorics.contingency_tables.counting.CompanionStoredRepresentation
+import Combinatorics.ContingencyTables.Counting.CountingPositiveSemantics
+import Combinatorics.ContingencyTables.Counting.CompanionStoredRepresentation
 
 namespace OAI
 

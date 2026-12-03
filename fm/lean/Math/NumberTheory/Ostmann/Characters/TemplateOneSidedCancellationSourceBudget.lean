@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateOneSidedBudgetDegree
-import number_theory.ostmann.characters.TemplateOneSidedCancellationSourceData
-import number_theory.ostmann.characters.TemplateOneSidedCanonicalGuardsSize
+import NumberTheory.Ostmann.Characters.TemplateOneSidedBudgetDegree
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationSourceData
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCanonicalGuardsSize
 
 namespace OAI
 

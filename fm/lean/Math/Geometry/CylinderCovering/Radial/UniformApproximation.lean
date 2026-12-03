@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.radial.UniformApproximationDefinitions
-import geometry.cylinder_covering.radial.CollarRate
-import geometry.cylinder_covering.radial.UniformTags
+import Geometry.CylinderCovering.Radial.UniformApproximationDefinitions
+import Geometry.CylinderCovering.Radial.CollarRate
+import Geometry.CylinderCovering.Radial.UniformTags
 
 namespace OAI
 

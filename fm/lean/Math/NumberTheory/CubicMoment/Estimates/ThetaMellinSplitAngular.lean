@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ThetaMellinSplit
+import NumberTheory.CubicMoment.Estimates.ThetaMellinSplit
 
 namespace OAI
 

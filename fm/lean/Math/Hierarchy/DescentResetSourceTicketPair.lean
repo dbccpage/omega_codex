@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSourceTicketBank
-import hierarchy.DescentResetFieldAssembler
+import Hierarchy.DescentResetSourceTicketBank
+import Hierarchy.DescentResetFieldAssembler
 
 namespace OAI
 /-! # Six shared pages join measured parent metadata to its compact original word -/

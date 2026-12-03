@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.crouzeix.LaurentSplit
-import analysis.crouzeix.PhysicalFourier
+import Analysis.Crouzeix.LaurentSplit
+import Analysis.Crouzeix.PhysicalFourier
 
 namespace OAI
 

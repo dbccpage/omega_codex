@@ -1,7 +1,7 @@
-import probability.benjamini_schramm.LayerPrefactorBootstrap
-import probability.benjamini_schramm.SubcriticalCrossingBound
-import probability.benjamini_schramm.BandMomentSummability
-import probability.benjamini_schramm.SignedUpperConvolution
+import Probability.BenjaminiSchramm.LayerPrefactorBootstrap
+import Probability.BenjaminiSchramm.SubcriticalCrossingBound
+import Probability.BenjaminiSchramm.BandMomentSummability
+import Probability.BenjaminiSchramm.SignedUpperConvolution
 
 namespace OAI
 

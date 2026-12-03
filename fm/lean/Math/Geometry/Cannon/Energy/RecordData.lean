@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.energy.MeshEnergy
+import Geometry.Cannon.Energy.MeshEnergy
 
 namespace OAI
 

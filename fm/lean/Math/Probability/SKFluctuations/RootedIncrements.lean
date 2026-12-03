@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.MomentNorm
+import Probability.SKFluctuations.MomentNorm
 
 namespace OAI
 

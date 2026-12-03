@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.KoszulQuotientFinite
+import RingTheory.Multiplicity.KoszulQuotientFinite
 
 namespace OAI
 

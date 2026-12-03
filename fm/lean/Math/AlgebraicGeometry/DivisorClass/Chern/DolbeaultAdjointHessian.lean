@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.CovectorHessian
-import algebraic_geometry.divisor_class.chern.holomorphic.OneAdjointCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CovectorHessian
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.OneAdjointCoordinates
 
 /-! # Dolbeault Adjoint Hessian -/
 

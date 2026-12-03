@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_graph.TensorFormula
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareGraph.TensorFormula
 
 /-! # Class Monoid -/
 

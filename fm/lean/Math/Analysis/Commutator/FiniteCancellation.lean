@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FactorComparison
+import Analysis.Commutator.FactorComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.loop_matching.LiteralChoices
-import computability.loop_matching.ExpandInput
+import Computability.LoopMatching.LiteralChoices
+import Computability.LoopMatching.ExpandInput
 import Mathlib.Data.Fintype.Perm
 
 namespace OAI

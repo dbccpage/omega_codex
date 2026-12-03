@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySimultaneousFrame
-import probability.invariant_ising.cavity.CavityBaseSpecialHaar
+import Probability.InvariantIsing.Cavity.CavitySimultaneousFrame
+import Probability.InvariantIsing.Cavity.CavityBaseSpecialHaar
 
 namespace OAI
 

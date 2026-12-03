@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListFullCells
-import mathematical_physics.continuum_coulomb.quantum.QuantumGridMidpoint
-import mathematical_physics.continuum_coulomb.quantum.QuantumRationalSpatialPackage
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListFullCells
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGridMidpoint
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRationalSpatialPackage
 
 namespace OAI
 

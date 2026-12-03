@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.Basic
+import Combinatorics.StripMass.Basic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.section.FunctorRefinementCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.Section.FunctorRefinementCoordinates
 
 /-! # Functor Object Reassociation -/
 

@@ -1,6 +1,6 @@
-import category_theory.thomason.strict.FiniteCosieveMembership
-import category_theory.thomason.transfer.FiniteEmptyAttachmentFibers
-import category_theory.thomason.transfer.FiniteStreetSievePushouts
+import CategoryTheory.Thomason.Strict.FiniteCosieveMembership
+import CategoryTheory.Thomason.Transfer.FiniteEmptyAttachmentFibers
+import CategoryTheory.Thomason.Transfer.FiniteStreetSievePushouts
 
 namespace OAI
 

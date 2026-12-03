@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.process.HeavyActions
+import Combinatorics.KMedian.Process.HeavyActions
 
 namespace OAI
 

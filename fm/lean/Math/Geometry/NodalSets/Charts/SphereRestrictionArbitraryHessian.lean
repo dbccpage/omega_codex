@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.CenteredSphereMetricLemmas
-import geometry.nodal_sets.charts.SphereChartArbitrarySecond
+import Geometry.NodalSets.Charts.CenteredSphereMetricLemmas
+import Geometry.NodalSets.Charts.SphereChartArbitrarySecond
 
 namespace OAI
 

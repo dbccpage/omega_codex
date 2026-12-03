@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.CenteredEdgeVectorTriangle
-import combinatorics.triangle_removal.process.CenteredNeighborSumBound
+import Combinatorics.TriangleRemoval.Process.CenteredEdgeVectorTriangle
+import Combinatorics.TriangleRemoval.Process.CenteredNeighborSumBound
 
 namespace OAI
 

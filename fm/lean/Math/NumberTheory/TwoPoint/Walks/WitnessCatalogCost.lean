@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.EncodedWitnessSum
-import number_theory.two_point.bounds.CrudeNumericalWordSum
-import number_theory.two_point.walks.WitnessCodeBounds
+import NumberTheory.TwoPoint.Bounds.EncodedWitnessSum
+import NumberTheory.TwoPoint.Bounds.CrudeNumericalWordSum
+import NumberTheory.TwoPoint.Walks.WitnessCodeBounds
 
 namespace OAI
 

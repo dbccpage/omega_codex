@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SinglePrimeSupport
+import NumberTheory.CubicMoment.Estimates.SinglePrimeSupport
 
 namespace OAI
 

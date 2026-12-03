@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PositiveDistanceMasks
-import measure_theory.falconer.estimates.SourceStrongSeparation
+import MeasureTheory.Falconer.Estimates.PositiveDistanceMasks
+import MeasureTheory.Falconer.Estimates.SourceStrongSeparation
 
 namespace OAI
 

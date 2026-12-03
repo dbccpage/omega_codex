@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundTwoStageMainDiagram
+import SetTheory.PartitionPrinciple.Transfinite.GroundTwoStageMainDiagram
 
 namespace OAI
 

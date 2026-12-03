@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.MixedEulerPositivity
-import number_theory.pi_exponent.geometry.CurveCycleNumerical
+import NumberTheory.PiExponent.Cohomology.MixedEulerPositivity
+import NumberTheory.PiExponent.Geometry.CurveCycleNumerical
 
 namespace OAI
 

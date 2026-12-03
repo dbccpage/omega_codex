@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneTestIntegral
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneCompactTransport
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneInteriorCalculus
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneTestIntegral
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneCompactTransport
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneInteriorCalculus
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.CellPath
-import measure_theory.falconer_completion.measures.AmbientGridCell
+import MeasureTheory.FalconerCompletion.Estimates.CellPath
+import MeasureTheory.FalconerCompletion.Measures.AmbientGridCell
 
 namespace OAI
 

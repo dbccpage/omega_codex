@@ -1,4 +1,4 @@
-import computability.integer_multiplication.Base
+import Computability.IntegerMultiplication.Base
 
 namespace OAI
 namespace Computability

@@ -1,5 +1,5 @@
-import hierarchy.HistorySelectedReached
-import three_flat.ram.FoldShrinkCache
+import Hierarchy.HistorySelectedReached
+import ThreeFlat.RAM.FoldShrinkCache
 
 namespace OAI
 /-! # Shrink and refresh visits of the reached receiver -/

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenFormats
-import computability.border_vnp.PackedInheritedWorkPrepFrame
-import computability.border_vnp.PackedTerminalEndpointFields
+import Computability.BorderVNP.PackedFrozenFormats
+import Computability.BorderVNP.PackedInheritedWorkPrepFrame
+import Computability.BorderVNP.PackedTerminalEndpointFields
 
 /-! # One shared physical subdivision pass for an entire tuple of saved tapes
 

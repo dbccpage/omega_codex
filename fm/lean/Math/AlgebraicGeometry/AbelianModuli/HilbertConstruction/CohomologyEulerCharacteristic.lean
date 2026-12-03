@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ComplexEulerFormula
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.DegreeZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ComplexEulerFormula
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.DegreeZero
 import Mathlib.Algebra.BigOperators.Finprod
 
 /-! # Cohomology Euler Characteristic -/

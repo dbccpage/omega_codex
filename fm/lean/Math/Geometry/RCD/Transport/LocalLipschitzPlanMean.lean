@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.ContinuousPathMean
+import Geometry.RCD.Sobolev.ContinuousPathMean
 
 namespace OAI
 

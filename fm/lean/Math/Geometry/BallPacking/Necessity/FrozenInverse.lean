@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.necessity.FrozenOperators
-import geometry.ball_packing.necessity.EqualDimension
+import Geometry.BallPacking.Necessity.FrozenOperators
+import Geometry.BallPacking.Necessity.EqualDimension
 
 namespace OAI
 

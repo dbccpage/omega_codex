@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.disjoint.BoundaryRefinement
-import algebraic_geometry.resolution.blowups.disjoint.FactorBoundaryIdentity
-import algebraic_geometry.resolution.blowups.global.PrincipalBlowup
+import AlgebraicGeometry.Resolution.Blowups.Disjoint.BoundaryRefinement
+import AlgebraicGeometry.Resolution.Blowups.Disjoint.FactorBoundaryIdentity
+import AlgebraicGeometry.Resolution.Blowups.Global.PrincipalBlowup
 
 /-! # Factor Boundary Refinement -/
 

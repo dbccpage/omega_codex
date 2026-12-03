@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaMassFactorization
+import NumberTheory.CubicMoment.Theta.CubicThetaMassFactorization
 
 namespace OAI
 

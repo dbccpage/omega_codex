@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.IntegralLatticePowerIndex
-import group_theory.polycyclic_recognition.geometry.SemidirectProductTopology
+import GroupTheory.PolycyclicRecognition.Lattices.IntegralLatticePowerIndex
+import GroupTheory.PolycyclicRecognition.Geometry.SemidirectProductTopology
 
 namespace OAI
 

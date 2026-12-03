@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FrequencyPacketTensor
+import Analysis.KadisonKastler.FrequencyPacketTensor
 
 namespace OAI
 

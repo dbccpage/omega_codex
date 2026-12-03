@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.FractionOutputProgram
-import combinatorics.contingency_tables.sampling.GreedyPublicMachine
-import combinatorics.contingency_tables.machines.MatrixEncoding
+import Combinatorics.ContingencyTables.Machines.FractionOutputProgram
+import Combinatorics.ContingencyTables.Sampling.GreedyPublicMachine
+import Combinatorics.ContingencyTables.Machines.MatrixEncoding
 
 namespace OAI
 

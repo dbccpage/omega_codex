@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.GiantRobustMean
-import number_theory.ostmann.construction.LogCellFinitePartition
+import NumberTheory.Ostmann.Construction.GiantRobustMean
+import NumberTheory.Ostmann.Construction.LogCellFinitePartition
 
 namespace OAI
 

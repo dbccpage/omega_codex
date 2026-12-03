@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistogramRegister
-import three_flat.ram.AdmissionBank
+import ThreeFlat.Diagonal.HistogramRegister
+import ThreeFlat.RAM.AdmissionBank
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

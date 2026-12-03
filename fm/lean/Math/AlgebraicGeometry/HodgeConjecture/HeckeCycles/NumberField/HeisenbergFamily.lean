@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.IntegralHeisenberg
-import algebraic_geometry.hodge_conjecture.hecke_cycles.number_field.LocalCharacter
-import representation_theory.theta.adelic.FiniteSchwartz
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.IntegralHeisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NumberField.LocalCharacter
+import RepresentationTheory.Theta.Adelic.FiniteSchwartz
 
 /-! # Heisenberg Family -/
 

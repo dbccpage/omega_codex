@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.LocalClosedFiberIsomorphism
-import algebraic_geometry.hilbert_scheme.presentations.relative.SourceIsomorphismTransport
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.LocalClosedFiberIsomorphism
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.SourceIsomorphismTransport
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 

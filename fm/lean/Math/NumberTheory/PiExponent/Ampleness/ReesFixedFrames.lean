@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.ampleness.ReesFixedChart
+import NumberTheory.PiExponent.Ampleness.ReesFixedChart
 
 namespace OAI
 

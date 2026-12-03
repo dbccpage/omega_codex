@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.WeightedGeneratorFamily
-import algebraic_geometry.resolution.blowups.WeightedCoefficientCenterLift
+import AlgebraicGeometry.Resolution.Blowups.WeightedGeneratorFamily
+import AlgebraicGeometry.Resolution.Blowups.WeightedCoefficientCenterLift
 
 /-! # Weighted Family Center Lift -/
 

@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.TangentIdentity
+import Analysis.HyperbolicCones.TangentIdentity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.RetainedBinSummation
-import number_theory.two_point.walks.CanonicalRetainedMass
+import NumberTheory.TwoPoint.Walks.RetainedBinSummation
+import NumberTheory.TwoPoint.Walks.CanonicalRetainedMass
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.tree_potential.FiniteHeads
+import Analysis.TreePotential.FiniteHeads
 
 namespace OAI
 

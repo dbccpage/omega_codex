@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.NearInclusionRepresentationComparison
-import analysis.kadison_kastler.ConjugateFactor
+import Analysis.KadisonKastler.NearInclusionRepresentationComparison
+import Analysis.KadisonKastler.ConjugateFactor
 
 namespace OAI
 

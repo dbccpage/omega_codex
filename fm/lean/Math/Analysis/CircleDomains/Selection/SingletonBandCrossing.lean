@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.SingletonPathDetour
-import analysis.circle_domains.topology.CompactBandCrossing
+import Analysis.CircleDomains.Topology.SingletonPathDetour
+import Analysis.CircleDomains.Topology.CompactBandCrossing
 
 namespace OAI
 

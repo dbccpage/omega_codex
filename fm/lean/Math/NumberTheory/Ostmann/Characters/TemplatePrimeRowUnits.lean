@@ -1,6 +1,6 @@
 import Mathlib.Data.ZMod.Units
-import number_theory.ostmann.characters.TemplateCharacterTransportCore
-import number_theory.ostmann.characters.TemplatePhaseProducts
+import NumberTheory.Ostmann.Characters.TemplateCharacterTransportCore
+import NumberTheory.Ostmann.Characters.TemplatePhaseProducts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeOptionFixedSourceQuotientMarkStrong
-import combinatorics.progressions.lattices.LatticeNormalizedRefiltering
+import Combinatorics.Progressions.Estimates.NativeOptionFixedSourceQuotientMarkStrong
+import Combinatorics.Progressions.Lattices.LatticeNormalizedRefiltering
 
 namespace OAI
 

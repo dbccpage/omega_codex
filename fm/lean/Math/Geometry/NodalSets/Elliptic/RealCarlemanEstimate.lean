@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealCarlemanCoercivity
-import geometry.nodal_sets.elliptic.RealCarlemanConjugation
+import Geometry.NodalSets.Elliptic.RealCarlemanCoercivity
+import Geometry.NodalSets.Elliptic.RealCarlemanConjugation
 
 namespace OAI
 

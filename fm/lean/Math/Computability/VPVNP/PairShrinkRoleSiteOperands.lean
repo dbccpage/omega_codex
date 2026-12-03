@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkRoleMapStart
-import computability.vpvnp.PairShrinkCallFrameLive
-import computability.vpvnp.PairShrinkSiteBank
+import Computability.VPVNP.PairShrinkRoleMapStart
+import Computability.VPVNP.PairShrinkCallFrameLive
+import Computability.VPVNP.PairShrinkSiteBank
 
 /-! # Concrete operands at the first resident map of a shrinking site -/
 

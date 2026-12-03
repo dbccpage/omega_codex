@@ -1,5 +1,5 @@
-import computability.depth_three.TapeCancelStep
-import computability.depth_three.LanguageBitReductionLoop
+import Computability.DepthThree.TapeCancelStep
+import Computability.DepthThree.LanguageBitReductionLoop
 
 namespace OAI
 

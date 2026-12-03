@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.CoefficientFractionRing
-import arithmetic_geometry.models.spreading_out.AffineGeometricCriterion
+import ArithmeticGeometry.Models.SpreadingOut.CoefficientFractionRing
+import ArithmeticGeometry.Models.SpreadingOut.AffineGeometricCriterion
 
 /-! # Geometric Coefficient Shrink -/
 

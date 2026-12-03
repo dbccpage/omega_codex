@@ -1,14 +1,14 @@
 import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 import Mathlib.LinearAlgebra.Multilinear.Basic
-import combinatorics.progressions.estimates.RowShiftTopSymbol
-import combinatorics.progressions.estimates.TaggedZModOrderBounds
-import combinatorics.progressions.fourier.PolynomialCharacterRowPhase
-import combinatorics.progressions.fourier.PrimePowerCharacterDepth
-import combinatorics.progressions.fourier.PrimePowerTaggedCharacterRows
-import combinatorics.progressions.lattices.FiniteAffineClassAverage
-import combinatorics.progressions.lattices.LargestBadPrimeProduct
-import combinatorics.progressions.polynomial.CRTPolynomialImage
-import combinatorics.progressions.probability.UniformHomExpectation
+import Combinatorics.Progressions.Estimates.RowShiftTopSymbol
+import Combinatorics.Progressions.Estimates.TaggedZModOrderBounds
+import Combinatorics.Progressions.Fourier.PolynomialCharacterRowPhase
+import Combinatorics.Progressions.Fourier.PrimePowerCharacterDepth
+import Combinatorics.Progressions.Fourier.PrimePowerTaggedCharacterRows
+import Combinatorics.Progressions.Lattices.FiniteAffineClassAverage
+import Combinatorics.Progressions.Lattices.LargestBadPrimeProduct
+import Combinatorics.Progressions.Polynomial.CRTPolynomialImage
+import Combinatorics.Progressions.Probability.UniformHomExpectation
 
 namespace OAI
 

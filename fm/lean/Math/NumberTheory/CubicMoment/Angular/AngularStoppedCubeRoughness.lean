@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularStoppedCoefficient
-import number_theory.cubic_moment.decomposition.StoppedCubeRoughness
-import number_theory.cubic_moment.decomposition.StoppedRoughRows
-import number_theory.cubic_moment.estimates.PrimeExclusionLog
+import NumberTheory.CubicMoment.Angular.AngularStoppedCoefficient
+import NumberTheory.CubicMoment.Decomposition.StoppedCubeRoughness
+import NumberTheory.CubicMoment.Decomposition.StoppedRoughRows
+import NumberTheory.CubicMoment.Estimates.PrimeExclusionLog
 
 namespace OAI
 

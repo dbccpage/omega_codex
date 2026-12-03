@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionUniformPhaseWidth
-import combinatorics.contingency_tables.counting.CompanionRestartScheduleSemantics
-import combinatorics.contingency_tables.counting.CountingPublicWordBound
+import Combinatorics.ContingencyTables.Counting.CompanionUniformPhaseWidth
+import Combinatorics.ContingencyTables.Counting.CompanionRestartScheduleSemantics
+import Combinatorics.ContingencyTables.Counting.CountingPublicWordBound
 
 namespace OAI
 

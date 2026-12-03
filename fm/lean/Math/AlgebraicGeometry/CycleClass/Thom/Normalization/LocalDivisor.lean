@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normalization.StalkMap
-import algebraic_geometry.cycle_class.thom.MorphismOrderStalk
-import algebraic_geometry.cycle_class.thom.SupportNormalization
+import AlgebraicGeometry.CycleClass.Thom.Normalization.StalkMap
+import AlgebraicGeometry.CycleClass.Thom.MorphismOrderStalk
+import AlgebraicGeometry.CycleClass.Thom.SupportNormalization
 
 /-! # Local Divisor -/
 

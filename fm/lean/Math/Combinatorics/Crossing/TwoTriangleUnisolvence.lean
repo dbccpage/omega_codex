@@ -1,5 +1,5 @@
-import combinatorics.crossing.Bivariate
-import combinatorics.crossing.TwoTriangleIndices
+import Combinatorics.Crossing.Bivariate
+import Combinatorics.Crossing.TwoTriangleIndices
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.SphereSlab
+import MeasureTheory.Falconer.Radial.SphereSlab
 import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondModeEnergy
+import NumberTheory.DirichletL.Descent.SecondModeEnergy
 
 namespace OAI
 

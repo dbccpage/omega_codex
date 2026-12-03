@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.ManifoldSmooth
-import algebraic_topology.cohomology.singular.SmoothOpen
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmooth
+import AlgebraicTopology.Cohomology.Singular.SmoothOpen
 
 /-! # Manifold Smooth Models -/
 

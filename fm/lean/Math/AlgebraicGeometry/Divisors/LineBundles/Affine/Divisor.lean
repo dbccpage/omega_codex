@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.closed.ImageRegularFunction
-import algebraic_geometry.divisors.line_bundles.SurfaceGeometricIntersection
+import AlgebraicGeometry.Divisors.LineBundles.Closed.ImageRegularFunction
+import AlgebraicGeometry.Divisors.LineBundles.SurfaceGeometricIntersection
 
 /-! # Divisor -/
 

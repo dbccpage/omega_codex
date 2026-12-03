@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.SourceProfileEquation25
+import MeasureTheory.Falconer.Estimates.SourceProfileEquation25
 
 namespace OAI
 

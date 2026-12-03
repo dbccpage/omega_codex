@@ -1,10 +1,10 @@
-import probability.free_ising.brownian.ResponseTransport
-import probability.free_ising.cavity.FieldL2Limit
-import probability.free_ising.energy.ProgressiveIsingCovariance
-import probability.free_ising.energy.ShiftedFieldVariance
-import probability.free_ising.gaussian.TreeResponsePosterior
-import probability.free_ising.posterior.NormalizedPosteriorLimit
-import probability.free_ising.trees.CanonicalPathResponse
+import Probability.FreeIsing.Brownian.ResponseTransport
+import Probability.FreeIsing.Cavity.FieldL2Limit
+import Probability.FreeIsing.Energy.ProgressiveIsingCovariance
+import Probability.FreeIsing.Energy.ShiftedFieldVariance
+import Probability.FreeIsing.Gaussian.TreeResponsePosterior
+import Probability.FreeIsing.Posterior.NormalizedPosteriorLimit
+import Probability.FreeIsing.Trees.CanonicalPathResponse
 
 namespace OAI
 

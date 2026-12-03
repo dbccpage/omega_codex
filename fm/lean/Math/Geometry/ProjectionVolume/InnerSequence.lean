@@ -1,4 +1,4 @@
-import geometry.projection_volume.FiniteApproximation
+import Geometry.ProjectionVolume.FiniteApproximation
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Analysis.Normed.Module.Ball.Pointwise
 

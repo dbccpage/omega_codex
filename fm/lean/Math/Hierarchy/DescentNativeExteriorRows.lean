@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalCohortOrder
-import hierarchy.DescentTerminalReachedOrder
-import hierarchy.DescentTerminalPortChart
-import hierarchy.DescentNativePinSpine
-import hierarchy.DescentNormalizedEpochs
+import Hierarchy.DescentTerminalCohortOrder
+import Hierarchy.DescentTerminalReachedOrder
+import Hierarchy.DescentTerminalPortChart
+import Hierarchy.DescentNativePinSpine
+import Hierarchy.DescentNormalizedEpochs
 
 namespace OAI
 /-! # Whole physical exterior rows from a reached branch of the original host -/

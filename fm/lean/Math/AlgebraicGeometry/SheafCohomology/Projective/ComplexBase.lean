@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.CMAbelianVariety
-import algebraic_geometry.sheaf_cohomology.projective.MvPolynomialClosure
+import AlgebraicGeometry.ComplexMultiplication.CMAbelianVariety
+import AlgebraicGeometry.SheafCohomology.Projective.MvPolynomialClosure
 
 /-! # Complex Base -/
 

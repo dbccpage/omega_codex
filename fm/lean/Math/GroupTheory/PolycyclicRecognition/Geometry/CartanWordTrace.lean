@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanWordBasis
-import group_theory.polycyclic_recognition.geometry.CartanTrace
-import group_theory.polycyclic_recognition.geometry.WeightBasisTrace
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWordBasis
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTrace
+import GroupTheory.PolycyclicRecognition.Geometry.WeightBasisTrace
 
 namespace OAI
 

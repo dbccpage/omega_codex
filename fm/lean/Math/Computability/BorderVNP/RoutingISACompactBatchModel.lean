@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAExternalSeedModel
-import computability.border_vnp.RoutingISACompactWrite
+import Computability.BorderVNP.RoutingISAExternalSeedModel
+import Computability.BorderVNP.RoutingISACompactWrite
 
 /-! # Batch preparation of signed private cell arguments
 

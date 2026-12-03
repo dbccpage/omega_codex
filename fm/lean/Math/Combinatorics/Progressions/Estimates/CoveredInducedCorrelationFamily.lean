@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.InducedMarkedBudget
-import combinatorics.progressions.estimates.CommonDependentCoveredModel
-import combinatorics.progressions.lattices.MarkedShiftLattice
-import combinatorics.progressions.lattices.NormalizedMarkedLattice
+import Combinatorics.Progressions.Dynamics.InducedMarkedBudget
+import Combinatorics.Progressions.Estimates.CommonDependentCoveredModel
+import Combinatorics.Progressions.Lattices.MarkedShiftLattice
+import Combinatorics.Progressions.Lattices.NormalizedMarkedLattice
 
 namespace OAI
 

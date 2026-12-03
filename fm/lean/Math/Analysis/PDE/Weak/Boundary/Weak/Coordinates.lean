@@ -1,5 +1,5 @@
-import analysis.pde.weak.boundary.weak.Pullback
-import analysis.pde.weak.elliptic.TestSupport
+import Analysis.PDE.Weak.Boundary.Weak.Pullback
+import Analysis.PDE.Weak.Elliptic.TestSupport
 
 /-! Identification of coordinate-gradient weak equations with the
 coordinate-free flux equation used for boundary changes of variables. -/

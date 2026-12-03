@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedWorkCompiledTree
-import computability.border_vnp.PackedHistoryNormalizedProfile
+import Computability.BorderVNP.PackedInheritedWorkCompiledTree
+import Computability.BorderVNP.PackedHistoryNormalizedProfile
 
 /-! # Reading terminal program widths from the native profile broadcast
 

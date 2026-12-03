@@ -1,6 +1,6 @@
-import three_flat.ram.TickWeightedROM
-import three_flat.ram.TickWeightedSlot
-import three_flat.ram.HistoryFixed
+import ThreeFlat.RAM.TickWeightedROM
+import ThreeFlat.RAM.TickWeightedSlot
+import ThreeFlat.RAM.HistoryFixed
 
 namespace OAI
 /-! # One native terminal bank for every padded group slot of common dimensions -/

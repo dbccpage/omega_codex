@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.CechProduct
-import number_theory.padic_hodge.integral_comparison.cech.PresheafDiagramAugmentationProduct
-import number_theory.padic_hodge.integral_comparison.relative_crystalline.CechProduct
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.CechProduct
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresheafDiagramAugmentationProduct
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCrystalline.CechProduct
 
 /-! # Augmentation Product -/
 

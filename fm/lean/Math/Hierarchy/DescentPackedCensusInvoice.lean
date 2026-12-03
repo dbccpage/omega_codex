@@ -1,7 +1,7 @@
-import hierarchy.DescentCensusCalendarCapacity
-import hierarchy.DescentCensusPrecision
-import hierarchy.DescentPackedStageCensus
-import hierarchy.DescentOccurrenceAllowance
+import Hierarchy.DescentCensusCalendarCapacity
+import Hierarchy.DescentCensusPrecision
+import Hierarchy.DescentPackedStageCensus
+import Hierarchy.DescentOccurrenceAllowance
 
 namespace OAI
 /-! # One branch-independent local precision and packed-census invoice -/

@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.duality.Information
-import linear_algebra.matrix_multiplication.completion.ColorLaws
-import linear_algebra.matrix_multiplication.duality.UniformProducts
+import LinearAlgebra.MatrixMultiplication.Duality.Information
+import LinearAlgebra.MatrixMultiplication.Completion.ColorLaws
+import LinearAlgebra.MatrixMultiplication.Duality.UniformProducts
 
 namespace OAI
 

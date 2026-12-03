@@ -1,4 +1,4 @@
-import computability.integer_multiplication.strip.Cars
+import Computability.IntegerMultiplication.Strip.Cars
 
 /-!
 # Replicating comparison fibres across spectators

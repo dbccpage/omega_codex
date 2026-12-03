@@ -1,5 +1,5 @@
-import representation_theory.weil.local.FieldCoordinates
-import representation_theory.weil.local.OscillatorProjection
+import RepresentationTheory.Weil.Local.FieldCoordinates
+import RepresentationTheory.Weil.Local.OscillatorProjection
 
 /-! # Field Fourier -/
 

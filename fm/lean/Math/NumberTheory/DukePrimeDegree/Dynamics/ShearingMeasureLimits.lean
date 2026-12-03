@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.CompactAction
+import NumberTheory.DukePrimeDegree.Geometry.CompactAction
 import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
 

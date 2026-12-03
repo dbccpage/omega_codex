@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.biholder_transport.convexity.ActualCenterSemibound
-import analysis.biholder_transport.regularity.CenterRayLimit
-import analysis.biholder_transport.regularity.CenterSequenceCompact
-import analysis.biholder_transport.regularity.CenterPoleStationary
-import analysis.biholder_transport.calculus.TrueCenterGradient
+import Analysis.BiholderTransport.Convexity.ActualCenterSemibound
+import Analysis.BiholderTransport.Regularity.CenterRayLimit
+import Analysis.BiholderTransport.Regularity.CenterSequenceCompact
+import Analysis.BiholderTransport.Regularity.CenterPoleStationary
+import Analysis.BiholderTransport.Calculus.TrueCenterGradient
 
 namespace OAI
 

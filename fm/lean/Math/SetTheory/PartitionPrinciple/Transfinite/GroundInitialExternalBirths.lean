@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundInitialExternalHeights
+import SetTheory.PartitionPrinciple.Geometry.GroundInitialExternalHeights
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.AnalyticCover
-import algebraic_geometry.divisor_class.chern.LogCech
+import AlgebraicGeometry.DivisorClass.Chern.AnalyticCover
+import AlgebraicGeometry.DivisorClass.Chern.LogCech
 
 /-! # Cocycle -/
 

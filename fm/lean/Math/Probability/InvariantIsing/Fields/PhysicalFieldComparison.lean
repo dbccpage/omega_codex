@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.PhysicalFieldPermutation
-import probability.invariant_ising.core.FiniteFieldMatchingBound
-import probability.invariant_ising.pressure.GroundStateMean
+import Probability.InvariantIsing.Fields.PhysicalFieldPermutation
+import Probability.InvariantIsing.Core.FiniteFieldMatchingBound
+import Probability.InvariantIsing.Pressure.GroundStateMean
 
 namespace OAI
 

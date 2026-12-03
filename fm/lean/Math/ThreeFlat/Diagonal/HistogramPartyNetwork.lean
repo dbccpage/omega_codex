@@ -1,6 +1,6 @@
-import three_flat.bit_network.OrderedPair
-import three_flat.diagonal.HistogramAdmissionNet
-import three_flat.diagonal.HistogramTileNetwork
+import ThreeFlat.BitNetwork.OrderedPair
+import ThreeFlat.Diagonal.HistogramAdmissionNet
+import ThreeFlat.Diagonal.HistogramTileNetwork
 
 namespace OAI
 /-! # Full local trivalent histogram kernel, including invalid selector words -/

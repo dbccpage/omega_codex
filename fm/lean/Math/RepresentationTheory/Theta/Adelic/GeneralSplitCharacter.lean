@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.SplitNorm
-import representation_theory.theta.adelic.GeneralSplitDeterminant
+import RepresentationTheory.Theta.Adelic.SplitNorm
+import RepresentationTheory.Theta.Adelic.GeneralSplitDeterminant
 
 /-! # General Split Character -/
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireElectedOperands
-import hierarchy.TaggedWireEarnedColumns
-import hierarchy.ProbeFixedWidePacketFields
+import Hierarchy.TaggedWireElectedOperands
+import Hierarchy.TaggedWireEarnedColumns
+import Hierarchy.ProbeFixedWidePacketFields
 
 namespace OAI
 /-! # The actual five native turn instructions of the selected strip -/

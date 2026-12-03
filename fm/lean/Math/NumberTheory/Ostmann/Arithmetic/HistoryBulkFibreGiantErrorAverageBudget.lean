@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantErrorAverageCompensation
-import number_theory.ostmann.arithmetic.HistoryGiantOriginalMeanChoicesDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantErrorAverageCompensation
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantOriginalMeanChoicesDefs
 
 namespace OAI
 

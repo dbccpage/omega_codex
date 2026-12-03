@@ -1,7 +1,7 @@
-import probability.free_ising.estimates.FairSpin
-import probability.free_ising.estimates.MeasurableConnectivity
-import probability.free_ising.trees.EdgeLabelCoding
-import probability.free_ising.trees.FiniteClusterSelector
+import Probability.FreeIsing.Estimates.FairSpin
+import Probability.FreeIsing.Estimates.MeasurableConnectivity
+import Probability.FreeIsing.Trees.EdgeLabelCoding
+import Probability.FreeIsing.Trees.FiniteClusterSelector
 
 namespace OAI
 

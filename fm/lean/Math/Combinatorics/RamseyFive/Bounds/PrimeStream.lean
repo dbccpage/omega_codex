@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.iteration.InitialPolar
-import combinatorics.ramsey_five.iteration.PolarIteration
-import combinatorics.ramsey_five.bounds.PrimeConstruction
+import Combinatorics.RamseyFive.Iteration.InitialPolar
+import Combinatorics.RamseyFive.Iteration.PolarIteration
+import Combinatorics.RamseyFive.Bounds.PrimeConstruction
 
 namespace OAI
 

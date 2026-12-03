@@ -1,5 +1,5 @@
-import analysis.pde.variational.ZeroTraceApproximation
-import analysis.pde.variational.PeriodicH1Equation
+import Analysis.PDE.Variational.ZeroTraceApproximation
+import Analysis.PDE.Variational.PeriodicH1Equation
 
 open Set Filter _root_.MeasureTheory
 open scoped Topology ContDiff

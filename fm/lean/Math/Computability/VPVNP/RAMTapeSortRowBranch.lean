@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeSortRowCompare
+import Computability.VPVNP.RAMTapeSortRowCompare
 
 /-!
 # Dispatching and closing a comparison row

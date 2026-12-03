@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.SupportedModules
-import algebraic_geometry.abelian_moduli.hilbert_construction.coherent.Annihilator
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.QuotientFiniteType
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.Image
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.QuasicoherentKernels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.SupportedModules
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coherent.Annihilator
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.QuotientFiniteType
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.Image
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.QuasicoherentKernels
 
 /-! # Support Splitting -/
 

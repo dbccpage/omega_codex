@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.PrefixCodegreeNoiseGood
-import combinatorics.triangle_removal.process.CompleteEdgePair
-import combinatorics.triangle_removal.tracking.PrefixEdgeForcingBound
+import Combinatorics.TriangleRemoval.Tracking.PrefixCodegreeNoiseGood
+import Combinatorics.TriangleRemoval.Process.CompleteEdgePair
+import Combinatorics.TriangleRemoval.Tracking.PrefixEdgeForcingBound
 
 namespace OAI
 

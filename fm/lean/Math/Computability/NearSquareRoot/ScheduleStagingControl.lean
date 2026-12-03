@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleStagingOpen
-import computability.near_square_root.ScheduleStagingPhases
-import computability.near_square_root.ShortWordSpace
+import Computability.NearSquareRoot.ScheduleStagingOpen
+import Computability.NearSquareRoot.ScheduleStagingPhases
+import Computability.NearSquareRoot.ShortWordSpace
 
 /-!
 # Physical controller with fixed stack-bottom coordinates

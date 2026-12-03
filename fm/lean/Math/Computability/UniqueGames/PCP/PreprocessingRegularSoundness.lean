@@ -1,6 +1,6 @@
-import computability.unique_games.pcp.CloudRoundingLemmas
-import computability.unique_games.pcp.PoweringTableSemanticsLemmas
-import computability.unique_games.pcp.PreprocessingRegularTablesLemmas
+import Computability.UniqueGames.PCP.CloudRoundingLemmas
+import Computability.UniqueGames.PCP.PoweringTableSemanticsLemmas
+import Computability.UniqueGames.PCP.PreprocessingRegularTablesLemmas
 
 namespace OAI
 

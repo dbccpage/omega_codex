@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchFiberLocus
-import computability.border_vnp.BranchCurveGraphPlace
+import Computability.BorderVNP.BranchFiberLocus
+import Computability.BorderVNP.BranchCurveGraphPlace
 import Mathlib.RingTheory.Polynomial.Ideal
 
 /-!

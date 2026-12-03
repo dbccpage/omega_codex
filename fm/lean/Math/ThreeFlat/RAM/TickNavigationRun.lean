@@ -1,7 +1,7 @@
-import three_flat.ram.TickActiveROM
-import three_flat.ram.TickStageSpec
-import three_flat.ram.TickNavigationEntry
-import three_flat.ram.TickFuel
+import ThreeFlat.RAM.TickActiveROM
+import ThreeFlat.RAM.TickStageSpec
+import ThreeFlat.RAM.TickNavigationEntry
+import ThreeFlat.RAM.TickFuel
 
 namespace OAI
 /-! # Native chronological replay and group-length installation in the emitted tick -/

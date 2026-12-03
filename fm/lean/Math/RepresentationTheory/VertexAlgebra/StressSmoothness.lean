@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.CoefficientSummableBound
+import RepresentationTheory.VertexAlgebra.CoefficientSummableBound
 
 namespace OAI
 

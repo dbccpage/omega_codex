@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.TranslatedNegativeChains
-import group_theory.polycyclic_recognition.geometry.CartanNegativeChainAsymptotics
-import group_theory.polycyclic_recognition.geometry.CartanRayFactorPaths
+import GroupTheory.PolycyclicRecognition.Analysis.TranslatedNegativeChains
+import GroupTheory.PolycyclicRecognition.Geometry.CartanNegativeChainAsymptotics
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRayFactorPaths
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.FrequencySplice
+import Analysis.IrrationalRotation.Analysis.FrequencySplice
 
 namespace OAI
 

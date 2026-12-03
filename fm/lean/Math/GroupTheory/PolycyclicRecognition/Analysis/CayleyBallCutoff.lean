@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CayleyWordLength
-import group_theory.polycyclic_recognition.algebra.CayleyCaccioppoli
+import GroupTheory.PolycyclicRecognition.Algebra.CayleyWordLength
+import GroupTheory.PolycyclicRecognition.Algebra.CayleyCaccioppoli
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.GraphCoefficientMass
+import NumberTheory.JointDickman.Counting.GraphCoefficientMass
 
 namespace OAI
 

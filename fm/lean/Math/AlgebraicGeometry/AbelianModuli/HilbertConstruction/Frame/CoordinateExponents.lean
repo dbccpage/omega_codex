@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DeterminantBlockDegrees
-import algebraic_geometry.abelian_moduli.hilbert_construction.MonomialFiniteSums
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DeterminantBlockDegrees
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MonomialFiniteSums
 
 /-! # Coordinate Exponents -/
 

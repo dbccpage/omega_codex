@@ -1,4 +1,4 @@
-import computability.integer_multiplication.packed.Dance
+import Computability.IntegerMultiplication.Packed.Dance
 
 namespace OAI
 namespace Computability

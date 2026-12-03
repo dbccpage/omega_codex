@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.WeakHeightIdentification
-import analysis.circle_domains.sobolev.RestrictedWeakPairing
+import Analysis.CircleDomains.Sobolev.WeakHeightIdentification
+import Analysis.CircleDomains.Sobolev.RestrictedWeakPairing
 
 namespace OAI
 

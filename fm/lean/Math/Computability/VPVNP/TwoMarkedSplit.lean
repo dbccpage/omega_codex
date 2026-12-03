@@ -1,5 +1,5 @@
-import computability.vpvnp.TwoMarkedTransport
-import computability.vpvnp.ExteriorLevels
+import Computability.VPVNP.TwoMarkedTransport
+import Computability.VPVNP.ExteriorLevels
 
 /-!
 # Tensor nodes in the endpoint-coupling split

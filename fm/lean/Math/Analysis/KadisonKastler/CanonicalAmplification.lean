@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CanonicalMatrixCorner
-import analysis.kadison_kastler.AmplifiedAlgebra
-import analysis.factor_generation.TraceTransport
+import Analysis.KadisonKastler.CanonicalMatrixCorner
+import Analysis.KadisonKastler.AmplifiedAlgebra
+import Analysis.FactorGeneration.TraceTransport
 
 namespace OAI
 

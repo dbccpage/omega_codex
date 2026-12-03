@@ -1,5 +1,5 @@
-import hierarchy.DescentFundedJobCalendar
-import hierarchy.DescentFundedSetup
+import Hierarchy.DescentFundedJobCalendar
+import Hierarchy.DescentFundedSetup
 
 namespace OAI
 /-! Numerical funding registers across a proved equality of two setup records. -/

@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Measure.Prokhorov
-import combinatorics.balanced_ryser.profiles.ProfileMomentCompactness
+import Combinatorics.BalancedRyser.Profiles.ProfileMomentCompactness
 
 namespace OAI
 

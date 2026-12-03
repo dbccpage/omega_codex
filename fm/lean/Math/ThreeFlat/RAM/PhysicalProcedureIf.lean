@@ -1,5 +1,5 @@
-import three_flat.ram.AdmissionHeader
-import three_flat.ram.PhysicalProcedure
+import ThreeFlat.RAM.AdmissionHeader
+import ThreeFlat.RAM.PhysicalProcedure
 
 namespace OAI
 /-! # Choosing a native procedure by evaluating a word in external memory -/

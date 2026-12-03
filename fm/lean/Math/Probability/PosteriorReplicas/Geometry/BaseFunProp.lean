@@ -1,4 +1,4 @@
-import probability.posterior_replicas.measures.BaseDisintegration
+import Probability.PosteriorReplicas.Measures.BaseDisintegration
 
 namespace OAI
 

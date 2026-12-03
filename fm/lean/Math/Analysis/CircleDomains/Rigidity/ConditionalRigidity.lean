@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.rigidity.ConditionalNormalizedRigidity
-import analysis.circle_domains.rigidity.RigidityNormalizationReduction
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Rigidity.ConditionalNormalizedRigidity
+import Analysis.CircleDomains.Rigidity.RigidityNormalizationReduction
 
 namespace OAI
 

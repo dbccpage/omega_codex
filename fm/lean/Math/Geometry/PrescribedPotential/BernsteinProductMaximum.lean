@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.RealFrameScalar
-import geometry.prescribed_potential.WirtingerCalculus
+import Geometry.PrescribedPotential.RealFrameScalar
+import Geometry.PrescribedPotential.WirtingerCalculus
 
 namespace OAI
 

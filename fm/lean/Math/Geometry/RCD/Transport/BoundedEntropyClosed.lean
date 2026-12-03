@@ -1,4 +1,4 @@
-import geometry.rcd.transport.BoundedPlanEntropyBounds
+import Geometry.RCD.Transport.BoundedPlanEntropyBounds
 
 namespace OAI
 

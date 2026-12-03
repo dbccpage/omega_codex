@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.SquareMapEquality
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.UnitCompositionValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.SquareMapEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.UnitCompositionValues
 
 /-! # Square Section Values -/
 

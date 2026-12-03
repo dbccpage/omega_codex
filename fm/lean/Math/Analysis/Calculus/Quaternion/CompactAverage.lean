@@ -1,4 +1,4 @@
-import analysis.calculus.quaternion.Bochner
+import Analysis.Calculus.Quaternion.Bochner
 
 /-! Differentiation of averages over a compact parameter space. -/
 

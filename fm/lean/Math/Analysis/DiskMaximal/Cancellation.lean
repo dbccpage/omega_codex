@@ -1,4 +1,4 @@
-import analysis.disk_maximal.Moments
+import Analysis.DiskMaximal.Moments
 
 namespace OAI
 

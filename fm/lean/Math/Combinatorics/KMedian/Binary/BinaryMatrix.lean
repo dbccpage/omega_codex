@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryListIndices
-import combinatorics.k_median.binary.BinaryListIndex
-import combinatorics.k_median.binary.BinaryListContext
-import combinatorics.k_median.compression.GaussianListOperations
+import Combinatorics.KMedian.Binary.BinaryListIndices
+import Combinatorics.KMedian.Binary.BinaryListIndex
+import Combinatorics.KMedian.Binary.BinaryListContext
+import Combinatorics.KMedian.Compression.GaussianListOperations
 
 namespace OAI
 

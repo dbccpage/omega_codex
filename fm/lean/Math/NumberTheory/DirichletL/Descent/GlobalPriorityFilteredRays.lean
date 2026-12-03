@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.GlobalPriorityFilteredEnergy
+import NumberTheory.DirichletL.Descent.GlobalPriorityFilteredEnergy
 
 namespace OAI
 

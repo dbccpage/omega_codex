@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ActiveRotation
-import algebraic_geometry.hodge_conjecture.cm_extraction.ActiveProductDensity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ActiveRotation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ActiveProductDensity
 
 /-! # Rotated Active Density -/
 

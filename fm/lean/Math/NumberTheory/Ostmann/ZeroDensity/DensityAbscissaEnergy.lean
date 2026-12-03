@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityAbscissaPolynomial
+import NumberTheory.Ostmann.ZeroDensity.DensityAbscissaPolynomial
 
 namespace OAI
 

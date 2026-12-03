@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.global_function.GeometricConnectedness
-import number_theory.padic_hodge.integral_comparison.geometric.FiberEtaleDegreeZero
+import NumberTheory.PadicHodge.IntegralComparison.GlobalFunction.GeometricConnectedness
+import NumberTheory.PadicHodge.IntegralComparison.Geometric.FiberEtaleDegreeZero
 
 /-! # Etale Degree Zero -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentArgumentPageWordTariff
+import Hierarchy.DescentArgumentPageWordTariff
 
 namespace OAI
 /-! # Integer tariff for publishing one candidate selection per physical row -/

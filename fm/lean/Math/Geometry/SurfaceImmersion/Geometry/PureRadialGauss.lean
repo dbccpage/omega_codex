@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.CoordinateGauss
-import geometry.surface_immersion.geometry.PreparedRadialSecondForm
+import Geometry.SurfaceImmersion.Atlas.CoordinateGauss
+import Geometry.SurfaceImmersion.Geometry.PreparedRadialSecondForm
 
 namespace OAI
 

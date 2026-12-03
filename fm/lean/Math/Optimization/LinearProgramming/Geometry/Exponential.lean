@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.ProxySeries
+import Optimization.LinearProgramming.Compression.ProxySeries
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Tactic
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ChartRelations
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.IncidenceBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.IncidenceNormalizedCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ChartRelations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.IncidenceBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IncidenceNormalizedCriterion
 
 /-! # Incidence Criterion -/
 

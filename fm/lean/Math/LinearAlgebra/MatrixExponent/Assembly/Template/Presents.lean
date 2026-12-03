@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.assembly.group.Model
-import linear_algebra.matrix_exponent.assembly.Boundary
-import linear_algebra.matrix_exponent.assembly.history.Dense
-import linear_algebra.matrix_exponent.rounds.Bins
-import linear_algebra.matrix_exponent.assembly.Serial
-import linear_algebra.matrix_exponent.rounds.Local
-import linear_algebra.matrix_exponent.assembly.group.ChildPaths
+import LinearAlgebra.MatrixExponent.Assembly.Group.Model
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
+import LinearAlgebra.MatrixExponent.Assembly.History.Dense
+import LinearAlgebra.MatrixExponent.Rounds.Bins
+import LinearAlgebra.MatrixExponent.Assembly.Serial
+import LinearAlgebra.MatrixExponent.Rounds.Local
+import LinearAlgebra.MatrixExponent.Assembly.Group.ChildPaths
 
 /-!
 # A uniform representation of intermediate core networks

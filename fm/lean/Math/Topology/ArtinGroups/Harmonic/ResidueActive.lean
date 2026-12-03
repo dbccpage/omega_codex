@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.realizations.NerveOrderMap
-import topology.artin_groups.harmonic.HarmonicUpperAntitone
-import topology.artin_groups.harmonic.ResidueAllowed
+import Topology.ArtinGroups.Realizations.NerveOrderMap
+import Topology.ArtinGroups.Harmonic.HarmonicUpperAntitone
+import Topology.ArtinGroups.Harmonic.ResidueAllowed
 
 namespace OAI
 

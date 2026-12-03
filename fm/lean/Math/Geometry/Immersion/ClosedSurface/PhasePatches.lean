@@ -1,6 +1,6 @@
-import geometry.immersion.closed_surface.LocalPhaseData
-import geometry.immersion.closed_surface.ChartModel
-import geometry.immersion.closed_surface.SquarePartition
+import Geometry.Immersion.ClosedSurface.LocalPhaseData
+import Geometry.Immersion.ClosedSurface.ChartModel
+import Geometry.Immersion.ClosedSurface.SquarePartition
 
 namespace OAI
 

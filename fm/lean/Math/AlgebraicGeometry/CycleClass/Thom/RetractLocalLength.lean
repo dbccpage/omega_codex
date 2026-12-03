@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.RetractModuleLength
-import algebraic_geometry.cycle_class.thom.SurjectiveLocalLength
+import AlgebraicGeometry.CycleClass.Thom.RetractModuleLength
+import AlgebraicGeometry.CycleClass.Thom.SurjectiveLocalLength
 
 /-! # Retract Local Length -/
 

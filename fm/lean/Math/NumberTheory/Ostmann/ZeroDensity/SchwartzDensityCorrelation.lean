@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PeriodicIntervalPhase
-import number_theory.ostmann.characters.CorrelationWeightVariation
+import NumberTheory.Ostmann.Arithmetic.PeriodicIntervalPhase
+import NumberTheory.Ostmann.Characters.CorrelationWeightVariation
 
 namespace OAI
 

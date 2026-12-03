@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceTopWeightTransfer
-import analysis.lipschitz_hilbert.trees.SourceBoxReproduction
-import analysis.lipschitz_hilbert.fourier.TileEnvelopeKernel
+import Analysis.LipschitzHilbert.Trees.SourceTopWeightTransfer
+import Analysis.LipschitzHilbert.Trees.SourceBoxReproduction
+import Analysis.LipschitzHilbert.Fourier.TileEnvelopeKernel
 
 namespace OAI
 

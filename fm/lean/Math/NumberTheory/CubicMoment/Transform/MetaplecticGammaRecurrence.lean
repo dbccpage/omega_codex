@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticTransformBounds
+import NumberTheory.CubicMoment.Transform.MetaplecticTransformBounds
 
 namespace OAI
 

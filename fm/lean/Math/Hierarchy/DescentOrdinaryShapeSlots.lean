@@ -1,4 +1,4 @@
-import hierarchy.DescentPublicDegreeNumbers
+import Hierarchy.DescentPublicDegreeNumbers
 
 namespace OAI
 /-! # Width of the registered ordinary target palette -/

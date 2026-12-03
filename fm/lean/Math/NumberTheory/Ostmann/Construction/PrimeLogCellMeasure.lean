@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.CoordinateAverages
-import number_theory.ostmann.construction.PrimeLogCellUpper
-import number_theory.ostmann.construction.GiantLogMeasures
+import NumberTheory.Ostmann.Tree.CoordinateAverages
+import NumberTheory.Ostmann.Construction.PrimeLogCellUpper
+import NumberTheory.Ostmann.Construction.GiantLogMeasures
 
 namespace OAI
 

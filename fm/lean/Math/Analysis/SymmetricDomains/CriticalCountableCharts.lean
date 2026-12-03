@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.MaximizerBundleBorel
+import Analysis.SymmetricDomains.MaximizerBundleBorel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceLabeledPacketRestriction
-import analysis.lipschitz_hilbert.estimates.StoppingScaleIntervals
+import Analysis.LipschitzHilbert.Packets.SourceLabeledPacketRestriction
+import Analysis.LipschitzHilbert.Estimates.StoppingScaleIntervals
 
 namespace OAI
 

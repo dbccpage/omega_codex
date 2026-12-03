@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalEnrichedReaderBounds
-import computability.border_vnp.DiagonalExternalFreeCanonical
-import computability.border_vnp.PackedFrozenSeedInputs
+import Computability.BorderVNP.DiagonalEnrichedReaderBounds
+import Computability.BorderVNP.DiagonalExternalFreeCanonical
+import Computability.BorderVNP.PackedFrozenSeedInputs
 
 /-! # Reader widths on the selected frozen seed and its actual packet volume -/
 

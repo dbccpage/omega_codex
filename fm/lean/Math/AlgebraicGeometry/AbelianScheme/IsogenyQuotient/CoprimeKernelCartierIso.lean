@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CoprimeComplementKernelComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ComplementTorsionPairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CoprimeComplementKernelComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ComplementTorsionPairing
 
 /-! # Coprime Kernel Cartier Iso -/
 

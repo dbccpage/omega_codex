@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeGroupTailCore
-import number_theory.cubic_moment.estimates.ArbitraryHeightMean
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailCore
+import NumberTheory.CubicMoment.Estimates.ArbitraryHeightMean
 
 namespace OAI
 

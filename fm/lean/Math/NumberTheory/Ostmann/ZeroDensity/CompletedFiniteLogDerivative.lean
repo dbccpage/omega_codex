@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.CompletedDiskZeros
-import number_theory.ostmann.zero_density.FiniteZeroPolynomialLogDerivative
+import NumberTheory.Ostmann.ZeroDensity.CompletedDiskZeros
+import NumberTheory.Ostmann.ZeroDensity.FiniteZeroPolynomialLogDerivative
 
 namespace OAI
 

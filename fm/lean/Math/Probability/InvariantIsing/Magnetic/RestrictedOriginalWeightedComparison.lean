@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedOriginalComparison
-import probability.invariant_ising.magnetic.RestrictedBaseCutoffProduct
+import Probability.InvariantIsing.Magnetic.RestrictedOriginalComparison
+import Probability.InvariantIsing.Magnetic.RestrictedBaseCutoffProduct
 
 namespace OAI
 

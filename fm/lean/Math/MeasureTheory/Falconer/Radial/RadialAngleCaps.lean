@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.GnomonicTripleAngle
+import MeasureTheory.Falconer.Angular.GnomonicTripleAngle
 
 namespace OAI
 

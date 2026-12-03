@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCompactHeight
-import number_theory.cubic_moment.theta.CubicThetaSmoothTests
-import number_theory.cubic_moment.theta.CubicThetaSectionDifferential
+import NumberTheory.CubicMoment.Theta.CubicThetaCompactHeight
+import NumberTheory.CubicMoment.Theta.CubicThetaSmoothTests
+import NumberTheory.CubicMoment.Theta.CubicThetaSectionDifferential
 
 namespace OAI
 

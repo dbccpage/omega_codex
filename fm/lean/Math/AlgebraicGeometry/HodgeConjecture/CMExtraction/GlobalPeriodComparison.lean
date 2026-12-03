@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.PeriodPullback
-import algebraic_geometry.hodge_conjecture.cm_extraction.OpenPurity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PeriodPullback
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OpenPurity
 
 /-! # Global Period Comparison -/
 

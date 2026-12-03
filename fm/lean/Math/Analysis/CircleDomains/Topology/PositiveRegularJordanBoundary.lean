@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RegularJordanBoundaryFlow
-import analysis.circle_domains.topology.PositiveJordanOrientation
+import Analysis.CircleDomains.Topology.RegularJordanBoundaryFlow
+import Analysis.CircleDomains.Topology.PositiveJordanOrientation
 
 namespace OAI
 

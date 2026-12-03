@@ -1,7 +1,7 @@
-import hierarchy.DescentMaterialTariffNumbers
-import hierarchy.DescentMaterialStaticPrice
-import hierarchy.DescentMaterialSheetsPrice
-import hierarchy.DescentSignedFeedPrefix
+import Hierarchy.DescentMaterialTariffNumbers
+import Hierarchy.DescentMaterialStaticPrice
+import Hierarchy.DescentMaterialSheetsPrice
+import Hierarchy.DescentSignedFeedPrefix
 
 namespace OAI
 /-! # Bound each physical setup by literal words and packed old or new rows -/

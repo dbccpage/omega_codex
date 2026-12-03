@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryRefinementGather
-import combinatorics.edit_approximation.queries.QueryActionInputCost
+import Combinatorics.EditApproximation.Queries.QueryRefinementGather
+import Combinatorics.EditApproximation.Queries.QueryActionInputCost
 
 namespace OAI
 

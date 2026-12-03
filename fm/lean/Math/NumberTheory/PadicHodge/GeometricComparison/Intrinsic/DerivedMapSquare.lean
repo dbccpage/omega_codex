@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.ResolvedDeRham
-import number_theory.padic_hodge.geometric_comparison.ShiftedInverse
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.ResolvedDeRham
+import NumberTheory.PadicHodge.GeometricComparison.ShiftedInverse
 
 /-! # Derived Map Square -/
 

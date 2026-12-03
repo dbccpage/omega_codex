@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.LeadingProfileMap
+import Geometry.SurfaceImmersion.Primitive.LeadingProfileMap
 
 namespace OAI
 

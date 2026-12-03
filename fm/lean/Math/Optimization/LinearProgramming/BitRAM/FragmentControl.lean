@@ -1,6 +1,6 @@
-import optimization.linear_programming.bit_ram.DispatchCompiler
-import optimization.linear_programming.bit_ram.FragmentLoop
-import optimization.linear_programming.bit_ram.DispatchSource
+import Optimization.LinearProgramming.BitRAM.DispatchCompiler
+import Optimization.LinearProgramming.BitRAM.FragmentLoop
+import Optimization.LinearProgramming.BitRAM.DispatchSource
 
 /-! The finite bit interpreter linked to a relocatable ordinary RAM service. -/
 namespace OAI

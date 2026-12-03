@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.ActualAngleMasks
+import MeasureTheory.Falconer.Angular.ActualAngleMasks
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
 import Mathlib.Algebra.Ring.Periodic
 

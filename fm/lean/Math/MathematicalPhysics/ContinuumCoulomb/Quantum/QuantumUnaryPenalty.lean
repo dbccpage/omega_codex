@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumUnaryClock
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumUnaryClock
 
 namespace OAI
 

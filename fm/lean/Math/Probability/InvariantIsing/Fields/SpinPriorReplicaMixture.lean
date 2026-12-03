@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.SpinPriorReplicaAverage
-import probability.invariant_ising.fields.SpinPriorExponential
-import probability.invariant_ising.arrays.TensorCascadeReplicaAverage
+import Probability.InvariantIsing.Fields.SpinPriorReplicaAverage
+import Probability.InvariantIsing.Fields.SpinPriorExponential
+import Probability.InvariantIsing.Arrays.TensorCascadeReplicaAverage
 
 namespace OAI
 

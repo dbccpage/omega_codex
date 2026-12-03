@@ -1,7 +1,7 @@
-import analysis.circle_domains.selection.SelectableProtrusionMean
-import analysis.circle_domains.probability.GatedRecursiveLaw
-import analysis.circle_domains.topology.RetargetedCollars
-import analysis.circle_domains.selection.SlackRealExclusion
+import Analysis.CircleDomains.Selection.SelectableProtrusionMean
+import Analysis.CircleDomains.Probability.GatedRecursiveLaw
+import Analysis.CircleDomains.Topology.RetargetedCollars
+import Analysis.CircleDomains.Selection.SlackRealExclusion
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.cohomology.AmpleCohomologyFinite
-import number_theory.pi_exponent.cohomology.CartierEulerPair
-import number_theory.pi_exponent.cohomology.FiniteLineEuler
+import NumberTheory.PiExponent.Cohomology.AmpleCohomologyFinite
+import NumberTheory.PiExponent.Cohomology.CartierEulerPair
+import NumberTheory.PiExponent.Cohomology.FiniteLineEuler
 
 namespace OAI
 

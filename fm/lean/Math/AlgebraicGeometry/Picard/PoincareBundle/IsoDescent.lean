@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.InvariantRestriction
-import algebraic_geometry.picard.poincare_bundle.BeckDescent
-import algebraic_geometry.picard.poincare_bundle.line.Bundles
-import algebraic_geometry.picard.poincare_bundle.InvariantComparison
+import AlgebraicGeometry.Picard.PoincareBundle.InvariantRestriction
+import AlgebraicGeometry.Picard.PoincareBundle.BeckDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Bundles
+import AlgebraicGeometry.Picard.PoincareBundle.InvariantComparison
 import Mathlib.CategoryTheory.Adjunction.FullyFaithful
 
 /-! # Iso Descent -/

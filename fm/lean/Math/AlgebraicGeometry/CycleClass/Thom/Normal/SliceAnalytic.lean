@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normal.Slice
-import algebraic_geometry.cycle_class.thom.AnalyticCoordinateSlice
+import AlgebraicGeometry.CycleClass.Thom.Normal.Slice
+import AlgebraicGeometry.CycleClass.Thom.AnalyticCoordinateSlice
 
 /-! # Slice Analytic -/
 

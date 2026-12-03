@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.traces.SmallTraceTransfer
-import analysis.jiang_su.cuntz_semigroup.CuntzRankMonotone
-import analysis.jiang_su.c_star_algebras.SmoothedIntegerCuts
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Traces.SmallTraceTransfer
+import Analysis.JiangSu.CuntzSemigroup.CuntzRankMonotone
+import Analysis.JiangSu.CStarAlgebras.SmoothedIntegerCuts
 
 namespace OAI
 

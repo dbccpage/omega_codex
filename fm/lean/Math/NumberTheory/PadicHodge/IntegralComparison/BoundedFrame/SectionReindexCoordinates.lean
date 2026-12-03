@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.SectionReindex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.SectionReindex
 
 /-! # Section Reindex Coordinates -/
 

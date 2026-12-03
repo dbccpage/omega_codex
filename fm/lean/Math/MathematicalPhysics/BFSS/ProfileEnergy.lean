@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.bfss.KineticMeasures
-import mathematical_physics.bfss.CovariantFields
+import MathematicalPhysics.BFSS.KineticMeasures
+import MathematicalPhysics.BFSS.CovariantFields
 
 namespace OAI
 

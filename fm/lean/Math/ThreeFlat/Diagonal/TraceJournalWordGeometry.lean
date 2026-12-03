@@ -1,5 +1,5 @@
-import hierarchy.TraceSeedVisit
-import three_flat.diagonal.TraceIterationJournal
+import Hierarchy.TraceSeedVisit
+import ThreeFlat.Diagonal.TraceIterationJournal
 
 namespace OAI
 /-! # Actual 64w-bit placement of the word-visit arrays -/

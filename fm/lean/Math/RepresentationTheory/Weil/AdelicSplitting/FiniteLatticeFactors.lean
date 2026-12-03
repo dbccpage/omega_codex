@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.FiniteCosets
-import representation_theory.weil.adelic_splitting.Vacuum
-import representation_theory.weil.adelic_splitting.CharacterScaling
-import representation_theory.weil.adelic_splitting.LocalCosetFourier
+import RepresentationTheory.Weil.AdelicSplitting.FiniteCosets
+import RepresentationTheory.Weil.AdelicSplitting.Vacuum
+import RepresentationTheory.Weil.AdelicSplitting.CharacterScaling
+import RepresentationTheory.Weil.AdelicSplitting.LocalCosetFourier
 
 /-! # Finite Lattice Factors -/
 

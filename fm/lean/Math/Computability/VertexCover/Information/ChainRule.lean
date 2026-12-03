@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.information.Finite
+import Computability.VertexCover.Information.Finite
 
 namespace OAI
 

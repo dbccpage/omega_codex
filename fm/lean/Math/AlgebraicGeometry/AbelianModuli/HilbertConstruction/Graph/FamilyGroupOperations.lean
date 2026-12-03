@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PresentedGroupGraphBounds
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.EmbeddedGroupGraphBounds
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.EmbeddingClassifier
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PresentedGroupGraphBounds
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.EmbeddedGroupGraphBounds
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.EmbeddingClassifier
 
 /-! # Family Group Operations -/
 

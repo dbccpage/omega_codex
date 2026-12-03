@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.MinimalDescriptorLength
-import measure_theory.falconer.estimates.ActualOuterMasks
+import MeasureTheory.Falconer.Recursion.MinimalDescriptorLength
+import MeasureTheory.Falconer.Estimates.ActualOuterMasks
 
 namespace OAI
 

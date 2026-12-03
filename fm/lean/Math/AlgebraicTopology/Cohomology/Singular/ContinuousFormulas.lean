@@ -1,5 +1,5 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_topology.cohomology.singular.Formulas
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.Cohomology.Singular.Formulas
 import Mathlib.AlgebraicTopology.SimplicialSet.TopAdj
 
 /-! # Continuous Formulas -/

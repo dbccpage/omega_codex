@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.SubspaceKernel
-import optimization.linear_programming.geometry.OracleBounds
-import optimization.linear_programming.ram.RAMPolynomial
+import Optimization.LinearProgramming.Recovery.SubspaceKernel
+import Optimization.LinearProgramming.Geometry.OracleBounds
+import Optimization.LinearProgramming.RAM.RAMPolynomial
 
 /-! Fixed polynomial bounds for the actual nested price/geometry/LLL machine. The
 learner input contains the length-B binary exponent, rather than an address of size 2^B. -/

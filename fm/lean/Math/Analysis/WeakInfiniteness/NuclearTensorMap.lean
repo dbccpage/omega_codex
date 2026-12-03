@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.CrossUniverseKernel
-import analysis.weak_infiniteness.NuclearTensorBound
+import Analysis.WeakInfiniteness.CrossUniverseKernel
+import Analysis.WeakInfiniteness.NuclearTensorBound
 
 namespace OAI
 

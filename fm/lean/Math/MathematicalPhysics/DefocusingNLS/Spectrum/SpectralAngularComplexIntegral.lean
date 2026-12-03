@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralAngularMeasure
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialWeightedIntegral
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralAngularMeasure
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialWeightedIntegral
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.ExchangeCycles
+import MathematicalPhysics.Heisenberg.ExchangeCycles
 
 namespace OAI
 

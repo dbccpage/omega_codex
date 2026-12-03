@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorGround
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorEffectiveError
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorGround
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorEffectiveError
 
 namespace OAI
 

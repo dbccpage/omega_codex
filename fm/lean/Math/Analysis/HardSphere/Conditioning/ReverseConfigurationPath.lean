@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.ConfigurationPath
-import analysis.hard_sphere.bridges.ReverseTime
+import Analysis.HardSphere.Geometry.ConfigurationPath
+import Analysis.HardSphere.Bridges.ReverseTime
 
 namespace OAI
 

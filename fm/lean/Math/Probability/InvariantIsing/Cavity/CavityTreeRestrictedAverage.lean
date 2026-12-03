@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityDiracAverage
-import probability.invariant_ising.cavity.CavityRotationRestrictedIntegral
+import Probability.InvariantIsing.Cavity.CavityDiracAverage
+import Probability.InvariantIsing.Cavity.CavityRotationRestrictedIntegral
 
 namespace OAI
 

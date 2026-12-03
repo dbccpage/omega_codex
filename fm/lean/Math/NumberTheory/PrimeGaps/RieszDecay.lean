@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.MellinSmoothing
+import NumberTheory.PrimeGaps.MellinSmoothing
 
 namespace OAI
 

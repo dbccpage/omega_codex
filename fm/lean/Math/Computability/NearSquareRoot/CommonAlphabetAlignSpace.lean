@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleInterpreterSpace
+import Computability.NearSquareRoot.ScheduleInterpreterSpace
 
 /-! # Visited space of a folded follower and a return to the origin
 

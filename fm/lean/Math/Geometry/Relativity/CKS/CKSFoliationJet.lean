@@ -1,5 +1,5 @@
-import geometry.relativity.cks.MixedMassCompact
-import geometry.relativity.cks.MixedSqrtJet
+import Geometry.Relativity.CKS.MixedMassCompact
+import Geometry.Relativity.CKS.MixedSqrtJet
 
 namespace OAI
 

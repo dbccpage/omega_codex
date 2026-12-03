@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.VarianceDerivative
+import Probability.IsingPerceptron.VarianceDerivative
 
 namespace OAI
 

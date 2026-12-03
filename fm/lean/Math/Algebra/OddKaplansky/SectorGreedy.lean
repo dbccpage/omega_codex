@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.CosetGreedy
+import Algebra.OddKaplansky.CosetGreedy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.Trigonometry
+import Combinatorics.StripMass.Trigonometry
 
 namespace OAI
 

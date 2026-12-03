@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.machines.CanonicalBodyMachine
+import Computability.MaxCut.Machines.CanonicalBodyMachine
 
 namespace OAI
 

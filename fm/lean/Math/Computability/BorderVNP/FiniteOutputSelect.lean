@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteOutputProduct
-import computability.border_vnp.TeamPrivateValue
+import Computability.BorderVNP.FiniteOutputProduct
+import Computability.BorderVNP.TeamPrivateValue
 
 /-! # Selecting a field-valued private return in §7.2
 

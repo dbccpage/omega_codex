@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.ProjectiveDiagonalEuler
-import algebraic_geometry.cycle_class.thom.EtaleProjectiveNeighborhood
+import AlgebraicGeometry.CycleClass.Thom.ProjectiveDiagonalEuler
+import AlgebraicGeometry.CycleClass.Thom.EtaleProjectiveNeighborhood
 
 /-! # Geometric Diagonal Euler -/
 

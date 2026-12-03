@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeLocalSmooth
-import geometry.taming_compatibility.hodge.HodgeGlobalKernelForms
+import Geometry.TamingCompatibility.Hodge.HodgeLocalSmooth
+import Geometry.TamingCompatibility.Hodge.HodgeGlobalKernelForms
 
 namespace OAI
 

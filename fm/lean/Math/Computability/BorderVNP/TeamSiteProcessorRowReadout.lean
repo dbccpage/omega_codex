@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteProcessorRow
-import computability.border_vnp.TeamSiteWitness
+import Computability.BorderVNP.TeamSiteProcessorRow
+import Computability.BorderVNP.TeamSiteWitness
 
 /-! # Reading exact signed witnesses from a physical team processor
 

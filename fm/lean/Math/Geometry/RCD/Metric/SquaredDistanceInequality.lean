@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.RadialContractionMoments
-import geometry.rcd.harmonic.RadialFirstVariation
-import geometry.rcd.sobolev.LocalizedGradientPair
+import Geometry.RCD.Harmonic.RadialContractionMoments
+import Geometry.RCD.Harmonic.RadialFirstVariation
+import Geometry.RCD.Sobolev.LocalizedGradientPair
 
 namespace OAI
 

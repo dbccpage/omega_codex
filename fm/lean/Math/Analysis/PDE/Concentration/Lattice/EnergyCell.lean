@@ -1,5 +1,5 @@
-import analysis.pde.concentration.physical.LatticeChart
-import analysis.pde.green.physical.TimeSupport
+import Analysis.PDE.Concentration.Physical.LatticeChart
+import Analysis.PDE.Green.Physical.TimeSupport
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

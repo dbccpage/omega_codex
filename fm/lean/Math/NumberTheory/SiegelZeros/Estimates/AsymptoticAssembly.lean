@@ -3,7 +3,7 @@ import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.Tactic
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
-import number_theory.siegel_zeros.structure.MasterContradiction
+import NumberTheory.SiegelZeros.Structure.MasterContradiction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.eisenstein.ConjugateCuspProfiles
-import number_theory.dirichlet_l.eisenstein.CuspDilation
+import NumberTheory.DirichletL.Eisenstein.ConjugateCuspProfiles
+import NumberTheory.DirichletL.Eisenstein.CuspDilation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Values
-import combinatorics.k_median_recovery.encoding.NatWords
+import Combinatorics.KMedianRecovery.Recovery.Values
+import Combinatorics.KMedianRecovery.Encoding.NatWords
 
 namespace OAI
 

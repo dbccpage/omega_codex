@@ -1,8 +1,8 @@
 import Mathlib.Tactic.Ring
-import computability.bin_packing.computation.MachineCanonicalOutput
-import computability.bin_packing.computation.MachineRegularExecutionBounds
-import computability.bin_packing.computation.MachineRegularVertexBlock
-import computability.bin_packing.pcp.PreprocessingFamilyBridge
+import Computability.BinPacking.Computation.MachineCanonicalOutput
+import Computability.BinPacking.Computation.MachineRegularExecutionBounds
+import Computability.BinPacking.Computation.MachineRegularVertexBlock
+import Computability.BinPacking.PCP.PreprocessingFamilyBridge
 
 namespace OAI
 

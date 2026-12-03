@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.WeightedCubeGridDensity
+import Combinatorics.Progressions.Sampling.WeightedCubeGridDensity
 
 namespace OAI
 

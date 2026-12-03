@@ -1,4 +1,4 @@
-import computability.space_simulation.register.Digits
+import Computability.SpaceSimulation.Register.Digits
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveProgramPairAuxiliary
-import computability.vpvnp.LiveProgramPairDeterministic
-import computability.vpvnp.LiveAuxiliaryGuardedCopy
+import Computability.VPVNP.LiveProgramPairAuxiliary
+import Computability.VPVNP.LiveProgramPairDeterministic
+import Computability.VPVNP.LiveAuxiliaryGuardedCopy
 
 /-! # The linked sparse-copy stage and the memory passed to the compressed pair -/
 

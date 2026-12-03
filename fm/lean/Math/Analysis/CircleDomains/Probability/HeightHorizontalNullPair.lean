@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.LocalHorizontalNullPair
-import analysis.circle_domains.selection.ControlledHeight
+import Analysis.CircleDomains.Probability.LocalHorizontalNullPair
+import Analysis.CircleDomains.Selection.ControlledHeight
 
 namespace OAI
 

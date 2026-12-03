@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.ArcIsometries
+import Combinatorics.PolynomialVacuum.Cylinder.ArcIsometries
 
 namespace OAI
 

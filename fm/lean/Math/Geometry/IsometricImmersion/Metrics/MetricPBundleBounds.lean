@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.metrics.UniversalMetricP
-import geometry.isometric_immersion.calculus.NormedCoordinateCalculus
+import Geometry.IsometricImmersion.Metrics.UniversalMetricP
+import Geometry.IsometricImmersion.Calculus.NormedCoordinateCalculus
 
 namespace OAI
 

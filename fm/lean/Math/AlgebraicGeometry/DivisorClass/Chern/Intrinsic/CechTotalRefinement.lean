@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.cech.RefinementGlobal
+import AlgebraicGeometry.DivisorClass.Chern.Cech.RefinementGlobal
 
 /-! # Cech Total Refinement -/
 

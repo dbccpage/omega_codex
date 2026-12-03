@@ -1,6 +1,6 @@
 import Mathlib.Data.Finset.Sort
 import Mathlib.Order.RelClasses
-import combinatorics.balanced_ryser.probability.ExposureInterleaving
+import Combinatorics.BalancedRyser.Probability.ExposureInterleaving
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentNamedPublicSocketConfig
+import Hierarchy.DescentNamedPublicSocketConfig
 
 namespace OAI
 /-! # Dimensions of the two original operand words at a named reset -/

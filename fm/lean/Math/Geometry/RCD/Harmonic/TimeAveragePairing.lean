@@ -1,4 +1,4 @@
-import geometry.rcd.metric.BoundedTimeAverageIntegral
+import Geometry.RCD.Metric.BoundedTimeAverageIntegral
 
 namespace OAI
 

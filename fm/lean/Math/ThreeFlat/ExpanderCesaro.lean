@@ -1,6 +1,6 @@
-import three_flat.ExpanderWalk
-import three_flat.ExpanderWalkCompare
-import three_flat.ExpanderWalkSum
+import ThreeFlat.ExpanderWalk
+import ThreeFlat.ExpanderWalkCompare
+import ThreeFlat.ExpanderWalkSum
 
 namespace OAI
 /-! # The quadratic Poincaré bound of a Cesàro-averaged lazy walk -/

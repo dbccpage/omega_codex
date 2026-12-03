@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.entropy.ReducedEntropy
-import geometry.weak_hessian.heat_flow.GeneratorSubgradient
-import geometry.weak_hessian.measure.GeneralCostSupport
+import Geometry.WeakHessian.Entropy.ReducedEntropy
+import Geometry.WeakHessian.HeatFlow.GeneratorSubgradient
+import Geometry.WeakHessian.Measure.GeneralCostSupport
 
 namespace OAI
 

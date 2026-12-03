@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.matrix.PolynomialCoeListSum
+import Probability.SKGap.Matrix.PolynomialCoeListSum
 
 namespace OAI
 

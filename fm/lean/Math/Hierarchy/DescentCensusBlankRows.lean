@@ -1,5 +1,5 @@
-import hierarchy.DescentCensusCapacity
-import hierarchy.DescentNormalize
+import Hierarchy.DescentCensusCapacity
+import Hierarchy.DescentNormalize
 
 namespace OAI
 /-! # Zero-width physical tethers through an ordinary stage -/

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.MatrixFlatExtension
-import number_theory.arithmetic_groups.lattices.infinitesimal.TangentExtension
+import NumberTheory.ArithmeticGroups.Lattices.MatrixFlatExtension
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.TangentExtension
 
 /-! # Uniform Lie Linear System -/
 

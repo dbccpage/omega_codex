@@ -1,6 +1,6 @@
-import analysis.pde.concentration.physical.Matrix
-import analysis.pde.concentration.NullHessian
-import analysis.pde.concentration.physical.Coordinates
+import Analysis.PDE.Concentration.Physical.Matrix
+import Analysis.PDE.Concentration.NullHessian
+import Analysis.PDE.Concentration.Physical.Coordinates
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

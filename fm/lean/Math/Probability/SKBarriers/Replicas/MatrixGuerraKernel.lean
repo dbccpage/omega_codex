@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.replicas.MatrixCovarianceAlgebra
-import probability.sk_barriers.hierarchy.BlockCovarianceComparison
+import Probability.SKBarriers.Replicas.MatrixCovarianceAlgebra
+import Probability.SKBarriers.Hierarchy.BlockCovarianceComparison
 
 namespace OAI
 

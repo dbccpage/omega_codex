@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.ReverseMessageCost
-import combinatorics.ramsey_five.geometry.AmbientPairPublic
+import Combinatorics.RamseyFive.Entropy.ReverseMessageCost
+import Combinatorics.RamseyFive.Geometry.AmbientPairPublic
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.FunctorBiproductDimension
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.CohomologyEulerAdditivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.Additivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.OrthogonalSheafDecomposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.FunctorBiproductDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.CohomologyEulerAdditivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.Additivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrthogonalSheafDecomposition
 
 /-! # Cohomology Euler Biproduct -/
 

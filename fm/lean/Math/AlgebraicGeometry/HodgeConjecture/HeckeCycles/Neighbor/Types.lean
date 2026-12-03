@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.HeckeExponents
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyQuotientFibers
+import AlgebraicGeometry.Isogenies.NeighborCounting.HeckeExponents
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyQuotientFibers
 
 /-! # Types -/
 

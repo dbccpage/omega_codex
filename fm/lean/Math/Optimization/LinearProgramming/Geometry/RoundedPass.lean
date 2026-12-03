@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.RowRAM
-import optimization.linear_programming.geometry.PivotCellRAM
-import optimization.linear_programming.geometry.Pivot
+import Optimization.LinearProgramming.Geometry.RowRAM
+import Optimization.LinearProgramming.Geometry.PivotCellRAM
+import Optimization.LinearProgramming.Geometry.Pivot
 
 /-! A complete RAM pass returning the same signed row as the adaptive pivot stage. -/
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CountableSpatialTensor
+import Analysis.KadisonKastler.CountableSpatialTensor
 
 namespace OAI
 

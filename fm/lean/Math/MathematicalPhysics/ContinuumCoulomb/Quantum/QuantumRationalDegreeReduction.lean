@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRationalFork
-import mathematical_physics.continuum_coulomb.quantum.QuantumDegreeReduction
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRationalFork
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumDegreeReduction
 
 namespace OAI
 

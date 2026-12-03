@@ -1,4 +1,4 @@
-import analysis.pde.wave_equation.VelocityScaling
+import Analysis.PDE.WaveEquation.VelocityScaling
 
 open OAI.Analysis.Fourier.Wave
 

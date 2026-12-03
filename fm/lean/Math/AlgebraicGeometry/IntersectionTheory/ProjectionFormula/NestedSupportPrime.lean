@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.NestedSupportStalk
-import algebraic_geometry.intersection_theory.projection_formula.integral.StalkImage
-import algebraic_geometry.intersection_theory.projection_formula.divisor.RelativeHeight
-import algebraic_geometry.intersection_theory.projection_formula.OrderQuotientTransport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NestedSupportStalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.StalkImage
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.RelativeHeight
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.OrderQuotientTransport
 
 /-! # Nested Support Prime -/
 

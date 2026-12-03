@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRationalCusp
-import number_theory.cubic_moment.theta.CubicThetaAdaptedMultiplier
+import NumberTheory.CubicMoment.Theta.CubicThetaRationalCusp
+import NumberTheory.CubicMoment.Theta.CubicThetaAdaptedMultiplier
 
 namespace OAI
 

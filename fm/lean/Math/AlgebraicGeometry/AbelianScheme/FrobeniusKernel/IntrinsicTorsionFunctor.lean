@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.KernelTorsionComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
+import AlgebraicGeometry.AbelianScheme.CartierDuality.KernelTorsionComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
 
 /-! # Intrinsic Torsion Functor -/
 

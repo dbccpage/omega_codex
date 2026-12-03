@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.Action
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.BaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.Action
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.BaseChange
 
 /-! # PEL Base Change -/
 

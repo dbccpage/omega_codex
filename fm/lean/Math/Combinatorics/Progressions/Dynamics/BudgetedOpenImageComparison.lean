@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.BoundedInequalityGoodCutoff
-import combinatorics.progressions.estimates.InverseDerivativeBound
+import Combinatorics.Progressions.Estimates.BoundedInequalityGoodCutoff
+import Combinatorics.Progressions.Estimates.InverseDerivativeBound
 
 namespace OAI
 

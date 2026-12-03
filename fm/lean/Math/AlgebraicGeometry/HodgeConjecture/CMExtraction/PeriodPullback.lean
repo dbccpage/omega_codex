@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.PeriodCharts
-import algebraic_geometry.hodge_conjecture.cm_extraction.PeriodSmoothComparison
-import algebraic_geometry.comparison.betti.smooth.FormNaturality
-import analysis.differential_forms.manifold.Holomorphic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PeriodCharts
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PeriodSmoothComparison
+import AlgebraicGeometry.Comparison.Betti.Smooth.FormNaturality
+import Analysis.DifferentialForms.Manifold.Holomorphic
 
 /-! # Period Pullback -/
 

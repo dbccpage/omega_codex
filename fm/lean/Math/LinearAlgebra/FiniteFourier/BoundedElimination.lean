@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.SemilocalBorderShear
-import linear_algebra.finite_fourier.BoundedEliminationInduction
-import linear_algebra.finite_fourier.BoundedEliminationContent
-import linear_algebra.finite_fourier.BoundedEliminationPivot
+import LinearAlgebra.FiniteFourier.SemilocalBorderShear
+import LinearAlgebra.FiniteFourier.BoundedEliminationInduction
+import LinearAlgebra.FiniteFourier.BoundedEliminationContent
+import LinearAlgebra.FiniteFourier.BoundedEliminationPivot
 
 /-! # Bounded elimination over protected rationals
 

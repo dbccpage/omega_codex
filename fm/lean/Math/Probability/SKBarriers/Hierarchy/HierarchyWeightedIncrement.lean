@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyIncrementCovariance
+import Probability.SKBarriers.Hierarchy.HierarchyIncrementCovariance
 
 namespace OAI
 

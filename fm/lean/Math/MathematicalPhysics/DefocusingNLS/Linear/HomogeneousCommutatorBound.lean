@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousCommutatorFourier
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousCommutatorFourier
 
 namespace OAI
 

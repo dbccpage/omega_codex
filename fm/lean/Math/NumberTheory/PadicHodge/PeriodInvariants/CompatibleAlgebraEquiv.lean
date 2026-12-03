@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.SemilinearScalarFactorization
+import NumberTheory.PadicHodge.PeriodInvariants.SemilinearScalarFactorization
 import Mathlib.Algebra.Algebra.Basic
 
 /-! # Compatible Algebra Equiv -/

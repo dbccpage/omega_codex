@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.ConsecutiveRationalMinimumConsistency
+import Probability.InvariantIsing.Cavity.ConsecutiveRationalMinimumConsistency
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineControlLemmas
-import computability.unique_games.machines.Runtime
+import Computability.UniqueGames.Machines.MachineControlLemmas
+import Computability.UniqueGames.Machines.Runtime
 
 namespace OAI
 

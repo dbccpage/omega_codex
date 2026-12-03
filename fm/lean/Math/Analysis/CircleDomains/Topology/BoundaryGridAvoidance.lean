@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.GeometricCompletion
+import Analysis.CircleDomains.Transfer.GeometricCompletion
 
 namespace OAI
 

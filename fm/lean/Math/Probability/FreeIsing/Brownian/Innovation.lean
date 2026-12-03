@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.Characterization
-import probability.free_ising.estimates.InnovationCharacteristic
+import Probability.FreeIsing.Brownian.Characterization
+import Probability.FreeIsing.Estimates.InnovationCharacteristic
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.gaussian.GaussianTestVariance
-import probability.invariant_ising.gaussian.GaussianSmoothing
-import probability.invariant_ising.pressure.VarianceLimit
+import Probability.InvariantIsing.Gaussian.GaussianTestVariance
+import Probability.InvariantIsing.Gaussian.GaussianSmoothing
+import Probability.InvariantIsing.Pressure.VarianceLimit
 
 namespace OAI
 

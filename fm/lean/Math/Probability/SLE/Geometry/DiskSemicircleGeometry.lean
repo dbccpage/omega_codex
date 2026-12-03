@@ -1,4 +1,4 @@
-import probability.sle.geometry.DiskLowerStraightening
+import Probability.SLE.Geometry.DiskLowerStraightening
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualUniversalPrincipal
-import number_theory.ostmann.arithmetic.HistoryBulkActualUniversalPrincipalSelectedReplacement
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualUniversalPrincipal
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualUniversalPrincipalSelectedReplacement
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.RetainedInvariantCharacter
-import number_theory.ostmann.construction.DirectedPhaseReindex
+import NumberTheory.Ostmann.Construction.RetainedInvariantCharacter
+import NumberTheory.Ostmann.Construction.DirectedPhaseReindex
 
 namespace OAI
 

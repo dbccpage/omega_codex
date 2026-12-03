@@ -1,5 +1,5 @@
-import geometry.nikodym.ChristoffelDerivative
-import geometry.nikodym.MetricGeodesic
+import Geometry.Nikodym.ChristoffelDerivative
+import Geometry.Nikodym.MetricGeodesic
 
 noncomputable section
 namespace OAI.Geometry.Nikodym.SmoothCoordinateMetric

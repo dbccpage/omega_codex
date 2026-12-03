@@ -1,4 +1,4 @@
-import computability.vpvnp.WireSpectrum
+import Computability.VPVNP.WireSpectrum
 
 /-!
 # Relabeling the parties of a spectral point

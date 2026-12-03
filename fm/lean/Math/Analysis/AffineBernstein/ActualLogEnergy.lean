@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ActualTubeEnergy
-import analysis.affine_bernstein.WeightedLogEnergy
+import Analysis.AffineBernstein.ActualTubeEnergy
+import Analysis.AffineBernstein.WeightedLogEnergy
 
 namespace OAI
 

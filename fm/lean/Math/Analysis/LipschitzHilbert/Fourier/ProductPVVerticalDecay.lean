@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.ProductPVContinuity
+import Analysis.LipschitzHilbert.Estimates.ProductPVContinuity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTCharacterDisk
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterDisk
 
 namespace OAI
 

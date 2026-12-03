@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.FrozenWalk
-import geometry.hyperbolic_groups.WalkClasses
+import Geometry.HyperbolicGroups.FrozenWalk
+import Geometry.HyperbolicGroups.WalkClasses
 
 namespace OAI
 

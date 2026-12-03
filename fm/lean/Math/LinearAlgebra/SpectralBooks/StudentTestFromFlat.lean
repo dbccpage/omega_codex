@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.Theorem
-import linear_algebra.spectral_books.SpectralBookTheorem
-import linear_algebra.spectral_books.StudentTestFromBook
-import linear_algebra.spectral_books.SpectralAxisExtension
-import linear_algebra.spectral_books.Curvature
+import LinearAlgebra.SpectralBooks.Theorem
+import LinearAlgebra.SpectralBooks.SpectralBookTheorem
+import LinearAlgebra.SpectralBooks.StudentTestFromBook
+import LinearAlgebra.SpectralBooks.SpectralAxisExtension
+import LinearAlgebra.SpectralBooks.Curvature
 
 /-! # The characteristic alternative from spectral curvature and border stretch -/
 

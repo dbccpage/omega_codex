@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.EmbeddedTorsionDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.BasisGeometricCompleteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.SectionsProjective
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.SpectrumLineBundleFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.EmbeddedTorsionDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.BasisGeometricCompleteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.SectionsProjective
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.SpectrumLineBundleFrames
 import Mathlib.RingTheory.LocalRing.Module
 
 /-! # Framed Graph Sections -/

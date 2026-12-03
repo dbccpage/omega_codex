@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.NonvanishingRestrictionMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NonvanishingRestrictionMap
 
 /-! # Image Functions -/
 

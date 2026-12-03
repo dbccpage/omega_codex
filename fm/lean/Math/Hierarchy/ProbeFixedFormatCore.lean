@@ -1,9 +1,9 @@
-import hierarchy.ProbePositiveSampler
-import hierarchy.ProbePublicStageCount
-import hierarchy.ProbePublicCalibration
-import hierarchy.ProbeNativeMesh
-import hierarchy.ProbeShapeMenus
-import hierarchy.TaggedShorterChoice
+import Hierarchy.ProbePositiveSampler
+import Hierarchy.ProbePublicStageCount
+import Hierarchy.ProbePublicCalibration
+import Hierarchy.ProbeNativeMesh
+import Hierarchy.ProbeShapeMenus
+import Hierarchy.TaggedShorterChoice
 
 namespace OAI
 /-! # A fixed public format for all widths and all private selectors -/

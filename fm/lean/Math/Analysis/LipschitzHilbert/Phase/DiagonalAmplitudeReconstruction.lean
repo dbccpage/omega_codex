@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.fourier.AnnularBandL1
-import analysis.lipschitz_hilbert.fourier.L1MultiplierLinearity
-import analysis.lipschitz_hilbert.phase.FiniteDiagonalBandL1
-import analysis.lipschitz_hilbert.estimates.BoundedSupportedCoordinates
-import analysis.lipschitz_hilbert.estimates.RestrictedStrongForm
+import Analysis.LipschitzHilbert.Fourier.AnnularBandL1
+import Analysis.LipschitzHilbert.Fourier.L1MultiplierLinearity
+import Analysis.LipschitzHilbert.Phase.FiniteDiagonalBandL1
+import Analysis.LipschitzHilbert.Estimates.BoundedSupportedCoordinates
+import Analysis.LipschitzHilbert.Estimates.RestrictedStrongForm
 
 namespace OAI
 

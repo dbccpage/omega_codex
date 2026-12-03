@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.subgroup.TranslationFibers
-import algebraic_geometry.picard.poincare_bundle.FiberIsomorphismRatios
-import algebraic_geometry.picard.poincare_bundle.ProperProductLineUnits
+import AlgebraicGeometry.Picard.PoincareBundle.Subgroup.TranslationFibers
+import AlgebraicGeometry.Picard.PoincareBundle.FiberIsomorphismRatios
+import AlgebraicGeometry.Picard.PoincareBundle.ProperProductLineUnits
 
 /-! # Translation Ratio -/
 

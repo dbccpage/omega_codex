@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.sampling.PhysicalEdgeMargins
-import combinatorics.contingency_tables.transport.ReferenceCompletionBounds
-import combinatorics.contingency_tables.sampling.SmallCompletionAcceptance
-import combinatorics.contingency_tables.transport.TranslatedCompletionCounts
+import Combinatorics.ContingencyTables.Sampling.PhysicalEdgeMargins
+import Combinatorics.ContingencyTables.Transport.ReferenceCompletionBounds
+import Combinatorics.ContingencyTables.Sampling.SmallCompletionAcceptance
+import Combinatorics.ContingencyTables.Transport.TranslatedCompletionCounts
 
 namespace OAI
 

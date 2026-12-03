@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.RAMRecords
 
 /-!
 # Padded record blocks for the RAM transcript

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.LocalSourceStrongGradient
-import geometry.rcd.sobolev.RadialLocalSobolevLimit
+import Geometry.RCD.Sobolev.LocalSourceStrongGradient
+import Geometry.RCD.Sobolev.RadialLocalSobolevLimit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeRouteProfileDataFrame
-import computability.border_vnp.CubeRouteEmitterInputs
-import computability.border_vnp.PackedRoutingPlaced
+import Computability.BorderVNP.CubeRouteProfileDataFrame
+import Computability.BorderVNP.CubeRouteEmitterInputs
+import Computability.BorderVNP.PackedRoutingPlaced
 
 /-! # The signed writer at a returned network geometry and private placement -/
 

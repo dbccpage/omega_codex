@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionUniformLimit
+import Analysis.RieszRectifiability.Restart.ActiveRegionUniformLimit
 
 namespace OAI
 

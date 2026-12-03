@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMChain
+import Computability.VPVNP.RAMChain
 
 /-!
 # Transporting native source runs across scheduler writes

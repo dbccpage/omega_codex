@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.Dipoles
+import GroupTheory.Hyperbolic.Dipoles
 
 namespace OAI
 

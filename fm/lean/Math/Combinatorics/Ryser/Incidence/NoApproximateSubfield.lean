@@ -1,8 +1,8 @@
-import combinatorics.ryser.incidence.PopularScalars
-import combinatorics.ryser.incidence.ScalarCoverExpressions
-import combinatorics.ryser.incidence.RatioSet
-import combinatorics.ryser.incidence.ScalarCollisions
-import combinatorics.ryser.incidence.NoApproximateSubfieldNumerics
+import Combinatorics.Ryser.Incidence.PopularScalars
+import Combinatorics.Ryser.Incidence.ScalarCoverExpressions
+import Combinatorics.Ryser.Incidence.RatioSet
+import Combinatorics.Ryser.Incidence.ScalarCollisions
+import Combinatorics.Ryser.Incidence.NoApproximateSubfieldNumerics
 import Mathlib.SetTheory.Cardinal.Finite
 
 namespace OAI

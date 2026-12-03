@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.EvaluationField
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ComponentLift
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.BaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.EvaluationField
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ComponentLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.BaseChange
 
 /-! # Evaluation Field -/
 

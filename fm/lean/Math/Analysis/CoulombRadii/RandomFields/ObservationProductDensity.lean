@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.variational.SignAverage
+import Analysis.CoulombRadii.Variational.SignAverage
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import computability.perfect_completeness.machines.ClockPreparation
-import computability.perfect_completeness.machines.InputFrame
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.pcp.SourceMachine
+import Computability.PerfectCompleteness.Machines.ClockPreparation
+import Computability.PerfectCompleteness.Machines.InputFrame
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.PCP.SourceMachine
 
 namespace OAI
 

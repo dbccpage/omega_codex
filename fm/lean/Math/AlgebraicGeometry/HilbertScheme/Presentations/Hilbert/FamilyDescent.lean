@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.closed.SubschemeDescent
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.FamilyLocality
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.SubschemeDescent
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.FamilyLocality
 
 /-! # Family Descent -/
 

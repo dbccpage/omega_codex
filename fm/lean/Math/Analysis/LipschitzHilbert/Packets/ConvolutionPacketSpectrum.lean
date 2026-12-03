@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.FactoredMultiplierPackets
-import analysis.lipschitz_hilbert.phase.PlanarSliceFourierAngular
+import Analysis.LipschitzHilbert.Packets.FactoredMultiplierPackets
+import Analysis.LipschitzHilbert.Phase.PlanarSliceFourierAngular
 
 namespace OAI
 

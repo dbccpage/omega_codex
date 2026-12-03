@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.WallUnits
-import combinatorics.chromatic.walls.RationalFiberReciprocal
+import Combinatorics.Chromatic.Walls.WallUnits
+import Combinatorics.Chromatic.Walls.RationalFiberReciprocal
 
 namespace OAI
 

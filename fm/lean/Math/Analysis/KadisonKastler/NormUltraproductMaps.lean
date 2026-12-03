@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.NormUltraproduct
-import analysis.kadison_kastler.VaryingQuotient
+import Analysis.KadisonKastler.NormUltraproduct
+import Analysis.KadisonKastler.VaryingQuotient
 
 namespace OAI
 

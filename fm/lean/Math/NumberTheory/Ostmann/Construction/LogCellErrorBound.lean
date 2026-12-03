@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.LogCellAbel
+import NumberTheory.Ostmann.Construction.LogCellAbel
 
 namespace OAI
 

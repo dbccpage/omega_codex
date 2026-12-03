@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.Piecewise
-import geometry.weak_hessian.sobolev.Minimal
-import geometry.weak_hessian.sobolev.CompContDiff
+import Geometry.WeakHessian.Sobolev.Piecewise
+import Geometry.WeakHessian.Sobolev.Minimal
+import Geometry.WeakHessian.Sobolev.CompContDiff
 
 namespace OAI
 

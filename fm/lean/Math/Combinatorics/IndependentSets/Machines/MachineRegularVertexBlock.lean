@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.machines.CoreInputTapes
-import combinatorics.independent_sets.machines.MachineRegularOriginalClean
-import combinatorics.independent_sets.machines.MachineRegularDummyRow
-import combinatorics.independent_sets.expansion.PreprocessingRegularWords
+import Combinatorics.IndependentSets.Machines.CoreInputTapes
+import Combinatorics.IndependentSets.Machines.MachineRegularOriginalClean
+import Combinatorics.IndependentSets.Machines.MachineRegularDummyRow
+import Combinatorics.IndependentSets.Expansion.PreprocessingRegularWords
 
 namespace OAI
 

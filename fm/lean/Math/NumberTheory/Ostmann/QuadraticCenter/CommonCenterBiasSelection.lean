@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.CommonCenterBiasCard
-import number_theory.ostmann.quadratic_center.CommonCenterBiasMeans
+import NumberTheory.Ostmann.QuadraticCenter.CommonCenterBiasCard
+import NumberTheory.Ostmann.QuadraticCenter.CommonCenterBiasMeans
 
 namespace OAI
 

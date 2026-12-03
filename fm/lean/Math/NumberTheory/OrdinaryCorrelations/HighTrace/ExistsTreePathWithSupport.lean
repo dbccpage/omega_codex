@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.WalkVertices
+import NumberTheory.OrdinaryCorrelations.HighTrace.WalkVertices
 
 namespace OAI
 

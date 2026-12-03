@@ -1,8 +1,8 @@
 import Mathlib.Algebra.MvPolynomial.Funext
-import combinatorics.progressions.estimates.UniformProductAccuracy
-import combinatorics.progressions.polynomial.MixedWeightedPolynomialRename
-import combinatorics.progressions.polynomial.PolynomialCoefficientGridDenominator
-import combinatorics.progressions.polynomial.PolynomialTermCount
+import Combinatorics.Progressions.Estimates.UniformProductAccuracy
+import Combinatorics.Progressions.Polynomial.MixedWeightedPolynomialRename
+import Combinatorics.Progressions.Polynomial.PolynomialCoefficientGridDenominator
+import Combinatorics.Progressions.Polynomial.PolynomialTermCount
 
 namespace OAI
 

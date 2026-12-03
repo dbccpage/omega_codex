@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealInteriorJetEstimate
-import geometry.nodal_sets.elliptic.RealLocalNestedJetCutoff
+import Geometry.NodalSets.Elliptic.RealInteriorJetEstimate
+import Geometry.NodalSets.Elliptic.RealLocalNestedJetCutoff
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.UniformScreening
-import analysis.coulomb_radii.variational.PhysicalBridge
-import analysis.coulomb_radii.random_fields.EventTiltWavefunction
+import Analysis.CoulombRadii.Propagation.UniformScreening
+import Analysis.CoulombRadii.Variational.PhysicalBridge
+import Analysis.CoulombRadii.RandomFields.EventTiltWavefunction
 
 namespace OAI
 

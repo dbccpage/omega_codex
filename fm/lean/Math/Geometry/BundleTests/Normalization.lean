@@ -1,5 +1,5 @@
-import algebraic_topology.integral_homology.FrameNormalization
-import geometry.bundle_tests.Twisted
+import AlgebraicTopology.IntegralHomology.FrameNormalization
+import Geometry.BundleTests.Twisted
 
 namespace OAI
 

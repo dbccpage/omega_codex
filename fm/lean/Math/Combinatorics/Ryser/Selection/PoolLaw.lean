@@ -1,5 +1,5 @@
-import combinatorics.ryser.selection.Definitions
-import combinatorics.ryser.probability.Product
+import Combinatorics.Ryser.Selection.Definitions
+import Combinatorics.Ryser.Probability.Product
 
 namespace OAI
 

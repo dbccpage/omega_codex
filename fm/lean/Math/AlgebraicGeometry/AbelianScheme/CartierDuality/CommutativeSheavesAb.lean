@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterGroupOf
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterGroupOf
 import Mathlib.Algebra.Category.Grp.Ulift
 
 /-! # Commutative Sheaves Ab -/

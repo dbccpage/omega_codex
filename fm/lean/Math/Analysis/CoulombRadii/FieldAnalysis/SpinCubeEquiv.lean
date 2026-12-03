@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.CubeLabelEquiv
+import Analysis.CoulombRadii.FieldAnalysis.CubeLabelEquiv
 
 namespace OAI
 

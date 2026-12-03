@@ -1,4 +1,4 @@
-import probability.posterior_replicas.information.StateExperiment
+import Probability.PosteriorReplicas.Information.StateExperiment
 
 namespace OAI
 

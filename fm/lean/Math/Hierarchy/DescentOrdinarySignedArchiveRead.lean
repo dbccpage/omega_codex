@@ -1,5 +1,5 @@
-import hierarchy.DescentArchiveLowerFrame
-import hierarchy.DescentOrdinarySignedArchiveTags
+import Hierarchy.DescentArchiveLowerFrame
+import Hierarchy.DescentOrdinarySignedArchiveTags
 
 namespace OAI
 /-! # The complete incoming argument and primitive archive on the actual ordinary W input -/

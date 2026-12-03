@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.BlockPrefixRetention
-import measure_theory.falconer.incidence.BlockDescendantCounts
+import MeasureTheory.Falconer.Incidence.BlockPrefixRetention
+import MeasureTheory.Falconer.Incidence.BlockDescendantCounts
 
 namespace OAI
 

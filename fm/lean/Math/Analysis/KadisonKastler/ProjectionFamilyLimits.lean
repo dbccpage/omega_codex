@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ProjectionFamilyCorner
-import analysis.kadison_kastler.StrongAnalyticApply
+import Analysis.KadisonKastler.ProjectionFamilyCorner
+import Analysis.KadisonKastler.StrongAnalyticApply
 
 namespace OAI
 

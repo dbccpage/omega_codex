@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.CoprimeKernels
+import AlgebraicGeometry.Picard.PoincareBundle.CoprimeKernels
 
 /-! # Coprime Power Roots -/
 

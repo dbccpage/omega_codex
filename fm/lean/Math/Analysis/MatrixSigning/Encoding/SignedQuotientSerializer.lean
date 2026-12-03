@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.encoding.UnsignedPairSerializer
+import Analysis.MatrixSigning.Encoding.UnsignedPairSerializer
 
 namespace OAI
 

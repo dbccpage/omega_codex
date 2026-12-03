@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedRoutingPlaced
+import Computability.BorderVNP.PackedRoutingPlaced
 
 /-! # Executing the private-prefix pass on the emitted geometry words -/
 

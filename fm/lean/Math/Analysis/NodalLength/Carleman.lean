@@ -1,4 +1,4 @@
-import analysis.nodal_length.SupportLimits
+import Analysis.NodalLength.SupportLimits
 
 namespace OAI
 

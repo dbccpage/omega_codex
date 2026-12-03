@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.RoughFourier
+import NumberTheory.TwoPoint.Bounds.RoughFourier
 import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 
 namespace OAI

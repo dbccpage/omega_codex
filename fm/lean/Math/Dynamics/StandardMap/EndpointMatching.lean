@@ -1,4 +1,4 @@
-import dynamics.standard_map.MatchingQuantitative
+import Dynamics.StandardMap.MatchingQuantitative
 
 namespace OAI
 

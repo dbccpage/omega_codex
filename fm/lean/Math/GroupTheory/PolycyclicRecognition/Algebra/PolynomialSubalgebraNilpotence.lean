@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialSubalgebraFiltration
-import group_theory.polycyclic_recognition.algebra.PolynomialIdealCongruence
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialSubalgebraFiltration
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialIdealCongruence
 import Mathlib.GroupTheory.Nilpotent
 
 namespace OAI

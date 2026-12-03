@@ -1,9 +1,9 @@
-import linear_algebra.spectral_books.PlacedSpectralWires
-import linear_algebra.spectral_books.TriangleSemiperimeter
-import linear_algebra.spectral_books.IntersectingSubmodularity
-import linear_algebra.spectral_books.DiagonalMonotonicity
-import linear_algebra.spectral_books.DivisionExponent
-import linear_algebra.spectral_books.AbsoluteTensorRank
+import LinearAlgebra.SpectralBooks.PlacedSpectralWires
+import LinearAlgebra.SpectralBooks.TriangleSemiperimeter
+import LinearAlgebra.SpectralBooks.IntersectingSubmodularity
+import LinearAlgebra.SpectralBooks.DiagonalMonotonicity
+import LinearAlgebra.SpectralBooks.DivisionExponent
+import LinearAlgebra.SpectralBooks.AbsoluteTensorRank
 
 /-! # From a spectral book to the rank and arithmetic inequalities -/
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.selected.SelectedNativeEvaluation
+import Algebra.Finitistic.Selected.SelectedNativeEvaluation
 
 namespace OAI
 noncomputable section

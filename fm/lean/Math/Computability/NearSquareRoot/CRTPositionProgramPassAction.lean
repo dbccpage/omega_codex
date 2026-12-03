@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionProgramPasses
-import computability.near_square_root.CRTPositionProgramGates
+import Computability.NearSquareRoot.CRTPositionProgramPasses
+import Computability.NearSquareRoot.CRTPositionProgramGates
 
 /-! # Action of the serialized passes of a gathered XOR
 

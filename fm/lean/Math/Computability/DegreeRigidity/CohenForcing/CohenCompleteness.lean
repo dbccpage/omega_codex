@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.EffectiveCohen
+import Computability.DegreeRigidity.Effective.EffectiveCohen
 
 namespace OAI
 

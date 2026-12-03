@@ -1,5 +1,5 @@
-import analysis.laughlin.pair.FockHaar
-import analysis.laughlin.three_body.HaarNormalization
+import Analysis.Laughlin.Pair.FockHaar
+import Analysis.Laughlin.ThreeBody.HaarNormalization
 
 namespace OAI
 

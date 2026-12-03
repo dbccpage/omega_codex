@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.surface.ResidualProgram
-import algebraic_geometry.resolution.blowups.TraceResidualTransport
-import algebraic_geometry.resolution.blowups.global.ResidualNeighborhoodBoundary
+import AlgebraicGeometry.Resolution.Blowups.Surface.ResidualProgram
+import AlgebraicGeometry.Resolution.Blowups.TraceResidualTransport
+import AlgebraicGeometry.Resolution.Blowups.Global.ResidualNeighborhoodBoundary
 
 /-! # Residual Finite Existence -/
 

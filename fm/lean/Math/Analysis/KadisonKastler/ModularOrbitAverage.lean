@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.WeightedStripFactorization
-import analysis.kadison_kastler.WeightedStripDense
-import analysis.kadison_kastler.WeightedStripAverage
-import analysis.kadison_kastler.ModularOrbit
+import Analysis.KadisonKastler.WeightedStripFactorization
+import Analysis.KadisonKastler.WeightedStripDense
+import Analysis.KadisonKastler.WeightedStripAverage
+import Analysis.KadisonKastler.ModularOrbit
 
 namespace OAI
 

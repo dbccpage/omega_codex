@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.NilshadowGraphTopology
-import group_theory.polycyclic_recognition.analysis.ScaledIntegralCover
+import GroupTheory.PolycyclicRecognition.Lattices.NilshadowGraphTopology
+import GroupTheory.PolycyclicRecognition.Analysis.ScaledIntegralCover
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.UpperThreshold
+import NumberTheory.DirichletL.Reflection.UpperThreshold
 
 namespace OAI
 

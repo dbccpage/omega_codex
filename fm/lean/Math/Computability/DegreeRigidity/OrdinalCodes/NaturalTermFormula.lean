@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.NaturalMultiplicationFormula
+import Computability.DegreeRigidity.OrdinalCodes.NaturalMultiplicationFormula
 
 namespace OAI
 

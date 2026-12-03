@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.normalization.Principal
-import algebraic_geometry.cycle_class.thom.normalization.OpenPrincipalCoefficients
-import algebraic_geometry.cycle_class.thom.open.PrimeSupport
-import algebraic_geometry.cycle_class.thom.normalization.OpenFunctionField
+import AlgebraicGeometry.CycleClass.Thom.Normalization.Principal
+import AlgebraicGeometry.CycleClass.Thom.Normalization.OpenPrincipalCoefficients
+import AlgebraicGeometry.CycleClass.Thom.Open.PrimeSupport
+import AlgebraicGeometry.CycleClass.Thom.Normalization.OpenFunctionField
 
 /-! # Open Principal -/
 

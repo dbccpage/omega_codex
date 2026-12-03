@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.BlockGrid
+import Algebra.GroupRing.BlockGrid
 
 namespace OAI
 

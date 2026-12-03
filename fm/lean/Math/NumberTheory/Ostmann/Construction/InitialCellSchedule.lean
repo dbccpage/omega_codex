@@ -1,7 +1,7 @@
 import Mathlib.Data.List.Perm.Basic
-import number_theory.ostmann.construction.InitialSmallCellList
-import number_theory.ostmann.arithmetic.MovingRestoredPrimeLaws
-import number_theory.ostmann.arithmetic.MovingAmplitudeNext
+import NumberTheory.Ostmann.Construction.InitialSmallCellList
+import NumberTheory.Ostmann.Arithmetic.MovingRestoredPrimeLaws
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeNext
 
 namespace OAI
 

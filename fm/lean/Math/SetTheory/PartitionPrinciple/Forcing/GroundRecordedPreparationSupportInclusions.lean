@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundPreparationEventSupportGraphs
-import set_theory.partition_principle.geometry.GroundCertificateBasisUnions
+import SetTheory.PartitionPrinciple.Definability.GroundPreparationEventSupportGraphs
+import SetTheory.PartitionPrinciple.Geometry.GroundCertificateBasisUnions
 
 namespace OAI
 

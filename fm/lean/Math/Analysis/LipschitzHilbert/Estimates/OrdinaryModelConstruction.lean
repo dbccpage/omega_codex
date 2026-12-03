@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.OrdinaryModelNumerics
+import Analysis.LipschitzHilbert.Estimates.OrdinaryModelNumerics
 
 namespace OAI
 

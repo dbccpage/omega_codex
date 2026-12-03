@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedRoundProfiles
-import computability.border_vnp.ShortenPublicRelativeSerializer
-import computability.border_vnp.ParseBatchVerifierConjunction
+import Computability.BorderVNP.PackedRoundProfiles
+import Computability.BorderVNP.ShortenPublicRelativeSerializer
+import Computability.BorderVNP.ParseBatchVerifierConjunction
 
 /-! # Checked cable fields for the geometric successor
 

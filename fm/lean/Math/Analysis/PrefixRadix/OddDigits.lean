@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.prefix_radix.Codes
+import Analysis.PrefixRadix.Codes
 
 namespace OAI
 

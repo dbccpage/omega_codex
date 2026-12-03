@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.BlockBaseChangePoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.TorsionReferencePoint
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.BlockBaseChangePoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.TorsionReferencePoint
 
 /-! # Block Reference Torsion -/
 

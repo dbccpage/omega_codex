@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorCountableHamiltonian
-import probability.invariant_ising.arrays.TensorReplicaAverageLaw
+import Probability.InvariantIsing.Arrays.TensorCountableHamiltonian
+import Probability.InvariantIsing.Arrays.TensorReplicaAverageLaw
 
 namespace OAI
 

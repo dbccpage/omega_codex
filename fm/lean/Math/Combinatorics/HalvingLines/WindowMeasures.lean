@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Sweep
+import Combinatorics.HalvingLines.Sweep
 
 namespace OAI
 

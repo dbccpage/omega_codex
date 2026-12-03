@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.EndPoints
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EndTransportCM
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.FieldFrobenius
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.EndPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EndTransportCM
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.FieldFrobenius
 
 /-! # Transported Geometric Points -/
 

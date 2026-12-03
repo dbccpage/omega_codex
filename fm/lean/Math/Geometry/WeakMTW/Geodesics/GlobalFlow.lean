@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.LocalFlow
+import Geometry.WeakMTW.Geodesics.LocalFlow
 
 namespace OAI
 

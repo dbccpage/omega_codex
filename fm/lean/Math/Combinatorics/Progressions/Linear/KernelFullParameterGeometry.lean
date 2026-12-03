@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.SmallKernelAllSites
-import combinatorics.progressions.sampling.KernelSamplerThreshold
+import Combinatorics.Progressions.Linear.SmallKernelAllSites
+import Combinatorics.Progressions.Sampling.KernelSamplerThreshold
 
 namespace OAI
 

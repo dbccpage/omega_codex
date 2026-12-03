@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireDatedTurnStart
-import hierarchy.ProtocolRAMTurnShelf
-import hierarchy.TaggedWireShelfReads
-import hierarchy.ProbeBroadcastReadout
+import Hierarchy.TaggedWireDatedTurnStart
+import Hierarchy.ProtocolRAMTurnShelf
+import Hierarchy.TaggedWireShelfReads
+import Hierarchy.ProbeBroadcastReadout
 
 namespace OAI
 /-! # Dated turn coordinates for each occurrence and its gathered bit -/

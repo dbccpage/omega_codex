@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CorrectedSquareMass
-import number_theory.cubic_moment.estimates.MixedTermIdentity
+import NumberTheory.CubicMoment.Estimates.CorrectedSquareMass
+import NumberTheory.CubicMoment.Estimates.MixedTermIdentity
 
 namespace OAI
 

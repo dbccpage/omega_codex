@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.HalfPlaneDisk
-import analysis.circle_domains.topology.BoundaryClosingArc
+import Analysis.CircleDomains.Topology.HalfPlaneDisk
+import Analysis.CircleDomains.Topology.BoundaryClosingArc
 import Mathlib.Topology.Order.IntermediateValue
 
 namespace OAI

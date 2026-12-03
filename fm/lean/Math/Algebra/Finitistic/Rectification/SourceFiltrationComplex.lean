@@ -1,5 +1,5 @@
-import algebra.finitistic.rectification.FiltrationExactness
-import algebra.finitistic.bimodule.BimoduleVertex
+import Algebra.Finitistic.Rectification.FiltrationExactness
+import Algebra.Finitistic.Bimodule.BimoduleVertex
 
 namespace OAI
 noncomputable section

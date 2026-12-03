@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sources.CopiedEnergyAlgebra
-import analysis.conductivity.sources.WordTrace
+import Analysis.Conductivity.Sources.CopiedEnergyAlgebra
+import Analysis.Conductivity.Sources.WordTrace
 
 namespace OAI
 

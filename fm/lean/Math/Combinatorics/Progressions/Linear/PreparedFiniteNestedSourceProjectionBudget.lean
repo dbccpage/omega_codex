@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PreparedFiniteNestedCanonicalEarlyPrimitiveBudget
-import combinatorics.progressions.dynamics.PreparedFiniteNestedSourceLatePowerBudget
+import Combinatorics.Progressions.Dynamics.PreparedFiniteNestedCanonicalEarlyPrimitiveBudget
+import Combinatorics.Progressions.Dynamics.PreparedFiniteNestedSourceLatePowerBudget
 
 namespace OAI
 

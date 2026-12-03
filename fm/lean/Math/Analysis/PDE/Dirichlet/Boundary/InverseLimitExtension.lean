@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.SmoothPeriodicExtensionPath
-import analysis.pde.schauder.dirichlet.UniformThirdRegularity
+import Analysis.PDE.Dirichlet.SmoothPeriodicExtensionPath
+import Analysis.PDE.Schauder.Dirichlet.UniformThirdRegularity
 
 noncomputable section
 open Set Module Filter

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.chart.ExtensionValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.CoordinatesOnOpenSubschemes
-import algebraic_geometry.abelian_moduli.hilbert_construction.NonvanishingMapFunctions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chart.ExtensionValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoordinatesOnOpenSubschemes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NonvanishingMapFunctions
 
 /-! # Extension Restrictions -/
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateCRTBatchKernel
-import computability.near_square_root.FixedCandidateCRTDispatchCases
+import Computability.NearSquareRoot.FixedCandidateCRTBatchKernel
+import Computability.NearSquareRoot.FixedCandidateCRTDispatchCases
 
 /-! # The single family of original coefficient arrays presented to native CRT kernels -/
 

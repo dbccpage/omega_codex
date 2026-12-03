@@ -1,4 +1,4 @@
-import analysis.integral_means.SmoothMeans
+import Analysis.IntegralMeans.SmoothMeans
 
 namespace OAI
 

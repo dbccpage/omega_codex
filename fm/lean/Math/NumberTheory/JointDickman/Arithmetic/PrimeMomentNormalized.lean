@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.PrimeReciprocalSquareMass
-import number_theory.two_point_correlations.MRTLargeValues
-import number_theory.two_point_correlations.Basic
+import NumberTheory.JointDickman.Arithmetic.PrimeReciprocalSquareMass
+import NumberTheory.TwoPointCorrelations.MRTLargeValues
+import NumberTheory.TwoPointCorrelations.Basic
 
 namespace OAI
 

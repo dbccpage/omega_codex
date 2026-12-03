@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.entropy.BinarySwitches
+import Probability.CriticalPercolation.Entropy.BinarySwitches
 
 namespace OAI
 

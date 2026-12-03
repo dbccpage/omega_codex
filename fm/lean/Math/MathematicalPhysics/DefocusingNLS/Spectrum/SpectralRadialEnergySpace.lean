@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPressureOperator
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPressureOperator
 import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
 import Mathlib.Analysis.InnerProductSpace.ProdL2
 import Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions

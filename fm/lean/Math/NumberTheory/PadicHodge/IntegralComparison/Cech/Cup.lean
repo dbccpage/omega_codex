@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.cosimplicial.Cup
-import number_theory.padic_hodge.integral_comparison.NonemptyCechNerve
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChangeNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Cosimplicial.Cup
+import NumberTheory.PadicHodge.IntegralComparison.NonemptyCechNerve
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChangeNaturality
 
 /-! # Cup -/
 

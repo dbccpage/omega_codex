@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.IndependentKernelProduct
+import Analysis.IrrationalRotation.Model.IndependentKernelProduct
 import Mathlib.Probability.Independence.Integration
 import Mathlib.Probability.Kernel.CondDistrib
 import Mathlib.Probability.Independence.Conditional

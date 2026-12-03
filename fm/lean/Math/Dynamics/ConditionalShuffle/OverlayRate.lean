@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.HybridCycles
+import Dynamics.ConditionalShuffle.HybridCycles
 
 namespace OAI
 

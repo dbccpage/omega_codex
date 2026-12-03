@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.FermionicCoefficients
-import analysis.coulomb_radii.form_domain.WeakFourierDerivative
+import Analysis.CoulombRadii.FieldAnalysis.FermionicCoefficients
+import Analysis.CoulombRadii.FormDomain.WeakFourierDerivative
 
 namespace OAI
 

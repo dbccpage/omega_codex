@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPeerPublicTerms
+import Hierarchy.DescentResetPeerPublicTerms
 
 namespace OAI
 /-! # Address bounds of every original structural reset probe -/

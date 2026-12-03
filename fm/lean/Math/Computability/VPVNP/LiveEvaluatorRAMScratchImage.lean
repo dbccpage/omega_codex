@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveEvaluatorRAMImage
-import computability.vpvnp.LiveEvaluatorRAMSchedule
+import Computability.VPVNP.LiveEvaluatorRAMImage
+import Computability.VPVNP.LiveEvaluatorRAMSchedule
 
 /-!
 # Memory images after publishing an evaluator instruction

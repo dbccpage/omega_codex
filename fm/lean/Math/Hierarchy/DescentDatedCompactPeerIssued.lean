@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedCompactPeerTables
-import hierarchy.DescentDatedSignedHeader
+import Hierarchy.DescentDatedCompactPeerTables
+import Hierarchy.DescentDatedSignedHeader
 
 namespace OAI
 /-! # The measured peer field of the actual signed ordinary program -/

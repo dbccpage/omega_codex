@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.OneRealConstructionDefinition
-import computability.degree_rigidity.constructibility.PersistentConstruction
+import Computability.DegreeRigidity.Constructibility.OneRealConstructionDefinition
+import Computability.DegreeRigidity.Constructibility.PersistentConstruction
 
 namespace OAI
 

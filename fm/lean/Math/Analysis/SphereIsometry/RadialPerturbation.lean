@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.Supports
+import Analysis.SphereIsometry.Supports
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 import Mathlib.Topology.Order.Compact

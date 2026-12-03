@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.WholeArraySubtreeSplit
-import computability.perfect_completeness.sampling.WholeArrayInteriorHiddenLaw
+import Computability.PerfectCompleteness.Foundations.WholeArraySubtreeSplit
+import Computability.PerfectCompleteness.Sampling.WholeArrayInteriorHiddenLaw
 
 namespace OAI
 

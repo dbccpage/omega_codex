@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DetectorRowCountOptimization
+import NumberTheory.DirichletL.Hecke.DetectorRowCountOptimization
 
 namespace OAI
 

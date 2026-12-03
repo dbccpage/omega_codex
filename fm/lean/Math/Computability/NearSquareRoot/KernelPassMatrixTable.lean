@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelPassBank
-import computability.near_square_root.KernelPassAxes
+import Computability.NearSquareRoot.KernelPassBank
+import Computability.NearSquareRoot.KernelPassAxes
 
 /-! # Finite row matrices selected by the frequency signature
 

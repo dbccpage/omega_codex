@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleWeightedEnergy
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialGaugeEnergy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleWeightedEnergy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialGaugeEnergy
 
 namespace OAI
 

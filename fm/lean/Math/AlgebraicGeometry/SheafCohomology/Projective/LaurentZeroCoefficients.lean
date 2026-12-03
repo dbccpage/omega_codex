@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.LaurentZeroCycleWeights
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentZeroCycleWeights
 
 /-! # Laurent Zero Coefficients -/
 

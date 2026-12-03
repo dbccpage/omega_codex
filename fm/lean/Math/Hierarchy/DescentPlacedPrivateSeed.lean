@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPlacedHistogram
-import hierarchy.DescentTerminalMaskCounter
+import Hierarchy.DescentTerminalPlacedHistogram
+import Hierarchy.DescentTerminalMaskCounter
 
 namespace OAI
 /-! # The single seed exponent is the registered private volume less all populated words -/

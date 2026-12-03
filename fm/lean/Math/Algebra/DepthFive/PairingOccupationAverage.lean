@@ -1,5 +1,5 @@
-import algebra.depth_five.LocalMomentPairing
-import algebra.depth_five.LocalProductAverage
+import Algebra.DepthFive.LocalMomentPairing
+import Algebra.DepthFive.LocalProductAverage
 
 namespace OAI
 

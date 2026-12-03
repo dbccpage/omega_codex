@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.branch.Diagonal
+import AlgebraicGeometry.Divisors.LineBundles.Branch.Diagonal
 
 /-! # Local Finiteness -/
 

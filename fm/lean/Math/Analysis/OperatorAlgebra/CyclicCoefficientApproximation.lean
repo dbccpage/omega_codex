@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.NonunitalFunctionalRepresentation
-import analysis.nuclearity.UnitizedCoefficients
+import Analysis.PureInfiniteness.NonunitalFunctionalRepresentation
+import Analysis.Nuclearity.UnitizedCoefficients
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanWeights
-import group_theory.polycyclic_recognition.geometry.CartanGenerators
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWeights
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGenerators
 import Mathlib.Analysis.SpecialFunctions.Exp
 
 namespace OAI

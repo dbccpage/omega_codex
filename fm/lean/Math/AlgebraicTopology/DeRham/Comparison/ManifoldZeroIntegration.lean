@@ -1,7 +1,7 @@
-import algebraic_topology.de_rham.comparison.ManifoldCubeIntegration
-import algebraic_topology.de_rham.comparison.ZeroIntegration
-import analysis.differential_forms.manifold.LocallyConstant
-import analysis.differential_forms.manifold.ManifoldSheaf
+import AlgebraicTopology.DeRham.Comparison.ManifoldCubeIntegration
+import AlgebraicTopology.DeRham.Comparison.ZeroIntegration
+import Analysis.DifferentialForms.Manifold.LocallyConstant
+import Analysis.DifferentialForms.Manifold.ManifoldSheaf
 
 /-! # Manifold Zero Integration -/
 

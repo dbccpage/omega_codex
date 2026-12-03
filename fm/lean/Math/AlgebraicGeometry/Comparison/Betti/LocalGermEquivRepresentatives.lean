@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.open.HolomorphicGermPullback
+import AlgebraicGeometry.Comparison.Betti.Open.HolomorphicGermPullback
 
 /-! # Local Germ Equiv Representatives -/
 

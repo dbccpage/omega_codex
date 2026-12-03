@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorWorkspaceIntervals
-import computability.vpvnp.RAMFinite
+import Computability.VPVNP.CompressorWorkspaceIntervals
+import Computability.VPVNP.RAMFinite
 
 /-! # Source reports of actual framed descriptor intervals
 

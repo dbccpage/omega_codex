@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.PeriodicTheta
+import NumberTheory.PrimePackets.PeriodicTheta
 
 namespace OAI
 

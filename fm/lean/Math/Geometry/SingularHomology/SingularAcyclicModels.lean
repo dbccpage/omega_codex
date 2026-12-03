@@ -1,5 +1,5 @@
-import geometry.singular_homology.SimplexCoordinates
-import geometry.singular_homology.HomologyConstant
+import Geometry.SingularHomology.SimplexCoordinates
+import Geometry.SingularHomology.HomologyConstant
 
 namespace OAI
 

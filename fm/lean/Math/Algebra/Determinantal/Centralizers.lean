@@ -1,4 +1,4 @@
-import algebra.determinantal.Gradients
+import Algebra.Determinantal.Gradients
 
 namespace OAI
 

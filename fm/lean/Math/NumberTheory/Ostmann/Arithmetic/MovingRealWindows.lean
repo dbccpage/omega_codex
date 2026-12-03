@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingWindowedSpectators
-import number_theory.ostmann.arithmetic.MovingResidueFactorization
-import number_theory.ostmann.arithmetic.MovingLogLeaves
+import NumberTheory.Ostmann.Arithmetic.MovingWindowedSpectators
+import NumberTheory.Ostmann.Arithmetic.MovingResidueFactorization
+import NumberTheory.Ostmann.Arithmetic.MovingLogLeaves
 
 namespace OAI
 

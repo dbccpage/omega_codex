@@ -1,5 +1,5 @@
-import three_flat.ram.TickLinkedProgram
-import three_flat.ram.TickInstructions
+import ThreeFlat.RAM.TickLinkedProgram
+import ThreeFlat.RAM.TickInstructions
 
 namespace OAI
 /-! # Execution with disjoint fixed public ROMs for both native procedures -/

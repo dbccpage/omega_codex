@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.GraphFiberCoordinates
-import algebraic_geometry.pel_moduli.integral_model.projective.FieldBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.projective.Point
+import AlgebraicGeometry.PELModuli.CMPoints.GraphFiberCoordinates
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.FieldBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Point
 
 /-! # Graph Field Hilbert Polynomial -/
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.KernelWeights
+import NumberTheory.DirichletL.Reflection.KernelWeights
 
 namespace OAI
 

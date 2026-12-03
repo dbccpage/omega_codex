@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite.CrystallineCover
-import number_theory.padic_hodge.integral_comparison.finite.FrameForms
-import number_theory.padic_hodge.integral_comparison.crystalline.OpenPresentation
+import NumberTheory.PadicHodge.IntegralComparison.Finite.CrystallineCover
+import NumberTheory.PadicHodge.IntegralComparison.Finite.FrameForms
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.OpenPresentation
 
 /-! # Finite Frame -/
 

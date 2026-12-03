@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.MixedFlatnessSpectatorActual
-import number_theory.ostmann.characters.MixedFlatnessSpectatorSelection
+import NumberTheory.Ostmann.Characters.MixedFlatnessSpectatorActual
+import NumberTheory.Ostmann.Characters.MixedFlatnessSpectatorSelection
 
 namespace OAI
 

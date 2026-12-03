@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.ConstantWeightStats
-import probability.sk_barriers.scalar.ScalarTentGeometry
-import probability.sk_barriers.hierarchy.ListPrefixTake
+import Probability.SKBarriers.Hierarchy.ConstantWeightStats
+import Probability.SKBarriers.Scalar.ScalarTentGeometry
+import Probability.SKBarriers.Hierarchy.ListPrefixTake
 
 namespace OAI
 

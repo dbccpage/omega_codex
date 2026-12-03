@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.Semantics
+import Combinatorics.IndependentSets.PCP.Semantics
 
 namespace OAI
 

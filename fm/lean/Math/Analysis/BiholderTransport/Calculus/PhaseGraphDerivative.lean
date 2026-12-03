@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.contact.ProximalSelectorDerivative
-import analysis.biholder_transport.calculus.SecondTaylorComposition
-import analysis.biholder_transport.convexity.ProximalProducer
+import Analysis.BiholderTransport.Contact.ProximalSelectorDerivative
+import Analysis.BiholderTransport.Calculus.SecondTaylorComposition
+import Analysis.BiholderTransport.Convexity.ProximalProducer
 
 namespace OAI
 

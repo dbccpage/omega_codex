@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryListMap
-import combinatorics.k_median.compression.GaussianListCompiler
-import combinatorics.k_median.binary.BooleanSum
+import Combinatorics.KMedian.Binary.BinaryListMap
+import Combinatorics.KMedian.Compression.GaussianListCompiler
+import Combinatorics.KMedian.Binary.BooleanSum
 
 namespace OAI
 

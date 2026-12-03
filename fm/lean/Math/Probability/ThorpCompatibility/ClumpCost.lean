@@ -1,6 +1,6 @@
 import Mathlib
-import probability.thorp_compatibility.RandomExclusion
-import probability.thorp_compatibility.GridExposure
+import Probability.ThorpCompatibility.RandomExclusion
+import Probability.ThorpCompatibility.GridExposure
 
 namespace OAI
 

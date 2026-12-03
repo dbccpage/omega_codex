@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.OneFormWedgeEvaluation
+import AlgebraicGeometry.DivisorClass.Chern.OneFormWedgeEvaluation
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 
 /-! # Scalar One Form Derivative -/

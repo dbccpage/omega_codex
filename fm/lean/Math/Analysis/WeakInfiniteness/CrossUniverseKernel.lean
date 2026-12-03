@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.CrossUniverseTensorLaws
-import analysis.weak_infiniteness.UnitizationTensor
+import Analysis.WeakInfiniteness.CrossUniverseTensorLaws
+import Analysis.WeakInfiniteness.UnitizationTensor
 
 namespace OAI
 

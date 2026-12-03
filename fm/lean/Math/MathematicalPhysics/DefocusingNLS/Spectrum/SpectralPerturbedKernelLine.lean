@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralKernelNormalization
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralKernelNormalization
 
 namespace OAI
 

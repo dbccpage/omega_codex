@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.spectral.Semiring
+import LinearAlgebra.MatrixExponent.Spectral.Semiring
 import Mathlib.Algebra.Ring.Subring.Basic
 
 /-!

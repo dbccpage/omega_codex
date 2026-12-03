@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.planar_patch.PlanarPortParents
-import linear_algebra.spectral_books.PlanarPreorderIntervals
-import linear_algebra.spectral_books.port_graph.PortPinning
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPortParents
+import LinearAlgebra.SpectralBooks.PlanarPreorderIntervals
+import LinearAlgebra.SpectralBooks.PortGraph.PortPinning
 
 /-! # Unique locally certified vertex names
 

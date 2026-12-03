@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.MixedCapBounds
-import measure_theory.falconer.angular.CapDenominator
+import MeasureTheory.Falconer.Angular.MixedCapBounds
+import MeasureTheory.Falconer.Angular.CapDenominator
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pureness.projections.FiniteSpectralIntegralRankRecovery
+import Analysis.Pureness.Projections.FiniteSpectralIntegralRankRecovery
 
 namespace OAI
 noncomputable section

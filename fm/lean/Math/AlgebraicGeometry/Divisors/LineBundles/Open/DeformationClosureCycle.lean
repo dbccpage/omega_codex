@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.open.PuncturedCycle
-import algebraic_geometry.divisors.line_bundles.point.CycleOpenSquare
-import algebraic_geometry.divisors.line_bundles.global.SpecializationCartier
+import AlgebraicGeometry.Divisors.LineBundles.Open.PuncturedCycle
+import AlgebraicGeometry.Divisors.LineBundles.Point.CycleOpenSquare
+import AlgebraicGeometry.Divisors.LineBundles.Global.SpecializationCartier
 
 /-! # Deformation Closure Cycle -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedUniversalOperatorPresent
-import number_theory.ostmann.arithmetic.HistorySelectedJointIntegralBoundsInteger
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedUniversalOperatorPresent
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedJointIntegralBoundsInteger
 
 namespace OAI
 

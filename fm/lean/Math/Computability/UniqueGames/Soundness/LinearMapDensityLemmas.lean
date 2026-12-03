@@ -6,8 +6,8 @@ import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
 import Std
-import computability.unique_games.gadgets.AdaptivePathsLemmas
-import computability.unique_games.soundness.ExpectationComparisonLemmas
+import Computability.UniqueGames.Gadgets.AdaptivePathsLemmas
+import Computability.UniqueGames.Soundness.ExpectationComparisonLemmas
 
 namespace OAI
 

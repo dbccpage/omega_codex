@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.Pack
-import analysis.matrix_signing.optimization.InverseEliminationBounds
+import Analysis.MatrixSigning.Potential.Pack
+import Analysis.MatrixSigning.Optimization.InverseEliminationBounds
 
 namespace OAI
 

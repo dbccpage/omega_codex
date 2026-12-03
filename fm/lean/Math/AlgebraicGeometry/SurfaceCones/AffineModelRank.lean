@@ -1,5 +1,5 @@
-import algebraic_geometry.surface_cones.CoherentTensor
-import algebraic_geometry.surface_cones.ReesPunctureTopology
+import AlgebraicGeometry.SurfaceCones.CoherentTensor
+import AlgebraicGeometry.SurfaceCones.ReesPunctureTopology
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.heat.GaussianOffDiagonal
+import Geometry.RCD.Heat.GaussianOffDiagonal
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityRotationRestrictedIntegral
-import probability.invariant_ising.magnetic.RestrictedCanonicalGroupCutoff
-import probability.invariant_ising.magnetic.RestrictedRotationProbability
-import probability.invariant_ising.cavity.CavityFactorScaling
+import Probability.InvariantIsing.Cavity.CavityRotationRestrictedIntegral
+import Probability.InvariantIsing.Magnetic.RestrictedCanonicalGroupCutoff
+import Probability.InvariantIsing.Magnetic.RestrictedRotationProbability
+import Probability.InvariantIsing.Cavity.CavityFactorScaling
 
 namespace OAI
 

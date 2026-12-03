@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ExhaustiveLinearSections
+import NumberTheory.PadicHodge.IntegralComparison.ExhaustiveLinearSections
 import Mathlib.Algebra.Category.ModuleCat.Basic
 
 /-! # Exhaustive Section Naturality -/

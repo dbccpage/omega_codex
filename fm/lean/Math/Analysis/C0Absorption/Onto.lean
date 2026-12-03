@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Continuity
+import Analysis.C0Absorption.Continuity
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import hierarchy.DescentProfiledPreviousArchive
-import hierarchy.DescentProfiledResetArgumentGeometry
-import hierarchy.DescentMatchedRetainedHeaders
-import hierarchy.DescentMatchedFreshHeaders
-import hierarchy.DescentScheduledSelectedReady
-import hierarchy.DescentProfiledMathematicalReset
+import Hierarchy.DescentProfiledPreviousArchive
+import Hierarchy.DescentProfiledResetArgumentGeometry
+import Hierarchy.DescentMatchedRetainedHeaders
+import Hierarchy.DescentMatchedFreshHeaders
+import Hierarchy.DescentScheduledSelectedReady
+import Hierarchy.DescentProfiledMathematicalReset
 
 namespace OAI
 /-! # The four headers of every original operand at a registered reset -/

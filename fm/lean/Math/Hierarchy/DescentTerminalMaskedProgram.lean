@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalSlottedPrefix
-import hierarchy.DescentTerminalMaskedRAM
-import hierarchy.DescentTerminalPositionIssue
+import Hierarchy.DescentTerminalSlottedPrefix
+import Hierarchy.DescentTerminalMaskedRAM
+import Hierarchy.DescentTerminalPositionIssue
 
 namespace OAI
 /-! # Terminal CPU from the actual slotted site order and sparse reached archives -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global.LogarithmicLe
-import algebraic_geometry.resolution.blowups.modeled.OldBoundaryAuxiliary
-import algebraic_geometry.resolution.blowups.global.CompanionTransform
-import algebraic_geometry.resolution.blowups.smooth.BoundaryAuxiliaryOrder
+import AlgebraicGeometry.Resolution.Blowups.Global.LogarithmicLe
+import AlgebraicGeometry.Resolution.Blowups.Modeled.OldBoundaryAuxiliary
+import AlgebraicGeometry.Resolution.Blowups.Global.CompanionTransform
+import AlgebraicGeometry.Resolution.Blowups.Smooth.BoundaryAuxiliaryOrder
 
 /-! # Auxiliary -/
 

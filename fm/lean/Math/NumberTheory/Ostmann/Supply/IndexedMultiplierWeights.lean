@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.PrimeDivisorIndices
-import number_theory.ostmann.supply.SubsetEnergyAmplification
+import NumberTheory.Ostmann.QuadraticCenter.PrimeDivisorIndices
+import NumberTheory.Ostmann.Supply.SubsetEnergyAmplification
 
 namespace OAI
 

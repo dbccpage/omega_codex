@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.BallNatural
-import representation_theory.theta.adelic.PrincipalSubgroup
-import geometry.complex_ball.ArithmeticQuotientEquationsData
+import RepresentationTheory.Theta.Adelic.BallNatural
+import RepresentationTheory.Theta.Adelic.PrincipalSubgroup
+import Geometry.ComplexBall.ArithmeticQuotientEquationsData
 
 /-! # Ball Group Comparison -/
 

@@ -1,6 +1,6 @@
-import probability.spanning_forest.BinaryLawUnique
-import probability.spanning_forest.BinaryWeakConvergence
-import probability.spanning_forest.CylinderKernel
-import probability.spanning_forest.FiniteUSTLimit
+import Probability.SpanningForest.BinaryLawUnique
+import Probability.SpanningForest.BinaryWeakConvergence
+import Probability.SpanningForest.CylinderKernel
+import Probability.SpanningForest.FiniteUSTLimit
 
-import probability.spanning_forest.FUSFExistenceReduction
+import Probability.SpanningForest.FUSFExistenceReduction

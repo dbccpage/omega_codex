@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.GradientRealization
-import combinatorics.hadwiger_counterexample.WalshBounds
+import Combinatorics.HadwigerCounterexample.GradientRealization
+import Combinatorics.HadwigerCounterexample.WalshBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.IntegerAcyclicHomComplex
+import AlgebraicGeometry.Comparison.Betti.IntegerAcyclicHomComplex
 import Mathlib.Algebra.Homology.ShortComplex.Linear
 import Mathlib.Algebra.Homology.Linear
 import Mathlib.Algebra.Category.ModuleCat.Abelian

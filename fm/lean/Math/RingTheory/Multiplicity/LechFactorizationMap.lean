@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.UniversalFactorMapMapChart
+import RingTheory.Multiplicity.UniversalFactorMapMapChart
 
 namespace OAI
 

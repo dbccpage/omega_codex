@@ -1,4 +1,4 @@
-import probability.continuum_transition.UpperPressure
+import Probability.ContinuumTransition.UpperPressure
 
 namespace OAI
 

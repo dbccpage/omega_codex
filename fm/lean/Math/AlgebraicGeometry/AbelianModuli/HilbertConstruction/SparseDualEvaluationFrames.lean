@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SparseFiniteProjectiveFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SparseFiniteProjectiveFrames
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-! # Sparse Dual Evaluation Frames -/

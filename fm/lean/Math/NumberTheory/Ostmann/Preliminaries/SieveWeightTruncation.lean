@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.SieveWeightMoment
+import NumberTheory.Ostmann.Preliminaries.SieveWeightMoment
 
 namespace OAI
 

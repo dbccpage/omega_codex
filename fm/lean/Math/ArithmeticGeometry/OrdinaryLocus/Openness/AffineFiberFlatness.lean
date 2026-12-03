@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.GeometricFlatness
+import ArithmeticGeometry.OrdinaryLocus.Openness.GeometricFlatness
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 import Mathlib.AlgebraicGeometry.Morphisms.Flat

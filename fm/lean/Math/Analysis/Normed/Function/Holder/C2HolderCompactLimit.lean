@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.C2HolderOperator
-import analysis.normed.function.holder.banach.Cauchy
+import Analysis.Normed.Function.Holder.C2HolderOperator
+import Analysis.Normed.Function.Holder.Banach.Cauchy
 
 open Set Filter
 open scoped Topology BoundedContinuousFunction

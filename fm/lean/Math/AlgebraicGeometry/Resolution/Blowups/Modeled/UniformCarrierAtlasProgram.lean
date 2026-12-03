@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.uniform.NormalChartProgramComparison
-import algebraic_geometry.resolution.blowups.boundary.IncidenceTrace
-import algebraic_geometry.resolution.blowups.pointed.TangentPrefixDescent
+import AlgebraicGeometry.Resolution.Blowups.Uniform.NormalChartProgramComparison
+import AlgebraicGeometry.Resolution.Blowups.Boundary.IncidenceTrace
+import AlgebraicGeometry.Resolution.Blowups.Pointed.TangentPrefixDescent
 
 /-! # Uniform Carrier Atlas Program -/
 

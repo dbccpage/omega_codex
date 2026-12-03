@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.HolomorphicFrameRoot
-import algebraic_geometry.hodge_conjecture.cm_extraction.ThetaFamilyTransfer
-import algebraic_geometry.hodge_conjecture.cm_extraction.ScaledFrameProjection
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HolomorphicFrameRoot
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ThetaFamilyTransfer
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ScaledFrameProjection
 
 /-! # Cotangent Theta -/
 

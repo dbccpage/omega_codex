@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.LocalCovarianceParameter
+import Geometry.SurfaceImmersion.Geometry.LocalCovarianceParameter
 
 namespace OAI
 

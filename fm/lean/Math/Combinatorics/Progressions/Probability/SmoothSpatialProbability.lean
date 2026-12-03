@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.ScalarSpatialScaleBounds
-import combinatorics.progressions.lattices.SmoothIntegerImage
+import Combinatorics.Progressions.Geometry.ScalarSpatialScaleBounds
+import Combinatorics.Progressions.Lattices.SmoothIntegerImage
 
 namespace OAI
 

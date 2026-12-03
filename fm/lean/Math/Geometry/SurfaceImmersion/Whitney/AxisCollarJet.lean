@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.ExactRegularCollar
+import Geometry.SurfaceImmersion.Whitney.ExactRegularCollar
 
 namespace OAI
 

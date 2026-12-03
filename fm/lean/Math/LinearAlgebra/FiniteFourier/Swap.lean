@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.CharacterBasis
+import LinearAlgebra.FiniteFourier.CharacterBasis
 
 /-!
 # Two character-table phases implement a weighted swap

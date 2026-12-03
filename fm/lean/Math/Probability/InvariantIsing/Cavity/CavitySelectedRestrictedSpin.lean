@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySelectedCappedSpin
-import probability.invariant_ising.cavity.CavityRestrictedSpinTest
+import Probability.InvariantIsing.Cavity.CavitySelectedCappedSpin
+import Probability.InvariantIsing.Cavity.CavityRestrictedSpinTest
 
 namespace OAI
 

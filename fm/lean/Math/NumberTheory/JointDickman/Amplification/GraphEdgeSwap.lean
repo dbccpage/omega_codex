@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.GraphLagSwap
-import number_theory.joint_dickman.amplification.ArithmeticGraphPair
+import NumberTheory.JointDickman.Counting.GraphLagSwap
+import NumberTheory.JointDickman.Amplification.ArithmeticGraphPair
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanActualProbeProfiles
-import group_theory.polycyclic_recognition.analysis.CompactSamplingMean
-import group_theory.polycyclic_recognition.analysis.ProfilePointwiseBounds
+import GroupTheory.PolycyclicRecognition.Geometry.CartanActualProbeProfiles
+import GroupTheory.PolycyclicRecognition.Analysis.CompactSamplingMean
+import GroupTheory.PolycyclicRecognition.Analysis.ProfilePointwiseBounds
 
 namespace OAI
 

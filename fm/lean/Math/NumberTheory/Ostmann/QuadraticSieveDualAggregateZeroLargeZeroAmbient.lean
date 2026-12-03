@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveDualAggregateZeroLargeEnergy
-import number_theory.ostmann.QuadraticSieveDualAggregateZeroLargeZero
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateZeroLargeEnergy
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateZeroLargeZero
 
 namespace OAI
 

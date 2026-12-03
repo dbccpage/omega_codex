@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.AllocatedCommonKernelLaw
-import combinatorics.progressions.linear.AllocatedConstructedKernelMixture
+import Combinatorics.Progressions.Linear.AllocatedCommonKernelLaw
+import Combinatorics.Progressions.Linear.AllocatedConstructedKernelMixture
 
 namespace OAI
 

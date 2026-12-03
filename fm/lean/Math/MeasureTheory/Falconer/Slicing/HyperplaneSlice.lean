@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.SlabSliceAverage
-import measure_theory.falconer.fourier.CoordinateIntegral
+import MeasureTheory.Falconer.Slicing.SlabSliceAverage
+import MeasureTheory.Falconer.Fourier.CoordinateIntegral
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

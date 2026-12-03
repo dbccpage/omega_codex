@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.CompanionOrder
-import algebraic_geometry.resolution.blowups.smooth.AffineEtaleControlTree
-import algebraic_geometry.resolution.blowups.relative.MaximumOrderTransform
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CompanionOrder
+import AlgebraicGeometry.Resolution.Blowups.Smooth.AffineEtaleControlTree
+import AlgebraicGeometry.Resolution.Blowups.Relative.MaximumOrderTransform
 
 /-! # Companion Control -/
 

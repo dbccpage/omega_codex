@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.MixedCharacterSieve
-import number_theory.cubic_gram.SieveMajorant
-import number_theory.cubic_gram.LatticeCounts
+import NumberTheory.CubicMoment.Estimates.MixedCharacterSieve
+import NumberTheory.CubicGram.SieveMajorant
+import NumberTheory.CubicGram.LatticeCounts
 
 namespace OAI
 

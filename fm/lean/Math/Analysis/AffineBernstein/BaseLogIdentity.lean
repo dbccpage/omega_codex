@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.FlatFEquation
-import analysis.affine_bernstein.BaseExponentialIBP
+import Analysis.AffineBernstein.FlatFEquation
+import Analysis.AffineBernstein.BaseExponentialIBP
 
 namespace OAI
 

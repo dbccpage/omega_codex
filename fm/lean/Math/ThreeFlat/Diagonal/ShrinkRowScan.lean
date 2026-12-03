@@ -1,12 +1,12 @@
-import three_flat.diagonal.ShrinkScoreScan
-import three_flat.diagonal.RefreshFormulaWork
-import three_flat.diagonal.RefreshDenseAddress
-import three_flat.diagonal.RefreshSparseImage
-import three_flat.diagonal.ShrinkCursorLayout
-import three_flat.diagonal.HistogramAdmission
-import three_flat.diagonal.ShrinkNavigationLocal
-import three_flat.diagonal.PhysicalShrinkFamily
-import three_flat.diagonal.ShrinkTableOrdinal
+import ThreeFlat.Diagonal.ShrinkScoreScan
+import ThreeFlat.Diagonal.RefreshFormulaWork
+import ThreeFlat.Diagonal.RefreshDenseAddress
+import ThreeFlat.Diagonal.RefreshSparseImage
+import ThreeFlat.Diagonal.ShrinkCursorLayout
+import ThreeFlat.Diagonal.HistogramAdmission
+import ThreeFlat.Diagonal.ShrinkNavigationLocal
+import ThreeFlat.Diagonal.PhysicalShrinkFamily
+import ThreeFlat.Diagonal.ShrinkTableOrdinal
 
 namespace OAI
 /-! # Filling ordered fixed-stride physical shrink rows -/

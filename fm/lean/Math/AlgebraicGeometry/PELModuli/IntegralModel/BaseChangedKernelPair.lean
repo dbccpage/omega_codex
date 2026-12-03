@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.RepresentedRelations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RepresentedRelations
 import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-! # Base Changed Kernel Pair -/

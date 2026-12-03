@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedScore
-import hierarchy.DescentFirstMinimumRAM
+import Hierarchy.DescentPackedScore
+import Hierarchy.DescentFirstMinimumRAM
 
 namespace OAI
 /-! # The compact public score ledger for candidate-dependent packed short fields -/

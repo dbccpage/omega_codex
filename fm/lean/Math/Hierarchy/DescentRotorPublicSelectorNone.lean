@@ -1,6 +1,6 @@
-import hierarchy.DescentRotorPublicOperand
-import hierarchy.DescentOrderedRotorDigits
-import hierarchy.DescentRotorWindowArchive
+import Hierarchy.DescentRotorPublicOperand
+import Hierarchy.DescentOrderedRotorDigits
+import Hierarchy.DescentRotorWindowArchive
 
 namespace OAI
 namespace Hierarchy.DescentRotorOperandQueryROM.Shape

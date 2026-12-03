@@ -1,5 +1,5 @@
-import analysis.finite_factor.fiber.Diagonal
-import analysis.finite_factor.crossed_product.FiberSeparable
+import Analysis.FiniteFactor.Fiber.Diagonal
+import Analysis.FiniteFactor.CrossedProduct.FiberSeparable
 
 namespace OAI
 

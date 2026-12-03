@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.Algebra
+import Analysis.KadisonKastler.Algebra
 import Mathlib.Analysis.CStarAlgebra.Unitary.Connected
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 import Mathlib.Analysis.Real.Pi.Bounds

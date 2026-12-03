@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.NormalLinearization
+import MathematicalPhysics.BFSS.NormalLinearization
 
 namespace OAI
 

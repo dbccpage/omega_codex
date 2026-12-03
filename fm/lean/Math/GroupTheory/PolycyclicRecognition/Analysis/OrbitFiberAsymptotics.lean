@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.BoundaryFromLogProducts
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryFromLogProducts
 
 namespace OAI
 

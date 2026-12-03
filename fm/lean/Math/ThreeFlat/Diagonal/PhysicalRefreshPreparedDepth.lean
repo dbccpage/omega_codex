@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalRefreshStageDepth
-import three_flat.diagonal.PhysicalRefreshPreparedStage
+import ThreeFlat.Diagonal.PhysicalRefreshStageDepth
+import ThreeFlat.Diagonal.PhysicalRefreshPreparedStage
 
 namespace OAI
 /-! # Depth of the numbered refresh source and its installed output -/

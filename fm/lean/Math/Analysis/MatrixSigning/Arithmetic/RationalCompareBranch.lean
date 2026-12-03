@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.machines.FixedBranch
-import analysis.matrix_signing.machines.MagnitudeProgram
-import analysis.matrix_signing.machines.FixedCompare
+import Analysis.MatrixSigning.Machines.FixedBranch
+import Analysis.MatrixSigning.Machines.MagnitudeProgram
+import Analysis.MatrixSigning.Machines.FixedCompare
 
 namespace OAI
 

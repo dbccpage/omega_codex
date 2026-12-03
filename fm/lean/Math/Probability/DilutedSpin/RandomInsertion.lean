@@ -1,4 +1,4 @@
-import probability.diluted_spin.InsertionStability
+import Probability.DilutedSpin.InsertionStability
 
 namespace OAI
 

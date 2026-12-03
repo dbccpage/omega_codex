@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.BrutalCechColumns
-import algebraic_geometry.comparison.betti.BrutalCechAcyclicity
-import algebraic_geometry.comparison.betti.cech.ConcreteDerived
+import AlgebraicGeometry.Comparison.Betti.BrutalCechColumns
+import AlgebraicGeometry.Comparison.Betti.BrutalCechAcyclicity
+import AlgebraicGeometry.Comparison.Betti.Cech.ConcreteDerived
 
 /-! # Brutal Concrete Derived -/
 

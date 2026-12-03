@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ActualAffineIntervalMatrix
-import number_theory.two_point.bounds.MatrixSpectralTail
+import NumberTheory.TwoPoint.Bounds.ActualAffineIntervalMatrix
+import NumberTheory.TwoPoint.Bounds.MatrixSpectralTail
 
 namespace OAI
 

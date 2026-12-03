@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.PartialFourier
+import Analysis.Fourier.WavePackets.PartialFourier
 
 namespace OAI.Analysis.Fourier.WavePackets
 

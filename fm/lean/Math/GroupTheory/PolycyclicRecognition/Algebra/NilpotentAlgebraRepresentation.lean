@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.UnitsLieAlgebra
-import group_theory.polycyclic_recognition.algebra.NilpotentModelIntegration
+import GroupTheory.PolycyclicRecognition.Geometry.UnitsLieAlgebra
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentModelIntegration
 
 namespace OAI
 

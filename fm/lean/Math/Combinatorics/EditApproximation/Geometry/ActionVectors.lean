@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.numerics.Numerics
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Numerics.Numerics
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

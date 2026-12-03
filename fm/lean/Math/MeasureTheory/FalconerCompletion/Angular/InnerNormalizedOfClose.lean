@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.graphs.NearGrid
-import measure_theory.falconer_completion.recursion.ExistsFarSeparationPower2
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Graphs.NearGrid
+import MeasureTheory.FalconerCompletion.Recursion.ExistsFarSeparationPower2
 
 namespace OAI
 

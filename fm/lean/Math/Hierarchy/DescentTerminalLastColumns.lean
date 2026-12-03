@@ -1,5 +1,5 @@
-import hierarchy.DescentCensusRAM
-import hierarchy.DescentTerminalDenseMask
+import Hierarchy.DescentCensusRAM
+import Hierarchy.DescentTerminalDenseMask
 
 namespace OAI
 /-! # Final bounded RAM operations for every candidate, including malformed ones -/

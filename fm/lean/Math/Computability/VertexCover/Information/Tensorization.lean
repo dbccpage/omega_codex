@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.information.Pinsker
+import Computability.VertexCover.Information.Pinsker
 
 namespace OAI
 

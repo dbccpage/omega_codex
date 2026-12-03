@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPurchaseSignedAllocation
+import Hierarchy.ProtocolRAMPurchaseSignedAllocation
 
 namespace OAI
 /-! # Memory preservation outside a whole sampler-purchase block -/

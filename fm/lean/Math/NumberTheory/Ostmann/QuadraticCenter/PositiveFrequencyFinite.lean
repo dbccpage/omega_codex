@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.PositiveFrequencyFactorization
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencyFactorization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingBounds
 
 namespace OAI
 

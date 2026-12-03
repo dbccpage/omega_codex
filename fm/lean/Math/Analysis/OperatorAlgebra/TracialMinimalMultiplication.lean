@@ -1,5 +1,5 @@
-import analysis.operator_algebra.TracialMinimalBound
-import analysis.operator_algebra.TracialTensorCompletion
+import Analysis.OperatorAlgebra.TracialMinimalBound
+import Analysis.OperatorAlgebra.TracialTensorCompletion
 
 namespace OAI
 

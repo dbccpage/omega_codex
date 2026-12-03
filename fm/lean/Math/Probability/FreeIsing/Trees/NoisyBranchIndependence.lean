@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.InfinitePiPair
-import probability.free_ising.spins.Moments
-import probability.free_ising.trees.FreeIsingBranchFamily
+import Probability.FreeIsing.Estimates.InfinitePiPair
+import Probability.FreeIsing.Spins.Moments
+import Probability.FreeIsing.Trees.FreeIsingBranchFamily
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.phase.PacketAngularBasicPairing
-import analysis.lipschitz_hilbert.estimates.NormalizedLatticeSpectrum
-import analysis.lipschitz_hilbert.estimates.NormalizedLatticeAverage
+import Analysis.LipschitzHilbert.Phase.PacketAngularBasicPairing
+import Analysis.LipschitzHilbert.Estimates.NormalizedLatticeSpectrum
+import Analysis.LipschitzHilbert.Estimates.NormalizedLatticeAverage
 
 namespace OAI
 

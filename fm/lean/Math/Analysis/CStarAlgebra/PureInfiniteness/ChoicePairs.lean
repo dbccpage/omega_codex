@@ -1,4 +1,4 @@
-import analysis.c_star_algebra.pure_infiniteness.Cutoffs
+import Analysis.CStarAlgebra.PureInfiniteness.Cutoffs
 
 namespace OAI
 

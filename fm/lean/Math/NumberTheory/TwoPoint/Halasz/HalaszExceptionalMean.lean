@@ -1,7 +1,7 @@
-import number_theory.two_point.halasz.HalaszDoubleException
-import number_theory.two_point.halasz.HalaszDoubleMean
-import number_theory.two_point.halasz.HalaszNumericalErrors
-import number_theory.two_point.halasz.HalaszSmoothBounds
+import NumberTheory.TwoPoint.Halasz.HalaszDoubleException
+import NumberTheory.TwoPoint.Halasz.HalaszDoubleMean
+import NumberTheory.TwoPoint.Halasz.HalaszNumericalErrors
+import NumberTheory.TwoPoint.Halasz.HalaszSmoothBounds
 
 namespace OAI
 

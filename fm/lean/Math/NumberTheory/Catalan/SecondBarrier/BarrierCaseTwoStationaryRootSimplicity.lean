@@ -1,4 +1,4 @@
-import number_theory.catalan.second_barrier.BarrierCaseTwoMaxReduction
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoMaxReduction
 
 namespace OAI
 

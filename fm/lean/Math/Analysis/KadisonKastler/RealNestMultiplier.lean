@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.NestMultiplierApproximation
-import analysis.kadison_kastler.AbelianInvariantMean
+import Analysis.KadisonKastler.NestMultiplierApproximation
+import Analysis.KadisonKastler.AbelianInvariantMean
 
 namespace OAI
 

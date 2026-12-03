@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.witt.WittMultivariableForms
-import algebraic_geometry.crystalline.cohomology.witt.MultivariableTensor
-import algebraic_geometry.crystalline.cohomology.koszul.TensorMap
+import AlgebraicGeometry.Crystalline.Cohomology.Witt.WittMultivariableForms
+import AlgebraicGeometry.Crystalline.Cohomology.Witt.MultivariableTensor
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.TensorMap
 
 /-! # Multivariable Poincare -/
 

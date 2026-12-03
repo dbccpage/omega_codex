@@ -1,7 +1,7 @@
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import number_theory.ostmann.zero_density.FiniteDetector
+import NumberTheory.Ostmann.ZeroDensity.FiniteDetector
 
 namespace OAI
 

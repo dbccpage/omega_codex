@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.RationalFiberFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.RationalFiberFiniteness
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 
 /-! # Rational Fiber Finite Morphism -/

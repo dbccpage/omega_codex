@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.decomposition.StoppedCommonCoefficient
-import number_theory.cubic_moment.decomposition.StoppedRoughRows
-import number_theory.cubic_moment.estimates.SquarefreeThirdMoment
-import number_theory.cubic_gram.SieveMajorant
+import NumberTheory.CubicMoment.Decomposition.StoppedCommonCoefficient
+import NumberTheory.CubicMoment.Decomposition.StoppedRoughRows
+import NumberTheory.CubicMoment.Estimates.SquarefreeThirdMoment
+import NumberTheory.CubicGram.SieveMajorant
 
 namespace OAI
 

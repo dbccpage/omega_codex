@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.BaseFiniteness
-import algebraic_geometry.sheaf_cohomology.LinearComparison
+import AlgebraicGeometry.SheafCohomology.Projective.BaseFiniteness
+import AlgebraicGeometry.SheafCohomology.LinearComparison
 import Mathlib.Algebra.Field.Equiv
 
 /-! # Zariski Base Dimension -/

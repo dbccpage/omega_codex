@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.NetDeepCores
-import analysis.riesz_rectifiability.foundations.ADHoleDensity
+import Analysis.RieszRectifiability.Nets.NetDeepCores
+import Analysis.RieszRectifiability.Foundations.ADHoleDensity
 
 namespace OAI
 

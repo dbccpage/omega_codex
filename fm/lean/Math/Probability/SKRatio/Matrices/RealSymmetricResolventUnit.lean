@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.matrices.TruncationGoodSet
-import probability.sk_ratio.matrices.AbsMulEntryBound
+import Probability.SKRatio.Matrices.TruncationGoodSet
+import Probability.SKRatio.Matrices.AbsMulEntryBound
 
 namespace OAI
 

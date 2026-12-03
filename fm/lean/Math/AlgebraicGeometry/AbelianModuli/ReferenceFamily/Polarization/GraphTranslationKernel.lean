@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarization.PairSymmetry
-import algebraic_geometry.abelian_moduli.reference_family.PoincareDualPairCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.polarization.TranslationKernel
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.GraphBundles
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarization.PairSymmetry
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PoincareDualPairCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarization.TranslationKernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.GraphBundles
 
 /-! # Graph Translation Kernel -/
 

@@ -1,4 +1,4 @@
-import analysis.triangular.envelope.Analytic
+import Analysis.Triangular.Envelope.Analytic
 
 namespace OAI
 

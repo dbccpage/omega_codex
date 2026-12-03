@@ -1,5 +1,5 @@
-import topology.coarse_assembly.BilateralShift
-import topology.coarse_assembly.ToeplitzCompression
+import Topology.CoarseAssembly.BilateralShift
+import Topology.CoarseAssembly.ToeplitzCompression
 
 namespace OAI
 

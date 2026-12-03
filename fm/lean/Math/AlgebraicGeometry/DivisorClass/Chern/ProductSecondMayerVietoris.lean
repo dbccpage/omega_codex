@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.axis.HalfSphereBoundary
-import algebraic_geometry.divisor_class.chern.axis.ZeroNormalization
-import algebraic_geometry.divisor_class.chern.rational.SphereAssembly
+import AlgebraicGeometry.DivisorClass.Chern.Axis.HalfSphereBoundary
+import AlgebraicGeometry.DivisorClass.Chern.Axis.ZeroNormalization
+import AlgebraicGeometry.DivisorClass.Chern.Rational.SphereAssembly
 
 /-! # Product Second Mayer Vietoris -/
 

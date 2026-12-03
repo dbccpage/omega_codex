@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.MinusculeParameters
-import algebraic_geometry.hodge_conjecture.hecke_cycles.neighbor.Types
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralConvolution
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.MinusculeParameters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Neighbor.Types
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralConvolution
 
 /-! # Neighbor Operators -/
 

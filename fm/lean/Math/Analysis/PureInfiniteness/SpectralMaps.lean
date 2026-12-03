@@ -1,6 +1,6 @@
-import analysis.pure_infiniteness.RectangularMaps
-import analysis.pure_infiniteness.ScalarSampling
-import analysis.pure_infiniteness.UltrapowerRelativeGram
+import Analysis.PureInfiniteness.RectangularMaps
+import Analysis.PureInfiniteness.ScalarSampling
+import Analysis.PureInfiniteness.UltrapowerRelativeGram
 
 namespace OAI
 

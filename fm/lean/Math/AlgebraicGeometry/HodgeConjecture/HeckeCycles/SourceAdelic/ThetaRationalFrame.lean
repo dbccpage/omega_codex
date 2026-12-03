@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PhaseMatrixReindex
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.BallArithmetic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.TensorAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.GlobalFrames
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PhaseMatrixReindex
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.BallArithmetic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.TensorAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.GlobalFrames
 
 /-! # Theta Rational Frame -/
 

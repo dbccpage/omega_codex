@@ -1,8 +1,8 @@
-import analysis.planar_endpoint.BanachHeat
-import analysis.planar_endpoint.Convolution
-import analysis.planar_endpoint.Fourier
-import analysis.planar_endpoint.GraphTree
-import analysis.planar_endpoint.Heat
+import Analysis.PlanarEndpoint.BanachHeat
+import Analysis.PlanarEndpoint.Convolution
+import Analysis.PlanarEndpoint.Fourier
+import Analysis.PlanarEndpoint.GraphTree
+import Analysis.PlanarEndpoint.Heat
 
 namespace OAI
 

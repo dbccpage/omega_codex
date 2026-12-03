@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.PermutationSamplerCells
-import combinatorics.low_space_subset_sum.storage.PartitionArrayExecution
+import Combinatorics.LowSpaceSubsetSum.Storage.PermutationSamplerCells
+import Combinatorics.LowSpaceSubsetSum.Storage.PartitionArrayExecution
 
 namespace OAI
 

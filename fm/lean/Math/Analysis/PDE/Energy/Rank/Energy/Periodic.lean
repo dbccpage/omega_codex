@@ -1,4 +1,4 @@
-import analysis.pde.energy.rank.energy.Comparison
+import Analysis.PDE.Energy.Rank.Energy.Comparison
 
 noncomputable section
 namespace OAI.Analysis.PDE.Energy

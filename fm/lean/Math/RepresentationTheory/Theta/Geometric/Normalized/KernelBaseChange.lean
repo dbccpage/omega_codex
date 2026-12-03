@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.normalized.RankOneKernel
+import RepresentationTheory.Theta.Geometric.Normalized.RankOneKernel
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 import Mathlib.RingTheory.Ideal.Maps
 

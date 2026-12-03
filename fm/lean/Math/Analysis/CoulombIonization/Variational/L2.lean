@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.ionization.IteratedReduction
+import Analysis.CoulombIonization.Ionization.IteratedReduction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireElectedEntry
-import hierarchy.TaggedWireElectedSourceAway
-import hierarchy.TaggedWireFundedBallots
+import Hierarchy.TaggedWireElectedEntry
+import Hierarchy.TaggedWireElectedSourceAway
+import Hierarchy.TaggedWireFundedBallots
 
 namespace OAI
 /-! # The actual dated row is the installed positive packet at the elected party and one elsewhere -/

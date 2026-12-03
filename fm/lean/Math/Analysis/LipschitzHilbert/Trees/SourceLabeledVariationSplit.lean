@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledMaskedSlots
-import analysis.lipschitz_hilbert.packets.VariationPacketL1
+import Analysis.LipschitzHilbert.Trees.SourceLabeledMaskedSlots
+import Analysis.LipschitzHilbert.Packets.VariationPacketL1
 
 namespace OAI
 

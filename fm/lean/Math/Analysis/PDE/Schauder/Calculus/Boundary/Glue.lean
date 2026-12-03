@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Compact
+import Analysis.PDE.Schauder.Calculus.Schauder.Compact
 
 /-! Differentiability of actual functions glued along a level set. -/
 

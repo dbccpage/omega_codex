@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.EmbeddedFiniteConditioning
-import combinatorics.progressions.estimates.FiniteReciprocalTenthTail
-import combinatorics.progressions.estimates.ProgressionPartitionComposition
-import combinatorics.progressions.lattices.ResidueSliceCountingCost
-import combinatorics.progressions.probability.ComplexPartitionMixture
+import Combinatorics.Progressions.Estimates.EmbeddedFiniteConditioning
+import Combinatorics.Progressions.Estimates.FiniteReciprocalTenthTail
+import Combinatorics.Progressions.Estimates.ProgressionPartitionComposition
+import Combinatorics.Progressions.Lattices.ResidueSliceCountingCost
+import Combinatorics.Progressions.Probability.ComplexPartitionMixture
 
 namespace OAI
 

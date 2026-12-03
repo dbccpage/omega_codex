@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevWeights
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevWeights
 import Mathlib.Analysis.MeanInequalities
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Integral.Bochner.Set

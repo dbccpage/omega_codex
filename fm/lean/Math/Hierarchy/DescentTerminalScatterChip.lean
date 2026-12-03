@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalHeaderScatter
+import Hierarchy.DescentTerminalHeaderScatter
 
 namespace OAI
 /-! # Physical publication of the two canonical packed chip input columns -/

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.SolvableLatticeModel
-import group_theory.polycyclic_recognition.algebra.TorsionFreeAbelianRank
+import GroupTheory.PolycyclicRecognition.Lattices.SolvableLatticeModel
+import GroupTheory.PolycyclicRecognition.Algebra.TorsionFreeAbelianRank
 import Mathlib.Algebra.Module.ZLattice.Basic
 import Mathlib.Analysis.Convex.Contractible
 import Mathlib.Geometry.Manifold.Instances.Real

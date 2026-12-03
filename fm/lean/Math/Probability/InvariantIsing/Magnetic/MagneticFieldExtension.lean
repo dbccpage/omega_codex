@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldSimpleApproximation
+import Probability.InvariantIsing.Fields.FieldSimpleApproximation
 
 namespace OAI
 

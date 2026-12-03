@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.AlgebraIdealCoefficients
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.AlgebraIdealCoefficients
 
 /-! # Coefficient Containment -/
 

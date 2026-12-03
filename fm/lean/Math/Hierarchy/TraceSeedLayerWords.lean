@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalSeedLayer
+import ThreeFlat.Diagonal.PhysicalSeedLayer
 
 namespace OAI
 /-! # Scalar seeds appearing in the compact node header -/

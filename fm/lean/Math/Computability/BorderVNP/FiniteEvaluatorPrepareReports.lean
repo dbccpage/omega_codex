@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyReportDriver
-import computability.border_vnp.FiniteReportPermutation
+import Computability.BorderVNP.DiagonalTallyReportDriver
+import Computability.BorderVNP.FiniteReportPermutation
 
 /-! # Preparing scalar report tails at the owned cells of a finite field team
 

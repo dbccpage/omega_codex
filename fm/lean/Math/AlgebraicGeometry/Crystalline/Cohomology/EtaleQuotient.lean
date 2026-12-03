@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.EtaleDeRham
-import algebraic_geometry.crystalline.cohomology.module.IdealScalarNaturality
-import number_theory.padic_hodge.integral_comparison.quotient.DeRhamComplex
+import AlgebraicGeometry.Crystalline.Cohomology.EtaleDeRham
+import AlgebraicGeometry.Crystalline.Cohomology.Module.IdealScalarNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Quotient.DeRhamComplex
 
 /-! # Etale Quotient -/
 

@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.LocalFresnel
-import representation_theory.weil.adelic_splitting.FresnelAlgebra
-import representation_theory.weil.adelic_splitting.QuadraticGenerators
+import RepresentationTheory.Weil.AdelicSplitting.LocalFresnel
+import RepresentationTheory.Weil.AdelicSplitting.FresnelAlgebra
+import RepresentationTheory.Weil.AdelicSplitting.QuadraticGenerators
 
 /-! # Fresnel Operators -/
 

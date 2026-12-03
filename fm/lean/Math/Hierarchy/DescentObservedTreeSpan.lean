@@ -1,5 +1,5 @@
-import hierarchy.DescentMeasuredTreeRangeCast
-import hierarchy.DescentObservedTreeSocketKey
+import Hierarchy.DescentMeasuredTreeRangeCast
+import Hierarchy.DescentObservedTreeSocketKey
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.ClosedReset.Window

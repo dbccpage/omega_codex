@@ -1,7 +1,7 @@
-import hierarchy.ProbeInstalledPayloadWords
-import hierarchy.ProbePurchaseArchiveReads
-import hierarchy.ProbePhysicalPayment
-import hierarchy.ProbeStripReplayWords
+import Hierarchy.ProbeInstalledPayloadWords
+import Hierarchy.ProbePurchaseArchiveReads
+import Hierarchy.ProbePhysicalPayment
+import Hierarchy.ProbeStripReplayWords
 
 namespace OAI
 /-! # Reading the installed replay score at the actual chronological inner gate -/

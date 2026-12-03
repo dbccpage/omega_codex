@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.IndependentRandomTestBound
-import probability.ballisticity.estimates.FinitePolicyPMF
+import Probability.Ballisticity.Estimates.IndependentRandomTestBound
+import Probability.Ballisticity.Estimates.FinitePolicyPMF
 
 namespace OAI
 

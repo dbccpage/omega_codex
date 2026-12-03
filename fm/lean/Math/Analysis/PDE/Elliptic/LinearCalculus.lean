@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.TraceCoercivity
+import Analysis.PDE.Elliptic.TraceCoercivity
 
 open InnerProductSpace
 noncomputable section

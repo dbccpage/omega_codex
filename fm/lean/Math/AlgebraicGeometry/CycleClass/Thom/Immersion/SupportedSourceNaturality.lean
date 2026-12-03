@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.cycle_class.thom.immersion.SupportChanges
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSourceRelativeMap
-import algebraic_geometry.cycle_class.thom.immersion.IntersectNaturality
-import algebraic_geometry.cycle_class.thom.immersion.SupportedThomSource
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.Immersion.SupportChanges
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSourceRelativeMap
+import AlgebraicGeometry.CycleClass.Thom.Immersion.IntersectNaturality
+import AlgebraicGeometry.CycleClass.Thom.Immersion.SupportedThomSource
 
 /-! # Supported Source Naturality -/
 

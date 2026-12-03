@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.intrinsic.Hecke
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntegralCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.PadicIntegralSymplectic
-import algebraic_geometry.abelian_scheme.tate_comparison.IntegralCartan
+import RepresentationTheory.Theta.Geometric.Intrinsic.Hecke
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntegralCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PadicIntegralSymplectic
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntegralCartan
 
 /-! # Local Matrices -/
 

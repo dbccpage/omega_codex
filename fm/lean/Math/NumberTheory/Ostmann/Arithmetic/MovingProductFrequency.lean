@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingRecursiveTemplateCaps
-import number_theory.ostmann.arithmetic.MovingIntegerRanges
+import NumberTheory.Ostmann.Arithmetic.MovingRecursiveTemplateCaps
+import NumberTheory.Ostmann.Arithmetic.MovingIntegerRanges
 
 namespace OAI
 

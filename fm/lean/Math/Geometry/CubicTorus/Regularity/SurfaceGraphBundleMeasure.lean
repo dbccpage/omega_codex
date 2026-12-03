@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cubic_torus.estimates.SurfaceJet
-import geometry.cubic_torus.reflection.CoordinateReflection
+import Geometry.CubicTorus.Estimates.SurfaceJet
+import Geometry.CubicTorus.Reflection.CoordinateReflection
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import optimization.linear_programming.oracle_spec.BitStackDeployment
-import optimization.linear_programming.price_game.LearningFoldMachine
-import optimization.linear_programming.price_game.LearningCutMachine
-import optimization.linear_programming.price_game.LearningArityMachine
+import Optimization.LinearProgramming.OracleSpec.BitStackDeployment
+import Optimization.LinearProgramming.PriceGame.LearningFoldMachine
+import Optimization.LinearProgramming.PriceGame.LearningCutMachine
+import Optimization.LinearProgramming.PriceGame.LearningArityMachine
 
 /-! # A uniform bit program for compiling and solving an observed cell -/
 

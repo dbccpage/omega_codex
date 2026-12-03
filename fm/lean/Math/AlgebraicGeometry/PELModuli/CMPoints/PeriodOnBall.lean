@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.ClosedCoefficientPeriods
-import algebraic_geometry.pel_moduli.cm_points.RationalBallPoint
+import AlgebraicGeometry.PELModuli.CMPoints.ClosedCoefficientPeriods
+import AlgebraicGeometry.PELModuli.CMPoints.RationalBallPoint
 
 /-! # Period On Ball -/
 

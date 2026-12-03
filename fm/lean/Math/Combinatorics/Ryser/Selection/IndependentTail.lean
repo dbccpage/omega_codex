@@ -1,5 +1,5 @@
-import combinatorics.ryser.probability.Product
-import combinatorics.ryser.probability.Variance
+import Combinatorics.Ryser.Probability.Product
+import Combinatorics.Ryser.Probability.Variance
 import Mathlib.Data.Finset.Powerset
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
 

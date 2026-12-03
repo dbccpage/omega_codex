@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalOriginalCandidateVisitTerm
-import computability.border_vnp.DiagonalCheckedReportOnRoute
+import Computability.BorderVNP.DiagonalOriginalCandidateVisitTerm
+import Computability.BorderVNP.DiagonalCheckedReportOnRoute
 
 /-! # Recovering the selected route's candidate on its original native visit -/
 

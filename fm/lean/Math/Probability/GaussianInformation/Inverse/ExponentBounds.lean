@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.inverse.StageEvents
+import Probability.GaussianInformation.Inverse.StageEvents
 
 namespace OAI
 open MeasureTheory Metric

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SquarefreeDivisorMoment
-import number_theory.cubic_moment.estimates.PrimeNormFibers
-import number_theory.cubic_moment.estimates.PolynomialMeanValue
+import NumberTheory.CubicMoment.Estimates.SquarefreeDivisorMoment
+import NumberTheory.CubicMoment.Estimates.PrimeNormFibers
+import NumberTheory.CubicMoment.Estimates.PolynomialMeanValue
 
 namespace OAI
 

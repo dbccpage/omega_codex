@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundSemanticAlignedLargerCutTests
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticAlignedLargerCutTests
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.OrderedCechShort
-import algebraic_geometry.quotients.finite_descent.TensorProducts
+import AlgebraicGeometry.Quotients.FiniteDescent.OrderedCechShort
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorProducts
 
 /-! # Model Ordinary Base Change -/
 

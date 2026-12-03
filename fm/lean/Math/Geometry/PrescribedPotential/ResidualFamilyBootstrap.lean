@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.FamilyBernsteinBootstrap
-import geometry.prescribed_potential.JetEnergyEstimates
-import geometry.prescribed_potential.UniformJetControls
+import Geometry.PrescribedPotential.FamilyBernsteinBootstrap
+import Geometry.PrescribedPotential.JetEnergyEstimates
+import Geometry.PrescribedPotential.UniformJetControls
 
 namespace OAI
 

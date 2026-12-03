@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.complete.SelfInjectiveComplex
-import algebra.auslander_reiten.modules.CoinducedEmbedding
+import Algebra.AuslanderReiten.Complete.SelfInjectiveComplex
+import Algebra.AuslanderReiten.Modules.CoinducedEmbedding
 import Mathlib.Algebra.Category.ModuleCat.Basic
 import Mathlib.RingTheory.Finiteness.Cardinality
 

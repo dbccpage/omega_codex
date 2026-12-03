@@ -1,5 +1,5 @@
-import analysis.operator_algebra.ScalarVectorDensity
-import analysis.modular_theory.CoreIntegrals
+import Analysis.OperatorAlgebra.ScalarVectorDensity
+import Analysis.ModularTheory.CoreIntegrals
 import Mathlib.Topology.UniformSpace.UniformApproximation
 
 namespace OAI

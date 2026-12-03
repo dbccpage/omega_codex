@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedOrdinaryHardware
-import hierarchy.DescentDatedOrdinaryAny
-import hierarchy.DescentMatcherControlFactor
-import hierarchy.DescentMatcherBirthPages
-import hierarchy.DescentPackedOrdinaryDateBill
+import Hierarchy.DescentDatedOrdinaryHardware
+import Hierarchy.DescentDatedOrdinaryAny
+import Hierarchy.DescentMatcherControlFactor
+import Hierarchy.DescentMatcherBirthPages
+import Hierarchy.DescentPackedOrdinaryDateBill
 
 namespace OAI
 /-! # Physical control names in the publicly scheduled ordinary matcher -/

@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.SplitAssembly
-import analysis.hyperbolic_cones.BlockNormalization
+import Analysis.HyperbolicCones.SplitAssembly
+import Analysis.HyperbolicCones.BlockNormalization
 
 namespace OAI
 

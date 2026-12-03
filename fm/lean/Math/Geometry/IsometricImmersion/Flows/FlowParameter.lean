@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.caps.CapFlow
+import Geometry.IsometricImmersion.Caps.CapFlow
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 

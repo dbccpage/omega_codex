@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.sphere.install.Ledger
-import linear_algebra.matrix_exponent.sphere.install.Owners
-import linear_algebra.matrix_exponent.sphere.control.Initial
-import linear_algebra.matrix_exponent.sphere.control.View
+import LinearAlgebra.MatrixExponent.Sphere.Install.Ledger
+import LinearAlgebra.MatrixExponent.Sphere.Install.Owners
+import LinearAlgebra.MatrixExponent.Sphere.Control.Initial
+import LinearAlgebra.MatrixExponent.Sphere.Control.View
 
 /-!
 # Ordering initial data by local keys

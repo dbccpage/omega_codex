@@ -1,5 +1,5 @@
-import hierarchy.DescentCorePairs
-import hierarchy.DescentStarMerges
+import Hierarchy.DescentCorePairs
+import Hierarchy.DescentStarMerges
 
 namespace OAI
 /-! # Original sites and the real ordered thin pack or thick center holding them -/

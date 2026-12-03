@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousEnergyComponents
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousEnergyComponents
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 
 namespace OAI

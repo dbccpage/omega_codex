@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.TildeExact
-import algebraic_geometry.picard.poincare_bundle.BeckDescent
-import algebraic_geometry.picard.poincare_bundle.affine.Classification
+import AlgebraicGeometry.Picard.PoincareBundle.TildeExact
+import AlgebraicGeometry.Picard.PoincareBundle.BeckDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.Classification
 
 /-! # Invariant -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PreparedFinalScalarPowerBudget
-import combinatorics.progressions.linear.RelativePatchRankTightening
+import Combinatorics.Progressions.Dynamics.PreparedFinalScalarPowerBudget
+import Combinatorics.Progressions.Linear.RelativePatchRankTightening
 
 namespace OAI
 

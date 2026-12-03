@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.FrozenSystem
+import Geometry.TamingCompatibility.Elliptic.FrozenSystem
 
 namespace OAI
 

@@ -1,14 +1,14 @@
-import three_flat.diagonal.TickPositiveMatrix
-import three_flat.diagonal.TraceSeedLocal
-import three_flat.diagonal.AlignedChunkVisit
-import three_flat.ram.PhysicalPreparedMatrix
-import three_flat.diagonal.NavigationCursorPairSpace
-import three_flat.diagonal.HistorySelectedChronology
-import three_flat.diagonal.NavigationSlotSchedule
-import three_flat.diagonal.TickScheduledInput
-import three_flat.diagonal.TickInstalledExecution
-import three_flat.diagonal.NavigationNodeArchive
-import three_flat.ram.TickTerminalPrepare
+import ThreeFlat.Diagonal.TickPositiveMatrix
+import ThreeFlat.Diagonal.TraceSeedLocal
+import ThreeFlat.Diagonal.AlignedChunkVisit
+import ThreeFlat.RAM.PhysicalPreparedMatrix
+import ThreeFlat.Diagonal.NavigationCursorPairSpace
+import ThreeFlat.Diagonal.HistorySelectedChronology
+import ThreeFlat.Diagonal.NavigationSlotSchedule
+import ThreeFlat.Diagonal.TickScheduledInput
+import ThreeFlat.Diagonal.TickInstalledExecution
+import ThreeFlat.Diagonal.NavigationNodeArchive
+import ThreeFlat.RAM.TickTerminalPrepare
 
 namespace OAI
 /-! # The selected cell forests of a physically decoded team entry -/

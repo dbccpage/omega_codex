@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProfileBranchCounts
-import measure_theory.falconer.recursion.ProfileBetweenNodes
+import MeasureTheory.Falconer.Recursion.ProfileBranchCounts
+import MeasureTheory.Falconer.Recursion.ProfileBetweenNodes
 
 namespace OAI
 

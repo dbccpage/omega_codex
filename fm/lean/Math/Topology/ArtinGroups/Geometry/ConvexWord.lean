@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.geometry.ChamberInequalitiesConvexHull
-import topology.artin_groups.harmonic.FusionZeroLabel
-import topology.artin_groups.harmonic.RootInclusionRange
+import Topology.ArtinGroups.Geometry.ChamberInequalitiesConvexHull
+import Topology.ArtinGroups.Harmonic.FusionZeroLabel
+import Topology.ArtinGroups.Harmonic.RootInclusionRange
 
 namespace OAI
 

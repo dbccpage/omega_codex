@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleSchoolbook
-import computability.near_square_root.ScheduleInterpreterTrial
-import computability.near_square_root.ScheduleInterpreterSpace
-import computability.near_square_root.ScheduleMultiplicationInputs
+import Computability.NearSquareRoot.ScheduleSchoolbook
+import Computability.NearSquareRoot.ScheduleInterpreterTrial
+import Computability.NearSquareRoot.ScheduleInterpreterSpace
+import Computability.NearSquareRoot.ScheduleMultiplicationInputs
 
 /-!
 # Index-zero schoolbook trial

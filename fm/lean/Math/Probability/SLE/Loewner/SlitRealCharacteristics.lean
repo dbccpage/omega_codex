@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitBoundaryIntegralLimit
-import probability.sle.geometry.RegularSlitTube
+import Probability.SLE.Loewner.SlitBoundaryIntegralLimit
+import Probability.SLE.Geometry.RegularSlitTube
 
 namespace OAI
 

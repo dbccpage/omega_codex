@@ -1,5 +1,5 @@
-import number_theory.ostmann.MainWithoutPage
-import number_theory.ostmann.zero_density.ActualProgressionInput
+import NumberTheory.Ostmann.MainWithoutPage
+import NumberTheory.Ostmann.ZeroDensity.ActualProgressionInput
 
 namespace OAI
 

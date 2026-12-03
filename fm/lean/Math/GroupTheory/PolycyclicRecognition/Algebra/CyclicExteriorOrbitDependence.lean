@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CyclicRegularExteriorObstruction
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicRegularExteriorObstruction
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.RingTheory.FiniteType
 import Mathlib.RepresentationTheory.Intertwining

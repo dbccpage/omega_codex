@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.PrincipalCoefficient
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Factorization
+import AlgebraicGeometry.Crystalline.Cohomology.PrincipalCoefficient
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Factorization
 
 /-! # Functor -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.integral.TensorMaps
+import AlgebraicGeometry.CycleClass.Thom.Integral.TensorMaps
 import Mathlib.RingTheory.NoetherNormalization
 import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
 import Mathlib.RingTheory.AlgebraicIndependent.Transcendental

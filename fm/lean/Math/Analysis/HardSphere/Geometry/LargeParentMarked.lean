@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.ParentStep
+import Analysis.HardSphere.Geometry.ParentStep
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.FixedCoreBarrierPayment
-import analysis.circle_domains.topology.SourceMapNeighborhood
+import Analysis.CircleDomains.Modulus.FixedCoreBarrierPayment
+import Analysis.CircleDomains.Topology.SourceMapNeighborhood
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredCableArchive
-import hierarchy.DescentRegisteredPointerOrigins
+import Hierarchy.DescentRegisteredCableArchive
+import Hierarchy.DescentRegisteredPointerOrigins
 
 namespace OAI
 /-! The three original job fields at the physical coordinate of every reached site. -/

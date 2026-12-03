@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.ReciprocalBound
-import number_theory.dirichlet_l.ContinuationContour
+import NumberTheory.DirichletL.Hecke.ReciprocalBound
+import NumberTheory.DirichletL.ContinuationContour
 
 namespace OAI
 

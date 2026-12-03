@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphAmplitudeScale
-import measure_theory.falconer.geometry.DyadicClasses
+import MeasureTheory.Falconer.Graphs.GraphAmplitudeScale
+import MeasureTheory.Falconer.Geometry.DyadicClasses
 
 namespace OAI
 

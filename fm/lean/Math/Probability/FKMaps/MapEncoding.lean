@@ -1,5 +1,5 @@
-import probability.fk_maps.ExcursionGeometry
-import probability.fk_maps.Noncrossing
+import Probability.FKMaps.ExcursionGeometry
+import Probability.FKMaps.Noncrossing
 
 namespace OAI
 

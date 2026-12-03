@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.BoundedExtendedSiteSection
-import combinatorics.progressions.linear.BooleanJetMatrixFactor
+import Combinatorics.Progressions.Estimates.BoundedExtendedSiteSection
+import Combinatorics.Progressions.Linear.BooleanJetMatrixFactor
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentResidentGeometryRead
-import hierarchy.DescentOrdinaryRootTables
-import hierarchy.DescentOrdinaryDonorInputs
-import hierarchy.DescentPackedMatchOrdinary
-import hierarchy.DescentPublishedHubBits
+import Hierarchy.DescentResidentGeometryRead
+import Hierarchy.DescentOrdinaryRootTables
+import Hierarchy.DescentOrdinaryDonorInputs
+import Hierarchy.DescentPackedMatchOrdinary
+import Hierarchy.DescentPublishedHubBits
 
 namespace OAI
 /-! # The previous real host/actor record supplies every dynamic ordinary donor field -/

@@ -1,4 +1,4 @@
-import computability.vpvnp.ChoiceWitness
+import Computability.VPVNP.ChoiceWitness
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.Order.Group.Unbundled.Int
 import Mathlib.Algebra.Order.Ring.Int

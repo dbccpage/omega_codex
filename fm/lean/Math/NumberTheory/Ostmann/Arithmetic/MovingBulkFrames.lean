@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingGiantAncestorValues
+import NumberTheory.Ostmann.Arithmetic.MovingGiantAncestorValues
 
 namespace OAI
 

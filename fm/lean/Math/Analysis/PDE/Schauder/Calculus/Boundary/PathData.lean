@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.boundary.PathBounds
-import analysis.pde.schauder.calculus.DensityLogGradient
-import analysis.pde.elliptic.calculus.boundary.Solution
+import Analysis.PDE.Schauder.Calculus.Boundary.PathBounds
+import Analysis.PDE.Schauder.Calculus.DensityLogGradient
+import Analysis.PDE.Elliptic.Calculus.Boundary.Solution
 
 noncomputable section
 open Set Module InnerProductSpace

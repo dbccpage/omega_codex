@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SpectralCylinderDecomposition
-import combinatorics.progressions.polynomial.StableSiteLowDegree
+import Combinatorics.Progressions.Estimates.SpectralCylinderDecomposition
+import Combinatorics.Progressions.Polynomial.StableSiteLowDegree
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentOrderedReentryBasic
-import hierarchy.DescentResetEdgeTape
-import hierarchy.DescentNormalize
+import Hierarchy.DescentOrderedReentryBasic
+import Hierarchy.DescentResetEdgeTape
+import Hierarchy.DescentNormalize
 
 namespace OAI
 /-! # Restoring ordinary cable units on a chronologically addressed reentry -/

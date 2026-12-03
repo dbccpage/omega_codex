@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.angular.AngularAlgebra
+import NumberTheory.CubicMoment.Angular.AngularAlgebra
 import Mathlib.Analysis.SpecialFunctions.Gamma.Beta
 
 namespace OAI

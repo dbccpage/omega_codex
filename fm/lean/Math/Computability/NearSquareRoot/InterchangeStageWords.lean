@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeStagePhysical
-import computability.near_square_root.InterchangeStageLocalWord
-import computability.near_square_root.InterchangeStageReserveWord
-import computability.near_square_root.InterchangeStageScriptCost
+import Computability.NearSquareRoot.InterchangeStagePhysical
+import Computability.NearSquareRoot.InterchangeStageLocalWord
+import Computability.NearSquareRoot.InterchangeStageReserveWord
+import Computability.NearSquareRoot.InterchangeStageScriptCost
 
 /-!
 # Supported matrix instructions of the shared interchange stage

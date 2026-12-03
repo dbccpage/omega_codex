@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTaggedStep
+import Computability.BorderVNP.DiagonalTaggedStep
 
 /-! # Closing paired external bits at the actual stored host sites
 

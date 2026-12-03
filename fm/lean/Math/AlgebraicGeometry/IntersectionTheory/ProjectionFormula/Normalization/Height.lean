@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.integral.Height
-import algebraic_geometry.intersection_theory.projection_formula.normalization.Charts
-import algebraic_geometry.intersection_theory.projection_formula.SemilocalNormalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.Height
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.Charts
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SemilocalNormalization
 
 /-! # Height -/
 

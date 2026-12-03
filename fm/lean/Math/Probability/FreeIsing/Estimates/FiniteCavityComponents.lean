@@ -1,5 +1,5 @@
-import probability.free_ising.cavity.FieldL2Limit
-import probability.free_ising.estimates.FiniteComponentFields
+import Probability.FreeIsing.Cavity.FieldL2Limit
+import Probability.FreeIsing.Estimates.FiniteComponentFields
 
 namespace OAI
 

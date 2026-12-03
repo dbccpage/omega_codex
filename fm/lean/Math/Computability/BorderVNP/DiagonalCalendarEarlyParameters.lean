@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarLocatedEmitter
-import computability.border_vnp.DiagonalCalendarPacketNumerals
-import computability.border_vnp.DiagonalCalendarControlWords
-import computability.border_vnp.PackedFrozenDirectoryPublication
+import Computability.BorderVNP.DiagonalCalendarLocatedEmitter
+import Computability.BorderVNP.DiagonalCalendarPacketNumerals
+import Computability.BorderVNP.DiagonalCalendarControlWords
+import Computability.BorderVNP.PackedFrozenDirectoryPublication
 
 /-! # The forwarded task and native gate table of a calendar prefix -/
 

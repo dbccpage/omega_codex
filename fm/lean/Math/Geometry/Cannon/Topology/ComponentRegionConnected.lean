@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.planar_graphs.Region
+import Geometry.Cannon.PlanarGraphs.Region
 
 namespace OAI
 

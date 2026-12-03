@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RepeatedRoot
-import number_theory.duke_prime_degree.geometry.SpectralSeparation
+import NumberTheory.DukePrimeDegree.Geometry.RepeatedRoot
+import NumberTheory.DukePrimeDegree.Geometry.SpectralSeparation
 
 namespace OAI
 

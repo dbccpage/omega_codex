@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.MatchingFrameSystems
-import algebraic_geometry.hilbert_scheme.presentations.projective.TwistTransitionValue
-import algebraic_geometry.hilbert_scheme.presentations.normalized.IntrinsicFrames
+import AlgebraicGeometry.HilbertScheme.Presentations.MatchingFrameSystems
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.TwistTransitionValue
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.IntrinsicFrames
 
 /-! # Line Twist Classification -/
 

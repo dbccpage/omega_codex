@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.PrimaryWordControl
-import probability.sk_gap.localization.ClosedMarkedControl
+import Probability.SKGap.Matrix.PrimaryWordControl
+import Probability.SKGap.Localization.ClosedMarkedControl
 
 namespace OAI
 

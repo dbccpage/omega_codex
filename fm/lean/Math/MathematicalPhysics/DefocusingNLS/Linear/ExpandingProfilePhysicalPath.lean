@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingSpacetimeObservation
-import mathematical_physics.defocusing_nls.linear.ExpandingProfileTimeEquicontinuity
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingSpacetimeObservation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfileTimeEquicontinuity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedCanonicalPeriodPrimitiveBounds
-import combinatorics.progressions.lattices.AllocatedAffineAnalyticBudget
+import Combinatorics.Progressions.Estimates.AllocatedCanonicalPeriodPrimitiveBounds
+import Combinatorics.Progressions.Lattices.AllocatedAffineAnalyticBudget
 
 namespace OAI
 

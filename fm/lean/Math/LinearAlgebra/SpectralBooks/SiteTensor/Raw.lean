@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.site_tensor.Restriction
+import LinearAlgebra.SpectralBooks.SiteTensor.Restriction
 
 /-! # Finite coefficient tensors and local restriction
 

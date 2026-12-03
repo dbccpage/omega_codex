@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumXZScalarSample
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumXZScalarSample
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.ExteriorTarget
-import geometry.hyperbolic_groups.PolygonBoundaryList
-import geometry.hyperbolic_groups.ConeExteriorWalk
-import geometry.hyperbolic_groups.BoundaryLift
+import Geometry.HyperbolicGroups.ExteriorTarget
+import Geometry.HyperbolicGroups.PolygonBoundaryList
+import Geometry.HyperbolicGroups.ConeExteriorWalk
+import Geometry.HyperbolicGroups.BoundaryLift
 
 namespace OAI
 

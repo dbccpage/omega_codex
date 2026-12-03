@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.boundary.MollifierUnit
-import analysis.pde.schauder.calculus.boundary.MollifierScaling
+import Analysis.PDE.Schauder.Calculus.Boundary.MollifierUnit
+import Analysis.PDE.Schauder.Calculus.Boundary.MollifierScaling
 
 /-! Exponent-preserving estimates for moving-scale smoothing of Hölder data. -/
 

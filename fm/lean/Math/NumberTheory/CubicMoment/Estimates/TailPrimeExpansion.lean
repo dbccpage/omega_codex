@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.TailPrimeRegroup
-import number_theory.cubic_moment.estimates.ScaleFirstArity
-import number_theory.cubic_moment.estimates.ScaleFirstTailDecompositionRows
+import NumberTheory.CubicMoment.Estimates.TailPrimeRegroup
+import NumberTheory.CubicMoment.Estimates.ScaleFirstArity
+import NumberTheory.CubicMoment.Estimates.ScaleFirstTailDecompositionRows
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.TailOrder
+import Probability.InvariantIsing.Core.TailOrder
 
 namespace OAI
 

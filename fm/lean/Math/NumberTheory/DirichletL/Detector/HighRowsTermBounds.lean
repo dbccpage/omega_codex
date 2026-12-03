@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.HighRowsScalarBounds
+import NumberTheory.DirichletL.Detector.HighRowsScalarBounds
 
 namespace OAI
 

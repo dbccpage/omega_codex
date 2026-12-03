@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.analysis.FiniteAverages
+import Combinatorics.KMedian.Analysis.FiniteAverages
 
 namespace OAI
 

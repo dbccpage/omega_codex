@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.SwitchPayloads
-import computability.multitape_weak_eth.SwitchFlow
+import Computability.MultitapeWeakETH.SwitchPayloads
+import Computability.MultitapeWeakETH.SwitchFlow
 
 /-! # Local checks on the packed lifted graph and their unique extensions -/
 

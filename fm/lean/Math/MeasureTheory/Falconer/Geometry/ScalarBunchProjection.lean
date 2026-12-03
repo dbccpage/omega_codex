@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.ScalarBunchProducts
-import measure_theory.falconer.estimates.ScalarSubsetTransfer
+import MeasureTheory.Falconer.Measures.ScalarBunchProducts
+import MeasureTheory.Falconer.Estimates.ScalarSubsetTransfer
 
 namespace OAI
 

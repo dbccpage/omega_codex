@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.ChartInsertion
-import algebraic_geometry.divisor_class.chern.holomorphic.SchwartzReconstruction
-import algebraic_geometry.divisor_class.chern.holomorphic.Multiplier
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ChartInsertion
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.SchwartzReconstruction
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.Multiplier
 
 /-! # Reconstruction -/
 

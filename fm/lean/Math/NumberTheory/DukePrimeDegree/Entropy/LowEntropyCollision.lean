@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.dynamics.ShearingSelectionData
-import number_theory.duke_prime_degree.dynamics.EqualLeafReturnWindows
-import number_theory.duke_prime_degree.dynamics.CompactShearingSequence
-import number_theory.duke_prime_degree.dynamics.IntrinsicShearingCollision
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingSelectionData
+import NumberTheory.DukePrimeDegree.Dynamics.EqualLeafReturnWindows
+import NumberTheory.DukePrimeDegree.Dynamics.CompactShearingSequence
+import NumberTheory.DukePrimeDegree.Dynamics.IntrinsicShearingCollision
 
 namespace OAI
 

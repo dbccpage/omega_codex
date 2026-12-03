@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.FreeCechResidues
-import algebraic_geometry.hilbert_scheme.presentations.finite.ModuleCechCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.FreeCechResidues
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.ModuleCechCriterion
 
 /-! # Free Cech Homology -/
 

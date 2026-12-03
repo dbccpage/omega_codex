@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedMaskedFactorBounds
-import combinatorics.progressions.linear.AllocatedGoodKernelIdealFamily
+import Combinatorics.Progressions.Estimates.AllocatedMaskedFactorBounds
+import Combinatorics.Progressions.Linear.AllocatedGoodKernelIdealFamily
 
 namespace OAI
 

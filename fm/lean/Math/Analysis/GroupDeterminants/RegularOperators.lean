@@ -1,4 +1,4 @@
-import analysis.group_determinants.ModularLifting
+import Analysis.GroupDeterminants.ModularLifting
 
 namespace OAI
 

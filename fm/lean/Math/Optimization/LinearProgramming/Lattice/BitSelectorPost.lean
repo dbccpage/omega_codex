@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitSelectorPre
-import optimization.linear_programming.lattice.LLLReduction
+import Optimization.LinearProgramming.Lattice.BitSelectorPre
+import Optimization.LinearProgramming.Lattice.LLLReduction
 
 /-! Decode the first reduced integral row on the same bit machine as the LLL procedure. -/
 namespace OAI

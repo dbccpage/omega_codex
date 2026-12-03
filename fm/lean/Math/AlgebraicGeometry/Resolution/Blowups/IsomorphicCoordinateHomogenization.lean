@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.HomogenizedCoordinateComparison
-import algebraic_geometry.resolution.blowups.relative.DifferentialEquiv
-import algebraic_geometry.resolution.blowups.PrincipalOpenIdealComparison
+import AlgebraicGeometry.Resolution.Blowups.HomogenizedCoordinateComparison
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialEquiv
+import AlgebraicGeometry.Resolution.Blowups.PrincipalOpenIdealComparison
 
 /-! # Isomorphic Coordinate Homogenization -/
 

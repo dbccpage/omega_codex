@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalSelectedSignedTerms
-import computability.border_vnp.DiagonalSelectedReportRows
-import computability.border_vnp.DiagonalIssuedPinExecution
-import computability.border_vnp.DiagonalIssuedProfileHeader
-import computability.border_vnp.PackedHistorySeedExecution
+import Computability.BorderVNP.DiagonalSelectedSignedTerms
+import Computability.BorderVNP.DiagonalSelectedReportRows
+import Computability.BorderVNP.DiagonalIssuedPinExecution
+import Computability.BorderVNP.DiagonalIssuedProfileHeader
+import Computability.BorderVNP.PackedHistorySeedExecution
 
 /-! # The issued read of one selected signed residue column
 

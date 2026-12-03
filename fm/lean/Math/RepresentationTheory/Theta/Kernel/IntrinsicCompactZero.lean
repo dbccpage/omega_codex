@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicCompactFrameComparison
-import representation_theory.theta.kernel.IntrinsicCompactRealPhase
-import representation_theory.theta.kernel.IntrinsicImaginaryComparison
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactFrameComparison
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactRealPhase
+import RepresentationTheory.Theta.Kernel.IntrinsicImaginaryComparison
 
 /-! # Intrinsic Compact Zero -/
 

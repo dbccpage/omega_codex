@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSpecializedDenseSiteEpoch
-import computability.border_vnp.DiagonalFactoryReplay
-import computability.border_vnp.PackedDenseFactory
+import Computability.BorderVNP.DiagonalSpecializedDenseSiteEpoch
+import Computability.BorderVNP.DiagonalFactoryReplay
+import Computability.BorderVNP.PackedDenseFactory
 
 /-! # Replay over all outer epochs of the sorted physical factory
 

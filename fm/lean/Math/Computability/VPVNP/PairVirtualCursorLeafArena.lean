@@ -1,8 +1,8 @@
-import computability.vpvnp.PairVirtualRootBudget
-import computability.vpvnp.PairVertexRootEntry
-import computability.vpvnp.PairSelectedPacketGeometry
-import computability.vpvnp.PairSimulationLeafRoleHandler
-import computability.vpvnp.PairTerminalFootprint
+import Computability.VPVNP.PairVirtualRootBudget
+import Computability.VPVNP.PairVertexRootEntry
+import Computability.VPVNP.PairSelectedPacketGeometry
+import Computability.VPVNP.PairSimulationLeafRoleHandler
+import Computability.VPVNP.PairTerminalFootprint
 
 /-!
 # Cursor rows in the live virtual pair arena

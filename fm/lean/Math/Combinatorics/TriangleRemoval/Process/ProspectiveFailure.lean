@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.queries.MarkedSuccess
+import Combinatorics.TriangleRemoval.Queries.MarkedSuccess
 
 namespace OAI
 

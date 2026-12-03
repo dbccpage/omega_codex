@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal_source.Intrinsic
-import number_theory.padic_hodge.integral_comparison.supported.SingleOpenCoordinates
-import number_theory.padic_hodge.integral_comparison.principal_source.OpenTopClass
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.Intrinsic
+import NumberTheory.PadicHodge.IntegralComparison.Supported.SingleOpenCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.OpenTopClass
 
 /-! # Intrinsic Coordinates -/
 

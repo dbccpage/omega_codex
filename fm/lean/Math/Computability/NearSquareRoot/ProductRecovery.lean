@@ -1,8 +1,8 @@
-import computability.near_square_root.SynchronizedProductWord
-import computability.near_square_root.PrecisionGridDigits
-import computability.near_square_root.ProductMatrixLayers
-import computability.near_square_root.SynchronizedCRTStream
-import computability.near_square_root.CoprimeBox
+import Computability.NearSquareRoot.SynchronizedProductWord
+import Computability.NearSquareRoot.PrecisionGridDigits
+import Computability.NearSquareRoot.ProductMatrixLayers
+import Computability.NearSquareRoot.SynchronizedCRTStream
+import Computability.NearSquareRoot.CoprimeBox
 
 /-!
 # From input digits through rounded transform layers to output bits

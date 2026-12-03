@@ -1,4 +1,4 @@
-import analysis.markov_type.DyadicSmoothRenorming
+import Analysis.MarkovType.DyadicSmoothRenorming
 
 namespace OAI
 

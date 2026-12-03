@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.holomorphic.AutomorphyBundle
+import RepresentationTheory.Theta.Geometric.Holomorphic.AutomorphyBundle
 import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 
 /-! # Automorphy Sections -/

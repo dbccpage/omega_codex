@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTSparseContourScale
-import number_theory.two_point.short_intervals.MRTZetaGrowth
-import number_theory.two_point.short_intervals.MRTZetaCompactStrip
+import NumberTheory.TwoPoint.ShortIntervals.MRTSparseContourScale
+import NumberTheory.TwoPoint.ShortIntervals.MRTZetaGrowth
+import NumberTheory.TwoPoint.ShortIntervals.MRTZetaCompactStrip
 
 namespace OAI
 

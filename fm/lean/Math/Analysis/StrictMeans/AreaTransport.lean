@@ -1,4 +1,4 @@
-import analysis.strict_means.FiberSum
+import Analysis.StrictMeans.FiberSum
 
 namespace OAI
 

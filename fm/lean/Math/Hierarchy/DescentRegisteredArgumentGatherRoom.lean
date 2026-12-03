@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredOrdinaryStep
-import hierarchy.DescentOrdinaryArgumentInletRoom
+import Hierarchy.DescentRegisteredOrdinaryStep
+import Hierarchy.DescentOrdinaryArgumentInletRoom
 
 namespace OAI
 /-! The original argument-gather room on the registered ordinary calendar. -/

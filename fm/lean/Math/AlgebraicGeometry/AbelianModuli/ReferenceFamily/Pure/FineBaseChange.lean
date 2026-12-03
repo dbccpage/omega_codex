@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.pure.Fine
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Coherence
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.Fine
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Coherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveBaseChange
 
 /-! # Fine Base Change -/
 

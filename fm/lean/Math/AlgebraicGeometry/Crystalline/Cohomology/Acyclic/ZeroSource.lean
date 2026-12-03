@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.ExtSource
-import number_theory.padic_hodge.integral_comparison.acyclic.ResolutionZero
+import AlgebraicGeometry.Crystalline.Cohomology.ExtSource
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ResolutionZero
 
 /-! # Zero Source -/
 

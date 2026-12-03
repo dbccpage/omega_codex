@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedCompactExclusion
-import mathematical_physics.defocusing_nls.certificates.FreeRootClassification
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedCompactExclusion
+import MathematicalPhysics.DefocusingNLS.Certificates.FreeRootClassification
 
 namespace OAI
 

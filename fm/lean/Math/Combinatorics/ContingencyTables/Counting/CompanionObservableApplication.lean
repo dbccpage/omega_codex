@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionFactorialApplication
-import combinatorics.contingency_tables.transport.PairedLabels
-import combinatorics.contingency_tables.transport.ComplementChain
+import Combinatorics.ContingencyTables.Counting.CompanionFactorialApplication
+import Combinatorics.ContingencyTables.Transport.PairedLabels
+import Combinatorics.ContingencyTables.Transport.ComplementChain
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.DerivativeValueCompactness
+import Geometry.RCD.Metric.DerivativeValueCompactness
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import Mathlib.Topology.MetricSpace.UniformConvergence
 

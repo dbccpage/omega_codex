@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.GraphParameterUniversality
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.ParameterPointRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.GraphParameterUniversality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.ParameterPointRecovery
 
 /-! # Graph Parameter Point Equivalence -/
 

@@ -1,5 +1,5 @@
-import probability.matroid_prophet.residual.LabeledFamily
-import probability.matroid_prophet.PathRankCost
+import Probability.MatroidProphet.Residual.LabeledFamily
+import Probability.MatroidProphet.PathRankCost
 
 namespace OAI
 

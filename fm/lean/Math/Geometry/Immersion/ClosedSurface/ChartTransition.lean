@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.MetricPatches
-import geometry.immersion.closed_surface.JacobianBounds
+import Geometry.Immersion.ClosedSurface.MetricPatches
+import Geometry.Immersion.ClosedSurface.JacobianBounds
 
 namespace OAI
 

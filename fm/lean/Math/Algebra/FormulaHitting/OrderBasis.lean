@@ -1,4 +1,4 @@
-import algebra.formula_hitting.Wronskian
+import Algebra.FormulaHitting.Wronskian
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 

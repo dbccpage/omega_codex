@@ -1,5 +1,5 @@
-import hierarchy.DescentResetTapArity
-import hierarchy.DescentBatchedNodeOrder
+import Hierarchy.DescentResetTapArity
+import Hierarchy.DescentBatchedNodeOrder
 
 namespace OAI
 /-! # Original action, arity and root order of each physically installed reset gate -/

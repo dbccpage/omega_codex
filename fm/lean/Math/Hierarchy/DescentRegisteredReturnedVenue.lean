@@ -1,5 +1,5 @@
-import hierarchy.DescentStageVenuePaidPages
-import hierarchy.DescentRegisteredOrdinaryHeld
+import Hierarchy.DescentStageVenuePaidPages
+import Hierarchy.DescentRegisteredOrdinaryHeld
 
 namespace OAI
 /-! # The selected venue read at its original physical address -/

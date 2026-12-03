@@ -1,4 +1,4 @@
-import analysis.ancient_flat.evolution.TimePaste
+import Analysis.AncientFlat.Evolution.TimePaste
 
 namespace OAI
 noncomputable section

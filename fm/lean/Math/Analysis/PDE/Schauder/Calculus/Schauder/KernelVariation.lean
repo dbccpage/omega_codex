@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.KernelDerivative
+import Analysis.PDE.Schauder.Calculus.Schauder.KernelDerivative
 
 /-! The far-field variation bound for the genuine Newtonian Hessian kernel. -/
 

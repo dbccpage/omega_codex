@@ -1,8 +1,8 @@
-import algebraic_geometry.complex_multiplication.GeometricMonomialReduction
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalCupUnit
+import AlgebraicGeometry.ComplexMultiplication.GeometricMonomialReduction
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalCupUnit
 import Mathlib.LinearAlgebra.Multilinear.Curry
 import Mathlib.LinearAlgebra.Multilinear.Basis
-import algebraic_geometry.hodge_conjecture.cm_reduction.CupPullback
+import AlgebraicGeometry.HodgeConjecture.CMReduction.CupPullback
 
 /-! # Iterated Cup -/
 

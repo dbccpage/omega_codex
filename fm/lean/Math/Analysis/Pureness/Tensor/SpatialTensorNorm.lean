@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.SpatialTensorOperators
+import Analysis.Pureness.Comparison.SpatialTensorOperators
 
 namespace OAI
 noncomputable section

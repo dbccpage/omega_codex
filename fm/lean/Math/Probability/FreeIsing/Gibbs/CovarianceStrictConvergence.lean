@@ -1,5 +1,5 @@
-import probability.free_ising.gibbs.CovarianceIntrinsicEnergy
-import probability.free_ising.trees.GibbsCovariance
+import Probability.FreeIsing.Gibbs.CovarianceIntrinsicEnergy
+import Probability.FreeIsing.Trees.GibbsCovariance
 
 namespace OAI
 

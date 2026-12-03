@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.WeightedGeometricCoefficient
-import number_theory.joint_dickman.amplification.WeightedDiscardedArcs
+import NumberTheory.JointDickman.Counting.WeightedGeometricCoefficient
+import NumberTheory.JointDickman.Amplification.WeightedDiscardedArcs
 
 namespace OAI
 

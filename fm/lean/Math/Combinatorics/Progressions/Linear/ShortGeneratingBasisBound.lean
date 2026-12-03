@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.ReducedLatticeBasis
-import combinatorics.progressions.linear.MatrixSupInverse
+import Combinatorics.Progressions.Lattices.ReducedLatticeBasis
+import Combinatorics.Progressions.Linear.MatrixSupInverse
 
 namespace OAI
 

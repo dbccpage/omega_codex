@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.Incidence
+import AlgebraicGeometry.CharacterVarieties.Foundation.Incidence
 
 namespace OAI
 

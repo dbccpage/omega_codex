@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.GlobalParameterSum
-import algebraic_geometry.intersection_theory.projection_formula.Supports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GlobalParameterSum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
 
 /-! # Global Parameter Weight Dimension -/
 

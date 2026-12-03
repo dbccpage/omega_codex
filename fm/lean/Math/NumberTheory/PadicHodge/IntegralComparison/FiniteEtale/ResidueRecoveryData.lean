@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.LocalSectionCoordinatesData
-import number_theory.padic_hodge.integral_comparison.projective.PureClassDegreeTransport
-import number_theory.padic_hodge.integral_comparison.principal.FiniteEtaleAdjunctionPairing
-import number_theory.padic_hodge.integral_comparison.finite_etale.SectionClass
-import number_theory.padic_hodge.integral_comparison.projective_point.PointParameterData
-import number_theory.padic_hodge.integral_comparison.smooth.ProjectivePointTransfer
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.LocalSectionCoordinatesData
+import NumberTheory.PadicHodge.IntegralComparison.Projective.PureClassDegreeTransport
+import NumberTheory.PadicHodge.IntegralComparison.Principal.FiniteEtaleAdjunctionPairing
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.SectionClass
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.PointParameterData
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ProjectivePointTransfer
 
 /-! # Residue Recovery Data -/
 

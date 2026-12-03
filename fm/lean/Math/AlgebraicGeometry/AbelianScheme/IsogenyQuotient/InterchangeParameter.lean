@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.InterchangeParameters
-import algebraic_geometry.picard.homomorphisms.ProperGroupFunctions
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.InterchangeParameters
+import AlgebraicGeometry.Picard.Homomorphisms.ProperGroupFunctions
 
 /-! # Interchange Parameter -/
 

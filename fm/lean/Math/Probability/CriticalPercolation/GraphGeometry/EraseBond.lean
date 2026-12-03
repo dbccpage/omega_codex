@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.Model
+import Probability.CriticalPercolation.Model
 
 namespace OAI
 

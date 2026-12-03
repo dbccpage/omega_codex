@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.kernel.Properties
-import algebraic_geometry.isogenies.neighbor_counting.kernel.Models
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.AllKernelComponents
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.Properties
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.Models
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.AllKernelComponents
 
 /-! # Embedded Active Families -/
 

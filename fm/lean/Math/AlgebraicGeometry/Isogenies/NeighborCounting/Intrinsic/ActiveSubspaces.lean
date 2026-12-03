@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.SubspaceCoordinates
+import AlgebraicGeometry.Isogenies.NeighborCounting.SubspaceCoordinates
 
 /-! # Active Subspaces -/
 

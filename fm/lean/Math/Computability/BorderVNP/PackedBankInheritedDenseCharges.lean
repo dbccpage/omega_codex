@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedBankRoundSites
-import computability.border_vnp.PackedInheritedDenseOrder
-import computability.border_vnp.PackedInheritedParallelOrder
-import computability.border_vnp.ShortenEpochRoundDenseReplay
+import Computability.BorderVNP.PackedBankRoundSites
+import Computability.BorderVNP.PackedInheritedDenseOrder
+import Computability.BorderVNP.PackedInheritedParallelOrder
+import Computability.BorderVNP.ShortenEpochRoundDenseReplay
 
 /-! # Cumulative bank charges on the stable public cable order
 

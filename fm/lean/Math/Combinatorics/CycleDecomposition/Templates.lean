@@ -1,4 +1,4 @@
-import combinatorics.cycle_decomposition.CycleLifting
+import Combinatorics.CycleDecomposition.CycleLifting
 
 namespace OAI
 

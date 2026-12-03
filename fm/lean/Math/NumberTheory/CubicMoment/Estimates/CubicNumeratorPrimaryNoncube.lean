@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubicNumeratorNonprincipal
-import number_theory.cubic_moment.estimates.CoprimeResidueLift
+import NumberTheory.CubicMoment.Estimates.CubicNumeratorNonprincipal
+import NumberTheory.CubicMoment.Estimates.CoprimeResidueLift
 
 namespace OAI
 

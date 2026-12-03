@@ -1,5 +1,5 @@
-import probability.signed_sweeps.ColorEntropy
-import probability.signed_sweeps.InducedCarrier
+import Probability.SignedSweeps.ColorEntropy
+import Probability.SignedSweeps.InducedCarrier
 
 namespace OAI
 

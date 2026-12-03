@@ -1,4 +1,4 @@
-import analysis.free_entropy.CumulantSeries
+import Analysis.FreeEntropy.CumulantSeries
 
 namespace OAI
 

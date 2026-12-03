@@ -1,5 +1,5 @@
-import probability.signed_sweeps.PairCentral
-import probability.signed_sweeps.SignedWords
+import Probability.SignedSweeps.PairCentral
+import Probability.SignedSweeps.SignedWords
 
 namespace OAI
 

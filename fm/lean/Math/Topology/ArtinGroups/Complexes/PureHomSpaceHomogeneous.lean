@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.quivers.VertexLinear
+import Topology.ArtinGroups.Quivers.VertexLinear
 
 namespace OAI
 

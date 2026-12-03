@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Truncation
+import Combinatorics.ThinTrees.Truncation
 
 namespace OAI
 

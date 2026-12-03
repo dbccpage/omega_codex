@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.parisi.SusceptibilityConvergence
-import probability.sk_barriers.scalar.ClippedPartitionSusceptibility
-import probability.sk_barriers.parisi.QuantileMaxOverlapIntegral
+import Probability.SKBarriers.Parisi.SusceptibilityConvergence
+import Probability.SKBarriers.Scalar.ClippedPartitionSusceptibility
+import Probability.SKBarriers.Parisi.QuantileMaxOverlapIntegral
 
 namespace OAI
 

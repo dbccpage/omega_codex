@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.large.FiniteFreeTensor
-import algebraic_geometry.crystalline.cohomology.large.FlatScalarExtension
+import AlgebraicGeometry.Crystalline.Cohomology.Large.FiniteFreeTensor
+import AlgebraicGeometry.Crystalline.Cohomology.Large.FlatScalarExtension
 import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 
 /-! # Finite Scalar Extension -/

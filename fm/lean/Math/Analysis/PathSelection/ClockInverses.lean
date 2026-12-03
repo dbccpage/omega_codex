@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.ClockDerivatives
+import Analysis.PathSelection.ClockDerivatives
 
 namespace OAI
 

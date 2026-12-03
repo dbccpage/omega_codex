@@ -9,8 +9,8 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
-import computability.unique_games.games.FinishBoundsLemmas
-import computability.unique_games.reduction.WeightRounding
+import Computability.UniqueGames.Games.FinishBoundsLemmas
+import Computability.UniqueGames.Reduction.WeightRounding
 
 namespace OAI
 

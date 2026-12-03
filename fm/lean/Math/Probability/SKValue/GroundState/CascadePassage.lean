@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.ground_state.TreeWidths
+import Probability.SKValue.GroundState.TreeWidths
 
 namespace OAI
 

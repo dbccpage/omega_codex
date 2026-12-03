@@ -1,4 +1,4 @@
-import representation_theory.satake.Reduction
+import RepresentationTheory.Satake.Reduction
 import Mathlib.Topology.Algebra.Valued.NormedValued
 
 /-! # Padic Integral Coordinates -/

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.LeftQuotientDerivative
+import Geometry.RCD.Sobolev.LeftQuotientDerivative
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 import Mathlib.Analysis.Calculus.Rademacher
 

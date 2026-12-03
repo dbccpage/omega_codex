@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.budget.FinalR
+import Geometry.Convex.GeneralMahler.Budget.FinalR
 
 namespace OAI
 /-! §05 reduction to matrix functionals on linear field. -/

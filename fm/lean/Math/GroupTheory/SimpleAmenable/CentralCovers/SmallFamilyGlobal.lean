@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.LocalAtomComparison
-import group_theory.simple_amenable.polygon_geometry.SmallFamilyWords
+import GroupTheory.SimpleAmenable.CentralCovers.LocalAtomComparison
+import GroupTheory.SimpleAmenable.PolygonGeometry.SmallFamilyWords
 
 namespace OAI
 

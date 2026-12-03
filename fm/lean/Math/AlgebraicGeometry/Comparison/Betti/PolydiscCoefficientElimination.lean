@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.HigherFormCoefficientElimination
-import algebraic_geometry.comparison.betti.coordinate.ContractionTransport
+import AlgebraicGeometry.Comparison.Betti.HigherFormCoefficientElimination
+import AlgebraicGeometry.Comparison.Betti.Coordinate.ContractionTransport
 
 /-! # Polydisc Coefficient Elimination -/
 

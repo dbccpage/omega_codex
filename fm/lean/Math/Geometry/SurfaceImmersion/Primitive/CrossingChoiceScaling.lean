@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.ProfileCrossingChoice
+import Geometry.SurfaceImmersion.Primitive.ProfileCrossingChoice
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.IndexCut
+import Algebra.OddKaplansky.IndexCut
 
 namespace OAI
 

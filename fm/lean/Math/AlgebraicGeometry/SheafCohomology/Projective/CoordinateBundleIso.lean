@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveCoordinateRatios
-import arithmetic_geometry.ordinary_locus.openness.SectionFrameGluing
-import algebraic_geometry.sheaf_cohomology.projective.UniversalPowers
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveCoordinateRatios
+import ArithmeticGeometry.OrdinaryLocus.Openness.SectionFrameGluing
+import AlgebraicGeometry.SheafCohomology.Projective.UniversalPowers
 
 /-! # Coordinate Bundle Iso -/
 

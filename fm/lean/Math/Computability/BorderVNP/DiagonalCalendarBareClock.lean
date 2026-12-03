@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarClockReceipts
-import computability.border_vnp.DiagonalCalendarJointClock
-import computability.border_vnp.DiagonalChargedDeployedBoot
+import Computability.BorderVNP.DiagonalCalendarClockReceipts
+import Computability.BorderVNP.DiagonalCalendarJointClock
+import Computability.BorderVNP.DiagonalChargedDeployedBoot
 
 /-! # Closing the actual calendar from charges on its original bare returns -/
 

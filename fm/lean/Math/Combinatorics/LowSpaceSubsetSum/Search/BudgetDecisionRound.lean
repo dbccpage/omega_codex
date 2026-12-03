@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.search.DecisionRound
-import combinatorics.low_space_subset_sum.representation.RepresentationCoreFavorable
+import Combinatorics.LowSpaceSubsetSum.Search.DecisionRound
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationCoreFavorable
 
 namespace OAI
 

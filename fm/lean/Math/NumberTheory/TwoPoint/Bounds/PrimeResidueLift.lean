@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ProhibitedDensity
-import number_theory.two_point.bounds.CommonResidueLift
+import NumberTheory.TwoPoint.Walks.ProhibitedDensity
+import NumberTheory.TwoPoint.Bounds.CommonResidueLift
 
 namespace OAI
 

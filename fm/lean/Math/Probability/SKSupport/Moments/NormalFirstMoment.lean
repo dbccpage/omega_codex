@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.diffusion.ExpectedBrownianStep
+import Probability.SKSupport.Diffusion.ExpectedBrownianStep
 
 namespace OAI
 

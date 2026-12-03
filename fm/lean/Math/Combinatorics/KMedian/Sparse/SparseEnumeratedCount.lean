@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseMixture
-import combinatorics.k_median.sparse.SparseConditionalCount
+import Combinatorics.KMedian.Sparse.SparseMixture
+import Combinatorics.KMedian.Sparse.SparseConditionalCount
 
 namespace OAI
 

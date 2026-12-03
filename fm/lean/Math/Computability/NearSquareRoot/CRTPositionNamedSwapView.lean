@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTPositionChunkSwap
+import Computability.NearSquareRoot.CRTPositionChunkSwap
 
 /-! # One physical rectangle for a chunk transposition with a spectator prefix -/
 

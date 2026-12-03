@@ -1,6 +1,6 @@
-import hierarchy.ProbeCommittedMaskLive
-import hierarchy.ProtocolRAMCommittedDensity
-import hierarchy.ProtocolRAMCalendarFrozen
+import Hierarchy.ProbeCommittedMaskLive
+import Hierarchy.ProtocolRAMCommittedDensity
+import Hierarchy.ProtocolRAMCalendarFrozen
 
 namespace OAI
 /-! # A committed repair row is affirmative in the original physical strip directory -/

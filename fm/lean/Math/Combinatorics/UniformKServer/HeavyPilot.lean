@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.PilotDrift
-import combinatorics.uniform_k_server.PilotFiltering
+import Combinatorics.UniformKServer.PilotDrift
+import Combinatorics.UniformKServer.PilotFiltering
 
 namespace OAI
 

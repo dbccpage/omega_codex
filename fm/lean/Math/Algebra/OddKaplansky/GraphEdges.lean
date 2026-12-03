@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.IncidenceCycles
+import Algebra.OddKaplansky.IncidenceCycles
 
 namespace OAI
 

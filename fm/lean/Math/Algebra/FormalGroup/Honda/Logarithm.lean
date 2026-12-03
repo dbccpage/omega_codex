@@ -1,5 +1,5 @@
-import algebra.formal_group.honda.PTypical
-import algebra.formal_group.honda.Target
+import Algebra.FormalGroup.Honda.PTypical
+import Algebra.FormalGroup.Honda.Target
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.flows.OscillationMonoRange
-import geometry.cannon.flows.FlowPuncture
-import geometry.cannon.flows.FlowPaid
+import Geometry.Cannon.Flows.OscillationMonoRange
+import Geometry.Cannon.Flows.FlowPuncture
+import Geometry.Cannon.Flows.FlowPaid
 
 namespace OAI
 

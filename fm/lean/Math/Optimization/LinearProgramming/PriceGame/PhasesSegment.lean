@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.Phases
-import optimization.linear_programming.price_game.PhasesOrder
+import Optimization.LinearProgramming.PriceGame.Phases
+import Optimization.LinearProgramming.PriceGame.PhasesOrder
 import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Basic.Real.Basic
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenSiteExecution
+import Computability.BorderVNP.ShortenSiteExecution
 
 /-!
 # Uniform parameters and actual histories of the site-to-site epoch

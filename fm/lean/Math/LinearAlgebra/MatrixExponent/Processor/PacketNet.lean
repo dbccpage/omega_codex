@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.control.BucketNet
-import linear_algebra.matrix_exponent.control.Named
-import linear_algebra.matrix_exponent.install.Products
-import linear_algebra.matrix_exponent.diagonal.AlphabetCode
-import linear_algebra.matrix_exponent.processor.Guard
-import linear_algebra.matrix_exponent.processor.Labels
+import LinearAlgebra.MatrixExponent.Control.BucketNet
+import LinearAlgebra.MatrixExponent.Control.Named
+import LinearAlgebra.MatrixExponent.Install.Products
+import LinearAlgebra.MatrixExponent.Diagonal.AlphabetCode
+import LinearAlgebra.MatrixExponent.Processor.Guard
+import LinearAlgebra.MatrixExponent.Processor.Labels
 
 section
 /-!

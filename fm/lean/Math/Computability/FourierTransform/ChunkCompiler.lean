@@ -1,4 +1,4 @@
-import computability.fourier_transform.ToeplitzUpdates
+import Computability.FourierTransform.ToeplitzUpdates
 
 namespace OAI
 

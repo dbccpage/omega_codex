@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.WeightedDivisorEdge
+import NumberTheory.JointDickman.Arithmetic.WeightedDivisorEdge
 
 namespace OAI
 

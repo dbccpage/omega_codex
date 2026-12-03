@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.inverse_limit.CocycleMaps
-import algebraic_geometry.abelian_moduli.reference_family.inverse_limit.OpenUnitEquations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.InverseLimit.CocycleMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.InverseLimit.OpenUnitEquations
 
 /-! # Cocycle Descent -/
 

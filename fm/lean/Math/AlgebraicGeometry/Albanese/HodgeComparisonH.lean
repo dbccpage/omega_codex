@@ -1,5 +1,5 @@
-import algebraic_geometry.albanese.Definitions
-import algebraic_geometry.albanese.HodgeComparisonIs
+import AlgebraicGeometry.Albanese.Definitions
+import AlgebraicGeometry.Albanese.HodgeComparisonIs
 
 /-! # Hodge Comparison H -/
 

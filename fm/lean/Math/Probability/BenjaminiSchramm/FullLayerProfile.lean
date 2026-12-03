@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.LayerMaximumDecomposition
-import probability.benjamini_schramm.BoundedLayerShift
+import Probability.BenjaminiSchramm.LayerMaximumDecomposition
+import Probability.BenjaminiSchramm.BoundedLayerShift
 
 namespace OAI
 

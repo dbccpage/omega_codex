@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.ActualRadial
-import analysis.biholder_transport.coordinates.Prefix
+import Analysis.BiholderTransport.LinearAlgebra.ActualRadial
+import Analysis.BiholderTransport.Coordinates.Prefix
 
 namespace OAI
 

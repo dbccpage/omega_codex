@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ConcentrationCoordinates
-import number_theory.padic_hodge.integral_comparison.projective_point.LocalClass
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ConcentrationCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.LocalClass
 
 /-! # Global Normalization -/
 

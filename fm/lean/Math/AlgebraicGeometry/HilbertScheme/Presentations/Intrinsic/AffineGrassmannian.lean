@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.DegreeCoordinateGrassmannian
-import algebraic_geometry.hilbert_scheme.presentations.relative.AffineQuotientPoint
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.IntrinsicCoefficientBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.DegreeCoordinateGrassmannian
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.AffineQuotientPoint
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.IntrinsicCoefficientBaseChange
 
 /-! # Affine Grassmannian -/
 

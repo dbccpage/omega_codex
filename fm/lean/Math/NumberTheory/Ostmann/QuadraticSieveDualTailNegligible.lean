@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveDualCorrelations
-import number_theory.ostmann.QuadraticSievePoissonDecayOrder
+import NumberTheory.Ostmann.QuadraticSieveDualCorrelations
+import NumberTheory.Ostmann.QuadraticSievePoissonDecayOrder
 
 namespace OAI
 

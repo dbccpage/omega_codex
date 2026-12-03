@@ -1,7 +1,7 @@
-import geometry.nodal_sets.coefficients.RealCutoffResidual
-import geometry.nodal_sets.elliptic.CompactSmoothExtension
-import geometry.nodal_sets.elliptic.RealCarlemanSupport
-import geometry.nodal_sets.elliptic.RealConvexifiedQuadraticLemmas
+import Geometry.NodalSets.Coefficients.RealCutoffResidual
+import Geometry.NodalSets.Elliptic.CompactSmoothExtension
+import Geometry.NodalSets.Elliptic.RealCarlemanSupport
+import Geometry.NodalSets.Elliptic.RealConvexifiedQuadraticLemmas
 
 namespace OAI
 

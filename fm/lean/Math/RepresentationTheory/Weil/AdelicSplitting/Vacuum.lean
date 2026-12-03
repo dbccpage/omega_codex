@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.LocalCompact
-import representation_theory.weil.adelic_splitting.Oscillator
-import representation_theory.weil.adelic_splitting.Integral
+import RepresentationTheory.Weil.AdelicSplitting.LocalCompact
+import RepresentationTheory.Weil.AdelicSplitting.Oscillator
+import RepresentationTheory.Weil.AdelicSplitting.Integral
 
 /-! # Vacuum -/
 

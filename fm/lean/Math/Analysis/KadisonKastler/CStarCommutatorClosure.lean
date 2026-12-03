@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.KaplanskyDensity
-import analysis.kadison_kastler.SpectralClipping
+import Analysis.KadisonKastler.KaplanskyDensity
+import Analysis.KadisonKastler.SpectralClipping
 
 namespace OAI
 

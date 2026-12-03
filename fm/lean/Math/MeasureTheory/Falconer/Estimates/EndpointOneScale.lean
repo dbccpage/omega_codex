@@ -1,7 +1,7 @@
-import measure_theory.falconer.recursion.EndpointContactGain
-import measure_theory.falconer.estimates.SourceRelativeRegularization
-import measure_theory.falconer.estimates.OneScaleParameters
-import measure_theory.falconer.radial.WeakRadialTotalCost
+import MeasureTheory.Falconer.Recursion.EndpointContactGain
+import MeasureTheory.Falconer.Estimates.SourceRelativeRegularization
+import MeasureTheory.Falconer.Estimates.OneScaleParameters
+import MeasureTheory.Falconer.Radial.WeakRadialTotalCost
 
 namespace OAI
 

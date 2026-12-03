@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.RegularC1Chart
+import Analysis.CircleDomains.Transfer.RegularC1Chart
 
 namespace OAI
 

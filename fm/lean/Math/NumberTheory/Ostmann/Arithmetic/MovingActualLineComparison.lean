@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSampledIndexedProbability
-import number_theory.ostmann.arithmetic.MovingLineProductComparison
+import NumberTheory.Ostmann.Arithmetic.MovingSampledIndexedProbability
+import NumberTheory.Ostmann.Arithmetic.MovingLineProductComparison
 
 namespace OAI
 

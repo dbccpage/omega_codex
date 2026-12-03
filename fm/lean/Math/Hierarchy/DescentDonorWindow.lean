@@ -1,11 +1,11 @@
-import hierarchy.DescentDonorChipLookup
-import hierarchy.DescentDonorParts
-import hierarchy.DescentDonorEncodedBits
-import hierarchy.DescentDonorLaneNumbers
-import hierarchy.DescentDonorShape
-import hierarchy.DescentDonorReceipt
-import hierarchy.DescentPackedActorHeadRAM
-import hierarchy.DescentHaloPackedRebase
+import Hierarchy.DescentDonorChipLookup
+import Hierarchy.DescentDonorParts
+import Hierarchy.DescentDonorEncodedBits
+import Hierarchy.DescentDonorLaneNumbers
+import Hierarchy.DescentDonorShape
+import Hierarchy.DescentDonorReceipt
+import Hierarchy.DescentPackedActorHeadRAM
+import Hierarchy.DescentHaloPackedRebase
 
 namespace OAI
 /-! # The fixed local donor table reads signed cables, geometry and selected supply widths -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.ChartEvaluation
-import algebraic_geometry.comparison.betti.holomorphic.FilteredSections
+import AlgebraicGeometry.Comparison.Betti.Open.ChartEvaluation
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FilteredSections
 
 /-! # Top Filtered Forms -/
 

@@ -1,6 +1,6 @@
-import combinatorics.complete_crossing.Tracks
-import combinatorics.crossing.MovingDiskClearance
-import combinatorics.crossing.NormalOffsetExterior
+import Combinatorics.CompleteCrossing.Tracks
+import Combinatorics.Crossing.MovingDiskClearance
+import Combinatorics.Crossing.NormalOffsetExterior
 
 namespace OAI
 

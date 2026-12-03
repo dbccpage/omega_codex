@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.FixedAdaptedSymbolFactorizationBasis
-import combinatorics.progressions.linear.ReindexGradedBasis
+import Combinatorics.Progressions.Linear.FixedAdaptedSymbolFactorizationBasis
+import Combinatorics.Progressions.Linear.ReindexGradedBasis
 
 namespace OAI
 

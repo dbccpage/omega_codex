@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.OnlineRequest
-import combinatorics.matching_count.algorithm.OnlineTransitionLaw
+import Combinatorics.MatchingCount.Algorithm.OnlineRequest
+import Combinatorics.MatchingCount.Algorithm.OnlineTransitionLaw
 
 namespace OAI
 

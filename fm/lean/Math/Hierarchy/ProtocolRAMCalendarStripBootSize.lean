@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarStripArena
-import hierarchy.ProtocolRAMCalendarWhole
+import Hierarchy.ProtocolRAMCalendarStripArena
+import Hierarchy.ProtocolRAMCalendarWhole
 
 namespace OAI
 /-! # The actual finite binary input tape fits all initial event headers -/

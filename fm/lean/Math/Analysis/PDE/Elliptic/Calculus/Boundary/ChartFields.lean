@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.DirichletChartHolderFields
-import analysis.normed.function.holder.boundary.HolderPullback
-import analysis.normed.function.holder.boundary.FixedHolder
+import Analysis.PDE.Elliptic.DirichletChartHolderFields
+import Analysis.Normed.Function.Holder.Boundary.HolderPullback
+import Analysis.Normed.Function.Holder.Boundary.FixedHolder
 
 /-! Chart coefficient fields from an actual Hölder coefficient on the
 physical closed domain. No continuity off that domain is assumed. -/

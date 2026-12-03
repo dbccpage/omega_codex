@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.OrthogonalBaseChange
-import algebraic_geometry.picard.poincare_bundle.field.WeilBaseChange
-import algebraic_geometry.picard.poincare_bundle.kernel.ContainmentBaseChange
+import AlgebraicGeometry.Picard.PoincareBundle.OrthogonalBaseChange
+import AlgebraicGeometry.Picard.PoincareBundle.Field.WeilBaseChange
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.ContainmentBaseChange
 
 /-! # Scheme Weil Isotropy -/
 

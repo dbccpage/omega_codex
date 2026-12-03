@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.ExteriorCellMeans
-import analysis.riesz_rectifiability.kernel.NativeTruncationDecomposition
+import Analysis.RieszRectifiability.Nets.ExteriorCellMeans
+import Analysis.RieszRectifiability.Kernel.NativeTruncationDecomposition
 
 namespace OAI
 

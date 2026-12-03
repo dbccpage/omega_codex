@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.RepresentativeAdmission
+import NumberTheory.Jacobsthal.Estimates.RepresentativeAdmission
 
 namespace OAI
 

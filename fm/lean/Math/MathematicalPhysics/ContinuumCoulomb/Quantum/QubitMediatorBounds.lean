@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitMediatorThirdForm
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitMediatorThirdForm
 
 namespace OAI
 

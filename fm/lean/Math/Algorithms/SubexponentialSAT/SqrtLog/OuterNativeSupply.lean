@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.OuterNativeServiceBudget
-import algorithms.subexponential_sat.sqrt_log.OuterNativeInitialBounds
-import algorithms.subexponential_sat.sqrt_log.ExecutionFinalInputs
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.OuterNativeServiceBudget
+import Algorithms.SubexponentialSAT.SqrtLog.OuterNativeInitialBounds
+import Algorithms.SubexponentialSAT.SqrtLog.ExecutionFinalInputs
 
 namespace OAI.Algorithms
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorOnlineRowInverse
-import computability.vpvnp.CompressorSourceWalk
-import computability.vpvnp.LiveDeterministicPaths
+import Computability.VPVNP.CompressorOnlineRowInverse
+import Computability.VPVNP.CompressorSourceWalk
+import Computability.VPVNP.LiveDeterministicPaths
 
 /-! # Factoring a native compression pass at its term-selection row
 

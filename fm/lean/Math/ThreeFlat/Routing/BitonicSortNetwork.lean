@@ -1,5 +1,5 @@
-import three_flat.routing.BitonicSchedule
-import three_flat.routing.BitonicComparator
+import ThreeFlat.Routing.BitonicSchedule
+import ThreeFlat.Routing.BitonicComparator
 
 namespace OAI
 /-! # An ascending bitonic sorter on binary records -/

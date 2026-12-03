@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSlotOwners
-import computability.vpvnp.CompressorSlotOwnerPass
-import computability.vpvnp.RAMWork
+import Computability.VPVNP.CompressorSlotOwners
+import Computability.VPVNP.CompressorSlotOwnerPass
+import Computability.VPVNP.RAMWork
 
 /-!
 # The two native endpoint-owner scans

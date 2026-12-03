@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.quadratic_forms.ScalarExtension
+import NumberTheory.QuadraticForms.ScalarExtension
 
 namespace OAI
 

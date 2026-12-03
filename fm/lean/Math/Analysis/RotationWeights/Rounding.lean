@@ -1,4 +1,4 @@
-import analysis.rotation_weights.Convolution
+import Analysis.RotationWeights.Convolution
 
 namespace OAI
 

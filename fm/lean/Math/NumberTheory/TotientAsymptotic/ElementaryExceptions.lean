@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.ValueOmega
-import number_theory.totient_asymptotic.TupleCoefficient
-import number_theory.totient_asymptotic.AllCollisionCount
+import NumberTheory.TotientAsymptotic.ValueOmega
+import NumberTheory.TotientAsymptotic.TupleCoefficient
+import NumberTheory.TotientAsymptotic.AllCollisionCount
 
 namespace OAI
 

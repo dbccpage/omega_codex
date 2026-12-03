@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateAmplitudePriorStates
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrencePrimeSupportBasic
+import NumberTheory.Ostmann.Characters.TemplateAmplitudePriorStates
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrencePrimeSupportBasic
 
 namespace OAI
 

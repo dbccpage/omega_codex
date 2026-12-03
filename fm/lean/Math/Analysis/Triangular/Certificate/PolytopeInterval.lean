@@ -1,5 +1,5 @@
-import analysis.triangular.certificate.Polytope
-import analysis.triangular.auxiliary.Bernstein
+import Analysis.Triangular.Certificate.Polytope
+import Analysis.Triangular.Auxiliary.Bernstein
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CompletelyBounded
-import analysis.kadison_kastler.RectangularCorner
+import Analysis.KadisonKastler.CompletelyBounded
+import Analysis.KadisonKastler.RectangularCorner
 import Mathlib.Analysis.CStarAlgebra.Hom
 
 namespace OAI

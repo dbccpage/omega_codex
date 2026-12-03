@@ -5,7 +5,7 @@ Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
 import Mathlib.Algebra.Homology.Homotopy
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechTupleHomotopy
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechTupleHomotopy
 
 /-! # Base Cech Homotopy Equiv -/
 

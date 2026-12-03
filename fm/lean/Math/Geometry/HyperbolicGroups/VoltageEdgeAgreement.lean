@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.FinitePolyhedronPathAlgebra
-import geometry.hyperbolic_groups.EdgeCoordinates
-import geometry.hyperbolic_groups.VoltageGraphHomotopy
+import Geometry.HyperbolicGroups.FinitePolyhedronPathAlgebra
+import Geometry.HyperbolicGroups.EdgeCoordinates
+import Geometry.HyperbolicGroups.VoltageGraphHomotopy
 
 namespace OAI
 

@@ -4,8 +4,8 @@ Derived from AINTLIB:
 The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
-import algebraic_geometry.abelian_moduli.hilbert_construction.FlasqueSheafCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.DerivedGlobalSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FlasqueSheafCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.DerivedGlobalSections
 
 /-! # Topological Sheaf Cohomology -/
 

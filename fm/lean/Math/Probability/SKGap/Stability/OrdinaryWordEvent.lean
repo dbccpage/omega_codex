@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.WordDiag
-import probability.sk_gap.matrix.RecipeWordEvent
+import Probability.SKGap.Matrix.WordDiag
+import Probability.SKGap.Matrix.RecipeWordEvent
 
 namespace OAI
 

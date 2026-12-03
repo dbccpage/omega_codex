@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarMoverWindow
-import hierarchy.DescentRetainedPrimaryCompleteness
-import hierarchy.DescentVacantPrimaryToken
+import Hierarchy.DescentCalendarMoverWindow
+import Hierarchy.DescentRetainedPrimaryCompleteness
+import Hierarchy.DescentVacantPrimaryToken
 
 namespace OAI
 /-! # Retained and vacant terminal rows of the measured home selection -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.Grading
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.Grading
 import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 
 /-! # Grading Ideals -/

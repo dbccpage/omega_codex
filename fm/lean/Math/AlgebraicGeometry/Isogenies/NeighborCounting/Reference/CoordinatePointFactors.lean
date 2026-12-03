@@ -1,9 +1,9 @@
-import algebraic_geometry.isogenies.neighbor_counting.reference.GeometricActivePresentation
-import algebraic_geometry.isogenies.neighbor_counting.lifted.SpecialActiveFactors
-import algebraic_geometry.isogenies.neighbor_counting.lifted.SpecialFactor
-import algebraic_geometry.isogenies.neighbor_counting.reference.ActivePointCarrier
-import algebraic_geometry.isogenies.neighbor_counting.lifted.ActivePointPresentation
-import algebraic_geometry.isogenies.neighbor_counting.reference.ActiveSpecialKernels
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.GeometricActivePresentation
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.SpecialActiveFactors
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.SpecialFactor
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.ActivePointCarrier
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.ActivePointPresentation
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.ActiveSpecialKernels
 
 /-! # Coordinate Point Factors -/
 

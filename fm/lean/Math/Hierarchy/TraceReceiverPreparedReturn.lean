@@ -1,4 +1,4 @@
-import hierarchy.TraceReceiverFinalRoot
+import Hierarchy.TraceReceiverFinalRoot
 
 namespace OAI
 /-! # The actual returned map/command memory opens the weighted field evaluator -/

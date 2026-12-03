@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.InverseImageCoherence
-import algebraic_geometry.abelian_moduli.hilbert_construction.ExtCohomologyTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.CohomologyInverseImage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.InverseImageCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ExtCohomologyTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.CohomologyInverseImage
 import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
 import Mathlib.Topology.Sheaves.Abelian
 

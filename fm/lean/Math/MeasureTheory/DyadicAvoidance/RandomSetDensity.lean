@@ -1,4 +1,4 @@
-import measure_theory.dyadic_avoidance.ExceptionalExpectation
+import MeasureTheory.DyadicAvoidance.ExceptionalExpectation
 
 namespace OAI
 

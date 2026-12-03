@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.uniform_k_server.HeavyProcess
-import combinatorics.uniform_k_server.HeavySeparation
-import combinatorics.uniform_k_server.AnchorRamp
-import combinatorics.uniform_k_server.GeometricMass
+import Combinatorics.UniformKServer.HeavyProcess
+import Combinatorics.UniformKServer.HeavySeparation
+import Combinatorics.UniformKServer.AnchorRamp
+import Combinatorics.UniformKServer.GeometricMass
 
 namespace OAI
 

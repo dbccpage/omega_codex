@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.IdealQuotientMaps
+import NumberTheory.PadicHodge.GeometricComparison.IdealQuotientMaps
 
 /-! # Prime Power Ideal -/
 

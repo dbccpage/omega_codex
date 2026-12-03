@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.exposure.StreamTransport
+import Combinatorics.SharpRamsey.Exposure.StreamTransport
 
 namespace OAI
 

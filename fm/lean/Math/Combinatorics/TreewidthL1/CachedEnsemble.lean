@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.NoiseCube
+import Combinatorics.TreewidthL1.NoiseCube
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.SchwartzTensor
+import RepresentationTheory.Weil.UnitarySplitting.SchwartzTensor
 
 /-! # Partial Schwartz Fourier -/
 

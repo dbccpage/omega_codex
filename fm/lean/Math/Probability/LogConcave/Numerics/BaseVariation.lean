@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.numerics.CompileDeclaredRootShift
+import Probability.LogConcave.Numerics.CompileDeclaredRootShift
 
 namespace OAI
 

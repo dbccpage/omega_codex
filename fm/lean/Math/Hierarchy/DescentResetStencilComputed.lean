@@ -1,4 +1,4 @@
-import hierarchy.DescentResetStencilLayout
+import Hierarchy.DescentResetStencilLayout
 
 namespace OAI
 /-! # Complete packing and execution of the reset stencil from its native primitive words -/

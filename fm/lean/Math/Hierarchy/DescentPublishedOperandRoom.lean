@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalPublicOperandInputs
+import Hierarchy.DescentPhysicalPublicOperandInputs
 
 namespace OAI
 /-! # Public operand geometry on every input tape -/

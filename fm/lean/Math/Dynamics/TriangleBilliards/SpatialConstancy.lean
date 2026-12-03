@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.SpatialRigidity
+import Dynamics.TriangleBilliards.SpatialRigidity
 
 namespace OAI
 

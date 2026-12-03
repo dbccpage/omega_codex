@@ -1,7 +1,7 @@
-import hierarchy.TaggedShorterChronoRow
-import hierarchy.TaggedShorterChronology
-import hierarchy.TaggedShorterHistoryScan
-import hierarchy.TaggedRadixPins
+import Hierarchy.TaggedShorterChronoRow
+import Hierarchy.TaggedShorterChronology
+import Hierarchy.TaggedShorterHistoryScan
+import Hierarchy.TaggedRadixPins
 
 namespace OAI
 /-! # The complete chronological array supplied to the control sort -/

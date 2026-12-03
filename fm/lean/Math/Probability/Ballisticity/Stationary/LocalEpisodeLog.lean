@@ -1,8 +1,8 @@
 import Mathlib
-import probability.ballisticity.stationary.EpisodeCharts
-import probability.ballisticity.stationary.EpisodeAdapted
-import probability.ballisticity.estimates.StageClassification
-import probability.ballisticity.stationary.EpisodeGlobalRetention
+import Probability.Ballisticity.Stationary.EpisodeCharts
+import Probability.Ballisticity.Stationary.EpisodeAdapted
+import Probability.Ballisticity.Estimates.StageClassification
+import Probability.Ballisticity.Stationary.EpisodeGlobalRetention
 
 namespace OAI
 

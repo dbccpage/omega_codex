@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.AxisSecants
+import Analysis.LienardCycles.AxisSecants
 
 namespace OAI
 

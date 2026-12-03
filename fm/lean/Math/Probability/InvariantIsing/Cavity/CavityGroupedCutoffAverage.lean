@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGroupedCoordinates
+import Probability.InvariantIsing.Cavity.CavityGroupedCoordinates
 
 namespace OAI
 

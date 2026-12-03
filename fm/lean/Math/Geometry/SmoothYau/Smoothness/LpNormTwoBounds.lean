@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.estimates.BasisWordEval
-import geometry.smooth_yau.estimates.PullbackLintegral
-import geometry.smooth_yau.smoothness.ContinuousSobolevFirstDerivative
+import Geometry.SmoothYau.Estimates.BasisWordEval
+import Geometry.SmoothYau.Estimates.PullbackLintegral
+import Geometry.SmoothYau.Smoothness.ContinuousSobolevFirstDerivative
 
 namespace OAI
 

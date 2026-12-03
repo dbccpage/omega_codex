@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.polarization_kernel.Hom
-import algebraic_geometry.formal_geometry.completion.polarization_kernel.FiniteType
+import AlgebraicGeometry.FormalGeometry.Completion.PolarizationKernel.Hom
+import AlgebraicGeometry.FormalGeometry.Completion.PolarizationKernel.FiniteType
 
 /-! # Subgroup -/
 

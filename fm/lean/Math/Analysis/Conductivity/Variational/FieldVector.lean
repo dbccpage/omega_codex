@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.CompactGlobalUpdate
+import Analysis.Conductivity.Variational.CompactGlobalUpdate
 
 namespace OAI
 

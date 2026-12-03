@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingTemplateEnergyPatterns
-import number_theory.ostmann.arithmetic.ArithmeticDiagonalPatternNormRate
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateEnergyPatterns
+import NumberTheory.Ostmann.Arithmetic.ArithmeticDiagonalPatternNormRate
 
 namespace OAI
 

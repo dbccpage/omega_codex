@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.flows.FlowThirdVariation
+import Geometry.IsometricImmersion.Flows.FlowThirdVariation
 
 namespace OAI
 

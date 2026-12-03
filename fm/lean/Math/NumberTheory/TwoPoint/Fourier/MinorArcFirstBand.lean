@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MinorArcTheorem
-import number_theory.two_point.short_intervals.MRTBandParameters
+import NumberTheory.TwoPoint.Fourier.MinorArcTheorem
+import NumberTheory.TwoPoint.ShortIntervals.MRTBandParameters
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

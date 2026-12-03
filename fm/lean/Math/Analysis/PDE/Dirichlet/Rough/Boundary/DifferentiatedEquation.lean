@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.boundary.NormalClosedJet
+import Analysis.PDE.Dirichlet.Rough.Boundary.NormalClosedJet
 
 noncomputable section
 open Set Filter

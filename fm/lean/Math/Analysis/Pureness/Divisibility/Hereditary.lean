@@ -1,4 +1,4 @@
-import analysis.pureness.traces.TracialRank
+import Analysis.Pureness.Traces.TracialRank
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
 import Mathlib.Tactic.NoncommRing
 

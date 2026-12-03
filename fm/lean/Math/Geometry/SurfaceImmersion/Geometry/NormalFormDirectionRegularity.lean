@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CrosscapComposedDirection
+import Geometry.SurfaceImmersion.Whitney.CrosscapComposedDirection
 
 namespace OAI
 

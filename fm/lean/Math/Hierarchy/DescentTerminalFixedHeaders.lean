@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalHeaderGroups
+import Hierarchy.DescentTerminalHeaderGroups
 
 namespace OAI
 /-! # A static cable-width scan and its two genuine EOF cells -/

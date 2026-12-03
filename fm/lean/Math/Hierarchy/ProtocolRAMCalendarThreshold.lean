@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarSumCalibration
-import hierarchy.ProtocolRAMCalendarSegments
+import Hierarchy.ProtocolRAMCalendarSumCalibration
+import Hierarchy.ProtocolRAMCalendarSegments
 
 namespace OAI
 /-! # What a mode-one vote proves about the chronological fixed-point score sums -/

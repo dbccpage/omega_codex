@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.EntropyGraph
+import NumberTheory.DukePrimeDegree.Entropy.EntropyGraph
 
 namespace OAI
 

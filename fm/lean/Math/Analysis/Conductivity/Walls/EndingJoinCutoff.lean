@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.flux.FlatBackgroundTensor
-import analysis.conductivity.flux.AxialFluxBlend
+import Analysis.Conductivity.Flux.FlatBackgroundTensor
+import Analysis.Conductivity.Flux.AxialFluxBlend
 
 namespace OAI
 

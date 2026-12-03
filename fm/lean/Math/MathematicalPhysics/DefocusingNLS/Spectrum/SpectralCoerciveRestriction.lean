@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCoerciveInverse
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCoerciveInverse
 
 namespace OAI
 

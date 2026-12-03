@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.PreRoundDeletion
+import Combinatorics.RamseyFive.Entropy.PreRoundDeletion
 
 namespace OAI
 

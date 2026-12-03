@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.CompressionUnionBaseFilling
+import SetTheory.PartitionPrinciple.Geometry.CompressionUnionBaseFilling
 
 namespace OAI
 

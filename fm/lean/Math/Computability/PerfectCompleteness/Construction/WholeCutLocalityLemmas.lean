@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.WholeCutExteriorTransportLemmas
-import computability.perfect_completeness.sampling.CutSamplerKeyLocalityLemmas
+import Computability.PerfectCompleteness.Foundations.WholeCutExteriorTransportLemmas
+import Computability.PerfectCompleteness.Sampling.CutSamplerKeyLocalityLemmas
 
 namespace OAI
 

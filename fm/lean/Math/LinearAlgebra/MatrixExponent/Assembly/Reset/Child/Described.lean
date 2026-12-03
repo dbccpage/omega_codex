@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.assembly.reset.ports.Eval
-import linear_algebra.matrix_exponent.assembly.attachment.Factor
-import linear_algebra.matrix_exponent.assembly.Volumes
-import linear_algebra.matrix_exponent.assembly.attachment.Apply
-import linear_algebra.matrix_exponent.assembly.reset.child.Headers
-import linear_algebra.matrix_exponent.assembly.reset.child.Follow
-import linear_algebra.matrix_exponent.assembly.template.Sweep
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Ports.Eval
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Factor
+import LinearAlgebra.MatrixExponent.Assembly.Volumes
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Apply
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Headers
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
+import LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
 
 /-!
 # Relocating frozen stations after a reset

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.convexity.ShortEnvelopeJetTest
-import analysis.biholder_transport.calculus.ScalarJetFormula
-import analysis.biholder_transport.calculus.TaylorPositivity
+import Analysis.BiholderTransport.Convexity.ShortEnvelopeJetTest
+import Analysis.BiholderTransport.Calculus.ScalarJetFormula
+import Analysis.BiholderTransport.Calculus.TaylorPositivity
 
 namespace OAI
 

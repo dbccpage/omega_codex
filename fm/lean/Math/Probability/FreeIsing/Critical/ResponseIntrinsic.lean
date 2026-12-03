@@ -1,5 +1,5 @@
-import probability.free_ising.critical.CanonicalRowEnergy
-import probability.free_ising.posterior.ArrayPosteriorCovarianceStationarity
+import Probability.FreeIsing.Critical.CanonicalRowEnergy
+import Probability.FreeIsing.Posterior.ArrayPosteriorCovarianceStationarity
 
 namespace OAI
 

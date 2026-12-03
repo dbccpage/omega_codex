@@ -1,9 +1,9 @@
 import Mathlib
-import linear_algebra.matrix_fields.arithmetic.ArithmeticExponent
-import linear_algebra.matrix_fields.construction.ComplexPolynomialWitnessProduct
-import linear_algebra.matrix_fields.construction.InitialHistories
-import linear_algebra.matrix_fields.entropy.RectangularGrowth
-import linear_algebra.matrix_fields.histories.HistoryPositions
+import LinearAlgebra.MatrixFields.Arithmetic.ArithmeticExponent
+import LinearAlgebra.MatrixFields.Construction.ComplexPolynomialWitnessProduct
+import LinearAlgebra.MatrixFields.Construction.InitialHistories
+import LinearAlgebra.MatrixFields.Entropy.RectangularGrowth
+import LinearAlgebra.MatrixFields.Histories.HistoryPositions
 
 namespace OAI
 

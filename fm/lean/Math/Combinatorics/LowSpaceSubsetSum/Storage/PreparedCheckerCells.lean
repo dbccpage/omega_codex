@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.BudgetedCheckerCells
-import combinatorics.low_space_subset_sum.separators.BudgetedPreparedSeparator
+import Combinatorics.LowSpaceSubsetSum.Storage.BudgetedCheckerCells
+import Combinatorics.LowSpaceSubsetSum.Separators.BudgetedPreparedSeparator
 
 namespace OAI
 

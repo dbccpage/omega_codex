@@ -1,4 +1,4 @@
-import probability.random_sat.Concentration
+import Probability.RandomSAT.Concentration
 
 namespace OAI
 

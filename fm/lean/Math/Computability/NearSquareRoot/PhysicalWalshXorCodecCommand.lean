@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshXorDusk
-import computability.near_square_root.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.PhysicalWalshXorDusk
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
 
 /-! # Fixed physical packing and unpacking commands shared by every Walsh plan -/
 

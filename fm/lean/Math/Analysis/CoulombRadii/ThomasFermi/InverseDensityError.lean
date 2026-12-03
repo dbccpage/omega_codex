@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.NearActiveMaximum
-import analysis.coulomb_radii.thomas_fermi.Rescaling
-import analysis.coulomb_radii.packets.PhysicalInverseCap
+import Analysis.CoulombRadii.Propagation.NearActiveMaximum
+import Analysis.CoulombRadii.ThomasFermi.Rescaling
+import Analysis.CoulombRadii.Packets.PhysicalInverseCap
 
 namespace OAI
 

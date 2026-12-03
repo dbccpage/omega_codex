@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.information.Kernels
-import computability.vertex_cover.information.Tensorization
-import computability.vertex_cover.information.LogSum
+import Computability.VertexCover.Information.Kernels
+import Computability.VertexCover.Information.Tensorization
+import Computability.VertexCover.Information.LogSum
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.CoefficientLiftNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CoefficientLiftNaturality
 
 /-! # Coefficient Derivation Kernel -/
 

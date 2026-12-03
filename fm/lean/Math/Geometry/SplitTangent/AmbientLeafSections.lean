@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.Basic
-import geometry.split_tangent.TensorSectionSpace
-import geometry.split_tangent.TwistedCurveTensor
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.TensorSectionSpace
+import Geometry.SplitTangent.TwistedCurveTensor
 
 namespace OAI
 

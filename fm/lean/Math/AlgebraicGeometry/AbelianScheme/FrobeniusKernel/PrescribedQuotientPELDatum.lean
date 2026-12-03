@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedQuotientPolarization
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalQuotientLieRanks
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointDatumTorsion
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedQuotientPolarization
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalQuotientLieRanks
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointDatumTorsion
 
 /-! # Prescribed Quotient PEL Datum -/
 

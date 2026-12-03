@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.shear_flows.MaterialFlow
+import MathematicalPhysics.NavierStokes.ShearFlows.MaterialFlow
 
 namespace OAI
 

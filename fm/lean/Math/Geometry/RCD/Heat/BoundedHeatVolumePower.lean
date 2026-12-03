@@ -1,4 +1,4 @@
-import geometry.rcd.metric.BoundedRegionVolume
+import Geometry.RCD.Metric.BoundedRegionVolume
 
 namespace OAI
 

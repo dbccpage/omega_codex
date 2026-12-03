@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ComplexAction
-import representation_theory.hecke.radial_dilation.RationalCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ComplexAction
+import RepresentationTheory.Hecke.RadialDilation.RationalCoordinates
 
 /-! # Norm One Scalar -/
 

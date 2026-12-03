@@ -1,6 +1,6 @@
-import computability.vpvnp.EvaluatorIndexChoice
-import computability.vpvnp.EvaluatorSafetyTransfer
-import computability.vpvnp.SliceArithmeticWord
+import Computability.VPVNP.EvaluatorIndexChoice
+import Computability.VPVNP.EvaluatorSafetyTransfer
+import Computability.VPVNP.SliceArithmeticWord
 
 /-!
 # Reading the unit coordinate and branching on the final residue

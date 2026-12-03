@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.finite.CoefficientLimit
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.CoefficientLimit
 
 /-! # Reference Affine Test Coordinates -/
 

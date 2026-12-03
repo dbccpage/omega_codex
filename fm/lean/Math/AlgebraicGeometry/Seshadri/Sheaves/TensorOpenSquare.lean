@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.OpenBaseChange
-import algebraic_geometry.seshadri.sheaves.RestrictTensorMap
-import algebraic_geometry.seshadri.sheaves.PushforwardTensor
+import AlgebraicGeometry.Seshadri.Sheaves.OpenBaseChange
+import AlgebraicGeometry.Seshadri.Sheaves.RestrictTensorMap
+import AlgebraicGeometry.Seshadri.Sheaves.PushforwardTensor
 
 namespace OAI
 

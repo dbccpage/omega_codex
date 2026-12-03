@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.StandardBoundaryIsomorphism
-import analysis.kadison_kastler.ConstantFieldCocycle
-import analysis.kadison_kastler.AlgebraCocycleRepresentatives
+import Analysis.KadisonKastler.StandardBoundaryIsomorphism
+import Analysis.KadisonKastler.ConstantFieldCocycle
+import Analysis.KadisonKastler.AlgebraCocycleRepresentatives
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkRoleExact
-import computability.vpvnp.PairShrinkRoleChildTyped
-import computability.vpvnp.PairShrinkRoleHiddenTyped
-import computability.vpvnp.PairTreeNodeReaders
+import Computability.VPVNP.PairShrinkRoleExact
+import Computability.VPVNP.PairShrinkRoleChildTyped
+import Computability.VPVNP.PairShrinkRoleHiddenTyped
+import Computability.VPVNP.PairTreeNodeReaders
 
 /-!
 # Choice suffixes of shrinking visits

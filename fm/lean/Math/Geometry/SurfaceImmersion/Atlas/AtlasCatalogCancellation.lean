@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AtlasCorrectionAssembly
-import geometry.surface_immersion.geometry.FiniteCatalogCancellation
+import Geometry.SurfaceImmersion.Correction.AtlasCorrectionAssembly
+import Geometry.SurfaceImmersion.Geometry.FiniteCatalogCancellation
 
 namespace OAI
 

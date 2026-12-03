@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenSeedInputs
-import computability.border_vnp.PackedHistoryBoxErasure
+import Computability.BorderVNP.PackedFrozenSeedInputs
+import Computability.BorderVNP.PackedHistoryBoxErasure
 
 /-! # Resolution of original signed verification boxes in the frozen packet
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPlacedInvoiceVolume
-import hierarchy.DescentPrimitiveBirthTariff
-import hierarchy.DescentPrimitiveCheckpointTariff
+import Hierarchy.DescentPlacedInvoiceVolume
+import Hierarchy.DescentPrimitiveBirthTariff
+import Hierarchy.DescentPrimitiveCheckpointTariff
 
 namespace OAI
 /-! # Clipped lookup and actual row prices for the reset primitive and donor-control phases -/

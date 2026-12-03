@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.CopyLoadSafe
-import combinatorics.triangle_removal.probability.PmfMeanNeg
+import Combinatorics.TriangleRemoval.Process.CopyLoadSafe
+import Combinatorics.TriangleRemoval.Probability.PmfMeanNeg
 
 namespace OAI
 

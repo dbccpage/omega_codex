@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.RefinementDataHistoryEntryFormulas
+import SetTheory.PartitionPrinciple.Definability.RefinementDataHistoryEntryFormulas
 
 namespace OAI
 

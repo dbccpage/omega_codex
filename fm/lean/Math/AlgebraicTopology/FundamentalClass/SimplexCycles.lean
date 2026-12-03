@@ -1,8 +1,8 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_topology.fundamental_class.ProjectedClasses
-import algebraic_topology.fundamental_class.RelativeSmooth
-import algebraic_topology.fundamental_class.LocalSimplex
-import algebraic_topology.cohomology.singular.ManifoldSmoothOpenReflection
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.FundamentalClass.ProjectedClasses
+import AlgebraicTopology.FundamentalClass.RelativeSmooth
+import AlgebraicTopology.FundamentalClass.LocalSimplex
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothOpenReflection
 
 /-! # Simplex Cycles -/
 

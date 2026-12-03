@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.Base
-import arithmetic_geometry.models.spreading_out.GroupDiagram
+import AlgebraicGeometry.PELModuli.IntegralModel.Base
+import ArithmeticGeometry.Models.SpreadingOut.GroupDiagram
 
 /-! # Arithmetic Coefficient Localization -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityCubicIntegrability
+import NumberTheory.Ostmann.ZeroDensity.DensityCubicIntegrability
 
 namespace OAI
 

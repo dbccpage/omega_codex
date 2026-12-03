@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PolarizedFamilyTangentSymmetry
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PELCharacterConjugation
-import algebraic_geometry.abelian_moduli.reference_family.SupportedBilinearDimension
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PolarizedFamilyTangentSymmetry
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PELCharacterConjugation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SupportedBilinearDimension
 
 /-! # Polarized PEL Family Tangent -/
 

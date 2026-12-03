@@ -1,4 +1,4 @@
-import model_theory.choiceless.Matrix
+import ModelTheory.Choiceless.Matrix
 
 namespace OAI
 

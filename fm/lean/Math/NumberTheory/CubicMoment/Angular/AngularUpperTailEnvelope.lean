@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.UniformHighStoppedTail
-import number_theory.cubic_moment.estimates.UpperTailGeometry
-import number_theory.cubic_moment.estimates.UpperStoppedRange
-import number_theory.cubic_moment.estimates.ScaleFirstTailDecompositionEnvelope
+import NumberTheory.CubicMoment.Estimates.UniformHighStoppedTail
+import NumberTheory.CubicMoment.Estimates.UpperTailGeometry
+import NumberTheory.CubicMoment.Estimates.UpperStoppedRange
+import NumberTheory.CubicMoment.Estimates.ScaleFirstTailDecompositionEnvelope
 
 namespace OAI
 

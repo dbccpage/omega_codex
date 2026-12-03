@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.OpenPullbackSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.OpenPullbackSections
 
 /-! # Pullback Section Compatibility -/
 

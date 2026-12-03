@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.ParameterSelection
-import number_theory.ostmann.quadratic_center.QuadraticEnergyComplete
+import NumberTheory.Ostmann.QuadraticCenter.ParameterSelection
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticEnergyComplete
 
 namespace OAI
 

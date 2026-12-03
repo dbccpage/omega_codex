@@ -1,4 +1,4 @@
-import three_flat.ram.HistoryShrinkPlacement
+import ThreeFlat.RAM.HistoryShrinkPlacement
 
 namespace OAI
 set_option quotPrecheck false

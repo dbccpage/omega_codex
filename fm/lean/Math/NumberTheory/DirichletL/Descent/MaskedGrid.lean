@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.ExtractedGrid
+import NumberTheory.DirichletL.Descent.ExtractedGrid
 
 namespace OAI
 

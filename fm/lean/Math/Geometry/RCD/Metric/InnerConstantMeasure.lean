@@ -1,5 +1,5 @@
-import geometry.rcd.metric.ConstantDensityMeasure
-import geometry.rcd.sobolev.WeakPhysicalBallTests
+import Geometry.RCD.Metric.ConstantDensityMeasure
+import Geometry.RCD.Sobolev.WeakPhysicalBallTests
 
 namespace OAI
 

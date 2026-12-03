@@ -1,8 +1,8 @@
-import set_theory.partition_principle.definability.CodedRangeCompletion
-import set_theory.partition_principle.geometry.CompressionUnionBaseFilling
-import set_theory.partition_principle.geometry.GroundExternalRequestOverlaps
-import set_theory.partition_principle.transfinite.GroundCompressionBirthData
-import set_theory.partition_principle.transfinite.SmallTileHeightInputs
+import SetTheory.PartitionPrinciple.Definability.CodedRangeCompletion
+import SetTheory.PartitionPrinciple.Geometry.CompressionUnionBaseFilling
+import SetTheory.PartitionPrinciple.Geometry.GroundExternalRequestOverlaps
+import SetTheory.PartitionPrinciple.Transfinite.GroundCompressionBirthData
+import SetTheory.PartitionPrinciple.Transfinite.SmallTileHeightInputs
 
 namespace OAI
 

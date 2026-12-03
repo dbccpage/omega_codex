@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeStageRoute
-import computability.near_square_root.InterchangeROMTableSeries
+import Computability.NearSquareRoot.InterchangeStageRoute
+import Computability.NearSquareRoot.InterchangeROMTableSeries
 
 /-! # Natural-number matrices for the five grouped interchange gates -/
 

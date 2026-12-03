@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.HyperplaneTorsionFiniteCuts
-import algebraic_geometry.abelian_moduli.hilbert_construction.MixedKoszulGeometricSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HyperplaneTorsionFiniteCuts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MixedKoszulGeometricSupport
 
 /-! # Hyperplane Mixed Koszul Support -/
 

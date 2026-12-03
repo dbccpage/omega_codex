@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.TM2Costed
+import Computability.MinUncut.Estimates.TM2Costed
 
 namespace OAI
 

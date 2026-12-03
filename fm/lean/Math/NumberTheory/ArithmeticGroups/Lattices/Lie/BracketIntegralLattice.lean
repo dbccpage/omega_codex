@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.KillingOrderStabilizerLattice
-import number_theory.arithmetic_groups.lattices.lie.BracketOperatorEquiv
+import NumberTheory.ArithmeticGroups.Lattices.KillingOrderStabilizerLattice
+import NumberTheory.ArithmeticGroups.Lattices.Lie.BracketOperatorEquiv
 
 /-! # Bracket Integral Lattice -/
 

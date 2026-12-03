@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.split_tangent.EmbeddedHolomorphicAtlas
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.Basic
-import geometry.split_tangent.AllCompactLeaves
-import geometry.split_tangent.ProjectivePositiveLeaf
+import Geometry.SplitTangent.EmbeddedHolomorphicAtlas
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.AllCompactLeaves
+import Geometry.SplitTangent.ProjectivePositiveLeaf
 
 namespace OAI
 

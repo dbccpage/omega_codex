@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundLiteralTaskFieldRecognition
+import SetTheory.PartitionPrinciple.Geometry.GroundLiteralTaskFieldRecognition
 
 namespace OAI
 

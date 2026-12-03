@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.DiracFiberGraph
+import NumberTheory.DukePrimeDegree.Geometry.DiracFiberGraph
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.o_infinity.EvenRowCAR
+import Analysis.OInfinity.EvenRowCAR
 
 namespace OAI
 

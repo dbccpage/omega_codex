@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.SmoothBounded
+import Analysis.PDE.Weak.Elliptic.SmoothBounded
 
 noncomputable section
 open Set

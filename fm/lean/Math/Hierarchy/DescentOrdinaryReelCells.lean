@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedFundedCompactRoom
+import Hierarchy.DescentDatedFundedCompactRoom
 
 namespace OAI
 /-! # Locations of the saved rotation and the ballot count in an ordinary date -/

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularLatticeModel
-import number_theory.cubic_moment.estimates.TypeIFinal
+import NumberTheory.CubicMoment.Angular.AngularLatticeModel
+import NumberTheory.CubicMoment.Estimates.TypeIFinal
 
 namespace OAI
 

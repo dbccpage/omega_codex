@@ -1,8 +1,8 @@
-import computability.near_square_root.PhysicalWalshXorSweep
-import computability.near_square_root.PhysicalWalshNodeXorBits
-import computability.near_square_root.SynchronizedBitAddress
-import computability.near_square_root.CRTControlledFlatNumber
-import computability.near_square_root.CRTControlledPrefixStage
+import Computability.NearSquareRoot.PhysicalWalshXorSweep
+import Computability.NearSquareRoot.PhysicalWalshNodeXorBits
+import Computability.NearSquareRoot.SynchronizedBitAddress
+import Computability.NearSquareRoot.CRTControlledFlatNumber
+import Computability.NearSquareRoot.CRTControlledPrefixStage
 
 /-! # Numeric address of the emitted aligned XOR window
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.RationalQuartetCut
+import NumberTheory.Ostmann.Tree.RationalQuartetCut
 
 namespace OAI
 

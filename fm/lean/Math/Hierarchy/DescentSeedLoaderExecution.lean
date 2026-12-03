@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedNativeCompleteCode
-import hierarchy.DescentSeedCompleteImage
-import hierarchy.DescentSeedTokenRun
+import Hierarchy.DescentSeedNativeCompleteCode
+import Hierarchy.DescentSeedCompleteImage
+import Hierarchy.DescentSeedTokenRun
 
 namespace OAI
 /-! # Fixed execution of the complete initial loader on arbitrary memory -/

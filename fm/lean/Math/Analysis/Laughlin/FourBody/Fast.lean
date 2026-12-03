@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Ring
-import analysis.laughlin.four_body.Basic
+import Analysis.Laughlin.FourBody.Basic
 
 namespace OAI
 

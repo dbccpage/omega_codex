@@ -1,4 +1,4 @@
-import analysis.segment_lenses.TreeGeometry
+import Analysis.SegmentLenses.TreeGeometry
 
 namespace OAI
 

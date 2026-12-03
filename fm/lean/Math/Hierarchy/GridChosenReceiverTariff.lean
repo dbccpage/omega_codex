@@ -1,7 +1,7 @@
-import hierarchy.GridChosenReceiverStartup
-import hierarchy.TraceReceiverFullRate
-import three_flat.diagonal.PhysicalVisitRates
-import three_flat.ram.TickTerminalRootPrice
+import Hierarchy.GridChosenReceiverStartup
+import Hierarchy.TraceReceiverFullRate
+import ThreeFlat.Diagonal.PhysicalVisitRates
+import ThreeFlat.RAM.TickTerminalRootPrice
 
 namespace OAI
 /-! # One charged native tariff and one common field-evaluation board -/

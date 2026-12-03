@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.PresentedAlgebra
-import algebraic_geometry.abelian_moduli.reference_family.PolynomialChartTangent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.PresentedAlgebra
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PolynomialChartTangent
 
 /-! # Presentation Tangent Splitting -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentNativeEstimatorWork
-import hierarchy.DescentGLPhysicalHardware
+import Hierarchy.DescentNativeEstimatorWork
+import Hierarchy.DescentGLPhysicalHardware
 
 namespace OAI
 /-! # One physical optimizer from the prior load words to the chosen invertible map -/

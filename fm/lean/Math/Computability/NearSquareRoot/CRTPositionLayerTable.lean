@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTPositionPairs
-import computability.integer_multiplication.code.Iter
-import computability.near_square_root.CRTPositionBorrowRows
+import Computability.NearSquareRoot.CRTPositionPairs
+import Computability.IntegerMultiplication.Code.Iter
+import Computability.NearSquareRoot.CRTPositionBorrowRows
 
 /-! # Computing the bit-position XOR descriptors from a permutation table
 

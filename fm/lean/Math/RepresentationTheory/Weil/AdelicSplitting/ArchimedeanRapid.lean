@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.RapidFunctions
-import representation_theory.weil.adelic_splitting.FieldTransport
-import representation_theory.weil.adelic_splitting.ArchimedeanCharacters
-import representation_theory.weil.adelic_splitting.RestrictedTestFamilies
+import RepresentationTheory.Weil.AdelicSplitting.RapidFunctions
+import RepresentationTheory.Weil.AdelicSplitting.FieldTransport
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanCharacters
+import RepresentationTheory.Weil.AdelicSplitting.RestrictedTestFamilies
 
 /-! # Archimedean Rapid -/
 

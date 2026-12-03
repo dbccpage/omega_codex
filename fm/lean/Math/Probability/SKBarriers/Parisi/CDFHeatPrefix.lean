@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFChainAverage
-import probability.sk_barriers.parisi.CDFSuffixSemigroup
+import Probability.SKBarriers.Parisi.CDFChainAverage
+import Probability.SKBarriers.Parisi.CDFSuffixSemigroup
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledSamplePhase
-import number_theory.ostmann.construction.ConstituentCopiedAmplitude
+import NumberTheory.Ostmann.Construction.ScheduledSamplePhase
+import NumberTheory.Ostmann.Construction.ConstituentCopiedAmplitude
 
 namespace OAI
 

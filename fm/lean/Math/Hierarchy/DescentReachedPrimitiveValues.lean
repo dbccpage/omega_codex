@@ -1,7 +1,7 @@
-import hierarchy.DescentReachedPrimitiveOrigin
-import hierarchy.DescentOrdinaryPrimitiveWords
-import hierarchy.DescentPrimitivePaletteToken
-import hierarchy.DescentOrdinaryPalettePosted
+import Hierarchy.DescentReachedPrimitiveOrigin
+import Hierarchy.DescentOrdinaryPrimitiveWords
+import Hierarchy.DescentPrimitivePaletteToken
+import Hierarchy.DescentOrdinaryPalettePosted
 
 namespace OAI
 /-! The actual node-origin stamp decomposes into its old rack, block and node or first-grain birth. -/

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.surfaces.QuadricInfinityDiffeomorph
-import geometry.ball_packing.kahler.PhaseArea
+import Geometry.BallPacking.Surfaces.QuadricInfinityDiffeomorph
+import Geometry.BallPacking.Kahler.PhaseArea
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.EvenPreparation
-import measure_theory.falconer.measures.BorelProductPartition
+import MeasureTheory.Falconer.Estimates.EvenPreparation
+import MeasureTheory.Falconer.Measures.BorelProductPartition
 
 namespace OAI
 

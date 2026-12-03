@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialUniformTailDeformation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformTailDeformation
 
 namespace OAI
 

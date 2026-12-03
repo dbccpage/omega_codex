@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.RadialPointwiseEnergy
+import NumberTheory.DirichletL.Moments.RadialPointwiseEnergy
 
 namespace OAI
 

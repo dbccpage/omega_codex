@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.SingularSheafBridge
-import algebraic_geometry.cycle_class.geometric.SheafClosedSupport
-import algebraic_topology.support.SectionRestrictionConeNaturality
+import AlgebraicGeometry.ComplexMultiplication.SingularSheafBridge
+import AlgebraicGeometry.CycleClass.Geometric.SheafClosedSupport
+import AlgebraicTopology.Support.SectionRestrictionConeNaturality
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Kernels
 
 /-! # Scalar Closed Support -/

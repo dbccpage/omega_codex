@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.ReplacementProfiles
-import combinatorics.ramsey.cycle_clique.construction.SameChainReplacement
+import Combinatorics.Ramsey.CycleClique.Construction.ReplacementProfiles
+import Combinatorics.Ramsey.CycleClique.Construction.SameChainReplacement
 
 namespace OAI
 

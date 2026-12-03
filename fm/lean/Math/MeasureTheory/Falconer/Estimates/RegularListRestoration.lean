@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.AllTestsRestoration
-import measure_theory.falconer.estimates.RegularRoot
+import MeasureTheory.Falconer.Estimates.AllTestsRestoration
+import MeasureTheory.Falconer.Estimates.RegularRoot
 
 namespace OAI
 

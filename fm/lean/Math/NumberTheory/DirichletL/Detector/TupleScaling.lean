@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.MellinScaling
-import number_theory.dirichlet_l.detector.SourceTriple
+import NumberTheory.DirichletL.Detector.MellinScaling
+import NumberTheory.DirichletL.Detector.SourceTriple
 
 namespace OAI
 

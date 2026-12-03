@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszExceptionalEnergy
-import number_theory.two_point.short_intervals.MRTKernelTail
-import number_theory.two_point.short_intervals.MRTFiniteWindows
+import NumberTheory.TwoPoint.Halasz.HalaszExceptionalEnergy
+import NumberTheory.TwoPoint.ShortIntervals.MRTKernelTail
+import NumberTheory.TwoPoint.ShortIntervals.MRTFiniteWindows
 
 namespace OAI
 

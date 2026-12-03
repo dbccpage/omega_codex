@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.HistoryArchimedeanVariationData
-import number_theory.ostmann.characters.TemplateLeafSymbolic
-import number_theory.ostmann.characters.TemplateSupportRemovalCoordinates
+import NumberTheory.Ostmann.Characters.HistoryArchimedeanVariationData
+import NumberTheory.Ostmann.Characters.TemplateLeafSymbolic
+import NumberTheory.Ostmann.Characters.TemplateSupportRemovalCoordinates
 
 namespace OAI
 

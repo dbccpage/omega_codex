@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledDualData
-import algebraic_geometry.picard.homomorphisms.UnbundledHomogeneousBaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualData
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledHomogeneousBaseChange
 
 /-! # Unbundled Dual Base Change -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.CanonicalEnergy
-import number_theory.dirichlet_l.reflection.MemberGeometryUniformDegree
+import NumberTheory.DirichletL.Reflection.CanonicalEnergy
+import NumberTheory.DirichletL.Reflection.MemberGeometryUniformDegree
 
 namespace OAI
 

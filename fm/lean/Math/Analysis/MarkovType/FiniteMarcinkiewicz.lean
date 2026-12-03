@@ -1,4 +1,4 @@
-import analysis.markov_type.FinitePowerIntegrals
+import Analysis.MarkovType.FinitePowerIntegrals
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum

@@ -1,8 +1,8 @@
-import probability.invariant_ising.cavity.CavityPhysicalCutoffComparison
-import probability.invariant_ising.cavity.CavityFiniteCappedIncrement
-import probability.invariant_ising.cavity.CavityProjectorLog
-import probability.invariant_ising.magnetic.RestrictedLogMap
-import probability.invariant_ising.magnetic.RestrictedProjectorLog
+import Probability.InvariantIsing.Cavity.CavityPhysicalCutoffComparison
+import Probability.InvariantIsing.Cavity.CavityFiniteCappedIncrement
+import Probability.InvariantIsing.Cavity.CavityProjectorLog
+import Probability.InvariantIsing.Magnetic.RestrictedLogMap
+import Probability.InvariantIsing.Magnetic.RestrictedProjectorLog
 
 namespace OAI
 

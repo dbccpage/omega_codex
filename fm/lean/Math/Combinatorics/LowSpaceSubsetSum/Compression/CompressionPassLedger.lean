@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.compression.BudgetedCompressionSource
+import Combinatorics.LowSpaceSubsetSum.Compression.BudgetedCompressionSource
 
 namespace OAI
 

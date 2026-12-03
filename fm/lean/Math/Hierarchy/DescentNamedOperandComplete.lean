@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedOperandAccess
-import hierarchy.DescentNamedResetRootPagesFit
+import Hierarchy.DescentNamedOperandAccess
+import Hierarchy.DescentNamedResetRootPagesFit
 
 namespace OAI
 /-! Address bounds for every literal operand query and pointer field of a named reset. -/

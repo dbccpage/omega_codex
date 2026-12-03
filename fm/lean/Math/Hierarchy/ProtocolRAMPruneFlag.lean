@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMSumScoresCheap
-import hierarchy.ProtocolRAMPrune
-import hierarchy.ProtocolRAMHistogram
+import Hierarchy.ProtocolRAMSumScoresCheap
+import Hierarchy.ProtocolRAMPrune
+import Hierarchy.ProtocolRAMHistogram
 
 namespace OAI
 /-! # Computing the keep bit from the physical endpoint and metric tables -/

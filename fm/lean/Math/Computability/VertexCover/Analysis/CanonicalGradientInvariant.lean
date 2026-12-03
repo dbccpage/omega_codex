@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.analysis.CanonicalGradientValid
+import Computability.VertexCover.Analysis.CanonicalGradientValid
 
 namespace OAI
 

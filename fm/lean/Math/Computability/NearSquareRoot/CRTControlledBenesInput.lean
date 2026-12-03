@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledBenesSplit
-import computability.integer_multiplication.param.Base
+import Computability.NearSquareRoot.CRTControlledBenesSplit
+import Computability.IntegerMultiplication.Param.Base
 
 /-! # Encoded sizes for the local routing-table compiler
 

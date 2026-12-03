@@ -1,6 +1,6 @@
-import arithmetic_geometry.models.spreading_out.Separated
-import arithmetic_geometry.models.spreading_out.ProperCover
-import arithmetic_geometry.models.spreading_out.SmoothComponents
+import ArithmeticGeometry.Models.SpreadingOut.Separated
+import ArithmeticGeometry.Models.SpreadingOut.ProperCover
+import ArithmeticGeometry.Models.SpreadingOut.SmoothComponents
 
 /-! # Cover Descent -/
 

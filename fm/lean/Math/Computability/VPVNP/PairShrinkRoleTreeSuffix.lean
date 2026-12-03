@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleSuffix
-import computability.vpvnp.PairShrinkRoleMapWitness
+import Computability.VPVNP.PairShrinkRoleSuffix
+import Computability.VPVNP.PairShrinkRoleMapWitness
 
 /-!
 # Comparing a shrinking visit with its typed kernel reader

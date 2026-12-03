@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.StalkPrimeQuotient
-import algebraic_geometry.cycle_class.geometric.StratumClosure
+import AlgebraicGeometry.CycleClass.Thom.StalkPrimeQuotient
+import AlgebraicGeometry.CycleClass.Geometric.StratumClosure
 
 /-! # Image Stalk Kernel -/
 

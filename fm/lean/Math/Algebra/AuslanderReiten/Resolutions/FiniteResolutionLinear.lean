@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.modules.FiniteModuleNaturality
-import algebra.auslander_reiten.hom_complex.FullHomLinear
+import Algebra.AuslanderReiten.Modules.FiniteModuleNaturality
+import Algebra.AuslanderReiten.HomComplex.FullHomLinear
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.Specialization
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.CoefficientFiniteType
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.Specialization
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.CoefficientFiniteType
 
 /-! # Coefficient Field Point -/
 

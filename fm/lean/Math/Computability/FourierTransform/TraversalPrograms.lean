@@ -1,5 +1,5 @@
-import computability.fourier_transform.PrefixTraversal
-import computability.fourier_transform.WorkBounds
+import Computability.FourierTransform.PrefixTraversal
+import Computability.FourierTransform.WorkBounds
 
 namespace OAI
 

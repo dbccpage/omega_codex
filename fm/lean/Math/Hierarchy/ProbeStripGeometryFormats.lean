@@ -1,5 +1,5 @@
-import hierarchy.ProbeStripCompiledFormat
-import hierarchy.ProbeShapeMenus
+import Hierarchy.ProbeStripCompiledFormat
+import Hierarchy.ProbeShapeMenus
 
 namespace OAI
 /-! # The actual payload and purchased menu endpoint formats -/

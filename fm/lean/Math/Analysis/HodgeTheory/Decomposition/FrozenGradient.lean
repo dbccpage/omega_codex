@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.FrozenEstimate
-import analysis.hodge_theory.decomposition.GradientEnergy
+import Analysis.HodgeTheory.Decomposition.FrozenEstimate
+import Analysis.HodgeTheory.Decomposition.GradientEnergy
 
 /-! # Frozen Gradient -/
 

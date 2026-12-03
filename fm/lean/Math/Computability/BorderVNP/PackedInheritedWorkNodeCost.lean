@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedWorkSchedule
-import computability.border_vnp.PackedInheritedWorkPrepCost
+import Computability.BorderVNP.PackedInheritedWorkSchedule
+import Computability.BorderVNP.PackedInheritedWorkPrepCost
 
 /-! # Gate charge of one work-augmented crossing node in its actual sparse rectangles -/
 

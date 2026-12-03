@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.SurfaceTwistEuler
+import AlgebraicGeometry.Seshadri.Intersection.SurfaceTwistEuler
 
 namespace OAI
 

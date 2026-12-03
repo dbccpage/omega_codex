@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.FrequencySupport
-import number_theory.dirichlet_l.detector.PhysicalReopen
+import NumberTheory.DirichletL.Detector.FrequencySupport
+import NumberTheory.DirichletL.Detector.PhysicalReopen
 
 namespace OAI
 

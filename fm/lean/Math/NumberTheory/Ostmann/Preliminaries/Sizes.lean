@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.ShiftedSieve
-import number_theory.ostmann.preliminaries.SizeAssembly
-import number_theory.ostmann.preliminaries.UniformWindowStability
+import NumberTheory.Ostmann.Preliminaries.ShiftedSieve
+import NumberTheory.Ostmann.Preliminaries.SizeAssembly
+import NumberTheory.Ostmann.Preliminaries.UniformWindowStability
 
 namespace OAI
 

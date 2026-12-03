@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalBottomSeedLaneRead
-import computability.border_vnp.DiagonalNativeBirthInputs
-import computability.border_vnp.PackedBottomInstalledFine
+import Computability.BorderVNP.DiagonalBottomSeedLaneRead
+import Computability.BorderVNP.DiagonalNativeBirthInputs
+import Computability.BorderVNP.PackedBottomInstalledFine
 
 /-! # Exact fine prefix of a physically passing bottom-site occurrence -/
 

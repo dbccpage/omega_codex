@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.GeneratingPointTransitions
-import algebraic_geometry.divisor_class.chern.holomorphic_section.SchemeDifferentiable
+import AlgebraicGeometry.DivisorClass.Chern.GeneratingPointTransitions
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSection.SchemeDifferentiable
 
 /-! # Generating Holomorphic Transitions -/
 

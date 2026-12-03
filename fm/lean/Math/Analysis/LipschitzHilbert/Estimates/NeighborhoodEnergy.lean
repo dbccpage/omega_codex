@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.VerticalMoment
+import Analysis.LipschitzHilbert.Fourier.VerticalMoment
 
 namespace OAI
 

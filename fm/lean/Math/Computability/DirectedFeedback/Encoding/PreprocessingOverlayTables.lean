@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.games.ExpanderFamily
-import computability.directed_feedback.games.Overlay
+import Computability.DirectedFeedback.Games.ExpanderFamily
+import Computability.DirectedFeedback.Games.Overlay
 
 namespace OAI
 

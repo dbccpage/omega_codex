@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.LocalAnsatzProfiles
-import geometry.surface_immersion.primitive.SurfaceVelocityIdentities
-import geometry.surface_immersion.primitive.PeriodicNormalStability
+import Geometry.SurfaceImmersion.Primitive.LocalAnsatzProfiles
+import Geometry.SurfaceImmersion.Primitive.SurfaceVelocityIdentities
+import Geometry.SurfaceImmersion.Primitive.PeriodicNormalStability
 
 namespace OAI
 

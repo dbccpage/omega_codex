@@ -1,8 +1,8 @@
-import three_flat.diagonal.PhysicalShrinkActualOutput
-import three_flat.diagonal.ShrinkArchiveLayer
-import three_flat.diagonal.ShrinkArchiveTransport
-import three_flat.diagonal.NumberedArchiveSites
-import three_flat.diagonal.ProgramDirectory
+import ThreeFlat.Diagonal.PhysicalShrinkActualOutput
+import ThreeFlat.Diagonal.ShrinkArchiveLayer
+import ThreeFlat.Diagonal.ShrinkArchiveTransport
+import ThreeFlat.Diagonal.NumberedArchiveSites
+import ThreeFlat.Diagonal.ProgramDirectory
 
 namespace OAI
 /-! # The numbered archive step of the native shrink writer -/

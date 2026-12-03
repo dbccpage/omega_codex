@@ -1,5 +1,5 @@
-import probability.sat_computability.RationalHierarchy
-import probability.sat_computability.ArithmeticConstructors
+import Probability.SATComputability.RationalHierarchy
+import Probability.SATComputability.ArithmeticConstructors
 
 namespace OAI
 

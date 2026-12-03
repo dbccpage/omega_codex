@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationCounters
-import computability.vpvnp.CompressorSourceTransport
+import Computability.VPVNP.PairSimulationCounters
+import Computability.VPVNP.CompressorSourceTransport
 
 /-! # The external reads of the native histogram flush -/
 

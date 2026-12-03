@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.HilbertInvariantFunctions
-import analysis.kadison_kastler.ProductBoundaryLifts
+import Analysis.KadisonKastler.HilbertInvariantFunctions
+import Analysis.KadisonKastler.ProductBoundaryLifts
 
 namespace OAI
 

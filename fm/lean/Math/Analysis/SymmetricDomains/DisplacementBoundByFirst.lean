@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.SmallAutomorphismsHaveNonzero
+import Analysis.SymmetricDomains.SmallAutomorphismsHaveNonzero
 
 namespace OAI
 

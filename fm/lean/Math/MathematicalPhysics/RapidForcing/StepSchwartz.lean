@@ -1,5 +1,5 @@
-import mathematical_physics.rapid_forcing.ScaleBounds
-import mathematical_physics.rapid_forcing.Rapid
+import MathematicalPhysics.RapidForcing.ScaleBounds
+import MathematicalPhysics.RapidForcing.Rapid
 
 namespace OAI
 

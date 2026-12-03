@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.moduli.SmoothZeroCharts
+import Geometry.BallPacking.Moduli.SmoothZeroCharts
 
 namespace OAI
 

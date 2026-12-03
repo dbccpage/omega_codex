@@ -1,4 +1,4 @@
-import group_theory.thompson.StandardF
+import GroupTheory.Thompson.StandardF
 
 namespace OAI
 

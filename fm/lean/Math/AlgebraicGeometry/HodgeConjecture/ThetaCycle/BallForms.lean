@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.Slots
-import analysis.differential_forms.manifold.OpenEquivalence
-import algebraic_topology.kunneth.ManifoldWedge
-import algebraic_geometry.complex_multiplication.hodge_comparison.Powers
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Slots
+import Analysis.DifferentialForms.Manifold.OpenEquivalence
+import AlgebraicTopology.Kunneth.ManifoldWedge
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Powers
 
 /-! # Ball Forms -/
 

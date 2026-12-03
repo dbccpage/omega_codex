@@ -1,4 +1,4 @@
-import probability.spanning_forest.FiniteProductDensity
+import Probability.SpanningForest.FiniteProductDensity
 
 namespace OAI
 

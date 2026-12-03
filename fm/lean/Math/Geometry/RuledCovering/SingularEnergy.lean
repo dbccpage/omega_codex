@@ -1,4 +1,4 @@
-import geometry.ruled_covering.CapAsymptotics
+import Geometry.RuledCovering.CapAsymptotics
 
 namespace OAI
 

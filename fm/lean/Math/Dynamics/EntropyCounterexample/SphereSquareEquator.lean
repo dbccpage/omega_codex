@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.SphereDoubling
+import Dynamics.EntropyCounterexample.SphereDoubling
 
 namespace OAI
 

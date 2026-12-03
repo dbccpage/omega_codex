@@ -1,6 +1,6 @@
 import Mathlib.Computability.TuringMachine.StackTuringMachine
-import computability.bin_packing.reductions.MachineSubstitution
-import computability.bin_packing.reductions.MachineTransfer
+import Computability.BinPacking.Reductions.MachineSubstitution
+import Computability.BinPacking.Reductions.MachineTransfer
 
 namespace OAI
 

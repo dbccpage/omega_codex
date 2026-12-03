@@ -1,7 +1,7 @@
-import linear_algebra.circulant_hadamard.BinaryLocalRing
-import linear_algebra.circulant_hadamard.BinaryProductTransport
-import linear_algebra.circulant_hadamard.BinaryCharacterSum
-import linear_algebra.circulant_hadamard.BinaryResidue
+import LinearAlgebra.CirculantHadamard.BinaryLocalRing
+import LinearAlgebra.CirculantHadamard.BinaryProductTransport
+import LinearAlgebra.CirculantHadamard.BinaryCharacterSum
+import LinearAlgebra.CirculantHadamard.BinaryResidue
 
 namespace OAI
 

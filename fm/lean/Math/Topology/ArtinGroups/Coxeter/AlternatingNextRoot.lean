@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.geometry.DihedralScalar
-import topology.artin_groups.coxeter.AltNext
+import Topology.ArtinGroups.Geometry.DihedralScalar
+import Topology.ArtinGroups.Coxeter.AltNext
 
 namespace OAI
 

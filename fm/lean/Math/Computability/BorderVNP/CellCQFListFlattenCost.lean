@@ -1,6 +1,6 @@
-import computability.border_vnp.CellCQFPolynomialDegree
-import computability.quantum_factoring.BitStackListWords
-import computability.quantum_factoring.BitStackListFlatten
+import Computability.BorderVNP.CellCQFPolynomialDegree
+import Computability.QuantumFactoring.BitStackListWords
+import Computability.QuantumFactoring.BitStackListFlatten
 
 /-! # Clocks of the physical word and list concatenation procedures
 

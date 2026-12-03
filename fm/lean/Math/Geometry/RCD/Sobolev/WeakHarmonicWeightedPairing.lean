@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.LocalLipschitzGreenTrace
-import geometry.rcd.sobolev.EuclideanWeakHarmonicSmoothing
+import Geometry.RCD.Sobolev.LocalLipschitzGreenTrace
+import Geometry.RCD.Sobolev.EuclideanWeakHarmonicSmoothing
 
 namespace OAI
 

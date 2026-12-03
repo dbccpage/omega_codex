@@ -1,5 +1,5 @@
-import representation_theory.weil.local.GaussianSquareCharacter
-import representation_theory.weil.local.TransposeSubstitution
+import RepresentationTheory.Weil.Local.GaussianSquareCharacter
+import RepresentationTheory.Weil.Local.TransposeSubstitution
 
 /-! # Gaussian Normal Form Factors -/
 

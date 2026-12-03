@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalFundedReportAddresses
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalFundedReportAddresses
 
 /-! # Equal planner addresses for the funded source report -/
 

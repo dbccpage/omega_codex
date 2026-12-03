@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ClosedImmersionFieldDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.CoverPullbacks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ClosedImmersionFieldDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.CoverPullbacks
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Connected
 
 /-! # Closed Of -/

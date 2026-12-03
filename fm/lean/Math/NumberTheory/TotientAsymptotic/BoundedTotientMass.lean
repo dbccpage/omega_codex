@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.CountingEnvelopeReal
+import NumberTheory.TotientAsymptotic.CountingEnvelopeReal
 
 namespace OAI
 

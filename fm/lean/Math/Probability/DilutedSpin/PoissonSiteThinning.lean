@@ -1,5 +1,5 @@
-import probability.diluted_spin.EnergyInsertionMean
-import probability.diluted_spin.PoissonCountThinning
+import Probability.DilutedSpin.EnergyInsertionMean
+import Probability.DilutedSpin.PoissonCountThinning
 
 namespace OAI
 

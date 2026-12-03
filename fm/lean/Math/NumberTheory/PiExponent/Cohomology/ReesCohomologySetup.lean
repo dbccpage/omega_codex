@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.ReesExceptional
-import number_theory.pi_exponent.geometry.LineBundleCoherent
+import NumberTheory.PiExponent.Ampleness.ReesExceptional
+import NumberTheory.PiExponent.Geometry.LineBundleCoherent
 
 namespace OAI
 

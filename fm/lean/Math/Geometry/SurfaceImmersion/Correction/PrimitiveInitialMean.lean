@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.PolynomialValueBounds
-import geometry.surface_immersion.correction.PrimitiveMeanStep
-import geometry.immersion.closed_surface.MetricTensors
+import Geometry.SurfaceImmersion.Correction.PolynomialValueBounds
+import Geometry.SurfaceImmersion.Correction.PrimitiveMeanStep
+import Geometry.Immersion.ClosedSurface.MetricTensors
 
 namespace OAI
 

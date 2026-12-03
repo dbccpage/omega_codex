@@ -1,4 +1,4 @@
-import group_theory.finite_index.Characteristic
+import GroupTheory.FiniteIndex.Characteristic
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import combinatorics.complete_crossing.DartPaths
-import combinatorics.complete_crossing.VertexChords
-import combinatorics.crossing.CyclicSumArithmetic
-import combinatorics.crossing.StraightChainIntersections
-import combinatorics.crossing.StraightChainTransversality
+import Combinatorics.CompleteCrossing.DartPaths
+import Combinatorics.CompleteCrossing.VertexChords
+import Combinatorics.Crossing.CyclicSumArithmetic
+import Combinatorics.Crossing.StraightChainIntersections
+import Combinatorics.Crossing.StraightChainTransversality
 
 namespace OAI
 

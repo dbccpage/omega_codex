@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.CommonLinearSource
-import number_theory.dirichlet_l.moments.CommonRawCost
+import NumberTheory.DirichletL.Moments.CommonLinearSource
+import NumberTheory.DirichletL.Moments.CommonRawCost
 
 namespace OAI
 

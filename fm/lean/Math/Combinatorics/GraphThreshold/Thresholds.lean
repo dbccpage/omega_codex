@@ -1,5 +1,5 @@
-import combinatorics.graph_threshold.Statement
-import combinatorics.graph_threshold.GraphProbability
+import Combinatorics.GraphThreshold.Statement
+import Combinatorics.GraphThreshold.GraphProbability
 import Mathlib.Topology.Order.Monotone
 import Mathlib.Tactic
 

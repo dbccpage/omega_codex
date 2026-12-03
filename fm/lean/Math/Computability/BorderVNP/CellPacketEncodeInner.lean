@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketEncodeDigit
+import Computability.BorderVNP.CellPacketEncodeDigit
 
 /-! # Binary length and physical loop execution for one sparse integer -/
 

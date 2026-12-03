@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Fourier.AddCircle
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Tactic
-import number_theory.jacobsthal.estimates.SeparatedSampling
+import NumberTheory.Jacobsthal.Estimates.SeparatedSampling
 
 namespace OAI
 

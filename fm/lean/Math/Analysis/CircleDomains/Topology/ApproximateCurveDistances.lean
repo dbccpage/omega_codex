@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ApproximateCurveDerivative
+import Analysis.CircleDomains.Sobolev.ApproximateCurveDerivative
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWirePaidEnds
-import hierarchy.ProbeFixedPaidCausality
+import Hierarchy.ProbeFixedWirePaidEnds
+import Hierarchy.ProbeFixedPaidCausality
 
 namespace OAI
 /-! # Positive site endpoints for different branches with the same past -/

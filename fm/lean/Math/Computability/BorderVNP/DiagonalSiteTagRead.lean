@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedRetainedWork
-import computability.border_vnp.DiagonalPowerSites
+import Computability.BorderVNP.PackedRetainedWork
+import Computability.BorderVNP.DiagonalPowerSites
 
 /-! # Pointwise sparse observations of a tagged site, with its original choices fixed -/
 

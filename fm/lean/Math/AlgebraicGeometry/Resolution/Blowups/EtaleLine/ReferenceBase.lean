@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.etale_line.NormalDerivation
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.NormalDerivation
 
 /-! # Reference Base -/
 

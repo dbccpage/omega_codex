@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.signed_tensor.Blocks
-import representation_theory.unitary.Spectral
+import RepresentationTheory.SignedTensor.Blocks
+import RepresentationTheory.Unitary.Spectral
 
 namespace OAI
 

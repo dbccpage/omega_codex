@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.PolynomialSpectralBound
+import Dynamics.EntropyCounterexample.PolynomialSpectralBound
 
 namespace OAI
 

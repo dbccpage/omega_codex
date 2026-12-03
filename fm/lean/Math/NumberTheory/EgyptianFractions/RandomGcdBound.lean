@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.HitCount
-import number_theory.egyptian_fractions.PrimeGcdHits
-import number_theory.egyptian_fractions.PrimeHits
+import NumberTheory.EgyptianFractions.HitCount
+import NumberTheory.EgyptianFractions.PrimeGcdHits
+import NumberTheory.EgyptianFractions.PrimeHits
 
 namespace OAI
 open scoped BigOperators

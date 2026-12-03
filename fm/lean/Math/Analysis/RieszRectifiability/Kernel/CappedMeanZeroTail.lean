@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.CappedTransform
-import analysis.riesz_rectifiability.kernel.FarRieszTransform
+import Analysis.RieszRectifiability.Foundations.CappedTransform
+import Analysis.RieszRectifiability.Kernel.FarRieszTransform
 
 namespace OAI
 

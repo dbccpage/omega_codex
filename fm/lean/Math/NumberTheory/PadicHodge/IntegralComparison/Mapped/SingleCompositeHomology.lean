@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.mapped.SingleHomology
+import NumberTheory.PadicHodge.IntegralComparison.Mapped.SingleHomology
 
 /-! # Single Composite Homology -/
 

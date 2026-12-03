@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.bfss.Cutoffs
-import mathematical_physics.bfss.MixedEnergy
+import MathematicalPhysics.BFSS.Cutoffs
+import MathematicalPhysics.BFSS.MixedEnergy
 
 namespace OAI
 

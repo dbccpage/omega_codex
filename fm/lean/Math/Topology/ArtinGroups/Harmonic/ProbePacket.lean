@@ -1,10 +1,10 @@
 import Mathlib
-import topology.artin_groups.coxeter.ReducedWordProperty
-import topology.artin_groups.harmonic.UnfoldedInclusion
-import topology.artin_groups.harmonic.SphericalPair
-import topology.artin_groups.coxeter.AltListMap
-import topology.artin_groups.coxeter.AlternatingLiftProd
-import topology.artin_groups.quivers.ProbeSimpleEdge
+import Topology.ArtinGroups.Coxeter.ReducedWordProperty
+import Topology.ArtinGroups.Harmonic.UnfoldedInclusion
+import Topology.ArtinGroups.Harmonic.SphericalPair
+import Topology.ArtinGroups.Coxeter.AltListMap
+import Topology.ArtinGroups.Coxeter.AlternatingLiftProd
+import Topology.ArtinGroups.Quivers.ProbeSimpleEdge
 
 namespace OAI
 

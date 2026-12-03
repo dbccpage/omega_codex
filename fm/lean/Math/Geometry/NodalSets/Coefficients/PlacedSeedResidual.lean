@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.PlacedEnvelopeResidualWaves
-import geometry.nodal_sets.coefficients.SeedResidualBounds
+import Geometry.NodalSets.Coefficients.PlacedEnvelopeResidualWaves
+import Geometry.NodalSets.Coefficients.SeedResidualBounds
 
 namespace OAI
 

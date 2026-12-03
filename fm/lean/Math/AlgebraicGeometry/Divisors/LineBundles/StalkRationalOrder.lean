@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.StalkLocalization
-import algebraic_geometry.divisors.line_bundles.MorphismOrderStalk
+import AlgebraicGeometry.Divisors.LineBundles.StalkLocalization
+import AlgebraicGeometry.Divisors.LineBundles.MorphismOrderStalk
 
 /-! # Stalk Rational Order -/
 

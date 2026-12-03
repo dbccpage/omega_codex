@@ -3,11 +3,11 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebra.homology.Notation
-import algebraic_geometry.cycle.ComponentSingularGe
-import algebraic_geometry.cycle.SmoothPairOpenTransport
-import algebraic_geometry.cycle.TransportCohomologySection
-import algebraic_topology.sheaf.OpenRestrictedVanishing
+import Algebra.Homology.Notation
+import AlgebraicGeometry.Cycle.ComponentSingularGe
+import AlgebraicGeometry.Cycle.SmoothPairOpenTransport
+import AlgebraicGeometry.Cycle.TransportCohomologySection
+import AlgebraicTopology.Sheaf.OpenRestrictedVanishing
 
 /-! # Local Support Vanishing -/
 

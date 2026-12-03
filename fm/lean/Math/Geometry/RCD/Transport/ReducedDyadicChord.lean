@@ -1,5 +1,5 @@
-import geometry.rcd.transport.FiniteComponentChord
-import geometry.rcd.transport.ReducedChordMeshLimit
+import Geometry.RCD.Transport.FiniteComponentChord
+import Geometry.RCD.Transport.ReducedChordMeshLimit
 
 namespace OAI
 

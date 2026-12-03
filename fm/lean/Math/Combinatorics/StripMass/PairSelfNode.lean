@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.strip_mass.ScalarMergeTrig
-import combinatorics.strip_mass.FirstThree
+import Combinatorics.StripMass.ScalarMergeTrig
+import Combinatorics.StripMass.FirstThree
 
 namespace OAI
 

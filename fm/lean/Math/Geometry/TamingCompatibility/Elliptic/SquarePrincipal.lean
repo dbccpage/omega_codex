@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.ComplexScalarPrincipal
+import Geometry.TamingCompatibility.Elliptic.ComplexScalarPrincipal
 
 namespace OAI
 

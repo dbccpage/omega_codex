@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.machines.FixedPortRunSpec
-import analysis.matrix_signing.arithmetic.MultiplicationLoop
-import analysis.matrix_signing.arithmetic.MultiplicationNormalize
+import Analysis.MatrixSigning.Machines.FixedPortRunSpec
+import Analysis.MatrixSigning.Arithmetic.MultiplicationLoop
+import Analysis.MatrixSigning.Arithmetic.MultiplicationNormalize
 
 namespace OAI
 

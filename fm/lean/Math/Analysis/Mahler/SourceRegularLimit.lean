@@ -1,4 +1,4 @@
-import analysis.mahler.SourceRegularFlux
+import Analysis.Mahler.SourceRegularFlux
 
 namespace OAI
 

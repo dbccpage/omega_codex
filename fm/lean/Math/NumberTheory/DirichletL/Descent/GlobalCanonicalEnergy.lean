@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.FirstGlobalParents
-import number_theory.dirichlet_l.descent.GlobalParentEnergy
-import number_theory.dirichlet_l.descent.GlobalPriorityFullAggregate
+import NumberTheory.DirichletL.Inversion.FirstGlobalParents
+import NumberTheory.DirichletL.Descent.GlobalParentEnergy
+import NumberTheory.DirichletL.Descent.GlobalPriorityFullAggregate
 
 namespace OAI
 

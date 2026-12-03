@@ -1,5 +1,5 @@
-import combinatorics.ryser.selection.PoolLaw
-import combinatorics.ryser.geometry.Cardinality
+import Combinatorics.Ryser.Selection.PoolLaw
+import Combinatorics.Ryser.Geometry.Cardinality
 
 namespace OAI
 

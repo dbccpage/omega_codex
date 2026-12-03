@@ -1,4 +1,4 @@
-import analysis.pde.variational.Periodization
+import Analysis.PDE.Variational.Periodization
 
 open Set Filter
 open scoped Topology ContDiff

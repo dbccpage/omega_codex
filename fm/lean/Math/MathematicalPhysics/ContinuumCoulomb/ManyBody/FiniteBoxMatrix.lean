@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.many_body.FiniteWellResidual
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedOrbitalResidual
-import mathematical_physics.continuum_coulomb.many_body.WeightedSourcePairing
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteWellResidual
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedOrbitalResidual
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.WeightedSourcePairing
 
 namespace OAI
 

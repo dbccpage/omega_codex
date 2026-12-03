@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DyadicPointwise
+import NumberTheory.DirichletL.Hecke.DyadicPointwise
 
 namespace OAI
 

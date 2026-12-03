@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialComplexScalarAction
-import mathematical_physics.defocusing_nls.profile.RadialMatchedGaugeFlux
-import mathematical_physics.defocusing_nls.profile.RadialSpectralPressureCalculus
+import MathematicalPhysics.DefocusingNLS.Profile.RadialComplexScalarAction
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedGaugeFlux
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralPressureCalculus
 
 namespace OAI
 

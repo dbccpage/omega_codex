@@ -1,4 +1,4 @@
-import optimization.linear_programming.primal_dual.TraceWindows
+import Optimization.LinearProgramming.PrimalDual.TraceWindows
 
 namespace OAI
 namespace Optimization

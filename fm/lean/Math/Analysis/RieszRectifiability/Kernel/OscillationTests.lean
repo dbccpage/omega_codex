@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.PairingLocalizationIndependence
-import analysis.riesz_rectifiability.kernel.LocalizedNormalTest
+import Analysis.RieszRectifiability.Kernel.PairingLocalizationIndependence
+import Analysis.RieszRectifiability.Kernel.LocalizedNormalTest
 
 namespace OAI
 

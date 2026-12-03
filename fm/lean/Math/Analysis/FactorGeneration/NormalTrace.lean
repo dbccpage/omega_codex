@@ -1,5 +1,5 @@
-import analysis.factor_generation.FunctionalLimits
-import analysis.factor_generation.LocalizedStates
+import Analysis.FactorGeneration.FunctionalLimits
+import Analysis.FactorGeneration.LocalizedStates
 
 namespace OAI
 

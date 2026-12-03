@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.LocalRefinementCones
+import Combinatorics.EditApproximation.Geometry.LocalRefinementCones
 
 namespace OAI
 

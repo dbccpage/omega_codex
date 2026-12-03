@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.iteration.StageState
-import combinatorics.ramsey_five.trees.Windows
+import Combinatorics.RamseyFive.Iteration.StageState
+import Combinatorics.RamseyFive.Trees.Windows
 
 namespace OAI
 

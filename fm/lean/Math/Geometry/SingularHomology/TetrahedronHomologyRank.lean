@@ -1,5 +1,5 @@
-import geometry.singular_homology.SimplicialSphereHomology
-import geometry.singular_homology.FiniteSimplicialHomology
+import Geometry.SingularHomology.SimplicialSphereHomology
+import Geometry.SingularHomology.FiniteSimplicialHomology
 
 namespace OAI
 

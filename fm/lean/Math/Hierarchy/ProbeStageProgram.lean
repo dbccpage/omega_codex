@@ -1,7 +1,7 @@
-import hierarchy.ProbeStageWorkBanks
-import hierarchy.ProbeStageRecordSpace
-import hierarchy.ProbeStageRecord
-import hierarchy.ProbeStageDriver
+import Hierarchy.ProbeStageWorkBanks
+import Hierarchy.ProbeStageRecordSpace
+import Hierarchy.ProbeStageRecord
+import Hierarchy.ProbeStageDriver
 
 namespace OAI
 /-! # The complete native instruction layout for subdividing a permutation -/

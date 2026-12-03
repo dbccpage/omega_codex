@@ -1,4 +1,4 @@
-import three_flat.routing.TypedWiring
+import ThreeFlat.Routing.TypedWiring
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 namespace OAI

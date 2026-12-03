@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedTrivalentMenu
-import hierarchy.DescentAttachmentGraph
-import computability.border_vnp.BitVolume
-import hierarchy.DescentLocalTables
+import Hierarchy.DescentSeedTrivalentMenu
+import Hierarchy.DescentAttachmentGraph
+import Computability.BorderVNP.BitVolume
+import Hierarchy.DescentLocalTables
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

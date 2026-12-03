@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.finite.TensorInverseLimit
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.TensorInverseLimit
 import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 import Mathlib.Algebra.Category.ModuleCat.Products
 import Mathlib.Algebra.Category.ModuleCat.Limits

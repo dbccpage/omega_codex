@@ -1,8 +1,8 @@
-import number_theory.ostmann.construction.SelectedInitialPriorBounds
-import number_theory.ostmann.construction.SelectedInitialWindowRate
-import number_theory.ostmann.construction.InitialPrimeWindow
-import number_theory.ostmann.arithmetic.MovingProductPoissonCutoff
-import number_theory.ostmann.construction.UniformSupportedInitialAmplitude
+import NumberTheory.Ostmann.Construction.SelectedInitialPriorBounds
+import NumberTheory.Ostmann.Construction.SelectedInitialWindowRate
+import NumberTheory.Ostmann.Construction.InitialPrimeWindow
+import NumberTheory.Ostmann.Arithmetic.MovingProductPoissonCutoff
+import NumberTheory.Ostmann.Construction.UniformSupportedInitialAmplitude
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.OwnProbabilityRareCapBarrier
-import analysis.coulomb_ionization.ionization.SharpEventLawJointComparisonCell
+import Analysis.CoulombIonization.RadialBounds.OwnProbabilityRareCapBarrier
+import Analysis.CoulombIonization.Ionization.SharpEventLawJointComparisonCell
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.lattices.KernelCompletionCyclicHom
-import group_theory.polycyclic_recognition.algebra.CyclicParameterBasis
-import group_theory.polycyclic_recognition.geometry.SemidirectExponentialCoordinates
+import GroupTheory.PolycyclicRecognition.Lattices.KernelCompletionCyclicHom
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicParameterBasis
+import GroupTheory.PolycyclicRecognition.Geometry.SemidirectExponentialCoordinates
 
 namespace OAI
 

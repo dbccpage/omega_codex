@@ -1,4 +1,4 @@
-import combinatorics.sensitivity.LabelingBounds
+import Combinatorics.Sensitivity.LabelingBounds
 
 namespace OAI
 

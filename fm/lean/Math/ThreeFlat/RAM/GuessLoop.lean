@@ -1,4 +1,4 @@
-import three_flat.ram.ContractionMemory
+import ThreeFlat.RAM.ContractionMemory
 import Mathlib.Data.Fin.Tuple.Basic
 
 namespace OAI

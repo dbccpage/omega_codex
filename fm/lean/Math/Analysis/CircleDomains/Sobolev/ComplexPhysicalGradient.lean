@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ComplexWeakGradient
+import Analysis.CircleDomains.Sobolev.ComplexWeakGradient
 
 namespace OAI
 

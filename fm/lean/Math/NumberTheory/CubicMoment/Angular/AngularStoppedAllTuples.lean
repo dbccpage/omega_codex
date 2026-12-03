@@ -1,9 +1,9 @@
-import number_theory.cubic_moment.angular.AngularKummerAlgebra
-import number_theory.cubic_moment.angular.AngularStoppedDistinguishedLogSaving
-import number_theory.cubic_moment.angular.AngularStoppedEmptyTuple
-import number_theory.cubic_moment.decomposition.StoppedAllTuples
-import number_theory.cubic_moment.decomposition.StoppedDistinguishedLogSaving
-import number_theory.cubic_moment.decomposition.StoppedEmptyTuple
+import NumberTheory.CubicMoment.Angular.AngularKummerAlgebra
+import NumberTheory.CubicMoment.Angular.AngularStoppedDistinguishedLogSaving
+import NumberTheory.CubicMoment.Angular.AngularStoppedEmptyTuple
+import NumberTheory.CubicMoment.Decomposition.StoppedAllTuples
+import NumberTheory.CubicMoment.Decomposition.StoppedDistinguishedLogSaving
+import NumberTheory.CubicMoment.Decomposition.StoppedEmptyTuple
 
 namespace OAI
 

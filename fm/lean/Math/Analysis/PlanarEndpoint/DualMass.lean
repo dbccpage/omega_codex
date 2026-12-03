@@ -1,7 +1,7 @@
-import analysis.planar_endpoint.Fourier
-import analysis.planar_endpoint.FrequencyWeak
-import analysis.planar_endpoint.GraphDual
-import analysis.planar_endpoint.WeakIntegration
+import Analysis.PlanarEndpoint.Fourier
+import Analysis.PlanarEndpoint.FrequencyWeak
+import Analysis.PlanarEndpoint.GraphDual
+import Analysis.PlanarEndpoint.WeakIntegration
 
 namespace OAI
 

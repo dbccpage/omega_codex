@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneCylinderComponents
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneFluidBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneCylinderComponents
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneFluidBounds
 
 namespace OAI
 

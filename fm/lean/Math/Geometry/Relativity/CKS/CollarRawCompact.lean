@@ -1,5 +1,5 @@
-import geometry.relativity.cks.LogPhysicalMassJet
-import geometry.relativity.cks.CollarRawMomentum
+import Geometry.Relativity.CKS.LogPhysicalMassJet
+import Geometry.Relativity.CKS.CollarRawMomentum
 
 namespace OAI
 

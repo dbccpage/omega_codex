@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineDrain
-import combinatorics.independent_sets.machines.Execution
+import Combinatorics.IndependentSets.Machines.MachineDrain
+import Combinatorics.IndependentSets.Machines.Execution
 
 namespace OAI
 

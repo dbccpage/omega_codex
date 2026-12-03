@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.dynamics.GreedyNumerics
-import probability.sk_barriers.dynamics.BankDynamics
+import Probability.SKBarriers.Dynamics.GreedyNumerics
+import Probability.SKBarriers.Dynamics.BankDynamics
 
 namespace OAI
 

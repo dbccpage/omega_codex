@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalOperator
+import Geometry.PrescribedPotential.GlobalOperator
 
 namespace OAI
 

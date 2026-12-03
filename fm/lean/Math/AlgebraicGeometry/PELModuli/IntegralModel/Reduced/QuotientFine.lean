@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.reduced.QuotientClassifyingMap
-import algebraic_geometry.pel_moduli.integral_model.reduced.QuotientFamilyUniqueness
-import algebraic_geometry.pel_moduli.integral_model.PullbackComparisonDescent
-import algebraic_geometry.pel_moduli.integral_model.integral.TwoLevelExistence
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.QuotientClassifyingMap
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.QuotientFamilyUniqueness
+import AlgebraicGeometry.PELModuli.IntegralModel.PullbackComparisonDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.TwoLevelExistence
 
 /-! # Quotient Fine -/
 

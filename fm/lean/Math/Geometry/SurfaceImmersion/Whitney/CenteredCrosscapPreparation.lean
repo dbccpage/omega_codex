@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.QuadraticCrosscapPreparation
+import Geometry.SurfaceImmersion.Whitney.QuadraticCrosscapPreparation
 
 namespace OAI
 

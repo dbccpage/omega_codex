@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.PhysicalRepairGraph
-import combinatorics.contingency_tables.sampling.FirstPaperTransversalVariance
-import combinatorics.contingency_tables.transport.FiniteGraphPoincareBudget
+import Combinatorics.ContingencyTables.Sampling.PhysicalRepairGraph
+import Combinatorics.ContingencyTables.Sampling.FirstPaperTransversalVariance
+import Combinatorics.ContingencyTables.Transport.FiniteGraphPoincareBudget
 
 namespace OAI
 

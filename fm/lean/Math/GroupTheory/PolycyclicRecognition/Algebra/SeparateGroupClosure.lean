@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NoetherianComponents
+import GroupTheory.PolycyclicRecognition.Algebra.NoetherianComponents
 import Mathlib.Topology.Algebra.Group.Basic
 import Mathlib.GroupTheory.Index
 

@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSpillTurns
-import hierarchy.ProtocolRAMDateSpillTurnInputs
-import hierarchy.ProtocolRAMFrozenSeries
+import Hierarchy.ProbeFixedWideSpillTurns
+import Hierarchy.ProtocolRAMDateSpillTurnInputs
+import Hierarchy.ProtocolRAMFrozenSeries
 
 namespace OAI
 /-! # Simultaneous physical readback of all five-word spill boards after the last date -/

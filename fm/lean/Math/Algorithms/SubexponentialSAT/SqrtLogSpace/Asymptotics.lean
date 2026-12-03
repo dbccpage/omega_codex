@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log.StatementScale
+import Algorithms.SubexponentialSAT.SqrtLog.StatementScale
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Data.Nat.Sqrt
 

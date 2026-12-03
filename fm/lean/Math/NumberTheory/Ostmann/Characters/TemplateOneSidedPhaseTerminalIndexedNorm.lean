@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateFrequencyScales
-import number_theory.ostmann.characters.SourceTemplateNormInputs
-import number_theory.ostmann.characters.TemplateOneSidedPhaseTerminalSplit
+import NumberTheory.Ostmann.Characters.DiagonalEstimateFrequencyScales
+import NumberTheory.Ostmann.Characters.SourceTemplateNormInputs
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseTerminalSplit
 
 namespace OAI
 

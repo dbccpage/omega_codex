@@ -1,6 +1,6 @@
-import computability.vpvnp.PairNativeFrameGroup
-import computability.vpvnp.PairTerminalShadowTransfer
-import computability.vpvnp.LiveProgramPairNominationOrder
+import Computability.VPVNP.PairNativeFrameGroup
+import Computability.VPVNP.PairTerminalShadowTransfer
+import Computability.VPVNP.LiveProgramPairNominationOrder
 
 /-! # Typed leaf operands for a native auxiliary-counter preparation -/
 

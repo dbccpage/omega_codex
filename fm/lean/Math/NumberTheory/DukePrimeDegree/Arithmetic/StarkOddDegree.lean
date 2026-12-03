@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.arithmetic.StarkCharacters
+import NumberTheory.DukePrimeDegree.Arithmetic.StarkCharacters
 
 namespace OAI
 

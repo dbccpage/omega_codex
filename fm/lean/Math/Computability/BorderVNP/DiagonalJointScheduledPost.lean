@@ -1,12 +1,12 @@
-import computability.border_vnp.DiagonalScheduledVisitFinish
-import computability.border_vnp.DiagonalFrozenPrefixFinishCalibration
-import computability.border_vnp.DiagonalFrozenPostReportWords
-import computability.border_vnp.DiagonalJointVisitCalls
-import computability.border_vnp.DiagonalScheduledReportAllocation
-import computability.border_vnp.DiagonalSparsePreparedReports
-import computability.border_vnp.DiagonalTallyGadgetHandoff
-import computability.border_vnp.DiagonalVisitedReaderWords
-import computability.border_vnp.DiagonalPhysicalReportSourceWords
+import Computability.BorderVNP.DiagonalScheduledVisitFinish
+import Computability.BorderVNP.DiagonalFrozenPrefixFinishCalibration
+import Computability.BorderVNP.DiagonalFrozenPostReportWords
+import Computability.BorderVNP.DiagonalJointVisitCalls
+import Computability.BorderVNP.DiagonalScheduledReportAllocation
+import Computability.BorderVNP.DiagonalSparsePreparedReports
+import Computability.BorderVNP.DiagonalTallyGadgetHandoff
+import Computability.BorderVNP.DiagonalVisitedReaderWords
+import Computability.BorderVNP.DiagonalPhysicalReportSourceWords
 
 /-! # The actual owned lookup, header and sampled scanner in a joint private return -/
 

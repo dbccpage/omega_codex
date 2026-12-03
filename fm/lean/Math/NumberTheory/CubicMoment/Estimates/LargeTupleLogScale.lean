@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.OverlapScale
+import NumberTheory.CubicMoment.Estimates.OverlapScale
 
 namespace OAI
 

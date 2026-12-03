@@ -1,7 +1,7 @@
-import arithmetic_geometry.descent.cm_variety.RelativePointOpenness
-import arithmetic_geometry.descent.cm_variety.SmoothBaseNeighborhood
-import arithmetic_geometry.descent.cm_variety.AffineFamilyNeighborhood
-import arithmetic_geometry.descent.cm_variety.FiberChartProjection
+import ArithmeticGeometry.Descent.CMVariety.RelativePointOpenness
+import ArithmeticGeometry.Descent.CMVariety.SmoothBaseNeighborhood
+import ArithmeticGeometry.Descent.CMVariety.AffineFamilyNeighborhood
+import ArithmeticGeometry.Descent.CMVariety.FiberChartProjection
 
 /-! # Smooth Intrinsic Point Map -/
 

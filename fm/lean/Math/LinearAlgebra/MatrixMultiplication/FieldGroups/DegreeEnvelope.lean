@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_groups.OrbitData
-import linear_algebra.matrix_multiplication.joint_extraction.MaskedRates
+import LinearAlgebra.MatrixMultiplication.FieldGroups.OrbitData
+import LinearAlgebra.MatrixMultiplication.JointExtraction.MaskedRates
 
 namespace OAI
 

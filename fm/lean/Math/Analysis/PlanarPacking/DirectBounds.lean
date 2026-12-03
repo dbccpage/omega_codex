@@ -1,5 +1,5 @@
-import analysis.planar_packing.Entire
-import analysis.planar_packing.CanonicalRows
+import Analysis.PlanarPacking.Entire
+import Analysis.PlanarPacking.CanonicalRows
 
 namespace OAI
 

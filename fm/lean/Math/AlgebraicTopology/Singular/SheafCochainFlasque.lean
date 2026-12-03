@@ -14,9 +14,9 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.singular.SheafCochainAt
-import algebraic_topology.simplicial_set.ChainComplexSplit
-import linear_algebra.foundations.DualDefs
+import AlgebraicTopology.Singular.SheafCochainAt
+import AlgebraicTopology.SimplicialSet.ChainComplexSplit
+import LinearAlgebra.Foundations.DualDefs
 import Mathlib.Algebra.Module.Projective
 import Mathlib.Topology.Sheaves.Flasque
 import Mathlib.Algebra.Homology.HomologicalComplexLimits

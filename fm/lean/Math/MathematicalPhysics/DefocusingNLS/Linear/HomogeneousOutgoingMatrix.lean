@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRadialRiccati
-import mathematical_physics.defocusing_nls.spectrum.SpectralRobinPlane
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRadialRiccati
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRobinPlane
 
 namespace OAI
 

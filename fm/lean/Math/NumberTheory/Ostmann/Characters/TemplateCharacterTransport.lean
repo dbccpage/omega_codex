@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateCharacterTransportCore
-import number_theory.ostmann.characters.TemplateConstituentsGraph
+import NumberTheory.Ostmann.Characters.TemplateCharacterTransportCore
+import NumberTheory.Ostmann.Characters.TemplateConstituentsGraph
 
 namespace OAI
 

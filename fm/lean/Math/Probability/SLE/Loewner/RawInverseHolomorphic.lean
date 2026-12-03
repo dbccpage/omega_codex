@@ -1,7 +1,7 @@
-import probability.sle.loewner.RawInverseDriverApproximation
-import probability.sle.loewner.LoewnerInverseCompactness
-import probability.sle.geometry.ActualCompactAvoidance
-import probability.sle.loewner.UnivalentInverseAnalytic
+import Probability.SLE.Loewner.RawInverseDriverApproximation
+import Probability.SLE.Loewner.LoewnerInverseCompactness
+import Probability.SLE.Geometry.ActualCompactAvoidance
+import Probability.SLE.Loewner.UnivalentInverseAnalytic
 
 namespace OAI
 

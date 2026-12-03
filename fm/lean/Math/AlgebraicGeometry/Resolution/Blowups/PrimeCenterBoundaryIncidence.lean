@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.CenterIncidence
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CenterIncidence
 
 /-! # Prime Center Boundary Incidence -/
 

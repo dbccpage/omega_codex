@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.PosteriorDataMeasurable
-import analysis.coulomb_radii.packets.MasterTruncatedCap
+import Analysis.CoulombRadii.RandomFields.PosteriorDataMeasurable
+import Analysis.CoulombRadii.Packets.MasterTruncatedCap
 
 namespace OAI
 

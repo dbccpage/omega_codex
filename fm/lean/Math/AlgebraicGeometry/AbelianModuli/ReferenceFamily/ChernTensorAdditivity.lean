@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.CommonLineFrames
-import algebraic_geometry.abelian_moduli.reference_family.DoubleLogRefinement
-import algebraic_geometry.abelian_moduli.reference_family.ChernLogAdditivity
-import algebraic_geometry.abelian_moduli.reference_family.frame.ChernComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.LineBundles
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CommonLineFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DoubleLogRefinement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ChernLogAdditivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.ChernComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.LineBundles
 
 /-! # Chern Tensor Additivity -/
 

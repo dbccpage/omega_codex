@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireReachedInput
-import hierarchy.TaggedWireChronologicalTape
+import Hierarchy.TaggedWireReachedInput
+import Hierarchy.TaggedWireChronologicalTape
 
 namespace OAI
 /-! # Exact final RAM of a signed semantic path on its own original bits -/

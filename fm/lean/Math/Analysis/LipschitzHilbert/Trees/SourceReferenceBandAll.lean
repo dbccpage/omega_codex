@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceReferencePhysicalIdentity
+import Analysis.LipschitzHilbert.Trees.SourceReferencePhysicalIdentity
 
 namespace OAI
 

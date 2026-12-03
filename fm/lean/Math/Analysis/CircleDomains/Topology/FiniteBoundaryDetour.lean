@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.PathBoundaryDetour
+import Analysis.CircleDomains.Topology.PathBoundaryDetour
 
 namespace OAI
 

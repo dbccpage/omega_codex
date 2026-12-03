@@ -1,8 +1,8 @@
-import analysis.bounded_hochschild.MinimalProjectionNorms
-import analysis.bounded_hochschild.ProjectionNormGap
-import analysis.bounded_hochschild.PositiveProjectionGap
-import analysis.bounded_hochschild.RepresentedPositiveGap
-import analysis.bounded_hochschild.FactorizedProjectionDefects
+import Analysis.BoundedHochschild.MinimalProjectionNorms
+import Analysis.BoundedHochschild.ProjectionNormGap
+import Analysis.BoundedHochschild.PositiveProjectionGap
+import Analysis.BoundedHochschild.RepresentedPositiveGap
+import Analysis.BoundedHochschild.FactorizedProjectionDefects
 
 namespace OAI
 

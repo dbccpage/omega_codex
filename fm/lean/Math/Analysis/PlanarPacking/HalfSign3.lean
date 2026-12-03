@@ -1,5 +1,5 @@
-import analysis.planar_packing.HalfGapSmall
-import analysis.planar_packing.certificate.Bernstein3
+import Analysis.PlanarPacking.HalfGapSmall
+import Analysis.PlanarPacking.Certificate.Bernstein3
 
 namespace OAI
 

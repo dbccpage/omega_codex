@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlCampaignWireCursor
-import optimization.linear_programming.price_game.TrialQueryTraces
+import Optimization.LinearProgramming.PriceGame.ControlCampaignWireCursor
+import Optimization.LinearProgramming.PriceGame.TrialQueryTraces
 
 /-! Bounds on an actual campaign prefix. Only already returned rounds enter the
 invariant. A finite extension shows that the uniform horizon bound applies at this cursor. -/

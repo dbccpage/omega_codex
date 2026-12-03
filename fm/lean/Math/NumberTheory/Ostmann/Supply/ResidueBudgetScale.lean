@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.ResidueRatio
+import NumberTheory.Ostmann.Supply.ResidueRatio
 
 namespace OAI
 

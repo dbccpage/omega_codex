@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryInitialEndpointScan
-import three_flat.ram.HistorySeedControl
+import ThreeFlat.RAM.HistoryInitialEndpointScan
+import ThreeFlat.RAM.HistorySeedControl
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.SeedPolynomialDerivatives
+import Geometry.NodalSets.Elliptic.SeedPolynomialDerivatives
 
 namespace OAI
 

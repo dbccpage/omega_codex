@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldZeroIncrement
-import probability.invariant_ising.fields.FieldHeightChart
+import Probability.InvariantIsing.Fields.FieldZeroIncrement
+import Probability.InvariantIsing.Fields.FieldHeightChart
 import Mathlib.Order.Fin.InsertNth
 
 namespace OAI

@@ -10,7 +10,7 @@ import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Topology.Algebra.InfiniteSum.NatInt
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
-import algebraic_geometry.plane_curves.ThetaExponents
+import AlgebraicGeometry.PlaneCurves.ThetaExponents
 
 namespace OAI
 

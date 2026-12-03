@@ -1,4 +1,4 @@
-import analysis.segment_lenses.Gates
+import Analysis.SegmentLenses.Gates
 
 namespace OAI
 

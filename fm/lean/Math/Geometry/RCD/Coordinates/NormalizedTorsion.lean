@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.ScaledStampacchia
-import geometry.rcd.sobolev.PoissonHeight
+import Geometry.RCD.Sobolev.ScaledStampacchia
+import Geometry.RCD.Sobolev.PoissonHeight
 
 namespace OAI
 

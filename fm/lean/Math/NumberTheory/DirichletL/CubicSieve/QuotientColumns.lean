@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.CompactDescent
+import NumberTheory.DirichletL.CubicSieve.CompactDescent
 
 namespace OAI
 

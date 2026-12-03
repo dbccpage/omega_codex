@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryBooksAtDate
-import hierarchy.DescentNamedTailFunding
-import hierarchy.DescentOrdinaryHostShelfRoom
+import Hierarchy.DescentOrdinaryBooksAtDate
+import Hierarchy.DescentNamedTailFunding
+import Hierarchy.DescentOrdinaryHostShelfRoom
 
 namespace OAI
 /-! # Genuine resolver dimensions for the named ordinary calendar's numeric book constructor -/

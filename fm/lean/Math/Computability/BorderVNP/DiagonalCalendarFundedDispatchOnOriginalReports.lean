@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarCandidateOnOriginalReports
-import computability.border_vnp.DiagonalCheckedFieldNativeWriter
-import computability.border_vnp.DiagonalOriginalDispatchReportTerm
+import Computability.BorderVNP.DiagonalCalendarCandidateOnOriginalReports
+import Computability.BorderVNP.DiagonalCheckedFieldNativeWriter
+import Computability.BorderVNP.DiagonalOriginalDispatchReportTerm
 
 /-! # Recovering both scans from the original lookup reports -/
 

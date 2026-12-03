@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.EllipticLocality
-import geometry.perimeter.regularity.LinearDerivativeGain
+import Geometry.Perimeter.Regularity.EllipticLocality
+import Geometry.Perimeter.Regularity.LinearDerivativeGain
 
 namespace OAI
 

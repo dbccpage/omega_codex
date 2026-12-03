@@ -1,6 +1,6 @@
-import hierarchy.DescentResetOriginRank
-import hierarchy.DescentResetHeaderPlacement
-import hierarchy.DescentResetActorClassIssued
+import Hierarchy.DescentResetOriginRank
+import Hierarchy.DescentResetHeaderPlacement
+import Hierarchy.DescentResetActorClassIssued
 
 namespace OAI
 /-! # Class of the genuine primary, relay, or bank operand on the reached reset -/

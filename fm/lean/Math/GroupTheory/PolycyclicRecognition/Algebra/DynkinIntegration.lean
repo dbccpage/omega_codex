@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialSmoothHom
-import group_theory.polycyclic_recognition.algebra.DynkinWords
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialSmoothHom
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinWords
 
 namespace OAI
 

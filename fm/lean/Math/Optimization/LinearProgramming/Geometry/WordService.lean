@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.PriceStep
-import optimization.linear_programming.contraction.BisectionRAMDecode
-import optimization.linear_programming.recovery.Restart
+import Optimization.LinearProgramming.Geometry.PriceStep
+import Optimization.LinearProgramming.Contraction.BisectionRAMDecode
+import Optimization.LinearProgramming.Recovery.Restart
 
 /-! Interpret the literal price-query words of the sealed sign learner with the
 persistent geometric minor service. Only canonical words occur in the completed run. -/

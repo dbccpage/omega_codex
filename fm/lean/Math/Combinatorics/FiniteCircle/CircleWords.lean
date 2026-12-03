@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.PhaseCost
+import Combinatorics.FiniteCircle.PhaseCost
 
 namespace OAI
 

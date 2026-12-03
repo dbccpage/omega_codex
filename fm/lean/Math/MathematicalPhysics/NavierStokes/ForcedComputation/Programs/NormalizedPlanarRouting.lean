@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.NormalizedDormantVelocity
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarConcatenation
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarStepBranch
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.NormalizedDormantVelocity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarConcatenation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarStepBranch
 
 namespace OAI
 

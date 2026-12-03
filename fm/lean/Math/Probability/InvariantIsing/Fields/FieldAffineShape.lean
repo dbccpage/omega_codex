@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldAffineScalarBridge
-import probability.invariant_ising.fields.FieldScalarSquareOrder
+import Probability.InvariantIsing.Fields.FieldAffineScalarBridge
+import Probability.InvariantIsing.Fields.FieldScalarSquareOrder
 
 namespace OAI
 

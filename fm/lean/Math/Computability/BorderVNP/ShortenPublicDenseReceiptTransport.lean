@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPublicDenseReceiptKernel
+import Computability.BorderVNP.ShortenPublicDenseReceiptKernel
 
 /-! # Passing the same physical labels and raw wires to the circuit depth -/
 

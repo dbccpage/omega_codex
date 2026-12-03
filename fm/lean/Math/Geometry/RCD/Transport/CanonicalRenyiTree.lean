@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RenyiNodeChildren
+import Geometry.RCD.Transport.RenyiNodeChildren
 
 namespace OAI
 

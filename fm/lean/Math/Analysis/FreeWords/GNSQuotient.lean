@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.UltraTrace
+import Analysis.FreeWords.UltraTrace
 
 namespace OAI
 

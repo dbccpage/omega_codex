@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryHistoryBounds
-import combinatorics.edit_approximation.queries.QueryOrderBounds
+import Combinatorics.EditApproximation.Queries.QueryHistoryBounds
+import Combinatorics.EditApproximation.Queries.QueryOrderBounds
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.principal.ResolutionAtOneCoordinates
-import number_theory.padic_hodge.integral_comparison.koszul.CoefficientNormalPurity
-import number_theory.padic_hodge.integral_comparison.koszul.CoefficientEvaluationHomotopy
-import number_theory.padic_hodge.integral_comparison.principal_residue.AtOne
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ResolutionAtOneCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.CoefficientNormalPurity
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.CoefficientEvaluationHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalResidue.AtOne
 
 /-! # Coefficient Residue Data -/
 

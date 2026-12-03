@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkHiddenCode
+import Computability.VPVNP.PairShrinkHiddenCode
 
 /-!
 # Executing the shrinking hidden-array row control

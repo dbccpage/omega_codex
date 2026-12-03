@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.smooth.SectionCotangent
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.SectionCotangent
 import Mathlib.RingTheory.Localization.AtPrime.Basic
 import Mathlib.RingTheory.Localization.Algebra
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicEigenmode
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicEigenmode
 
 namespace OAI
 

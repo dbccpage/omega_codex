@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.mean_square.CanonicalDensity
+import NumberTheory.DirichletL.MeanSquare.CanonicalDensity
 
 namespace OAI
 

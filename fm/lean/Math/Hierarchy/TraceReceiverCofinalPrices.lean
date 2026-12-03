@@ -1,9 +1,9 @@
-import hierarchy.GridRegisteredWork
-import hierarchy.HistorySelectedDispatchRows
-import hierarchy.TracePhysicalPrices
-import hierarchy.TraceReceiverSeedBudget
-import three_flat.diagonal.PhysicalProgramLength
-import three_flat.diagonal.PhysicalTreeResources
+import Hierarchy.GridRegisteredWork
+import Hierarchy.HistorySelectedDispatchRows
+import Hierarchy.TracePhysicalPrices
+import Hierarchy.TraceReceiverSeedBudget
+import ThreeFlat.Diagonal.PhysicalProgramLength
+import ThreeFlat.Diagonal.PhysicalTreeResources
 
 namespace OAI
 /-! # Pricing every compact receiver node from its registered root work -/

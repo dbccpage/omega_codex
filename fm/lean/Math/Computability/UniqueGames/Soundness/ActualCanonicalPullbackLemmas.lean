@@ -1,9 +1,9 @@
 import Mathlib.Algebra.Order.BigOperators.Expect
 import Mathlib.Basic.Real.Basic
-import computability.unique_games.reduction.ActualCanonicalLemmas
-import computability.unique_games.soundness.ConditionalLocality
-import computability.unique_games.soundness.LinearMapDensityLemmas
-import computability.unique_games.soundness.PartnerMapCoordinates
+import Computability.UniqueGames.Reduction.ActualCanonicalLemmas
+import Computability.UniqueGames.Soundness.ConditionalLocality
+import Computability.UniqueGames.Soundness.LinearMapDensityLemmas
+import Computability.UniqueGames.Soundness.PartnerMapCoordinates
 
 namespace OAI
 

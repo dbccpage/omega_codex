@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PoincarePeriodPairing
-import algebraic_geometry.abelian_moduli.reference_family.reference.PolarizedConstruction
-import representation_theory.theta.geometric.intrinsic.PoincareDual
-import algebraic_geometry.abelian_moduli.reference_family.polarization.PeriodAdjoints
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PoincarePeriodPairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PolarizedConstruction
+import RepresentationTheory.Theta.Geometric.Intrinsic.PoincareDual
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarization.PeriodAdjoints
 
 /-! # Rosati -/
 

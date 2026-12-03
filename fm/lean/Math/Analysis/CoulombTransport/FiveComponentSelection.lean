@@ -1,5 +1,5 @@
-import analysis.coulomb_transport.FiveComponentGeometry
-import analysis.coulomb_transport.ContactCommonBranches
+import Analysis.CoulombTransport.FiveComponentGeometry
+import Analysis.CoulombTransport.ContactCommonBranches
 
 namespace OAI
 

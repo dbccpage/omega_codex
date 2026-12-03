@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.moments.ConvexWeights
+import Geometry.BallPacking.Moments.ConvexWeights
 
 namespace OAI
 

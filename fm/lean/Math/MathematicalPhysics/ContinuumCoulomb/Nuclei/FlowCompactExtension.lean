@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.FlowLocalDomain
-import mathematical_physics.continuum_coulomb.nuclei.FlowGlobalExistence
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowLocalDomain
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowGlobalExistence
 
 namespace OAI
 

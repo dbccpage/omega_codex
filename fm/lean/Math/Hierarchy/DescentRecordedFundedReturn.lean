@@ -1,4 +1,4 @@
-import hierarchy.DescentNamedPaidStencilReturn
+import Hierarchy.DescentNamedPaidStencilReturn
 
 namespace OAI
 /-! # The six original funded channels recovered from one actual named reset date -/

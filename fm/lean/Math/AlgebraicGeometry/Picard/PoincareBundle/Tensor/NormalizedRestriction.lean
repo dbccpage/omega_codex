@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.FixedRestriction
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.FixedRestriction
 
 /-! # Normalized Restriction -/
 

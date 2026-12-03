@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.SupportedPatchGeometry
-import geometry.surface_immersion.atlas.CrossAtlasBounds
+import Geometry.SurfaceImmersion.Geometry.SupportedPatchGeometry
+import Geometry.SurfaceImmersion.Atlas.CrossAtlasBounds
 
 namespace OAI
 

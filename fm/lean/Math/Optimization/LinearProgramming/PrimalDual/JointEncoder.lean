@@ -1,7 +1,7 @@
-import optimization.linear_programming.primal_dual.JointTraversal
-import optimization.linear_programming.primal_dual.RAMBudget
-import optimization.linear_programming.primal_dual.Bits
-import optimization.linear_programming.ram.RAMPolynomial
+import Optimization.LinearProgramming.PrimalDual.JointTraversal
+import Optimization.LinearProgramming.PrimalDual.RAMBudget
+import Optimization.LinearProgramming.PrimalDual.Bits
+import Optimization.LinearProgramming.RAM.RAMPolynomial
 
 /-! The fixed, dimension-uniform arithmetic RAM block which constructs the joint LP. -/
 namespace OAI

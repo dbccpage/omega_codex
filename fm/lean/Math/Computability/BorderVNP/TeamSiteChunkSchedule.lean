@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteChunkFrame
+import Computability.BorderVNP.TeamSiteChunkFrame
 
 /-!
 # Complete charged-block schedules for a finite signed RAM

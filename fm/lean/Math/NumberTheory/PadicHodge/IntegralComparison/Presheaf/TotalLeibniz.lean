@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.presheaf.ComponentProducts
-import number_theory.padic_hodge.integral_comparison.TotalProductSigns
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.ComponentProducts
+import NumberTheory.PadicHodge.IntegralComparison.TotalProductSigns
 
 /-! # Total Leibniz -/
 

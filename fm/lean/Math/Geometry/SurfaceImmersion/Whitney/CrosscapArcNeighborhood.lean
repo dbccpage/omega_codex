@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CrosscapCompactArc
+import Geometry.SurfaceImmersion.Whitney.CrosscapCompactArc
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.loewner.VanishingHeightRealBounds
+import Probability.SLE.Loewner.VanishingHeightRealBounds
 
 namespace OAI
 

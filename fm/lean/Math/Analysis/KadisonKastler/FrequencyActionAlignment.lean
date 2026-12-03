@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FrequencyNormalizer
-import analysis.kadison_kastler.ConstructedComparisonNormalizerAlignment
-import analysis.kadison_kastler.AbelianInvariantMean
+import Analysis.KadisonKastler.FrequencyNormalizer
+import Analysis.KadisonKastler.ConstructedComparisonNormalizerAlignment
+import Analysis.KadisonKastler.AbelianInvariantMean
 
 namespace OAI
 

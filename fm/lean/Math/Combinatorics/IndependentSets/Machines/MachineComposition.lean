@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineEmbedding
+import Combinatorics.IndependentSets.Machines.MachineEmbedding
 
 namespace OAI
 

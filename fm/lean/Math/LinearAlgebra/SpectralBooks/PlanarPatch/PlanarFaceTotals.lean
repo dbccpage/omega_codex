@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.planar_patch.PlanarCertificateCounts
-import linear_algebra.spectral_books.port_graph.PlanarPortEuler
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarCertificateCounts
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarPortEuler
 
 /-! # The root Euler test from local port counts
 

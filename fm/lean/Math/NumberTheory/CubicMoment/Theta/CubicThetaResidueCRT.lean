@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaFourierCRT
-import number_theory.cubic_moment.estimates.PrimitiveResidueConductorKernel
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierCRT
+import NumberTheory.CubicMoment.Estimates.PrimitiveResidueConductorKernel
 
 namespace OAI
 

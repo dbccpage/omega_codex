@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.integral_de_rham.CechProduct
-import number_theory.padic_hodge.integral_comparison.rational_de_rham.CohomologyCup
-import number_theory.padic_hodge.integral_comparison.cochain.ProductCongruence
+import NumberTheory.PadicHodge.IntegralComparison.IntegralDeRham.CechProduct
+import NumberTheory.PadicHodge.IntegralComparison.RationalDeRham.CohomologyCup
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.ProductCongruence
 
 /-! # Rational Product -/
 

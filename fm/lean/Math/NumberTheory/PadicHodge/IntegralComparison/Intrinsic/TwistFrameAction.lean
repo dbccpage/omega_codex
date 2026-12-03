@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.FrameEvaluation
-import number_theory.padic_hodge.integral_comparison.frame.MapRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.FrameEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Frame.MapRestriction
 
 /-! # Twist Frame Action -/
 

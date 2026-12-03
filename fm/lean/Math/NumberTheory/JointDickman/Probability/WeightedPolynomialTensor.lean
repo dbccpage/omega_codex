@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.UniformTensorApproximation
+import NumberTheory.JointDickman.Probability.UniformTensorApproximation
 
 namespace OAI
 

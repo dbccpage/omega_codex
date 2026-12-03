@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramStorage
-import algorithms.subexponential_sat.sqrt_log.PackingHeadProgramPrepareCount
-import algorithms.subexponential_sat.sqrt_log.HeadScatterProgramRun
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramStorage
+import Algorithms.SubexponentialSAT.SqrtLog.PackingHeadProgramPrepareCount
+import Algorithms.SubexponentialSAT.SqrtLog.HeadScatterProgramRun
 
 namespace OAI.Algorithms
 

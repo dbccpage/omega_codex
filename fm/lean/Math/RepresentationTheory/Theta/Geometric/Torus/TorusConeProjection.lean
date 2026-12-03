@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.GenericProjectionOn
-import representation_theory.theta.geometric.torus.TorusCone
+import Geometry.ComplexTorus.RiemannProjectivity.GenericProjectionOn
+import RepresentationTheory.Theta.Geometric.Torus.TorusCone
 
 /-! # Torus Cone Projection -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedWorkWords
-import computability.border_vnp.ShortenPublicParallelNames
+import Computability.BorderVNP.PackedInheritedWorkWords
+import Computability.BorderVNP.ShortenPublicParallelNames
 
 /-! # Concatenating child work rows at a normalized sewing node -/
 

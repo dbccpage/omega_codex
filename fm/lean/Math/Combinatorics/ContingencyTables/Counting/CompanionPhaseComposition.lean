@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.InitialMultiplierValues
-import combinatorics.contingency_tables.counting.CompanionMultiplierUpdate
+import Combinatorics.ContingencyTables.Counting.InitialMultiplierValues
+import Combinatorics.ContingencyTables.Counting.CompanionMultiplierUpdate
 
 namespace OAI
 

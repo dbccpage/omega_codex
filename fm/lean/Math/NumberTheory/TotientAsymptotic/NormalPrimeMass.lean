@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PublishedNormality
-import number_theory.totient_asymptotic.FiniteDyadicHarmonic
+import NumberTheory.TotientAsymptotic.PublishedNormality
+import NumberTheory.TotientAsymptotic.FiniteDyadicHarmonic
 
 namespace OAI
 

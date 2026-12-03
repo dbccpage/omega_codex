@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.PatternComparisonHeadCenter
-import algebraic_geometry.resolution.blowups.locally.WholeOrEmptyCenter
+import AlgebraicGeometry.Resolution.Blowups.PatternComparisonHeadCenter
+import AlgebraicGeometry.Resolution.Blowups.Locally.WholeOrEmptyCenter
 
 /-! # Protected Pattern Head Dichotomy -/
 

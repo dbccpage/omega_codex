@@ -1,7 +1,7 @@
-import geometry.perimeter.regularity.FiberHeight
-import geometry.perimeter.regularity.PlaneFiberCompactness
-import geometry.perimeter.regularity.PhaseMomentLimit
-import geometry.perimeter.regularity.NormalWindowTest
+import Geometry.Perimeter.Regularity.FiberHeight
+import Geometry.Perimeter.Regularity.PlaneFiberCompactness
+import Geometry.Perimeter.Regularity.PhaseMomentLimit
+import Geometry.Perimeter.Regularity.NormalWindowTest
 
 namespace OAI
 

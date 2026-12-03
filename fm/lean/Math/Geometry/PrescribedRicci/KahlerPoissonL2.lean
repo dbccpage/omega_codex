@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.prescribed_potential.ComplexKernel
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_ricci.BoundedSmoothPoisson
-import geometry.prescribed_ricci.KahlerCauchySchwarz
-import geometry.prescribed_ricci.KahlerL2Comparison
-import geometry.prescribed_ricci.MongeAmpereEnergy
+import Geometry.PrescribedPotential.ComplexKernel
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedRicci.BoundedSmoothPoisson
+import Geometry.PrescribedRicci.KahlerCauchySchwarz
+import Geometry.PrescribedRicci.KahlerL2Comparison
+import Geometry.PrescribedRicci.MongeAmpereEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ReferencePurity
-import algebraic_geometry.divisor_class.chern.SupportCodimension
+import AlgebraicGeometry.DivisorClass.Chern.ReferencePurity
+import AlgebraicGeometry.DivisorClass.Chern.SupportCodimension
 
 /-! # Codimension Two Purity -/
 

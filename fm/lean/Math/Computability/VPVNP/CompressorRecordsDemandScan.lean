@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsDemandRoles
+import Computability.VPVNP.CompressorRecordsDemandRoles
 
 /-!
 # Full scan of selected A, B, D and CD records

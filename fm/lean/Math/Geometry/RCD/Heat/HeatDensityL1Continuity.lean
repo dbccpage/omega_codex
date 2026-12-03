@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatBoundedMeasurableTest
+import Geometry.RCD.Heat.HeatBoundedMeasurableTest
 
 namespace OAI
 

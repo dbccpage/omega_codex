@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.boundary.DifferentiatedEquation
+import Analysis.PDE.Dirichlet.Rough.Boundary.DifferentiatedEquation
 
 noncomputable section
 open Set Filter

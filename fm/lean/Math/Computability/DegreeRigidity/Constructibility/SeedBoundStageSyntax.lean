@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.BoundedHierarchyCertificates
-import computability.degree_rigidity.constructibility.RelativeConstruction
+import Computability.DegreeRigidity.Syntax.BoundedHierarchyCertificates
+import Computability.DegreeRigidity.Constructibility.RelativeConstruction
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedFallbackSocket
-import hierarchy.DescentMountedFallTransport
-import hierarchy.DescentObservedTreeSpan
-import hierarchy.DescentResetOriginRangeShape
+import Hierarchy.DescentNamedFallbackSocket
+import Hierarchy.DescentMountedFallTransport
+import Hierarchy.DescentObservedTreeSpan
+import Hierarchy.DescentResetOriginRangeShape
 
 namespace OAI
 /-! # The measured span register for a reached exceptional device -/

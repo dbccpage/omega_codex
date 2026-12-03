@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.ForecastInactiveFixedSupport
+import Combinatorics.Progressions.Sampling.ForecastInactiveFixedSupport
 
 namespace OAI
 

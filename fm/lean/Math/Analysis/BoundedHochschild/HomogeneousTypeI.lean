@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.SignedMatrixUnitaries
-import analysis.bounded_hochschild.CentralBlockSpans
-import analysis.bounded_hochschild.TypeICentralSupport
+import Analysis.BoundedHochschild.SignedMatrixUnitaries
+import Analysis.BoundedHochschild.CentralBlockSpans
+import Analysis.BoundedHochschild.TypeICentralSupport
 
 namespace OAI
 

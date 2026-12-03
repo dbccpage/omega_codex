@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.LocalFieldUnramifiedReflection
-import algebraic_geometry.abelian_moduli.hilbert_construction.UnramifiedPullbackRefinements
+import AlgebraicGeometry.Picard.ThetaConstruction.LocalFieldUnramifiedReflection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.UnramifiedPullbackRefinements
 import Mathlib.AlgebraicGeometry.Stalk
 import Mathlib.AlgebraicGeometry.ResidueField
 

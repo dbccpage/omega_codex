@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.Maximal
+import Analysis.Fourier.SquareFunction.Maximal
 
 open _root_.MeasureTheory Set
 open scoped ENNReal

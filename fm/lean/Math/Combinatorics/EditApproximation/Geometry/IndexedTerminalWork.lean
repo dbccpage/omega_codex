@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.IntegerPreprocessing
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.IntegerPreprocessing
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

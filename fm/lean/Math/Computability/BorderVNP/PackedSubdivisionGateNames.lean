@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedSubdivisionGateRows
-import computability.border_vnp.PackedSubdivisionIncoming
-import computability.border_vnp.PackedSubdivisionRelayCounts
-import computability.border_vnp.ShortenPublicSubdivisionRows
+import Computability.BorderVNP.PackedSubdivisionGateRows
+import Computability.BorderVNP.PackedSubdivisionIncoming
+import Computability.BorderVNP.PackedSubdivisionRelayCounts
+import Computability.BorderVNP.ShortenPublicSubdivisionRows
 
 /-! # Public endpoint selectors of the subdivision writer
 

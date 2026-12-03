@@ -1,6 +1,6 @@
-import computability.vpvnp.PairNativeFrameGeometry
-import computability.vpvnp.PrimedCounterRenameRun
-import computability.vpvnp.RAMProcessorReportPrefix
+import Computability.VPVNP.PairNativeFrameGeometry
+import Computability.VPVNP.PrimedCounterRenameRun
+import Computability.VPVNP.RAMProcessorReportPrefix
 
 /-! # Relocating the terminal frame's header reads and address computation -/
 

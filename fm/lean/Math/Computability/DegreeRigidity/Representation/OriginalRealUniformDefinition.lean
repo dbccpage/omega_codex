@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.OriginalRealDefinitionTransport
-import computability.degree_rigidity.constructibility.UniformOrdinalDefinitionName
+import Computability.DegreeRigidity.Representation.OriginalRealDefinitionTransport
+import Computability.DegreeRigidity.Constructibility.UniformOrdinalDefinitionName
 
 namespace OAI
 

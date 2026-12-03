@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.LocalizationDenominatorImage
-import algebraic_geometry.hilbert_scheme.presentations.module.ModuleRestriction
+import AlgebraicGeometry.HilbertScheme.Presentations.LocalizationDenominatorImage
+import AlgebraicGeometry.HilbertScheme.Presentations.Module.ModuleRestriction
 
 /-! # Localization Scalar Restriction -/
 

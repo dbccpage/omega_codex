@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.NormalPrimeMass
-import number_theory.totient_asymptotic.PrimeReciprocalBound
+import NumberTheory.TotientAsymptotic.NormalPrimeMass
+import NumberTheory.TotientAsymptotic.PrimeReciprocalBound
 
 namespace OAI
 

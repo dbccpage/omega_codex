@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.SeparatorDecomposition
-import geometry.hyperbolic_groups.BalancedGrouping
+import Geometry.HyperbolicGroups.SeparatorDecomposition
+import Geometry.HyperbolicGroups.BalancedGrouping
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.RepeatedUnlitTotalEqFixed
-import number_theory.ordinary_correlations.high_trace.FarTestSizePolynomial
-import number_theory.ordinary_correlations.high_trace.DisconnectedCertificate
-import number_theory.ordinary_correlations.high_trace.WitnessBaseDoublePath
+import NumberTheory.OrdinaryCorrelations.HighTrace.RepeatedUnlitTotalEqFixed
+import NumberTheory.OrdinaryCorrelations.HighTrace.FarTestSizePolynomial
+import NumberTheory.OrdinaryCorrelations.HighTrace.DisconnectedCertificate
+import NumberTheory.OrdinaryCorrelations.HighTrace.WitnessBaseDoublePath
 
 namespace OAI
 

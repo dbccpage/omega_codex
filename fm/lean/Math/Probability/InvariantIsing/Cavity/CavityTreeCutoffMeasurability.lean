@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityRandomPriorCutoff
-import probability.invariant_ising.cavity.CavityFullCutoff
+import Probability.InvariantIsing.Cavity.CavityRandomPriorCutoff
+import Probability.InvariantIsing.Cavity.CavityFullCutoff
 
 namespace OAI
 

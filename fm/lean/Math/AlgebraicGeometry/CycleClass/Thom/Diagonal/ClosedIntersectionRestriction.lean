@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.diagonal.OpenProduct
-import algebraic_geometry.cycle_class.thom.closed.Intersection
-import algebraic_geometry.cycle_class.thom.supported.AnalyticRestriction
-import algebraic_geometry.cycle_class.thom.scheme.SupportLocalDetection
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.OpenProduct
+import AlgebraicGeometry.CycleClass.Thom.Closed.Intersection
+import AlgebraicGeometry.CycleClass.Thom.Supported.AnalyticRestriction
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SupportLocalDetection
 
 /-! # Closed Intersection Restriction -/
 

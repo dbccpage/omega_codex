@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Constructions.Pi
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
-import combinatorics.progressions.lattices.ScalarResidueInteriorCell
+import Combinatorics.Progressions.Lattices.ScalarResidueInteriorCell
 
 namespace OAI
 

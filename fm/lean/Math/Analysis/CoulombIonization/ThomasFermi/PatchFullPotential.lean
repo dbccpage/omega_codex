@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.PatchTruncationLoss
-import analysis.coulomb_ionization.field_analysis.FineLocalPotential
+import Analysis.CoulombIonization.ThomasFermi.PatchTruncationLoss
+import Analysis.CoulombIonization.FieldAnalysis.FineLocalPotential
 
 namespace OAI
 

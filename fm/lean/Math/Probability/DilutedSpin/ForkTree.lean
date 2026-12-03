@@ -1,5 +1,5 @@
-import probability.diluted_spin.LabeledColorHistory
-import probability.diluted_spin.TreeMarkLaw
+import Probability.DilutedSpin.LabeledColorHistory
+import Probability.DilutedSpin.TreeMarkLaw
 
 namespace OAI
 

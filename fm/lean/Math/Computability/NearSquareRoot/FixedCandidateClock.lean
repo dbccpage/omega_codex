@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedCandidateInterface
-import computability.near_square_root.PrecisionSqrtRescale
-import computability.near_square_root.IntegerBudget
+import Computability.NearSquareRoot.FixedCandidateInterface
+import Computability.NearSquareRoot.PrecisionSqrtRescale
+import Computability.NearSquareRoot.IntegerBudget
 
 /-! # Conversion of the separated physical clocks to an input-length bound -/
 

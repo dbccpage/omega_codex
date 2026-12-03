@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.FrameCentrality
-import group_theory.simple_amenable.configurations.DistinctSlotStars
+import GroupTheory.SimpleAmenable.CentralCovers.FrameCentrality
+import GroupTheory.SimpleAmenable.Configurations.DistinctSlotStars
 
 namespace OAI
 

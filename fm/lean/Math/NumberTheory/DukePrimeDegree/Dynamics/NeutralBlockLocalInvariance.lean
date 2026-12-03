@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.BlockTransverseDiagonal
-import number_theory.duke_prime_degree.dynamics.TransverseStabilizerLimit
+import NumberTheory.DukePrimeDegree.Dynamics.BlockTransverseDiagonal
+import NumberTheory.DukePrimeDegree.Dynamics.TransverseStabilizerLimit
 import Mathlib.Topology.Algebra.OpenSubgroup
 import Mathlib.Topology.Sequences
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.NativeEquivalenceTransferBudget
-import combinatorics.progressions.nilpotent.PreparedAdditionNiltest
+import Combinatorics.Progressions.Dynamics.NativeEquivalenceTransferBudget
+import Combinatorics.Progressions.Nilpotent.PreparedAdditionNiltest
 
 namespace OAI
 

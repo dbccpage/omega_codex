@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.ChartAngles
+import Combinatorics.SparsestCut.ChartAngles
 
 namespace OAI
 

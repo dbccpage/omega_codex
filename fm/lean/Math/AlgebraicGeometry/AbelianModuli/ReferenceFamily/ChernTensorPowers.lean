@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.PowerFrameTransitions
-import algebraic_geometry.abelian_moduli.reference_family.ChernLogAdditivity
-import algebraic_geometry.abelian_moduli.reference_family.frame.ChernComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PowerFrameTransitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ChernLogAdditivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.ChernComparison
 
 /-! # Chern Tensor Powers -/
 

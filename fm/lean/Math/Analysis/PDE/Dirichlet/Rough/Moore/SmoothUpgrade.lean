@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.rough.moore.SmoothData
-import analysis.pde.dirichlet.rough.parameter.IFT
-import analysis.pde.dirichlet.rough.parameter.Global
+import Analysis.PDE.Dirichlet.Rough.Moore.SmoothData
+import Analysis.PDE.Dirichlet.Rough.Parameter.IFT
+import Analysis.PDE.Dirichlet.Rough.Parameter.Global
 
 noncomputable section
 open Set Module

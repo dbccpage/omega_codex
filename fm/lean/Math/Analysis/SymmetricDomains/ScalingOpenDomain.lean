@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.EventuallyImageBallNonzero
-import analysis.symmetric_domains.HomeomorphInverse
+import Analysis.SymmetricDomains.EventuallyImageBallNonzero
+import Analysis.SymmetricDomains.HomeomorphInverse
 
 namespace OAI
 

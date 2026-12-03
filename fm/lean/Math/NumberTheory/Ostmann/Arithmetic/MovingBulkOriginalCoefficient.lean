@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingBulkCoefficient
+import NumberTheory.Ostmann.Arithmetic.MovingBulkCoefficient
 
 namespace OAI
 

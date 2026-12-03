@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.angular.GeometryDefinitions
-import geometry.ruled_covering.Main
+import Geometry.CylinderCovering.Angular.GeometryDefinitions
+import Geometry.RuledCovering.Main
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.HermitianCoercivity
-import geometry.prescribed_potential.SobolevParametrix
+import Geometry.PrescribedRicci.HermitianCoercivity
+import Geometry.PrescribedPotential.SobolevParametrix
 
 namespace OAI
 

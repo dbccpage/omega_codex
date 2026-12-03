@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.projection.StalkUnramified
-import algebraic_geometry.intersection_theory.projection_formula.smooth.EqualDimensionEtale
-import algebraic_geometry.intersection_theory.projection_formula.projective.Dimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.StalkUnramified
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.EqualDimensionEtale
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.Dimension
 
 /-! # Finite -/
 

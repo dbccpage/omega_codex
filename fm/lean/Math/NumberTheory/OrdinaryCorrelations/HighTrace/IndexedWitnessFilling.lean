@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.WitnessSlotCount
-import number_theory.ordinary_correlations.high_trace.Realizable
+import NumberTheory.OrdinaryCorrelations.HighTrace.WitnessSlotCount
+import NumberTheory.OrdinaryCorrelations.HighTrace.Realizable
 
 namespace OAI
 

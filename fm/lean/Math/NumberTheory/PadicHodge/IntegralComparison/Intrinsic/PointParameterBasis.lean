@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.PointParameterGeometry
-import number_theory.padic_hodge.integral_comparison.etale.CenteredParameterBasis
-import number_theory.padic_hodge.integral_comparison.AlgebraEquivDifferentialBasis
-import number_theory.padic_hodge.integral_comparison.affine_open.DifferentialBasis
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.PointParameterGeometry
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CenteredParameterBasis
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraEquivDifferentialBasis
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.DifferentialBasis
 
 /-! # Point Parameter Basis -/
 

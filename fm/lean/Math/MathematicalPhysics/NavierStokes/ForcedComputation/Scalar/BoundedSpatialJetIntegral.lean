@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.BoundedSpatialJetBilinear
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.BoundedSpatialJetBilinear
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 namespace OAI

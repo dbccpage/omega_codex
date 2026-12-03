@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.heat.LongAverageHeatBound
-import geometry.rcd.metric.SupportedAverageDifference
-import geometry.rcd.metric.ShortAverageMass
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Heat.LongAverageHeatBound
+import Geometry.RCD.Metric.SupportedAverageDifference
+import Geometry.RCD.Metric.ShortAverageMass
 
 namespace OAI
 

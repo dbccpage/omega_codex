@@ -1,6 +1,6 @@
-import geometry.projection_volume.FacetAreas
-import geometry.projection_volume.SimplexNormals
-import geometry.projection_volume.ProjectionJacobian
+import Geometry.ProjectionVolume.FacetAreas
+import Geometry.ProjectionVolume.SimplexNormals
+import Geometry.ProjectionVolume.ProjectionJacobian
 
 namespace OAI
 

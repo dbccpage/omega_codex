@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.tensor.ComplexTensorRestrictionComposition
-import linear_algebra.matrix_multiplication.separation.FiniteCover
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorRestrictionComposition
+import LinearAlgebra.MatrixMultiplication.Separation.FiniteCover
 import Mathlib.Data.Finset.Powerset
 import Mathlib.Data.Fintype.Powerset
 

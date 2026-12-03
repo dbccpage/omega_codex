@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ArcEndpoints
+import Analysis.LienardCycles.ArcEndpoints
 
 namespace OAI
 

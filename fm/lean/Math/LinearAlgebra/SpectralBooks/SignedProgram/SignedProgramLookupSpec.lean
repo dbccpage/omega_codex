@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.signed_program.SignedProgramTable
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramTable
 import Mathlib.Data.List.OfFn
 
 /-! # Priority semantics of a bounded transition table -/

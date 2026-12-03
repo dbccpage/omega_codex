@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.RealRationalEquivalence
-import representation_theory.theta.geometric.intrinsic_frame.RationalTransport
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RationalLattice
+import RepresentationTheory.Theta.Geometric.RealRationalEquivalence
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.RationalTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RationalLattice
 
 /-! # Frame Rational Equiv -/
 

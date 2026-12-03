@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.tensor.Semiring
-import linear_algebra.matrix_multiplication.auxiliary_separation.character.Basic
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Tensor.Semiring
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Character.Basic
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.ProgressionGeometricApproximation
+import Combinatorics.Progressions.Geometry.ProgressionGeometricApproximation
 
 namespace OAI
 

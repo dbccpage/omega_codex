@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationAllocatedSurvival
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationAllocatedSurvival
 
 namespace OAI
 

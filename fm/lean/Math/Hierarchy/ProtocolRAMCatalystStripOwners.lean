@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalystStripStoredOwners
-import hierarchy.ProtocolRAMCalendarStripBuild
+import Hierarchy.ProtocolRAMCatalystStripStoredOwners
+import Hierarchy.ProtocolRAMCalendarStripBuild
 
 namespace OAI
 /-! # Reserve-owner words computed by the mounted outer and purchased strip ROMs -/

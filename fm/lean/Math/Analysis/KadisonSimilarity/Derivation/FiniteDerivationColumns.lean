@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.similarity.CompletelyBoundedImplementation
-import analysis.kadison_similarity.tracial.FullColumns
+import Analysis.KadisonSimilarity.Similarity.CompletelyBoundedImplementation
+import Analysis.KadisonSimilarity.Tracial.FullColumns
 
 namespace OAI
 

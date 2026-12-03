@@ -1,6 +1,6 @@
-import hierarchy.DescentRotorApertureLane
-import hierarchy.DescentRotorPublicDigits
-import hierarchy.DescentRotorPhysicalRangePrefix
+import Hierarchy.DescentRotorApertureLane
+import Hierarchy.DescentRotorPublicDigits
+import Hierarchy.DescentRotorPhysicalRangePrefix
 
 namespace OAI
 /-! # Every scheduled rotor mouth has its physical range, including an unused packet digit -/

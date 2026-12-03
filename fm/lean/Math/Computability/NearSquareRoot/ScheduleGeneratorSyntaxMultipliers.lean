@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxMultiplication
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxMultiplication
 
 /-! # A fixed physical multiplier for a computably generated family of certified bodies -/
 

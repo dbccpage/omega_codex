@@ -1,6 +1,6 @@
-import geometry.convex.general_mahler.BoundField
-import geometry.convex.general_mahler.MatrixBox
-import geometry.convex.general_mahler.Transform
+import Geometry.Convex.GeneralMahler.BoundField
+import Geometry.Convex.GeneralMahler.MatrixBox
+import Geometry.Convex.GeneralMahler.Transform
 
 namespace OAI
 /-! Coordinate and covariance parameters in compact boxes. -/

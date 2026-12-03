@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.FixedCapacityCutoffs
+import Analysis.CircleDomains.Modulus.FixedCapacityCutoffs
 
 namespace OAI
 

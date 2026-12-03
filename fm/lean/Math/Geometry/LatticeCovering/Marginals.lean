@@ -1,4 +1,4 @@
-import geometry.lattice_covering.RadialBounds
+import Geometry.LatticeCovering.RadialBounds
 
 namespace OAI
 

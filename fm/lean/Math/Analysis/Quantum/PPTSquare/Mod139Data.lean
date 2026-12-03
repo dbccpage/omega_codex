@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.ModularSupport
+import Analysis.Quantum.PPTSquare.ModularSupport
 
 namespace OAI
 

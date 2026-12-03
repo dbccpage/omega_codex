@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.ExecutionCompletion
-import algorithms.subexponential_sat.sqrt_log.ExecutionCanonical
-import algorithms.subexponential_sat.sqrt_log.ExecutionRuntime
-import algorithms.subexponential_sat.sqrt_log.StatementBinaryIdentifiers
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.ExecutionCompletion
+import Algorithms.SubexponentialSAT.SqrtLog.ExecutionCanonical
+import Algorithms.SubexponentialSAT.SqrtLog.ExecutionRuntime
+import Algorithms.SubexponentialSAT.SqrtLog.StatementBinaryIdentifiers
 
 namespace OAI.Algorithms
 

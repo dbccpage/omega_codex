@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedCheckedInventory
-import hierarchy.ProbeFixedCalendarReadbacks
-import hierarchy.ProbeFixedReadbackProducer
-import hierarchy.TaggedWideWidthRoom
+import Hierarchy.ProbeFixedCheckedInventory
+import Hierarchy.ProbeFixedCalendarReadbacks
+import Hierarchy.ProbeFixedReadbackProducer
+import Hierarchy.TaggedWideWidthRoom
 
 namespace OAI
 /-! # Cash and the terminal commodity stock of the accepted, signed native program -/

@@ -1,4 +1,4 @@
-import computability.bin_packing.computation.MachineExpanderFamilyAffine
+import Computability.BinPacking.Computation.MachineExpanderFamilyAffine
 
 namespace OAI
 

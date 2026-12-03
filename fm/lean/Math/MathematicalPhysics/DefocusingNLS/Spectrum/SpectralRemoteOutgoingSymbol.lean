@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteStateSymbol
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteIncomingDecay
-import mathematical_physics.defocusing_nls.linear.HomogeneousOutgoingTail
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteStateSymbol
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteIncomingDecay
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousOutgoingTail
 
 namespace OAI
 

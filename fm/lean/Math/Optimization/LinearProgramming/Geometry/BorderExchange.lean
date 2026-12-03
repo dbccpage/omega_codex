@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.BorderPacket
-import optimization.linear_programming.geometry.MinorQuery
+import Optimization.LinearProgramming.Geometry.BorderPacket
+import Optimization.LinearProgramming.Geometry.MinorQuery
 
 /-! One live, relocatable call to the compressed-minor service with complete scalar-word
 accounting and the geometric memory frame, for arbitrary initial interactive history. -/

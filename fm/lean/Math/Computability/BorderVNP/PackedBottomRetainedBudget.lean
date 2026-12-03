@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSeedCoreChoices
-import computability.border_vnp.PackedBankMergedLoad
+import Computability.BorderVNP.PackedSeedCoreChoices
+import Computability.BorderVNP.PackedBankMergedLoad
 
 /-! # Actual retained bottom bundles meet the supplemented private-call bounds -/
 

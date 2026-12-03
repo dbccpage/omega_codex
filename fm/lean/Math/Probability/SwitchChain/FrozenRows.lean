@@ -1,4 +1,4 @@
-import probability.switch_chain.FourVertexSwitch
+import Probability.SwitchChain.FourVertexSwitch
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.RankPreparationPaddedFreezingLifts
+import Combinatorics.Progressions.Linear.RankPreparationPaddedFreezingLifts
 
 namespace OAI
 

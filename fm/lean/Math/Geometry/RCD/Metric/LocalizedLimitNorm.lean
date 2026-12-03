@@ -1,5 +1,5 @@
-import geometry.rcd.metric.LocalizedMeasuredValueLimit
-import geometry.rcd.coordinates.NormalizedL2LimitBound
+import Geometry.RCD.Metric.LocalizedMeasuredValueLimit
+import Geometry.RCD.Coordinates.NormalizedL2LimitBound
 
 namespace OAI
 

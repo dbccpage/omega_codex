@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteDiagonalCellTraceAssignment
-import computability.border_vnp.FiniteDiagonalCellTraceBurst
-import computability.border_vnp.FiniteCellCopiesScan
+import Computability.BorderVNP.FiniteDiagonalCellTraceAssignment
+import Computability.BorderVNP.FiniteDiagonalCellTraceBurst
+import Computability.BorderVNP.FiniteCellCopiesScan
 
 /-! # Connecting repeated field boxes to one private wire-guess prefix
 

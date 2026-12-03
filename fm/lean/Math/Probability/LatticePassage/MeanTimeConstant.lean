@@ -1,4 +1,4 @@
-import probability.lattice_passage.Stationarity
+import Probability.LatticePassage.Stationarity
 import Mathlib.Analysis.Subadditive
 
 namespace OAI

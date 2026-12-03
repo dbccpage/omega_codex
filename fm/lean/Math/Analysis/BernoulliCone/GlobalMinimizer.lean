@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.UpperComparison
+import Analysis.BernoulliCone.UpperComparison
 
 namespace OAI
 

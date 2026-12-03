@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.LLLNative
-import optimization.linear_programming.lattice.LLLIndependence
+import Optimization.LinearProgramming.Lattice.LLLNative
+import Optimization.LinearProgramming.Lattice.LLLIndependence
 import Mathlib.Data.Nat.Size
 
 /-! The integer scaled Gram coefficients read by native size reduction are mixed Gram minors.

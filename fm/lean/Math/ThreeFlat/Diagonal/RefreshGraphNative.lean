@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshChoiceImage
-import three_flat.diagonal.RefreshGraphInput
+import ThreeFlat.Diagonal.RefreshChoiceImage
+import ThreeFlat.Diagonal.RefreshGraphInput
 
 namespace OAI
 /-! # The refresh publisher writes the successor's six physical columns -/

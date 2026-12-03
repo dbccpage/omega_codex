@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideDatedLayout
-import hierarchy.TaggedWideSitePublisher
-import hierarchy.ProtocolRAMBoughtLocations
-import hierarchy.TaggedWideStripParties
+import Hierarchy.TaggedWideDatedLayout
+import Hierarchy.TaggedWideSitePublisher
+import Hierarchy.ProtocolRAMBoughtLocations
+import Hierarchy.TaggedWideStripParties
 
 namespace OAI
 /-! # Scattering the selected candidate and its actual finite party at every original site -/

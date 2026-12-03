@@ -3,8 +3,8 @@ import Mathlib.Analysis.Complex.Basic
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.NumberTheory.DirichletCharacter.Bounds
 import Mathlib.Tactic
-import number_theory.siegel_zeros.structure.ArithmeticCutoffTransport
-import number_theory.siegel_zeros.structure.ConcreteArchimedeanBridge
+import NumberTheory.SiegelZeros.Structure.ArithmeticCutoffTransport
+import NumberTheory.SiegelZeros.Structure.ConcreteArchimedeanBridge
 
 namespace OAI
 

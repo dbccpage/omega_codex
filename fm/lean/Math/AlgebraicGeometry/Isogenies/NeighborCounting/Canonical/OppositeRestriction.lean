@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.canonical.BlockPairing
-import algebraic_geometry.isogenies.neighbor_counting.PrescribedKernelOf
-import algebraic_geometry.isogenies.neighbor_counting.kernel.Base
+import AlgebraicGeometry.Isogenies.NeighborCounting.Canonical.BlockPairing
+import AlgebraicGeometry.Isogenies.NeighborCounting.PrescribedKernelOf
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.Base
 
 /-! # Opposite Restriction -/
 

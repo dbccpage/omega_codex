@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.QuadraticArrayGrid
-import number_theory.ostmann.quadratic_center.QuadraticSumBound
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticArrayGrid
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticSumBound
 
 namespace OAI
 

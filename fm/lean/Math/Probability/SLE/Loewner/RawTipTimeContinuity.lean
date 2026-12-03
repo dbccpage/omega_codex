@@ -1,5 +1,5 @@
-import probability.sle.loewner.SmoothRawInverse
-import probability.sle.loewner.ReverseFlowStability
+import Probability.SLE.Loewner.SmoothRawInverse
+import Probability.SLE.Loewner.ReverseFlowStability
 
 namespace OAI
 

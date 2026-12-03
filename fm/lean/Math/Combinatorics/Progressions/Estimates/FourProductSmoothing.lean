@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.DensityMixtureAELaw
-import combinatorics.progressions.probability.PairedProductLaw
+import Combinatorics.Progressions.Probability.DensityMixtureAELaw
+import Combinatorics.Progressions.Probability.PairedProductLaw
 
 namespace OAI
 

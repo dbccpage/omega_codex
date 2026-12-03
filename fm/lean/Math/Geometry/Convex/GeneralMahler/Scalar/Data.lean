@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.scalar.Pass
-import geometry.convex.general_mahler.intervals.Trig
+import Geometry.Convex.GeneralMahler.Scalar.Pass
+import Geometry.Convex.GeneralMahler.Intervals.Trig
 
 namespace OAI
 /-! Compact certificate for §07 and table for later quadrature. -/

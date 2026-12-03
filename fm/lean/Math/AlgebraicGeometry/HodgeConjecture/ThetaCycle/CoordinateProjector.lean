@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ProjectorParameters
-import algebraic_geometry.hodge_conjecture.theta_cycle.ProjectorCharts
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ProjectorParameters
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ProjectorCharts
 
 /-! # Coordinate Projector -/
 

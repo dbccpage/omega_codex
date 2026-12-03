@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.dense.DenseBooleanWalkProgram
-import combinatorics.contingency_tables.dense.DenseOffsetWidths
-import combinatorics.contingency_tables.dense.DenseCompletedMatrixProgram
+import Combinatorics.ContingencyTables.Dense.DenseBooleanWalkProgram
+import Combinatorics.ContingencyTables.Dense.DenseOffsetWidths
+import Combinatorics.ContingencyTables.Dense.DenseCompletedMatrixProgram
 
 namespace OAI
 

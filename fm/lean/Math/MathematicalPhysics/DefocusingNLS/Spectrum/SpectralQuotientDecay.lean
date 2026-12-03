@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralQuotientJet
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralQuotientJet
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

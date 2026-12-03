@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.strip_mass.ThreeBoxSplitPolynomial
-import combinatorics.strip_mass.TripleCircuit
+import Combinatorics.StripMass.ThreeBoxSplitPolynomial
+import Combinatorics.StripMass.TripleCircuit
 
 namespace OAI
 

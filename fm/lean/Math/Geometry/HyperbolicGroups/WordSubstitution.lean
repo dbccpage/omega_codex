@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.WordDisk
+import Geometry.HyperbolicGroups.WordDisk
 
 namespace OAI
 

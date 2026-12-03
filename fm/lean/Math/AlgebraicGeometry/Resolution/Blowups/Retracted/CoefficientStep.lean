@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.etale_line.ReferenceBase
-import algebraic_geometry.resolution.blowups.etale_line.RetractionStep
-import algebraic_geometry.resolution.blowups.coefficient.IntervalCenter
-import algebraic_geometry.resolution.blowups.retracted.CoefficientTransport
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.ReferenceBase
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.RetractionStep
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.IntervalCenter
+import AlgebraicGeometry.Resolution.Blowups.Retracted.CoefficientTransport
 
 /-! # Coefficient Step -/
 

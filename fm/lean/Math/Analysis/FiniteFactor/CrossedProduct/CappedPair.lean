@@ -1,5 +1,5 @@
-import analysis.finite_factor.fiber.PairZeroSet
-import analysis.finite_factor.crossed_product.LusinCompact
+import Analysis.FiniteFactor.Fiber.PairZeroSet
+import Analysis.FiniteFactor.CrossedProduct.LusinCompact
 
 namespace OAI
 

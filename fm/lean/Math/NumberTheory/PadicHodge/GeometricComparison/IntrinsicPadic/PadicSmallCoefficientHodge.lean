@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SmallCoefficientLevel
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SmallQuotient
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.Coefficient
-import number_theory.padic_hodge.geometric_comparison.NaturalTotalChain
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SmallCoefficientLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SmallQuotient
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.Coefficient
+import NumberTheory.PadicHodge.GeometricComparison.NaturalTotalChain
 
 /-! # Padic Small Coefficient Hodge -/
 

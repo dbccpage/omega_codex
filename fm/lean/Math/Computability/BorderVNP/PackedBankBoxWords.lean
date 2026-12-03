@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankBox
-import computability.border_vnp.PackedPoolCircuit
+import Computability.BorderVNP.PackedBankBox
+import Computability.BorderVNP.PackedPoolCircuit
 
 /-! # Emitting the address words of repeated paid boxes
 

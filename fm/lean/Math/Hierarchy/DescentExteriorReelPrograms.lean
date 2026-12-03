@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorCalendarTableData
-import hierarchy.DescentExteriorShelfNumbers
+import Hierarchy.DescentExteriorCalendarTableData
+import Hierarchy.DescentExteriorShelfNumbers
 
 namespace OAI
 /-! # One common selected matrix register installs the literal service for all slabs -/

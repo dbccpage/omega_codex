@@ -1,4 +1,4 @@
-import representation_theory.weil.local.NonarchimedeanTestSpace
+import RepresentationTheory.Weil.Local.NonarchimedeanTestSpace
 import Mathlib.Analysis.Normed.Field.Ultra
 
 /-! # Nonarchimedean Norm -/

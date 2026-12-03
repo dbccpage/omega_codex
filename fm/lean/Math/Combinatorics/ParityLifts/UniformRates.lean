@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.UniformTrial
+import Combinatorics.ParityLifts.UniformTrial
 
 namespace OAI
 

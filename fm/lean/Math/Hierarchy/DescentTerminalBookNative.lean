@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalBookCompaction
-import hierarchy.DescentTerminalBookPublish
-import hierarchy.DescentTerminalPointerGather
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.ProtocolRAMBelow
+import Hierarchy.DescentTerminalBookCompaction
+import Hierarchy.DescentTerminalBookPublish
+import Hierarchy.DescentTerminalPointerGather
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMBelow
 
 namespace OAI
 /-! # Six physical bounded lookups from the reached signed, frozen and venue shelves -/

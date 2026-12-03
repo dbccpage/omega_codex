@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.TransverseGridCoordinates
-import measure_theory.falconer.slicing.GaussianRowMap
-import measure_theory.falconer.geometry.IntegerRectangle
+import MeasureTheory.Falconer.Geometry.TransverseGridCoordinates
+import MeasureTheory.Falconer.Slicing.GaussianRowMap
+import MeasureTheory.Falconer.Geometry.IntegerRectangle
 
 namespace OAI
 

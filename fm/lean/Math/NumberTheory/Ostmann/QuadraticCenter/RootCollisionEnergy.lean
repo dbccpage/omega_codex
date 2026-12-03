@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.CollisionIdentity
-import number_theory.ostmann.preliminaries.DivisorCollision
+import NumberTheory.Ostmann.Preliminaries.CollisionIdentity
+import NumberTheory.Ostmann.Preliminaries.DivisorCollision
 
 namespace OAI
 

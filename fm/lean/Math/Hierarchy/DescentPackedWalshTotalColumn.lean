@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedWalshColumnROM
-import hierarchy.DescentDyadicReductionGhosts
+import Hierarchy.DescentPackedWalshColumnROM
+import Hierarchy.DescentDyadicReductionGhosts
 
 namespace OAI
 /-! # Real-host dyadic reductions followed by common-ordinal publication in the same memory -/

@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerReference
-import number_theory.dirichlet_l.inversion.InitialCanonicalEnergy
-import number_theory.dirichlet_l.descent.CanonicalRankExistence
-import number_theory.dirichlet_l.inversion.InitialCanonicalState
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerReference
+import NumberTheory.DirichletL.Inversion.InitialCanonicalEnergy
+import NumberTheory.DirichletL.Descent.CanonicalRankExistence
+import NumberTheory.DirichletL.Inversion.InitialCanonicalState
 
 namespace OAI
 

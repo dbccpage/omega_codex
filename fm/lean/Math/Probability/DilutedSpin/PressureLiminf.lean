@@ -1,4 +1,4 @@
-import probability.diluted_spin.FunctionalStability
+import Probability.DilutedSpin.FunctionalStability
 
 namespace OAI
 

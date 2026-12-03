@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.PhysicalMatrix
-import analysis.laughlin.four_body.RetainedInclusions
+import Analysis.Laughlin.FourBody.PhysicalMatrix
+import Analysis.Laughlin.FourBody.RetainedInclusions
 
 namespace OAI
 

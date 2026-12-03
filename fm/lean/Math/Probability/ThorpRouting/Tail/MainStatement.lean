@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.tail.TypedMarks
+import Probability.ThorpRouting.Tail.TypedMarks
 
 namespace OAI
 

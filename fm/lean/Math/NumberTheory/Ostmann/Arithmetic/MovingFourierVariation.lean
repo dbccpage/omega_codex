@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingFourierPolynomials
+import NumberTheory.Ostmann.Arithmetic.MovingFourierPolynomials
 
 namespace OAI
 

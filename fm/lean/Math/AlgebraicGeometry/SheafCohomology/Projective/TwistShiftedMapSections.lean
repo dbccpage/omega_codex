@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.NegativeTwistHomChart
-import algebraic_geometry.sheaf_cohomology.projective.TensorConjugatedMapSections
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeTwistHomChart
+import AlgebraicGeometry.SheafCohomology.Projective.TensorConjugatedMapSections
 
 /-! # Twist Shifted Map Sections -/
 

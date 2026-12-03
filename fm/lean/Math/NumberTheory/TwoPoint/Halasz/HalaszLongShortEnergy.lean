@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszLongShortCongruences
+import NumberTheory.TwoPoint.Halasz.HalaszLongShortCongruences
 
 namespace OAI
 

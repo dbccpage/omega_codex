@@ -1,4 +1,4 @@
-import geometry.hyperbolic_groups.CATZero
+import Geometry.HyperbolicGroups.CATZero
 
 namespace OAI
 /-! # Orthogonality from equal-radius estimates on the signed axes -/

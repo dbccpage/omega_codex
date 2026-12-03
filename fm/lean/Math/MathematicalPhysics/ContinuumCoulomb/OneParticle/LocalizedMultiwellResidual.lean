@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedWellResidual
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedCorrectedOneBody
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedWellResidual
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedCorrectedOneBody
 import Mathlib.Algebra.Order.Chebyshev
 
 namespace OAI

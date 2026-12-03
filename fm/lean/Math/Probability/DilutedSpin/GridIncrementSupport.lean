@@ -1,7 +1,7 @@
-import probability.diluted_spin.CompoundRate
-import probability.diluted_spin.PhysicalScoreRate
-import probability.diluted_spin.ProxyRateIncrement
-import probability.diluted_spin.ScoreIncrement
+import Probability.DilutedSpin.CompoundRate
+import Probability.DilutedSpin.PhysicalScoreRate
+import Probability.DilutedSpin.ProxyRateIncrement
+import Probability.DilutedSpin.ScoreIncrement
 
 namespace OAI
 

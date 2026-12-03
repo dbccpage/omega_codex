@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.PathLawMixtures
+import Analysis.CircleDomains.Probability.PathLawMixtures
 import Mathlib.MeasureTheory.Measure.Typeclasses.SFinite
 import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
 

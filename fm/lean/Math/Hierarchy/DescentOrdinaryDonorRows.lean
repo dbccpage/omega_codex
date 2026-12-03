@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorChipLookup
-import hierarchy.DescentOrdinaryDonorSample
+import Hierarchy.DescentDonorChipLookup
+import Hierarchy.DescentOrdinaryDonorSample
 
 namespace OAI
 /-! # Equality of the fixed eleven-lane donor slab and the actual raw-edge panel -/

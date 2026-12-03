@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedCableMeaning
-import hierarchy.DescentSeedRootRows
-import hierarchy.DescentReached
+import Hierarchy.DescentSeedCableMeaning
+import Hierarchy.DescentSeedRootRows
+import Hierarchy.DescentReached
 
 namespace OAI
 /-! # The original paid seed receipt, including every physical signed word -/

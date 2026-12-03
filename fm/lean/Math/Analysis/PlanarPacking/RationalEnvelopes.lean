@@ -1,5 +1,5 @@
-import analysis.planar_packing.RationalBounds
-import analysis.planar_packing.TableEnvelopes
+import Analysis.PlanarPacking.RationalBounds
+import Analysis.PlanarPacking.TableEnvelopes
 
 namespace OAI
 

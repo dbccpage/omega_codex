@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.CechAxisFunctional
-import representation_theory.theta.geometric.RestrictedAxisBaseChange
-import algebraic_geometry.quotients.finite_descent.CechBaseChangeFactors
+import RepresentationTheory.Theta.Geometric.CechAxisFunctional
+import RepresentationTheory.Theta.Geometric.RestrictedAxisBaseChange
+import AlgebraicGeometry.Quotients.FiniteDescent.CechBaseChangeFactors
 
 /-! # Cech Axis Base Change -/
 

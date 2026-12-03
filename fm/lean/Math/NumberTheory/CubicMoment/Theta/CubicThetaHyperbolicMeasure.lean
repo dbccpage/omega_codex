@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaHyperbolicIntegral
-import number_theory.cubic_moment.theta.CubicThetaFundamentalDomain
+import NumberTheory.CubicMoment.Theta.CubicThetaHyperbolicIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaFundamentalDomain
 import Mathlib.MeasureTheory.Measure.WithDensity
 
 namespace OAI

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothMeanGraphGeometry
-import analysis.circle_domains.sobolev.SmoothRealLift
+import Analysis.CircleDomains.Sobolev.SmoothMeanGraphGeometry
+import Analysis.CircleDomains.Sobolev.SmoothRealLift
 
 namespace OAI
 

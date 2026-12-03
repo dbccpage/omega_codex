@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.TensorUnitaryEnd
+import Analysis.FreeWords.TensorUnitaryEnd
 
 namespace OAI
 

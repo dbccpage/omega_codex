@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.FiniteEtaleIntegralTrace
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteEtaleIntegralTrace
 import Mathlib.FieldTheory.Perfect
 
 /-! # Finite Etale Perfect Field -/

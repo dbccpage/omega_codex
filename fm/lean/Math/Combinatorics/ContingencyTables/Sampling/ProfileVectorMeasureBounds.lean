@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.TabulationMeasureBounds
-import combinatorics.contingency_tables.sampling.OriginalPointBounds
-import combinatorics.contingency_tables.machines.ScheduledCountInput
+import Combinatorics.ContingencyTables.Transport.TabulationMeasureBounds
+import Combinatorics.ContingencyTables.Sampling.OriginalPointBounds
+import Combinatorics.ContingencyTables.Machines.ScheduledCountInput
 
 namespace OAI
 

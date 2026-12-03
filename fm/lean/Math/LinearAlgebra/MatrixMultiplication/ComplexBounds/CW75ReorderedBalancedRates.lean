@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.complex_bounds.CW75ReorderedBalanced
-import linear_algebra.matrix_multiplication.complex_bounds.CW75ReorderedFiniteRates
-import linear_algebra.matrix_multiplication.entropy.ConditionalRateBridge
-import linear_algebra.matrix_multiplication.rectangular.Witness
+import LinearAlgebra.MatrixMultiplication.ComplexBounds.CW75ReorderedBalanced
+import LinearAlgebra.MatrixMultiplication.ComplexBounds.CW75ReorderedFiniteRates
+import LinearAlgebra.MatrixMultiplication.Entropy.ConditionalRateBridge
+import LinearAlgebra.MatrixMultiplication.Rectangular.Witness
 
 namespace OAI
 

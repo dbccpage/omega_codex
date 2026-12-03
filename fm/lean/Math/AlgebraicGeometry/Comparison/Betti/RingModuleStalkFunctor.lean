@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.RingModuleStalkMap
+import AlgebraicGeometry.Comparison.Betti.RingModuleStalkMap
 import Mathlib.Topology.Sheaves.Abelian
 import Mathlib.Algebra.Category.Grp.AB
 

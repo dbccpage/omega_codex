@@ -1,9 +1,9 @@
-import computability.near_square_root.InterchangeROMStageSelectWordUniform
-import computability.near_square_root.InterchangeROMStageSelectBank
-import computability.near_square_root.InterchangeROMStageSelectActive
-import computability.near_square_root.InterchangeROMStageSelectWordLedger
-import computability.near_square_root.InterchangeROMStageStep
-import computability.near_square_root.InterchangeROMRepairPhysicalSelected
+import Computability.NearSquareRoot.InterchangeROMStageSelectWordUniform
+import Computability.NearSquareRoot.InterchangeROMStageSelectBank
+import Computability.NearSquareRoot.InterchangeROMStageSelectActive
+import Computability.NearSquareRoot.InterchangeROMStageSelectWordLedger
+import Computability.NearSquareRoot.InterchangeROMStageStep
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSelected
 
 /-! # Open recursion for the grouped predictor on the selected repair banks -/
 

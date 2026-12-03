@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCalendarDatePins
-import hierarchy.TaggedWideSpillDates
+import Hierarchy.TaggedWideCalendarDatePins
+import Hierarchy.TaggedWideSpillDates
 
 namespace OAI
 /-! # The fixed control-address offset of the actual second per-date spill page -/

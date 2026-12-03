@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.CrossMajorantBounds
+import NumberTheory.Ostmann.Tree.CrossMajorantBounds
 
 namespace OAI
 

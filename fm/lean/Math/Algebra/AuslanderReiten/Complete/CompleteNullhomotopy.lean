@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.complete.CompleteComparison
-import algebra.auslander_reiten.homology.LinearHomotopy
-import algebra.auslander_reiten.stable.StableHom
+import Algebra.AuslanderReiten.Complete.CompleteComparison
+import Algebra.AuslanderReiten.Homology.LinearHomotopy
+import Algebra.AuslanderReiten.Stable.StableHom
 import Mathlib.Algebra.Homology.Homotopy
 
 namespace OAI

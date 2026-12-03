@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.DyadicNodeSearchBounds
-import algorithms.subexponential_sat.ExecSparsifyTraversalCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.DyadicNodeSearchBounds
+import Algorithms.SubexponentialSAT.ExecSparsifyTraversalCost
 
 namespace OAI.Algorithms
 

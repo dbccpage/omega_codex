@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.SmoothCompactArc
-import geometry.surface_immersion.whitney.CornerParameterOrientation
+import Geometry.SurfaceImmersion.Whitney.SmoothCompactArc
+import Geometry.SurfaceImmersion.Whitney.CornerParameterOrientation
 
 namespace OAI
 

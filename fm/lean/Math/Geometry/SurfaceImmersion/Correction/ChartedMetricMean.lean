@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.ChartedZeroMean
-import geometry.surface_immersion.atlas.RealTensorChart
-import geometry.surface_immersion.correction.CombinedMeanGeometry
+import Geometry.SurfaceImmersion.Correction.ChartedZeroMean
+import Geometry.SurfaceImmersion.Atlas.RealTensorChart
+import Geometry.SurfaceImmersion.Correction.CombinedMeanGeometry
 
 namespace OAI
 

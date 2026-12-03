@@ -1,5 +1,5 @@
-import analysis.planar_endpoint.information.FiniteTables
-import analysis.planar_endpoint.information.Logarithms
+import Analysis.PlanarEndpoint.Information.FiniteTables
+import Analysis.PlanarEndpoint.Information.Logarithms
 
 namespace OAI
 

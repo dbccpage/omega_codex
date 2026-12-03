@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveCoprimePoisson
+import NumberTheory.Ostmann.QuadraticSieveCoprimePoisson
 
 namespace OAI
 

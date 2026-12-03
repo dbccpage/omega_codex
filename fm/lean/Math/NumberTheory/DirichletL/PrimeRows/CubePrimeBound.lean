@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.detector.CentralPrimeSum
-import number_theory.dirichlet_l.prime_rows.CubePhaseBins
-import number_theory.dirichlet_l.prime_rows.CubePrimeThresholds
-import number_theory.dirichlet_l.prime_rows.CentralHeightCost
+import NumberTheory.DirichletL.Detector.CentralPrimeSum
+import NumberTheory.DirichletL.PrimeRows.CubePhaseBins
+import NumberTheory.DirichletL.PrimeRows.CubePrimeThresholds
+import NumberTheory.DirichletL.PrimeRows.CentralHeightCost
 
 namespace OAI
 

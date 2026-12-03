@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.BinaryPublicLayout
-import optimization.linear_programming.compression.BinaryAddressDigits
+import Optimization.LinearProgramming.Compression.BinaryPublicLayout
+import Optimization.LinearProgramming.Compression.BinaryAddressDigits
 
 namespace OAI
 namespace Optimization

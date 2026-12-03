@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LevelComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.EnhancementFamilyComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LevelComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.EnhancementFamilyComparison
 
 /-! # Polarization Comparison -/
 

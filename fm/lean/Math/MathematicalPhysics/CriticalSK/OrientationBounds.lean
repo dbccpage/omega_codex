@@ -1,5 +1,5 @@
-import mathematical_physics.critical_sk.CubeRestriction
-import mathematical_physics.critical_sk.SaddleLimit
+import MathematicalPhysics.CriticalSK.CubeRestriction
+import MathematicalPhysics.CriticalSK.SaddleLimit
 
 namespace OAI
 

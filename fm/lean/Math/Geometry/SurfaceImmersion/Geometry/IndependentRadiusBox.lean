@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.IndependentShrinkingWeights
-import geometry.surface_immersion.atlas.ShrinkingAtlasWeightBounds
+import Geometry.SurfaceImmersion.Atlas.IndependentShrinkingWeights
+import Geometry.SurfaceImmersion.Atlas.ShrinkingAtlasWeightBounds
 
 namespace OAI
 

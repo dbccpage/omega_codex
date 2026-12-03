@@ -1,4 +1,4 @@
-import analysis.free_entropy.GaussianL2Limit
+import Analysis.FreeEntropy.GaussianL2Limit
 
 namespace OAI
 

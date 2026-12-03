@@ -1,8 +1,8 @@
-import computability.vpvnp.PairVirtualPreparedRoot
-import computability.vpvnp.PairVertexRatedClock
-import computability.vpvnp.PairVertexRatedRoot
-import computability.vpvnp.PairVertexSelectedDesc
-import computability.vpvnp.PairVertexSelectedRoles
+import Computability.VPVNP.PairVirtualPreparedRoot
+import Computability.VPVNP.PairVertexRatedClock
+import Computability.VPVNP.PairVertexRatedRoot
+import Computability.VPVNP.PairVertexSelectedDesc
+import Computability.VPVNP.PairVertexSelectedRoles
 
 /-! # Measured ordinal calls of the installed pair program -/
 

@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.RandomSelection
-import number_theory.egyptian_fractions.FourierFailureBounds
+import NumberTheory.EgyptianFractions.RandomSelection
+import NumberTheory.EgyptianFractions.FourierFailureBounds
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.Weak
-import analysis.hodge_theory.decomposition.CutoffExistence
-import analysis.hodge_theory.decomposition.RegularityCutoffs
+import Analysis.HodgeTheory.Decomposition.Weak
+import Analysis.HodgeTheory.Decomposition.CutoffExistence
+import Analysis.HodgeTheory.Decomposition.RegularityCutoffs
 
 /-! # Weak Neighborhood -/
 

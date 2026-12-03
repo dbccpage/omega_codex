@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_controlled.Chart
-import algebraic_geometry.resolution.blowups.ideal_sheaf.ProductRestriction
-import algebraic_geometry.resolution.blowups.ideal_sheaf.EqualityGluing
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Chart
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.ProductRestriction
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.EqualityGluing
 
 /-! # Factorization -/
 

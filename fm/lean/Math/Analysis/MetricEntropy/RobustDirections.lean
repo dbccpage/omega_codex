@@ -1,9 +1,9 @@
-import analysis.metric_entropy.DirectionSampling
-import analysis.metric_entropy.DirectionDeletion
-import analysis.metric_entropy.FormZeroCount
-import analysis.metric_entropy.FormDimension
-import analysis.metric_entropy.DirectionBudget
-import analysis.metric_entropy.Parameters
+import Analysis.MetricEntropy.DirectionSampling
+import Analysis.MetricEntropy.DirectionDeletion
+import Analysis.MetricEntropy.FormZeroCount
+import Analysis.MetricEntropy.FormDimension
+import Analysis.MetricEntropy.DirectionBudget
+import Analysis.MetricEntropy.Parameters
 
 namespace OAI
 

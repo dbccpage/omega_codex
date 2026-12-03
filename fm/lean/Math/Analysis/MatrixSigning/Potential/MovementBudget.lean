@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.potential.FacePotential
+import Analysis.MatrixSigning.Potential.FacePotential
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.bin_packing.computation.MachineCanonicalOutput
-import computability.bin_packing.computation.PoweringGlobalEnumeration
-import computability.bin_packing.pcp.PoweringFieldPlan
-import computability.bin_packing.pcp.PoweringRowHeaderSemantics
+import Computability.BinPacking.Computation.MachineCanonicalOutput
+import Computability.BinPacking.Computation.PoweringGlobalEnumeration
+import Computability.BinPacking.PCP.PoweringFieldPlan
+import Computability.BinPacking.PCP.PoweringRowHeaderSemantics
 
 namespace OAI
 

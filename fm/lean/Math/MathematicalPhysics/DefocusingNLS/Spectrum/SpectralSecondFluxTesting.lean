@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralSecondBalance
-import mathematical_physics.defocusing_nls.spectrum.SpectralWeightedTestIntegrable
-import mathematical_physics.defocusing_nls.spectrum.SpectralMeasureIntegrability
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSecondBalance
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWeightedTestIntegrable
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMeasureIntegrability
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.ShortLagSet
+import NumberTheory.JointDickman.Counting.ShortLagSet
 
 namespace OAI
 

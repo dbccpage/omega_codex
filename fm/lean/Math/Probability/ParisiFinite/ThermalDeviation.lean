@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.IncrementEqKernel
+import Probability.ParisiFinite.IncrementEqKernel
 
 namespace OAI
 

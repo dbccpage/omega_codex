@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.shear_flows.EnergyComparison
-import mathematical_physics.navier_stokes.shear_flows.ForceIdentities
-import mathematical_physics.navier_stokes.shear_flows.MaterialFlow
+import MathematicalPhysics.NavierStokes.ShearFlows.EnergyComparison
+import MathematicalPhysics.NavierStokes.ShearFlows.ForceIdentities
+import MathematicalPhysics.NavierStokes.ShearFlows.MaterialFlow
 
 namespace OAI
 

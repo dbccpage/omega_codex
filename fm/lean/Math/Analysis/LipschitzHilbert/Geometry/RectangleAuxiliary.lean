@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.fourier.PlaneLineWeakL1
-import analysis.lipschitz_hilbert.estimates.SquareMaximalWeakL1
-import analysis.lipschitz_hilbert.geometry.RectangleCountingEnergy
-import analysis.lipschitz_hilbert.geometry.RectangleDilation
+import Analysis.LipschitzHilbert.Fourier.PlaneLineWeakL1
+import Analysis.LipschitzHilbert.Estimates.SquareMaximalWeakL1
+import Analysis.LipschitzHilbert.Geometry.RectangleCountingEnergy
+import Analysis.LipschitzHilbert.Geometry.RectangleDilation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.ResidueDiscrepancy
+import NumberTheory.ShortEgyptian.ResidueDiscrepancy
 
 namespace OAI
 

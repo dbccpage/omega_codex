@@ -2,7 +2,7 @@ import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 import Mathlib.Analysis.Calculus.Deriv.Support
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
-import number_theory.ostmann.construction.SmoothPrimeMeanTest
+import NumberTheory.Ostmann.Construction.SmoothPrimeMeanTest
 
 namespace OAI
 

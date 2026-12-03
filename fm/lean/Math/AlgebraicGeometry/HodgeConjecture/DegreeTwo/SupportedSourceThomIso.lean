@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SupportedThomRelative
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSupportThomResolution
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSupportIs
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportedThomRelative
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSupportThomResolution
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSupportIs
 
 /-! # Supported Source Thom Iso -/
 

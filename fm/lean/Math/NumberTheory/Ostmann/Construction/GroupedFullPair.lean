@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.GroupedFullCoprime
+import NumberTheory.Ostmann.Construction.GroupedFullCoprime
 
 namespace OAI
 

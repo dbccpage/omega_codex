@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaSectionMean
-import number_theory.cubic_moment.theta.CubicThetaCuspFourierIntegral
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeFiniteEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaSectionMean
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspFourierIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeFiniteEnergy
 
 namespace OAI
 

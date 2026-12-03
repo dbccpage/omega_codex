@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.ActualRestorationBound
+import MeasureTheory.Falconer.Shells.ActualRestorationBound
 
 namespace OAI
 

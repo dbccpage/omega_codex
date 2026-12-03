@@ -1,6 +1,6 @@
-import number_theory.two_point.fourier.MajorArcWorkingBand
-import number_theory.two_point.short_intervals.MRTWorkingOuterScale
-import number_theory.two_point.short_intervals.MRTQuotientFinalBand
+import NumberTheory.TwoPoint.Fourier.MajorArcWorkingBand
+import NumberTheory.TwoPoint.ShortIntervals.MRTWorkingOuterScale
+import NumberTheory.TwoPoint.ShortIntervals.MRTQuotientFinalBand
 
 namespace OAI
 

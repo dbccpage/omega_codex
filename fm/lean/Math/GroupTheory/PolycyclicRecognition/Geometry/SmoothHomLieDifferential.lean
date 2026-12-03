@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.ManifoldRelatedBracket
-import group_theory.polycyclic_recognition.geometry.ExponentialNaturality
-import group_theory.polycyclic_recognition.geometry.SmoothExponentialCurve
+import GroupTheory.PolycyclicRecognition.Geometry.ManifoldRelatedBracket
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialNaturality
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothExponentialCurve
 
 namespace OAI
 

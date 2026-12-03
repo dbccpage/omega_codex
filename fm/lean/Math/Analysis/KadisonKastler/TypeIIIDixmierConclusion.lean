@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TypeIIIDixmier
-import analysis.kadison_kastler.SelfAdjointAveraging
-import analysis.kadison_kastler.ScalarOrbitClosure
+import Analysis.KadisonKastler.TypeIIIDixmier
+import Analysis.KadisonKastler.SelfAdjointAveraging
+import Analysis.KadisonKastler.ScalarOrbitClosure
 
 namespace OAI
 

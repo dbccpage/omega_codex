@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalNativeOwnerBank
-import computability.border_vnp.DiagonalNativeArgumentRoster
-import computability.border_vnp.DiagonalNativeSelectorRoster
-import computability.border_vnp.DiagonalProducedRoster
+import Computability.BorderVNP.DiagonalNativeOwnerBank
+import Computability.BorderVNP.DiagonalNativeArgumentRoster
+import Computability.BorderVNP.DiagonalNativeSelectorRoster
+import Computability.BorderVNP.DiagonalProducedRoster
 
 /-! # The reached selector's cell owners on the native positive prefix -/
 

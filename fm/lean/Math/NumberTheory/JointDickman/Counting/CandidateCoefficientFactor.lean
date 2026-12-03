@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.RegularPairChangeOfMeasure
+import NumberTheory.JointDickman.Amplification.RegularPairChangeOfMeasure
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.InfinitesimalPeriod
-import algebraic_geometry.abelian_moduli.reference_family.reference.FirstJetGauge
-import representation_theory.theta.geometric.GlobalDualGauge
-import representation_theory.theta.geometric.IteratedQuotientIso
-import representation_theory.theta.geometric.intrinsic.DualZero
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.InfinitesimalPeriod
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.FirstJetGauge
+import RepresentationTheory.Theta.Geometric.GlobalDualGauge
+import RepresentationTheory.Theta.Geometric.IteratedQuotientIso
+import RepresentationTheory.Theta.Geometric.Intrinsic.DualZero
 
 /-! # Infinitesimal Theta -/
 

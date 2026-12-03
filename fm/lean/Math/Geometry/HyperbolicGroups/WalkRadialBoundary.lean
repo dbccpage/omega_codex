@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkRawPosition
-import geometry.hyperbolic_groups.ConeApexProducer
-import geometry.hyperbolic_groups.IndexedFanCards
-import geometry.hyperbolic_groups.PictureVertexBoundary
-import geometry.hyperbolic_groups.FrozenPrevious
+import Geometry.HyperbolicGroups.WalkRawPosition
+import Geometry.HyperbolicGroups.ConeApexProducer
+import Geometry.HyperbolicGroups.IndexedFanCards
+import Geometry.HyperbolicGroups.PictureVertexBoundary
+import Geometry.HyperbolicGroups.FrozenPrevious
 
 namespace OAI
 

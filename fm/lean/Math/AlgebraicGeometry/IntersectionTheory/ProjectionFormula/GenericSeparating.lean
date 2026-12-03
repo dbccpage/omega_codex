@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.generic.Finite
-import algebraic_geometry.intersection_theory.projection_formula.support.PairClosedPoints
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.Finite
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.PairClosedPoints
 
 /-! # Generic Separating -/
 

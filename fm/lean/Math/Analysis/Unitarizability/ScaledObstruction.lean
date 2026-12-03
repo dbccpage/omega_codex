@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.unitarizability.SumObstruction
+import Analysis.Unitarizability.SumObstruction
 
 namespace OAI
 

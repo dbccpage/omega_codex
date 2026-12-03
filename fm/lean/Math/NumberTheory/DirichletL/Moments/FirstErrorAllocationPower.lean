@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.AmplificationChildInput
-import number_theory.dirichlet_l.moments.FirstChildProfileControl
+import NumberTheory.DirichletL.Moments.AmplificationChildInput
+import NumberTheory.DirichletL.Moments.FirstChildProfileControl
 
 namespace OAI
 

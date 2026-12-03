@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.TupleRows
-import number_theory.dirichlet_l.detector.CompensationActual
+import NumberTheory.DirichletL.Detector.TupleRows
+import NumberTheory.DirichletL.Detector.CompensationActual
 
 namespace OAI
 

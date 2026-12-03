@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.HaarHessianExpansion
-import probability.invariant_ising.haar.HaarGammaCalculus
+import Probability.InvariantIsing.Haar.HaarHessianExpansion
+import Probability.InvariantIsing.Haar.HaarGammaCalculus
 
 namespace OAI
 

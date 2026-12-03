@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.boundary.LowerJetHolder
+import Analysis.Normed.Function.Holder.Boundary.LowerJetHolder
 
 /-! Subtracting the fixed boundary datum at third order. -/
 

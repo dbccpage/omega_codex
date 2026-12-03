@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedOriginalSampleQuadratureUniformBounds
+import Combinatorics.Progressions.Estimates.AllocatedOriginalSampleQuadratureUniformBounds
 
 namespace OAI
 

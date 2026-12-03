@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AcyclicResolutionCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.FirstCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.GlobalSectionsComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AcyclicResolutionCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.FirstCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.GlobalSectionsComplex
 
 /-! # Acyclic Factor Comparison -/
 

@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.CollisionHeadSize
-import number_theory.totient_asymptotic.GoodDiscard
-import number_theory.totient_asymptotic.FiniteMap
+import NumberTheory.TotientAsymptotic.CollisionHeadSize
+import NumberTheory.TotientAsymptotic.GoodDiscard
+import NumberTheory.TotientAsymptotic.FiniteMap
 
 namespace OAI
 

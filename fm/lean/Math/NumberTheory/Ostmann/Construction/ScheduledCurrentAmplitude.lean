@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledInputPhase
-import number_theory.ostmann.construction.OriginalDirectedTransfer
+import NumberTheory.Ostmann.Construction.ScheduledInputPhase
+import NumberTheory.Ostmann.Construction.OriginalDirectedTransfer
 
 namespace OAI
 

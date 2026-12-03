@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.GenericFiberOne
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.GenericFiberOne
 import Mathlib.LinearAlgebra.Dimension.Localization
 import Mathlib.RingTheory.TensorProduct.IsBaseChangeHom
 import Mathlib.RingTheory.Localization.BaseChange

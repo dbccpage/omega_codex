@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.intrinsic.ClearedBranchFibers
-import algebraic_geometry.abelian_scheme.tate_comparison.CorrespondencePointBaseChange
-import algebraic_geometry.abelian_scheme.tate_comparison.ConcreteBranchLatticeEquiv
+import RepresentationTheory.Theta.Geometric.Intrinsic.ClearedBranchFibers
+import AlgebraicGeometry.AbelianScheme.TateComparison.CorrespondencePointBaseChange
+import AlgebraicGeometry.AbelianScheme.TateComparison.ConcreteBranchLatticeEquiv
 
 /-! # Branch Lattices -/
 

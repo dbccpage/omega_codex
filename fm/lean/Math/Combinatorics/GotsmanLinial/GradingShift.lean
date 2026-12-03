@@ -1,6 +1,6 @@
-import combinatorics.gotsman_linial.WeightedGrading
-import combinatorics.gotsman_linial.ProjectionBlocks
-import combinatorics.gotsman_linial.CoordinateDegree
+import Combinatorics.GotsmanLinial.WeightedGrading
+import Combinatorics.GotsmanLinial.ProjectionBlocks
+import Combinatorics.GotsmanLinial.CoordinateDegree
 
 namespace OAI
 

@@ -1,1 +1,1 @@
-import combinatorics.honeycomb_corridor.Basic
+import Combinatorics.HoneycombCorridor.Basic

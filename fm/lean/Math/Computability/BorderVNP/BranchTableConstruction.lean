@@ -1,6 +1,6 @@
-import computability.border_vnp.BranchConstruction
-import computability.border_vnp.BranchAdviceBitsTable
-import computability.border_vnp.BranchParseFamily
+import Computability.BorderVNP.BranchConstruction
+import Computability.BorderVNP.BranchAdviceBitsTable
+import Computability.BorderVNP.BranchParseFamily
 
 /-!
 # Proposition 9.2 for the degree-component universal circuit table

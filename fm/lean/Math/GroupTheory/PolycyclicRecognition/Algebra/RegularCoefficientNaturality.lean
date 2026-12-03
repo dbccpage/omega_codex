@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RegularEvaluationKernel
+import GroupTheory.PolycyclicRecognition.Algebra.RegularEvaluationKernel
 
 namespace OAI
 

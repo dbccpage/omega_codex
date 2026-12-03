@@ -1,8 +1,8 @@
-import computability.near_square_root.KernelPassCharged
-import computability.near_square_root.KernelPassChargedFrame
-import computability.near_square_root.KernelPassChargedChart
-import computability.near_square_root.KernelPassRectPencil
-import computability.near_square_root.KernelPassRational
+import Computability.NearSquareRoot.KernelPassCharged
+import Computability.NearSquareRoot.KernelPassChargedFrame
+import Computability.NearSquareRoot.KernelPassChargedChart
+import Computability.NearSquareRoot.KernelPassRectPencil
+import Computability.NearSquareRoot.KernelPassRational
 
 /-! # Charged source, common, and destination plans for the rectangle system
 

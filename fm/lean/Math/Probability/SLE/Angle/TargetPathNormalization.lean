@@ -1,4 +1,4 @@
-import probability.sle.loewner.CanonicalTraceCandidate
+import Probability.SLE.Loewner.CanonicalTraceCandidate
 
 namespace OAI
 

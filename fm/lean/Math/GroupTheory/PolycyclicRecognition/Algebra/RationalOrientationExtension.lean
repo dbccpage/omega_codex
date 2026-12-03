@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.OrientationInnerAction
+import GroupTheory.PolycyclicRecognition.Algebra.OrientationInnerAction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityRegularizedMoments
-import probability.invariant_ising.cavity.CavityBoundedReweighting
+import Probability.InvariantIsing.Cavity.CavityRegularizedMoments
+import Probability.InvariantIsing.Cavity.CavityBoundedReweighting
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.LiteralMargin
-import probability.sk_gap.stability.LiteralStableEvent
+import Probability.SKGap.Localization.LiteralMargin
+import Probability.SKGap.Stability.LiteralStableEvent
 
 namespace OAI
 

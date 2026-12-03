@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CokernelCompletion
+import AlgebraicGeometry.Quotients.FiniteDescent.CokernelCompletion
 import Mathlib.LinearAlgebra.Isomorphisms
 
 /-! # Completion Cokernel Eq -/

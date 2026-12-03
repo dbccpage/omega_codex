@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.FullLayerProfile
-import probability.benjamini_schramm.LayerFirstMomentRate
-import probability.benjamini_schramm.NormalizedExponentComparison
+import Probability.BenjaminiSchramm.FullLayerProfile
+import Probability.BenjaminiSchramm.LayerFirstMomentRate
+import Probability.BenjaminiSchramm.NormalizedExponentComparison
 
 namespace OAI
 

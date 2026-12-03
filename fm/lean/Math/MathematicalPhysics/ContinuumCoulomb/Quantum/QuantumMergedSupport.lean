@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumListMergeProperties
-import mathematical_physics.continuum_coulomb.quantum.QuantumMergeEdges
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListMergeProperties
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumMergeEdges
 
 namespace OAI
 

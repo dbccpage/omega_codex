@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.ProductAction
-import algebraic_geometry.abelian_moduli.reference_family.dual.ConormalObstructionLinear
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.ProductAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ConormalObstructionLinear
 
 /-! # Dual Obstruction Criterion -/
 

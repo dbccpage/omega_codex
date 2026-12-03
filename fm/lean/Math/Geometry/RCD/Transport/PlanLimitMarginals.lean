@@ -1,4 +1,4 @@
-import geometry.rcd.transport.PointedTransportMarginals
+import Geometry.RCD.Transport.PointedTransportMarginals
 
 namespace OAI
 

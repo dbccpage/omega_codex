@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSelectedMoverPrice
-import hierarchy.DescentOriginalRetainedSpace
+import Hierarchy.DescentResetSelectedMoverPrice
+import Hierarchy.DescentOriginalRetainedSpace
 
 namespace OAI
 /-! # Word apertures of the selected chronological primitive mover -/

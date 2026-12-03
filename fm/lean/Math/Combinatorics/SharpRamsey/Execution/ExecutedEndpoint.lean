@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.execution.ExecutedDeletion
-import combinatorics.sharp_ramsey.execution.ExecutedSecondTrim
+import Combinatorics.SharpRamsey.Execution.ExecutedDeletion
+import Combinatorics.SharpRamsey.Execution.ExecutedSecondTrim
 
 namespace OAI
 

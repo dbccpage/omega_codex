@@ -1,4 +1,4 @@
-import computability.star_height.BoundarySnapshots
+import Computability.StarHeight.BoundarySnapshots
 
 namespace OAI
 

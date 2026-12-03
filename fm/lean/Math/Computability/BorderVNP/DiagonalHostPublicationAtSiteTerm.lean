@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalRecordedGeometryTerm
-import computability.border_vnp.DiagonalSelectedLookupProjections
-import computability.border_vnp.DiagonalPublishedSlottedReadback
+import Computability.BorderVNP.DiagonalRecordedGeometryTerm
+import Computability.BorderVNP.DiagonalSelectedLookupProjections
+import Computability.BorderVNP.DiagonalPublishedSlottedReadback
 
 /-! # The physical publication at a selected exterior and team -/
 

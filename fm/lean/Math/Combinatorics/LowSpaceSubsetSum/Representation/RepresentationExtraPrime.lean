@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationChosenStreams
-import combinatorics.low_space_subset_sum.counting.FixedBuckets
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationChosenStreams
+import Combinatorics.LowSpaceSubsetSum.Counting.FixedBuckets
 
 namespace OAI
 

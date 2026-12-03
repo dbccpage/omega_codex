@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.FactorialSum
+import Analysis.FreeWords.FactorialSum
 
 namespace OAI
 

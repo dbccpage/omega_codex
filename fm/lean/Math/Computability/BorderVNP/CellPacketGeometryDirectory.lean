@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryPhysical
-import computability.border_vnp.PackedWordCircuit
+import Computability.BorderVNP.CellPacketGeometryPhysical
+import Computability.BorderVNP.PackedWordCircuit
 
 /-! # Dynamic chunk descriptors from sorted public-word positions
 

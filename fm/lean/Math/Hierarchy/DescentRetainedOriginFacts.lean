@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOriginCodes
-import hierarchy.DescentTerminalPointerDigits
+import Hierarchy.DescentDatedOriginCodes
+import Hierarchy.DescentTerminalPointerDigits
 
 namespace OAI
 /-! # Original signed lookup in the two wings of an incident edge -/

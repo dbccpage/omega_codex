@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.selection.SelectionPushforward
+import Combinatorics.BalancedRyser.Selection.SelectionPushforward
 
 namespace OAI
 

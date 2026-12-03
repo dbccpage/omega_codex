@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedActivationCoordinates
-import hierarchy.ProbeFixedCatalystBirth
-import hierarchy.ProbePurchaseArchiveLifetime
-import hierarchy.ProtocolRAMCalendarFrozenThreshold
+import Hierarchy.ProbeFixedActivationCoordinates
+import Hierarchy.ProbeFixedCatalystBirth
+import Hierarchy.ProbePurchaseArchiveLifetime
+import Hierarchy.ProtocolRAMCalendarFrozenThreshold
 
 namespace OAI
 /-! # Recovering the purchaser's chosen permutation and archived rows from the initial RAM tape -/

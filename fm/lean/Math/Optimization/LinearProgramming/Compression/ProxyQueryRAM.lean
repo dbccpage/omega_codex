@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.ProxyPrepared
-import optimization.linear_programming.compression.ProxyLiteralMachine
-import optimization.linear_programming.compression.SmallProxyRAM
-import optimization.linear_programming.compression.ComparisonDispatch
+import Optimization.LinearProgramming.Compression.ProxyPrepared
+import Optimization.LinearProgramming.Compression.ProxyLiteralMachine
+import Optimization.LinearProgramming.Compression.SmallProxyRAM
+import Optimization.LinearProgramming.Compression.ComparisonDispatch
 
 /-! A single fixed RAM for the sign of any prepared minor-log query. The term universe
 is the supplied short list, so the dispatcher never enumerates the universe of minors. -/

@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-import analysis.planar_packing.Cardinal
+import Analysis.PlanarPacking.Cardinal
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.supported.ThomCupStage
-import algebraic_geometry.divisor_class.chern.compact.SourceSheafTrace
-import algebraic_geometry.hodge_conjecture.degree_two.CompactThomCupSupport
+import AlgebraicGeometry.DivisorClass.Chern.Supported.ThomCupStage
+import AlgebraicGeometry.DivisorClass.Chern.Compact.SourceSheafTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactThomCupSupport
 
 /-! # Thom Iso -/
 

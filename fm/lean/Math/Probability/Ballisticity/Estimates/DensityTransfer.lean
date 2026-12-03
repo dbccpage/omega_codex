@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.walk.KernelSections
-import probability.ballisticity.estimates.TailProfile
+import Probability.Ballisticity.Walk.KernelSections
+import Probability.Ballisticity.Estimates.TailProfile
 
 namespace OAI
 

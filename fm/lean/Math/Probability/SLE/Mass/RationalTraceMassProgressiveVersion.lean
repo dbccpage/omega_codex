@@ -1,5 +1,5 @@
-import probability.sle.mass.RationalTraceMassAdaptedVersion
-import probability.sle.mass.CanonicalRadonLimit
+import Probability.SLE.Mass.RationalTraceMassAdaptedVersion
+import Probability.SLE.Mass.CanonicalRadonLimit
 import Mathlib.MeasureTheory.Function.Floor
 import Mathlib.Analysis.SpecificLimits.Basic
 

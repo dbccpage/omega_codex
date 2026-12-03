@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRouteTeamOwners
-import computability.border_vnp.CubeLabelCommonTeams
+import Computability.BorderVNP.CubeRouteTeamOwners
+import Computability.BorderVNP.CubeLabelCommonTeams
 
 /-! # Canonical owner tables across arbitrary exterior and team indices -/
 

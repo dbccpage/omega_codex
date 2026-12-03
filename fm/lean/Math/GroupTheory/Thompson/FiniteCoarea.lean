@@ -1,5 +1,5 @@
-import group_theory.thompson.FiniteAverage
-import group_theory.thompson.FiniteLevels
+import GroupTheory.Thompson.FiniteAverage
+import GroupTheory.Thompson.FiniteLevels
 import Mathlib.Tactic.Ring
 
 namespace OAI

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealJetProductExpansion
+import Geometry.NodalSets.Elliptic.RealJetProductExpansion
 
 namespace OAI
 

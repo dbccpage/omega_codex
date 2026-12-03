@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarMeasuredSender
-import hierarchy.DescentPhysicalFundedRoots
+import Hierarchy.DescentCalendarMeasuredSender
+import Hierarchy.DescentPhysicalFundedRoots
 
 namespace OAI
 /-! # Both original public operand words at a measured calendar address -/

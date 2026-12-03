@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMReportOrdinal
+import Hierarchy.ProtocolRAMReportOrdinal
 
 namespace OAI
 /-! # Immutable incident-port and dyadic group coordinates of a mixed native report -/

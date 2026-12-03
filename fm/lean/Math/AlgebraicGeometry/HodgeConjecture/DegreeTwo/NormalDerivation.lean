@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.PrincipalConormal
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PrincipalConormal
 import Mathlib.RingTheory.Smooth.Basic
 
 /-! # Normal Derivation -/

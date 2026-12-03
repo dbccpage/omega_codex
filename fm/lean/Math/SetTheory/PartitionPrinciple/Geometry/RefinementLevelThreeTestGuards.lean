@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundFourFlatStageHistories
+import SetTheory.PartitionPrinciple.Transfinite.GroundFourFlatStageHistories
 
 namespace OAI
 

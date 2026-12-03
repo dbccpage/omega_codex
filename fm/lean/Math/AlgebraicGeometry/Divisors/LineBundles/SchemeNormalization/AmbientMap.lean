@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme_normalization.Boundary
-import algebraic_geometry.cycle_class.thom.proper_image.AnalyticRestriction
-import algebraic_geometry.cycle_class.thom.integral.SchemeProper
+import AlgebraicGeometry.Divisors.LineBundles.SchemeNormalization.Boundary
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.AnalyticRestriction
+import AlgebraicGeometry.CycleClass.Thom.Integral.SchemeProper
 
 /-! # Ambient Map -/
 

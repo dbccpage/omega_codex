@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorRefreshTraversalChild
-import computability.vpvnp.CompressorRecordRefreshArgumentSite
-import computability.vpvnp.CompressorRefreshCopyGeometry
-import computability.vpvnp.PairTraversalControllerInputs
-import computability.vpvnp.PairTraversalRoleExecution
+import Computability.VPVNP.CompressorRefreshTraversalChild
+import Computability.VPVNP.CompressorRecordRefreshArgumentSite
+import Computability.VPVNP.CompressorRefreshCopyGeometry
+import Computability.VPVNP.PairTraversalControllerInputs
+import Computability.VPVNP.PairTraversalRoleExecution
 
 /-!
 # Locating a selected refresh port in the physical DFS table

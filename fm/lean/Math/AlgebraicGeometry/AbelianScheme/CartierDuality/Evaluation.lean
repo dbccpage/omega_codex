@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.GroupRepresentatives
+import AlgebraicGeometry.AbelianScheme.CartierDuality.GroupRepresentatives
 
 /-! # Evaluation -/
 

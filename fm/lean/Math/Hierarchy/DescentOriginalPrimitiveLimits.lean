@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalPeerRegions
-import hierarchy.DescentResetSelectedPrimitivePrice
+import Hierarchy.DescentOriginalPeerRegions
+import Hierarchy.DescentResetSelectedPrimitivePrice
 
 namespace OAI
 /-! # All ten primitive-scan dimensions on the original public reset calendar -/

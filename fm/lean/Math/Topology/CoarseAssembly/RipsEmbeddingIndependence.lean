@@ -1,6 +1,6 @@
-import topology.coarse_assembly.AmpleRipsFamily
-import topology.coarse_assembly.FamilyEmbeddingIndependence
-import topology.coarse_assembly.SeparatedBoundaryCongruence
+import Topology.CoarseAssembly.AmpleRipsFamily
+import Topology.CoarseAssembly.FamilyEmbeddingIndependence
+import Topology.CoarseAssembly.SeparatedBoundaryCongruence
 
 namespace OAI
 

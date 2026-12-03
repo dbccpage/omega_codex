@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryDiagonalSmallGiantTransportSourceBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalSmallGiantTransportSourceBasic
 
 namespace OAI
 

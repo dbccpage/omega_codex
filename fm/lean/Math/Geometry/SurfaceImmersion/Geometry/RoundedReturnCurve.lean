@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.CenteredSmoothStep
+import Geometry.SurfaceImmersion.Correction.CenteredSmoothStep
 
 namespace OAI
 

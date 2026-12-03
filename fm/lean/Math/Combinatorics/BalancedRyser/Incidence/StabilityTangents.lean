@@ -1,7 +1,7 @@
 import Mathlib.Combinatorics.Enumerative.DoubleCounting
-import combinatorics.balanced_ryser.incidence.AffineDoubleCount
-import combinatorics.balanced_ryser.incidence.AffineMomentAlgebraLemmas
-import combinatorics.balanced_ryser.incidence.StabilitySkewCountLemmas
+import Combinatorics.BalancedRyser.Incidence.AffineDoubleCount
+import Combinatorics.BalancedRyser.Incidence.AffineMomentAlgebraLemmas
+import Combinatorics.BalancedRyser.Incidence.StabilitySkewCountLemmas
 
 namespace OAI
 

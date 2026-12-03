@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine.GeometricFiber
-import number_theory.padic_hodge.integral_comparison.finite_etale.FrobeniusPolynomial
-import number_theory.padic_hodge.integral_comparison.etale.ConnectedComponents
+import NumberTheory.PadicHodge.IntegralComparison.Affine.GeometricFiber
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.FrobeniusPolynomial
+import NumberTheory.PadicHodge.IntegralComparison.Etale.ConnectedComponents
 
 /-! # Geometric Components -/
 

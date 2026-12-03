@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CanonicalSiteBlocks
-import combinatorics.progressions.lattices.AllocatedPointwiseResidueCover
+import Combinatorics.Progressions.Estimates.CanonicalSiteBlocks
+import Combinatorics.Progressions.Lattices.AllocatedPointwiseResidueCover
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.sampling.ScalarSampling
+import Analysis.IrrationalRotation.Sampling.ScalarSampling
 import Mathlib.Topology.EMetricSpace.BoundedVariation
 import Mathlib.Tactic
 

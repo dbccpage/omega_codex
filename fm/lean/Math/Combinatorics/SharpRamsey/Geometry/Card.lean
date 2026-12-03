@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.Triple
+import Combinatorics.SharpRamsey.Geometry.Triple
 
 namespace OAI
 

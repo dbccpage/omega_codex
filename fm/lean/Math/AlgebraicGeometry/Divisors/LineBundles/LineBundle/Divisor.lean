@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.RationalSection
-import algebraic_geometry.divisors.line_bundles.RationalDivisorRestriction
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.RationalSection
+import AlgebraicGeometry.Divisors.LineBundles.RationalDivisorRestriction
 
 /-! # Divisor -/
 

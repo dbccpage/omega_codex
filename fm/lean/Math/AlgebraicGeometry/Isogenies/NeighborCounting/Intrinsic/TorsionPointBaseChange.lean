@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.TorsionBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.MultiplicationKernelSheafComparison
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierPicardBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.TorsionBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.MultiplicationKernelSheafComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierPicardBaseChange
 
 /-! # Torsion Point Base Change -/
 

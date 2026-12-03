@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalWeightedStep
-import combinatorics.k_median.binary.BinaryAutomatic
-import combinatorics.k_median.compression.GaussianListOperations
-import combinatorics.k_median.geometry.SortedListEncoding
+import Combinatorics.KMedian.Rounding.RationalWeightedStep
+import Combinatorics.KMedian.Binary.BinaryAutomatic
+import Combinatorics.KMedian.Compression.GaussianListOperations
+import Combinatorics.KMedian.Geometry.SortedListEncoding
 
 namespace OAI
 

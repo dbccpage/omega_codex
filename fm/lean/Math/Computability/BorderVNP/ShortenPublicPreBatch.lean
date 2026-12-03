@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicRelativePlacement
-import computability.border_vnp.ShortenPublicSegmentStage
+import Computability.BorderVNP.ShortenPublicRelativePlacement
+import Computability.BorderVNP.ShortenPublicSegmentStage
 
 /-!
 # Assembling the actual pack-site inputs from selected motions and raw site rows

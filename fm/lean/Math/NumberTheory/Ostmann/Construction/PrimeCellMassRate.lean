@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkWeightedErrorBudget
-import number_theory.ostmann.construction.OriginalHarmonicMass
+import NumberTheory.Ostmann.Arithmetic.BulkWeightedErrorBudget
+import NumberTheory.Ostmann.Construction.OriginalHarmonicMass
 
 namespace OAI
 

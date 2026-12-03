@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.TensorModeEnergy
-import number_theory.ostmann.supply.TensorModePolynomial
+import NumberTheory.Ostmann.Supply.TensorModeEnergy
+import NumberTheory.Ostmann.Supply.TensorModePolynomial
 
 namespace OAI
 

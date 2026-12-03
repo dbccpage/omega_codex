@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CrosscapGermRestriction
-import geometry.surface_immersion.whitney.CrosscapConnectingArc
+import Geometry.SurfaceImmersion.Whitney.CrosscapGermRestriction
+import Geometry.SurfaceImmersion.Whitney.CrosscapConnectingArc
 
 namespace OAI
 

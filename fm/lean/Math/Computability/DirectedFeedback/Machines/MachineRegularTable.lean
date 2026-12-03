@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineRegularOwnerBody
+import Computability.DirectedFeedback.Machines.MachineRegularOwnerBody
 
 namespace OAI
 

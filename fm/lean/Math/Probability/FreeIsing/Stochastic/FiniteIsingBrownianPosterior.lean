@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.LinearEstimator
-import probability.free_ising.stochastic.FiniteIsingBrownianEnergy
+import Probability.FreeIsing.Estimates.LinearEstimator
+import Probability.FreeIsing.Stochastic.FiniteIsingBrownianEnergy
 
 namespace OAI
 

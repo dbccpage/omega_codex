@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.angular.Construction
-import geometry.cylinder_covering.angular.SharpArea
+import Geometry.CylinderCovering.Angular.Construction
+import Geometry.CylinderCovering.Angular.SharpArea
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.unique_games.machines.MachineDrain
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.pcp.SourceFieldArrayLemmas
-import computability.unique_games.reduction.CanonicalBodyTemplateLemmas
+import Computability.UniqueGames.Machines.MachineDrain
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.PCP.SourceFieldArrayLemmas
+import Computability.UniqueGames.Reduction.CanonicalBodyTemplateLemmas
 
 namespace OAI
 

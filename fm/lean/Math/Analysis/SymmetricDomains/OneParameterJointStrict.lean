@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.InfinitesimalGeneratorEquivariant
+import Analysis.SymmetricDomains.InfinitesimalGeneratorEquivariant
 
 namespace OAI
 

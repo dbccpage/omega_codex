@@ -1,4 +1,4 @@
-import three_flat.ram.ContractionLookup
+import ThreeFlat.RAM.ContractionLookup
 
 namespace OAI
 /-! # The cell scan evaluates the product of local coefficients -/

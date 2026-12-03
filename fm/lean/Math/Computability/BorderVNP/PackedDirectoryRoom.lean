@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedDirectoryProgram
+import Computability.BorderVNP.PackedDirectoryProgram
 
 /-! # A polynomial word range suffices for every placement-directory operation -/
 

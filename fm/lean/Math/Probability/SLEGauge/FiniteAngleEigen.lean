@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.GlobalAngleBudget
-import probability.sle_gauge.JacobiKernel
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.GlobalAngleBudget
+import Probability.SLEGauge.JacobiKernel
 
 namespace OAI
 

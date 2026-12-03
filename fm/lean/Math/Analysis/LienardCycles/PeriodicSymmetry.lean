@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ExcursionSigns
+import Analysis.LienardCycles.ExcursionSigns
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairVertexDispatch
+import Computability.VPVNP.PairVertexDispatch
 
 /-! # Exact consumption of the final vertex call through the histogram flush -/
 

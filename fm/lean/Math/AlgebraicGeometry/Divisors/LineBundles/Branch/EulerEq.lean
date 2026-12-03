@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.branch.ImageEuler
-import algebraic_geometry.divisors.line_bundles.branch.PowerFiniteness
-import algebraic_geometry.divisors.line_bundles.branch.PowerExact
-import algebraic_geometry.divisors.line_bundles.branch.FamilyEuler
-import algebraic_geometry.divisors.line_bundles.periodic.ScalingScale
+import AlgebraicGeometry.Divisors.LineBundles.Branch.ImageEuler
+import AlgebraicGeometry.Divisors.LineBundles.Branch.PowerFiniteness
+import AlgebraicGeometry.Divisors.LineBundles.Branch.PowerExact
+import AlgebraicGeometry.Divisors.LineBundles.Branch.FamilyEuler
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.ScalingScale
 
 /-! # Euler Eq -/
 

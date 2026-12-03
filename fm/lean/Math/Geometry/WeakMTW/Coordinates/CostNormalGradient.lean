@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.CostGeodesicTaylor
+import Geometry.WeakMTW.Geodesics.CostGeodesicTaylor
 
 namespace OAI
 

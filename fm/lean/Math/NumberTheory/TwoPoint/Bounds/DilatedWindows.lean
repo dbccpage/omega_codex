@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.TruncatedDilation
-import number_theory.two_point.bounds.WindowPolynomialBounds
+import NumberTheory.TwoPoint.Bounds.TruncatedDilation
+import NumberTheory.TwoPoint.Bounds.WindowPolynomialBounds
 
 namespace OAI
 

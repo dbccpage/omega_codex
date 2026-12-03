@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialShearParameterBudget
+import Combinatorics.Progressions.Polynomial.PolynomialShearParameterBudget
 
 namespace OAI
 

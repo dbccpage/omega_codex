@@ -1,5 +1,5 @@
-import probability.free_ising.gaussian.TreeResponseObservedPosterior
-import probability.free_ising.ising.CopyResponseRowPaths
+import Probability.FreeIsing.Gaussian.TreeResponseObservedPosterior
+import Probability.FreeIsing.Ising.CopyResponseRowPaths
 
 namespace OAI
 

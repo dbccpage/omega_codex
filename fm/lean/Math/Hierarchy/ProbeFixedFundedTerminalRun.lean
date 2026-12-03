@@ -1,9 +1,9 @@
-import hierarchy.TaggedWireFundedReport
-import hierarchy.ProtocolRAMTurnSettlementWeights
-import hierarchy.ProtocolRAMTurnSettlementBanks
-import hierarchy.TaggedWireMountedChord
-import hierarchy.ProtocolRAMTurnReportEvidence
-import hierarchy.ProbeFixedWideTerminalRun
+import Hierarchy.TaggedWireFundedReport
+import Hierarchy.ProtocolRAMTurnSettlementWeights
+import Hierarchy.ProtocolRAMTurnSettlementBanks
+import Hierarchy.TaggedWireMountedChord
+import Hierarchy.ProtocolRAMTurnReportEvidence
+import Hierarchy.ProbeFixedWideTerminalRun
 
 namespace OAI
 /-! # Executing the paid physical terminal for the original funded report -/

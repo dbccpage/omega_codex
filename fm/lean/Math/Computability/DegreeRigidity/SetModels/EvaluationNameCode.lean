@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.OrderedNameCode
+import Computability.DegreeRigidity.SetModels.OrderedNameCode
 
 namespace OAI
 

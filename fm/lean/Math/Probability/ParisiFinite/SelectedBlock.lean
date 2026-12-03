@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.GramBlock
+import Probability.ParisiFinite.GramBlock
 
 namespace OAI
 

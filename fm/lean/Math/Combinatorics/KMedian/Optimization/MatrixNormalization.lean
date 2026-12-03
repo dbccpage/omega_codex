@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.reduction.NormalizationGuesses
+import Combinatorics.KMedian.Reduction.NormalizationGuesses
 
 namespace OAI
 

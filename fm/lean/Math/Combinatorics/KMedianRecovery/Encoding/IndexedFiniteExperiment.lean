@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.DisjointFiniteExperiment
-import combinatorics.k_median_recovery.geometry.OptimumMinCard
-import combinatorics.k_median_recovery.recovery.Order
+import Combinatorics.KMedianRecovery.Recovery.DisjointFiniteExperiment
+import Combinatorics.KMedianRecovery.Geometry.OptimumMinCard
+import Combinatorics.KMedianRecovery.Recovery.Order
 
 namespace OAI
 

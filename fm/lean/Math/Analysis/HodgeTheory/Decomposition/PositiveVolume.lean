@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.MeasureVolume
+import Analysis.HodgeTheory.Decomposition.MeasureVolume
 import Mathlib.MeasureTheory.Measure.OpenPos
 
 /-! # Positive Volume -/

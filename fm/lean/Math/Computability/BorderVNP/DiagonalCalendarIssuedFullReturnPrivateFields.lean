@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarIssuedPrivateFields
-import computability.border_vnp.DiagonalCalendarBootedIssuedMarkers
+import Computability.BorderVNP.DiagonalCalendarIssuedPrivateFields
+import Computability.BorderVNP.DiagonalCalendarBootedIssuedMarkers
 
 /-! # Private word readback on a complete positive pin -/
 

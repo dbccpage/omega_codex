@@ -1,7 +1,7 @@
-import computability.border_vnp.CellFragments
-import computability.border_vnp.CellStackTape
-import computability.border_vnp.TeamLink
-import computability.vpvnp.EvaluatorRadixDivision
+import Computability.BorderVNP.CellFragments
+import Computability.BorderVNP.CellStackTape
+import Computability.BorderVNP.TeamLink
+import Computability.VPVNP.EvaluatorRadixDivision
 
 /-!
 # Executing the sparse cell generator and its emitted signed instructions

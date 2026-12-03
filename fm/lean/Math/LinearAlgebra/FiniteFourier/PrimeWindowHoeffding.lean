@@ -1,6 +1,6 @@
 import Mathlib.Probability.Moments.SubGaussian
 import Mathlib.Probability.UniformOn
-import linear_algebra.finite_fourier.PrimeWindowMean
+import LinearAlgebra.FiniteFourier.PrimeWindowMean
 
 /-! # Concentration of the shifted digit count
 

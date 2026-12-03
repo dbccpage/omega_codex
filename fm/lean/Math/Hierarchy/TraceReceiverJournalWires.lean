@@ -1,4 +1,4 @@
-import hierarchy.TraceReceiverElectedJournal
+import Hierarchy.TraceReceiverElectedJournal
 
 namespace OAI
 /-! # Terminal widths and prefix words in the selected receiving journal -/

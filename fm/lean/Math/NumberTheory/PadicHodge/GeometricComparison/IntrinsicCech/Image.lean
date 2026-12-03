@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech.Image
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.PresheafUnit
-import number_theory.padic_hodge.geometric_comparison.de_rham.Int
+import NumberTheory.PadicHodge.GeometricComparison.Cech.Image
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.PresheafUnit
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.Int
 
 /-! # Image -/
 

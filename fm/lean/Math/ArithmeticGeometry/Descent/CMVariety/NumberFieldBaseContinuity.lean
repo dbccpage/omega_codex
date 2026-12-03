@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
 import Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings
 
 /-! # Number Field Base Continuity -/

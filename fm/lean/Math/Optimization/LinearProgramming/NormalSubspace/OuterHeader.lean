@@ -1,7 +1,7 @@
-import optimization.linear_programming.ram.FrameHeaders
-import optimization.linear_programming.ram.CallableBase
-import optimization.linear_programming.ram.CallableLocal
-import optimization.linear_programming.ram.CallableRawTapes
+import Optimization.LinearProgramming.RAM.FrameHeaders
+import Optimization.LinearProgramming.RAM.CallableBase
+import Optimization.LinearProgramming.RAM.CallableLocal
+import Optimization.LinearProgramming.RAM.CallableRawTapes
 
 /-! Form the scalar and address source pointers for the ordinary rectangular
 subspace input. All scratch addresses used to compute the pointers are bounded. -/

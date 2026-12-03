@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingGateMotion
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneScalarScaling
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarPulse
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingGateMotion
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneScalarScaling
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarPulse
 
 namespace OAI
 

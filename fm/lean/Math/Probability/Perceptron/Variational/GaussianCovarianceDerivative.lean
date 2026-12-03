@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.IndexedGaussianCovarianceLaw
-import probability.perceptron.variational.GaussianGibbsContinuity
+import Probability.Perceptron.Variational.IndexedGaussianCovarianceLaw
+import Probability.Perceptron.Variational.GaussianGibbsContinuity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.sampling.CharacterSamplingStage
+import Analysis.IrrationalRotation.Sampling.CharacterSamplingStage
 
 namespace OAI
 

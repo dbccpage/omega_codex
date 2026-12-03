@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarEarlyParameters
-import computability.border_vnp.DiagonalCalendarPlacementExtents
-import computability.border_vnp.DiagonalCalendarPublicationRoom
-import computability.border_vnp.PackedFrozenDirectoryPublication
+import Computability.BorderVNP.DiagonalCalendarEarlyParameters
+import Computability.BorderVNP.DiagonalCalendarPlacementExtents
+import Computability.BorderVNP.DiagonalCalendarPublicationRoom
+import Computability.BorderVNP.PackedFrozenDirectoryPublication
 
 /-! # Address and cell capacity bounds for the rebuilt signed publisher -/
 

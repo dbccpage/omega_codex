@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.RotationSmallSupportBounds
-import analysis.irrational_rotation.rotation.RotationDiffuse
+import Analysis.IrrationalRotation.Rotation.RotationSmallSupportBounds
+import Analysis.IrrationalRotation.Rotation.RotationDiffuse
 
 namespace OAI
 

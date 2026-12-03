@@ -1,8 +1,8 @@
-import linear_algebra.matrix_multiplication.entropy.BaseConditionalReaders
-import linear_algebra.matrix_multiplication.arithmetic.Compatibility
-import linear_algebra.matrix_multiplication.completion.HierarchyPrograms
-import linear_algebra.matrix_multiplication.completion.SquareRates
-import linear_algebra.matrix_multiplication.complex_bounds.SquareCounts
+import LinearAlgebra.MatrixMultiplication.Entropy.BaseConditionalReaders
+import LinearAlgebra.MatrixMultiplication.Arithmetic.Compatibility
+import LinearAlgebra.MatrixMultiplication.Completion.HierarchyPrograms
+import LinearAlgebra.MatrixMultiplication.Completion.SquareRates
+import LinearAlgebra.MatrixMultiplication.ComplexBounds.SquareCounts
 
 namespace OAI
 

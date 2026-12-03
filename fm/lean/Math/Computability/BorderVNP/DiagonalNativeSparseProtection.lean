@@ -1,6 +1,6 @@
-import computability.border_vnp.CellSparseExteriorNativeBatchArena
-import computability.border_vnp.CellSparseExteriorTyped
-import computability.border_vnp.RoutingISACallModel
+import Computability.BorderVNP.CellSparseExteriorNativeBatchArena
+import Computability.BorderVNP.CellSparseExteriorTyped
+import Computability.BorderVNP.RoutingISACallModel
 
 /-! # Physical separation for the sparse serializer's patched task and source rows -/
 

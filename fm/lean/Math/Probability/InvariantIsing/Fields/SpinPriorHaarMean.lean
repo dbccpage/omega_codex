@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.SpinPriorFlatLaw
+import Probability.InvariantIsing.Fields.SpinPriorFlatLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSlotBuildInputs
-import computability.vpvnp.CompressorSlotFinish
+import Computability.VPVNP.CompressorSlotBuildInputs
+import Computability.VPVNP.CompressorSlotFinish
 
 /-!
 # Complete shrinking slot and incidence construction from the selected rows

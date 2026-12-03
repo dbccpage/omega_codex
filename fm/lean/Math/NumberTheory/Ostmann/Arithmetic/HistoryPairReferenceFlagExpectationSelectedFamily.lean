@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagExpectationSelectedProducer
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagExpectationSelectedReferenceMetadata
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagExpectationSelectedProducer
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagExpectationSelectedReferenceMetadata
 
 namespace OAI
 

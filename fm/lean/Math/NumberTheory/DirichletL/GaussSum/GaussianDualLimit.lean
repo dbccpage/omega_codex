@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.poisson.BinaryGaussian
+import NumberTheory.DirichletL.Poisson.BinaryGaussian
 
 namespace OAI
 

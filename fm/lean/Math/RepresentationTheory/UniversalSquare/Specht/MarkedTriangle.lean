@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.support.Candidate
-import representation_theory.universal_square.support.AttachmentTransfer
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Support.Candidate
+import RepresentationTheory.UniversalSquare.Support.AttachmentTransfer
 
 namespace OAI
 

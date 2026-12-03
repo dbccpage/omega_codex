@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.moments.ConvexRearrangement
+import Geometry.BallPacking.Moments.ConvexRearrangement
 
 namespace OAI
 

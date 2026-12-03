@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.SlabFractionalRecurrence
+import Probability.BenjaminiSchramm.SlabFractionalRecurrence
 
 namespace OAI
 

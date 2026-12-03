@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Code
+import Optimization.LinearProgramming.RAM.Code
 
 /-! Fixed tag-to-continuation tables for composing RAM procedures. -/
 namespace OAI

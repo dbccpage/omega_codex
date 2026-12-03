@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.godement.CechImage
-import algebraic_geometry.comparison.betti.algebraic.GodementCechAcyclicity
-import algebraic_geometry.comparison.betti.projective.Presentation
-import algebraic_geometry.comparison.betti.holomorphic.CechHypercohomology
+import AlgebraicGeometry.Comparison.Betti.Godement.CechImage
+import AlgebraicGeometry.Comparison.Betti.Algebraic.GodementCechAcyclicity
+import AlgebraicGeometry.Comparison.Betti.Projective.Presentation
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.CechHypercohomology
 
 /-! # Reference Godement -/
 

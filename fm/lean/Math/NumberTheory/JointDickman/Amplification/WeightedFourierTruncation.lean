@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.FourierProfileTail
+import NumberTheory.JointDickman.Amplification.FourierProfileTail
 
 namespace OAI
 

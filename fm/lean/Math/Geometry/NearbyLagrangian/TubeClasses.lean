@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nearby_lagrangian.StableFibers
+import Geometry.NearbyLagrangian.StableFibers
 
 namespace OAI
 

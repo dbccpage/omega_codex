@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalFragmentChronology
-import computability.border_vnp.DiagonalExternalFragmentPadding
+import Computability.BorderVNP.DiagonalExternalFragmentChronology
+import Computability.BorderVNP.DiagonalExternalFragmentPadding
 
 /-! # The complete physical interval stream in dense cell-argument order
 

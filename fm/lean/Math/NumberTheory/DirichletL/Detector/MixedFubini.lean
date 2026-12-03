@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.RawPhysicalIntegral
+import NumberTheory.DirichletL.Detector.RawPhysicalIntegral
 
 namespace OAI
 

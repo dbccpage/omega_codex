@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.MeanSubgroup
+import GroupTheory.PolycyclicRecognition.Analysis.MeanSubgroup
 import Mathlib.GroupTheory.Index
 import Mathlib.Data.Set.Finite.Lattice
 

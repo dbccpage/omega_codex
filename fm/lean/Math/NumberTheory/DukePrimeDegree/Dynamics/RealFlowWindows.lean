@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.FiniteFlowGenericSets
+import NumberTheory.DukePrimeDegree.Dynamics.FiniteFlowGenericSets
 import Mathlib.Algebra.Order.Floor.Semiring
 
 namespace OAI

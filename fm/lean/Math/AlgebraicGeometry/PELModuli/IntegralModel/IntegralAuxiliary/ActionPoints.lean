@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.ActionSpace
-import algebraic_geometry.abelian_moduli.reference_family.RepresentedRelations
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.ActionSpace
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RepresentedRelations
 
 /-! # Action Points -/
 

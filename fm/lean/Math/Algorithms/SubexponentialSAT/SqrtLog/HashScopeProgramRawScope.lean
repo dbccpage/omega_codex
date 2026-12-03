@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HashScopeProgramSemantics
-import algorithms.subexponential_sat.SubexpLeafSemantics
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HashScopeProgramSemantics
+import Algorithms.SubexponentialSAT.SubexpLeafSemantics
 
 namespace OAI.Algorithms
 

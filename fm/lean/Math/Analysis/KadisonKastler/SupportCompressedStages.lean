@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SupportCompressedMatrix
-import analysis.kadison_kastler.CentralSupportScalar
+import Analysis.KadisonKastler.SupportCompressedMatrix
+import Analysis.KadisonKastler.CentralSupportScalar
 
 namespace OAI
 

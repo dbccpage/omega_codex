@@ -1,5 +1,5 @@
-import analysis.quantum.dimension_ten.FieldRepresentation
-import analysis.quantum.dimension_ten.NormalizedMatrices
+import Analysis.Quantum.DimensionTen.FieldRepresentation
+import Analysis.Quantum.DimensionTen.NormalizedMatrices
 
 namespace OAI
 

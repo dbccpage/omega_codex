@@ -9,11 +9,11 @@ This file has been modified.
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper
 import Mathlib.RingTheory.MvPolynomial.Ideal
-import algebraic_geometry.sheaf_cohomology.projective.GradedQuotient
-import algebraic_geometry.sheaf_cohomology.projective.MvPolynomialHomogenize
-import algebraic_geometry.sheaf_cohomology.projective.ClosedImmersion
-import algebraic_geometry.sheaf_cohomology.projective.ToSpecZero
-import algebraic_geometry.sheaf_cohomology.projective.SpaceChart
+import AlgebraicGeometry.SheafCohomology.Projective.GradedQuotient
+import AlgebraicGeometry.SheafCohomology.Projective.MvPolynomialHomogenize
+import AlgebraicGeometry.SheafCohomology.Projective.ClosedImmersion
+import AlgebraicGeometry.SheafCohomology.Projective.ToSpecZero
+import AlgebraicGeometry.SheafCohomology.Projective.SpaceChart
 
 /-! # Mv Polynomial Closure -/
 

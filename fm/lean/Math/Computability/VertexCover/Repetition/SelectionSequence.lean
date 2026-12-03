@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.games.Value
-import computability.vertex_cover.games.Conditioning
-import computability.vertex_cover.repetition.Scalar
+import Computability.VertexCover.Games.Value
+import Computability.VertexCover.Games.Conditioning
+import Computability.VertexCover.Repetition.Scalar
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective.CechFrameTransport
-import algebraic_geometry.comparison.betti.projective.LaurentComplex
+import AlgebraicGeometry.Comparison.Betti.Projective.CechFrameTransport
+import AlgebraicGeometry.Comparison.Betti.Projective.LaurentComplex
 
 /-! # Intrinsic Base Projection -/
 

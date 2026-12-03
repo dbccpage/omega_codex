@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.DyadicDimension
-import analysis.commutator.OrthogonalRank
+import Analysis.Commutator.DyadicDimension
+import Analysis.Commutator.OrthogonalRank
 
 namespace OAI
 

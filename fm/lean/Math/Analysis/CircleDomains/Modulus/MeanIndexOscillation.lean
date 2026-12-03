@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.RayIndexOscillation
+import Analysis.CircleDomains.Modulus.RayIndexOscillation
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

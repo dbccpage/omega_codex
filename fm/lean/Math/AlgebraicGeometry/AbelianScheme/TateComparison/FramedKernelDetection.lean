@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FramedPreimageDecomposition
-import algebraic_geometry.abelian_scheme.tate_comparison.ScaledKernel
+import AlgebraicGeometry.AbelianScheme.TateComparison.FramedPreimageDecomposition
+import AlgebraicGeometry.AbelianScheme.TateComparison.ScaledKernel
 
 /-! # Framed Kernel Detection -/
 

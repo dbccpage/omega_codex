@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.projective.DolbeaultEquiv
-import representation_theory.theta.geometric.holomorphic.PicardPeriodQuotient
+import RepresentationTheory.Theta.Geometric.Projective.DolbeaultEquiv
+import RepresentationTheory.Theta.Geometric.Holomorphic.PicardPeriodQuotient
 
 /-! # Closed Form Picard Zero -/
 

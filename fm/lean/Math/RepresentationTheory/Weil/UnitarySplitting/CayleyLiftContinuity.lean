@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.CayleyOperatorFamilies
-import representation_theory.weil.unitary_splitting.NormalizedOperatorFamilies
-import representation_theory.weil.unitary_splitting.CanonicalCayleyLift
+import RepresentationTheory.Weil.UnitarySplitting.CayleyOperatorFamilies
+import RepresentationTheory.Weil.UnitarySplitting.NormalizedOperatorFamilies
+import RepresentationTheory.Weil.UnitarySplitting.CanonicalCayleyLift
 
 /-! # Cayley Lift Continuity -/
 

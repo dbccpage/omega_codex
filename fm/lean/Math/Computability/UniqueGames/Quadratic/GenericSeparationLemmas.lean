@@ -10,9 +10,9 @@ import Mathlib.Data.Fintype.Card
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.StdBasis
-import computability.unique_games.gadgets.AdaptivePathsLemmas
-import computability.unique_games.quadratic.Alignment
-import computability.unique_games.quadratic.BlockSpanLemmas
+import Computability.UniqueGames.Gadgets.AdaptivePathsLemmas
+import Computability.UniqueGames.Quadratic.Alignment
+import Computability.UniqueGames.Quadratic.BlockSpanLemmas
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.TwoDownsetPrecision
-import combinatorics.progressions.geometry.NativeCoordinateSplitFreezing
-import combinatorics.progressions.polynomial.NativeTotalDegreeMultifiltration
+import Combinatorics.Progressions.Estimates.TwoDownsetPrecision
+import Combinatorics.Progressions.Geometry.NativeCoordinateSplitFreezing
+import Combinatorics.Progressions.Polynomial.NativeTotalDegreeMultifiltration
 
 namespace OAI
 

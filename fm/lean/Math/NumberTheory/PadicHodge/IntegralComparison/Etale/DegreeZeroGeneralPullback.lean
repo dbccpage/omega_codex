@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.TerminalSectionRestriction
-import number_theory.padic_hodge.period_invariants.BigEtaleCohomology
-import number_theory.padic_hodge.integral_comparison.etale.ConnectedComponents
+import NumberTheory.PadicHodge.IntegralComparison.TerminalSectionRestriction
+import NumberTheory.PadicHodge.PeriodInvariants.BigEtaleCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Etale.ConnectedComponents
 
 /-! # Degree Zero General Pullback -/
 

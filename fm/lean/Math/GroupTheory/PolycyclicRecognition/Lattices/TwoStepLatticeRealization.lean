@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.FreeAbelianCentralExtension
-import group_theory.polycyclic_recognition.geometry.NilpotentCentralRoots
-import group_theory.polycyclic_recognition.algebra.PolycyclicTorsionFree
+import GroupTheory.PolycyclicRecognition.Algebra.FreeAbelianCentralExtension
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentCentralRoots
+import GroupTheory.PolycyclicRecognition.Algebra.PolycyclicTorsionFree
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.fk_maps.SpineBounds
+import Probability.FKMaps.SpineBounds
 
 namespace OAI
 

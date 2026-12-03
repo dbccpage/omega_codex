@@ -1,4 +1,4 @@
-import geometry.rcd.metric.FixedGaugeScaledPotential
+import Geometry.RCD.Metric.FixedGaugeScaledPotential
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 namespace OAI

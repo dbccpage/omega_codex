@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.TailIntegral
-import number_theory.dirichlet_l.prime_rows.FirstTransport
+import NumberTheory.DirichletL.PrimeRows.TailIntegral
+import NumberTheory.DirichletL.PrimeRows.FirstTransport
 
 namespace OAI
 

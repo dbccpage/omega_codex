@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.CurveEuler
-import number_theory.pi_exponent.cohomology.SerreVanishing
+import NumberTheory.PiExponent.Cohomology.CurveEuler
+import NumberTheory.PiExponent.Cohomology.SerreVanishing
 
 namespace OAI
 

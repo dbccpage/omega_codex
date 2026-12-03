@@ -1,7 +1,7 @@
-import computability.multitape_weak_eth.BitRates
-import computability.multitape_weak_eth.BinaryDisplay
-import computability.multitape_weak_eth.PinBudget
-import computability.multitape_weak_eth.ExternalRoot
+import Computability.MultitapeWeakETH.BitRates
+import Computability.MultitapeWeakETH.BinaryDisplay
+import Computability.MultitapeWeakETH.PinBudget
+import Computability.MultitapeWeakETH.ExternalRoot
 
 /-! # Entropy price of a retained payload on the common folded supply -/
 

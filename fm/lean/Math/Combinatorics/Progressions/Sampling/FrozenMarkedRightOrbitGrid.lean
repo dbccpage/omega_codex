@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FrozenMarkedLeftOrbitBound
-import combinatorics.progressions.estimates.NativeCorrelatedFactorFamily
+import Combinatorics.Progressions.Estimates.FrozenMarkedLeftOrbitBound
+import Combinatorics.Progressions.Estimates.NativeCorrelatedFactorFamily
 
 namespace OAI
 

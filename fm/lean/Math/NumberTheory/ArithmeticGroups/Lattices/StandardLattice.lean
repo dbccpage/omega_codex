@@ -1,9 +1,9 @@
-import number_theory.arithmetic_groups.lattices.integral.AdjointLattice
-import number_theory.arithmetic_groups.lattices.integral.AdjointIndex
-import number_theory.arithmetic_groups.lattices.finite.IndexLattice
-import number_theory.arithmetic_groups.lattices.LatticeEquivTransport
-import number_theory.arithmetic_groups.lattices.LocallyCompactGroupPolish
-import number_theory.arithmetic_groups.lattices.StandardEmbedding
+import NumberTheory.ArithmeticGroups.Lattices.Integral.AdjointLattice
+import NumberTheory.ArithmeticGroups.Lattices.Integral.AdjointIndex
+import NumberTheory.ArithmeticGroups.Lattices.Finite.IndexLattice
+import NumberTheory.ArithmeticGroups.Lattices.LatticeEquivTransport
+import NumberTheory.ArithmeticGroups.Lattices.LocallyCompactGroupPolish
+import NumberTheory.ArithmeticGroups.Lattices.StandardEmbedding
 
 /-! # Standard Lattice -/
 

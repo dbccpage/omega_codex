@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.IntegerExtensionDuality
-import group_theory.polycyclic_recognition.finiteness.InducedResolutionHomology
-import group_theory.polycyclic_recognition.finiteness.CofiberChainHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.IntegerExtensionDuality
+import GroupTheory.PolycyclicRecognition.Finiteness.InducedResolutionHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.CofiberChainHomology
 
 namespace OAI
 

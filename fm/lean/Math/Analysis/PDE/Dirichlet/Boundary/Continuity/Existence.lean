@@ -1,11 +1,11 @@
-import analysis.pde.dirichlet.boundary.continuity.Compact
-import analysis.pde.dirichlet.boundary.continuity.Open
-import analysis.pde.dirichlet.boundary.continuity.Initial
-import analysis.pde.dirichlet.boundary.continuity.Endpoint
-import analysis.pde.dirichlet.boundary.continuity.Data
-import analysis.pde.dirichlet.boundary.UniformDefining
-import analysis.pde.schauder.dirichlet.UniformFourthRegularity
-import analysis.pde.dirichlet.boundary.continuity.ExistenceCore
+import Analysis.PDE.Dirichlet.Boundary.Continuity.Compact
+import Analysis.PDE.Dirichlet.Boundary.Continuity.Open
+import Analysis.PDE.Dirichlet.Boundary.Continuity.Initial
+import Analysis.PDE.Dirichlet.Boundary.Continuity.Endpoint
+import Analysis.PDE.Dirichlet.Boundary.Continuity.Data
+import Analysis.PDE.Dirichlet.Boundary.UniformDefining
+import Analysis.PDE.Schauder.Dirichlet.UniformFourthRegularity
+import Analysis.PDE.Dirichlet.Boundary.Continuity.ExistenceCore
 
 noncomputable section
 open Set Filter Module

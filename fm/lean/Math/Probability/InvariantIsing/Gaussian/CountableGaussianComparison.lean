@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.GaussianMeanInterpolation
-import probability.invariant_ising.arrays.PerturbationMeasurability
+import Probability.InvariantIsing.Gaussian.GaussianMeanInterpolation
+import Probability.InvariantIsing.Arrays.PerturbationMeasurability
 
 namespace OAI
 

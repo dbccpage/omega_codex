@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallyGadgetReadback
-import computability.border_vnp.DiagonalTallyAllocatedTaskSource
-import computability.border_vnp.DiagonalTallySelectedOperands
+import Computability.BorderVNP.DiagonalTallyGadgetReadback
+import Computability.BorderVNP.DiagonalTallyAllocatedTaskSource
+import Computability.BorderVNP.DiagonalTallySelectedOperands
 
 /-! # The actual signed lookup deck produces the complete native tally operand list -/
 

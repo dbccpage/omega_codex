@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FiniteOrbitAverage
-import group_theory.polycyclic_recognition.algebra.HilbertOrbitAverage
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteOrbitAverage
+import GroupTheory.PolycyclicRecognition.Algebra.HilbertOrbitAverage
 
 namespace OAI
 

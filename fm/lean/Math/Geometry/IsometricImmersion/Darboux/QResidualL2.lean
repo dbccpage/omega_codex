@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.darboux.QResidualFactors
+import Geometry.IsometricImmersion.Darboux.QResidualFactors
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.layers.LayerAreaForm
+import Geometry.BallPacking.Layers.LayerAreaForm
 
 namespace OAI
 

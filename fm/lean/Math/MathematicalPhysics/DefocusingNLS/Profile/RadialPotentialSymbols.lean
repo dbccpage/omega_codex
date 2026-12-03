@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialSymbolProducts
-import mathematical_physics.defocusing_nls.profile.RadialMatchedProfileBounds
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSymbolProducts
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedProfileBounds
 
 namespace OAI
 

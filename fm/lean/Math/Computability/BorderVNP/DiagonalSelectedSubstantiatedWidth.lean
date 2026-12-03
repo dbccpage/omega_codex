@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedPrefixProtected
+import Computability.BorderVNP.DiagonalSelectedPrefixProtected
 
 /-! # Original guarded completions at the deployed public word width -/
 

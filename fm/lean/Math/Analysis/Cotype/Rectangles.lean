@@ -1,4 +1,4 @@
-import analysis.cotype.CoefficientBounds
+import Analysis.Cotype.CoefficientBounds
 import Mathlib.Data.Finset.Powerset
 
 namespace OAI

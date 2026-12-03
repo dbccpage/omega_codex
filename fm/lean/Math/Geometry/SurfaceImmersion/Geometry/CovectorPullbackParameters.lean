@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.IndependentPhaseProjections
-import geometry.immersion.closed_surface.AtlasPhases
+import Geometry.SurfaceImmersion.Atlas.IndependentPhaseProjections
+import Geometry.Immersion.ClosedSurface.AtlasPhases
 
 namespace OAI
 

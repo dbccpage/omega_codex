@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.PicardPullback
-import arithmetic_geometry.ordinary_locus.openness.LineBundleFibers
+import ArithmeticGeometry.OrdinaryLocus.Openness.PicardPullback
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundleFibers
 
 /-! # Picard Field -/
 

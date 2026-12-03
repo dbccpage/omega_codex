@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelPassAxes
-import computability.near_square_root.KernelPassBank
+import Computability.NearSquareRoot.KernelPassAxes
+import Computability.NearSquareRoot.KernelPassBank
 
 /-! # Indexed banks of independent singleton plans
 

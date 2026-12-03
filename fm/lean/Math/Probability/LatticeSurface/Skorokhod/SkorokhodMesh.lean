@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.skorokhod.SkorokhodMeshComparison
+import Probability.LatticeSurface.Skorokhod.SkorokhodMeshComparison
 
 namespace OAI
 

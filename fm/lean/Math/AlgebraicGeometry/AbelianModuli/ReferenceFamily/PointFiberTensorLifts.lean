@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.BaseTangentAffineLifts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.BaseTangentAffineLifts
 import Mathlib.RingTheory.TensorProduct.Maps
 
 /-! # Point Fiber Tensor Lifts -/

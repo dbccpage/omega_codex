@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanSupportPositions
-import group_theory.polycyclic_recognition.geometry.RootSwitchCurves
-import group_theory.polycyclic_recognition.analysis.SupportVisitImage
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSupportPositions
+import GroupTheory.PolycyclicRecognition.Geometry.RootSwitchCurves
+import GroupTheory.PolycyclicRecognition.Analysis.SupportVisitImage
 
 namespace OAI
 

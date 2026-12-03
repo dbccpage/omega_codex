@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.ComponentUniformization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ComponentUniformization
 
 /-! # Definite Embeddings -/
 

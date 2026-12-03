@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.RegularizedBounds
+import Analysis.PDE.Schauder.Calculus.Schauder.RegularizedBounds
 
 /-! Polar integration on a Euclidean ball, with its exact volume normalization. -/
 

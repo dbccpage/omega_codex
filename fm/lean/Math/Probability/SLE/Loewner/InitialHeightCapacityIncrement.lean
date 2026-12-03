@@ -1,4 +1,4 @@
-import probability.sle.loewner.ForwardHeightSquareIncrement
+import Probability.SLE.Loewner.ForwardHeightSquareIncrement
 
 namespace OAI
 

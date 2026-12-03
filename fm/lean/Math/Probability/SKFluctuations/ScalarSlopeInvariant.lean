@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ScalarFlattenedContinuity
+import Probability.SKFluctuations.ScalarFlattenedContinuity
 
 namespace OAI
 

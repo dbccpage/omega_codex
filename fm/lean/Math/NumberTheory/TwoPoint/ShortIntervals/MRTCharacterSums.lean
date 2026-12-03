@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTCharacterPrimeDerivative
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterPrimeDerivative
 import Mathlib.NumberTheory.LSeries.SumCoeff
 
 namespace OAI

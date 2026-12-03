@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GramGcd
+import NumberTheory.DirichletL.Detector.GramGcd
 
 namespace OAI
 

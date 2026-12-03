@@ -1,5 +1,5 @@
-import algebra.finitistic.rectification.AdjacentArrowSum
-import algebra.finitistic.rectification.RectificationAcyclic
+import Algebra.Finitistic.Rectification.AdjacentArrowSum
+import Algebra.Finitistic.Rectification.RectificationAcyclic
 
 namespace OAI
 noncomputable section

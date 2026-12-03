@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalDerivative
-import mathematical_physics.defocusing_nls.linear.HomogeneousSchwartzObservation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalDerivative
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSchwartzObservation
 
 namespace OAI
 

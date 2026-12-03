@@ -1,5 +1,5 @@
-import computability.fourier_transform.WordCompilation
-import computability.fourier_transform.DisjointIntervals
+import Computability.FourierTransform.WordCompilation
+import Computability.FourierTransform.DisjointIntervals
 
 namespace OAI
 

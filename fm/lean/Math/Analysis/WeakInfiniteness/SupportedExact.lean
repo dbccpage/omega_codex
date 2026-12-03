@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.SupportedCorner
-import analysis.weak_infiniteness.UnitizationExact
+import Analysis.WeakInfiniteness.SupportedCorner
+import Analysis.WeakInfiniteness.UnitizationExact
 
 namespace OAI
 

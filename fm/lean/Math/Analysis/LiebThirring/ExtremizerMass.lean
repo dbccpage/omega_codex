@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.MomentBound
+import Analysis.LiebThirring.MomentBound
 
 namespace OAI
 

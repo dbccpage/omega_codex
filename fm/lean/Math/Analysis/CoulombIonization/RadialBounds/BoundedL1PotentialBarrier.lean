@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.BoundedDensityPotential
+import Analysis.CoulombIonization.Variational.BoundedDensityPotential
 
 namespace OAI
 

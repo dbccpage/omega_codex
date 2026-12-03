@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterHigherBias
-import number_theory.ostmann.quadratic_sieve.PrimeJacobiCharacter
+import NumberTheory.Ostmann.Characters.CharacterHigherBias
+import NumberTheory.Ostmann.QuadraticSieve.PrimeJacobiCharacter
 
 namespace OAI
 

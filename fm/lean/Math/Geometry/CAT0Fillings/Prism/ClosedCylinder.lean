@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.cat0_fillings.currents.Pushforward
-import geometry.cat0_fillings.charts.Postcompose
-import geometry.cat0_fillings.charts.CurrentAxioms
-import geometry.cat0_fillings.prism.Chart
-import geometry.cat0_fillings.prism.Mass
+import Geometry.CAT0Fillings.Currents.Pushforward
+import Geometry.CAT0Fillings.Charts.Postcompose
+import Geometry.CAT0Fillings.Charts.CurrentAxioms
+import Geometry.CAT0Fillings.Prism.Chart
+import Geometry.CAT0Fillings.Prism.Mass
 
 namespace OAI
 

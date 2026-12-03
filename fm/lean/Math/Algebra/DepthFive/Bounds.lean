@@ -1,9 +1,9 @@
-import algebra.depth_five.Basic
-import algebra.depth_five.UpperConstruction
-import algebra.depth_five.UpperBoundArithmetic
-import algebra.depth_five.CharacteristicZeroTransfer
-import algebra.depth_five.ConfiguredImmSecondMoment
-import algebra.depth_five.LowerBoundAssembly
+import Algebra.DepthFive.Basic
+import Algebra.DepthFive.UpperConstruction
+import Algebra.DepthFive.UpperBoundArithmetic
+import Algebra.DepthFive.CharacteristicZeroTransfer
+import Algebra.DepthFive.ConfiguredImmSecondMoment
+import Algebra.DepthFive.LowerBoundAssembly
 
 namespace OAI
 

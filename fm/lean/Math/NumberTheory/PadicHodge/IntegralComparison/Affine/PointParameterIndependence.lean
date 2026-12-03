@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine.ParameterAdjunction
-import number_theory.padic_hodge.integral_comparison.affine.AdjunctionIndependence
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ParameterAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.Affine.AdjunctionIndependence
 
 /-! # Point Parameter Independence -/
 

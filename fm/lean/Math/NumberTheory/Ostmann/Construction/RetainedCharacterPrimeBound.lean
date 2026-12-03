@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.HadamardPrimeBound
-import number_theory.ostmann.zero_density.PageSelection
+import NumberTheory.Ostmann.ZeroDensity.HadamardPrimeBound
+import NumberTheory.Ostmann.ZeroDensity.PageSelection
 
 namespace OAI
 

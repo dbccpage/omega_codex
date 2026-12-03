@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAFiniteScalarCall
-import computability.border_vnp.RoutingISATypedBatchRow
+import Computability.BorderVNP.RoutingISAFiniteScalarCall
+import Computability.BorderVNP.RoutingISATypedBatchRow
 
 /-! # Recovering the true finite-field subtotal suffix from a prepared task
 

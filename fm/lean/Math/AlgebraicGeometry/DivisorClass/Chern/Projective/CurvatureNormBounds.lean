@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.MixedCurvatureNorm
-import algebraic_geometry.divisor_class.chern.projective.BaseActionBounds
+import AlgebraicGeometry.DivisorClass.Chern.MixedCurvatureNorm
+import AlgebraicGeometry.DivisorClass.Chern.Projective.BaseActionBounds
 
 /-! # Curvature Norm Bounds -/
 

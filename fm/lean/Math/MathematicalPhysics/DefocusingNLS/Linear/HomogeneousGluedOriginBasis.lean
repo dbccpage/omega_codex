@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousGluedOrigin
-import mathematical_physics.defocusing_nls.linear.HomogeneousRegularBasis
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousGluedOrigin
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRegularBasis
 
 namespace OAI
 

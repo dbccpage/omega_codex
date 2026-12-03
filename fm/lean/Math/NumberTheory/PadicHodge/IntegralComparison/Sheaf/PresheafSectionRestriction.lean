@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.sheaf.PresheafSectionComplex
-import number_theory.padic_hodge.integral_comparison.EquivalentPresheafSections
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.PresheafSectionComplex
+import NumberTheory.PadicHodge.IntegralComparison.EquivalentPresheafSections
 
 /-! # Presheaf Section Restriction -/
 

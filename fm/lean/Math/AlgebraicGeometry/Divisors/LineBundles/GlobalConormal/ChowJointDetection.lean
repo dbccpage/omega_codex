@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.global_conormal.RankChowEquiv
-import algebraic_geometry.divisors.line_bundles.affine_bundle.RankChowDetection
+import AlgebraicGeometry.Divisors.LineBundles.GlobalConormal.RankChowEquiv
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.RankChowDetection
 
 /-! # Chow Joint Detection -/
 

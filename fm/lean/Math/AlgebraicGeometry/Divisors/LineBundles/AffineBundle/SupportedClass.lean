@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.LocallyProductSupportedClass
-import algebraic_geometry.divisors.line_bundles.affine_space.OpenProductChart
-import algebraic_geometry.divisors.line_bundles.integral.PulledSupport
+import AlgebraicGeometry.Divisors.LineBundles.LocallyProductSupportedClass
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.OpenProductChart
+import AlgebraicGeometry.Divisors.LineBundles.Integral.PulledSupport
 
 /-! # Supported Class -/
 

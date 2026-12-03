@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.SmoothArithmeticFeatures
-import number_theory.joint_dickman.arithmetic.SmoothDyadicPartition
-import number_theory.joint_dickman.arithmetic.AmplificationSmoothCutoff
+import NumberTheory.JointDickman.Arithmetic.SmoothArithmeticFeatures
+import NumberTheory.JointDickman.Arithmetic.SmoothDyadicPartition
+import NumberTheory.JointDickman.Arithmetic.AmplificationSmoothCutoff
 
 namespace OAI
 

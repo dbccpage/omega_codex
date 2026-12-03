@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalBlockComponents
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalBlockComponents
 
 /-! # Intrinsic Block Components -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CompactOrdinaryPointType
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsTransport
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicBlockSourceIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CompactOrdinaryPointType
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicBlockSourceIso
 
 /-! # CM Points Compact Type -/
 

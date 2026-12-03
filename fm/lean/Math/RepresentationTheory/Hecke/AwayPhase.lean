@@ -1,5 +1,5 @@
-import representation_theory.hecke.IntrinsicDatum
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.SphericalCoordinates
+import RepresentationTheory.Hecke.IntrinsicDatum
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.SphericalCoordinates
 
 /-! # Away Phase -/
 

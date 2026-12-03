@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.CosecantMatrix
-import number_theory.ostmann.preliminaries.SymmetricQuadraticBound
+import NumberTheory.Ostmann.Preliminaries.CosecantMatrix
+import NumberTheory.Ostmann.Preliminaries.SymmetricQuadraticBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalExternalSewDenseFactory
-import computability.border_vnp.DiagonalExternalSewFactory
-import computability.border_vnp.DiagonalDenseTerminal
+import Computability.BorderVNP.DiagonalExternalSewDenseFactory
+import Computability.BorderVNP.DiagonalExternalSewFactory
+import Computability.BorderVNP.DiagonalDenseTerminal
 
 /-! # The post-sew expansion on the very dense schedule used by the public allocator -/
 

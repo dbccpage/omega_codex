@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomCoreChoices
-import computability.border_vnp.DiagonalTallyReportChoices
+import Computability.BorderVNP.PackedBottomCoreChoices
+import Computability.BorderVNP.DiagonalTallyReportChoices
 
 /-! # The unique passing compact-use suffix of a single fixed physical cell -/
 

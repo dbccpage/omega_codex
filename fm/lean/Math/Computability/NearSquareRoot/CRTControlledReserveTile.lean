@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledReserveMiddle
-import computability.near_square_root.CRTPositionChunkView
+import Computability.NearSquareRoot.CRTControlledReserveMiddle
+import Computability.NearSquareRoot.CRTPositionChunkView
 
 /-! # Realizing a middle-address permutation between two fixed fields -/
 

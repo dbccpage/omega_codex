@@ -1,6 +1,6 @@
-import probability.gamma_passage.DyadicRanks
-import probability.gamma_passage.SurvivalRank
-import probability.gamma_passage.BKRepeated
+import Probability.GammaPassage.DyadicRanks
+import Probability.GammaPassage.SurvivalRank
+import Probability.GammaPassage.BKRepeated
 
 namespace OAI
 

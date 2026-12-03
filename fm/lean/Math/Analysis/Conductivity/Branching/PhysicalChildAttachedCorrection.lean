@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.ChildFullEndH1
-import analysis.conductivity.branching.ChildComplementPartition
+import Analysis.Conductivity.Sobolev.ChildFullEndH1
+import Analysis.Conductivity.Branching.ChildComplementPartition
 
 namespace OAI
 

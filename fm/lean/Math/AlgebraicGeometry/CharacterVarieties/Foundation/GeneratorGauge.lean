@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.VertexGauge
+import AlgebraicGeometry.CharacterVarieties.Foundation.VertexGauge
 
 namespace OAI
 

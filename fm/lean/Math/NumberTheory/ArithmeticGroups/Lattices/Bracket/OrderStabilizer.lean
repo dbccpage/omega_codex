@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.bracket.TransportGroupEquiv
-import number_theory.arithmetic_groups.lattices.integral.BracketLattice
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.TransportGroupEquiv
+import NumberTheory.ArithmeticGroups.Lattices.Integral.BracketLattice
 
 /-! # Order Stabilizer -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.StrictDividedAction
-import analysis.biholder_transport.linear_algebra.StationarySchur
-import analysis.biholder_transport.calculus.SliceDerivatives
+import Analysis.BiholderTransport.CostGeometry.StrictDividedAction
+import Analysis.BiholderTransport.LinearAlgebra.StationarySchur
+import Analysis.BiholderTransport.Calculus.SliceDerivatives
 
 namespace OAI
 

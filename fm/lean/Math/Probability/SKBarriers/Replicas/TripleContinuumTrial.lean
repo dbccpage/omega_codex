@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFParisiContinuity
-import probability.sk_barriers.replicas.TripleCDFTrial
-import probability.sk_barriers.parisi.SusceptibilityConvergence
+import Probability.SKBarriers.Parisi.CDFParisiContinuity
+import Probability.SKBarriers.Replicas.TripleCDFTrial
+import Probability.SKBarriers.Parisi.SusceptibilityConvergence
 
 namespace OAI
 

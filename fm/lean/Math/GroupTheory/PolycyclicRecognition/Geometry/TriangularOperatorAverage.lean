@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.TriangularExponentialAverage
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularExponentialAverage
 import Mathlib.Analysis.Normed.Operator.Completeness
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedGridSlots
-import computability.border_vnp.PackedCoverScale
-import computability.border_vnp.ShortenPublicPaddedWords
+import Computability.BorderVNP.PackedGridSlots
+import Computability.BorderVNP.PackedCoverScale
+import Computability.BorderVNP.ShortenPublicPaddedWords
 
 /-! # Total width of the public neighbor grid
 

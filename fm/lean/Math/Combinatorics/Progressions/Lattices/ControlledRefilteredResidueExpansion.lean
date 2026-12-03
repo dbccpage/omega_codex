@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.ControlledRefilteredCyclicExpansion
-import combinatorics.progressions.estimates.CyclicCellAnchors
-import combinatorics.progressions.estimates.SlowInverseControl
+import Combinatorics.Progressions.Estimates.ControlledRefilteredCyclicExpansion
+import Combinatorics.Progressions.Estimates.CyclicCellAnchors
+import Combinatorics.Progressions.Estimates.SlowInverseControl
 
 namespace OAI
 

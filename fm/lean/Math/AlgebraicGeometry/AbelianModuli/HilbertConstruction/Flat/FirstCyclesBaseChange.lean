@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.FirstCyclesFree
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.FirstCyclesFree
 import Mathlib.RingTheory.Flat.Equalizer
 
 /-! # First Cycles Base Change -/

@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.first.TwoPrimeTorsion
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.ReductionSequence
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.ReductionZero
-import number_theory.padic_hodge.geometric_comparison.intrinsic.AbelianReductionSequence
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.Functions
+import NumberTheory.PadicHodge.GeometricComparison.First.TwoPrimeTorsion
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.ReductionSequence
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.ReductionZero
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.AbelianReductionSequence
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.Functions
 
 /-! # De Rham One -/
 

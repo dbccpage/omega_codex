@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceDegree
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceDegree
 
 namespace OAI
 

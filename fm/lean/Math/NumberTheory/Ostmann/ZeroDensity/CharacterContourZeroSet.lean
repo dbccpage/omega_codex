@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.CharacterZeroPolynomial
-import number_theory.ostmann.characters.CharacterDiskGrowth
+import NumberTheory.Ostmann.ZeroDensity.CharacterZeroPolynomial
+import NumberTheory.Ostmann.Characters.CharacterDiskGrowth
 
 namespace OAI
 

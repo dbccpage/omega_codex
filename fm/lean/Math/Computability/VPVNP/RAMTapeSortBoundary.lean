@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSortGatherPreserve
-import computability.vpvnp.EvaluatorRadixDivision
+import Computability.VPVNP.RAMTapeSortGatherPreserve
+import Computability.VPVNP.EvaluatorRadixDivision
 
 /-! # The physical block moves between sorting layers
 

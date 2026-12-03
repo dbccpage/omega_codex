@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.conclusions.JacobsthalSourceScale
+import NumberTheory.Jacobsthal.Conclusions.JacobsthalSourceScale
 
 namespace OAI
 

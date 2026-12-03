@@ -1,6 +1,6 @@
-import computability.integer_multiplication.carry.Figure
-import computability.integer_multiplication.param.Cut
-import computability.integer_multiplication.param.Space
+import Computability.IntegerMultiplication.Carry.Figure
+import Computability.IntegerMultiplication.Param.Cut
+import Computability.IntegerMultiplication.Param.Space
 
 namespace OAI
 namespace Computability

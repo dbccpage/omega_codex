@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideDatedAmounts
-import hierarchy.TaggedWideDatedRows
-import hierarchy.ProbeFixedSharpPaidRows
-import hierarchy.TaggedWireArchiveAperture
+import Hierarchy.ProbeFixedWideDatedAmounts
+import Hierarchy.TaggedWideDatedRows
+import Hierarchy.ProbeFixedSharpPaidRows
+import Hierarchy.TaggedWireArchiveAperture
 
 namespace OAI
 /-! # Every chronological bit fits its named physical aperture -/

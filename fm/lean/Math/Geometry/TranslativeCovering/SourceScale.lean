@@ -1,4 +1,4 @@
-import geometry.translative_covering.CubicLattice
+import Geometry.TranslativeCovering.CubicLattice
 
 namespace OAI
 

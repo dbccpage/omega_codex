@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.ActualChartArea
+import Analysis.AffineBernstein.ActualChartArea
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanFactorModel
-import group_theory.polycyclic_recognition.algebra.ConeIdealGroup
-import group_theory.polycyclic_recognition.analysis.ConeKernelHaar
-import group_theory.polycyclic_recognition.analysis.QuotientSectionHaar
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorModel
+import GroupTheory.PolycyclicRecognition.Algebra.ConeIdealGroup
+import GroupTheory.PolycyclicRecognition.Analysis.ConeKernelHaar
+import GroupTheory.PolycyclicRecognition.Analysis.QuotientSectionHaar
 
 namespace OAI
 

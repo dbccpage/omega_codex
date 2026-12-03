@@ -1,4 +1,4 @@
-import combinatorics.crossing.VertexTraceDisks
+import Combinatorics.Crossing.VertexTraceDisks
 
 namespace OAI
 

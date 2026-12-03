@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularFarStationaryScale
+import MeasureTheory.Falconer.Angular.AngularFarStationaryScale
 
 namespace OAI
 

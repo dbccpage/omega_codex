@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.FixedAffineResidueDescent
-import combinatorics.progressions.polynomial.RetainedPhysicalLowerDegree
+import Combinatorics.Progressions.Lattices.FixedAffineResidueDescent
+import Combinatorics.Progressions.Polynomial.RetainedPhysicalLowerDegree
 
 namespace OAI
 

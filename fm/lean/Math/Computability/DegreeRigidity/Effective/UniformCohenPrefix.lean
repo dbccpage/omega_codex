@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.UniformOracleSimulation
-import computability.degree_rigidity.cohen_forcing.CohenHalting
+import Computability.DegreeRigidity.Effective.UniformOracleSimulation
+import Computability.DegreeRigidity.CohenForcing.CohenHalting
 
 namespace OAI
 

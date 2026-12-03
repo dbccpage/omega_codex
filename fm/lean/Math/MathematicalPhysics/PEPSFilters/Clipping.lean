@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_filters.Regularized
+import MathematicalPhysics.PEPSFilters.Regularized
 
 namespace OAI
 

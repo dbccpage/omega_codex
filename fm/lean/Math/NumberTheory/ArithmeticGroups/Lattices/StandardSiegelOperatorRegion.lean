@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.OrthogonalOperatorMatrices
-import number_theory.arithmetic_groups.lattices.ambient.SiegelBracketFiniteness
+import NumberTheory.ArithmeticGroups.Lattices.OrthogonalOperatorMatrices
+import NumberTheory.ArithmeticGroups.Lattices.Ambient.SiegelBracketFiniteness
 
 /-! # Standard Siegel Operator Region -/
 

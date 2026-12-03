@@ -1,5 +1,5 @@
-import analysis.triangular.energy.Gaussian
-import analysis.triangular.energy.Potentials
+import Analysis.Triangular.Energy.Gaussian
+import Analysis.Triangular.Energy.Potentials
 
 namespace OAI
 

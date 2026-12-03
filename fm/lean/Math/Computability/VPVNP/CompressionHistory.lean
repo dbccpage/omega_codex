@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressionState
+import Computability.VPVNP.CompressionState
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Finset.Lattice.Fold
 

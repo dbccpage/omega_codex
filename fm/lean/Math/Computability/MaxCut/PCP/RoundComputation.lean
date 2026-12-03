@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.RawInitialTables
-import computability.max_cut.machines.PoweringMachineRuntime
+import Computability.MaxCut.PCP.RawInitialTables
+import Computability.MaxCut.Machines.PoweringMachineRuntime
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFundedCursorReplay
-import hierarchy.TaggedWideCursorPlacement
+import Hierarchy.TaggedWireFundedCursorReplay
+import Hierarchy.TaggedWideCursorPlacement
 
 namespace OAI
 /-! # Every numbered point of a signed history recovers the original funded execution -/

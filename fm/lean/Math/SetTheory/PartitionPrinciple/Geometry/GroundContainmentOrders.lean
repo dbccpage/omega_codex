@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundCompleteProjectionGenericity
+import SetTheory.PartitionPrinciple.Forcing.GroundCompleteProjectionGenericity
 
 namespace OAI
 

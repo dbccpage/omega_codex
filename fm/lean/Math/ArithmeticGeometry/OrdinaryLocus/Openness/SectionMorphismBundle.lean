@@ -1,7 +1,7 @@
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveChartSections
-import arithmetic_geometry.ordinary_locus.openness.SectionRatioGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.Preimages
-import algebraic_geometry.quotients.finite_descent.SectionBase
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveChartSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.SectionRatioGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.Preimages
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionBase
 
 /-! # Section Morphism Bundle -/
 

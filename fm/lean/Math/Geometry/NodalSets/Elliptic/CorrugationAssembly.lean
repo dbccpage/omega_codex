@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.CorrugationFrozenFrame
-import geometry.nodal_sets.elliptic.CorrugationPeriodicBounds
-import geometry.nodal_sets.elliptic.CorrugationScaledJetsLemmas
+import Geometry.NodalSets.Charts.CorrugationFrozenFrame
+import Geometry.NodalSets.Elliptic.CorrugationPeriodicBounds
+import Geometry.NodalSets.Elliptic.CorrugationScaledJetsLemmas
 
 namespace OAI
 

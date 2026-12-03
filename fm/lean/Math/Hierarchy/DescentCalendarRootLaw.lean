@@ -1,5 +1,5 @@
-import hierarchy.DescentResetMiddleCalendar
-import hierarchy.DescentIssuedRootWidths
+import Hierarchy.DescentResetMiddleCalendar
+import Hierarchy.DescentIssuedRootWidths
 
 namespace OAI
 /-! # The address range of the actual reset root dictionary at the selected lane count -/

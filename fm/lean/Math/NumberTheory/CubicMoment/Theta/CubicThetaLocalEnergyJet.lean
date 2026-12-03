@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaSmoothTests
+import NumberTheory.CubicMoment.Theta.CubicThetaSmoothTests
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

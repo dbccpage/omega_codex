@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedMatching
-import computability.near_square_root.SynchronizedLayers
-import computability.near_square_root.SynchronizedWord
+import Computability.NearSquareRoot.SynchronizedMatching
+import Computability.NearSquareRoot.SynchronizedLayers
+import Computability.NearSquareRoot.SynchronizedWord
 import Mathlib.LinearAlgebra.Matrix.Reindex
 
 /-! # Compile a short-transform layer to shared slot kinds

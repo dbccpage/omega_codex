@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ScaleFirstTailHeightPrefix
+import NumberTheory.CubicMoment.Estimates.ScaleFirstTailHeightPrefix
 
 namespace OAI
 

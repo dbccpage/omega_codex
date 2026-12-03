@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.AngularErrorMoments
-import analysis.lipschitz_hilbert.trees.SourceErrorTail
+import Analysis.LipschitzHilbert.Phase.AngularErrorMoments
+import Analysis.LipschitzHilbert.Trees.SourceErrorTail
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nikodym.Definitions
-import measure_theory.kakeya.DirectionNets
+import Geometry.Nikodym.Definitions
+import MeasureTheory.Kakeya.DirectionNets
 
 open OAI.Analysis.Fourier.Wave
 

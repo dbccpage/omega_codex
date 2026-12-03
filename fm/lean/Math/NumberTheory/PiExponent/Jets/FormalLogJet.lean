@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.pi_exponent.jets.FormalJetDerivatives
-import number_theory.pi_exponent.polynomials.PolynomialFrame
+import NumberTheory.PiExponent.Jets.FormalJetDerivatives
+import NumberTheory.PiExponent.Polynomials.PolynomialFrame
 
 namespace OAI
 

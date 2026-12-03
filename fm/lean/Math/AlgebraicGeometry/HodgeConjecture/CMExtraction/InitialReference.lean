@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.InitialPlaceNumbering
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PELDatum
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.InitialPlaceNumbering
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PELDatum
 
 /-! # Initial Reference -/
 

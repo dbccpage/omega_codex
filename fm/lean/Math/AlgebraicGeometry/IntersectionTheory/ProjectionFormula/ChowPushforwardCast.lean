@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.ChowPushforwardMap
-import algebraic_geometry.intersection_theory.projection_formula.DegreeCast
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ChowPushforwardMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DegreeCast
 
 /-! # Chow Pushforward Cast -/
 

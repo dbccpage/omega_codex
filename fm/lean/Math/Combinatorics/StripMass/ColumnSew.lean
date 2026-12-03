@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.strip_mass.ColumnSweep
-import combinatorics.strip_mass.TripleCircuit
+import Combinatorics.StripMass.ColumnSweep
+import Combinatorics.StripMass.TripleCircuit
 
 namespace OAI
 

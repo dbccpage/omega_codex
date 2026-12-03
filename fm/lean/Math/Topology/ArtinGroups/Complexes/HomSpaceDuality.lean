@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.HomSpacePairing
+import Topology.ArtinGroups.Complexes.HomSpacePairing
 
 namespace OAI
 

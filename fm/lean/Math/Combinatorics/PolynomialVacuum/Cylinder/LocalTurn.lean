@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.OrientationEquiv
+import Combinatorics.PolynomialVacuum.Cylinder.OrientationEquiv
 
 namespace OAI
 

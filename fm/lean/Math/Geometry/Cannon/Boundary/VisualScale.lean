@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.boundary.BoundaryHomeomorph
+import Geometry.Cannon.Boundary.BoundaryHomeomorph
 
 namespace OAI
 

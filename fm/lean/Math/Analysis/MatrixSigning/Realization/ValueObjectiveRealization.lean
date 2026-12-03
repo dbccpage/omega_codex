@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.optimization.ValueObjectiveCoeffs
-import analysis.matrix_signing.realization.ValueEvalRealization
+import Analysis.MatrixSigning.Optimization.ValueObjectiveCoeffs
+import Analysis.MatrixSigning.Realization.ValueEvalRealization
 
 namespace OAI
 

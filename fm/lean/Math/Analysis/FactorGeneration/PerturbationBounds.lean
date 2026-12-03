@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.SpecialFunctions.Exponential
-import analysis.factor_generation.WordCorrelation
+import Analysis.FactorGeneration.WordCorrelation
 
 namespace OAI
 

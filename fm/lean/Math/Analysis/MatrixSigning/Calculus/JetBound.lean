@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.calculus.IteratedNormCompLinear
+import Analysis.MatrixSigning.Calculus.IteratedNormCompLinear
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.CoefficientSquareSpatialBudget
+import Combinatorics.Progressions.Geometry.CoefficientSquareSpatialBudget
 
 namespace OAI
 

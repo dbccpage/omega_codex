@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.PhysicalLeafInduction
-import number_theory.duke_prime_degree.geometry.RemainingChainExistence
-import number_theory.duke_prime_degree.geometry.RemainingProductBase
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalLeafInduction
+import NumberTheory.DukePrimeDegree.Geometry.RemainingChainExistence
+import NumberTheory.DukePrimeDegree.Geometry.RemainingProductBase
 
 namespace OAI
 

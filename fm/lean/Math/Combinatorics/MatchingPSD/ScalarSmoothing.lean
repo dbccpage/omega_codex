@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.FiberAverages
+import Combinatorics.MatchingPSD.FiberAverages
 
 namespace OAI
 

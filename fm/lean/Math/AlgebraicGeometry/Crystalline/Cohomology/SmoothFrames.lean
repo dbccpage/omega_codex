@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.SmoothNil
-import algebraic_geometry.crystalline.cohomology.affine.EnvelopeFrames
+import AlgebraicGeometry.Crystalline.Cohomology.SmoothNil
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.EnvelopeFrames
 
 /-! # Smooth Frames -/
 

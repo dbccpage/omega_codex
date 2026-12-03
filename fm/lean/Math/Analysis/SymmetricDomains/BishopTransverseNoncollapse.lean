@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.symmetric_domains.BishopPositiveInterior
-import analysis.symmetric_domains.ScaledDiscC1Limit
-import analysis.symmetric_domains.ScaledDiscDeltaC1
-import analysis.symmetric_domains.ChoosePositiveC1Regularization
-import analysis.symmetric_domains.NoncollapseC1Scaling
+import Analysis.SymmetricDomains.BishopPositiveInterior
+import Analysis.SymmetricDomains.ScaledDiscC1Limit
+import Analysis.SymmetricDomains.ScaledDiscDeltaC1
+import Analysis.SymmetricDomains.ChoosePositiveC1Regularization
+import Analysis.SymmetricDomains.NoncollapseC1Scaling
 
 namespace OAI
 

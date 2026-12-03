@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.ZeroCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.ZeroCoordinates
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Zero Gluing -/

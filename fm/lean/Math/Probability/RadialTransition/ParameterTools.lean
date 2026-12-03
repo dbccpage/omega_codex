@@ -1,4 +1,4 @@
-import probability.radial_transition.InitialSlopes
+import Probability.RadialTransition.InitialSlopes
 
 namespace OAI
 

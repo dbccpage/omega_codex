@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSelectedEpochNodeFrames
-import computability.border_vnp.PackedHistoryNormalizedProcessor
-import computability.border_vnp.PackedBankOuterInnerCaps
+import Computability.BorderVNP.PackedSelectedEpochNodeFrames
+import Computability.BorderVNP.PackedHistoryNormalizedProcessor
+import Computability.BorderVNP.PackedBankOuterInnerCaps
 
 /-! # Uniform site rectangles and expanded-record word budgets for the width compiler -/
 

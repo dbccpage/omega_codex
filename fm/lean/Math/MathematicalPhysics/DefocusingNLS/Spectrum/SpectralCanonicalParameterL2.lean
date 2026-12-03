@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCanonicalParameterPower
-import mathematical_physics.defocusing_nls.spectrum.SpectralTailWeightedL2
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCanonicalParameterPower
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTailWeightedL2
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.SelectedRestartAreaLoss
+import Analysis.RieszRectifiability.Restart.SelectedRestartAreaLoss
 
 namespace OAI
 

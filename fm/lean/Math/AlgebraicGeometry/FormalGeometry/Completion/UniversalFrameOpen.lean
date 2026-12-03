@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.UniversalModelSection
-import algebraic_geometry.formal_geometry.completion.GlobalSectionHomPullback
-import algebraic_geometry.formal_geometry.completion.SectionFrameBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.UniversalModelSection
+import AlgebraicGeometry.FormalGeometry.Completion.GlobalSectionHomPullback
+import AlgebraicGeometry.FormalGeometry.Completion.SectionFrameBaseChange
 
 /-! # Universal Frame Open -/
 

@@ -1,6 +1,6 @@
-import analysis.operator_algebra.StandardTensorCompression
-import analysis.operator_algebra.CyclicStandardIntertwiner
-import analysis.nuclearity.BoundedStarCompletion
+import Analysis.OperatorAlgebra.StandardTensorCompression
+import Analysis.OperatorAlgebra.CyclicStandardIntertwiner
+import Analysis.Nuclearity.BoundedStarCompletion
 
 namespace OAI
 

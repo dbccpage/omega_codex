@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMSelectorChargeTable
-import hierarchy.ProtocolRAMCalendarEconomicBootFrame
+import Hierarchy.ProtocolRAMSelectorChargeTable
+import Hierarchy.ProtocolRAMCalendarEconomicBootFrame
 
 namespace OAI
 /-! # Original charge words for the two authentic packet catalogues -/

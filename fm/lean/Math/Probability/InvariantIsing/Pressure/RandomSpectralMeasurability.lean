@@ -1,4 +1,4 @@
-import probability.invariant_ising.pressure.RandomSpectralBound
+import Probability.InvariantIsing.Pressure.RandomSpectralBound
 import Mathlib.MeasureTheory.Order.Lattice
 
 namespace OAI

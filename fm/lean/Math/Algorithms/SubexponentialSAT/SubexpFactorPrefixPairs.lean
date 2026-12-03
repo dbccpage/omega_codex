@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpFactorPrefixServices
-import algorithms.subexponential_sat.SubexpFactorPrefixSemantics
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpFactorPrefixServices
+import Algorithms.SubexponentialSAT.SubexpFactorPrefixSemantics
 
 namespace OAI.Algorithms
 

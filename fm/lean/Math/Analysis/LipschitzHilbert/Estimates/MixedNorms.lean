@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.ImprovedFourthMoment
+import Analysis.LipschitzHilbert.Phase.ImprovedFourthMoment
 
 namespace OAI
 

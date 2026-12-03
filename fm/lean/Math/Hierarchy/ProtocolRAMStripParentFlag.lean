@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMStripEdgeSupport
+import Hierarchy.ProtocolRAMStripEdgeSupport
 
 namespace OAI
 /-! # The local acquisition gate and the final catalogue read the same real saved flag -/

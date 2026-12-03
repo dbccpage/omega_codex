@@ -1,7 +1,7 @@
-import computability.border_vnp.CellDirectoryTyped
-import computability.border_vnp.CellGeneratorWire
-import computability.quantum_factoring.BitStackBooleans
-import computability.quantum_factoring.BitStackConstants
+import Computability.BorderVNP.CellDirectoryTyped
+import Computability.BorderVNP.CellGeneratorWire
+import Computability.QuantumFactoring.BitStackBooleans
+import Computability.QuantumFactoring.BitStackConstants
 
 /-! # Physical emitters for compact generator words
 

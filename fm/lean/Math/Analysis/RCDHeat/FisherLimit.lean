@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.HeatMoments
+import Analysis.RCDHeat.HeatMoments
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.base_change.ScalarExtensionExact
+import Algebra.AuslanderReiten.BaseChange.ScalarExtensionExact
 import Mathlib.Algebra.Module.Projective
 import Mathlib.RingTheory.Finiteness.Cardinality
 import Mathlib.LinearAlgebra.TensorProduct.Pi

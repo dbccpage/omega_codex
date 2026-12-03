@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.section.AdmissibleLift
+import AlgebraicGeometry.CycleClass.Thom.Section.AdmissibleLift
 
 /-! # Cycle Section Class -/
 

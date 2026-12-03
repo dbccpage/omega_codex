@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.SobolevGaugeTransform
-import analysis.conductivity.walls.PhysicalTerminalCutoff
+import Analysis.Conductivity.Sobolev.SobolevGaugeTransform
+import Analysis.Conductivity.Walls.PhysicalTerminalCutoff
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.fourier.radial.BRODE
-import analysis.fourier.radial.Bessel
+import Analysis.Fourier.Radial.BRODE
+import Analysis.Fourier.Radial.Bessel
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.FieldVectorCLM
+import Analysis.Conductivity.Variational.FieldVectorCLM
 
 namespace OAI
 

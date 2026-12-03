@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanOverlapBound
-import group_theory.polycyclic_recognition.geometry.SequenceCartanOverlap
-import group_theory.polycyclic_recognition.analysis.SequenceQuotientVolume
+import GroupTheory.PolycyclicRecognition.Geometry.CartanOverlapBound
+import GroupTheory.PolycyclicRecognition.Geometry.SequenceCartanOverlap
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceQuotientVolume
 
 namespace OAI
 

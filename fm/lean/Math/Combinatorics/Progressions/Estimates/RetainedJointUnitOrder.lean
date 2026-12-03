@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.RetainedJointUnitLaw
+import Combinatorics.Progressions.Probability.RetainedJointUnitLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.TupleAlignment
+import Combinatorics.BalancedRyser.Local.TupleAlignment
 
 namespace OAI
 

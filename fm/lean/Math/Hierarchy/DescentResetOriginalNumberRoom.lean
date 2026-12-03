@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetOriginalSeries
-import hierarchy.DescentResetOriginalDonorFit
+import Hierarchy.DescentPhysicalResetOriginalSeries
+import Hierarchy.DescentResetOriginalDonorFit
 
 namespace OAI
 /-! Numeric fit of the original-number pipeline from its earlier measured register reads. -/

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.fourier.FourierResponse
+import Combinatorics.IndependentSets.Fourier.FourierResponse
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.Automorphisms
-import algebraic_geometry.pel_moduli.integral_model.integral_added.ScalarChange
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.Automorphisms
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.ScalarChange
 
 /-! # Comparison Base Change -/
 

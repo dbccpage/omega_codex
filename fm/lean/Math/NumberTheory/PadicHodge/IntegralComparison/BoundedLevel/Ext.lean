@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.ext.ExtPullbackComparison
-import number_theory.padic_hodge.integral_comparison.bounded_level.Resolution
-import number_theory.padic_hodge.integral_comparison.InjectiveExactFunctorAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ExtPullbackComparison
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.InjectiveExactFunctorAugmentation
 
 /-! # Ext -/
 

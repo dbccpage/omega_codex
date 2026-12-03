@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalFrozenCalendarWitness
-import computability.border_vnp.DiagonalPhysicalUnitClock
+import Computability.BorderVNP.DiagonalFrozenCalendarWitness
+import Computability.BorderVNP.DiagonalPhysicalUnitClock
 
 /-! # Length-only bound for the selected physical site’s actual unit check -/
 

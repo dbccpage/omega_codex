@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.ExactSequences
+import AlgebraicGeometry.CharacterVarieties.Foundation.ExactSequences
 
 namespace OAI
 

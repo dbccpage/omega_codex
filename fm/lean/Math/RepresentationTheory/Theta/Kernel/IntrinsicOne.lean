@@ -1,4 +1,4 @@
-import representation_theory.theta.OneFormsIntrinsicOf
+import RepresentationTheory.Theta.OneFormsIntrinsicOf
 
 /-! # Intrinsic One -/
 

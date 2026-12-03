@@ -1,5 +1,5 @@
-import geometry.relativity.cks.SchwarzschildMetric
-import geometry.relativity.cks.SchwarzschildConnectionDefinitions
+import Geometry.Relativity.CKS.SchwarzschildMetric
+import Geometry.Relativity.CKS.SchwarzschildConnectionDefinitions
 
 namespace OAI
 

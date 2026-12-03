@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorShrinkInputTerms
+import Computability.VPVNP.CompressorShrinkInputTerms
 
 /-!
 # Reusing the gathered-key rectangle

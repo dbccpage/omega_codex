@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.RotatedInverseCircle
-import measure_theory.falconer.angular.StationaryArcLength
+import MeasureTheory.Falconer.Angular.RotatedInverseCircle
+import MeasureTheory.Falconer.Angular.StationaryArcLength
 
 namespace OAI
 

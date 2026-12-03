@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.pd.DeRham
-import algebraic_geometry.crystalline.cohomology.DeRhamGlobalId
-import algebraic_geometry.crystalline.cohomology.Site
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRham
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamGlobalId
+import AlgebraicGeometry.Crystalline.Cohomology.Site
 
 /-! # De Rham Global -/
 

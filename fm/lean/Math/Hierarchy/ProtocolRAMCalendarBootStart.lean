@@ -1,9 +1,9 @@
-import hierarchy.ProtocolRAMCalendarMarketTypes
-import hierarchy.ProtocolRAMCalendarArena
-import hierarchy.ProtocolRAMPurchaseCalendarROM
-import hierarchy.ProbeStageNativeCorrect
-import hierarchy.ProbeStagePhysicalOrdinal
-import computability.vpvnp.RAMMemory
+import Hierarchy.ProtocolRAMCalendarMarketTypes
+import Hierarchy.ProtocolRAMCalendarArena
+import Hierarchy.ProtocolRAMPurchaseCalendarROM
+import Hierarchy.ProbeStageNativeCorrect
+import Hierarchy.ProbeStagePhysicalOrdinal
+import Computability.VPVNP.RAMMemory
 
 namespace OAI
 /-! # The single subdivision run at the entrance to a finite purchase calendar -/

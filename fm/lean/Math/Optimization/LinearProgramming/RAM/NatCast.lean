@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.RAM.Loops
 import Mathlib.Tactic.Ring
 
 /-! Conversion of an address-bank count to a scalar without inspecting scalar bits. -/

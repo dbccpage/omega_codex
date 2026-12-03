@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.Exceptional
+import Geometry.HyperbolicGroups.Exceptional
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.AxisLimits
+import Analysis.LienardCycles.AxisLimits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.CanonicalKeyMachine
-import computability.perfect_completeness.reduction.SignedCompletionSchedule
+import Computability.PerfectCompleteness.Machines.CanonicalKeyMachine
+import Computability.PerfectCompleteness.Reduction.SignedCompletionSchedule
 
 namespace OAI
 

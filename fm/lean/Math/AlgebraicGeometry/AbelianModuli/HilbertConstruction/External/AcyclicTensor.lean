@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.external.SectionCechTensorComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.AcyclicFactorComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.ExternalCechFactorVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.External.SectionCechTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.AcyclicFactorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.ExternalCechFactorVanishing
 
 /-! # Acyclic Tensor -/
 

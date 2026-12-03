@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenSeedDescriptorRanks
-import computability.border_vnp.ShortenNetworkHost
+import Computability.BorderVNP.ShortenSeedDescriptorRanks
+import Computability.BorderVNP.ShortenNetworkHost
 
 /-! # Stable public cable numbers under adaptive replacement
 

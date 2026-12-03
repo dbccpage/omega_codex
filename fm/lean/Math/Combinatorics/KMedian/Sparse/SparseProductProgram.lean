@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseProduct
-import combinatorics.k_median.rounding.SignedListOperations
-import combinatorics.k_median.sparse.SparseListTrim
+import Combinatorics.KMedian.Sparse.SparseProduct
+import Combinatorics.KMedian.Rounding.SignedListOperations
+import Combinatorics.KMedian.Sparse.SparseListTrim
 
 namespace OAI
 

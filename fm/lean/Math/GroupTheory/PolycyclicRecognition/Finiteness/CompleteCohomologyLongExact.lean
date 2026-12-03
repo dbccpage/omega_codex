@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.PresentationRotation
+import GroupTheory.PolycyclicRecognition.Geometry.PresentationRotation
 
 namespace OAI
 

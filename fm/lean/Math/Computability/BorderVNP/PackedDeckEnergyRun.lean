@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedDeckEnergy
+import Computability.BorderVNP.PackedDeckEnergy
 
 /-! # Telescoping the chosen motions over the actual sequence of count banks -/
 

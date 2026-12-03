@@ -9,10 +9,10 @@ This file has been modified.
 import Mathlib.Algebra.Category.ModuleCat.Products
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-import algebraic_geometry.sheaf_cohomology.cech.SchemeModuleBaseBasic
-import algebraic_geometry.sheaf_cohomology.projective.AffineSectionExact
-import algebraic_geometry.sheaf_cohomology.Module
-import algebraic_geometry.sheaf_cohomology.cech.Cochains
+import AlgebraicGeometry.SheafCohomology.Cech.SchemeModuleBaseBasic
+import AlgebraicGeometry.SheafCohomology.Projective.AffineSectionExact
+import AlgebraicGeometry.SheafCohomology.Module
+import AlgebraicGeometry.SheafCohomology.Cech.Cochains
 
 /-! # Base Cech Exact -/
 

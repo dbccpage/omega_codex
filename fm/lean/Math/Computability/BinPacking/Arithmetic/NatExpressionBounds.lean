@@ -1,5 +1,5 @@
-import computability.bin_packing.arithmetic.NatExpressionBranch
-import computability.bin_packing.machines.GraphPackingBounds
+import Computability.BinPacking.Arithmetic.NatExpressionBranch
+import Computability.BinPacking.Machines.GraphPackingBounds
 
 namespace OAI
 

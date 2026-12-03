@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.StateCompression
+import LinearAlgebra.FiniteFourier.StateCompression
 
 /-! # Clearing a state resolvent by a reversed annihilating polynomial -/
 

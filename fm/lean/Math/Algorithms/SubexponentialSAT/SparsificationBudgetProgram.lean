@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SparsificationBudget
-import algorithms.subexponential_sat.SubexpParameterProgram
-import algorithms.subexponential_sat.PowerOfTwoLengthProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SparsificationBudget
+import Algorithms.SubexponentialSAT.SubexpParameterProgram
+import Algorithms.SubexponentialSAT.PowerOfTwoLengthProgram
 
 namespace OAI.Algorithms
 

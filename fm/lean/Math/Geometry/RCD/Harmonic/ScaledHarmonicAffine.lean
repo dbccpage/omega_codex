@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.HarmonicAffineNondegeneracy
+import Geometry.RCD.Harmonic.HarmonicAffineNondegeneracy
 
 namespace OAI
 

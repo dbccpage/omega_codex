@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.physical.FiniteDefinitions
-import geometry.cylinder_covering.physical.Coordinates
-import geometry.cylinder_covering.radial.SqrtRealization
+import Geometry.CylinderCovering.Physical.FiniteDefinitions
+import Geometry.CylinderCovering.Physical.Coordinates
+import Geometry.CylinderCovering.Radial.SqrtRealization
 
 namespace OAI
 

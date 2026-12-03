@@ -1,5 +1,5 @@
-import analysis.pde.concentration.physical.LatticeFaces
-import analysis.pde.concentration.packet.Frequency
+import Analysis.PDE.Concentration.Physical.LatticeFaces
+import Analysis.PDE.Concentration.Packet.Frequency
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

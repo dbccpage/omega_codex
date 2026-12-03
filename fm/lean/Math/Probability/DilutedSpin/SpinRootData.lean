@@ -1,6 +1,6 @@
-import probability.diluted_spin.ActualPrefix
-import probability.diluted_spin.FinitePiInjective
-import probability.diluted_spin.HeterogeneousFullVariance
+import Probability.DilutedSpin.ActualPrefix
+import Probability.DilutedSpin.FinitePiInjective
+import Probability.DilutedSpin.HeterogeneousFullVariance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.circle_packing.AngleGradient
+import Geometry.Cannon.CirclePacking.AngleGradient
 
 namespace OAI
 

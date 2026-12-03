@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.ConfigurationMeasures
-import analysis.circle_domains.selection.AtomicHitTests
+import Analysis.CircleDomains.Probability.ConfigurationMeasures
+import Analysis.CircleDomains.Selection.AtomicHitTests
 
 namespace OAI
 

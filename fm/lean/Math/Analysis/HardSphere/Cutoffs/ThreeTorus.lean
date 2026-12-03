@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.cutoffs.ChordLift
-import analysis.hard_sphere.operators.TransitionDerivative
+import Analysis.HardSphere.Cutoffs.ChordLift
+import Analysis.HardSphere.Operators.TransitionDerivative
 
 namespace OAI
 

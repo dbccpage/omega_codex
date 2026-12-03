@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.frame.SectionNaturalTransformation
-import number_theory.padic_hodge.integral_comparison.bounded_frame.DeRhamSections
-import number_theory.padic_hodge.integral_comparison.constant_section.ComplexNaturality
-import number_theory.padic_hodge.integral_comparison.bounded_frame.SectionChange
+import NumberTheory.PadicHodge.GeometricComparison.Frame.SectionNaturalTransformation
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.DeRhamSections
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.ComplexNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.SectionChange
 
 /-! # Sheaf Section Naturality -/
 

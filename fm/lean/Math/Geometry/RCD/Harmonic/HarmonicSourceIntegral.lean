@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CutoffSourcePairing
-import geometry.rcd.metric.CompactDensityTimeIntegral
+import Geometry.RCD.Sobolev.CutoffSourcePairing
+import Geometry.RCD.Metric.CompactDensityTimeIntegral
 
 namespace OAI
 

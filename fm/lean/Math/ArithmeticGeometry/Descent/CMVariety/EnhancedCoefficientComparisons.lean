@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.ModuliObjects
-import arithmetic_geometry.descent.cm_variety.RestrictedTupleComparison
+import ArithmeticGeometry.Descent.CMVariety.ModuliObjects
+import ArithmeticGeometry.Descent.CMVariety.RestrictedTupleComparison
 
 /-! # Enhanced Coefficient Comparisons -/
 

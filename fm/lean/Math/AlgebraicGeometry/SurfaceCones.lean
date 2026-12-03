@@ -1,6 +1,6 @@
-import algebraic_geometry.surface_cones.CandidateRing
-import algebraic_geometry.surface_cones.SurfaceCharts
-import algebraic_geometry.surface_cones.Arithmetic
+import AlgebraicGeometry.SurfaceCones.CandidateRing
+import AlgebraicGeometry.SurfaceCones.SurfaceCharts
+import AlgebraicGeometry.SurfaceCones.Arithmetic
 
 /-!
 # Kummer surfaces and completed surface cones

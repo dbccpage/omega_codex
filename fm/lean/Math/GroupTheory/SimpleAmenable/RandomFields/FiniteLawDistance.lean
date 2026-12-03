@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.random_fields.HellingerDistance
-import group_theory.simple_amenable.polygon_geometry.ObservableDistance
+import GroupTheory.SimpleAmenable.RandomFields.HellingerDistance
+import GroupTheory.SimpleAmenable.PolygonGeometry.ObservableDistance
 
 namespace OAI
 

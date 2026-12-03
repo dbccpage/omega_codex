@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.integral.ExteriorPowerBaseChange
-import number_theory.padic_hodge.integral_comparison.exterior.KoszulComplex
+import NumberTheory.PadicHodge.GeometricComparison.Integral.ExteriorPowerBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.KoszulComplex
 
 /-! # Contraction Base Change -/
 

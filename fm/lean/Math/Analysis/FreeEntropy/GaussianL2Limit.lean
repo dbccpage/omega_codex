@@ -1,4 +1,4 @@
-import analysis.free_entropy.GUEConcentration
+import Analysis.FreeEntropy.GUEConcentration
 
 namespace OAI
 

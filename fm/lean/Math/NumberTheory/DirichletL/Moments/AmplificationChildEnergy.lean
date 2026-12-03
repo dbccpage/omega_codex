@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.AmplificationLiveEnergy
-import number_theory.dirichlet_l.moments.AmplificationAllocationScale
-import number_theory.dirichlet_l.moments.GaussNormalization
+import NumberTheory.DirichletL.Moments.AmplificationLiveEnergy
+import NumberTheory.DirichletL.Moments.AmplificationAllocationScale
+import NumberTheory.DirichletL.Moments.GaussNormalization
 
 namespace OAI
 

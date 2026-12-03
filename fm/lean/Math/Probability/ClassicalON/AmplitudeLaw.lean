@@ -1,4 +1,4 @@
-import probability.classical_on.FinFKG
+import Probability.ClassicalON.FinFKG
 
 namespace OAI
 

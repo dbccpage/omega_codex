@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.LLLRationalTrace
+import Optimization.LinearProgramming.Lattice.LLLRationalTrace
 
 /-! Inspecting each native size-reduction column in chronological order. -/
 

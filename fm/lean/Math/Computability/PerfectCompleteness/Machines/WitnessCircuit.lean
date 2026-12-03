@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.StatementCircuit
-import computability.perfect_completeness.machines.WitnessEncodingLemmas
+import Computability.PerfectCompleteness.Machines.StatementCircuit
+import Computability.PerfectCompleteness.Machines.WitnessEncodingLemmas
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.FieldPairMoment
+import NumberTheory.Ostmann.Characters.FieldPairMoment
 
 namespace OAI
 

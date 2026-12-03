@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.ReindexTotal
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechReindexTotal
-import number_theory.padic_hodge.integral_comparison.relative_cech.Total
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.ReindexTotal
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechReindexTotal
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.Total
 import Mathlib.CategoryTheory.Limits.Preserves.Lattice
 
 /-! # Reindex Data -/

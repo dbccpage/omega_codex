@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMOpcodes
-import computability.vpvnp.PrimedInputRAMFlowEval
+import Computability.VPVNP.PrimedInputRAMOpcodes
+import Computability.VPVNP.PrimedInputRAMFlowEval
 
 /-!
 # Choice and copy instructions at the end of each data call

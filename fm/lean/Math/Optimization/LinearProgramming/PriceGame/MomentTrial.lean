@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.MomentThreshold
-import optimization.linear_programming.price_game.MomentLocal
+import Optimization.LinearProgramming.PriceGame.MomentThreshold
+import Optimization.LinearProgramming.PriceGame.MomentLocal
 
 /-! Finite recursive score transcripts for Section 5. A transcript stores the local gain produced
 by each probe; admissibility ties it to the incoming weights. Child calls receive the updated

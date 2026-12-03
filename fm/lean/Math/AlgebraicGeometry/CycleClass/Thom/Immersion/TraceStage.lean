@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.immersion.Trace
-import algebraic_geometry.cycle_class.thom.proper_image.RationalCompactFundamental
-import algebraic_topology.duality.poincare.RelativeRationalEvaluationComparison
-import algebraic_geometry.cycle_class.geometric.RelativeUniversalCoefficientNaturality
+import AlgebraicGeometry.CycleClass.Thom.Immersion.Trace
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.RationalCompactFundamental
+import AlgebraicTopology.Duality.Poincare.RelativeRationalEvaluationComparison
+import AlgebraicGeometry.CycleClass.Geometric.RelativeUniversalCoefficientNaturality
 
 /-! # Trace Stage -/
 

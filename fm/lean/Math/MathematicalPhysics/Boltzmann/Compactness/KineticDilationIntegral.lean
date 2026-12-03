@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.approximation.DormantConstruction
-import mathematical_physics.boltzmann.branching.CellLocalizedSource
-import mathematical_physics.boltzmann.compactness.RenormalizedCollisionIntegrability
-import mathematical_physics.boltzmann.compactness.StrongMildRepresentative
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
-import mathematical_physics.boltzmann.jets.ColdMildRepresentative
+import MathematicalPhysics.Boltzmann.Approximation.DormantConstruction
+import MathematicalPhysics.Boltzmann.Branching.CellLocalizedSource
+import MathematicalPhysics.Boltzmann.Compactness.RenormalizedCollisionIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.StrongMildRepresentative
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Jets.ColdMildRepresentative
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.spanning_forest.InnovationMoments
-import probability.spanning_forest.InnovationTaylor
-import probability.spanning_forest.GaussianMomentScaling
+import Probability.SpanningForest.InnovationMoments
+import Probability.SpanningForest.InnovationTaylor
+import Probability.SpanningForest.GaussianMomentScaling
 
 namespace OAI
 

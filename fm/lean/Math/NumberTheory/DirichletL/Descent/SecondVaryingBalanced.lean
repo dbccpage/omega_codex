@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondVaryingDensity
-import number_theory.dirichlet_l.inversion.SecondProfileUniform
+import NumberTheory.DirichletL.Descent.SecondVaryingDensity
+import NumberTheory.DirichletL.Inversion.SecondProfileUniform
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.matrix.LogDetExpected
+import Probability.SKGap.Matrix.LogDetExpected
 
 namespace OAI
 

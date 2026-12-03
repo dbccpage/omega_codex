@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.TensorModeDecomposition
+import NumberTheory.Ostmann.Supply.TensorModeDecomposition
 
 namespace OAI
 

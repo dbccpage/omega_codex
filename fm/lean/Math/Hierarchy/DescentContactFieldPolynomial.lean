@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedLocalScale
+import Hierarchy.DescentDatedLocalScale
 
 namespace OAI
 /-! # Polynomial in the local sender fields and direct-contact slots -/

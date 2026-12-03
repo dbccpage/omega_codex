@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.GaussianSchwartz
-import number_theory.cubic_moment.estimates.ResidueThetaLattice
+import NumberTheory.CubicMoment.Estimates.GaussianSchwartz
+import NumberTheory.CubicMoment.Estimates.ResidueThetaLattice
 
 namespace OAI
 

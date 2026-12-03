@@ -1,9 +1,9 @@
-import hierarchy.DescentOrdinaryPaletteBirthLayout
-import hierarchy.DescentPackedColumnHardware
-import hierarchy.DescentPackedColumnBatch
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentOrdinaryPaletteBirthLayout
+import Hierarchy.DescentPackedColumnHardware
+import Hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # The single fixed lookup and sequential output scan used by the newborn palette -/

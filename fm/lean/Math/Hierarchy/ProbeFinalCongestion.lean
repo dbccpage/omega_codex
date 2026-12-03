@@ -1,5 +1,5 @@
-import hierarchy.ProbeCoreCongestion
-import hierarchy.ProbeCoreWalkMount
+import Hierarchy.ProbeCoreCongestion
+import Hierarchy.ProbeCoreWalkMount
 import Mathlib.Data.List.Nodup
 import Mathlib.Data.List.Count
 

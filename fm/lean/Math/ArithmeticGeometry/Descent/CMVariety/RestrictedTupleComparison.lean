@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.AbelianEndomorphism
+import ArithmeticGeometry.Descent.CMVariety.AbelianEndomorphism
 
 /-! # Restricted Tuple Comparison -/
 

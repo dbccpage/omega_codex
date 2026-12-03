@@ -1,5 +1,5 @@
-import geometry.nodal_sets.waves.LatticeSourceWaves
-import geometry.nodal_sets.waves.LocalCompactWaves
+import Geometry.NodalSets.Waves.LatticeSourceWaves
+import Geometry.NodalSets.Waves.LocalCompactWaves
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import dynamics.standard_map.EndpointIntensity
+import Dynamics.StandardMap.EndpointIntensity
 
 namespace OAI
 

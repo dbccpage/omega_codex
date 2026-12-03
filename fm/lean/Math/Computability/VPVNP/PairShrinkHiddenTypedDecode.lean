@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkHiddenParser
-import computability.vpvnp.PairShrinkHiddenDecode
+import Computability.VPVNP.PairShrinkHiddenParser
+import Computability.VPVNP.PairShrinkHiddenDecode
 
 /-!
 # Typed assignments for arbitrary hidden-field streams

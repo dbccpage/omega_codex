@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.kernel.Amplification
+import Probability.UnimodularPercolation.Kernel.Amplification
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentResetTrunkGather
-import hierarchy.DescentResetTrunkIssue
-import hierarchy.DescentResetTrunkScalar
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentResetTrunkGather
+import Hierarchy.DescentResetTrunkIssue
+import Hierarchy.DescentResetTrunkScalar
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! # The unconditional native programs for both parts of the trunk date -/

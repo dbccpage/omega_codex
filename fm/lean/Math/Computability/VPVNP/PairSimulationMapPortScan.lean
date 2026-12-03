@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationMapConsistency
+import Computability.VPVNP.PairSimulationMapConsistency
 
 /-!
 # A private directory scan comparing all incident selector fields

@@ -1,4 +1,4 @@
-import geometry.projection_volume.Basic
+import Geometry.ProjectionVolume.Basic
 import Mathlib.Analysis.InnerProductSpace.NormDet
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import Mathlib.Tactic.FieldSimp

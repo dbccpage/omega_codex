@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.SpectralLogBudget
+import Combinatorics.Progressions.Dynamics.SpectralLogBudget
 
 namespace OAI
 

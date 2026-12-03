@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.RestrictedBlockOverlap
+import Probability.InvariantIsing.Magnetic.RestrictedBlockOverlap
 
 namespace OAI
 

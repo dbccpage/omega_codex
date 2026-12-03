@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTTableField
-import computability.near_square_root.CRTTableInputRows
-import computability.integer_multiplication.bits.Word
-import computability.integer_multiplication.code.Iter
+import Computability.NearSquareRoot.CRTTableField
+import Computability.NearSquareRoot.CRTTableInputRows
+import Computability.IntegerMultiplication.Bits.Word
+import Computability.IntegerMultiplication.Code.Iter
 
 /-! # Parsing the control setting for a triangular CRT table
 

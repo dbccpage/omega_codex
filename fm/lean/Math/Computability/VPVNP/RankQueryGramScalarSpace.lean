@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryGramScalar
-import computability.vpvnp.RankQueryTagSpace
+import Computability.VPVNP.RankQueryGramScalar
+import Computability.VPVNP.RankQueryTagSpace
 
 /-!
 # Storage of a signed weighted Gram coefficient call

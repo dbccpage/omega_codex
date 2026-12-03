@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.PivotDensitySupport
+import Combinatorics.Progressions.Probability.PivotDensitySupport
 
 namespace OAI
 

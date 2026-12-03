@@ -1,4 +1,4 @@
-import probability.sle.gauge.GaugeCompletion
+import Probability.SLE.Gauge.GaugeCompletion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.MarkingAction
+import AlgebraicGeometry.AbelianScheme.TateComparison.MarkingAction
 
 /-! # Moduli Marking Maps -/
 

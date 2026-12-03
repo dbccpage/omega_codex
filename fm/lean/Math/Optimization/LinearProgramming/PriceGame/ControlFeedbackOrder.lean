@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlData
-import optimization.linear_programming.price_game.StatesFeedback
+import Optimization.LinearProgramming.PriceGame.ControlData
+import Optimization.LinearProgramming.PriceGame.StatesFeedback
 
 /-! The price controller visits every duplicated coordinate in increasing binary
 address order, including the two copies of each active parent. -/

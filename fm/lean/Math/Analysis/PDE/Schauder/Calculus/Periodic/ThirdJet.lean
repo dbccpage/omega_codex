@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.periodic.SmoothJetBounds
-import analysis.normed.function.holder.C2HolderConstruct
-import analysis.pde.dirichlet.path.Solution
+import Analysis.PDE.Dirichlet.Periodic.SmoothJetBounds
+import Analysis.Normed.Function.Holder.C2HolderConstruct
+import Analysis.PDE.Dirichlet.Path.Solution
 
 noncomputable section
 open Set Module

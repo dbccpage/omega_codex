@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedOrdinaryDimensions
-import hierarchy.DescentWalshPrecisionNumbers
-import hierarchy.DescentPackedWalshLanes
-import hierarchy.DescentRoundQuota
-import hierarchy.DescentResetDigits
+import Hierarchy.DescentDatedOrdinaryDimensions
+import Hierarchy.DescentWalshPrecisionNumbers
+import Hierarchy.DescentPackedWalshLanes
+import Hierarchy.DescentRoundQuota
+import Hierarchy.DescentResetDigits
 
 namespace OAI
 /-! # Calendar choice of the ordinary, reset or terminal incoming lane count -/

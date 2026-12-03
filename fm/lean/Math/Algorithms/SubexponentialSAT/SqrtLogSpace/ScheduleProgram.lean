@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.BinaryClogProgram
-import algorithms.subexponential_sat.sqrt_log_space.Asymptotics
-import algorithms.subexponential_sat.sqrt_log.LeafParameterArithmetic
-import algorithms.subexponential_sat.sqrt_log_space.StructuredSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.BinaryClogProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.Asymptotics
+import Algorithms.SubexponentialSAT.SqrtLog.LeafParameterArithmetic
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StructuredSpace
 
 /-! Actual binary construction of the disjoint-sparsification parameter.
 All arithmetic uses fixed finite programs; the input numeral is runtime stack data. -/

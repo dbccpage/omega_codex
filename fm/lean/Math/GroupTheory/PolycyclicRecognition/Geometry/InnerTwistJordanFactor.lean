@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.JordanInnerTwist
-import group_theory.polycyclic_recognition.geometry.MultiplicativeJordanUniqueness
+import GroupTheory.PolycyclicRecognition.Geometry.JordanInnerTwist
+import GroupTheory.PolycyclicRecognition.Geometry.MultiplicativeJordanUniqueness
 
 namespace OAI
 

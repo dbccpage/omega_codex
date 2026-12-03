@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.charts.SummableCutoff
+import Geometry.TamingCompatibility.Charts.SummableCutoff
 
 namespace OAI
 

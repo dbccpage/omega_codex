@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTerminalPackedPrefix
-import computability.vpvnp.PairVertexRootFields
-import computability.vpvnp.PairSimulationPhysicalRootRows
+import Computability.VPVNP.PairTerminalPackedPrefix
+import Computability.VPVNP.PairVertexRootFields
+import Computability.VPVNP.PairSimulationPhysicalRootRows
 
 /-!
 # The three terminal gather arrays at vertex entry

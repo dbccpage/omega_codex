@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.RebuiltHotInitial
-import mathematical_physics.boltzmann.jets.JetBarriers
-import mathematical_physics.boltzmann.jets.JetPeriodicDatum
-import mathematical_physics.boltzmann.jets.PeriodicJetFamilies
+import MathematicalPhysics.Boltzmann.Branching.RebuiltHotInitial
+import MathematicalPhysics.Boltzmann.Jets.JetBarriers
+import MathematicalPhysics.Boltzmann.Jets.JetPeriodicDatum
+import MathematicalPhysics.Boltzmann.Jets.PeriodicJetFamilies
 import Mathlib.MeasureTheory.Function.Floor
 
 namespace OAI

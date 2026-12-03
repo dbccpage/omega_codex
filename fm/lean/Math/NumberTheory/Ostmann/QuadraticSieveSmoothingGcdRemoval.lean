@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveSmoothingGcd
+import NumberTheory.Ostmann.QuadraticSieveSmoothingGcd
 
 namespace OAI
 

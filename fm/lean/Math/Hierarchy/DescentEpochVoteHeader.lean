@@ -1,5 +1,5 @@
-import hierarchy.DescentEpochAdviceLayoutNumbers
-import hierarchy.DescentPackedEpochShelfLayout
+import Hierarchy.DescentEpochAdviceLayoutNumbers
+import Hierarchy.DescentPackedEpochShelfLayout
 
 namespace OAI
 /-! # The immutable packed profile header on an original ballot -/

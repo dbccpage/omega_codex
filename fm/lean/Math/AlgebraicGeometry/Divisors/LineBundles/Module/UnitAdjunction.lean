@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.OpenRestriction
-import algebraic_geometry.divisors.line_bundles.scheme.SchemeIdealModule
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.OpenRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SchemeIdealModule
 
 /-! # Unit Adjunction -/
 

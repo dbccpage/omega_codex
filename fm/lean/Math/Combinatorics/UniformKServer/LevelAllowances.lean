@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.LevelMassLedger
-import combinatorics.uniform_k_server.LevelMoverBudget
+import Combinatorics.UniformKServer.LevelMassLedger
+import Combinatorics.UniformKServer.LevelMoverBudget
 
 namespace OAI
 

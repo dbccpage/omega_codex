@@ -1,7 +1,7 @@
-import probability.fk_maps.ExcursionLaw
-import probability.fk_maps.FiniteLaw
-import probability.fk_maps.MarkedBounds
-import probability.fk_maps.MeasuredCoding
+import Probability.FKMaps.ExcursionLaw
+import Probability.FKMaps.FiniteLaw
+import Probability.FKMaps.MarkedBounds
+import Probability.FKMaps.MeasuredCoding
 
 namespace OAI
 

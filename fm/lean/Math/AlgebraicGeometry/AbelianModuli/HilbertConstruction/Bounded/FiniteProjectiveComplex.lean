@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.FiniteFreeComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.FiniteFreeComplex
 import Mathlib.RingTheory.Flat.EquationalCriterion
 
 /-! # Finite Projective Complex -/

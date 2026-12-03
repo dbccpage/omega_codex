@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingIntegral
-import computability.vpvnp.VerifierMachineNetwork
+import Computability.BorderVNP.CrossingIntegral
+import Computability.VPVNP.VerifierMachineNetwork
 
 /-!
 # Local input format for the signed crossing verifier

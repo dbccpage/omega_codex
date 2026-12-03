@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.SeedPacking
+import Combinatorics.PlanarL1.SeedPacking
 
 namespace OAI
 

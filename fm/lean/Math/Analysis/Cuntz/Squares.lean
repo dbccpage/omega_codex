@@ -1,4 +1,4 @@
-import analysis.cuntz.State
+import Analysis.Cuntz.State
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Isometric
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Tactic.FieldSimp

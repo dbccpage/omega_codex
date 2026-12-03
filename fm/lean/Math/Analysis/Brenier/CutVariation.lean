@@ -1,4 +1,4 @@
-import analysis.brenier.HalfspaceKernel
+import Analysis.Brenier.HalfspaceKernel
 
 namespace OAI
 

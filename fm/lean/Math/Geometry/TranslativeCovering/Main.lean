@@ -1,4 +1,4 @@
-import geometry.translative_covering.DistinctCosets
+import Geometry.TranslativeCovering.DistinctCosets
 
 namespace OAI
 

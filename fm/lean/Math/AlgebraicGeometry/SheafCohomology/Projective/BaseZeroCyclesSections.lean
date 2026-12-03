@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechForget
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseZeroCycles
-import algebraic_geometry.sheaf_cohomology.cech.TopZeroCycles
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechForget
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseZeroCycles
+import AlgebraicGeometry.SheafCohomology.Cech.TopZeroCycles
 
 /-! # Base Zero Cycles Sections -/
 

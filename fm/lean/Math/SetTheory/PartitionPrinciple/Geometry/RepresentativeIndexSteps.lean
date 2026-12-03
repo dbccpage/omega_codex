@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundNiceAssignmentClassFamilies
+import SetTheory.PartitionPrinciple.Geometry.GroundNiceAssignmentClassFamilies
 
 namespace OAI
 

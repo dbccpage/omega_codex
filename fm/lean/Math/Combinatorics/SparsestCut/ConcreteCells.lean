@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.EuclideanCells
+import Combinatorics.SparsestCut.EuclideanCells
 
 namespace OAI
 

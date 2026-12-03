@@ -1,4 +1,4 @@
-import analysis.free_group_factor.PolynomialFlow
+import Analysis.FreeGroupFactor.PolynomialFlow
 
 namespace OAI
 

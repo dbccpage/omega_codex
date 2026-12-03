@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMRepairPRDecode
+import Computability.NearSquareRoot.InterchangeROMRepairPRDecode
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fin.Tuple.Basic
 

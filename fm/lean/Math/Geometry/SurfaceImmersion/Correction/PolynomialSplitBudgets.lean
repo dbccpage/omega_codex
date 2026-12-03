@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ExplicitSplitCancellation
-import geometry.surface_immersion.correction.PolynomialBudgetAlgebra
+import Geometry.SurfaceImmersion.Geometry.ExplicitSplitCancellation
+import Geometry.SurfaceImmersion.Correction.PolynomialBudgetAlgebra
 
 namespace OAI
 

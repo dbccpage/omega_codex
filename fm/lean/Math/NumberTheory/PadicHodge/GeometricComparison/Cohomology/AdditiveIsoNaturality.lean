@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.AdditiveCohomologyGenerators
-import number_theory.padic_hodge.period_invariants.ConstantSheafCoherence
+import NumberTheory.PadicHodge.GeometricComparison.AdditiveCohomologyGenerators
+import NumberTheory.PadicHodge.PeriodInvariants.ConstantSheafCoherence
 
 /-! # Additive Iso Naturality -/
 

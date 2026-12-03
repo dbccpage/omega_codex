@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.RootSimilarityGeometry
-import measure_theory.falconer.radial.SourceRadialSetup
+import MeasureTheory.Falconer.Geometry.RootSimilarityGeometry
+import MeasureTheory.Falconer.Radial.SourceRadialSetup
 
 namespace OAI
 

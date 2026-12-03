@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.NormalJets
-import geometry.immersion.closed_surface.RealBounds
+import Geometry.Immersion.ClosedSurface.NormalJets
+import Geometry.Immersion.ClosedSurface.RealBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.Pi
-import computability.bin_packing.information.GameDecoder
+import Computability.BinPacking.Information.GameDecoder
 
 namespace OAI
 

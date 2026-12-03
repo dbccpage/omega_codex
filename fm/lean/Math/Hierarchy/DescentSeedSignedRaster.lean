@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedRegisterLayout
-import hierarchy.DescentSeedSignedStencil
-import hierarchy.DescentSeedSignedBroadcast
+import Hierarchy.DescentSeedRegisterLayout
+import Hierarchy.DescentSeedSignedStencil
+import Hierarchy.DescentSeedSignedBroadcast
 
 namespace OAI
 /-! One executable first-stage signed census shared by every copy, block and histogram reader. -/

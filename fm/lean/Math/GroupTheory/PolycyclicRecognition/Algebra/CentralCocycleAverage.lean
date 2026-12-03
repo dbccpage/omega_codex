@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.AbelianReducedCohomology
+import GroupTheory.PolycyclicRecognition.Finiteness.AbelianReducedCohomology
 import Mathlib.GroupTheory.Subgroup.Center
 
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.equations.ProfileShape
+import Probability.SKValue.Equations.ProfileShape
 
 namespace OAI
 

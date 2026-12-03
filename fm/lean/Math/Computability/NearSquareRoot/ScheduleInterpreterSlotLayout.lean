@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleInterpreterOutput
-import computability.near_square_root.ScheduleInterpreterSlotErase
-import computability.near_square_root.ScheduleMachineRun
+import Computability.NearSquareRoot.ScheduleInterpreterOutput
+import Computability.NearSquareRoot.ScheduleInterpreterSlotErase
+import Computability.NearSquareRoot.ScheduleMachineRun
 import Batteries.Tactic.OpenPrivate
 
 /-! # Scheduler cursor, unary candidate input, and binary clock tape layout -/

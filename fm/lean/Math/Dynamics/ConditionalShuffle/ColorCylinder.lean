@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.ColorRanks
+import Dynamics.ConditionalShuffle.ColorRanks
 
 namespace OAI
 

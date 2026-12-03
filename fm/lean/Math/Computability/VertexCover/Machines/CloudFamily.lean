@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.machines.Cloud
+import Computability.VertexCover.Machines.Cloud
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.pureness.tensor.SpatialTensorQuotient
-import analysis.pureness.tensor.AlgebraicStarDescent
-import analysis.pureness.tensor.SpatialTensorFaithful
+import Analysis.Pureness.Tensor.SpatialTensorQuotient
+import Analysis.Pureness.Tensor.AlgebraicStarDescent
+import Analysis.Pureness.Tensor.SpatialTensorFaithful
 
 namespace OAI
 noncomputable section

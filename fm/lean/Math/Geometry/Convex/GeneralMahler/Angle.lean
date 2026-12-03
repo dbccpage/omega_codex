@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.ParamA
-import geometry.convex.general_mahler.LayerMeasure
+import Geometry.Convex.GeneralMahler.ParamA
+import Geometry.Convex.GeneralMahler.LayerMeasure
 
 namespace OAI
 /-! Inward normalization estimate: layer as seen in a unit direction. -/

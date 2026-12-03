@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.cohomology.CechHigher
+import NumberTheory.PiExponent.Cohomology.CechHigher
 
 namespace OAI
 

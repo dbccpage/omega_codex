@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicGaussianActionRecovery
-import representation_theory.weil.local.FieldOscillator
+import RepresentationTheory.Theta.Kernel.IntrinsicGaussianActionRecovery
+import RepresentationTheory.Weil.Local.FieldOscillator
 
 /-! # Intrinsic Field Action Recovery -/
 

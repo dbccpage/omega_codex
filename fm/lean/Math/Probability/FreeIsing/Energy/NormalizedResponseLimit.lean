@@ -1,4 +1,4 @@
-import probability.free_ising.conditioning.CovarianceLimit
+import Probability.FreeIsing.Conditioning.CovarianceLimit
 
 namespace OAI
 

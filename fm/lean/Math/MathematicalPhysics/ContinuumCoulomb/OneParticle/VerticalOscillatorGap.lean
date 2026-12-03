@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.GaussianMollification
-import mathematical_physics.continuum_coulomb.one_particle.VerticalFactorization
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.GaussianMollification
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.VerticalFactorization
 
 namespace OAI
 

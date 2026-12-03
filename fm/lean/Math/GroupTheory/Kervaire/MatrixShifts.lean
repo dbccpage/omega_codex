@@ -1,4 +1,4 @@
-import group_theory.kervaire.MatrixTrace
+import GroupTheory.Kervaire.MatrixTrace
 
 namespace OAI
 

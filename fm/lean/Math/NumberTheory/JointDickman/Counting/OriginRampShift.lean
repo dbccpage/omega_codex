@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.BaseCandidateMassBound
+import NumberTheory.JointDickman.Amplification.BaseCandidateMassBound
 
 namespace OAI
 

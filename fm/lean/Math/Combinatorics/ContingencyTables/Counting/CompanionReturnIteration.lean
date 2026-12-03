@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionWarmReturn
-import combinatorics.contingency_tables.counting.CompanionTargetMixing
-import combinatorics.contingency_tables.transport.WarmKernelIteration
+import Combinatorics.ContingencyTables.Counting.CompanionWarmReturn
+import Combinatorics.ContingencyTables.Counting.CompanionTargetMixing
+import Combinatorics.ContingencyTables.Transport.WarmKernelIteration
 
 namespace OAI
 

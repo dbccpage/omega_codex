@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePacketSiteFields
-import hierarchy.TaggedWirePacketScanCost
+import Hierarchy.TaggedWirePacketSiteFields
+import Hierarchy.TaggedWirePacketScanCost
 
 namespace OAI
 /-! # A bound on candidate field work independent of selector and acquired row values -/

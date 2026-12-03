@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceBlockConservation
+import Analysis.LipschitzHilbert.Trees.SourceBlockConservation
 
 namespace OAI
 

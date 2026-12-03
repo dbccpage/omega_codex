@@ -1,13 +1,13 @@
-import hierarchy.DescentMatchedFreshPanelsAt
-import hierarchy.DescentProfiledResetOperandPanels
-import hierarchy.DescentMatchedPanelSeven
-import hierarchy.DescentNamedArchivePrefix
-import hierarchy.DescentResetPublicationGeometry
-import hierarchy.DescentResetArchiveCheckpoint
-import hierarchy.DescentResetArchiveCertificate
-import hierarchy.DescentPackedCensusInvoice
-import hierarchy.DescentPrefixArgumentCapacity
-import hierarchy.DescentNamedPrefixRangeRoom
+import Hierarchy.DescentMatchedFreshPanelsAt
+import Hierarchy.DescentProfiledResetOperandPanels
+import Hierarchy.DescentMatchedPanelSeven
+import Hierarchy.DescentNamedArchivePrefix
+import Hierarchy.DescentResetPublicationGeometry
+import Hierarchy.DescentResetArchiveCheckpoint
+import Hierarchy.DescentResetArchiveCertificate
+import Hierarchy.DescentPackedCensusInvoice
+import Hierarchy.DescentPrefixArgumentCapacity
+import Hierarchy.DescentNamedPrefixRangeRoom
 
 namespace OAI
 /-! # Selected reset operands on the original mathematical archive path -/

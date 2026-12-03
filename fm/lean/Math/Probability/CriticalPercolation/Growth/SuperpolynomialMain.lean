@@ -1,11 +1,11 @@
 import Mathlib
-import probability.critical_percolation.criticality.BandScale
-import probability.critical_percolation.criticality.PositiveCritical
-import probability.critical_percolation.criticality.SubexponentialVolumes
-import probability.critical_percolation.graph_geometry.InfiniteEventSubsetHit
-import probability.critical_percolation.growth.SuperpolynomialContradiction
-import probability.critical_percolation.growth.SuperpolynomialRadius
-import probability.critical_percolation.Model
+import Probability.CriticalPercolation.Criticality.BandScale
+import Probability.CriticalPercolation.Criticality.PositiveCritical
+import Probability.CriticalPercolation.Criticality.SubexponentialVolumes
+import Probability.CriticalPercolation.GraphGeometry.InfiniteEventSubsetHit
+import Probability.CriticalPercolation.Growth.SuperpolynomialContradiction
+import Probability.CriticalPercolation.Growth.SuperpolynomialRadius
+import Probability.CriticalPercolation.Model
 
 namespace OAI
 

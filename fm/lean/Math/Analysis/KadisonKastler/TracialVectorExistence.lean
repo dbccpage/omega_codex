@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.II1CoreCenter
-import analysis.kadison_kastler.NormalCyclicRealization
+import Analysis.KadisonKastler.II1CoreCenter
+import Analysis.KadisonKastler.NormalCyclicRealization
 
 namespace OAI
 

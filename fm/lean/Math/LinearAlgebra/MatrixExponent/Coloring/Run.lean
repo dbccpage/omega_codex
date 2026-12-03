@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.coloring.VectorSort
-import linear_algebra.matrix_exponent.coloring.Shift
-import linear_algebra.matrix_exponent.control.BucketNet
-import linear_algebra.matrix_exponent.coloring.Add
-import linear_algebra.matrix_exponent.coloring.Matching
-import linear_algebra.matrix_exponent.coloring.Edges
-import linear_algebra.matrix_exponent.coloring.Chart
-import linear_algebra.matrix_exponent.routing.Parameters
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
+import LinearAlgebra.MatrixExponent.Coloring.Shift
+import LinearAlgebra.MatrixExponent.Control.BucketNet
+import LinearAlgebra.MatrixExponent.Coloring.Add
+import LinearAlgebra.MatrixExponent.Coloring.Matching
+import LinearAlgebra.MatrixExponent.Coloring.Edges
+import LinearAlgebra.MatrixExponent.Coloring.Chart
+import LinearAlgebra.MatrixExponent.Routing.Parameters
 
 section
 /-! # Comparing the sizes of two colour classes -/

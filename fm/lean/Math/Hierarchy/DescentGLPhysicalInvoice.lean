@@ -1,5 +1,5 @@
-import hierarchy.DescentGLPhysicalHardware
-import hierarchy.DescentGlobalControlBill
+import Hierarchy.DescentGLPhysicalHardware
+import Hierarchy.DescentGlobalControlBill
 
 namespace OAI
 /-! # Uniform hardware and execution price of the central binary layout search -/

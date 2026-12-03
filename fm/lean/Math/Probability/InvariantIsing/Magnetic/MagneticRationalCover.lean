@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticVariational
+import Probability.InvariantIsing.Magnetic.MagneticVariational
 import Mathlib.Topology.Compactness.Compact
 
 namespace OAI

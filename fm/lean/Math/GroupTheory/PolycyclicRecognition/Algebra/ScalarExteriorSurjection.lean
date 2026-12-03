@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ScalarAlternatingExtension
+import GroupTheory.PolycyclicRecognition.Algebra.ScalarAlternatingExtension
 import Mathlib.LinearAlgebra.ExteriorPower.Basic
 
 namespace OAI

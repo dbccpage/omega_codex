@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.LipschitzResidualBase
-import analysis.coulomb_ionization.variational.WeightedMass
+import Analysis.CoulombIonization.FormDomain.LipschitzResidualBase
+import Analysis.CoulombIonization.Variational.WeightedMass
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.BranchPartition
+import Combinatorics.Hamiltonian.BranchPartition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.ContinuousPolynomialFamily
-import geometry.nodal_sets.elliptic.TaylorMatching
+import Geometry.NodalSets.Elliptic.ContinuousPolynomialFamily
+import Geometry.NodalSets.Elliptic.TaylorMatching
 
 namespace OAI
 

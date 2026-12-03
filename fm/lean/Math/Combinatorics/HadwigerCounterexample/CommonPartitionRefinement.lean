@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.RectangleComparisons
+import Combinatorics.HadwigerCounterexample.RectangleComparisons
 
 namespace OAI
 

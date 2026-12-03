@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.MagneticCountTemplateLower
-import probability.invariant_ising.magnetic.MagneticPopulationContinuity
-import probability.invariant_ising.fields.PhysicalFieldPopulationComparison
+import Probability.InvariantIsing.Magnetic.MagneticCountTemplateLower
+import Probability.InvariantIsing.Magnetic.MagneticPopulationContinuity
+import Probability.InvariantIsing.Fields.PhysicalFieldPopulationComparison
 
 namespace OAI
 

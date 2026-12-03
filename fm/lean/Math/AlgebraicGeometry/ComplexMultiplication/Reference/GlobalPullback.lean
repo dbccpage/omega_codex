@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.reference.GlobalSheafPullback
-import algebraic_geometry.complex_multiplication.reference.HomPullback
-import algebraic_geometry.complex_multiplication.HomFunctorSingle
+import AlgebraicGeometry.ComplexMultiplication.Reference.GlobalSheafPullback
+import AlgebraicGeometry.ComplexMultiplication.Reference.HomPullback
+import AlgebraicGeometry.ComplexMultiplication.HomFunctorSingle
 
 /-! # Global Pullback -/
 

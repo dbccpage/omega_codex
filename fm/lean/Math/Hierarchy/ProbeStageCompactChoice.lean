@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageCompactFallback
+import Hierarchy.ProbeStageCompactFallback
 
 namespace OAI
 /-! # Actual compact-row candidate selection agrees with the original execution -/

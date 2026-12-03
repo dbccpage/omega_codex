@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.BlockFamilyMatrices
-import representation_theory.hecke.radial_dilation.FiniteSchur
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.BlockFamilyMatrices
+import RepresentationTheory.Hecke.RadialDilation.FiniteSchur
 
 /-! # Matrix Continuity -/
 

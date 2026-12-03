@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.cubic_sieve.SecondPoisson
-import number_theory.dirichlet_l.poisson.PrincipalTruncation
+import NumberTheory.DirichletL.CubicSieve.SecondPoisson
+import NumberTheory.DirichletL.Poisson.PrincipalTruncation
 
 namespace OAI
 

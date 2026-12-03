@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianChartTripleKernelMeasurable
+import MeasureTheory.Falconer.Slicing.GaussianChartTripleKernelMeasurable
 
 namespace OAI
 

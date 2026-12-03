@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.ProductIdealSamplingLimit
-import analysis.irrational_rotation.analysis.TriangularLawMass
+import Analysis.IrrationalRotation.Sampling.ProductIdealSamplingLimit
+import Analysis.IrrationalRotation.Analysis.TriangularLawMass
 
 namespace OAI
 

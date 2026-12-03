@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.AdelicCharacter
-import representation_theory.theta.PoissonAutomorphyNormalizationData
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.AdelicCharacter
+import RepresentationTheory.Theta.PoissonAutomorphyNormalizationData
 
 /-! # Finite Operators -/
 

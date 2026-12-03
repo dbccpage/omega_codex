@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.LinearHomForget
-import algebraic_geometry.comparison.betti.acyclic.HomNaturality
+import AlgebraicGeometry.Comparison.Betti.LinearHomForget
+import AlgebraicGeometry.Comparison.Betti.Acyclic.HomNaturality
 import Mathlib.Algebra.Homology.DerivedCategory.Linear
 
 /-! # Linear Hom Derived -/

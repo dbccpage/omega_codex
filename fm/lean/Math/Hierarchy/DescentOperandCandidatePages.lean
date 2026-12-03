@@ -1,5 +1,5 @@
-import hierarchy.DescentOperandCandidateLookup
-import hierarchy.DescentOperandStateBanks
+import Hierarchy.DescentOperandCandidateLookup
+import Hierarchy.DescentOperandStateBanks
 
 namespace OAI
 /-! # One shared native dictionary serves the dated reset's candidate-indexed pointer pages -/

@@ -1,5 +1,5 @@
-import number_theory.ostmann.MainActualProgression
-import number_theory.ostmann.zero_density.ActualThetaEstimate
+import NumberTheory.Ostmann.MainActualProgression
+import NumberTheory.Ostmann.ZeroDensity.ActualThetaEstimate
 
 namespace OAI
 

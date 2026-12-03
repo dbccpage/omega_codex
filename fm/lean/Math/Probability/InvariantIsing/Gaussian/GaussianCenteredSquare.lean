@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.GaussianSingularFluctuation
-import probability.invariant_ising.pressure.RandomSqrtLimit
+import Probability.InvariantIsing.Gaussian.GaussianSingularFluctuation
+import Probability.InvariantIsing.Pressure.RandomSqrtLimit
 
 namespace OAI
 

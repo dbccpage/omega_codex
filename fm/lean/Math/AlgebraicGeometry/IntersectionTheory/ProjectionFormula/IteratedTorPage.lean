@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.tensor.SecondPage
-import algebraic_geometry.intersection_theory.projection_formula.CochainTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.SecondPage
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CochainTor
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import Mathlib.Algebra.Category.ModuleCat.Monoidal.Symmetric
 

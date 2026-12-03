@@ -1,6 +1,6 @@
-import geometry.rcd.heat.BakryLedouxHeatBochner
-import geometry.rcd.sobolev.CompactBochnerTest
-import geometry.rcd.sobolev.DimensionalBochnerLimit
+import Geometry.RCD.Heat.BakryLedouxHeatBochner
+import Geometry.RCD.Sobolev.CompactBochnerTest
+import Geometry.RCD.Sobolev.DimensionalBochnerLimit
 
 namespace OAI
 

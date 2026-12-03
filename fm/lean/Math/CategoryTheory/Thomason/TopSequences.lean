@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.AtomFibers
+import CategoryTheory.Thomason.AtomFibers
 
 namespace OAI
 

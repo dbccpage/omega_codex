@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.TransverseCircularRadii
-import geometry.surface_immersion.primitive.GenericCircularPhases
+import Geometry.SurfaceImmersion.Primitive.TransverseCircularRadii
+import Geometry.SurfaceImmersion.Primitive.GenericCircularPhases
 
 namespace OAI
 

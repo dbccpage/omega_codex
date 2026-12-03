@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ExponentialForms
-import algebraic_geometry.abelian_moduli.reference_family.StraightIntegrationEq
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExponentialForms
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StraightIntegrationEq
 
 /-! # Exponential Edges Is -/
 

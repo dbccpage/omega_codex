@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.OverlapCompatibility
+import Analysis.RieszRectifiability.Kernel.OverlapCompatibility
 
 namespace OAI
 

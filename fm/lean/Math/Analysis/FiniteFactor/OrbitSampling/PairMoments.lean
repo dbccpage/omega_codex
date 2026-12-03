@@ -1,6 +1,6 @@
-import analysis.finite_factor.orbit_sampling.SecondCorrelation
-import analysis.finite_factor.sampling.SecondTriangular
-import analysis.finite_factor.sampling.IntegratedCorrelation
+import Analysis.FiniteFactor.OrbitSampling.SecondCorrelation
+import Analysis.FiniteFactor.Sampling.SecondTriangular
+import Analysis.FiniteFactor.Sampling.IntegratedCorrelation
 
 namespace OAI
 

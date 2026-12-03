@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaRationalFrame
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PhaseMatrixReindex
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.FieldAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaRationalFrame
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PhaseMatrixReindex
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.FieldAction
 
 /-! # Theta Rational Action -/
 

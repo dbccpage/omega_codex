@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.mixed_merge.Block76
+import Analysis.MutuallyUnbiased.MixedMerge.Block76
 
 namespace OAI
 

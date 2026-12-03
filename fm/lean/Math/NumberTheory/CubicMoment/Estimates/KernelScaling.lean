@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.KernelTail
+import NumberTheory.CubicMoment.Estimates.KernelTail
 
 namespace OAI
 

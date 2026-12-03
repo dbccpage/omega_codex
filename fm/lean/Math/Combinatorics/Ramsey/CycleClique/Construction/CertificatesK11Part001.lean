@@ -1,7 +1,7 @@
-import combinatorics.ramsey.cycle_clique.construction.LayoutCertificate
-import combinatorics.ramsey.cycle_clique.construction.CertificateMatrixChunks
-import combinatorics.ramsey.cycle_clique.construction.FastCertificateMatrix
-import combinatorics.ramsey.cycle_clique.construction.FastLayoutGraph
+import Combinatorics.Ramsey.CycleClique.Construction.LayoutCertificate
+import Combinatorics.Ramsey.CycleClique.Construction.CertificateMatrixChunks
+import Combinatorics.Ramsey.CycleClique.Construction.FastCertificateMatrix
+import Combinatorics.Ramsey.CycleClique.Construction.FastLayoutGraph
 
 namespace OAI
 

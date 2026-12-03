@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideDatedAddresses
-import hierarchy.ProtocolRAMTurnReplay
+import Hierarchy.TaggedWideDatedAddresses
+import Hierarchy.ProtocolRAMTurnReplay
 
 namespace OAI
 /-! # Native scatter of the historical width at every fixed named socket -/

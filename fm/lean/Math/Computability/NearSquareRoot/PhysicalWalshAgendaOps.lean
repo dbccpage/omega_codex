@@ -1,4 +1,4 @@
-import computability.near_square_root.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
 
 /-! # Framing specified commands for a Walsh agenda -/
 

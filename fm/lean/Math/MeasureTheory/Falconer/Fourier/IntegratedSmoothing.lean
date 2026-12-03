@@ -1,6 +1,6 @@
-import measure_theory.falconer.slicing.GaussianSmoothing
-import measure_theory.falconer.slicing.GaussianShellEnergy
-import measure_theory.falconer.shells.FrequencyShell
+import MeasureTheory.Falconer.Slicing.GaussianSmoothing
+import MeasureTheory.Falconer.Slicing.GaussianShellEnergy
+import MeasureTheory.Falconer.Shells.FrequencyShell
 
 namespace OAI
 

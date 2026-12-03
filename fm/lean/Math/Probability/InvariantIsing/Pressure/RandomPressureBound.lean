@@ -1,6 +1,6 @@
-import probability.invariant_ising.pressure.RandomOrbitSupport
-import probability.invariant_ising.pressure.RandomSpectralMeasurability
-import probability.invariant_ising.pressure.RandomUniformIntegrability
+import Probability.InvariantIsing.Pressure.RandomOrbitSupport
+import Probability.InvariantIsing.Pressure.RandomSpectralMeasurability
+import Probability.InvariantIsing.Pressure.RandomUniformIntegrability
 
 namespace OAI
 

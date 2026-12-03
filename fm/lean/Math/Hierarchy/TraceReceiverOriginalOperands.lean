@@ -1,6 +1,6 @@
-import hierarchy.HistorySelectedLeafBuild
-import hierarchy.TraceReceiverSeedForestReads
-import hierarchy.HistorySelectedPairWidths
+import Hierarchy.HistorySelectedLeafBuild
+import Hierarchy.TraceReceiverSeedForestReads
+import Hierarchy.HistorySelectedPairWidths
 
 namespace OAI
 /-! # Actual leaf operands for the selected history of the original verifier -/

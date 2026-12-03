@@ -1,5 +1,5 @@
-import mathematical_physics.rapid_forcing.RationalProfiles
-import mathematical_physics.rapid_forcing.ArithmeticAutomation
+import MathematicalPhysics.RapidForcing.RationalProfiles
+import MathematicalPhysics.RapidForcing.ArithmeticAutomation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.bit_network.CopyTables
-import three_flat.FoldInput
-import three_flat.ram.ContractionMemory
+import ThreeFlat.BitNetwork.CopyTables
+import ThreeFlat.FoldInput
+import ThreeFlat.RAM.ContractionMemory
 
 namespace OAI
 /-! # Explicit linear-size names for every trivalent copy site and wire -/

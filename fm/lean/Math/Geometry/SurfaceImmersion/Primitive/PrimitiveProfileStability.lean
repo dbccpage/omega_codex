@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.UniformPrimitiveProfiles
-import geometry.surface_immersion.atlas.WeightedActualJets
-import geometry.surface_immersion.geometry.VectorReadBounds
+import Geometry.SurfaceImmersion.Primitive.UniformPrimitiveProfiles
+import Geometry.SurfaceImmersion.Atlas.WeightedActualJets
+import Geometry.SurfaceImmersion.Geometry.VectorReadBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.SummandPolynomialLower
+import NumberTheory.Ostmann.Preliminaries.SummandPolynomialLower
 
 namespace OAI
 

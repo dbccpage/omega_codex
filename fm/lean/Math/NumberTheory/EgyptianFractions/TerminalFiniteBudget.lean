@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.TerminalAssembly
-import number_theory.egyptian_fractions.TerminalBridge
+import NumberTheory.EgyptianFractions.TerminalAssembly
+import NumberTheory.EgyptianFractions.TerminalBridge
 
 namespace OAI
 noncomputable section

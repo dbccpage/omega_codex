@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.CanonicalAlternation
-import algebraic_geometry.picard.poincare_bundle.reference.Symmetry
-import algebraic_geometry.picard.poincare_bundle.PolarizationTorsionPairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.CanonicalAlternation
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.Symmetry
+import AlgebraicGeometry.Picard.PoincareBundle.PolarizationTorsionPairing
 
 /-! # Reference Field Alternation -/
 

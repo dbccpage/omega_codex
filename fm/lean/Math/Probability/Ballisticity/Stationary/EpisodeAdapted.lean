@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.stationary.EpisodeInjection
-import probability.ballisticity.stationary.EpisodeCharts
+import Probability.Ballisticity.Stationary.EpisodeInjection
+import Probability.Ballisticity.Stationary.EpisodeCharts
 
 namespace OAI
 

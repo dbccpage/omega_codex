@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.NoiseTreeKeep
+import Probability.IsingPerceptron.NoiseTreeKeep
 
 namespace OAI
 

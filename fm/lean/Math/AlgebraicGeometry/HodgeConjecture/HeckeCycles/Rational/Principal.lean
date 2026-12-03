@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.PELFiniteGroup
-import algebraic_geometry.hodge_conjecture.cm_extraction.LatticeTopology
-import algebraic_geometry.hodge_conjecture.cm_extraction.PrincipalLatticeDivision
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.PELFiniteGroup
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LatticeTopology
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PrincipalLatticeDivision
 
 /-! # Principal -/
 

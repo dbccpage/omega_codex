@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConeGraph
-import geometry.hyperbolic_groups.MacroWalk
+import Geometry.HyperbolicGroups.ConeGraph
+import Geometry.HyperbolicGroups.MacroWalk
 
 namespace OAI
 

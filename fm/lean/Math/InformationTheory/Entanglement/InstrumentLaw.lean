@@ -1,5 +1,5 @@
-import information_theory.entanglement.ReferenceFilter
-import information_theory.entanglement.ChoiTransfer
+import InformationTheory.Entanglement.ReferenceFilter
+import InformationTheory.Entanglement.ChoiTransfer
 
 namespace OAI
 

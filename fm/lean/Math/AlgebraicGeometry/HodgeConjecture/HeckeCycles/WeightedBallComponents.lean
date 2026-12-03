@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GeometricSource
-import representation_theory.theta.adelic.BallGeometryData
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GeometricSource
+import RepresentationTheory.Theta.Adelic.BallGeometryData
 
 /-! # Weighted Ball Components -/
 

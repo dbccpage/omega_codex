@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitThirdLocalFamily
-import mathematical_physics.continuum_coulomb.quantum.QubitSubdivisionHermitian
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitThirdLocalFamily
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitSubdivisionHermitian
 
 namespace OAI
 

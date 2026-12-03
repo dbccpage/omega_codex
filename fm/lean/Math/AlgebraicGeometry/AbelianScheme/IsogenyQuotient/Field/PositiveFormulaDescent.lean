@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RecoveredPicardInjection
-import algebraic_geometry.abelian_moduli.reference_family.PositiveLineOn
-import algebraic_geometry.abelian_moduli.reference_family.PicardSquareComparison
-import algebraic_geometry.pel_moduli.integral_model.GeometricAmpleNeighborhood
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RecoveredPicardInjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PositiveLineOn
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PicardSquareComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.GeometricAmpleNeighborhood
 
 /-! # Positive Formula Descent -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.CommutingProjectors
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ChosenCharacters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CommutingProjectors
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ChosenCharacters
 
 /-! # Commuting Comparison Projectors -/
 

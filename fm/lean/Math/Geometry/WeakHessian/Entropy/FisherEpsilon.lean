@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.CheegerHeatMassNonneg
-import geometry.weak_hessian.entropy.RenormalizedEntropy
-import geometry.weak_hessian.entropy.RegularizedEntropyIntegrable
-import geometry.weak_hessian.local_bounds.WeightedPairing
+import Geometry.WeakHessian.HeatFlow.CheegerHeatMassNonneg
+import Geometry.WeakHessian.Entropy.RenormalizedEntropy
+import Geometry.WeakHessian.Entropy.RegularizedEntropyIntegrable
+import Geometry.WeakHessian.LocalBounds.WeightedPairing
 
 namespace OAI
 

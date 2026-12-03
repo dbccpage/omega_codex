@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.DihedralPositiveDensity
+import Analysis.KadisonSimilarity.FreeProduct.DihedralPositiveDensity
 
 namespace OAI
 

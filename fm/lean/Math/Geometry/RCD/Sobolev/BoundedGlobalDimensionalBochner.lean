@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BoundedLocalDimensionalBochner
-import geometry.rcd.sobolev.RadialCutoffStrongLimit
+import Geometry.RCD.Sobolev.BoundedLocalDimensionalBochner
+import Geometry.RCD.Sobolev.RadialCutoffStrongLimit
 
 namespace OAI
 

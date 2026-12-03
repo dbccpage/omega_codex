@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.smooth.DifferentialNaturality
-import algebraic_geometry.resolution.blowups.etale.RelativeOrder
-import algebraic_geometry.resolution.blowups.etale.PrimeOrderNaturality
-import algebraic_geometry.resolution.blowups.ClosedWeightedOrder
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialNaturality
+import AlgebraicGeometry.Resolution.Blowups.Etale.RelativeOrder
+import AlgebraicGeometry.Resolution.Blowups.Etale.PrimeOrderNaturality
+import AlgebraicGeometry.Resolution.Blowups.ClosedWeightedOrder
 import Mathlib.RingTheory.Unramified.LocalStructure
 
 /-! # Closed Point Chart Transport -/

@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PrimeOrdinaryPencil
-import linear_algebra.finite_fourier.PrimeRoutedConstant
-import linear_algebra.finite_fourier.PrimeHermiteLabel
+import LinearAlgebra.FiniteFourier.PrimeOrdinaryPencil
+import LinearAlgebra.FiniteFourier.PrimeRoutedConstant
+import LinearAlgebra.FiniteFourier.PrimeHermiteLabel
 
 /-! # Action of the routed pencil on independent clock rows
 

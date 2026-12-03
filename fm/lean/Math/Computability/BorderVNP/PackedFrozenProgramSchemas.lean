@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenFormats
-import computability.border_vnp.PackedHistoryPrivateNamedRows
+import Computability.BorderVNP.PackedFrozenFormats
+import Computability.BorderVNP.PackedHistoryPrivateNamedRows
 
 /-! # Complete frozen public schemas through a selected combining path
 

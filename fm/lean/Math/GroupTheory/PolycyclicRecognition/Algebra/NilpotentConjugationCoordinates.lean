@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FiniteDynkinDifference
-import group_theory.polycyclic_recognition.analysis.ChainProducts
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteDynkinDifference
+import GroupTheory.PolycyclicRecognition.Analysis.ChainProducts
 
 namespace OAI
 

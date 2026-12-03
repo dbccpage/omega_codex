@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.KahlerLocalL2Comparison
-import geometry.prescribed_ricci.MongeAmpereEnergy
+import Geometry.PrescribedRicci.KahlerLocalL2Comparison
+import Geometry.PrescribedRicci.MongeAmpereEnergy
 
 namespace OAI
 

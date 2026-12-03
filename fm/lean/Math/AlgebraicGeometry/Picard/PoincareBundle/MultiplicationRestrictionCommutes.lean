@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.MultiplicationCoordinateMap
-import algebraic_geometry.picard.poincare_bundle.MultiplicationFixedMap
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicationCoordinateMap
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicationFixedMap
 
 /-! # Multiplication Restriction Commutes -/
 

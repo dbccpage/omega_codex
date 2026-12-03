@@ -1,7 +1,7 @@
 import Mathlib.GroupTheory.Nilpotent
 import Mathlib.GroupTheory.Subgroup.Center
 import Mathlib.GroupTheory.Abelianization.Defs
-import group_theory.polycyclic_recognition.algebra.FinitelyGeneratedLift
+import GroupTheory.PolycyclicRecognition.Algebra.FinitelyGeneratedLift
 
 namespace OAI
 

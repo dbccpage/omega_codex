@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.FirstThresholdGain
-import number_theory.ordinary_correlations.absolute_defect.TransitionConstant
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.FirstThresholdGain
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.TransitionConstant
 
 namespace OAI
 

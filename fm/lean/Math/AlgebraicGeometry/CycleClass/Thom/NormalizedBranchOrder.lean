@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization.LocalDivisor
-import algebraic_geometry.cycle_class.thom.SemilocalDivisorNorm
+import AlgebraicGeometry.CycleClass.Thom.Normalization.LocalDivisor
+import AlgebraicGeometry.CycleClass.Thom.SemilocalDivisorNorm
 
 /-! # Normalized Branch Order -/
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialPhysicalPencilLift
-import mathematical_physics.defocusing_nls.linear.HarmonicRadialLinearCombination
-import mathematical_physics.defocusing_nls.profile.RadialSpectralMode
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPhysicalPencilLift
+import MathematicalPhysics.DefocusingNLS.Linear.HarmonicRadialLinearCombination
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralMode
 
 namespace OAI
 

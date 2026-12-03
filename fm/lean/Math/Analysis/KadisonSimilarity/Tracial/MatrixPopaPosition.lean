@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.MatrixDiagonalEmbedding
-import analysis.kadison_similarity.tracial.PopaConjugatePosition
+import Analysis.KadisonSimilarity.Tracial.MatrixDiagonalEmbedding
+import Analysis.KadisonSimilarity.Tracial.PopaConjugatePosition
 
 namespace OAI
 

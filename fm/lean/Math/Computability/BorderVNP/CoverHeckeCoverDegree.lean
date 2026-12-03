@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverHeckeDenominators
-import computability.border_vnp.CoverHeckeCorrespondenceHaar
+import Computability.BorderVNP.CoverHeckeDenominators
+import Computability.BorderVNP.CoverHeckeCorrespondenceHaar
 
 /-!
 # Degree of the maps between congruence levels

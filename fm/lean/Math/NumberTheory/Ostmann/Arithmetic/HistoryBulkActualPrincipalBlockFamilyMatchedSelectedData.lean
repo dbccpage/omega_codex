@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalBlockFamilyMatchedMetadata
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalBlockFamilyMatchedSelection
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalBlockFamilyMatchedMetadata
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalBlockFamilyMatchedSelection
 
 namespace OAI
 

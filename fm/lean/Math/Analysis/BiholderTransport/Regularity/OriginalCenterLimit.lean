@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.JointMovingPrefix
-import analysis.biholder_transport.calculus.TrueCenterJetBuild
-import analysis.biholder_transport.regularity.TrueCenterLimit
+import Analysis.BiholderTransport.Regularity.JointMovingPrefix
+import Analysis.BiholderTransport.Calculus.TrueCenterJetBuild
+import Analysis.BiholderTransport.Regularity.TrueCenterLimit
 
 namespace OAI
 

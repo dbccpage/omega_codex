@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.DyadicNeighborhoods
+import Analysis.PDE.Elliptic.DyadicNeighborhoods
 import Mathlib.Analysis.BoxIntegral.Partition.Measure
 
 open Set BoxIntegral _root_.MeasureTheory

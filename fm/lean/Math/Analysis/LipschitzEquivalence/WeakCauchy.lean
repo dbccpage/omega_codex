@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.LinearizationContinuity
+import Analysis.LipschitzEquivalence.LinearizationContinuity
 
 namespace OAI
 

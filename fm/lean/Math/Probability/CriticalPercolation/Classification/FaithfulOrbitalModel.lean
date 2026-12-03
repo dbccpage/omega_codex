@@ -1,10 +1,10 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.graph_geometry.FiniteIndexAction
-import probability.critical_percolation.graph_geometry.OrbitQuotientTransfer
-import probability.critical_percolation.graph_geometry.OrbitalFiniteGeneration
-import probability.critical_percolation.graph_geometry.OrbitalScales
-import probability.critical_percolation.modular.ModularLevelGeometry
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.GraphGeometry.FiniteIndexAction
+import Probability.CriticalPercolation.GraphGeometry.OrbitQuotientTransfer
+import Probability.CriticalPercolation.GraphGeometry.OrbitalFiniteGeneration
+import Probability.CriticalPercolation.GraphGeometry.OrbitalScales
+import Probability.CriticalPercolation.Modular.ModularLevelGeometry
 
 namespace OAI
 

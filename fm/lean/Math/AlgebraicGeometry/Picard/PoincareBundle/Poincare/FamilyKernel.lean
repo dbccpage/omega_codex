@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.poincare.KernelTrivialization
-import algebraic_geometry.picard.poincare_bundle.line.Comparison
-import algebraic_geometry.picard.homomorphisms.UnbundledGeometricKernel
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.KernelTrivialization
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Comparison
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledGeometricKernel
 
 /-! # Family Kernel -/
 

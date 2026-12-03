@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.TraceCompression
-import analysis.circle_domains.LengthArea
+import Analysis.CircleDomains.Rigidity.TraceCompression
+import Analysis.CircleDomains.LengthArea
 import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
 

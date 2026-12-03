@@ -1,4 +1,4 @@
-import computability.vpvnp.PolynomialBounds
+import Computability.VPVNP.PolynomialBounds
 import Cslib.Foundations.Data.Nat.PolynomialBound
 
 /-! # Polynomial bounds in the two arithmetic circuit models -/

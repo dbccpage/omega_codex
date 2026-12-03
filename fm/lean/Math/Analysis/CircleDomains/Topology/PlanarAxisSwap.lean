@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PlanarSliceIntegrals
+import Analysis.CircleDomains.Sobolev.PlanarSliceIntegrals
 
 namespace OAI
 

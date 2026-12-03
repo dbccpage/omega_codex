@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineCloudPrefix
-import combinatorics.independent_sets.machines.MachineCloudRank
-import combinatorics.independent_sets.machines.MachineRegularOriginalRow
+import Combinatorics.IndependentSets.Machines.MachineCloudPrefix
+import Combinatorics.IndependentSets.Machines.MachineCloudRank
+import Combinatorics.IndependentSets.Machines.MachineRegularOriginalRow
 
 namespace OAI
 

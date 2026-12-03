@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.TranslationOpenUnits
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.TranslationAffineChart
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.TranslationOpenUnits
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.TranslationAffineChart
 
 /-! # Translation Frame Coefficients -/
 

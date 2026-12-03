@@ -1,8 +1,8 @@
-import measure_theory.dyadic_avoidance.RawRepair
-import measure_theory.dyadic_avoidance.WindowTableModel
-import measure_theory.dyadic_avoidance.RoutedSetDensity
-import measure_theory.dyadic_avoidance.ConcreteLabelMeasures
-import measure_theory.dyadic_avoidance.RoutingBudget
+import MeasureTheory.DyadicAvoidance.RawRepair
+import MeasureTheory.DyadicAvoidance.WindowTableModel
+import MeasureTheory.DyadicAvoidance.RoutedSetDensity
+import MeasureTheory.DyadicAvoidance.ConcreteLabelMeasures
+import MeasureTheory.DyadicAvoidance.RoutingBudget
 
 namespace OAI
 

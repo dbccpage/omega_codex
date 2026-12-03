@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.primes.WeightedPrimeMultiplePairs
-import number_theory.jacobsthal.sieve.HypotheticalResidues
+import NumberTheory.Jacobsthal.Primes.WeightedPrimeMultiplePairs
+import NumberTheory.Jacobsthal.Sieve.HypotheticalResidues
 
 namespace OAI
 

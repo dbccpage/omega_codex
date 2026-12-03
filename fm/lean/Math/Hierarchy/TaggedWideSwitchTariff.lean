@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideSiteCost
-import hierarchy.TaggedWideControl
-import hierarchy.ProbeStageAddress
+import Hierarchy.TaggedWideSiteCost
+import Hierarchy.TaggedWideControl
+import Hierarchy.ProbeStageAddress
 
 namespace OAI
 /-! # Price of the oriented private switches and their two padded ends -/

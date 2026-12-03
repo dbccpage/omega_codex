@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.QuadraticTransport
+import Combinatorics.ContingencyTables.Transport.QuadraticTransport
 import Mathlib.LinearAlgebra.Matrix.BilinearForm
 
 namespace OAI

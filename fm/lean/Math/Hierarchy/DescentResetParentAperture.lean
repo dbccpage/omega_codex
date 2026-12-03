@@ -1,7 +1,7 @@
-import hierarchy.DescentResetParentAddresses
-import hierarchy.DescentResetHostParentDirectory
-import hierarchy.DescentDatedAddressRate
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentResetParentAddresses
+import Hierarchy.DescentResetHostParentDirectory
+import Hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Fixed fresh quotient, prefix and scatter banks for the genuine previous-host directory -/

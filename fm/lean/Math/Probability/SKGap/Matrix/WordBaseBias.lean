@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.gaussian.MatrixWordMoments
-import probability.sk_gap.matrix.WordPartnerContraction
+import Probability.SKGap.Gaussian.MatrixWordMoments
+import Probability.SKGap.Matrix.WordPartnerContraction
 
 namespace OAI
 

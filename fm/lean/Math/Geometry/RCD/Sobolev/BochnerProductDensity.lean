@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BochnerDriftProduct
-import geometry.rcd.sobolev.HessianActionIntegral
+import Geometry.RCD.Sobolev.BochnerDriftProduct
+import Geometry.RCD.Sobolev.HessianActionIntegral
 
 namespace OAI
 

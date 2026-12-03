@@ -1,9 +1,9 @@
-import algebraic_geometry.cycle_class.geometric.CompactSupportExcision
-import algebraic_topology.duality.poincare.CompactSupportCohomology
-import algebraic_topology.duality.poincare.CompactSupportColimit
-import algebraic_topology.duality.poincare.RelativeCochainDual
-import algebraic_topology.cohomology.singular.InjectiveChainDual
-import algebraic_topology.cohomology.singular.IntegralCoefficientInjective
+import AlgebraicGeometry.CycleClass.Geometric.CompactSupportExcision
+import AlgebraicTopology.Duality.Poincare.CompactSupportCohomology
+import AlgebraicTopology.Duality.Poincare.CompactSupportColimit
+import AlgebraicTopology.Duality.Poincare.RelativeCochainDual
+import AlgebraicTopology.Cohomology.Singular.InjectiveChainDual
+import AlgebraicTopology.Cohomology.Singular.IntegralCoefficientInjective
 import Mathlib.Topology.Category.TopCat.Opens
 
 /-! # Compact Support Excision -/

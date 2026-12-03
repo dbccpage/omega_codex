@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.PublishedEdmondsKarp
+import Combinatorics.ContingencyTables.Transport.PublishedEdmondsKarp
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Linarith

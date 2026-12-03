@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.WeakAdmissibilityPower
-import number_theory.padic_hodge.geometric_comparison.CoefficientCoordinatesFiltration
+import NumberTheory.PadicHodge.GeometricComparison.WeakAdmissibilityPower
+import NumberTheory.PadicHodge.GeometricComparison.CoefficientCoordinatesFiltration
 
 /-! # Weak Admissibility Coefficient Extension -/
 

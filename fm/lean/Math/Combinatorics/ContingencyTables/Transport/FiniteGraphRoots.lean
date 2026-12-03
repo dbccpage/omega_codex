@@ -1,4 +1,4 @@
-import combinatorics.matching_count.sampling.Certify
+import Combinatorics.MatchingCount.Sampling.Certify
 
 namespace OAI
 

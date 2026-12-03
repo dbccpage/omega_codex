@@ -1,5 +1,5 @@
-import analysis.ancient_flat.regularity.ClassicalHolder
-import analysis.ancient_flat.evolution.SourceEvolution
+import Analysis.AncientFlat.Regularity.ClassicalHolder
+import Analysis.AncientFlat.Evolution.SourceEvolution
 
 namespace OAI
 noncomputable section

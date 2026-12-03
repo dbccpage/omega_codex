@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedCellAddresses
-import computability.border_vnp.CrossingCellBox
-import computability.border_vnp.CellDirectoryWire
+import Computability.BorderVNP.PackedCellAddresses
+import Computability.BorderVNP.CrossingCellBox
+import Computability.BorderVNP.CellDirectoryWire
 
 /-! # Private one-copy factors for the initial cells
 

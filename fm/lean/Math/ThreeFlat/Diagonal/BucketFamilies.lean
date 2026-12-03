@@ -1,4 +1,4 @@
-import three_flat.diagonal.HistoryBucketRows
+import ThreeFlat.Diagonal.HistoryBucketRows
 
 namespace OAI
 /-! # Packing finite arrays with a prescribed prefix recurrence -/

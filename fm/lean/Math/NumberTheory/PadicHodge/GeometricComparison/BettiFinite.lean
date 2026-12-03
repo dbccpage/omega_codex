@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.HeckeScalar
-import analysis.hodge_theory.decomposition.ComponentHarmonicClasses
-import analysis.hodge_theory.decomposition.SmoothHarmonic
+import NumberTheory.PadicHodge.GeometricComparison.HeckeScalar
+import Analysis.HodgeTheory.Decomposition.ComponentHarmonicClasses
+import Analysis.HodgeTheory.Decomposition.SmoothHarmonic
 
 /-! # Betti Finite -/
 

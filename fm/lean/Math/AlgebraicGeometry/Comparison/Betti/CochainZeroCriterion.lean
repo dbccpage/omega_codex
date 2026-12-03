@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.module.HomologyClasses
+import AlgebraicGeometry.Comparison.Betti.Module.HomologyClasses
 import Mathlib.Algebra.Homology.QuasiIso
 
 /-! # Cochain Zero Criterion -/

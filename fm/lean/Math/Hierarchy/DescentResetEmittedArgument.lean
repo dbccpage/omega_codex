@@ -1,6 +1,6 @@
-import hierarchy.DescentClosedResetFreshWires
-import hierarchy.DescentResetParentWindows
-import hierarchy.DescentReachedPublicPointer
+import Hierarchy.DescentClosedResetFreshWires
+import Hierarchy.DescentResetParentWindows
+import Hierarchy.DescentReachedPublicPointer
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.ClosedReset.Window

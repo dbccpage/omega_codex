@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.PositiveTestMass
+import Combinatorics.HadwigerCounterexample.PositiveTestMass
 
 namespace OAI
 

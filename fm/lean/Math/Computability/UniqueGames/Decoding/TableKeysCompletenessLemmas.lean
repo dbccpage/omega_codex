@@ -1,6 +1,6 @@
-import computability.unique_games.decoding.TableKeysAddressGameLemmas
-import computability.unique_games.decoding.TableKeysGame
-import computability.unique_games.reduction.ActualCompleteness
+import Computability.UniqueGames.Decoding.TableKeysAddressGameLemmas
+import Computability.UniqueGames.Decoding.TableKeysGame
+import Computability.UniqueGames.Reduction.ActualCompleteness
 
 namespace OAI
 

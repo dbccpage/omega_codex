@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.HarmonicModelCompactness
-import geometry.rcd.sobolev.EuclideanWeakHarmonicSmooth
+import Geometry.RCD.Harmonic.HarmonicModelCompactness
+import Geometry.RCD.Sobolev.EuclideanWeakHarmonicSmooth
 
 namespace OAI
 

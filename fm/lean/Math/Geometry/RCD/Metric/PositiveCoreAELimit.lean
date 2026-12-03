@@ -1,4 +1,4 @@
-import geometry.rcd.metric.PositiveCompactCoreApproximation
+import Geometry.RCD.Metric.PositiveCompactCoreApproximation
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 
 namespace OAI

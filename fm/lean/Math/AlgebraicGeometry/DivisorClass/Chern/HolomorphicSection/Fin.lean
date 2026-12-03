@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.TensorSection
-import algebraic_geometry.divisor_class.chern.holomorphic_section.Nonzero
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.TensorSection
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSection.Nonzero
 
 /-! # Fin -/
 

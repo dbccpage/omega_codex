@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.SmoothAnnularLimitBounds
-import analysis.riesz_rectifiability.foundations.SmoothAnnularRescaling
+import Analysis.RieszRectifiability.Limits.SmoothAnnularLimitBounds
+import Analysis.RieszRectifiability.Foundations.SmoothAnnularRescaling
 
 namespace OAI
 

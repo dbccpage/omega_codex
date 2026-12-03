@@ -1,5 +1,5 @@
-import probability.diluted_spin.FullSelectedRawConcentration
-import probability.diluted_spin.FullThermalAverage
+import Probability.DilutedSpin.FullSelectedRawConcentration
+import Probability.DilutedSpin.FullThermalAverage
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.CoefficientCups
-import algebraic_geometry.hodge_conjecture.CanonicalCoefficients
-import algebraic_geometry.hodge_conjecture.Projection
+import AlgebraicGeometry.HodgeConjecture.CoefficientCups
+import AlgebraicGeometry.HodgeConjecture.CanonicalCoefficients
+import AlgebraicGeometry.HodgeConjecture.Projection
 
 /-! # Correspondence -/
 

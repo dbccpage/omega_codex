@@ -1,4 +1,4 @@
-import information_theory.quantum_circuit.ApproximationBudget
+import InformationTheory.QuantumCircuit.ApproximationBudget
 
 namespace OAI
 

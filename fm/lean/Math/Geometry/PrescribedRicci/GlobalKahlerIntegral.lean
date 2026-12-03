@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.KahlerIntegration
+import Geometry.PrescribedRicci.KahlerIntegration
 
 namespace OAI
 

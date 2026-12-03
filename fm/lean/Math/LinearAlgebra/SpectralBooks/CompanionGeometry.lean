@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.BorderStretchConsequences
-import linear_algebra.spectral_books.StudentTestFromFlat
+import LinearAlgebra.SpectralBooks.BorderStretchConsequences
+import LinearAlgebra.SpectralBooks.StudentTestFromFlat
 
 /-! # Geometric alternatives at the graph interface of the companion stretch theorem -/
 

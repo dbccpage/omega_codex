@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.localized.DegreePieces
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.DegreePieces
 import Mathlib.LinearAlgebra.Span.Basic
 
 /-! # Localization Scalars -/

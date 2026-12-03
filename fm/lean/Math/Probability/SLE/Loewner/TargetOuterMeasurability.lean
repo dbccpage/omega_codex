@@ -1,5 +1,5 @@
-import probability.sle.angle.TargetLevelMeasurability
-import probability.sle.angle.TargetAngleLaw
+import Probability.SLE.Angle.TargetLevelMeasurability
+import Probability.SLE.Angle.TargetAngleLaw
 
 namespace OAI
 

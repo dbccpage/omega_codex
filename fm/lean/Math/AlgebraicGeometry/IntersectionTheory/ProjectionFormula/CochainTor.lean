@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.MapExtend
-import algebraic_geometry.intersection_theory.projection_formula.tensor.TensorSingle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.MapExtend
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.TensorSingle
 
 /-! # Cochain Tor -/
 

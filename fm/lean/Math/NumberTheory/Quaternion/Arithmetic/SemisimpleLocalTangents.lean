@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.SemisimpleTraceSpan
-import number_theory.quaternion.arithmetic.TraceTangentsDescent
+import NumberTheory.Quaternion.Arithmetic.SemisimpleTraceSpan
+import NumberTheory.Quaternion.Arithmetic.TraceTangentsDescent
 
 /-! # Semisimple Local Tangents -/
 

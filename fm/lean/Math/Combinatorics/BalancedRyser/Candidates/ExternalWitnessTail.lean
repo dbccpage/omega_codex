@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.candidates.CandidateAbundanceAssembly
-import combinatorics.balanced_ryser.candidates.CandidateExternalTransport
-import combinatorics.balanced_ryser.candidates.ExternalWitnessModel
-import combinatorics.balanced_ryser.probability.ProbabilityPerturbation
+import Combinatorics.BalancedRyser.Candidates.CandidateAbundanceAssembly
+import Combinatorics.BalancedRyser.Candidates.CandidateExternalTransport
+import Combinatorics.BalancedRyser.Candidates.ExternalWitnessModel
+import Combinatorics.BalancedRyser.Probability.ProbabilityPerturbation
 
 namespace OAI
 

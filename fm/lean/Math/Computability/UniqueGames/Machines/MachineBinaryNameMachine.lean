@@ -1,5 +1,5 @@
 import Mathlib.Data.List.Induction
-import computability.unique_games.machines.MachineCompare
+import Computability.UniqueGames.Machines.MachineCompare
 
 namespace OAI
 

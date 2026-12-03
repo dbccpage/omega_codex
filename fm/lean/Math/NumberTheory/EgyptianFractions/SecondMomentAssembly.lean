@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.HammingException
+import NumberTheory.EgyptianFractions.HammingException
 
 namespace OAI
 noncomputable section

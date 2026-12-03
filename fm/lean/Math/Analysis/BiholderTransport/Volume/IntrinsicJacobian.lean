@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.volume.ExponentialJacobian
-import analysis.biholder_transport.linear_algebra.MatrixNormDetFactorial
+import Analysis.BiholderTransport.Volume.ExponentialJacobian
+import Analysis.BiholderTransport.LinearAlgebra.MatrixNormDetFactorial
 
 namespace OAI
 

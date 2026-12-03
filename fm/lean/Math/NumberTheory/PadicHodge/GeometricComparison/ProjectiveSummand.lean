@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.ProjectiveHecke
-import number_theory.padic_hodge.geometric_comparison.SummandForFrobenius
+import NumberTheory.PadicHodge.GeometricComparison.ProjectiveHecke
+import NumberTheory.PadicHodge.GeometricComparison.SummandForFrobenius
 
 /-! # Projective Summand -/
 

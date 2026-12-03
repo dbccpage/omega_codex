@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.partial_permutation.DiagonalBounds
-import representation_theory.partial_permutation.Truncation
+import RepresentationTheory.PartialPermutation.DiagonalBounds
+import RepresentationTheory.PartialPermutation.Truncation
 
 namespace OAI
 

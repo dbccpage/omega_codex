@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.Bernstein
+import Analysis.Fourier.WavePackets.Bernstein
 
 open OAI.Analysis.Fourier.Wave
 

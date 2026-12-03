@@ -1,4 +1,4 @@
-import three_flat.diagonal.HistoryStageCharges
+import ThreeFlat.Diagonal.HistoryStageCharges
 
 namespace OAI
 /-! # Charging the command and pin words of an ordered history join to its compiled tree -/

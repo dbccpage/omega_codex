@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSiteTagRead
-import computability.border_vnp.PackedInheritedPaidModel
+import Computability.BorderVNP.DiagonalSiteTagRead
+import Computability.BorderVNP.PackedInheritedPaidModel
 
 /-! # The paid box reports the selected tagged entries, before evaluating their scalars -/
 

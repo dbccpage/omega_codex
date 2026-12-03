@@ -1,9 +1,9 @@
-import analysis.kadison_similarity.tracial.FiniteFactorApplication
-import analysis.kadison_similarity.representation.FiniteTypeIEstimate
-import analysis.kadison_similarity.representation.ProperlyInfiniteEstimate
-import analysis.kadison_similarity.tracial.ConcreteGNSNormality
-import analysis.kadison_similarity.tracial.NormalRealSequence
-import analysis.kadison_similarity.representation.NormalStandardEmbedding
+import Analysis.KadisonSimilarity.Tracial.FiniteFactorApplication
+import Analysis.KadisonSimilarity.Representation.FiniteTypeIEstimate
+import Analysis.KadisonSimilarity.Representation.ProperlyInfiniteEstimate
+import Analysis.KadisonSimilarity.Tracial.ConcreteGNSNormality
+import Analysis.KadisonSimilarity.Tracial.NormalRealSequence
+import Analysis.KadisonSimilarity.Representation.NormalStandardEmbedding
 
 namespace OAI
 

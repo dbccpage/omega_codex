@@ -1,4 +1,4 @@
-import computability.depth_three.TapePowerCompare
+import Computability.DepthThree.TapePowerCompare
 
 namespace OAI
 

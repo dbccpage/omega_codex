@@ -1,6 +1,6 @@
-import analysis.finite_factor.orbit_sampling.ProductError
-import analysis.finite_factor.orbit_sampling.DiagonalEvent
-import analysis.finite_factor.sampling.Cancellation
+import Analysis.FiniteFactor.OrbitSampling.ProductError
+import Analysis.FiniteFactor.OrbitSampling.DiagonalEvent
+import Analysis.FiniteFactor.Sampling.Cancellation
 
 namespace OAI
 

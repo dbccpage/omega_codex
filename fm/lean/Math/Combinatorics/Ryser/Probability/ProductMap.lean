@@ -1,4 +1,4 @@
-import combinatorics.ryser.probability.Product
+import Combinatorics.Ryser.Probability.Product
 
 namespace OAI
 

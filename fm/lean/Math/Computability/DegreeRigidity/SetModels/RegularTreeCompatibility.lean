@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.RegularBinaryTree
+import Computability.DegreeRigidity.SetModels.RegularBinaryTree
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.PivotGridBounds
+import Combinatorics.Progressions.Sampling.PivotGridBounds
 
 namespace OAI
 

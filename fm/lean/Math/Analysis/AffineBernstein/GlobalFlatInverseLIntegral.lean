@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ActualFlatInverse
-import analysis.affine_bernstein.GlobalFlatAreaLIntegral
+import Analysis.AffineBernstein.ActualFlatInverse
+import Analysis.AffineBernstein.GlobalFlatAreaLIntegral
 
 namespace OAI
 

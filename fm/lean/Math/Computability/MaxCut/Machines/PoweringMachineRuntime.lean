@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.games.PoweringInitializeFrame
-import computability.max_cut.machines.PoweringRuntimeBudget
-import computability.max_cut.games.PoweringPolynomialBudget
+import Computability.MaxCut.Games.PoweringInitializeFrame
+import Computability.MaxCut.Machines.PoweringRuntimeBudget
+import Computability.MaxCut.Games.PoweringPolynomialBudget
 
 namespace OAI
 

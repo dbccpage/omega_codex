@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.paths.FiniteHistorySupport
-import number_theory.jacobsthal.renewal.WeightDickmanComparison
+import NumberTheory.Jacobsthal.Paths.FiniteHistorySupport
+import NumberTheory.Jacobsthal.Renewal.WeightDickmanComparison
 
 namespace OAI
 

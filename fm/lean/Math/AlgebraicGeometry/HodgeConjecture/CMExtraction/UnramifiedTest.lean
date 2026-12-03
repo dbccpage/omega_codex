@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.CanonicalVacuumTensor
+import RepresentationTheory.Hecke.RadialDilation.CanonicalVacuumTensor
 
 /-! # Unramified Test -/
 

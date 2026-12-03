@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSewnFragmentPairSpec
-import computability.border_vnp.ParseBatchRowFrame
+import Computability.BorderVNP.PackedSewnFragmentPairSpec
+import Computability.BorderVNP.ParseBatchRowFrame
 
 /-! # Gate circuit joining two exterior partial translations -/
 

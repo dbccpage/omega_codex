@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.RealLift
-import algebraic_geometry.hodge_conjecture.hecke_cycles.real.LiftDetection
-import representation_theory.theta.PoissonAutomorphyGaussianParabolic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.RealLift
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Real.LiftDetection
+import RepresentationTheory.Theta.PoissonAutomorphyGaussianParabolic
 
 /-! # Gaussian Lift -/
 

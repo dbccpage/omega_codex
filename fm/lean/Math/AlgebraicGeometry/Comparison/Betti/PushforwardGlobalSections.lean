@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.sheaf.PushforwardInjective
-import algebraic_geometry.sheaf_cohomology.cech.GlobalSectionsFunctor
+import AlgebraicGeometry.Comparison.Betti.Sheaf.PushforwardInjective
+import AlgebraicGeometry.SheafCohomology.Cech.GlobalSectionsFunctor
 import Mathlib.Algebra.Homology.Additive
 import Mathlib.CategoryTheory.Adjunction.Additive
 import Mathlib.CategoryTheory.Whiskering

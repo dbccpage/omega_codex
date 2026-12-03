@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticSelectedOuter
-import number_theory.cubic_moment.theta.CubicThetaShortLogInverse
+import NumberTheory.CubicMoment.Transform.MetaplecticSelectedOuter
+import NumberTheory.CubicMoment.Theta.CubicThetaShortLogInverse
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.SubexponentialBounds
-import group_theory.polycyclic_recognition.analysis.VolumeExponents
-import group_theory.polycyclic_recognition.analysis.CoarsePackingAsymptotics
+import GroupTheory.PolycyclicRecognition.Algebra.SubexponentialBounds
+import GroupTheory.PolycyclicRecognition.Analysis.VolumeExponents
+import GroupTheory.PolycyclicRecognition.Analysis.CoarsePackingAsymptotics
 
 namespace OAI
 

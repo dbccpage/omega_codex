@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.SequenceRootSwitch
-import group_theory.polycyclic_recognition.finiteness.SequenceVanishingRate
+import GroupTheory.PolycyclicRecognition.Geometry.SequenceRootSwitch
+import GroupTheory.PolycyclicRecognition.Finiteness.SequenceVanishingRate
 
 namespace OAI
 

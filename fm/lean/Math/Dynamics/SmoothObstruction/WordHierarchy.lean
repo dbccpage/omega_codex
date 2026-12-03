@@ -1,5 +1,5 @@
-import dynamics.smooth_obstruction.PhaseDynamics
-import dynamics.smooth_obstruction.WordStep
+import Dynamics.SmoothObstruction.PhaseDynamics
+import Dynamics.SmoothObstruction.WordStep
 
 namespace OAI
 

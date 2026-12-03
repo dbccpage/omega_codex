@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.FrankWolfeRAM
-import optimization.linear_programming.geometry.FrankWolfePartialBits
+import Optimization.LinearProgramming.Geometry.FrankWolfeRAM
+import Optimization.LinearProgramming.Geometry.FrankWolfePartialBits
 
 /-! A polynomial bound for all rational registers in the primitive Frank–Wolfe program. -/
 

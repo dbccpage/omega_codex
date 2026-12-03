@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.foundations.VarianceHeatGradientBound
+import Probability.SKSupport.Foundations.VarianceHeatGradientBound
 
 namespace OAI
 

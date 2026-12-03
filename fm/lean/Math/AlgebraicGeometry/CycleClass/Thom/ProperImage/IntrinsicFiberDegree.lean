@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.proper_image.AffineGenericRank
-import algebraic_geometry.cycle_class.thom.proper_image.AffineFiberDegree
-import algebraic_geometry.cycle_class.thom.proper_image.IntrinsicEtale
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.AffineGenericRank
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.AffineFiberDegree
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.IntrinsicEtale
 
 /-! # Intrinsic Fiber Degree -/
 

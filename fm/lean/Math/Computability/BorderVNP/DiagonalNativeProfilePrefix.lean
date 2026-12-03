@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeProfileDirectory
-import computability.border_vnp.RoutingISASignedPrepCoupling
+import Computability.BorderVNP.DiagonalNativeProfileDirectory
+import Computability.BorderVNP.RoutingISASignedPrepCoupling
 
 /-! # Every returning pre-call path has a genuine decoded geometry history -/
 

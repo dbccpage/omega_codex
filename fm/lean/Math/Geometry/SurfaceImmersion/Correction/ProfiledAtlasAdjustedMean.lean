@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.UniformAtlasMean
-import geometry.surface_immersion.correction.TensorFiniteMean
-import geometry.surface_immersion.correction.TensorSymmetricMean
-import geometry.surface_immersion.correction.ChartedAtlasQuadraticResidual
+import Geometry.SurfaceImmersion.Correction.UniformAtlasMean
+import Geometry.SurfaceImmersion.Correction.TensorFiniteMean
+import Geometry.SurfaceImmersion.Correction.TensorSymmetricMean
+import Geometry.SurfaceImmersion.Correction.ChartedAtlasQuadraticResidual
 
 namespace OAI
 

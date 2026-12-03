@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.NormalizerInvariantSigma
+import NumberTheory.DukePrimeDegree.Dynamics.NormalizerInvariantSigma
 import Mathlib.GroupTheory.FreeGroup.Basic
 
 namespace OAI

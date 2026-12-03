@@ -1,7 +1,7 @@
-import computability.perfect_completeness.algebra.UniformLinearImage
-import computability.perfect_completeness.construction.SourceQuestionOrderLemmas
-import computability.perfect_completeness.foundations.MultiplicationFormInjectiveLemmas
-import computability.unique_games.games.FinishBoundsLemmas
+import Computability.PerfectCompleteness.Algebra.UniformLinearImage
+import Computability.PerfectCompleteness.Construction.SourceQuestionOrderLemmas
+import Computability.PerfectCompleteness.Foundations.MultiplicationFormInjectiveLemmas
+import Computability.UniqueGames.Games.FinishBoundsLemmas
 
 namespace OAI
 

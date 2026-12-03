@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.DifferentialIdealSheaf
-import algebraic_geometry.resolution.blowups.smooth.DifferentialOrderBound
-import algebraic_geometry.resolution.blowups.global_blowup.Data
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialIdealSheaf
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialOrderBound
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Data
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiCompact
 

@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.AtlasMargins
+import Geometry.Immersion.ClosedSurface.AtlasMargins
 
 namespace OAI
 

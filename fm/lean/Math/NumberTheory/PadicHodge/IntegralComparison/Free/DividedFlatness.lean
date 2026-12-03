@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.free_divided.Basis
+import AlgebraicGeometry.Crystalline.Cohomology.FreeDivided.Basis
 import Mathlib.RingTheory.RingHom.Flat
 
 /-! # Divided Flatness -/

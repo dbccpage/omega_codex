@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedIssuedRoles
-import hierarchy.DescentIssuedFreshChoice
+import Hierarchy.DescentDatedIssuedRoles
+import Hierarchy.DescentIssuedFreshChoice
 
 namespace OAI
 /-! # The posted public or rotor digit at its actual saved coefficient width -/

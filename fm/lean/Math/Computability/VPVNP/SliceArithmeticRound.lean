@@ -1,6 +1,6 @@
-import computability.vpvnp.SliceArithmeticLoop
-import computability.vpvnp.SliceArithmeticWork
-import computability.vpvnp.SliceArithmeticStreamRow
+import Computability.VPVNP.SliceArithmeticLoop
+import Computability.VPVNP.SliceArithmeticWork
+import Computability.VPVNP.SliceArithmeticStreamRow
 
 /-!
 # The uniform coefficient loop of one Horner round

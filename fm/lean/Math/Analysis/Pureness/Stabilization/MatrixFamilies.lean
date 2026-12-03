@@ -1,5 +1,5 @@
-import analysis.pureness.stabilization.MatrixSystem
-import analysis.pureness.stabilization.FamilyNorm
+import Analysis.Pureness.Stabilization.MatrixSystem
+import Analysis.Pureness.Stabilization.FamilyNorm
 
 namespace OAI
 noncomputable section

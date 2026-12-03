@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.LocalRandomTableCost
-import combinatorics.edit_approximation.refinement.ComputedRefinementReadBudget
+import Combinatorics.EditApproximation.Geometry.LocalRandomTableCost
+import Combinatorics.EditApproximation.Refinement.ComputedRefinementReadBudget
 
 namespace OAI
 

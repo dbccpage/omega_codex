@@ -1,5 +1,5 @@
-import hierarchy.DescentSplitWires
-import hierarchy.DescentSixPartyGadget
+import Hierarchy.DescentSplitWires
+import Hierarchy.DescentSixPartyGadget
 
 namespace OAI
 /-! # The selected physical motif network before absorbed wires are contracted -/

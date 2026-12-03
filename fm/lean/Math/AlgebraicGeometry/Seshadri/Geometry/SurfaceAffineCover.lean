@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.SectionDimension
-import algebraic_geometry.seshadri.intersection.AmpleCurveDegree
+import AlgebraicGeometry.Seshadri.Intersection.SectionDimension
+import AlgebraicGeometry.Seshadri.Intersection.AmpleCurveDegree
 
 namespace OAI
 

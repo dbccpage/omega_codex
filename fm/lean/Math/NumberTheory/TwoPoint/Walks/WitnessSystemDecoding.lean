@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.WitnessSystemCodes
-import number_theory.two_point.bounds.OrderedPrimeSystems
-import number_theory.two_point.walks.WordRelations
+import NumberTheory.TwoPoint.Walks.WitnessSystemCodes
+import NumberTheory.TwoPoint.Bounds.OrderedPrimeSystems
+import NumberTheory.TwoPoint.Walks.WordRelations
 
 namespace OAI
 

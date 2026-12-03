@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.MixedDensityInterpolation
+import Combinatorics.Progressions.Probability.MixedDensityInterpolation
 
 namespace OAI
 

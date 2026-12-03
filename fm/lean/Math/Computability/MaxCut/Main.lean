@@ -1,13 +1,13 @@
 import Mathlib
-import computability.max_cut.machines.MachineUniformRounding
-import computability.max_cut.games.UniformPartition
-import computability.max_cut.pcp.Parity
-import computability.max_cut.encoding.PortTableEncoding
-import computability.max_cut.machines.MachineTableIteration
-import computability.max_cut.games.CloneTable
-import computability.max_cut.games.Theorem
-import computability.max_cut.encoding.Bit
-import computability.max_cut.arithmetic.GridComputer
+import Computability.MaxCut.Machines.MachineUniformRounding
+import Computability.MaxCut.Games.UniformPartition
+import Computability.MaxCut.PCP.Parity
+import Computability.MaxCut.Encoding.PortTableEncoding
+import Computability.MaxCut.Machines.MachineTableIteration
+import Computability.MaxCut.Games.CloneTable
+import Computability.MaxCut.Games.Theorem
+import Computability.MaxCut.Encoding.Bit
+import Computability.MaxCut.Arithmetic.GridComputer
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverCofinalHalves
-import hierarchy.TraceReceiverCofinalPrices
-import hierarchy.GridChosenReceiverPrefix
+import Hierarchy.TraceReceiverCofinalHalves
+import Hierarchy.TraceReceiverCofinalPrices
+import Hierarchy.GridChosenReceiverPrefix
 
 namespace OAI
 /-! # Original rows and coordinates of the genuinely initialized receiver seed -/

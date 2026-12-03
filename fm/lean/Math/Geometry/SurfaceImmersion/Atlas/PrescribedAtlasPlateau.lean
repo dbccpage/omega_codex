@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.AtlasOuterPlateau
+import Geometry.SurfaceImmersion.Atlas.AtlasOuterPlateau
 
 namespace OAI
 

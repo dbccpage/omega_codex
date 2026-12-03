@@ -1,7 +1,7 @@
-import hierarchy.DescentResetSourceRelocation
-import hierarchy.DescentResetCompactSourceTicket
-import hierarchy.DescentResetSourceSeekRAM
-import hierarchy.DescentResetFieldReceipt
+import Hierarchy.DescentResetSourceRelocation
+import Hierarchy.DescentResetCompactSourceTicket
+import Hierarchy.DescentResetSourceSeekRAM
+import Hierarchy.DescentResetFieldReceipt
 
 namespace OAI
 /-! # Two reads of a real predecessor's source row in the packed reset RAM -/

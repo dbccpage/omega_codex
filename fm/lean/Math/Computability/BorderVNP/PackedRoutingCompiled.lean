@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedRoutingExport
-import computability.border_vnp.PackedRoutingCost
-import computability.border_vnp.DiagonalExternalSewFieldFrame
+import Computability.BorderVNP.PackedRoutingExport
+import Computability.BorderVNP.PackedRoutingCost
+import Computability.BorderVNP.DiagonalExternalSewFieldFrame
 
 /-! # Native routing export on the output of the actual compressed history
 

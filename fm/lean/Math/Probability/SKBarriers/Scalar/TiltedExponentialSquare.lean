@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.scalar.TiltedDirectionalMoment
+import Probability.SKBarriers.Scalar.TiltedDirectionalMoment
 
 namespace OAI
 

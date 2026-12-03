@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyScatterLoop
+import Computability.BorderVNP.DiagonalTallyScatterLoop
 
 /-! # Necessary word-range checks on a returning scatter instruction -/
 

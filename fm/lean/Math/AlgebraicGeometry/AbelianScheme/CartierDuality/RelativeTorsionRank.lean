@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.IsogenyTorsionRank
-import algebraic_geometry.abelian_scheme.cartier_duality.Rank
+import AlgebraicGeometry.AbelianScheme.CartierDuality.IsogenyTorsionRank
+import AlgebraicGeometry.AbelianScheme.CartierDuality.Rank
 
 /-! # Relative Torsion Rank -/
 

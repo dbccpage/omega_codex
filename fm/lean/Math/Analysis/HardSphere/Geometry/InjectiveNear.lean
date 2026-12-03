@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.comparison.FiniteFiberSum
+import Analysis.HardSphere.Comparison.FiniteFiberSum
 
 namespace OAI
 

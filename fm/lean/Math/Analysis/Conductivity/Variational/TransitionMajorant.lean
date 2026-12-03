@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.DerivativeEquiv
+import Analysis.Conductivity.Variational.DerivativeEquiv
 
 namespace OAI
 

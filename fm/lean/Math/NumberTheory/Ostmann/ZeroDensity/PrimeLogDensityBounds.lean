@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.PrimeLogDensity
-import number_theory.ostmann.zero_density.PageFactors
+import NumberTheory.Ostmann.ZeroDensity.PrimeLogDensity
+import NumberTheory.Ostmann.ZeroDensity.PageFactors
 
 namespace OAI
 

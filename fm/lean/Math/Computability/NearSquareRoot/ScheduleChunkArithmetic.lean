@@ -1,6 +1,6 @@
-import computability.integer_multiplication.bits.Small
-import computability.integer_multiplication.Partial
-import computability.near_square_root.ScheduleFence
+import Computability.IntegerMultiplication.Bits.Small
+import Computability.IntegerMultiplication.Partial
+import Computability.NearSquareRoot.ScheduleFence
 
 /-!
 # Sequential digit operations for a fenced attempt

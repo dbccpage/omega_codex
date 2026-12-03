@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.EquationUnitTangentComparison
-import algebraic_geometry.resolution.blowups.relative.HomogenizationBaseChange
+import AlgebraicGeometry.Resolution.Blowups.EquationUnitTangentComparison
+import AlgebraicGeometry.Resolution.Blowups.Relative.HomogenizationBaseChange
 
 /-! # Two Transverse Tangent Comparison -/
 

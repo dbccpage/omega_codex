@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.path.BanachBound
-import analysis.pde.dirichlet.path.BanachCompactness
+import Analysis.PDE.Dirichlet.Path.BanachBound
+import Analysis.PDE.Dirichlet.Path.BanachCompactness
 
 open Set Module Filter
 open scoped Topology BoundedContinuousFunction Matrix.Norms.Elementwise ComplexOrder

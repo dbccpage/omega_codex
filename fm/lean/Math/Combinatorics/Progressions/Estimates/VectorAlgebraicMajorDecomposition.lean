@@ -1,7 +1,7 @@
 import Mathlib.Algebra.MvPolynomial.Funext
-import combinatorics.progressions.polynomial.PolynomialCoefficientGridDenominator
-import combinatorics.progressions.polynomial.PolynomialTranslationSeries
-import combinatorics.progressions.polynomial.RealPolynomialChartSubstitution
+import Combinatorics.Progressions.Polynomial.PolynomialCoefficientGridDenominator
+import Combinatorics.Progressions.Polynomial.PolynomialTranslationSeries
+import Combinatorics.Progressions.Polynomial.RealPolynomialChartSubstitution
 
 namespace OAI
 

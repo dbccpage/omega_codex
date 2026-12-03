@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpNormalizationProgram
-import algorithms.subexponential_sat.ExecQuantitativeSparsify
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpNormalizationProgram
+import Algorithms.SubexponentialSAT.ExecQuantitativeSparsify
 
 namespace OAI.Algorithms
 

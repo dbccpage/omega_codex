@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalTopCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.Supported
-import number_theory.padic_hodge.integral_comparison.augmented_cech.CoefficientFactor
-import number_theory.padic_hodge.integral_comparison.augmented_cech.SingleCoefficientCoordinates
-import number_theory.padic_hodge.integral_comparison.functor.SingleMapCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalTopCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.Supported
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.CoefficientFactor
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.SingleCoefficientCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Functor.SingleMapCoordinates
 
 /-! # Principal Top Homology -/
 

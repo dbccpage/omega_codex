@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.BoundedPoisson
-import geometry.prescribed_ricci.PathUniformSobolevBase
-import geometry.prescribed_ricci.UniformFrozenEstimate
-import geometry.prescribed_ricci.UniformPathPatches
+import Geometry.PrescribedPotential.BoundedPoisson
+import Geometry.PrescribedRicci.PathUniformSobolevBase
+import Geometry.PrescribedRicci.UniformFrozenEstimate
+import Geometry.PrescribedRicci.UniformPathPatches
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialAmplitudePotentialDerivative
+import MathematicalPhysics.DefocusingNLS.Profile.RadialAmplitudePotentialDerivative
 import Mathlib.Algebra.Order.Ring.Pow
 
 namespace OAI

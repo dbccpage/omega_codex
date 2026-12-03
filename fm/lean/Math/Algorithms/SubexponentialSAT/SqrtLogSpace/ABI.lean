@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.StructuredCalls
+import Algorithms.SubexponentialSAT.StructuredCalls
 import Mathlib.Data.Fin.Basic
 
 /-! Fixed disjoint register and stack banks for the counting machine. -/

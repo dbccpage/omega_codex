@@ -1,5 +1,5 @@
-import linear_algebra.moore.Square
-import linear_algebra.moore.Outer
+import LinearAlgebra.Moore.Square
+import LinearAlgebra.Moore.Outer
 
 /-! Normal/spatial block algebra for the signed quaternionic determinant. -/
 

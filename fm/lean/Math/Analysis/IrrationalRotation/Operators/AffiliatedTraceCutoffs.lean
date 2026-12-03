@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.operators.ProjectionMeetTrace
+import Analysis.IrrationalRotation.Operators.ProjectionMeetTrace
 
 namespace OAI
 

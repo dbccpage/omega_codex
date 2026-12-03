@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.jacobsthal.harmonic.LinearPolynomialForm
-import number_theory.jacobsthal.sieve.DivisorLogGrowth
+import NumberTheory.Jacobsthal.Harmonic.LinearPolynomialForm
+import NumberTheory.Jacobsthal.Sieve.DivisorLogGrowth
 
 namespace OAI
 

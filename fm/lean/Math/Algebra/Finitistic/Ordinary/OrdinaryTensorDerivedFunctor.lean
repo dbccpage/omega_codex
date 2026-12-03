@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryTensorTotalQuasiIso
+import Algebra.Finitistic.Ordinary.OrdinaryTensorTotalQuasiIso
 import Mathlib.Algebra.Homology.DerivedCategory.Basic
 
 namespace OAI

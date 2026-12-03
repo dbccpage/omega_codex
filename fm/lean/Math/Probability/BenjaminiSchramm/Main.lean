@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.UnconditionalInputs
+import Probability.BenjaminiSchramm.UnconditionalInputs
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.frame.GlobalSectionLevel
-import number_theory.padic_hodge.geometric_comparison.bounded.GlobalOpenSectionLevel
+import NumberTheory.PadicHodge.GeometricComparison.Frame.GlobalSectionLevel
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.GlobalOpenSectionLevel
 
 /-! # Open Section Level -/
 

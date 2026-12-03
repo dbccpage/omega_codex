@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.open.BaseConditions
-import algebraic_geometry.pel_moduli.integral_model.finite.TypeGeometricPointLift
-import algebraic_geometry.pel_moduli.integral_model.ActionDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Open.BaseConditions
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.TypeGeometricPointLift
+import AlgebraicGeometry.PELModuli.IntegralModel.ActionDescent
 
 /-! # Fppf Conditions -/
 

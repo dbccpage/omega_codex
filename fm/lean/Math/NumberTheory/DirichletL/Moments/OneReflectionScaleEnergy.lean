@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.ReflectedNormalization
-import number_theory.dirichlet_l.moments.FrequencyScaleSupremum
-import number_theory.dirichlet_l.hecke.InverseAmplificationConjugation
+import NumberTheory.DirichletL.Moments.ReflectedNormalization
+import NumberTheory.DirichletL.Moments.FrequencyScaleSupremum
+import NumberTheory.DirichletL.Hecke.InverseAmplificationConjugation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateIntegerPrior
-import number_theory.ostmann.characters.TemplateOneSidedPhaseTerminalPriorMean
+import NumberTheory.Ostmann.Characters.DiagonalEstimateIntegerPrior
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseTerminalPriorMean
 
 namespace OAI
 

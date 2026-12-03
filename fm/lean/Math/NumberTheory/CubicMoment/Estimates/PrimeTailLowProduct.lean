@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LowWideTail
-import number_theory.cubic_moment.estimates.PrimeTailCoefficientEnergy
+import NumberTheory.CubicMoment.Estimates.LowWideTail
+import NumberTheory.CubicMoment.Estimates.PrimeTailCoefficientEnergy
 
 namespace OAI
 

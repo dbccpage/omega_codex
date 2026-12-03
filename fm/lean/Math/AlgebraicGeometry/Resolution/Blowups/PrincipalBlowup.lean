@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ExceptionalIdeal
+import AlgebraicGeometry.Resolution.Blowups.ExceptionalIdeal
 
 /-! # Principal Blowup -/
 

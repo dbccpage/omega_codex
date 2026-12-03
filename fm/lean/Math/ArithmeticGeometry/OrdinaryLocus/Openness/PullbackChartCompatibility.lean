@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.PullbackModuleCharts
-import arithmetic_geometry.ordinary_locus.openness.PullbackSectionCompatibility
+import ArithmeticGeometry.OrdinaryLocus.Openness.PullbackModuleCharts
+import ArithmeticGeometry.OrdinaryLocus.Openness.PullbackSectionCompatibility
 
 /-! # Pullback Chart Compatibility -/
 

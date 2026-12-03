@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.BinaryRationalCanonical
-import analysis.matrix_signing.arithmetic.RationalMagnitudePositive
+import Analysis.MatrixSigning.Arithmetic.BinaryRationalCanonical
+import Analysis.MatrixSigning.Arithmetic.RationalMagnitudePositive
 
 namespace OAI
 

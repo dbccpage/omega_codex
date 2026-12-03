@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.BoxDifferenceSubstitution
-import combinatorics.progressions.geometry.ShiftedBoxSites
-import combinatorics.progressions.lattices.AffineTopCoefficient
+import Combinatorics.Progressions.Geometry.BoxDifferenceSubstitution
+import Combinatorics.Progressions.Geometry.ShiftedBoxSites
+import Combinatorics.Progressions.Lattices.AffineTopCoefficient
 
 namespace OAI
 

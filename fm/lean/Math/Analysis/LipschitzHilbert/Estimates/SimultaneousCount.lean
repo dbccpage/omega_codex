@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.AdmissibleListCount
-import analysis.lipschitz_hilbert.estimates.ReferenceFamilyException
+import Analysis.LipschitzHilbert.Estimates.AdmissibleListCount
+import Analysis.LipschitzHilbert.Estimates.ReferenceFamilyException
 
 namespace OAI
 

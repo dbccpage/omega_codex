@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.AllocationAnalysis
+import Combinatorics.UniformKServer.AllocationAnalysis
 
 namespace OAI
 

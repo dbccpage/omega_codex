@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.FrameHeaders
-import optimization.linear_programming.ram.Array
-import optimization.linear_programming.geometry.GramEncoding
+import Optimization.LinearProgramming.RAM.FrameHeaders
+import Optimization.LinearProgramming.RAM.Array
+import Optimization.LinearProgramming.Geometry.GramEncoding
 
 /-! Header for the final primal solve. The right side occupies the first m entries,
 followed by the d rows of Aᵀ. The original LP and the recovered w remain readable. -/

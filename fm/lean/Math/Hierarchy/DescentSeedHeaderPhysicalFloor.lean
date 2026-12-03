@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedHeaderAddressOrder
-import hierarchy.DescentSeedHeaderEnvelope
+import Hierarchy.DescentSeedHeaderAddressOrder
+import Hierarchy.DescentSeedHeaderEnvelope
 
 namespace OAI
 /-! # The actual voted seed address above the installed exterior and public appendix -/

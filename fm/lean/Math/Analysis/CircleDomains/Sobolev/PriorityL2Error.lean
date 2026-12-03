@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PrioritySmooth
-import analysis.circle_domains.sobolev.L2AdditiveMajorant
+import Analysis.CircleDomains.Sobolev.PrioritySmooth
+import Analysis.CircleDomains.Sobolev.L2AdditiveMajorant
 
 namespace OAI
 

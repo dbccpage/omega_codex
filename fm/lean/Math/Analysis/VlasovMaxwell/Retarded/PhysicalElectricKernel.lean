@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.continuation.IncrementBootstrap
+import Analysis.VlasovMaxwell.Continuation.IncrementBootstrap
 
 namespace OAI
 

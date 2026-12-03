@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.ComplexKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.FiberEquiv
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.ComplexKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.FiberEquiv
 
 /-! # Parameter Kernel -/
 

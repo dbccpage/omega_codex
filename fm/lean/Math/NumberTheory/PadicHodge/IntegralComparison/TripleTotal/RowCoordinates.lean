@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.triple_total.RotationInjection
+import NumberTheory.PadicHodge.IntegralComparison.TripleTotal.RotationInjection
 
 /-! # Row Coordinates -/
 

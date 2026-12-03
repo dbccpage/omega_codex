@@ -1,4 +1,4 @@
-import analysis.pde.concentration.RadialComparison
+import Analysis.PDE.Concentration.RadialComparison
 
 namespace OAI.Analysis.PDE.Concentration
 

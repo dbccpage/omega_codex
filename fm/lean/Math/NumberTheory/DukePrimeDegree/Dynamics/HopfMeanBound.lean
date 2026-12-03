@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.HopfMaximal
+import NumberTheory.DukePrimeDegree.Dynamics.HopfMaximal
 
 namespace OAI
 

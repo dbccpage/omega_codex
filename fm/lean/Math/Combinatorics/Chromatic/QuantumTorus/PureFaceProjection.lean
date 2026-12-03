@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.GradedFormalLog
-import combinatorics.chromatic.walls.HNTorusFactor
-import combinatorics.chromatic.quantum_torus.TorusProjection
-import combinatorics.chromatic.graded_algebra.MutationCoordinates
+import Combinatorics.Chromatic.GradedAlgebra.GradedFormalLog
+import Combinatorics.Chromatic.Walls.HNTorusFactor
+import Combinatorics.Chromatic.QuantumTorus.TorusProjection
+import Combinatorics.Chromatic.GradedAlgebra.MutationCoordinates
 
 namespace OAI
 

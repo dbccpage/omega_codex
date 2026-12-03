@@ -1,8 +1,8 @@
-import hierarchy.DescentDenseHostOrder
-import hierarchy.DescentContactDegree
-import hierarchy.DescentOrderedResetRows
-import hierarchy.DescentInstalledRotorLayers
-import hierarchy.DescentRotorPhysicalMaps
+import Hierarchy.DescentDenseHostOrder
+import Hierarchy.DescentContactDegree
+import Hierarchy.DescentOrderedResetRows
+import Hierarchy.DescentInstalledRotorLayers
+import Hierarchy.DescentRotorPhysicalMaps
 
 namespace OAI
 /-! # Linear-size sparse slot allocation for every literal reset cable

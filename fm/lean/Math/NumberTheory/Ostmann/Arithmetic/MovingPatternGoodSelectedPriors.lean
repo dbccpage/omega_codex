@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingPatternGoodWholeShell
-import number_theory.ostmann.construction.HarmonicFamilyBounds
-import number_theory.ostmann.arithmetic.MovingFrequencyModelRange
-import number_theory.ostmann.arithmetic.MovingFrequencyModelPage
+import NumberTheory.Ostmann.Arithmetic.MovingPatternGoodWholeShell
+import NumberTheory.Ostmann.Construction.HarmonicFamilyBounds
+import NumberTheory.Ostmann.Arithmetic.MovingFrequencyModelRange
+import NumberTheory.Ostmann.Arithmetic.MovingFrequencyModelPage
 
 namespace OAI
 

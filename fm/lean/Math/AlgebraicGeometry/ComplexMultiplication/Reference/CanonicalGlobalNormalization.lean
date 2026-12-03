@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.IntrinsicReferenceCanonicalComparison
-import algebraic_geometry.complex_multiplication.reference.IntegrationCriterion
-import algebraic_geometry.complex_multiplication.reference.BettiBridge
+import AlgebraicGeometry.ComplexMultiplication.IntrinsicReferenceCanonicalComparison
+import AlgebraicGeometry.ComplexMultiplication.Reference.IntegrationCriterion
+import AlgebraicGeometry.ComplexMultiplication.Reference.BettiBridge
 
 /-! # Canonical Global Normalization -/
 

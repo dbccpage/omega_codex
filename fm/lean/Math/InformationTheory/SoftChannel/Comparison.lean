@@ -1,5 +1,5 @@
-import information_theory.boolean_noise.Comparison
-import information_theory.soft_channel.Production
+import InformationTheory.BooleanNoise.Comparison
+import InformationTheory.SoftChannel.Production
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.ostmann.construction.DiagonalGapBudget
+import NumberTheory.Ostmann.Construction.DiagonalGapBudget
 
 namespace OAI
 

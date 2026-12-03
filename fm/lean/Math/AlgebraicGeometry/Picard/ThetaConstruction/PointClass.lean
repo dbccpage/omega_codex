@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.IntegralDualModel
-import algebraic_geometry.picard.theta_construction.TranslationClassComparison
-import algebraic_geometry.abelian_moduli.reference_family.IntrinsicPointLine
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualModel
+import AlgebraicGeometry.Picard.ThetaConstruction.TranslationClassComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicPointLine
 
 /-! # Point Class -/
 

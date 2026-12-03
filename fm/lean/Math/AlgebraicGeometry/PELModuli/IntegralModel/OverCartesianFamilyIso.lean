@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.cartesian.ComparisonIsomorphism
+import AlgebraicGeometry.PELModuli.IntegralModel.Cartesian.ComparisonIsomorphism
 import Mathlib.AlgebraicGeometry.Pullbacks
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Connected
 

@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.C2HolderPeriodicSmooth
-import analysis.pde.dirichlet.C2HolderPeriodicDerivativeValue
-import analysis.pde.dirichlet.C2HolderSubtypeDerivative
+import Analysis.PDE.Dirichlet.C2HolderPeriodicSmooth
+import Analysis.PDE.Dirichlet.C2HolderPeriodicDerivativeValue
+import Analysis.PDE.Dirichlet.C2HolderSubtypeDerivative
 
 open Set Module
 open scoped ContDiff Matrix.Norms.Elementwise

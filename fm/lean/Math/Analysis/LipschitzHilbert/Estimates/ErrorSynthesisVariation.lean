@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.AngularErrorMoments
-import analysis.lipschitz_hilbert.packets.PacketVectorDerivative
+import Analysis.LipschitzHilbert.Phase.AngularErrorMoments
+import Analysis.LipschitzHilbert.Packets.PacketVectorDerivative
 
 namespace OAI
 

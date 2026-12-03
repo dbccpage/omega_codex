@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.EtalePolynomial
+import AlgebraicGeometry.Quotients.FiniteDescent.EtalePolynomial
 import Mathlib.RingTheory.Unramified.LocalStructure
 import Mathlib.RingTheory.Localization.LocalizationLocalization
 

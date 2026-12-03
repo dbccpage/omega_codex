@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.RingQueryMetadata
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcreteSpecBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.RingQueryMetadata
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcreteSpecBounds
 
 /-! The polynomial reconstructed by the native query is the target of its
 actual generated ternary ring and idempotent code. Its constant term is the

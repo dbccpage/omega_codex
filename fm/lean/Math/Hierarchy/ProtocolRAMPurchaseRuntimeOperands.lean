@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseShelfGeometry
-import hierarchy.ProtocolRAMPurchaseSignedAllocation
+import Hierarchy.ProtocolRAMPurchaseShelfGeometry
+import Hierarchy.ProtocolRAMPurchaseSignedAllocation
 
 namespace OAI
 /-! # Registers and size conditions for the signed scan at one physical purchase stage -/

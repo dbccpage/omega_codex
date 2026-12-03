@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.MarginalTupleDischarge
-import number_theory.joint_dickman.arithmetic.BoundedPrimeSubsets
+import NumberTheory.JointDickman.Amplification.MarginalTupleDischarge
+import NumberTheory.JointDickman.Arithmetic.BoundedPrimeSubsets
 
 namespace OAI
 

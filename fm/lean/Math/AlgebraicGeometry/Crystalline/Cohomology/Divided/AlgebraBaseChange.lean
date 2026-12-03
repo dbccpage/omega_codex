@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.multivariable.DividedAlgebra
-import algebraic_geometry.crystalline.cohomology.multivariable.Reduction
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.DividedAlgebra
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.Reduction
 
 /-! # Algebra Base Change -/
 

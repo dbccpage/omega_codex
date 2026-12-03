@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.Translations
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Translations
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds

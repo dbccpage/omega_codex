@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.RadialHarmonicCompact
-import geometry.taming_compatibility.differential_forms.HermitianGeometricAssembly
-import geometry.taming_compatibility.functional.HermitianDualBounds
+import Geometry.TamingCompatibility.Hodge.RadialHarmonicCompact
+import Geometry.TamingCompatibility.DifferentialForms.HermitianGeometricAssembly
+import Geometry.TamingCompatibility.Functional.HermitianDualBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.FiniteTransport
-import geometry.nearby_lagrangian.GeneratingGeometry
+import Geometry.NearbyLagrangian.FiniteTransport
+import Geometry.NearbyLagrangian.GeneratingGeometry
 
 namespace OAI
 

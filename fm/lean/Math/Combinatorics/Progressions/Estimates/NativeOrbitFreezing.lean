@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.NativeOrbitOuterControl
-import combinatorics.progressions.lattices.AuxiliaryResidueLocalization
-import combinatorics.progressions.lattices.ResidueStrideRebase
-import combinatorics.progressions.polynomial.UniformPolynomialPeriodBudget
+import Combinatorics.Progressions.Estimates.NativeOrbitOuterControl
+import Combinatorics.Progressions.Lattices.AuxiliaryResidueLocalization
+import Combinatorics.Progressions.Lattices.ResidueStrideRebase
+import Combinatorics.Progressions.Polynomial.UniformPolynomialPeriodBudget
 
 namespace OAI
 

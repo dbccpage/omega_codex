@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.BorderCircuitTransport
+import LinearAlgebra.SpectralBooks.BorderCircuitTransport
 
 /-!
 # Characteristic invariance of degree-component border circuit size

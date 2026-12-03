@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.transport.Table
-import linear_algebra.matrix_exponent.install.Weight
-import linear_algebra.matrix_exponent.tagged.Array
-import linear_algebra.matrix_exponent.tagged.SortBack
-import linear_algebra.matrix_exponent.transport.System
-import linear_algebra.matrix_exponent.install.SumOut
-import linear_algebra.matrix_exponent.AdjacentDuplicates
+import LinearAlgebra.MatrixExponent.Transport.Table
+import LinearAlgebra.MatrixExponent.Install.Weight
+import LinearAlgebra.MatrixExponent.Tagged.Array
+import LinearAlgebra.MatrixExponent.Tagged.SortBack
+import LinearAlgebra.MatrixExponent.Transport.System
+import LinearAlgebra.MatrixExponent.Install.SumOut
+import LinearAlgebra.MatrixExponent.AdjacentDuplicates
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.Analysis.SpecificLimits.Normed
 

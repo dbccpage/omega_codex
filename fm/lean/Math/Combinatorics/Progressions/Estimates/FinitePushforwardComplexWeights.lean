@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.FiniteConditionedMass
+import Combinatorics.Progressions.Probability.FiniteConditionedMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterHistoryOrder
-import computability.vpvnp.RAMChain
+import Hierarchy.TaggedShorterHistoryOrder
+import Computability.VPVNP.RAMChain
 
 namespace OAI
 /-! # Binding the physical control ports to the final descriptor RAM image -/

@@ -1,7 +1,7 @@
-import analysis.circle_domains.sobolev.PrincipalSmoothExterior
-import analysis.circle_domains.topology.PrincipalHomeomorphCompactness
-import analysis.circle_domains.sobolev.PrincipalWeakDirections
-import analysis.circle_domains.reflection.SmoothBeltramiDistortion
+import Analysis.CircleDomains.Sobolev.PrincipalSmoothExterior
+import Analysis.CircleDomains.Topology.PrincipalHomeomorphCompactness
+import Analysis.CircleDomains.Sobolev.PrincipalWeakDirections
+import Analysis.CircleDomains.Reflection.SmoothBeltramiDistortion
 
 namespace OAI
 

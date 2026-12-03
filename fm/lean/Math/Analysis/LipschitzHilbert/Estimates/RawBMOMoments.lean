@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.ContinuousBMOMoments
+import Analysis.LipschitzHilbert.Estimates.ContinuousBMOMoments
 
 namespace OAI
 

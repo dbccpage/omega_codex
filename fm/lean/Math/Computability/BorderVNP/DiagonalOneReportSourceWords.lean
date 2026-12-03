@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalOwnedReportSourceWords
+import Computability.BorderVNP.DiagonalOwnedReportSourceWords
 
 /-! # Source words for one returned report and the other teams' host copies -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.TransferGraph
-import number_theory.ostmann.construction.TransferRowProducts
+import NumberTheory.Ostmann.Construction.TransferGraph
+import NumberTheory.Ostmann.Construction.TransferRowProducts
 
 namespace OAI
 

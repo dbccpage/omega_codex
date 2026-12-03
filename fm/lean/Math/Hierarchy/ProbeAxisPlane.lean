@@ -1,4 +1,4 @@
-import hyperbolic_obstruction.ParallelSpace
+import HyperbolicObstruction.ParallelSpace
 
 namespace OAI
 /-! # Parallel lines through an orthogonal marked axis -/

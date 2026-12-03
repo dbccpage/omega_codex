@@ -1,4 +1,4 @@
-import geometry.rcd.metric.AnnularVolume
+import Geometry.RCD.Metric.AnnularVolume
 
 namespace OAI
 

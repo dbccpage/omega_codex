@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RenyiInverseDensity
+import Geometry.RCD.Transport.RenyiInverseDensity
 
 namespace OAI
 

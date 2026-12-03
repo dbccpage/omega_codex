@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.SmallCrystallineTopologyAdapter
+import NumberTheory.PadicHodge.GeometricComparison.SmallCrystallineTopologyAdapter
 
 /-! # Small Crystalline Sheaf Adapter -/
 

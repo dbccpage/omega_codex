@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.DenseGraphParameters
+import MeasureTheory.Falconer.Graphs.DenseGraphParameters
 
 namespace OAI
 

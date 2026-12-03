@@ -1,7 +1,7 @@
-import combinatorics.progressions.linear.AllocatedModularRankPreparedBlocks
-import combinatorics.progressions.linear.AllocatedModularRankSmoothWidthBudget
-import combinatorics.progressions.linear.PreparedDeckRankCardinality
-import combinatorics.progressions.linear.PreparedSpatialKernelBlocks
+import Combinatorics.Progressions.Linear.AllocatedModularRankPreparedBlocks
+import Combinatorics.Progressions.Linear.AllocatedModularRankSmoothWidthBudget
+import Combinatorics.Progressions.Linear.PreparedDeckRankCardinality
+import Combinatorics.Progressions.Linear.PreparedSpatialKernelBlocks
 
 namespace OAI
 

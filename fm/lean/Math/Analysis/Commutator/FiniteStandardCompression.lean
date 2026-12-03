@@ -1,11 +1,11 @@
 import Mathlib
-import analysis.commutator.DiffuseProjection
-import analysis.commutator.FiniteStandardUnconditional
-import analysis.commutator.IntertwinerMatrixTransfer
-import analysis.commutator.IntertwinerSeminorm
-import analysis.commutator.MainMatrix
-import analysis.commutator.RepresentationMatrixNorm
-import analysis.commutator.StandardTrace
+import Analysis.Commutator.DiffuseProjection
+import Analysis.Commutator.FiniteStandardUnconditional
+import Analysis.Commutator.IntertwinerMatrixTransfer
+import Analysis.Commutator.IntertwinerSeminorm
+import Analysis.Commutator.MainMatrix
+import Analysis.Commutator.RepresentationMatrixNorm
+import Analysis.Commutator.StandardTrace
 
 namespace OAI
 

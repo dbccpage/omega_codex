@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.SelectedMixedSmallness
-import analysis.circle_domains.selection.SelectedRealSmallness
+import Analysis.CircleDomains.Selection.SelectedMixedSmallness
+import Analysis.CircleDomains.Selection.SelectedRealSmallness
 
 namespace OAI
 

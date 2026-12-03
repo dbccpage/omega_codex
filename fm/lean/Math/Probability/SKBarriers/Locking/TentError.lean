@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.scalar.TiltedQuadraticIBP
+import Probability.SKBarriers.Scalar.TiltedQuadraticIBP
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.metric.AverageMassTime
-import geometry.rcd.metric.LongAverageMass
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Metric.AverageMassTime
+import Geometry.RCD.Metric.LongAverageMass
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.port_graph.MapType
-import linear_algebra.spectral_books.planar_cert_size.PlanarCertificateSize
-import linear_algebra.spectral_books.planar_patch.PlanarNamingCertificates
-import linear_algebra.spectral_books.port_graph.PlanarNumberedRotation
-import linear_algebra.spectral_books.port_graph.PlanarPortEuler
+import LinearAlgebra.SpectralBooks.PortGraph.MapType
+import LinearAlgebra.SpectralBooks.PlanarCertSize.PlanarCertificateSize
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarNamingCertificates
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarNumberedRotation
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarPortEuler
 
 /-! # The finite set of rooted, numbered spherical maps
 

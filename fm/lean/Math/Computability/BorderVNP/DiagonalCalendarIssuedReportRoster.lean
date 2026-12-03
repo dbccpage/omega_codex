@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarFundedRoster
-import computability.border_vnp.DiagonalCalendarOriginalRosterAddresses
-import computability.border_vnp.DiagonalEmittedReportTransport
+import Computability.BorderVNP.DiagonalCalendarFundedRoster
+import Computability.BorderVNP.DiagonalCalendarOriginalRosterAddresses
+import Computability.BorderVNP.DiagonalEmittedReportTransport
 
 /-! # The supported call roster of an issued report
 

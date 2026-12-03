@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.conductivity.branching.CentralJoinCover
-import analysis.conductivity.geometry.CutSlopeGradient
-import analysis.conductivity.variational.WholeBallJetFormula
-import analysis.conductivity.branching.ChildTransportFormula
+import Analysis.Conductivity.Branching.CentralJoinCover
+import Analysis.Conductivity.Geometry.CutSlopeGradient
+import Analysis.Conductivity.Variational.WholeBallJetFormula
+import Analysis.Conductivity.Branching.ChildTransportFormula
 
 namespace OAI
 

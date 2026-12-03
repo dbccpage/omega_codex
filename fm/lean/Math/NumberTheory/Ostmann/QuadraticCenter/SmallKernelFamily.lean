@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.FullCoefficientMass
+import NumberTheory.Ostmann.QuadraticCenter.FullCoefficientMass
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.HolomorphicCircleGluing
+import Analysis.CircleDomains.Reflection.HolomorphicCircleGluing
 import Mathlib.Analysis.Analytic.IsolatedZeros
 
 namespace OAI

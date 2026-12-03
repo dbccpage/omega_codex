@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveCompressedPairHandoff
-import computability.vpvnp.LiveCompressedPairExecution
-import computability.vpvnp.LiveProgramCompressedPairPaths
-import computability.vpvnp.LiveExponentOperands
+import Computability.VPVNP.LiveCompressedPairHandoff
+import Computability.VPVNP.LiveCompressedPairExecution
+import Computability.VPVNP.LiveProgramCompressedPairPaths
+import Computability.VPVNP.LiveExponentOperands
 
 /-!
 # Reachable memory frames for nested compressed-pair stages

@@ -1,7 +1,7 @@
-import number_theory.egyptian_fractions.Defs
-import number_theory.egyptian_fractions.SplitArithmetic
-import number_theory.egyptian_fractions.PrimeObstruction
-import number_theory.egyptian_fractions.FiniteExpansion
+import NumberTheory.EgyptianFractions.Defs
+import NumberTheory.EgyptianFractions.SplitArithmetic
+import NumberTheory.EgyptianFractions.PrimeObstruction
+import NumberTheory.EgyptianFractions.FiniteExpansion
 
 namespace OAI
 noncomputable section

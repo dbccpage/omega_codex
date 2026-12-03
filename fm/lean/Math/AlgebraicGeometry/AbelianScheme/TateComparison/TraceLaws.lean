@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.TraceAllTests
+import AlgebraicGeometry.AbelianScheme.TateComparison.TraceAllTests
 
 /-! # Trace Laws -/
 

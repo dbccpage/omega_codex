@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalBroadcastPreparationRestore
-import computability.border_vnp.DiagonalSourceReportInputs
+import Computability.BorderVNP.DiagonalBroadcastPreparationRestore
+import Computability.BorderVNP.DiagonalSourceReportInputs
 
 /-! # The observed report tape after restoring the physical broadcast -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.reference.ChartEvaluationAnalytic
-import algebraic_geometry.complex_multiplication.CovectorRealForm
-import algebraic_geometry.complex_multiplication.ChartInverseTangent
-import analysis.differential_forms.manifold.Transition
+import AlgebraicGeometry.ComplexMultiplication.Reference.ChartEvaluationAnalytic
+import AlgebraicGeometry.ComplexMultiplication.CovectorRealForm
+import AlgebraicGeometry.ComplexMultiplication.ChartInverseTangent
+import Analysis.DifferentialForms.Manifold.Transition
 
 /-! # Real Form Smooth -/
 

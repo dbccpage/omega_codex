@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.SmoothRelativeDimension
-import algebraic_geometry.sheaf_cohomology.VanishingGrothendieckVanishing
+import ArithmeticGeometry.OrdinaryLocus.Openness.SmoothRelativeDimension
+import AlgebraicGeometry.SheafCohomology.VanishingGrothendieckVanishing
 
 /-! # Thickening Cohomology Bound -/
 

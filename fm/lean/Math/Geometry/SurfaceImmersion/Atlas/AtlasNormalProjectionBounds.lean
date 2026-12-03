@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.AtlasNormalProjection
-import geometry.surface_immersion.geometry.ExteriorNormalProjection
+import Geometry.SurfaceImmersion.Atlas.AtlasNormalProjection
+import Geometry.SurfaceImmersion.Geometry.ExteriorNormalProjection
 
 namespace OAI
 

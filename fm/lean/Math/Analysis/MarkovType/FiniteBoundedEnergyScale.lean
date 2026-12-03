@@ -1,5 +1,5 @@
-import analysis.markov_type.FiniteBoundedEnergy
-import analysis.markov_type.FinitePredictableTransform
+import Analysis.MarkovType.FiniteBoundedEnergy
+import Analysis.MarkovType.FinitePredictableTransform
 
 namespace OAI
 

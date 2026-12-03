@@ -1,8 +1,8 @@
-import algebra.formula_hitting.Specification
-import algebra.formula_hitting.Program
-import algebra.formula_hitting.GeneratorCost
-import algebra.formula_hitting.OutputBounds
-import algebra.formula_hitting.BitCost
+import Algebra.FormulaHitting.Specification
+import Algebra.FormulaHitting.Program
+import Algebra.FormulaHitting.GeneratorCost
+import Algebra.FormulaHitting.OutputBounds
+import Algebra.FormulaHitting.BitCost
 
 namespace OAI
 

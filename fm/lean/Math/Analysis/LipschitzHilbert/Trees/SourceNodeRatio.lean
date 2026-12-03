@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.trees.HierarchyNormalization
-import analysis.lipschitz_hilbert.phase.SourcePredictionValues
-import analysis.lipschitz_hilbert.trees.SourceBlockChildren
-import analysis.lipschitz_hilbert.trees.UnaryEnergy
+import Analysis.LipschitzHilbert.Trees.HierarchyNormalization
+import Analysis.LipschitzHilbert.Phase.SourcePredictionValues
+import Analysis.LipschitzHilbert.Trees.SourceBlockChildren
+import Analysis.LipschitzHilbert.Trees.UnaryEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.transport.CouplingCostBound
+import Geometry.WeakHessian.Transport.CouplingCostBound
 
 namespace OAI
 

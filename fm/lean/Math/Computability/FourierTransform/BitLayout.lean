@@ -1,5 +1,5 @@
-import computability.fourier_transform.Layout
-import computability.fourier_transform.DirectionalWords
+import Computability.FourierTransform.Layout
+import Computability.FourierTransform.DirectionalWords
 
 namespace OAI
 namespace PowerSaving.Binary

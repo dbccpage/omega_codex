@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.decoding.ProducedCapExclusion
+import Combinatorics.RamseyFive.Decoding.ProducedCapExclusion
 
 namespace OAI
 

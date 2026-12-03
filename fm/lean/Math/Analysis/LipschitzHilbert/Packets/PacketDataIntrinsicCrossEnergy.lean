@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataUniformCrossEnergy
-import analysis.lipschitz_hilbert.packets.PacketDataJetControl
+import Analysis.LipschitzHilbert.Packets.PacketDataUniformCrossEnergy
+import Analysis.LipschitzHilbert.Packets.PacketDataJetControl
 
 namespace OAI
 

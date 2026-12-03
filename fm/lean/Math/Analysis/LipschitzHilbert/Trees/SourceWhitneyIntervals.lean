@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.DyadicLineMaximal
+import Analysis.LipschitzHilbert.Fourier.DyadicLineMaximal
 
 namespace OAI
 

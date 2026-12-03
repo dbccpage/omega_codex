@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSignedHaloMatrix
-import hierarchy.DescentPackedHostLookupROM
+import Hierarchy.DescentResetSignedHaloMatrix
+import Hierarchy.DescentPackedHostLookupROM
 
 namespace OAI
 /-! # A single resident lookup for all previous signed neighbor queries -/

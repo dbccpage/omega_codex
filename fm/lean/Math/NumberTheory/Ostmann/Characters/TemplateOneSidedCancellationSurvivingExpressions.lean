@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationSurvivingExpressionsBasic
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationSurvivingExpressionsBasic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedBranchMachine
-import hierarchy.DescentChronologicalFinalEvent
+import Hierarchy.DescentNamedBranchMachine
+import Hierarchy.DescentChronologicalFinalEvent
 
 namespace OAI
 /-! # The reached final reset of the actual issued ballot -/

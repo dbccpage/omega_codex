@@ -1,10 +1,10 @@
 import Mathlib.Analysis.InnerProductSpace.Adjoint
-import analysis.irrational_rotation.model.CompactTransfer
-import analysis.irrational_rotation.analysis.CompactTransfer
-import analysis.irrational_rotation.analysis.StrongLusin
-import analysis.irrational_rotation.rotation.DiagonalContinuity
-import analysis.irrational_rotation.analysis.CappedRatios
-import analysis.irrational_rotation.rotation.UnrestrictedDiagonal
+import Analysis.IrrationalRotation.Model.CompactTransfer
+import Analysis.IrrationalRotation.Analysis.CompactTransfer
+import Analysis.IrrationalRotation.Analysis.StrongLusin
+import Analysis.IrrationalRotation.Rotation.DiagonalContinuity
+import Analysis.IrrationalRotation.Analysis.CappedRatios
+import Analysis.IrrationalRotation.Rotation.UnrestrictedDiagonal
 import Mathlib.Topology.Algebra.Module.Basic
 import Mathlib.Topology.Order.OrderClosed
 import Mathlib.Analysis.CStarAlgebra.Basic

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.LocalizationExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ResidueExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.TensorExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.LocalizationExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ResidueExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.TensorExactness
 import Mathlib.RingTheory.Flat.Localization
 
 /-! # Projective Field Exactness -/

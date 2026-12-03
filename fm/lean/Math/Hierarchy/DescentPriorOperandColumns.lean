@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedNodeDigit
-import hierarchy.ProbeStageColumnScan
-import hierarchy.DescentPackedPorts
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentPackedNodeDigit
+import Hierarchy.ProbeStageColumnScan
+import Hierarchy.DescentPackedPorts
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Native projection of the previous node's operand fields from its compact archive -/

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.CompletionCoefficient
-import combinatorics.k_median_recovery.recovery.AffineLogBound
-import combinatorics.k_median_recovery.machines.SizeBitLength
+import Combinatorics.KMedianRecovery.Branching.CompletionCoefficient
+import Combinatorics.KMedianRecovery.Recovery.AffineLogBound
+import Combinatorics.KMedianRecovery.Machines.SizeBitLength
 
 namespace OAI
 

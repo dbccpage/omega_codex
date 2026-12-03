@@ -1,6 +1,6 @@
-import analysis.planar_packing.certificate.AtomKernels
-import analysis.planar_packing.HighFactorBase
-import analysis.planar_packing.HighMomentsBase
+import Analysis.PlanarPacking.Certificate.AtomKernels
+import Analysis.PlanarPacking.HighFactorBase
+import Analysis.PlanarPacking.HighMomentsBase
 
 namespace OAI
 

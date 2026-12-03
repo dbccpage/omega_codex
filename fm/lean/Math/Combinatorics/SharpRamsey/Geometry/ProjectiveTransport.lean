@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.Projection
-import combinatorics.sharp_ramsey.learning.ValidationCover
+import Combinatorics.SharpRamsey.Geometry.Projection
+import Combinatorics.SharpRamsey.Learning.ValidationCover
 
 namespace OAI
 

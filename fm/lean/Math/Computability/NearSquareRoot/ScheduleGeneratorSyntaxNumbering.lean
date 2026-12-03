@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorSyntax
-import computability.near_square_root.ScheduleGeneratorSyntaxAddress
+import Computability.NearSquareRoot.ScheduleGeneratorSyntax
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxAddress
 
 /-! # Program-dependent pointer and register numbers for the P192 compiler -/
 

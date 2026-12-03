@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyFrameTransport
-import algebraic_geometry.abelian_scheme.tate_comparison.InitialFlagLattice
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyQuotientConstructedPosition
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyFrameTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.InitialFlagLattice
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyQuotientConstructedPosition
 
 /-! # Concrete Chosen Flags -/
 

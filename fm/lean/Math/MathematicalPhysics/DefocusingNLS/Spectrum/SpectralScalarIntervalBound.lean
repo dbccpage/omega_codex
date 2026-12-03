@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarIntervalStability
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarReflection
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningScaledNorm
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarIntervalStability
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarReflection
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningScaledNorm
 
 namespace OAI
 

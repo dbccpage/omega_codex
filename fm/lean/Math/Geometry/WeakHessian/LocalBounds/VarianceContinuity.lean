@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.CheegerHeatContinuous
-import geometry.weak_hessian.local_bounds.SquareTimePairing
+import Geometry.WeakHessian.HeatFlow.CheegerHeatContinuous
+import Geometry.WeakHessian.LocalBounds.SquareTimePairing
 
 namespace OAI
 

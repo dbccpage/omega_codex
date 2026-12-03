@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedWideTerminal
+import Hierarchy.ProbeFixedWideTerminal
 
 namespace OAI
 /-! # Word and bank bounds for the calibrated eleven-column role/visit machine -/

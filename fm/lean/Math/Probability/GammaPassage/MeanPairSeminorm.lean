@@ -1,6 +1,6 @@
-import probability.gamma_passage.RationalMeanAlgebra
-import probability.gamma_passage.RealMeanExtension
-import probability.gamma_passage.MeanLipschitz
+import Probability.GammaPassage.RationalMeanAlgebra
+import Probability.GammaPassage.RealMeanExtension
+import Probability.GammaPassage.MeanLipschitz
 
 namespace OAI
 

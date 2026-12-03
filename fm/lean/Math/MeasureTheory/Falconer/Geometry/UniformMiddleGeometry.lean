@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.MiddleScaleGeometry
+import MeasureTheory.Falconer.Geometry.MiddleScaleGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Frozen
+import Analysis.C0Absorption.Frozen
 
 namespace OAI
 

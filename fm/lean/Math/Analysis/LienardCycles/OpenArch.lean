@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.PeriodicSymmetry
+import Analysis.LienardCycles.PeriodicSymmetry
 
 namespace OAI
 

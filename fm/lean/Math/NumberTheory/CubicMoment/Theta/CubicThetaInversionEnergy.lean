@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaInversionSmooth
-import number_theory.cubic_moment.theta.CubicThetaEnergyIntegralIdentities
-import number_theory.cubic_moment.theta.CubicThetaGlobalLocalRellich
+import NumberTheory.CubicMoment.Theta.CubicThetaInversionSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaEnergyIntegralIdentities
+import NumberTheory.CubicMoment.Theta.CubicThetaGlobalLocalRellich
 
 namespace OAI
 

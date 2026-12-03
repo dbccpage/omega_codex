@@ -1,4 +1,4 @@
-import analysis.mahler.HalfspaceStokes
+import Analysis.Mahler.HalfspaceStokes
 
 namespace OAI
 

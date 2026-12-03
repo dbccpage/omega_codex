@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.OrthantSphereEquator
+import AlgebraicGeometry.DivisorClass.Chern.OrthantSphereEquator
 
 /-! # Orthant Hemisphere Faces -/
 

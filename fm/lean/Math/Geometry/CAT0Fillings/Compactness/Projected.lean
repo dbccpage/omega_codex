@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.gradient.ClosedLinear
-import geometry.cat0_fillings.compactness.BV
-import geometry.cat0_fillings.compactness.IntrinsicBV
+import Geometry.CAT0Fillings.Gradient.ClosedLinear
+import Geometry.CAT0Fillings.Compactness.BV
+import Geometry.CAT0Fillings.Compactness.IntrinsicBV
 
 namespace OAI
 

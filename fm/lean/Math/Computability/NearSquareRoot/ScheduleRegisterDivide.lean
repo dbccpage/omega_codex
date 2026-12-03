@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRegisterConstructors
-import computability.integer_multiplication.code.Slice
+import Computability.NearSquareRoot.ScheduleRegisterConstructors
+import Computability.IntegerMultiplication.Code.Slice
 
 /-! # Exact division of a tally by a hardcoded arity -/
 

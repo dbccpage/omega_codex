@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTraversalDirectories
-import computability.vpvnp.PairTraversalLayerSegment
-import computability.vpvnp.PairTraversalLeafWorker
+import Computability.VPVNP.PairTraversalDirectories
+import Computability.VPVNP.PairTraversalLayerSegment
+import Computability.VPVNP.PairTraversalLeafWorker
 
 /-!
 # Reset-entry construction of a selected branch's traversal descriptors

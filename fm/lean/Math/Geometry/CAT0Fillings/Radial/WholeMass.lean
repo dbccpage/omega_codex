@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.cat0_fillings.charts.RectifiableMass
-import geometry.cat0_fillings.currents.Summation
-import geometry.cat0_fillings.currents.SumControls
-import geometry.cat0_fillings.radial.ChartMass
-import geometry.cat0_fillings.radial.IntrinsicSlope
-import geometry.cat0_fillings.radial.MassComparison
+import Geometry.CAT0Fillings.Charts.RectifiableMass
+import Geometry.CAT0Fillings.Currents.Summation
+import Geometry.CAT0Fillings.Currents.SumControls
+import Geometry.CAT0Fillings.Radial.ChartMass
+import Geometry.CAT0Fillings.Radial.IntrinsicSlope
+import Geometry.CAT0Fillings.Radial.MassComparison
 
 namespace OAI
 

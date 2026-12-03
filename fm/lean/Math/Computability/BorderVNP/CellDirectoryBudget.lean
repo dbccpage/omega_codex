@@ -1,6 +1,6 @@
-import computability.border_vnp.CellDirectoryCompact
-import computability.border_vnp.CellGadgetBudget
-import computability.border_vnp.CellRecordGuardsBudget
+import Computability.BorderVNP.CellDirectoryCompact
+import Computability.BorderVNP.CellGadgetBudget
+import Computability.BorderVNP.CellRecordGuardsBudget
 
 /-! # Execution budget of the complete signed cell validator
 

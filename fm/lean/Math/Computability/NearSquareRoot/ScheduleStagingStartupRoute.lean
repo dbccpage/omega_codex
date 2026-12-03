@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleStagingSerializeRun
-import computability.near_square_root.ScheduleStagingWidth
-import computability.near_square_root.ScheduleStagingReject
+import Computability.NearSquareRoot.ScheduleStagingSerializeRun
+import Computability.NearSquareRoot.ScheduleStagingWidth
+import Computability.NearSquareRoot.ScheduleStagingReject
 
 /-! # Physical routes from public tapes to the guarded staged bank -/
 

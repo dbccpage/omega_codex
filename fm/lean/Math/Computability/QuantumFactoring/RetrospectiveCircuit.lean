@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.SplitCandidate
-import computability.quantum_factoring.RetrospectiveOrder
+import Computability.QuantumFactoring.SplitCandidate
+import Computability.QuantumFactoring.RetrospectiveOrder
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized_hilbert.FieldInjectivity
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.FieldChartLift
+import AlgebraicGeometry.HilbertScheme.Presentations.NormalizedHilbert.FieldInjectivity
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.FieldChartLift
 
 /-! # Field Family -/
 

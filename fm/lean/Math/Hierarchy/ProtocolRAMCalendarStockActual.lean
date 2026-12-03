@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarStockBound
-import hierarchy.ProtocolRAMCalendarStockStepBound
-import hierarchy.ProtocolRAMCalendarFeedLifetime
+import Hierarchy.ProtocolRAMCalendarStockBound
+import Hierarchy.ProtocolRAMCalendarStockStepBound
+import Hierarchy.ProtocolRAMCalendarFeedLifetime
 
 namespace OAI
 /-! # Native stock cap from priced post, capped feed, and chronological archives -/

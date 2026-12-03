@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGiantPrincipalTransportA
-import number_theory.ostmann.arithmetic.HistoryBulkGiantPrincipalTransportNorm
-import number_theory.ostmann.arithmetic.HistoryDiagonalSmallGiantTransportBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantPrincipalTransportA
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantPrincipalTransportNorm
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalSmallGiantTransportBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleGeneratorStagingOutput
-import computability.near_square_root.ScheduleGeneratorStagingDigit
-import computability.near_square_root.ScheduleStagingFamily
+import Computability.NearSquareRoot.ScheduleGeneratorStagingOutput
+import Computability.NearSquareRoot.ScheduleGeneratorStagingDigit
+import Computability.NearSquareRoot.ScheduleStagingFamily
 
 /-! # Literal transition-table generation for protected split candidates -/
 

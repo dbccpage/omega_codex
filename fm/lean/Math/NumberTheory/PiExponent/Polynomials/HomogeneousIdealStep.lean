@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 import Mathlib.RingTheory.Ideal.Span
-import number_theory.pi_exponent.local_algebra.QuotientSections
+import NumberTheory.PiExponent.LocalAlgebra.QuotientSections
 
 namespace OAI
 

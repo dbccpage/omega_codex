@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.NegativeLaurentTop
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeLaurentTop
 
 /-! # Negative Laurent Vanishing -/
 

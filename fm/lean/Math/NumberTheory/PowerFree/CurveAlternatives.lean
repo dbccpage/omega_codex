@@ -1,4 +1,4 @@
-import number_theory.power_free.ComplexValues
+import NumberTheory.PowerFree.ComplexValues
 
 namespace OAI
 

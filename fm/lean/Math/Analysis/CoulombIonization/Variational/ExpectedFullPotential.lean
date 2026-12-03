@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.PatchFullPotential
-import analysis.coulomb_ionization.localization.PatchLocalObservable
+import Analysis.CoulombIonization.ThomasFermi.PatchFullPotential
+import Analysis.CoulombIonization.Localization.PatchLocalObservable
 
 namespace OAI
 

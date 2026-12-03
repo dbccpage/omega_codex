@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.NodeEnvelopePreparation
-import algorithms.subexponential_sat.sqrt_log.NodeEnvelopeReachable
-import algorithms.subexponential_sat.sqrt_log.NodeEnvelopeAssignment
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.NodeEnvelopePreparation
+import Algorithms.SubexponentialSAT.SqrtLog.NodeEnvelopeReachable
+import Algorithms.SubexponentialSAT.SqrtLog.NodeEnvelopeAssignment
 
 namespace OAI.Algorithms
 

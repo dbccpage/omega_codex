@@ -1,7 +1,7 @@
 import Mathlib.Algebra.CharP.Lemmas
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Algebra.Ring.GeomSum
-import number_theory.catalan.polynomial.PalindromicCoefficientMatrices
+import NumberTheory.Catalan.Polynomial.PalindromicCoefficientMatrices
 
 namespace OAI
 

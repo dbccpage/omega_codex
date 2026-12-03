@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundStageOneSequenceProjections
+import SetTheory.PartitionPrinciple.Transfinite.GroundStageOneSequenceProjections
 
 namespace OAI
 

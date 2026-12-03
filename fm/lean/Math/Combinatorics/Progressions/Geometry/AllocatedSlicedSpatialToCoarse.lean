@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedOriginalExponentialCover
+import Combinatorics.Progressions.Estimates.AllocatedOriginalExponentialCover
 
 namespace OAI
 

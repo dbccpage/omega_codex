@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.periodic.Representatives
-import analysis.pde.dirichlet.Translation
+import Analysis.PDE.Dirichlet.Periodic.Representatives
+import Analysis.PDE.Dirichlet.Translation
 
 open Set Module
 noncomputable section

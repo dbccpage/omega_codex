@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AdaptedTranslation
-import combinatorics.progressions.estimates.LowerStepSquare
-import combinatorics.progressions.polynomial.ShiftedPolynomialIdeals
+import Combinatorics.Progressions.Estimates.AdaptedTranslation
+import Combinatorics.Progressions.Estimates.LowerStepSquare
+import Combinatorics.Progressions.Polynomial.ShiftedPolynomialIdeals
 
 namespace OAI
 

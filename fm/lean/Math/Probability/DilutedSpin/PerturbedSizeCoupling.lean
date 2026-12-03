@@ -1,5 +1,5 @@
-import probability.diluted_spin.ConcentrationRate
-import probability.diluted_spin.CountedSteps
+import Probability.DilutedSpin.ConcentrationRate
+import Probability.DilutedSpin.CountedSteps
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Correspondences
+import AlgebraicGeometry.AbelianScheme.TateComparison.Correspondences
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 import Mathlib.Data.Fintype.EquivFin

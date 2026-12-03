@@ -1,4 +1,4 @@
-import number_theory.ostmann.dirichlet.Zeros
+import NumberTheory.Ostmann.Dirichlet.Zeros
 
 namespace OAI
 

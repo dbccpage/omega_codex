@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.WeightedFresnel
-import representation_theory.weil.adelic_splitting.WeightedFresnelMatrices
-import representation_theory.weil.adelic_splitting.FresnelOperators
+import RepresentationTheory.Weil.AdelicSplitting.WeightedFresnel
+import RepresentationTheory.Weil.AdelicSplitting.WeightedFresnelMatrices
+import RepresentationTheory.Weil.AdelicSplitting.FresnelOperators
 
 /-! # Weighted Fresnel Operators -/
 

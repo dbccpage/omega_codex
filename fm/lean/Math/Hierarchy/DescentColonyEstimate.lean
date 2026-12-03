@@ -1,8 +1,8 @@
-import hierarchy.DescentColonyLeaves
-import hierarchy.DescentColonyLoads
-import hierarchy.DescentColonyMarks
-import hierarchy.DescentColonySeries
-import hierarchy.DescentColonyGrowth
+import Hierarchy.DescentColonyLeaves
+import Hierarchy.DescentColonyLoads
+import Hierarchy.DescentColonyMarks
+import Hierarchy.DescentColonySeries
+import Hierarchy.DescentColonyGrowth
 
 namespace OAI
 /-! # Expected number of actual propagated leaves under one shared binary layout -/

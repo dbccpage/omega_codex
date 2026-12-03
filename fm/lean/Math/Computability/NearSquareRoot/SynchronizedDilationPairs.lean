@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedDilation
-import computability.near_square_root.SynchronizedMatching
+import Computability.NearSquareRoot.SynchronizedDilation
+import Computability.NearSquareRoot.SynchronizedMatching
 import Mathlib.Data.Matrix.Block
 
 /-! # Three synchronized Walsh rounds for a dilation layer

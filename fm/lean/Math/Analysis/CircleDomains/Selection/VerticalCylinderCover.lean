@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.LengthContent
+import Analysis.CircleDomains.Modulus.LengthContent
 import Mathlib.Algebra.Order.Floor.Ring
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.boundary.SmoothShift
+import Analysis.PDE.Dirichlet.Rough.Boundary.SmoothShift
 
 noncomputable section
 open Set Filter Metric

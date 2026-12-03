@@ -1,6 +1,6 @@
-import dynamics.entropy_counterexample.SphereInfinityChart
-import geometry.singular_homology.HomologyConstant
-import geometry.singular_homology.HomologyHomotopyEquiv
+import Dynamics.EntropyCounterexample.SphereInfinityChart
+import Geometry.SingularHomology.HomologyConstant
+import Geometry.SingularHomology.HomologyHomotopyEquiv
 
 namespace OAI
 

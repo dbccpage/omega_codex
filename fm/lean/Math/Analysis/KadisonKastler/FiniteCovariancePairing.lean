@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FiniteSignFourthMoment
-import analysis.kadison_kastler.ClippedPairingBound
-import analysis.kadison_kastler.DensePairingBound
+import Analysis.KadisonKastler.FiniteSignFourthMoment
+import Analysis.KadisonKastler.ClippedPairingBound
+import Analysis.KadisonKastler.DensePairingBound
 
 namespace OAI
 

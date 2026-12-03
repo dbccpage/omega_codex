@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.DyadicBochnerMass
-import geometry.rcd.heat.FinitePrefixEnvelope
+import Geometry.RCD.Sobolev.DyadicBochnerMass
+import Geometry.RCD.Heat.FinitePrefixEnvelope
 
 namespace OAI
 

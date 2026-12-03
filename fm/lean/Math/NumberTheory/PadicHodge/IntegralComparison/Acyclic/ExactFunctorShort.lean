@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.ExactFunctorHomology
-import number_theory.padic_hodge.integral_comparison.acyclic.ExactFunctorShift
-import number_theory.padic_hodge.integral_comparison.acyclic.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ExactFunctorHomology
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ExactFunctorShift
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.Resolution
 
 /-! # Exact Functor Short -/
 

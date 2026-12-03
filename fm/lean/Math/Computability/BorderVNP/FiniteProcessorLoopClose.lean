@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteProcessorChunk
-import computability.border_vnp.TeamSiteInverse
+import Computability.BorderVNP.FiniteProcessorChunk
+import Computability.BorderVNP.TeamSiteInverse
 
 /-! # The field product at the physical halt or handoff of a charged chunk -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralForcedMomentum
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralForcedMomentum
 
 namespace OAI
 

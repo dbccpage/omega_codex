@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.PullbackAdjoint
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.GlobalImage
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.GlobalRefinement
-import number_theory.padic_hodge.geometric_comparison.intrinsic.SectionCochainAdjoint
-import number_theory.padic_hodge.geometric_comparison.cech.CechPullback
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.PullbackAdjoint
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.GlobalImage
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.GlobalRefinement
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.SectionCochainAdjoint
+import NumberTheory.PadicHodge.GeometricComparison.Cech.CechPullback
 
 /-! # Global Pullback -/
 

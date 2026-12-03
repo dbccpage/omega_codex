@@ -1,8 +1,8 @@
-import computability.border_vnp.RoutingISACheckLoop
-import computability.border_vnp.RoutingISAAddressFit
-import computability.border_vnp.RoutingISAHeader
-import computability.border_vnp.RoutingISAChecked
-import computability.border_vnp.RoutingISALoops
+import Computability.BorderVNP.RoutingISACheckLoop
+import Computability.BorderVNP.RoutingISAAddressFit
+import Computability.BorderVNP.RoutingISAHeader
+import Computability.BorderVNP.RoutingISAChecked
+import Computability.BorderVNP.RoutingISALoops
 
 /-! # Native comparison of the two legs at a relay -/
 

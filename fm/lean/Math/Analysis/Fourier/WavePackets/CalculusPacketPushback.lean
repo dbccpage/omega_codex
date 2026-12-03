@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.PacketPushbackCore
-import analysis.fourier.wave_packets.CalculusPacketPushbackGeometry
+import Analysis.PDE.Schauder.Calculus.PacketPushbackCore
+import Analysis.Fourier.WavePackets.CalculusPacketPushbackGeometry
 
 open Set Module
 open scoped ContDiff ComplexOrder Matrix.Norms.Elementwise

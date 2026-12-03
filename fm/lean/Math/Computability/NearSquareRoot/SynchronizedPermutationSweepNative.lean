@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTControlledReservePack
-import computability.near_square_root.SynchronizedPermutationBudgetSuffix
-import computability.near_square_root.BoundedProductRight
+import Computability.NearSquareRoot.CRTControlledReservePack
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetSuffix
+import Computability.NearSquareRoot.BoundedProductRight
 
 /-! # Regroup the low addresses for the bounded prepared mask and restore every record -/
 

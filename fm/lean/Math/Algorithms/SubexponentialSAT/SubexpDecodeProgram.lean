@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ModularDivisionPrograms
-import algorithms.subexponential_sat.PositiveWordProgram
-import algorithms.subexponential_sat.ProgramFrames
-import algorithms.subexponential_sat.SubexpDecodedCount
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ModularDivisionPrograms
+import Algorithms.SubexponentialSAT.PositiveWordProgram
+import Algorithms.SubexponentialSAT.ProgramFrames
+import Algorithms.SubexponentialSAT.SubexpDecodedCount
 
 namespace OAI.Algorithms
 

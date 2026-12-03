@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalProcedure
+import ThreeFlat.RAM.PhysicalProcedure
 
 namespace OAI
 /-! # Composing exact memory images of consecutive deterministic native prefixes -/

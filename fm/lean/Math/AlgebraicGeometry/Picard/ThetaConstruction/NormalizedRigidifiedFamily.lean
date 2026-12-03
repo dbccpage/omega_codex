@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.RigidifiedLine
-import algebraic_geometry.abelian_moduli.reference_family.HomogeneousBaseTwists
-import algebraic_geometry.abelian_moduli.reference_family.HomogeneityLineBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.RigidifiedLine
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HomogeneousBaseTwists
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HomogeneityLineBaseChange
 
 /-! # Normalized Rigidified Family -/
 

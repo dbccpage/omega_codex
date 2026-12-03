@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.TaggedEventBounds
-import analysis.irrational_rotation.analysis.EndpointIntervalBounds
+import Analysis.IrrationalRotation.Analysis.TaggedEventBounds
+import Analysis.IrrationalRotation.Analysis.EndpointIntervalBounds
 
 namespace OAI
 

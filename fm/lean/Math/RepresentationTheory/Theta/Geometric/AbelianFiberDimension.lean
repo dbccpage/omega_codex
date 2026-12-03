@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.ConstantFiberDimension
-import representation_theory.theta.geometric.projective.PicardLocalEquations
-import representation_theory.theta.geometric.ZariskiBaseDimension
+import RepresentationTheory.Theta.Geometric.ConstantFiberDimension
+import RepresentationTheory.Theta.Geometric.Projective.PicardLocalEquations
+import RepresentationTheory.Theta.Geometric.ZariskiBaseDimension
 
 /-! # Abelian Fiber Dimension -/
 

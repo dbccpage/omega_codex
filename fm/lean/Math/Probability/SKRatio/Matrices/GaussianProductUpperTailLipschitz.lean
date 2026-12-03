@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.matrices.StdGaussianMgfLipschitz
+import Probability.SKRatio.Matrices.StdGaussianMgfLipschitz
 
 namespace OAI
 

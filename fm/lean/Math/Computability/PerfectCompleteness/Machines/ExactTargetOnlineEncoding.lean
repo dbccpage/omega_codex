@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.CanonicalKeyShapeMachineLemmas
-import computability.perfect_completeness.reduction.ExactPreliminaryTarget
+import Computability.PerfectCompleteness.Machines.CanonicalKeyShapeMachineLemmas
+import Computability.PerfectCompleteness.Reduction.ExactPreliminaryTarget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.CurveParameterImage
-import algebraic_geometry.divisors.line_bundles.polynomial.Place
+import AlgebraicGeometry.Divisors.LineBundles.CurveParameterImage
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.Place
 
 /-! # Parameter Inversion Inv -/
 

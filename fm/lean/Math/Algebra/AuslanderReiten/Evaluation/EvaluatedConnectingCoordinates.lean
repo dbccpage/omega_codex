@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.evaluation.EvaluatedMiddleCoordinates
-import algebra.auslander_reiten.resolutions.FiniteResolutionAdditive
+import Algebra.AuslanderReiten.Evaluation.EvaluatedMiddleCoordinates
+import Algebra.AuslanderReiten.Resolutions.FiniteResolutionAdditive
 
 namespace OAI
 

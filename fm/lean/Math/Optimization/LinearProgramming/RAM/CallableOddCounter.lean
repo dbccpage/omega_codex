@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.CallableOddBase
+import Optimization.LinearProgramming.RAM.CallableOddBase
 
 /-! Odd address words encode a virtual address `v` as `2*v+1`. Increment needs
 two native increments. Three saturating decrements followed by an increment

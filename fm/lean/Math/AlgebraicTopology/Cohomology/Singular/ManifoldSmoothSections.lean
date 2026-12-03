@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.ManifoldSmoothPresheaf
-import algebraic_topology.de_rham.comparison.CechComplexAugmentation
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothPresheaf
+import AlgebraicTopology.DeRham.Comparison.CechComplexAugmentation
 
 /-! # Manifold Smooth Sections -/
 

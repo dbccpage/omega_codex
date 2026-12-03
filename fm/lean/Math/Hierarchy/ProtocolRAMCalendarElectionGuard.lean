@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarModeLaw
-import hierarchy.ProtocolRAMCalendarArena
-import hierarchy.ProtocolRAMBelow
+import Hierarchy.ProtocolRAMCalendarModeLaw
+import Hierarchy.ProtocolRAMCalendarArena
+import Hierarchy.ProtocolRAMBelow
 
 namespace OAI
 /-! # The adaptive gate consults strictly earlier chronological mode receipts -/

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialVariationScaling
+import Geometry.SurfaceImmersion.Correction.PolynomialVariationScaling
 
 namespace OAI
 

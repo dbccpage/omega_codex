@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveCompressedPairSourceCaps
-import computability.vpvnp.PairSimulationTerminalFive
+import Computability.VPVNP.LiveCompressedPairSourceCaps
+import Computability.VPVNP.PairSimulationTerminalFive
 
 /-! # Resource bounds for the actual five-phase terminal controller -/
 

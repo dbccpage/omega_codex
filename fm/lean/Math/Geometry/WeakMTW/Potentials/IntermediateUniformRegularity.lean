@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.potentials.IntermediateDuality
-import geometry.weak_mtw.potentials.IntermediateUniformBounds
+import Geometry.WeakMTW.Potentials.IntermediateDuality
+import Geometry.WeakMTW.Potentials.IntermediateUniformBounds
 
 namespace OAI
 

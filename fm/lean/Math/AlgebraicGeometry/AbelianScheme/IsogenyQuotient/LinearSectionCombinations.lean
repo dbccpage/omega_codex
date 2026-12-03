@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.ModuleScalarsApp
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.SectionTransitions
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.BaseChange
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleScalarsApp
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.SectionTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.BaseChange
 
 /-! # Linear Section Combinations -/
 

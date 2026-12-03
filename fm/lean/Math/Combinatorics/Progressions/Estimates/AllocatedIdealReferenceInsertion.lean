@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedWeightedProfileError
-import combinatorics.progressions.geometry.AllocatedReferenceSpatialRemeshing
+import Combinatorics.Progressions.Estimates.AllocatedWeightedProfileError
+import Combinatorics.Progressions.Geometry.AllocatedReferenceSpatialRemeshing
 
 namespace OAI
 

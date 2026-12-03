@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideBallotShape
-import hierarchy.TaggedWireRolePageCore
-import hierarchy.ProtocolRAMRowChoice
+import Hierarchy.TaggedWideBallotShape
+import Hierarchy.TaggedWireRolePageCore
+import Hierarchy.ProtocolRAMRowChoice
 
 namespace OAI
 /-! # Physical words of an elected party in the stored candidate ballot -/

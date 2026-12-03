@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.MellinEnergyAlgebra
-import number_theory.joint_dickman.counting.ComplexFiniteShortAverages
+import NumberTheory.JointDickman.Analysis.MellinEnergyAlgebra
+import NumberTheory.JointDickman.Counting.ComplexFiniteShortAverages
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.MeasurableGeneratorPrefixes
+import GroupTheory.PolycyclicRecognition.Algebra.MeasurableGeneratorPrefixes
 
 namespace OAI
 

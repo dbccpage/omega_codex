@@ -1,5 +1,5 @@
-import analysis.coulomb_transport.CenterCertificate
-import analysis.coulomb_transport.TriplePermutation
+import Analysis.CoulombTransport.CenterCertificate
+import Analysis.CoulombTransport.TriplePermutation
 
 namespace OAI
 

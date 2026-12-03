@@ -1,5 +1,5 @@
-import computability.vpvnp.AffinePinCoefficient
-import computability.vpvnp.PolynomialBounds
+import Computability.VPVNP.AffinePinCoefficient
+import Computability.VPVNP.PolynomialBounds
 
 /-! # Polynomial time, space and advice for the physical pin query -/
 

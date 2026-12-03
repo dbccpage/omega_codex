@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningOutgoingFamily
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningAirySubsequence
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningOutgoingFamily
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningAirySubsequence
 
 namespace OAI
 

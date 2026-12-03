@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.universal.DifferentialJet
-import representation_theory.theta.geometric.TangentNeighborhoods
+import RepresentationTheory.Theta.Geometric.Universal.DifferentialJet
+import RepresentationTheory.Theta.Geometric.TangentNeighborhoods
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 

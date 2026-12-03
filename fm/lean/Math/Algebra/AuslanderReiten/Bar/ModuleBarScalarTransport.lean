@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.bar.ModuleBarCubic
-import algebra.auslander_reiten.tensor.ExternalTensorScalar
+import Algebra.AuslanderReiten.Bar.ModuleBarCubic
+import Algebra.AuslanderReiten.Tensor.ExternalTensorScalar
 
 namespace OAI
 

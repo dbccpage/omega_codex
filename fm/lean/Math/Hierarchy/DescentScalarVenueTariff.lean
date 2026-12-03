@@ -1,7 +1,7 @@
-import hierarchy.DescentScalarVenueReceiver
-import hierarchy.DescentScalarActorPublisherROM
-import hierarchy.DescentScalarBookColumns
-import hierarchy.DescentPackedMatchedAll
+import Hierarchy.DescentScalarVenueReceiver
+import Hierarchy.DescentScalarActorPublisherROM
+import Hierarchy.DescentScalarBookColumns
+import Hierarchy.DescentPackedMatchedAll
 
 namespace OAI
 /-! # Intrinsic program names and clock for the ordinary scalar venue word -/

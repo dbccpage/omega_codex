@@ -1,5 +1,5 @@
-import geometry.hirsch.ProbeStability
-import geometry.hirsch.Reduction
+import Geometry.Hirsch.ProbeStability
+import Geometry.Hirsch.Reduction
 
 noncomputable section
 

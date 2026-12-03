@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.HomogeneousEval
-import ring_theory.multiplicity.RootChartAtlasGlobalCoefficient
+import RingTheory.Multiplicity.HomogeneousEval
+import RingTheory.Multiplicity.RootChartAtlasGlobalCoefficient
 
 namespace OAI
 

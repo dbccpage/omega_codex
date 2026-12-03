@@ -1,4 +1,4 @@
-import analysis.cotype.ComplexProjectionSpectrum
+import Analysis.Cotype.ComplexProjectionSpectrum
 import Mathlib.Analysis.Normed.Algebra.Exponential
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.SpecialFunctions.Exponential

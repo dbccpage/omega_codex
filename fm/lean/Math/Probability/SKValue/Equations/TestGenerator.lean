@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.gaussian.GaussianSquareVariance
-import probability.sk_value.equations.ThirdOrderRemainderBound
-import probability.sk_value.processes.Measurable
+import Probability.SKValue.Gaussian.GaussianSquareVariance
+import Probability.SKValue.Equations.ThirdOrderRemainderBound
+import Probability.SKValue.Processes.Measurable
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.period.Quotient
-import representation_theory.theta.geometric.reference_fiber.Tangent
+import RepresentationTheory.Theta.Geometric.Period.Quotient
+import RepresentationTheory.Theta.Geometric.ReferenceFiber.Tangent
 
 /-! # Comparison -/
 

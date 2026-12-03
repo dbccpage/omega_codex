@@ -1,6 +1,6 @@
-import optimization.linear_programming.primal_dual.DecoderHeader
-import optimization.linear_programming.primal_dual.OutputSetup
-import optimization.linear_programming.primal_dual.RAMBudget
+import Optimization.LinearProgramming.PrimalDual.DecoderHeader
+import Optimization.LinearProgramming.PrimalDual.OutputSetup
+import Optimization.LinearProgramming.PrimalDual.RAMBudget
 import Mathlib.Tactic.Ring
 import Mathlib.Data.Fin.VecNotation
 

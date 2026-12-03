@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.SourceCoreEquiv
-import number_theory.ordinary_correlations.high_trace.SlotEdgeProduct
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceCoreEquiv
+import NumberTheory.OrdinaryCorrelations.HighTrace.SlotEdgeProduct
 
 namespace OAI
 

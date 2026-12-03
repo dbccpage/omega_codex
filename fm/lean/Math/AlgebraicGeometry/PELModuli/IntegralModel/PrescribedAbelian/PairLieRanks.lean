@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairAction
-import algebraic_geometry.pel_moduli.integral_model.FppfConditions
-import algebraic_geometry.pel_moduli.integral_model.integral.LieRankRestriction
-import algebraic_geometry.pel_moduli.integral_model.scalar.Line
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairAction
+import AlgebraicGeometry.PELModuli.IntegralModel.FppfConditions
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.LieRankRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.Scalar.Line
 
 /-! # Pair Lie Ranks -/
 

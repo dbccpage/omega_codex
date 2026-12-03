@@ -1,11 +1,11 @@
 import Mathlib
-import probability.critical_percolation.criticality.FiniteEnergy
-import probability.critical_percolation.criticality.SubcriticalLocalRateBound
-import probability.critical_percolation.modular.ClusterDiscrepancy
-import probability.critical_percolation.modular.CriticalHeavyUniqueness
-import probability.critical_percolation.modular.HeavyHarris
-import probability.critical_percolation.modular.ModularClusterMass
-import probability.critical_percolation.modular.ModularGrowth
+import Probability.CriticalPercolation.Criticality.FiniteEnergy
+import Probability.CriticalPercolation.Criticality.SubcriticalLocalRateBound
+import Probability.CriticalPercolation.Modular.ClusterDiscrepancy
+import Probability.CriticalPercolation.Modular.CriticalHeavyUniqueness
+import Probability.CriticalPercolation.Modular.HeavyHarris
+import Probability.CriticalPercolation.Modular.ModularClusterMass
+import Probability.CriticalPercolation.Modular.ModularGrowth
 
 namespace OAI
 

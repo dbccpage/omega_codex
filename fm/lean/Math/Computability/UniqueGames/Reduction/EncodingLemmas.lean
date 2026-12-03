@@ -7,10 +7,10 @@ import Mathlib.Data.List.NodupEquivFin
 import Mathlib.Data.List.OfFn
 import Mathlib.Data.Nat.Digits.Defs
 import Mathlib.Logic.Equiv.Fin.Basic
-import computability.unique_games.foundations.PinskerLemmas
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.reduction.ActualCanonicalLemmas
-import computability.unique_games.reduction.BinaryLinear
+import Computability.UniqueGames.Foundations.PinskerLemmas
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Reduction.ActualCanonicalLemmas
+import Computability.UniqueGames.Reduction.BinaryLinear
 
 namespace OAI
 

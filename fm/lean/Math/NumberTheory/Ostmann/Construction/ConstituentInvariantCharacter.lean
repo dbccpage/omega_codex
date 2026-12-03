@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentMatchedCharacter
-import number_theory.ostmann.construction.RetainedInvariantCharacter
+import NumberTheory.Ostmann.Construction.ConstituentMatchedCharacter
+import NumberTheory.Ostmann.Construction.RetainedInvariantCharacter
 
 namespace OAI
 

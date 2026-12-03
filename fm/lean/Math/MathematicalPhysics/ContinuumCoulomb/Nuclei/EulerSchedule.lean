@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.EulerTrajectory
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.EulerTrajectory
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.periodic.SmoothJet
-import analysis.pde.weak.PeriodicDirichletSublevel
-import analysis.normed.function.holder.C2HolderEquationLimit
-import analysis.pde.dirichlet.Continuity
+import Analysis.PDE.Dirichlet.Periodic.SmoothJet
+import Analysis.PDE.Weak.PeriodicDirichletSublevel
+import Analysis.Normed.Function.Holder.C2HolderEquationLimit
+import Analysis.PDE.Dirichlet.Continuity
 
 open Set Filter Module
 open scoped Topology ContDiff Matrix.Norms.Elementwise

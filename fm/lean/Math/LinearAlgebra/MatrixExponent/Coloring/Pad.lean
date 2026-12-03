@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.coloring.Vector
+import LinearAlgebra.MatrixExponent.Coloring.Vector
 
 /-! # Extending a listed function by fixed points -/
 

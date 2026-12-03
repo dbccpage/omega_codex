@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RootCurveExtraction
+import NumberTheory.DukePrimeDegree.Geometry.RootCurveExtraction
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.Normed.Module.FiniteDimension

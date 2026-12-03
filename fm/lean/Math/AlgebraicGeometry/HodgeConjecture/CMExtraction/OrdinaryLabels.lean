@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.HeckeModel
-import algebraic_geometry.hodge_conjecture.cm_extraction.OrdinaryActiveCharacter
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HeckeModel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OrdinaryActiveCharacter
 
 /-! # Ordinary Labels -/
 

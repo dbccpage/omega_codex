@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalNodeOutput
-import computability.quantum_factoring.PhysicalNodeKernel
-import computability.quantum_factoring.ChildQueueCorrect
+import Computability.QuantumFactoring.PhysicalNodeOutput
+import Computability.QuantumFactoring.PhysicalNodeKernel
+import Computability.QuantumFactoring.ChildQueueCorrect
 
 namespace OAI
 

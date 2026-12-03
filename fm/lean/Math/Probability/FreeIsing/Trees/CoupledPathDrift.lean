@@ -1,4 +1,4 @@
-import probability.free_ising.trees.CoupledPathProducts
+import Probability.FreeIsing.Trees.CoupledPathProducts
 
 namespace OAI
 

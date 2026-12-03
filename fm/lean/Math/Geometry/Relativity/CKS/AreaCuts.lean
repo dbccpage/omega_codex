@@ -1,6 +1,6 @@
-import geometry.relativity.cks.CKSMetricPositivity
-import geometry.relativity.cks.ConeSupport
-import geometry.relativity.cks.AreaGram
+import Geometry.Relativity.CKS.CKSMetricPositivity
+import Geometry.Relativity.CKS.ConeSupport
+import Geometry.Relativity.CKS.AreaGram
 
 namespace OAI
 

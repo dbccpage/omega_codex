@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.LabelParks
-import combinatorics.uniform_k_server.PartitionMovement
+import Combinatorics.UniformKServer.LabelParks
+import Combinatorics.UniformKServer.PartitionMovement
 
 namespace OAI
 

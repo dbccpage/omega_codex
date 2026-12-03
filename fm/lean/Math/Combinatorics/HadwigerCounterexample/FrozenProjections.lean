@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.LinearResponse
-import combinatorics.hadwiger_counterexample.GradientRankBounds
+import Combinatorics.HadwigerCounterexample.LinearResponse
+import Combinatorics.HadwigerCounterexample.GradientRankBounds
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedInheritedWorkNamedKernel
-import computability.border_vnp.PackedInheritedWorkPrep
-import computability.border_vnp.PackedInheritedWorkHorizon
-import computability.border_vnp.PackedInheritedWorkCompiledTree
+import Computability.BorderVNP.PackedInheritedWorkNamedKernel
+import Computability.BorderVNP.PackedInheritedWorkPrep
+import Computability.BorderVNP.PackedInheritedWorkHorizon
+import Computability.BorderVNP.PackedInheritedWorkCompiledTree
 
 /-! # The actual width-bearing gate families at every selected processor level -/
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundSemanticRepresentedDomainAbsentLift
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticRepresentedDomainAbsentLift
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialBoxCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialBoxCoordinates
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 namespace OAI

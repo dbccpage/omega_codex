@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.StarFiber
+import Geometry.HyperbolicGroups.StarFiber
 
 namespace OAI
 

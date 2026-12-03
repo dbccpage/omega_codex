@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.principal.PushforwardDimensionDrop
+import AlgebraicGeometry.Divisors.LineBundles.Principal.PushforwardDimensionDrop
 
 /-! # Dimension Specialization -/
 

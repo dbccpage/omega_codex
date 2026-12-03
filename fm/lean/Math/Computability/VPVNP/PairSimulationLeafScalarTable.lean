@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafLoadedBank
-import computability.vpvnp.PairSimulationStackSpace
+import Computability.VPVNP.PairSimulationLeafLoadedBank
+import Computability.VPVNP.PairSimulationStackSpace
 
 /-! # Finite scalar-startup template and its virtual-leaf clock -/
 

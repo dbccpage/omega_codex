@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.EuclideanHarmonicHessianConstruction
-import geometry.rcd.coordinates.NormalizedPairing
+import Geometry.RCD.Sobolev.EuclideanHarmonicHessianConstruction
+import Geometry.RCD.Coordinates.NormalizedPairing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.HeatStar
+import Analysis.TriangularHilbert.HeatStar
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import linear_algebra.finite_fourier.PackedReduction
-import linear_algebra.finite_fourier.dyadic_coefficient_tower.DyadicGridConversion
-import linear_algebra.finite_fourier.dyadic_coefficient_tower.DyadicSectorWords
-import linear_algebra.finite_fourier.dyadic_coefficient_tower.DyadicPackedAssemblyFinal
-import linear_algebra.finite_fourier.DyadicTransformCost
+import LinearAlgebra.FiniteFourier.PackedReduction
+import LinearAlgebra.FiniteFourier.DyadicCoefficientTower.DyadicGridConversion
+import LinearAlgebra.FiniteFourier.DyadicCoefficientTower.DyadicSectorWords
+import LinearAlgebra.FiniteFourier.DyadicCoefficientTower.DyadicPackedAssemblyFinal
+import LinearAlgebra.FiniteFourier.DyadicTransformCost
 
 /-! # The denominator-protected dyadic convolution reductions
 

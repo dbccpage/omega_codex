@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.DiskRadial
+import GroupTheory.FiniteType.DiskRadial
 
 namespace OAI
 

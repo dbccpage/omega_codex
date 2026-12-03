@@ -1,7 +1,7 @@
-import computability.vpvnp.JointScalarMachine
-import computability.vpvnp.RankQueryStackSignedCount
-import computability.vpvnp.RankQueryGramReadSpace
-import computability.vpvnp.SliceArithmeticCallCopies
+import Computability.VPVNP.JointScalarMachine
+import Computability.VPVNP.RankQueryStackSignedCount
+import Computability.VPVNP.RankQueryGramReadSpace
+import Computability.VPVNP.SliceArithmeticCallCopies
 
 /-!
 # Returning ports for an original Macaulay coefficient

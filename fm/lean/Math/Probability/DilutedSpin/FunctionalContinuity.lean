@@ -1,4 +1,4 @@
-import probability.diluted_spin.TrialPhysical
+import Probability.DilutedSpin.TrialPhysical
 
 namespace OAI
 

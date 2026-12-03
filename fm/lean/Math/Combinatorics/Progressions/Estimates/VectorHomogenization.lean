@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Finsupp.LSum
-import combinatorics.progressions.polynomial.AdaptedPolynomialSubstitution
-import combinatorics.progressions.polynomial.HomogenizingMonomial
+import Combinatorics.Progressions.Polynomial.AdaptedPolynomialSubstitution
+import Combinatorics.Progressions.Polynomial.HomogenizingMonomial
 
 namespace OAI
 

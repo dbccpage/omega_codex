@@ -1,7 +1,7 @@
-import hierarchy.DescentCalendarCapturedRoots
-import hierarchy.DescentCalendarOriginalPeers
-import hierarchy.DescentCalendarSenderCoordinates
-import hierarchy.DescentCalendarIssuedMenu
+import Hierarchy.DescentCalendarCapturedRoots
+import Hierarchy.DescentCalendarOriginalPeers
+import Hierarchy.DescentCalendarSenderCoordinates
+import Hierarchy.DescentCalendarIssuedMenu
 
 namespace OAI
 /-! # Both physical receiver sectors use the original actor, roster, root and donor states -/

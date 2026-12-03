@@ -1,6 +1,6 @@
-import hierarchy.DescentRelativeRank
-import hierarchy.DescentCandidateMaskRAM
-import hierarchy.DescentSortedRoster
+import Hierarchy.DescentRelativeRank
+import Hierarchy.DescentCandidateMaskRAM
+import Hierarchy.DescentSortedRoster
 
 namespace OAI
 /-! # Ranking packed relative shapes against four short public peer thresholds -/

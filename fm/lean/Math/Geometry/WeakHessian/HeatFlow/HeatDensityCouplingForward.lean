@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.HeatDensity
-import geometry.weak_hessian.transport.DensityCouplingBound
+import Geometry.WeakHessian.HeatFlow.HeatDensity
+import Geometry.WeakHessian.Transport.DensityCouplingBound
 
 namespace OAI
 

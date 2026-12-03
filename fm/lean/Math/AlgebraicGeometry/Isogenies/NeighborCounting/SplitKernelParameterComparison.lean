@@ -1,8 +1,8 @@
-import algebraic_geometry.isogenies.neighbor_counting.SplitSubgroupDetection
-import algebraic_geometry.isogenies.neighbor_counting.FiniteFlatKernelTransport
-import algebraic_geometry.isogenies.neighbor_counting.GroupPointBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.SubgroupModel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.TestComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.SplitSubgroupDetection
+import AlgebraicGeometry.Isogenies.NeighborCounting.FiniteFlatKernelTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.GroupPointBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.SubgroupModel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.TestComparison
 
 /-! # Split Kernel Parameter Comparison -/
 

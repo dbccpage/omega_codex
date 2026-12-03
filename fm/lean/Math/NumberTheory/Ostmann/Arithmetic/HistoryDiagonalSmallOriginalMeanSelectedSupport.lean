@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryDiagonalSmallOriginalMeanDefs
-import number_theory.ostmann.construction.SourceFrequencyBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalSmallOriginalMeanDefs
+import NumberTheory.Ostmann.Construction.SourceFrequencyBounds
 
 namespace OAI
 

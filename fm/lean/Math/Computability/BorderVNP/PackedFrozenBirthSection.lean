@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenBirthCompile
-import computability.border_vnp.PackedFrozenTapeRound
+import Computability.BorderVNP.PackedFrozenBirthCompile
+import Computability.BorderVNP.PackedFrozenTapeRound
 
 /-! # Main birth section at the actual coded directory keys
 

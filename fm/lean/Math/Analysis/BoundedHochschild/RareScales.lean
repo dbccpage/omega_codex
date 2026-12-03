@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.CatalanWords
+import Analysis.BoundedHochschild.CatalanWords
 
 namespace OAI
 

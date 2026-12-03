@@ -1,5 +1,5 @@
-import analysis.calculus.finite_extension.halfspace.extension.Ball
-import analysis.pde.dirichlet.rough.MixedTangentJets
+import Analysis.Calculus.FiniteExtension.Halfspace.Extension.Ball
+import Analysis.PDE.Dirichlet.Rough.MixedTangentJets
 
 noncomputable section
 open Set Filter Metric

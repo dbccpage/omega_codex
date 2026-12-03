@@ -1,4 +1,4 @@
-import three_flat.ram.TraceSuffixOracle
+import ThreeFlat.RAM.TraceSuffixOracle
 
 namespace OAI
 /-! # Bounded native word arithmetic of the public suffix reader -/

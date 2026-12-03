@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.CoordinatePlaneRays
+import Geometry.CubicTorus.Estimates.CoordinatePlaneRays
 
 namespace OAI
 

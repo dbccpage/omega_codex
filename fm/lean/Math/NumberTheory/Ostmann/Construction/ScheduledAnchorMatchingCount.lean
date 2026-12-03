@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.AnchorMatchingCount
-import number_theory.ostmann.construction.ScheduledTreeBulkCoordinates
-import number_theory.ostmann.construction.PrimeMatchingSupport
+import NumberTheory.Ostmann.Characters.AnchorMatchingCount
+import NumberTheory.Ostmann.Construction.ScheduledTreeBulkCoordinates
+import NumberTheory.Ostmann.Construction.PrimeMatchingSupport
 
 namespace OAI
 

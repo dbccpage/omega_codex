@@ -1,5 +1,5 @@
-import hierarchy.DescentResetBlockFields
-import hierarchy.DescentBatchedNodeOrder
+import Hierarchy.DescentResetBlockFields
+import Hierarchy.DescentBatchedNodeOrder
 
 namespace OAI
 /-! # Locate the original operand in its chronologically sorted width interval -/

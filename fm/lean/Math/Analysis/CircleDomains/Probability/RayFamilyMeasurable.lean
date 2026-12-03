@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.RayIndexCrossings
-import analysis.circle_domains.probability.MeasurableArcIndex
+import Analysis.CircleDomains.Selection.RayIndexCrossings
+import Analysis.CircleDomains.Probability.MeasurableArcIndex
 import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
 
 namespace OAI

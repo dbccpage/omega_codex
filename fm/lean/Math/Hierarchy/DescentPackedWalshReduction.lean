@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedWalshRAM
+import Hierarchy.DescentPackedWalshRAM
 
 namespace OAI
 /-! # Merging two sites at a larger digit precision with independent lane subdivision -/

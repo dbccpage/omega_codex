@@ -1,7 +1,7 @@
-import computability.vpvnp.RankQueryStackEngineSpec
-import computability.vpvnp.SliceArithmeticConstant
-import computability.vpvnp.SliceArithmeticCallClear
-import computability.vpvnp.RAMTapeSuccessorRecord
+import Computability.VPVNP.RankQueryStackEngineSpec
+import Computability.VPVNP.SliceArithmeticConstant
+import Computability.VPVNP.SliceArithmeticCallClear
+import Computability.VPVNP.RAMTapeSuccessorRecord
 
 /-! # Terminal and arity arms of the physical Schur dispatch -/
 

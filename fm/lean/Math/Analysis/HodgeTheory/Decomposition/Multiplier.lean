@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.Multiplication
+import Analysis.HodgeTheory.Decomposition.Multiplication
 import Mathlib.Analysis.Normed.Operator.Extend
 
 /-! # Multiplier -/

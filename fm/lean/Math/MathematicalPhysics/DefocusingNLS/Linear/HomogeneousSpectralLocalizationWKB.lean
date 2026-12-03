@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSpectralLocalizationGauge
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSpectralLocalizationGauge
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.spherical_ramsey.Specification
+import Combinatorics.SphericalRamsey.Specification
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalCoordinates
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalCoordinates
 
 namespace OAI
 

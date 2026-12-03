@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.SphereInteriorChartWeakDerivative
-import geometry.nodal_sets.elliptic.RealTwiceDifferentiatedEquation
-import geometry.nodal_sets.spectral.SphereEigenInteriorH3
-import geometry.nodal_sets.spectral.SphereInteriorResolventEquation
+import Geometry.NodalSets.Charts.SphereInteriorChartWeakDerivative
+import Geometry.NodalSets.Elliptic.RealTwiceDifferentiatedEquation
+import Geometry.NodalSets.Spectral.SphereEigenInteriorH3
+import Geometry.NodalSets.Spectral.SphereInteriorResolventEquation
 
 namespace OAI
 

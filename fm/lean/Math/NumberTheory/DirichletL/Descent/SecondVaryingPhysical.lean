@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondModeIntegral
-import number_theory.dirichlet_l.descent.SecondVaryingBalanced
+import NumberTheory.DirichletL.Descent.SecondModeIntegral
+import NumberTheory.DirichletL.Descent.SecondVaryingBalanced
 
 namespace OAI
 

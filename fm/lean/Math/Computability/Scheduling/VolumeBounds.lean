@@ -1,4 +1,4 @@
-import computability.scheduling.Polynomial
+import Computability.Scheduling.Polynomial
 
 namespace OAI
 

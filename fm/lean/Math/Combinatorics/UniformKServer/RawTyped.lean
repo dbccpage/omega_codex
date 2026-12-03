@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.Basic
-import combinatorics.uniform_k_server.RawPath
+import Combinatorics.UniformKServer.Basic
+import Combinatorics.UniformKServer.RawPath
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalCoverInjection
-import computability.degree_rigidity.set_models.FiniteSkolem
+import Computability.DegreeRigidity.SetModels.InternalCoverInjection
+import Computability.DegreeRigidity.SetModels.FiniteSkolem
 
 namespace OAI
 

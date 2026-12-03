@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.LocalPacketRegularity
-import measure_theory.falconer.estimates.RegularCoarseCells
+import MeasureTheory.Falconer.Estimates.LocalPacketRegularity
+import MeasureTheory.Falconer.Estimates.RegularCoarseCells
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.DirectionTripleAlgebra
+import Geometry.NodalSets.Elliptic.DirectionTripleAlgebra
 
 namespace OAI
 

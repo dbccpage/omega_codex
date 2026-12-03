@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.LogDetUniform
-import probability.sk_gap.stability.FieldIntegralReduction
+import Probability.SKGap.Matrix.LogDetUniform
+import Probability.SKGap.Stability.FieldIntegralReduction
 
 namespace OAI
 

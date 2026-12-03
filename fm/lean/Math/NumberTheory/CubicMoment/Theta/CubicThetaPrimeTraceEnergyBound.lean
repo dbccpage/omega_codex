@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeTraceRegularity
-import number_theory.cubic_moment.theta.CubicThetaFiniteEnergySum
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeTraceRegularity
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteEnergySum
 
 namespace OAI
 

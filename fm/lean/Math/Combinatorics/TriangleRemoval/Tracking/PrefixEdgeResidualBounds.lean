@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.spectral.DensityGlobalSpectral
-import combinatorics.triangle_removal.asymptotics.DensityGlobalInfty
-import combinatorics.triangle_removal.process.HistoryGraphNested
+import Combinatorics.TriangleRemoval.Spectral.DensityGlobalSpectral
+import Combinatorics.TriangleRemoval.Asymptotics.DensityGlobalInfty
+import Combinatorics.TriangleRemoval.Process.HistoryGraphNested
 
 namespace OAI
 

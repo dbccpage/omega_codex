@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedNativeBoards
-import hierarchy.ProtocolRAMCatalystDateHeader
+import Hierarchy.ProbeFixedNativeBoards
+import Hierarchy.ProtocolRAMCatalystDateHeader
 
 namespace OAI
 /-! # The signed role table and physical core layout of the fixed native chart -/

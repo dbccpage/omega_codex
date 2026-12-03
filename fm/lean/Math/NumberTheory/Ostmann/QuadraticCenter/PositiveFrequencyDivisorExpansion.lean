@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.FrequencySplit
-import number_theory.ostmann.quadratic_center.PositiveFrequencyDivisor
+import NumberTheory.Ostmann.QuadraticCenter.FrequencySplit
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencyDivisor
 
 namespace OAI
 

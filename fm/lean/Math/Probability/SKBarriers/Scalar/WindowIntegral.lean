@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.gaussian.FiberLipschitzTent
+import Probability.SKBarriers.Gaussian.FiberLipschitzTent
 
 namespace OAI
 

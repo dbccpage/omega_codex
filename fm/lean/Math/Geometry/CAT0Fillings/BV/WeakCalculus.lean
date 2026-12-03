@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.slices.FullCarrier
+import Geometry.CAT0Fillings.Slices.FullCarrier
 
 namespace OAI
 

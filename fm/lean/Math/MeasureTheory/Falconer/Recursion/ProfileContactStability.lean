@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProfileContactInterval
-import measure_theory.falconer.recursion.ProfileUniformLimit
+import MeasureTheory.Falconer.Recursion.ProfileContactInterval
+import MeasureTheory.Falconer.Recursion.ProfileUniformLimit
 
 namespace OAI
 

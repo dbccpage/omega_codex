@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneBarrier
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneBarrier
 import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
 import Mathlib.Analysis.Calculus.Deriv.ZPow
 

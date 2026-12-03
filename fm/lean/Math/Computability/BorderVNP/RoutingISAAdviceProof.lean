@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAAdvice
-import computability.border_vnp.RoutingISACheckLoop
+import Computability.BorderVNP.RoutingISAAdvice
+import Computability.BorderVNP.RoutingISACheckLoop
 
 /-! # Exact memory image of the literal advice copy -/
 

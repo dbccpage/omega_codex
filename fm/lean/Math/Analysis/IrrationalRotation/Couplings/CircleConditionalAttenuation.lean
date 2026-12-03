@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.rotation.ParameterCircleCocycle
-import analysis.irrational_rotation.couplings.FiniteConditionalAttenuation
-import analysis.irrational_rotation.analysis.TaggedThresholdCrossing
+import Analysis.IrrationalRotation.Rotation.ParameterCircleCocycle
+import Analysis.IrrationalRotation.Couplings.FiniteConditionalAttenuation
+import Analysis.IrrationalRotation.Analysis.TaggedThresholdCrossing
 
 namespace OAI
 

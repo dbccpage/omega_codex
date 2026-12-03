@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.CubeSelection
+import MathematicalPhysics.Heisenberg.CubeSelection
 
 namespace OAI
 

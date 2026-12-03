@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.GraphScaleFunctionalCalculus
-import analysis.kadison_kastler.GraphIdentificationIndependence
-import analysis.kadison_kastler.ModularStrongContinuity
+import Analysis.KadisonKastler.GraphScaleFunctionalCalculus
+import Analysis.KadisonKastler.GraphIdentificationIndependence
+import Analysis.KadisonKastler.ModularStrongContinuity
 
 namespace OAI
 

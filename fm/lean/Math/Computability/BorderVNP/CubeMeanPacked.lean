@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeMeanBudget
-import computability.border_vnp.CubePhysicalPaddingPublic
+import Computability.BorderVNP.CubeMeanBudget
+import Computability.BorderVNP.CubePhysicalPaddingPublic
 
 /-! # Packing the crossing bits with the incident-row label chooser
 

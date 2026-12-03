@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.SpineBall
-import linear_algebra.spectral_books.GaussianRadiusLaw
-import linear_algebra.spectral_books.StudentHeight
+import LinearAlgebra.SpectralBooks.SpineBall
+import LinearAlgebra.SpectralBooks.GaussianRadiusLaw
+import LinearAlgebra.SpectralBooks.StudentHeight
 
 /-! # The Student test for a Gaussian spine
 

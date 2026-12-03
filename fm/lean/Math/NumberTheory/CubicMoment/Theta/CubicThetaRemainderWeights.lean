@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaTailCoordinates
-import number_theory.cubic_moment.theta.CubicThetaMassPushforward
+import NumberTheory.CubicMoment.Theta.CubicThetaTailCoordinates
+import NumberTheory.CubicMoment.Theta.CubicThetaMassPushforward
 
 namespace OAI
 

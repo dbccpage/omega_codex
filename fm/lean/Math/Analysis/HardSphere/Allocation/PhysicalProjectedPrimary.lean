@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.PhysicalFullReference
+import Analysis.HardSphere.Conditioning.PhysicalFullReference
 
 namespace OAI
 

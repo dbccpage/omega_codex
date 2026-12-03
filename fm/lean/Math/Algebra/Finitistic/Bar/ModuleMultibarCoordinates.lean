@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.ModuleBlockIndex
-import algebra.finitistic.bar.FiniteSumSupport
+import Algebra.Finitistic.Bar.ModuleBlockIndex
+import Algebra.Finitistic.Bar.FiniteSumSupport
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits TensorProduct

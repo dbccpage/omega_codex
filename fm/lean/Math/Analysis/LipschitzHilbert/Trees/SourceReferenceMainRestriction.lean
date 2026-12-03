@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceReferenceRestriction
+import Analysis.LipschitzHilbert.Trees.SourceReferenceRestriction
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 
 namespace OAI

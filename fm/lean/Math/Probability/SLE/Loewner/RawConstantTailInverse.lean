@@ -1,7 +1,7 @@
-import probability.sle.loewner.RawSurvivingDerivative
-import probability.sle.loewner.RawSurvivingMonotone
-import probability.sle.loewner.SlitTimeGluing
-import probability.sle.loewner.LinearReverseTrajectory
+import Probability.SLE.Loewner.RawSurvivingDerivative
+import Probability.SLE.Loewner.RawSurvivingMonotone
+import Probability.SLE.Loewner.SlitTimeGluing
+import Probability.SLE.Loewner.LinearReverseTrajectory
 
 namespace OAI
 

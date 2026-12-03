@@ -1,4 +1,4 @@
-import hierarchy.DescentResetRootWord
+import Hierarchy.DescentResetRootWord
 
 namespace OAI
 /-! # Per-group bit price of the issued root word along a genuine reset -/

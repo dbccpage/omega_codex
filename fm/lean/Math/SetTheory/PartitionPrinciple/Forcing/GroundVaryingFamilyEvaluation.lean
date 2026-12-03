@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.BatchGraphSetFormulas
-import set_theory.partition_principle.definability.GroundFunctionRangeFamilies
+import SetTheory.PartitionPrinciple.Definability.BatchGraphSetFormulas
+import SetTheory.PartitionPrinciple.Definability.GroundFunctionRangeFamilies
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.geometry.CenteredFutureSlit
+import Probability.SLE.Geometry.CenteredFutureSlit
 
 namespace OAI
 

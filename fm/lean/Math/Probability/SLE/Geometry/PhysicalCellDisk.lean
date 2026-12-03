@@ -1,5 +1,5 @@
-import probability.sle.geometry.DiskQuarterGeometry
-import probability.sle.multipoint.MultipointPhysicalGeometry
+import Probability.SLE.Geometry.DiskQuarterGeometry
+import Probability.SLE.Multipoint.MultipointPhysicalGeometry
 
 namespace OAI
 

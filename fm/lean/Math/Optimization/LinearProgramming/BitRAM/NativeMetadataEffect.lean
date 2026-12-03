@@ -1,5 +1,5 @@
-import optimization.linear_programming.bit_ram.Ops
-import optimization.linear_programming.bit_ram.PacketLayout
+import Optimization.LinearProgramming.BitRAM.Ops
+import Optimization.LinearProgramming.BitRAM.PacketLayout
 
 namespace OAI
 namespace Optimization

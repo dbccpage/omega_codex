@@ -1,5 +1,5 @@
-import hierarchy.DescentHaloPackedGather
-import hierarchy.DescentOrdinaryMarkRead
+import Hierarchy.DescentHaloPackedGather
+import Hierarchy.DescentOrdinaryMarkRead
 
 namespace OAI
 /-! # Normalized mark reads on the deduplicated original halo -/

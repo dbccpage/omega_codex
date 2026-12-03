@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismSourceRefinementAdditive
-import number_theory.padic_hodge.integral_comparison.truncated_model.SourceTopRefinementData
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismTopEdge
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismSourceRefinementAdditive
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SourceTopRefinementData
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismTopEdge
 
 /-! # Morphism Source Top Refinement -/
 

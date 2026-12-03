@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.FinitePopulationCoupling
+import Probability.InvariantIsing.Core.FinitePopulationCoupling
 
 namespace OAI
 

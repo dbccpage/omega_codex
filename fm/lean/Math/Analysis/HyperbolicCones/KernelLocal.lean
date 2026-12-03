@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.GramProjection
+import Analysis.HyperbolicCones.GramProjection
 
 namespace OAI
 

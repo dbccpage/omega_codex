@@ -1,4 +1,4 @@
-import probability.sle.geometry.RandomSpatialTesting
+import Probability.SLE.Geometry.RandomSpatialTesting
 
 namespace OAI
 

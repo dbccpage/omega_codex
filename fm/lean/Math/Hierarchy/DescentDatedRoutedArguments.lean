@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedRegisteredOperandTags
-import hierarchy.DescentOrdinaryArgumentsBefore
-import hierarchy.DescentDatedPublicGrain
-import hierarchy.DescentDatedOriginPlan
+import Hierarchy.DescentDatedRegisteredOperandTags
+import Hierarchy.DescentOrdinaryArgumentsBefore
+import Hierarchy.DescentDatedPublicGrain
+import Hierarchy.DescentDatedOriginPlan
 
 namespace OAI
 /-! # From the actual operand gather through the eight route fields to the scalar resolver -/

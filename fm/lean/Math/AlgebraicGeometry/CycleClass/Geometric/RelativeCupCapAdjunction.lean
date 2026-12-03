@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.geometric.RelativeCup
-import algebraic_geometry.cycle_class.geometric.RelativeCupCohomology
-import algebraic_topology.duality.poincare.SupportRelativeCap
-import algebraic_topology.duality.poincare.RelativeUniversalCoefficient
-import algebraic_topology.products.CapCompatibility
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCup
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCupCohomology
+import AlgebraicTopology.Duality.Poincare.SupportRelativeCap
+import AlgebraicTopology.Duality.Poincare.RelativeUniversalCoefficient
+import AlgebraicTopology.Products.CapCompatibility
 
 /-! # Relative Cup Cap Adjunction -/
 

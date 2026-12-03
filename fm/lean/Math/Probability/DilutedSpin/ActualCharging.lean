@@ -1,4 +1,4 @@
-import probability.diluted_spin.HistoryGeometry
+import Probability.DilutedSpin.HistoryGeometry
 
 namespace OAI
 

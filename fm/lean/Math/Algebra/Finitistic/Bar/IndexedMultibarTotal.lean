@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.ModuleMultibarCoordinates
+import Algebra.Finitistic.Bar.ModuleMultibarCoordinates
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits CategoryTheory.Preadditive TensorProduct

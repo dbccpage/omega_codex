@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalWordWidthTransport
-import three_flat.diagonal.RefreshStageAssembly
+import ThreeFlat.Diagonal.PhysicalWordWidthTransport
+import ThreeFlat.Diagonal.RefreshStageAssembly
 
 namespace OAI
 /-! # The actual refresh kernel at a transported output word width -/

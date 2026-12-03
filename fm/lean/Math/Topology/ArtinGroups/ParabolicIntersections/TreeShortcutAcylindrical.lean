@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.TreeSegmentCount
-import topology.artin_groups.parabolic_intersections.TreeShortcutPosition
-import topology.artin_groups.parabolic_intersections.TreeInteriorImage
+import Topology.ArtinGroups.ParabolicIntersections.TreeSegmentCount
+import Topology.ArtinGroups.ParabolicIntersections.TreeShortcutPosition
+import Topology.ArtinGroups.ParabolicIntersections.TreeInteriorImage
 
 namespace OAI
 

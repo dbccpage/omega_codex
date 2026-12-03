@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.WeightedDual
+import Combinatorics.ParityLifts.WeightedDual
 
 namespace OAI
 

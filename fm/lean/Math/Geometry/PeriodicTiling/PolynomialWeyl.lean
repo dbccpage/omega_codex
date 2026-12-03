@@ -1,6 +1,6 @@
-import geometry.periodic_tiling.CircleWeylCriterion
-import geometry.periodic_tiling.ScalarVanDerCorput
-import geometry.periodic_tiling.PolynomialShiftDifference
+import Geometry.PeriodicTiling.CircleWeylCriterion
+import Geometry.PeriodicTiling.ScalarVanDerCorput
+import Geometry.PeriodicTiling.PolynomialShiftDifference
 import Mathlib.NumberTheory.Real.Irrational
 import Mathlib.Tactic.Ring
 import Lean.Elab.Tactic.Omega

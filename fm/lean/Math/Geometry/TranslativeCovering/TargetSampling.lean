@@ -1,4 +1,4 @@
-import geometry.translative_covering.CylinderProbability
+import Geometry.TranslativeCovering.CylinderProbability
 
 namespace OAI
 

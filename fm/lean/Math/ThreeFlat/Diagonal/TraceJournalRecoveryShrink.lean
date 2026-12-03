@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceJournalRecoveryGoal
-import hierarchy.TraceShrinkArchive
+import ThreeFlat.Diagonal.TraceJournalRecoveryGoal
+import Hierarchy.TraceShrinkArchive
 
 namespace OAI
 /-! # Recover the selected shrink row and continue through the original tail -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.CutMomentBounds
+import Analysis.CoulombIonization.ThomasFermi.CutMomentBounds
 
 namespace OAI
 

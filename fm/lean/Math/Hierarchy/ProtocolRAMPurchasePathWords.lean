@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMRowChoice
-import hierarchy.ProtocolRAMPurchaseDFS
+import Hierarchy.ProtocolRAMRowChoice
+import Hierarchy.ProtocolRAMPurchaseDFS
 
 namespace OAI
 /-! # Native expressions for one sampler candidate

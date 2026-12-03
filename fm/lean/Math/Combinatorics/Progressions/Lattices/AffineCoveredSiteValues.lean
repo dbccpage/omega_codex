@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.GeometricRetainedCommonCover
+import Combinatorics.Progressions.Geometry.GeometricRetainedCommonCover
 
 namespace OAI
 

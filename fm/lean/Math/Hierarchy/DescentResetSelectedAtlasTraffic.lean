@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSelectedAtlasShape
-import hierarchy.DescentResetAtlasDatePrice
+import Hierarchy.DescentResetSelectedAtlasShape
+import Hierarchy.DescentResetAtlasDatePrice
 
 namespace OAI
 /-! # Program price of the original root atlas, with the measured prior wire banks -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.SmallPositiveQuadratic
+import NumberTheory.Ostmann.QuadraticCenter.SmallPositiveQuadratic
 
 namespace OAI
 

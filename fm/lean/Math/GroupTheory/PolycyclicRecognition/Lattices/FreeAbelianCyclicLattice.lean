@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AbelianRealSpace
-import group_theory.polycyclic_recognition.lattices.NilpotentCyclicLatticeExtension
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianRealSpace
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentCyclicLatticeExtension
 import Mathlib.Algebra.Group.Equiv.TypeTags
 
 namespace OAI

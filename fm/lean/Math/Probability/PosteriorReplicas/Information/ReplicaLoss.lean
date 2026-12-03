@@ -1,5 +1,5 @@
-import probability.posterior_replicas.information.LogComparison
-import probability.posterior_replicas.kernels.LiftedReplica
+import Probability.PosteriorReplicas.Information.LogComparison
+import Probability.PosteriorReplicas.Kernels.LiftedReplica
 
 namespace OAI
 

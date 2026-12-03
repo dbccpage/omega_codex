@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Fock
+import Analysis.InterpolatedFactors.Fock
 
 namespace OAI
 

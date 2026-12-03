@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.AffineNaturalPower
+import AlgebraicGeometry.SurfaceCones.AffineNaturalPower
 
 namespace OAI
 

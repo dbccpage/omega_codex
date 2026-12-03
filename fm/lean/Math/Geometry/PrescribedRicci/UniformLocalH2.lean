@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.UniformFrozenEstimate
-import geometry.prescribed_potential.VariablePoisson
+import Geometry.PrescribedRicci.UniformFrozenEstimate
+import Geometry.PrescribedPotential.VariablePoisson
 
 namespace OAI
 

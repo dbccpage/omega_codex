@@ -1,4 +1,4 @@
-import geometry.harmonic_growth.ControlWords
+import Geometry.HarmonicGrowth.ControlWords
 
 namespace OAI
 

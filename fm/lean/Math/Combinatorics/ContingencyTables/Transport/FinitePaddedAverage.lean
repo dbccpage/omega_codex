@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.FiniteWordPadding
-import combinatorics.contingency_tables.transport.FiniteLawMoments
+import Combinatorics.ContingencyTables.Machines.FiniteWordPadding
+import Combinatorics.ContingencyTables.Transport.FiniteLawMoments
 
 namespace OAI
 

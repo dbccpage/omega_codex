@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.uniform.IncidenceSurfaceProgram
-import algebraic_geometry.resolution.blowups.control_prefix.Bounds
-import algebraic_geometry.resolution.blowups.control_prefix.Composition
-import algebraic_geometry.resolution.blowups.RefinedSurfaceCoefficientBound
-import algebraic_geometry.resolution.blowups.global.LogarithmicCenterBoundary
+import AlgebraicGeometry.Resolution.Blowups.Uniform.IncidenceSurfaceProgram
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.Bounds
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.Composition
+import AlgebraicGeometry.Resolution.Blowups.RefinedSurfaceCoefficientBound
+import AlgebraicGeometry.Resolution.Blowups.Global.LogarithmicCenterBoundary
 
 /-! # Incidence Surface Existence -/
 

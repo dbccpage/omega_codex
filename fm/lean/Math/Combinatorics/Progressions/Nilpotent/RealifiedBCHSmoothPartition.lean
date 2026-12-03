@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.MetricOpenCharts
-import combinatorics.progressions.nilpotent.NiltestBasepointNormalization
+import Combinatorics.Progressions.Geometry.MetricOpenCharts
+import Combinatorics.Progressions.Nilpotent.NiltestBasepointNormalization
 
 namespace OAI
 

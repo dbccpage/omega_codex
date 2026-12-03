@@ -1,6 +1,6 @@
-import optimization.linear_programming.primal_dual.UnpackFirst
-import optimization.linear_programming.primal_dual.JointFrame
-import optimization.linear_programming.primal_dual.SavedPair
+import Optimization.LinearProgramming.PrimalDual.UnpackFirst
+import Optimization.LinearProgramming.PrimalDual.JointFrame
+import Optimization.LinearProgramming.PrimalDual.SavedPair
 
 /-! Prepare the second isolated call from the actual result of the first one.
 The subroutine receives the joint matrix, while its saved odd bank contains exactly

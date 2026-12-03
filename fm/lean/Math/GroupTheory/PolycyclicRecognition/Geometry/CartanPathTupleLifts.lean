@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.SequenceCartanTupleLifts
-import group_theory.polycyclic_recognition.geometry.CartanProfileEndpointLifts
+import GroupTheory.PolycyclicRecognition.Geometry.SequenceCartanTupleLifts
+import GroupTheory.PolycyclicRecognition.Geometry.CartanProfileEndpointLifts
 
 namespace OAI
 

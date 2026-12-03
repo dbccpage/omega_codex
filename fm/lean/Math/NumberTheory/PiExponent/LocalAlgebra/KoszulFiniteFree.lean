@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Basis.Prod
 import Mathlib.RingTheory.Finiteness.Prod
-import number_theory.pi_exponent.local_algebra.ConeComplex
+import NumberTheory.PiExponent.LocalAlgebra.ConeComplex
 
 namespace OAI
 

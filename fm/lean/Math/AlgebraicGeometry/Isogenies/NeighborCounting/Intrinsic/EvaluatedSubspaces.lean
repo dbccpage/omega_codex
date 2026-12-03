@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ParameterEnumeration
-import algebraic_geometry.isogenies.neighbor_counting.joint.EvaluatedSubspaces
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ParameterEnumeration
+import AlgebraicGeometry.Isogenies.NeighborCounting.Joint.EvaluatedSubspaces
 
 /-! # Evaluated Subspaces -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentWideSeedHeader
-import hierarchy.DescentPackedRegroup
-import hierarchy.DescentSeedTokenNumbers
+import Hierarchy.DescentWideSeedHeader
+import Hierarchy.DescentPackedRegroup
+import Hierarchy.DescentSeedTokenNumbers
 
 namespace OAI
 /-! # Reading eight census digits together from an original packed ballot -/

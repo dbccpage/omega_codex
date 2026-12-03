@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageColumnScan
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProbeStageColumnScan
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Compaction of the live buy bits of all purchase stages and signs -/

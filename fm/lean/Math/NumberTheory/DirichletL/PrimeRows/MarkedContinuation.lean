@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.SelectedAgreement
-import number_theory.dirichlet_l.prime_rows.MarkedExclusions
+import NumberTheory.DirichletL.PrimeRows.SelectedAgreement
+import NumberTheory.DirichletL.PrimeRows.MarkedExclusions
 
 namespace OAI
 

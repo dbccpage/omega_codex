@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.TableIteration
-import computability.max_cut.machines.GraphCounterFinish
+import Computability.MaxCut.PCP.TableIteration
+import Computability.MaxCut.Machines.GraphCounterFinish
 
 namespace OAI
 

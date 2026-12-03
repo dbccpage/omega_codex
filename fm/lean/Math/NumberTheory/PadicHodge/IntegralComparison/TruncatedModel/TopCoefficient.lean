@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_ordered.TopCoefficientEdge
-import number_theory.padic_hodge.integral_comparison.truncated_model.Intrinsic
-import number_theory.padic_hodge.integral_comparison.small.OrdinaryCechCoefficientUnit
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicOrdered.TopCoefficientEdge
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.Intrinsic
+import NumberTheory.PadicHodge.IntegralComparison.Small.OrdinaryCechCoefficientUnit
 
 /-! # Top Coefficient -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.FlasqueDerived
-import algebraic_geometry.comparison.betti.holomorphic.Hypercohomology
+import AlgebraicGeometry.Comparison.Betti.FlasqueDerived
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.Hypercohomology
 
 /-! # Reference Derived Normalization -/
 

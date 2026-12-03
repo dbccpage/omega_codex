@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.energy.MixedDerivativeL2
-import geometry.isometric_immersion.flows.FlowSobolev
-import geometry.isometric_immersion.caps.CapAreaFormula
+import Geometry.IsometricImmersion.Energy.MixedDerivativeL2
+import Geometry.IsometricImmersion.Flows.FlowSobolev
+import Geometry.IsometricImmersion.Caps.CapAreaFormula
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

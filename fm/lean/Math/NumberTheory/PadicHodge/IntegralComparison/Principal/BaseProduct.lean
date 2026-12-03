@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.BaseNaturality
-import number_theory.padic_hodge.integral_comparison.pd.DeRhamWedgeAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.Principal.BaseNaturality
+import NumberTheory.PadicHodge.IntegralComparison.PD.DeRhamWedgeAlgebra
 
 /-! # Base Product -/
 

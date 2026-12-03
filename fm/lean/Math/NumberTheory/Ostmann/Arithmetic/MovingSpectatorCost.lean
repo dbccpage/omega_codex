@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternSpectatorGain
-import number_theory.ostmann.arithmetic.FrozenSupportedArithmetic
+import NumberTheory.Ostmann.Arithmetic.MovingPatternSpectatorGain
+import NumberTheory.Ostmann.Arithmetic.FrozenSupportedArithmetic
 
 namespace OAI
 

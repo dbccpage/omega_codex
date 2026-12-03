@@ -1,4 +1,4 @@
-import analysis.cotype.MixedDerivative
+import Analysis.Cotype.MixedDerivative
 import Mathlib.Topology.Order.Compact
 import Mathlib.Topology.Order.Lattice
 import Mathlib.Topology.Instances.Real.Lemmas

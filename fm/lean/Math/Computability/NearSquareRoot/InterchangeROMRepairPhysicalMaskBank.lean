@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalMaskCompile
-import computability.near_square_root.InterchangeROMEffectiveSeries
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalMaskCompile
+import Computability.NearSquareRoot.InterchangeROMEffectiveSeries
 
 /-! # Collecting compiled native comparison stripes
 

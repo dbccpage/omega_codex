@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentClassBound
-import group_theory.polycyclic_recognition.algebra.FiniteOrderUnipotent
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentClassBound
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteOrderUnipotent
 
 namespace OAI
 

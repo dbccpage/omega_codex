@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.ModelTopCoverComparison
-import number_theory.padic_hodge.integral_comparison.truncated_model.TopCoverIntrinsicValue
-import number_theory.padic_hodge.integral_comparison.truncated_model.SourceGlobal
-import number_theory.padic_hodge.integral_comparison.relative.AffineCommonCover
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ModelTopCoverComparison
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.TopCoverIntrinsicValue
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SourceGlobal
+import NumberTheory.PadicHodge.IntegralComparison.Relative.AffineCommonCover
 
 /-! # Top Cover Global Value -/
 

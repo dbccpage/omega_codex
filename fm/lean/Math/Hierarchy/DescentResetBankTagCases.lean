@@ -1,5 +1,5 @@
-import hierarchy.DescentPrimitiveBankRoleFields
-import hierarchy.DescentInstalledRoleCases
+import Hierarchy.DescentPrimitiveBankRoleFields
+import Hierarchy.DescentInstalledRoleCases
 
 namespace OAI
 /-! # Original reset-bank roles and their published primitive fields -/

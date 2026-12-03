@@ -1,6 +1,6 @@
-import analysis.pureness.divisibility.ContinuousCutTraceEnvelope
-import analysis.pureness.completion.CompletedUniformComparison
-import analysis.pureness.completion.CompletedSharedTrace
+import Analysis.Pureness.Divisibility.ContinuousCutTraceEnvelope
+import Analysis.Pureness.Completion.CompletedUniformComparison
+import Analysis.Pureness.Completion.CompletedSharedTrace
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.OrderedSelectionSlots
+import Analysis.CircleDomains.Selection.OrderedSelectionSlots
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Multiplicative
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.PairingTarget
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Multiplicative
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.PairingTarget
 
 /-! # Multiplicative Annihilator -/
 

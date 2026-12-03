@@ -1,5 +1,5 @@
-import computability.vpvnp.CrossingPlacement
-import computability.vpvnp.WireSpectrum
+import Computability.VPVNP.CrossingPlacement
+import Computability.VPVNP.WireSpectrum
 
 /-!
 # Spectral bounds for the two shifted crossing cuts

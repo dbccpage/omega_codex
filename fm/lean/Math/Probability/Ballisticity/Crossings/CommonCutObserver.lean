@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.ObservedPotential
+import Probability.Ballisticity.Estimates.ObservedPotential
 
 namespace OAI
 

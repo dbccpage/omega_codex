@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalAddressPlan
-import hierarchy.DescentTerminalBookTokens
-import hierarchy.DescentTerminalBookedGates
+import Hierarchy.DescentTerminalAddressPlan
+import Hierarchy.DescentTerminalBookTokens
+import Hierarchy.DescentTerminalBookedGates
 
 namespace OAI
 /-! # Five attained allocator columns and the eight shared book and route tables -/

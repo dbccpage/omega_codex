@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredResetHeaders
-import hierarchy.DescentRegisterArchiveValues
-import hierarchy.DescentCalendarPrimaryPrivateKeys
+import Hierarchy.DescentRegisteredResetHeaders
+import Hierarchy.DescentRegisterArchiveValues
+import Hierarchy.DescentCalendarPrimaryPrivateKeys
 
 namespace OAI
 /-! # Original operand coordinates at a registered reset row -/

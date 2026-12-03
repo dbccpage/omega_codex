@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.PacketPermReindex
+import Topology.ArtinGroups.Complexes.PacketPermReindex
 
 namespace OAI
 

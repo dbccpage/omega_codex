@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticLogTranslation
+import NumberTheory.Ostmann.Quadratic.QuadraticLogTranslation
 
 namespace OAI
 

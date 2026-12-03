@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.quotient.FormsExactness
-import number_theory.padic_hodge.integral_comparison.module.IdealQuotient
+import NumberTheory.PadicHodge.IntegralComparison.Quotient.FormsExactness
+import NumberTheory.PadicHodge.IntegralComparison.Module.IdealQuotient
 
 /-! # De Rham Complex -/
 

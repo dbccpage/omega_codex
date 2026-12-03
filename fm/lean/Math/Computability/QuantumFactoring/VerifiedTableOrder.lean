@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.TableOrderCircuit
+import Computability.QuantumFactoring.TableOrderCircuit
 
 namespace OAI
 

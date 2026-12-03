@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.module.LocalizationScalars
+import AlgebraicGeometry.HilbertScheme.Presentations.Module.LocalizationScalars
 
 /-! # Localization Denominator Image -/
 

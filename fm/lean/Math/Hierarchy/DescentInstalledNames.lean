@@ -1,5 +1,5 @@
-import hierarchy.DescentChosenRouterNames
-import hierarchy.DescentResetInstalled
+import Hierarchy.DescentChosenRouterNames
+import Hierarchy.DescentResetInstalled
 
 namespace OAI
 /-! # Installing the paid bases of the chosen dyadic reset in their real physical sites -/

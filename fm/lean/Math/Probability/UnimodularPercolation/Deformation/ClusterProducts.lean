@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.deformation.Corridors
+import Probability.UnimodularPercolation.Deformation.Corridors
 
 namespace OAI
 

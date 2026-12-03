@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.ZariskiOpenCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.MapSliceComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Gluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.ZariskiOpenCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.MapSliceComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Gluing
 
 /-! # Iso Sieve -/
 

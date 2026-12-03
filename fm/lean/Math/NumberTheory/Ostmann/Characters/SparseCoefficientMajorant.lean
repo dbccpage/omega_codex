@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.SparsePrincipalCoefficients
-import number_theory.ostmann.supply.BilinearCube
+import NumberTheory.Ostmann.ZeroDensity.SparsePrincipalCoefficients
+import NumberTheory.Ostmann.Supply.BilinearCube
 
 namespace OAI
 

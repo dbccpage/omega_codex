@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.complexity.TreeFractionCosts
-import combinatorics.matching_count.complexity.TreeCostTactic
+import Combinatorics.MatchingCount.Complexity.TreeFractionCosts
+import Combinatorics.MatchingCount.Complexity.TreeCostTactic
 
 namespace OAI
 

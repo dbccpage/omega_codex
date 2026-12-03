@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_geometric.ThetaCandidate
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.PrincipalCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceGeometric.ThetaCandidate
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.PrincipalCoordinates
 
 /-! # Theta Finite Coordinates -/
 

@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.projective_refinement.DualIso
-import number_theory.padic_hodge.integral_comparison.closed.PointQuotientSquare
-import number_theory.padic_hodge.integral_comparison.projective.SectionClass
-import number_theory.padic_hodge.integral_comparison.projective.AdjunctionGlobal
-import number_theory.padic_hodge.integral_comparison.smooth.ProjectiveSerre
-import number_theory.padic_hodge.integral_comparison.closed.SupportedSurvivor
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.DualIso
+import NumberTheory.PadicHodge.IntegralComparison.Closed.PointQuotientSquare
+import NumberTheory.PadicHodge.IntegralComparison.Projective.SectionClass
+import NumberTheory.PadicHodge.IntegralComparison.Projective.AdjunctionGlobal
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ProjectiveSerre
+import NumberTheory.PadicHodge.IntegralComparison.Closed.SupportedSurvivor
 
 /-! # Survivor -/
 

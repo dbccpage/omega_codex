@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ActiveLabels
-import number_theory.two_point.walks.WitnessSupport
+import NumberTheory.TwoPoint.Bounds.ActiveLabels
+import NumberTheory.TwoPoint.Walks.WitnessSupport
 
 namespace OAI
 

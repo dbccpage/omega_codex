@@ -1,5 +1,5 @@
-import probability.sle.geometry.FinitePastKernel
-import probability.sle.gauge.StrictPastSpatial
+import Probability.SLE.Geometry.FinitePastKernel
+import Probability.SLE.Gauge.StrictPastSpatial
 
 namespace OAI
 

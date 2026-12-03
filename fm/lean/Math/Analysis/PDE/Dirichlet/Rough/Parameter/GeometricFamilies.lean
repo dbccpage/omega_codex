@@ -1,9 +1,9 @@
-import analysis.pde.dirichlet.rough.parameter.InteriorDeformation
-import analysis.pde.dirichlet.rough.InteriorRegularity
-import analysis.pde.dirichlet.rough.parameter.ChartIsometry
-import analysis.pde.dirichlet.rough.boundary.CurveGerms
-import analysis.pde.dirichlet.rough.boundary.CurveMoore
-import analysis.pde.dirichlet.rough.parameter.InverseJets
+import Analysis.PDE.Dirichlet.Rough.Parameter.InteriorDeformation
+import Analysis.PDE.Dirichlet.Rough.InteriorRegularity
+import Analysis.PDE.Dirichlet.Rough.Parameter.ChartIsometry
+import Analysis.PDE.Dirichlet.Rough.Boundary.CurveGerms
+import Analysis.PDE.Dirichlet.Rough.Boundary.CurveMoore
+import Analysis.PDE.Dirichlet.Rough.Parameter.InverseJets
 
 noncomputable section
 open Set Filter Module Metric

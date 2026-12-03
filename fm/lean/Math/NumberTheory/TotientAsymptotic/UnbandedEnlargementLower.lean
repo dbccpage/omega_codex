@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.UnbandedPrefixLower
-import number_theory.totient_asymptotic.EnlargementTail
+import NumberTheory.TotientAsymptotic.UnbandedPrefixLower
+import NumberTheory.TotientAsymptotic.EnlargementTail
 
 namespace OAI
 

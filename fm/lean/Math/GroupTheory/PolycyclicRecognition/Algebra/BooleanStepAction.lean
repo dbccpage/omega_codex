@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.BooleanStepProjective
+import GroupTheory.PolycyclicRecognition.Finiteness.BooleanStepProjective
 
 namespace OAI
 

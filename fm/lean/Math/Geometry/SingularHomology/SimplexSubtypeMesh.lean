@@ -1,6 +1,6 @@
-import geometry.singular_homology.SimplexCoordinates
-import geometry.singular_homology.SimplexSubdivisionMesh
-import geometry.singular_homology.SingularSimplexLebesgue
+import Geometry.SingularHomology.SimplexCoordinates
+import Geometry.SingularHomology.SimplexSubdivisionMesh
+import Geometry.SingularHomology.SingularSimplexLebesgue
 
 namespace OAI
 

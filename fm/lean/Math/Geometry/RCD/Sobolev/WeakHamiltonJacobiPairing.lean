@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.SupportedWeakSourceBound
+import Geometry.RCD.Sobolev.SupportedWeakSourceBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.ProxyResidentRow
+import Optimization.LinearProgramming.Compression.ProxyResidentRow
 
 /-! Complete reverse expansion of a finite ordinary cache into its nested physical lanes. -/
 

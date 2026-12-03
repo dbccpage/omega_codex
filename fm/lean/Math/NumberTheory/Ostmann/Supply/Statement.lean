@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.ResidueSupports
-import number_theory.ostmann.supply.FiniteParseval
+import NumberTheory.Ostmann.Preliminaries.ResidueSupports
+import NumberTheory.Ostmann.Supply.FiniteParseval
 
 namespace OAI
 

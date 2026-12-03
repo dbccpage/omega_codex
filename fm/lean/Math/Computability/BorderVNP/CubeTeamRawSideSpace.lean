@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedRawStrictTail
-import computability.border_vnp.CubeTeamDeclarationEntries
+import Computability.BorderVNP.CubeISAOwnedRawStrictTail
+import Computability.BorderVNP.CubeTeamDeclarationEntries
 
 /-! # Physical source and destination geometry of an unvalidated strict row -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalExternalFreeGroups
-import computability.border_vnp.DiagonalExternalSewPhysical
-import computability.border_vnp.DiagonalExternalSewPhysicalVolume
+import Computability.BorderVNP.DiagonalExternalFreeGroups
+import Computability.BorderVNP.DiagonalExternalSewPhysical
+import Computability.BorderVNP.DiagonalExternalSewPhysicalVolume
 
 /-! # Original fine input lane of a terminal team tile -/
 

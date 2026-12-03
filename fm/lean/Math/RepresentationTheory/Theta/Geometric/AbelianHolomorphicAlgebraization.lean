@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.GroupHolomorphicLift
-import algebraic_geometry.hodge_conjecture.cm_extraction.KaehlerClasses
-import algebraic_geometry.abelian_variety.PureAverage
+import RepresentationTheory.Theta.Geometric.GroupHolomorphicLift
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.KaehlerClasses
+import AlgebraicGeometry.AbelianVariety.PureAverage
 
 /-! # Abelian Holomorphic Algebraization -/
 

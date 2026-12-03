@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.SplitEquiv
+import Combinatorics.RamseyFive.Geometry.SplitEquiv
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityGeometricMean
-import probability.invariant_ising.cavity.CavityCutoffTightness
-import probability.invariant_ising.cavity.CavityFactorScaling
-import probability.invariant_ising.cavity.CavityOrientation
+import Probability.InvariantIsing.Cavity.CavityGeometricMean
+import Probability.InvariantIsing.Cavity.CavityCutoffTightness
+import Probability.InvariantIsing.Cavity.CavityFactorScaling
+import Probability.InvariantIsing.Cavity.CavityOrientation
 
 namespace OAI
 

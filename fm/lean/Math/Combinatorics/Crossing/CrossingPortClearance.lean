@@ -1,4 +1,4 @@
-import combinatorics.crossing.OrderedCrossingPorts
+import Combinatorics.Crossing.OrderedCrossingPorts
 
 namespace OAI
 

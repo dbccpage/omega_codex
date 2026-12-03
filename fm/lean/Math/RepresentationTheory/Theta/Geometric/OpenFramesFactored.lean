@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.pullback.FrameEqualities
-import representation_theory.theta.geometric.pullback.Algebraic
+import RepresentationTheory.Theta.Geometric.Pullback.FrameEqualities
+import RepresentationTheory.Theta.Geometric.Pullback.Algebraic
 
 /-! # Open Frames Factored -/
 

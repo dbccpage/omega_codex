@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.vertical.KernelDescent
-import algebraic_geometry.picard.poincare_bundle.CoordinateKernelTransport
-import algebraic_geometry.picard.poincare_bundle.TransverseCharacterRatio
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.KernelDescent
+import AlgebraicGeometry.Picard.PoincareBundle.CoordinateKernelTransport
+import AlgebraicGeometry.Picard.PoincareBundle.TransverseCharacterRatio
 
 /-! # Descent Translation -/
 

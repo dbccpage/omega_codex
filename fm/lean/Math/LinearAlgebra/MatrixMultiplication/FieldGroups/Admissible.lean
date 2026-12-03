@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_groups.AdmissibilityCore
-import linear_algebra.matrix_multiplication.field_history.GroupedRecovery
+import LinearAlgebra.MatrixMultiplication.FieldGroups.AdmissibilityCore
+import LinearAlgebra.MatrixMultiplication.FieldHistory.GroupedRecovery
 
 namespace OAI
 

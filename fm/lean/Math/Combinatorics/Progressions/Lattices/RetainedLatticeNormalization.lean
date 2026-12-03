@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.NativeSlowConstantProduct
-import combinatorics.progressions.estimates.RetainedRefiltering
-import combinatorics.progressions.polynomial.PrescribedFastPolynomialFactorization
+import Combinatorics.Progressions.Estimates.NativeSlowConstantProduct
+import Combinatorics.Progressions.Estimates.RetainedRefiltering
+import Combinatorics.Progressions.Polynomial.PrescribedFastPolynomialFactorization
 
 namespace OAI
 

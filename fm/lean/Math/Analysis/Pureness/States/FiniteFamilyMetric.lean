@@ -1,8 +1,8 @@
-import analysis.pureness.states.FiniteFamilyBlockValues
-import analysis.pureness.quasitrace.ComplexQuasitracePositive
-import analysis.pureness.operators.WeightedMatrixColumn
-import analysis.pureness.operators.WeightedScalarOptimization
-import analysis.pureness.quasitrace.QuasitraceMetricFromSqrt
+import Analysis.Pureness.States.FiniteFamilyBlockValues
+import Analysis.Pureness.Quasitrace.ComplexQuasitracePositive
+import Analysis.Pureness.Operators.WeightedMatrixColumn
+import Analysis.Pureness.Operators.WeightedScalarOptimization
+import Analysis.Pureness.Quasitrace.QuasitraceMetricFromSqrt
 
 namespace OAI
 noncomputable section

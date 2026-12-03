@@ -1,6 +1,6 @@
-import hierarchy.DescentResetOriginalPosted
-import hierarchy.DescentResetDonorBook
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentResetOriginalPosted
+import Hierarchy.DescentResetDonorBook
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! # The public original-word phase, with contact labels folded from the old signed bank -/

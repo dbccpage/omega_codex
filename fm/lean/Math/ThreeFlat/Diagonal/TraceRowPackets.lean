@@ -1,8 +1,8 @@
-import three_flat.diagonal.TraceMemoryPacketInputs
-import three_flat.diagonal.TracePhysicalPorts
-import three_flat.diagonal.TraceInitialCircuit
-import three_flat.diagonal.TracePairInputs
-import three_flat.diagonal.TraceTerminal
+import ThreeFlat.Diagonal.TraceMemoryPacketInputs
+import ThreeFlat.Diagonal.TracePhysicalPorts
+import ThreeFlat.Diagonal.TraceInitialCircuit
+import ThreeFlat.Diagonal.TracePairInputs
+import ThreeFlat.Diagonal.TraceTerminal
 
 namespace OAI
 /-! # Actual weighted Boolean packets located at one physical trace row -/

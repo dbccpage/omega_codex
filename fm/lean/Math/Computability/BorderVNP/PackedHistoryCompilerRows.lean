@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedCompilerRows
-import computability.border_vnp.PackedFieldBoundSites
-import computability.border_vnp.PackedBankPrivateReplay
+import Computability.BorderVNP.PackedCompilerRows
+import Computability.BorderVNP.PackedFieldBoundSites
+import Computability.BorderVNP.PackedBankPrivateReplay
 
 /-! # Fixed compiler rows through the actual selected private history
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.entropy.StepDual
-import probability.spherical_field.entropy.Support
+import Probability.SphericalField.Entropy.StepDual
+import Probability.SphericalField.Entropy.Support
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.convexity.RegularBaseVariants
-import geometry.cylinder_covering.convexity.OpenParallelogramComparison
+import Geometry.CylinderCovering.Convexity.RegularBaseVariants
+import Geometry.CylinderCovering.Convexity.OpenParallelogramComparison
 
 namespace OAI
 

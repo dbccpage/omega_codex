@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.SemilocalLength
+import AlgebraicGeometry.CycleClass.Thom.SemilocalLength
 import Mathlib.RingTheory.DedekindDomain.Dvr
 import Mathlib.RingTheory.OrderOfVanishing.Noetherian
 

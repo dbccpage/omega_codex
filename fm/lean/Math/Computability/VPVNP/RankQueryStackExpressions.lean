@@ -1,4 +1,4 @@
-import computability.vpvnp.RankQueryStackRegister
+import Computability.VPVNP.RankQueryStackRegister
 
 /-!
 # Compiling the arithmetic expressions of a Schur query

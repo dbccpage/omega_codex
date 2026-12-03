@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.first_three.OneEquivalence
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.OneEquivalence
 
 /-! # One Transport -/
 

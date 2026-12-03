@@ -1,5 +1,5 @@
-import computability.vpvnp.LivePublicCounterPrefix
-import computability.vpvnp.RAMTapePublicInputOperands
+import Computability.VPVNP.LivePublicCounterPrefix
+import Computability.VPVNP.RAMTapePublicInputOperands
 
 /-! # The auxiliary public table in the live linker's operand format -/
 

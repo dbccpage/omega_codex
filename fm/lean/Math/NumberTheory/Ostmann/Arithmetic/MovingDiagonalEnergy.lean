@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingRegularDiagonal
-import number_theory.ostmann.preliminaries.WeightedNormTriangle
+import NumberTheory.Ostmann.Arithmetic.MovingRegularDiagonal
+import NumberTheory.Ostmann.Preliminaries.WeightedNormTriangle
 
 namespace OAI
 

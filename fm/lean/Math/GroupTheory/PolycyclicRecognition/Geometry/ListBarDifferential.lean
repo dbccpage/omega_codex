@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.TupleBarBoundaryRecursion
-import group_theory.polycyclic_recognition.geometry.ListBarBoundaryGrade
+import GroupTheory.PolycyclicRecognition.Geometry.TupleBarBoundaryRecursion
+import GroupTheory.PolycyclicRecognition.Geometry.ListBarBoundaryGrade
 
 namespace OAI
 

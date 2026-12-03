@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineRegularOriginalRow
-import combinatorics.independent_sets.machines.MachinePortReindex
-import combinatorics.independent_sets.expansion.PreprocessingLazyWords
+import Combinatorics.IndependentSets.Machines.MachineRegularOriginalRow
+import Combinatorics.IndependentSets.Machines.MachinePortReindex
+import Combinatorics.IndependentSets.Expansion.PreprocessingLazyWords
 
 namespace OAI
 

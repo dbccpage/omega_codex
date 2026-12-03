@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeList
-import combinatorics.matching_count.machines.TreePartialChoice
+import Combinatorics.MatchingCount.Machines.TreeList
+import Combinatorics.MatchingCount.Machines.TreePartialChoice
 
 namespace OAI
 

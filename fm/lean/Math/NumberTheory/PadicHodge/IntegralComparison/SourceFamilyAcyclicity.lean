@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.resolution_hom.Acyclicity
+import NumberTheory.PadicHodge.IntegralComparison.ResolutionHom.Acyclicity
 
 /-! # Source Family Acyclicity -/
 

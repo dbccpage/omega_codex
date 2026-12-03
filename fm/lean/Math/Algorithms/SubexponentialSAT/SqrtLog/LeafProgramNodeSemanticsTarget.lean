@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.TotalOrderPathDegree
-import algorithms.subexponential_sat.sqrt_log.TotalOrderIndicator
-import algorithms.subexponential_sat.sqrt_log.IdempotentProgramOutput
-import algorithms.subexponential_sat.sqrt_log.ResidualEmbeddingBranch
-import algorithms.subexponential_sat.sqrt_log.LeafProgramLift
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.TotalOrderPathDegree
+import Algorithms.SubexponentialSAT.SqrtLog.TotalOrderIndicator
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentProgramOutput
+import Algorithms.SubexponentialSAT.SqrtLog.ResidualEmbeddingBranch
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramLift
 
 namespace OAI.Algorithms
 

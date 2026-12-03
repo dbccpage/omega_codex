@@ -1,5 +1,5 @@
-import analysis.pde.concentration.FiniteSector
-import analysis.fourier.wave_packets.SpectralPolynomial
+import Analysis.PDE.Concentration.FiniteSector
+import Analysis.Fourier.WavePackets.SpectralPolynomial
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

@@ -1,5 +1,5 @@
-import combinatorics.planar_l1.WeightedMetric
-import combinatorics.planar_l1.Distance
+import Combinatorics.PlanarL1.WeightedMetric
+import Combinatorics.PlanarL1.Distance
 
 namespace OAI
 

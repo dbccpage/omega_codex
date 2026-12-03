@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeTeamRowDispatch
-import computability.border_vnp.RoutingISACallInversion
+import Computability.BorderVNP.CubeTeamRowDispatch
+import Computability.BorderVNP.RoutingISACallInversion
 
 /-! # Inverting the ordered symbol-row dispatch
 

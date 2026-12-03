@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PoweringInitializeFrame
-import combinatorics.independent_sets.expansion.PoweringGlobalConfiguration
-import combinatorics.independent_sets.machines.PoweringRuntimeBudget
-import combinatorics.independent_sets.expansion.PoweringPolynomialBudget
+import Combinatorics.IndependentSets.Expansion.PoweringInitializeFrame
+import Combinatorics.IndependentSets.Expansion.PoweringGlobalConfiguration
+import Combinatorics.IndependentSets.Machines.PoweringRuntimeBudget
+import Combinatorics.IndependentSets.Expansion.PoweringPolynomialBudget
 
 namespace OAI
 

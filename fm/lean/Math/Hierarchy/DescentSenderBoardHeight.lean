@@ -1,5 +1,5 @@
-import hierarchy.DescentCompilerSlack
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentCompilerSlack
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # The original rotor board fits the selected block at every sufficiently large height -/

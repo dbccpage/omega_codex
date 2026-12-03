@@ -1,6 +1,6 @@
-import hierarchy.TaggedWidePlacement
-import hierarchy.ProtocolRAMBoughtMountAgreement
-import hierarchy.ProtocolRAMCoreRouteSafe
+import Hierarchy.TaggedWidePlacement
+import Hierarchy.ProtocolRAMBoughtMountAgreement
+import Hierarchy.ProtocolRAMCoreRouteSafe
 
 namespace OAI
 /-! # The genuine wide graph is independent of private ballots outside the traversed DFS banks -/

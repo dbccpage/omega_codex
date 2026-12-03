@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SparseBalancedFrameCharts
-import algebraic_geometry.abelian_moduli.hilbert_construction.positive.SupportMonomialCompletion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SparseBalancedFrameCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Positive.SupportMonomialCompletion
 
 /-! # Balanced Frame Charts -/
 

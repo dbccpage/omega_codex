@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISALocalRowImage
+import Computability.BorderVNP.CubeISALocalRowImage
 
 /-! # Real public power-table and declaration execution supplying the row checkers -/
 

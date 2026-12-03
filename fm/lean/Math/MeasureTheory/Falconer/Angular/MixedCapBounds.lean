@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.SmoothCapPartition
-import measure_theory.falconer.estimates.LaplacianBounds
+import MeasureTheory.Falconer.Angular.SmoothCapPartition
+import MeasureTheory.Falconer.Estimates.LaplacianBounds
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 

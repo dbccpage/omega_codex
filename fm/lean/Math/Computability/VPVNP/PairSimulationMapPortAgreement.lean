@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationMapConsistency
+import Computability.VPVNP.PairSimulationMapConsistency
 import Mathlib.Data.List.FinRange
 
 /-!

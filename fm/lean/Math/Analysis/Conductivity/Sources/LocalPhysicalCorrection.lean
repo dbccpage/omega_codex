@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.geometry.PhysicalBoxCorrection
-import analysis.conductivity.variational.PhysicalOverlapMoments
+import Analysis.Conductivity.Geometry.PhysicalBoxCorrection
+import Analysis.Conductivity.Variational.PhysicalOverlapMoments
 
 namespace OAI
 

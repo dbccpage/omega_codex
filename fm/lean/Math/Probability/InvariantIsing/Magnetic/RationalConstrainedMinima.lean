@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticRationalIncrementLower
+import Probability.InvariantIsing.Magnetic.MagneticRationalIncrementLower
 
 namespace OAI
 

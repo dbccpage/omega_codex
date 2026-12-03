@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cascade.IndexedReplicaWeights
-import probability.perceptron.variational.DepthLaw
-import probability.perceptron.pressure.RootPartition
+import Probability.Perceptron.Cascade.IndexedReplicaWeights
+import Probability.Perceptron.Variational.DepthLaw
+import Probability.Perceptron.Pressure.RootPartition
 
 namespace OAI
 

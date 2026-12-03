@@ -1,4 +1,4 @@
-import hierarchy.GridPassageRAMState
+import Hierarchy.GridPassageRAMState
 
 namespace OAI
 /-! # Prefix semantics of the variable-width mark correction pass -/

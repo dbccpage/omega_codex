@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.encoding.BinaryEncoding
-import computability.vertex_cover.machines.Option
+import Computability.VertexCover.Encoding.BinaryEncoding
+import Computability.VertexCover.Machines.Option
 
 namespace OAI
 

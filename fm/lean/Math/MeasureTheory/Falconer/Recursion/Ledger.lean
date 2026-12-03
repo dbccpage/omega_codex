@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.Potential
+import MeasureTheory.Falconer.Recursion.Potential
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.Ring
 

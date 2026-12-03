@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.EulerRegisters
-import mathematical_physics.continuum_coulomb.nuclei.RoundedEuler
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.EulerRegisters
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.RoundedEuler
 
 namespace OAI
 

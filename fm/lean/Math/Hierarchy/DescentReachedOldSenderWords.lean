@@ -1,5 +1,5 @@
-import hierarchy.DescentOldSenderReturn
-import hierarchy.DescentReachedContactDonor
+import Hierarchy.DescentOldSenderReturn
+import Hierarchy.DescentReachedContactDonor
 
 namespace OAI
 /-! # The previous signed sender registers interpreted at each reached reset receiver -/

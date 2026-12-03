@@ -1,4 +1,4 @@
-import hierarchy.DescentGLNativeSelection
+import Hierarchy.DescentGLNativeSelection
 
 namespace OAI
 /-! # Bitmap of all binary linear combinations of the fixed rows -/

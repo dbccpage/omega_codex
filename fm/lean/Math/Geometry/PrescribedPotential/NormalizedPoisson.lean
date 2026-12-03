@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.CompactAlternative
-import geometry.prescribed_potential.ComplexKernel
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.FredholmKernel
-import geometry.prescribed_potential.GlobalRellich
+import Geometry.PrescribedPotential.CompactAlternative
+import Geometry.PrescribedPotential.ComplexKernel
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.FredholmKernel
+import Geometry.PrescribedPotential.GlobalRellich
 
 namespace OAI
 

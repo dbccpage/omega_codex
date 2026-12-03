@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.geometry.ControlledCorrectionBoxes
-import analysis.conductivity.sobolev.WallParticularFamily
+import Analysis.Conductivity.Geometry.ControlledCorrectionBoxes
+import Analysis.Conductivity.Sobolev.WallParticularFamily
 
 namespace OAI
 

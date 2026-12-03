@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.Hessian
+import Analysis.PDE.Dirichlet.Hessian
 
 noncomputable section
 namespace OAI.Analysis.PDE.Dirichlet

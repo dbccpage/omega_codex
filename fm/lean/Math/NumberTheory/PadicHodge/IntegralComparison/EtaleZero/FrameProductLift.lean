@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.etale_zero.FrameMap
-import number_theory.padic_hodge.integral_comparison.etale.DividedUniversal
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.FrameMap
+import NumberTheory.PadicHodge.IntegralComparison.Etale.DividedUniversal
 
 /-! # Frame Product Lift -/
 

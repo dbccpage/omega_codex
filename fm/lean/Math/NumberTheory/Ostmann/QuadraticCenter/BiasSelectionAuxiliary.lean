@@ -1,6 +1,6 @@
 import Mathlib.NumberTheory.Primorial
-import number_theory.ostmann.quadratic_center.BiasSelectionBalanced
-import number_theory.ostmann.quadratic_center.BiasSelectionNatural
+import NumberTheory.Ostmann.QuadraticCenter.BiasSelectionBalanced
+import NumberTheory.Ostmann.QuadraticCenter.BiasSelectionNatural
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.process.ErasureDecay
-import combinatorics.k_median.process.PhysicalState
-import combinatorics.k_median.process.BackupInvariant
+import Combinatorics.KMedian.Process.ErasureDecay
+import Combinatorics.KMedian.Process.PhysicalState
+import Combinatorics.KMedian.Process.BackupInvariant
 
 namespace OAI
 

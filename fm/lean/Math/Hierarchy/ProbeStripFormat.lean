@@ -1,17 +1,17 @@
-import hierarchy.ProbeStripGeometryFormats
-import hierarchy.ProbeStripCompiledFormat
-import hierarchy.ProtocolRAMMenuAlphabetWords
-import hierarchy.ProbeShapeMenus
-import hierarchy.ProbeStripDirectory
-import hierarchy.ProbeStripPortDestination
-import hierarchy.ProbeStripMenuDebitFields
-import hierarchy.ProbeStripMenuLookup
-import hierarchy.ProtocolRAMCalendarOccurrenceFormat
-import hierarchy.ProtocolRAMCalendarExtent
-import hierarchy.ProtocolRAMCalendarGlobalTests
-import hierarchy.ProtocolRAMCalendarInstalled
-import hierarchy.ProtocolRAMCommittedPortLayout
-import hierarchy.TaggedWireShelf
+import Hierarchy.ProbeStripGeometryFormats
+import Hierarchy.ProbeStripCompiledFormat
+import Hierarchy.ProtocolRAMMenuAlphabetWords
+import Hierarchy.ProbeShapeMenus
+import Hierarchy.ProbeStripDirectory
+import Hierarchy.ProbeStripPortDestination
+import Hierarchy.ProbeStripMenuDebitFields
+import Hierarchy.ProbeStripMenuLookup
+import Hierarchy.ProtocolRAMCalendarOccurrenceFormat
+import Hierarchy.ProtocolRAMCalendarExtent
+import Hierarchy.ProtocolRAMCalendarGlobalTests
+import Hierarchy.ProtocolRAMCalendarInstalled
+import Hierarchy.ProtocolRAMCommittedPortLayout
+import Hierarchy.TaggedWireShelf
 
 namespace OAI
 /-! # Market and commit expressions for the finite geometry of an actual strip

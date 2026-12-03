@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.SectionRatios
-import algebraic_geometry.abelian_moduli.hilbert_construction.chart.EvaluationTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.SectionRatios
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chart.EvaluationTransport
 
 /-! # Extended Chart Generators -/
 

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.spectral.ProductFinitePolar
-import analysis.irrational_rotation.spectral.ProductPolarRange
+import Analysis.IrrationalRotation.Spectral.ProductFinitePolar
+import Analysis.IrrationalRotation.Spectral.ProductPolarRange
 
 namespace OAI
 

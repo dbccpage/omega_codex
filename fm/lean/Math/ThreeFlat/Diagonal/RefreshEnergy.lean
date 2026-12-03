@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshSlotRewrite
-import three_flat.diagonal.MotifChosenEnergy
+import ThreeFlat.Diagonal.RefreshSlotRewrite
+import ThreeFlat.Diagonal.MotifChosenEnergy
 
 namespace OAI
 /-! # Quadratic energy of each physical degree-refresh term -/

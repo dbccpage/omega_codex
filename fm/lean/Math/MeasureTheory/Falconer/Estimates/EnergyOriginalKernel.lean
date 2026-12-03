@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.OriginalAngularKernel
+import MeasureTheory.Falconer.Angular.OriginalAngularKernel
 
 namespace OAI
 

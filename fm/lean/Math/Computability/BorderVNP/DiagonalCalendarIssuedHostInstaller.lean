@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSelectedHostReportReadout
-import computability.border_vnp.DiagonalCalendarFrozenReportK
-import computability.border_vnp.DiagonalSelectedOneReportSource
+import Computability.BorderVNP.DiagonalSelectedHostReportReadout
+import Computability.BorderVNP.DiagonalCalendarFrozenReportK
+import Computability.BorderVNP.DiagonalSelectedOneReportSource
 
 /-! # Selected host and single-report readings on the frozen calendar history -/
 

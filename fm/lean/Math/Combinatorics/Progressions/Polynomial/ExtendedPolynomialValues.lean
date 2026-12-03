@@ -1,9 +1,9 @@
 import Mathlib.Algebra.Lie.BaseChange
 import Mathlib.Algebra.MvPolynomial.Funext
 import Mathlib.Order.UpperLower.Basic
-import combinatorics.progressions.estimates.SquarefreeCoefficients
-import combinatorics.progressions.nilpotent.BCHNonlinearRemainder
-import combinatorics.progressions.polynomial.PolynomialKernelValues
+import Combinatorics.Progressions.Estimates.SquarefreeCoefficients
+import Combinatorics.Progressions.Nilpotent.BCHNonlinearRemainder
+import Combinatorics.Progressions.Polynomial.PolynomialKernelValues
 
 namespace OAI
 

@@ -16,8 +16,8 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.RelativeHomotopyInvariance
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.local_homology.ComplexClass
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.Singular.RelativeHomotopyInvariance
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Definitions.AlgebraicTopology.LocalHomology.ComplexClass
 import Mathlib.Analysis.Complex.Exponential
 import Mathlib.Analysis.SpecialFunctions.Complex.Log
 import Mathlib.Analysis.Normed.Module.FiniteDimension

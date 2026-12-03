@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedReindexInverse
-import number_theory.padic_hodge.integral_comparison.bounded_supported.SectionPrecompose
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedReindexInverse
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSupported.SectionPrecompose
 
 /-! # Supported Reindex Components -/
 

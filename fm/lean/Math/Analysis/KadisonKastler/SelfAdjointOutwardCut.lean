@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ConjugateOutwardCuts
-import analysis.kadison_kastler.BoundedSpectralApproximation
-import analysis.kadison_kastler.ConjugationFunctionalCalculus
+import Analysis.KadisonKastler.ConjugateOutwardCuts
+import Analysis.KadisonKastler.BoundedSpectralApproximation
+import Analysis.KadisonKastler.ConjugationFunctionalCalculus
 
 namespace OAI
 

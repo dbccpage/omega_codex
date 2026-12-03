@@ -2,7 +2,7 @@ import Mathlib.Data.Fintype.Option
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Probability.ProbabilityMassFunction.Constructions
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.selection.Selection
+import Combinatorics.BalancedRyser.Selection.Selection
 
 namespace OAI
 

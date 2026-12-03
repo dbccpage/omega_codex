@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundCountableFunctionClosure
+import SetTheory.PartitionPrinciple.Transfinite.GroundCountableFunctionClosure
 
 namespace OAI
 

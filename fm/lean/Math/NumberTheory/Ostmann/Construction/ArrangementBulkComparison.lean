@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ArrangementUniformLaw
-import number_theory.ostmann.tree.ArrangementTreeComparison
-import number_theory.ostmann.construction.FiniteEnumeration
+import NumberTheory.Ostmann.Construction.ArrangementUniformLaw
+import NumberTheory.Ostmann.Tree.ArrangementTreeComparison
+import NumberTheory.Ostmann.Construction.FiniteEnumeration
 
 namespace OAI
 

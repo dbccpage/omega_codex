@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.FiniteLabelEntropy
-import number_theory.duke_prime_degree.geometry.RootPrefixProductKernel
+import NumberTheory.DukePrimeDegree.Entropy.FiniteLabelEntropy
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixProductKernel
 
 namespace OAI
 

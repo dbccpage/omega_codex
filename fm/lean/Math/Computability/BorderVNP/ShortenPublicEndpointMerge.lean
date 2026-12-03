@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPublicEndpointIndex
-import computability.border_vnp.ShortenPublicEndpointSemantics
-import computability.border_vnp.PackedBankPhysical
+import Computability.BorderVNP.ShortenPublicEndpointIndex
+import Computability.BorderVNP.ShortenPublicEndpointSemantics
+import Computability.BorderVNP.PackedBankPhysical
 
 /-! # Merging the old-band and seed-bank cable circuits in stable row order -/
 

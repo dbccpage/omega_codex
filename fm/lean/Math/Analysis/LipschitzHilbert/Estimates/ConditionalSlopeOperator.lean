@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ConditionalSlopePrincipalValue
-import analysis.lipschitz_hilbert.estimates.ProductSlopePVTruncation
+import Analysis.LipschitzHilbert.Estimates.ConditionalSlopePrincipalValue
+import Analysis.LipschitzHilbert.Estimates.ProductSlopePVTruncation
 
 namespace OAI
 

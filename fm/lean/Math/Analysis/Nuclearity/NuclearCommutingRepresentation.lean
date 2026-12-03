@@ -1,4 +1,4 @@
-import analysis.nuclearity.NuclearCommutingBound
+import Analysis.Nuclearity.NuclearCommutingBound
 
 namespace OAI
 

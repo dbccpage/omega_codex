@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.measure.AeIntegralPositiveLipschitz
+import Geometry.WeakHessian.Measure.AeIntegralPositiveLipschitz
 
 namespace OAI
 

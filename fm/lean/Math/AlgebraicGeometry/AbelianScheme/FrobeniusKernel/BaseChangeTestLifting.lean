@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.TestBaseChangePoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.TestBaseChangePoints
 
 /-! # Base Change Test Lifting -/
 

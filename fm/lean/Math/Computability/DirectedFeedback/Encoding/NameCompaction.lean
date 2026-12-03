@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineSubdivisionLoop
+import Computability.DirectedFeedback.Machines.MachineSubdivisionLoop
 
 namespace OAI
 

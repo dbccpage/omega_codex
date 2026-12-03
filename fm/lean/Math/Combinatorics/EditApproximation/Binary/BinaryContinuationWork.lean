@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BinaryBellmanKernel
+import Combinatorics.EditApproximation.Binary.BinaryBellmanKernel
 
 namespace OAI
 

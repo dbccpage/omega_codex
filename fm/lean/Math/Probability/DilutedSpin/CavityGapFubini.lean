@@ -1,8 +1,8 @@
-import probability.diluted_spin.CavityInsertionFunctional
-import probability.diluted_spin.CavityPoissonEndpoint
-import probability.diluted_spin.ExtendedExponents
-import probability.diluted_spin.PhysicalCavityRate
-import probability.diluted_spin.TerminalPiRoot
+import Probability.DilutedSpin.CavityInsertionFunctional
+import Probability.DilutedSpin.CavityPoissonEndpoint
+import Probability.DilutedSpin.ExtendedExponents
+import Probability.DilutedSpin.PhysicalCavityRate
+import Probability.DilutedSpin.TerminalPiRoot
 
 namespace OAI
 

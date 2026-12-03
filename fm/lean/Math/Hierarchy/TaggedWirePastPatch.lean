@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireChronologicalTape
-import hierarchy.TaggedWireHeaderRestore
+import Hierarchy.TaggedWireChronologicalTape
+import Hierarchy.TaggedWireHeaderRestore
 
 namespace OAI
 /-! # A later selector word can be installed before replaying the original calendar prefix -/

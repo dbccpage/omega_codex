@@ -1,4 +1,4 @@
-import dynamics.standard_map.ClosedEligibility
+import Dynamics.StandardMap.ClosedEligibility
 
 namespace OAI
 

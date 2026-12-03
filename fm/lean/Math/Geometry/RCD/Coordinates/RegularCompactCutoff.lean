@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.WeakLaplacianCutoff
-import geometry.rcd.sobolev.GoodCutoffFromResolvent
+import Geometry.RCD.Sobolev.WeakLaplacianCutoff
+import Geometry.RCD.Sobolev.GoodCutoffFromResolvent
 
 namespace OAI
 

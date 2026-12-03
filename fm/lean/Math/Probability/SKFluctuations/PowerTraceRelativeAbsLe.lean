@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ScalarParisiValueDiracDyadic
+import Probability.SKFluctuations.ScalarParisiValueDiracDyadic
 
 namespace OAI
 

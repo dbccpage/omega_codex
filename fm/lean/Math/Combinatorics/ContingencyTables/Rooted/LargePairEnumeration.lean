@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.BalancedEnumeration
+import Combinatorics.ContingencyTables.Transport.BalancedEnumeration
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

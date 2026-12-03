@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.GraphPolarizationPowers
-import algebraic_geometry.hilbert_scheme.presentations.HomFunctor
+import AlgebraicGeometry.PELModuli.IntegralModel.GraphPolarizationPowers
+import AlgebraicGeometry.HilbertScheme.Presentations.HomFunctor
 
 /-! # Graph Polarization Powers -/
 

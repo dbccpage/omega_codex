@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.ScalarSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.ScalarSections
 
 /-! # Scalar Section Global Value -/
 

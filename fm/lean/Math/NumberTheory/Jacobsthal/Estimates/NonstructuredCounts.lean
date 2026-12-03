@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.harmonic.OriginalSourcePolynomial
-import number_theory.jacobsthal.primes.IgnoredDenominatorPrimes
-import number_theory.jacobsthal.sieve.IntegerRichLine
+import NumberTheory.Jacobsthal.Harmonic.OriginalSourcePolynomial
+import NumberTheory.Jacobsthal.Primes.IgnoredDenominatorPrimes
+import NumberTheory.Jacobsthal.Sieve.IntegerRichLine
 
 namespace OAI
 

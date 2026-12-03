@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.MultimodularTransport
-import analysis.bounded_hochschild.FiniteGroupCochainChainMap
+import Analysis.BoundedHochschild.MultimodularTransport
+import Analysis.BoundedHochschild.FiniteGroupCochainChainMap
 
 namespace OAI
 

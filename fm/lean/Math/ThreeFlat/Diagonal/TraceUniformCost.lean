@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceUniformBudget
-import three_flat.diagonal.TracePairCost
+import ThreeFlat.Diagonal.TraceUniformBudget
+import ThreeFlat.Diagonal.TracePairCost
 
 namespace OAI
 /-! # Explicit polynomial bound on the uniform physical step verifier -/

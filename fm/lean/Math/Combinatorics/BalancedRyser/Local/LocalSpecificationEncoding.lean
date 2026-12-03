@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.LocalSpecificationProbability
+import Combinatorics.BalancedRyser.Local.LocalSpecificationProbability
 
 namespace OAI
 

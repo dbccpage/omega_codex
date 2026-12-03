@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityFourierContour
-import number_theory.ostmann.zero_density.DensityKernelLineBound
+import NumberTheory.Ostmann.ZeroDensity.DensityFourierContour
+import NumberTheory.Ostmann.ZeroDensity.DensityKernelLineBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.PrimeChargeProduct
+import NumberTheory.OrdinaryCorrelations.HighTrace.PrimeChargeProduct
 
 namespace OAI
 

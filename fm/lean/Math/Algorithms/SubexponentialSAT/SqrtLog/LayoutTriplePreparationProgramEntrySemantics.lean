@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutCoefficientAlgorithmEntry
-import algorithms.subexponential_sat.subexp.MatrixEntryEvaluation
-import algorithms.subexponential_sat.subexp.MatrixExtendedEntrySemantics
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutCoefficientAlgorithmEntry
+import Algorithms.SubexponentialSAT.Subexp.MatrixEntryEvaluation
+import Algorithms.SubexponentialSAT.Subexp.MatrixExtendedEntrySemantics
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SectionsOnOpenImages
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.FrameTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SectionsOnOpenImages
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.FrameTransport
 
 /-! # Image Section Maps -/
 

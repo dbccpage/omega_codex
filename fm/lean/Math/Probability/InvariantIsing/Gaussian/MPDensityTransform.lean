@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.MPDensityProbability
-import probability.invariant_ising.gaussian.GaussianGramEmpiricalTransform
+import Probability.InvariantIsing.Gaussian.MPDensityProbability
+import Probability.InvariantIsing.Gaussian.GaussianGramEmpiricalTransform
 
 namespace OAI
 

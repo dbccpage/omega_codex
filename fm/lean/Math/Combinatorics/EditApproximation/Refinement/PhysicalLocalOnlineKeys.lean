@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.PhysicalLocalOnlineEquality
-import combinatorics.edit_approximation.refinement.PhysicalProgramLaw
-import combinatorics.edit_approximation.probability.FiniteKeyRestriction
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalLocalOnlineEquality
+import Combinatorics.EditApproximation.Refinement.PhysicalProgramLaw
+import Combinatorics.EditApproximation.Probability.FiniteKeyRestriction
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

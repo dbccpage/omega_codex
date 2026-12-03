@@ -1,4 +1,4 @@
-import algebraic_geometry.plane_curves.JetGerms
+import AlgebraicGeometry.PlaneCurves.JetGerms
 
 namespace OAI
 

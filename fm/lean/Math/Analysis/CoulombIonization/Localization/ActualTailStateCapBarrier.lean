@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.ExpectedPatchCenter
-import analysis.coulomb_ionization.radial_bounds.ActualTailTiltBarrier
+import Analysis.CoulombIonization.FieldAnalysis.ExpectedPatchCenter
+import Analysis.CoulombIonization.RadialBounds.ActualTailTiltBarrier
 
 namespace OAI
 

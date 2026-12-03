@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialFibers
+import NumberTheory.DirichletL.Inversion.InitialFibers
 
 namespace OAI
 

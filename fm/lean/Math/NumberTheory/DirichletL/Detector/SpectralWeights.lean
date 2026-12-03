@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.PrincipalEulerIdentity
+import NumberTheory.DirichletL.Detector.PrincipalEulerIdentity
 
 namespace OAI
 

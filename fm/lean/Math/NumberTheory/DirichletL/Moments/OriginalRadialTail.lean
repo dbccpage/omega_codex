@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.OriginalRadialComparison
-import number_theory.dirichlet_l.moments.InductionEnergy
+import NumberTheory.DirichletL.Moments.OriginalRadialComparison
+import NumberTheory.DirichletL.Moments.InductionEnergy
 
 namespace OAI
 

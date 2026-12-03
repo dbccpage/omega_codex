@@ -1,4 +1,4 @@
-import number_theory.siegel_zeros.determinants.GeneratedGreedyDivisibility
+import NumberTheory.SiegelZeros.Determinants.GeneratedGreedyDivisibility
 
 namespace OAI
 

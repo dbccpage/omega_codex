@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryMaterialParent
+import Hierarchy.DescentOrdinaryMaterialParent
 
 namespace OAI
 /-! Paths and canonical parent tickets fit the public alphabet even on the padded donor board. -/

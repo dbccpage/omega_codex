@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.BaseMap
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.Projectivity
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.BaseMap
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.Projectivity
 
 /-! # Base Change -/
 

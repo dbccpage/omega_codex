@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.CentralTargetCost
-import number_theory.dirichlet_l.prime_rows.CubeScale
+import NumberTheory.DirichletL.PrimeRows.CentralTargetCost
+import NumberTheory.DirichletL.PrimeRows.CubeScale
 
 namespace OAI
 

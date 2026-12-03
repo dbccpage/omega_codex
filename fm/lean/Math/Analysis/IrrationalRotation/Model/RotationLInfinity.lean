@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.Rotation
+import Analysis.IrrationalRotation.Model.Rotation
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import Mathlib.MeasureTheory.Function.Holder
 

@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.PrincipalSupportFormulas
-import set_theory.partition_principle.forcing.GroundFlatSuccessorFullActionGraph
-import set_theory.partition_principle.geometry.RowAtomicDescent
+import SetTheory.PartitionPrinciple.Definability.PrincipalSupportFormulas
+import SetTheory.PartitionPrinciple.Forcing.GroundFlatSuccessorFullActionGraph
+import SetTheory.PartitionPrinciple.Geometry.RowAtomicDescent
 
 namespace OAI
 

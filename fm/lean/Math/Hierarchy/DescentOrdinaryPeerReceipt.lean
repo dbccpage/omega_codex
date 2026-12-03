@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryPeerCount
-import hierarchy.DescentOrdinaryPeerCoordinates
-import hierarchy.DescentTenHopNamed
+import Hierarchy.DescentOrdinaryPeerCount
+import Hierarchy.DescentOrdinaryPeerCoordinates
+import Hierarchy.DescentTenHopNamed
 
 namespace OAI
 /-! Every output slot of the ordinary native neighbor publisher, including

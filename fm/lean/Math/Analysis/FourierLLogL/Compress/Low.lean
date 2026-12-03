@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.compress.Thinning
-import analysis.fourier_l_log_l.compress.Context
+import Analysis.FourierLLogL.Compress.Thinning
+import Analysis.FourierLLogL.Compress.Context
 /-! # Initial estimates for contextual costs -/
 open Function Filter Set
 open scoped BigOperators

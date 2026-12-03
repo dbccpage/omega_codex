@@ -1,6 +1,6 @@
-import probability.posterior_replicas.geometry.InverseMomentBins
-import probability.posterior_replicas.geometry.SphereTubeQuantitative
-import probability.posterior_replicas.measures.EqualLabelVersions
+import Probability.PosteriorReplicas.Geometry.InverseMomentBins
+import Probability.PosteriorReplicas.Geometry.SphereTubeQuantitative
+import Probability.PosteriorReplicas.Measures.EqualLabelVersions
 
 namespace OAI
 

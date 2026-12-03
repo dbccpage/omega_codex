@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.RecursiveStateFieldEnvironments
+import SetTheory.PartitionPrinciple.Transfinite.RecursiveStateFieldEnvironments
 
 namespace OAI
 

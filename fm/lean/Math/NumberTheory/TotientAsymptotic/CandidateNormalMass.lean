@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.PrimeDiscardCutoff
-import number_theory.totient_asymptotic.NormalityInput
-import number_theory.totient_asymptotic.MertensProduct
-import number_theory.totient_asymptotic.ExceptionalPrimeMass
+import NumberTheory.TotientAsymptotic.PrimeDiscardCutoff
+import NumberTheory.TotientAsymptotic.NormalityInput
+import NumberTheory.TotientAsymptotic.MertensProduct
+import NumberTheory.TotientAsymptotic.ExceptionalPrimeMass
 
 namespace OAI
 

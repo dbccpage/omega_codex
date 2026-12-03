@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CubeSignalAlgebra
-import combinatorics.progressions.estimates.FamilyDerivativeCorrelation
-import combinatorics.progressions.fourier.NativeMixedFourierProfiles
+import Combinatorics.Progressions.Estimates.CubeSignalAlgebra
+import Combinatorics.Progressions.Estimates.FamilyDerivativeCorrelation
+import Combinatorics.Progressions.Fourier.NativeMixedFourierProfiles
 
 namespace OAI
 

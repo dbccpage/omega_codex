@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.BlowupScalarPairing
+import Analysis.RieszRectifiability.Kernel.BlowupScalarPairing
 
 namespace OAI
 

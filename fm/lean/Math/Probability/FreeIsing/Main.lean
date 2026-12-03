@@ -1,6 +1,6 @@
-import probability.free_ising.ising.ActualVarianceAnalysis
-import probability.free_ising.ising.SharpVarianceRecovery
-import probability.free_ising.Support
+import Probability.FreeIsing.Ising.ActualVarianceAnalysis
+import Probability.FreeIsing.Ising.SharpVarianceRecovery
+import Probability.FreeIsing.Support
 
 namespace OAI
 

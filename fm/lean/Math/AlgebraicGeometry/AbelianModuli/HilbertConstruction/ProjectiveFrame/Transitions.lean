@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_frame.Ratios
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.Transitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveFrame.Ratios
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.Transitions
 
 /-! # Transitions -/
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.SlotImage
-import three_flat.ram.SweepSegment
+import ThreeFlat.Diagonal.SlotImage
+import ThreeFlat.RAM.SweepSegment
 
 namespace OAI
 /-! # Publishing the six graph columns and the source-width array in RAM -/

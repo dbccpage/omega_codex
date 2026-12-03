@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalResetOriginalSeries
+import Hierarchy.DescentPhysicalResetOriginalSeries
 
 namespace OAI
 /-! The three physical original-number passes write disjoint sectors of the same shelf. -/

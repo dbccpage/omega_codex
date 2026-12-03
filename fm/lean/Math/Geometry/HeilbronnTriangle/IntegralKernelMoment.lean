@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.LatticeMoment
-import geometry.heilbronn_triangle.DiagonalKernel
+import Geometry.HeilbronnTriangle.LatticeMoment
+import Geometry.HeilbronnTriangle.DiagonalKernel
 
 namespace OAI
 

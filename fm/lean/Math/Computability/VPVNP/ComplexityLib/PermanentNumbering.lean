@@ -1,5 +1,5 @@
-import computability.vpvnp.complexity_lib.Family
-import computability.vpvnp.PermanentPadding
+import Computability.VPVNP.ComplexityLib.Family
+import Computability.VPVNP.PermanentPadding
 import Complexity.Computability.Circuit.Arithmetic.Determinant
 
 /-! # Row-major numbering of the generic permanent -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CharacterBaseChangeValues
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CharacterBaseChangeValues
 
 /-! # Parameter Base Change Values -/
 

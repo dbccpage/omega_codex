@@ -1,7 +1,7 @@
-import information_theory.boolean_noise.Basic
-import information_theory.boolean_noise.EntropySeries
-import information_theory.boolean_noise.PairEntropy
-import information_theory.boolean_noise.LambdaScalars
+import InformationTheory.BooleanNoise.Basic
+import InformationTheory.BooleanNoise.EntropySeries
+import InformationTheory.BooleanNoise.PairEntropy
+import InformationTheory.BooleanNoise.LambdaScalars
 import Mathlib.Analysis.Convex.Mul
 import Mathlib.Analysis.Convex.Jensen
 import Mathlib.Topology.Algebra.InfiniteSum.Ring

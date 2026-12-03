@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.AnisotropicCocharacters
-import algebraic_geometry.abelian_moduli.reference_family.principal.ArchimedeanDiscrete
-import number_theory.arithmetic_groups.Trace
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AnisotropicCocharacters
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.ArchimedeanDiscrete
+import NumberTheory.ArithmeticGroups.Trace
 
 /-! # Anisotropy -/
 

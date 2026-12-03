@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.isotropic.TranslationDefectSymmetry
-import algebraic_geometry.picard.poincare_bundle.kernel.TranslationSymmetricDescent
-import algebraic_geometry.picard.poincare_bundle.finite.GroupLineFrame
+import AlgebraicGeometry.Picard.PoincareBundle.Isotropic.TranslationDefectSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.TranslationSymmetricDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Finite.GroupLineFrame
 
 /-! # Inducing Line Descent -/
 

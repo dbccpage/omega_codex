@@ -1,8 +1,8 @@
-import analysis.separable_quotients.positive.RowQuotients
-import analysis.separable_quotients.positive.TransfiniteFamily
-import analysis.separable_quotients.positive.UnconditionalBasis
-import analysis.separable_quotients.positive.FieldTransfer
-import analysis.separable_quotients.Main
+import Analysis.SeparableQuotients.Positive.RowQuotients
+import Analysis.SeparableQuotients.Positive.TransfiniteFamily
+import Analysis.SeparableQuotients.Positive.UnconditionalBasis
+import Analysis.SeparableQuotients.Positive.FieldTransfer
+import Analysis.SeparableQuotients.Main
 
 namespace OAI
 

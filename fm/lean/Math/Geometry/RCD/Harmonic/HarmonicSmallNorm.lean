@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.HarmonicLevelDecay
+import Geometry.RCD.Harmonic.HarmonicLevelDecay
 
 namespace OAI
 

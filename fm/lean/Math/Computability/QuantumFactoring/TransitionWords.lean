@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.TransitionEqualization
-import computability.quantum_factoring.CanonicalTransition
-import computability.quantum_factoring.RuntimeListPreparation
+import Computability.QuantumFactoring.TransitionEqualization
+import Computability.QuantumFactoring.CanonicalTransition
+import Computability.QuantumFactoring.RuntimeListPreparation
 
 namespace OAI
 

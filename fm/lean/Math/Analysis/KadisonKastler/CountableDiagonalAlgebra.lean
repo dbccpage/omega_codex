@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FaithfulCyclicConstruction
-import analysis.kadison_kastler.NearInclusionDistance
+import Analysis.KadisonKastler.FaithfulCyclicConstruction
+import Analysis.KadisonKastler.NearInclusionDistance
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.OriginalWholeCutComparison
-import computability.perfect_completeness.foundations.StoppedSharedEvents
-import computability.perfect_completeness.sampling.StoppedSharedLaw
+import Computability.PerfectCompleteness.Foundations.OriginalWholeCutComparison
+import Computability.PerfectCompleteness.Foundations.StoppedSharedEvents
+import Computability.PerfectCompleteness.Sampling.StoppedSharedLaw
 
 namespace OAI
 

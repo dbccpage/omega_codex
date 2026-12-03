@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.dense.DenseCandidateCounts
-import combinatorics.contingency_tables.transport.IndexedTableLaw
-import combinatorics.contingency_tables.machines.VectorRetryProgram
+import Combinatorics.ContingencyTables.Dense.DenseCandidateCounts
+import Combinatorics.ContingencyTables.Transport.IndexedTableLaw
+import Combinatorics.ContingencyTables.Machines.VectorRetryProgram
 
 namespace OAI
 

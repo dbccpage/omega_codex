@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.MixedComposition
-import measure_theory.falconer.fourier.ChartBumps
+import MeasureTheory.Falconer.Estimates.MixedComposition
+import MeasureTheory.Falconer.Fourier.ChartBumps
 
 namespace OAI
 

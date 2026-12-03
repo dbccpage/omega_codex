@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialInput
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialInput
 import Mathlib.Data.List.NodupEquivFin
 import Mathlib.Data.List.ChainOfFn
 

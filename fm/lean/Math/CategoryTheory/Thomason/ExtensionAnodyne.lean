@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.SubdivisionPairing
+import CategoryTheory.Thomason.SubdivisionPairing
 
 namespace OAI
 

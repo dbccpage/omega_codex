@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.queries.QueryInitialConeProgram
-import combinatorics.edit_approximation.queries.QueryChargedSeed
-import combinatorics.edit_approximation.queries.QueryIndexedSlice
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryInitialConeProgram
+import Combinatorics.EditApproximation.Queries.QueryChargedSeed
+import Combinatorics.EditApproximation.Queries.QueryIndexedSlice
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.BicomplexTotalExact
+import GroupTheory.PolycyclicRecognition.Finiteness.BicomplexTotalExact
 
 namespace OAI
 

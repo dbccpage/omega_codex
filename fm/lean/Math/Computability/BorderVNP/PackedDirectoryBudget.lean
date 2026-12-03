@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedDirectoryInverse
+import Computability.BorderVNP.PackedDirectoryInverse
 
 /-! # Source traffic of the executable Section 7.3 delivery directory -/
 

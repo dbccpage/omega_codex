@@ -1,4 +1,4 @@
-import analysis.factor_generation.OperatorLimits
+import Analysis.FactorGeneration.OperatorLimits
 import Mathlib.Analysis.LocallyConvex.Separation
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import Mathlib.MeasureTheory.Function.L2Space

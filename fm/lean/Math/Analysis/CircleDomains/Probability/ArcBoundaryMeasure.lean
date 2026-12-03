@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CenteredBoundary
+import Analysis.CircleDomains.Topology.CenteredBoundary
 
 namespace OAI
 

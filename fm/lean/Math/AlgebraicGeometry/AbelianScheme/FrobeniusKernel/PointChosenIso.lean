@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointCompactKernelFrobenius
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointActiveSquares
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointPlaneSquare
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointCompactKernelFrobenius
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointActiveSquares
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointPlaneSquare
 
 /-! # Point Chosen Iso -/
 

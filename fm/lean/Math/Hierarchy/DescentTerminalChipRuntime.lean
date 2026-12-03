@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalScanFacts
-import hierarchy.DescentTerminalProposalCheck
-import hierarchy.DescentTerminalDenseWindowRAM
-import hierarchy.DescentTerminalBinSliceCheap
-import hierarchy.DescentTerminalScalarDispatch
+import Hierarchy.DescentTerminalScanFacts
+import Hierarchy.DescentTerminalProposalCheck
+import Hierarchy.DescentTerminalDenseWindowRAM
+import Hierarchy.DescentTerminalBinSliceCheap
+import Hierarchy.DescentTerminalScalarDispatch
 
 namespace OAI
 /-! # One fixed native program for both data transposes and terminal scalar keys -/

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.SplitProjectionBudget
-import mathematical_physics.continuum_coulomb.one_particle.VerticalCappedGap
-import mathematical_physics.continuum_coulomb.one_particle.PlanarWellLocalization
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.SplitProjectionBudget
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.VerticalCappedGap
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarWellLocalization
 
 namespace OAI
 

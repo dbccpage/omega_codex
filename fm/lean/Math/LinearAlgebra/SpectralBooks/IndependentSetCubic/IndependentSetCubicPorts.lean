@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.independent_set_cubic.IndependentSetSignedPath
+import LinearAlgebra.SpectralBooks.IndependentSetCubic.IndependentSetSignedPath
 
 /-! # Ports for the cubic independent-set reduction
 

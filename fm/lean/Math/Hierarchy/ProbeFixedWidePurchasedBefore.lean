@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedCatalystBirthBefore
-import hierarchy.ProbeFixedWideSettlement
+import Hierarchy.ProbeFixedCatalystBirthBefore
+import Hierarchy.ProbeFixedWideSettlement
 
 namespace OAI
 /-! # Prefix-causal purchase receipt at the original signed boot -/

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.reference.FrobeniusShiftEtale
-import number_theory.padic_hodge.integral_comparison.intrinsic.IntegerPolynomialNormalization
-import number_theory.padic_hodge.integral_comparison.finite.FlatGenericDegree
+import NumberTheory.PadicHodge.IntegralComparison.Reference.FrobeniusShiftEtale
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.IntegerPolynomialNormalization
+import NumberTheory.PadicHodge.IntegralComparison.Finite.FlatGenericDegree
 
 /-! # Frobenius Shift Degree -/
 

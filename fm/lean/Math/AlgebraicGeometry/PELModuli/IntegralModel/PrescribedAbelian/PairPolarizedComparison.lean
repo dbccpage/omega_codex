@@ -1,9 +1,9 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairLevel
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairPolarization
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairAction
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairPolarizationIntrinsicComparison
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairIntrinsicPoincare
-import algebraic_geometry.pel_moduli.integral_model.InverseLinePullback
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairLevel
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairPolarization
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairAction
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairPolarizationIntrinsicComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairIntrinsicPoincare
+import AlgebraicGeometry.PELModuli.IntegralModel.InverseLinePullback
 
 /-! # Pair Polarized Comparison -/
 

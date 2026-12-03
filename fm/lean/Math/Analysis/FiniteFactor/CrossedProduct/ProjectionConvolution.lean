@@ -1,6 +1,6 @@
-import analysis.finite_factor.crossed_product.ProjectionColumns
-import analysis.finite_factor.crossed_product.ConvolutionCocycle
-import analysis.finite_factor.fiber.TransportConvolution
+import Analysis.FiniteFactor.CrossedProduct.ProjectionColumns
+import Analysis.FiniteFactor.CrossedProduct.ConvolutionCocycle
+import Analysis.FiniteFactor.Fiber.TransportConvolution
 
 namespace OAI
 

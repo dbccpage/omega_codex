@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.CoordinateFibers
-import algebraic_geometry.pel_moduli.cm_points.ComponentFieldPoint
+import AlgebraicGeometry.PELModuli.CMPoints.CoordinateFibers
+import AlgebraicGeometry.PELModuli.CMPoints.ComponentFieldPoint
 
 /-! # Integral Coordinate -/
 

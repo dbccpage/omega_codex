@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.duality.FiniteRealization
-import linear_algebra.matrix_multiplication.entropy.ConditionalRateBridge
+import LinearAlgebra.MatrixMultiplication.Duality.FiniteRealization
+import LinearAlgebra.MatrixMultiplication.Entropy.ConditionalRateBridge
 
 namespace OAI
 

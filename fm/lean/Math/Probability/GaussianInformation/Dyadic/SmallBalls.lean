@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.dyadic.ChartGeometry
+import Probability.GaussianInformation.Dyadic.ChartGeometry
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Set

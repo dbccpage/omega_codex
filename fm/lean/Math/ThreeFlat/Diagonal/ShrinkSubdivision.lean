@@ -1,6 +1,6 @@
-import three_flat.diagonal.ShrinkCrossings
-import three_flat.diagonal.PaddedSlotNumbering
-import three_flat.diagonal.ParallelSlotRewrite
+import ThreeFlat.Diagonal.ShrinkCrossings
+import ThreeFlat.Diagonal.PaddedSlotNumbering
+import ThreeFlat.Diagonal.ParallelSlotRewrite
 
 namespace OAI
 /-! # Subdivide the grouped six-party crossing graph onto the regular lifted slots -/

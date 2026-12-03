@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_points.analytic.ProjectiveZeroLocus
-import algebraic_geometry.complex_points.analytic.ProjectiveCharts
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.Immersion
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveZeroLocus
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveCharts
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.Immersion
 
 /-! # Segre At -/
 

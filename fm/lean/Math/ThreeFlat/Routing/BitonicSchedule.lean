@@ -1,9 +1,9 @@
-import three_flat.routing.PackedRows
-import three_flat.routing.SwitchPins
-import three_flat.BitNetworkGlue
+import ThreeFlat.Routing.PackedRows
+import ThreeFlat.Routing.SwitchPins
+import ThreeFlat.BitNetworkGlue
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic
-import linear_algebra.spectral_books.Batcher
+import LinearAlgebra.SpectralBooks.Batcher
 
 namespace OAI
 /-! # A trivalent realization of Batcher's bitonic sorter

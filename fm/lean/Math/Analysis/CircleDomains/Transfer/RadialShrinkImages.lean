@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SmoothRadialShrinkInverse
+import Analysis.CircleDomains.Sobolev.SmoothRadialShrinkInverse
 
 namespace OAI
 

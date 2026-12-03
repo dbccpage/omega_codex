@@ -1,5 +1,5 @@
-import topology.coarse_assembly.RipsPaths
-import topology.coarse_assembly.ShortLoops
+import Topology.CoarseAssembly.RipsPaths
+import Topology.CoarseAssembly.ShortLoops
 
 namespace OAI
 

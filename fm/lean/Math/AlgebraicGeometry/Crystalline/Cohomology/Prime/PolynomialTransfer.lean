@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.prime.PolynomialFrobeniusMap
-import algebraic_geometry.crystalline.cohomology.DegreewiseTransferComp
+import AlgebraicGeometry.Crystalline.Cohomology.Prime.PolynomialFrobeniusMap
+import AlgebraicGeometry.Crystalline.Cohomology.DegreewiseTransferComp
 import Mathlib.RingTheory.WittVector.DiscreteValuationRing
 
 /-! # Polynomial Transfer -/

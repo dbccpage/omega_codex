@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorBlockIndex
-import computability.vpvnp.CompressorScriptWindow
-import computability.vpvnp.CompressorSourceSequence
-import computability.vpvnp.CompressorShrinkTermPacketBounds
-import computability.vpvnp.CompressorShrinkTermVisitReadback
+import Computability.VPVNP.CompressorBlockIndex
+import Computability.VPVNP.CompressorScriptWindow
+import Computability.VPVNP.CompressorSourceSequence
+import Computability.VPVNP.CompressorShrinkTermPacketBounds
+import Computability.VPVNP.CompressorShrinkTermVisitReadback
 
 /-!
 # The two shrinking term packets in the repeated online block

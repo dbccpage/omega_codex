@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.candidates.CandidateTwoLineMoments
-import combinatorics.balanced_ryser.incidence.CandidateIncidenceCountTransport
-import combinatorics.balanced_ryser.incidence.CandidateIncidenceTests
+import Combinatorics.BalancedRyser.Candidates.CandidateTwoLineMoments
+import Combinatorics.BalancedRyser.Incidence.CandidateIncidenceCountTransport
+import Combinatorics.BalancedRyser.Incidence.CandidateIncidenceTests
 
 namespace OAI
 

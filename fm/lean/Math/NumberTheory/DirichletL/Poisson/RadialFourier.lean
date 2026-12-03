@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.gauss_sum.SexticRadialPoisson
-import number_theory.dirichlet_l.fourier.PositiveLogProfiles
+import NumberTheory.DirichletL.GaussSum.SexticRadialPoisson
+import NumberTheory.DirichletL.Fourier.PositiveLogProfiles
 
 namespace OAI
 

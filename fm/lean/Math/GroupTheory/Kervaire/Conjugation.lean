@@ -1,4 +1,4 @@
-import group_theory.kervaire.RibbonProducts
+import GroupTheory.Kervaire.RibbonProducts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingRestoredMultiplier
+import NumberTheory.Ostmann.Arithmetic.MovingRestoredMultiplier
 
 namespace OAI
 

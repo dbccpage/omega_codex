@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.KernelScalar
+import AlgebraicGeometry.Picard.Homomorphisms.KernelScalar
 import Mathlib.AlgebraicGeometry.Group.Affine
 import Mathlib.RingTheory.HopfAlgebra.GroupLike
 

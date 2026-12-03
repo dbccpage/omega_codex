@@ -1,6 +1,6 @@
-import probability.gamma_passage.CrossingTilt
-import probability.gamma_passage.RareFast
-import probability.gamma_passage.CoordinateTails
+import Probability.GammaPassage.CrossingTilt
+import Probability.GammaPassage.RareFast
+import Probability.GammaPassage.CoordinateTails
 
 namespace OAI
 

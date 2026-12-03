@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalLp
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalLp
 import Mathlib.Analysis.InnerProductSpace.ProdL2
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.Topology.Sequences

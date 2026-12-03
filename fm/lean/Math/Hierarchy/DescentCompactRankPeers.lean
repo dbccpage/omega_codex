@@ -1,4 +1,4 @@
-import hierarchy.DescentSortedRoster
+import Hierarchy.DescentSortedRoster
 
 namespace OAI
 /-! # Sorting the measured four neighbors commutes with compacting occupied hosts -/

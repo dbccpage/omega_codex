@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.BottomPadding
+import Combinatorics.StripMass.BottomPadding
 
 namespace OAI
 

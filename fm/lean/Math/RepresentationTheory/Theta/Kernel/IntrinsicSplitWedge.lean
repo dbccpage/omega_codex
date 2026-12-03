@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicSplitTensor
-import representation_theory.theta.kernel.IntrinsicAnalysis
-import representation_theory.theta.kernel.Calculus
+import RepresentationTheory.Theta.Kernel.IntrinsicSplitTensor
+import RepresentationTheory.Theta.Kernel.IntrinsicAnalysis
+import RepresentationTheory.Theta.Kernel.Calculus
 
 /-! # Intrinsic Split Wedge -/
 

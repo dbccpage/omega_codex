@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.search.BudgetedReplayLoops
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedReplayLoops
 
 namespace OAI
 

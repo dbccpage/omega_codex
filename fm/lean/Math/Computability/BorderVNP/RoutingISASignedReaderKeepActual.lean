@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISASignedReaderKeepArguments
-import computability.border_vnp.RoutingISASignedReaderKeepFinish
-import computability.border_vnp.TransmissionPinsComplete
+import Computability.BorderVNP.RoutingISASignedReaderKeepArguments
+import Computability.BorderVNP.RoutingISASignedReaderKeepFinish
+import Computability.BorderVNP.TransmissionPinsComplete
 
 /-! # Recovering reader words from actual returns and length-only allocation bounds -/
 

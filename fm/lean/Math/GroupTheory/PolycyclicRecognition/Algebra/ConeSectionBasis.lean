@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ConeAdaptedMaximalBasis
-import group_theory.polycyclic_recognition.geometry.SectionWeightedBoxes
+import GroupTheory.PolycyclicRecognition.Algebra.ConeAdaptedMaximalBasis
+import GroupTheory.PolycyclicRecognition.Geometry.SectionWeightedBoxes
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.TiltedHit
-import probability.critical_percolation.modular.LightTwoPointDecay
+import Probability.BenjaminiSchramm.TiltedHit
+import Probability.CriticalPercolation.Modular.LightTwoPointDecay
 
 namespace OAI
 

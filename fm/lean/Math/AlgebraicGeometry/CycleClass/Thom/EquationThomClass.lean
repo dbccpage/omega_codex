@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.EquationNormalPair
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.EquationNormalPair
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-import algebraic_geometry.cycle_class.thom.Degree
-import algebraic_topology.cohomology.singular.RelativeOpenSupport
+import AlgebraicGeometry.CycleClass.Thom.Degree
+import AlgebraicTopology.Cohomology.Singular.RelativeOpenSupport
 
 /-! # Equation Thom Class -/
 

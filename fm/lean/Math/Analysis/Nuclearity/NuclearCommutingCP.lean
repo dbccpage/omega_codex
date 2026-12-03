@@ -1,7 +1,7 @@
-import analysis.nuclearity.NuclearCommutingCPBound
-import analysis.nuclearity.CommutingCPGram
-import analysis.weak_infiniteness.NuclearApproximation
-import analysis.nuclearity.DensePositiveExtension
+import Analysis.Nuclearity.NuclearCommutingCPBound
+import Analysis.Nuclearity.CommutingCPGram
+import Analysis.WeakInfiniteness.NuclearApproximation
+import Analysis.Nuclearity.DensePositiveExtension
 
 namespace OAI
 

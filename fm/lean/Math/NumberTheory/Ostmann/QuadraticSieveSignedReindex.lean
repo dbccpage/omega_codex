@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveSignedReindexBasic
+import NumberTheory.Ostmann.QuadraticSieveSignedReindexBasic
 
 namespace OAI
 

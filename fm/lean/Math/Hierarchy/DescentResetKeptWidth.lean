@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedResetOutput
-import hierarchy.DescentResetOperandSetup
+import Hierarchy.DescentDatedResetOutput
+import Hierarchy.DescentResetOperandSetup
 
 namespace OAI
 /-! Conversion from the common decoder width to the successor's stored operand width. -/

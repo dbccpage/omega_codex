@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.ActualFixedSpatialDenseSliceCenter
+import Combinatorics.Progressions.Geometry.ActualFixedSpatialDenseSliceCenter
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.PowerFrameRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.PowerFrameRestriction
 
 /-! # Power Frame Overlap -/
 

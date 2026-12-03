@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.HaarPolynomial
-import analysis.kadison_kastler.FreeProjectionMoments
-import analysis.kadison_kastler.TracialProducts
+import Analysis.KadisonKastler.HaarPolynomial
+import Analysis.KadisonKastler.FreeProjectionMoments
+import Analysis.KadisonKastler.TracialProducts
 import Mathlib.LinearAlgebra.Span.Basic
 
 namespace OAI

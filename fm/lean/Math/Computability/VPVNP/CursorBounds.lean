@@ -1,5 +1,5 @@
-import computability.vpvnp.CursorRouting
-import computability.vpvnp.RAMParameters
+import Computability.VPVNP.CursorRouting
+import Computability.VPVNP.RAMParameters
 
 /-!
 # Size of the routed network before compression

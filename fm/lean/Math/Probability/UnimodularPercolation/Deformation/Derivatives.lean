@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.deformation.ClusterProducts
+import Probability.UnimodularPercolation.Deformation.ClusterProducts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.CupSlidePolynomial
+import Combinatorics.PolynomialVacuum.Algebra.CupSlidePolynomial
 
 namespace OAI
 

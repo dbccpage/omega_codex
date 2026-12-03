@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.OctantVertex
+import Geometry.CubicTorus.Profiles.OctantVertex
 
 namespace OAI
 

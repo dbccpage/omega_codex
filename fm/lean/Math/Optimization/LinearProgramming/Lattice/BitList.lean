@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlScalarMachine
+import Optimization.LinearProgramming.PriceGame.ControlScalarMachine
 
 /-! Bounded indexed list updates on the finite Boolean-stack machine. -/
 namespace OAI

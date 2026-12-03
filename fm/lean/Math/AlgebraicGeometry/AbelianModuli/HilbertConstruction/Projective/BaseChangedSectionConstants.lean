@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.UniversalGlobalFunctions
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.BaseChangeFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.FieldBaseChangeConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.UniversalGlobalFunctions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.BaseChangeFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.FieldBaseChangeConstants
 
 /-! # Base Changed Section Constants -/
 

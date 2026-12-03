@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.Coefficient
+import NumberTheory.DirichletL.Reflection.Coefficient
 
 namespace OAI
 

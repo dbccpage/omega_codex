@@ -1,7 +1,7 @@
-import algebraic_geometry.sheaf_cohomology.projective.NegativeTwistSectionCoordinates
-import algebraic_geometry.sheaf_cohomology.projective.TwistedCoproductComponents
-import algebraic_geometry.sheaf_cohomology.projective.AdditiveCoproductProjectedMap
-import algebraic_geometry.sheaf_cohomology.projective.NegativeTwistPolynomialMatrix
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeTwistSectionCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.TwistedCoproductComponents
+import AlgebraicGeometry.SheafCohomology.Projective.AdditiveCoproductProjectedMap
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeTwistPolynomialMatrix
 
 /-! # Twisted Coproduct Polynomial Map -/
 

@@ -1,5 +1,5 @@
-import probability.matroid_prophet.SafeParity
-import probability.matroid_prophet.residual.Statistics
+import Probability.MatroidProphet.SafeParity
+import Probability.MatroidProphet.Residual.Statistics
 
 namespace OAI
 

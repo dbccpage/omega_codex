@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismGlobalCohomologyData
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismPresheafCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismGlobalCohomologyData
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismPresheafCoordinates
 
 /-! # Morphism Global Source Cohomology -/
 

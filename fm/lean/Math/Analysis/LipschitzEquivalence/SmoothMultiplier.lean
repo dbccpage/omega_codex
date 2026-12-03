@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.BlockSelection
+import Analysis.LipschitzEquivalence.BlockSelection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ParametricVariationAlgebra
-import analysis.affine_bernstein.CofactorCodazzi
+import Analysis.AffineBernstein.ParametricVariationAlgebra
+import Analysis.AffineBernstein.CofactorCodazzi
 
 namespace OAI
 

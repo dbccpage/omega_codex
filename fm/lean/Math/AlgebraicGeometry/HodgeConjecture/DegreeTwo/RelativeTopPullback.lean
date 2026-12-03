@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SupportedSourcePullback
-import algebraic_geometry.hodge_conjecture.degree_two.LocalSupportCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportedSourcePullback
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalSupportCup
 
 /-! # Relative Top Pullback -/
 

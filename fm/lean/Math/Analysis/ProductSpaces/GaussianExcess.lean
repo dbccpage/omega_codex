@@ -1,4 +1,4 @@
-import analysis.product_spaces.GaussianMoments
+import Analysis.ProductSpaces.GaussianMoments
 
 namespace OAI
 

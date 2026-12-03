@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicSheafTransport
-import algebraic_geometry.crystalline.cohomology.big_crystalline.CoefficientComparison
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicSheafTransport
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.CoefficientComparison
 
 /-! # Intrinsic Ext Comparison -/
 

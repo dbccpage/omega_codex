@@ -1,8 +1,8 @@
-import probability.invariant_ising.fields.SpinPriorFieldRecursion
-import probability.invariant_ising.fields.SpinPriorProfileVariance
-import probability.invariant_ising.fields.SpinPriorContactMinimum
-import probability.invariant_ising.magnetic.RestrictedFieldLogNormalizer
-import probability.invariant_ising.fields.FieldLogMean
+import Probability.InvariantIsing.Fields.SpinPriorFieldRecursion
+import Probability.InvariantIsing.Fields.SpinPriorProfileVariance
+import Probability.InvariantIsing.Fields.SpinPriorContactMinimum
+import Probability.InvariantIsing.Magnetic.RestrictedFieldLogNormalizer
+import Probability.InvariantIsing.Fields.FieldLogMean
 
 namespace OAI
 

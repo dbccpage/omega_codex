@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.TensorCutoffBound
-import algebraic_geometry.divisor_class.chern.line.TensorMetricTest
+import AlgebraicGeometry.DivisorClass.Chern.TensorCutoffBound
+import AlgebraicGeometry.DivisorClass.Chern.Line.TensorMetricTest
 
 /-! # Tensor Flux Contraction -/
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.Footprint
-import optimization.linear_programming.ram.Code
+import Optimization.LinearProgramming.RAM.Footprint
+import Optimization.LinearProgramming.RAM.Code
 
 /-! A finite reset window for the native part of a reentrant RAM call. -/
 

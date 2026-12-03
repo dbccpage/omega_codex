@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.QuotientPolynomialMk
-import algebraic_geometry.crystalline.cohomology.divided.PolynomialReduction
-import algebraic_geometry.crystalline.cohomology.pd.Thickening
-import algebraic_geometry.crystalline.cohomology.pd.Truncation
+import AlgebraicGeometry.Crystalline.Cohomology.QuotientPolynomialMk
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.PolynomialReduction
+import AlgebraicGeometry.Crystalline.Cohomology.PD.Thickening
+import AlgebraicGeometry.Crystalline.Cohomology.PD.Truncation
 
 /-! # Thickening -/
 

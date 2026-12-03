@@ -1,4 +1,4 @@
-import computability.scheduling.OptimumCosts
+import Computability.Scheduling.OptimumCosts
 
 namespace OAI
 

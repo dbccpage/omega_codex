@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.DilatedTwoCoreLimit
-import mathematical_physics.boltzmann.branching.RedundantParameterSupport
-import mathematical_physics.boltzmann.jets.CoreParameterStep
+import MathematicalPhysics.Boltzmann.Branching.DilatedTwoCoreLimit
+import MathematicalPhysics.Boltzmann.Branching.RedundantParameterSupport
+import MathematicalPhysics.Boltzmann.Jets.CoreParameterStep
 
 namespace OAI
 

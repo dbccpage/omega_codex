@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.matrices.UnitBall
-import probability.sk_ratio.matrices.GaussianProductUpperTailLipschitz
+import Probability.SKRatio.Matrices.UnitBall
+import Probability.SKRatio.Matrices.GaussianProductUpperTailLipschitz
 
 namespace OAI
 

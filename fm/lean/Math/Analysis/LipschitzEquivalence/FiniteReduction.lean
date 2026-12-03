@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.RadiusReduction
+import Analysis.LipschitzEquivalence.RadiusReduction
 
 namespace OAI
 

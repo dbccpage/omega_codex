@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.IndependentVectors
+import Combinatorics.ThinTrees.IndependentVectors
 
 namespace OAI
 

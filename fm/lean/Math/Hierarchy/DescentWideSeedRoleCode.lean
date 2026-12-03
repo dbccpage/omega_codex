@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedCensusStamp
-import hierarchy.DescentSeedPackedHeaderNumbers
-import hierarchy.DescentDatedImage
+import Hierarchy.DescentSeedCensusStamp
+import Hierarchy.DescentSeedPackedHeaderNumbers
+import Hierarchy.DescentDatedImage
 
 namespace OAI
 /-! # The original literal and native program for publishing packed seed roles -/

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.BoundedForcing
-import computability.degree_rigidity.syntax.AtomicCertificate
+import Computability.DegreeRigidity.CohenForcing.BoundedForcing
+import Computability.DegreeRigidity.Syntax.AtomicCertificate
 
 namespace OAI
 

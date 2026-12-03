@@ -1,8 +1,8 @@
-import number_theory.duke_prime_degree.geometry.CanonicalRootBasic
-import number_theory.duke_prime_degree.geometry.CommutatorInvariance
-import number_theory.duke_prime_degree.entropy.LowEntropyInvariant
-import number_theory.duke_prime_degree.entropy.RegularEntropyTests
-import number_theory.duke_prime_degree.entropy.RegularEntropyScaling
+import NumberTheory.DukePrimeDegree.Geometry.CanonicalRootBasic
+import NumberTheory.DukePrimeDegree.Geometry.CommutatorInvariance
+import NumberTheory.DukePrimeDegree.Entropy.LowEntropyInvariant
+import NumberTheory.DukePrimeDegree.Entropy.RegularEntropyTests
+import NumberTheory.DukePrimeDegree.Entropy.RegularEntropyScaling
 
 namespace OAI
 

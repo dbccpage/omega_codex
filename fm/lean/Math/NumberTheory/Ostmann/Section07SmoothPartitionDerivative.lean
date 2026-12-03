@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 import Mathlib.Analysis.Calculus.Deriv.Support
-import number_theory.ostmann.Section07SmoothPartition
+import NumberTheory.Ostmann.Section07SmoothPartition
 
 namespace OAI
 

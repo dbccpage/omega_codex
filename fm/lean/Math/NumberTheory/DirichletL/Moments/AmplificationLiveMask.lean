@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.OriginalChildEnergy
+import NumberTheory.DirichletL.Moments.OriginalChildEnergy
 
 namespace OAI
 

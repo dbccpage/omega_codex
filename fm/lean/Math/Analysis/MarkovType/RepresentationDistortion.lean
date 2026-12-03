@@ -1,4 +1,4 @@
-import analysis.markov_type.FinitelyRepresentable
+import Analysis.MarkovType.FinitelyRepresentable
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 namespace OAI

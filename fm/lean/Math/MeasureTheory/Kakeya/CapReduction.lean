@@ -1,4 +1,4 @@
-import measure_theory.kakeya.Duality
+import MeasureTheory.Kakeya.Duality
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
-import analysis.pde.concentration.cylinder.Volume
-import analysis.pde.concentration.LocalMixing
+import Analysis.PDE.Concentration.Cylinder.Volume
+import Analysis.PDE.Concentration.LocalMixing
 
 namespace OAI.Analysis.PDE.Concentration
 

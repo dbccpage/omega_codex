@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.AffineTagRestriction
-import analysis.circle_domains.probability.MonotoneDyadicMass
-import analysis.circle_domains.modulus.PhysicalLengthCharacterization
+import Analysis.CircleDomains.Selection.AffineTagRestriction
+import Analysis.CircleDomains.Probability.MonotoneDyadicMass
+import Analysis.CircleDomains.Modulus.PhysicalLengthCharacterization
 import Mathlib.Topology.Order.IntermediateValue
 
 namespace OAI

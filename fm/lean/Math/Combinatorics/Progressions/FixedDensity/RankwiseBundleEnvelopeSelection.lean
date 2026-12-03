@@ -1,4 +1,4 @@
-import combinatorics.progressions.fixed_density.HypergraphBundleEnvelopeSelection
+import Combinatorics.Progressions.FixedDensity.HypergraphBundleEnvelopeSelection
 
 namespace OAI
 

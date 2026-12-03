@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.differentiation.ScalarBound
+import Geometry.CAT0Fillings.Differentiation.ScalarBound
 
 namespace OAI
 

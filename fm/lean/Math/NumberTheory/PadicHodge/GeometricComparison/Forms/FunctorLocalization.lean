@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.RelativeFormsLocalization
+import NumberTheory.PadicHodge.GeometricComparison.RelativeFormsLocalization
 
 /-! # Functor Localization -/
 

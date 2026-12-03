@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBundleTableReadback
-import computability.vpvnp.CompressorRecordsPortRankScan
+import Computability.VPVNP.CompressorBundleTableReadback
+import Computability.VPVNP.CompressorRecordsPortRankScan
 
 /-!
 # Array layout for gathering keys and ranking every original arc

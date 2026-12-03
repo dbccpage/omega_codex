@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.PointModuleFunctor
+import AlgebraicGeometry.Comparison.Betti.PointModuleFunctor
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.PushforwardContinuous
-import algebraic_geometry.comparison.betti.RingModuleStalkFunctor
+import AlgebraicGeometry.Comparison.Betti.RingModuleStalkFunctor
 
 /-! # Ringed Stalk Pushforward -/
 

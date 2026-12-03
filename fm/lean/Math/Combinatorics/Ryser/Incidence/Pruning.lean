@@ -1,7 +1,7 @@
-import combinatorics.ryser.incidence.PruningHigh
-import combinatorics.ryser.incidence.DegreeSquares
-import combinatorics.ryser.incidence.AllLineCap
-import combinatorics.ryser.incidence.PruningNumerics
+import Combinatorics.Ryser.Incidence.PruningHigh
+import Combinatorics.Ryser.Incidence.DegreeSquares
+import Combinatorics.Ryser.Incidence.AllLineCap
+import Combinatorics.Ryser.Incidence.PruningNumerics
 
 namespace OAI
 

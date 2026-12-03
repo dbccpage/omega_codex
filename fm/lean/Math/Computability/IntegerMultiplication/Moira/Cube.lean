@@ -1,5 +1,5 @@
-import computability.integer_multiplication.bureau.Remark
-import computability.integer_multiplication.bureau.Valor
+import Computability.IntegerMultiplication.Bureau.Remark
+import Computability.IntegerMultiplication.Bureau.Valor
 
 namespace OAI
 namespace Computability

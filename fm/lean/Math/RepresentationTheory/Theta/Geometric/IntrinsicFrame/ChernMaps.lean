@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic_frame.RealTransport
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernClasses
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.RealTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernClasses
 
 /-! # Chern Maps -/
 

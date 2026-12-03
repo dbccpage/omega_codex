@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.GenericIsomorphism
-import algebraic_geometry.pel_moduli.integral_model.cartesian.ComparisonIsomorphism
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.GenericIsomorphism
+import AlgebraicGeometry.PELModuli.IntegralModel.Cartesian.ComparisonIsomorphism
 
 /-! # Generic Cartesian -/
 

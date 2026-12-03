@@ -1,7 +1,7 @@
-import measure_theory.falconer.fourier.MinimalPairSymbol
-import measure_theory.falconer.shells.HighShellNormalization
-import measure_theory.falconer.shells.HighShellCone
-import measure_theory.falconer.angular.InverseCircleArcLength
+import MeasureTheory.Falconer.Fourier.MinimalPairSymbol
+import MeasureTheory.Falconer.Shells.HighShellNormalization
+import MeasureTheory.Falconer.Shells.HighShellCone
+import MeasureTheory.Falconer.Angular.InverseCircleArcLength
 
 namespace OAI
 

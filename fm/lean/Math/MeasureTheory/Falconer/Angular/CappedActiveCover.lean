@@ -1,6 +1,6 @@
-import measure_theory.falconer.slicing.GaussianActiveCover
-import measure_theory.falconer.slicing.OrientedSlice
-import measure_theory.falconer.geometry.TubeAnchorNet
+import MeasureTheory.Falconer.Slicing.GaussianActiveCover
+import MeasureTheory.Falconer.Slicing.OrientedSlice
+import MeasureTheory.Falconer.Geometry.TubeAnchorNet
 
 namespace OAI
 

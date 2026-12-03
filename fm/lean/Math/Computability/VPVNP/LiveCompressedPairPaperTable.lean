@@ -1,8 +1,8 @@
-import computability.vpvnp.LiveProgramCompressedPair
-import computability.vpvnp.PairTerminalVertexBank
-import computability.vpvnp.PairShrinkVertexImage
-import computability.vpvnp.PairRefreshVertexRun
-import computability.vpvnp.PaperPairParameters
+import Computability.VPVNP.LiveProgramCompressedPair
+import Computability.VPVNP.PairTerminalVertexBank
+import Computability.VPVNP.PairShrinkVertexImage
+import Computability.VPVNP.PairRefreshVertexRun
+import Computability.VPVNP.PaperPairParameters
 
 /-! # The compressed-pair table fixed before the diagonal length
 

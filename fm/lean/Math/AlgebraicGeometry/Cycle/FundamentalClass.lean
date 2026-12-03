@@ -3,11 +3,11 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebra.homology.Notation
-import algebraic_geometry.cohomology.WithSupport
-import algebraic_geometry.cycle.ComponentSupportIsoHom
-import algebraic_geometry.cycle.SmoothSupportCoclassSection
-import algebraic_topology.support.SingularCohomologySheafComparison
+import Algebra.Homology.Notation
+import AlgebraicGeometry.Cohomology.WithSupport
+import AlgebraicGeometry.Cycle.ComponentSupportIsoHom
+import AlgebraicGeometry.Cycle.SmoothSupportCoclassSection
+import AlgebraicTopology.Support.SingularCohomologySheafComparison
 
 /-! # Fundamental Class -/
 

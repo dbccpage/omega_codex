@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BitMemoSound
+import Combinatorics.EditApproximation.Binary.BitMemoSound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.TiltedMomentBridge
-import probability.critical_percolation.modular.ModularIncidence
+import Probability.BenjaminiSchramm.TiltedMomentBridge
+import Probability.CriticalPercolation.Modular.ModularIncidence
 
 namespace OAI
 

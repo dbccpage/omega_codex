@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeAngularPoint
-import geometry.taming_compatibility.differential_forms.PhysicalUnitProfile
+import Geometry.TamingCompatibility.Hodge.HodgeAngularPoint
+import Geometry.TamingCompatibility.DifferentialForms.PhysicalUnitProfile
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.finite.NormalizedLineFrame
-import algebraic_geometry.picard.poincare_bundle.line.NaturalSchemeCocycle
-import algebraic_geometry.picard.poincare_bundle.SchemeCocycleSplitting
-import algebraic_geometry.picard.poincare_bundle.MultiplicativeFrameCorrection
+import AlgebraicGeometry.Picard.PoincareBundle.Finite.NormalizedLineFrame
+import AlgebraicGeometry.Picard.PoincareBundle.Line.NaturalSchemeCocycle
+import AlgebraicGeometry.Picard.PoincareBundle.SchemeCocycleSplitting
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicativeFrameCorrection
 
 /-! # Multiplicative Line Splitting -/
 

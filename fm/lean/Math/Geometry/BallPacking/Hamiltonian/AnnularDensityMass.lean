@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.surface_area.AnnularSecondPositivity
-import geometry.ball_packing.surface_area.SurfaceRedistribution
+import Geometry.BallPacking.SurfaceArea.AnnularSecondPositivity
+import Geometry.BallPacking.SurfaceArea.SurfaceRedistribution
 
 namespace OAI
 

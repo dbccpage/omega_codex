@@ -1,7 +1,7 @@
-import analysis.differential_forms.manifold.Coefficients
-import analysis.differential_forms.manifold.ClassRepresentatives
-import analysis.differential_forms.manifold.CovectorAction
-import algebraic_topology.de_rham.comparison.SmoothSimplexIntegration
+import Analysis.DifferentialForms.Manifold.Coefficients
+import Analysis.DifferentialForms.Manifold.ClassRepresentatives
+import Analysis.DifferentialForms.Manifold.CovectorAction
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexIntegration
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-! # Conjugation -/

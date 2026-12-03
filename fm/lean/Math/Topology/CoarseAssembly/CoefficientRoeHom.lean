@@ -1,5 +1,5 @@
-import topology.coarse_assembly.CoefficientIsometry
-import topology.coarse_assembly.LocallyCompactAlgebra
+import Topology.CoarseAssembly.CoefficientIsometry
+import Topology.CoarseAssembly.LocallyCompactAlgebra
 
 namespace OAI
 

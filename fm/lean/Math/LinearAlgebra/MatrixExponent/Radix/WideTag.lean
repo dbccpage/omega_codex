@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.lookup.ShortTag
+import LinearAlgebra.MatrixExponent.Lookup.ShortTag
 
 namespace OAI.LinearAlgebra.MatrixExponent.Radix
 

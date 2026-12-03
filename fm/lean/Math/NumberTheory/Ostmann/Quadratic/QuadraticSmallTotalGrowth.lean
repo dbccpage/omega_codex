@@ -1,7 +1,7 @@
-import number_theory.ostmann.quadratic.QuadraticSmallEnvelope
-import number_theory.ostmann.quadratic.QuadraticSmallTotalIdentity
-import number_theory.ostmann.quadratic.QuadraticGcdTwistMoment
-import number_theory.ostmann.quadratic.QuadraticGrowthDivisorBudget
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallEnvelope
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallTotalIdentity
+import NumberTheory.Ostmann.Quadratic.QuadraticGcdTwistMoment
+import NumberTheory.Ostmann.Quadratic.QuadraticGrowthDivisorBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.CascadeSeedLeaf
-import probability.invariant_ising.fields.MarkForestRootLaw
+import Probability.InvariantIsing.Fields.CascadeSeedLeaf
+import Probability.InvariantIsing.Fields.MarkForestRootLaw
 
 namespace OAI
 

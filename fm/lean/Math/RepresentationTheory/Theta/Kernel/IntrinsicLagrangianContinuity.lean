@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicFixedSlots
-import representation_theory.theta.kernel.IntrinsicCompactSubspaces
-import representation_theory.theta.kernel.IntrinsicNormalizedBase
+import RepresentationTheory.Theta.Kernel.IntrinsicFixedSlots
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactSubspaces
+import RepresentationTheory.Theta.Kernel.IntrinsicNormalizedBase
 
 /-! # Intrinsic Lagrangian Continuity -/
 

@@ -1,6 +1,6 @@
-import algebra.finitistic.iteration.IntegerIterateSupport
+import Algebra.Finitistic.Iteration.IntegerIterateSupport
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
-import algebra.finitistic.bar.SignedBlockModel
+import Algebra.Finitistic.Bar.SignedBlockModel
 import Mathlib.LinearAlgebra.DirectSum.Finite
 import Mathlib.RingTheory.TensorProduct.Finite
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic

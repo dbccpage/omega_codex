@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.FactorVarianceStructure
-import analysis.free_words.UltraExpectation
-import analysis.free_words.UnitaryLift
+import Analysis.FreeWords.FactorVarianceStructure
+import Analysis.FreeWords.UltraExpectation
+import Analysis.FreeWords.UnitaryLift
 
 namespace OAI
 

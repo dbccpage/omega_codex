@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.LocalPolarizationEmbedding
-import algebraic_geometry.pel_moduli.integral_model.affine.BaseAmpleness
+import AlgebraicGeometry.PELModuli.IntegralModel.LocalPolarizationEmbedding
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.BaseAmpleness
 
 /-! # Polarization Embedding -/
 

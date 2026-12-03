@@ -1,7 +1,7 @@
-import computability.near_square_root.KernelPassBridge
-import computability.near_square_root.KernelPassEndpoints
-import computability.near_square_root.KernelPassRectBinary
-import computability.near_square_root.KernelPassRational
+import Computability.NearSquareRoot.KernelPassBridge
+import Computability.NearSquareRoot.KernelPassEndpoints
+import Computability.NearSquareRoot.KernelPassRectBinary
+import Computability.NearSquareRoot.KernelPassRational
 
 /-! # Physical endpoint plans for every free incidence of the binary system -/
 

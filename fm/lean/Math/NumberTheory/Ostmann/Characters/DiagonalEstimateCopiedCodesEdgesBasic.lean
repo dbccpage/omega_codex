@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateCopiedCodesPermutation
-import number_theory.ostmann.characters.TemplateOneSidedPhaseMatchingGraph
+import NumberTheory.Ostmann.Characters.DiagonalEstimateCopiedCodesPermutation
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseMatchingGraph
 
 namespace OAI
 

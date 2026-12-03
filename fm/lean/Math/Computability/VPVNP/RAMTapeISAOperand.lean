@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeISAPorts
-import computability.vpvnp.RAMTapeWordOperands
+import Computability.VPVNP.RAMTapeISAPorts
+import Computability.VPVNP.RAMTapeWordOperands
 
 /-!
 # Architectural operand staging and scratch cleanup

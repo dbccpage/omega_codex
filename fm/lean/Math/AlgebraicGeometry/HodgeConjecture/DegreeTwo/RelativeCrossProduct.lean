@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCrossSupport
-import algebraic_geometry.hodge_conjecture.degree_two.TensorChainQuotient
-import algebraic_geometry.cycle_class.geometric.RelativeScalarChains
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCrossSupport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.TensorChainQuotient
+import AlgebraicGeometry.CycleClass.Geometric.RelativeScalarChains
 
 /-! # Relative Cross Product -/
 

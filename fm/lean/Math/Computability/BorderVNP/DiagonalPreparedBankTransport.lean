@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPositiveOwnedReportInputs
-import computability.border_vnp.DiagonalPositiveReportMap
+import Computability.BorderVNP.DiagonalPositiveOwnedReportInputs
+import Computability.BorderVNP.DiagonalPositiveReportMap
 
 /-! # Choosing all issued cell bank widths before any private core is guessed -/
 

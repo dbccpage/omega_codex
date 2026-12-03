@@ -1,6 +1,6 @@
-import measure_theory.falconer.slicing.GaussianPointCloseBound
-import measure_theory.falconer.slicing.GaussianCloseBound
-import measure_theory.falconer.slicing.GaussianSliceMass
+import MeasureTheory.Falconer.Slicing.GaussianPointCloseBound
+import MeasureTheory.Falconer.Slicing.GaussianCloseBound
+import MeasureTheory.Falconer.Slicing.GaussianSliceMass
 
 namespace OAI
 

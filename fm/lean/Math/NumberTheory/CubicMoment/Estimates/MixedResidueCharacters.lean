@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PublishedHecke
-import number_theory.cubic_gram.MixedPoisson
-import number_theory.cubic_moment.estimates.PublishedAdditiveSieve
+import NumberTheory.CubicMoment.Estimates.PublishedHecke
+import NumberTheory.CubicGram.MixedPoisson
+import NumberTheory.CubicMoment.Estimates.PublishedAdditiveSieve
 
 namespace OAI
 

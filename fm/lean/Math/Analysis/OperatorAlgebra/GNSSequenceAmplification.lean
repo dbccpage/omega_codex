@@ -1,5 +1,5 @@
-import analysis.nuclearity.NuclearQuotientExpectation
-import analysis.modular_recovery.TomitaFundamental
+import Analysis.Nuclearity.NuclearQuotientExpectation
+import Analysis.ModularRecovery.TomitaFundamental
 
 namespace OAI
 

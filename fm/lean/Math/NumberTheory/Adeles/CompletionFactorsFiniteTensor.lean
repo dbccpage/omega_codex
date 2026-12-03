@@ -1,5 +1,5 @@
-import number_theory.adeles.FiniteNorm
-import number_theory.adeles.NormAlgebra
+import NumberTheory.Adeles.FiniteNorm
+import NumberTheory.Adeles.NormAlgebra
 
 /-! # Completion Factors Finite Tensor -/
 

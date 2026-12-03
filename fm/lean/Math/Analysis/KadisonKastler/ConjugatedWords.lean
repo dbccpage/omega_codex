@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PrescribedTuples
-import analysis.kadison_kastler.PhaseCoefficients
+import Analysis.KadisonKastler.PrescribedTuples
+import Analysis.KadisonKastler.PhaseCoefficients
 
 namespace OAI
 

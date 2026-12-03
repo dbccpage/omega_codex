@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.Machine
+import Computability.MultitapeWeakETH.Machine
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 /-! # The head-motion and pigeonhole parts of the coarse trace lemma -/

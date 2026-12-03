@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.geometry.RationalNearestCopies
-import combinatorics.k_median.programs.GreedyPackingProgram
+import Combinatorics.KMedian.Geometry.RationalNearestCopies
+import Combinatorics.KMedian.Programs.GreedyPackingProgram
 
 namespace OAI
 

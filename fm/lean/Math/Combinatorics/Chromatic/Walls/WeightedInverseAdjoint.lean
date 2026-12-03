@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.HNZeroFactor
-import combinatorics.chromatic.graded_algebra.StringBackshift
+import Combinatorics.Chromatic.Shuffle.HNZeroFactor
+import Combinatorics.Chromatic.GradedAlgebra.StringBackshift
 
 namespace OAI
 

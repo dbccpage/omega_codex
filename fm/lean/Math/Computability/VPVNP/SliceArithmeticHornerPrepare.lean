@@ -1,6 +1,6 @@
-import computability.vpvnp.SliceArithmeticStreamBank
-import computability.vpvnp.SliceArithmeticStreamStage
-import computability.vpvnp.SliceArithmeticStreamWord
+import Computability.VPVNP.SliceArithmeticStreamBank
+import Computability.VPVNP.SliceArithmeticStreamStage
+import Computability.VPVNP.SliceArithmeticStreamWord
 
 /-!
 # Preparing the bit stacks for a Horner digit

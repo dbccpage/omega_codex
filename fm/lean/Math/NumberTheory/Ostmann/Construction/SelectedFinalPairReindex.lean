@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedFinalInteraction
-import number_theory.ostmann.construction.SelectedFinalComparison
+import NumberTheory.Ostmann.Construction.SelectedFinalInteraction
+import NumberTheory.Ostmann.Construction.SelectedFinalComparison
 
 namespace OAI
 

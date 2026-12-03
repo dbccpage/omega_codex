@@ -1,6 +1,6 @@
-import number_theory.ostmann.supply.CRTPrimitiveEnergy
-import number_theory.ostmann.supply.CompletionWeights
-import number_theory.ostmann.supply.ResidueTensor
+import NumberTheory.Ostmann.Supply.CRTPrimitiveEnergy
+import NumberTheory.Ostmann.Supply.CompletionWeights
+import NumberTheory.Ostmann.Supply.ResidueTensor
 
 namespace OAI
 

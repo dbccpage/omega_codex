@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.MarkedGreedy
-import number_theory.egyptian_fractions.MarkedGroupingFin
+import NumberTheory.EgyptianFractions.MarkedGreedy
+import NumberTheory.EgyptianFractions.MarkedGroupingFin
 
 namespace OAI
 noncomputable section

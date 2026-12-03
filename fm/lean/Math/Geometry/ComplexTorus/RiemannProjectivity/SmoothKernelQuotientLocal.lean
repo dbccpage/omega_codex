@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.SmoothLocal
+import Geometry.ComplexTorus.RiemannProjectivity.SmoothLocal
 
 /-! # Smooth Kernel Quotient Local -/
 

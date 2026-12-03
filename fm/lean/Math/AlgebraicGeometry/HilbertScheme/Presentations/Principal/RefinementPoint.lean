@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.principal.PrimeLocalizationTower
+import AlgebraicGeometry.HilbertScheme.Presentations.Principal.PrimeLocalizationTower
 import Mathlib.AlgebraicGeometry.OpenImmersion
 
 /-! # Refinement Point -/

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkPartyNative
+import Computability.VPVNP.PairShrinkPartyNative
 
 /-!
 # Choices and external writes of a shrinking-party gather

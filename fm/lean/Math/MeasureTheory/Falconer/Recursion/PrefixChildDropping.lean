@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.PrefixSuccessorEnergy
-import measure_theory.falconer.angular.AngularDroppedMaximum
+import MeasureTheory.Falconer.Graphs.PrefixSuccessorEnergy
+import MeasureTheory.Falconer.Angular.AngularDroppedMaximum
 
 namespace OAI
 

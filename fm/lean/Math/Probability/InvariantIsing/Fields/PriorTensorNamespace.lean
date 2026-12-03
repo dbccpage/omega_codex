@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorTensorPressure
-import probability.invariant_ising.arrays.NSpinTensorFrozenCGF
+import Probability.InvariantIsing.Fields.PriorTensorPressure
+import Probability.InvariantIsing.Arrays.NSpinTensorFrozenCGF
 
 namespace OAI
 

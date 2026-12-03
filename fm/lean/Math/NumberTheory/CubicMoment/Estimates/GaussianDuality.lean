@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.GaussianTrace
-import number_theory.cubic_moment.estimates.TraceDuality
+import NumberTheory.CubicMoment.Estimates.GaussianTrace
+import NumberTheory.CubicMoment.Estimates.TraceDuality
 
 namespace OAI
 

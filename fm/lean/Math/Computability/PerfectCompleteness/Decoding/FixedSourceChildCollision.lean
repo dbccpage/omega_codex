@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.FixedProjectionErrorLemmas
-import computability.perfect_completeness.sampling.SourceChildMarkedLaw
+import Computability.PerfectCompleteness.Decoding.FixedProjectionErrorLemmas
+import Computability.PerfectCompleteness.Sampling.SourceChildMarkedLaw
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.cycle.RegularOpenProjection
-import algebraic_geometry.cycle_class.thom.EtaleLocalGraph
-import algebraic_geometry.cycle_class.thom.RestrictedGraphFiber
-import algebraic_geometry.cycle_class.thom.proper_image.IntrinsicFiberDegree
-import algebraic_geometry.cycle_class.thom.integral.SchemeProper
+import AlgebraicGeometry.CycleClass.Thom.Cycle.RegularOpenProjection
+import AlgebraicGeometry.CycleClass.Thom.EtaleLocalGraph
+import AlgebraicGeometry.CycleClass.Thom.RestrictedGraphFiber
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.IntrinsicFiberDegree
+import AlgebraicGeometry.CycleClass.Thom.Integral.SchemeProper
 
 /-! # Etale Local Graph Projection -/
 

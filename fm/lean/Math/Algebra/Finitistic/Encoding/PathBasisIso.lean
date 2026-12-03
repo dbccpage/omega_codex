@@ -1,4 +1,4 @@
-import algebra.finitistic.encoding.ArrowBasisIso
+import Algebra.Finitistic.Encoding.ArrowBasisIso
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 namespace OAI

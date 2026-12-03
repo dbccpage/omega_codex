@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.CommonCenterCutoffs
-import number_theory.ostmann.quadratic.KernelCountFromCenter
+import NumberTheory.Ostmann.Quadratic.CommonCenterCutoffs
+import NumberTheory.Ostmann.Quadratic.KernelCountFromCenter
 
 namespace OAI
 

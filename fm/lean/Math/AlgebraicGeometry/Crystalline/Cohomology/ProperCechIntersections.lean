@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.ProperAffineCharts
+import AlgebraicGeometry.Crystalline.Cohomology.ProperAffineCharts
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Proper Cech Intersections -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.FirstCyclesSplitting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.FirstCyclesSplitting
 import Mathlib.RingTheory.Flat.Equalizer
 
 /-! # Local First Cycles Splitting -/

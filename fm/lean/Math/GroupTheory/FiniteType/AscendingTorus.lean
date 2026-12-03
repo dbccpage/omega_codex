@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.AscendingHNN
+import GroupTheory.FiniteType.AscendingHNN
 
 namespace OAI
 

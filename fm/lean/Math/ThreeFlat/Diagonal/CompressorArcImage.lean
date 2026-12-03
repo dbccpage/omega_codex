@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorStoredColumns
+import ThreeFlat.Diagonal.CompressorStoredColumns
 
 namespace OAI
 /-! # The raw slot image and chronological auxiliary arrays imply every arc read -/

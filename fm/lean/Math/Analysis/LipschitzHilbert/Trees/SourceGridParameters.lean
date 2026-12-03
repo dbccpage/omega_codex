@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.phase.SourcePredictionParameters
-import analysis.lipschitz_hilbert.trees.SourceBalancedGrid
-import analysis.lipschitz_hilbert.phase.SourceDominantGrid
+import Analysis.LipschitzHilbert.Phase.SourcePredictionParameters
+import Analysis.LipschitzHilbert.Trees.SourceBalancedGrid
+import Analysis.LipschitzHilbert.Phase.SourceDominantGrid
 
 namespace OAI
 

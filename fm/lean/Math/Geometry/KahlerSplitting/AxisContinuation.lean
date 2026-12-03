@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.Superellipsoids
+import Geometry.KahlerSplitting.Superellipsoids
 
 namespace OAI
 

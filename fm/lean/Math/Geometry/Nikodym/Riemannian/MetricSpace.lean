@@ -1,4 +1,4 @@
-import geometry.nikodym.riemannian.Coordinates
+import Geometry.Nikodym.Riemannian.Coordinates
 
 noncomputable section
 open Set Bundle Manifold

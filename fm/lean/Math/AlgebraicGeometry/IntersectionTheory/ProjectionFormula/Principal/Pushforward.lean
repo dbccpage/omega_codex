@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.proper.DivisorNorm
-import algebraic_geometry.intersection_theory.projection_formula.PushforwardComposition
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Proper.DivisorNorm
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PushforwardComposition
 
 /-! # Pushforward -/
 

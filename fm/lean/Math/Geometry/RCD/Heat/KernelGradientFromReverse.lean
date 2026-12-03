@@ -1,5 +1,5 @@
-import geometry.rcd.heat.KernelRowL2
-import geometry.rcd.heat.HeatReversePoincare
+import Geometry.RCD.Heat.KernelRowL2
+import Geometry.RCD.Heat.HeatReversePoincare
 
 namespace OAI
 

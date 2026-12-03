@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.IntrinsicAdjointDerivative
-import group_theory.polycyclic_recognition.algebra.AlgebraOneParameter
+import GroupTheory.PolycyclicRecognition.Geometry.IntrinsicAdjointDerivative
+import GroupTheory.PolycyclicRecognition.Algebra.AlgebraOneParameter
 import Mathlib.Algebra.Lie.OfAssociative
 
 namespace OAI

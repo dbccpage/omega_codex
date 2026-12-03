@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.nilpotent.SmoothRateDefinitions
-import geometry.cylinder_covering.nilpotent.Grid
+import Geometry.CylinderCovering.Nilpotent.SmoothRateDefinitions
+import Geometry.CylinderCovering.Nilpotent.Grid
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.CompactKernelRecovery
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.Isotropy
+import AlgebraicGeometry.Isogenies.NeighborCounting.CompactKernelRecovery
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.Isotropy
 
 /-! # Compact Opposites -/
 

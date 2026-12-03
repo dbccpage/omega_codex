@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalResidueRAMGather
-import computability.border_vnp.DiagonalResidueRAMEvaluate
-import computability.border_vnp.DiagonalTallyBitsPack
+import Computability.BorderVNP.DiagonalResidueRAMGather
+import Computability.BorderVNP.DiagonalResidueRAMEvaluate
+import Computability.BorderVNP.DiagonalTallyBitsPack
 
 /-! # The finite payload of gate records, public operands, and query addresses -/
 

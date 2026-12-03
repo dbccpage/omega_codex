@@ -1,8 +1,8 @@
-import hierarchy.DescentResetSelectedRankPrice
-import hierarchy.DescentResetPublicSlotsRate
-import hierarchy.DescentResetEvidenceCoefficient
-import hierarchy.DescentRegisteredResetSample
-import hierarchy.DescentResetReceiptControls
+import Hierarchy.DescentResetSelectedRankPrice
+import Hierarchy.DescentResetPublicSlotsRate
+import Hierarchy.DescentResetEvidenceCoefficient
+import Hierarchy.DescentRegisteredResetSample
+import Hierarchy.DescentResetReceiptControls
 
 namespace OAI
 /-! # Ranked and signed sibling budgets on the original registered reset date -/

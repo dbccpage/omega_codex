@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarRepeatedSums
+import MeasureTheory.Falconer.Estimates.ScalarRepeatedSums
 import Mathlib.Data.Rat.Cast.Order
 
 namespace OAI

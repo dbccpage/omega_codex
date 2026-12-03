@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverLorentzPlaneTile
-import computability.border_vnp.CoverFrameNormalizedHaar
+import Computability.BorderVNP.CoverLorentzPlaneTile
+import Computability.BorderVNP.CoverFrameNormalizedHaar
 import Mathlib.Analysis.Complex.UpperHalfPlane.Measure
 
 /-! # Normalized hyperbolic area on an exact position tile -/

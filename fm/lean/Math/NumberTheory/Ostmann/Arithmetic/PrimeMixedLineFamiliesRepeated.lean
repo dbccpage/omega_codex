@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.PrimeMixedLineFamiliesProduct
+import NumberTheory.Ostmann.Arithmetic.PrimeMixedLineFamiliesProduct
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualUniversalPrincipalFrame
-import number_theory.ostmann.arithmetic.HistoryBulkPatternIntegralReplacementBasic
-import number_theory.ostmann.arithmetic.HistoryBulkUniversalPatternAggregationFamily
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualUniversalPrincipalFrame
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPatternIntegralReplacementBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkUniversalPatternAggregationFamily
 
 namespace OAI
 

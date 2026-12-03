@@ -1,6 +1,6 @@
-import combinatorics.crossing.TruncatedChainDirections
-import combinatorics.crossing.SegmentClosedIncidence
-import combinatorics.crossing.SharedTrackAvoidance
+import Combinatorics.Crossing.TruncatedChainDirections
+import Combinatorics.Crossing.SegmentClosedIncidence
+import Combinatorics.Crossing.SharedTrackAvoidance
 
 namespace OAI
 

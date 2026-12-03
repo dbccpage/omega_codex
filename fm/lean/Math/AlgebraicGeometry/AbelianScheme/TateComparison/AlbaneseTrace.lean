@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Data
-import algebraic_geometry.abelian_scheme.tate_comparison.TraceAllTests
-import algebraic_geometry.pel_moduli.integral_model.ProductGeometry
-import algebraic_geometry.foundations.scheme.SmoothProjectiveDecomposition
+import AlgebraicGeometry.AbelianScheme.TateComparison.Data
+import AlgebraicGeometry.AbelianScheme.TateComparison.TraceAllTests
+import AlgebraicGeometry.PELModuli.IntegralModel.ProductGeometry
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjectiveDecomposition
 
 /-! # Albanese Trace -/
 

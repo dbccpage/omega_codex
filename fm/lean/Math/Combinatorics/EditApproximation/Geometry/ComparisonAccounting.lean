@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.TreeAccounting
+import Combinatorics.EditApproximation.Geometry.TreeAccounting
 
 namespace OAI
 

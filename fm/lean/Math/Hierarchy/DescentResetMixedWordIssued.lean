@@ -1,4 +1,4 @@
-import hierarchy.DescentResetMixedWordROM
+import Hierarchy.DescentResetMixedWordROM
 
 namespace OAI
 /-! # The reset parent word scanner after mounting its shared literal pages -/

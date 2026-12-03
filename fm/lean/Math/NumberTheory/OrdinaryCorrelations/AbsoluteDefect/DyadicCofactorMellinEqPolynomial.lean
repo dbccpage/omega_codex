@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.DyadicCofactorMellin
-import number_theory.ordinary_correlations.absolute_defect.Coefficient
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DyadicCofactorMellin
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Coefficient
 
 namespace OAI
 

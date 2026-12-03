@@ -1,7 +1,7 @@
-import algebraic_topology.kunneth.SimplexWedgeIntegral
-import algebraic_topology.kunneth.SimplexCupIntegral
-import algebraic_topology.products.Cup
-import algebraic_topology.de_rham.comparison.SmoothSimplexAugmentation
+import AlgebraicTopology.Kunneth.SimplexWedgeIntegral
+import AlgebraicTopology.Kunneth.SimplexCupIntegral
+import AlgebraicTopology.Products.Cup
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexAugmentation
 
 /-! # Simplex Comparison Homotopy -/
 

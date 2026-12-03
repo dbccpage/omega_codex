@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityOrientedFamily
-import probability.invariant_ising.core.MultiplicityContinuity
+import Probability.InvariantIsing.Cavity.CavityOrientedFamily
+import Probability.InvariantIsing.Core.MultiplicityContinuity
 
 namespace OAI
 

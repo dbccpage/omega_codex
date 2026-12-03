@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.CommonPower
-import representation_theory.theta.geometric.FrameCoordinates
+import RepresentationTheory.Theta.Geometric.CommonPower
+import RepresentationTheory.Theta.Geometric.FrameCoordinates
 
 /-! # Power Gauge -/
 

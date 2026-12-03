@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideMenu
-import hierarchy.CatalystSubstitutionHost
-import hierarchy.CorrectionFrame
+import Hierarchy.TaggedWideMenu
+import Hierarchy.CatalystSubstitutionHost
+import Hierarchy.CorrectionFrame
 
 namespace OAI
 /-! # Fixed numbered bank and control sockets of the wide host -/

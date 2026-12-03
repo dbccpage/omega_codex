@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.fermion.WickReversalEquiv
-import linear_algebra.spectral_books.fermion.WickResidualLength
-import linear_algebra.spectral_books.fermion.WickSkew
+import LinearAlgebra.SpectralBooks.Fermion.WickReversalEquiv
+import LinearAlgebra.SpectralBooks.Fermion.WickResidualLength
+import LinearAlgebra.SpectralBooks.Fermion.WickSkew
 
 /-! # Block exchange in the Wick expansion -/
 

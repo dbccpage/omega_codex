@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.UniformCenteredFits
-import geometry.rcd.harmonic.UniformRadialSummability
-import geometry.rcd.harmonic.DyadicCenteredRadial
+import Geometry.RCD.Coordinates.UniformCenteredFits
+import Geometry.RCD.Harmonic.UniformRadialSummability
+import Geometry.RCD.Harmonic.DyadicCenteredRadial
 
 namespace OAI
 

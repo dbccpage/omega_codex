@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.ExteriorEscape
-import probability.benjamini_schramm.CriticalHeightHit
+import Probability.BenjaminiSchramm.ExteriorEscape
+import Probability.BenjaminiSchramm.CriticalHeightHit
 
 namespace OAI
 

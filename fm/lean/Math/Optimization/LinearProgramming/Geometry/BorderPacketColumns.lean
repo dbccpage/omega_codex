@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.BorderMembership
+import Optimization.LinearProgramming.Geometry.BorderMembership
 
 /-! Append the selected columns in canonical increasing order to the minor-request packet. -/
 namespace OAI

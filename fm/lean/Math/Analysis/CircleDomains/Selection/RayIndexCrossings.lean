@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.RayProjection
-import analysis.circle_domains.topology.PathImageCount
+import Analysis.CircleDomains.Selection.RayProjection
+import Analysis.CircleDomains.Topology.PathImageCount
 
 namespace OAI
 

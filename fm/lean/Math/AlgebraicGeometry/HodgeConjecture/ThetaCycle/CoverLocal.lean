@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.ComplexFundamentalNaturality
-import algebraic_geometry.cycle_class.geometric.ComplexOpenOrientation
+import AlgebraicGeometry.CycleClass.Geometric.ComplexFundamentalNaturality
+import AlgebraicGeometry.CycleClass.Geometric.ComplexOpenOrientation
 import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-! # Cover Local -/

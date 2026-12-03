@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.FunctionNetwork
+import LinearAlgebra.MatrixExponent.FunctionNetwork
 
 /-!
 # Testing a sorted list for duplicates

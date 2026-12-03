@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredOperandCells
-import hierarchy.DescentRegisteredOperandReshape
-import hierarchy.DescentOrdinaryRangeAcquisition
+import Hierarchy.DescentRegisteredOperandCells
+import Hierarchy.DescentRegisteredOperandReshape
+import Hierarchy.DescentOrdinaryRangeAcquisition
 
 namespace OAI
 /-! Direct expansion of all six W input columns from one measured actor/cable, roster and prior role array. -/

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.modulus.ClosedAnnulus
+import Geometry.Cannon.Modulus.ClosedAnnulus
 
 namespace OAI
 

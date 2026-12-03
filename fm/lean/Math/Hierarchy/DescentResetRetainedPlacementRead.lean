@@ -1,4 +1,4 @@
-import hierarchy.DescentResetRetainedPlacement
+import Hierarchy.DescentResetRetainedPlacement
 
 namespace OAI
 /-! # Reading the retained node and signed fields at the actual dense reset actor -/

@@ -1,4 +1,4 @@
-import probability.sle.gauge.ActualRibbonStep
+import Probability.SLE.Gauge.ActualRibbonStep
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.EntropyContinuity
+import InformationTheory.AmplitudeDamping.EntropyContinuity
 
 namespace OAI
 

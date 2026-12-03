@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeafRun
-import algorithms.subexponential_sat.sqrt_log_space.HashReturnBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeafRun
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashReturnBounds
 
 /-! The actual preparation and attained-history boundary supply every discarded
 word required by the complete accepted-query return. No extra entry-blank

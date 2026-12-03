@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.disjoint.FactorTransform
-import algebraic_geometry.resolution.blowups.CanonicalBoundaryTransform
+import AlgebraicGeometry.Resolution.Blowups.Disjoint.FactorTransform
+import AlgebraicGeometry.Resolution.Blowups.CanonicalBoundaryTransform
 
 /-! # Factor Boundary Identity -/
 

@@ -1,7 +1,7 @@
-import probability.sle.gauge.CoverGrid
-import probability.sle.gauge.CoverSchedule
-import probability.sle.gauge.CoverGaugeBounds
-import probability.sle.gauge.DenseCoverUpperReduction
+import Probability.SLE.Gauge.CoverGrid
+import Probability.SLE.Gauge.CoverSchedule
+import Probability.SLE.Gauge.CoverGaugeBounds
+import Probability.SLE.Gauge.DenseCoverUpperReduction
 
 namespace OAI
 

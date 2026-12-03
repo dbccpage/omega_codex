@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideDatedLayout
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.TaggedWideDatedLayout
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Empty ballot at an actual feed date -/

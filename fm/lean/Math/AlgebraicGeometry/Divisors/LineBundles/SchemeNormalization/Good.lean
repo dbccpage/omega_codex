@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme.SupportDenseOpenImage
-import algebraic_geometry.divisors.line_bundles.scheme.NormalizedFunction
-import algebraic_geometry.cycle_class.thom.normalization.GenericCover
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportDenseOpenImage
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.NormalizedFunction
+import AlgebraicGeometry.CycleClass.Thom.Normalization.GenericCover
 
 /-! # Good -/
 

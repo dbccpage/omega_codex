@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCircleActual
-import number_theory.cubic_moment.theta.CubicThetaInversionGeometry
+import NumberTheory.CubicMoment.Theta.CubicThetaCircleActual
+import NumberTheory.CubicMoment.Theta.CubicThetaInversionGeometry
 
 namespace OAI
 

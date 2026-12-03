@@ -1,4 +1,4 @@
-import geometry.ruled_covering.NilpotentLattice
+import Geometry.RuledCovering.NilpotentLattice
 
 namespace OAI
 

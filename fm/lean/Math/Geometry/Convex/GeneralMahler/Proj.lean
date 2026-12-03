@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Cone
+import Geometry.Convex.GeneralMahler.Cone
 
 namespace OAI
 /-! Euclidean projection onto a closed convex cone and Moreau decomposition. -/

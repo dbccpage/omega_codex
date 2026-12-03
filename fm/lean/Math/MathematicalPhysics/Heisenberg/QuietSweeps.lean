@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.KilledContractions
+import MathematicalPhysics.Heisenberg.KilledContractions
 
 namespace OAI
 

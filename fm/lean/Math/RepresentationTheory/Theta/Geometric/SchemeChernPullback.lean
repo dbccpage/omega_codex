@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.SchemeAtlasFrames
-import representation_theory.theta.geometric.SchemeFramePullback
-import representation_theory.theta.geometric.CocycleClassNaturality
-import algebraic_geometry.abelian_moduli.reference_family.frame.ChernComparison
+import RepresentationTheory.Theta.Geometric.SchemeAtlasFrames
+import RepresentationTheory.Theta.Geometric.SchemeFramePullback
+import RepresentationTheory.Theta.Geometric.CocycleClassNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.ChernComparison
 
 /-! # Scheme Chern Pullback -/
 

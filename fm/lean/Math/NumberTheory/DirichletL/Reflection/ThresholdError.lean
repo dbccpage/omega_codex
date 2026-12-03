@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.TerminalThreshold
-import number_theory.dirichlet_l.reflection.RamifiedWidth
+import NumberTheory.DirichletL.Reflection.TerminalThreshold
+import NumberTheory.DirichletL.Reflection.RamifiedWidth
 
 namespace OAI
 

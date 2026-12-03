@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.AffineOrbit01
-import combinatorics.sum_product.alignment.AllLevel12
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.AffineOrbit01
+import Combinatorics.SumProduct.Alignment.AllLevel12
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

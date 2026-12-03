@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneGradientTail
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneScalarRegularity
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneMassContinuity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneGradientTail
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneScalarRegularity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneMassContinuity
 
 namespace OAI
 

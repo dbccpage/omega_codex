@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.DiagonalizableSubgroup
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CharacterCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TorsionCoordinateMaps
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryBlocks
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.DiagonalizableSubgroup
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CharacterCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TorsionCoordinateMaps
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryBlocks
 
 /-! # Diagonalizable Coordinates -/
 

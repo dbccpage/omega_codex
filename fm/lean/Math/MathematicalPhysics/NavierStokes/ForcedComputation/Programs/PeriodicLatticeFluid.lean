@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.PeriodicLatticeTransform
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.PeriodicLatticeTransform
 
 namespace OAI
 

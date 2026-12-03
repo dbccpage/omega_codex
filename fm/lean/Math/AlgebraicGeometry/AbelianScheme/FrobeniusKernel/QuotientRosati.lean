@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IsogenyPolarizationUniqueness
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardAdjoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IsogenyPolarizationUniqueness
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardAdjoints
 
 /-! # Quotient Rosati -/
 

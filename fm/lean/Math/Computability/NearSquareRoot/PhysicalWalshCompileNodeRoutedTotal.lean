@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshCompileNodeRoutedFor
+import Computability.NearSquareRoot.PhysicalWalshCompileNodeRoutedFor
 
 /-! # Totality and the sharp clock for the same selected physical program -/
 

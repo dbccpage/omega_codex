@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.PhysicalDirectTransportDensity
-import analysis.vlasov_maxwell.population.SharedBudget
-import analysis.vlasov_maxwell.population.DirectExpandedDeficitUniform
-import analysis.vlasov_maxwell.population.DirectExpandedLargeAngular
+import Analysis.VlasovMaxwell.Retarded.PhysicalDirectTransportDensity
+import Analysis.VlasovMaxwell.Population.SharedBudget
+import Analysis.VlasovMaxwell.Population.DirectExpandedDeficitUniform
+import Analysis.VlasovMaxwell.Population.DirectExpandedLargeAngular
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingLocalConvergence
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingLocalConvergence
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

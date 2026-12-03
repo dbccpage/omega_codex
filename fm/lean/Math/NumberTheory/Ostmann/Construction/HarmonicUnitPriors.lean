@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Totient
-import number_theory.ostmann.construction.HarmonicResidueDomination
+import NumberTheory.Ostmann.Construction.HarmonicResidueDomination
 
 namespace OAI
 

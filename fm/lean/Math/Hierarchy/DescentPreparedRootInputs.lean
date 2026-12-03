@@ -1,5 +1,5 @@
-import hierarchy.DescentPreparedPrivateRoots
-import hierarchy.DescentRootTableEvaluation
+import Hierarchy.DescentPreparedPrivateRoots
+import Hierarchy.DescentRootTableEvaluation
 
 namespace OAI
 /-! # Every installed reset root retains its true packed input and output -/

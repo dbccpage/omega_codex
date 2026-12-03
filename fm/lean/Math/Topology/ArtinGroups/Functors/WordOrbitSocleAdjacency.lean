@@ -1,9 +1,9 @@
 import Mathlib
-import topology.artin_groups.functors.LayerIndexEquiv
-import topology.artin_groups.complexes.LayerSocleDimensionSum
-import topology.artin_groups.functors.SignedPacketPerm
-import topology.artin_groups.harmonic.EigenvectorProportional
-import topology.artin_groups.harmonic.SumNeighborsSubtype
+import Topology.ArtinGroups.Functors.LayerIndexEquiv
+import Topology.ArtinGroups.Complexes.LayerSocleDimensionSum
+import Topology.ArtinGroups.Functors.SignedPacketPerm
+import Topology.ArtinGroups.Harmonic.EigenvectorProportional
+import Topology.ArtinGroups.Harmonic.SumNeighborsSubtype
 
 namespace OAI
 

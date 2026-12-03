@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.CandidateCoefficientPrimes
+import NumberTheory.JointDickman.Arithmetic.CandidateCoefficientPrimes
 
 namespace OAI
 

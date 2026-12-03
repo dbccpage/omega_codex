@@ -1,5 +1,5 @@
-import geometry.rcd.transport.RenyiDisjointAdditivity
-import geometry.rcd.transport.OptimalLengthLaw
+import Geometry.RCD.Transport.RenyiDisjointAdditivity
+import Geometry.RCD.Transport.OptimalLengthLaw
 
 namespace OAI
 

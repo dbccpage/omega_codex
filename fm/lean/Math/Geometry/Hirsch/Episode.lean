@@ -1,5 +1,5 @@
-import geometry.hirsch.Paths
-import geometry.hirsch.Admissibility
+import Geometry.Hirsch.Paths
+import Geometry.Hirsch.Admissibility
 
 noncomputable section
 

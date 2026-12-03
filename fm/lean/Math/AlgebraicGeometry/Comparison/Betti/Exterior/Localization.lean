@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.exterior.BaseChange
+import AlgebraicGeometry.Comparison.Betti.Exterior.BaseChange
 import Mathlib.RingTheory.Etale.Kaehler
 
 /-! # Localization -/

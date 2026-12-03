@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.IntegralSpecialChosenKernel
-import algebraic_geometry.isogenies.neighbor_counting.lifted.CanonicalQuotients
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.Quotients
+import AlgebraicGeometry.Isogenies.NeighborCounting.IntegralSpecialChosenKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.CanonicalQuotients
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.Quotients
 
 /-! # Special Compact Kernel -/
 

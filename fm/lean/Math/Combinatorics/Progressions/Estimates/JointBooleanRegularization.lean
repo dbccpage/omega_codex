@@ -1,8 +1,8 @@
-import combinatorics.progressions.dynamics.BooleanCanonicalLogBudget
-import combinatorics.progressions.dynamics.BudgetedOpenImageComparison
-import combinatorics.progressions.dynamics.JointBooleanWeightBudget
-import combinatorics.progressions.probability.JointBooleanCutoffLaw
-import combinatorics.progressions.probability.RegularizedSigmaDensity
+import Combinatorics.Progressions.Dynamics.BooleanCanonicalLogBudget
+import Combinatorics.Progressions.Dynamics.BudgetedOpenImageComparison
+import Combinatorics.Progressions.Dynamics.JointBooleanWeightBudget
+import Combinatorics.Progressions.Probability.JointBooleanCutoffLaw
+import Combinatorics.Progressions.Probability.RegularizedSigmaDensity
 
 namespace OAI
 

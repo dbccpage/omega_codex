@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_boundary.CompanionCompatibility
-import algebraic_geometry.resolution.blowups.global.AdmissibleMonomialTransform
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.CompanionCompatibility
+import AlgebraicGeometry.Resolution.Blowups.Global.AdmissibleMonomialTransform
 
 /-! # Companion Monomial Boundary -/
 

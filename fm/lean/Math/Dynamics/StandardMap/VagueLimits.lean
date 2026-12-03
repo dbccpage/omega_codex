@@ -1,4 +1,4 @@
-import dynamics.standard_map.ArrayTestCover
+import Dynamics.StandardMap.ArrayTestCover
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.open.SheafOrientationCoefficients
-import algebraic_geometry.divisor_class.chern.ThomOrientationCoefficients
-import algebraic_geometry.divisor_class.chern.rational.ConstantSheaf
-import algebraic_geometry.cycle_class.geometric.RegularFundamentalTrace
+import AlgebraicGeometry.DivisorClass.Chern.Open.SheafOrientationCoefficients
+import AlgebraicGeometry.DivisorClass.Chern.ThomOrientationCoefficients
+import AlgebraicGeometry.DivisorClass.Chern.Rational.ConstantSheaf
+import AlgebraicGeometry.CycleClass.Geometric.RegularFundamentalTrace
 
 /-! # Thom Orientation Sheaf -/
 

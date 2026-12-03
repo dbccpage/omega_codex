@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.archimedean.AdjointProper
-import number_theory.arithmetic_groups.lattices.OpenSubgroupCompactQuotient
-import number_theory.arithmetic_groups.lattices.OpenHomQuotient
-import number_theory.arithmetic_groups.lattices.lie.AutomorphismCompactness
+import NumberTheory.ArithmeticGroups.Lattices.Archimedean.AdjointProper
+import NumberTheory.ArithmeticGroups.Lattices.OpenSubgroupCompactQuotient
+import NumberTheory.ArithmeticGroups.Lattices.OpenHomQuotient
+import NumberTheory.ArithmeticGroups.Lattices.Lie.AutomorphismCompactness
 
 /-! # Adjoint Integral Quotient Compactness -/
 

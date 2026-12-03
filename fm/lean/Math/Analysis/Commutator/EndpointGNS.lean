@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CycleEmbeddings2
-import analysis.commutator.MatrixGNS
-import analysis.commutator.TensorActions
+import Analysis.Commutator.CycleEmbeddings2
+import Analysis.Commutator.MatrixGNS
+import Analysis.Commutator.TensorActions
 
 namespace OAI
 

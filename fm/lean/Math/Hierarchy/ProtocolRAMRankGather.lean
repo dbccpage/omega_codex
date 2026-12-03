@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # The words consumed by the weighted rank scan, in a supplied physical row order -/

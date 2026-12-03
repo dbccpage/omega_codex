@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.arithmetic.ClassFieldCongruences
-import number_theory.duke_prime_degree.arithmetic.HeckeFactors
+import NumberTheory.DukePrimeDegree.Arithmetic.ClassFieldCongruences
+import NumberTheory.DukePrimeDegree.Arithmetic.HeckeFactors
 import ClassFieldTheory.AlgebraicNumberTheory.RayClass.PrimeGeneration
 import ClassFieldTheory.GlobalClassFieldTheory.GlobalClassFields.MathlibFrobeniusHilbertComparison
 

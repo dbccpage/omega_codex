@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Projectors
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ChosenCharacters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Projectors
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ChosenCharacters
 
 /-! # Comparison Projectors -/
 

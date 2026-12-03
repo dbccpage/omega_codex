@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.geometry.ProjectiveO1ChartMap
-import number_theory.pi_exponent.geometry.ProjectiveO1Sections
-import number_theory.pi_exponent.local_algebra.LocalSectionOrder
-import number_theory.pi_exponent.polynomials.PullbackFrameCoefficient
+import NumberTheory.PiExponent.Geometry.ProjectiveO1ChartMap
+import NumberTheory.PiExponent.Geometry.ProjectiveO1Sections
+import NumberTheory.PiExponent.LocalAlgebra.LocalSectionOrder
+import NumberTheory.PiExponent.Polynomials.PullbackFrameCoefficient
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.o_infinity.MixedSwap
+import Analysis.OInfinity.MixedSwap
 
 namespace OAI
 

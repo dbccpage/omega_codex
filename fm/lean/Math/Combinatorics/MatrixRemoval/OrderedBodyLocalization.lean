@@ -1,5 +1,5 @@
-import combinatorics.matrix_removal.OrderedHost
-import combinatorics.matrix_removal.HostBodyOrder
+import Combinatorics.MatrixRemoval.OrderedHost
+import Combinatorics.MatrixRemoval.HostBodyOrder
 
 namespace OAI
 

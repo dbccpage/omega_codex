@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.Model
+import Geometry.SmoothYau.Model
 
 namespace OAI
 

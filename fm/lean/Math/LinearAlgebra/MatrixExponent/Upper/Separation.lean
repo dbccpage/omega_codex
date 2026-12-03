@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.Coefficients
-import linear_algebra.tensor_spectrum.SeparationWeights
-import linear_algebra.matrix_exponent.Fourier
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialApproximation
-import linear_algebra.matrix_multiplication.tensor.ComplexTensorRestrictionComposition
+import LinearAlgebra.MatrixExponent.Coefficients
+import LinearAlgebra.TensorSpectrum.SeparationWeights
+import LinearAlgebra.MatrixExponent.Fourier
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialApproximation
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorRestrictionComposition
 
 open OAI.LinearAlgebra.MatrixExponent OAI.LinearAlgebra.TensorSpectrum.Separation
 

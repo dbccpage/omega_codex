@@ -1,9 +1,9 @@
-import hierarchy.DescentResetTerminalRegisterLayout
-import hierarchy.DescentOrdinaryPeerCount
-import hierarchy.DescentPriorPrimitiveArchive
-import hierarchy.DescentInitialRegisterArchive
-import hierarchy.DescentOrdinaryArgumentsAfter
-import hierarchy.DescentResetRetainedPriorBanks
+import Hierarchy.DescentResetTerminalRegisterLayout
+import Hierarchy.DescentOrdinaryPeerCount
+import Hierarchy.DescentPriorPrimitiveArchive
+import Hierarchy.DescentInitialRegisterArchive
+import Hierarchy.DescentOrdinaryArgumentsAfter
+import Hierarchy.DescentResetRetainedPriorBanks
 
 namespace OAI
 /-! The previous date's node, argument, and primitive pages are registered together. -/

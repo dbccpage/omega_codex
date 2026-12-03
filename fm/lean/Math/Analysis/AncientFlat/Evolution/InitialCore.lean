@@ -1,4 +1,4 @@
-import analysis.ancient_flat.geometry.InteriorCore
+import Analysis.AncientFlat.Geometry.InteriorCore
 
 namespace OAI
 noncomputable section

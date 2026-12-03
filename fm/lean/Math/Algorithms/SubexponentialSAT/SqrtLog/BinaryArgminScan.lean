@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.BinaryArgmin
-import algorithms.subexponential_sat.sqrt_log.HashSelectArgmin
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.BinaryArgmin
+import Algorithms.SubexponentialSAT.SqrtLog.HashSelectArgmin
 
 namespace OAI.Algorithms
 

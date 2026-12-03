@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepBank
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepBank
 
 /-! # Concatenating the field passes of a packed transform -/
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.ReversedTags
-import analysis.circle_domains.modulus.TimeIncidenceReparametrization
-import analysis.circle_domains.topology.ResidualClosedIntervals
+import Analysis.CircleDomains.Selection.ReversedTags
+import Analysis.CircleDomains.Modulus.TimeIncidenceReparametrization
+import Analysis.CircleDomains.Topology.ResidualClosedIntervals
 
 namespace OAI
 

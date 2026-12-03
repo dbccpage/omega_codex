@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalFrozenTaskColumns
-import computability.border_vnp.DiagonalFrozenSignedDeployment
-import computability.border_vnp.DiagonalFrozenBootMeter
+import Computability.BorderVNP.DiagonalFrozenTaskColumns
+import Computability.BorderVNP.DiagonalFrozenSignedDeployment
+import Computability.BorderVNP.DiagonalFrozenBootMeter
 
 /-! # Reference, accepting and rejected columns on the deployed signed site table -/
 

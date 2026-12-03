@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AffineDiagramModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.NestedNoetherianCoefficients
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.RecoveryCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.SmoothModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AffineDiagramModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NestedNoetherianCoefficients
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.RecoveryCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.SmoothModel
 
 /-! # Affine Diagram Assembly -/
 

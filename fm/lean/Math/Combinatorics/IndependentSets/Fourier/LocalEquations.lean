@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.fourier.EmptyContext
-import combinatorics.independent_sets.encoding.Occurrences
+import Combinatorics.IndependentSets.Fourier.EmptyContext
+import Combinatorics.IndependentSets.Encoding.Occurrences
 
 namespace OAI
 

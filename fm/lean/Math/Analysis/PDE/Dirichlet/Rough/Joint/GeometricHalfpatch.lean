@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.joint.ClassicalHalfpatch
-import analysis.pde.dirichlet.rough.joint.C2Extension
+import Analysis.PDE.Dirichlet.Rough.Joint.ClassicalHalfpatch
+import Analysis.PDE.Dirichlet.Rough.Joint.C2Extension
 
 noncomputable section
 open Set Filter Metric Module

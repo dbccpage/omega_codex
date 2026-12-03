@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairPolynomialKernel
-import number_theory.ostmann.arithmetic.HistoryPairSquareProbabilityLines
-import number_theory.ostmann.arithmetic.HistorySignedNumeratorsLift
+import NumberTheory.Ostmann.Arithmetic.HistoryPairPolynomialKernel
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSquareProbabilityLines
+import NumberTheory.Ostmann.Arithmetic.HistorySignedNumeratorsLift
 
 namespace OAI
 

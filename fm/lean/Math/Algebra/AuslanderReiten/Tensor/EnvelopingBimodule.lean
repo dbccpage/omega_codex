@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.coordinates.TensorRestriction
+import Algebra.AuslanderReiten.Coordinates.TensorRestriction
 import Mathlib.Algebra.Module.TransferInstance
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.ClassifiedSectionPullback
-import algebraic_geometry.formal_geometry.completion.UniversalFrameScheme
+import AlgebraicGeometry.FormalGeometry.Completion.ClassifiedSectionPullback
+import AlgebraicGeometry.FormalGeometry.Completion.UniversalFrameScheme
 
 /-! # Classified Frame Criterion -/
 

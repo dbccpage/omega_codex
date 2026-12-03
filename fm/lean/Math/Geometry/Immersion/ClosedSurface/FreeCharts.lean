@@ -1,6 +1,6 @@
-import geometry.immersion.closed_surface.LocalMean
-import geometry.immersion.closed_surface.ForcedSolve
-import geometry.immersion.closed_surface.FreeSolve
+import Geometry.Immersion.ClosedSurface.LocalMean
+import Geometry.Immersion.ClosedSurface.ForcedSolve
+import Geometry.Immersion.ClosedSurface.FreeSolve
 
 namespace OAI
 

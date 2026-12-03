@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.entropy.TruncatedLog
-import geometry.weak_hessian.heat_flow.HeatPositiveDerivative
+import Geometry.WeakHessian.Entropy.TruncatedLog
+import Geometry.WeakHessian.HeatFlow.HeatPositiveDerivative
 
 namespace OAI
 

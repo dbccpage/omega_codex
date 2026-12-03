@@ -1,7 +1,7 @@
-import dynamics.entropy_counterexample.RegisterEntropyCoding
-import dynamics.entropy_counterexample.EntropyBounds
-import dynamics.entropy_counterexample.PolarLabels
-import dynamics.entropy_counterexample.ImageEntropy
+import Dynamics.EntropyCounterexample.RegisterEntropyCoding
+import Dynamics.EntropyCounterexample.EntropyBounds
+import Dynamics.EntropyCounterexample.PolarLabels
+import Dynamics.EntropyCounterexample.ImageEntropy
 
 namespace OAI
 

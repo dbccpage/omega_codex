@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePacketBanks
-import hierarchy.TaggedWirePacketGatheredCost
+import Hierarchy.TaggedWirePacketBanks
+import Hierarchy.TaggedWirePacketGatheredCost
 
 namespace OAI
 /-! # The positive original neighbor bucket named by a signed socket -/

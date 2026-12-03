@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.ZeroOverlap
-import algebraic_geometry.quotients.finite_descent.RelativeFunctionsIs
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.ZeroOverlap
+import AlgebraicGeometry.Quotients.FiniteDescent.RelativeFunctionsIs
 
 /-! # Overlap -/
 

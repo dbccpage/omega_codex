@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme.RationalBoundary
-import algebraic_geometry.cycle_class.thom.scheme.SupportedNormalRestriction
+import AlgebraicGeometry.CycleClass.Thom.Scheme.RationalBoundary
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SupportedNormalRestriction
 
 /-! # Rational Regular Normal -/
 

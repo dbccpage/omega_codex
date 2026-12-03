@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.nodal_measure.SphericalNodalFinite
+import Geometry.SmoothYau.NodalMeasure.SphericalNodalFinite
 
 namespace OAI
 

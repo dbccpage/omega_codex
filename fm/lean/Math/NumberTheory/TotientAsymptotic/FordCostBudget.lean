@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.CollisionCost
+import NumberTheory.TotientAsymptotic.CollisionCost
 
 namespace OAI
 

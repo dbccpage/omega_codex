@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.ParabolicRead
+import Topology.ArtinGroups.ParabolicIntersections.ParabolicRead
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.nonexpansive.TreeBudget
-import analysis.nonexpansive.TreeTolerance
+import Analysis.Nonexpansive.TreeBudget
+import Analysis.Nonexpansive.TreeTolerance
 
 namespace OAI
 

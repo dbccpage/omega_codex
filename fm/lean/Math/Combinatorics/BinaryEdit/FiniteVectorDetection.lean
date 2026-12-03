@@ -1,6 +1,6 @@
-import combinatorics.binary_edit.FiniteVectors
-import combinatorics.binary_edit.SparseCharacterPeriod
-import combinatorics.binary_edit.FiniteActivityBridge
+import Combinatorics.BinaryEdit.FiniteVectors
+import Combinatorics.BinaryEdit.SparseCharacterPeriod
+import Combinatorics.BinaryEdit.FiniteActivityBridge
 
 namespace OAI
 

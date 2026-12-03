@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyReportBundle
-import computability.border_vnp.PackedBottomBundleHeader
+import Computability.BorderVNP.DiagonalTallyReportBundle
+import Computability.BorderVNP.PackedBottomBundleHeader
 
 /-! # Compact cells, their chronological report bits and the emitted operand order -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPreparedRootWords
-import hierarchy.DescentIssuedFallbackRoot
-import hierarchy.DescentResetPeerRootFields
+import Hierarchy.DescentPreparedRootWords
+import Hierarchy.DescentIssuedFallbackRoot
+import Hierarchy.DescentResetPeerRootFields
 
 namespace OAI
 /-! # Private peer pages in the physically installed reset root catalog -/

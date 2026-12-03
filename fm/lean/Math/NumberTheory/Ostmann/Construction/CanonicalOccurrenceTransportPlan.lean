@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.CanonicalHistoryProductChoicesDefs
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportSupport
-import number_theory.ostmann.construction.ReorderNaturalityPlan
+import NumberTheory.Ostmann.Construction.CanonicalHistoryProductChoicesDefs
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportSupport
+import NumberTheory.Ostmann.Construction.ReorderNaturalityPlan
 
 namespace OAI
 

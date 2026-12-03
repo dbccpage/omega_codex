@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.BalancedFrameIndex
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.FrameChartProjectivePoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.MonomialMatrix
-import algebraic_geometry.hilbert_scheme.presentations.matrix_rank.QuasiCompact
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.RankAffineCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.BalancedFrameIndex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.FrameChartProjectivePoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.MonomialMatrix
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixRank.QuasiCompact
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.RankAffineCriterion
 
 /-! # Configuration Polynomial Rank Locus -/
 

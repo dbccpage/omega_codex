@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseShelfGeometry
-import hierarchy.ProtocolRAMPurchaseSignedDispatch
+import Hierarchy.ProtocolRAMPurchaseShelfGeometry
+import Hierarchy.ProtocolRAMPurchaseSignedDispatch
 
 namespace OAI
 /-! # Candidate trajectories, decisions and physical flag decoding -/

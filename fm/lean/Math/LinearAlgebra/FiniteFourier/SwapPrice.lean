@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PhasePrice
+import LinearAlgebra.FiniteFourier.PhasePrice
 
 /-! # The four-leg tensor of a weighted swap
 

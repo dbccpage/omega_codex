@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.CanonicalCard
+import Combinatorics.Chromatic.Shuffle.CanonicalCard
 
 namespace OAI
 

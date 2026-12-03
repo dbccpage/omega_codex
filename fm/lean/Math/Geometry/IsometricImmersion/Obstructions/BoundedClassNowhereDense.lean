@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.pulses.OriginalPulseExclusion
-import geometry.isometric_immersion.obstructions.BoundedClassTopology
+import Geometry.IsometricImmersion.Pulses.OriginalPulseExclusion
+import Geometry.IsometricImmersion.Obstructions.BoundedClassTopology
 
 namespace OAI
 

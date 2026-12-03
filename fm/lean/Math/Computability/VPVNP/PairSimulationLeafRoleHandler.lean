@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationLeafRoleExecution
-import computability.vpvnp.PairSimulationLeafImageHandler
-import computability.vpvnp.PairSimulationLeafImageWrites
+import Computability.VPVNP.PairSimulationLeafRoleExecution
+import Computability.VPVNP.PairSimulationLeafImageHandler
+import Computability.VPVNP.PairSimulationLeafImageWrites
 
 /-!
 # Exactness of the cursor-leaf segment in the eleven-operand vertex table

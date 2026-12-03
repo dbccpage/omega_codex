@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.NegativeTwistCoverCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.RelationCechSequence
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CechHomologyBound
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.HomologyExactSequences
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.NegativeTwistCoverCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.RelationCechSequence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CechHomologyBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.HomologyExactSequences
 
 /-! # Coherent Cech Finiteness -/
 

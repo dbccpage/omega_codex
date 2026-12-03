@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.graphs.EdgeMean
-import computability.min_uncut.analysis.GaussianRows
+import Computability.MinUncut.Graphs.EdgeMean
+import Computability.MinUncut.Analysis.GaussianRows
 
 namespace OAI
 

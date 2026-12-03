@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.NonperiodicForceEvaluation
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarPulseExpressions
-import mathematical_physics.navier_stokes.forced_computation.detector.TriangularLift
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.NonperiodicForceEvaluation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarPulseExpressions
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.TriangularLift
 
 namespace OAI
 

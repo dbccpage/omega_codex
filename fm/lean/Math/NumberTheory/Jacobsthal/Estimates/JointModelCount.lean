@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.primes.ActualPrimeSelectors
-import number_theory.jacobsthal.sieve.CoprimePositionSieve
+import NumberTheory.Jacobsthal.Primes.ActualPrimeSelectors
+import NumberTheory.Jacobsthal.Sieve.CoprimePositionSieve
 
 namespace OAI
 

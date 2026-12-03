@@ -1,5 +1,5 @@
-import analysis.rcd_heat.CompressionIntegral
-import geometry.rcd.transport.PathAgreement
+import Analysis.RCDHeat.CompressionIntegral
+import Geometry.RCD.Transport.PathAgreement
 
 namespace OAI
 

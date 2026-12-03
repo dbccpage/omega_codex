@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.ProductGaussianPhase
-import representation_theory.weil.unitary_splitting.CayleyCompositionPhase
+import RepresentationTheory.Weil.UnitarySplitting.ProductGaussianPhase
+import RepresentationTheory.Weil.UnitarySplitting.CayleyCompositionPhase
 
 /-! # Cayley Matrix Coordinates -/
 

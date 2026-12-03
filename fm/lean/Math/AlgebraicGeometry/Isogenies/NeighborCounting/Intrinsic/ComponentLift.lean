@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.AffineSpecialFiber
+import AlgebraicGeometry.Isogenies.NeighborCounting.AffineSpecialFiber
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! # Component Lift -/

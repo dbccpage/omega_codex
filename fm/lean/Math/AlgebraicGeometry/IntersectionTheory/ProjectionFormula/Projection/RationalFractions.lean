@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.projection.ChartFractions
-import algebraic_geometry.intersection_theory.projection_formula.projective.BasicOpen
-import algebraic_geometry.intersection_theory.projection_formula.projective.ProjectionRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.ChartFractions
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.BasicOpen
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ProjectionRestriction
 
 /-! # Rational Fractions -/
 

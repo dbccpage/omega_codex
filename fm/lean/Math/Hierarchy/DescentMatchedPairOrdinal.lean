@@ -1,4 +1,4 @@
-import hierarchy.DescentMatchedOccurrences
+import Hierarchy.DescentMatchedOccurrences
 
 namespace OAI
 /-! # Chronological compact ordinals of accepted whole-item units -/

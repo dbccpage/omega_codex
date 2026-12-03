@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.FirstFlatSpecialization
+import Combinatorics.StripMass.FirstFlatSpecialization
 
 namespace OAI
 

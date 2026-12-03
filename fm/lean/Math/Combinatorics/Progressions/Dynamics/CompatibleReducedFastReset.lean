@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.ReducedProjectedComparison
-import combinatorics.progressions.estimates.ReducedSymbolDimensions
-import combinatorics.progressions.estimates.SquareStructureHeight
+import Combinatorics.Progressions.Estimates.ReducedProjectedComparison
+import Combinatorics.Progressions.Estimates.ReducedSymbolDimensions
+import Combinatorics.Progressions.Estimates.SquareStructureHeight
 
 namespace OAI
 

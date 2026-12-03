@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ControlledGroupRingCoefficients
+import GroupTheory.PolycyclicRecognition.Algebra.ControlledGroupRingCoefficients
 import Mathlib.RepresentationTheory.Homological.Resolution
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 

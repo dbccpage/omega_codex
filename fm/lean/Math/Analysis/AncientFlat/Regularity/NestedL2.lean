@@ -1,4 +1,4 @@
-import analysis.ancient_flat.evolution.BoxOscillation
+import Analysis.AncientFlat.Evolution.BoxOscillation
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.SubcriticalPeakConditional
+import Probability.BenjaminiSchramm.SubcriticalPeakConditional
 
 namespace OAI
 

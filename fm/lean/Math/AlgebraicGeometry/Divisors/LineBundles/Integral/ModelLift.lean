@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.local.IntegralModelLift
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.IntegralModelLift
 
 /-! # Model Lift -/
 

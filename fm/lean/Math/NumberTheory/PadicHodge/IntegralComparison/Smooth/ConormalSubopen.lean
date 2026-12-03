@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth.RegularSubopenLength
-import number_theory.padic_hodge.integral_comparison.RingTransportedConormalBasis
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.RegularSubopenLength
+import NumberTheory.PadicHodge.IntegralComparison.RingTransportedConormalBasis
 
 /-! # Conormal Subopen -/
 

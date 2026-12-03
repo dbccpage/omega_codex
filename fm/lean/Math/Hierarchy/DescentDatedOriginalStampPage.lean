@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedRegisteredHeaders
-import hierarchy.DescentOrdinaryRangeHostPadding
-import hierarchy.DescentDatedTicketOriginRows
+import Hierarchy.DescentDatedRegisteredHeaders
+import Hierarchy.DescentOrdinaryRangeHostPadding
+import Hierarchy.DescentDatedTicketOriginRows
 
 namespace OAI
 /-! # The origin sampled at a genuine unpadded old host and returned W job -/

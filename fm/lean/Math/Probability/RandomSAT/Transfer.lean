@@ -1,4 +1,4 @@
-import probability.random_sat.Interpolation
+import Probability.RandomSAT.Interpolation
 
 namespace OAI
 

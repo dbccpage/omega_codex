@@ -1,4 +1,4 @@
-import probability.directional_walk.MixedTapes
+import Probability.DirectionalWalk.MixedTapes
 
 namespace OAI
 

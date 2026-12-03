@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.InversePowerAnnulusIntegral
+import Analysis.CircleDomains.Sobolev.InversePowerAnnulusIntegral
 
 namespace OAI
 

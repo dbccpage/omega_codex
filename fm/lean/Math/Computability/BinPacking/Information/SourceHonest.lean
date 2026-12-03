@@ -1,9 +1,9 @@
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.List.FinRange
 import Mathlib.Logic.Equiv.Prod
-import computability.bin_packing.information.EmptyContext
-import computability.bin_packing.pcp.SourceEncoding
-import computability.bin_packing.reductions.FiniteNoise
+import Computability.BinPacking.Information.EmptyContext
+import Computability.BinPacking.PCP.SourceEncoding
+import Computability.BinPacking.Reductions.FiniteNoise
 
 namespace OAI
 

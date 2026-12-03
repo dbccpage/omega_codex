@@ -1,6 +1,6 @@
-import computability.near_square_root.KernelPassMixError
-import computability.near_square_root.KernelPassMixValue
-import computability.integer_multiplication.toom.Evaluate
+import Computability.NearSquareRoot.KernelPassMixError
+import Computability.NearSquareRoot.KernelPassMixValue
+import Computability.IntegerMultiplication.Toom.Evaluate
 
 /-! # Fixed-coefficient mixing on encoded complex records
 

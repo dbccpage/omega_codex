@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.planar_patch.TrivalentOpenShape
-import geometry.hyperbolic_groups.BoundaryList
+import LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentOpenShape
+import Geometry.HyperbolicGroups.BoundaryList
 
 /-! # The oriented disk boundary of a trivalent tensor tree
 

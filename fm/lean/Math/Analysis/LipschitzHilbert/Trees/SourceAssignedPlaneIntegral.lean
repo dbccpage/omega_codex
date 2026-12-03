@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.trees.SourceAssignedPlanePath
-import analysis.lipschitz_hilbert.trees.SourceAssignedLabelCountAt
-import analysis.lipschitz_hilbert.trees.SourceAssignedModelInterval
-import analysis.lipschitz_hilbert.trees.SourceAssignedSupportedPath
-import analysis.lipschitz_hilbert.trees.SourcePlaneWeightCost
+import Analysis.LipschitzHilbert.Trees.SourceAssignedPlanePath
+import Analysis.LipschitzHilbert.Trees.SourceAssignedLabelCountAt
+import Analysis.LipschitzHilbert.Trees.SourceAssignedModelInterval
+import Analysis.LipschitzHilbert.Trees.SourceAssignedSupportedPath
+import Analysis.LipschitzHilbert.Trees.SourcePlaneWeightCost
 
 namespace OAI
 

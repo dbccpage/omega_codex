@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.PresentationComponentSupportClass
-import algebraic_geometry.divisors.line_bundles.geometric.CycleClass
+import AlgebraicGeometry.Divisors.LineBundles.PresentationComponentSupportClass
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.CycleClass
 
 /-! # Presentation Canonical Generator -/
 

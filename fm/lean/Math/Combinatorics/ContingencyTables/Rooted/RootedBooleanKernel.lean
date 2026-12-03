@@ -1,9 +1,9 @@
-import combinatorics.contingency_tables.rooted.RootedBooleanPhase
-import combinatorics.contingency_tables.rooted.RootedWarmStart
-import combinatorics.contingency_tables.rooted.RootedConcentration
-import combinatorics.contingency_tables.transport.FiniteLawMoments
-import combinatorics.contingency_tables.transport.FiniteChainSlowdown
-import combinatorics.contingency_tables.transport.RealPathApproximation
+import Combinatorics.ContingencyTables.Rooted.RootedBooleanPhase
+import Combinatorics.ContingencyTables.Rooted.RootedWarmStart
+import Combinatorics.ContingencyTables.Rooted.RootedConcentration
+import Combinatorics.ContingencyTables.Transport.FiniteLawMoments
+import Combinatorics.ContingencyTables.Transport.FiniteChainSlowdown
+import Combinatorics.ContingencyTables.Transport.RealPathApproximation
 
 namespace OAI
 

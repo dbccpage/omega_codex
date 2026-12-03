@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RescaledBasisChange
-import group_theory.polycyclic_recognition.analysis.NilpotentWordMetric
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledBasisChange
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentWordMetric
 
 namespace OAI
 

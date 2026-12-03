@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_drop.DimensionDropPureFibres
-import analysis.jiang_su.dimension_drop.DimensionDropPolynomialNorm
-import analysis.jiang_su.c_star_algebras.ClosedSubalgebraCP
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionDrop.DimensionDropPureFibres
+import Analysis.JiangSu.DimensionDrop.DimensionDropPolynomialNorm
+import Analysis.JiangSu.CStarAlgebras.ClosedSubalgebraCP
 
 namespace OAI
 

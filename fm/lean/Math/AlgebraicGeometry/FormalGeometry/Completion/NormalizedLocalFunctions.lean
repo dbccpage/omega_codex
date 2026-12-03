@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.proper.Normalization
-import algebraic_geometry.formal_geometry.completion.StalkFlat
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.Normalization
+import AlgebraicGeometry.FormalGeometry.Completion.StalkFlat
 
 /-! # Normalized Local Functions -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CellBooleanBytecode
-import computability.border_vnp.CellSparseSemantics
+import Computability.BorderVNP.CellBooleanBytecode
+import Computability.BorderVNP.CellSparseSemantics
 
 /-! # Compiling sparse equality ranges and zero pins into private instructions -/
 

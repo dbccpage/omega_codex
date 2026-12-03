@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ExteriorDerivativeMean
+import Analysis.CircleDomains.Sobolev.ExteriorDerivativeMean
 import Mathlib.Analysis.Complex.TaylorSeries
 import Mathlib.Analysis.Fourier.AddCircle
 

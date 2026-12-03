@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshXorRowData
-import computability.near_square_root.CRTPositionRowCommandScan
+import Computability.NearSquareRoot.PhysicalWalshXorRowData
+import Computability.NearSquareRoot.CRTPositionRowCommandScan
 
 /-! # Effective bounded iteration of a native address opcode on the spectator rows
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.FiniteTensorProjection
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteTensorProjection
 
 namespace OAI
 

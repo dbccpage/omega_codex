@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.stability.FieldTonelli
-import probability.sk_gap.localization.ConditionalIntegralRate
+import Probability.SKGap.Stability.FieldTonelli
+import Probability.SKGap.Localization.ConditionalIntegralRate
 
 namespace OAI
 

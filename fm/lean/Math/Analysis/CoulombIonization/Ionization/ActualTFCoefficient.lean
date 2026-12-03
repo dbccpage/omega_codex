@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.TfCenteredPrice
+import Analysis.CoulombIonization.ThomasFermi.TfCenteredPrice
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.power_free.PairBoundaries
+import NumberTheory.PowerFree.PairBoundaries
 
 namespace OAI
 

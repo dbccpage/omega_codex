@@ -1,5 +1,5 @@
-import three_flat.diagonal.SlotEnergy
-import computability.border_vnp.PackedCellSlabs
+import ThreeFlat.Diagonal.SlotEnergy
+import Computability.BorderVNP.PackedCellSlabs
 
 namespace OAI
 /-! # Consecutive intervals for the integer slot split -/

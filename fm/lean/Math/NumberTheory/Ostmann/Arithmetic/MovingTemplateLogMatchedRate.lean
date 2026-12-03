@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingTemplateLogMatchedBound
-import number_theory.ostmann.arithmetic.ArithmeticGoodPatternRate
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateLogMatchedBound
+import NumberTheory.Ostmann.Arithmetic.ArithmeticGoodPatternRate
 
 namespace OAI
 

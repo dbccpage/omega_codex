@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.compact.Cover
-import number_theory.arithmetic_groups.lattices.ClosedOrbitQuotient
+import NumberTheory.ArithmeticGroups.Lattices.Compact.Cover
+import NumberTheory.ArithmeticGroups.Lattices.ClosedOrbitQuotient
 
 /-! # Closed Orbit Bounded Representatives -/
 

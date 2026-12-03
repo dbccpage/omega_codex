@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.principal.BaseComplex
-import number_theory.padic_hodge.integral_comparison.principal.BaseFormCoordinates
-import number_theory.padic_hodge.integral_comparison.pd.DeRhamComplexMap
-import number_theory.padic_hodge.integral_comparison.OrdinaryDeRhamFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Principal.BaseComplex
+import NumberTheory.PadicHodge.IntegralComparison.Principal.BaseFormCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PD.DeRhamComplexMap
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryDeRhamFunctor
 
 /-! # Base Naturality -/
 

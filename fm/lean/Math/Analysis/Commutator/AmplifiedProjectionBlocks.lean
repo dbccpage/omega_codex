@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.AmplifiedStrongLimit
-import analysis.commutator.OperatorAmplification
-import analysis.commutator.ProjectionBlocks
+import Analysis.Commutator.AmplifiedStrongLimit
+import Analysis.Commutator.OperatorAmplification
+import Analysis.Commutator.ProjectionBlocks
 
 namespace OAI
 

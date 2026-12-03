@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.MinimalFieldExtensionRanks
-import algebraic_geometry.quotients.finite_descent.CechModelBaseChange
+import RepresentationTheory.Theta.Geometric.MinimalFieldExtensionRanks
+import AlgebraicGeometry.Quotients.FiniteDescent.CechModelBaseChange
 import Mathlib.Algebra.Homology.QuasiIso
 
 /-! # Minimal -/

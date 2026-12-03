@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalIntegrable
-import mathematical_physics.defocusing_nls.linear.HomogeneousDuhamel
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalIntegrable
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDuhamel
 
 namespace OAI
 

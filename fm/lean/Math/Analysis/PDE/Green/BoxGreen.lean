@@ -1,4 +1,4 @@
-import analysis.pde.green.RegularBoundary
+import Analysis.PDE.Green.RegularBoundary
 import Mathlib.MeasureTheory.Integral.DivergenceTheorem
 
 /-! Green identities on a periodic cell: opposite faces cancel before the

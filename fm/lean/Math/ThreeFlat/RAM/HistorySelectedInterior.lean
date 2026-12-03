@@ -1,10 +1,10 @@
-import three_flat.ram.HistoryNodeFromSite
-import three_flat.ram.HistorySelectedLedger
-import three_flat.ram.HistoryNodeValueRetain
-import three_flat.diagonal.HistorySelectedChronology
-import three_flat.ram.HistoryStageBody
-import three_flat.ram.HistorySelectedCharge
-import three_flat.ram.HistoryGeneratedStore
+import ThreeFlat.RAM.HistoryNodeFromSite
+import ThreeFlat.RAM.HistorySelectedLedger
+import ThreeFlat.RAM.HistoryNodeValueRetain
+import ThreeFlat.Diagonal.HistorySelectedChronology
+import ThreeFlat.RAM.HistoryStageBody
+import ThreeFlat.RAM.HistorySelectedCharge
+import ThreeFlat.RAM.HistoryGeneratedStore
 
 namespace OAI
 /-! # Chronological publication of the selected factor streams and endpoint words -/

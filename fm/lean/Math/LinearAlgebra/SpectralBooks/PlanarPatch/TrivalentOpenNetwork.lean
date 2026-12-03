@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.planar_patch.TrivalentOpenShape
-import linear_algebra.spectral_books.planar_patch.TrivalentOpenContraction
-import linear_algebra.spectral_books.port_graph.PortPatchSubstitution
-import linear_algebra.spectral_books.planar_patch.PlanarPatchPruneCost
+import LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentOpenShape
+import LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentOpenContraction
+import LinearAlgebra.SpectralBooks.PortGraph.PortPatchSubstitution
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPruneCost
 
 /-! # The open tensor network of a trivalent tree
 

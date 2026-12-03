@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.RoughShiftScale
+import NumberTheory.TwoPoint.Bounds.RoughShiftScale
 
 namespace OAI
 

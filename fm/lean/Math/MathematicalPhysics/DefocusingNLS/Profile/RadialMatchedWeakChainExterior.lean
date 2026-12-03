@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakChainFlux
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakExterior
-import mathematical_physics.defocusing_nls.profile.RadialFreeChainGaugeExtension
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakChainFlux
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakExterior
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeChainGaugeExtension
 
 namespace OAI
 

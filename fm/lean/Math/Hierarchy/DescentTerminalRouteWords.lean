@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRouteDimensions
-import computability.vpvnp.RAMSerialization
+import Hierarchy.DescentTerminalRouteDimensions
+import Computability.VPVNP.RAMSerialization
 import Mathlib.Data.Fintype.Prod
 
 namespace OAI

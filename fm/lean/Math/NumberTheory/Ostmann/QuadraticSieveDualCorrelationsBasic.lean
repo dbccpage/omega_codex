@@ -1,7 +1,7 @@
-import number_theory.ostmann.QuadraticSieveComplementCorrelationsError
-import number_theory.ostmann.QuadraticSieveDualLeadingTerm
-import number_theory.ostmann.QuadraticSieveDualPoissonTailScale
-import number_theory.ostmann.QuadraticSieveGaussRowsBasic
+import NumberTheory.Ostmann.QuadraticSieveComplementCorrelationsError
+import NumberTheory.Ostmann.QuadraticSieveDualLeadingTerm
+import NumberTheory.Ostmann.QuadraticSieveDualPoissonTailScale
+import NumberTheory.Ostmann.QuadraticSieveGaussRowsBasic
 
 namespace OAI
 

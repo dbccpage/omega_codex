@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.UnfoldedPresentation
-import topology.artin_groups.harmonic.FusionVertex
+import Topology.ArtinGroups.Complexes.UnfoldedPresentation
+import Topology.ArtinGroups.Harmonic.FusionVertex
 
 namespace OAI
 

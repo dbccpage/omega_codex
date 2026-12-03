@@ -1,8 +1,8 @@
 import Mathlib.AlgebraicGeometry.Fiber
-import algebraic_geometry.abelian_moduli.hilbert_construction.minimal.QuotientSectionSurjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuotientCoefficientMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.CoefficientComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.TensorCoefficientSurjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Minimal.QuotientSectionSurjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuotientCoefficientMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.CoefficientComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.TensorCoefficientSurjectivity
 
 /-! # Quotient Residue Sections -/
 

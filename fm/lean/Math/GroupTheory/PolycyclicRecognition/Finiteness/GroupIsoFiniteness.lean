@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FiniteRestriction
-import group_theory.polycyclic_recognition.finiteness.CyclicExtensionFiniteness
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteRestriction
+import GroupTheory.PolycyclicRecognition.Finiteness.CyclicExtensionFiniteness
 
 namespace OAI
 

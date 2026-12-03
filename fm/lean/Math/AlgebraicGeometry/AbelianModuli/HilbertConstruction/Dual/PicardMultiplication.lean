@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.PicardSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.Data
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.PicardSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.Data
 import Mathlib.CategoryTheory.Monoidal.Cartesian.CommMon_
 
 /-! # Picard Multiplication -/

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.density.RatioJets
+import Probability.SKSupport.Density.RatioJets
 
 namespace OAI
 

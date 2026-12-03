@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.OpenGroupGeneration
-import arithmetic_geometry.descent.cm_variety.OpenSurjectivitySpread
-import algebraic_geometry.pel_moduli.integral_model.GeneratingFiberConnectedness
+import ArithmeticGeometry.Descent.CMVariety.OpenGroupGeneration
+import ArithmeticGeometry.Descent.CMVariety.OpenSurjectivitySpread
+import AlgebraicGeometry.PELModuli.IntegralModel.GeneratingFiberConnectedness
 
 /-! # Group Connected Spread -/
 

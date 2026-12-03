@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.programs.GaussianFrequencyProgram
-import mathematical_physics.continuum_coulomb.one_particle.RationalClamp
-import mathematical_physics.continuum_coulomb.programs.RationalExponentialProgram
-import mathematical_physics.continuum_coulomb.one_particle.HeatKernelModulus
+import MathematicalPhysics.ContinuumCoulomb.Programs.GaussianFrequencyProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalClamp
+import MathematicalPhysics.ContinuumCoulomb.Programs.RationalExponentialProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.HeatKernelModulus
 
 namespace OAI
 

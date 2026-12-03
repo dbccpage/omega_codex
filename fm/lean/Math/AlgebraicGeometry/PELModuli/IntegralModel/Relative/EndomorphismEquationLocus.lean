@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.EndomorphismFamiliesId
-import algebraic_geometry.pel_moduli.integral_model.SmoothEquationLocus
-import algebraic_geometry.pel_moduli.integral_model.UniqueOverHom
-import algebraic_geometry.pel_moduli.integral_model.OverLocusClassification
+import AlgebraicGeometry.PELModuli.IntegralModel.EndomorphismFamiliesId
+import AlgebraicGeometry.PELModuli.IntegralModel.SmoothEquationLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.UniqueOverHom
+import AlgebraicGeometry.PELModuli.IntegralModel.OverLocusClassification
 
 /-! # Endomorphism Equation Locus -/
 

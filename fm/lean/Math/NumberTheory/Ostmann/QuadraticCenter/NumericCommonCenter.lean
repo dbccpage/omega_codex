@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.NumericCommonCenterParameters
-import number_theory.ostmann.quadratic_center.NumericCommonCenterWitness
+import NumberTheory.Ostmann.QuadraticCenter.NumericCommonCenterParameters
+import NumberTheory.Ostmann.QuadraticCenter.NumericCommonCenterWitness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.RelativeFiniteType
-import algebraic_geometry.formal_geometry.completion.GroupSubobject
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeFiniteType
+import AlgebraicGeometry.FormalGeometry.Completion.GroupSubobject
 
 /-! # Relative Zero Group -/
 

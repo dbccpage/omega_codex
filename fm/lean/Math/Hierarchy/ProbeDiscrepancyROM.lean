@@ -1,7 +1,7 @@
-import hierarchy.ProbePayloadWords
-import hierarchy.ProbeStripReplayWords
-import hierarchy.ProtocolRAMVectorROMTable
-import hierarchy.ProtocolRAMCalendarDeadlineROM
+import Hierarchy.ProbePayloadWords
+import Hierarchy.ProbeStripReplayWords
+import Hierarchy.ProtocolRAMVectorROMTable
+import Hierarchy.ProtocolRAMCalendarDeadlineROM
 
 namespace OAI
 /-! # Immutable finite quote-vector tables for the two actual discrepancy tests

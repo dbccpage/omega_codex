@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumListRouteProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumListScheduleGraph
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListRouteProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListScheduleGraph
 
 namespace OAI
 

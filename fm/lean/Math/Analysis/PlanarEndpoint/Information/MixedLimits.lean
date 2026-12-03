@@ -1,9 +1,9 @@
-import analysis.planar_endpoint.information.Expectations
-import analysis.planar_endpoint.information.MixedLaws
-import analysis.planar_endpoint.information.MixedMoments
-import analysis.planar_endpoint.information.Sampling
-import analysis.planar_endpoint.information.TailBounds
-import analysis.planar_endpoint.information.WeakLimits
+import Analysis.PlanarEndpoint.Information.Expectations
+import Analysis.PlanarEndpoint.Information.MixedLaws
+import Analysis.PlanarEndpoint.Information.MixedMoments
+import Analysis.PlanarEndpoint.Information.Sampling
+import Analysis.PlanarEndpoint.Information.TailBounds
+import Analysis.PlanarEndpoint.Information.WeakLimits
 
 namespace OAI
 

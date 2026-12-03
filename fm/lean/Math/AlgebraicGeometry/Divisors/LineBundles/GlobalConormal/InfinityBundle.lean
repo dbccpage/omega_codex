@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.global_conormal.InfinityInclusion
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.Bundle
-import algebraic_geometry.divisors.line_bundles.cartier.IdealAffineCover
+import AlgebraicGeometry.Divisors.LineBundles.GlobalConormal.InfinityInclusion
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.Bundle
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealAffineCover
 
 /-! # Infinity Bundle -/
 

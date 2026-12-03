@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.FiniteFourier
+import NumberTheory.DirichletL.FiniteFourier
 import Mathlib.NumberTheory.MulChar.Duality
 import Mathlib.RingTheory.Ideal.Quotient.Defs
 import Mathlib.Analysis.Complex.Polynomial.Basic

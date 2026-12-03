@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPublicParallelNames
-import computability.border_vnp.ShortenPublicSegmentStage
-import computability.border_vnp.ShortenPublicEndpointDense
+import Computability.BorderVNP.ShortenPublicParallelNames
+import Computability.BorderVNP.ShortenPublicSegmentStage
+import Computability.BorderVNP.ShortenPublicEndpointDense
 
 /-!
 # Feeding independently compiled successor packs into the next stage

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CoordinateSectionData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CoordinateSectionData
 
 /-! # Affine Coordinate Section Data -/
 

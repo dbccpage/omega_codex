@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.laughlin_fock.Sparse1017
-import analysis.laughlin_fock.Sparse1018
-import analysis.laughlin_fock.Sparse1019
-import analysis.laughlin_fock.Sparse1020
+import Analysis.LaughlinFock.Sparse1017
+import Analysis.LaughlinFock.Sparse1018
+import Analysis.LaughlinFock.Sparse1019
+import Analysis.LaughlinFock.Sparse1020
 
 namespace OAI
 

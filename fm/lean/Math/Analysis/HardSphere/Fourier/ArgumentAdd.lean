@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.PartialIndex
-import analysis.hard_sphere.geometry.ConfigurationPath
+import Analysis.HardSphere.Bridges.PartialIndex
+import Analysis.HardSphere.Geometry.ConfigurationPath
 
 namespace OAI
 

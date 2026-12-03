@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.ProjectiveEmbedding
-import arithmetic_geometry.models.spreading_out.OpenOver
+import ArithmeticGeometry.Models.SpreadingOut.ProjectiveEmbedding
+import ArithmeticGeometry.Models.SpreadingOut.OpenOver
 
 /-! # Affine Projective Chart -/
 

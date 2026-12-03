@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.IntegerEmbeddings
+import NumberTheory.PrimePackets.IntegerEmbeddings
 
 namespace OAI
 

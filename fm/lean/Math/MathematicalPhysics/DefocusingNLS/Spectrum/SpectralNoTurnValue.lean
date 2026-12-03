@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnErrorLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleBranchData
-import mathematical_physics.defocusing_nls.spectrum.SpectralBranchCloseness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnErrorLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleBranchData
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralBranchCloseness
 
 namespace OAI
 

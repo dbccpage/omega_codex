@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.HolomorphicSections
-import algebraic_geometry.hodge_conjecture.cm_extraction.Kaehler
-import algebraic_geometry.complex_points.analytic.SchemeAffineCover
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HolomorphicSections
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Kaehler
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeAffineCover
 
 /-! # Affine Evaluation -/
 

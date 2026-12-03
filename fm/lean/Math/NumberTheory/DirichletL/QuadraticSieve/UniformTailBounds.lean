@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.ProductColumns
+import NumberTheory.DirichletL.QuadraticSieve.ProductColumns
 
 namespace OAI
 

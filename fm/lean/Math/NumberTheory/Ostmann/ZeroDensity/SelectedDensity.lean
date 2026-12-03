@@ -1,7 +1,7 @@
-import number_theory.ostmann.zero_density.ActualDetector
-import number_theory.ostmann.zero_density.ActualZeros
-import number_theory.ostmann.zero_density.DyadicDetector
-import number_theory.ostmann.zero_density.VaryingSampling
+import NumberTheory.Ostmann.ZeroDensity.ActualDetector
+import NumberTheory.Ostmann.ZeroDensity.ActualZeros
+import NumberTheory.Ostmann.ZeroDensity.DyadicDetector
+import NumberTheory.Ostmann.ZeroDensity.VaryingSampling
 
 namespace OAI
 

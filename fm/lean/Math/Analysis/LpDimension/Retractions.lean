@@ -1,4 +1,4 @@
-import analysis.lp_dimension.ConvexSelection
+import Analysis.LpDimension.ConvexSelection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.matroid_prophet.Information
-import probability.matroid_prophet.FiniteBits
+import Probability.MatroidProphet.Information
+import Probability.MatroidProphet.FiniteBits
 import Mathlib.Probability.ProbabilityMassFunction.Integrals
 import Mathlib.Basic.ENNReal.BigOperators
 

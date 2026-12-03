@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.SingleBlockGenericSet
-import number_theory.duke_prime_degree.geometry.TerminalPairComparison
+import NumberTheory.DukePrimeDegree.Dynamics.SingleBlockGenericSet
+import NumberTheory.DukePrimeDegree.Geometry.TerminalPairComparison
 
 namespace OAI
 

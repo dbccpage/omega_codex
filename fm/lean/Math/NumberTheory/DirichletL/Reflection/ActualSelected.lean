@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.SelectedExpansion
-import number_theory.dirichlet_l.reflection.MarkedActualSource
+import NumberTheory.DirichletL.Reflection.SelectedExpansion
+import NumberTheory.DirichletL.Reflection.MarkedActualSource
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.exterior.KoszulComplex
-import number_theory.padic_hodge.integral_comparison.DualCoordinateConormalBasis
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.KoszulComplex
+import NumberTheory.PadicHodge.IntegralComparison.DualCoordinateConormalBasis
 
 /-! # Generator Matrix -/
 

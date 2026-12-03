@@ -1,5 +1,5 @@
-import probability.posterior_replicas.information.ReplicaMeasureInformation
-import probability.posterior_replicas.kernels.PosteriorKernel
+import Probability.PosteriorReplicas.Information.ReplicaMeasureInformation
+import Probability.PosteriorReplicas.Kernels.PosteriorKernel
 
 namespace OAI
 

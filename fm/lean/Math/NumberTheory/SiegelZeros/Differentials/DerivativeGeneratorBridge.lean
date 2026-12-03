@@ -1,9 +1,9 @@
 import Lean.Elab.Tactic.Omega
 import Mathlib.RingTheory.Ideal.Height
 import Mathlib.RingTheory.Ideal.IsPrimary
-import number_theory.siegel_zeros.intersection.TorusPolynomial
-import number_theory.siegel_zeros.local_algebra.LocalizedRadical
-import number_theory.siegel_zeros.structure.RectangleGenerators
+import NumberTheory.SiegelZeros.Intersection.TorusPolynomial
+import NumberTheory.SiegelZeros.LocalAlgebra.LocalizedRadical
+import NumberTheory.SiegelZeros.Structure.RectangleGenerators
 
 namespace OAI
 

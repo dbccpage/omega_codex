@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentNativeBankLookup
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentNativeBankLookup
 
 namespace OAI
 /-! # Four compact peer slots from the native forward and inverse ranks -/

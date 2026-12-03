@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.BoundaryGeneratorHeight
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryGeneratorHeight
 
 namespace OAI
 

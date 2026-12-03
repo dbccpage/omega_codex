@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.MinimizingMetricChains
+import GroupTheory.PolycyclicRecognition.Analysis.MinimizingMetricChains
 
 namespace OAI
 

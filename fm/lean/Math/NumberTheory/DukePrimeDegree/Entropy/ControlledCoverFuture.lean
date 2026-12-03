@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.geometry.FirstCoverCode
-import number_theory.duke_prime_degree.geometry.CountableCutNeighborhoods
-import number_theory.duke_prime_degree.geometry.ExponentialCutFamily
-import number_theory.duke_prime_degree.entropy.UpperRootCutItineraries
+import NumberTheory.DukePrimeDegree.Geometry.FirstCoverCode
+import NumberTheory.DukePrimeDegree.Geometry.CountableCutNeighborhoods
+import NumberTheory.DukePrimeDegree.Geometry.ExponentialCutFamily
+import NumberTheory.DukePrimeDegree.Entropy.UpperRootCutItineraries
 
 namespace OAI
 

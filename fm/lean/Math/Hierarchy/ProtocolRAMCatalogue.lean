@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMBatch
-import hierarchy.ProbeBatchReplacement
+import Hierarchy.ProtocolRAMBatch
+import Hierarchy.ProbeBatchReplacement
 
 namespace OAI
 /-! # Real, finite replacement packets in the padded runtime alphabet -/

@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.SimultaneousModuleAverages
-import analysis.bounded_hochschild.JointAveragingRelations
-import analysis.bounded_hochschild.CompletelyBoundedMapSpace
+import Analysis.BoundedHochschild.SimultaneousModuleAverages
+import Analysis.BoundedHochschild.JointAveragingRelations
+import Analysis.BoundedHochschild.CompletelyBoundedMapSpace
 
 namespace OAI
 

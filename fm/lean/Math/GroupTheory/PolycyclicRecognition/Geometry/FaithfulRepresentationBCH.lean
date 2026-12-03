@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.BoundedAssociativeBCH
-import group_theory.polycyclic_recognition.geometry.AnalyticNilpotentExponential
-import group_theory.polycyclic_recognition.geometry.AlgebraExponentialNaturality
+import GroupTheory.PolycyclicRecognition.Geometry.BoundedAssociativeBCH
+import GroupTheory.PolycyclicRecognition.Geometry.AnalyticNilpotentExponential
+import GroupTheory.PolycyclicRecognition.Geometry.AlgebraExponentialNaturality
 
 namespace OAI
 

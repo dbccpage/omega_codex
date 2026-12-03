@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalTaggedHistoryCatalog
-import computability.border_vnp.PackedHistoryNamedState
-import computability.border_vnp.ShortenPublicDenseReceipt
-import computability.border_vnp.ShortenSourceSelectedPath
+import Computability.BorderVNP.DiagonalTaggedHistoryCatalog
+import Computability.BorderVNP.PackedHistoryNamedState
+import Computability.BorderVNP.ShortenPublicDenseReceipt
+import Computability.BorderVNP.ShortenSourceSelectedPath
 
 /-! # Installing the genuinely selected public pass on its assigned child states
 

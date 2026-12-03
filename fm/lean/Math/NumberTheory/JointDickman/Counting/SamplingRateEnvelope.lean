@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.SamplingFamilyRate
+import NumberTheory.JointDickman.Counting.SamplingFamilyRate
 
 namespace OAI
 

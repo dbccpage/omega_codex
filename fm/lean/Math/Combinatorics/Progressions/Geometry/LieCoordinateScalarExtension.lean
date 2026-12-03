@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.BCHDenominatorBudget
+import Combinatorics.Progressions.Nilpotent.BCHDenominatorBudget
 
 namespace OAI
 

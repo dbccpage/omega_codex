@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.SpatialAngularKernelMeasurable
-import measure_theory.falconer_completion.sphere.SphereShift2
+import MeasureTheory.FalconerCompletion.Angular.SpatialAngularKernelMeasurable
+import MeasureTheory.FalconerCompletion.Sphere.SphereShift2
 
 namespace OAI
 

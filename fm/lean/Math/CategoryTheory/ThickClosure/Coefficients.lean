@@ -1,4 +1,4 @@
-import category_theory.thick_closure.ActionDerived
+import CategoryTheory.ThickClosure.ActionDerived
 
 namespace OAI
 

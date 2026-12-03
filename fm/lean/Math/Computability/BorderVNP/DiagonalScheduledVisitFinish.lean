@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalSupportedVisitFinish
-import computability.border_vnp.DiagonalSupportedPostSources
-import computability.border_vnp.DiagonalSupportedFinishSizes
-import computability.border_vnp.DiagonalUniformPostReceipt
-import computability.border_vnp.DiagonalSelectedPostWindows
+import Computability.BorderVNP.DiagonalSupportedVisitFinish
+import Computability.BorderVNP.DiagonalSupportedPostSources
+import Computability.BorderVNP.DiagonalSupportedFinishSizes
+import Computability.BorderVNP.DiagonalUniformPostReceipt
+import Computability.BorderVNP.DiagonalSelectedPostWindows
 
 /-! # Source-sized finish of the actual signed native visits -/
 

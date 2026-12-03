@@ -1,8 +1,8 @@
-import geometry.einstein_four.HessianCompression
-import geometry.einstein_four.ParameterCost
-import geometry.einstein_four.TraceSubtraction
-import geometry.einstein_four.HessianTraceEquation
-import geometry.einstein_four.TraceGreen
+import Geometry.EinsteinFour.HessianCompression
+import Geometry.EinsteinFour.ParameterCost
+import Geometry.EinsteinFour.TraceSubtraction
+import Geometry.EinsteinFour.HessianTraceEquation
+import Geometry.EinsteinFour.TraceGreen
 
 namespace OAI
 

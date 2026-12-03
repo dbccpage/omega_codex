@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ConstructedFiniteFactorStability
-import analysis.kadison_kastler.OriginalMatrixInjectivity
-import analysis.kadison_kastler.FiniteStageEmbedding
+import Analysis.KadisonKastler.ConstructedFiniteFactorStability
+import Analysis.KadisonKastler.OriginalMatrixInjectivity
+import Analysis.KadisonKastler.FiniteStageEmbedding
 
 namespace OAI
 

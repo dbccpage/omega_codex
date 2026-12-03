@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveGaussBridgePrime
+import NumberTheory.Ostmann.QuadraticSieveGaussBridgePrime
 
 namespace OAI
 

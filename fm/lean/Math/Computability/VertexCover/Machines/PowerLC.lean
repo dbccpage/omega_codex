@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.machines.LCNumber
-import computability.vertex_cover.machines.FiniteFunction
+import Computability.VertexCover.Machines.LCNumber
+import Computability.VertexCover.Machines.FiniteFunction
 
 namespace OAI
 

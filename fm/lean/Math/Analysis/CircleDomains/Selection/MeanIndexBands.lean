@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.MeanIndexOscillation
+import Analysis.CircleDomains.Modulus.MeanIndexOscillation
 import Mathlib.Topology.Order.LiminfLimsup
 
 namespace OAI

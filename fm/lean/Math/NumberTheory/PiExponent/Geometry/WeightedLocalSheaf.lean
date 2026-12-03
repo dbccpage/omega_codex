@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.pi_exponent.geometry.LineBundleTensor
-import number_theory.pi_exponent.local_algebra.WeightedLocalLattice
+import NumberTheory.PiExponent.Geometry.LineBundleTensor
+import NumberTheory.PiExponent.LocalAlgebra.WeightedLocalLattice
 
 namespace OAI
 

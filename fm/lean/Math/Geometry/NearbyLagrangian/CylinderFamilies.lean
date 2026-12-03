@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nearby_lagrangian.SymplecticCylinder
+import Geometry.NearbyLagrangian.SymplecticCylinder
 
 namespace OAI
 

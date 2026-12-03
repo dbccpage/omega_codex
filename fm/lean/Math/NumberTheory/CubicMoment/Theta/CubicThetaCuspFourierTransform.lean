@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaTorusSlices
-import number_theory.cubic_moment.theta.CubicThetaCuspGreen
+import NumberTheory.CubicMoment.Theta.CubicThetaTorusSlices
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspGreen
 
 namespace OAI
 

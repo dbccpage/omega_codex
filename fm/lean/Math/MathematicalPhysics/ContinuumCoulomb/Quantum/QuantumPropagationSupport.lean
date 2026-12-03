@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryDelta
-import mathematical_physics.continuum_coulomb.quantum.QuantumScalarReindex
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryDelta
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumScalarReindex
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverSiteRoundingSelection
-import computability.border_vnp.CoverSiteRoundingLoads
+import Computability.BorderVNP.CoverSiteRoundingSelection
+import Computability.BorderVNP.CoverSiteRoundingLoads
 
 /-!
 # The final site-rounding estimates of Lemma 6.1

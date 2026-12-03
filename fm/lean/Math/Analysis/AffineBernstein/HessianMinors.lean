@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.SupportAnnulus
-import analysis.affine_bernstein.MatrixShiftDet
+import Analysis.AffineBernstein.SupportAnnulus
+import Analysis.AffineBernstein.MatrixShiftDet
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalAssignedRows
-import computability.border_vnp.DiagonalPacketTallyBounds
+import Computability.BorderVNP.DiagonalAssignedRows
+import Computability.BorderVNP.DiagonalPacketTallyBounds
 
 /-! # Multiplicities on the numbered paths of equation (11.2) -/
 

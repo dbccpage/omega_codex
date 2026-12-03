@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.PrimeSums
-import number_theory.ostmann.quadratic_center.RootCollisionAlgebra
+import NumberTheory.Ostmann.Preliminaries.PrimeSums
+import NumberTheory.Ostmann.QuadraticCenter.RootCollisionAlgebra
 
 namespace OAI
 

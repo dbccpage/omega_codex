@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.MinimizingSegments
-import geometry.weak_mtw.variations.GeneratingAction
+import Geometry.WeakMTW.Geodesics.MinimizingSegments
+import Geometry.WeakMTW.Variations.GeneratingAction
 
 namespace OAI
 

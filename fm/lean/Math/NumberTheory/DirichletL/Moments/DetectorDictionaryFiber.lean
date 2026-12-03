@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.DetectorDictionaryRows
-import number_theory.dirichlet_l.hecke.DetectorRawFiber
+import NumberTheory.DirichletL.Moments.DetectorDictionaryRows
+import NumberTheory.DirichletL.Hecke.DetectorRawFiber
 
 namespace OAI
 

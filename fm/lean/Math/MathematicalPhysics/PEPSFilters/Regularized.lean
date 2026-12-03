@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.peps_filters.FilterStationarity
-import mathematical_physics.peps_filters.Coordinates
+import MathematicalPhysics.PEPSFilters.FilterStationarity
+import MathematicalPhysics.PEPSFilters.Coordinates
 
 namespace OAI
 

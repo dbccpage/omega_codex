@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.GraphLowCutBound
+import Analysis.KadisonKastler.GraphLowCutBound
 
 namespace OAI
 

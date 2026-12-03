@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.FrobeniusConductor
+import NumberTheory.PrimePackets.FrobeniusConductor
 
 namespace OAI
 

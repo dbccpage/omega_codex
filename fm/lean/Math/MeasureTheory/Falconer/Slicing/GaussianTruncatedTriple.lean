@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianTripleNormalization
+import MeasureTheory.Falconer.Slicing.GaussianTripleNormalization
 
 namespace OAI
 

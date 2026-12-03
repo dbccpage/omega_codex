@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleRegisterSelectLink
-import computability.near_square_root.ScheduleRegisterSelectFinish
-import computability.near_square_root.PhysicalWalshCompileSound
+import Computability.NearSquareRoot.ScheduleRegisterSelectLink
+import Computability.NearSquareRoot.ScheduleRegisterSelectFinish
+import Computability.NearSquareRoot.PhysicalWalshCompileSound
 
 /-! # Linking a generated tag table to its physical scalar actions -/
 

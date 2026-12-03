@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RemainingIntrinsicProduct
-import number_theory.duke_prime_degree.geometry.PrefixTimeExchange
+import NumberTheory.DukePrimeDegree.Geometry.RemainingIntrinsicProduct
+import NumberTheory.DukePrimeDegree.Geometry.PrefixTimeExchange
 
 namespace OAI
 

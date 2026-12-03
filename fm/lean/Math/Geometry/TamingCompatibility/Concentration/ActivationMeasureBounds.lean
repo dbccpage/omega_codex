@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.charts.ManifoldScalarCalculus
-import geometry.taming_compatibility.concentration.ActivationScales
-import geometry.taming_compatibility.charts.SummableCutoff
+import Geometry.TamingCompatibility.Charts.ManifoldScalarCalculus
+import Geometry.TamingCompatibility.Concentration.ActivationScales
+import Geometry.TamingCompatibility.Charts.SummableCutoff
 
 namespace OAI
 

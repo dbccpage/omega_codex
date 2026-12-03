@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCatalystMasterGap
-import hierarchy.ProtocolRAMCatalystSlabLayout
-import hierarchy.ProtocolRAMPaidPairDirectory
+import Hierarchy.ProtocolRAMCatalystMasterGap
+import Hierarchy.ProtocolRAMCatalystSlabLayout
+import Hierarchy.ProtocolRAMPaidPairDirectory
 
 namespace OAI
 /-! # Installing the original sparse route directories in the charged master boot -/

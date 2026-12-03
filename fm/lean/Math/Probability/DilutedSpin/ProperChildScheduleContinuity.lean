@@ -1,5 +1,5 @@
-import probability.diluted_spin.RootMultileafMatrix
-import probability.diluted_spin.TargetScheduleContinuity
+import Probability.DilutedSpin.RootMultileafMatrix
+import Probability.DilutedSpin.TargetScheduleContinuity
 
 namespace OAI
 

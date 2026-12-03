@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedEarlierPlacement
-import hierarchy.DescentDatedHomeBook
-import hierarchy.DescentEarlierMoverPacket
-import hierarchy.DescentDatedRolePriorFrames
-import hierarchy.DescentDatedRetainedPitches
+import Hierarchy.DescentNamedEarlierPlacement
+import Hierarchy.DescentDatedHomeBook
+import Hierarchy.DescentEarlierMoverPacket
+import Hierarchy.DescentDatedRolePriorFrames
+import Hierarchy.DescentDatedRetainedPitches
 
 namespace OAI
 /-! # Both original source archives enter the dated retained-role transfer -/

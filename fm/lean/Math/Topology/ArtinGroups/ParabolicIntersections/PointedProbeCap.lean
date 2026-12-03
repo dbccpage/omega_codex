@@ -1,12 +1,12 @@
-import topology.artin_groups.parabolic_intersections.PointedWeighted
-import topology.artin_groups.parabolic_intersections.PointedTop
-import topology.artin_groups.harmonic.FrameFamilyCapTop
+import Topology.ArtinGroups.ParabolicIntersections.PointedWeighted
+import Topology.ArtinGroups.ParabolicIntersections.PointedTop
+import Topology.ArtinGroups.Harmonic.FrameFamilyCapTop
 import Mathlib
-import topology.artin_groups.complexes.PacketTwistRaisedGenerator2
-import topology.artin_groups.harmonic.MapPacket
-import topology.artin_groups.harmonic.ProbePacketExterior
-import topology.artin_groups.harmonic.FrameFamilyTopProportional
-import topology.artin_groups.functors.TopZeroProbeSocle
+import Topology.ArtinGroups.Complexes.PacketTwistRaisedGenerator2
+import Topology.ArtinGroups.Harmonic.MapPacket
+import Topology.ArtinGroups.Harmonic.ProbePacketExterior
+import Topology.ArtinGroups.Harmonic.FrameFamilyTopProportional
+import Topology.ArtinGroups.Functors.TopZeroProbeSocle
 
 namespace OAI
 

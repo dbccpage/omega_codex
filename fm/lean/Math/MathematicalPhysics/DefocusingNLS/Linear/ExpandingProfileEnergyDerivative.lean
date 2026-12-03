@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingProfileEnergy
-import mathematical_physics.defocusing_nls.linear.ExpandingOrderedCommutator
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfileEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingOrderedCommutator
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.pi_exponent.jets.GradedGeneration
+import NumberTheory.PiExponent.Jets.GradedGeneration
 
 namespace OAI
 

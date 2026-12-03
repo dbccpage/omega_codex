@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.kernel.ScaleBudget
+import Probability.UnimodularPercolation.Kernel.ScaleBudget
 
 namespace OAI
 

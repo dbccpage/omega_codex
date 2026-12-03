@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedReachedPacket
-import computability.border_vnp.DiagonalNativeInputAt
+import Computability.BorderVNP.DiagonalSelectedReachedPacket
+import Computability.BorderVNP.DiagonalNativeInputAt
 
 /-! # The selected returned packet and genuine private argument share one source -/
 

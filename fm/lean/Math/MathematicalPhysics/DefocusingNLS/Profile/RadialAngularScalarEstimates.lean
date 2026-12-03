@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialAngularEstimates
-import mathematical_physics.defocusing_nls.profile.RadialAngularScalar
-import mathematical_physics.defocusing_nls.profile.RadialZeroEnergyDecay
+import MathematicalPhysics.DefocusingNLS.Profile.RadialAngularEstimates
+import MathematicalPhysics.DefocusingNLS.Profile.RadialAngularScalar
+import MathematicalPhysics.DefocusingNLS.Profile.RadialZeroEnergyDecay
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import optimization.linear_programming.price_game.ControlReplayLoop
-import optimization.linear_programming.price_game.ControlReplaySourceWidth
-import optimization.linear_programming.price_game.ControlCampaignPhysicalComplete
-import optimization.linear_programming.price_game.ControlCampaignWireGuard
-import optimization.linear_programming.oracle_spec.DialogueDeployment
+import Optimization.LinearProgramming.PriceGame.ControlReplayLoop
+import Optimization.LinearProgramming.PriceGame.ControlReplaySourceWidth
+import Optimization.LinearProgramming.PriceGame.ControlCampaignPhysicalComplete
+import Optimization.LinearProgramming.PriceGame.ControlCampaignWireGuard
+import Optimization.LinearProgramming.OracleSpec.DialogueDeployment
 
 /-! The fixed first-order price-game dispatcher. Its only external input is the dimension,
 range and anchor, or a previous finite reply tape and the new answer. -/

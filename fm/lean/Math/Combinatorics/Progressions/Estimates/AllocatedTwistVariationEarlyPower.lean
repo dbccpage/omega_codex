@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.SupportedRecoveredChartMassEarlyPower
+import Combinatorics.Progressions.Probability.SupportedRecoveredChartMassEarlyPower
 
 namespace OAI
 

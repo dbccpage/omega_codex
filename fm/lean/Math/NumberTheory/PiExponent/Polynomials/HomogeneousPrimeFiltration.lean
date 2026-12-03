@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.CyclicPrimeFactor
-import number_theory.pi_exponent.polynomials.HomogeneousPrimeFactor
+import NumberTheory.PiExponent.LocalAlgebra.CyclicPrimeFactor
+import NumberTheory.PiExponent.Polynomials.HomogeneousPrimeFactor
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.PaddedCompletions
+import Combinatorics.ContingencyTables.Sampling.PaddedCompletions
 
 namespace OAI
 

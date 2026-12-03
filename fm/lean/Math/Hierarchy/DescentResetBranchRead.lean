@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSourceFrame
-import hierarchy.DescentResetExceptionalBits
+import Hierarchy.DescentResetSourceFrame
+import Hierarchy.DescentResetExceptionalBits
 
 namespace OAI
 /-! # Reading both paid/fallback selectors from the same measured physical reset -/

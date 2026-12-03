@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.DensityReconstruction
+import NumberTheory.Ostmann.Tree.DensityReconstruction
 
 namespace OAI
 

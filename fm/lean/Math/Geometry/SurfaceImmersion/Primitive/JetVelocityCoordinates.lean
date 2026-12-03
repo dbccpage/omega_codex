@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.SurfaceJetCoordinates
-import geometry.immersion.closed_surface.ChartModel
-import geometry.surface_immersion.correction.PeriodicCorrector
+import Geometry.SurfaceImmersion.Atlas.SurfaceJetCoordinates
+import Geometry.Immersion.ClosedSurface.ChartModel
+import Geometry.SurfaceImmersion.Correction.PeriodicCorrector
 
 namespace OAI
 

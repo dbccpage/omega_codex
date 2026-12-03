@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.ComplexHeightPairing
+import Analysis.RieszRectifiability.Kernel.ComplexHeightPairing
 
 namespace OAI
 

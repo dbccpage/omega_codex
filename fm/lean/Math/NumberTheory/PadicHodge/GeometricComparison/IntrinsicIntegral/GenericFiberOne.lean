@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.integral.GlobalOneBaseChange
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.DeRhamFiniteFree
+import NumberTheory.PadicHodge.GeometricComparison.Integral.GlobalOneBaseChange
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.DeRhamFiniteFree
 
 /-! # Generic Fiber One -/
 

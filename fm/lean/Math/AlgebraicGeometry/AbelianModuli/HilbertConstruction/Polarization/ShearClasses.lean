@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.ClassPairing
-import algebraic_geometry.abelian_moduli.hilbert_construction.product.ShearIsomorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.bilinear.ShearClasses
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.ClassPairing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Product.ShearIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bilinear.ShearClasses
 
 /-! # Shear Classes -/
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.angular.AngularHeatLattice
+import NumberTheory.CubicMoment.Angular.AngularHeatLattice
 
 namespace OAI
 

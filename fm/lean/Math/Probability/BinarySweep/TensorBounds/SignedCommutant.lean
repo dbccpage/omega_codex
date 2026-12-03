@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.tensor_bounds.EvenPostselection
+import Probability.BinarySweep.TensorBounds.EvenPostselection
 
 namespace OAI
 

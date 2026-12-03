@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.Derivative
-import analysis.pde.dirichlet.RigidMotion
+import Analysis.PDE.Dirichlet.Derivative
+import Analysis.PDE.Dirichlet.RigidMotion
 
 noncomputable section
 namespace OAI.Analysis.PDE.Dirichlet

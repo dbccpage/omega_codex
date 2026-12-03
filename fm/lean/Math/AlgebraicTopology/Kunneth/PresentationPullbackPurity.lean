@@ -1,5 +1,5 @@
-import algebraic_geometry.betti.ProjectivePresentationCohomology
-import algebraic_topology.de_rham.comparison.ProjectiveHodgeNaturality
+import AlgebraicGeometry.Betti.ProjectivePresentationCohomology
+import AlgebraicTopology.DeRham.Comparison.ProjectiveHodgeNaturality
 
 /-! # Presentation Pullback Purity -/
 

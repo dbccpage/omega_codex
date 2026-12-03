@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeBeadPadding
-import computability.near_square_root.InterchangeFatRecursion
+import Computability.NearSquareRoot.InterchangeBeadPadding
+import Computability.NearSquareRoot.InterchangeFatRecursion
 
 /-!
 # Running a thick interchange on arbitrary bead records

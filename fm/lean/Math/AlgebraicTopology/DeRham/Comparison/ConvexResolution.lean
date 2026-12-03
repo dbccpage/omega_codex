@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.LocallyConstantResolution
-import algebraic_topology.de_rham.comparison.StarConvex
-import analysis.differential_forms.manifold.CochainAugmentation
+import AlgebraicTopology.DeRham.Comparison.LocallyConstantResolution
+import AlgebraicTopology.DeRham.Comparison.StarConvex
+import Analysis.DifferentialForms.Manifold.CochainAugmentation
 
 /-! # Convex Resolution -/
 

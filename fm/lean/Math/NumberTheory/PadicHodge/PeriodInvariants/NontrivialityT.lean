@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.DeRhamLogarithm
-import number_theory.padic_hodge.period_invariants.AdicEstimates
+import NumberTheory.PadicHodge.PeriodInvariants.DeRhamLogarithm
+import NumberTheory.PadicHodge.PeriodInvariants.AdicEstimates
 
 /-! # Nontriviality T -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularPatchHeatComparison
-import geometry.rcd.coordinates.RegularShiftedNormalizationSum
+import Geometry.RCD.Coordinates.RegularPatchHeatComparison
+import Geometry.RCD.Coordinates.RegularShiftedNormalizationSum
 
 namespace OAI
 

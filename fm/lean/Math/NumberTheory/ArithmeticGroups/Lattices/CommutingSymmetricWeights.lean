@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.SimultaneousOrthonormalEigenbasis
-import number_theory.arithmetic_groups.lattices.OrthogonalBracketAlgebra
+import NumberTheory.ArithmeticGroups.Lattices.SimultaneousOrthonormalEigenbasis
+import NumberTheory.ArithmeticGroups.Lattices.OrthogonalBracketAlgebra
 
 /-! # Commuting Symmetric Weights -/
 

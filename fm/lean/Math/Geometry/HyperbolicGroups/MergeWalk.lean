@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.MappedPicture
-import geometry.hyperbolic_groups.PermErasePair
-import geometry.hyperbolic_groups.FaceWalk
-import geometry.hyperbolic_groups.EdgeMerge
+import Geometry.HyperbolicGroups.MappedPicture
+import Geometry.HyperbolicGroups.PermErasePair
+import Geometry.HyperbolicGroups.FaceWalk
+import Geometry.HyperbolicGroups.EdgeMerge
 
 namespace OAI
 

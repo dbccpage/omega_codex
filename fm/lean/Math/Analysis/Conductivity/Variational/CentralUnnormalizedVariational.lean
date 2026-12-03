@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.CentralPhysicalVariational
-import analysis.conductivity.sources.CentralWeightedVariational
+import Analysis.Conductivity.Sobolev.CentralPhysicalVariational
+import Analysis.Conductivity.Sources.CentralWeightedVariational
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.green.physical.Extension
-import analysis.pde.green.InteriorCutoff
+import Analysis.PDE.Green.Physical.Extension
+import Analysis.PDE.Green.InteriorCutoff
 
 /-! Real spatial coordinates: one ignored periodic real coordinate and two
 imaginary fiber coordinates per complex fiber dimension. -/

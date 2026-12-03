@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ConcreteUCP
-import analysis.kadison_kastler.CompleteConjugation
+import Analysis.KadisonKastler.ConcreteUCP
+import Analysis.KadisonKastler.CompleteConjugation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CrosscapPairModel
+import Geometry.SurfaceImmersion.Whitney.CrosscapPairModel
 
 namespace OAI
 

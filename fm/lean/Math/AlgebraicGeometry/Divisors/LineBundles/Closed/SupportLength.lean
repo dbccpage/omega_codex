@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.LocalIntersectionFiniteness
+import AlgebraicGeometry.Divisors.LineBundles.LocalIntersectionFiniteness
 import Mathlib.RingTheory.Support
 
 /-! # Support Length -/

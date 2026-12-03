@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.InverseSubtractedFourth
-import analysis.pde.elliptic.boundary.third.Coverage
+import Analysis.PDE.Elliptic.Boundary.InverseSubtractedFourth
+import Analysis.PDE.Elliptic.Boundary.Third.Coverage
 
 noncomputable section
 open Set Filter Metric

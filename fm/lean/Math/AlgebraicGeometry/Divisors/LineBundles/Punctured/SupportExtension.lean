@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.support.PuncturedDivisor
-import algebraic_geometry.divisors.line_bundles.support.LaurentNaturality
-import algebraic_geometry.divisors.line_bundles.punctured.DivisorPullback
-import algebraic_geometry.divisors.line_bundles.integral.ClosedImage
+import AlgebraicGeometry.Divisors.LineBundles.Support.PuncturedDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Support.LaurentNaturality
+import AlgebraicGeometry.Divisors.LineBundles.Punctured.DivisorPullback
+import AlgebraicGeometry.Divisors.LineBundles.Integral.ClosedImage
 
 /-! # Support Extension -/
 

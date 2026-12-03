@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.deformation.Iff
-import algebraic_geometry.divisors.line_bundles.ReesCoefficients
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.Iff
+import AlgebraicGeometry.Divisors.LineBundles.ReesCoefficients
 
 /-! # Special Fiber -/
 

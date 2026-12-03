@@ -1,8 +1,8 @@
 import Mathlib
-import computability.max_cut.machines.MachineBinaryParsing
-import computability.max_cut.pcp.Folding
-import computability.max_cut.estimates.Vec
-import computability.max_cut.encoding.BitPairWeightQ
+import Computability.MaxCut.Machines.MachineBinaryParsing
+import Computability.MaxCut.PCP.Folding
+import Computability.MaxCut.Estimates.Vec
+import Computability.MaxCut.Encoding.BitPairWeightQ
 
 namespace OAI
 

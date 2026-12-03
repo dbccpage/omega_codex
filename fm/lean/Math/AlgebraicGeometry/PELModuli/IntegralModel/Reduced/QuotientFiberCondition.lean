@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.QuotientFibers
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.QuotientFibers
 
 /-! # Quotient Fiber Condition -/
 

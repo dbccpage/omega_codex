@@ -1,4 +1,4 @@
-import computability.scheduling.PolynomialLists
+import Computability.Scheduling.PolynomialLists
 
 namespace OAI
 

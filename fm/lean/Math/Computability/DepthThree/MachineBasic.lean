@@ -1,4 +1,4 @@
-import computability.depth_three.Model
+import Computability.DepthThree.Model
 
 namespace OAI
 

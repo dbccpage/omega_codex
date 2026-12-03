@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.representation.DiagonalFiberRepresentations
-import analysis.kadison_similarity.representation.L2FiniteCopies
-import analysis.kadison_similarity.free_product.TracialSymmetryExtraction
+import Analysis.KadisonSimilarity.Representation.DiagonalFiberRepresentations
+import Analysis.KadisonSimilarity.Representation.L2FiniteCopies
+import Analysis.KadisonSimilarity.FreeProduct.TracialSymmetryExtraction
 
 namespace OAI
 

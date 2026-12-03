@@ -1,7 +1,7 @@
-import hierarchy.GridReceiverDirectoryROM
-import hierarchy.GridSimulationAssign
-import hierarchy.FactorOccurrences
-import three_flat.diagonal.TickScratchRegion
+import Hierarchy.GridReceiverDirectoryROM
+import Hierarchy.GridSimulationAssign
+import Hierarchy.FactorOccurrences
+import ThreeFlat.Diagonal.TickScratchRegion
 
 namespace OAI
 /-! # Framing the chronological rows through the native classifier and root list -/

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.RationalExponential
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalExponential
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import Mathlib.Analysis.Complex.ExponentialBounds
 

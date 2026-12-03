@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.tagged.Tags
+import LinearAlgebra.MatrixExponent.Tagged.Tags
 
 /-! # Power-of-logarithm lower bound for verifying one permutation -/
 

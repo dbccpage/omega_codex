@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.TrialControlEmission
-import computability.quantum_factoring.RawTrialLabelEmission
+import Computability.QuantumFactoring.TrialControlEmission
+import Computability.QuantumFactoring.RawTrialLabelEmission
 
 namespace OAI
 

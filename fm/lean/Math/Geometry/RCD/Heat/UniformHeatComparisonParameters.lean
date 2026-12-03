@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.NormalizationRebase
-import geometry.rcd.heat.GaussianErrorBudget
+import Geometry.RCD.Coordinates.NormalizationRebase
+import Geometry.RCD.Heat.GaussianErrorBudget
 
 namespace OAI
 

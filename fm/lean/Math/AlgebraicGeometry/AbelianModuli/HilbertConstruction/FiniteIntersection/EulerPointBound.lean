@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.KoszulCokernelNonzeroStalks
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.SupportStalkEulerBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.KoszulCokernelNonzeroStalks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.SupportStalkEulerBound
 
 /-! # Euler Point Bound -/
 

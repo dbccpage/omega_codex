@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.lookup.Counter
-import linear_algebra.matrix_exponent.diagram.Permute
+import LinearAlgebra.MatrixExponent.Lookup.Counter
+import LinearAlgebra.MatrixExponent.Diagram.Permute
 
 /-! # Little-endian binary addresses -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.holomorphic.MixedCommutation
-import algebraic_geometry.comparison.betti.holomorphic.DerivativeApproximation
-import algebraic_geometry.comparison.betti.CauchyPolynomialDirections
-import algebraic_geometry.comparison.betti.SeparatedHolomorphicFamilies
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.MixedCommutation
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.DerivativeApproximation
+import AlgebraicGeometry.Comparison.Betti.CauchyPolynomialDirections
+import AlgebraicGeometry.Comparison.Betti.SeparatedHolomorphicFamilies
 
 /-! # Mixed Slice Parameter Derivative -/
 

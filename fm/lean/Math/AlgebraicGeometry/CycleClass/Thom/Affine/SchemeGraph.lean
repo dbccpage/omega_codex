@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.AffineGraphAmbient
-import algebraic_geometry.cycle_class.thom.SmoothAffineGlobalCoordinates
-import algebraic_geometry.complex_points.analytic.FiniteTypeSchemeTopology
+import AlgebraicGeometry.CycleClass.Thom.AffineGraphAmbient
+import AlgebraicGeometry.CycleClass.Thom.SmoothAffineGlobalCoordinates
+import AlgebraicGeometry.ComplexPoints.Analytic.FiniteTypeSchemeTopology
 
 /-! # Scheme Graph -/
 

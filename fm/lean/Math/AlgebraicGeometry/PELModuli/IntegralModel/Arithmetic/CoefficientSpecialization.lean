@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.CoefficientFieldPoint
-import algebraic_geometry.pel_moduli.integral_model.finite.TypeIntegerFactorization
-import algebraic_geometry.pel_moduli.integral_model.ArithmeticCoefficientLocalization
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.CoefficientFieldPoint
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.TypeIntegerFactorization
+import AlgebraicGeometry.PELModuli.IntegralModel.ArithmeticCoefficientLocalization
 
 /-! # Coefficient Specialization -/
 

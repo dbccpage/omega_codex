@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.angular.Estimates
-import geometry.cylinder_covering.angular.SquaredDirectDefinitions
+import Geometry.CylinderCovering.Angular.Estimates
+import Geometry.CylinderCovering.Angular.SquaredDirectDefinitions
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.depth_three.RestrictionExpansion
+import Computability.DepthThree.RestrictionExpansion
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

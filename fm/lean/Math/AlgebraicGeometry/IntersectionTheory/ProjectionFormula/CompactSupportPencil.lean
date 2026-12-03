@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.ParameterGerms
-import algebraic_geometry.intersection_theory.projection_formula.projective.FamilyIs
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ParameterGerms
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.FamilyIs
 
 /-! # Compact Support Pencil -/
 

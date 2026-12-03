@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.derivation.CyclicDecomposition
+import Analysis.KadisonSimilarity.Derivation.CyclicDecomposition
 import Mathlib.Topology.Bases
 
 namespace OAI

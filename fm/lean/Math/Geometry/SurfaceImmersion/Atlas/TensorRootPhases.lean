@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.TensorChartRead
+import Geometry.SurfaceImmersion.Atlas.TensorChartRead
 
 namespace OAI
 

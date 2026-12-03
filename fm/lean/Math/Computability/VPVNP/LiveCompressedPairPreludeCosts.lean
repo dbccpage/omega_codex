@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTerminalSelectedPrefixCosts
+import Computability.VPVNP.PairTerminalSelectedPrefixCosts
 
 /-! # The source charges of the forced terminal prelude -/
 

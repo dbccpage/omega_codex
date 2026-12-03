@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.PerimeterEqOfAe
+import Geometry.Perimeter.Regularity.PerimeterEqOfAe
 
 namespace OAI
 

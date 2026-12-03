@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.SpaceRescaling
-import analysis.ancient_flat.regularity.FrozenSchauder
+import Analysis.AncientFlat.Evolution.SpaceRescaling
+import Analysis.AncientFlat.Regularity.FrozenSchauder
 
 namespace OAI
 noncomputable section

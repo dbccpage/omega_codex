@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.BfsBranchPath
-import combinatorics.ramsey.cycle_clique.construction.ColouredPathFull
+import Combinatorics.Ramsey.CycleClique.Construction.BfsBranchPath
+import Combinatorics.Ramsey.CycleClique.Construction.ColouredPathFull
 
 namespace OAI
 

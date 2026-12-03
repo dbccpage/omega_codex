@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.HolomorphicRegularityAt
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicRegularityAt
 import Mathlib.Topology.Covering.Basic
 import Mathlib.Topology.Maps.Proper.Basic
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff

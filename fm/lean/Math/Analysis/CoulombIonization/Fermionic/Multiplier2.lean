@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.Multiplier
-import analysis.coulomb_ionization.form_domain.LipschitzWeak
+import Analysis.CoulombIonization.Fermionic.Multiplier
+import Analysis.CoulombIonization.FormDomain.LipschitzWeak
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.AmplePullbackFiniteGeneral
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.FiniteSurjectiveDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.Isomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.AmplePullbackFiniteGeneral
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.FiniteSurjectiveDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.Isomorphisms
 
 /-! # Pullback Finite Descent -/
 

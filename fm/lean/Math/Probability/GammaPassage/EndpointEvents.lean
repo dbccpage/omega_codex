@@ -1,4 +1,4 @@
-import probability.gamma_passage.EndpointCoarseGeometry
+import Probability.GammaPassage.EndpointCoarseGeometry
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tracial.GNSVectorDensity
-import analysis.kadison_similarity.representation.KaplanskyDischarge
-import analysis.kadison_similarity.tracial.FiniteFactorTrace
+import Analysis.KadisonSimilarity.Tracial.GNSVectorDensity
+import Analysis.KadisonSimilarity.Representation.KaplanskyDischarge
+import Analysis.KadisonSimilarity.Tracial.FiniteFactorTrace
 
 namespace OAI
 

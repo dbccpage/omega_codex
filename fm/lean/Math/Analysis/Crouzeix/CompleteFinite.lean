@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.MetricBoundary
+import Analysis.Crouzeix.MetricBoundary
 
 namespace OAI
 

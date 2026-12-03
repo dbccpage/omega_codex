@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.ConnectedLitComponent
+import NumberTheory.OrdinaryCorrelations.HighTrace.ConnectedLitComponent
 
 namespace OAI
 

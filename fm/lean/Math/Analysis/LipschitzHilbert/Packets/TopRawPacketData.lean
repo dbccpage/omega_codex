@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ConstructedGlobalNeighborhood
-import analysis.lipschitz_hilbert.estimates.TopWeight
+import Analysis.LipschitzHilbert.Estimates.ConstructedGlobalNeighborhood
+import Analysis.LipschitzHilbert.Estimates.TopWeight
 
 namespace OAI
 

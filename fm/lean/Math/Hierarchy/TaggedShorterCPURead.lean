@@ -1,5 +1,5 @@
-import three_flat.diagonal.TracePairCorrect
-import three_flat.diagonal.TracePairCost
+import ThreeFlat.Diagonal.TracePairCorrect
+import ThreeFlat.Diagonal.TracePairCost
 
 namespace OAI
 /-! # Sharing CPU flags and word results across all addressed register bits -/

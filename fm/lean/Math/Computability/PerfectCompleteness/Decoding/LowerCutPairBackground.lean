@@ -1,7 +1,7 @@
-import computability.perfect_completeness.algebra.HierarchicalMatrixTable
-import computability.perfect_completeness.decoding.LowerCutNodeCoordinates
-import computability.perfect_completeness.decoding.LowerCutPairLemmas
-import computability.perfect_completeness.decoding.LowerCutRowsLemmas
+import Computability.PerfectCompleteness.Algebra.HierarchicalMatrixTable
+import Computability.PerfectCompleteness.Decoding.LowerCutNodeCoordinates
+import Computability.PerfectCompleteness.Decoding.LowerCutPairLemmas
+import Computability.PerfectCompleteness.Decoding.LowerCutRowsLemmas
 
 namespace OAI
 

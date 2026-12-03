@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingSupportedPair
-import number_theory.ostmann.arithmetic.MovingFullModulus
-import number_theory.ostmann.arithmetic.MovingOuterKernel
+import NumberTheory.Ostmann.Arithmetic.MovingSupportedPair
+import NumberTheory.Ostmann.Arithmetic.MovingFullModulus
+import NumberTheory.Ostmann.Arithmetic.MovingOuterKernel
 
 namespace OAI
 

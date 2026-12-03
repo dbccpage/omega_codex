@@ -1,9 +1,9 @@
-import analysis.kadison_kastler.PublishedModularSpectral
-import analysis.kadison_kastler.ModularGaugeIdentity
-import analysis.kadison_kastler.ModularKMS
-import analysis.kadison_kastler.ModularCentralizerFixed
-import analysis.kadison_kastler.ModularCutBounds
-import analysis.kadison_kastler.TomitaCentralizerConjugation
+import Analysis.KadisonKastler.PublishedModularSpectral
+import Analysis.KadisonKastler.ModularGaugeIdentity
+import Analysis.KadisonKastler.ModularKMS
+import Analysis.KadisonKastler.ModularCentralizerFixed
+import Analysis.KadisonKastler.ModularCutBounds
+import Analysis.KadisonKastler.TomitaCentralizerConjugation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.InitialSubseries
-import number_theory.dirichlet_l.detector.ContourShear
+import NumberTheory.DirichletL.Detector.InitialSubseries
+import NumberTheory.DirichletL.Detector.ContourShear
 
 namespace OAI
 

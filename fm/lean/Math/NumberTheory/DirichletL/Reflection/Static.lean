@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.Matrices
+import NumberTheory.DirichletL.Reflection.Matrices
 
 namespace OAI
 

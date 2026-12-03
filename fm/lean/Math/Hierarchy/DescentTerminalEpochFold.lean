@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalEpochFlags
+import Hierarchy.DescentTerminalEpochFlags
 
 namespace OAI
 /-! # Publishing a single rejection word for a complete retained selector history -/

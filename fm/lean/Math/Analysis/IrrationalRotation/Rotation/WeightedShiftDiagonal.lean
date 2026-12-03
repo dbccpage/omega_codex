@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.rotation.WeightedShiftPowers
-import analysis.irrational_rotation.spectral.WeightedShiftPolar
-import analysis.irrational_rotation.rotation.PositiveDiagonalFields
+import Analysis.IrrationalRotation.Rotation.WeightedShiftPowers
+import Analysis.IrrationalRotation.Spectral.WeightedShiftPolar
+import Analysis.IrrationalRotation.Rotation.PositiveDiagonalFields
 
 namespace OAI
 

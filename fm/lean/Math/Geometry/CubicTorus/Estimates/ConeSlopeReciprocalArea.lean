@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.NormalCoverMap
+import Geometry.CubicTorus.Regularity.NormalCoverMap
 
 namespace OAI
 

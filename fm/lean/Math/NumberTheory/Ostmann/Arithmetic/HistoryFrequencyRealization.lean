@@ -1,8 +1,8 @@
-import number_theory.ostmann.arithmetic.HistoryFrequencyRealizationMetadata
-import number_theory.ostmann.arithmetic.HistoryFrequencyRealizationStep
-import number_theory.ostmann.arithmetic.HistoryFrequencyRealizationUnitsDefs
-import number_theory.ostmann.arithmetic.HistorySupportReductionBasic
-import number_theory.ostmann.characters.TemplateArithmeticSupport
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyRealizationMetadata
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyRealizationStep
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyRealizationUnitsDefs
+import NumberTheory.Ostmann.Arithmetic.HistorySupportReductionBasic
+import NumberTheory.Ostmann.Characters.TemplateArithmeticSupport
 
 namespace OAI
 

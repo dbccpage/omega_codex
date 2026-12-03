@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.expanders.ExpanderTables
+import Combinatorics.KMedian.Expanders.ExpanderTables
 
 namespace OAI
 

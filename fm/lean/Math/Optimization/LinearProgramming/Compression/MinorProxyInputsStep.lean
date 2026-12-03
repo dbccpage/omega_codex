@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.Array
 
 /-! Stable positions of nonzero requests and the RAM instructions for compacting
 their absolute values alongside the original request ordinals. -/

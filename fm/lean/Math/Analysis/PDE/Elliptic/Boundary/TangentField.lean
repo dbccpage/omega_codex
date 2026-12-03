@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.Flattening
-import analysis.pde.elliptic.boundary.FieldCalculus
+import Analysis.PDE.Elliptic.Boundary.Flattening
+import Analysis.PDE.Elliptic.Boundary.FieldCalculus
 
 /-! Explicit tangent fields associated to a regular level set. -/
 

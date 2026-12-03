@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.shear_flows.Velocity
-import mathematical_physics.navier_stokes.forced_computation.programs.StationaryBounds
+import MathematicalPhysics.NavierStokes.ShearFlows.Velocity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.StationaryBounds
 
 namespace OAI
 

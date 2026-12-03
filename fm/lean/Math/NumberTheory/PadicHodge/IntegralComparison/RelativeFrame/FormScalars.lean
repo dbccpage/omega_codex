@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.relative_frame.FormMap
+import NumberTheory.PadicHodge.IntegralComparison.RelativeFrame.FormMap
 
 /-! # Form Scalars -/
 

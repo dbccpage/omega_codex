@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedRankReadout
-import hierarchy.DescentPackedMatchTerrain
+import Hierarchy.DescentPackedRankReadout
+import Hierarchy.DescentPackedMatchTerrain
 
 namespace OAI
 /-! # Interpreting the compiled short rank operation at a true fall-tree site -/

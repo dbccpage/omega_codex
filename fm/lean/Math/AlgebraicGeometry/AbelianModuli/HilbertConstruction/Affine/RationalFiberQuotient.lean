@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SurjectiveRingPushoutQuotient
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.RationalPointIdeal
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.ModulePresheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SurjectiveRingPushoutQuotient
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.RationalPointIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.ModulePresheaf
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Rational Fiber Quotient -/

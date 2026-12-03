@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CircleRealCharts
-import analysis.circle_domains.selection.OuterContours
+import Analysis.CircleDomains.Topology.CircleRealCharts
+import Analysis.CircleDomains.Selection.OuterContours
 
 namespace OAI
 

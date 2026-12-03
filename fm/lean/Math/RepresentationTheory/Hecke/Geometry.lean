@@ -1,8 +1,8 @@
-import representation_theory.theta.geometric.Theorem
-import algebraic_geometry.abelian_scheme.tate_comparison.Action
-import algebraic_geometry.albanese.construction.Mon
-import algebra.modules.ElementaryDivisors
-import representation_theory.hecke.SphericalAction
+import RepresentationTheory.Theta.Geometric.Theorem
+import AlgebraicGeometry.AbelianScheme.TateComparison.Action
+import AlgebraicGeometry.Albanese.Construction.Mon
+import Algebra.Modules.ElementaryDivisors
+import RepresentationTheory.Hecke.SphericalAction
 
 /-! # Geometry -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.bounds.DensityUpper
+import Combinatorics.RamseyFive.Bounds.DensityUpper
 
 namespace OAI
 

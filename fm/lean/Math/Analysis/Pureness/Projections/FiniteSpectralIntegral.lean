@@ -1,4 +1,4 @@
-import analysis.pureness.states.FiniteRegularizationProjections
+import Analysis.Pureness.States.FiniteRegularizationProjections
 import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Order

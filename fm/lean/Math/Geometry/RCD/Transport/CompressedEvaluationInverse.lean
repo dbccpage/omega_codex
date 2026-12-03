@@ -1,5 +1,5 @@
-import geometry.rcd.transport.MeetingPairCollapse
-import geometry.rcd.heat.ConditionalPairInverse
+import Geometry.RCD.Transport.MeetingPairCollapse
+import Geometry.RCD.Heat.ConditionalPairInverse
 
 namespace OAI
 

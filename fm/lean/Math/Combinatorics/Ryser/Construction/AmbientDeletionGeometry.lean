@@ -1,6 +1,6 @@
-import combinatorics.ryser.construction.DeletionLines
-import combinatorics.ryser.geometry.Cardinality
-import combinatorics.ryser.selection.Forbidden
+import Combinatorics.Ryser.Construction.DeletionLines
+import Combinatorics.Ryser.Geometry.Cardinality
+import Combinatorics.Ryser.Selection.Forbidden
 
 namespace OAI
 

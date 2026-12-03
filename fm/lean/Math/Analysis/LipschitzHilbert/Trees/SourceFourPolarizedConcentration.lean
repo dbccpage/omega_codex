@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLatticeConcentration
-import analysis.lipschitz_hilbert.trees.SourceLatticePolarizationSpectrum
+import Analysis.LipschitzHilbert.Trees.SourceLatticeConcentration
+import Analysis.LipschitzHilbert.Trees.SourceLatticePolarizationSpectrum
 
 namespace OAI
 

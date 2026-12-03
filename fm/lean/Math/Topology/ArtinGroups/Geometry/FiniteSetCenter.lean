@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.geometry.ChamberPointUnique
+import Topology.ArtinGroups.Geometry.ChamberPointUnique
 
 namespace OAI
 

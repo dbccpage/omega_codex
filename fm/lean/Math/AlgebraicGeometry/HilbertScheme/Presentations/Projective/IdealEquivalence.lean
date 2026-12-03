@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.ChartOverlap
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.ChartOverlap
 
 /-! # Ideal Equivalence -/
 

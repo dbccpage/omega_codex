@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialSolveFactors
-import geometry.surface_immersion.correction.CoordinateLinearizedCalculus
+import Geometry.SurfaceImmersion.Correction.PolynomialSolveFactors
+import Geometry.SurfaceImmersion.Correction.CoordinateLinearizedCalculus
 
 namespace OAI
 

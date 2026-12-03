@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.closed.SupportDimension
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportClosure
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.SupportDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportClosure
 
 /-! # Support Restriction -/
 

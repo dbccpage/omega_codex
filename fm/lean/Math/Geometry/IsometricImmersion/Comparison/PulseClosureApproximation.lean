@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.comparison.ClosureMetricApproximation
-import geometry.isometric_immersion.pulses.PulseNeighborhoodAdapters
+import Geometry.IsometricImmersion.Comparison.ClosureMetricApproximation
+import Geometry.IsometricImmersion.Pulses.PulseNeighborhoodAdapters
 
 namespace OAI
 

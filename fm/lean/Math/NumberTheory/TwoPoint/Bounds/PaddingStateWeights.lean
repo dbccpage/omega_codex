@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PaddingActiveState
-import number_theory.two_point.walks.WeightedWordCircuit
+import NumberTheory.TwoPoint.Bounds.PaddingActiveState
+import NumberTheory.TwoPoint.Walks.WeightedWordCircuit
 
 namespace OAI
 

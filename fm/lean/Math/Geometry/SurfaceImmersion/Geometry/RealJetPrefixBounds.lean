@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.VectorReadPrefixBounds
-import geometry.surface_immersion.atlas.PhaseChartStability
+import Geometry.SurfaceImmersion.Geometry.VectorReadPrefixBounds
+import Geometry.SurfaceImmersion.Atlas.PhaseChartStability
 
 namespace OAI
 

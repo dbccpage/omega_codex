@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SmallTwistSmoothMoment
-import number_theory.cubic_moment.estimates.DominantSmoothPower
-import number_theory.cubic_moment.estimates.NaturalDualCutoff
+import NumberTheory.CubicMoment.Estimates.SmallTwistSmoothMoment
+import NumberTheory.CubicMoment.Estimates.DominantSmoothPower
+import NumberTheory.CubicMoment.Estimates.NaturalDualCutoff
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.LinSub
+import Probability.SKGap.Localization.LinSub
 
 namespace OAI
 

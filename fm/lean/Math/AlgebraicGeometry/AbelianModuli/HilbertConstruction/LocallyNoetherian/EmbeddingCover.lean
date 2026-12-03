@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.UniformGraphEmbeddingCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.EmbeddingSourceTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed_dimension.PointEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Coherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.UniformGraphEmbeddingCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EmbeddingSourceTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FixedDimension.PointEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Coherence
 
 /-! # Embedding Cover -/
 

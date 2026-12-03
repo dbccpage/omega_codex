@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.CharacterSiegelTools
+import NumberTheory.Ostmann.ZeroDensity.CharacterSiegelTools
 
 namespace OAI
 

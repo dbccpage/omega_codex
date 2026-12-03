@@ -1,4 +1,4 @@
-import probability.directional_walk.BandContacts
+import Probability.DirectionalWalk.BandContacts
 
 namespace OAI
 

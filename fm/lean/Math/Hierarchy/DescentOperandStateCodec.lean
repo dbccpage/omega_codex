@@ -1,6 +1,6 @@
-import hierarchy.DescentOperandStateBanks
-import hierarchy.DescentPackedOperand
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentOperandStateBanks
+import Hierarchy.DescentPackedOperand
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # Turning a real resolved operand and first-use priorAlias into the next date's short pointer -/

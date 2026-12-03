@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.AngularMeasure
+import Dynamics.TriangleBilliards.AngularMeasure
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.BundleIsoDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.IsoIdentityBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.BaseChangedSectionConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.BundleIsoDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IsoIdentityBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.BaseChangedSectionConstants
 
 /-! # Bundle Iso Open Descent -/
 

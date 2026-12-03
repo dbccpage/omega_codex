@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.GenericFiberLineTriviality
-import algebraic_geometry.picard.theta_construction.RelativeFiberTriviality
+import AlgebraicGeometry.Picard.ThetaConstruction.GenericFiberLineTriviality
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeFiberTriviality
 
 /-! # Generic Zero Lift -/
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMFrozenWindowBanks
-import hierarchy.ProtocolRAMPackedFinal
-import hierarchy.ProtocolRAMAnchoredRows
+import Hierarchy.ProtocolRAMFrozenWindowBanks
+import Hierarchy.ProtocolRAMPackedFinal
+import Hierarchy.ProtocolRAMAnchoredRows
 
 namespace OAI
 /-! # The fixed CPU and observed two output boards of one paid report format -/

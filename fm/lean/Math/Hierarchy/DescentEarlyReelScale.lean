@@ -1,6 +1,6 @@
-import hierarchy.DescentEarlyReelPrice
-import hierarchy.DescentEarlyMatrixBudget
-import hierarchy.DescentOpenSplitStageCount
+import Hierarchy.DescentEarlyReelPrice
+import Hierarchy.DescentEarlyMatrixBudget
+import Hierarchy.DescentOpenSplitStageCount
 
 namespace OAI
 /-! # Dated matrix ROM and the price of the original open-port reel at a common height -/

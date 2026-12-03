@@ -1,8 +1,8 @@
-import geometry.surface_immersion.atlas.GridPhaseCutoffs
-import geometry.surface_immersion.atlas.ChartReadSupport
-import geometry.immersion.closed_surface.GlobalPartition
-import geometry.surface_immersion.atlas.AtlasSupportedWeights
-import geometry.surface_immersion.atlas.SupportedAtlasDifferential
+import Geometry.SurfaceImmersion.Atlas.GridPhaseCutoffs
+import Geometry.SurfaceImmersion.Atlas.ChartReadSupport
+import Geometry.Immersion.ClosedSurface.GlobalPartition
+import Geometry.SurfaceImmersion.Atlas.AtlasSupportedWeights
+import Geometry.SurfaceImmersion.Atlas.SupportedAtlasDifferential
 
 namespace OAI
 

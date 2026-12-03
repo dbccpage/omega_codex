@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedWalshRead
-import hierarchy.DescentResetCutoffTable
+import Hierarchy.DescentPackedWalshRead
+import Hierarchy.DescentResetCutoffTable
 
 namespace OAI
 /-! # The selected reset cutoff reads the actual first Walsh column -/

@@ -1,5 +1,5 @@
-import combinatorics.crossing.CircleChords
-import combinatorics.crossing.PlanarDeterminant
+import Combinatorics.Crossing.CircleChords
+import Combinatorics.Crossing.PlanarDeterminant
 
 namespace OAI
 

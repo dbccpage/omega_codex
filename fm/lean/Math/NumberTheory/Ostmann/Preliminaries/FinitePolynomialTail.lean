@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.Field.GeomSum
-import number_theory.ostmann.preliminaries.FiniteCauchyEstimate
+import NumberTheory.Ostmann.Preliminaries.FiniteCauchyEstimate
 
 namespace OAI
 

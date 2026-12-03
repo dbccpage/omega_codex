@@ -1,8 +1,8 @@
-import computability.near_square_root.InterchangeROMAddressDescriptor
-import computability.near_square_root.InterchangeROMAddressAffineLanes
-import computability.near_square_root.InterchangeROMAddressMirrorCompile
-import computability.near_square_root.InterchangeROMAffineModulus
-import computability.near_square_root.InterchangeROMAffineStatic
+import Computability.NearSquareRoot.InterchangeROMAddressDescriptor
+import Computability.NearSquareRoot.InterchangeROMAddressAffineLanes
+import Computability.NearSquareRoot.InterchangeROMAddressMirrorCompile
+import Computability.NearSquareRoot.InterchangeROMAffineModulus
+import Computability.NearSquareRoot.InterchangeROMAffineStatic
 
 /-! # Effective affine controls on one native interchange layout -/
 

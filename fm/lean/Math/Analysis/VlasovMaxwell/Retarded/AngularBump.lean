@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.MomentumDirection
-import analysis.vlasov_maxwell.local_pde.UniformParticleDensityConstant
+import Analysis.VlasovMaxwell.Population.MomentumDirection
+import Analysis.VlasovMaxwell.LocalPDE.UniformParticleDensityConstant
 
 namespace OAI
 

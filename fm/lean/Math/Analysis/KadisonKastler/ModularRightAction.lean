@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ModularConjugationData
+import Analysis.KadisonKastler.ModularConjugationData
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 namespace OAI

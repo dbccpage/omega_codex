@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_move.DoubleCurve
+import MathematicalPhysics.PEPSMove.DoubleCurve
 
 namespace OAI
 

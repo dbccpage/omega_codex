@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedLocalAtoms
+import Hierarchy.DescentPackedLocalAtoms
 
 namespace OAI
 /-! The full predecessor mask is counted independently of the atom tariff. -/

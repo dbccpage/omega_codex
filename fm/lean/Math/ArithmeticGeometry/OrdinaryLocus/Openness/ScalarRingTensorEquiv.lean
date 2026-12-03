@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.CochainBaseChangeCycles
+import ArithmeticGeometry.OrdinaryLocus.Openness.CochainBaseChangeCycles
 
 /-! # Scalar Ring Tensor Equiv -/
 

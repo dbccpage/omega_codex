@@ -1,4 +1,4 @@
-import three_flat.concentrator.Peeling
+import ThreeFlat.Concentrator.Peeling
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

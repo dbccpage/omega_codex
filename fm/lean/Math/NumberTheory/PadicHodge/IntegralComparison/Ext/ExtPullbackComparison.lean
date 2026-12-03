@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.InjectiveExactFunctor
-import number_theory.padic_hodge.integral_comparison.InjectiveSource
+import NumberTheory.PadicHodge.IntegralComparison.InjectiveExactFunctor
+import NumberTheory.PadicHodge.IntegralComparison.InjectiveSource
 
 /-! # Ext Pullback Comparison -/
 

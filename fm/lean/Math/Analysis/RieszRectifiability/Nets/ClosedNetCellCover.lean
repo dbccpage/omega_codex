@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.NetDescendantCells
+import Analysis.RieszRectifiability.Nets.NetDescendantCells
 
 namespace OAI
 

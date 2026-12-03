@@ -1,7 +1,7 @@
-import analysis.pde.schauder.calculus.schauder.LowerHolder
-import analysis.pde.schauder.calculus.schauder.MatrixInverse
-import analysis.normed.function.holder.banach.Polynomial
-import analysis.pde.dirichlet.Hessian
+import Analysis.PDE.Schauder.Calculus.Schauder.LowerHolder
+import Analysis.PDE.Schauder.Calculus.Schauder.MatrixInverse
+import Analysis.Normed.Function.Holder.Banach.Polynomial
+import Analysis.PDE.Dirichlet.Hessian
 
 /-! The actual cutoff equation has Hölder forcing using only C² regularity of the solution. -/
 

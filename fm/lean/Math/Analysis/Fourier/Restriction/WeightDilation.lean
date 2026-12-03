@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.SchwartzWeight
-import analysis.fourier.bochner_riesz.Dilation
+import Analysis.Fourier.Restriction.SchwartzWeight
+import Analysis.Fourier.BochnerRiesz.Dilation
 
 open OAI.Analysis.Fourier.Wave
 

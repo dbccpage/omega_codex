@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.IsoRepresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.UniversalIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.IsoRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.UniversalIso
 
 /-! # Isomorphism Universal Points -/
 

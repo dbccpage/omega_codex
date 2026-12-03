@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.ImageCoreJordan
+import Analysis.CircleDomains.Topology.ImageCoreJordan
 
 namespace OAI
 

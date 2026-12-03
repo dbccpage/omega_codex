@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalNodeKernel
+import Computability.QuantumFactoring.PhysicalNodeKernel
 
 namespace OAI
 

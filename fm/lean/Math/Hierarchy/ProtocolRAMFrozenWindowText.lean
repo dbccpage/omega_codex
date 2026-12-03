@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMFrozenWindowCost
-import hierarchy.ProtocolRAMTurnRankTextSize
+import Hierarchy.ProtocolRAMFrozenWindowCost
+import Hierarchy.ProtocolRAMTurnRankTextSize
 
 namespace OAI
 /-! # Stored instruction and register count of a fixed-format report publisher -/

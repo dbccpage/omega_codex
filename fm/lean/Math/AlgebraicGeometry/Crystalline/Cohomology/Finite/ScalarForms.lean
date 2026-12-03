@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.finite.ScalarInverseLimit
-import algebraic_geometry.crystalline.cohomology.pd.PDDeRham
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.ScalarInverseLimit
+import AlgebraicGeometry.Crystalline.Cohomology.PD.PDDeRham
 
 /-! # Scalar Forms -/
 

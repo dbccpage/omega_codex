@@ -1,5 +1,5 @@
-import mathematical_physics.rapid_forcing.VelocitySyntax
-import mathematical_physics.rapid_forcing.JetBounds
+import MathematicalPhysics.RapidForcing.VelocitySyntax
+import MathematicalPhysics.RapidForcing.JetBounds
 
 namespace OAI
 

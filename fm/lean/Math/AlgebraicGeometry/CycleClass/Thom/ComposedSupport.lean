@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.open.ClosedImmersionComposition
-import algebraic_geometry.cycle_class.thom.immersion.SupportedThomSource
+import AlgebraicGeometry.CycleClass.Thom.Open.ClosedImmersionComposition
+import AlgebraicGeometry.CycleClass.Thom.Immersion.SupportedThomSource
 
 /-! # Composed Support -/
 

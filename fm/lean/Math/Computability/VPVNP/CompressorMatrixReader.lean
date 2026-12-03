@@ -1,9 +1,9 @@
-import computability.vpvnp.MacaulayOrdinary
-import computability.vpvnp.MacaulayFieldReadback
-import computability.vpvnp.MacaulaySignedRow
-import computability.vpvnp.MacaulayPinRow
-import computability.vpvnp.MacaulayAppendedPower
-import computability.vpvnp.CompressorReaderBudgets
+import Computability.VPVNP.MacaulayOrdinary
+import Computability.VPVNP.MacaulayFieldReadback
+import Computability.VPVNP.MacaulaySignedRow
+import Computability.VPVNP.MacaulayPinRow
+import Computability.VPVNP.MacaulayAppendedPower
+import Computability.VPVNP.CompressorReaderBudgets
 
 /-! # The augmented matrix reader for the compressor's actual finite model
 

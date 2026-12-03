@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.RegularCocycle
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.ClassAddition
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.ClassScalars
-import algebraic_geometry.abelian_moduli.reference_family.StructureComplexScalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.RegularCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.ClassAddition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.ClassScalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StructureComplexScalars
 
 /-! # Base Tangent Obstruction -/
 

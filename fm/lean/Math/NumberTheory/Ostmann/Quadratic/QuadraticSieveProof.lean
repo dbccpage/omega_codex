@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticGrowthBridge
-import number_theory.ostmann.quadratic.QuadraticDyadicImprovement
+import NumberTheory.Ostmann.Quadratic.QuadraticGrowthBridge
+import NumberTheory.Ostmann.Quadratic.QuadraticDyadicImprovement
 
 namespace OAI
 

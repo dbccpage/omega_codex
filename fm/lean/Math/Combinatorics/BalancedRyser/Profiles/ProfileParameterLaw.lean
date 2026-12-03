@@ -1,8 +1,8 @@
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import Mathlib.MeasureTheory.Measure.WithDensity
-import combinatorics.balanced_ryser.profiles.DetectionThresholds
-import combinatorics.balanced_ryser.profiles.ProfileDetectionBridge
+import Combinatorics.BalancedRyser.Profiles.DetectionThresholds
+import Combinatorics.BalancedRyser.Profiles.ProfileDetectionBridge
 
 namespace OAI
 

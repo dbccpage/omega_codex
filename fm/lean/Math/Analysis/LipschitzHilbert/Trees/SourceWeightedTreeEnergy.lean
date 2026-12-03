@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.trees.SourceLatticeMultiscaleEnergy
-import analysis.lipschitz_hilbert.trees.SourceLabeledMultiscaleEnergy
-import analysis.lipschitz_hilbert.trees.SourceLabeledRawEnvelope
-import analysis.lipschitz_hilbert.packets.WeightedPacketEnergy
+import Analysis.LipschitzHilbert.Trees.SourceLatticeMultiscaleEnergy
+import Analysis.LipschitzHilbert.Trees.SourceLabeledMultiscaleEnergy
+import Analysis.LipschitzHilbert.Trees.SourceLabeledRawEnvelope
+import Analysis.LipschitzHilbert.Packets.WeightedPacketEnergy
 
 namespace OAI
 

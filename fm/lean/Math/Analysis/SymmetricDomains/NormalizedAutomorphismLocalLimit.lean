@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.OneParameterPositiveLocal2
+import Analysis.SymmetricDomains.OneParameterPositiveLocal2
 
 namespace OAI
 

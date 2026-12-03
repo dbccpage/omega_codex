@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.SlabBoxSchedule
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabBoxSchedule
 
 namespace OAI
 

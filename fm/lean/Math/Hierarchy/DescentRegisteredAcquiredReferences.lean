@@ -1,5 +1,5 @@
-import hierarchy.DescentSelectedAcquiredGeometry
-import hierarchy.DescentGatheredRangeWord
+import Hierarchy.DescentSelectedAcquiredGeometry
+import Hierarchy.DescentGatheredRangeWord
 
 namespace OAI
 /-! All six source columns of the chosen W share the original dated geometry. -/

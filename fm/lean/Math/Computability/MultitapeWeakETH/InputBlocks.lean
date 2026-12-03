@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.PhysicalEpoch
+import Computability.MultitapeWeakETH.PhysicalEpoch
 
 /-! # Loading the first operand from its external block terminals -/
 

@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.ThinSphereStopping
-import probability.benjamini_schramm.LayerFreshSelection
+import Probability.BenjaminiSchramm.ThinSphereStopping
+import Probability.BenjaminiSchramm.LayerFreshSelection
 
 namespace OAI
 

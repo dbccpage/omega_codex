@@ -1,7 +1,7 @@
-import geometry.rcd.harmonic.BoundedTransversePotentials
-import geometry.rcd.harmonic.BoundedTransverseFormula
-import geometry.rcd.coordinates.TransverseCoordinateDefect
-import geometry.rcd.harmonic.TransverseIntegralBound
+import Geometry.RCD.Harmonic.BoundedTransversePotentials
+import Geometry.RCD.Harmonic.BoundedTransverseFormula
+import Geometry.RCD.Coordinates.TransverseCoordinateDefect
+import Geometry.RCD.Harmonic.TransverseIntegralBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.UniformSpectrumAbsoluteCap
+import Combinatorics.Progressions.Fourier.UniformSpectrumAbsoluteCap
 
 namespace OAI
 

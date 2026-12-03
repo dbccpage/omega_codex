@@ -1,4 +1,4 @@
-import analysis.o_infinity.FixedSparePath
+import Analysis.OInfinity.FixedSparePath
 
 namespace OAI
 

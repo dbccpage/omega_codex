@@ -1,4 +1,4 @@
-import analysis.steinitz.HeatEnergy
+import Analysis.Steinitz.HeatEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideNativeSeries
-import hierarchy.ProtocolRAMFrozenWindowRun
+import Hierarchy.TaggedWideNativeSeries
+import Hierarchy.ProtocolRAMFrozenWindowRun
 
 namespace OAI
 /-! # Common-memory readbacks for every frozen positive format -/

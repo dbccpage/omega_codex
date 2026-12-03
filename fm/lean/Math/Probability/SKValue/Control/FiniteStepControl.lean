@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.evolution.FiniteStepEvolution
-import probability.sk_value.evolution.EvolutionShift
+import Probability.SKValue.Evolution.FiniteStepEvolution
+import Probability.SKValue.Evolution.EvolutionShift
 
 namespace OAI
 

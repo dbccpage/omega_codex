@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorDescriptorCursorFrame
-import computability.vpvnp.CompressorDescriptorParameterCapacity
-import computability.vpvnp.CompressorRecordsOnlineWorkspace
+import Computability.VPVNP.CompressorDescriptorCursorFrame
+import Computability.VPVNP.CompressorDescriptorParameterCapacity
+import Computability.VPVNP.CompressorRecordsOnlineWorkspace
 
 /-!
 # Chronological startup of the online cursor calendar

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.ReferenceResample
-import analysis.hard_sphere.allocation.PhysicalAssembly
-import analysis.hard_sphere.allocation.PhysicalDatum
+import Analysis.HardSphere.Conditioning.ReferenceResample
+import Analysis.HardSphere.Allocation.PhysicalAssembly
+import Analysis.HardSphere.Allocation.PhysicalDatum
 
 namespace OAI
 

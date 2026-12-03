@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalOrderNetworks
-import computability.quantum_factoring.PhysicalListNetworks
-import computability.quantum_factoring.FixedSplit
-import computability.quantum_factoring.AdaptivePrepared
+import Computability.QuantumFactoring.PhysicalOrderNetworks
+import Computability.QuantumFactoring.PhysicalListNetworks
+import Computability.QuantumFactoring.FixedSplit
+import Computability.QuantumFactoring.AdaptivePrepared
 
 namespace OAI
 

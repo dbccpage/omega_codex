@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.IntegerSupportTorus
-import combinatorics.progressions.lattices.WeightedModerateIntegerSupport
+import Combinatorics.Progressions.Fourier.IntegerSupportTorus
+import Combinatorics.Progressions.Lattices.WeightedModerateIntegerSupport
 
 namespace OAI
 

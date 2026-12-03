@@ -1,7 +1,7 @@
-import probability.gamma_passage.Environment
-import probability.gamma_passage.ScalingLaw
-import probability.gamma_passage.FirstMoment
-import probability.gamma_passage.Scaling
+import Probability.GammaPassage.Environment
+import Probability.GammaPassage.ScalingLaw
+import Probability.GammaPassage.FirstMoment
+import Probability.GammaPassage.Scaling
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.MarginalUniformIntegrability
-import mathematical_physics.boltzmann.collision.AngularGainTranslationTests
-import mathematical_physics.boltzmann.collision.CollisionDissipation
-import mathematical_physics.boltzmann.collision.GaussianWeightedConvergence
+import MathematicalPhysics.Boltzmann.Branching.MarginalUniformIntegrability
+import MathematicalPhysics.Boltzmann.Collision.AngularGainTranslationTests
+import MathematicalPhysics.Boltzmann.Collision.CollisionDissipation
+import MathematicalPhysics.Boltzmann.Collision.GaussianWeightedConvergence
 
 namespace OAI
 

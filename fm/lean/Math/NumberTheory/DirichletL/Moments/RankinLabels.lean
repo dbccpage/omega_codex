@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.RankinRadical
-import number_theory.dirichlet_l.moments.RankinSubset
+import NumberTheory.DirichletL.Moments.RankinRadical
+import NumberTheory.DirichletL.Moments.RankinSubset
 
 namespace OAI
 

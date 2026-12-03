@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankInstalledAddresses
-import computability.border_vnp.PackedBankEmitBound
-import computability.border_vnp.PackedBankBoxOrdinal
+import Computability.BorderVNP.PackedBankInstalledAddresses
+import Computability.BorderVNP.PackedBankEmitBound
+import Computability.BorderVNP.PackedBankBoxOrdinal
 
 /-! # End-to-end packet stage on the public geometry directory
 

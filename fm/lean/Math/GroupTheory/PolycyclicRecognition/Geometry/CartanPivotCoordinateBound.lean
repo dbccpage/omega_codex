@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanPivotCancellation
-import group_theory.polycyclic_recognition.algebra.ConeQuotientBounds
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponentialOperations
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPivotCancellation
+import GroupTheory.PolycyclicRecognition.Algebra.ConeQuotientBounds
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponentialOperations
 
 namespace OAI
 

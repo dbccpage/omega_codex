@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.SquarefreeRieszScaleError
-import number_theory.joint_dickman.analysis.PerronTailDecay
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszScaleError
+import NumberTheory.JointDickman.Analysis.PerronTailDecay
 
 namespace OAI
 

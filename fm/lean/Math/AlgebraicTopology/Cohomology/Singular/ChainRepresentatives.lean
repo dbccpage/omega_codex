@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.Representatives
+import AlgebraicTopology.Cohomology.Singular.Representatives
 
 /-! # Chain Representatives -/
 

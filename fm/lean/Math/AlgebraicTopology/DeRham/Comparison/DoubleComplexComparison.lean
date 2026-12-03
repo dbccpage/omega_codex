@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.DoubleComplexNormalization
-import algebraic_topology.de_rham.comparison.DoubleComplexAugmentation
-import algebraic_topology.de_rham.comparison.DoubleComplexQuasiIso
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexNormalization
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexAugmentation
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexQuasiIso
 
 /-! # Double Complex Comparison -/
 

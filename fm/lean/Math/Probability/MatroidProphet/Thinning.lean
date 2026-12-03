@@ -1,5 +1,5 @@
-import probability.matroid_prophet.LayerRank
-import probability.matroid_prophet.ProductRestriction
+import Probability.MatroidProphet.LayerRank
+import Probability.MatroidProphet.ProductRestriction
 
 namespace OAI
 

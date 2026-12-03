@@ -1,6 +1,6 @@
-import algebra.finitistic.selected.SelectedFiniteAmplitude
-import algebra.finitistic.bar.IntegerCountObject
-import algebra.finitistic.iteration.BinomialVanishing
+import Algebra.Finitistic.Selected.SelectedFiniteAmplitude
+import Algebra.Finitistic.Bar.IntegerCountObject
+import Algebra.Finitistic.Iteration.BinomialVanishing
 
 namespace OAI
 noncomputable section

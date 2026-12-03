@@ -1,10 +1,10 @@
 import Mathlib
-import measure_theory.falconer.fourier.LowFrequencyKernel
-import measure_theory.falconer.fourier.MeasureKernelConvolution
-import measure_theory.falconer.Model
-import measure_theory.falconer.shells.ShellKernels
-import measure_theory.falconer_completion.measures.MeasureRealSub
-import measure_theory.falconer_completion.shells.ComplexShellEnergyEq
+import MeasureTheory.Falconer.Fourier.LowFrequencyKernel
+import MeasureTheory.Falconer.Fourier.MeasureKernelConvolution
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Shells.ShellKernels
+import MeasureTheory.FalconerCompletion.Measures.MeasureRealSub
+import MeasureTheory.FalconerCompletion.Shells.ComplexShellEnergyEq
 
 namespace OAI
 

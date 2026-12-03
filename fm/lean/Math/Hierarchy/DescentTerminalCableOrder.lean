@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPortPartners
-import hierarchy.DescentTerminalPaidRows
+import Hierarchy.DescentTerminalPortPartners
+import Hierarchy.DescentTerminalPaidRows
 
 namespace OAI
 /-! # Contiguous paid bits for each true unordered pair of terminal homes -/

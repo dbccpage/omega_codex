@@ -1,4 +1,4 @@
-import analysis.calculus.current.fiber.Height
+import Analysis.Calculus.Current.Fiber.Height
 
 /-! Comparability of the null height with the physical imaginary time. -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.closed.SupportAnalyticImage
-import algebraic_geometry.divisors.line_bundles.integral.ClosedImageDimension
+import AlgebraicGeometry.CycleClass.Thom.Closed.SupportAnalyticImage
+import AlgebraicGeometry.Divisors.LineBundles.Integral.ClosedImageDimension
 
 /-! # Closed Image Codimension -/
 

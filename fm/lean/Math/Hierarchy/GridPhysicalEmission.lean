@@ -1,6 +1,6 @@
-import hierarchy.GridRegisteredPublication
-import hierarchy.GridPhysicalRegistration
-import hierarchy.GridSelectorHistory
+import Hierarchy.GridRegisteredPublication
+import Hierarchy.GridPhysicalRegistration
+import Hierarchy.GridSelectorHistory
 
 namespace OAI
 /-! # Executing the registered emitter after a successful physical history scan

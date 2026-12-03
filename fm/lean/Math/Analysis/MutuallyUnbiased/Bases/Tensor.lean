@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.bases.Basic
+import Analysis.MutuallyUnbiased.Bases.Basic
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Data.Fintype.BigOperators

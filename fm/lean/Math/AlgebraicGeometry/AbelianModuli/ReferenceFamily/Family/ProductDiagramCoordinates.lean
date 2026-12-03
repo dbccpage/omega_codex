@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.BelowIntrinsicProducts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.BelowIntrinsicProducts
 
 /-! # Product Diagram Coordinates -/
 

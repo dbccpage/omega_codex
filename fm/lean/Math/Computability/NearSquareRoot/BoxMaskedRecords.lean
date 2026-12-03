@@ -1,6 +1,6 @@
-import computability.integer_multiplication.code.Filter
-import computability.integer_multiplication.code.Iter
-import computability.integer_multiplication.code.Dup
+import Computability.IntegerMultiplication.Code.Filter
+import Computability.IntegerMultiplication.Code.Iter
+import Computability.IntegerMultiplication.Code.Dup
 
 /-! # Linear scans between compact and padded record streams
 

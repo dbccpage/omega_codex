@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.RowCopyRefinements
+import SetTheory.PartitionPrinciple.Geometry.RowCopyRefinements
 
 namespace OAI
 

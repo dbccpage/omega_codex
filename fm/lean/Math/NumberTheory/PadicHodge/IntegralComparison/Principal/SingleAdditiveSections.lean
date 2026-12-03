@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.AdditiveSections
-import number_theory.padic_hodge.integral_comparison.OrderedCechForgetHomology
-import number_theory.padic_hodge.integral_comparison.closed.SupportedSurvivor
+import NumberTheory.PadicHodge.IntegralComparison.Principal.AdditiveSections
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCechForgetHomology
+import NumberTheory.PadicHodge.IntegralComparison.Closed.SupportedSurvivor
 
 /-! # Single Additive Sections -/
 

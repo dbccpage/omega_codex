@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredPointerOrigins
-import hierarchy.DescentOperandLaneRead
+import Hierarchy.DescentRegisteredPointerOrigins
+import Hierarchy.DescentOperandLaneRead
 
 namespace OAI
 /-! Resolution is determined by the numeral on the native operand shelf. -/

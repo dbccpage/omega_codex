@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.Models
-import algebraic_geometry.pel_moduli.cm_points.ReductionLie
+import AlgebraicGeometry.PELModuli.CMPoints.Models
+import AlgebraicGeometry.PELModuli.CMPoints.ReductionLie
 import Mathlib.AlgebraicGeometry.ValuativeCriterion
 
 /-! # Point Specialization -/

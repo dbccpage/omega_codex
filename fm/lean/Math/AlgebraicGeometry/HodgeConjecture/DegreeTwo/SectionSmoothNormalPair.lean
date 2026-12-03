@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicSectionNormalPair
-import algebraic_geometry.hodge_conjecture.degree_two.SmoothAmbientRestriction
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairReindex
-import algebraic_geometry.hodge_conjecture.degree_two.PrimeDivisorCycleSupport
-import algebraic_geometry.complex_points.analytic.RegularLocusComplement
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicSectionNormalPair
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SmoothAmbientRestriction
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairReindex
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PrimeDivisorCycleSupport
+import AlgebraicGeometry.ComplexPoints.Analytic.RegularLocusComplement
 
 /-! # Section Smooth Normal Pair -/
 

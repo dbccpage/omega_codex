@@ -1,13 +1,13 @@
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Algebra.Field.Defs
-import linear_algebra.matrix_exponent.install.Products
-import linear_algebra.matrix_exponent.processor.Labels
-import linear_algebra.matrix_exponent.diagram.Replacement
-import linear_algebra.matrix_exponent.diagonal.Replay
-import linear_algebra.matrix_exponent.diagonal.Broadcast
-import linear_algebra.matrix_exponent.control.Named
-import linear_algebra.matrix_exponent.diagram.Present
+import LinearAlgebra.MatrixExponent.Install.Products
+import LinearAlgebra.MatrixExponent.Processor.Labels
+import LinearAlgebra.MatrixExponent.Diagram.Replacement
+import LinearAlgebra.MatrixExponent.Diagonal.Replay
+import LinearAlgebra.MatrixExponent.Diagonal.Broadcast
+import LinearAlgebra.MatrixExponent.Control.Named
+import LinearAlgebra.MatrixExponent.Diagram.Present
 
 /-! # Padding finite tables and private bit assignments -/
 

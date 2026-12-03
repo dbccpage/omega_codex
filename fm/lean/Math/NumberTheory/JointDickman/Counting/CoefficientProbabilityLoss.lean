@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.IndependentRegularityLoss
-import number_theory.joint_dickman.counting.CoefficientDomination
+import NumberTheory.JointDickman.Amplification.IndependentRegularityLoss
+import NumberTheory.JointDickman.Counting.CoefficientDomination
 
 namespace OAI
 

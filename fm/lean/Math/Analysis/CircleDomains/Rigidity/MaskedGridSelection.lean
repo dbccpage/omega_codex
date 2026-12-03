@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.MaskedWedgeCost
+import Analysis.CircleDomains.Rigidity.MaskedWedgeCost
 
 namespace OAI
 

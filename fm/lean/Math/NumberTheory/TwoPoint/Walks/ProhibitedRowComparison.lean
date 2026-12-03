@@ -1,8 +1,8 @@
-import number_theory.two_point.walks.ProhibitedCostComparison
-import number_theory.two_point.bounds.PaddingDeletionComparison
-import number_theory.two_point.bounds.RareRowSum
-import number_theory.two_point.bounds.MaskedWeightPeriodicity
-import number_theory.two_point.bounds.UniformResidueTranslation
+import NumberTheory.TwoPoint.Walks.ProhibitedCostComparison
+import NumberTheory.TwoPoint.Bounds.PaddingDeletionComparison
+import NumberTheory.TwoPoint.Bounds.RareRowSum
+import NumberTheory.TwoPoint.Bounds.MaskedWeightPeriodicity
+import NumberTheory.TwoPoint.Bounds.UniformResidueTranslation
 
 namespace OAI
 

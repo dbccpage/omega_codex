@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.trees.HistoryPrivateStream
-import combinatorics.ramsey_five.entropy.ContextDescription
-import combinatorics.ramsey_five.decoding.FinsetEquivPositions
+import Combinatorics.RamseyFive.Trees.HistoryPrivateStream
+import Combinatorics.RamseyFive.Entropy.ContextDescription
+import Combinatorics.RamseyFive.Decoding.FinsetEquivPositions
 
 namespace OAI
 

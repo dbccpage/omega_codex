@@ -1,5 +1,5 @@
 import Mathlib.Topology.MetricSpace.Thickening
-import geometry.nodal_sets.waves.LocalCompactWaves
+import Geometry.NodalSets.Waves.LocalCompactWaves
 
 namespace OAI
 

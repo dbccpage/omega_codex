@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SurfaceWedgeCoordinates
-import algebraic_geometry.hodge_conjecture.theta_cycle.CanonicalRealIntegral
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SurfaceWedgeCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CanonicalRealIntegral
 
 /-! # Surface Pairing Integral -/
 

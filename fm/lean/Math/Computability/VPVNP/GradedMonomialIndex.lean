@@ -1,4 +1,4 @@
-import computability.vpvnp.MacaulayRows
+import Computability.VPVNP.MacaulayRows
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Nat.Count
 

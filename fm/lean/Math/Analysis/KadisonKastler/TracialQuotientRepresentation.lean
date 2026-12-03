@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TracialQuotientVonNeumann
-import analysis.kadison_kastler.FaithfulTracePullback
+import Analysis.KadisonKastler.TracialQuotientVonNeumann
+import Analysis.KadisonKastler.FaithfulTracePullback
 
 namespace OAI
 

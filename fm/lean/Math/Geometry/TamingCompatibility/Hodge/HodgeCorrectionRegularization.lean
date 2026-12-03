@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeMixing
-import geometry.taming_compatibility.hodge.HodgeLiftUnitBound
-import geometry.taming_compatibility.hodge.HodgeSmoothInverse
+import Geometry.TamingCompatibility.Hodge.HodgeMixing
+import Geometry.TamingCompatibility.Hodge.HodgeLiftUnitBound
+import Geometry.TamingCompatibility.Hodge.HodgeSmoothInverse
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.MomentGauge
-import probability.sle.DiskHalfPlane
+import Probability.SLE.MomentGauge
+import Probability.SLE.DiskHalfPlane
 
 namespace OAI
 

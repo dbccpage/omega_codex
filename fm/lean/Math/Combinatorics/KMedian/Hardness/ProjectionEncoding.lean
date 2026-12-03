@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryBooleanLists
-import combinatorics.k_median.hardness.Encoding
-import combinatorics.k_median.hardness.ProjectionInput
-import combinatorics.k_median.process.RoundingListOperations
+import Combinatorics.KMedian.Binary.BinaryBooleanLists
+import Combinatorics.KMedian.Hardness.Encoding
+import Combinatorics.KMedian.Hardness.ProjectionInput
+import Combinatorics.KMedian.Process.RoundingListOperations
 
 namespace OAI
 

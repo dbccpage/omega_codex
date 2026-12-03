@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedProductMean
-import number_theory.cubic_moment.estimates.CenteredProductMellin
+import NumberTheory.CubicMoment.Decomposition.StoppedProductMean
+import NumberTheory.CubicMoment.Estimates.CenteredProductMellin
 
 namespace OAI
 

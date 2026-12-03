@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.RetainedEligibility
-import number_theory.two_point.walks.CanonicalBinSummation
-import number_theory.two_point.walks.CanonicalShiftedDeletion
+import NumberTheory.TwoPoint.Walks.RetainedEligibility
+import NumberTheory.TwoPoint.Walks.CanonicalBinSummation
+import NumberTheory.TwoPoint.Walks.CanonicalShiftedDeletion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.OrbitNeighborChain
+import Probability.BenjaminiSchramm.OrbitNeighborChain
 
 namespace OAI
 

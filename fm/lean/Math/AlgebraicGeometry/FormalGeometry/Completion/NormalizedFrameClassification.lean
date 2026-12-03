@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.ClassifiedRigidificationScalar
-import algebraic_geometry.formal_geometry.completion.rigidified.FrameScheme
+import AlgebraicGeometry.FormalGeometry.Completion.ClassifiedRigidificationScalar
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.FrameScheme
 
 /-! # Normalized Frame Classification -/
 

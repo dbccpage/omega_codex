@@ -1,5 +1,5 @@
-import hierarchy.DescentVenueQuantityPlanes
-import hierarchy.DescentDatedOverlapAperture
+import Hierarchy.DescentVenueQuantityPlanes
+import Hierarchy.DescentDatedOverlapAperture
 
 namespace OAI
 /-! # Public reset count workspace addressed using the observed row and directory banks -/

@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.AllocatedGoodKernelCoveredComparison
+import Combinatorics.Progressions.Linear.AllocatedGoodKernelCoveredComparison
 
 namespace OAI
 

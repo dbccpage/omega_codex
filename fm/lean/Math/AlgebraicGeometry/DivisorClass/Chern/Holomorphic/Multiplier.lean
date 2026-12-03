@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.CutoffCoordinates
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.Localization
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CutoffCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.Localization
 
 /-! # Multiplier -/
 

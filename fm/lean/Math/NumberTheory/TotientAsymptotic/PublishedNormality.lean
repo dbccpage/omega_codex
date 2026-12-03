@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PublishedComparison
-import number_theory.totient_asymptotic.DyadicCollisionMass
+import NumberTheory.TotientAsymptotic.PublishedComparison
+import NumberTheory.TotientAsymptotic.DyadicCollisionMass
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryGiantReplacementGeometryBasic
-import number_theory.ostmann.construction.LogCellPrimePrior
-import number_theory.ostmann.construction.RepeatedPriorBoundsCenters
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReplacementGeometryBasic
+import NumberTheory.Ostmann.Construction.LogCellPrimePrior
+import NumberTheory.Ostmann.Construction.RepeatedPriorBoundsCenters
 
 namespace OAI
 

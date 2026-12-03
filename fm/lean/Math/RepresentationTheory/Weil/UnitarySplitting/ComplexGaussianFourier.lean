@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.ArchimedeanGaussian
+import RepresentationTheory.Weil.UnitarySplitting.ArchimedeanGaussian
 
 /-! # Complex Gaussian Fourier -/
 

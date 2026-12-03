@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.ShiftedDual
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ShiftedDual
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveProgramPairPreparation
+import Computability.VPVNP.LiveProgramPairPreparation
 
 /-! # The live counter array at entry to the compressed pair program -/
 

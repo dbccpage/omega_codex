@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledHomogeneousPullback
-import algebraic_geometry.picard.homomorphisms.UnbundledGroup
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledHomogeneousPullback
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledGroup
 
 /-! # Unbundled Picard Pullback Hom -/
 

@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.DistancePoissonBoundedMean
-import geometry.rcd.coordinates.NormalizedSubplanData
-import geometry.rcd.transport.SubplanAbsoluteIntegral
-import geometry.rcd.harmonic.InteriorQuadraticDefect
+import Geometry.RCD.Sobolev.DistancePoissonBoundedMean
+import Geometry.RCD.Coordinates.NormalizedSubplanData
+import Geometry.RCD.Transport.SubplanAbsoluteIntegral
+import Geometry.RCD.Harmonic.InteriorQuadraticDefect
 
 namespace OAI
 

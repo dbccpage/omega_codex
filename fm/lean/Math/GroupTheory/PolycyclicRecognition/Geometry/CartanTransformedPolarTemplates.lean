@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanPolarProbeTemplates
-import group_theory.polycyclic_recognition.geometry.CartanConeIdealExponent
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarProbeTemplates
+import GroupTheory.PolycyclicRecognition.Geometry.CartanConeIdealExponent
 
 namespace OAI
 

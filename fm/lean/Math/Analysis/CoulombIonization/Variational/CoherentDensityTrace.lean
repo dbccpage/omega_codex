@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CoherentBessel
-import analysis.coulomb_ionization.variational.CoherentDensity
+import Analysis.CoulombIonization.Variational.CoherentBessel
+import Analysis.CoulombIonization.Variational.CoherentDensity
 
 namespace OAI
 

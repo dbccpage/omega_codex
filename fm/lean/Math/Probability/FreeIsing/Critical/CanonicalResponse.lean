@@ -1,6 +1,6 @@
-import probability.free_ising.trees.InfiniteCanonicalPathResponse
-import probability.free_ising.trees.InfiniteConeCavity
-import probability.free_ising.trees.SelectedPathAttenuation
+import Probability.FreeIsing.Trees.InfiniteCanonicalPathResponse
+import Probability.FreeIsing.Trees.InfiniteConeCavity
+import Probability.FreeIsing.Trees.SelectedPathAttenuation
 
 namespace OAI
 

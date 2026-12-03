@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.encoding.Completion
-import combinatorics.independent_sets.repetition.SelectedProfileBudget
+import Combinatorics.IndependentSets.Encoding.Completion
+import Combinatorics.IndependentSets.Repetition.SelectedProfileBudget
 
 namespace OAI
 

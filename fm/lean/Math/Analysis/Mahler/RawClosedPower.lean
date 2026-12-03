@@ -1,4 +1,4 @@
-import analysis.mahler.RawClosedProduct
+import Analysis.Mahler.RawClosedProduct
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.Analytic
-import analysis.irrational_rotation.rotation.ExponentialWeight
-import analysis.irrational_rotation.analysis.TruncatedLogIntegral
+import Analysis.IrrationalRotation.Model.Analytic
+import Analysis.IrrationalRotation.Rotation.ExponentialWeight
+import Analysis.IrrationalRotation.Analysis.TruncatedLogIntegral
 
 namespace OAI
 

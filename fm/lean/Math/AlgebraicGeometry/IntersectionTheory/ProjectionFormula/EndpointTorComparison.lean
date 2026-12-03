@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.principal.QuotientScalars
-import algebraic_geometry.intersection_theory.projection_formula.RingEquivTor
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportTor
-import algebraic_geometry.intersection_theory.projection_formula.tor.Euler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.QuotientScalars
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.RingEquivTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Euler
 
 /-! # Endpoint Tor Comparison -/
 

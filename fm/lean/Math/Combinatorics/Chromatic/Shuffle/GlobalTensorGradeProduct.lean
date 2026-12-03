@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.UnitalCoproductComparison
-import combinatorics.chromatic.shuffle.TensorMiddleEnd
+import Combinatorics.Chromatic.Shuffle.UnitalCoproductComparison
+import Combinatorics.Chromatic.Shuffle.TensorMiddleEnd
 
 namespace OAI
 

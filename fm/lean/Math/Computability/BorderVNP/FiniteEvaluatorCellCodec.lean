@@ -1,4 +1,4 @@
-import computability.border_vnp.CellSparseExteriorDriver
+import Computability.BorderVNP.CellSparseExteriorDriver
 
 /-! # Physical and logical cell arguments for the finite-field evaluator -/
 

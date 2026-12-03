@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.completion.Partitions
+import LinearAlgebra.MatrixMultiplication.Completion.Partitions
 
 namespace OAI
 

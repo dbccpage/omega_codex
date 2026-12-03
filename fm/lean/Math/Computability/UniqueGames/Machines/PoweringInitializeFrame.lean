@@ -1,4 +1,4 @@
-import computability.unique_games.machines.PoweringMachineOuterLoopLemmas
+import Computability.UniqueGames.Machines.PoweringMachineOuterLoopLemmas
 
 namespace OAI
 

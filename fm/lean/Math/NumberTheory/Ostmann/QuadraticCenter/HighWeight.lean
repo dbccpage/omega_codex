@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.HighWeightExponential
-import number_theory.ostmann.quadratic_center.HighWeightScaleExponent
+import NumberTheory.Ostmann.QuadraticCenter.HighWeightExponential
+import NumberTheory.Ostmann.QuadraticCenter.HighWeightScaleExponent
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.cotype.Rectangles
+import Analysis.Cotype.Rectangles
 import Mathlib.LinearAlgebra.Matrix.Rank
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import Mathlib.Algebra.Field.ZMod

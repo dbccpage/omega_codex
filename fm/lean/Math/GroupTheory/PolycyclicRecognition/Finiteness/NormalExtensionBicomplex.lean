@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.NormalCoinvariantsProjective
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalCoinvariantsProjective
 import Mathlib.Algebra.Homology.Bifunctor
 
 namespace OAI

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitThirdPhasedLocal
-import mathematical_physics.continuum_coulomb.quantum.QubitSubdivisionEnvelope
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitThirdPhasedLocal
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitSubdivisionEnvelope
 
 namespace OAI
 

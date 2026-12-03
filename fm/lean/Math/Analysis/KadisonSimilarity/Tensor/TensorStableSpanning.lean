@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tensor.TensorCommutantExtension
-import analysis.kadison_similarity.tensor.TensorCoefficientMatrix
+import Analysis.KadisonSimilarity.Tensor.TensorCommutantExtension
+import Analysis.KadisonSimilarity.Tensor.TensorCoefficientMatrix
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.character_criterion.FactorIndependence
+import Analysis.CharacterCriterion.FactorIndependence
 
 namespace OAI
 

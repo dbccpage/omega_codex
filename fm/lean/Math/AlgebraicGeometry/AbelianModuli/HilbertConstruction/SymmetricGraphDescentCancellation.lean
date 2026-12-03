@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SymmetricGraphInducingFormula
-import algebraic_geometry.picard.poincare_bundle.InducingPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.TorsionHomCancellation
-import algebraic_geometry.formal_geometry.completion.Multiplication
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SymmetricGraphInducingFormula
+import AlgebraicGeometry.Picard.PoincareBundle.InducingPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.TorsionHomCancellation
+import AlgebraicGeometry.FormalGeometry.Completion.Multiplication
 
 /-! # Symmetric Graph Descent Cancellation -/
 

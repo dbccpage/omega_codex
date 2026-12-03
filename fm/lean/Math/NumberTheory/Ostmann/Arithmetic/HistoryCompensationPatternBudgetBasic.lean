@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.CompensationEqualityPatternsHistory
+import NumberTheory.Ostmann.Arithmetic.CompensationEqualityPatternsHistory
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.CartierEquation
+import AlgebraicGeometry.SurfaceCones.CartierEquation
 
 namespace OAI
 

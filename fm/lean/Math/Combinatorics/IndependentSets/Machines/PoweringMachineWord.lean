@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.PoweringMachineRotor
+import Combinatorics.IndependentSets.Machines.PoweringMachineRotor
 
 namespace OAI
 

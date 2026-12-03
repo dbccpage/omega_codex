@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.FinitePhaseProjection
-import representation_theory.hecke.radial_dilation.LocalLiftChoice
+import RepresentationTheory.Hecke.RadialDilation.FinitePhaseProjection
+import RepresentationTheory.Hecke.RadialDilation.LocalLiftChoice
 
 /-! # Scalar Phase -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedRelativeFinalPower
+import Combinatorics.Progressions.Estimates.PreparedRelativeFinalPower
 
 namespace OAI
 

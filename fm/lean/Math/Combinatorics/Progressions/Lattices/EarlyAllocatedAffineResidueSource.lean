@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.OneCubePrincipalSliceRiemann
-import combinatorics.progressions.geometry.AllocatedProxyOutputSupport
-import combinatorics.progressions.lattices.AllocatedAffineRadiusLog
+import Combinatorics.Progressions.Estimates.OneCubePrincipalSliceRiemann
+import Combinatorics.Progressions.Geometry.AllocatedProxyOutputSupport
+import Combinatorics.Progressions.Lattices.AllocatedAffineRadiusLog
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech.TotalRestriction
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalAugmentationNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TotalRestriction
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalAugmentationNaturality
 
 /-! # Total Restriction Augmentation -/
 

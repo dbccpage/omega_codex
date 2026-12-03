@@ -1,5 +1,5 @@
-import geometry.rcd.transport.DimensionalExpansionZero
-import geometry.rcd.metric.CoarseEvolutionBound
+import Geometry.RCD.Transport.DimensionalExpansionZero
+import Geometry.RCD.Metric.CoarseEvolutionBound
 
 namespace OAI
 

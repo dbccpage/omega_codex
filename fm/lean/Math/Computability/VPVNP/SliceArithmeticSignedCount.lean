@@ -1,5 +1,5 @@
-import computability.vpvnp.SliceArithmeticCountPorts
-import computability.vpvnp.SliceArithmeticConstantEmit
+import Computability.VPVNP.SliceArithmeticCountPorts
+import Computability.VPVNP.SliceArithmeticConstantEmit
 
 /-!
 # Converting signed witness counts into an extension-field coefficient

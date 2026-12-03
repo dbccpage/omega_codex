@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.LocalCorrelationPhase
-import number_theory.ostmann.supply.CRTPrimitiveEnergy
+import NumberTheory.Ostmann.QuadraticCenter.LocalCorrelationPhase
+import NumberTheory.Ostmann.Supply.CRTPrimitiveEnergy
 
 namespace OAI
 

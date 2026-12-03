@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalBookCableEntry
+import Hierarchy.DescentTerminalBookCableEntry
 
 namespace OAI
 /-! # Literal table for the original six geometry fields at one terminal home -/

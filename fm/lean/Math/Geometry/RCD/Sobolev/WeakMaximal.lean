@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.LocalWeakMaximal
-import geometry.rcd.metric.ModelFiveBallBound
-import geometry.rcd.metric.ModelScaleControl
+import Geometry.RCD.Sobolev.LocalWeakMaximal
+import Geometry.RCD.Metric.ModelFiveBallBound
+import Geometry.RCD.Metric.ModelScaleControl
 
 namespace OAI
 

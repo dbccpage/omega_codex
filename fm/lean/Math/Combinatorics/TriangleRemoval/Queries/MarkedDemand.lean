@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.process.ChargesCovered
+import Combinatorics.TriangleRemoval.Process.ChargesCovered
 
 namespace OAI
 

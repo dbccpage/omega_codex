@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.SymbolPartition
+import Analysis.Fourier.BochnerRiesz.SymbolPartition
 
 open _root_.MeasureTheory
 open scoped ENNReal

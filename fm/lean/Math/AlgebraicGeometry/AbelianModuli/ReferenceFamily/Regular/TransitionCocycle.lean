@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular.UnitRestrictions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.UnitRestrictions
 
 /-! # Transition Cocycle -/
 

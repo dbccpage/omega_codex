@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.differential_eq.HmoDualNorm
-import geometry.smooth_yau.geometry.SymmLChartTrivialization
-import geometry.smooth_yau.smoothness.LocalIntegrationParts
+import Geometry.SmoothYau.DifferentialEq.HmoDualNorm
+import Geometry.SmoothYau.Geometry.SymmLChartTrivialization
+import Geometry.SmoothYau.Smoothness.LocalIntegrationParts
 
 namespace OAI
 

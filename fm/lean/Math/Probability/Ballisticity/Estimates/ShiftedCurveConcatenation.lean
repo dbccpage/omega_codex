@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.RecordOrPrefixAdd
-import probability.ballisticity.estimates.CurveWordDisjoint
+import Probability.Ballisticity.Estimates.RecordOrPrefixAdd
+import Probability.Ballisticity.Estimates.CurveWordDisjoint
 
 namespace OAI
 

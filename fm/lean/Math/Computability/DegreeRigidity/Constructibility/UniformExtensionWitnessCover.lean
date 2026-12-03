@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.UniformNameValueCover
-import computability.degree_rigidity.set_models.ExtensionWitnessCover
+import Computability.DegreeRigidity.Constructibility.UniformNameValueCover
+import Computability.DegreeRigidity.SetModels.ExtensionWitnessCover
 
 namespace OAI
 

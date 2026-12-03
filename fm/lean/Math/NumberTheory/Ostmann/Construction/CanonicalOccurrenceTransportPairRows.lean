@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportDecodedData
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportDecodedData
 
 namespace OAI
 

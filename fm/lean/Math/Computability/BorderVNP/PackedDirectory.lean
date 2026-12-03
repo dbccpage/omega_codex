@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedDeliveries
+import Computability.BorderVNP.PackedDeliveries
 
 /-! # Public interval directory for the deliveries in Proposition 7.2
 

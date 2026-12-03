@@ -1,5 +1,5 @@
-import computability.border_vnp.CellSparseExteriorNativeLayout
-import computability.border_vnp.RoutingISATableEvents
+import Computability.BorderVNP.CellSparseExteriorNativeLayout
+import Computability.BorderVNP.RoutingISATableEvents
 
 /-! # Complete execution of the sparse exterior writer on a real cell -/
 

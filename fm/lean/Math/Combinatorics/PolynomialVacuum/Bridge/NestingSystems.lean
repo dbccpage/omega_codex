@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.geometry.PolygonLaminar
+import Combinatorics.PolynomialVacuum.Geometry.PolygonLaminar
 
 namespace OAI
 

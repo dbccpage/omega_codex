@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.GlobalEnumeration
-import algorithms.subexponential_sat.subexp.MatrixCoefficientOrder
-import algorithms.subexponential_sat.subexp.ComputedBlockwiseEnumeration
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.GlobalEnumeration
+import Algorithms.SubexponentialSAT.Subexp.MatrixCoefficientOrder
+import Algorithms.SubexponentialSAT.Subexp.ComputedBlockwiseEnumeration
 
 namespace OAI.Algorithms
 

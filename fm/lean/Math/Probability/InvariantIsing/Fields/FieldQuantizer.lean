@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldTail
-import probability.invariant_ising.spectral.SpectralBallQuantizer
+import Probability.InvariantIsing.Fields.FieldTail
+import Probability.InvariantIsing.Spectral.SpectralBallQuantizer
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.FamilyGraphOpen
-import algebraic_geometry.hilbert_scheme.presentations.OverOpenFactorization
-import algebraic_geometry.hilbert_scheme.presentations.Has
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.FamilyGraphOpen
+import AlgebraicGeometry.HilbertScheme.Presentations.OverOpenFactorization
+import AlgebraicGeometry.HilbertScheme.Presentations.Has
 
 /-! # Graph Tuple Open -/
 

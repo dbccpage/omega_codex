@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.singular.CrossBoundary
+import AlgebraicGeometry.DivisorClass.Chern.Singular.CrossBoundary
 
 /-! # Cross Half Boundary Algebra -/
 

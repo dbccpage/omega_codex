@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.Extension
-import number_theory.padic_hodge.integral_comparison.BigCrystallineCohomology
-import number_theory.padic_hodge.integral_comparison.ExactInjectiveResolution
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.Extension
+import NumberTheory.PadicHodge.IntegralComparison.BigCrystallineCohomology
+import NumberTheory.PadicHodge.IntegralComparison.ExactInjectiveResolution
 
 /-! # Crystalline Cohomology -/
 

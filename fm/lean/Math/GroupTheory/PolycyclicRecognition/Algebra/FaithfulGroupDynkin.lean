@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialModelDynkin
-import group_theory.polycyclic_recognition.algebra.NilpotentFaithfulIntegration
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialModelDynkin
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentFaithfulIntegration
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.DyadicTimeLength
+import Analysis.CircleDomains.Modulus.DyadicTimeLength
 
 namespace OAI
 

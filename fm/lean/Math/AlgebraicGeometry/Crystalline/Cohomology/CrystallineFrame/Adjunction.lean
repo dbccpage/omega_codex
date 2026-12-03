@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.framed_crystalline.Category
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.UniversalProperty
+import AlgebraicGeometry.Crystalline.Cohomology.FramedCrystalline.Category
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.UniversalProperty
 import Mathlib.CategoryTheory.Adjunction.Basic
 
 /-! # Adjunction -/

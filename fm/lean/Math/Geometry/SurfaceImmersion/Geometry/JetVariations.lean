@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.WeightedActualJets
+import Geometry.SurfaceImmersion.Atlas.WeightedActualJets
 
 namespace OAI
 

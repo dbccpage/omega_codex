@@ -1,4 +1,4 @@
-import analysis.signed_disk.DiskMaximalTools2
+import Analysis.SignedDisk.DiskMaximalTools2
 
 namespace OAI
 

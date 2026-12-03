@@ -1,4 +1,4 @@
-import geometry.translative_covering.PoissonLimit
+import Geometry.TranslativeCovering.PoissonLimit
 
 namespace OAI
 

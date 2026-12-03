@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.PartialWords
+import Analysis.FreeWords.PartialWords
 
 namespace OAI
 

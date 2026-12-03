@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveSurfaceSuccessorMovement
-import analysis.riesz_rectifiability.restart.ActiveSurfaceInnerCone
+import Analysis.RieszRectifiability.Restart.ActiveSurfaceSuccessorMovement
+import Analysis.RieszRectifiability.Restart.ActiveSurfaceInnerCone
 
 namespace OAI
 

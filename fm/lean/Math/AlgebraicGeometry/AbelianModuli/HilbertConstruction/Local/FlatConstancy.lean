@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.flat.ProjectiveCoordinatePieces
-import algebraic_geometry.hilbert_scheme.presentations.graded.BaseChange
-import algebraic_geometry.hilbert_scheme.presentations.saturation.Polynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.ProjectiveCoordinatePieces
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.BaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.Polynomial
 import Mathlib.RingTheory.Flat.LocallyFree
 import Mathlib.LinearAlgebra.Dimension.Constructions
 

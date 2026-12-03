@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.BaseSectionLocalization
+import AlgebraicGeometry.PELModuli.IntegralModel.BaseSectionLocalization
 
 /-! # Quasicoherent Pushforward -/
 

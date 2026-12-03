@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.calculus.GibbsMeanCLM
-import probability.sk_ratio.dynamics.SumPoissonMass
+import Probability.SKRatio.Calculus.GibbsMeanCLM
+import Probability.SKRatio.Dynamics.SumPoissonMass
 
 namespace OAI
 

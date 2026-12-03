@@ -1,10 +1,10 @@
 import Mathlib
-import probability.log_concave.oracle_programs.MeanCorrect
-import probability.log_concave.oracle_programs.CalibratedMeanCircuit
-import probability.log_concave.oracle_programs.PairDistBounds
-import probability.log_concave.oracle_programs.ShiftInvariant
-import probability.log_concave.sampling.PrependTape
-import probability.log_concave.dynamics.ProbabilityFlowGrowth
+import Probability.LogConcave.OraclePrograms.MeanCorrect
+import Probability.LogConcave.OraclePrograms.CalibratedMeanCircuit
+import Probability.LogConcave.OraclePrograms.PairDistBounds
+import Probability.LogConcave.OraclePrograms.ShiftInvariant
+import Probability.LogConcave.Sampling.PrependTape
+import Probability.LogConcave.Dynamics.ProbabilityFlowGrowth
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.MetricCoarseBridge
+import GroupTheory.PolycyclicRecognition.Analysis.MetricCoarseBridge
 import Mathlib.Topology.Algebra.OpenSubgroup
 import Mathlib.Topology.MetricSpace.ProperSpace
 

@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.HotQuadraticGain
-import mathematical_physics.boltzmann.collision.CollisionWeakMarginals
-import mathematical_physics.boltzmann.compactness.KineticDensityMeasurable
+import MathematicalPhysics.Boltzmann.Branching.HotQuadraticGain
+import MathematicalPhysics.Boltzmann.Collision.CollisionWeakMarginals
+import MathematicalPhysics.Boltzmann.Compactness.KineticDensityMeasurable
 
 namespace OAI
 

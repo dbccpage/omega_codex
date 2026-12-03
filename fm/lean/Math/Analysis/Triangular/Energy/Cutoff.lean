@@ -1,4 +1,4 @@
-import analysis.triangular.energy.Spectral
+import Analysis.Triangular.Energy.Spectral
 
 namespace OAI
 

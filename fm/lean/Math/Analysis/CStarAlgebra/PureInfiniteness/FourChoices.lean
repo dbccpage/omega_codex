@@ -1,4 +1,4 @@
-import analysis.c_star_algebra.pure_infiniteness.ChoicePairs
+import Analysis.CStarAlgebra.PureInfiniteness.ChoicePairs
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedCandidateJointParameters
-import computability.near_square_root.CRTPositionRouterTotal
-import computability.near_square_root.InterchangeROMBinarySelected
+import Computability.NearSquareRoot.FixedCandidateJointParameters
+import Computability.NearSquareRoot.CRTPositionRouterTotal
+import Computability.NearSquareRoot.InterchangeROMBinarySelected
 
 /-! # The midpoint rectangle and address-router files on the common arithmetic tuples -/
 

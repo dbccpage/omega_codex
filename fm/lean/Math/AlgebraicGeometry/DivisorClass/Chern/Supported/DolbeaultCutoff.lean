@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective.ScalarDolbeaultAdjoint
-import algebraic_geometry.divisor_class.chern.holomorphic.FormPartition
-import analysis.differential_forms.manifold.ManifoldLocallyFiniteSum
+import AlgebraicGeometry.DivisorClass.Chern.Projective.ScalarDolbeaultAdjoint
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.FormPartition
+import Analysis.DifferentialForms.Manifold.ManifoldLocallyFiniteSum
 
 /-! # Dolbeault Cutoff -/
 

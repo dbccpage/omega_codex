@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.PointLift
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.ArithmeticBase
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.PointLift
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.ArithmeticBase
 
 /-! # Lifted Generic Points -/
 

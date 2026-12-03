@@ -1,4 +1,4 @@
-import analysis.operator_algebra.ScalarVectorLp
+import Analysis.OperatorAlgebra.ScalarVectorLp
 
 namespace OAI
 

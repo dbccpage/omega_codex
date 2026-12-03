@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceVolumeArithmetic
+import ThreeFlat.Diagonal.TraceVolumeArithmetic
 
 namespace OAI
 /-! # Address space and running time of preparation inside the diagonal volume -/

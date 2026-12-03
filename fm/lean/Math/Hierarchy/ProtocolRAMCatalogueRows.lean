@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMTerminalSinkSpace
-import hierarchy.ProtocolRAMCatalogueRowFields
-import hierarchy.ProtocolRAMCalendarWhole
+import Hierarchy.ProtocolRAMTerminalSinkSpace
+import Hierarchy.ProtocolRAMCatalogueRowFields
+import Hierarchy.ProtocolRAMCalendarWhole
 
 namespace OAI
 /-! # Reading core and acquired geometry from the terminal reporter -/

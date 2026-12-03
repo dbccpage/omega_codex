@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedOverlap
-import hierarchy.DescentStaticTablePages
+import Hierarchy.DescentPackedOverlap
+import Hierarchy.DescentStaticTablePages
 
 namespace OAI
 /-! # Literal address and fragment pages for an arbitrary packed width change -/

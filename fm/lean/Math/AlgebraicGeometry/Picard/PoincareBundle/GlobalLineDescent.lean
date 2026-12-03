@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.affine.Invariant
-import algebraic_geometry.picard.poincare_bundle.IsoDescent
-import algebraic_geometry.picard.poincare_bundle.open.Descent
-import algebraic_geometry.picard.poincare_bundle.line.Locality
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.Invariant
+import AlgebraicGeometry.Picard.PoincareBundle.IsoDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Open.Descent
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Locality
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import Mathlib.AlgebraicGeometry.Noetherian

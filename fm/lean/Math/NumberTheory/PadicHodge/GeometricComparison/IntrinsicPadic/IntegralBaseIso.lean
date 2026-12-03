@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralAlgebraFunctor
-import number_theory.padic_hodge.geometric_comparison.affine.OpenProducts
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralAlgebraFunctor
+import NumberTheory.PadicHodge.GeometricComparison.Affine.OpenProducts
 
 /-! # Integral Base Iso -/
 

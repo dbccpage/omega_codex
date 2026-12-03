@@ -1,4 +1,4 @@
-import information_theory.quantum_circuit.PropagationAsymptotics
+import InformationTheory.QuantumCircuit.PropagationAsymptotics
 
 namespace OAI
 

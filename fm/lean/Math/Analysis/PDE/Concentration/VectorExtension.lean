@@ -1,5 +1,5 @@
-import analysis.pde.concentration.LocalLatticeExtension
-import analysis.pde.dirichlet.periodic.Calculus
+import Analysis.PDE.Concentration.LocalLatticeExtension
+import Analysis.PDE.Dirichlet.Periodic.Calculus
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

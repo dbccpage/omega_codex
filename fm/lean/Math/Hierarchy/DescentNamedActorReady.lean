@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedResetDateInputs
-import hierarchy.DescentPhysicalRootSpectra
-import hierarchy.DescentDatedActorGateRoom
-import hierarchy.DescentResetActorBookFits
+import Hierarchy.DescentNamedResetDateInputs
+import Hierarchy.DescentPhysicalRootSpectra
+import Hierarchy.DescentDatedActorGateRoom
+import Hierarchy.DescentResetActorBookFits
 
 namespace OAI
 /-! The installed root stencil and its scalar depth and shared-book pages supply

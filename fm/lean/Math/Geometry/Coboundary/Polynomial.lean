@@ -1,4 +1,4 @@
-import geometry.coboundary.Lattices
+import Geometry.Coboundary.Lattices
 
 namespace OAI
 

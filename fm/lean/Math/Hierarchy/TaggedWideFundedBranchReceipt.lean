@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideFundedSiteCuts
-import hierarchy.TaggedWideRankedReceipt
-import hierarchy.TaggedWideInstalledKeep
+import Hierarchy.TaggedWideFundedSiteCuts
+import Hierarchy.TaggedWideRankedReceipt
+import Hierarchy.TaggedWideInstalledKeep
 
 namespace OAI
 /-! # The entire kept-path receipt on the actual funded paid machine -/

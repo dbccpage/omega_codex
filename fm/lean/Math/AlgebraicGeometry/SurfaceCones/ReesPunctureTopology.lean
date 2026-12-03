@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.KummerCompletedBlowup
+import AlgebraicGeometry.SurfaceCones.KummerCompletedBlowup
 
 namespace OAI
 

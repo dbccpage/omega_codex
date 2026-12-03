@@ -1,6 +1,6 @@
-import hierarchy.DiagonalRankPrice
-import hierarchy.FlatPrices
-import linear_algebra.spectral_books.SpectralDiagonal
+import Hierarchy.DiagonalRankPrice
+import Hierarchy.FlatPrices
+import LinearAlgebra.SpectralBooks.SpectralDiagonal
 import Mathlib.Analysis.Normed.Module.Normalize
 
 namespace OAI

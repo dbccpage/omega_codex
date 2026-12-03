@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.ThinningTail
-import combinatorics.balanced_ryser.selection.SelectionProcessLaw
+import Combinatorics.BalancedRyser.Probability.ThinningTail
+import Combinatorics.BalancedRyser.Selection.SelectionProcessLaw
 
 namespace OAI
 

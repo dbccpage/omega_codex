@@ -1,4 +1,4 @@
-import three_flat.ram.NavigationNodeFields
+import ThreeFlat.RAM.NavigationNodeFields
 
 namespace OAI
 /-! # The physical row read by the chronological node publisher -/

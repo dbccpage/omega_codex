@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CompactSourceOperator
-import geometry.nodal_sets.elliptic.UniformSmoothBounds
+import Geometry.NodalSets.Elliptic.CompactSourceOperator
+import Geometry.NodalSets.Elliptic.UniformSmoothBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.DerivedCountShift
+import Algebra.Finitistic.Bar.DerivedCountShift
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits TensorProduct TrivSqZeroExt

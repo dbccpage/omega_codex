@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.OverlapFunctionField
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.OverlapFunctionField
 
 /-! # Function Field Injectivity -/
 

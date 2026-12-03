@@ -1,7 +1,7 @@
-import hierarchy.DescentPostedPaidActors
-import hierarchy.DescentNamedActorClassWord
-import hierarchy.DescentPaidResidentCensus
-import hierarchy.DescentPackedCensusInvoice
+import Hierarchy.DescentPostedPaidActors
+import Hierarchy.DescentNamedActorClassWord
+import Hierarchy.DescentPaidResidentCensus
+import Hierarchy.DescentPackedCensusInvoice
 
 namespace OAI
 /-! Genuine directory, census and primitive class at an attained named reset. -/

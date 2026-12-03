@@ -1,6 +1,6 @@
-import measure_theory.falconer.incidence.OriginalBlockIncidence
-import measure_theory.falconer.estimates.OriginalWeakCosts
-import measure_theory.falconer.estimates.OneInputMain
+import MeasureTheory.Falconer.Incidence.OriginalBlockIncidence
+import MeasureTheory.Falconer.Estimates.OriginalWeakCosts
+import MeasureTheory.Falconer.Estimates.OneInputMain
 
 namespace OAI
 

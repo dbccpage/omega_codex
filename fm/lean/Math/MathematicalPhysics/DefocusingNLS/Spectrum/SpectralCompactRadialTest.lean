@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTestPrimitive
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTestPrimitive
 import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
 import Mathlib.Analysis.Complex.RealDeriv
 

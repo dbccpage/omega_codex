@@ -1,7 +1,7 @@
-import computability.vpvnp.PrimedInputRAMOpcodes
-import computability.vpvnp.PrimedInputRAMOnce
-import computability.vpvnp.PrimedInputRAMLayoutExecution
-import computability.vpvnp.PrimedInputRAMDispatch
+import Computability.VPVNP.PrimedInputRAMOpcodes
+import Computability.VPVNP.PrimedInputRAMOnce
+import Computability.VPVNP.PrimedInputRAMLayoutExecution
+import Computability.VPVNP.PrimedInputRAMDispatch
 
 /-!
 # Loading the parameters and decoding the persistent rectangle cursor

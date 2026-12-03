@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedXZPipeline
-import mathematical_physics.continuum_coulomb.quantum.QuantumMediatorGeometry
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedXZPipeline
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumMediatorGeometry
 
 namespace OAI
 

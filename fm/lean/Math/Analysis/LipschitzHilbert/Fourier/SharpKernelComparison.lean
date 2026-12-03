@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.DyadicKernelTelescoping
-import analysis.lipschitz_hilbert.estimates.TimeErrorEnvelope
+import Analysis.LipschitzHilbert.Fourier.DyadicKernelTelescoping
+import Analysis.LipschitzHilbert.Estimates.TimeErrorEnvelope
 
 namespace OAI
 

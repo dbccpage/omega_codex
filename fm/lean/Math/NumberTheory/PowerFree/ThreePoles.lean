@@ -1,4 +1,4 @@
-import number_theory.power_free.PoleCoefficients
+import NumberTheory.PowerFree.PoleCoefficients
 
 namespace OAI
 

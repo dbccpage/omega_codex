@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.PoleStationarySupport
-import measure_theory.falconer.geometry.FixedChartBounds
-import measure_theory.falconer.angular.MixedCapBounds
+import MeasureTheory.Falconer.Fourier.PoleStationarySupport
+import MeasureTheory.Falconer.Geometry.FixedChartBounds
+import MeasureTheory.Falconer.Angular.MixedCapBounds
 
 namespace OAI
 

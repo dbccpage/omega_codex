@@ -1,5 +1,5 @@
-import probability.free_ising.ising.ContinuousPosterior
-import probability.free_ising.ising.LocalizedArtanh
+import Probability.FreeIsing.Ising.ContinuousPosterior
+import Probability.FreeIsing.Ising.LocalizedArtanh
 
 namespace OAI
 

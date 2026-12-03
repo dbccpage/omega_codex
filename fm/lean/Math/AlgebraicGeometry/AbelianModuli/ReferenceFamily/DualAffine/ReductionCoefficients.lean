@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_affine.CoefficientNaturality
-import algebraic_geometry.abelian_moduli.reference_family.dual.ReductionEvaluation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualAffine.CoefficientNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ReductionEvaluation
 
 /-! # Reduction Coefficients -/
 

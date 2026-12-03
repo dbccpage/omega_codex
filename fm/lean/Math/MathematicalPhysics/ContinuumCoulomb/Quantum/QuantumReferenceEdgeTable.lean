@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRebitLocal
-import mathematical_physics.continuum_coulomb.quantum.QuantumRebitDiagonal
-import mathematical_physics.continuum_coulomb.quantum.QuantumFixedMatrixProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRebitLocal
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRebitDiagonal
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFixedMatrixProgram
 
 namespace OAI
 

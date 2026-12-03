@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.HighRowsFirstTerms
-import number_theory.dirichlet_l.detector.HighRowsRamified
+import NumberTheory.DirichletL.Detector.HighRowsFirstTerms
+import NumberTheory.DirichletL.Detector.HighRowsRamified
 
 namespace OAI
 

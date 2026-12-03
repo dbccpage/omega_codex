@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.ConditionalMatrix
-import geometry.heilbronn_triangle.MinorInvariant
-import geometry.heilbronn_triangle.RepeatedLabels
+import Geometry.HeilbronnTriangle.ConditionalMatrix
+import Geometry.HeilbronnTriangle.MinorInvariant
+import Geometry.HeilbronnTriangle.RepeatedLabels
 
 namespace OAI
 

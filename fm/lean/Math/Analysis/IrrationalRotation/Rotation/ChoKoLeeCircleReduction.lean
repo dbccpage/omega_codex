@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.model.OperatorProperties
-import analysis.irrational_rotation.analysis.ChoKoLeeComparison
-import analysis.irrational_rotation.operators.HilbertConsequence
-import analysis.irrational_rotation.rotation.RotationAlgebra
-import analysis.irrational_rotation.spectral.RotationQuasinilpotent
+import Analysis.IrrationalRotation.Model.OperatorProperties
+import Analysis.IrrationalRotation.Analysis.ChoKoLeeComparison
+import Analysis.IrrationalRotation.Operators.HilbertConsequence
+import Analysis.IrrationalRotation.Rotation.RotationAlgebra
+import Analysis.IrrationalRotation.Spectral.RotationQuasinilpotent
 
 namespace OAI
 

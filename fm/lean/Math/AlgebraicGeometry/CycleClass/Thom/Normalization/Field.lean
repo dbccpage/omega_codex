@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.normalization.Fields
+import AlgebraicGeometry.CycleClass.Thom.Normalization.Fields
 
 /-! # Field -/
 

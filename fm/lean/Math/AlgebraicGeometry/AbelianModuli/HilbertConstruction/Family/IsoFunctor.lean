@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.FamilyIsoBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismCompositionLaws
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.FamilyIsoBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismCompositionLaws
 
 /-! # Iso Functor -/
 

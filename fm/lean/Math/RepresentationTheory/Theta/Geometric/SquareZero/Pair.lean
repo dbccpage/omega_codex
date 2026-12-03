@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.square.ZeroUnitNaturality
+import RepresentationTheory.Theta.Geometric.Square.ZeroUnitNaturality
 
 /-! # Pair -/
 

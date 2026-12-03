@@ -1,4 +1,4 @@
-import probability.sle.gauge.RandomPassageBounds
+import Probability.SLE.Gauge.RandomPassageBounds
 
 namespace OAI
 

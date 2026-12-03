@@ -1,4 +1,4 @@
-import dynamics.standard_map.LiftDynamics
+import Dynamics.StandardMap.LiftDynamics
 
 namespace OAI
 

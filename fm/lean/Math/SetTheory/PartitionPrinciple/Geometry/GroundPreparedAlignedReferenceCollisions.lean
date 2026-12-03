@@ -1,6 +1,6 @@
-import set_theory.partition_principle.forcing.GroundNicePreparationWitnessBounds
-import set_theory.partition_principle.forcing.GroundRefinementCollisionSymmetry
-import set_theory.partition_principle.geometry.StructuralPreparationSourceImages
+import SetTheory.PartitionPrinciple.Forcing.GroundNicePreparationWitnessBounds
+import SetTheory.PartitionPrinciple.Forcing.GroundRefinementCollisionSymmetry
+import SetTheory.PartitionPrinciple.Geometry.StructuralPreparationSourceImages
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.pde.green.localized.SmallGreen
-import analysis.pde.green.NormalPairing
-import analysis.pde.green.TimeTest
+import Analysis.PDE.Green.Localized.SmallGreen
+import Analysis.PDE.Green.NormalPairing
+import Analysis.PDE.Green.TimeTest
 
 /-! The time-test current identity with only local lateral boundary assumptions. -/
 

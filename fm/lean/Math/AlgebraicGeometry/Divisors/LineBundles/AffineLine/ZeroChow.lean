@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.ZeroLocus
-import algebraic_geometry.divisors.line_bundles.principal.CartierChow
-import algebraic_geometry.divisors.line_bundles.DimensionChow
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.ZeroLocus
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierChow
+import AlgebraicGeometry.Divisors.LineBundles.DimensionChow
 
 /-! # Zero Chow -/
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.measures.ChooseProjectedFrostman
-import measure_theory.falconer.shells.PositiveRestriction
-import measure_theory.falconer.geometry.ProjectionDilation
+import MeasureTheory.Falconer.Measures.ChooseProjectedFrostman
+import MeasureTheory.Falconer.Shells.PositiveRestriction
+import MeasureTheory.Falconer.Geometry.ProjectionDilation
 
 namespace OAI
 

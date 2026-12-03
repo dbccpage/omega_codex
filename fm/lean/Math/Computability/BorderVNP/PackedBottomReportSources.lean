@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomReports
-import computability.border_vnp.DiagonalTallySidecar
+import Computability.BorderVNP.PackedBottomReports
+import Computability.BorderVNP.DiagonalTallySidecar
 
 /-! # Source names and physical bytes in the bottom report directory
 

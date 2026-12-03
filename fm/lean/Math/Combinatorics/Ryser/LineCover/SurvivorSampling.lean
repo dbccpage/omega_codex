@@ -1,6 +1,6 @@
-import combinatorics.ryser.line_cover.SamplingDefinitions
-import combinatorics.ryser.line_cover.PairCounting
-import combinatorics.ryser.line_cover.PairSampling
+import Combinatorics.Ryser.LineCover.SamplingDefinitions
+import Combinatorics.Ryser.LineCover.PairCounting
+import Combinatorics.Ryser.LineCover.PairSampling
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Positivity
 

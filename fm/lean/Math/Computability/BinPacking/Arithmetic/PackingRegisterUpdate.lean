@@ -1,5 +1,5 @@
-import computability.bin_packing.arithmetic.NatExpressionBounds
-import computability.bin_packing.machines.PackingCountedProgram
+import Computability.BinPacking.Arithmetic.NatExpressionBounds
+import Computability.BinPacking.Machines.PackingCountedProgram
 
 namespace OAI
 

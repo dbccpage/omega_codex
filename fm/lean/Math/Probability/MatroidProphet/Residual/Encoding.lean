@@ -1,6 +1,6 @@
-import probability.matroid_prophet.residual.Timeline
-import probability.matroid_prophet.pivots.PhasePattern
-import probability.matroid_prophet.pivots.ResidualFamily
+import Probability.MatroidProphet.Residual.Timeline
+import Probability.MatroidProphet.Pivots.PhasePattern
+import Probability.MatroidProphet.Pivots.ResidualFamily
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.BoundaryInverseShadow
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryInverseShadow
 import Mathlib.Topology.Homeomorph.Defs
 
 namespace OAI

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.evolution.HeatTransform
-import probability.sk_value.evolution.TerminalAlgebra
-import probability.sk_value.gaussian.GaussianFactor
+import Probability.SKValue.Evolution.HeatTransform
+import Probability.SKValue.Evolution.TerminalAlgebra
+import Probability.SKValue.Gaussian.GaussianFactor
 
 namespace OAI
 

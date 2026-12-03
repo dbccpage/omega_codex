@@ -7,7 +7,7 @@ This file has been modified.
 import Mathlib.Algebra.Category.ModuleCat.Limits
 import Mathlib.AlgebraicGeometry.Modules.Sheaf
 import Mathlib.CategoryTheory.Sites.SheafCohomology.Cech
-import algebraic_geometry.sheaf_cohomology.cech.FormalCoproductAdditive
+import AlgebraicGeometry.SheafCohomology.Cech.FormalCoproductAdditive
 
 /-! # Scheme Module Base Basic -/
 

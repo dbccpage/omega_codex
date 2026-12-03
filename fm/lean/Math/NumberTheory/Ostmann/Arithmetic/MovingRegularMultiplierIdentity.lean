@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingRegularDiagonal
-import number_theory.ostmann.arithmetic.MovingPatternRegularUnits
-import number_theory.ostmann.construction.RegularGiantMultiplier
+import NumberTheory.Ostmann.Arithmetic.MovingRegularDiagonal
+import NumberTheory.Ostmann.Arithmetic.MovingPatternRegularUnits
+import NumberTheory.Ostmann.Construction.RegularGiantMultiplier
 
 namespace OAI
 

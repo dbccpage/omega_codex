@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ShortConvolutionMoments
-import number_theory.cubic_moment.estimates.FirstWeightedNeighborhood
+import NumberTheory.CubicMoment.Estimates.ShortConvolutionMoments
+import NumberTheory.CubicMoment.Estimates.FirstWeightedNeighborhood
 
 namespace OAI
 

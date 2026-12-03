@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.AnchorMatchingCount
-import number_theory.ostmann.construction.MatchedDiagonalEnergy
+import NumberTheory.Ostmann.Characters.AnchorMatchingCount
+import NumberTheory.Ostmann.Construction.MatchedDiagonalEnergy
 
 namespace OAI
 

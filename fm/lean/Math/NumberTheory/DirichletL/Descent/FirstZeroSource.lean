@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.FirstWholeMarkedColumns
+import NumberTheory.DirichletL.Descent.FirstWholeMarkedColumns
 
 namespace OAI
 

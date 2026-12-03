@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.FiniteRefinementImportAll
+import Combinatorics.Chromatic.Walls.FiniteRefinementImportAll
 
 namespace OAI
 

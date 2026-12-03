@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.SupportedGammaIntegral
-import geometry.rcd.metric.ContainingMassUniformL2
-import geometry.rcd.sobolev.DirichletPoincare
+import Geometry.RCD.Sobolev.SupportedGammaIntegral
+import Geometry.RCD.Metric.ContainingMassUniformL2
+import Geometry.RCD.Sobolev.DirichletPoincare
 
 namespace OAI
 

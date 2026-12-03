@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.NormalInverseCompact
-import geometry.taming_compatibility.differential_forms.EuclideanAngularDomain
+import Geometry.TamingCompatibility.Functional.NormalInverseCompact
+import Geometry.TamingCompatibility.DifferentialForms.EuclideanAngularDomain
 
 namespace OAI
 

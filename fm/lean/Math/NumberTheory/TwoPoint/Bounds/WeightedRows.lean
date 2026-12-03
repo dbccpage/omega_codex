@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.FiniteProbability
+import NumberTheory.TwoPoint.Bounds.FiniteProbability
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

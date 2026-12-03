@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.complex.PointsDetectSections
-import algebraic_geometry.abelian_moduli.reference_family.complex.TopSectionValues
-import algebraic_geometry.foundations.scheme.AffineComplexPoints
+import RepresentationTheory.Theta.Geometric.Complex.PointsDetectSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.TopSectionValues
+import AlgebraicGeometry.Foundations.Scheme.AffineComplexPoints
 
 /-! # Coefficient Detection -/
 

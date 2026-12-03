@@ -1,6 +1,6 @@
-import analysis.ancient_flat.evolution.InitialModel
-import analysis.ancient_flat.regularity.WithinInterpolation
-import analysis.ancient_flat.regularity.HolderProducts
+import Analysis.AncientFlat.Evolution.InitialModel
+import Analysis.AncientFlat.Regularity.WithinInterpolation
+import Analysis.AncientFlat.Regularity.HolderProducts
 
 namespace OAI
 noncomputable section

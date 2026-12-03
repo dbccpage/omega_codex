@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticLogDerivative
+import NumberTheory.Ostmann.Quadratic.QuadraticLogDerivative
 
 namespace OAI
 

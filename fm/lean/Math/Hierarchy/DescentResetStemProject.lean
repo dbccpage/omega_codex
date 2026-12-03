@@ -1,7 +1,7 @@
-import hierarchy.DescentResetStemProjectGather
-import hierarchy.DescentResetStemProjectBank
-import hierarchy.DescentOverlapRAM
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentResetStemProjectGather
+import Hierarchy.DescentResetStemProjectBank
+import Hierarchy.DescentOverlapRAM
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Project the previous packed receiver rows onto each low block at the new pitch -/

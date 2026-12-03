@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.foundations.ExpectedVerificationStep
-import probability.sk_support.diffusion.ProgressiveIntegralMeasurable
+import Probability.SKSupport.Foundations.ExpectedVerificationStep
+import Probability.SKSupport.Diffusion.ProgressiveIntegralMeasurable
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.GoodPhaseNeighborhood
+import Geometry.SurfaceImmersion.Atlas.GoodPhaseNeighborhood
 import Mathlib.Topology.MetricSpace.Thickening
 
 namespace OAI

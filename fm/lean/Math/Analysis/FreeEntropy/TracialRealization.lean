@@ -1,4 +1,4 @@
-import analysis.free_entropy.MatrixScoreWords
+import Analysis.FreeEntropy.MatrixScoreWords
 
 namespace OAI
 

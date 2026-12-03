@@ -1,4 +1,4 @@
-import computability.star_height.ExceptionalOrigins
+import Computability.StarHeight.ExceptionalOrigins
 
 namespace OAI
 

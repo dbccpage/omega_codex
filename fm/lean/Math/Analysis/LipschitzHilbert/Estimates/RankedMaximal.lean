@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.LaminarWeakL1
+import Analysis.LipschitzHilbert.Estimates.LaminarWeakL1
 
 namespace OAI
 

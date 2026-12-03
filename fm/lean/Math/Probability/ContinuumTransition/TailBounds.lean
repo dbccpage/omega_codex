@@ -1,4 +1,4 @@
-import probability.continuum_transition.ConstructionLocation
+import Probability.ContinuumTransition.ConstructionLocation
 
 namespace OAI
 

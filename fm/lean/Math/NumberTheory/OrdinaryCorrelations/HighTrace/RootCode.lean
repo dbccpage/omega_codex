@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.RelabelAppend
-import number_theory.ordinary_correlations.high_trace.GapEmpty
-import number_theory.ordinary_correlations.high_trace.FarTemplate
-import number_theory.ordinary_correlations.high_trace.OrderedSelection
+import NumberTheory.OrdinaryCorrelations.HighTrace.RelabelAppend
+import NumberTheory.OrdinaryCorrelations.HighTrace.GapEmpty
+import NumberTheory.OrdinaryCorrelations.HighTrace.FarTemplate
+import NumberTheory.OrdinaryCorrelations.HighTrace.OrderedSelection
 
 namespace OAI
 

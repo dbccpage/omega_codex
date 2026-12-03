@@ -1,4 +1,4 @@
-import analysis.weak_infiniteness.ElementaryCP
+import Analysis.WeakInfiniteness.ElementaryCP
 
 namespace OAI
 

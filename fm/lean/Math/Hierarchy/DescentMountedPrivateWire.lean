@@ -1,5 +1,5 @@
-import hierarchy.DescentMountedGoodKeys
-import hierarchy.DescentCableBlockNumber
+import Hierarchy.DescentMountedGoodKeys
+import Hierarchy.DescentCableBlockNumber
 
 namespace OAI
 namespace Hierarchy.DescentChosenRouter

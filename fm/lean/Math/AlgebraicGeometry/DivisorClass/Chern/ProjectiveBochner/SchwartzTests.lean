@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.compact.Adjoint
-import algebraic_geometry.divisor_class.chern.compact.SchwartzGradient
-import algebraic_geometry.divisor_class.chern.projective_bochner.WeakMatrix
+import AlgebraicGeometry.DivisorClass.Chern.Compact.Adjoint
+import AlgebraicGeometry.DivisorClass.Chern.Compact.SchwartzGradient
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.WeakMatrix
 
 /-! # Schwartz Tests -/
 

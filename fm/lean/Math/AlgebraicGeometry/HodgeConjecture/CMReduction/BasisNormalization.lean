@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.MultilinearTransfer
+import AlgebraicGeometry.HodgeConjecture.CMReduction.MultilinearTransfer
 
 /-! # Basis Normalization -/
 

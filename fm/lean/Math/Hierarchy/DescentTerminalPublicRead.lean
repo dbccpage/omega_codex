@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPublicGroup
-import hierarchy.DescentExteriorVerifiedRows
+import Hierarchy.DescentTerminalPublicGroup
+import Hierarchy.DescentExteriorVerifiedRows
 
 namespace OAI
 /-! # Terminal exterior operands are bits of the actual phase-three RAM and public pins -/

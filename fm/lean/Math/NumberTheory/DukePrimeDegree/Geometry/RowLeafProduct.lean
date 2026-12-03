@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.RowSingleMeasure
-import number_theory.duke_prime_degree.geometry.RowLeafConstancy
-import number_theory.duke_prime_degree.geometry.LeafNormalizationInjectivity
+import NumberTheory.DukePrimeDegree.Geometry.RowSingleMeasure
+import NumberTheory.DukePrimeDegree.Geometry.RowLeafConstancy
+import NumberTheory.DukePrimeDegree.Geometry.LeafNormalizationInjectivity
 
 namespace OAI
 

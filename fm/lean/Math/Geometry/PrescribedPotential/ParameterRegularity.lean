@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.LocalRegularity
-import geometry.prescribed_potential.ParameterLocal
+import Geometry.PrescribedPotential.LocalRegularity
+import Geometry.PrescribedPotential.ParameterLocal
 
 namespace OAI
 

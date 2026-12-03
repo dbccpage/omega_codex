@@ -1,4 +1,4 @@
-import geometry.nikodym.DyadicSectors
+import Geometry.Nikodym.DyadicSectors
 
 open OAI.Analysis.Fourier.Wave
 

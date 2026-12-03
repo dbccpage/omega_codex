@@ -1,9 +1,9 @@
-import category_theory.thomason.simplicial.HomotopyFiberPathEquivalence
-import category_theory.thomason.simplicial.NonsingularFaceCarriers
-import category_theory.thomason.simplicial.SingularCounitSurjectivity
-import category_theory.thomason.simplicial.SingularPathSpaceAdjunction
-import category_theory.thomason.simplicial.TruncationCongruence
-import category_theory.thomason.transfer.KanQuillenLiftingReduction
+import CategoryTheory.Thomason.Simplicial.HomotopyFiberPathEquivalence
+import CategoryTheory.Thomason.Simplicial.NonsingularFaceCarriers
+import CategoryTheory.Thomason.Simplicial.SingularCounitSurjectivity
+import CategoryTheory.Thomason.Simplicial.SingularPathSpaceAdjunction
+import CategoryTheory.Thomason.Simplicial.TruncationCongruence
+import CategoryTheory.Thomason.Transfer.KanQuillenLiftingReduction
 
 namespace OAI
 

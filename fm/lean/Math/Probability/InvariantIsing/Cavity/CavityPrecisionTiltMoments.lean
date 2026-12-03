@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGaussianSpectral
+import Probability.InvariantIsing.Cavity.CavityGaussianSpectral
 import Mathlib.MeasureTheory.Measure.Tilted
 import Mathlib.Probability.Distributions.Gaussian.Multivariate
 

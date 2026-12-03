@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.parameter.InverseJets
+import Analysis.PDE.Dirichlet.Rough.Parameter.InverseJets
 
 /-!
 Raw coefficients of a locally trivialized moving-domain problem.

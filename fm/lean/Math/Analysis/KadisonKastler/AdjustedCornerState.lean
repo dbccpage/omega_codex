@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PinchedVectorState
-import analysis.kadison_kastler.NormalCyclicCore
+import Analysis.KadisonKastler.PinchedVectorState
+import Analysis.KadisonKastler.NormalCyclicCore
 
 namespace OAI
 

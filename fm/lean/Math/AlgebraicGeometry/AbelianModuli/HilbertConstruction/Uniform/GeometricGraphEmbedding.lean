@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GraphPowerEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.GraphEmbeddingPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.NormalizedGraphPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GraphPowerEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.GraphEmbeddingPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.NormalizedGraphPolynomial
 
 /-! # Geometric Graph Embedding -/
 

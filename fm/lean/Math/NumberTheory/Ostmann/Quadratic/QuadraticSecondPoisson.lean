@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticPositiveCoprime
-import number_theory.ostmann.quadratic.QuadraticFresnelMain
+import NumberTheory.Ostmann.Quadratic.QuadraticPositiveCoprime
+import NumberTheory.Ostmann.Quadratic.QuadraticFresnelMain
 
 namespace OAI
 

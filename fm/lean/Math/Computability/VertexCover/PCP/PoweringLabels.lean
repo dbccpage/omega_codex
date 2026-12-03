@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.pcp.PoweringWalks
+import Computability.VertexCover.PCP.PoweringWalks
 
 namespace OAI
 

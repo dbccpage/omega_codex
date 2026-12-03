@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorDescriptorParameters
-import computability.vpvnp.CompressorCalendarRows
+import Computability.VPVNP.CompressorDescriptorParameters
+import Computability.VPVNP.CompressorCalendarRows
 
 /-!
 # Space for the cursor parameters in the chronological directory

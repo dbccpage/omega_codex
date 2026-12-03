@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.CurvatureClass
-import algebraic_geometry.complex_multiplication.hodge_comparison.IntegrationCechTotal
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalCechClass
-import algebraic_topology.cohomology.singular.ManifoldSmoothCechComparison
+import AlgebraicGeometry.Picard.ThetaConstruction.CurvatureClass
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.IntegrationCechTotal
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalCechClass
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothCechComparison
 
 /-! # Chern Integration -/
 

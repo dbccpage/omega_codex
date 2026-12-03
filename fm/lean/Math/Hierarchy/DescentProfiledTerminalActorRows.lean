@@ -1,5 +1,5 @@
-import hierarchy.DescentProfiledResetAdvance
-import hierarchy.DescentRegisterOriginalCourse
+import Hierarchy.DescentProfiledResetAdvance
+import Hierarchy.DescentRegisterOriginalCourse
 
 namespace OAI
 /-! # The terminal actor-occupancy pages read on the final reset of the purchased branch -/

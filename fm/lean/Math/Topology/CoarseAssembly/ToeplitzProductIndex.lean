@@ -1,4 +1,4 @@
-import topology.coarse_assembly.EssentialToeplitz
+import Topology.CoarseAssembly.EssentialToeplitz
 
 namespace OAI
 

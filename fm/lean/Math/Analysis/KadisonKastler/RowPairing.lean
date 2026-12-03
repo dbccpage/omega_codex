@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RandomizedPairing
+import Analysis.KadisonKastler.RandomizedPairing
 
 namespace OAI
 

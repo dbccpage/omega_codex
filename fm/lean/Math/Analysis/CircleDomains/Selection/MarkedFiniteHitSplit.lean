@@ -1,7 +1,7 @@
-import analysis.circle_domains.probability.CompactLawSplit
-import analysis.circle_domains.selection.MarkedAtomicHitTests
-import analysis.circle_domains.modulus.ConfigurationAtomicNorm
-import analysis.circle_domains.sobolev.MarkedConfigurationIntegral
+import Analysis.CircleDomains.Probability.CompactLawSplit
+import Analysis.CircleDomains.Selection.MarkedAtomicHitTests
+import Analysis.CircleDomains.Modulus.ConfigurationAtomicNorm
+import Analysis.CircleDomains.Sobolev.MarkedConfigurationIntegral
 
 namespace OAI
 

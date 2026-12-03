@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.RescaledTupleVolume
-import group_theory.polycyclic_recognition.algebra.TupleCoordinateBounds
-import group_theory.polycyclic_recognition.analysis.LinearHaarCoordinates
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledTupleVolume
+import GroupTheory.PolycyclicRecognition.Algebra.TupleCoordinateBounds
+import GroupTheory.PolycyclicRecognition.Analysis.LinearHaarCoordinates
 
 namespace OAI
 

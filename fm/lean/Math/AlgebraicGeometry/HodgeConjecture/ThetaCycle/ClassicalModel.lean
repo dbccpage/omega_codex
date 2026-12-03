@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RationalGaussian
-import algebraic_geometry.hodge_conjecture.theta_cycle.RationalSchwartzTensor
-import algebraic_geometry.hodge_conjecture.theta_cycle.FiniteCoverOperator
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RationalGaussian
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RationalSchwartzTensor
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.FiniteCoverOperator
 
 /-! # Classical Model -/
 

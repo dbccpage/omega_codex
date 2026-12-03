@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.metrics.MetricCompatibility
+import Geometry.IsometricImmersion.Metrics.MetricCompatibility
 import Mathlib.Tactic.LinearCombination
 
 namespace OAI

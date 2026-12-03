@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.CodingForcing
+import Computability.DegreeRigidity.Effective.CodingForcing
 import Mathlib.Data.Finset.Filter
 
 namespace OAI

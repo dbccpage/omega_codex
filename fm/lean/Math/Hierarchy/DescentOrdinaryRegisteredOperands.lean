@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredOperandSource
-import hierarchy.DescentDatedOperandRun
+import Hierarchy.DescentRegisteredOperandSource
+import Hierarchy.DescentDatedOperandRun
 
 namespace OAI
 /-! # The prior pointer and its four numerical fields from the same operand books -/

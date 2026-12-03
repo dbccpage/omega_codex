@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.EulerSpectrum
-import analysis.symmetric_domains.Geometry2
-import analysis.symmetric_domains.IsotropyCentralShiftZero
+import Analysis.SymmetricDomains.EulerSpectrum
+import Analysis.SymmetricDomains.Geometry2
+import Analysis.SymmetricDomains.IsotropyCentralShiftZero
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.RadialRepresentation
-import probability.free_ising.spectral.PowerObstruction
+import Probability.FreeIsing.Estimates.RadialRepresentation
+import Probability.FreeIsing.Spectral.PowerObstruction
 
 namespace OAI
 

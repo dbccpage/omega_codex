@@ -1,9 +1,9 @@
-import combinatorics.progressions.estimates.BoundedRightInverseMinor
-import combinatorics.progressions.geometry.ScalarCubeProductSupport
-import combinatorics.progressions.geometry.ScalarSpatialScaleBounds
-import combinatorics.progressions.lattices.IntegerNormalizedJetColumns
-import combinatorics.progressions.lattices.SmoothIntegerImage
-import combinatorics.progressions.linear.KernelJetAllowances
+import Combinatorics.Progressions.Estimates.BoundedRightInverseMinor
+import Combinatorics.Progressions.Geometry.ScalarCubeProductSupport
+import Combinatorics.Progressions.Geometry.ScalarSpatialScaleBounds
+import Combinatorics.Progressions.Lattices.IntegerNormalizedJetColumns
+import Combinatorics.Progressions.Lattices.SmoothIntegerImage
+import Combinatorics.Progressions.Linear.KernelJetAllowances
 
 namespace OAI
 

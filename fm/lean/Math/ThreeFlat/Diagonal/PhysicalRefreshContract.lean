@@ -1,8 +1,8 @@
-import three_flat.diagonal.PhysicalRefreshCounts
-import three_flat.diagonal.PhysicalNumberedRefresh
-import three_flat.diagonal.PhysicalMoveRefreshWidth
-import three_flat.diagonal.RefreshPublicationImage
-import three_flat.diagonal.RefreshPreparationImage
+import ThreeFlat.Diagonal.PhysicalRefreshCounts
+import ThreeFlat.Diagonal.PhysicalNumberedRefresh
+import ThreeFlat.Diagonal.PhysicalMoveRefreshWidth
+import ThreeFlat.Diagonal.RefreshPublicationImage
+import ThreeFlat.Diagonal.RefreshPreparationImage
 
 namespace OAI
 /-! # Native refresh of a branch of the canonical binary physical history -/

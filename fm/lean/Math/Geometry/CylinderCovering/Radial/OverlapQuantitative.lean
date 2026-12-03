@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.radial.OverlapQuantitativeDefinitions
-import geometry.cylinder_covering.radial.OverlapBounds
+import Geometry.CylinderCovering.Radial.OverlapQuantitativeDefinitions
+import Geometry.CylinderCovering.Radial.OverlapBounds
 
 namespace OAI
 

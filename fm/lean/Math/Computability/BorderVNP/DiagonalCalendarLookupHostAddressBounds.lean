@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarIssuedPlacement
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalCalendarSlottedWriterRoom
-import computability.border_vnp.DiagonalCalendarSourceRoom
+import Computability.BorderVNP.DiagonalCalendarIssuedPlacement
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalCalendarSlottedWriterRoom
+import Computability.BorderVNP.DiagonalCalendarSourceRoom
 
 /-! # The attained writer's host directory and five physical cable words -/
 

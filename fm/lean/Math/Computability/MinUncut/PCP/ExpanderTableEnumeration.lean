@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.ExpanderRowControl
+import Computability.MinUncut.PCP.ExpanderRowControl
 
 namespace OAI
 

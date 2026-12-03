@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicPopulationNamed
-import computability.border_vnp.ShortenPublicMovedBin
+import Computability.BorderVNP.ShortenPublicPopulationNamed
+import Computability.BorderVNP.ShortenPublicMovedBin
 
 /-! # Stable rows for the candidate population of one physical pack
 

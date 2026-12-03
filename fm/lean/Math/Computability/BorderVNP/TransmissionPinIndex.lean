@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionPinSlots
-import computability.border_vnp.TransmissionPinsIdentity
-import computability.border_vnp.TransmissionPinsComplete
+import Computability.BorderVNP.TransmissionPinSlots
+import Computability.BorderVNP.TransmissionPinsIdentity
+import Computability.BorderVNP.TransmissionPinsComplete
 
 /-! # The live and substituted columns in the physical evaluator
 

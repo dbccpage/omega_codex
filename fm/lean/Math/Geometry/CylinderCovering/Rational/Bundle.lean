@@ -1,12 +1,12 @@
-import geometry.cylinder_covering.rational.Eligibility
-import geometry.cylinder_covering.rational.Schedules
-import geometry.cylinder_covering.rational.Field
-import geometry.cylinder_covering.rational.Lipschitz
-import geometry.cylinder_covering.rational.DomainIntegrals
-import geometry.cylinder_covering.rational.DomainArea
-import geometry.cylinder_covering.rational.EnergyIntegral
-import geometry.cylinder_covering.rational.Gap
-import geometry.cylinder_covering.rational.CostExpansion
-import geometry.cylinder_covering.rational.EnergyBounds
+import Geometry.CylinderCovering.Rational.Eligibility
+import Geometry.CylinderCovering.Rational.Schedules
+import Geometry.CylinderCovering.Rational.Field
+import Geometry.CylinderCovering.Rational.Lipschitz
+import Geometry.CylinderCovering.Rational.DomainIntegrals
+import Geometry.CylinderCovering.Rational.DomainArea
+import Geometry.CylinderCovering.Rational.EnergyIntegral
+import Geometry.CylinderCovering.Rational.Gap
+import Geometry.CylinderCovering.Rational.CostExpansion
+import Geometry.CylinderCovering.Rational.EnergyBounds
 
 

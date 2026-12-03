@@ -1,4 +1,4 @@
-import mathematical_physics.rapid_forcing.RawMachine
+import MathematicalPhysics.RapidForcing.RawMachine
 
 namespace OAI
 

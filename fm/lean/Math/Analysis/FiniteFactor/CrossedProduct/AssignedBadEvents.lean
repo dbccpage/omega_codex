@@ -1,6 +1,6 @@
-import analysis.finite_factor.crossed_product.CouplingBudget
-import analysis.finite_factor.biased_pairs.RealIdentity
-import analysis.finite_factor.crossed_product.Attenuation
+import Analysis.FiniteFactor.CrossedProduct.CouplingBudget
+import Analysis.FiniteFactor.BiasedPairs.RealIdentity
+import Analysis.FiniteFactor.CrossedProduct.Attenuation
 
 namespace OAI
 

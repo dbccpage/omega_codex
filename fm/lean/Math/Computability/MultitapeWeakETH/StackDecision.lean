@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.DecisionTapes
-import computability.integer_multiplication.sm.Output
+import Computability.MultitapeWeakETH.DecisionTapes
+import Computability.IntegerMultiplication.SM.Output
 
 /-! # Boolean decisions on finite stacks compiled to the Weak ETH tape clock -/
 

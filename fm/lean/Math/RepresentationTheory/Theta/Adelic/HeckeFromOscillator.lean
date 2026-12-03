@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.GaussianEvaluation
-import representation_theory.theta.adelic.Covariance
-import representation_theory.theta.adelic.GeometricTensorCovariance
-import representation_theory.theta.adelic.DataTheta
+import RepresentationTheory.Theta.Adelic.GaussianEvaluation
+import RepresentationTheory.Theta.Adelic.Covariance
+import RepresentationTheory.Theta.Adelic.GeometricTensorCovariance
+import RepresentationTheory.Theta.Adelic.DataTheta
 
 /-! # Hecke From Oscillator -/
 

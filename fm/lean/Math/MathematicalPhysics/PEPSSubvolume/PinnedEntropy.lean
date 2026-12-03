@@ -1,7 +1,7 @@
 import Mathlib
-import mathematical_physics.peps_filters.LocalOperators
-import mathematical_physics.peps_subvolume.GeometricLower
-import mathematical_physics.peps_subvolume.PinnedCosts
+import MathematicalPhysics.PEPSFilters.LocalOperators
+import MathematicalPhysics.PEPSSubvolume.GeometricLower
+import MathematicalPhysics.PEPSSubvolume.PinnedCosts
 
 namespace OAI
 

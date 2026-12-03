@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPositiveFourierScaling
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeSquareFourier
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveFourierScaling
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeSquareFourier
 
 namespace OAI
 

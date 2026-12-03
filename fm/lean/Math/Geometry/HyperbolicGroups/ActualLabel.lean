@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.ActualPosition
+import Geometry.HyperbolicGroups.ActualPosition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.IdealLogDerivativeTwist
-import number_theory.cubic_moment.estimates.PrincipalZetaLogDerivative
+import NumberTheory.CubicMoment.Estimates.IdealLogDerivativeTwist
+import NumberTheory.CubicMoment.Estimates.PrincipalZetaLogDerivative
 
 namespace OAI
 

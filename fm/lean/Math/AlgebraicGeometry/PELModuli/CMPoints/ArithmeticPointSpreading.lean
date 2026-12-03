@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.FixedArithmeticDiagrams
+import AlgebraicGeometry.PELModuli.CMPoints.FixedArithmeticDiagrams
 
 /-! # Arithmetic Point Spreading -/
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedSeedArchiveFlags
-import hierarchy.DescentNamedSeedEncoding
-import hierarchy.DescentOriginalSeedPrimitiveWords
-import hierarchy.DescentDatedSeedActualTokens
+import Hierarchy.DescentDatedSeedArchiveFlags
+import Hierarchy.DescentNamedSeedEncoding
+import Hierarchy.DescentOriginalSeedPrimitiveWords
+import Hierarchy.DescentDatedSeedActualTokens
 
 namespace OAI
 /-! # The seed's issued primitive page on original nodes and every padded cell -/

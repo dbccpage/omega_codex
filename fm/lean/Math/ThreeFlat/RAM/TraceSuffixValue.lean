@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceSuffixRecord
-import three_flat.ram.TraceSuffixProgram
+import ThreeFlat.Diagonal.TraceSuffixRecord
+import ThreeFlat.RAM.TraceSuffixProgram
 
 namespace OAI
 /-! # Native specialization emits exactly the restricted trivalent atom -/

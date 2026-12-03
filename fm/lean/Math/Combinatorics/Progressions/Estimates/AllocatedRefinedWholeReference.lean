@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedLongResidueProfile
+import Combinatorics.Progressions.Lattices.AllocatedLongResidueProfile
 
 namespace OAI
 

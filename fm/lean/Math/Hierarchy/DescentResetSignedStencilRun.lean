@@ -1,6 +1,6 @@
-import hierarchy.DescentResetIssuedFallback
-import hierarchy.DescentResetMeasuredFields
-import hierarchy.DescentResetStencilGather
+import Hierarchy.DescentResetIssuedFallback
+import Hierarchy.DescentResetMeasuredFields
+import Hierarchy.DescentResetStencilGather
 
 namespace OAI
 /-! # Native short terminal codes at genuine earlier signed endpoints -/

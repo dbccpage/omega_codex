@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.DataTheta
-import representation_theory.theta.kernel.IntrinsicExterior
+import RepresentationTheory.Theta.Adelic.DataTheta
+import RepresentationTheory.Theta.Kernel.IntrinsicExterior
 
 /-! # Intrinsic Second Projection -/
 

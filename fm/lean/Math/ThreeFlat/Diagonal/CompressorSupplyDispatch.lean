@@ -1,6 +1,6 @@
 import Mathlib.Tactic.FinCases
-import three_flat.diagonal.CompressorSupplySelect
-import three_flat.diagonal.CompressorDemandPair
+import ThreeFlat.Diagonal.CompressorSupplySelect
+import ThreeFlat.Diagonal.CompressorDemandPair
 
 namespace OAI
 /-! # Typed evaluation of the eight supply-edge tests and four survivor selectors -/

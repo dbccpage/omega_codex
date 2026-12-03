@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberProductOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberProductOrigin
 
 /-! # Normalized Product Origin -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPositiveCoreReceived
-import computability.border_vnp.DiagonalTallyAllocatedInputsDirectory
+import Computability.BorderVNP.DiagonalPositiveCoreReceived
+import Computability.BorderVNP.DiagonalTallyAllocatedInputsDirectory
 
 /-! # Enumerating the original cell banks from the compact native report directories -/
 

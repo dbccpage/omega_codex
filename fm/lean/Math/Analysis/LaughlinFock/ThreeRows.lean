@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.laughlin_fock.CrossOrbit
-import analysis.laughlin_fock.FiniteComparison
-import analysis.laughlin_fock.ThreeOrbit
-import analysis.laughlin_fock.ThreeTraces
+import Analysis.LaughlinFock.CrossOrbit
+import Analysis.LaughlinFock.FiniteComparison
+import Analysis.LaughlinFock.ThreeOrbit
+import Analysis.LaughlinFock.ThreeTraces
 
 namespace OAI
 

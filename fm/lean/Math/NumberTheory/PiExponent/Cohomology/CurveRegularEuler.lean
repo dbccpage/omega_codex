@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.cohomology.AmpleCohomologyFinite
-import number_theory.pi_exponent.cohomology.LineCohomologyDimension
-import number_theory.pi_exponent.geometry.GeneralCartierDegreeLength
+import NumberTheory.PiExponent.Cohomology.AmpleCohomologyFinite
+import NumberTheory.PiExponent.Cohomology.LineCohomologyDimension
+import NumberTheory.PiExponent.Geometry.GeneralCartierDegreeLength
 
 namespace OAI
 

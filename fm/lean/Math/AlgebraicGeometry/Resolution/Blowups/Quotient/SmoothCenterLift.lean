@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.CenterPowerRoot
-import algebraic_geometry.resolution.blowups.quotient.CoordinateCenterLift
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CenterPowerRoot
+import AlgebraicGeometry.Resolution.Blowups.Quotient.CoordinateCenterLift
 
 /-! # Smooth Center Lift -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.rapid_forcing.Detector
+import MathematicalPhysics.RapidForcing.Detector
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProbePositiveSiteExpr
-import hierarchy.ProbeStageColumnScan
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProbePositiveSiteExpr
+import Hierarchy.ProbeStageColumnScan
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Four native columns for the signed endpoints of a turn -/

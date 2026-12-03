@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.ComplexCharacterConjugation
-import number_theory.ostmann.characters.CharacterCompletedLogDerivative
+import NumberTheory.Ostmann.ZeroDensity.ComplexCharacterConjugation
+import NumberTheory.Ostmann.Characters.CharacterCompletedLogDerivative
 
 namespace OAI
 

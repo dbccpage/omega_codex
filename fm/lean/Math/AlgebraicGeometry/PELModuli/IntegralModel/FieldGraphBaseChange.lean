@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.FieldGraphEmbeddings
-import algebraic_geometry.pel_moduli.integral_model.projective.FieldBaseChange
-import algebraic_geometry.pel_moduli.integral_model.integral.ActionScheme
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.FieldGraphEmbeddings
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.FieldBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.ActionScheme
 
 /-! # Field Graph Base Change -/
 

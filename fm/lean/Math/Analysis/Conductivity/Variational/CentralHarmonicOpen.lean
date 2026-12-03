@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.variational.CentralEuclideanBridge
-import analysis.conductivity.branching.ChildInverse
-import analysis.conductivity.sobolev.CentralPhysicalRegion
+import Analysis.Conductivity.Variational.CentralEuclideanBridge
+import Analysis.Conductivity.Branching.ChildInverse
+import Analysis.Conductivity.Sobolev.CentralPhysicalRegion
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.currents.Basic
-import geometry.cat0_fillings.currents.MultilinearPair
+import Geometry.CAT0Fillings.Currents.Basic
+import Geometry.CAT0Fillings.Currents.MultilinearPair
 
 namespace OAI
 

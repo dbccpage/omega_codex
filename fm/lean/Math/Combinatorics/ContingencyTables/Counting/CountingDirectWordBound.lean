@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CountingPublicWordBound
-import combinatorics.contingency_tables.counting.ComputedCountingZero
+import Combinatorics.ContingencyTables.Counting.CountingPublicWordBound
+import Combinatorics.ContingencyTables.Counting.ComputedCountingZero
 
 namespace OAI
 

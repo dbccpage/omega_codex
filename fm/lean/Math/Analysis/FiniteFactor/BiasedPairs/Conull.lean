@@ -1,5 +1,5 @@
-import analysis.finite_factor.biased_pairs.Measures
-import analysis.finite_factor.crossed_product.ProjectionPositiveConull
+import Analysis.FiniteFactor.BiasedPairs.Measures
+import Analysis.FiniteFactor.CrossedProduct.ProjectionPositiveConull
 
 namespace OAI
 

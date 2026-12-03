@@ -1,14 +1,14 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.PrefixEpsilon
-import combinatorics.triangle_removal.probability.ProductPMF
-import combinatorics.triangle_removal.embeddings.TriangleGrowth
-import combinatorics.triangle_removal.process.LookupGraph
-import combinatorics.triangle_removal.process.Within
-import combinatorics.triangle_removal.process.SuffixBoundary
-import combinatorics.triangle_removal.process.InitialAssignmentSet
-import combinatorics.triangle_removal.process.InitialAssignmentSetMatching
-import combinatorics.triangle_removal.embeddings.RestrictLabel
-import combinatorics.triangle_removal.embeddings.SuffixTemplate
+import Combinatorics.TriangleRemoval.Tracking.PrefixEpsilon
+import Combinatorics.TriangleRemoval.Probability.ProductPMF
+import Combinatorics.TriangleRemoval.Embeddings.TriangleGrowth
+import Combinatorics.TriangleRemoval.Process.LookupGraph
+import Combinatorics.TriangleRemoval.Process.Within
+import Combinatorics.TriangleRemoval.Process.SuffixBoundary
+import Combinatorics.TriangleRemoval.Process.InitialAssignmentSet
+import Combinatorics.TriangleRemoval.Process.InitialAssignmentSetMatching
+import Combinatorics.TriangleRemoval.Embeddings.RestrictLabel
+import Combinatorics.TriangleRemoval.Embeddings.SuffixTemplate
 
 namespace OAI
 

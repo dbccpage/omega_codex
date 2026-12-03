@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.phase.BandDiagonalHighL1
-import analysis.lipschitz_hilbert.estimates.AmplitudeDisparity
-import analysis.lipschitz_hilbert.estimates.RestrictedStrongForm
+import Analysis.LipschitzHilbert.Phase.BandDiagonalHighL1
+import Analysis.LipschitzHilbert.Estimates.AmplitudeDisparity
+import Analysis.LipschitzHilbert.Estimates.RestrictedStrongForm
 
 namespace OAI
 

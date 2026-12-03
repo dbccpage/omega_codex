@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ScaleFirstCentralNegligible
+import NumberTheory.CubicMoment.Estimates.ScaleFirstCentralNegligible
 
 namespace OAI
 

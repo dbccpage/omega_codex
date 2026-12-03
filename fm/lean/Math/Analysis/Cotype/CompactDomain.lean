@@ -1,5 +1,5 @@
-import analysis.cotype.CompactMomentAssembly
-import analysis.cotype.DualCotypeFromLifts
+import Analysis.Cotype.CompactMomentAssembly
+import Analysis.Cotype.DualCotypeFromLifts
 
 namespace OAI
 

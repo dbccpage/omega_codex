@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleChunkControl
+import Computability.NearSquareRoot.ScheduleChunkControl
 
 /-! # Interrupting the compiled chunk driver at a digit request
 

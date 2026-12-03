@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.BinQ
-import number_theory.ordinary_correlations.absolute_defect.Threshold
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BinQ
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Threshold
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.grid_bounds.GroupedTypes
+import Probability.BinarySweep.GridBounds.GroupedTypes
 
 namespace OAI
 

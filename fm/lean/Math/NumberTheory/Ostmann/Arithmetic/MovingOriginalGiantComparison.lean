@@ -1,8 +1,8 @@
-import number_theory.ostmann.arithmetic.MovingPairedPrimeResidueRate
-import number_theory.ostmann.arithmetic.MovingPairedMixedResidueRate
-import number_theory.ostmann.arithmetic.MovingOriginalPairedFactor
-import number_theory.ostmann.construction.GiantHaarIntegral
-import number_theory.ostmann.construction.GiantModulusCutoff
+import NumberTheory.Ostmann.Arithmetic.MovingPairedPrimeResidueRate
+import NumberTheory.Ostmann.Arithmetic.MovingPairedMixedResidueRate
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalPairedFactor
+import NumberTheory.Ostmann.Construction.GiantHaarIntegral
+import NumberTheory.Ostmann.Construction.GiantModulusCutoff
 
 namespace OAI
 

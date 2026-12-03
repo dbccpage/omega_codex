@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.LoopSphere
+import Algebra.GroupRing.LoopSphere
 
 namespace OAI
 

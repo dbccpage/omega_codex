@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeSmoothingScale
+import NumberTheory.CubicMoment.Estimates.PrimeSmoothingScale
 
 namespace OAI
 

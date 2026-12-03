@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ParameterTangentLinear
-import algebraic_geometry.abelian_moduli.reference_family.reference.StructureBound
-import algebraic_geometry.abelian_moduli.reference_family.reference.DualModel
-import algebraic_geometry.abelian_moduli.reference_family.dual.AffineDiagonal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ParameterTangentLinear
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.StructureBound
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.DualModel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.AffineDiagonal
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 /-! # Dual Line Universality -/

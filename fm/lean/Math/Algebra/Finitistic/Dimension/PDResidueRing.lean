@@ -1,5 +1,5 @@
-import algebra.finitistic.dimension.PDResidueTensor
-import algebra.finitistic.dimension.PDSquareZero
+import Algebra.Finitistic.Dimension.PDResidueTensor
+import Algebra.Finitistic.Dimension.PDSquareZero
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 namespace OAI

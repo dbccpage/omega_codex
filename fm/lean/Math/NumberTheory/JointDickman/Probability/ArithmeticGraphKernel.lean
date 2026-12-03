@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.FiniteGraphRegroup
+import NumberTheory.JointDickman.Amplification.FiniteGraphRegroup
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataDensityCentralGoodSet
-import analysis.lipschitz_hilbert.packets.PacketDataRecenteredSelector
+import Analysis.LipschitzHilbert.Packets.PacketDataDensityCentralGoodSet
+import Analysis.LipschitzHilbert.Packets.PacketDataRecenteredSelector
 
 namespace OAI
 

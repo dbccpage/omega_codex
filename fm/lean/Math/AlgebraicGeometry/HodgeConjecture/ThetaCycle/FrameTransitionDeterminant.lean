@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicFrameTransition
-import algebraic_geometry.hodge_conjecture.theta_cycle.SplitCoefficientCovariance
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicFrameTransition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SplitCoefficientCovariance
 
 /-! # Frame Transition Determinant -/
 

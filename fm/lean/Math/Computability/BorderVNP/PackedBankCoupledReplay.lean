@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryPrivateSites
+import Computability.BorderVNP.PackedHistoryPrivateSites
 
 /-! # Coupled replay of site programs and their numerical record fields
 

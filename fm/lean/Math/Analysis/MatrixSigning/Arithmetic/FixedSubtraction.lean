@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.encoding.UnsignedPairSerializer
-import analysis.matrix_signing.arithmetic.CanonicalSubtraction
+import Analysis.MatrixSigning.Encoding.UnsignedPairSerializer
+import Analysis.MatrixSigning.Arithmetic.CanonicalSubtraction
 
 namespace OAI
 

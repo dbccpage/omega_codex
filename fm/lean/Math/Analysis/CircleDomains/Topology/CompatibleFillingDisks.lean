@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.FillingDisks
-import analysis.circle_domains.transfer.GridObstacles
-import analysis.circle_domains.selection.TerminalCounts
+import Analysis.CircleDomains.Topology.FillingDisks
+import Analysis.CircleDomains.Transfer.GridObstacles
+import Analysis.CircleDomains.Selection.TerminalCounts
 
 namespace OAI
 

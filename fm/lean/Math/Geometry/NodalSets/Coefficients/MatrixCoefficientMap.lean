@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereChartVolume
-import geometry.nodal_sets.elliptic.PositiveContravariant
+import Geometry.NodalSets.Charts.SphereChartVolume
+import Geometry.NodalSets.Elliptic.PositiveContravariant
 
 namespace OAI
 

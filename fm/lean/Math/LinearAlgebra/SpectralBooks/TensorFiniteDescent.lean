@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.TensorDiagonalCopies
-import linear_algebra.spectral_books.ScalarExtensionSpectrum
-import linear_algebra.spectral_books.site_tensor.Diagonal
-import linear_algebra.spectral_books.PolynomialOverhead
+import LinearAlgebra.SpectralBooks.TensorDiagonalCopies
+import LinearAlgebra.SpectralBooks.ScalarExtensionSpectrum
+import LinearAlgebra.SpectralBooks.SiteTensor.Diagonal
+import LinearAlgebra.SpectralBooks.PolynomialOverhead
 import Mathlib.LinearAlgebra.Dimension.Free
 
 /-! # Descending tensor restriction along finite scalar extensions -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.global.FrameOverComparison
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.TransitionGaugeGluing
-import algebraic_geometry.abelian_moduli.reference_family.local.LineFrameOverTransitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Global.FrameOverComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.TransitionGaugeGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Local.LineFrameOverTransitions
 
 /-! # Coherent Global Frame Gluing -/
 

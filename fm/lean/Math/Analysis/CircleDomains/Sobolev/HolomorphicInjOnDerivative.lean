@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.HolomorphicHomeomorph
+import Analysis.CircleDomains.Topology.HolomorphicHomeomorph
 import Mathlib.Analysis.Complex.OpenMapping
 
 namespace OAI

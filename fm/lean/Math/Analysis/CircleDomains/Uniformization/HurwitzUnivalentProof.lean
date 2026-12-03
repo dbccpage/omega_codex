@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.HurwitzZeroFreeProof
+import Analysis.CircleDomains.Uniformization.HurwitzZeroFreeProof
 import Mathlib.Topology.Algebra.IsUniformGroup.Basic
 
 namespace OAI

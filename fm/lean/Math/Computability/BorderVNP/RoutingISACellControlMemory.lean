@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISACellControlRows
-import computability.border_vnp.RoutingISATypedTaskOwnership
+import Computability.BorderVNP.RoutingISACellControlRows
+import Computability.BorderVNP.RoutingISATypedTaskOwnership
 
 /-! # Physical contents of the compact six- and four-word tables -/
 

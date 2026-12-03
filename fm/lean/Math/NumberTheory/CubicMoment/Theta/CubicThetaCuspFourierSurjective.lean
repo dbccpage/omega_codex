@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspFourierTransform
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspFourierTransform
 
 namespace OAI
 

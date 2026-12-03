@@ -1,5 +1,5 @@
-import representation_theory.vertex_algebra.BicommutantOrbit
-import representation_theory.vertex_algebra.BoundedIntertwinerFinite
+import RepresentationTheory.VertexAlgebra.BicommutantOrbit
+import RepresentationTheory.VertexAlgebra.BoundedIntertwinerFinite
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.WeylConjugation
-import representation_theory.weil.unitary_splitting.BilinearFourierInjectivity
+import RepresentationTheory.Weil.UnitarySplitting.WeylConjugation
+import RepresentationTheory.Weil.UnitarySplitting.BilinearFourierInjectivity
 
 /-! # Weak Gaussian Nonzero -/
 

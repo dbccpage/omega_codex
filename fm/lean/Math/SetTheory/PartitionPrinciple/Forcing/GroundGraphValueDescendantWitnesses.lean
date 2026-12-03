@@ -1,7 +1,7 @@
-import set_theory.partition_principle.definability.GraphValueMembershipFormula
-import set_theory.partition_principle.definability.RenamedEntryFormulas
-import set_theory.partition_principle.definability.SeparationEntryFormulas
-import set_theory.partition_principle.forcing.FinitePrincipalNameSupports
+import SetTheory.PartitionPrinciple.Definability.GraphValueMembershipFormula
+import SetTheory.PartitionPrinciple.Definability.RenamedEntryFormulas
+import SetTheory.PartitionPrinciple.Definability.SeparationEntryFormulas
+import SetTheory.PartitionPrinciple.Forcing.FinitePrincipalNameSupports
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterSupergroups
-import hierarchy.TaggedWideReportGrouping
+import Hierarchy.TaggedShorterSupergroups
+import Hierarchy.TaggedWideReportGrouping
 
 namespace OAI
 /-! # Unique immutable row ports after merging whole protocol groups -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.OrdinaryConstant
+import AlgebraicGeometry.Quotients.FiniteDescent.OrdinaryConstant
 
 /-! # Universal Cech -/
 

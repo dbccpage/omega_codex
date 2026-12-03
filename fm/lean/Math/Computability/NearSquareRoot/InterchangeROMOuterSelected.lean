@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMOuterMass
-import computability.near_square_root.InterchangeROMFamilyGeometry
-import computability.near_square_root.InterchangeROMRepairPhysicalNative
+import Computability.NearSquareRoot.InterchangeROMOuterMass
+import Computability.NearSquareRoot.InterchangeROMFamilyGeometry
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalNative
 
 /-! # The packed cubic phase on the actual grouped parent rows -/
 

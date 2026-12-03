@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.MeasureSupport
-import probability.sle.SpatialMeans
+import Probability.SLE.MeasureSupport
+import Probability.SLE.SpatialMeans
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.HereditaryWitnesses
-import hierarchy.CircuitBorderExtension
-import hierarchy.GridBalancedCuts
-import hierarchy.GridSeparation
-import computability.border_vnp.ModelHomogenize
+import Hierarchy.HereditaryWitnesses
+import Hierarchy.CircuitBorderExtension
+import Hierarchy.GridBalancedCuts
+import Hierarchy.GridSeparation
+import Computability.BorderVNP.ModelHomogenize
 
 namespace OAI
 /-! # Transfer fixed grid circuit lower bounds to the growing contraction family -/

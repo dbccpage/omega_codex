@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.collision.GaussianEstimates
-import mathematical_physics.boltzmann.collision.ScalarEntropyConvex
-import mathematical_physics.boltzmann.collision.TransverseAverage
-import mathematical_physics.boltzmann.collision.WeightAlgebra
+import MathematicalPhysics.Boltzmann.Collision.GaussianEstimates
+import MathematicalPhysics.Boltzmann.Collision.ScalarEntropyConvex
+import MathematicalPhysics.Boltzmann.Collision.TransverseAverage
+import MathematicalPhysics.Boltzmann.Collision.WeightAlgebra
 import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 namespace OAI

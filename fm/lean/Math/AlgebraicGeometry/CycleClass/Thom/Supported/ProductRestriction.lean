@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.regular.Product
-import algebraic_geometry.cycle_class.thom.ExteriorImageCup
+import AlgebraicGeometry.CycleClass.Thom.Regular.Product
+import AlgebraicGeometry.CycleClass.Thom.ExteriorImageCup
 
 /-! # Product Restriction -/
 

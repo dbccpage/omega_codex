@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointwisePowerSectionCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.PowerStability
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointwisePowerSectionCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.PowerStability
 
 /-! # Generating Power -/
 

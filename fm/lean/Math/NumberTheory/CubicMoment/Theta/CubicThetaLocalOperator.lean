@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaHyperbolicOperator
-import number_theory.cubic_moment.theta.CubicThetaGridEquation
+import NumberTheory.CubicMoment.Theta.CubicThetaHyperbolicOperator
+import NumberTheory.CubicMoment.Theta.CubicThetaGridEquation
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 
 namespace OAI

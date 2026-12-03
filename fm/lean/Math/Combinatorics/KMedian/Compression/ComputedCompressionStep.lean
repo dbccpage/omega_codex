@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.compression.ComputedAffineKernel
-import combinatorics.k_median.compression.ComputedElimination
+import Combinatorics.KMedian.Compression.ComputedAffineKernel
+import Combinatorics.KMedian.Compression.ComputedElimination
 
 namespace OAI
 

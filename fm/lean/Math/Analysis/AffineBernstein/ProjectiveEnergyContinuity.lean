@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.FlatTubePositive
-import analysis.affine_bernstein.FlatProductCoordinates
-import analysis.affine_bernstein.ProjectiveWeightContinuity
+import Analysis.AffineBernstein.FlatTubePositive
+import Analysis.AffineBernstein.FlatProductCoordinates
+import Analysis.AffineBernstein.ProjectiveWeightContinuity
 
 namespace OAI
 

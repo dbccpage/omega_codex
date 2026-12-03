@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.RelativeScaleBudget
-import measure_theory.falconer.radial.RadialCollisionWidths
+import MeasureTheory.Falconer.Recursion.RelativeScaleBudget
+import MeasureTheory.Falconer.Radial.RadialCollisionWidths
 
 namespace OAI
 

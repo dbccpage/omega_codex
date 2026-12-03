@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.probability.TraceLaw
+import Computability.DirectedFeedback.Probability.TraceLaw
 
 namespace OAI
 

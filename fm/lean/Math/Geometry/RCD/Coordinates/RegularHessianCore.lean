@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CompactPoissonHessian
-import geometry.rcd.sobolev.PoissonHessianIdentity
+import Geometry.RCD.Sobolev.CompactPoissonHessian
+import Geometry.RCD.Sobolev.PoissonHessianIdentity
 
 namespace OAI
 

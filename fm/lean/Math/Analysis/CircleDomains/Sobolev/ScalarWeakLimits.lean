@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.ThreeL2WeakLimits
-import analysis.circle_domains.modulus.FilledScalarNormBounds
-import analysis.circle_domains.sobolev.FiniteSphericalArea
+import Analysis.CircleDomains.Sobolev.ThreeL2WeakLimits
+import Analysis.CircleDomains.Modulus.FilledScalarNormBounds
+import Analysis.CircleDomains.Sobolev.FiniteSphericalArea
 
 namespace OAI
 

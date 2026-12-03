@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.FramedGraphSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.DetectedByLocalCoefficients
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.DetectionByFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.FramedGraphSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DetectedByLocalCoefficients
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.DetectionByFamilies
 
 /-! # Torsion Section Detection -/
 

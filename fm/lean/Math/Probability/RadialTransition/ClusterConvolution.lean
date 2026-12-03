@@ -1,4 +1,4 @@
-import probability.radial_transition.GrandBounds
+import Probability.RadialTransition.GrandBounds
 
 namespace OAI
 

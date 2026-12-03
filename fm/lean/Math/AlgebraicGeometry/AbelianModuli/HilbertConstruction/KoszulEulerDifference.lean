@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.KoszulEulerSums
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.EulerShifts
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.LineBundleKoszul
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.KoszulEulerSums
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.EulerShifts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.LineBundleKoszul
 
 /-! # Koszul Euler Difference -/
 

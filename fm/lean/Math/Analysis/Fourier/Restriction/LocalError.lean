@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.CompactNorm
-import analysis.fourier.restriction.ObservationRadius
+import Analysis.Fourier.Restriction.CompactNorm
+import Analysis.Fourier.Restriction.ObservationRadius
 
 open OAI.Analysis.Fourier.Wave
 

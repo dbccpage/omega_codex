@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTCoarseBins
-import number_theory.two_point_correlations.MRTRamareMeanError
+import NumberTheory.TwoPointCorrelations.MRTCoarseBins
+import NumberTheory.TwoPointCorrelations.MRTRamareMeanError
 
 namespace OAI
 

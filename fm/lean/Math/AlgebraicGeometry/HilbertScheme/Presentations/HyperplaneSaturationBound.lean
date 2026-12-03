@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.HyperplanePolynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.HyperplanePolynomial
 
 /-! # Hyperplane Saturation Bound -/
 

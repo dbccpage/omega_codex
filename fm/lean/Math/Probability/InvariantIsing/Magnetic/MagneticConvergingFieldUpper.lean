@@ -1,7 +1,7 @@
-import probability.invariant_ising.magnetic.MagneticConvergingVariationalUpper
-import probability.invariant_ising.core.FiniteVariationalBounds
-import probability.invariant_ising.fields.SpinGroupFieldPressure
-import probability.invariant_ising.magnetic.RestrictedPressureFluctuation
+import Probability.InvariantIsing.Magnetic.MagneticConvergingVariationalUpper
+import Probability.InvariantIsing.Core.FiniteVariationalBounds
+import Probability.InvariantIsing.Fields.SpinGroupFieldPressure
+import Probability.InvariantIsing.Magnetic.RestrictedPressureFluctuation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.DerivedSectionExt
-import algebraic_geometry.crystalline.cohomology.ProperCechIntersections
+import AlgebraicGeometry.Crystalline.Cohomology.DerivedSectionExt
+import AlgebraicGeometry.Crystalline.Cohomology.ProperCechIntersections
 
 /-! # Affine Derived Sections -/
 

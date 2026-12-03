@@ -1,6 +1,6 @@
-import analysis.fourier.dispersion.Globalization
-import analysis.fourier.dispersion.LowWeights
-import analysis.fourier.dispersion.L2
+import Analysis.Fourier.Dispersion.Globalization
+import Analysis.Fourier.Dispersion.LowWeights
+import Analysis.Fourier.Dispersion.L2
 
 open OAI.Analysis.Fourier.Wave
 

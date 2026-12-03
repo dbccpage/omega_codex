@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.oscillation.SectionOscillation
+import Analysis.BiholderTransport.Oscillation.SectionOscillation
 
 namespace OAI
 

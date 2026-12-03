@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.AmalgamExtras
+import Algebra.OddKaplansky.AmalgamExtras
 
 namespace OAI
 

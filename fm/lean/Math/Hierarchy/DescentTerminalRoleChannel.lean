@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalMaskOperands
-import hierarchy.DescentTerminalRoleRAM
-import hierarchy.DescentTerminalRoleChannelRead
+import Hierarchy.DescentTerminalMaskOperands
+import Hierarchy.DescentTerminalRoleRAM
+import Hierarchy.DescentTerminalRoleChannelRead
 
 namespace OAI
 

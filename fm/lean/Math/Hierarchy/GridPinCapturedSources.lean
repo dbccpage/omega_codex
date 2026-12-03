@@ -1,6 +1,6 @@
-import hierarchy.GridSelfHeader
-import hierarchy.GridPinHeaderImage
-import hierarchy.FactorPinIntervals
+import Hierarchy.GridSelfHeader
+import Hierarchy.GridPinHeaderImage
+import Hierarchy.FactorPinIntervals
 
 namespace OAI
 /-! # Original literal bits and selector header at the evaluator's actual input -/

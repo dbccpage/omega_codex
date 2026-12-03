@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.HeightSmoothApproximation
-import analysis.circle_domains.sobolev.ComplexScalarEnergy
-import analysis.circle_domains.sobolev.UniformLocalMollification
+import Analysis.CircleDomains.Sobolev.HeightSmoothApproximation
+import Analysis.CircleDomains.Sobolev.ComplexScalarEnergy
+import Analysis.CircleDomains.Sobolev.UniformLocalMollification
 
 namespace OAI
 

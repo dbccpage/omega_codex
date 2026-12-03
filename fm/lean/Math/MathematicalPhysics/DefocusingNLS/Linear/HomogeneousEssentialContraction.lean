@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousEnergyObservation
-import mathematical_physics.defocusing_nls.linear.HomogeneousTimeObservation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousEnergyObservation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousTimeObservation
 
 namespace OAI
 

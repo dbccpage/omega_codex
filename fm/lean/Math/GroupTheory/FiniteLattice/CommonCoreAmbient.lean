@@ -1,4 +1,4 @@
-import group_theory.finite_lattice.CommonCore
+import GroupTheory.FiniteLattice.CommonCore
 
 namespace OAI
 

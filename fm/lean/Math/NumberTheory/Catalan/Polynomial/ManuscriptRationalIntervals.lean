@@ -1,4 +1,4 @@
-import number_theory.catalan.energy.BarrierLogRatConstants
+import NumberTheory.Catalan.Energy.BarrierLogRatConstants
 
 namespace OAI
 

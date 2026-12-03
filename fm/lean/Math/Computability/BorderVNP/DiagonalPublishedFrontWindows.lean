@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPublishedSourceWindows
-import computability.border_vnp.RoutingISAScheduleClockFinitePrefix
+import Computability.BorderVNP.DiagonalPublishedSourceWindows
+import Computability.BorderVNP.RoutingISAScheduleClockFinitePrefix
 
 /-! # The actual publication and route charges before the signed private calls -/
 

@@ -1,5 +1,5 @@
 import Mathlib.Data.Finset.Sigma
-import combinatorics.progressions.linear.FiniteRankTriangularFinset
+import Combinatorics.Progressions.Linear.FiniteRankTriangularFinset
 
 namespace OAI
 

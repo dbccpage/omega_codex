@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceTreeDensityTerm
-import analysis.lipschitz_hilbert.trees.SourceWhitneyIntervals
+import Analysis.LipschitzHilbert.Trees.SourceTreeDensityTerm
+import Analysis.LipschitzHilbert.Trees.SourceWhitneyIntervals
 
 namespace OAI
 

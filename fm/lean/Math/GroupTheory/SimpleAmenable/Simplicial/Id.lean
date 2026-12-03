@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.IntervalEdge
+import GroupTheory.SimpleAmenable.Simplicial.IntervalEdge
 
 namespace OAI
 

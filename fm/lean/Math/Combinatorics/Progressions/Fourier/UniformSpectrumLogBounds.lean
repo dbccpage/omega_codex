@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.InactiveShortLogBounds
-import combinatorics.progressions.fourier.UniformSpectrumAbsoluteCap
+import Combinatorics.Progressions.Estimates.InactiveShortLogBounds
+import Combinatorics.Progressions.Fourier.UniformSpectrumAbsoluteCap
 
 namespace OAI
 

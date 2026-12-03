@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.Groups
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Groups
 import Mathlib.Topology.Maps.Proper.Basic
 
 /-! # Compact Principal Level -/

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeTailProductMean
-import number_theory.cubic_moment.angular.AngularPrimeProductPolynomialBounds
+import NumberTheory.CubicMoment.Estimates.PrimeTailProductMean
+import NumberTheory.CubicMoment.Angular.AngularPrimeProductPolynomialBounds
 
 namespace OAI
 

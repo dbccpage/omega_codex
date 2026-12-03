@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionNodeAllowance
-import computability.near_square_root.PrecisionPlanNode
-import computability.near_square_root.PrecisionFlatWalshUnlane
+import Computability.NearSquareRoot.PrecisionNodeAllowance
+import Computability.NearSquareRoot.PrecisionPlanNode
+import Computability.NearSquareRoot.PrecisionFlatWalshUnlane
 
 /-! # Transferring the recursive numerical guarantee to a child instruction
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.ClockInverses
+import Analysis.PathSelection.ClockInverses
 
 namespace OAI
 

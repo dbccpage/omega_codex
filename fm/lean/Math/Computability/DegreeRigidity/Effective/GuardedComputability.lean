@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.GuardedScan
+import Computability.DegreeRigidity.Effective.GuardedScan
 
 namespace OAI
 

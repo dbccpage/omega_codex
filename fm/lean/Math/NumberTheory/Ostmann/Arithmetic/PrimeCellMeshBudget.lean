@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.PrimeCellMeshGrowth
+import NumberTheory.Ostmann.Arithmetic.PrimeCellMeshGrowth
 
 namespace OAI
 

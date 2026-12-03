@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedScore
-import hierarchy.DescentColonyScoreCore
-import hierarchy.DescentColonyScanLeaves
+import Hierarchy.DescentPackedScore
+import Hierarchy.DescentColonyScoreCore
+import Hierarchy.DescentColonyScanLeaves
 
 namespace OAI
 /-! # Short occurrence records for the common multiplier score -/

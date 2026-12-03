@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.closed.ImageStalkKernel
-import algebraic_geometry.cycle_class.thom.LocalizedSurjectionKernel
+import AlgebraicGeometry.CycleClass.Thom.Closed.ImageStalkKernel
+import AlgebraicGeometry.CycleClass.Thom.LocalizedSurjectionKernel
 
 /-! # Support Kernel -/
 

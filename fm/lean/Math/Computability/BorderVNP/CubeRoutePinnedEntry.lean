@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRoutePreparedEntry
-import computability.border_vnp.CubeISALocalRowGroupPrefix
+import Computability.BorderVNP.CubeRoutePreparedEntry
+import Computability.BorderVNP.CubeISALocalRowGroupPrefix
 
 /-! # Complete execution through the physical demand-compiler entry from the pinned cube header -/
 

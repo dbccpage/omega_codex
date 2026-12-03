@@ -1,5 +1,5 @@
-import probability.strong_rayleigh.FiniteDPPGenerating
-import probability.strong_rayleigh.MatrixStability
+import Probability.StrongRayleigh.FiniteDPPGenerating
+import Probability.StrongRayleigh.MatrixStability
 
 namespace OAI
 

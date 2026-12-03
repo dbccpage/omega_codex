@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.rcd_heat.CouplingRepair
-import analysis.rcd_heat.HeatHopfZero
+import Analysis.RCDHeat.CouplingRepair
+import Analysis.RCDHeat.HeatHopfZero
 
 namespace OAI
 

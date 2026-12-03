@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedWorkReplay
-import computability.border_vnp.PackedHistoryLeafPrograms
-import computability.border_vnp.PackedHistoryEpoch
+import Computability.BorderVNP.PackedInheritedWorkReplay
+import Computability.BorderVNP.PackedHistoryLeafPrograms
+import Computability.BorderVNP.PackedHistoryEpoch
 
 /-! # Readback on the row-major input tuple of a compiled epoch
 

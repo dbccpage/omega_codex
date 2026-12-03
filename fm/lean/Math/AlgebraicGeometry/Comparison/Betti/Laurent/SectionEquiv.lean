@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.laurent.SectionRestriction
-import algebraic_geometry.comparison.betti.TwistedLaurentObstruction
+import AlgebraicGeometry.Comparison.Betti.Laurent.SectionRestriction
+import AlgebraicGeometry.Comparison.Betti.TwistedLaurentObstruction
 
 /-! # Section Equiv -/
 

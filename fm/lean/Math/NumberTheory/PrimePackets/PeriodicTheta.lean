@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.CongruenceLattices
+import NumberTheory.PrimePackets.CongruenceLattices
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.mass_action.Model
+import Analysis.MassAction.Model
 
 namespace OAI
 

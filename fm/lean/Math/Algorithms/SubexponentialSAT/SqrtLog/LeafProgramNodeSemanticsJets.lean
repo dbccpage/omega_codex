@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeSemanticsTarget
-import algorithms.subexponential_sat.sqrt_log.MomentsAssemblySemanticsBuckets
-import algorithms.subexponential_sat.sqrt_log.MomentsReadoutProgramSemantics
-import algorithms.subexponential_sat.sqrt_log.Reconstruction
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeSemanticsTarget
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsAssemblySemanticsBuckets
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsReadoutProgramSemantics
+import Algorithms.SubexponentialSAT.SqrtLog.Reconstruction
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.BaseTangentAffineLifts
-import algebraic_geometry.abelian_moduli.reference_family.dual.CoefficientLiftTensorMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.BaseTangentAffineLifts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CoefficientLiftTensorMap
 
 /-! # Base Tangent Tensor Lifts -/
 

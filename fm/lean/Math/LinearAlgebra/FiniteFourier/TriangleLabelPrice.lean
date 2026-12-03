@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PhasePrice
-import linear_algebra.spectral_books.SpectralDiagonal
-import linear_algebra.spectral_books.TriangleWidth
+import LinearAlgebra.FiniteFourier.PhasePrice
+import LinearAlgebra.SpectralBooks.SpectralDiagonal
+import LinearAlgebra.SpectralBooks.TriangleWidth
 
 /-!
 # A common label on a triangle

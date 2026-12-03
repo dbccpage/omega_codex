@@ -1,6 +1,6 @@
-import probability.invariant_ising.spectral.SpectralDensityContinuity
-import probability.invariant_ising.spectral.SpectralPrimitive
-import probability.invariant_ising.spectral.SpectralSymbols
+import Probability.InvariantIsing.Spectral.SpectralDensityContinuity
+import Probability.InvariantIsing.Spectral.SpectralPrimitive
+import Probability.InvariantIsing.Spectral.SpectralSymbols
 
 namespace OAI
 

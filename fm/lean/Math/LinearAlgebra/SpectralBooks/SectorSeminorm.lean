@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.SectorTriangleSeminorm
+import LinearAlgebra.SpectralBooks.SectorTriangleSeminorm
 
 /-! # The seminorm on the parameter quadrant of an unbounded sector -/
 

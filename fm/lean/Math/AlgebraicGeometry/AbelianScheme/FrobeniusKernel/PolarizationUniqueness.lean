@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Polarization
-import algebraic_geometry.picard.homomorphisms.OrdinaryDualCount
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Polarization
+import AlgebraicGeometry.Picard.Homomorphisms.OrdinaryDualCount
 
 /-! # Polarization Uniqueness -/
 

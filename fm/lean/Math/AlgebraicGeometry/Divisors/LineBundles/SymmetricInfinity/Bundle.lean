@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.ChartKernel
-import algebraic_geometry.divisors.line_bundles.cartier.IdealAffineCover
-import algebraic_geometry.divisors.line_bundles.SpecPrincipalImageIdeal
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.ChartKernel
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealAffineCover
+import AlgebraicGeometry.Divisors.LineBundles.SpecPrincipalImageIdeal
 
 /-! # Bundle -/
 

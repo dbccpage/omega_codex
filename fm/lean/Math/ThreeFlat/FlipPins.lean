@@ -1,4 +1,4 @@
-import three_flat.routing.TypedWiring
+import ThreeFlat.Routing.TypedWiring
 
 namespace OAI
 /-! # Fixed Boolean offsets at the external pins

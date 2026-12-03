@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralGeometricTargets
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralBranches
-import algebraic_geometry.abelian_scheme.tate_comparison.AlbaneseTrace
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralGeometricTargets
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralBranches
+import AlgebraicGeometry.AbelianScheme.TateComparison.AlbaneseTrace
 
 /-! # Central Albanese Trace -/
 

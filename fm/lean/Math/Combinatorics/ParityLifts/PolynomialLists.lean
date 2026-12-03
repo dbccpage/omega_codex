@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.Polynomial
+import Combinatorics.ParityLifts.Polynomial
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ScheduledFinalPermutation
-import number_theory.ostmann.construction.ConstituentAmplitudeEnergy
-import number_theory.ostmann.construction.FinalPermutationComparison
+import NumberTheory.Ostmann.Construction.ScheduledFinalPermutation
+import NumberTheory.Ostmann.Construction.ConstituentAmplitudeEnergy
+import NumberTheory.Ostmann.Construction.FinalPermutationComparison
 
 namespace OAI
 

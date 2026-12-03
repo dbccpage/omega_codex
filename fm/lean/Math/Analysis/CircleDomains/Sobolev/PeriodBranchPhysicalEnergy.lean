@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothRealLift
-import analysis.circle_domains.topology.SphereLevels
+import Analysis.CircleDomains.Sobolev.SmoothRealLift
+import Analysis.CircleDomains.Topology.SphereLevels
 
 namespace OAI
 

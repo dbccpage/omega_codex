@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.PCPSourceHardness
-import computability.perfect_completeness.machines.SourceOccurrenceMachine
+import Computability.PerfectCompleteness.Foundations.PCPSourceHardness
+import Computability.PerfectCompleteness.Machines.SourceOccurrenceMachine
 
 namespace OAI
 

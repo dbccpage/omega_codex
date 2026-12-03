@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBooleanGrid
-import computability.border_vnp.ParseBatchPrewireValue
+import Computability.BorderVNP.ParseBooleanGrid
+import Computability.BorderVNP.ParseBatchPrewireValue
 
 /-! # Within-team links are private before placement on the public deck grid -/
 

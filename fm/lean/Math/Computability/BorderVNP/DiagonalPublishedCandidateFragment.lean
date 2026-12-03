@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalReplayReportStages
-import computability.border_vnp.DiagonalCandidateFragmentRoom
-import computability.border_vnp.PackedTerminalSignedGridEmitterCost
+import Computability.BorderVNP.DiagonalReplayReportStages
+import Computability.BorderVNP.DiagonalCandidateFragmentRoom
+import Computability.BorderVNP.PackedTerminalSignedGridEmitterCost
 
 /-! # The staged frozen source of a candidate fragment directory -/
 

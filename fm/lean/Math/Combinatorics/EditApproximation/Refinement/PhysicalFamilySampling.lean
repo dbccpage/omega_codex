@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalScalarFamilyLaw
-import combinatorics.edit_approximation.probability.RejectionSelectedLaw
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalScalarFamilyLaw
+import Combinatorics.EditApproximation.Probability.RejectionSelectedLaw
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

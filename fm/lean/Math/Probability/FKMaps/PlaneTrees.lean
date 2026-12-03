@@ -1,4 +1,4 @@
-import probability.fk_maps.CoreWords
+import Probability.FKMaps.CoreWords
 
 namespace OAI
 

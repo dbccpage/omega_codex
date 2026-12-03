@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.LocalizationPointEvaluation
-import algebraic_geometry.complex_points.analytic.PrincipalOpen
+import AlgebraicGeometry.ComplexPoints.Analytic.LocalizationPointEvaluation
+import AlgebraicGeometry.ComplexPoints.Analytic.PrincipalOpen
 import Mathlib.Topology.Homeomorph.Lemmas
 
 /-! # Localization Point Topology -/

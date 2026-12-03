@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorOrderedScan
-import three_flat.diagonal.CompressorTags
+import ThreeFlat.Diagonal.CompressorOrderedScan
+import ThreeFlat.Diagonal.CompressorTags
 
 namespace OAI
 /-! # The ordered scans that compute compressor colors and tag offsets -/

@@ -1,4 +1,4 @@
-import algebra.determinantal.DegreeBounds
+import Algebra.Determinantal.DegreeBounds
 
 namespace OAI
 

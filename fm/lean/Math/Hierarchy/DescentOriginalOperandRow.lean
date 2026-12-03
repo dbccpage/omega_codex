@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalCalendarPacketRead
-import hierarchy.DescentOperandOriginalFields
+import Hierarchy.DescentOriginalCalendarPacketRead
+import Hierarchy.DescentOperandOriginalFields
 
 namespace OAI
 /-! # The original operand row at a named previous host and coarse group -/

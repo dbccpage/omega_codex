@@ -1,7 +1,7 @@
-import hierarchy.DescentResetStemKey
-import hierarchy.DescentResetStemKeyRAM
-import hierarchy.DescentFallbackPacket
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentResetStemKey
+import Hierarchy.DescentResetStemKeyRAM
+import Hierarchy.DescentFallbackPacket
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! # Reset keys from authentic local shape, original signed slot and physical peer receiver columns -/

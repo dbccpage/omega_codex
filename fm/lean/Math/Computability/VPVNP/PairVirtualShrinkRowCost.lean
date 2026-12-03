@@ -1,8 +1,8 @@
-import computability.vpvnp.LiveVirtualPairCursorBoundary
-import computability.vpvnp.PairShrinkHookRates
-import computability.vpvnp.PairShrinkSelectedExponentBound
-import computability.vpvnp.PairVertexRatedRoles
-import computability.vpvnp.PairVertexSelectedClock
+import Computability.VPVNP.LiveVirtualPairCursorBoundary
+import Computability.VPVNP.PairShrinkHookRates
+import Computability.VPVNP.PairShrinkSelectedExponentBound
+import Computability.VPVNP.PairVertexRatedRoles
+import Computability.VPVNP.PairVertexSelectedClock
 
 /-!
 # Resource bounds for shrinking rows of an actual virtual pair

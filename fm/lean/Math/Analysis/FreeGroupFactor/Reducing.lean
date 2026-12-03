@@ -1,4 +1,4 @@
-import analysis.free_group_factor.NormalExtension
+import Analysis.FreeGroupFactor.NormalExtension
 
 namespace OAI
 

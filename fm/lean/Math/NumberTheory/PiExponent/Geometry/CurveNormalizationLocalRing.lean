@@ -1,5 +1,5 @@
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
-import number_theory.pi_exponent.geometry.CurveNormalizationModel
+import NumberTheory.PiExponent.Geometry.CurveNormalizationModel
 
 namespace OAI
 

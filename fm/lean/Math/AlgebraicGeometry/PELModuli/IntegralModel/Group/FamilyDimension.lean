@@ -1,9 +1,9 @@
-import algebraic_geometry.pel_moduli.integral_model.SmoothDimensionCharts
-import algebraic_geometry.pel_moduli.integral_model.group.LocalDimension
+import AlgebraicGeometry.PELModuli.IntegralModel.SmoothDimensionCharts
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.LocalDimension
 import Mathlib.AlgebraicGeometry.Geometrically.Connected
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
-import algebraic_geometry.betti.SmoothDimension
-import algebraic_geometry.foundations.scheme.TranscendenceDimension
+import AlgebraicGeometry.Betti.SmoothDimension
+import AlgebraicGeometry.Foundations.Scheme.TranscendenceDimension
 
 /-! # Family Dimension -/
 

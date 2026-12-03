@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.deformation.DyadicDeformationTransport
+import LinearAlgebra.FiniteFourier.Deformation.DyadicDeformationTransport
 
 /-! # Split multiplication for the dyadic protected cover
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentContactEndpointFields
-import hierarchy.DescentResetDenseOperand
-import hierarchy.DescentResetCandidateDate
+import Hierarchy.DescentContactEndpointFields
+import Hierarchy.DescentResetDenseOperand
+import Hierarchy.DescentResetCandidateDate
 
 namespace OAI
 /-! # A single numeric host directory and shared row-index tables for all candidate fields -/

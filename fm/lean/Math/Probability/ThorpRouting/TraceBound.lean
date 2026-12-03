@@ -1,4 +1,4 @@
-import probability.thorp_routing.TraceDecay
+import Probability.ThorpRouting.TraceDecay
 
 namespace OAI
 

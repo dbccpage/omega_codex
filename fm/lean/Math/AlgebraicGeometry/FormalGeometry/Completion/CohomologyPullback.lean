@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.Cohomology
-import algebraic_geometry.formal_geometry.completion.ProetalePullback
-import algebraic_geometry.formal_geometry.completion.geometric.Frobenius
+import AlgebraicGeometry.FormalGeometry.Completion.Cohomology
+import AlgebraicGeometry.FormalGeometry.Completion.ProetalePullback
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.Frobenius
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 import Mathlib.LinearAlgebra.Eigenspace.Basic
 

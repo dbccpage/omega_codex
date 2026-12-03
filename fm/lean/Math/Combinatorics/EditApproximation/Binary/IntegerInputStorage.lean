@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.coarse.CoarseInputStorage
-import combinatorics.edit_approximation.binary.IntegerCoarseSymbolBits
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Coarse.CoarseInputStorage
+import Combinatorics.EditApproximation.Binary.IntegerCoarseSymbolBits
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,5 +1,5 @@
-import hierarchy.DescentContactReachedIndicators
-import hierarchy.DescentContactHaloRoom
+import Hierarchy.DescentContactReachedIndicators
+import Hierarchy.DescentContactHaloRoom
 
 namespace OAI
 /-! # Executed four-field contact outputs on the reached reset and its genuine output groups -/

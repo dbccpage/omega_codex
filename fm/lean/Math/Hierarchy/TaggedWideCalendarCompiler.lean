@@ -1,12 +1,12 @@
-import hierarchy.TaggedWideCalendarEndpointDay
-import hierarchy.TaggedWideCalendarEndpointFinish
-import hierarchy.TaggedWideCalendarPartyWords
-import hierarchy.TaggedWideCalendarHistoryRead
-import hierarchy.TaggedWideCalendarControlRoom
-import hierarchy.TaggedWireActualRoutedSchedule
-import hierarchy.TaggedWideSelectedFirstNetwork
-import hierarchy.TaggedWideFixedProtocol
-import hierarchy.TaggedWideNativeFamily
+import Hierarchy.TaggedWideCalendarEndpointDay
+import Hierarchy.TaggedWideCalendarEndpointFinish
+import Hierarchy.TaggedWideCalendarPartyWords
+import Hierarchy.TaggedWideCalendarHistoryRead
+import Hierarchy.TaggedWideCalendarControlRoom
+import Hierarchy.TaggedWireActualRoutedSchedule
+import Hierarchy.TaggedWideSelectedFirstNetwork
+import Hierarchy.TaggedWideFixedProtocol
+import Hierarchy.TaggedWideNativeFamily
 
 namespace OAI
 /-! # Width reduction from the two native programs and the funded calendar -/

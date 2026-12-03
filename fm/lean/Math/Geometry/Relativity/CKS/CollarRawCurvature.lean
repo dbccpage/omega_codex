@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CollarRawCompact
+import Geometry.Relativity.CKS.CollarRawCompact
 
 namespace OAI
 

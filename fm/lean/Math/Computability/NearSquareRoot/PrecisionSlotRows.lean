@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionSlotTable
-import computability.near_square_root.PrecisionPreparedGrid
+import Computability.NearSquareRoot.PrecisionSlotTable
+import Computability.NearSquareRoot.PrecisionPreparedGrid
 
 /-! # Complete opcode-indexed phase rows on the guarded convolution grid -/
 

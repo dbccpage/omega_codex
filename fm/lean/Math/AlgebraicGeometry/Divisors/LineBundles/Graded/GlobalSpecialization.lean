@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.GlobalSpecializationGrading
-import algebraic_geometry.divisors.line_bundles.Ord
+import AlgebraicGeometry.Divisors.LineBundles.GlobalSpecializationGrading
+import AlgebraicGeometry.Divisors.LineBundles.Ord
 
 /-! # Global Specialization -/
 

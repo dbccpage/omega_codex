@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CayleyWordMaps
-import group_theory.polycyclic_recognition.analysis.PolynomialEnergyScales
+import GroupTheory.PolycyclicRecognition.Algebra.CayleyWordMaps
+import GroupTheory.PolycyclicRecognition.Analysis.PolynomialEnergyScales
 import Mathlib.GroupTheory.FreeGroup.Reduce
 
 namespace OAI

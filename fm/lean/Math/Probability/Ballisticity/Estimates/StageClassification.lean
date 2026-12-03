@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.stationary.EpisodeRetention
+import Probability.Ballisticity.Stationary.EpisodeRetention
 
 namespace OAI
 

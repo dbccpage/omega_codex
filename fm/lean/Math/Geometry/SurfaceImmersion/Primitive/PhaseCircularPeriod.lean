@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.ActualCircularPeriod
-import geometry.surface_immersion.primitive.PhaseBoundaryProfile
+import Geometry.SurfaceImmersion.Primitive.ActualCircularPeriod
+import Geometry.SurfaceImmersion.Primitive.PhaseBoundaryProfile
 
 namespace OAI
 

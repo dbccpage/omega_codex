@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.analysis.IntegralUpdate
+import Computability.VertexCover.Analysis.IntegralUpdate
 
 namespace OAI
 

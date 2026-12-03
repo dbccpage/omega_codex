@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPrepInputCut
-import computability.border_vnp.RoutingISASignedPrepJoint
+import Computability.BorderVNP.RoutingISASignedPrepInputCut
+import Computability.BorderVNP.RoutingISASignedPrepJoint
 
 /-! # Chronological readback of a rebuilt signed preparation -/
 

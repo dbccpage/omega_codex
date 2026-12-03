@@ -1,6 +1,6 @@
-import computability.near_square_root.FourierBatchDirectory
-import computability.near_square_root.PermutationLayoutDirectory
-import computability.near_square_root.CRTControlledBenesMask
+import Computability.NearSquareRoot.FourierBatchDirectory
+import Computability.NearSquareRoot.PermutationLayoutDirectory
+import Computability.NearSquareRoot.CRTControlledBenesMask
 
 /-! # Physical prefix lookups for a selected Fourier batch of raw switch tables -/
 

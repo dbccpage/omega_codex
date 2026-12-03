@@ -1,5 +1,5 @@
-import mathematical_physics.critical_sk.DisorderTransfer
-import mathematical_physics.critical_sk.OrientationLimits
+import MathematicalPhysics.CriticalSK.DisorderTransfer
+import MathematicalPhysics.CriticalSK.OrientationLimits
 
 namespace OAI
 

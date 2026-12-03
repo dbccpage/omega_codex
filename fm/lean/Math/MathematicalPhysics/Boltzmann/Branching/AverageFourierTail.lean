@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.BoundedMeshStep
-import mathematical_physics.boltzmann.collision.VelocityFourierMultiplier
-import mathematical_physics.boltzmann.collision.VelocityWeight
-import mathematical_physics.boltzmann.compactness.PhysicalFrequencyWindow
+import MathematicalPhysics.Boltzmann.Branching.BoundedMeshStep
+import MathematicalPhysics.Boltzmann.Collision.VelocityFourierMultiplier
+import MathematicalPhysics.Boltzmann.Collision.VelocityWeight
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalFrequencyWindow
 
 namespace OAI
 

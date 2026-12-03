@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalRoleWords
+import Hierarchy.DescentTerminalRoleWords
 
 namespace OAI
 /-! The earned bit width of the six physical input shelves. -/

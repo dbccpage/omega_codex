@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.refinement.PhysicalProgramNodeRegret
-import combinatorics.edit_approximation.refinement.PhysicalComparisonBand
-import combinatorics.edit_approximation.refinement.StageComparisonPrediction
-import combinatorics.edit_approximation.refinement.PhysicalTreeGeneric
-import combinatorics.edit_approximation.refinement.ComputedStageParameters
+import Combinatorics.EditApproximation.Refinement.PhysicalProgramNodeRegret
+import Combinatorics.EditApproximation.Refinement.PhysicalComparisonBand
+import Combinatorics.EditApproximation.Refinement.StageComparisonPrediction
+import Combinatorics.EditApproximation.Refinement.PhysicalTreeGeneric
+import Combinatorics.EditApproximation.Refinement.ComputedStageParameters
 
 namespace OAI
 

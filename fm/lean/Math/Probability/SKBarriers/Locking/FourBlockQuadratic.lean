@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.locking.FourBlockTent
-import probability.sk_barriers.locking.NarrowTentBound
-import probability.sk_barriers.hierarchy.WeightedPrefixBound
+import Probability.SKBarriers.Locking.FourBlockTent
+import Probability.SKBarriers.Locking.NarrowTentBound
+import Probability.SKBarriers.Hierarchy.WeightedPrefixBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.geometry.HeightSlab
+import Probability.Ballisticity.Geometry.HeightSlab
 
 namespace OAI
 

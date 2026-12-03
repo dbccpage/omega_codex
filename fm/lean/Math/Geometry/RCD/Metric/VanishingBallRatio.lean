@@ -1,4 +1,4 @@
-import geometry.rcd.metric.LocalBallMeasureOrder
+import Geometry.RCD.Metric.LocalBallMeasureOrder
 
 namespace OAI
 

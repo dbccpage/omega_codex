@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.sampling.NaturalMomentNorm
-import probability.log_concave.jet_estimates.TensorTerm
-import probability.log_concave.jet_estimates.Slice
+import Probability.LogConcave.Sampling.NaturalMomentNorm
+import Probability.LogConcave.JetEstimates.TensorTerm
+import Probability.LogConcave.JetEstimates.Slice
 
 namespace OAI
 

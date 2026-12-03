@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedFlowBatch
-import hierarchy.DescentGLPackedReset
-import hierarchy.DescentResetGLPanels
+import Hierarchy.DescentPackedFlowBatch
+import Hierarchy.DescentGLPackedReset
+import Hierarchy.DescentResetGLPanels
 
 namespace OAI
 /-! # Executing the selected basis once over all source fields -/

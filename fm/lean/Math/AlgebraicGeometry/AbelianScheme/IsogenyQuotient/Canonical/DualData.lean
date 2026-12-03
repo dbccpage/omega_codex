@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.CanonicalDualData
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.CartierMonomorphism
+import AlgebraicGeometry.Picard.Homomorphisms.CanonicalDualData
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.CartierMonomorphism
 
 /-! # Dual Data -/
 

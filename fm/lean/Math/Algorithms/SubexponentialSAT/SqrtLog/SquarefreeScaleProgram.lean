@@ -1,12 +1,12 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.RingScanServiceBasic
-import algorithms.subexponential_sat.sqrt_log.SquarefreeProgramRead
-import algorithms.subexponential_sat.sqrt_log.SquarefreeProgramFrame
-import algorithms.subexponential_sat.sqrt_log.SquarefreeProgramLookup
-import algorithms.subexponential_sat.sqrt_log.RingScanService
-import algorithms.subexponential_sat.sqrt_log.SquarefreeProgramScan
-import algorithms.subexponential_sat.sqrt_log.SquarefreeSparseRing
-import algorithms.subexponential_sat.sqrt_log.RingProgramAlgebra
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.RingScanServiceBasic
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeProgramRead
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeProgramFrame
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeProgramLookup
+import Algorithms.SubexponentialSAT.SqrtLog.RingScanService
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeProgramScan
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeSparseRing
+import Algorithms.SubexponentialSAT.SqrtLog.RingProgramAlgebra
 
 namespace OAI.Algorithms
 

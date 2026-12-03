@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFinitePriorBound
-import probability.invariant_ising.cavity.CavityLabeledPriorMoment
+import Probability.InvariantIsing.Cavity.CavityFinitePriorBound
+import Probability.InvariantIsing.Cavity.CavityLabeledPriorMoment
 
 namespace OAI
 

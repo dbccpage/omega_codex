@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.TraceCoercivity
+import Analysis.PDE.Elliptic.TraceCoercivity
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 open Set _root_.MeasureTheory _root_.MeasureTheory.Measure

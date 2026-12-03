@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.OriginalTupleLifts
-import number_theory.ostmann.quadratic_center.UniformDenominatorLifts
-import number_theory.ostmann.preliminaries.FallingFactorialError
+import NumberTheory.Ostmann.Construction.OriginalTupleLifts
+import NumberTheory.Ostmann.QuadraticCenter.UniformDenominatorLifts
+import NumberTheory.Ostmann.Preliminaries.FallingFactorialError
 
 namespace OAI
 

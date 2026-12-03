@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.packets.PatchPacketResponse
-import analysis.coulomb_radii.random_fields.ObservationHigh
-import analysis.coulomb_radii.field_analysis.PatchNegativeMean
+import Analysis.CoulombRadii.Packets.PatchPacketResponse
+import Analysis.CoulombRadii.RandomFields.ObservationHigh
+import Analysis.CoulombRadii.FieldAnalysis.PatchNegativeMean
 
 namespace OAI
 

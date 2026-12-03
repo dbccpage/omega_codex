@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.deletion.DeletionAsymptotics
-import combinatorics.balanced_ryser.deletion.DeletionVisibility
-import combinatorics.balanced_ryser.profiles.Profile
+import Combinatorics.BalancedRyser.Deletion.DeletionAsymptotics
+import Combinatorics.BalancedRyser.Deletion.DeletionVisibility
+import Combinatorics.BalancedRyser.Profiles.Profile
 
 namespace OAI
 

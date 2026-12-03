@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.complex.CoordinateSplit
+import AlgebraicGeometry.DivisorClass.Chern.Complex.CoordinateSplit
 
 /-! # Anti One Form Basis -/
 

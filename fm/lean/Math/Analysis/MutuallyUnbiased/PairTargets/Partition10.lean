@@ -1,15 +1,15 @@
 import Mathlib.Data.Fintype.CardEmbedding
-import analysis.mutually_unbiased.pair_targets.Data
-import analysis.mutually_unbiased.pair_targets.PartitionRules
-import analysis.mutually_unbiased.moments.SmallPartitions
-import analysis.mutually_unbiased.pair_semantics.Sound0
-import analysis.mutually_unbiased.pair_semantics.Sound1
-import analysis.mutually_unbiased.pair_semantics.Sound3
-import analysis.mutually_unbiased.pair_semantics.Sound8
-import analysis.mutually_unbiased.pair_semantics.Canonical26
-import analysis.mutually_unbiased.pair_semantics.Canonical161
-import analysis.mutually_unbiased.pair_semantics.Canonical249
-import analysis.mutually_unbiased.pair_targets.ExtraCanonical2
+import Analysis.MutuallyUnbiased.PairTargets.Data
+import Analysis.MutuallyUnbiased.PairTargets.PartitionRules
+import Analysis.MutuallyUnbiased.Moments.SmallPartitions
+import Analysis.MutuallyUnbiased.PairSemantics.Sound0
+import Analysis.MutuallyUnbiased.PairSemantics.Sound1
+import Analysis.MutuallyUnbiased.PairSemantics.Sound3
+import Analysis.MutuallyUnbiased.PairSemantics.Sound8
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical26
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical161
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical249
+import Analysis.MutuallyUnbiased.PairTargets.ExtraCanonical2
 
 namespace OAI
 

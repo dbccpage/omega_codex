@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.CubeSlots
+import NumberTheory.DirichletL.Reflection.CubeSlots
 
 namespace OAI
 

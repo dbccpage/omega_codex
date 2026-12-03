@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.TopFormTrace
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.TopFormTrace
 
 /-! # Top Form Trace Data -/
 

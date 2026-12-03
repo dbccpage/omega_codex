@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.DyadicCountingParameters
+import Combinatorics.Progressions.Estimates.DyadicCountingParameters
 
 namespace OAI
 

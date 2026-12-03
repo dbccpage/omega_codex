@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Subgroup
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GroupMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Subgroup
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GroupMaps
 
 /-! # Inclusion -/
 

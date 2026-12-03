@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite.GroupHomFlat
-import algebraic_geometry.formal_geometry.completion.geometric.MapBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.GroupHomFlat
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.MapBaseChange
 
 /-! # Frobenius Flat -/
 

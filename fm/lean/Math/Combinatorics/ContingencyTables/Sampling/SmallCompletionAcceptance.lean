@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.TranslatedCompletionAcceptance
-import combinatorics.contingency_tables.sampling.SmallChainBudget
+import Combinatorics.ContingencyTables.Transport.TranslatedCompletionAcceptance
+import Combinatorics.ContingencyTables.Sampling.SmallChainBudget
 
 namespace OAI
 

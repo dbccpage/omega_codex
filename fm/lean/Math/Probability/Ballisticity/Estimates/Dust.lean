@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.geometry.WindowProjection
-import probability.ballisticity.estimates.IndependentDyadic
+import Probability.Ballisticity.Geometry.WindowProjection
+import Probability.Ballisticity.Estimates.IndependentDyadic
 
 namespace OAI
 

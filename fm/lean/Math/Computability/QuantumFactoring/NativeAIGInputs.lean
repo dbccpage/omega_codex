@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.AIGInputs
-import computability.quantum_factoring.BitStackTabulate
-import computability.quantum_factoring.NativeAIGProcedures
+import Computability.QuantumFactoring.AIGInputs
+import Computability.QuantumFactoring.BitStackTabulate
+import Computability.QuantumFactoring.NativeAIGProcedures
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.geometry.TestElliptic
+import Geometry.SmoothYau.Geometry.TestElliptic
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.comparison.betti.affine.ChartGermMap
-import algebraic_geometry.comparison.betti.PolynomialCoordinateChart
-import algebraic_geometry.comparison.betti.LocalGermEquivRepresentatives
-import algebraic_geometry.comparison.betti.MultivariablePolynomialGerms
-import algebraic_geometry.cycles.functoriality.AnalyticInverse
+import AlgebraicGeometry.Comparison.Betti.Affine.ChartGermMap
+import AlgebraicGeometry.Comparison.Betti.PolynomialCoordinateChart
+import AlgebraicGeometry.Comparison.Betti.LocalGermEquivRepresentatives
+import AlgebraicGeometry.Comparison.Betti.MultivariablePolynomialGerms
+import AlgebraicGeometry.Cycles.Functoriality.AnalyticInverse
 
 /-! # Unramified Chart Germ Normalization -/
 

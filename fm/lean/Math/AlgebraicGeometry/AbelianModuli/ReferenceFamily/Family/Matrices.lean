@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.CentralPeriods
-import representation_theory.theta.geometric.reference.FirstEmbedding
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CentralPeriods
+import RepresentationTheory.Theta.Geometric.Reference.FirstEmbedding
 import Mathlib.LinearAlgebra.Countable
 
 /-! # Matrices -/

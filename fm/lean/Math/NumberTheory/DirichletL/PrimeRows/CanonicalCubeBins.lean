@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.CanonicalCubeReduction
+import NumberTheory.DirichletL.PrimeRows.CanonicalCubeReduction
 
 namespace OAI
 

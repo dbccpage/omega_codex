@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.walk.ClippedPairGrowth
+import Probability.Ballisticity.Walk.ClippedPairGrowth
 
 namespace OAI
 

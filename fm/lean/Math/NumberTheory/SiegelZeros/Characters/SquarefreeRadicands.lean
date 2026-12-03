@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Squarefree.Basic
 import Mathlib.Data.Nat.Prime.Int
 import Mathlib.Data.Rat.Lemmas
-import number_theory.siegel_zeros.structure.FieldAutomorphisms
+import NumberTheory.SiegelZeros.Structure.FieldAutomorphisms
 
 namespace OAI
 

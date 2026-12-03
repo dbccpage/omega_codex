@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.GroupSplittingAt
-import algebraic_geometry.abelian_moduli.reference_family.frame.Finiteness
-import algebraic_geometry.abelian_scheme.torsion_quotient.Etale
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GroupSplittingAt
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.Finiteness
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Etale
 
 /-! # Torsion Etale At -/
 

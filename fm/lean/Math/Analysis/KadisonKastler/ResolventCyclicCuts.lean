@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ResolventMultiplierBounds
-import analysis.kadison_kastler.ResolventMultiplierLimit
-import analysis.kadison_kastler.ResolventVectorCutMeasure
+import Analysis.KadisonKastler.ResolventMultiplierBounds
+import Analysis.KadisonKastler.ResolventMultiplierLimit
+import Analysis.KadisonKastler.ResolventVectorCutMeasure
 
 namespace OAI
 

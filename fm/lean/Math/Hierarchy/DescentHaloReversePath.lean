@@ -1,4 +1,4 @@
-import hierarchy.DescentHaloWalkRAM
+import Hierarchy.DescentHaloWalkRAM
 
 namespace OAI
 /-! # Reverse directed short paths in a reciprocal measured adjacency -/

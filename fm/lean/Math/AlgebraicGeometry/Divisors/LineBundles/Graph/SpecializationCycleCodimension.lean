@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.graph.SpecializationPointCodimension
-import algebraic_geometry.divisors.line_bundles.graph.ProjectionComponentCycle
-import algebraic_geometry.divisors.line_bundles.Chow
-import algebraic_geometry.divisors.line_bundles.point.CycleSet
+import AlgebraicGeometry.Divisors.LineBundles.Graph.SpecializationPointCodimension
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ProjectionComponentCycle
+import AlgebraicGeometry.Divisors.LineBundles.Chow
+import AlgebraicGeometry.Divisors.LineBundles.Point.CycleSet
 
 /-! # Specialization Cycle Codimension -/
 

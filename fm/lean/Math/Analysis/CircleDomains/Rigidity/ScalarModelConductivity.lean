@@ -1,10 +1,10 @@
-import analysis.circle_domains.sobolev.PrincipalScalarEnergy
-import analysis.circle_domains.transfer.ScalarModelPostcomposition
-import analysis.circle_domains.uniformization.ScalarModelCoefficients
-import analysis.circle_domains.topology.HolomorphicHomeomorph
-import analysis.circle_domains.rigidity.ConductivityDistortion
-import analysis.circle_domains.rigidity.ConductivityEnergy
-import analysis.circle_domains.rigidity.ConductivityEnergyBounds
+import Analysis.CircleDomains.Sobolev.PrincipalScalarEnergy
+import Analysis.CircleDomains.Transfer.ScalarModelPostcomposition
+import Analysis.CircleDomains.Uniformization.ScalarModelCoefficients
+import Analysis.CircleDomains.Topology.HolomorphicHomeomorph
+import Analysis.CircleDomains.Rigidity.ConductivityDistortion
+import Analysis.CircleDomains.Rigidity.ConductivityEnergy
+import Analysis.CircleDomains.Rigidity.ConductivityEnergyBounds
 
 namespace OAI
 

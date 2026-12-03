@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingWireRates
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingNormalizedCenter
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingSeriesBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingWireRates
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingNormalizedCenter
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingSeriesBounds
 
 namespace OAI
 

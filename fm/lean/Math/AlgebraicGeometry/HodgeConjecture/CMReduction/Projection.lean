@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.TopTrace
-import algebraic_geometry.hodge_conjecture.Products
+import AlgebraicGeometry.HodgeConjecture.CMReduction.TopTrace
+import AlgebraicGeometry.HodgeConjecture.Products
 
 /-! # Projection -/
 

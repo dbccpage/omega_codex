@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFundedPurchasedLedger
-import hierarchy.TaggedWireDatedMiddle
+import Hierarchy.TaggedWireFundedPurchasedLedger
+import Hierarchy.TaggedWireDatedMiddle
 
 namespace OAI
 /-! # The literal native intermediate widths at a signed attempt, just before cap routing -/

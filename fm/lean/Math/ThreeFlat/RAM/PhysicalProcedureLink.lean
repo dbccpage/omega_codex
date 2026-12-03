@@ -1,5 +1,5 @@
-import three_flat.ram.PhysicalProcedure
-import three_flat.ram.TickClearLink
+import ThreeFlat.RAM.PhysicalProcedure
+import ThreeFlat.RAM.TickClearLink
 
 namespace OAI
 /-! # A preparatory procedure followed by an actual external-memory native machine -/

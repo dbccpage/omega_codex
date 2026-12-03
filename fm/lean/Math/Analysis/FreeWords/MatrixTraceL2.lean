@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.MatrixL2Definitions
-import analysis.free_words.ProjectionRound
+import Analysis.FreeWords.MatrixL2Definitions
+import Analysis.FreeWords.ProjectionRound
 
 namespace OAI
 

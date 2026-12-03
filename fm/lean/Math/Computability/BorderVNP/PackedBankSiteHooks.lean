@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankEmit
-import computability.border_vnp.PackedBankHooks
-import computability.border_vnp.PackedBankSiteProof
+import Computability.BorderVNP.PackedBankEmit
+import Computability.BorderVNP.PackedBankHooks
+import Computability.BorderVNP.PackedBankSiteProof
 
 /-! # Physical site acceptance for an emitted seed and its clipped hooks
 

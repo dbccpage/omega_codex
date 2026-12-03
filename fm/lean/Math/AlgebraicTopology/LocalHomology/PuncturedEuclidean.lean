@@ -14,15 +14,15 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_topology.local_homology.Euclidean
-import algebraic_topology.singular.ExcisionField
-import algebraic_topology.singular.SubsetChains
-import algebraic_topology.singular.StandardSimplexCone
-import algebraic_topology.local_homology.SphereAffineBoundary
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.LocalHomology.Euclidean
+import AlgebraicTopology.Singular.ExcisionField
+import AlgebraicTopology.Singular.SubsetChains
+import AlgebraicTopology.Singular.StandardSimplexCone
+import AlgebraicTopology.LocalHomology.SphereAffineBoundary
 import Mathlib.Topology.Homotopy.Contractible
-import algebraic_topology.singular.SubdivisionAffinePrism
-import algebraic_topology.singular.Contractible
+import AlgebraicTopology.Singular.SubdivisionAffinePrism
+import AlgebraicTopology.Singular.Contractible
 import Mathlib.Algebra.Category.Grp.Zero
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Analysis.Convex.Contractible

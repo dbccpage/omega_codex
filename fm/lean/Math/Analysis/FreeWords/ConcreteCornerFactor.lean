@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.ConcreteCornerAlgebra
-import analysis.free_words.CornerCentralScalar
-import analysis.free_words.ProjectionSmall
+import Analysis.FreeWords.ConcreteCornerAlgebra
+import Analysis.FreeWords.CornerCentralScalar
+import Analysis.FreeWords.ProjectionSmall
 
 namespace OAI
 

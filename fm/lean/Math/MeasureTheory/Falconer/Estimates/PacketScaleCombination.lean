@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.LocalCellIncidence
+import MeasureTheory.Falconer.Incidence.LocalCellIncidence
 
 namespace OAI
 

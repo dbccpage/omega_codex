@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.hom_complex.FullHomProductReindex
+import Algebra.AuslanderReiten.HomComplex.FullHomProductReindex
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.asymptotics.EarlyDensity
+import Combinatorics.TriangleRemoval.Asymptotics.EarlyDensity
 
 namespace OAI
 

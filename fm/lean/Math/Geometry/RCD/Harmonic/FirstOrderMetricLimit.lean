@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.FirstOrderMetricBounds
-import geometry.rcd.metric.PointedMetricFunctionCompactness
-import geometry.rcd.harmonic.FiniteHarmonicLimits
+import Geometry.RCD.Harmonic.FirstOrderMetricBounds
+import Geometry.RCD.Metric.PointedMetricFunctionCompactness
+import Geometry.RCD.Harmonic.FiniteHarmonicLimits
 
 namespace OAI
 

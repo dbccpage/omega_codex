@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.ClippingProfiles
-import number_theory.dirichlet_l.descent.SecondFreshMeasure
-import number_theory.dirichlet_l.descent.ProfileIntegral
+import NumberTheory.DirichletL.Inversion.ClippingProfiles
+import NumberTheory.DirichletL.Descent.SecondFreshMeasure
+import NumberTheory.DirichletL.Descent.ProfileIntegral
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentRotorSpecOfRates
-import hierarchy.DescentRotorAlphabet
-import hierarchy.DescentIssuedChronology
+import Hierarchy.DescentRotorSpecOfRates
+import Hierarchy.DescentRotorAlphabet
+import Hierarchy.DescentIssuedChronology
 
 namespace OAI
 /-! # All configured banks along a measured branch share one immutable operator menu -/

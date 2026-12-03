@@ -1,7 +1,7 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_topology.cohomology.singular.CubicalFaces
-import algebraic_topology.cohomology.singular.ContinuousFormulas
-import algebraic_topology.de_rham.comparison.StokesF
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.Cohomology.Singular.CubicalFaces
+import AlgebraicTopology.Cohomology.Singular.ContinuousFormulas
+import AlgebraicTopology.DeRham.Comparison.StokesF
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! # Cubical Endpoint Faces -/

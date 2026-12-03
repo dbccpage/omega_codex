@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.fourier.FourierPairFlux
-import analysis.conductivity.fourier.LeadingFrequencyAlignment
+import Analysis.Conductivity.Fourier.FourierPairFlux
+import Analysis.Conductivity.Fourier.LeadingFrequencyAlignment
 
 namespace OAI
 

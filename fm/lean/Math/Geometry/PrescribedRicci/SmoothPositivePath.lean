@@ -1,13 +1,13 @@
 import Mathlib
-import geometry.prescribed_potential.NonlinearScale
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.RealSobolev
-import geometry.prescribed_potential.TwoScaleRegularity
-import geometry.prescribed_potential.WeakPositive
-import geometry.prescribed_ricci.FiniteCofactorPatch
-import geometry.prescribed_ricci.FixedCofactorBootstrap
-import geometry.prescribed_ricci.PositiveOpenness
-import geometry.prescribed_ricci.SmoothLocalInverse
+import Geometry.PrescribedPotential.NonlinearScale
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.RealSobolev
+import Geometry.PrescribedPotential.TwoScaleRegularity
+import Geometry.PrescribedPotential.WeakPositive
+import Geometry.PrescribedRicci.FiniteCofactorPatch
+import Geometry.PrescribedRicci.FixedCofactorBootstrap
+import Geometry.PrescribedRicci.PositiveOpenness
+import Geometry.PrescribedRicci.SmoothLocalInverse
 
 namespace OAI
 

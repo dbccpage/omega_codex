@@ -1,4 +1,4 @@
-import probability.free_ising.brownian.FiltrationUniformIntegral
+import Probability.FreeIsing.Brownian.FiltrationUniformIntegral
 
 namespace OAI
 

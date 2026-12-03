@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.coloring.Vector
+import LinearAlgebra.MatrixExponent.Coloring.Vector
 import Mathlib.Data.Fintype.EquivFin
-import linear_algebra.matrix_exponent.assembly.Select
+import LinearAlgebra.MatrixExponent.Assembly.Select
 import Mathlib.Data.Fintype.Option
-import linear_algebra.matrix_exponent.control.BucketNet
-import linear_algebra.matrix_exponent.radix.WideTag
-import linear_algebra.matrix_exponent.tagged.Array
+import LinearAlgebra.MatrixExponent.Control.BucketNet
+import LinearAlgebra.MatrixExponent.Radix.WideTag
+import LinearAlgebra.MatrixExponent.Tagged.Array
 
 /-! # Navigation on a symmetric host -/
 

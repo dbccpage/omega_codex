@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.BlowupChart
-import algebraic_geometry.resolution.blowups.boundary.PhaseLeaves
+import AlgebraicGeometry.Resolution.Blowups.Etale.BlowupChart
+import AlgebraicGeometry.Resolution.Blowups.Boundary.PhaseLeaves
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 
 /-! # Chart Open Base Change -/

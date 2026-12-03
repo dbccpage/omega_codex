@@ -1,6 +1,6 @@
-import topology.coarse_assembly.RipsLocalization
-import topology.coarse_assembly.RipsEmbedding
-import topology.coarse_assembly.PartitionInclusion
+import Topology.CoarseAssembly.RipsLocalization
+import Topology.CoarseAssembly.RipsEmbedding
+import Topology.CoarseAssembly.PartitionInclusion
 
 namespace OAI
 

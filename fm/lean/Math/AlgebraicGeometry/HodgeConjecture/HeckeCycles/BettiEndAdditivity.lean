@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.product.Multiplication
-import algebraic_geometry.complex_multiplication.CohomologyBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.Multiplication
+import AlgebraicGeometry.ComplexMultiplication.CohomologyBaseChange
 
 /-! # Betti End Additivity -/
 

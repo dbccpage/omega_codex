@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.ErgodicAverageMean
-import number_theory.duke_prime_degree.dynamics.DominatedAverages
+import NumberTheory.DukePrimeDegree.Dynamics.ErgodicAverageMean
+import NumberTheory.DukePrimeDegree.Dynamics.DominatedAverages
 
 namespace OAI
 

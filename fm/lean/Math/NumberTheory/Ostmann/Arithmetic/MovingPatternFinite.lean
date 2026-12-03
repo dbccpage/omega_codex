@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingSampleOccurrence
-import number_theory.ostmann.arithmetic.MovingOccurrenceRelabel
-import number_theory.ostmann.arithmetic.MovingPatternExternalPrior
+import NumberTheory.Ostmann.Arithmetic.MovingSampleOccurrence
+import NumberTheory.Ostmann.Arithmetic.MovingOccurrenceRelabel
+import NumberTheory.Ostmann.Arithmetic.MovingPatternExternalPrior
 
 namespace OAI
 

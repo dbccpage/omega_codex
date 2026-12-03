@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.barycentric.MetricDefinitions
-import geometry.cylinder_covering.convexity.NormalFrameProjection
+import Geometry.CylinderCovering.Barycentric.MetricDefinitions
+import Geometry.CylinderCovering.Convexity.NormalFrameProjection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.tor.AcyclicShift
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.AcyclicShift
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Kernels
 
 /-! # Comparison By Presentations -/

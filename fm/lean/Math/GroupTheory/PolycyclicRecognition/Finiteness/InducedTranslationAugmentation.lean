@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.InducedTranslation
-import group_theory.polycyclic_recognition.algebra.InductionTrivial
+import GroupTheory.PolycyclicRecognition.Algebra.InducedTranslation
+import GroupTheory.PolycyclicRecognition.Algebra.InductionTrivial
 
 namespace OAI
 

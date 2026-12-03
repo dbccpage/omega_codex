@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PreparedModularGeneralLateFloorScaleBudget
-import combinatorics.progressions.estimates.PreparedModularDetectorBadProduct
+import Combinatorics.Progressions.Dynamics.PreparedModularGeneralLateFloorScaleBudget
+import Combinatorics.Progressions.Estimates.PreparedModularDetectorBadProduct
 
 namespace OAI
 

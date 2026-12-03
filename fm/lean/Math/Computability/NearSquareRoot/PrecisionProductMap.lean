@@ -1,8 +1,8 @@
-import computability.near_square_root.PrecisionProductDriver
-import computability.near_square_root.ScheduleSchoolDispatch
-import computability.near_square_root.ScheduleSchoolSegments
-import computability.near_square_root.ScheduleSchoolRelease
-import computability.integer_multiplication.code.List
+import Computability.NearSquareRoot.PrecisionProductDriver
+import Computability.NearSquareRoot.ScheduleSchoolDispatch
+import Computability.NearSquareRoot.ScheduleSchoolSegments
+import Computability.NearSquareRoot.ScheduleSchoolRelease
+import Computability.IntegerMultiplication.Code.List
 import Mathlib.Tactic
 
 /-! # Reusing scratch tapes over a scanned array of records

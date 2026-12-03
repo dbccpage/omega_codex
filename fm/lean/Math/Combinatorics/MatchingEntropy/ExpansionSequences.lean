@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.EightVertex
+import Combinatorics.MatchingEntropy.EightVertex
 
 namespace OAI
 

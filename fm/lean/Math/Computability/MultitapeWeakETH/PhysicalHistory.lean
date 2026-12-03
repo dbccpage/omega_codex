@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.TraceTables
+import Computability.MultitapeWeakETH.TraceTables
 
 /-! # Gluing the three parts of a physical trace history -/
 

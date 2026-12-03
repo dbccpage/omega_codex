@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.paths.SourceStopWindow
-import number_theory.jacobsthal.paths.StopLengthBandGeometry
-import number_theory.jacobsthal.primes.PrimeProductLogCoordinates
+import NumberTheory.Jacobsthal.Paths.SourceStopWindow
+import NumberTheory.Jacobsthal.Paths.StopLengthBandGeometry
+import NumberTheory.Jacobsthal.Primes.PrimeProductLogCoordinates
 
 namespace OAI
 

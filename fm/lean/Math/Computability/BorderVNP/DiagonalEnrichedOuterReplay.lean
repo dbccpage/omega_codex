@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalEnrichedDenseSiteReplay
-import computability.border_vnp.PackedHistoryNormalizedOuter
+import Computability.BorderVNP.DiagonalEnrichedDenseSiteReplay
+import Computability.BorderVNP.PackedHistoryNormalizedOuter
 
 /-! # Tagged local replay on a full assigned outer geometry state -/
 

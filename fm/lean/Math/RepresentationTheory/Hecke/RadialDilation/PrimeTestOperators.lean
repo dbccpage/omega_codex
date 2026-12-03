@@ -1,7 +1,7 @@
-import representation_theory.hecke.radial_dilation.PrimeHeisenberg
-import representation_theory.hecke.radial_dilation.FiniteLocalOperators
-import representation_theory.hecke.radial_dilation.TensorCommutant
-import representation_theory.weil.unitary_splitting.UltraMultiplier
+import RepresentationTheory.Hecke.RadialDilation.PrimeHeisenberg
+import RepresentationTheory.Hecke.RadialDilation.FiniteLocalOperators
+import RepresentationTheory.Hecke.RadialDilation.TensorCommutant
+import RepresentationTheory.Weil.UnitarySplitting.UltraMultiplier
 
 /-! # Prime Test Operators -/
 

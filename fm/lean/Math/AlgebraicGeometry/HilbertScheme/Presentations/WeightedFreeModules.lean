@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.BasisGrading
+import AlgebraicGeometry.HilbertScheme.Presentations.BasisGrading
 import Mathlib.LinearAlgebra.Finsupp.VectorSpace
 import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
 import Mathlib.Algebra.Module.GradedModule

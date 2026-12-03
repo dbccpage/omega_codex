@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.TierSchedule
-import combinatorics.uniform_k_server.TierInsertion
+import Combinatorics.UniformKServer.TierSchedule
+import Combinatorics.UniformKServer.TierInsertion
 
 namespace OAI
 

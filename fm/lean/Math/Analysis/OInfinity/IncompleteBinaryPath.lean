@@ -1,4 +1,4 @@
-import analysis.o_infinity.IncompleteTails
+import Analysis.OInfinity.IncompleteTails
 
 namespace OAI
 

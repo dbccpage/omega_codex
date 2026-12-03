@@ -1,5 +1,5 @@
-import hierarchy.GridPassageSelection
-import hierarchy.GridPairAllocation
+import Hierarchy.GridPassageSelection
+import Hierarchy.GridPairAllocation
 
 namespace OAI
 /-! # Passing scheduled untouched pairs to the actual external labels -/

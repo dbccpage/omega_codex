@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.calculus.RowControl
-import probability.sk_ratio.variational.CompactField
+import Probability.SKRatio.Calculus.RowControl
+import Probability.SKRatio.Variational.CompactField
 
 namespace OAI
 

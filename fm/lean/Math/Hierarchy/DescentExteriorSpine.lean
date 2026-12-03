@@ -1,4 +1,4 @@
-import hierarchy.DescentExteriorCoordinates
+import Hierarchy.DescentExteriorCoordinates
 
 namespace OAI
 /-! # A checked exterior coordinate through active and frozen binary digits -/

@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.ProductCouplingCircle
-import analysis.irrational_rotation.model.ProductCocycle
-import analysis.irrational_rotation.model.ProductScales
-import analysis.irrational_rotation.model.PhaseBlocks
+import Analysis.IrrationalRotation.Model.ProductCouplingCircle
+import Analysis.IrrationalRotation.Model.ProductCocycle
+import Analysis.IrrationalRotation.Model.ProductScales
+import Analysis.IrrationalRotation.Model.PhaseBlocks
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
 
 namespace OAI

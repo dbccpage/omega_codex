@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.SelectedParameterBudget
-import combinatorics.progressions.lattices.LayerSamplerIntegerBox
-import combinatorics.progressions.sampling.AnchoredSamplerGeometry
+import Combinatorics.Progressions.Dynamics.SelectedParameterBudget
+import Combinatorics.Progressions.Lattices.LayerSamplerIntegerBox
+import Combinatorics.Progressions.Sampling.AnchoredSamplerGeometry
 
 namespace OAI
 

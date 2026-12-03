@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.PeriodicHeat
+import MathematicalPhysics.NavierStokes.VelocityDetection.PeriodicHeat
 
 namespace OAI
 

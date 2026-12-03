@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.FavorableGiant
+import NumberTheory.Ostmann.Construction.FavorableGiant
 
 namespace OAI
 

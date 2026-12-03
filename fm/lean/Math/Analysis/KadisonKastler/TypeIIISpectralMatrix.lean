@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.TypeIIIProjectionComparison
-import analysis.kadison_kastler.MatrixOrbitAverage
-import analysis.factor_generation.SpectralApproximation
-import analysis.factor_generation.MatrixRefinement
+import Analysis.KadisonKastler.TypeIIIProjectionComparison
+import Analysis.KadisonKastler.MatrixOrbitAverage
+import Analysis.FactorGeneration.SpectralApproximation
+import Analysis.FactorGeneration.MatrixRefinement
 
 namespace OAI
 

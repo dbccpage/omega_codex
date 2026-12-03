@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.BaseZeroCycleCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.BaseZeroCycleCoordinates
 
 /-! # Base Cech Global Sections -/
 

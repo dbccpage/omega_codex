@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.SliceAverage
-import measure_theory.falconer.radial.ProjectionMoment
+import MeasureTheory.Falconer.Estimates.SliceAverage
+import MeasureTheory.Falconer.Radial.ProjectionMoment
 
 namespace OAI
 

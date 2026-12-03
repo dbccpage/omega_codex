@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CosetPairInjective
-import combinatorics.progressions.geometry.RealSupportedQuotientCoordinates
-import combinatorics.progressions.sampling.SupportedQuotientExactGrid
+import Combinatorics.Progressions.Estimates.CosetPairInjective
+import Combinatorics.Progressions.Geometry.RealSupportedQuotientCoordinates
+import Combinatorics.Progressions.Sampling.SupportedQuotientExactGrid
 
 namespace OAI
 

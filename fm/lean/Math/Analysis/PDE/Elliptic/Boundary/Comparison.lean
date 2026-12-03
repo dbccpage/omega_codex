@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.Quadratic
-import analysis.pde.dirichlet.Maximum
+import Analysis.PDE.Elliptic.Quadratic
+import Analysis.PDE.Dirichlet.Maximum
 
 /-! Compact-domain comparison for the actual real elliptic trace operator,
 used below for quantitative boundary barriers. -/

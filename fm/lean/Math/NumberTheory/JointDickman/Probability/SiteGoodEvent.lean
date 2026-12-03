@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.SiteDegreeTail
+import NumberTheory.JointDickman.Probability.SiteDegreeTail
 
 namespace OAI
 

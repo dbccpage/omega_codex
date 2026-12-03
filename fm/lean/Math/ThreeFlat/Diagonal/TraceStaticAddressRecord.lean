@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceStaticRecordData
-import three_flat.diagonal.TraceStaticPorts
+import ThreeFlat.Diagonal.TraceStaticRecordData
+import ThreeFlat.Diagonal.TraceStaticPorts
 
 namespace OAI
 /-! # The row controls of the static trace as physical source addresses -/

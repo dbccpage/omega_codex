@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorSupplyOrigins
-import three_flat.diagonal.CompressorPhysicalKeyRow
+import ThreeFlat.Diagonal.CompressorSupplyOrigins
+import ThreeFlat.Diagonal.CompressorPhysicalKeyRow
 
 namespace OAI
 /-! # Numeric source base and materialized successor key of a typed crossing -/

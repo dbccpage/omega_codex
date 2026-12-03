@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianSlabBox
+import MeasureTheory.Falconer.Slicing.GaussianSlabBox
 import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
 
 namespace OAI

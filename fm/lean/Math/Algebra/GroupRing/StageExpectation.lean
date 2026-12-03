@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.StageBlocks
-import algebra.group_ring.StageRealization
+import Algebra.GroupRing.StageBlocks
+import Algebra.GroupRing.StageRealization
 
 namespace OAI
 

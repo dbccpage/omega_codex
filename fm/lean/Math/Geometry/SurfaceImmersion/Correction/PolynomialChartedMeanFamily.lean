@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.PolynomialChartedMetricMean
-import geometry.surface_immersion.correction.PolynomialFiniteMeanFamily
-import geometry.surface_immersion.correction.ChartedMeanFamily
+import Geometry.SurfaceImmersion.Correction.PolynomialChartedMetricMean
+import Geometry.SurfaceImmersion.Correction.PolynomialFiniteMeanFamily
+import Geometry.SurfaceImmersion.Correction.ChartedMeanFamily
 
 namespace OAI
 

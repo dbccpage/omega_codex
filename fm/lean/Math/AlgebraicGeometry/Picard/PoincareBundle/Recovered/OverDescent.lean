@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.UnderlyingDescentOnOver
-import algebraic_geometry.picard.poincare_bundle.canonical.DescentReindex
-import algebraic_geometry.picard.poincare_bundle.DescentComponentIsomorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.UnderlyingDescentOnOver
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.DescentReindex
+import AlgebraicGeometry.Picard.PoincareBundle.DescentComponentIsomorphisms
 
 /-! # Over Descent -/
 

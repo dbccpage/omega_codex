@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.analysis.CompactSmallCountErrors
+import NumberTheory.Jacobsthal.Analysis.CompactSmallCountErrors
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Basic.Real.Basic
-import combinatorics.balanced_ryser.incidence.Affine
+import Combinatorics.BalancedRyser.Incidence.Affine
 
 namespace OAI
 

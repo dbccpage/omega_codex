@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.UpperCentralLayerMap
-import group_theory.polycyclic_recognition.algebra.IntegerConjugationUnipotent
+import GroupTheory.PolycyclicRecognition.Algebra.UpperCentralLayerMap
+import GroupTheory.PolycyclicRecognition.Algebra.IntegerConjugationUnipotent
 import Mathlib.LinearAlgebra.FreeModule.PID
 
 namespace OAI

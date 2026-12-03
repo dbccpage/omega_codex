@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSpillFundedFields
-import hierarchy.ProbeFixedWideSpillFieldRoom
-import hierarchy.TaggedWideTerminalSiteTariff
+import Hierarchy.ProbeFixedWideSpillFundedFields
+import Hierarchy.ProbeFixedWideSpillFieldRoom
+import Hierarchy.TaggedWideTerminalSiteTariff
 
 namespace OAI
 /-! # Field and decoder widths of the actual funded calendar spill program -/

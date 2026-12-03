@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cech.TupleConcatenation
+import NumberTheory.PadicHodge.IntegralComparison.Cech.TupleConcatenation
 import Mathlib.Data.Fin.Tuple.Basic
 
 /-! # Finite Tuple Concatenation -/

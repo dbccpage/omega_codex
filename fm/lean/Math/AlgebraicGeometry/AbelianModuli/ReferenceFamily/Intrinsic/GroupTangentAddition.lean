@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.GroupTangentFunctoriality
-import algebraic_geometry.abelian_moduli.reference_family.SchemeDualAddition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.GroupTangentFunctoriality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SchemeDualAddition
 
 /-! # Group Tangent Addition -/
 

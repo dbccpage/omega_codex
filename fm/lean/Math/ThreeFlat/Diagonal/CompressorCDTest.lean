@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorDemandInput
-import three_flat.diagonal.CompressorDenseRead
+import ThreeFlat.Diagonal.CompressorDemandInput
+import ThreeFlat.Diagonal.CompressorDenseRead
 
 namespace OAI
 /-! # A bounded ordered search recovers the unique accepted low color word -/

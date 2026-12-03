@@ -5,7 +5,7 @@ import Mathlib.Analysis.Normed.Module.HahnBanach
 import Mathlib.Order.Filter.Ultrafilter.Basic
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Topology.MetricSpace.ProperSpace
-import analysis.factor_generation.OperatorLimits
+import Analysis.FactorGeneration.OperatorLimits
 
 namespace OAI
 

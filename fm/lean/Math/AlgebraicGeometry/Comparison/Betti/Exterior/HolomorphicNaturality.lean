@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.CoefficientLinearity
-import algebraic_geometry.comparison.betti.holomorphic.OpenNaturality
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.CoefficientLinearity
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.OpenNaturality
 
 /-! # Holomorphic Naturality -/
 

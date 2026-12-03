@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenSeedInputs
-import computability.border_vnp.PackedHistoryBoxErasure
-import computability.border_vnp.PackedRoutingPlaced
+import Computability.BorderVNP.PackedFrozenSeedInputs
+import Computability.BorderVNP.PackedHistoryBoxErasure
+import Computability.BorderVNP.PackedRoutingPlaced
 
 /-! # The actual original and grouped source addresses of the signed profile return
 

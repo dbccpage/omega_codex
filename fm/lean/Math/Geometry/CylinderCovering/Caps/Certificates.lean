@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.caps.CertificatesDefinitions
-import geometry.cylinder_covering.caps.FiniteShape
-import geometry.cylinder_covering.caps.CompensationEstimates
+import Geometry.CylinderCovering.Caps.CertificatesDefinitions
+import Geometry.CylinderCovering.Caps.FiniteShape
+import Geometry.CylinderCovering.Caps.CompensationEstimates
 
 namespace OAI
 

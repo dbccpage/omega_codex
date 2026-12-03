@@ -1,5 +1,5 @@
-import probability.sle.mass.LocallyFiniteMeasureSubtract
-import probability.sle.mass.RationalTraceMassAdapted
+import Probability.SLE.Mass.LocallyFiniteMeasureSubtract
+import Probability.SLE.Mass.RationalTraceMassAdapted
 
 namespace OAI
 

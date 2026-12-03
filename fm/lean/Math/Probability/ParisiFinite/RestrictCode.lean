@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.CoreScaleSqLeOne
+import Probability.ParisiFinite.CoreScaleSqLeOne
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import analysis.irrational_rotation.rotation.RotationFieldExistence
-import analysis.irrational_rotation.rotation.ActualRotationCentrality
-import analysis.irrational_rotation.analysis.ScalarFieldLift
-import analysis.irrational_rotation.operators.RepresentedCommutation
-import analysis.irrational_rotation.analysis.FieldCovariance
-import analysis.irrational_rotation.model.OperatorProperties
+import Analysis.IrrationalRotation.Rotation.RotationFieldExistence
+import Analysis.IrrationalRotation.Rotation.ActualRotationCentrality
+import Analysis.IrrationalRotation.Analysis.ScalarFieldLift
+import Analysis.IrrationalRotation.Operators.RepresentedCommutation
+import Analysis.IrrationalRotation.Analysis.FieldCovariance
+import Analysis.IrrationalRotation.Model.OperatorProperties
 
 namespace OAI
 

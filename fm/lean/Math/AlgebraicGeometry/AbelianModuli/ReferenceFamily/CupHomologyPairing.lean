@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.product.Multiplication
-import algebraic_geometry.abelian_moduli.reference_family.CrossClassEvaluation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.Multiplication
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CrossClassEvaluation
 
 /-! # Cup Homology Pairing -/
 

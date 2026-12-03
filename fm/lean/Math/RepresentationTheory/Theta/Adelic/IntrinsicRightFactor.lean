@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.IntrinsicWeightedSplitting
-import representation_theory.weil.unitary_splitting.TensorModelCongruences
+import RepresentationTheory.Theta.Adelic.IntrinsicWeightedSplitting
+import RepresentationTheory.Weil.UnitarySplitting.TensorModelCongruences
 
 /-! # Intrinsic Right Factor -/
 

@@ -1,5 +1,5 @@
-import probability.posterior_replicas.gaussian.MatrixNoise
-import probability.posterior_replicas.gaussian.RandomComplement
+import Probability.PosteriorReplicas.Gaussian.MatrixNoise
+import Probability.PosteriorReplicas.Gaussian.RandomComplement
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.RawInterior
-import geometry.taming_compatibility.charts.LocalSmooth
-import geometry.taming_compatibility.functional.CompactCutoff
+import Geometry.TamingCompatibility.DifferentialForms.RawInterior
+import Geometry.TamingCompatibility.Charts.LocalSmooth
+import Geometry.TamingCompatibility.Functional.CompactCutoff
 
 namespace OAI
 

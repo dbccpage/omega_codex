@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.Property
-import algebraic_topology.cohomology.singular.UniversalCoefficient
+import AlgebraicTopology.Duality.Poincare.Property
+import AlgebraicTopology.Cohomology.Singular.UniversalCoefficient
 
 /-! # Compact Support Dual Cohomology -/
 

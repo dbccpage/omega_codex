@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.LowSlotMarks
-import number_theory.dirichlet_l.detector.LowSlotWeights
-import number_theory.dirichlet_l.reflection.Canonical
+import NumberTheory.DirichletL.Detector.LowSlotMarks
+import NumberTheory.DirichletL.Detector.LowSlotWeights
+import NumberTheory.DirichletL.Reflection.Canonical
 
 namespace OAI
 

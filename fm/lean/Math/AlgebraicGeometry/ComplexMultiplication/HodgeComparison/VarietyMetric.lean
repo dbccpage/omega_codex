@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.IntrinsicProjectiveCharts
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.IntrinsicProjectiveCharts
 
 /-! # Variety Metric -/
 

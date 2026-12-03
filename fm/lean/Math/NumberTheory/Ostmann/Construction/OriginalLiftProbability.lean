@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.OriginalPositiveFirstMoment
-import number_theory.ostmann.construction.OriginalWitnessProbability
-import number_theory.ostmann.characters.FourierGridMargin
+import NumberTheory.Ostmann.Construction.OriginalPositiveFirstMoment
+import NumberTheory.Ostmann.Construction.OriginalWitnessProbability
+import NumberTheory.Ostmann.Characters.FourierGridMargin
 
 namespace OAI
 

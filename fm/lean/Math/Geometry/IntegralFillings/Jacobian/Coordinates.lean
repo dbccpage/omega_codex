@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.integral_fillings.jacobian.Lipschitz
+import Geometry.IntegralFillings.Jacobian.Lipschitz
 
 namespace OAI
 

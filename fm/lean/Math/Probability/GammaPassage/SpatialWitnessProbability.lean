@@ -1,5 +1,5 @@
-import probability.gamma_passage.SpatialRareProbability
-import probability.gamma_passage.BKContinuous
+import Probability.GammaPassage.SpatialRareProbability
+import Probability.GammaPassage.BKContinuous
 
 namespace OAI
 

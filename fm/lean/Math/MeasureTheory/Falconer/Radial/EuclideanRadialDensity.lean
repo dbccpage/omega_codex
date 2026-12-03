@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.EuclideanPolar
-import measure_theory.falconer.radial.HyperplaneFiber
-import measure_theory.falconer.estimates.Availability
+import MeasureTheory.Falconer.Fourier.EuclideanPolar
+import MeasureTheory.Falconer.Radial.HyperplaneFiber
+import MeasureTheory.Falconer.Estimates.Availability
 
 namespace OAI
 

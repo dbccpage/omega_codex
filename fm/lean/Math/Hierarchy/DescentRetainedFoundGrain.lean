@@ -1,5 +1,5 @@
-import hierarchy.DescentOperandStemSource
-import hierarchy.DescentResetRetainedCableValue
+import Hierarchy.DescentOperandStemSource
+import Hierarchy.DescentResetRetainedCableValue
 
 namespace OAI
 /-! # Identifying the signed grain chosen by a retained operand, including old loops -/

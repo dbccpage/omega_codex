@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.analysis.BatchFunctionOwnLipschitz
+import Computability.VertexCover.Analysis.BatchFunctionOwnLipschitz
 
 namespace OAI
 

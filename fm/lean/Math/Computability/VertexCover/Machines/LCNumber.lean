@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.reduction.GridBudget
-import computability.vertex_cover.analysis.PowerValueRepetition
+import Computability.VertexCover.Reduction.GridBudget
+import Computability.VertexCover.Analysis.PowerValueRepetition
 
 namespace OAI
 

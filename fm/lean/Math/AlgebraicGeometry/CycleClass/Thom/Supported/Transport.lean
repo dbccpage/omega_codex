@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.supported.ProjectionCup
-import algebraic_geometry.cycle_class.thom.BinarySmallCupReversal
-import algebraic_geometry.cycle_class.thom.intersection.TwoSupportCup
+import AlgebraicGeometry.CycleClass.Thom.Supported.ProjectionCup
+import AlgebraicGeometry.CycleClass.Thom.BinarySmallCupReversal
+import AlgebraicGeometry.CycleClass.Thom.Intersection.TwoSupportCup
 
 /-! # Transport -/
 

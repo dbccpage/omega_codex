@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.InducedProductClosure
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.InducedProductClosure
 import Mathlib.Topology.Algebra.Group.Basic
 
 /-! # Induced Product Compatibility -/

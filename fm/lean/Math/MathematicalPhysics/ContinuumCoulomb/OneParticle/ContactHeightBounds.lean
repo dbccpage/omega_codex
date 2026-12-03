@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ContactAdjustment
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactAdjustment
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RetainedCoefficientSlice
-import combinatorics.progressions.probability.RefinedSliceLaws
+import Combinatorics.Progressions.Estimates.RetainedCoefficientSlice
+import Combinatorics.Progressions.Probability.RefinedSliceLaws
 
 namespace OAI
 

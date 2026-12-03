@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.InitialCharacterStatisticScaleError
-import number_theory.ostmann.characters.InitialCharacterStatisticScalePositive
+import NumberTheory.Ostmann.Characters.InitialCharacterStatisticScaleError
+import NumberTheory.Ostmann.Characters.InitialCharacterStatisticScalePositive
 
 namespace OAI
 

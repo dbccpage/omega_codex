@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.DominantCoefficient
+import Analysis.LipschitzHilbert.Phase.DominantCoefficient
 
 namespace OAI
 

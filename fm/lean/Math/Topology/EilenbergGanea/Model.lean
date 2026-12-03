@@ -1,5 +1,5 @@
-import topology.eilenberg_ganea.Seed
-import group_theory.right_angled_artin.ResidualFiniteness
+import Topology.EilenbergGanea.Seed
+import GroupTheory.RightAngledArtin.ResidualFiniteness
 import Mathlib.Algebra.Category.ModuleCat.ProjectiveDimension
 import Mathlib.RepresentationTheory.Basic
 import Mathlib.Topology.CWComplex.Classical.Basic

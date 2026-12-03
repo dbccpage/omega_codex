@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ProductHomotopySupport
-import algebraic_geometry.hodge_conjecture.degree_two.CrossQuotientSupport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ProductHomotopySupport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CrossQuotientSupport
 
 /-! # Whitney Cross Homotopy Support -/
 

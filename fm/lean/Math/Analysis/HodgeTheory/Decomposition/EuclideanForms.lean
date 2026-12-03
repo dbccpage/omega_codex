@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.AdjointCoefficients
+import Analysis.HodgeTheory.Decomposition.AdjointCoefficients
 
 /-! # Euclidean Forms -/
 

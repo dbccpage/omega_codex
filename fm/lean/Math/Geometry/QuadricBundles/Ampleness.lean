@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.Embedding
+import Geometry.QuadricBundles.Embedding
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.CanonicalCohomology
-import algebraic_topology.cohomology.singular.UniversalCoefficient
+import AlgebraicTopology.Kunneth.CanonicalCohomology
+import AlgebraicTopology.Cohomology.Singular.UniversalCoefficient
 
 /-! # Homology Cross Pairing -/
 

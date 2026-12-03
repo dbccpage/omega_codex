@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.CenteredHamiltonJacobiPairing
-import geometry.rcd.heat.CompactSubsetTimePairing
+import Geometry.RCD.Harmonic.CenteredHamiltonJacobiPairing
+import Geometry.RCD.Heat.CompactSubsetTimePairing
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.BoundedBoundaryC2
-import analysis.pde.dirichlet.BoundedBarriers
-import analysis.pde.dirichlet.periodic.LogData
+import Analysis.PDE.Dirichlet.BoundedBoundaryC2
+import Analysis.PDE.Dirichlet.BoundedBarriers
+import Analysis.PDE.Dirichlet.Periodic.LogData
 
 open Set Module
 open scoped Matrix ComplexOrder

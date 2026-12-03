@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.SingleBlockShearingContradiction
-import number_theory.duke_prime_degree.dynamics.SingleBlockCorrectedPairs
+import NumberTheory.DukePrimeDegree.Dynamics.SingleBlockShearingContradiction
+import NumberTheory.DukePrimeDegree.Dynamics.SingleBlockCorrectedPairs
 import Mathlib.MeasureTheory.Measure.Haar.Basic
 
 namespace OAI

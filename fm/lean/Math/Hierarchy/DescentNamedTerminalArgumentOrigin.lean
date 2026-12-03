@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalReachedPointerOrigin
-import hierarchy.DescentNamedTerminalPointerPins
-import hierarchy.DescentNamedHistoryShape
-import hierarchy.DescentNamedPrivateArchive
+import Hierarchy.DescentTerminalReachedPointerOrigin
+import Hierarchy.DescentNamedTerminalPointerPins
+import Hierarchy.DescentNamedHistoryShape
+import Hierarchy.DescentNamedPrivateArchive
 
 namespace OAI
 /-! # Interpreting the terminal pointer at its attained home and archive address -/

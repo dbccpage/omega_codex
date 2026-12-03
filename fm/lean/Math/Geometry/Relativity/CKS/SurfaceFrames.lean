@@ -1,4 +1,4 @@
-import geometry.relativity.cks.SchwarzschildHorizonExclusionDefinitions
+import Geometry.Relativity.CKS.SchwarzschildHorizonExclusionDefinitions
 
 namespace OAI
 

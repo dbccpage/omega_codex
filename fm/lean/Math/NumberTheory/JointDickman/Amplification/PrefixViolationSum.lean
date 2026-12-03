@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CoefficientViolationBounds
+import NumberTheory.JointDickman.Counting.CoefficientViolationBounds
 
 namespace OAI
 

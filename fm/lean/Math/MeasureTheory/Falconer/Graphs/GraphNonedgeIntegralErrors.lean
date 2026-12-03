@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.GraphActualNonedgeGeometry
-import measure_theory.falconer.graphs.GraphEtaIntegratedNonedge
-import measure_theory.falconer.graphs.GraphZIntegratedNonedge
+import MeasureTheory.Falconer.Graphs.GraphActualNonedgeGeometry
+import MeasureTheory.Falconer.Graphs.GraphEtaIntegratedNonedge
+import MeasureTheory.Falconer.Graphs.GraphZIntegratedNonedge
 
 namespace OAI
 

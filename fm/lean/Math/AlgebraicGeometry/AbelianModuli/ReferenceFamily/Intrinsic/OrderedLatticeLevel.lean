@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.MarkedLatticeIso
-import algebraic_geometry.abelian_moduli.reference_family.complex.ComplexLevel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.MarkedLatticeIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.ComplexLevel
 
 /-! # Ordered Lattice Level -/
 

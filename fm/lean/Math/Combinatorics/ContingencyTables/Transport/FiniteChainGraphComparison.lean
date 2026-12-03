@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.FiniteChainWeightVariance
+import Combinatorics.ContingencyTables.Transport.FiniteChainWeightVariance
 
 namespace OAI
 

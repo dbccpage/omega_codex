@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AffineBlockScale
+import Combinatorics.Progressions.Lattices.AffineBlockScale
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.kernel.SpecialFiber
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.SpecialFiber
 
 /-! # Split Component Kernel -/
 

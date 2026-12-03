@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideControl
+import Hierarchy.TaggedWideControl
 
 namespace OAI
 /-! # Heights and numbers of row slots for the two kinds of control sort -/

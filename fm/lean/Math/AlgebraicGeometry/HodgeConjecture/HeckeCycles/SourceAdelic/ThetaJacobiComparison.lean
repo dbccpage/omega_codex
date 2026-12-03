@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaRealAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaThetaComparison
-import algebraic_geometry.hodge_conjecture.hecke_cycles.JacobiReindex
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SymplecticConjugation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaRealAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaThetaComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.JacobiReindex
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SymplecticConjugation
 
 /-! # Theta Jacobi Comparison -/
 

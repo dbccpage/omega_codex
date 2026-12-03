@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.Trimming
+import Probability.ThorpShuffle.Trimming
 
 namespace OAI
 

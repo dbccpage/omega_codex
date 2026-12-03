@@ -1,4 +1,4 @@
-import computability.border_vnp.CellBoxSpanStatic
+import Computability.BorderVNP.CellBoxSpanStatic
 
 /-! # Combined private box span for arbitrary binary identifier widths
 

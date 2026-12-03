@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.AwayLattice
+import RepresentationTheory.Theta.Geometric.AwayLattice
 
 /-! # Principal Away Lattice -/
 

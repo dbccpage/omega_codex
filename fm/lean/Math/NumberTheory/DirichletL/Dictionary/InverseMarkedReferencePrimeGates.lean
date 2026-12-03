@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.dictionary.InverseMarkedReferenceDeleted
-import number_theory.dirichlet_l.detector.DetectorMomentPrimeGeometry
+import NumberTheory.DirichletL.Dictionary.InverseMarkedReferenceDeleted
+import NumberTheory.DirichletL.Detector.DetectorMomentPrimeGeometry
 
 namespace OAI
 

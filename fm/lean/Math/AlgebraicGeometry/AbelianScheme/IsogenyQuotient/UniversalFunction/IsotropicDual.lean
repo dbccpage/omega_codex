@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.IsotropicPicardRepresentation
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.PicardDual
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.IsotropicPicardRepresentation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.PicardDual
 
 /-! # Isotropic Dual -/
 

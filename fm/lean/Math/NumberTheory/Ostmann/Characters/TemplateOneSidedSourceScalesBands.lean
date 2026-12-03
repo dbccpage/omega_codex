@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.SourceTemplateActualDisjoint
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWindowsCells
-import number_theory.ostmann.characters.TemplateOneSidedSourceScalesBasic
+import NumberTheory.Ostmann.Characters.SourceTemplateActualDisjoint
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWindowsCells
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSourceScalesBasic
 
 namespace OAI
 

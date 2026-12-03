@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.MetricDualBasis
-import analysis.hodge_theory.decomposition.BivectorContraction
+import Analysis.HodgeTheory.Decomposition.MetricDualBasis
+import Analysis.HodgeTheory.Decomposition.BivectorContraction
 
 /-! # Lefschetz Symbol -/
 

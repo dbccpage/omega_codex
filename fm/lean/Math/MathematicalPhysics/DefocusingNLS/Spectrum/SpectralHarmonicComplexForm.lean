@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicPhase
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicPhase
 
 namespace OAI
 

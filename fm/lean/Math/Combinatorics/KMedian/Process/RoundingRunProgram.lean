@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryRepeat
-import combinatorics.k_median.process.RoundingStateCompiler
-import combinatorics.k_median.process.RoundingRunHeight
+import Combinatorics.KMedian.Binary.BinaryRepeat
+import Combinatorics.KMedian.Process.RoundingStateCompiler
+import Combinatorics.KMedian.Process.RoundingRunHeight
 
 namespace OAI
 

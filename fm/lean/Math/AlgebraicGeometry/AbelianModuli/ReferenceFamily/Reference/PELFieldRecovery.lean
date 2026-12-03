@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PicardPolarizationComparison
-import algebraic_geometry.abelian_moduli.reference_family.reference.PELObject
-import representation_theory.theta.geometric.rational.CMLinearity
-import number_theory.arithmetic_groups.Trace
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PicardPolarizationComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PELObject
+import RepresentationTheory.Theta.Geometric.Rational.CMLinearity
+import NumberTheory.ArithmeticGroups.Trace
 import Mathlib.Algebra.Module.Rat
 
 /-! # PEL Field Recovery -/

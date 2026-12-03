@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenEpochPhysicalMidpoints
-import computability.border_vnp.ShortenRecurrence
+import Computability.BorderVNP.ShortenEpochPhysicalMidpoints
+import Computability.BorderVNP.ShortenRecurrence
 
 /-!
 # Both shortening estimates on the actual output at a quotient level

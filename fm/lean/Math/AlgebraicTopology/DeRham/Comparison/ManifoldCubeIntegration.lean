@@ -1,9 +1,9 @@
-import algebraic_topology.de_rham.comparison.NormedManifoldPullback
-import algebraic_topology.de_rham.comparison.ComplexStokes
-import algebraic_topology.de_rham.comparison.StokesF
-import algebraic_topology.de_rham.comparison.NormalizedIntegrationNaturality
-import analysis.differential_forms.manifold.ManifoldDeRhamPullback
-import algebraic_topology.de_rham.comparison.CubicalDegenerateIntegration
+import AlgebraicTopology.DeRham.Comparison.NormedManifoldPullback
+import AlgebraicTopology.DeRham.Comparison.ComplexStokes
+import AlgebraicTopology.DeRham.Comparison.StokesF
+import AlgebraicTopology.DeRham.Comparison.NormalizedIntegrationNaturality
+import Analysis.DifferentialForms.Manifold.ManifoldDeRhamPullback
+import AlgebraicTopology.DeRham.Comparison.CubicalDegenerateIntegration
 
 /-! # Manifold Cube Integration -/
 

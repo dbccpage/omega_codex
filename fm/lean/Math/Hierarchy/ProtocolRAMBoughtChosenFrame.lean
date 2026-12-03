@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMColumnReaderBounds
-import hierarchy.ProtocolRAMPrefixAgreement
+import Hierarchy.ProtocolRAMColumnReaderBounds
+import Hierarchy.ProtocolRAMPrefixAgreement
 
 namespace OAI
 /-! # Temporal frame for the selected original birth shelf -/

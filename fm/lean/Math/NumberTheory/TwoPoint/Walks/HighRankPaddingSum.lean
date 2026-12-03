@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.HighRankFixedPadding
-import number_theory.two_point.bounds.PaddingCatalog
+import NumberTheory.TwoPoint.Walks.HighRankFixedPadding
+import NumberTheory.TwoPoint.Bounds.PaddingCatalog
 
 namespace OAI
 

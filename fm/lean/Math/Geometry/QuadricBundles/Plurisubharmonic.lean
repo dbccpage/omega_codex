@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.DiskHessian
+import Geometry.QuadricBundles.DiskHessian
 
 namespace OAI
 

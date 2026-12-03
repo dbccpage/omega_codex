@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.IntrinsicCurvatureInvariant
-import algebraic_geometry.picard.theta_construction.IntrinsicPeriodDifferential
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernPeriod
+import AlgebraicGeometry.Picard.ThetaConstruction.IntrinsicCurvatureInvariant
+import AlgebraicGeometry.Picard.ThetaConstruction.IntrinsicPeriodDifferential
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernPeriod
 
 /-! # Intrinsic Chern Pairing -/
 

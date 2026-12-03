@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalBootedGeometryProfile
-import computability.border_vnp.CellPacketGeometryNativePlaces
-import computability.border_vnp.FiniteEvaluatorReturnedTerminalOperands
-import computability.border_vnp.PackedFinalCellFields
-import computability.border_vnp.PackedCellAddressRead
+import Computability.BorderVNP.DiagonalBootedGeometryProfile
+import Computability.BorderVNP.CellPacketGeometryNativePlaces
+import Computability.BorderVNP.FiniteEvaluatorReturnedTerminalOperands
+import Computability.BorderVNP.PackedFinalCellFields
+import Computability.BorderVNP.PackedCellAddressRead
 
 /-! # Native private widths at the published marker ranges of the genuine geometry return -/
 

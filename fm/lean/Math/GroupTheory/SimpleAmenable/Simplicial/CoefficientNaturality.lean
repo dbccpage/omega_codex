@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.ExactShapeHomology
-import group_theory.simple_amenable.simplicial.CoefficientNerve
+import GroupTheory.SimpleAmenable.Homology.ExactShapeHomology
+import GroupTheory.SimpleAmenable.Simplicial.CoefficientNerve
 
 namespace OAI
 

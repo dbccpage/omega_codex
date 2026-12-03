@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.CotangentDimension
-import arithmetic_geometry.ordinary_locus.openness.GeometricDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.CotangentDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.GeometricDimension
 
 /-! # Smooth Relative Dimension -/
 

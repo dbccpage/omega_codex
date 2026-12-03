@@ -1,6 +1,6 @@
-import combinatorics.ryser.construction.LabelAction
-import combinatorics.ryser.construction.FiniteSelectionCounting
-import combinatorics.ryser.geometry.AffineJoins
+import Combinatorics.Ryser.Construction.LabelAction
+import Combinatorics.Ryser.Construction.FiniteSelectionCounting
+import Combinatorics.Ryser.Geometry.AffineJoins
 
 namespace OAI
 

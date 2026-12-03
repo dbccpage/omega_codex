@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.HorizontalFamilyGrading
-import algebraic_geometry.intersection_theory.projection_formula.principal.ClosedSectionCycle
-import algebraic_geometry.intersection_theory.projection_formula.GlobalHorizontalCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HorizontalFamilyGrading
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ClosedSectionCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GlobalHorizontalCycle
 
 /-! # Source Horizontal Cycle -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech_prism.Differentials
-import number_theory.padic_hodge.integral_comparison.cech_prism.EvaluationNaturality
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.Differentials
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.EvaluationNaturality
 
 /-! # Faces -/
 

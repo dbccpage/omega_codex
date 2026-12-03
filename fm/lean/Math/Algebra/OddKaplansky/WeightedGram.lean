@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.FreeShiftCount
+import Algebra.OddKaplansky.FreeShiftCount
 
 namespace OAI
 

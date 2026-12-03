@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalArchiveCellPointer
-import hierarchy.DescentTerminalReachedPointerOrigin
-import hierarchy.DescentArchiveOriginalSlot
+import Hierarchy.DescentTerminalArchiveCellPointer
+import Hierarchy.DescentTerminalReachedPointerOrigin
+import Hierarchy.DescentArchiveOriginalSlot
 
 namespace OAI
 /-! # Reading live terminal rectangles at the actual archived scalar node -/

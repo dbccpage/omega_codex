@@ -1,8 +1,8 @@
-import computability.quantum_factoring.BitStackGCD
-import computability.quantum_factoring.BitStackListIndex
-import computability.quantum_factoring.BitStackListLength
-import computability.quantum_factoring.BitStackTabulate
-import optimization.linear_programming.price_game.MarketAugmentBits
+import Computability.QuantumFactoring.BitStackGCD
+import Computability.QuantumFactoring.BitStackListIndex
+import Computability.QuantumFactoring.BitStackListLength
+import Computability.QuantumFactoring.BitStackTabulate
+import Optimization.LinearProgramming.PriceGame.MarketAugmentBits
 import Mathlib.Data.List.FinRange
 
 /-! # Compiling binary transshipment capacity schedules to bit stacks

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.GaussianPerturbation
-import combinatorics.progressions.lattices.LatticeHyperplaneBasis
+import Combinatorics.Progressions.Estimates.GaussianPerturbation
+import Combinatorics.Progressions.Lattices.LatticeHyperplaneBasis
 
 namespace OAI
 

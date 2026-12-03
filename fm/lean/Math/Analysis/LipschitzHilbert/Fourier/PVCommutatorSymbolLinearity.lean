@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.BoundedVerticalMultiplier
-import analysis.lipschitz_hilbert.estimates.PrincipalValueProfileCommutator
-import analysis.lipschitz_hilbert.fourier.VerticalProjectionAlgebra
+import Analysis.LipschitzHilbert.Fourier.BoundedVerticalMultiplier
+import Analysis.LipschitzHilbert.Estimates.PrincipalValueProfileCommutator
+import Analysis.LipschitzHilbert.Fourier.VerticalProjectionAlgebra
 
 namespace OAI
 

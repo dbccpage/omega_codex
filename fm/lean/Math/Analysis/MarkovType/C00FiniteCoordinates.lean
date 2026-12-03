@@ -1,4 +1,4 @@
-import analysis.markov_type.OrderedSequences
+import Analysis.MarkovType.OrderedSequences
 import Mathlib.Data.Finset.Lattice.Fold
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.Analysis.Normed.Group.Basic

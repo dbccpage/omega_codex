@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PicardConstruction
-import algebraic_geometry.abelian_moduli.reference_family.reference.IsogenyType
-import algebraic_geometry.abelian_moduli.reference_family.reference.FixedBasis
-import algebraic_geometry.abelian_moduli.reference_family.reference.ModelComparison
-import representation_theory.theta.geometric.intrinsic.PositiveDifference
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PicardConstruction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.IsogenyType
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.FixedBasis
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.ModelComparison
+import RepresentationTheory.Theta.Geometric.Intrinsic.PositiveDifference
 
 /-! # Polarized Construction -/
 

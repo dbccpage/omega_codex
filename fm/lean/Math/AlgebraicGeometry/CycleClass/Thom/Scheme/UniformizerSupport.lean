@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.SchemeUniformizerSupport
-import algebraic_geometry.cycle_class.thom.scheme.SectionCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.SchemeUniformizerSupport
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SectionCoordinates
 
 /-! # Uniformizer Support -/
 

@@ -1,11 +1,11 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ParameterEnumeration
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.EvaluatedSubspaces
-import algebraic_geometry.isogenies.neighbor_counting.CoordinateEnumeration
-import algebraic_geometry.isogenies.neighbor_counting.joint.CoordinateSubspaces
-import algebraic_geometry.isogenies.neighbor_counting.joint.CoordinateData
-import algebraic_geometry.isogenies.neighbor_counting.joint.KernelParameters
-import algebraic_geometry.isogenies.neighbor_counting.joint.RationalMembership
-import algebraic_geometry.isogenies.neighbor_counting.CoordinateMapValues
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ParameterEnumeration
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.EvaluatedSubspaces
+import AlgebraicGeometry.Isogenies.NeighborCounting.CoordinateEnumeration
+import AlgebraicGeometry.Isogenies.NeighborCounting.Joint.CoordinateSubspaces
+import AlgebraicGeometry.Isogenies.NeighborCounting.Joint.CoordinateData
+import AlgebraicGeometry.Isogenies.NeighborCounting.Joint.KernelParameters
+import AlgebraicGeometry.Isogenies.NeighborCounting.Joint.RationalMembership
+import AlgebraicGeometry.Isogenies.NeighborCounting.CoordinateMapValues
 
 /-! # Coordinate Subspaces -/
 

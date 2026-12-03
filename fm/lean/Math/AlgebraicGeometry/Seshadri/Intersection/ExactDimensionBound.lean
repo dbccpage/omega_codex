@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.Frames
-import algebraic_geometry.seshadri.intersection.EulerExact
+import AlgebraicGeometry.Seshadri.Sheaves.Frames
+import AlgebraicGeometry.Seshadri.Intersection.EulerExact
 
 namespace OAI
 

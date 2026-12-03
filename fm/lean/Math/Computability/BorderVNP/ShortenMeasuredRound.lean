@@ -1,8 +1,8 @@
-import computability.border_vnp.ShortenPreparedPlacement
-import computability.border_vnp.ShortenPreparedMean
-import computability.border_vnp.ShortenPreparedMidpoints
-import computability.border_vnp.ShortenEpochChoosePlaced
-import computability.border_vnp.ShortenPlacedMeasurements
+import Computability.BorderVNP.ShortenPreparedPlacement
+import Computability.BorderVNP.ShortenPreparedMean
+import Computability.BorderVNP.ShortenPreparedMidpoints
+import Computability.BorderVNP.ShortenEpochChoosePlaced
+import Computability.BorderVNP.ShortenPlacedMeasurements
 
 /-!
 # The measured physical combining round

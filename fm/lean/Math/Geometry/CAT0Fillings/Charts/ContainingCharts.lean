@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.charts.DomainRestriction
+import Geometry.CAT0Fillings.Charts.DomainRestriction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.IdealSelection
+import Computability.DegreeRigidity.SetModels.IdealSelection
 
 namespace OAI
 

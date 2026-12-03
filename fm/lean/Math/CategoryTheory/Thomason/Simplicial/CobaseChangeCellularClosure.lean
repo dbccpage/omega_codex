@@ -1,4 +1,4 @@
-import category_theory.thomason.transfer.StreetLocalizationFromModel
+import CategoryTheory.Thomason.Transfer.StreetLocalizationFromModel
 import Mathlib.CategoryTheory.Limits.FunctorCategory.Shapes.Pullbacks
 
 namespace OAI

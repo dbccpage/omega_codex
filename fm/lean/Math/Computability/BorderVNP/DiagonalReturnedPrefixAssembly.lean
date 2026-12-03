@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPrefixFinishRun
-import computability.border_vnp.DiagonalFrozenPrefixFinishCalibration
-import computability.border_vnp.DiagonalSourceReturnedInputs
+import Computability.BorderVNP.DiagonalPrefixFinishRun
+import Computability.BorderVNP.DiagonalFrozenPrefixFinishCalibration
+import Computability.BorderVNP.DiagonalSourceReturnedInputs
 
 /-! # Building a positive-prefix finish from its returned source reports -/
 

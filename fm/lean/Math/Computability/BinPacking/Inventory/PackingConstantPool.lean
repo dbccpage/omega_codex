@@ -1,4 +1,4 @@
-import computability.bin_packing.machines.PackingJobLoop
+import Computability.BinPacking.Machines.PackingJobLoop
 
 namespace OAI
 

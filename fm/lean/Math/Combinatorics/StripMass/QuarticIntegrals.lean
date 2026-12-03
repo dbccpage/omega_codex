@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.CauchyMatrices
+import Combinatorics.StripMass.CauchyMatrices
 
 namespace OAI
 

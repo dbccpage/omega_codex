@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedPriorPaidCore
-import hierarchy.TaggedWireDatedLedger
-import hierarchy.TaggedWirePaidPrefixFrame
+import Hierarchy.ProbeFixedPriorPaidCore
+import Hierarchy.TaggedWireDatedLedger
+import Hierarchy.TaggedWirePaidPrefixFrame
 
 namespace OAI
 /-! # The original paid-edge array at a changing calendar prefix -/

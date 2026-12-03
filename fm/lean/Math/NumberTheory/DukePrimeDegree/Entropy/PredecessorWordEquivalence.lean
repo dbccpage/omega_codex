@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.PredecessorWholeFutureEntropy
+import NumberTheory.DukePrimeDegree.Entropy.PredecessorWholeFutureEntropy
 
 namespace OAI
 

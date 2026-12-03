@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.rules.ConnectedWords
+import GroupTheory.PeriodicGroups.Rules.ConnectedWords
 
 namespace OAI
 

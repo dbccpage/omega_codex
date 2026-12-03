@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamTapeInputHeader
-import computability.vpvnp.RAMTapeInputFields
+import Computability.BorderVNP.TeamTapeInputHeader
+import Computability.VPVNP.RAMTapeInputFields
 
 /-! # Extracting all input-memory bits from a team processor tape
 

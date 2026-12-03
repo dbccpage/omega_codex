@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierModel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingFromPoints
-import algebraic_geometry.abelian_scheme.cartier_duality.Evaluation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierModel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingFromPoints
+import AlgebraicGeometry.AbelianScheme.CartierDuality.Evaluation
 
 /-! # Cartier Pairing -/
 

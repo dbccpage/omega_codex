@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityRandomHaarLog
-import probability.invariant_ising.cavity.CavityCanonicalTreeLogLaw
-import probability.invariant_ising.cavity.CavityTreeLogIntegrability
-import probability.invariant_ising.cavity.CavityExtraLogAverage
+import Probability.InvariantIsing.Cavity.CavityRandomHaarLog
+import Probability.InvariantIsing.Cavity.CavityCanonicalTreeLogLaw
+import Probability.InvariantIsing.Cavity.CavityTreeLogIntegrability
+import Probability.InvariantIsing.Cavity.CavityExtraLogAverage
 
 namespace OAI
 

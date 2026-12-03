@@ -1,4 +1,4 @@
-import probability.signed_sweeps.PiTensorMatrix
+import Probability.SignedSweeps.PiTensorMatrix
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.counting.Deficiency
-import combinatorics.low_space_subset_sum.counting.Entropy
-import combinatorics.low_space_subset_sum.counting.Resources
+import Combinatorics.LowSpaceSubsetSum.Counting.Deficiency
+import Combinatorics.LowSpaceSubsetSum.Counting.Entropy
+import Combinatorics.LowSpaceSubsetSum.Counting.Resources
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Finset.Max
 

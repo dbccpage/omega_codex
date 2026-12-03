@@ -1,5 +1,5 @@
-import analysis.nuclearity.PureProductIdealDetection
-import analysis.pure_infiniteness.InnerHomCompression
+import Analysis.Nuclearity.PureProductIdealDetection
+import Analysis.PureInfiniteness.InnerHomCompression
 
 namespace OAI
 

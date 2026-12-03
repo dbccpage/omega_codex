@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootPairingL2
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootBruhatMass
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootWeylFixed
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootPairingL2
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootBruhatMass
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootWeylFixed
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import combinatorics.contingency_tables.transport.DirectedBFSCode
-import combinatorics.matching_count.complexity.TreePolynomialCollections
-import combinatorics.matching_count.machines.TreeSum
-import combinatorics.matching_count.machines.TreeFastLookup
-import combinatorics.matching_count.complexity.TreeCostMeasure
+import Combinatorics.ContingencyTables.Transport.DirectedBFSCode
+import Combinatorics.MatchingCount.Complexity.TreePolynomialCollections
+import Combinatorics.MatchingCount.Machines.TreeSum
+import Combinatorics.MatchingCount.Machines.TreeFastLookup
+import Combinatorics.MatchingCount.Complexity.TreeCostMeasure
 
 namespace OAI
 

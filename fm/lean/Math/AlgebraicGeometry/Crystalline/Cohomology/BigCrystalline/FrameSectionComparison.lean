@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameGlobalAcyclic
-import number_theory.padic_hodge.integral_comparison.acyclic.ResolutionZero
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameGlobalAcyclic
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ResolutionZero
 
 /-! # Frame Section Comparison -/
 

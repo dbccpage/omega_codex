@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataHighDensityPopularRecovery
-import analysis.lipschitz_hilbert.packets.PacketDataIntrinsicCrossEnergy
+import Analysis.LipschitzHilbert.Packets.PacketDataHighDensityPopularRecovery
+import Analysis.LipschitzHilbert.Packets.PacketDataIntrinsicCrossEnergy
 
 namespace OAI
 

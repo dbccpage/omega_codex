@@ -1,4 +1,4 @@
-import analysis.pde.green.LocalExtension
+import Analysis.PDE.Green.LocalExtension
 
 /-! Smooth sublevel localization on an active parameter set.  The extension
 is exact on those fibers; outside them it may have a degenerate zero level,

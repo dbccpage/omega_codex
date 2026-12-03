@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.FiniteLift
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ScalarCocycle
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.FiniteLift
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ScalarCocycle
 
 /-! # Real Lift -/
 

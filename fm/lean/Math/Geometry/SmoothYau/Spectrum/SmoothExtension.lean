@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.FlowInitialFderiv
-import geometry.smooth_yau.smoothness.NormIteratedFDerivScalarDirection
+import Geometry.SmoothYau.Smoothness.FlowInitialFderiv
+import Geometry.SmoothYau.Smoothness.NormIteratedFDerivScalarDirection
 
 namespace OAI
 

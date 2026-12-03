@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.WeightedPhysicalCollars
-import analysis.circle_domains.topology.SphereNeighborhoods
-import analysis.circle_domains.topology.SmallRegularLevelArcs
+import Analysis.CircleDomains.Modulus.WeightedPhysicalCollars
+import Analysis.CircleDomains.Topology.SphereNeighborhoods
+import Analysis.CircleDomains.Topology.SmallRegularLevelArcs
 
 namespace OAI
 

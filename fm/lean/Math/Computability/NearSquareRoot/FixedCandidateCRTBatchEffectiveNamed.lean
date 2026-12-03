@@ -1,7 +1,7 @@
-import computability.near_square_root.FixedCandidateCRTBatchEffective
-import computability.near_square_root.FixedCandidateCRTBatchEffectivePrice
-import computability.near_square_root.FixedCandidateCRTBatchPriceSize
-import computability.near_square_root.SynchronizedPermutationConjugateCompiled
+import Computability.NearSquareRoot.FixedCandidateCRTBatchEffective
+import Computability.NearSquareRoot.FixedCandidateCRTBatchEffectivePrice
+import Computability.NearSquareRoot.FixedCandidateCRTBatchPriceSize
+import Computability.NearSquareRoot.SynchronizedPermutationConjugateCompiled
 
 /-! # The named CRT batch command on arbitrary position-reserve guesses -/
 

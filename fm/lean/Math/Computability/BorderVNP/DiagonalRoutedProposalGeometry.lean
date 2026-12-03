@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalRoutedCallRows
-import computability.border_vnp.DiagonalNativeReportBindings
+import Computability.BorderVNP.DiagonalRoutedCallRows
+import Computability.BorderVNP.DiagonalNativeReportBindings
 
 namespace OAI
 namespace Computability

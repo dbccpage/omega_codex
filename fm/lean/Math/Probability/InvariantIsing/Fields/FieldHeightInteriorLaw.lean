@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.FieldHeightLists
-import probability.invariant_ising.fields.FieldRootPrefixLaw
-import probability.invariant_ising.fields.FieldAdjacentScalarLaw
+import Probability.InvariantIsing.Fields.FieldHeightLists
+import Probability.InvariantIsing.Fields.FieldRootPrefixLaw
+import Probability.InvariantIsing.Fields.FieldAdjacentScalarLaw
 
 namespace OAI
 

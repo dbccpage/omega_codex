@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.line.CovectorTypes
-import analysis.hodge_theory.decomposition.ProjectiveCovectorConnection
-import analysis.hodge_theory.decomposition.MetricCovariantInsertion
+import AlgebraicGeometry.DivisorClass.Chern.Line.CovectorTypes
+import Analysis.HodgeTheory.Decomposition.ProjectiveCovectorConnection
+import Analysis.HodgeTheory.Decomposition.MetricCovariantInsertion
 
 /-! # Covector Neg -/
 

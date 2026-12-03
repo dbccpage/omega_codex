@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchingCell
-import hierarchy.DescentPackedLocalMatch
+import Hierarchy.DescentPackedMatchingCell
+import Hierarchy.DescentPackedLocalMatch
 
 namespace OAI
 /-! # The fixed small-key table for complete local whole-item matching -/

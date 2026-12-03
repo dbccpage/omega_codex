@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.FourBalancedDual
-import combinatorics.progressions.linear.NativeSharedFreeRankRelation
+import Combinatorics.Progressions.Linear.FourBalancedDual
+import Combinatorics.Progressions.Linear.NativeSharedFreeRankRelation
 
 namespace OAI
 

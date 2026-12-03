@@ -1,7 +1,7 @@
-import probability.diluted_spin.PhysicalShapeError
-import probability.diluted_spin.QIntegration
-import probability.diluted_spin.ReservoirRate
-import probability.diluted_spin.RootDeviationDistance
+import Probability.DilutedSpin.PhysicalShapeError
+import Probability.DilutedSpin.QIntegration
+import Probability.DilutedSpin.ReservoirRate
+import Probability.DilutedSpin.RootDeviationDistance
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.VerticalFrequencyIdentification
+import Combinatorics.Progressions.Fourier.VerticalFrequencyIdentification
 
 namespace OAI
 

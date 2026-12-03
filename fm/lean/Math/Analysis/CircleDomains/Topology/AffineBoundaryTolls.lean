@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.AffineIntervalImages
-import analysis.circle_domains.selection.AffineTagRestriction
-import analysis.circle_domains.modulus.TimeIncidenceReparametrization
-import analysis.circle_domains.selection.PreterminalTolls
+import Analysis.CircleDomains.Topology.AffineIntervalImages
+import Analysis.CircleDomains.Selection.AffineTagRestriction
+import Analysis.CircleDomains.Modulus.TimeIncidenceReparametrization
+import Analysis.CircleDomains.Selection.PreterminalTolls
 
 namespace OAI
 

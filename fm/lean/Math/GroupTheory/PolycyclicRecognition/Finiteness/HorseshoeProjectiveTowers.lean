@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.HorseshoeSyzygySequence
-import group_theory.polycyclic_recognition.finiteness.ProjectiveTowerExactness
+import GroupTheory.PolycyclicRecognition.Finiteness.HorseshoeSyzygySequence
+import GroupTheory.PolycyclicRecognition.Finiteness.ProjectiveTowerExactness
 
 namespace OAI
 

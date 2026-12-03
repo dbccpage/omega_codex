@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedTreeFullRegular
-import probability.invariant_ising.magnetic.RestrictedSpecialCutoffError
-import probability.invariant_ising.magnetic.RestrictedGeometricTail
+import Probability.InvariantIsing.Magnetic.RestrictedTreeFullRegular
+import Probability.InvariantIsing.Magnetic.RestrictedSpecialCutoffError
+import Probability.InvariantIsing.Magnetic.RestrictedGeometricTail
 
 namespace OAI
 

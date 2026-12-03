@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal_reference.SingleBaseCoordinates
-import number_theory.padic_hodge.integral_comparison.cech.ComplexCoefficientIso
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.SingleBaseCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ComplexCoefficientIso
 
 /-! # Coefficient -/
 

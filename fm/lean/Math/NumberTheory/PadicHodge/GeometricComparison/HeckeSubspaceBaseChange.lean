@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.SubspaceBaseI
+import NumberTheory.PadicHodge.GeometricComparison.SubspaceBaseI
 
 /-! # Hecke Subspace Base Change -/
 

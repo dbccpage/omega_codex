@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.RealChartExtension
-import analysis.hodge_theory.decomposition.ChartIntegral
+import AlgebraicGeometry.DivisorClass.Chern.RealChartExtension
+import Analysis.HodgeTheory.Decomposition.ChartIntegral
 
 /-! # Global Pair Chart Integral -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.TupleFamily
-import number_theory.dirichlet_l.reflection.SourceSectors
+import NumberTheory.DirichletL.Reflection.TupleFamily
+import NumberTheory.DirichletL.Reflection.SourceSectors
 
 namespace OAI
 

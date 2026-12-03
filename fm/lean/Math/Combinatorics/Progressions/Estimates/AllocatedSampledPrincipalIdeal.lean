@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.SampledWeightedMixtureError
+import Combinatorics.Progressions.Probability.SampledWeightedMixtureError
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorPerturbationObjective
+import Probability.InvariantIsing.Arrays.TensorPerturbationObjective
 
 namespace OAI
 

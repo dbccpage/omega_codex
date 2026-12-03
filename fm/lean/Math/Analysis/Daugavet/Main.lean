@@ -1,4 +1,4 @@
-import analysis.daugavet.LimitingSlices
+import Analysis.Daugavet.LimitingSlices
 
 namespace OAI
 

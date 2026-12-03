@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.Model
-import probability.binary_sweep.representations.IsotypicProjectionMoment
+import Probability.BinarySweep.Model
+import Probability.BinarySweep.Representations.IsotypicProjectionMoment
 
 namespace OAI
 

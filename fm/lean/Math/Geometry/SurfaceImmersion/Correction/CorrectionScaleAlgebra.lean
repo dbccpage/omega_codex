@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.ExactCorrectionRecurrence
+import Geometry.SurfaceImmersion.Correction.ExactCorrectionRecurrence
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 namespace OAI

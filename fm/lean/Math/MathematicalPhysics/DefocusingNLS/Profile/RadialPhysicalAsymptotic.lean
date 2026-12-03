@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialCartesianSmooth
-import mathematical_physics.defocusing_nls.profile.RadialPhysicalFactor
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCartesianSmooth
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPhysicalFactor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.Difference
-import analysis.pde.variational.CellL2
+import Analysis.PDE.Weak.Elliptic.Difference
+import Analysis.PDE.Variational.CellL2
 
 noncomputable section
 open Set _root_.MeasureTheory InnerProductSpace

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.IntervalSieveEuler
-import number_theory.totient_asymptotic.SieveCutoff
+import NumberTheory.TotientAsymptotic.IntervalSieveEuler
+import NumberTheory.TotientAsymptotic.SieveCutoff
 
 namespace OAI
 

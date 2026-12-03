@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.CenteredHarmonicEnergy
-import geometry.rcd.sobolev.ContinuousLocalGradientBound
-import geometry.rcd.harmonic.FirstOrderLocalization
+import Geometry.RCD.Sobolev.CenteredHarmonicEnergy
+import Geometry.RCD.Sobolev.ContinuousLocalGradientBound
+import Geometry.RCD.Harmonic.FirstOrderLocalization
 
 namespace OAI
 

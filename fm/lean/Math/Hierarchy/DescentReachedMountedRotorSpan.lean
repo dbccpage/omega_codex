@@ -1,9 +1,9 @@
-import hierarchy.DescentMountedRotorTransport
-import hierarchy.DescentMountedStemWord
-import hierarchy.DescentGoodTapIssuedWord
-import hierarchy.DescentFreshArgumentRoom
-import hierarchy.DescentNamedRotorAddressRoom
-import hierarchy.DescentResetOriginRangeShape
+import Hierarchy.DescentMountedRotorTransport
+import Hierarchy.DescentMountedStemWord
+import Hierarchy.DescentGoodTapIssuedWord
+import Hierarchy.DescentFreshArgumentRoom
+import Hierarchy.DescentNamedRotorAddressRoom
+import Hierarchy.DescentResetOriginRangeShape
 
 namespace OAI
 /-! # The measured rotor range on an original reached bank and its actual gate -/

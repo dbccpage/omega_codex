@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialComplexDilationIdentity
-import mathematical_physics.defocusing_nls.profile.RadialComplexVirialCoercivity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialComplexDilationIdentity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialComplexVirialCoercivity
 
 namespace OAI
 

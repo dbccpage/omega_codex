@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.toric.SixModelComparisonData
+import Geometry.BallPacking.Toric.SixModelComparisonData
 
 namespace OAI
 

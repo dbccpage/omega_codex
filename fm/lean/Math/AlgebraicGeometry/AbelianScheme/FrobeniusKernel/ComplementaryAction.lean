@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ComplementaryIsogeny
-import algebraic_geometry.abelian_moduli.reference_family.ActionData
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ComplementaryIsogeny
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ActionData
 
 /-! # Complementary Action -/
 

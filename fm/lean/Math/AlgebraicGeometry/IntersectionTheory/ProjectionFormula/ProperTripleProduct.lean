@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.TripleCoefficient
-import algebraic_geometry.intersection_theory.projection_formula.general.RestrictedPrincipalCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.TripleCoefficient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.RestrictedPrincipalCycle
 
 /-! # Proper Triple Product -/
 

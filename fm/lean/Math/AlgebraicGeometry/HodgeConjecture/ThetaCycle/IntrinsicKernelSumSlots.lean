@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicKernelSumTensor
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleIntrinsicCotangentSlots
-import representation_theory.theta.kernel.IntrinsicSecondProjection
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicKernelSumTensor
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleIntrinsicCotangentSlots
+import RepresentationTheory.Theta.Kernel.IntrinsicSecondProjection
 
 /-! # Intrinsic Kernel Sum Slots -/
 

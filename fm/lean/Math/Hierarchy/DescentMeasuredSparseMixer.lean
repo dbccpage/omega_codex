@@ -1,5 +1,5 @@
-import hierarchy.DescentMeasuredRectangle
-import hierarchy.DescentMeasuredMixer
+import Hierarchy.DescentMeasuredRectangle
+import Hierarchy.DescentMeasuredMixer
 
 namespace OAI
 /-! # Sparse-layout native optimizer with the original joint numerator -/

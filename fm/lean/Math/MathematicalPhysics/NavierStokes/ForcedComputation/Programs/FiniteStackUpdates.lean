@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.FiniteStackArithmetic
-import mathematical_physics.navier_stokes.forced_computation.programs.ConfigurationTapes
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.FiniteStackArithmetic
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ConfigurationTapes
 
 namespace OAI
 

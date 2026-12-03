@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecPetalChildProgram
-import algorithms.subexponential_sat.ExecSparsifyEncoding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecPetalChildProgram
+import Algorithms.SubexponentialSAT.ExecSparsifyEncoding
 
 namespace OAI.Algorithms
 

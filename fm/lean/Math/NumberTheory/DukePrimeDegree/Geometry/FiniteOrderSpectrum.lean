@@ -1,4 +1,4 @@
-import number_theory.prime_packets.PermutationArtin
+import NumberTheory.PrimePackets.PermutationArtin
 
 namespace OAI
 

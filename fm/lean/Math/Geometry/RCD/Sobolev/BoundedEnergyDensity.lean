@@ -1,4 +1,4 @@
-import geometry.rcd.metric.BoundedFiniteDensity
+import Geometry.RCD.Metric.BoundedFiniteDensity
 
 namespace OAI
 

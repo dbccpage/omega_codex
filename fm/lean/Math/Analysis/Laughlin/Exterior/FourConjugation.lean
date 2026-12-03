@@ -1,4 +1,4 @@
-import analysis.laughlin.exterior.PairConjugation
+import Analysis.Laughlin.Exterior.PairConjugation
 
 namespace OAI
 

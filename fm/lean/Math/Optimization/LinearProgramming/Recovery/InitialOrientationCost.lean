@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.InitialOrientationCostPair
-import optimization.linear_programming.recovery.GlobalCapacity
-import optimization.linear_programming.normal_subspace.Calls
+import Optimization.LinearProgramming.Recovery.InitialOrientationCostPair
+import Optimization.LinearProgramming.Recovery.GlobalCapacity
+import Optimization.LinearProgramming.NormalSubspace.Calls
 
 /-! The fixed finite initial orientation program, its dimension-only clock, and
 bounds on every logical caller address after the initial and completed prefixes. -/

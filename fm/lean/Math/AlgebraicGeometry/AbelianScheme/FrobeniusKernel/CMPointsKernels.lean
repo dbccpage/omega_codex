@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FiniteCartierSubgroupTransport
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsSplitting
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ConstructedQuotientData
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FiniteCartierSubgroupTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsSplitting
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ConstructedQuotientData
 
 /-! # CM Points Kernels -/
 

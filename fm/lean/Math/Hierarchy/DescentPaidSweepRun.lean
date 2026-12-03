@@ -1,4 +1,4 @@
-import hierarchy.DescentPaidSweep
+import Hierarchy.DescentPaidSweep
 
 namespace OAI
 /-! # Both native all-label sweeps, including complete low and high memory frames -/

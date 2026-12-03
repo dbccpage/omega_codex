@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.HyperplaneRigidity
-import algebraic_geometry.hilbert_scheme.presentations.projective.ZeroLineBundles
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.HyperplaneRigidity
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.ZeroLineBundles
 
 /-! # Automorphism Twists -/
 

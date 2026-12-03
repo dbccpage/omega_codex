@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.SchwartzLpTests
-import measure_theory.falconer.measures.MonotoneMeasureMass
+import MeasureTheory.Falconer.Fourier.SchwartzLpTests
+import MeasureTheory.Falconer.Measures.MonotoneMeasureMass
 
 namespace OAI
 

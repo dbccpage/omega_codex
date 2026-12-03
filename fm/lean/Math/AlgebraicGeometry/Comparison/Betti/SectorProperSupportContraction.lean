@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.laurent.SectorCochainProduct
-import algebraic_geometry.comparison.betti.SupportedCochainContraction
+import AlgebraicGeometry.Comparison.Betti.Laurent.SectorCochainProduct
+import AlgebraicGeometry.Comparison.Betti.SupportedCochainContraction
 
 /-! # Sector Proper Support Contraction -/
 

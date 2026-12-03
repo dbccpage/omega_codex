@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.SupportNorm
+import GroupTheory.PolycyclicRecognition.Analysis.SupportNorm
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.Convex.Hull
 import Mathlib.Topology.Order.Compact

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.BoundedDegreeRootsOfUnity
-import group_theory.polycyclic_recognition.algebra.FiniteOrderMatrixTraces
+import GroupTheory.PolycyclicRecognition.Geometry.BoundedDegreeRootsOfUnity
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteOrderMatrixTraces
 import Mathlib.FieldTheory.Minpoly.IsIntegrallyClosed
 
 namespace OAI

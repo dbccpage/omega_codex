@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SharedFreeRoundingThreshold
+import Combinatorics.Progressions.Estimates.SharedFreeRoundingThreshold
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentInitialHost
-import hierarchy.CorrectionBatch
+import Hierarchy.DescentInitialHost
+import Hierarchy.CorrectionBatch
 
 namespace OAI
 /-! # Initializing native T from the exact public open-network approximation -/

@@ -1,4 +1,4 @@
-import dynamics.multiple_mixing.Joinings
+import Dynamics.MultipleMixing.Joinings
 
 namespace OAI
 

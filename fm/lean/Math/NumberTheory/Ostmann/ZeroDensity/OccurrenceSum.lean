@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.BigOperators
-import number_theory.ostmann.zero_density.ActualZeros
+import NumberTheory.Ostmann.ZeroDensity.ActualZeros
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.RadixWord
-import linear_algebra.finite_fourier.TransvectionLayer
+import LinearAlgebra.FiniteFourier.RadixWord
+import LinearAlgebra.FiniteFourier.TransvectionLayer
 import Mathlib.LinearAlgebra.Matrix.Transvection
 import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 import Mathlib.Tactic.FinCases

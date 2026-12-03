@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.OrthogonalPartialIsoSums
-import analysis.bounded_hochschild.IsometryDefectColumns
+import Analysis.BoundedHochschild.OrthogonalPartialIsoSums
+import Analysis.BoundedHochschild.IsometryDefectColumns
 
 namespace OAI
 

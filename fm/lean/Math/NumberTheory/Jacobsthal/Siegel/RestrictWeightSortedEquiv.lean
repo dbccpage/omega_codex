@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.BiquadraticArithmeticFull
-import number_theory.jacobsthal.siegel.WeightedJetIndices
+import NumberTheory.Jacobsthal.Siegel.BiquadraticArithmeticFull
+import NumberTheory.Jacobsthal.Siegel.WeightedJetIndices
 
 namespace OAI
 

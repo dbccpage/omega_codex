@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.calculus.SignedVector
+import Probability.SKRatio.Calculus.SignedVector
 
 namespace OAI
 

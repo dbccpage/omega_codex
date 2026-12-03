@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.scalar.LayerProof
-import geometry.convex.general_mahler.linear.Segments
+import Geometry.Convex.GeneralMahler.Scalar.LayerProof
+import Geometry.Convex.GeneralMahler.Linear.Segments
 
 namespace OAI
 /-! §08 segment coordinates and physical averages. -/

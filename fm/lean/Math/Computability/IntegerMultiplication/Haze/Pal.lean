@@ -1,5 +1,5 @@
-import computability.integer_multiplication.haze.Algebra
-import computability.integer_multiplication.strip.Steps
+import Computability.IntegerMultiplication.Haze.Algebra
+import Computability.IntegerMultiplication.Strip.Steps
 
 namespace OAI
 namespace Computability

@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedReverseMatch
-import hierarchy.DescentPackedSixBirthTables
-import hierarchy.DescentHaloPackedGather
-import hierarchy.DescentAtomBookCompactor
+import Hierarchy.DescentPackedReverseMatch
+import Hierarchy.DescentPackedSixBirthTables
+import Hierarchy.DescentHaloPackedGather
+import Hierarchy.DescentAtomBookCompactor
 
 namespace OAI
 /-! # Reading scalar stamped fields from the old donor book and matched six-party output -/

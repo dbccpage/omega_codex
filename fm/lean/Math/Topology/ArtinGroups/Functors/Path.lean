@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.quivers.CornerPath
-import topology.artin_groups.quivers.Iso
+import Topology.ArtinGroups.Quivers.CornerPath
+import Topology.ArtinGroups.Quivers.Iso
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.pcp.DegreeReplacement
+import Computability.VertexCover.PCP.DegreeReplacement
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyPacketRecipe
+import Computability.BorderVNP.DiagonalTallyPacketRecipe
 
 /-! # Exact native execution over the selected packet vertices -/
 

@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.NormDetCoercivity
-import analysis.biholder_transport.linear_algebra.MovingHessianLimit
-import analysis.biholder_transport.linear_algebra.BilinearCompact
-import analysis.biholder_transport.linear_algebra.BilinearClose
-import analysis.biholder_transport.linear_algebra.RankOneCoercive
+import Analysis.BiholderTransport.LinearAlgebra.NormDetCoercivity
+import Analysis.BiholderTransport.LinearAlgebra.MovingHessianLimit
+import Analysis.BiholderTransport.LinearAlgebra.BilinearCompact
+import Analysis.BiholderTransport.LinearAlgebra.BilinearClose
+import Analysis.BiholderTransport.LinearAlgebra.RankOneCoercive
 
 namespace OAI
 

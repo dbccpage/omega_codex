@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.ResidueOrdinarySplitting
-import algebraic_geometry.isogenies.neighbor_counting.MultiplicativeBlockBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.ResidueOrdinarySplitting
+import AlgebraicGeometry.Isogenies.NeighborCounting.MultiplicativeBlockBaseChange
 
 /-! # Standard Residue Splitting -/
 

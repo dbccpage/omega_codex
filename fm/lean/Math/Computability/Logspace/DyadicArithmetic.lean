@@ -1,5 +1,5 @@
-import computability.logspace.AffineSampling
-import computability.logspace.RecursivePrograms
+import Computability.Logspace.AffineSampling
+import Computability.Logspace.RecursivePrograms
 
 namespace OAI
 

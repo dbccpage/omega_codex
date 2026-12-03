@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.TargetIsoOpenLocality
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.ZariskiOpenCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.Recovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.BaseSquareIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TargetIsoOpenLocality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.ZariskiOpenCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.Recovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.BaseSquareIsomorphism
 
 /-! # Iso Covering Sieve Locality -/
 

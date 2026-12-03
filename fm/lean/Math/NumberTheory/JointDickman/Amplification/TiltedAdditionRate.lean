@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.TiltedAdditionTail
-import number_theory.joint_dickman.amplification.TiltedPrefixMeans
-import number_theory.joint_dickman.amplification.MultiplicityChernoff
+import NumberTheory.JointDickman.Amplification.TiltedAdditionTail
+import NumberTheory.JointDickman.Amplification.TiltedPrefixMeans
+import NumberTheory.JointDickman.Amplification.MultiplicityChernoff
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.fourier_transform.LoopBounds
+import Computability.FourierTransform.LoopBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.OneDimensionalKernelAugmentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.FunctionalLift
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ProductMapProjections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OneDimensionalKernelAugmentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.FunctionalLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ProductMapProjections
 import Mathlib.RingTheory.LocalRing.Module
 import Mathlib.RingTheory.Finiteness.Prod
 

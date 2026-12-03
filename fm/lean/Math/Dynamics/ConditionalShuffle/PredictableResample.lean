@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.OverlayLaw
+import Dynamics.ConditionalShuffle.OverlayLaw
 
 namespace OAI
 

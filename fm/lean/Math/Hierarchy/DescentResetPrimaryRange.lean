@@ -1,6 +1,6 @@
-import hierarchy.DescentRotorFlatFields
-import hierarchy.DescentResetPublicOperandBook
-import hierarchy.DescentPhysicalOperandLaws
+import Hierarchy.DescentRotorFlatFields
+import Hierarchy.DescentResetPublicOperandBook
+import Hierarchy.DescentPhysicalOperandLaws
 
 namespace OAI
 /-! # A retained trunk contributes neither a rotor nor an exceptional-branch operand -/

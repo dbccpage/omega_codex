@@ -1,5 +1,5 @@
-import geometry.nikodym.StripMaximal
-import measure_theory.kakeya.Measurability
+import Geometry.Nikodym.StripMaximal
+import MeasureTheory.Kakeya.Measurability
 
 open OAI.Analysis.Fourier.Wave
 

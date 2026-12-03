@@ -1,5 +1,5 @@
-import game_theory.snaky_conditional.opening.Opening
-import game_theory.snaky_conditional.semantics.Policy
+import GameTheory.SnakyConditional.Opening.Opening
+import GameTheory.SnakyConditional.Semantics.Policy
 
 namespace OAI
 

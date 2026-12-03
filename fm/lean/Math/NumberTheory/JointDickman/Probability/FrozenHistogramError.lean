@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.WeightedGeometricError
-import number_theory.joint_dickman.counting.CoefficientDensityRegularity
+import NumberTheory.JointDickman.Amplification.WeightedGeometricError
+import NumberTheory.JointDickman.Counting.CoefficientDensityRegularity
 
 namespace OAI
 

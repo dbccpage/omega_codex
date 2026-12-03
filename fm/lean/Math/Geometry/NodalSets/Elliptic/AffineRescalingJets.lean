@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CommonLocalExtension
-import geometry.nodal_sets.elliptic.NormalizedRescaling
+import Geometry.NodalSets.Elliptic.CommonLocalExtension
+import Geometry.NodalSets.Elliptic.NormalizedRescaling
 
 namespace OAI
 

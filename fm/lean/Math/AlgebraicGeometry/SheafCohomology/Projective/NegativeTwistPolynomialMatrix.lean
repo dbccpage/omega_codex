@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.NegativeTwistHomPolynomials
-import algebraic_geometry.sheaf_cohomology.projective.CoproductMatrixComponents
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeTwistHomPolynomials
+import AlgebraicGeometry.SheafCohomology.Projective.CoproductMatrixComponents
 
 /-! # Negative Twist Polynomial Matrix -/
 

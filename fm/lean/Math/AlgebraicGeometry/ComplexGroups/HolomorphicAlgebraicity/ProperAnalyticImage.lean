@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.AnalyticElimination
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.AnalyticElimination
 import Mathlib.Topology.Maps.Proper.Basic
 
 /-! # Proper Analytic Image -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.PositiveCurvature
-import algebraic_geometry.divisor_class.chern.UniformCurvatureCoercivity
-import algebraic_geometry.divisor_class.chern.positive.SmoothDolbeault
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.PositiveCurvature
+import AlgebraicGeometry.DivisorClass.Chern.UniformCurvatureCoercivity
+import AlgebraicGeometry.DivisorClass.Chern.Positive.SmoothDolbeault
 
 /-! # Potential Family Coercivity -/
 

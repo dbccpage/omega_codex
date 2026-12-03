@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.CorrectedSubgroupTransport
+import AlgebraicGeometry.Picard.PoincareBundle.CorrectedSubgroupTransport
 
 /-! # Kernel Linearization -/
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundSelectedSupportTupleFamilies
+import SetTheory.PartitionPrinciple.Definability.GroundSelectedSupportTupleFamilies
 
 namespace OAI
 

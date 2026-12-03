@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.ProjectiveGenerationBaseChange
-import algebraic_geometry.divisors.line_bundles.projective.GenerationIso
-import algebraic_geometry.divisors.line_bundles.FiniteBasisIteratedEquiv
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.Equiv
-import algebraic_geometry.divisors.line_bundles.ZeroModuleProjective
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveGenerationBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.Projective.GenerationIso
+import AlgebraicGeometry.Divisors.LineBundles.FiniteBasisIteratedEquiv
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.Equiv
+import AlgebraicGeometry.Divisors.LineBundles.ZeroModuleProjective
 
 /-! # Projective Generation Base Change -/
 

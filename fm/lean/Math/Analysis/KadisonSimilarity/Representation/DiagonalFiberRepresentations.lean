@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.DiagonalFieldAdjoint
-import analysis.kadison_similarity.representation.ConullStarRepresentations
+import Analysis.KadisonSimilarity.Representation.DiagonalFieldAdjoint
+import Analysis.KadisonSimilarity.Representation.ConullStarRepresentations
 
 namespace OAI
 

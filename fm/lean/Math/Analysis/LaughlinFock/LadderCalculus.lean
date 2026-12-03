@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.FourCoefficients
+import Analysis.LaughlinFock.FourCoefficients
 
 namespace OAI
 

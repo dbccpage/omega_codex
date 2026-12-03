@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PrincipalCoefficientPresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.PrincipalOpenImmersionDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CoefficientImmersionFlattening
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PrincipalCoefficientPresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PrincipalOpenImmersionDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CoefficientImmersionFlattening
 
 /-! # Affine Open Immersion Descent -/
 

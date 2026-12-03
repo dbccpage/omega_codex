@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootHeckeCover
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeSheetIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootHeckeCover
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeSheetIntegral
 
 namespace OAI
 

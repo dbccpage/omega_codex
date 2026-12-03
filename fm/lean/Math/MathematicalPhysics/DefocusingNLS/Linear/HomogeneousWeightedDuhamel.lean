@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousDuhamel
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDuhamel
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

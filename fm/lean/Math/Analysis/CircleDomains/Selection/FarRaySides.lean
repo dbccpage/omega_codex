@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RayJordanSides
-import analysis.circle_domains.selection.VerticalRayAvoidance
+import Analysis.CircleDomains.Topology.RayJordanSides
+import Analysis.CircleDomains.Selection.VerticalRayAvoidance
 
 namespace OAI
 

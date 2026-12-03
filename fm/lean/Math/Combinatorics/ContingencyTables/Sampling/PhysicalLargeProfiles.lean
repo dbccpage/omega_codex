@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.LargePairEnumeration
+import Combinatorics.ContingencyTables.Rooted.LargePairEnumeration
 
 namespace OAI
 

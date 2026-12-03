@@ -1,4 +1,4 @@
-import computability.integer_multiplication.fourier.Index
+import Computability.IntegerMultiplication.Fourier.Index
 import Mathlib.Data.Int.Interval
 import Mathlib.Data.Nat.Choose.Sum
 

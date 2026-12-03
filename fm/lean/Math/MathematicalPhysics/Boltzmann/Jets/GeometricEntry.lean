@@ -1,12 +1,12 @@
-import mathematical_physics.boltzmann.branching.BoundedMeshStep
-import mathematical_physics.boltzmann.branching.EntrySites
-import mathematical_physics.boltzmann.branching.HotPositiveRegion
-import mathematical_physics.boltzmann.branching.OutgoingPairIntegral
-import mathematical_physics.boltzmann.branching.ThreeSelectedIntegral
-import mathematical_physics.boltzmann.compactness.PhysicalEvolution
-import mathematical_physics.boltzmann.compactness.UniformAverageCompactness
-import mathematical_physics.boltzmann.jets.GeometricDampedRetention
-import mathematical_physics.boltzmann.jets.GeometricPositiveCompact
+import MathematicalPhysics.Boltzmann.Branching.BoundedMeshStep
+import MathematicalPhysics.Boltzmann.Branching.EntrySites
+import MathematicalPhysics.Boltzmann.Branching.HotPositiveRegion
+import MathematicalPhysics.Boltzmann.Branching.OutgoingPairIntegral
+import MathematicalPhysics.Boltzmann.Branching.ThreeSelectedIntegral
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalEvolution
+import MathematicalPhysics.Boltzmann.Compactness.UniformAverageCompactness
+import MathematicalPhysics.Boltzmann.Jets.GeometricDampedRetention
+import MathematicalPhysics.Boltzmann.Jets.GeometricPositiveCompact
 
 namespace OAI
 

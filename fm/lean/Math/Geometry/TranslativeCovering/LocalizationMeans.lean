@@ -1,4 +1,4 @@
-import geometry.translative_covering.LocalizationRates
+import Geometry.TranslativeCovering.LocalizationRates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.perimeter.regularity.NormalCoordinates
-import geometry.perimeter.regularity.FiberCrossing
-import geometry.perimeter.regularity.NormalPhaseMollification
+import Geometry.Perimeter.Regularity.NormalCoordinates
+import Geometry.Perimeter.Regularity.FiberCrossing
+import Geometry.Perimeter.Regularity.NormalPhaseMollification
 
 namespace OAI
 

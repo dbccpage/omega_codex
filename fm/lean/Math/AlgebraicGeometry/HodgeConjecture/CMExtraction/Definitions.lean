@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.complex_multiplication.GaloisCMType
-import algebraic_geometry.complex_multiplication.hodge.MapDescent
+import AlgebraicGeometry.ComplexMultiplication.GaloisCMType
+import AlgebraicGeometry.ComplexMultiplication.Hodge.MapDescent
 
 /-! # Definitions -/
 

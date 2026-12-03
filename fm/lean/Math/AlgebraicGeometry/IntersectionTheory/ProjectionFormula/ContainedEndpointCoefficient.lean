@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.ContainedFamilyCycle
-import algebraic_geometry.intersection_theory.projection_formula.GlobalEndpointCycleCoefficient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ContainedFamilyCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GlobalEndpointCycleCoefficient
 
 /-! # Contained Endpoint Coefficient -/
 

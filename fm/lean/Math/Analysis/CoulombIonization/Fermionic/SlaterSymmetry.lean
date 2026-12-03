@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.Slices
-import analysis.coulomb_ionization.fermionic.SlaterTwoBody
+import Analysis.CoulombIonization.Variational.Slices
+import Analysis.CoulombIonization.Fermionic.SlaterTwoBody
 
 namespace OAI
 

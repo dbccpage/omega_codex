@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryDonorRows
+import Hierarchy.DescentOrdinaryDonorRows
 
 namespace OAI
 /-! # Read the normalized endpoint labels from the physical previous donor word -/

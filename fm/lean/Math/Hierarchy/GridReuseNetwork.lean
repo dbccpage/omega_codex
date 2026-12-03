@@ -1,7 +1,7 @@
-import hierarchy.GridReuseAddress
-import hierarchy.GridReuseSpliceEval
-import hierarchy.CatalystSubstitutionPinned
-import three_flat.bit_network.OrderedGlue
+import Hierarchy.GridReuseAddress
+import Hierarchy.GridReuseSpliceEval
+import Hierarchy.CatalystSubstitutionPinned
+import ThreeFlat.BitNetwork.OrderedGlue
 
 namespace OAI
 /-! # The open trivalent network obtained by splicing each grid line -/

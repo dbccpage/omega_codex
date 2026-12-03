@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorNodeChildren
-import three_flat.diagonal.CompressorNodeHalves
+import ThreeFlat.Diagonal.CompressorNodeChildren
+import ThreeFlat.Diagonal.CompressorNodeHalves
 
 namespace OAI
 /-! # Bit origins of selected old demands and new supply pieces

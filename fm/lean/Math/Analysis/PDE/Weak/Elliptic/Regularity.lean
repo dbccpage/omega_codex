@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.Linear
-import analysis.pde.weak.elliptic.H1Neighborhood
+import Analysis.PDE.Weak.Elliptic.Linear
+import Analysis.PDE.Weak.Elliptic.H1Neighborhood
 
 noncomputable section
 open Set _root_.MeasureTheory Filter

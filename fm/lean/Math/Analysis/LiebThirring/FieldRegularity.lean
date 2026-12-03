@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.RankOne
+import Analysis.LiebThirring.RankOne
 
 namespace OAI
 

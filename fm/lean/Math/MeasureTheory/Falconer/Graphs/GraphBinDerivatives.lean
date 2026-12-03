@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphActualMixedDerivatives
-import measure_theory.falconer.angular.SelectedAngularBins
+import MeasureTheory.Falconer.Graphs.GraphActualMixedDerivatives
+import MeasureTheory.Falconer.Angular.SelectedAngularBins
 
 namespace OAI
 

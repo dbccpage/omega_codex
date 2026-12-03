@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.interior.Localized
-import analysis.pde.schauder.dirichlet.LocalCutoffSchauder
+import Analysis.PDE.Schauder.Calculus.Interior.Localized
+import Analysis.PDE.Schauder.Dirichlet.LocalCutoffSchauder
 
 open Set Metric
 open scoped Topology Matrix.Norms.Elementwise

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.InverseAmplificationScaleSup
+import NumberTheory.DirichletL.Hecke.InverseAmplificationScaleSup
 
 namespace OAI
 

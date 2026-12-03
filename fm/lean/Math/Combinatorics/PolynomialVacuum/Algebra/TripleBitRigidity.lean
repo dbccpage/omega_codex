@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.PairImage
+import Combinatorics.PolynomialVacuum.Algebra.PairImage
 
 namespace OAI
 

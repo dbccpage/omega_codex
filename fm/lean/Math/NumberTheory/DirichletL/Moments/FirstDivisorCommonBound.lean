@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.FirstDivisorSupport
-import number_theory.dirichlet_l.moments.FirstPhysicalAnnularCommonBound
-import number_theory.dirichlet_l.moments.SecondHarmonicBudget
-import number_theory.dirichlet_l.moments.SourceSecondZeroEnergy
+import NumberTheory.DirichletL.Moments.FirstDivisorSupport
+import NumberTheory.DirichletL.Moments.FirstPhysicalAnnularCommonBound
+import NumberTheory.DirichletL.Moments.SecondHarmonicBudget
+import NumberTheory.DirichletL.Moments.SourceSecondZeroEnergy
 
 namespace OAI
 

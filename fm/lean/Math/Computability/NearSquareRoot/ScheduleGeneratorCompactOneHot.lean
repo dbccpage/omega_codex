@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorCompactRows
-import computability.near_square_root.ScheduleGeneratorOneHot
+import Computability.NearSquareRoot.ScheduleGeneratorCompactRows
+import Computability.NearSquareRoot.ScheduleGeneratorOneHot
 
 /-! # Uniform generation of output-compactor rows for one-hot word alphabets -/
 

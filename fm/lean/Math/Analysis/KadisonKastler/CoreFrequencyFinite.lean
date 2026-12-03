@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CoreFrequencyFaithfulness
-import analysis.kadison_kastler.FiniteProjectionVectorCriterion
+import Analysis.KadisonKastler.CoreFrequencyFaithfulness
+import Analysis.KadisonKastler.FiniteProjectionVectorCriterion
 
 namespace OAI
 

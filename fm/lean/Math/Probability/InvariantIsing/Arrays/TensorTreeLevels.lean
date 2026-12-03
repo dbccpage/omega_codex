@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorArrayGeometry
-import probability.invariant_ising.arrays.TensorLeafTail
-import probability.ising_perceptron.OrderedQuantile
+import Probability.InvariantIsing.Arrays.TensorArrayGeometry
+import Probability.InvariantIsing.Arrays.TensorLeafTail
+import Probability.IsingPerceptron.OrderedQuantile
 
 namespace OAI
 

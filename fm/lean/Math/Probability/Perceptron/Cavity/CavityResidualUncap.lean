@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.CavityLabelLimit
-import probability.perceptron.cavity.CavityCountableIsotropic
+import Probability.Perceptron.Cavity.CavityLabelLimit
+import Probability.Perceptron.Cavity.CavityCountableIsotropic
 
 namespace OAI
 

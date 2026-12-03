@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.Ramified
+import NumberTheory.DirichletL.Reflection.Ramified
 
 namespace OAI
 

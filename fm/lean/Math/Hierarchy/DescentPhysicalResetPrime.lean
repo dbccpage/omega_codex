@@ -1,8 +1,8 @@
-import hierarchy.DescentPackedCanvasAny
-import hierarchy.DescentPackedCanvasHardware
-import hierarchy.DescentEstimatorAny
-import hierarchy.DescentEstimatorProgramBill
-import hierarchy.DescentDatedPhysicalReset
+import Hierarchy.DescentPackedCanvasAny
+import Hierarchy.DescentPackedCanvasHardware
+import Hierarchy.DescentEstimatorAny
+import Hierarchy.DescentEstimatorProgramBill
+import Hierarchy.DescentDatedPhysicalReset
 
 namespace OAI
 /-! # The fixed-date reset prefix through the published measured GL basis -/

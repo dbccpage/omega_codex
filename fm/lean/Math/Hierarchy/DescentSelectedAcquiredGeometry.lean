@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedCutPublishedHeaders
-import hierarchy.DescentRegisteredAcquiredGeometry
-import hierarchy.DescentAcquiredOriginSelection
-import hierarchy.DescentSelectedAcquiredRows
+import Hierarchy.DescentNamedCutPublishedHeaders
+import Hierarchy.DescentRegisteredAcquiredGeometry
+import Hierarchy.DescentAcquiredOriginSelection
+import Hierarchy.DescentSelectedAcquiredRows
 
 namespace OAI
 /-! All six source columns of the chosen W share the original dated geometry. -/

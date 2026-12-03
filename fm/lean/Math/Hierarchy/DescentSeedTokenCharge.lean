@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedTokenProgram
-import hierarchy.DescentSeedTokenWordBill
+import Hierarchy.DescentSeedTokenProgram
+import Hierarchy.DescentSeedTokenWordBill
 
 namespace OAI
 /-! # Paying the authentic two-part global original primitive program -/

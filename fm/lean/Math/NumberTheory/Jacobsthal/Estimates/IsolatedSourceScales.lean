@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.primes.CrossingPrimeBin
-import number_theory.jacobsthal.primes.PaperMissingPrimeWindow
+import NumberTheory.Jacobsthal.Primes.CrossingPrimeBin
+import NumberTheory.Jacobsthal.Primes.PaperMissingPrimeWindow
 
 namespace OAI
 

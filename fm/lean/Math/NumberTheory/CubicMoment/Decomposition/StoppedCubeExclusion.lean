@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedSequenceSW
-import number_theory.cubic_moment.estimates.StructuredResidualFrequencies
+import NumberTheory.CubicMoment.Decomposition.StoppedSequenceSW
+import NumberTheory.CubicMoment.Estimates.StructuredResidualFrequencies
 
 namespace OAI
 

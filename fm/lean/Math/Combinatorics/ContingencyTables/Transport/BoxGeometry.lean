@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.PublishedInputs
+import Combinatorics.ContingencyTables.PublishedInputs
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring

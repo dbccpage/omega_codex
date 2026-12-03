@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.conormal.DiagramGluing
-import algebraic_geometry.divisors.line_bundles.support.Projection
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.DiagramGluing
+import AlgebraicGeometry.Divisors.LineBundles.Support.Projection
 
 /-! # Support Cover -/
 

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.planar_patch.PlanarTreeNames
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarTreeNames
 
 /-! # Certifying totals and preorder labels by parent and child equations
 

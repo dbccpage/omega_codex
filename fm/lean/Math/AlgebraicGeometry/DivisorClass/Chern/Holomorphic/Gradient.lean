@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.FrameLocalization
-import algebraic_geometry.divisor_class.chern.VectorGradientNormalization
-import algebraic_geometry.divisor_class.chern.GradientTensorReconstruction
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.FrameLocalization
+import AlgebraicGeometry.DivisorClass.Chern.VectorGradientNormalization
+import AlgebraicGeometry.DivisorClass.Chern.GradientTensorReconstruction
 
 /-! # Gradient -/
 

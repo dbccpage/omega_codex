@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderEnergyEquation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderEnergyEquation
 
 namespace OAI
 

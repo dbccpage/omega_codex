@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.open.SubschemeCoefficientUnit
-import number_theory.padic_hodge.integral_comparison.principal_source.OpenFixedClass
+import NumberTheory.PadicHodge.IntegralComparison.Open.SubschemeCoefficientUnit
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.OpenFixedClass
 
 /-! # Open Scalar -/
 

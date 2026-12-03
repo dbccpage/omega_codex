@@ -1,6 +1,6 @@
-import analysis.pureness.group_algebra.WordShellFactorization
-import analysis.pureness.tensor.SpatialSchurBounded
-import analysis.pureness.tensor.SpatialSymbolMultiplier
+import Analysis.Pureness.GroupAlgebra.WordShellFactorization
+import Analysis.Pureness.Tensor.SpatialSchurBounded
+import Analysis.Pureness.Tensor.SpatialSymbolMultiplier
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.L2Pairings
-import analysis.riesz_rectifiability.kernel.SymmetricKernelL2
+import Analysis.RieszRectifiability.Kernel.L2Pairings
+import Analysis.RieszRectifiability.Kernel.SymmetricKernelL2
 
 namespace OAI
 

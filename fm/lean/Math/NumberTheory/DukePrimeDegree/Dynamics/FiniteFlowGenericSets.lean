@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.UnitFlowSmoothing
-import number_theory.duke_prime_degree.geometry.RootContraction
+import NumberTheory.DukePrimeDegree.Dynamics.UnitFlowSmoothing
+import NumberTheory.DukePrimeDegree.Geometry.RootContraction
 
 namespace OAI
 

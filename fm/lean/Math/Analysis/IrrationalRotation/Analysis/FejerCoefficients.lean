@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.FejerKernel
+import Analysis.IrrationalRotation.Analysis.FejerKernel
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySignedResidueFactorizationCRT
-import number_theory.ostmann.arithmetic.HistorySignedResidueFactorizationPairedBlocks
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorCRT
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueFactorizationCRT
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueFactorizationPairedBlocks
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorCRT
 
 namespace OAI
 

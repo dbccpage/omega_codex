@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalReturnedWriterChecks
+import Computability.BorderVNP.DiagonalReturnedWriterChecks
 
 /-! # Reading the two native guards from the observed signed writer -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.PrimeCodimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.PrimeCodimension
 
 /-! # Support Representative -/
 

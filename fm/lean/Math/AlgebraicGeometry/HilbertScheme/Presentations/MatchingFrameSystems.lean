@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.OverFrameComparisons
-import algebraic_geometry.hilbert_scheme.presentations.local.ModuleIsoGluing
+import AlgebraicGeometry.HilbertScheme.Presentations.OverFrameComparisons
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.ModuleIsoGluing
 
 /-! # Matching Frame Systems -/
 

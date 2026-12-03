@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.MutationMonomialAction
-import combinatorics.chromatic.walls.NegativeRayCrossing
+import Combinatorics.Chromatic.Walls.MutationMonomialAction
+import Combinatorics.Chromatic.Walls.NegativeRayCrossing
 
 namespace OAI
 

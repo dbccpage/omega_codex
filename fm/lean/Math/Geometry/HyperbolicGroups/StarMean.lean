@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.Deviation
-import geometry.hyperbolic_groups.FiberLaw
+import Geometry.HyperbolicGroups.Deviation
+import Geometry.HyperbolicGroups.FiberLaw
 
 namespace OAI
 

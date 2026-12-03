@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.numerics.Numerics
+import Combinatorics.EditApproximation.Numerics.Numerics
 
 namespace OAI
 

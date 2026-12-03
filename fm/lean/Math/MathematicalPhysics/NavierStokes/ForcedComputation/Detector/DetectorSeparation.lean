@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorSupport
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusHeatEvolution
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorSupport
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusHeatEvolution
 
 namespace OAI
 

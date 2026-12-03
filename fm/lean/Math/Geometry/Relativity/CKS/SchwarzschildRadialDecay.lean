@@ -1,4 +1,4 @@
-import geometry.relativity.cks.TailEnergy
+import Geometry.Relativity.CKS.TailEnergy
 
 namespace OAI
 

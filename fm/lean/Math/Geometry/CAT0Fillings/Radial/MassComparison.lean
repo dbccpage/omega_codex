@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.charts.ExactMass
-import geometry.cat0_fillings.charts.LinearMass
-import geometry.cat0_fillings.currents.Pushforward
-import geometry.cat0_fillings.radial.Integrability
+import Geometry.CAT0Fillings.Charts.ExactMass
+import Geometry.CAT0Fillings.Charts.LinearMass
+import Geometry.CAT0Fillings.Currents.Pushforward
+import Geometry.CAT0Fillings.Radial.Integrability
 
 namespace OAI
 

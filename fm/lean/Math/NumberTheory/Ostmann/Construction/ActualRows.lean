@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.ActualTests
-import number_theory.ostmann.construction.CRTInterpolation
-import number_theory.ostmann.construction.CRTRow
-import number_theory.ostmann.construction.FiniteTransfer
+import NumberTheory.Ostmann.Construction.ActualTests
+import NumberTheory.Ostmann.Construction.CRTInterpolation
+import NumberTheory.Ostmann.Construction.CRTRow
+import NumberTheory.Ostmann.Construction.FiniteTransfer
 
 namespace OAI
 

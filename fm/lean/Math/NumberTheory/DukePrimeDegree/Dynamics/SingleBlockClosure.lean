@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.SingleBlockTransverse
-import number_theory.duke_prime_degree.dynamics.InvariantMeasureGroup
+import NumberTheory.DukePrimeDegree.Dynamics.SingleBlockTransverse
+import NumberTheory.DukePrimeDegree.Dynamics.InvariantMeasureGroup
 
 namespace OAI
 

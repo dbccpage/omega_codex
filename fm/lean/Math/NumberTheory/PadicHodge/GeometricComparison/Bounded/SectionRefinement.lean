@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.bounded.SectionConeRefinement
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.SectionConeRefinement
 
 /-! # Section Refinement -/
 

@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.LayerSelection
-import combinatorics.ramsey.cycle_clique.construction.IndependentPacking
+import Combinatorics.Ramsey.CycleClique.Construction.LayerSelection
+import Combinatorics.Ramsey.CycleClique.Construction.IndependentPacking
 import Mathlib.Combinatorics.SimpleGraph.Metric
 
 namespace OAI

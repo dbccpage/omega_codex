@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProxyProgram
-import optimization.linear_programming.compression.ProxyKernelLayout
+import Optimization.LinearProgramming.Compression.ProxyProgram
+import Optimization.LinearProgramming.Compression.ProxyKernelLayout
 
 /-! The three scalar loads of the raw logarithm kernel read only its own working area. -/
 

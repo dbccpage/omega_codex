@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.VertexBall
+import Probability.CriticalPercolation.GraphGeometry.VertexBall
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedHistogramQueries
-import computability.border_vnp.PackedHistogramDeck
-import computability.border_vnp.StackFrameArithmetic
-import computability.border_vnp.CrossingParallelFrame
+import Computability.BorderVNP.PackedHistogramQueries
+import Computability.BorderVNP.PackedHistogramDeck
+import Computability.BorderVNP.StackFrameArithmetic
+import Computability.BorderVNP.CrossingParallelFrame
 
 /-! # Shared full-width binary dot products for the conditional deck scores -/
 

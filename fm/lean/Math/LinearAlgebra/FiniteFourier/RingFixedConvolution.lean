@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ConvolutionCost
-import linear_algebra.finite_fourier.OpenConvolution
+import LinearAlgebra.FiniteFourier.ConvolutionCost
+import LinearAlgebra.FiniteFourier.OpenConvolution
 
 /-! # Fixed-operand products over the coefficient rings of integral descent
 

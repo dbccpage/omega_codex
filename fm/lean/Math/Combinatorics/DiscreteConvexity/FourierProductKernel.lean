@@ -1,4 +1,4 @@
-import combinatorics.discrete_convexity.FourierWeights
+import Combinatorics.DiscreteConvexity.FourierWeights
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring

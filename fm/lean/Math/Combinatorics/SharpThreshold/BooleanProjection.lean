@@ -1,6 +1,6 @@
-import combinatorics.sharp_threshold.FourierProjection
-import combinatorics.sharp_threshold.InfluenceReindex
-import combinatorics.sharp_threshold.Model
+import Combinatorics.SharpThreshold.FourierProjection
+import Combinatorics.SharpThreshold.InfluenceReindex
+import Combinatorics.SharpThreshold.Model
 
 namespace OAI
 

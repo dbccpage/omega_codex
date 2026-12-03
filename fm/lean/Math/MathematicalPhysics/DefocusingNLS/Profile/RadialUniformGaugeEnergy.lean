@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialUniformDerivativeBound
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialGaugeEnergy
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformDerivativeBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialGaugeEnergy
 
 namespace OAI
 

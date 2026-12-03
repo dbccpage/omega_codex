@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.Hidden
-import optimization.linear_programming.geometry.PivotQueries
+import Optimization.LinearProgramming.Geometry.Hidden
+import Optimization.LinearProgramming.Geometry.PivotQueries
 
 /-! Composition of price queries with restartable, adaptive minor queries (Section 2). -/
 namespace OAI

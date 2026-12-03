@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ProxyEvenDoubles
-import optimization.linear_programming.compression.ProxyEvenCopy
-import optimization.linear_programming.compression.ServiceClearAddress
+import Optimization.LinearProgramming.Compression.ProxyEvenDoubles
+import Optimization.LinearProgramming.Compression.ProxyEvenCopy
+import Optimization.LinearProgramming.Compression.ServiceClearAddress
 
 /-! Assemble the physical even bank for the normal numerical proxy service call. -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.ZeroSubgroupClosed
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.SheafMonoid
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.ZeroSubgroupClosed
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.SheafMonoid
 
 /-! # Picard Hom Kernel -/
 

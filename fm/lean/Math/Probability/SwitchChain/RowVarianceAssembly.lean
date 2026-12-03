@@ -1,4 +1,4 @@
-import probability.switch_chain.TripleProjectionBridge
+import Probability.SwitchChain.TripleProjectionBridge
 
 namespace OAI
 

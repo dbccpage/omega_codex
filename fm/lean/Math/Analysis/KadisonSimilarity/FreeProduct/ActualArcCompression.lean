@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.ArcCompression
-import analysis.kadison_similarity.free_product.DihedralWordIsometries
+import Analysis.KadisonSimilarity.FreeProduct.ArcCompression
+import Analysis.KadisonSimilarity.FreeProduct.DihedralWordIsometries
 
 namespace OAI
 

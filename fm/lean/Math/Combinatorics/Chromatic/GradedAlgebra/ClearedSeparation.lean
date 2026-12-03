@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.SeparationHomogeneity
-import combinatorics.chromatic.shuffle.ClearingKernel
+import Combinatorics.Chromatic.Shuffle.SeparationHomogeneity
+import Combinatorics.Chromatic.Shuffle.ClearingKernel
 
 namespace OAI
 

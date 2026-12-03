@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.Involutions
+import Combinatorics.MatchingPSD.Involutions
 
 namespace OAI
 

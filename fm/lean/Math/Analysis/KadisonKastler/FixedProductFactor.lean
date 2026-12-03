@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.PublishedTwoRatioProduct
-import analysis.kadison_kastler.SpatialSiteBalance
-import analysis.kadison_kastler.TwoRatioProductType
-import analysis.kadison_kastler.SpatialProductSeparating
-import analysis.kadison_kastler.SpatialSeparability
+import Analysis.KadisonKastler.PublishedTwoRatioProduct
+import Analysis.KadisonKastler.SpatialSiteBalance
+import Analysis.KadisonKastler.TwoRatioProductType
+import Analysis.KadisonKastler.SpatialProductSeparating
+import Analysis.KadisonKastler.SpatialSeparability
 
 namespace OAI
 

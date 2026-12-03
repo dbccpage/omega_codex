@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.BatchedListPrice
+import LinearAlgebra.FiniteFourier.BatchedListPrice
 
 /-! # Additivity of list values across independent blocks -/
 

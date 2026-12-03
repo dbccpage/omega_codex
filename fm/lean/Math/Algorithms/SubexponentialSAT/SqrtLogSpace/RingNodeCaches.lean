@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.RingNodeSetup
+import Algorithms.SubexponentialSAT.SqrtLogSpace.RingNodeSetup
 
 /-! Retained integer caches are replaced at every node. This paid reset must
 precede the original bootstrap's append-copy retention step. -/

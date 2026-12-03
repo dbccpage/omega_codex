@@ -1,8 +1,8 @@
-import algebraic_topology.fundamental_class.AffineCycle
-import algebraic_topology.fundamental_class.ChartIntegral
-import algebraic_topology.fundamental_class.FundamentalRestriction
-import algebraic_topology.fundamental_class.RelativeSimplexEvaluation
-import algebraic_topology.fundamental_class.TopEvaluation
+import AlgebraicTopology.FundamentalClass.AffineCycle
+import AlgebraicTopology.FundamentalClass.ChartIntegral
+import AlgebraicTopology.FundamentalClass.FundamentalRestriction
+import AlgebraicTopology.FundamentalClass.RelativeSimplexEvaluation
+import AlgebraicTopology.FundamentalClass.TopEvaluation
 
 /-! # Chart Local Evaluation -/
 

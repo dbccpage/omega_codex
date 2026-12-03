@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.GramTraceDefect
-import geometry.rcd.harmonic.GramDefect
+import Geometry.RCD.Harmonic.GramTraceDefect
+import Geometry.RCD.Harmonic.GramDefect
 
 namespace OAI
 

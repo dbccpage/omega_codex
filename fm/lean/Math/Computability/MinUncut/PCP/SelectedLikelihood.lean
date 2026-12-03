@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.DistributionMaps
+import Computability.MinUncut.PCP.DistributionMaps
 
 namespace OAI
 

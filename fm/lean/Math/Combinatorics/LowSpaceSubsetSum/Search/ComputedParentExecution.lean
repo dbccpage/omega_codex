@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.search.PreparedParentExecution
-import combinatorics.low_space_subset_sum.search.ComputedParentFuels
-import combinatorics.low_space_subset_sum.search.PreparedReaderBounds
+import Combinatorics.LowSpaceSubsetSum.Search.PreparedParentExecution
+import Combinatorics.LowSpaceSubsetSum.Search.ComputedParentFuels
+import Combinatorics.LowSpaceSubsetSum.Search.PreparedReaderBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.certificates.SplitA1_3_12
-import linear_algebra.matrix_fields.certificates.SplitB2_3_3
+import LinearAlgebra.MatrixFields.Certificates.SplitA1_3_12
+import LinearAlgebra.MatrixFields.Certificates.SplitB2_3_3
 
 namespace OAI
 

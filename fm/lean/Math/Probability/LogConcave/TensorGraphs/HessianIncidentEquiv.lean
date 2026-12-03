@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.tensor_graphs.RankEquiv
+import Probability.LogConcave.TensorGraphs.RankEquiv
 
 namespace OAI
 

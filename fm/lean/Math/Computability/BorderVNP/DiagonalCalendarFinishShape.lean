@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarLocatedShape
+import Computability.BorderVNP.DiagonalCalendarLocatedShape
 
 /-! # The actual sort widths and published directories of the calendar gate table -/
 

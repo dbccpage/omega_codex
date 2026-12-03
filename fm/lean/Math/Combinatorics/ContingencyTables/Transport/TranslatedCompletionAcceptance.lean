@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.TranslatedCompletions
-import combinatorics.contingency_tables.sampling.Padding
+import Combinatorics.ContingencyTables.Transport.TranslatedCompletions
+import Combinatorics.ContingencyTables.Sampling.Padding
 
 namespace OAI
 

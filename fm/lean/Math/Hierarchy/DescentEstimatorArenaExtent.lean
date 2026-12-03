@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedWalshArena
-import hierarchy.DescentPackedWalshFullPrice
-import hierarchy.DescentGLPhysicalTrajectory
-import hierarchy.DescentWalshPrecision
+import Hierarchy.DescentPackedWalshArena
+import Hierarchy.DescentPackedWalshFullPrice
+import Hierarchy.DescentGLPhysicalTrajectory
+import Hierarchy.DescentWalshPrecision
 
 namespace OAI
 /-! # Address of the last word used by the entire reset estimator -/

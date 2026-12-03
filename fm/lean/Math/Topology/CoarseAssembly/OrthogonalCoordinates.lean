@@ -1,4 +1,4 @@
-import topology.coarse_assembly.ProductIndex
+import Topology.CoarseAssembly.ProductIndex
 
 namespace OAI
 

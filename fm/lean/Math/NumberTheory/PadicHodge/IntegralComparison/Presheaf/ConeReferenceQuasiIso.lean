@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.presheaf.ConeQuasiIso
-import number_theory.padic_hodge.integral_comparison.cech.PresheafConeCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.ConeQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresheafConeCoordinates
 
 /-! # Cone Reference Quasi Iso -/
 

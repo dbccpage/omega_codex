@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.queries.QueryPhysicalScalarCosts
+import Combinatorics.EditApproximation.Queries.QueryPhysicalScalarCosts
 
 namespace OAI
 

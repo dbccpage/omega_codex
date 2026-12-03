@@ -1,5 +1,5 @@
-import combinatorics.progressions.sampling.CeilGridScaleRatio
-import combinatorics.progressions.sampling.GridNormalizationTransport
+import Combinatorics.Progressions.Sampling.CeilGridScaleRatio
+import Combinatorics.Progressions.Sampling.GridNormalizationTransport
 
 namespace OAI
 

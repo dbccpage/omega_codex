@@ -1,7 +1,7 @@
-import analysis.circle_domains.reflection.UnitAnalyticJordanParametrization
-import analysis.circle_domains.topology.HolomorphicPlaneChart
-import analysis.circle_domains.topology.CompactChartConjugation
-import analysis.circle_domains.transfer.RadialShrinkImages
+import Analysis.CircleDomains.Reflection.UnitAnalyticJordanParametrization
+import Analysis.CircleDomains.Topology.HolomorphicPlaneChart
+import Analysis.CircleDomains.Topology.CompactChartConjugation
+import Analysis.CircleDomains.Transfer.RadialShrinkImages
 import Mathlib.Analysis.Normed.Module.Ball.Pointwise
 
 namespace OAI

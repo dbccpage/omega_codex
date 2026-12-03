@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Subgroup
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.ParameterPointCoherence
-import algebraic_geometry.abelian_scheme.tate_comparison.PELCoherence
+import AlgebraicGeometry.AbelianScheme.TateComparison.Subgroup
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.ParameterPointCoherence
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELCoherence
 
 /-! # Subgroup Pullback Coherence -/
 

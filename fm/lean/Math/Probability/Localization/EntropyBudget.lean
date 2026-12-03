@@ -1,5 +1,5 @@
-import probability.localization.TruncatedBounds
-import probability.localization.EntropyChain
+import Probability.Localization.TruncatedBounds
+import Probability.Localization.EntropyChain
 
 namespace OAI
 

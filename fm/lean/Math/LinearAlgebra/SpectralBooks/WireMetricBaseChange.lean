@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.CopyLabelGroundField
-import linear_algebra.spectral_books.FinitePlaneCriterion
+import LinearAlgebra.SpectralBooks.CopyLabelGroundField
+import LinearAlgebra.SpectralBooks.FinitePlaneCriterion
 import Mathlib.Algebra.Algebra.ZMod
 
 /-! # Characteristic invariance of the tree four-point condition

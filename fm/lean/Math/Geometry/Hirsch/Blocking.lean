@@ -1,4 +1,4 @@
-import geometry.hirsch.Stability
+import Geometry.Hirsch.Stability
 
 noncomputable section
 

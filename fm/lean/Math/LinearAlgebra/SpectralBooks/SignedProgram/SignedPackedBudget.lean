@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.signed_program.SignedPackedStep
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedPackedStep
 
 /-! # Polynomial bound for a packed signed computation step -/
 

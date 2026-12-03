@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.polarization_kernel.ChartRepresentation
-import algebraic_geometry.formal_geometry.completion.OverSubfunctor
-import algebraic_geometry.formal_geometry.completion.SubfunctorSchemeGluing
+import AlgebraicGeometry.FormalGeometry.Completion.PolarizationKernel.ChartRepresentation
+import AlgebraicGeometry.FormalGeometry.Completion.OverSubfunctor
+import AlgebraicGeometry.FormalGeometry.Completion.SubfunctorSchemeGluing
 
 /-! # Scheme -/
 

@@ -1,7 +1,7 @@
-import probability.invariant_ising.magnetic.RestrictedRandomHaarLog
-import probability.invariant_ising.magnetic.RestrictedCanonicalTreeLogLaw
-import probability.invariant_ising.magnetic.RestrictedTreeLogIntegrability
-import probability.invariant_ising.cavity.CavityExtraLogAverage
+import Probability.InvariantIsing.Magnetic.RestrictedRandomHaarLog
+import Probability.InvariantIsing.Magnetic.RestrictedCanonicalTreeLogLaw
+import Probability.InvariantIsing.Magnetic.RestrictedTreeLogIntegrability
+import Probability.InvariantIsing.Cavity.CavityExtraLogAverage
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.amplification.AmplifierCompiler
-import combinatorics.k_median.cook_levin.CookTable
-import combinatorics.k_median.cook_levin.InitialTable
+import Combinatorics.KMedian.Amplification.AmplifierCompiler
+import Combinatorics.KMedian.CookLevin.CookTable
+import Combinatorics.KMedian.CookLevin.InitialTable
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.proper.CompactSupport
-import algebraic_geometry.cycle_class.thom.GlobalSupportedCup
+import AlgebraicGeometry.CycleClass.Thom.Proper.CompactSupport
+import AlgebraicGeometry.CycleClass.Thom.GlobalSupportedCup
 
 /-! # Compact Stage -/
 

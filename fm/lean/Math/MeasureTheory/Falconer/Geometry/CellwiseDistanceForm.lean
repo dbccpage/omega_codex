@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.DistanceFormRemoval
+import MeasureTheory.Falconer.Estimates.DistanceFormRemoval
 
 namespace OAI
 

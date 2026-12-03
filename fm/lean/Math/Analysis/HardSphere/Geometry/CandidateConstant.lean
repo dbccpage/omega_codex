@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.EnnrealTsumFinset
-import analysis.hard_sphere.geometry.NominalDrift
+import Analysis.HardSphere.Geometry.EnnrealTsumFinset
+import Analysis.HardSphere.Geometry.NominalDrift
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.HalfPatch
-import analysis.pde.schauder.calculus.boundary.DriftJet
+import Analysis.PDE.Elliptic.Boundary.HalfPatch
+import Analysis.PDE.Schauder.Calculus.Boundary.DriftJet
 
 /-! All local Schauder jet bounds for data defined only on a closed half-patch.
 The equation is assumed only on the open positive side. -/

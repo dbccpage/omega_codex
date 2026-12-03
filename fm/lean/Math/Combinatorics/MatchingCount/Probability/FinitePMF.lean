@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.graphs.RowPeak
+import Combinatorics.MatchingCount.Graphs.RowPeak
 
 namespace OAI
 

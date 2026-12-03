@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.KernelFunctions
-import number_theory.ostmann.quadratic_center.KernelLargePopulation
+import NumberTheory.Ostmann.QuadraticCenter.KernelFunctions
+import NumberTheory.Ostmann.QuadraticCenter.KernelLargePopulation
 
 namespace OAI
 

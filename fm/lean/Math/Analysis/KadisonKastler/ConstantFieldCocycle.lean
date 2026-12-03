@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RestrictedMeasurableCocycle
-import analysis.kadison_kastler.UnitaryApproximation
+import Analysis.KadisonKastler.RestrictedMeasurableCocycle
+import Analysis.KadisonKastler.UnitaryApproximation
 
 namespace OAI
 

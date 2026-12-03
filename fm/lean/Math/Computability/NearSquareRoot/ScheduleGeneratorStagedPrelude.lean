@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleGeneratorStagedAttempt
-import computability.near_square_root.ScheduleGeneratorStagingSerializeRowsStates
-import computability.near_square_root.ScheduleStagingStartupRoute
-import computability.near_square_root.ScheduleStagingWidth
+import Computability.NearSquareRoot.ScheduleGeneratorStagedAttempt
+import Computability.NearSquareRoot.ScheduleGeneratorStagingSerializeRowsStates
+import Computability.NearSquareRoot.ScheduleStagingStartupRoute
+import Computability.NearSquareRoot.ScheduleStagingWidth
 
 /-! # Effective numerical rows of the routed public startup -/
 

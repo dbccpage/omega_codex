@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedRootReindex
-import hierarchy.DescentRecordedRootBook
+import Hierarchy.DescentNamedRootReindex
+import Hierarchy.DescentRecordedRootBook
 
 namespace OAI
 /-! # The reindexed receiver constructs the same root book and sender sources -/

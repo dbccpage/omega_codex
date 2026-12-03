@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedResetAtlas
-import hierarchy.DescentPhysicalResetDateOperands
-import hierarchy.DescentNamedOriginalInputs
-import hierarchy.DescentResetOriginalDonorSensors
-import hierarchy.DescentResetOriginalZeroHalo
+import Hierarchy.DescentNamedResetAtlas
+import Hierarchy.DescentPhysicalResetDateOperands
+import Hierarchy.DescentNamedOriginalInputs
+import Hierarchy.DescentResetOriginalDonorSensors
+import Hierarchy.DescentResetOriginalZeroHalo
 
 namespace OAI
 /-! # The fixed original-number inputs of the scheduled physical reset -/

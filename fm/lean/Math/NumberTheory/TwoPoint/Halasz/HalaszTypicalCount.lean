@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszCenteredEnergy
-import number_theory.two_point.short_intervals.MRTTypicalDensity
+import NumberTheory.TwoPoint.Halasz.HalaszCenteredEnergy
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalDensity
 
 namespace OAI
 

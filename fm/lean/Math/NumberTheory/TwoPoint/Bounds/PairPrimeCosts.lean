@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.TuplePrimeCosts
-import number_theory.two_point.bounds.PaddingDefectMass
+import NumberTheory.TwoPoint.Walks.TuplePrimeCosts
+import NumberTheory.TwoPoint.Bounds.PaddingDefectMass
 
 namespace OAI
 

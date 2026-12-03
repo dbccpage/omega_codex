@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.PrimitiveMetricPowers
+import Geometry.SurfaceImmersion.Primitive.PrimitiveMetricPowers
 
 namespace OAI
 

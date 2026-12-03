@@ -1,4 +1,4 @@
-import number_theory.catalan.analysis.RealPlaceLimsup
+import NumberTheory.Catalan.Analysis.RealPlaceLimsup
 
 namespace OAI
 

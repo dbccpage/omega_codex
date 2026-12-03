@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.LabelEnumeration
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.FiniteIndexedFrame
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.IndexedFrameTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.LabelEnumeration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.FiniteIndexedFrame
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.IndexedFrameTransport
 
 /-! # Basis Coordinate Frames -/
 

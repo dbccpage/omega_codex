@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedCellAddressStarts
-import computability.border_vnp.PackedCellAddressCost
-import computability.border_vnp.CrossingParallelFrame
+import Computability.BorderVNP.PackedCellAddressStarts
+import Computability.BorderVNP.PackedCellAddressCost
+import Computability.BorderVNP.CrossingParallelFrame
 
 /-! # Compiled site, port and wire views of the cell assignment bank
 

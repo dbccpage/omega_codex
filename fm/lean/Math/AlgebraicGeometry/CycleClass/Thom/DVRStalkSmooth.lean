@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.DVRFormalSmooth
-import algebraic_geometry.cycle_class.thom.FieldBaseStalk
+import AlgebraicGeometry.CycleClass.Thom.DVRFormalSmooth
+import AlgebraicGeometry.CycleClass.Thom.FieldBaseStalk
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # DVR Stalk Smooth -/

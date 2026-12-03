@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralFrobenius
-import number_theory.padic_hodge.geometric_comparison.intrinsic_constructed.CrystallinePullback
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.FilteredLattice
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralFrobenius
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicConstructed.CrystallinePullback
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.FilteredLattice
 
 /-! # Frobenius Divisibility -/
 

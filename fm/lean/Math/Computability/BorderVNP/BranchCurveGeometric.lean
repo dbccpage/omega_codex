@@ -1,7 +1,7 @@
-import computability.border_vnp.BranchCurveIsolated
-import computability.border_vnp.BranchAffineRows
-import computability.border_vnp.BranchCurveComponentField
-import computability.border_vnp.BranchCurveModel
+import Computability.BorderVNP.BranchCurveIsolated
+import Computability.BorderVNP.BranchAffineRows
+import Computability.BorderVNP.BranchCurveComponentField
+import Computability.BorderVNP.BranchCurveModel
 
 /-!
 # The horizontal geometric branch through the prescribed output

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.KnownAlgebraicity
-import algebraic_geometry.complex_multiplication.KnownExteriorCohomology
+import AlgebraicGeometry.ComplexMultiplication.KnownAlgebraicity
+import AlgebraicGeometry.ComplexMultiplication.KnownExteriorCohomology
 
 /-! # Background -/
 

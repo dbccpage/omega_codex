@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.RankNecessity
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.Families
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.RankNecessity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.Families
 import Mathlib.AlgebraicGeometry.ResidueField
 
 /-! # Rank Obstructions -/

@@ -1,6 +1,6 @@
-import computability.integer_multiplication.strip.Narrow
-import computability.integer_multiplication.strip.Relay
-import computability.near_square_root.InterchangeBatchIndices
+import Computability.IntegerMultiplication.Strip.Narrow
+import Computability.IntegerMultiplication.Strip.Relay
+import Computability.NearSquareRoot.InterchangeBatchIndices
 
 /-!
 # Physical batching by the leading radix digit of an interchange

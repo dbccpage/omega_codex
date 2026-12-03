@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelPassRectSpectrum
-import computability.near_square_root.KernelPassLabelRepair
+import Computability.NearSquareRoot.KernelPassRectSpectrum
+import Computability.NearSquareRoot.KernelPassLabelRepair
 
 /-! # Labelwise frequency action of the routed binary predictor
 

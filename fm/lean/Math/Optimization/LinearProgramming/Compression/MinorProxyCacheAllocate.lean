@@ -1,9 +1,9 @@
-import optimization.linear_programming.compression.MinorProxyCacheLayout
-import optimization.linear_programming.compression.MinorProxyCacheScale
-import optimization.linear_programming.compression.MinorProxyCachePlan
-import optimization.linear_programming.primal_dual.DecoderHeader
-import optimization.linear_programming.primal_dual.OutputSetup
-import optimization.linear_programming.ram.RAMFrame
+import Optimization.LinearProgramming.Compression.MinorProxyCacheLayout
+import Optimization.LinearProgramming.Compression.MinorProxyCacheScale
+import Optimization.LinearProgramming.Compression.MinorProxyCachePlan
+import Optimization.LinearProgramming.PrimalDual.DecoderHeader
+import Optimization.LinearProgramming.PrimalDual.OutputSetup
+import Optimization.LinearProgramming.RAM.RAMFrame
 
 /-! Allocate the live logarithm buffers from five ordinary runtime addresses. -/
 namespace OAI

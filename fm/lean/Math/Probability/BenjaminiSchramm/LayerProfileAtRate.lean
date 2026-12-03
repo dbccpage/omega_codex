@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.SubcriticalFullLayerProfile
-import probability.benjamini_schramm.LayerSecondMomentDecomposition
-import probability.benjamini_schramm.SubcriticalLayerConvolution
+import Probability.BenjaminiSchramm.SubcriticalFullLayerProfile
+import Probability.BenjaminiSchramm.LayerSecondMomentDecomposition
+import Probability.BenjaminiSchramm.SubcriticalLayerConvolution
 
 namespace OAI
 

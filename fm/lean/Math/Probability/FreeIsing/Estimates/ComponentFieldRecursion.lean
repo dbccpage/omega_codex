@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.ComponentFusionRecurrence
-import probability.free_ising.estimates.MessageFunction
-import probability.free_ising.gaussian.FiniteSignalFieldRecursion
+import Probability.FreeIsing.Estimates.ComponentFusionRecurrence
+import Probability.FreeIsing.Estimates.MessageFunction
+import Probability.FreeIsing.Gaussian.FiniteSignalFieldRecursion
 
 namespace OAI
 

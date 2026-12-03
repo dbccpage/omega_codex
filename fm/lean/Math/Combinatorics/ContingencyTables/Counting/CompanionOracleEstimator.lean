@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionOracleSchedule
-import combinatorics.contingency_tables.transport.FiniteIndependentFailures
-import combinatorics.contingency_tables.transport.FiniteProductAccuracy
+import Combinatorics.ContingencyTables.Counting.CompanionOracleSchedule
+import Combinatorics.ContingencyTables.Transport.FiniteIndependentFailures
+import Combinatorics.ContingencyTables.Transport.FiniteProductAccuracy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.RealCompletedHadamard
-import number_theory.ostmann.zero_density.CharacterGammaRealBound
+import NumberTheory.Ostmann.ZeroDensity.RealCompletedHadamard
+import NumberTheory.Ostmann.ZeroDensity.CharacterGammaRealBound
 
 namespace OAI
 

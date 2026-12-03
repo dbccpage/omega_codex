@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointPrefixAdmission
-import computability.border_vnp.DiagonalSupportedParsedFields
+import Computability.BorderVNP.DiagonalJointPrefixAdmission
+import Computability.BorderVNP.DiagonalSupportedParsedFields
 
 /-! # The checked broadcast recovered from a parsed physical preparation -/
 

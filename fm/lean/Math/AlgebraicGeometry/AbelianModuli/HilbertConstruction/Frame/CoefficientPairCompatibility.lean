@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.FrameCoefficientMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.InverseFrameTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.FrameCoefficientMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.InverseFrameTransitions
 
 /-! # Coefficient Pair Compatibility -/
 

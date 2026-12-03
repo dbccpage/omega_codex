@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.ConstructLayerResetScales
+import Combinatorics.Progressions.Dynamics.ConstructLayerResetScales
 
 namespace OAI
 

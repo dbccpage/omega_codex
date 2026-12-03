@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.OriginalComparisonEnergy
-import number_theory.dirichlet_l.moments.RadialPolynomialEnergy
+import NumberTheory.DirichletL.Moments.OriginalComparisonEnergy
+import NumberTheory.DirichletL.Moments.RadialPolynomialEnergy
 
 namespace OAI
 

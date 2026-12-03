@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ConditionalRMS
-import analysis.coulomb_radii.packets.AnnularAddback
+import Analysis.CoulombRadii.RandomFields.ConditionalRMS
+import Analysis.CoulombRadii.Packets.AnnularAddback
 
 namespace OAI
 

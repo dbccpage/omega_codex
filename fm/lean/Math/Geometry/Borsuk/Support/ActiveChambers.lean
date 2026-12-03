@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.projectors.Restrict
-import geometry.borsuk.support.Chambers
+import Geometry.Borsuk.Projectors.Restrict
+import Geometry.Borsuk.Support.Chambers
 
 namespace OAI
 

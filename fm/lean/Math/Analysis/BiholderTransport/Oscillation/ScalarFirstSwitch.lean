@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.contact.MiddleExclusion
-import analysis.biholder_transport.regularity.RayAnchor
-import analysis.biholder_transport.regularity.RestrictedTransform
+import Analysis.BiholderTransport.Contact.MiddleExclusion
+import Analysis.BiholderTransport.Regularity.RayAnchor
+import Analysis.BiholderTransport.Regularity.RestrictedTransform
 
 namespace OAI
 

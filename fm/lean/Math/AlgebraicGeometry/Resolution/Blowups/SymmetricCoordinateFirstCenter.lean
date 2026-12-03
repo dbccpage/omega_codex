@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.etale.SymmetricControlPrefix
-import algebraic_geometry.resolution.blowups.coordinate.SubspaceTranslationMap
-import algebraic_geometry.resolution.blowups.coordinate.SubspaceSheafCenter
+import AlgebraicGeometry.Resolution.Blowups.Etale.SymmetricControlPrefix
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.SubspaceTranslationMap
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.SubspaceSheafCenter
 
 /-! # Symmetric Coordinate First Center -/
 

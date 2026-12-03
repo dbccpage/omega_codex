@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevUniqueness
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevUniqueness
 import Mathlib.Analysis.Normed.Group.Bounded
 
 namespace OAI

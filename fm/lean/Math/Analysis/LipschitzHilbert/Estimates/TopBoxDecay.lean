@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.TopBoxPolynomial
+import Analysis.LipschitzHilbert.Estimates.TopBoxPolynomial
 
 namespace OAI
 

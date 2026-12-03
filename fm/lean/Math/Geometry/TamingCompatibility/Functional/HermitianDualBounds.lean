@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.RadialSqrtDualBounds
-import geometry.taming_compatibility.differential_forms.HermitianUniformInputs
+import Geometry.TamingCompatibility.Functional.RadialSqrtDualBounds
+import Geometry.TamingCompatibility.DifferentialForms.HermitianUniformInputs
 
 namespace OAI
 

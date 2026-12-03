@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.InternalCohenProjectedGeneric
-import computability.degree_rigidity.cohen_forcing.CheckedForcingRelation
+import Computability.DegreeRigidity.CohenForcing.InternalCohenProjectedGeneric
+import Computability.DegreeRigidity.CohenForcing.CheckedForcingRelation
 
 namespace OAI
 

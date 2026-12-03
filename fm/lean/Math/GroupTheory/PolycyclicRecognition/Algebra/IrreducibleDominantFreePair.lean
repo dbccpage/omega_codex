@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.IrreducibleGenericConjugator
-import group_theory.polycyclic_recognition.algebra.ConjugateEigenlineFreePair
+import GroupTheory.PolycyclicRecognition.Algebra.IrreducibleGenericConjugator
+import GroupTheory.PolycyclicRecognition.Algebra.ConjugateEigenlineFreePair
 
 namespace OAI
 

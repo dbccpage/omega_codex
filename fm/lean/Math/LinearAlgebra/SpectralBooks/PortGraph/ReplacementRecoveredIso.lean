@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.ReplacementRecoverChoices
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecoverChoices
 
 /-! # Comparing the recovered old decorated maps
 

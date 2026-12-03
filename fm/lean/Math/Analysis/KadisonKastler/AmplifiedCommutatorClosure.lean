@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CStarCommutatorClosure
-import analysis.kadison_kastler.PairedRepresentations
+import Analysis.KadisonKastler.CStarCommutatorClosure
+import Analysis.KadisonKastler.PairedRepresentations
 
 namespace OAI
 

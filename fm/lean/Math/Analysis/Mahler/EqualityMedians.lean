@@ -1,4 +1,4 @@
-import analysis.mahler.Lens
+import Analysis.Mahler.Lens
 import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
 
 namespace OAI

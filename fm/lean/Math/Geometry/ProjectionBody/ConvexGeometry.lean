@@ -1,4 +1,4 @@
-import geometry.projection_body.GeometryDefinitions
+import Geometry.ProjectionBody.GeometryDefinitions
 import Mathlib.Analysis.Convex.Topology
 import Mathlib.Analysis.Normed.Affine.AddTorsorBases
 import Mathlib.Analysis.InnerProductSpace.PiL2

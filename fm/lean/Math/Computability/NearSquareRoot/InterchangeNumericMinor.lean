@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeMinorVerifier
-import computability.near_square_root.InterchangeROMRepairPRMatrix
+import Computability.NearSquareRoot.InterchangeMinorVerifier
+import Computability.NearSquareRoot.InterchangeROMRepairPRMatrix
 
 /-! # Primitive-recursive minor verification on numerical row-major tables -/
 

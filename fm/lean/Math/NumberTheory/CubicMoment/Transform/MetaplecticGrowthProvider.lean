@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticVoronoiStrip
-import number_theory.cubic_moment.transform.MetaplecticStripGrowth
+import NumberTheory.CubicMoment.Transform.MetaplecticVoronoiStrip
+import NumberTheory.CubicMoment.Transform.MetaplecticStripGrowth
 
 namespace OAI
 

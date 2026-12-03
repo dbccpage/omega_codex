@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMProcessorSiteEntry
-import computability.vpvnp.RAMProcessorGraphProbeEmit
+import Computability.VPVNP.RAMProcessorSiteEntry
+import Computability.VPVNP.RAMProcessorGraphProbeEmit
 
 /-!
 # Exact-use validation and closing the physical bucket

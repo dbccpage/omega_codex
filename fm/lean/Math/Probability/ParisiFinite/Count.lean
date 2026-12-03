@@ -1,6 +1,6 @@
 import Mathlib
-import probability.parisi_finite.Field
-import probability.parisi_finite.RotateIJApply
+import Probability.ParisiFinite.Field
+import Probability.ParisiFinite.RotateIJApply
 
 namespace OAI
 

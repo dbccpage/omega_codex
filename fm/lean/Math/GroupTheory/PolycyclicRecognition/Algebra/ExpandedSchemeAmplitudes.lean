@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AmplitudeWordCoordinates
-import group_theory.polycyclic_recognition.algebra.CoordinateSchemeBasis
+import GroupTheory.PolycyclicRecognition.Algebra.AmplitudeWordCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.CoordinateSchemeBasis
 
 namespace OAI
 

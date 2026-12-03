@@ -1,4 +1,4 @@
-import analysis.mahler.SourceTopCoordinates
+import Analysis.Mahler.SourceTopCoordinates
 
 namespace OAI
 

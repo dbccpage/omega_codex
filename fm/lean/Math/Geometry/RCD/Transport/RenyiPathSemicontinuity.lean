@@ -1,5 +1,5 @@
-import geometry.rcd.transport.RenyiTreeCompression
-import geometry.rcd.transport.ReducedChord
+import Geometry.RCD.Transport.RenyiTreeCompression
+import Geometry.RCD.Transport.ReducedChord
 
 namespace OAI
 

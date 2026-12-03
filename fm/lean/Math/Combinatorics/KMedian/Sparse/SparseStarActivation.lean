@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.rounding.ExceptionalStar
-import combinatorics.k_median.sparse.SparseGraphRun
-import combinatorics.k_median.sparse.SparseTargetSubset
+import Combinatorics.KMedian.Rounding.ExceptionalStar
+import Combinatorics.KMedian.Sparse.SparseGraphRun
+import Combinatorics.KMedian.Sparse.SparseTargetSubset
 
 namespace OAI
 

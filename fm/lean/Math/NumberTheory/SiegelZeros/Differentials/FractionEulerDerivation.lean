@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.differentials.LocalizeInvariantDerivationLogCoordinate
-import number_theory.siegel_zeros.structure.InvariantJetLinearMap
+import NumberTheory.SiegelZeros.Differentials.LocalizeInvariantDerivationLogCoordinate
+import NumberTheory.SiegelZeros.Structure.InvariantJetLinearMap
 
 namespace OAI
 

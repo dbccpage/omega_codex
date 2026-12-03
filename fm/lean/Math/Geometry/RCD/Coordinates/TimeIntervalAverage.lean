@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.BilinearIntervalAverage
+import Geometry.RCD.Coordinates.BilinearIntervalAverage
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.Analysis.Calculus.Deriv.Mul
 

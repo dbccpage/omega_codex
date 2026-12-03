@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.Vars
-import analysis.matrix_signing.optimization.PartialFderiv
+import Analysis.MatrixSigning.Potential.Vars
+import Analysis.MatrixSigning.Optimization.PartialFderiv
 
 namespace OAI
 

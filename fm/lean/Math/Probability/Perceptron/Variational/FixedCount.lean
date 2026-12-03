@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cavity.FreshThermalLaw
-import probability.perceptron.variational.DensityDerivative
-import probability.perceptron.cavity.FreshLogRatio
+import Probability.Perceptron.Cavity.FreshThermalLaw
+import Probability.Perceptron.Variational.DensityDerivative
+import Probability.Perceptron.Cavity.FreshLogRatio
 
 namespace OAI
 

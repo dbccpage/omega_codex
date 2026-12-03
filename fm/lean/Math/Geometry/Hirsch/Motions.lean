@@ -1,4 +1,4 @@
-import geometry.hirsch.Prices
+import Geometry.Hirsch.Prices
 
 noncomputable section
 

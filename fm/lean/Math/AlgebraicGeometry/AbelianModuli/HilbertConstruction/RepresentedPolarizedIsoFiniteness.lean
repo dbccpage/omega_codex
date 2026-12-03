@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.IsoChartRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.IsoChartRecovery
 
 /-! # Represented Polarized Iso Finiteness -/
 

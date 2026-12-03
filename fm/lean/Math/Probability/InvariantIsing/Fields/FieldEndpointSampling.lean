@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldVectorPairSampling
+import Probability.InvariantIsing.Fields.FieldVectorPairSampling
 
 namespace OAI
 

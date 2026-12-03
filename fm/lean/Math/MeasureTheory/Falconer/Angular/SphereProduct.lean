@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.SphereStationary
+import MeasureTheory.Falconer.Angular.SphereStationary
 
 namespace OAI
 

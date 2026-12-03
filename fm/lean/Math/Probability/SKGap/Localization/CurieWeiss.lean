@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.terminal.GibbsExpectationMono
-import probability.sk_gap.matrix.NormalizedInfluence
+import Probability.SKGap.Terminal.GibbsExpectationMono
+import Probability.SKGap.Matrix.NormalizedInfluence
 
 namespace OAI
 

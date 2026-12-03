@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.DetectorFiberSpikes
-import number_theory.dirichlet_l.hecke.InverseAmplificationScaleSup
-import number_theory.dirichlet_l.hecke.DetectorRowwisePlain
+import NumberTheory.DirichletL.Hecke.DetectorFiberSpikes
+import NumberTheory.DirichletL.Hecke.InverseAmplificationScaleSup
+import NumberTheory.DirichletL.Hecke.DetectorRowwisePlain
 
 namespace OAI
 

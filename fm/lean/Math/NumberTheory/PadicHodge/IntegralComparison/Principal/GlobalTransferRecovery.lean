@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.RelativeTransfer
-import number_theory.padic_hodge.integral_comparison.relative.SupportedTransferRecovery
+import NumberTheory.PadicHodge.IntegralComparison.Principal.RelativeTransfer
+import NumberTheory.PadicHodge.IntegralComparison.Relative.SupportedTransferRecovery
 
 /-! # Global Transfer Recovery -/
 

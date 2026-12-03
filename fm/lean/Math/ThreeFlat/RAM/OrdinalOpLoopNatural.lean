@@ -1,5 +1,5 @@
-import three_flat.ram.OrdinalOpLoop
-import three_flat.ram.CachedBlock
+import ThreeFlat.RAM.OrdinalOpLoop
+import ThreeFlat.RAM.CachedBlock
 import Mathlib.Tactic.FinCases
 
 namespace OAI

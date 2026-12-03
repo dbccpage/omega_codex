@@ -1,4 +1,4 @@
-import optimization.linear_programming.bit_ram.Receive
+import Optimization.LinearProgramming.BitRAM.Receive
 
 /-! Input loading into the same bit-heap from the ordinary scalar tape. -/
 namespace OAI

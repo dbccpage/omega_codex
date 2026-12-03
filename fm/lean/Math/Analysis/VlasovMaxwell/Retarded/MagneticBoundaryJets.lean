@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.regularity.BoundaryJets
+import Analysis.VlasovMaxwell.Regularity.BoundaryJets
 
 namespace OAI
 

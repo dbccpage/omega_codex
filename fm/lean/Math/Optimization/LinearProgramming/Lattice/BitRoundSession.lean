@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.BitRoundRuntimeCore
-import optimization.linear_programming.lattice.BitRoundSemantic
-import optimization.linear_programming.lattice.LLLWire
+import Optimization.LinearProgramming.Lattice.BitRoundRuntimeCore
+import Optimization.LinearProgramming.Lattice.BitRoundSemantic
+import Optimization.LinearProgramming.Lattice.LLLWire
 
 /-! Compose the complete bounded dialogue at an arbitrary incoming oracle transcript. -/
 namespace OAI

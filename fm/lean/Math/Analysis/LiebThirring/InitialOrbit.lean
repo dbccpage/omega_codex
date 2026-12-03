@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.EquivariantFlags
+import Analysis.LiebThirring.EquivariantFlags
 
 namespace OAI
 

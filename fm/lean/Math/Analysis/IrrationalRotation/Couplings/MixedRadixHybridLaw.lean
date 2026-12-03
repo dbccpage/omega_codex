@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.sampling.MixedRadixCircle
-import analysis.irrational_rotation.sampling.MixedRadixTransport
-import analysis.irrational_rotation.analysis.CountableGraphTransfer
+import Analysis.IrrationalRotation.Sampling.MixedRadixCircle
+import Analysis.IrrationalRotation.Sampling.MixedRadixTransport
+import Analysis.IrrationalRotation.Analysis.CountableGraphTransfer
 import Mathlib.MeasureTheory.Measure.FiniteMeasure
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondParentLists
-import number_theory.dirichlet_l.descent.SecondModeCanonical
+import NumberTheory.DirichletL.Descent.SecondParentLists
+import NumberTheory.DirichletL.Descent.SecondModeCanonical
 
 namespace OAI
 

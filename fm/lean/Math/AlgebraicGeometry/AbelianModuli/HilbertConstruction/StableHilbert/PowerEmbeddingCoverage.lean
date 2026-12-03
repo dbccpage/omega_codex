@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PresentationSectionData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PresentationSectionData
 
 /-! # Power Embedding Coverage -/
 

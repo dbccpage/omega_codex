@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialCoordinatesTemplateLabels
-import number_theory.ostmann.construction.SourceAssignmentSupport
-import number_theory.ostmann.construction.SourceRangeSeparation
+import NumberTheory.Ostmann.Construction.InitialCoordinatesTemplateLabels
+import NumberTheory.Ostmann.Construction.SourceAssignmentSupport
+import NumberTheory.Ostmann.Construction.SourceRangeSeparation
 
 namespace OAI
 

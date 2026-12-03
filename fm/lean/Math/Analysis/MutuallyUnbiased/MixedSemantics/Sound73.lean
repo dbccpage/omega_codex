@@ -1,13 +1,13 @@
-import analysis.mutually_unbiased.mixed_semantics.Coordinates
-import analysis.mutually_unbiased.mixed_semantics.Values73
-import analysis.mutually_unbiased.mixed_semantics.SoundPriority
-import analysis.mutually_unbiased.mixed_semantics.Sound28
-import analysis.mutually_unbiased.mixed_semantics.Sound29
-import analysis.mutually_unbiased.mixed_semantics.Sound30
-import analysis.mutually_unbiased.mixed_semantics.Sound32
-import analysis.mutually_unbiased.mixed_semantics.Sound33
-import analysis.mutually_unbiased.mixed_semantics.Zeros73
-import analysis.mutually_unbiased.mixed_semantics.Singletons73
+import Analysis.MutuallyUnbiased.MixedSemantics.Coordinates
+import Analysis.MutuallyUnbiased.MixedSemantics.Values73
+import Analysis.MutuallyUnbiased.MixedSemantics.SoundPriority
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound28
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound29
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound30
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound32
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound33
+import Analysis.MutuallyUnbiased.MixedSemantics.Zeros73
+import Analysis.MutuallyUnbiased.MixedSemantics.Singletons73
 
 namespace OAI
 

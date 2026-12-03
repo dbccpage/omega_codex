@@ -1,18 +1,18 @@
-import analysis.mutually_unbiased.certificate.Integer
-import analysis.mutually_unbiased.pair_semantics.Sound25
-import analysis.mutually_unbiased.pair_semantics.Sound46
-import analysis.mutually_unbiased.pair_semantics.Sound48
-import analysis.mutually_unbiased.pair_semantics.Sound49
-import analysis.mutually_unbiased.pair_semantics.Sound50
-import analysis.mutually_unbiased.pair_semantics.Sound52
-import analysis.mutually_unbiased.pair_semantics.Sound53
-import analysis.mutually_unbiased.pair_semantics.Canonical303
-import analysis.mutually_unbiased.pair_semantics.Canonical308
-import analysis.mutually_unbiased.pair_semantics.Canonical309
-import analysis.mutually_unbiased.pair_semantics.Canonical312
-import analysis.mutually_unbiased.pair_semantics.Canonical313
-import analysis.mutually_unbiased.pair_semantics.Canonical314
-import analysis.mutually_unbiased.pair_semantics.Canonical315
+import Analysis.MutuallyUnbiased.Certificate.Integer
+import Analysis.MutuallyUnbiased.PairSemantics.Sound25
+import Analysis.MutuallyUnbiased.PairSemantics.Sound46
+import Analysis.MutuallyUnbiased.PairSemantics.Sound48
+import Analysis.MutuallyUnbiased.PairSemantics.Sound49
+import Analysis.MutuallyUnbiased.PairSemantics.Sound50
+import Analysis.MutuallyUnbiased.PairSemantics.Sound52
+import Analysis.MutuallyUnbiased.PairSemantics.Sound53
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical303
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical308
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical309
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical312
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical313
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical314
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical315
 
 namespace OAI
 

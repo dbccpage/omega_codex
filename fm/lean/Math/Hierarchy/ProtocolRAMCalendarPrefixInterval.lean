@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarStockBound
-import hierarchy.ProtocolRAMCalendarSegments
-import hierarchy.ProtocolRAMCalendarPrevious
+import Hierarchy.ProtocolRAMCalendarStockBound
+import Hierarchy.ProtocolRAMCalendarSegments
+import Hierarchy.ProtocolRAMCalendarPrevious
 
 namespace OAI
 /-! # Current-state and persistence laws from the mounted chronological prefix -/

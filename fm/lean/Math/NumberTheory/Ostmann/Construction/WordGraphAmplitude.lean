@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.WordCharacterRemoval
-import number_theory.ostmann.arithmetic.SampledTupleAmplitude
+import NumberTheory.Ostmann.Construction.WordCharacterRemoval
+import NumberTheory.Ostmann.Arithmetic.SampledTupleAmplitude
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.o_infinity.TransportedBuffer
-import analysis.o_infinity.VacuumBufferAbsorption
+import Analysis.OInfinity.TransportedBuffer
+import Analysis.OInfinity.VacuumBufferAbsorption
 
 namespace OAI
 

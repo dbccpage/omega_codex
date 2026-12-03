@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.LineSamplingDecay
-import analysis.lipschitz_hilbert.trees.LineSamplingL2Path
+import Analysis.LipschitzHilbert.Fourier.LineSamplingDecay
+import Analysis.LipschitzHilbert.Trees.LineSamplingL2Path
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.CoefficientMaps
-import algebraic_geometry.hodge_conjecture.cm_extraction.AdelicTensorDensity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.CoefficientMaps
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AdelicTensorDensity
 
 /-! # Coefficient Conjugation -/
 

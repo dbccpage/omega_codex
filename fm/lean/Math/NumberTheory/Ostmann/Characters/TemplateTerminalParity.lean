@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.TemplateConstituentActions
-import number_theory.ostmann.characters.TemplateOneSidedPhasePrefix
-import number_theory.ostmann.characters.TemplateParityActions
-import number_theory.ostmann.characters.TemplateWeightedHilbertComparison
+import NumberTheory.Ostmann.Characters.TemplateConstituentActions
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhasePrefix
+import NumberTheory.Ostmann.Characters.TemplateParityActions
+import NumberTheory.Ostmann.Characters.TemplateWeightedHilbertComparison
 
 namespace OAI
 

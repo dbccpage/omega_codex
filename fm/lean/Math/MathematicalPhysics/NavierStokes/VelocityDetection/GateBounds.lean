@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.TranslationGates
-import mathematical_physics.navier_stokes.velocity_detection.UniformDerivatives
+import MathematicalPhysics.NavierStokes.VelocityDetection.TranslationGates
+import MathematicalPhysics.NavierStokes.VelocityDetection.UniformDerivatives
 
 namespace OAI
 

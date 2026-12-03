@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.GlobalGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.GlobalGluing
 
 /-! # One Cocycle Values -/
 

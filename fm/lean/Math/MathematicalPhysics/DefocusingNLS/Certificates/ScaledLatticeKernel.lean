@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingWeightProduct
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingWeightProduct
 
 namespace OAI
 

@@ -1,11 +1,11 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.graph_geometry.FiniteInduced
-import probability.critical_percolation.gluing.ConditionalGluing
-import probability.critical_percolation.gluing.ContactSelection
-import probability.critical_percolation.gluing.FewContacts
-import probability.critical_percolation.gluing.FreshContactTransfer
-import probability.critical_percolation.gluing.FreshTrial
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.GraphGeometry.FiniteInduced
+import Probability.CriticalPercolation.Gluing.ConditionalGluing
+import Probability.CriticalPercolation.Gluing.ContactSelection
+import Probability.CriticalPercolation.Gluing.FewContacts
+import Probability.CriticalPercolation.Gluing.FreshContactTransfer
+import Probability.CriticalPercolation.Gluing.FreshTrial
 
 namespace OAI
 

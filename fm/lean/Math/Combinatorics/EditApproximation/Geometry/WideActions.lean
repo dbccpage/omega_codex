@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.geometry.LocalGrid
-import combinatorics.edit_approximation.geometry.InitialConeGrid
-import combinatorics.edit_approximation.probability.FiniteAssignments
-import combinatorics.edit_approximation.geometry.BalancedIntervals
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.LocalGrid
+import Combinatorics.EditApproximation.Geometry.InitialConeGrid
+import Combinatorics.EditApproximation.Probability.FiniteAssignments
+import Combinatorics.EditApproximation.Geometry.BalancedIntervals
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

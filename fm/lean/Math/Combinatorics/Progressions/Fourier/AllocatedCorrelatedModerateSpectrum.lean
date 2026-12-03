@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedPrincipalSourceScale
-import combinatorics.progressions.lattices.AllocatedResidueInterpolationMixture
-import combinatorics.progressions.lattices.WeightedIntegerGridDensityTail
+import Combinatorics.Progressions.Estimates.AllocatedPrincipalSourceScale
+import Combinatorics.Progressions.Lattices.AllocatedResidueInterpolationMixture
+import Combinatorics.Progressions.Lattices.WeightedIntegerGridDensityTail
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.StablePrimeUpperComparison
+import Combinatorics.Progressions.Lattices.StablePrimeUpperComparison
 
 namespace OAI
 

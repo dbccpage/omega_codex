@@ -1,4 +1,4 @@
-import geometry.translative_covering.SourceParameters
+import Geometry.TranslativeCovering.SourceParameters
 
 namespace OAI
 

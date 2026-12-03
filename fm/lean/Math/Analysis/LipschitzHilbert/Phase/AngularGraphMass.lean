@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.AngularBoundary
-import analysis.lipschitz_hilbert.geometry.LocalMinimaSelection
+import Analysis.LipschitzHilbert.Phase.AngularBoundary
+import Analysis.LipschitzHilbert.Geometry.LocalMinimaSelection
 
 namespace OAI
 

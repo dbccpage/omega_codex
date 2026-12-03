@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.SectionRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.Comparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.SectionRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.Comparison
 
 /-! # Coordinate Values -/
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualBSquareReplacementLaws
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalSourceReindexMean
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalSourceReindexMeanDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualBSquareReplacementLaws
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalSourceReindexMean
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalSourceReindexMeanDefs
 
 namespace OAI
 

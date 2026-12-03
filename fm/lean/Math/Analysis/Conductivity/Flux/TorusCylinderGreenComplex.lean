@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.flux.TorusCylinderGreenReal
-import analysis.conductivity.fourier.TorusSmoothModeJet
+import Analysis.Conductivity.Flux.TorusCylinderGreenReal
+import Analysis.Conductivity.Fourier.TorusSmoothModeJet
 
 namespace OAI
 

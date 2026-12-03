@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.axis.HalfAmbientMaps
-import algebraic_geometry.divisor_class.chern.axis.HalfSphereBoundary
+import AlgebraicGeometry.DivisorClass.Chern.Axis.HalfAmbientMaps
+import AlgebraicGeometry.DivisorClass.Chern.Axis.HalfSphereBoundary
 
 /-! # Half Ambient Chains -/
 

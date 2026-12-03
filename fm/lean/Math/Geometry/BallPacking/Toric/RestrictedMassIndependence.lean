@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.projective.AnnularChartHelpers
-import geometry.ball_packing.surface_area.SurfaceIntegralIndependence
+import Geometry.BallPacking.Projective.AnnularChartHelpers
+import Geometry.BallPacking.SurfaceArea.SurfaceIntegralIndependence
 
 namespace OAI
 

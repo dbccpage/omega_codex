@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.NormalizationSchedule
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.NormalizationSchedule
 
 namespace OAI
 

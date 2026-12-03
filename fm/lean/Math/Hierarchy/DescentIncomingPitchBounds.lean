@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalRawSpanBound
+import Hierarchy.DescentTerminalRawSpanBound
 
 namespace OAI
 /-! # Packing a public group coordinate at the actual Walsh and final terminal widths -/

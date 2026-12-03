@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeAdditiveGauss
-import number_theory.cubic_moment.theta.CubicThetaPrimeDeterminant
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeAdditiveGauss
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeDeterminant
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 namespace OAI

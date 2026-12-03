@@ -1,6 +1,6 @@
-import hierarchy.DescentSignedCableFields
-import hierarchy.DescentResetWalshScale
-import hierarchy.DescentOccurrenceAllowance
+import Hierarchy.DescentSignedCableFields
+import Hierarchy.DescentResetWalshScale
+import Hierarchy.DescentOccurrenceAllowance
 
 namespace OAI
 /-! # Signed-token lookup keys at the original reset Walsh pitch -/

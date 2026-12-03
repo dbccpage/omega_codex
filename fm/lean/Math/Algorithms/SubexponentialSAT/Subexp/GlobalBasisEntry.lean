@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.GlobalBasisEntryCore
-import algorithms.subexponential_sat.subexp.GlobalBasisColumns
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisEntryCore
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisColumns
 
 namespace OAI.Algorithms
 

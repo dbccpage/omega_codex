@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.ExteriorContractionCoe
-import number_theory.padic_hodge.integral_comparison.TopExteriorCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.ExteriorContractionCoe
+import NumberTheory.PadicHodge.IntegralComparison.TopExteriorCoordinates
 import Mathlib.Algebra.Homology.HomologicalComplex
 import Mathlib.Algebra.Category.ModuleCat.Basic
 

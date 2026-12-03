@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireRoleRoomNative
-import hierarchy.TaggedWireOldBoardNative
-import hierarchy.ProbeCatalystArchiveGeometry
-import hierarchy.ProtocolRAMPurchaseInventory
+import Hierarchy.TaggedWireRoleRoomNative
+import Hierarchy.TaggedWireOldBoardNative
+import Hierarchy.ProbeCatalystArchiveGeometry
+import Hierarchy.ProtocolRAMPurchaseInventory
 
 namespace OAI
 /-! # Native widths of the original paid, commodity and catalyst rows -/

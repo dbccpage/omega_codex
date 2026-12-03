@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.transcript.Seats
-import linear_algebra.matrix_exponent.transcript.route.Packets
+import LinearAlgebra.MatrixExponent.Transcript.Seats
+import LinearAlgebra.MatrixExponent.Transcript.Route.Packets
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-!

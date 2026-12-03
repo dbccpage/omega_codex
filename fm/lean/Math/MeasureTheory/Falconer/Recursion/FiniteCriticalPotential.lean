@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.CriticalTruncatedPotential
+import MeasureTheory.Falconer.Recursion.CriticalTruncatedPotential
 import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 
 namespace OAI

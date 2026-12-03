@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.UniformDerivatives
-import mathematical_physics.navier_stokes.velocity_detection.TailSpace
+import MathematicalPhysics.NavierStokes.VelocityDetection.UniformDerivatives
+import MathematicalPhysics.NavierStokes.VelocityDetection.TailSpace
 
 namespace OAI
 

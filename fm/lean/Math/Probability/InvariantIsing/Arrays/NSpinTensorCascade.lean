@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.NSpinCascadeFluctuation
-import probability.invariant_ising.arrays.PerturbationFeatures
+import Probability.InvariantIsing.Arrays.NSpinCascadeFluctuation
+import Probability.InvariantIsing.Arrays.PerturbationFeatures
 
 namespace OAI
 

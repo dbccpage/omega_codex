@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.PreprimeCalibration
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.CotangentCovariance
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ReferenceFrame
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntegralOpen
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PreprimeCalibration
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.CotangentCovariance
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ReferenceFrame
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntegralOpen
 
 /-! # Rational Theta Seed -/
 

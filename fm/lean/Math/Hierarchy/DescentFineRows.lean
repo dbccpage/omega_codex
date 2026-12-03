@@ -1,6 +1,6 @@
-import hierarchy.DescentCumulativeInputRows
-import hierarchy.DescentFineTerminals
-import hierarchy.DescentInputTerminals
+import Hierarchy.DescentCumulativeInputRows
+import Hierarchy.DescentFineTerminals
+import Hierarchy.DescentInputTerminals
 
 namespace OAI
 /-! # The whole-occupant row assignment in every actual refined leaf -/

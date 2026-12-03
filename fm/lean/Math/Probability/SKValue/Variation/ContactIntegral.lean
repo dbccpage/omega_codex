@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.variation.ContactVariations
-import probability.sk_value.equations.TruncatedStieltjes
+import Probability.SKValue.Variation.ContactVariations
+import Probability.SKValue.Equations.TruncatedStieltjes
 
 namespace OAI
 

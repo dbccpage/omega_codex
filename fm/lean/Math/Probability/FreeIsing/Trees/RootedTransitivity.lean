@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.LocalColorAutomorphisms
-import probability.free_ising.trees.RootedGeometry
-import probability.free_ising.trees.Transitivity
+import Probability.FreeIsing.Estimates.LocalColorAutomorphisms
+import Probability.FreeIsing.Trees.RootedGeometry
+import Probability.FreeIsing.Trees.Transitivity
 
 namespace OAI
 

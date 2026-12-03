@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.finite_cases.Cases101
+import Geometry.Borsuk.FiniteCases.Cases101
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.CanonicalCard
-import combinatorics.chromatic.shuffle.LaurentKernel
-import combinatorics.chromatic.graded_algebra.LaurentRectangularKernel
-import combinatorics.chromatic.graded_algebra.LaurentScalarNaturality
+import Combinatorics.Chromatic.Shuffle.CanonicalCard
+import Combinatorics.Chromatic.Shuffle.LaurentKernel
+import Combinatorics.Chromatic.GradedAlgebra.LaurentRectangularKernel
+import Combinatorics.Chromatic.GradedAlgebra.LaurentScalarNaturality
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.CuntzIdentities
+import Analysis.Pureness.Stabilization.CuntzIdentities
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 
 namespace OAI

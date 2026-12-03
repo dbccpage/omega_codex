@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.SplitChangeEvents
-import number_theory.joint_dickman.arithmetic.AmplificationPrimeRanges
+import NumberTheory.JointDickman.Probability.SplitChangeEvents
+import NumberTheory.JointDickman.Arithmetic.AmplificationPrimeRanges
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.spectral.Place
+import LinearAlgebra.MatrixExponent.Spectral.Place
 
 /-!
 # Closing sites in the presence of additional trivial legs

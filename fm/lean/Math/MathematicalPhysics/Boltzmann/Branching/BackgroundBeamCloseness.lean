@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.approximation.CapFiniteBackgroundLimit
-import mathematical_physics.boltzmann.branching.BackgroundCappedLoss
-import mathematical_physics.boltzmann.jets.GeometricMesh
+import MathematicalPhysics.Boltzmann.Approximation.CapFiniteBackgroundLimit
+import MathematicalPhysics.Boltzmann.Branching.BackgroundCappedLoss
+import MathematicalPhysics.Boltzmann.Jets.GeometricMesh
 
 namespace OAI
 

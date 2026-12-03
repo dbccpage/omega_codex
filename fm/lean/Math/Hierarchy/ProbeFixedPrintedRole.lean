@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedPostedBills
-import hierarchy.ProtocolRAMStripPriceCode
+import Hierarchy.ProbeFixedPostedBills
+import Hierarchy.ProtocolRAMStripPriceCode
 
 namespace OAI
 /-! # Pricing the actual occurrence recorded in the fixed protocol's link-key column -/

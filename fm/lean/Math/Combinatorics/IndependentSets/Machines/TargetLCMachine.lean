@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.encoding.TargetLCExpr
+import Combinatorics.IndependentSets.Encoding.TargetLCExpr
 
 namespace OAI
 

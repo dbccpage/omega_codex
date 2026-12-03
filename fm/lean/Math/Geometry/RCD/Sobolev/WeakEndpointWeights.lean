@@ -1,4 +1,4 @@
-import geometry.rcd.metric.EndpointWeightApproximation
+import Geometry.RCD.Metric.EndpointWeightApproximation
 
 namespace OAI
 

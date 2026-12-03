@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.RampCutoff
+import NumberTheory.JointDickman.Amplification.RampCutoff
 
 namespace OAI
 

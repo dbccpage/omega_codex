@@ -1,9 +1,9 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.InteriorPolicy
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.estimates.FarChildMaximum
-import measure_theory.falconer_completion.graphs.ResidualAngular
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.InteriorPolicy
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Estimates.FarChildMaximum
+import MeasureTheory.FalconerCompletion.Graphs.ResidualAngular
 
 namespace OAI
 

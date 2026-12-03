@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSortGatherPreserve
-import computability.vpvnp.RAMTapeBoundaryDecision
-import computability.vpvnp.StructuredStackLoop
+import Computability.VPVNP.RAMTapeSortGatherPreserve
+import Computability.VPVNP.RAMTapeBoundaryDecision
+import Computability.VPVNP.StructuredStackLoop
 
 /-!
 # Fetching comparison operands at one physical sorting row

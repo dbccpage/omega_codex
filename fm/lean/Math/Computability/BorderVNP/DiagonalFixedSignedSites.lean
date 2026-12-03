@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalNativeTimedArenaChecks
-import computability.border_vnp.DiagonalNativeSiteMacro
-import computability.border_vnp.CellSparseExteriorDriver
-import computability.border_vnp.DiagonalNativeSignedTags
+import Computability.BorderVNP.DiagonalNativeTimedArenaChecks
+import Computability.BorderVNP.DiagonalNativeSiteMacro
+import Computability.BorderVNP.CellSparseExteriorDriver
+import Computability.BorderVNP.DiagonalNativeSignedTags
 
 /-! # The single signed site table for a fixed shortening and prime-field cube -/
 

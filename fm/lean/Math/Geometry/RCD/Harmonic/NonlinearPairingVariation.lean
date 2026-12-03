@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.WeightedIntegralPotential
+import Geometry.RCD.Sobolev.WeightedIntegralPotential
 
 namespace OAI
 

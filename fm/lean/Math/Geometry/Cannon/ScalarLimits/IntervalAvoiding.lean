@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.scalar_limits.Words
+import Geometry.Cannon.ScalarLimits.Words
 
 namespace OAI
 

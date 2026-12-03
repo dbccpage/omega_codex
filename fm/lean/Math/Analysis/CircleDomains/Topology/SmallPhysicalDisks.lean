@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.SmoothJordanNeighborhoods
-import analysis.circle_domains.topology.ComponentLocalization
-import analysis.circle_domains.topology.QuotientTopology
+import Analysis.CircleDomains.Sobolev.SmoothJordanNeighborhoods
+import Analysis.CircleDomains.Topology.ComponentLocalization
+import Analysis.CircleDomains.Topology.QuotientTopology
 
 namespace OAI
 

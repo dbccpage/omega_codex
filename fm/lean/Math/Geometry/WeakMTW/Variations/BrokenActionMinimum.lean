@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.MinimizingSegments
-import geometry.weak_mtw.variations.BrokenActionCalculus
-import geometry.weak_mtw.coordinates.FanCoordinates
-import geometry.weak_mtw.coordinates.CostEndpointAction
+import Geometry.WeakMTW.Geodesics.MinimizingSegments
+import Geometry.WeakMTW.Variations.BrokenActionCalculus
+import Geometry.WeakMTW.Coordinates.FanCoordinates
+import Geometry.WeakMTW.Coordinates.CostEndpointAction
 
 namespace OAI
 

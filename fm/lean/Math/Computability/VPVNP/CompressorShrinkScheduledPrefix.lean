@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorShrinkHeaderGreedyPackets
-import computability.vpvnp.CompressorShrinkHeaderGreedyTapes
-import computability.vpvnp.CompressorShrinkBundlePrepared
-import computability.vpvnp.CompressorShrinkTermGroup
-import computability.vpvnp.CompressorRecordsShrinkBranch
+import Computability.VPVNP.CompressorShrinkHeaderGreedyPackets
+import Computability.VPVNP.CompressorShrinkHeaderGreedyTapes
+import Computability.VPVNP.CompressorShrinkBundlePrepared
+import Computability.VPVNP.CompressorShrinkTermGroup
+import Computability.VPVNP.CompressorRecordsShrinkBranch
 
 /-! # The actual shrinking calendar up to the selected term rows
 

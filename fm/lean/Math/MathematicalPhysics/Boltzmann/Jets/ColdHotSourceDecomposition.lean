@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.WeightedHotRegularity
+import MathematicalPhysics.Boltzmann.Branching.WeightedHotRegularity
 
 namespace OAI
 

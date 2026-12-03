@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedCandidateEffective
-import computability.near_square_root.FixedCandidateEffectiveGuard
-import computability.near_square_root.FixedCandidateClock
+import Computability.NearSquareRoot.FixedCandidateEffective
+import Computability.NearSquareRoot.FixedCandidateEffectiveGuard
+import Computability.NearSquareRoot.FixedCandidateClock
 
 /-! # Effective command files for the complete guarded multiplication candidates -/
 

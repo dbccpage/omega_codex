@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntegralAdelicCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.CoefficientTopology
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntegralAdelicCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.CoefficientTopology
 
 /-! # Adelic Tensor Coordinates -/
 

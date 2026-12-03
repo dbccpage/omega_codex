@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityLinearSpinEvaluation
-import probability.invariant_ising.fields.FieldDepthPair
+import Probability.InvariantIsing.Cavity.CavityLinearSpinEvaluation
+import Probability.InvariantIsing.Fields.FieldDepthPair
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.WeightedNuclearForm
-import mathematical_physics.continuum_coulomb.many_body.CoerciveComplementLower
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.WeightedNuclearForm
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.CoerciveComplementLower
 
 namespace OAI
 

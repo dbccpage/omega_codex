@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.PublishedEdmondsKarp
-import combinatorics.contingency_tables.machines.SignedPairProgram
+import Combinatorics.ContingencyTables.Transport.PublishedEdmondsKarp
+import Combinatorics.ContingencyTables.Machines.SignedPairProgram
 
 namespace OAI
 

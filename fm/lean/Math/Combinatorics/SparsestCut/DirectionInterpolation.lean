@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.GaussianNonparallel
+import Combinatorics.SparsestCut.GaussianNonparallel
 
 namespace OAI
 

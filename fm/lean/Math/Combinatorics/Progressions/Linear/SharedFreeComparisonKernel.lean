@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CommonDependentWordLayers
-import combinatorics.progressions.estimates.SharedFreeComparisonLift
+import Combinatorics.Progressions.Estimates.CommonDependentWordLayers
+import Combinatorics.Progressions.Estimates.SharedFreeComparisonLift
 
 namespace OAI
 

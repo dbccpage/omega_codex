@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMOpcodeFields
-import computability.vpvnp.RAMSiteInput
+import Computability.VPVNP.PrimedInputRAMOpcodeFields
+import Computability.VPVNP.RAMSiteInput
 
 /-!
 # Native reads of the distributed live header

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.realization.PencilArrayRealization
-import analysis.matrix_signing.realization.CoordinateRealization
+import Analysis.MatrixSigning.Realization.PencilArrayRealization
+import Analysis.MatrixSigning.Realization.CoordinateRealization
 
 namespace OAI
 

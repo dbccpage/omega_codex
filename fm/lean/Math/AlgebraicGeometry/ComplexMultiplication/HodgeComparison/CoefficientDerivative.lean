@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.CoefficientConvergence
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CoefficientConvergence
 import Mathlib.Analysis.Calculus.LineDeriv.Basic
 
 /-! # Coefficient Derivative -/

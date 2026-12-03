@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.RankOneFrame
+import Analysis.PDE.Elliptic.RankOneFrame
 
 open InnerProductSpace
 noncomputable section

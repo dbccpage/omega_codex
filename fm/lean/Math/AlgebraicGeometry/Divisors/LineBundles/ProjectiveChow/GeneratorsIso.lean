@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.projective_chow.Filtration
-import algebraic_geometry.divisors.line_bundles.line_bundle.SeparatedChowIso
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveChow.Filtration
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.SeparatedChowIso
 
 /-! # Generators Iso -/
 

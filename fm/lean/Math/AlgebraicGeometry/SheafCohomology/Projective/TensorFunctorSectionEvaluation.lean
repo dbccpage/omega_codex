@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleRightTensorMap
-import algebraic_geometry.sheaf_cohomology.projective.AdditiveCoproductSections
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleRightTensorMap
+import AlgebraicGeometry.SheafCohomology.Projective.AdditiveCoproductSections
 
 /-! # Tensor Functor Section Evaluation -/
 

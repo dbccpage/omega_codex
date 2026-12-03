@@ -1,6 +1,6 @@
-import number_theory.adeles.CompletionFactorsFiniteTensor
-import number_theory.adeles.InfinitePrincipal
-import number_theory.adeles.IdeleNorm
+import NumberTheory.Adeles.CompletionFactorsFiniteTensor
+import NumberTheory.Adeles.InfinitePrincipal
+import NumberTheory.Adeles.IdeleNorm
 
 /-! # Relative Principal -/
 

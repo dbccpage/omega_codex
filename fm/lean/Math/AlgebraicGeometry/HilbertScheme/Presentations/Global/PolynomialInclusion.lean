@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.global.BoundedPolynomialFamily
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.PolynomialPointComparison
+import AlgebraicGeometry.HilbertScheme.Presentations.Global.BoundedPolynomialFamily
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.PolynomialPointComparison
 
 /-! # Polynomial Inclusion -/
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.EventualPolynomialImage
-import group_theory.polycyclic_recognition.algebra.SequencePositiveParameters
-import group_theory.polycyclic_recognition.analysis.SequenceSubmersivePolynomialImage
+import GroupTheory.PolycyclicRecognition.Analysis.EventualPolynomialImage
+import GroupTheory.PolycyclicRecognition.Algebra.SequencePositiveParameters
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceSubmersivePolynomialImage
 
 namespace OAI
 

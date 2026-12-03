@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.SignedRemainder
-import analysis.vlasov_maxwell.geometry.ArrivalDomain
-import analysis.vlasov_maxwell.geometry.BallCutoff
+import Analysis.VlasovMaxwell.Population.SignedRemainder
+import Analysis.VlasovMaxwell.Geometry.ArrivalDomain
+import Analysis.VlasovMaxwell.Geometry.BallCutoff
 
 namespace OAI
 

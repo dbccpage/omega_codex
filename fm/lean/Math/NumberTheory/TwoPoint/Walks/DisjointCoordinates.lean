@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.HighRankMinor
-import number_theory.two_point.bounds.RandomPrimeRank
+import NumberTheory.TwoPoint.Walks.HighRankMinor
+import NumberTheory.TwoPoint.Bounds.RandomPrimeRank
 
 namespace OAI
 

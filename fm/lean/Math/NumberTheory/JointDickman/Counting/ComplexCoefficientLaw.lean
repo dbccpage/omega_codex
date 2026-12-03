@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.WeightedCoefficientLaw
+import NumberTheory.JointDickman.Counting.WeightedCoefficientLaw
 import Mathlib.Analysis.Complex.RealDeriv
 
 namespace OAI

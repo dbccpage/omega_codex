@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalHeaderEventLiterals
+import Hierarchy.DescentTerminalHeaderEventLiterals
 
 namespace OAI
 /-! # Native draft-event columns realize both original bounded header scatters -/

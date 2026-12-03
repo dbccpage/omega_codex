@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.SobolevSubdifferential
-import geometry.weak_hessian.local_bounds.ContactUniqueness
+import Geometry.WeakHessian.Sobolev.SobolevSubdifferential
+import Geometry.WeakHessian.LocalBounds.ContactUniqueness
 
 namespace OAI
 

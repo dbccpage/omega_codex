@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistorySubdivisionPointers
+import Computability.BorderVNP.PackedHistorySubdivisionPointers
 
 /-! # Correct pointer, width and charge at every real subdivision cable -/
 

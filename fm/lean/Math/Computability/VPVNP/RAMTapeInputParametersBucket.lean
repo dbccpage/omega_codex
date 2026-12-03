@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeStacks
+import Computability.VPVNP.RAMTapeStacks
 import Mathlib.Data.Fintype.Sum
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Tactic.DeriveFintype

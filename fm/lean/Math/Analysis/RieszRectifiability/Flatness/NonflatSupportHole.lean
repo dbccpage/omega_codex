@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.UniformNonflatLimits
-import analysis.riesz_rectifiability.flatness.FullPlaneDimension
+import Analysis.RieszRectifiability.Limits.UniformNonflatLimits
+import Analysis.RieszRectifiability.Flatness.FullPlaneDimension
 
 namespace OAI
 

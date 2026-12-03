@@ -1,9 +1,9 @@
-import algebraic_geometry.divisors.line_bundles.global.OpenDeformationMap
-import algebraic_geometry.divisors.line_bundles.open.AffineChartBase
-import algebraic_geometry.divisors.line_bundles.global.PuncturedLaurentChart
+import AlgebraicGeometry.Divisors.LineBundles.Global.OpenDeformationMap
+import AlgebraicGeometry.Divisors.LineBundles.Open.AffineChartBase
+import AlgebraicGeometry.Divisors.LineBundles.Global.PuncturedLaurentChart
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
-import algebraic_geometry.divisors.line_bundles.QuotientFiber
-import algebraic_geometry.divisors.line_bundles.global.Specialization
+import AlgebraicGeometry.Divisors.LineBundles.QuotientFiber
+import AlgebraicGeometry.Divisors.LineBundles.Global.Specialization
 
 /-! # Deformation To -/
 

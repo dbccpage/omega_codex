@@ -1,7 +1,7 @@
-import hierarchy.DescentProfiledOrdinaryOffer
-import hierarchy.DescentNamedProfileOnCPU
-import hierarchy.DescentDatedSignedSpace
-import hierarchy.DescentResetSlotIndex
+import Hierarchy.DescentProfiledOrdinaryOffer
+import Hierarchy.DescentNamedProfileOnCPU
+import Hierarchy.DescentDatedSignedSpace
+import Hierarchy.DescentResetSlotIndex
 
 namespace OAI
 /-! # Actual named calendar events as the offered reset or ordinary program -/

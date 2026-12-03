@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.walls.WallMomentAmplitudeBounds
-import analysis.conductivity.variational.CompactParametricBounds
+import Analysis.Conductivity.Walls.WallMomentAmplitudeBounds
+import Analysis.Conductivity.Variational.CompactParametricBounds
 
 namespace OAI
 

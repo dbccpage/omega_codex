@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech.FamilyRefinement
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic_cech.SheafCohomologyComparison
+import NumberTheory.PadicHodge.GeometricComparison.Cech.FamilyRefinement
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntrinsicCech.SheafCohomologyComparison
 
 /-! # Cover Refinement -/
 

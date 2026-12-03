@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.heat_flow.HodgePushedHeatBound
-import geometry.taming_compatibility.hodge.HodgeGeometricDistance
+import Geometry.TamingCompatibility.HeatFlow.HodgePushedHeatBound
+import Geometry.TamingCompatibility.Hodge.HodgeGeometricDistance
 
 namespace OAI
 

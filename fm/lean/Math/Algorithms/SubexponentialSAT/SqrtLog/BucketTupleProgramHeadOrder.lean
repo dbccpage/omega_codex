@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log.HeadScatterProgramTyped
-import algorithms.subexponential_sat.sqrt_log.MomentsBuckets
+import Algorithms.SubexponentialSAT.SqrtLog.HeadScatterProgramTyped
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsBuckets
 
 /-! The selected variable IDs give a canonical order on a typed free head. -/
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLog.BucketTupleProgram.Concrete

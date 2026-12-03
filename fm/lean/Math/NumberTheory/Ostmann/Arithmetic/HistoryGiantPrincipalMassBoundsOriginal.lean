@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryGiantPrincipalMassBounds
-import number_theory.ostmann.arithmetic.PrimeCellActualErrorBudgetCost
-import number_theory.ostmann.construction.LogCellPrior
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPrincipalMassBounds
+import NumberTheory.Ostmann.Arithmetic.PrimeCellActualErrorBudgetCost
+import NumberTheory.Ostmann.Construction.LogCellPrior
 
 namespace OAI
 

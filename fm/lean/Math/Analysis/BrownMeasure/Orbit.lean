@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.brown_measure.Modulus
-import analysis.brown_measure.Spectrum
-import analysis.finite_factor.crossed_product.Trace
+import Analysis.BrownMeasure.Modulus
+import Analysis.BrownMeasure.Spectrum
+import Analysis.FiniteFactor.CrossedProduct.Trace
 
 namespace OAI
 

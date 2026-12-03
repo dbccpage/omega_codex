@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.SlabOriginQuadrature
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabOriginQuadrature
 
 namespace OAI
 

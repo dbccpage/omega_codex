@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameFunctor
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameSliceMap
-import number_theory.padic_hodge.geometric_comparison.frame.PresheafResolutionAugmentation
-import number_theory.padic_hodge.geometric_comparison.semilattice.LocalCechContraction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameFunctor
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameSliceMap
+import NumberTheory.PadicHodge.GeometricComparison.Frame.PresheafResolutionAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.LocalCechContraction
 
 /-! # Presheaf Slice Diagram -/
 

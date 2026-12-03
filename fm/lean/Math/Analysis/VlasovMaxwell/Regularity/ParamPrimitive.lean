@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.maxwell.WaveK
+import Analysis.VlasovMaxwell.Maxwell.WaveK
 
 namespace OAI
 

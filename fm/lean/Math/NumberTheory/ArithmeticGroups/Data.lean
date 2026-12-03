@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.complex_ball.PrescribedSignsB
-import algebraic_geometry.complex_points.analytic.ProjectiveCharts
+import Geometry.ComplexBall.PrescribedSignsB
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveCharts
 
 /-! # Data -/
 

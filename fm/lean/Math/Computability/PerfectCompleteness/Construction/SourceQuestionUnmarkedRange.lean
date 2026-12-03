@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.ProjectedNativeCollision
-import computability.perfect_completeness.foundations.CutNativeForms
-import computability.perfect_completeness.sampling.SourceChildMarkedLaw
+import Computability.PerfectCompleteness.Decoding.ProjectedNativeCollision
+import Computability.PerfectCompleteness.Foundations.CutNativeForms
+import Computability.PerfectCompleteness.Sampling.SourceChildMarkedLaw
 
 namespace OAI
 

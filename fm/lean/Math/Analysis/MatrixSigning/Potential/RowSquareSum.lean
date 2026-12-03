@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.PairVec
-import analysis.matrix_signing.potential.Column
+import Analysis.MatrixSigning.Potential.PairVec
+import Analysis.MatrixSigning.Potential.Column
 
 namespace OAI
 

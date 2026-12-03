@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.FreeIsingMeasure
-import probability.free_ising.estimates.InfinitePiPair
-import probability.free_ising.gaussian.GlobalFreeLawNoise
+import Probability.FreeIsing.Estimates.FreeIsingMeasure
+import Probability.FreeIsing.Estimates.InfinitePiPair
+import Probability.FreeIsing.Gaussian.GlobalFreeLawNoise
 
 namespace OAI
 

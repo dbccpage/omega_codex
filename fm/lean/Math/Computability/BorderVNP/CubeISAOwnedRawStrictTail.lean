@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAOwnedRawDoubleStage
-import computability.border_vnp.CubeISAOwnedStrictSide
-import computability.border_vnp.CubeISALocalRowSpace
+import Computability.BorderVNP.CubeISAOwnedRawDoubleStage
+import Computability.BorderVNP.CubeISAOwnedStrictSide
+import Computability.BorderVNP.CubeISALocalRowSpace
 
 /-! # Selector-bank and source retention to the end of an arbitrary strict-side return -/
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.ShiftedRealHadamard
-import number_theory.ostmann.zero_density.LowHeightArchimedean
-import number_theory.ostmann.zero_density.DirichletLogDerivativeBound
+import NumberTheory.Ostmann.ZeroDensity.ShiftedRealHadamard
+import NumberTheory.Ostmann.ZeroDensity.LowHeightArchimedean
+import NumberTheory.Ostmann.ZeroDensity.DirichletLogDerivativeBound
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.assembly.history.Reads
-import linear_algebra.matrix_exponent.assembly.group.ChildPaths
-import linear_algebra.matrix_exponent.assembly.Compute
-import linear_algebra.matrix_exponent.assembly.AppendAddress
-import linear_algebra.matrix_exponent.assembly.history.Guard
-import linear_algebra.matrix_exponent.assembly.Neighborhood
-import linear_algebra.matrix_exponent.assembly.history.Length
+import LinearAlgebra.MatrixExponent.Assembly.History.Reads
+import LinearAlgebra.MatrixExponent.Assembly.Group.ChildPaths
+import LinearAlgebra.MatrixExponent.Assembly.Compute
+import LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+import LinearAlgebra.MatrixExponent.Assembly.History.Guard
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.Assembly.History.Length
 
 /-!
 # A short dictionary input at a child occurrence

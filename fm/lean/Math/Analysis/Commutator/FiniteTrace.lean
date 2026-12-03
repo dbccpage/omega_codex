@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.DiffuseProjection
-import analysis.commutator.FiniteFactorComparison
+import Analysis.Commutator.DiffuseProjection
+import Analysis.Commutator.FiniteFactorComparison
 
 namespace OAI
 

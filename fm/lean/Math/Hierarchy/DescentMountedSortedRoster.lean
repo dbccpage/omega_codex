@@ -1,6 +1,6 @@
-import hierarchy.DescentSortedRoster
-import hierarchy.DescentNativeBankLookup
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentSortedRoster
+import Hierarchy.DescentNativeBankLookup
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Issuing the physically sorted old aperture at the new shared neighbor table -/

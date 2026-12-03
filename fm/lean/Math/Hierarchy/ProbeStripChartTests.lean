@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarStripPublicROM
-import hierarchy.ProbeDiscrepancyROM
+import Hierarchy.ProtocolRAMCalendarStripPublicROM
+import Hierarchy.ProbeDiscrepancyROM
 
 namespace OAI
 /-! # The real purchased strip field inside the common padded controller -/

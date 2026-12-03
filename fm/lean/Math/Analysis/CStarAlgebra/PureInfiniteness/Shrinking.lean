@@ -1,4 +1,4 @@
-import analysis.c_star_algebra.pure_infiniteness.Compression
+import Analysis.CStarAlgebra.PureInfiniteness.Compression
 
 namespace OAI
 

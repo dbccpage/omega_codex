@@ -1,4 +1,4 @@
-import combinatorics.tree_edit.CircleObstruction
+import Combinatorics.TreeEdit.CircleObstruction
 
 namespace OAI
 

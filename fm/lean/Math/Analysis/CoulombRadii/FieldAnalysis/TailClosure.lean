@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.UniformScreening
-import analysis.coulomb_radii.packets.TailMoment
+import Analysis.CoulombRadii.Propagation.UniformScreening
+import Analysis.CoulombRadii.Packets.TailMoment
 
 namespace OAI
 

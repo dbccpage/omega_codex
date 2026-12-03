@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.pullback.FrameEqualities
+import RepresentationTheory.Theta.Geometric.Pullback.FrameEqualities
 
 /-! # Square Frames -/
 

@@ -1,4 +1,4 @@
-import geometry.projection_bodies.SphericalCore
+import Geometry.ProjectionBodies.SphericalCore
 
 namespace OAI
 

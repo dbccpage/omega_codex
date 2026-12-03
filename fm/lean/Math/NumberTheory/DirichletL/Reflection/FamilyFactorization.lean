@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.NormalizedColumns
+import NumberTheory.DirichletL.Reflection.NormalizedColumns
 
 namespace OAI
 

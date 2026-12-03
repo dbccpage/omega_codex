@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.DeterministicMeanBound
-import number_theory.egyptian_fractions.ResidueDenominator
+import NumberTheory.EgyptianFractions.DeterministicMeanBound
+import NumberTheory.EgyptianFractions.ResidueDenominator
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.TestedTriangularMoments
-import analysis.irrational_rotation.analysis.ScalarKernelEstimates
+import Analysis.IrrationalRotation.Analysis.TestedTriangularMoments
+import Analysis.IrrationalRotation.Analysis.ScalarKernelEstimates
 
 namespace OAI
 

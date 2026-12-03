@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.RelativePatchWholeBoxConclusion
-import combinatorics.progressions.probability.RestrictedWeightedLawModeledTransfer
+import Combinatorics.Progressions.Geometry.RelativePatchWholeBoxConclusion
+import Combinatorics.Progressions.Probability.RestrictedWeightedLawModeledTransfer
 
 namespace OAI
 

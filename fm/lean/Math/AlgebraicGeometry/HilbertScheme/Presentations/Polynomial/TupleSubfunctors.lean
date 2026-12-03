@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.PolynomialSubfunctor
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.PolynomialSubfunctor
 import Mathlib.CategoryTheory.Subfunctor.Image
 
 /-! # Tuple Subfunctors -/

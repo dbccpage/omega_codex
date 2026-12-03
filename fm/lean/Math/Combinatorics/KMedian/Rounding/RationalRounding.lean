@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.rounding.UniformSplitRounding
-import combinatorics.k_median.geometry.RationalSplitting
-import combinatorics.k_median.geometry.NearestFractional
+import Combinatorics.KMedian.Rounding.UniformSplitRounding
+import Combinatorics.KMedian.Geometry.RationalSplitting
+import Combinatorics.KMedian.Geometry.NearestFractional
 
 namespace OAI
 

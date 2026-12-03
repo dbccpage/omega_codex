@@ -1,4 +1,4 @@
-import dynamics.standard_map.CurveCore
+import Dynamics.StandardMap.CurveCore
 
 namespace OAI
 

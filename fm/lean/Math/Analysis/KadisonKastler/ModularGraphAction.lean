@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ModularFrequencyBridge
+import Analysis.KadisonKastler.ModularFrequencyBridge
 
 namespace OAI
 

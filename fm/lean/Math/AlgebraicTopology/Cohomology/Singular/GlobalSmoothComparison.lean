@@ -1,11 +1,11 @@
-import algebraic_topology.cohomology.singular.SmoothCechRestriction
-import algebraic_topology.cohomology.singular.ManifoldSmoothCechComparison
-import algebraic_topology.cohomology.singular.CechComparison
-import algebraic_topology.cohomology.singular.EuclideanBallCover
-import algebraic_topology.cohomology.singular.ChartCechCover
-import algebraic_topology.cohomology.singular.ChartSmoothComparison
-import algebraic_topology.de_rham.comparison.CechTotal
-import algebraic_topology.de_rham.comparison.ManifoldSmoothAugmentation
+import AlgebraicTopology.Cohomology.Singular.SmoothCechRestriction
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothCechComparison
+import AlgebraicTopology.Cohomology.Singular.CechComparison
+import AlgebraicTopology.Cohomology.Singular.EuclideanBallCover
+import AlgebraicTopology.Cohomology.Singular.ChartCechCover
+import AlgebraicTopology.Cohomology.Singular.ChartSmoothComparison
+import AlgebraicTopology.DeRham.Comparison.CechTotal
+import AlgebraicTopology.DeRham.Comparison.ManifoldSmoothAugmentation
 
 /-! # Global Smooth Comparison -/
 

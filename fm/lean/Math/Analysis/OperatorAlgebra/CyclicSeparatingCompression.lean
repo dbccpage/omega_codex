@@ -1,6 +1,6 @@
-import analysis.operator_algebra.IntertwinerCompression
-import analysis.operator_algebra.IsometricCornerOperators
-import analysis.modular_recovery.TomitaFundamental
+import Analysis.OperatorAlgebra.IntertwinerCompression
+import Analysis.OperatorAlgebra.IsometricCornerOperators
+import Analysis.ModularRecovery.TomitaFundamental
 
 namespace OAI
 

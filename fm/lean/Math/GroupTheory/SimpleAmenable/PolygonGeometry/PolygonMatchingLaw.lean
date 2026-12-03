@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.amenability.SuccessfulLawCovariance
+import GroupTheory.SimpleAmenable.Amenability.SuccessfulLawCovariance
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import optimization.linear_programming.ram.CallableControl
-import optimization.linear_programming.recovery.MinorInline
-import optimization.linear_programming.geometry.LabelMarked
-import optimization.linear_programming.geometry.BorderServiceRuns
-import optimization.linear_programming.recovery.PriceEnvironment
+import Optimization.LinearProgramming.RAM.CallableControl
+import Optimization.LinearProgramming.Recovery.MinorInline
+import Optimization.LinearProgramming.Geometry.LabelMarked
+import Optimization.LinearProgramming.Geometry.BorderServiceRuns
+import Optimization.LinearProgramming.Recovery.PriceEnvironment
 
 /-! A complete price request, including every physical adaptive minor call and the
 first restart, executed as an ordinary RAM fragment. Only the minor service ROM and

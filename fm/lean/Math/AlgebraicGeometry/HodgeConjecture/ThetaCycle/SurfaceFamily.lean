@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ReferenceDatum
-import algebraic_geometry.hodge_conjecture.theta_cycle.Moduli
-import algebraic_geometry.hodge_conjecture.theta_cycle.Torsion
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceCover
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CoverFactor
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ReferenceDatum
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Moduli
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Torsion
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceCover
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CoverFactor
 
 /-! # Surface Family -/
 

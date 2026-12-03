@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.selection.SelectionLaw
-import combinatorics.balanced_ryser.selection.SelectionPushforward2
+import Combinatorics.BalancedRyser.Selection.SelectionLaw
+import Combinatorics.BalancedRyser.Selection.SelectionPushforward2
 
 namespace OAI
 

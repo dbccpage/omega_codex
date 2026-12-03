@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.WithExceptional
+import AlgebraicGeometry.Resolution.Blowups.Boundary.WithExceptional
 
 /-! # Equations -/
 

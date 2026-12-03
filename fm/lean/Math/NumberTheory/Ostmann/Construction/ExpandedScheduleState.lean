@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ExpandedScheduledTemplate
+import NumberTheory.Ostmann.Construction.ExpandedScheduledTemplate
 
 namespace OAI
 

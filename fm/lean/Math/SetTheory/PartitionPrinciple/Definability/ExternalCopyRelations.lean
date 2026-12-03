@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.ExternalAction
+import SetTheory.PartitionPrinciple.Forcing.ExternalAction
 
 namespace OAI
 

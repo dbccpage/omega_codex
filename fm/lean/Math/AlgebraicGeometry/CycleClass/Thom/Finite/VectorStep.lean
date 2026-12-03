@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.finite.SectionCup
-import algebraic_geometry.cycle_class.thom.BaseSectionVector
-import algebraic_geometry.cycle_class.thom.normal.CupTargets
+import AlgebraicGeometry.CycleClass.Thom.Finite.SectionCup
+import AlgebraicGeometry.CycleClass.Thom.BaseSectionVector
+import AlgebraicGeometry.CycleClass.Thom.Normal.CupTargets
 
 /-! # Vector Step -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.SliceAverage
+import MeasureTheory.Falconer.Estimates.SliceAverage
 import Mathlib.Analysis.Complex.Isometry
 
 namespace OAI

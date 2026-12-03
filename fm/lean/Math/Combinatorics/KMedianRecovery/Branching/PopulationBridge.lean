@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Ball
-import combinatorics.k_median_recovery.branching.PopulationMachine
+import Combinatorics.KMedianRecovery.Recovery.Ball
+import Combinatorics.KMedianRecovery.Branching.PopulationMachine
 
 namespace OAI
 

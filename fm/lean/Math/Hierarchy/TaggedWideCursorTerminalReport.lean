@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideRankedRows
-import hierarchy.TaggedWireReportedPath
+import Hierarchy.TaggedWideRankedRows
+import Hierarchy.TaggedWireReportedPath
 
 namespace OAI
 /-! # Transport the entire terminal report across cursor replay -/

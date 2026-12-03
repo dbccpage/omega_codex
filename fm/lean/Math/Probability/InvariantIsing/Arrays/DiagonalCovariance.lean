@@ -1,4 +1,4 @@
-import probability.invariant_ising.pressure.RandomCoefficientGG
+import Probability.InvariantIsing.Pressure.RandomCoefficientGG
 
 namespace OAI
 

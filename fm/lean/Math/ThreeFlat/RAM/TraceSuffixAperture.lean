@@ -1,4 +1,4 @@
-import three_flat.ram.TraceSuffixFit
+import ThreeFlat.RAM.TraceSuffixFit
 
 namespace OAI
 /-! # One physical input aperture suffices for every scalar public-header query -/

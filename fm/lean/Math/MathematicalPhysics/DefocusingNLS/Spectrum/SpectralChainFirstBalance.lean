@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralChainFirstEquation
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialFluxIdentity
-import mathematical_physics.defocusing_nls.spectrum.SpectralObservationZero
-import mathematical_physics.defocusing_nls.spectrum.SpectralFirstFlux
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralChainFirstEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialFluxIdentity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralObservationZero
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFirstFlux
 
 namespace OAI
 

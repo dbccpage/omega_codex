@@ -1,8 +1,8 @@
-import hierarchy.DescentResetRankFunctions
-import hierarchy.DescentDatedWholeOperands
-import hierarchy.DescentResetRankedWindows
-import hierarchy.DescentResetControlRegisterRun
-import hierarchy.DescentPhysicalRankPortPhase
+import Hierarchy.DescentResetRankFunctions
+import Hierarchy.DescentDatedWholeOperands
+import Hierarchy.DescentResetRankedWindows
+import Hierarchy.DescentResetControlRegisterRun
+import Hierarchy.DescentPhysicalRankPortPhase
 
 namespace OAI
 /-! # The reset suffix from genuine prior candidate rows to all seven operand fields -/

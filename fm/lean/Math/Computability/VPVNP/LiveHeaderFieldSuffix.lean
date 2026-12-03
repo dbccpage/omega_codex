@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderFieldState
-import computability.vpvnp.LiveHeaderScanRows
+import Computability.VPVNP.LiveHeaderFieldState
+import Computability.VPVNP.LiveHeaderScanRows
 
 /-!
 # The full native incident-field suffix

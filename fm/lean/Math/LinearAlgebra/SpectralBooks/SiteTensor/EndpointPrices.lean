@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.site_tensor.Collocation
-import linear_algebra.spectral_books.RawPriceTransport
+import LinearAlgebra.SpectralBooks.SiteTensor.Collocation
+import LinearAlgebra.SpectralBooks.RawPriceTransport
 
 /-! # Endpoint costs for one exterior split
 

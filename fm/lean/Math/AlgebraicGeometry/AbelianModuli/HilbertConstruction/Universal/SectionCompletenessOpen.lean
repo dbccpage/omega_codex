@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.OpenAffineBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.SectionCompletenessOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenAffineBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.SectionCompletenessOpen
 
 /-! # Section Completeness Open -/
 

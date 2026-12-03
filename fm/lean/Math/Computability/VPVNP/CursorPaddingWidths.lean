@@ -1,7 +1,7 @@
-import computability.vpvnp.CursorPadding
-import computability.vpvnp.CursorBounds
-import computability.vpvnp.SlotDemandKernel
-import computability.vpvnp.CompressionBudget
+import Computability.VPVNP.CursorPadding
+import Computability.VPVNP.CursorBounds
+import Computability.VPVNP.SlotDemandKernel
+import Computability.VPVNP.CompressionBudget
 
 /-!
 # Bit widths and initial energy of the padded cursor network

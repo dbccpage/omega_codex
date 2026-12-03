@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.GenerationOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.ParameterNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.GenerationOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.ParameterNaturality
 
 /-! # Generation Base Change -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentScheduledPaddedDate
-import hierarchy.DescentDatedRegisterState
+import Hierarchy.DescentScheduledPaddedDate
+import Hierarchy.DescentDatedRegisterState
 
 namespace OAI
 /-! # The reset instruction and its successor register from one preceding date -/

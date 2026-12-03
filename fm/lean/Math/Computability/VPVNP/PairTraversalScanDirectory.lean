@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTraversalLevelDirectories
+import Computability.VPVNP.PairTraversalLevelDirectories
 
 /-!
 # Directory witnesses from native placement scans

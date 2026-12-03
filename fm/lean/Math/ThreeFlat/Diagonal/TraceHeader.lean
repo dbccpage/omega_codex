@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceProgramText
-import three_flat.diagonal.TraceFormulaPacket
+import ThreeFlat.Diagonal.TraceProgramText
+import ThreeFlat.Diagonal.TraceFormulaPacket
 
 namespace OAI
 /-! # Validity and value of the RAM program entry supplied in the input image -/

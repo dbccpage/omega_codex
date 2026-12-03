@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFundedContinuation
-import hierarchy.TaggedWireFundedElection
+import Hierarchy.TaggedWireFundedContinuation
+import Hierarchy.TaggedWireFundedElection
 
 namespace OAI
 /-! # Physical admissible date for each summand of an unfinished signed history -/

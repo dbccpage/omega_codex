@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.cones.MappingConeTotal
-import algebra.auslander_reiten.cones.CochainCokernel
-import algebra.auslander_reiten.cones.ConeQuotientMap
+import Algebra.AuslanderReiten.Cones.MappingConeTotal
+import Algebra.AuslanderReiten.Cones.CochainCokernel
+import Algebra.AuslanderReiten.Cones.ConeQuotientMap
 
 namespace OAI
 

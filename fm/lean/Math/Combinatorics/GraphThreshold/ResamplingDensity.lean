@@ -1,6 +1,6 @@
-import combinatorics.graph_threshold.Resampling
-import combinatorics.graph_threshold.FiniteProbability
-import combinatorics.graph_threshold.BernoulliCoupling
+import Combinatorics.GraphThreshold.Resampling
+import Combinatorics.GraphThreshold.FiniteProbability
+import Combinatorics.GraphThreshold.BernoulliCoupling
 
 namespace OAI
 

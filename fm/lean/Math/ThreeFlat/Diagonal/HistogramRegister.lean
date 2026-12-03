@@ -1,6 +1,6 @@
-import three_flat.diagonal.MotifHistogram
-import three_flat.diagonal.MotifBinaryPacking
-import three_flat.diagonal.HistoryCode
+import ThreeFlat.Diagonal.MotifHistogram
+import ThreeFlat.Diagonal.MotifBinaryPacking
+import ThreeFlat.Diagonal.HistoryCode
 import Mathlib.Data.Fin.Rev
 
 namespace OAI

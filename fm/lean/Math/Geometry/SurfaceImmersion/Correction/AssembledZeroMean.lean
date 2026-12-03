@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AssembledCombinedMean
-import geometry.surface_immersion.correction.CombinedZeroMean
+import Geometry.SurfaceImmersion.Correction.AssembledCombinedMean
+import Geometry.SurfaceImmersion.Correction.CombinedZeroMean
 
 namespace OAI
 

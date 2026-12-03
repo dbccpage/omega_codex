@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarPoissonKernelFiniteEmbedding
+import Geometry.EinsteinFour.ScalarPoissonKernelFiniteEmbedding
 
 namespace OAI
 

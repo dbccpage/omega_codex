@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.replicas.TripleRetainedStats
-import probability.sk_barriers.replicas.TripleScheduleScale
+import Probability.SKBarriers.Replicas.TripleRetainedStats
+import Probability.SKBarriers.Replicas.TripleScheduleScale
 
 namespace OAI
 

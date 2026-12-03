@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.geometry.GeometryDistance
-import combinatorics.independent_sets.pcp.GeometryPointTable
+import Combinatorics.IndependentSets.Geometry.GeometryDistance
+import Combinatorics.IndependentSets.PCP.GeometryPointTable
 
 namespace OAI
 

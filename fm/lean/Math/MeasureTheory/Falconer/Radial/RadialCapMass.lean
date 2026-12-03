@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.CircleTests
+import MeasureTheory.Falconer.Angular.CircleTests
 
 namespace OAI
 

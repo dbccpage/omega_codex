@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.ClosedEvaluation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ClosedEvaluation
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.RingTheory.TensorProduct.Maps
 import Mathlib.RingTheory.TensorProduct.Nontrivial

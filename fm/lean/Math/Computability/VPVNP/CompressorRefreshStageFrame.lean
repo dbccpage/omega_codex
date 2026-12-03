@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsOrdinalFootprint
+import Computability.VPVNP.CompressorRecordsOrdinalFootprint
 
 /-!
 # Guarded deterministic compressor scans

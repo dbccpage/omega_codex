@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalRouteMass
-import analysis.hard_sphere.bridges.RouteSecondMoment
+import Analysis.HardSphere.Allocation.PhysicalRouteMass
+import Analysis.HardSphere.Bridges.RouteSecondMoment
 
 namespace OAI
 

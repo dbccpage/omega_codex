@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.coordinate.FamilyIdeal
-import algebraic_geometry.resolution.blowups.NormalQuotientOpenFrame
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.FamilyIdeal
+import AlgebraicGeometry.Resolution.Blowups.NormalQuotientOpenFrame
 
 /-! # Coordinate Ideal -/
 

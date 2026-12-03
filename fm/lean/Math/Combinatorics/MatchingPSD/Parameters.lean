@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.Padding
+import Combinatorics.MatchingPSD.Padding
 
 namespace OAI
 

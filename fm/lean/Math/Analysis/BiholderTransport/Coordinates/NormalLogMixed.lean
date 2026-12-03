@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.MetricDefinitions
-import analysis.biholder_transport.coordinates.LogActionMixed
-import analysis.biholder_transport.calculus.SliceDerivatives
+import Analysis.BiholderTransport.Regularity.MetricDefinitions
+import Analysis.BiholderTransport.Coordinates.LogActionMixed
+import Analysis.BiholderTransport.Calculus.SliceDerivatives
 
 namespace OAI
 

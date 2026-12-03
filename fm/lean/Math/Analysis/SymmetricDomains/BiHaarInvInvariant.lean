@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ProjectedChartLeftDifferential
+import Analysis.SymmetricDomains.ProjectedChartLeftDifferential
 
 namespace OAI
 

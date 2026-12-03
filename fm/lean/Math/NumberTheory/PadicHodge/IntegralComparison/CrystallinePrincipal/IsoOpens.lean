@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.crystalline_principal.Iso
+import NumberTheory.PadicHodge.IntegralComparison.CrystallinePrincipal.Iso
 
 /-! # Iso Opens -/
 

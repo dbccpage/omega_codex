@@ -1,4 +1,4 @@
-import analysis.planar_packing.Schur
+import Analysis.PlanarPacking.Schur
 
 namespace OAI
 

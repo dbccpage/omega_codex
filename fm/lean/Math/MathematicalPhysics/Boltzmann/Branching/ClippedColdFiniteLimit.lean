@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.approximation.PositiveIntegralPasting
-import mathematical_physics.boltzmann.approximation.PositiveIntegralFixedPoint
-import mathematical_physics.boltzmann.branching.WeightedJetSolutions
-import mathematical_physics.boltzmann.branching.WeightedNetLoss
+import MathematicalPhysics.Boltzmann.Approximation.PositiveIntegralPasting
+import MathematicalPhysics.Boltzmann.Approximation.PositiveIntegralFixedPoint
+import MathematicalPhysics.Boltzmann.Branching.WeightedJetSolutions
+import MathematicalPhysics.Boltzmann.Branching.WeightedNetLoss
 
 namespace OAI
 

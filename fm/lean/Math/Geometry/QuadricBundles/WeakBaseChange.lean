@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.PointwiseRepresentative
+import Geometry.QuadricBundles.PointwiseRepresentative
 
 namespace OAI
 

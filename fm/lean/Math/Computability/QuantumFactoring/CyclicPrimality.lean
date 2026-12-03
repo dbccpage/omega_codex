@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.PrimalityCorrectness
-import computability.quantum_factoring.CyclicAlgebra
+import Computability.QuantumFactoring.PrimalityCorrectness
+import Computability.QuantumFactoring.CyclicAlgebra
 
 namespace OAI
 

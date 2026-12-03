@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.RealSequencePayment
-import analysis.circle_domains.transfer.RetainedTestCrossings
-import analysis.circle_domains.topology.CompactCoreRetention
+import Analysis.CircleDomains.Modulus.RealSequencePayment
+import Analysis.CircleDomains.Transfer.RetainedTestCrossings
+import Analysis.CircleDomains.Topology.CompactCoreRetention
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.DegreeZeroPolynomials
-import algebraic_geometry.sheaf_cohomology.projective.PairedTwistEquivalence
-import algebraic_geometry.sheaf_cohomology.projective.UnitHomTopSections
+import AlgebraicGeometry.SheafCohomology.Projective.DegreeZeroPolynomials
+import AlgebraicGeometry.SheafCohomology.Projective.PairedTwistEquivalence
+import AlgebraicGeometry.SheafCohomology.Projective.UnitHomTopSections
 
 /-! # Negative Twist Hom Polynomials -/
 

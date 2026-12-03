@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.energy.DirectedCutoffBalance
+import Geometry.IsometricImmersion.Energy.DirectedCutoffBalance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.OutwardSchedule
-import set_theory.partition_principle.geometry.RootedSupportOrder
+import SetTheory.PartitionPrinciple.Geometry.OutwardSchedule
+import SetTheory.PartitionPrinciple.Geometry.RootedSupportOrder
 
 namespace OAI
 

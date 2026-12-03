@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.ReuseOrdering
+import Combinatorics.BalancedRyser.Local.ReuseOrdering
 
 namespace OAI
 

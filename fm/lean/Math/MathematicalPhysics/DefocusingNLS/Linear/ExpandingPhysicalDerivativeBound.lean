@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingPhysicalModeRate
-import mathematical_physics.defocusing_nls.linear.ExpandingFourierJetBound
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPhysicalModeRate
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFourierJetBound
 
 namespace OAI
 

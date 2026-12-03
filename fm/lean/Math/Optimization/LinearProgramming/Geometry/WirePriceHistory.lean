@@ -1,7 +1,7 @@
-import optimization.linear_programming.geometry.BorderServiceHistory
-import optimization.linear_programming.geometry.WirePredicates
-import optimization.linear_programming.geometry.PivotPrefixContract
-import optimization.linear_programming.geometry.MinorQuery
+import Optimization.LinearProgramming.Geometry.BorderServiceHistory
+import Optimization.LinearProgramming.Geometry.WirePredicates
+import Optimization.LinearProgramming.Geometry.PivotPrefixContract
+import Optimization.LinearProgramming.Geometry.MinorQuery
 
 /-! Counting and agreement on the scalar minor words belonging to one price call or epoch. -/
 namespace OAI

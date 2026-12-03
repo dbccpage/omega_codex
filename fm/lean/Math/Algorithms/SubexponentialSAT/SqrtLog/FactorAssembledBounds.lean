@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.FactorResourceAssignment
-import algorithms.subexponential_sat.sqrt_log.FactorResourceCapacity
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.FactorResourceAssignment
+import Algorithms.SubexponentialSAT.SqrtLog.FactorResourceCapacity
 
 namespace OAI.Algorithms
 

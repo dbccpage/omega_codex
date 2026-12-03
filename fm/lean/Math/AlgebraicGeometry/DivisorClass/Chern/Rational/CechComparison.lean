@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.rational.Cech
-import algebraic_topology.cohomology.singular.SmallCochainCechExact
-import algebraic_topology.cohomology.singular.SmallCochainComparison
-import algebraic_topology.de_rham.comparison.DoubleComplexComparison
+import AlgebraicGeometry.DivisorClass.Chern.Rational.Cech
+import AlgebraicTopology.Cohomology.Singular.SmallCochainCechExact
+import AlgebraicTopology.Cohomology.Singular.SmallCochainComparison
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexComparison
 
 /-! # Cech Comparison -/
 

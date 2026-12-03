@@ -1,7 +1,7 @@
-import computability.near_square_root.PrecisionMixedPass
-import computability.near_square_root.PrecisionGridStreamTask
-import computability.near_square_root.PrecisionPhaseAddress
-import computability.near_square_root.BoundedProductRight
+import Computability.NearSquareRoot.PrecisionMixedPass
+import Computability.NearSquareRoot.PrecisionGridStreamTask
+import Computability.NearSquareRoot.PrecisionPhaseAddress
+import Computability.NearSquareRoot.BoundedProductRight
 
 /-! # A tensor diagonal from its local tables
 

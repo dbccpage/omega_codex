@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.RelativeComparison
-import algebraic_geometry.picard.poincare_bundle.Homogeneous
-import algebraic_geometry.picard.homomorphisms.UnbundledHomogeneous
+import AlgebraicGeometry.Picard.PoincareBundle.RelativeComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Homogeneous
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledHomogeneous
 
 /-! # Homogeneous Comparison -/
 

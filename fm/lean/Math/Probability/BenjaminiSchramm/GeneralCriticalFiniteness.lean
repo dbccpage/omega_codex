@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.CriticalFiniteness
-import probability.critical_percolation.Main
+import Probability.BenjaminiSchramm.CriticalFiniteness
+import Probability.CriticalPercolation.Main
 
 namespace OAI
 

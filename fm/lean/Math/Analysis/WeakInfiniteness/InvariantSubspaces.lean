@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.VectorStates
+import Analysis.WeakInfiniteness.VectorStates
 
 namespace OAI
 

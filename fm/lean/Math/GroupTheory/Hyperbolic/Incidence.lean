@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.MatrixRank
+import GroupTheory.Hyperbolic.MatrixRank
 
 namespace OAI
 

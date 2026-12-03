@@ -11,7 +11,7 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
-import computability.bin_packing.Model
+import Computability.BinPacking.Model
 
 namespace OAI
 

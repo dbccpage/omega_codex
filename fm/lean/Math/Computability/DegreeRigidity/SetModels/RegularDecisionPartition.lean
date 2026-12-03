@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.RegularCodeSplitting
+import Computability.DegreeRigidity.SetModels.RegularCodeSplitting
 
 namespace OAI
 

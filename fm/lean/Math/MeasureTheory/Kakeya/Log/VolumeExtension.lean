@@ -1,5 +1,5 @@
-import measure_theory.kakeya.log.Volume
-import measure_theory.kakeya.log.Overlap
+import MeasureTheory.Kakeya.Log.Volume
+import MeasureTheory.Kakeya.Log.Overlap
 
 open OAI.Analysis.Fourier.Wave
 

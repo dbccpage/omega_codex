@@ -1,5 +1,5 @@
 import Mathlib.Analysis.InnerProductSpace.Laplacian
-import geometry.nodal_sets.charts.CenteredSphereChart
+import Geometry.NodalSets.Charts.CenteredSphereChart
 
 namespace OAI
 

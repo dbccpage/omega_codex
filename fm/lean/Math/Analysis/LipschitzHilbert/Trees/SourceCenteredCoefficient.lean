@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceCoefficientIntegrability
+import Analysis.LipschitzHilbert.Trees.SourceCoefficientIntegrability
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.ReesRegular
-import ring_theory.multiplicity.SignedCechBicRow
+import RingTheory.Multiplicity.ReesRegular
+import RingTheory.Multiplicity.SignedCechBicRow
 
 namespace OAI
 

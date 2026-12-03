@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.ElementChangeOfRings
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.ElementChangeOfRings
 import Mathlib.RingTheory.TensorProduct.Quotient
 
 /-! # Residual Tail Ambient Euler -/

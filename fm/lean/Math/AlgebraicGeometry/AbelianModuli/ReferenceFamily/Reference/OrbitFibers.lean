@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.OrbitMap
-import algebraic_geometry.abelian_moduli.reference_family.reference.PELOrbitRecovery
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.OrbitMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PELOrbitRecovery
 
 /-! # Orbit Fibers -/
 

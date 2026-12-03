@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.AllocatedActualCoarseBudget
-import combinatorics.progressions.estimates.AllocatedCanonicalNormalizer
-import combinatorics.progressions.estimates.SlicedSourceUniformAccuracy
+import Combinatorics.Progressions.Dynamics.AllocatedActualCoarseBudget
+import Combinatorics.Progressions.Estimates.AllocatedCanonicalNormalizer
+import Combinatorics.Progressions.Estimates.SlicedSourceUniformAccuracy
 
 namespace OAI
 

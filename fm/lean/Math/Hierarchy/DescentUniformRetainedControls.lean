@@ -1,5 +1,5 @@
-import hierarchy.DescentUniformRetainedSpace
-import hierarchy.DescentRetainedCalendarAperture
+import Hierarchy.DescentUniformRetainedSpace
+import Hierarchy.DescentRetainedCalendarAperture
 
 namespace OAI
 /-! # Uniform room for both home selections and dense placements -/

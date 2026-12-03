@@ -4,7 +4,7 @@ Derived from AINTLIB:
 The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.cech.TotalComplexUpNat
+import AlgebraicGeometry.SheafCohomology.Cech.TotalComplexUpNat
 
 /-! # Up Nat Low Degrees -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchWiredSubstitution
-import computability.border_vnp.PackedGridLanes
+import Computability.BorderVNP.ParseBatchWiredSubstitution
+import Computability.BorderVNP.PackedGridLanes
 
 /-! # Named fine verifier and routes of the actual interior-wired bottom grid
 

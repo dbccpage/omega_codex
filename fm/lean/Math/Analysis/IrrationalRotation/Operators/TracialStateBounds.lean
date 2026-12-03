@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.Spectral
+import Analysis.IrrationalRotation.Model.Spectral
 import Mathlib.Analysis.CStarAlgebra.GelfandNaimarkSegal
 
 namespace OAI

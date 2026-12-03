@@ -1,5 +1,5 @@
-import hierarchy.ProbeSortedCommodityChords
-import hierarchy.TaggedWireHistorySockets
+import Hierarchy.ProbeSortedCommodityChords
+import Hierarchy.TaggedWireHistorySockets
 
 namespace OAI
 /-! # Parallel-wire order inside the goods and catalyst blocks -/

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialCanonicalState
-import number_theory.dirichlet_l.hecke.InverseAmplificationRaw
+import NumberTheory.DirichletL.Inversion.InitialCanonicalState
+import NumberTheory.DirichletL.Hecke.InverseAmplificationRaw
 
 namespace OAI
 

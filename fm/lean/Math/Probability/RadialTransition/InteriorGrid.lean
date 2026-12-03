@@ -1,4 +1,4 @@
-import probability.radial_transition.KernelError
+import Probability.RadialTransition.KernelError
 
 namespace OAI
 

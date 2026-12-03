@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedPermutationDirectory
-import computability.near_square_root.FourierBatchDirectory
-import computability.near_square_root.SynchronizedPermutationBudgetShape
+import Computability.NearSquareRoot.SynchronizedPermutationDirectory
+import Computability.NearSquareRoot.FourierBatchDirectory
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetShape
 import Mathlib.Data.Fin.Tuple.Take
 
 /-! # Physical bit positions of the emitted permutation headers

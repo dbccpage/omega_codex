@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.PencilSecondMoment
-import measure_theory.falconer.recursion.PlanarCriticalPotential
+import MeasureTheory.Falconer.Incidence.PencilSecondMoment
+import MeasureTheory.Falconer.Recursion.PlanarCriticalPotential
 
 namespace OAI
 

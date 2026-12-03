@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.AEStarRepresentation
-import analysis.kadison_similarity.representation.CountableDenseStarSubring
+import Analysis.KadisonSimilarity.Representation.AEStarRepresentation
+import Analysis.KadisonSimilarity.Representation.CountableDenseStarSubring
 import Mathlib.Topology.Sequences
 
 namespace OAI

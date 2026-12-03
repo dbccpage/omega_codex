@@ -1,5 +1,5 @@
-import analysis.operator_algebra.HilbertOperatorExtension
-import analysis.nuclearity.UnitalNuclearTensor
+import Analysis.OperatorAlgebra.HilbertOperatorExtension
+import Analysis.Nuclearity.UnitalNuclearTensor
 
 namespace OAI
 

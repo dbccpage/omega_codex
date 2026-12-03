@@ -1,6 +1,6 @@
 import Mathlib.FieldTheory.Finiteness
-import linear_algebra.matrix_exponent.routing.Fixed
-import linear_algebra.matrix_exponent.routing.GeometryControl
+import LinearAlgebra.MatrixExponent.Routing.Fixed
+import LinearAlgebra.MatrixExponent.Routing.GeometryControl
 import Mathlib.Logic.Equiv.Fintype
 
 section

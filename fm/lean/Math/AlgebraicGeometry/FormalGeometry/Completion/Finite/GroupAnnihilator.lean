@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.RankAnnihilation
-import algebraic_geometry.picard.homomorphisms.FiniteHopfPresentation
+import AlgebraicGeometry.AbelianScheme.CartierDuality.RankAnnihilation
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteHopfPresentation
 
 /-! # Group Annihilator -/
 

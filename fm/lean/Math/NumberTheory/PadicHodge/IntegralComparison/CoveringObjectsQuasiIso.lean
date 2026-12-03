@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.CoveringObjectsSheafDetection
-import number_theory.padic_hodge.integral_comparison.ConservativeExactFamily
+import NumberTheory.PadicHodge.IntegralComparison.CoveringObjectsSheafDetection
+import NumberTheory.PadicHodge.IntegralComparison.ConservativeExactFamily
 
 /-! # Covering Objects Quasi Iso -/
 

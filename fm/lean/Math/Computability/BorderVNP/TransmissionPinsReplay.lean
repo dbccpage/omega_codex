@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionPins
-import computability.border_vnp.DiagonalResidueRAMReplay
+import Computability.BorderVNP.TransmissionPins
+import Computability.BorderVNP.DiagonalResidueRAMReplay
 
 /-!
 # Exact multiplicity of a fixed-length pin guess

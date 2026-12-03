@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline_principal.PrincipalSections
-import number_theory.padic_hodge.integral_comparison.crystalline.SliceStructure
+import NumberTheory.PadicHodge.IntegralComparison.CrystallinePrincipal.PrincipalSections
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SliceStructure
 import Mathlib.AlgebraicGeometry.Modules.Tilde
 
 /-! # Modules -/

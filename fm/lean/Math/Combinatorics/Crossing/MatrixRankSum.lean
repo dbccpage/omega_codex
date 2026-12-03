@@ -1,6 +1,6 @@
-import combinatorics.crossing.SubspaceIntersection
-import combinatorics.crossing.MatrixGraphs
-import combinatorics.crossing.FloorArithmetic
+import Combinatorics.Crossing.SubspaceIntersection
+import Combinatorics.Crossing.MatrixGraphs
+import Combinatorics.Crossing.FloorArithmetic
 
 namespace OAI
 

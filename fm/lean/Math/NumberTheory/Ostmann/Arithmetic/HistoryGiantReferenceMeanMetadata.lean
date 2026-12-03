@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceMeanOriginal
-import number_theory.ostmann.arithmetic.HistoryRepresentativeSourceSeparationMetadata
-import number_theory.ostmann.construction.SelectedSourceSupport
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceMeanOriginal
+import NumberTheory.Ostmann.Arithmetic.HistoryRepresentativeSourceSeparationMetadata
+import NumberTheory.Ostmann.Construction.SelectedSourceSupport
 
 namespace OAI
 

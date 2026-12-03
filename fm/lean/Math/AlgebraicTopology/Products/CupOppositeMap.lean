@@ -1,5 +1,5 @@
-import algebraic_topology.products.CupCohomologyAlgebra
-import algebraic_topology.cohomology.singular.RepresentativesNaturality
+import AlgebraicTopology.Products.CupCohomologyAlgebra
+import AlgebraicTopology.Cohomology.Singular.RepresentativesNaturality
 
 /-! # Cup Opposite Map -/
 

@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.CosetBounds
+import Probability.ThorpShuffle.CosetBounds
 
 namespace OAI
 

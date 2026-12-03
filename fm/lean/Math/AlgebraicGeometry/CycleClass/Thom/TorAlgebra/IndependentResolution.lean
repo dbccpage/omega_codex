@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.AcyclicResolution
-import algebraic_geometry.cycle_class.thom.tor_algebra.BaseChangeRightExact
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.AcyclicResolution
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.BaseChangeRightExact
 
 /-! # Independent Resolution -/
 

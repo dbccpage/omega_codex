@@ -1,6 +1,6 @@
 import Mathlib.Data.List.FinRange
-import computability.unique_games.pcp.RawInitialMachineStart
-import computability.unique_games.pcp.RawInitialTablesLemmas
+import Computability.UniqueGames.PCP.RawInitialMachineStart
+import Computability.UniqueGames.PCP.RawInitialTablesLemmas
 
 namespace OAI
 

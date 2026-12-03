@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ContinuousFlowDistortion
+import GroupTheory.PolycyclicRecognition.Geometry.ContinuousFlowDistortion
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.DirectionCounts
-import analysis.vlasov_maxwell.population.DirectionOverlap
+import Analysis.VlasovMaxwell.Population.DirectionCounts
+import Analysis.VlasovMaxwell.Population.DirectionOverlap
 
 namespace OAI
 

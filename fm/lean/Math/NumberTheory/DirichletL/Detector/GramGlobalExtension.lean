@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GramLocalExtension
-import number_theory.dirichlet_l.detector.GramCommonPhase
+import NumberTheory.DirichletL.Detector.GramLocalExtension
+import NumberTheory.DirichletL.Detector.GramCommonPhase
 
 namespace OAI
 

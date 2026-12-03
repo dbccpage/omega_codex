@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.ClosedGeometricIntegral
-import algebraic_geometry.intersection_theory.projection_formula.integral.ComponentFactor
-import algebraic_geometry.intersection_theory.projection_formula.ProductDivisorPullback
-import algebraic_geometry.divisors.line_bundles.geometric.IntegralOpenSource
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ClosedGeometricIntegral
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.ComponentFactor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProductDivisorPullback
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.IntegralOpenSource
 import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-! # Product Component Fibers -/

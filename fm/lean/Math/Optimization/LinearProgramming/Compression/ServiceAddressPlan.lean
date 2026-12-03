@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.RAM.Loops
 
 /-! Straight-line address setup preserves the complete scalar bank. -/
 namespace OAI

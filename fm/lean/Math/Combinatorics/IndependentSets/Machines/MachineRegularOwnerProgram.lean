@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineRegularOwnerCleanup
+import Combinatorics.IndependentSets.Machines.MachineRegularOwnerCleanup
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.LeafLusinGoodSet
+import NumberTheory.DukePrimeDegree.Geometry.LeafLusinGoodSet
 import Mathlib.Dynamics.BirkhoffSum.Basic
 
 namespace OAI

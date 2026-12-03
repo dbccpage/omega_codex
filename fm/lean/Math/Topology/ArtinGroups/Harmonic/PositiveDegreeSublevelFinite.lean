@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.PositivePrefix
+import Topology.ArtinGroups.Harmonic.PositivePrefix
 
 namespace OAI
 

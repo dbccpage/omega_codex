@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.MessageFunction
-import probability.free_ising.posterior.Limit
+import Probability.FreeIsing.Estimates.MessageFunction
+import Probability.FreeIsing.Posterior.Limit
 
 namespace OAI
 

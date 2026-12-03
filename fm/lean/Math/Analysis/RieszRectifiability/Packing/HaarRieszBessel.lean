@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.VectorBesselTransfer
-import analysis.riesz_rectifiability.packing.BoundedDepthHaarBessel
+import Analysis.RieszRectifiability.Packing.VectorBesselTransfer
+import Analysis.RieszRectifiability.Packing.BoundedDepthHaarBessel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedDivisorDyadic
-import number_theory.cubic_moment.decomposition.StoppedDivisorAssembly
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorDyadic
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorAssembly
 
 namespace OAI
 

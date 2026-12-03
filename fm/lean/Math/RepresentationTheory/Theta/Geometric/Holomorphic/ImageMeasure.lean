@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.LowerDimensionalImages
+import RepresentationTheory.Theta.Geometric.LowerDimensionalImages
 import Mathlib.Analysis.Calculus.FDeriv.RestrictScalars
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 

@@ -1,8 +1,8 @@
-import algebra.auslander_reiten.modules.ATwistFunctor
-import algebra.auslander_reiten.tensor.TwistedEnvelopingEndpoint
-import algebra.auslander_reiten.ext.ExactFunctorExtIso
-import algebra.auslander_reiten.tensor.BalancedTensorFunctorExt
-import algebra.auslander_reiten.modules.TwistedFiniteEndpoint
+import Algebra.AuslanderReiten.Modules.ATwistFunctor
+import Algebra.AuslanderReiten.Tensor.TwistedEnvelopingEndpoint
+import Algebra.AuslanderReiten.Ext.ExactFunctorExtIso
+import Algebra.AuslanderReiten.Tensor.BalancedTensorFunctorExt
+import Algebra.AuslanderReiten.Modules.TwistedFiniteEndpoint
 
 namespace OAI
 

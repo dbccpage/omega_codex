@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.rotation.FloorCocycle
+import Analysis.IrrationalRotation.Rotation.FloorCocycle
 
 namespace OAI
 

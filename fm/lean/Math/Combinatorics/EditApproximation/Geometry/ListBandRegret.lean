@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.OnlineActionDraw
-import combinatorics.edit_approximation.geometry.ChildIncrements
-import combinatorics.edit_approximation.probability.SampledRegret
+import Combinatorics.EditApproximation.Geometry.OnlineActionDraw
+import Combinatorics.EditApproximation.Geometry.ChildIncrements
+import Combinatorics.EditApproximation.Probability.SampledRegret
 
 namespace OAI
 

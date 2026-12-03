@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.PeakCorrelationAveraging
+import Probability.BenjaminiSchramm.PeakCorrelationAveraging
 
 namespace OAI
 

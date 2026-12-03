@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveVirtualPairStartupBudget
-import computability.vpvnp.PairLinkSlack
+import Computability.VPVNP.LiveVirtualPairStartupBudget
+import Computability.VPVNP.PairLinkSlack
 
 /-!
 # Online report budgets from chronological work bounds

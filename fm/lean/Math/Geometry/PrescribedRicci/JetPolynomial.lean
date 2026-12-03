@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.ComplexJet
+import Geometry.PrescribedRicci.ComplexJet
 
 namespace OAI
 

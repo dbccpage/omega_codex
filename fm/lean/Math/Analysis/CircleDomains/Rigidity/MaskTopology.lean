@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CircleEnergy
-import analysis.circle_domains.modulus.CircleWedgeCost
+import Analysis.CircleDomains.Sobolev.CircleEnergy
+import Analysis.CircleDomains.Modulus.CircleWedgeCost
 
 namespace OAI
 

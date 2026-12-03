@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.smooth.SheafPartition
-import algebraic_geometry.comparison.betti.godement.LocalSumIdentity
-import algebraic_geometry.comparison.betti.sheaf.ExactLocalLift
+import AlgebraicGeometry.Comparison.Betti.Smooth.SheafPartition
+import AlgebraicGeometry.Comparison.Betti.Godement.LocalSumIdentity
+import AlgebraicGeometry.Comparison.Betti.Sheaf.ExactLocalLift
 
 /-! # Godement Global Exactness -/
 

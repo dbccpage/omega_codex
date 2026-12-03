@@ -1,5 +1,5 @@
-import analysis.finite_factor.sampling.WeightedCoordinate
-import analysis.finite_factor.crossed_product.TailTrimming
+import Analysis.FiniteFactor.Sampling.WeightedCoordinate
+import Analysis.FiniteFactor.CrossedProduct.TailTrimming
 
 namespace OAI
 

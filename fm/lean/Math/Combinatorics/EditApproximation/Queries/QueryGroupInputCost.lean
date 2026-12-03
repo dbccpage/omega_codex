@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryGroupLabelCost
-import combinatorics.edit_approximation.queries.QueryRoundedStateCost
-import combinatorics.edit_approximation.queries.QueryRoundedCounts
+import Combinatorics.EditApproximation.Queries.QueryGroupLabelCost
+import Combinatorics.EditApproximation.Queries.QueryRoundedStateCost
+import Combinatorics.EditApproximation.Queries.QueryRoundedCounts
 
 namespace OAI
 

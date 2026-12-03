@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.PartialUnitaryOrder
-import analysis.commutator.VonNeumannCStar
+import Analysis.Commutator.PartialUnitaryOrder
+import Analysis.Commutator.VonNeumannCStar
 
 namespace OAI
 

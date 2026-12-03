@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.KernelFutureInformation
-import number_theory.duke_prime_degree.entropy.StationaryCoverObservation
-import number_theory.duke_prime_degree.entropy.AtomicRootEntropyZero
+import NumberTheory.DukePrimeDegree.Entropy.KernelFutureInformation
+import NumberTheory.DukePrimeDegree.Entropy.StationaryCoverObservation
+import NumberTheory.DukePrimeDegree.Entropy.AtomicRootEntropyZero
 
 namespace OAI
 

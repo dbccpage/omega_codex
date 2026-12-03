@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.MatrixAveraging
-import analysis.kadison_kastler.CenterAlgebra
-import analysis.kadison_kastler.PublishedKaplansky
+import Analysis.KadisonKastler.MatrixAveraging
+import Analysis.KadisonKastler.CenterAlgebra
+import Analysis.KadisonKastler.PublishedKaplansky
 
 namespace OAI
 

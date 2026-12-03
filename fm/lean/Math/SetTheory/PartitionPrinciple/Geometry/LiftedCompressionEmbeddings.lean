@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.RecursiveActionRealization
+import SetTheory.PartitionPrinciple.Definability.RecursiveActionRealization
 
 namespace OAI
 

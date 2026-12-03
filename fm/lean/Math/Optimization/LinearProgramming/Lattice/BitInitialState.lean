@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitBirdDet
-import optimization.linear_programming.lattice.BitInitCorrespondence
+import Optimization.LinearProgramming.Lattice.BitBirdDet
+import Optimization.LinearProgramming.Lattice.BitInitCorrespondence
 
 /-! Initialization of the native fraction-free LLL state by a single polynomial-time, finite
 bit-stack program. Every mixed Gram determinant is constructed from the input basis rows. -/

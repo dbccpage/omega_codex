@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpQuarticInitialCalls
-import algorithms.subexponential_sat.SubexpQuarticTupleCalls
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpQuarticInitialCalls
+import Algorithms.SubexponentialSAT.SubexpQuarticTupleCalls
 
 namespace OAI.Algorithms
 

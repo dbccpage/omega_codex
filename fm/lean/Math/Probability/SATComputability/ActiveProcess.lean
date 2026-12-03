@@ -1,5 +1,5 @@
-import probability.sat_computability.IncidentRates
-import probability.sat_computability.GridBlockLaw
+import Probability.SATComputability.IncidentRates
+import Probability.SATComputability.GridBlockLaw
 
 namespace OAI
 

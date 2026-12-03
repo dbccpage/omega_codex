@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszIterationScale
+import NumberTheory.TwoPoint.Halasz.HalaszIterationScale
 
 namespace OAI
 

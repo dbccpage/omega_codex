@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.projection.RegularTable
-import combinatorics.k_median.projection.Seed
+import Combinatorics.KMedian.Projection.RegularTable
+import Combinatorics.KMedian.Projection.Seed
 
 namespace OAI
 

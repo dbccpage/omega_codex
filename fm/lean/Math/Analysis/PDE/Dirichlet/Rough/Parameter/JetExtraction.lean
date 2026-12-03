@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.boundary.ClosedExtraction
-import analysis.pde.dirichlet.rough.parameter.GeometricFamilies
+import Analysis.PDE.Dirichlet.Rough.Boundary.ClosedExtraction
+import Analysis.PDE.Dirichlet.Rough.Parameter.GeometricFamilies
 
 noncomputable section
 open Set Filter

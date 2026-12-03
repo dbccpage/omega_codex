@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.GenericFieldComposition
-import algebraic_geometry.intersection_theory.projection_formula.finite.Normalization
+import AlgebraicGeometry.Divisors.LineBundles.GenericFieldComposition
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.Normalization
 
 /-! # Function Fields -/
 

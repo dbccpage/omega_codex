@@ -1,4 +1,4 @@
-import analysis.hot_spots.BoundaryKernel
+import Analysis.HotSpots.BoundaryKernel
 
 namespace OAI
 

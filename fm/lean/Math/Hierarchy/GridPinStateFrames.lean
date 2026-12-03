@@ -1,6 +1,6 @@
-import hierarchy.GridPinPublisher
-import hierarchy.GridPinPrefixFrames
-import hierarchy.GridPinBankRoom
+import Hierarchy.GridPinPublisher
+import Hierarchy.GridPinPrefixFrames
+import Hierarchy.GridPinBankRoom
 
 namespace OAI
 /-! # Read-only bank frames across the three native prefix passes -/

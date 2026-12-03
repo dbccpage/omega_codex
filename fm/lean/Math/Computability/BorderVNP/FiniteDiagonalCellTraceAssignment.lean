@@ -1,8 +1,8 @@
-import computability.border_vnp.FiniteDiagonalCellTraceCompact
-import computability.border_vnp.RoutingISAExternalBank
-import computability.border_vnp.CellPrivateTranslate
-import computability.border_vnp.CellDirectoryDepth
-import computability.border_vnp.RoutingISACompactPacket
+import Computability.BorderVNP.FiniteDiagonalCellTraceCompact
+import Computability.BorderVNP.RoutingISAExternalBank
+import Computability.BorderVNP.CellPrivateTranslate
+import Computability.BorderVNP.CellDirectoryDepth
+import Computability.BorderVNP.RoutingISACompactPacket
 
 /-! # Private assignments in the native cell-checker trace
 

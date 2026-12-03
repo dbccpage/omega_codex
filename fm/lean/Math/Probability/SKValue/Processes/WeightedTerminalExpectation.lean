@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.equations.RealFiltration
+import Probability.SKValue.Equations.RealFiltration
 
 namespace OAI
 

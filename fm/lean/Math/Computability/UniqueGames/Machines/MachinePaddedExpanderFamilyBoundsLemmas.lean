@@ -1,9 +1,9 @@
-import computability.unique_games.machines.MachineCeilingPower
-import computability.unique_games.machines.MachineCloudPadding
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineExpanderFamily
-import computability.unique_games.machines.MachineExpanderFamilyBoundsLemmas
-import computability.unique_games.machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Machines.MachineCeilingPower
+import Computability.UniqueGames.Machines.MachineCloudPadding
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineExpanderFamily
+import Computability.UniqueGames.Machines.MachineExpanderFamilyBoundsLemmas
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
 
 namespace OAI
 

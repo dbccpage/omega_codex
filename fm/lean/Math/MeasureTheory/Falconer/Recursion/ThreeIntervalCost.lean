@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ContactLossBudget
+import MeasureTheory.Falconer.Recursion.ContactLossBudget
 
 namespace OAI
 

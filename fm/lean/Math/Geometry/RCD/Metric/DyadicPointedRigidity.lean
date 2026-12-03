@@ -1,5 +1,5 @@
-import geometry.rcd.metric.PointedLimitValueBound
-import geometry.rcd.metric.EuclideanDyadicGrowthRigidity
+import Geometry.RCD.Metric.PointedLimitValueBound
+import Geometry.RCD.Metric.EuclideanDyadicGrowthRigidity
 
 namespace OAI
 

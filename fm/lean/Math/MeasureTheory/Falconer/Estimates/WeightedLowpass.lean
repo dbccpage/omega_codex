@@ -1,7 +1,7 @@
-import measure_theory.falconer.fourier.PositiveFourier
-import measure_theory.falconer.measures.DescriptorProduct
-import measure_theory.falconer.estimates.PrunedVariation
-import measure_theory.falconer.recursion.ProfileNear
+import MeasureTheory.Falconer.Fourier.PositiveFourier
+import MeasureTheory.Falconer.Measures.DescriptorProduct
+import MeasureTheory.Falconer.Estimates.PrunedVariation
+import MeasureTheory.Falconer.Recursion.ProfileNear
 
 namespace OAI
 

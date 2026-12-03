@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.FormIntegralPair
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.FormIntegralPair
 import Mathlib.Analysis.InnerProductSpace.Completion
 
 /-! # Form Completion -/

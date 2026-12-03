@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ConstantDualSectionValues
-import representation_theory.theta.geometric.QuotientIndexedFrames
+import RepresentationTheory.Theta.Geometric.ConstantDualSectionValues
+import RepresentationTheory.Theta.Geometric.QuotientIndexedFrames
 
 /-! # Constant Transition Values -/
 

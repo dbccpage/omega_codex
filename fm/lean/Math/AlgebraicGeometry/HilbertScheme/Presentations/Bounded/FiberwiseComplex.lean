@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.FiberwiseExactness
+import AlgebraicGeometry.HilbertScheme.Presentations.FiberwiseExactness
 
 /-! # Fiberwise Complex -/
 

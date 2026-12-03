@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ConcreteAffineClosedModels
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.TensorSquareDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConcreteAffineClosedModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.TensorSquareDescent
 
 /-! # Affine Diagram Maps -/
 

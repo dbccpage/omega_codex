@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.quotient.BaseChange
-import number_theory.padic_hodge.integral_comparison.ExactDifferentialBasis
-import number_theory.padic_hodge.integral_comparison.OrdinaryBaseQuotient
+import NumberTheory.PadicHodge.IntegralComparison.Quotient.BaseChange
+import NumberTheory.PadicHodge.IntegralComparison.ExactDifferentialBasis
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryBaseQuotient
 import Mathlib.RingTheory.Flat.Basic
 
 /-! # Differential Basis -/

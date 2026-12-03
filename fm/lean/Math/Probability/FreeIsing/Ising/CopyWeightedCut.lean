@@ -1,6 +1,6 @@
-import probability.free_ising.ising.CopyCavityBounds
-import probability.free_ising.ising.ObservationComparison
-import probability.free_ising.trees.ActualCutWeightedAverage
+import Probability.FreeIsing.Ising.CopyCavityBounds
+import Probability.FreeIsing.Ising.ObservationComparison
+import Probability.FreeIsing.Trees.ActualCutWeightedAverage
 
 namespace OAI
 

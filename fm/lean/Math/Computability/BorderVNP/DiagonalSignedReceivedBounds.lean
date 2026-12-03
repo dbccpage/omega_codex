@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSignedSewnSourceNumbers
-import computability.border_vnp.DiagonalSignedSewnGuards
-import computability.border_vnp.DiagonalSignedReceivedScale
-import computability.border_vnp.DiagonalReceivedReportExtent
+import Computability.BorderVNP.DiagonalSignedSewnSourceNumbers
+import Computability.BorderVNP.DiagonalSignedSewnGuards
+import Computability.BorderVNP.DiagonalSignedReceivedScale
+import Computability.BorderVNP.DiagonalReceivedReportExtent
 
 /-! # The true fixed signed compiler at each physically received report row -/
 

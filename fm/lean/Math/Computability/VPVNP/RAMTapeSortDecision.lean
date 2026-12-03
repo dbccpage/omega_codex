@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeSortCompareBits
+import Computability.VPVNP.RAMTapeSortCompareBits
 
 /-! # Order and canonicality decisions from the five scanned word fields -/
 

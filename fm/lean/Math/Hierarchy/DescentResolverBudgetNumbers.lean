@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedPriorOperand
+import Hierarchy.DescentDatedPriorOperand
 
 namespace OAI
 /-! Numerical clock and text of the seven-column ordinary operand resolver. -/

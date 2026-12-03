@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryXAugmentation
-import algebra.finitistic.ordinary.OrdinaryBimoduleDerivedTensor
+import Algebra.Finitistic.Ordinary.OrdinaryXAugmentation
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleDerivedTensor
 
 namespace OAI
 noncomputable section

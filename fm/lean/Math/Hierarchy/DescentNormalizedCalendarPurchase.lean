@@ -1,5 +1,5 @@
-import hierarchy.DescentNormalizedStagePrice
-import hierarchy.DescentProfiledUniformRates
+import Hierarchy.DescentNormalizedStagePrice
+import Hierarchy.DescentProfiledUniformRates
 
 namespace OAI
 /-! One fixed word-to-height ratio buys the actual whole dated calendar on

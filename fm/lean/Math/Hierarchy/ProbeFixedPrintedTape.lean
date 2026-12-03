@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedPrintedOperands
-import hierarchy.ProbeFixedFailureEconomy
-import hierarchy.ProbeFixedNativeStrips
+import Hierarchy.ProbeFixedPrintedOperands
+import Hierarchy.ProbeFixedFailureEconomy
+import Hierarchy.ProbeFixedNativeStrips
 
 namespace OAI
 /-! # The actual selected failure tape assigns computed geometric prices to cash roles -/

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.entropy.ProdFst
-import probability.sk_gap.entropy.BoundGood
-import probability.sk_gap.terminal.GibbsEventProbabilityReal
+import Probability.SKGap.Entropy.ProdFst
+import Probability.SKGap.Entropy.BoundGood
+import Probability.SKGap.Terminal.GibbsEventProbabilityReal
 
 namespace OAI
 

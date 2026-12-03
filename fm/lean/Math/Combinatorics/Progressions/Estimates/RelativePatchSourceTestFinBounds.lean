@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.RelativePatchBoxRestriction
+import Combinatorics.Progressions.Geometry.RelativePatchBoxRestriction
 
 namespace OAI
 

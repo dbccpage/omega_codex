@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.finite.TensorInverseLimit
-import algebraic_geometry.crystalline.cohomology.witt.MultivariableForms
-import algebraic_geometry.crystalline.cohomology.witt.MultivariableOperators
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.TensorInverseLimit
+import AlgebraicGeometry.Crystalline.Cohomology.Witt.MultivariableForms
+import AlgebraicGeometry.Crystalline.Cohomology.Witt.MultivariableOperators
 
 /-! # Witt Multivariable Forms -/
 

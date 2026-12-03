@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.PoincareEq
-import algebraic_geometry.pel_moduli.integral_model.relative.PicardFunctions
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.PoincareEq
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.PicardFunctions
 
 /-! # Poincare Similitude -/
 

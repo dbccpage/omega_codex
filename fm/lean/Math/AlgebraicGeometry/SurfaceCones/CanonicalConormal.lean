@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.AffineFrameSection
+import AlgebraicGeometry.SurfaceCones.AffineFrameSection
 
 namespace OAI
 

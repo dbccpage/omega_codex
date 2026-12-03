@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRadialTestPairing
-import mathematical_physics.defocusing_nls.linear.HomogeneousRadialMeasure
-import mathematical_physics.defocusing_nls.linear.HomogeneousPolarTesting
-import mathematical_physics.defocusing_nls.linear.HomogeneousAngularProjection
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRadialTestPairing
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRadialMeasure
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPolarTesting
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousAngularProjection
 
 namespace OAI
 

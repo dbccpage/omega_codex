@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.geometry.RadialOffException
-import combinatorics.ramsey_five.geometry.TrainingLineCard
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Geometry.RadialOffException
+import Combinatorics.RamseyFive.Geometry.TrainingLineCard
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Ordinary
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Ordinary
 
 /-! # Reduced Height One Maps -/
 

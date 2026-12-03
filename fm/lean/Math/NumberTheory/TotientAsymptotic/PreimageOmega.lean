@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.ResidualFactorCount
+import NumberTheory.TotientAsymptotic.ResidualFactorCount
 
 namespace OAI
 

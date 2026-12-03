@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.rigidity.AssembledMaskedModel
-import analysis.circle_domains.transfer.ModelRealSubfamily
-import analysis.circle_domains.transfer.PrincipalSubordinateMixedTransfer
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Rigidity.AssembledMaskedModel
+import Analysis.CircleDomains.Transfer.ModelRealSubfamily
+import Analysis.CircleDomains.Transfer.PrincipalSubordinateMixedTransfer
 
 namespace OAI
 

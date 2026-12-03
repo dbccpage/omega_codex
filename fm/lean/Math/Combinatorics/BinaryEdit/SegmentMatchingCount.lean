@@ -1,4 +1,4 @@
-import combinatorics.binary_edit.RandomMatching
+import Combinatorics.BinaryEdit.RandomMatching
 
 namespace OAI
 

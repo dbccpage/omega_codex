@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_affine.RegularSections
-import algebraic_geometry.abelian_moduli.reference_family.open.ImmersionGlobalSections
-import algebraic_geometry.abelian_moduli.reference_family.affine.CoordinateComplexConstants
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualAffine.RegularSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.ImmersionGlobalSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.CoordinateComplexConstants
 
 /-! # Regular Scalars -/
 

@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.representation.CenteredBaseDensity
-import analysis.kadison_similarity.free_product.ReducedWordModel
-import analysis.kadison_similarity.tensor.TensorPacketDensity
+import Analysis.KadisonSimilarity.Representation.CenteredBaseDensity
+import Analysis.KadisonSimilarity.FreeProduct.ReducedWordModel
+import Analysis.KadisonSimilarity.Tensor.TensorPacketDensity
 
 namespace OAI
 

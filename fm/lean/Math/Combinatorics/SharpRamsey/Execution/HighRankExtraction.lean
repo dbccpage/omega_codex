@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.GoodRows
-import combinatorics.sharp_ramsey.parameters.HighRankScales
+import Combinatorics.SharpRamsey.Marking.GoodRows
+import Combinatorics.SharpRamsey.Parameters.HighRankScales
 
 namespace OAI
 

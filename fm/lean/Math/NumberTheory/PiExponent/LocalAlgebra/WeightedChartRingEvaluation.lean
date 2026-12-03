@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.WeightedAffineParametrization
-import number_theory.pi_exponent.geometry.ProjectiveCoordinateConstants
-import number_theory.pi_exponent.geometry.ProjectiveO1Identity
+import NumberTheory.PiExponent.Approximation.WeightedAffineParametrization
+import NumberTheory.PiExponent.Geometry.ProjectiveCoordinateConstants
+import NumberTheory.PiExponent.Geometry.ProjectiveO1Identity
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ChartPointFunctionValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.single.ChartSectionVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.SectionPullbackZero
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_projective.CoordinatePreimages
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ChartPointFunctionValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Single.ChartSectionVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.SectionPullbackZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineProjective.CoordinatePreimages
 
 /-! # Polynomial Section Evaluation -/
 

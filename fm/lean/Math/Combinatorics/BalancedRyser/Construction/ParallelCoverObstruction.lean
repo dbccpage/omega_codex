@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.construction.CoverObstruction
-import combinatorics.balanced_ryser.probability.CoreRepresentatives
-import combinatorics.balanced_ryser.probability.ParallelBlockCapacity
+import Combinatorics.BalancedRyser.Construction.CoverObstruction
+import Combinatorics.BalancedRyser.Probability.CoreRepresentatives
+import Combinatorics.BalancedRyser.Probability.ParallelBlockCapacity
 
 namespace OAI
 

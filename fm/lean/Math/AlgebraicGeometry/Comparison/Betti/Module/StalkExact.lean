@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.StalkPointModuleAdjunction
+import AlgebraicGeometry.Comparison.Betti.StalkPointModuleAdjunction
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.Limits
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.Abelian
 

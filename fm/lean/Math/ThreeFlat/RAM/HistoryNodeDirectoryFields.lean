@@ -1,6 +1,6 @@
 import Mathlib.Data.ZMod.Defs
-import computability.vpvnp.RAMExecution
-import three_flat.ram.NavigationNodeFields
+import Computability.VPVNP.RAMExecution
+import ThreeFlat.RAM.NavigationNodeFields
 
 namespace OAI
 /-! # The five words and frame of the original chronological node directory -/

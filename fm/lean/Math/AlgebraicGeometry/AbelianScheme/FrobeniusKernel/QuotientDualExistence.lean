@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientDualAt
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ComplementaryIsogeny
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientDualAt
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ComplementaryIsogeny
 
 /-! # Quotient Dual Existence -/
 

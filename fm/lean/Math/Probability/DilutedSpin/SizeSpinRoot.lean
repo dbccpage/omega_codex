@@ -1,7 +1,7 @@
-import probability.diluted_spin.HeterogeneousProjection
-import probability.diluted_spin.SplitDepthContinuity
-import probability.diluted_spin.TreeMarkLaw
-import probability.diluted_spin.UniformIndexCoupling
+import Probability.DilutedSpin.HeterogeneousProjection
+import Probability.DilutedSpin.SplitDepthContinuity
+import Probability.DilutedSpin.TreeMarkLaw
+import Probability.DilutedSpin.UniformIndexCoupling
 
 namespace OAI
 

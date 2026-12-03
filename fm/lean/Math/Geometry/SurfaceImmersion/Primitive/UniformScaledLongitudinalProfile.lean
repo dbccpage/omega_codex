@@ -1,7 +1,7 @@
-import geometry.surface_immersion.primitive.SecondCoefficientProfiles
-import geometry.surface_immersion.primitive.HigherLongitudinalProfiles
-import geometry.surface_immersion.correction.SurfaceMeanPolynomial
-import geometry.surface_immersion.primitive.SurfaceVelocityIdentities
+import Geometry.SurfaceImmersion.Primitive.SecondCoefficientProfiles
+import Geometry.SurfaceImmersion.Primitive.HigherLongitudinalProfiles
+import Geometry.SurfaceImmersion.Correction.SurfaceMeanPolynomial
+import Geometry.SurfaceImmersion.Primitive.SurfaceVelocityIdentities
 
 namespace OAI
 

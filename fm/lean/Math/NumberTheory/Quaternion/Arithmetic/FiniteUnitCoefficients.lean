@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.ScalarApproximation
-import number_theory.quaternion.arithmetic.LocalCompletion
+import NumberTheory.Quaternion.Arithmetic.ScalarApproximation
+import NumberTheory.Quaternion.Arithmetic.LocalCompletion
 
 /-! # Finite Unit Coefficients -/
 

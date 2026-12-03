@@ -1,6 +1,6 @@
-import computability.vpvnp.ClassSeparation
-import hierarchy.Valiant
-import hierarchy.WitnessSum
+import Computability.VPVNP.ClassSeparation
+import Hierarchy.Valiant
+import Hierarchy.WitnessSum
 
 namespace OAI
 namespace Hierarchy

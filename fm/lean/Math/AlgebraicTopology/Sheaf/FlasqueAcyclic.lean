@@ -17,7 +17,7 @@ This file has been modified.
 import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
 import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
 import Mathlib.Topology.Sheaves.Flasque
-import algebraic_topology.sheaf.InjectiveFlasque
+import AlgebraicTopology.Sheaf.InjectiveFlasque
 
 /-! # Flasque Acyclic -/
 

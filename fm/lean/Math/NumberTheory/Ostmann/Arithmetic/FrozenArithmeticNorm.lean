@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.FrozenBulkFrequencyNorm
-import number_theory.ostmann.arithmetic.BulkResidueAbsolute
+import NumberTheory.Ostmann.Arithmetic.FrozenBulkFrequencyNorm
+import NumberTheory.Ostmann.Arithmetic.BulkResidueAbsolute
 
 namespace OAI
 

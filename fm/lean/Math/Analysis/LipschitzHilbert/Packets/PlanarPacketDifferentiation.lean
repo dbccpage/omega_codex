@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.FiniteBandDerivative
-import analysis.lipschitz_hilbert.packets.LinePacketReplacement
+import Analysis.LipschitzHilbert.Fourier.FiniteBandDerivative
+import Analysis.LipschitzHilbert.Packets.LinePacketReplacement
 
 namespace OAI
 

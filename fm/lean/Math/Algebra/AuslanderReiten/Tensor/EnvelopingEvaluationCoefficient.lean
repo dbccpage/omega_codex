@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.EnvelopingEvaluationFunctor
-import algebra.auslander_reiten.tensor.BalancedTensorMapEquiv
+import Algebra.AuslanderReiten.Tensor.EnvelopingEvaluationFunctor
+import Algebra.AuslanderReiten.Tensor.BalancedTensorMapEquiv
 
 namespace OAI
 

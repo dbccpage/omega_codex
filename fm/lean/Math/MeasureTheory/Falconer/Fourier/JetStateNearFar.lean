@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.JetStateCrossKernel
-import measure_theory.falconer.estimates.NearFarSplit
-import measure_theory.falconer.fourier.JetStateNear
+import MeasureTheory.Falconer.Fourier.JetStateCrossKernel
+import MeasureTheory.Falconer.Estimates.NearFarSplit
+import MeasureTheory.Falconer.Fourier.JetStateNear
 
 namespace OAI
 

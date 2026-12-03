@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.EuclideanBasic
+import Geometry.PeriodicTiling.EuclideanBasic
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum

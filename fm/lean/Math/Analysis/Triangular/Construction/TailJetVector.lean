@@ -1,5 +1,5 @@
-import analysis.triangular.schwartz.SpectralEnvelope
-import analysis.triangular.envelope.JetEnvelopeAnalytic
+import Analysis.Triangular.Schwartz.SpectralEnvelope
+import Analysis.Triangular.Envelope.JetEnvelopeAnalytic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.dual.IsoCoefficients
+import RepresentationTheory.Theta.Geometric.Dual.IsoCoefficients
 
 /-! # Iso Coordinates -/
 

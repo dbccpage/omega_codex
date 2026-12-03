@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.SampledMoment
+import Analysis.TriangularHilbert.SampledMoment
 
 namespace OAI
 

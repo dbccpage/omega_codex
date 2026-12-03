@@ -1,7 +1,7 @@
-import analysis.fourier.local_smoothing.L2
-import analysis.fourier.bochner_riesz.Projection
-import analysis.fourier.wave_packets.Assembly
-import analysis.fourier.square_function.VectorYoung
+import Analysis.Fourier.LocalSmoothing.L2
+import Analysis.Fourier.BochnerRiesz.Projection
+import Analysis.Fourier.WavePackets.Assembly
+import Analysis.Fourier.SquareFunction.VectorYoung
 
 open OAI.Analysis.Fourier.Wave
 

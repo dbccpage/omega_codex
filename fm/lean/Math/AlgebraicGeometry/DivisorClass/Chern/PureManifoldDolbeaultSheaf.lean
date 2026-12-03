@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.manifold.DolbeaultCharts
-import algebraic_geometry.divisor_class.chern.DolbeaultSheafMaps
-import analysis.differential_forms.manifold.ManifoldSheaf
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.DolbeaultCharts
+import AlgebraicGeometry.DivisorClass.Chern.DolbeaultSheafMaps
+import Analysis.DifferentialForms.Manifold.ManifoldSheaf
 import Mathlib.Algebra.Homology.Single
 
 /-! # Pure Manifold Dolbeault Sheaf -/

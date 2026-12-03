@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.RoundedReturnArc
-import geometry.surface_immersion.whitney.GraphJoinArc
+import Geometry.SurfaceImmersion.Whitney.RoundedReturnArc
+import Geometry.SurfaceImmersion.Whitney.GraphJoinArc
 
 namespace OAI
 

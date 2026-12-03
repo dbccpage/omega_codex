@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.geometric.PELChosenComparison
-import algebraic_geometry.isogenies.neighbor_counting.canonical.PointComparison
-import algebraic_geometry.isogenies.neighbor_counting.PrescribedMapKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.PELChosenComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Canonical.PointComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.PrescribedMapKernel
 
 /-! # Chosen Point Comparison -/
 

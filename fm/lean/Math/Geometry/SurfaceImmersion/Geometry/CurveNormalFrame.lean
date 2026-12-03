@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.CurveTransverseVector
+import Geometry.SurfaceImmersion.Geometry.CurveTransverseVector
 
 namespace OAI
 

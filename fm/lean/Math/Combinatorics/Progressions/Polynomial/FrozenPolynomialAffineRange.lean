@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.IntegerFrozenChart
-import combinatorics.progressions.linear.AllocatedModularRankCongruenceOutput
+import Combinatorics.Progressions.Lattices.IntegerFrozenChart
+import Combinatorics.Progressions.Linear.AllocatedModularRankCongruenceOutput
 
 namespace OAI
 

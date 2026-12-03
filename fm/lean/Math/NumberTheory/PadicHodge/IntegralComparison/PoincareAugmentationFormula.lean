@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.free_relative.Poincare
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.Poincare
 
 /-! # Poincare Augmentation Formula -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingSampleDerivativeFormula
-import mathematical_physics.defocusing_nls.linear.ExpandingCompactFilterLimit
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingSampleDerivativeFormula
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingCompactFilterLimit
 
 namespace OAI
 

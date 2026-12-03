@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamProcessorLiteralScale
-import computability.border_vnp.TransmissionSiteRowContext
-import computability.border_vnp.TeamSiteProcessorRowClock
+import Computability.BorderVNP.TeamProcessorLiteralScale
+import Computability.BorderVNP.TransmissionSiteRowContext
+import Computability.BorderVNP.TeamSiteProcessorRowClock
 
 /-!
 # The scaled RAM setup and measured physical processor contexts

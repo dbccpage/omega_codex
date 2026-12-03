@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.SmoothCoefficientSlice
-import combinatorics.progressions.lattices.WeightedCubeIntegerSupport
-import combinatorics.progressions.probability.TranslatedWeightedCubeLaw
+import Combinatorics.Progressions.Estimates.SmoothCoefficientSlice
+import Combinatorics.Progressions.Lattices.WeightedCubeIntegerSupport
+import Combinatorics.Progressions.Probability.TranslatedWeightedCubeLaw
 
 namespace OAI
 

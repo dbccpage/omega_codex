@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.holomorphic.Restrictions
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.Restrictions
 
 /-! # Function Units -/
 

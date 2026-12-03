@@ -1,10 +1,10 @@
-import geometry.relativity.cks.SchwarzschildCharges
-import geometry.relativity.cks.SchwarzschildOrientability
-import geometry.relativity.cks.SchwarzschildCompleteness
-import geometry.relativity.cks.SchwarzschildVacuum
-import geometry.relativity.cks.SchwarzschildEqualityDefinitions
-import geometry.relativity.cks.SchwarzschildSpacetimeRegular
-import geometry.relativity.cks.SchwarzschildHorizon
+import Geometry.Relativity.CKS.SchwarzschildCharges
+import Geometry.Relativity.CKS.SchwarzschildOrientability
+import Geometry.Relativity.CKS.SchwarzschildCompleteness
+import Geometry.Relativity.CKS.SchwarzschildVacuum
+import Geometry.Relativity.CKS.SchwarzschildEqualityDefinitions
+import Geometry.Relativity.CKS.SchwarzschildSpacetimeRegular
+import Geometry.Relativity.CKS.SchwarzschildHorizon
 
 namespace OAI
 

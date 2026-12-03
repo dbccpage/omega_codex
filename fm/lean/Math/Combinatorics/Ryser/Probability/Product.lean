@@ -1,4 +1,4 @@
-import combinatorics.ryser.probability.Finite
+import Combinatorics.Ryser.Probability.Finite
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 import Mathlib.Data.Fintype.Card

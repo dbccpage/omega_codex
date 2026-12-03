@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.pd.FormsTensor
-import algebraic_geometry.crystalline.cohomology.ExteriorCoordinate
+import AlgebraicGeometry.Crystalline.Cohomology.PD.FormsTensor
+import AlgebraicGeometry.Crystalline.Cohomology.ExteriorCoordinate
 
 /-! # De Rham Tensor -/
 

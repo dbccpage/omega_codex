@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.FusionOrbitModel
-import topology.artin_groups.harmonic.FusionQuiverCartan
-import topology.artin_groups.complexes.GeneratorVectorPureLayer
+import Topology.ArtinGroups.Harmonic.FusionOrbitModel
+import Topology.ArtinGroups.Harmonic.FusionQuiverCartan
+import Topology.ArtinGroups.Complexes.GeneratorVectorPureLayer
 
 namespace OAI
 

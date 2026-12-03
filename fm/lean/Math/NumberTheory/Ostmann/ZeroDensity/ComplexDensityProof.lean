@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityAllZeros
-import number_theory.ostmann.zero_density.DensityNearCritical
+import NumberTheory.Ostmann.ZeroDensity.DensityAllZeros
+import NumberTheory.Ostmann.ZeroDensity.DensityNearCritical
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.TangentPointCoefficients
-import algebraic_geometry.pel_moduli.integral_model.pel.Has
+import AlgebraicGeometry.PELModuli.IntegralModel.TangentPointCoefficients
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Has
 
 /-! # Lie Characters -/
 

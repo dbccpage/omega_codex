@@ -1,8 +1,8 @@
-import algebraic_geometry.isogenies.neighbor_counting.NormalizedIntegralQuotientKernel
-import algebraic_geometry.isogenies.neighbor_counting.reference.EvaluatedIntrinsicKernel
-import algebraic_geometry.isogenies.neighbor_counting.reference.IntegralQuotientKernel
-import algebraic_geometry.isogenies.neighbor_counting.reference.IntrinsicNeighbors
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.IntrinsicKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.NormalizedIntegralQuotientKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.EvaluatedIntrinsicKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.IntegralQuotientKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.IntrinsicNeighbors
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.IntrinsicKernel
 
 /-! # Intrinsic Kernel Comparison -/
 

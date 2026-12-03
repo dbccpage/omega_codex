@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeTemplatePass
-import linear_algebra.finite_fourier.CircuitRingCombine
+import LinearAlgebra.FiniteFourier.PrimeTemplatePass
+import LinearAlgebra.FiniteFourier.CircuitRingCombine
 import Mathlib.Data.Matrix.ColumnRowPartitioned
 
 /-! # Free routing and parallel composition of prime-kernel programs -/

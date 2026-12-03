@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.PositiveFit
+import Analysis.LienardCycles.PositiveFit
 
 namespace OAI
 

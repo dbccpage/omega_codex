@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.ControlledIntegralCoordinates
+import Combinatorics.Progressions.Geometry.ControlledIntegralCoordinates
 
 namespace OAI
 

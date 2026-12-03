@@ -1,9 +1,9 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.graphs.SymbolFiniteProductDerivative
-import measure_theory.falconer_completion.recursion.DescriptorSmooth
-import measure_theory.falconer_completion.shells.ShellPolynomialSubpower
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Graphs.SymbolFiniteProductDerivative
+import MeasureTheory.FalconerCompletion.Recursion.DescriptorSmooth
+import MeasureTheory.FalconerCompletion.Shells.ShellPolynomialSubpower
 
 namespace OAI
 

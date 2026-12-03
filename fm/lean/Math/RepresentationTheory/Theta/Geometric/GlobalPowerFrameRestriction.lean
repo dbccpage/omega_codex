@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.PowerFrameMultilinear
+import RepresentationTheory.Theta.Geometric.PowerFrameMultilinear
 
 /-! # Global Power Frame Restriction -/
 

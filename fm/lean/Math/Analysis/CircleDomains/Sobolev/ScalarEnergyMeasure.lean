@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SobolevNullLevels
+import Analysis.CircleDomains.Sobolev.SobolevNullLevels
 import Mathlib.MeasureTheory.Measure.WithDensity
 import Mathlib.MeasureTheory.Measure.Regular
 

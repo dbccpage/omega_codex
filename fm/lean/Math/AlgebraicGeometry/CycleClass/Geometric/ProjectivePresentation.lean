@@ -1,6 +1,6 @@
-import algebraic_geometry.betti.GeometricClasses
-import algebraic_geometry.cycle_class.geometric.ProjectiveComponentCycles
-import algebraic_geometry.betti.ProjectivePresentationCohomology
+import AlgebraicGeometry.Betti.GeometricClasses
+import AlgebraicGeometry.CycleClass.Geometric.ProjectiveComponentCycles
+import AlgebraicGeometry.Betti.ProjectivePresentationCohomology
 
 /-! # Projective Presentation -/
 

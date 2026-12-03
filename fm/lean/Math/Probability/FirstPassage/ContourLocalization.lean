@@ -1,5 +1,5 @@
-import probability.first_passage.SquareLoops
-import probability.first_passage.SpatialModulus
+import Probability.FirstPassage.SquareLoops
+import Probability.FirstPassage.SpatialModulus
 
 namespace OAI
 

@@ -1,19 +1,19 @@
-import linear_algebra.matrix_exponent.packing.Occupancy
-import linear_algebra.matrix_exponent.diagram.Pad
-import linear_algebra.matrix_exponent.transcript.route.Restore
-import linear_algebra.matrix_exponent.processor.Labels
-import linear_algebra.matrix_exponent.tagged.SortOne
-import linear_algebra.matrix_exponent.Batcher
-import linear_algebra.matrix_exponent.packing.Frame
-import linear_algebra.matrix_exponent.rounds.Bins
-import linear_algebra.matrix_exponent.tagged.Hard
-import linear_algebra.matrix_exponent.lookup.Scan
-import linear_algebra.matrix_exponent.lookup.Single
-import linear_algebra.matrix_exponent.transcript.Seats
+import LinearAlgebra.MatrixExponent.Packing.Occupancy
+import LinearAlgebra.MatrixExponent.Diagram.Pad
+import LinearAlgebra.MatrixExponent.Transcript.Route.Restore
+import LinearAlgebra.MatrixExponent.Processor.Labels
+import LinearAlgebra.MatrixExponent.Tagged.SortOne
+import LinearAlgebra.MatrixExponent.Batcher
+import LinearAlgebra.MatrixExponent.Packing.Frame
+import LinearAlgebra.MatrixExponent.Rounds.Bins
+import LinearAlgebra.MatrixExponent.Tagged.Hard
+import LinearAlgebra.MatrixExponent.Lookup.Scan
+import LinearAlgebra.MatrixExponent.Lookup.Single
+import LinearAlgebra.MatrixExponent.Transcript.Seats
 import Mathlib.Algebra.BigOperators.Fin
-import linear_algebra.matrix_exponent.packing.Beat
-import linear_algebra.matrix_exponent.packing.Budget
-import linear_algebra.matrix_exponent.diagram.Replacement
+import LinearAlgebra.MatrixExponent.Packing.Beat
+import LinearAlgebra.MatrixExponent.Packing.Budget
+import LinearAlgebra.MatrixExponent.Diagram.Replacement
 
 /-!
 # Compact initial stacks

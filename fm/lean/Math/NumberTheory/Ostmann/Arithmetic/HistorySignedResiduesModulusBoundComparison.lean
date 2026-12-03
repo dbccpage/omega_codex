@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySignedResiduesLift
-import number_theory.ostmann.arithmetic.HistorySignedResiduesModulusBoundSize
-import number_theory.ostmann.arithmetic.HistorySignedResiduesModulusCost
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesLift
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesModulusBoundSize
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesModulusCost
 
 namespace OAI
 

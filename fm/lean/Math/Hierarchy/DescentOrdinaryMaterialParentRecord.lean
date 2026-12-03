@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryMaterialParentRoom
+import Hierarchy.DescentOrdinaryMaterialParentRoom
 
 namespace OAI
 /-! Decode every field of one physically admitted old parent from its two true rooted paths. -/

@@ -1,4 +1,4 @@
-import combinatorics.ryser.selection.SmallSum
+import Combinatorics.Ryser.Selection.SmallSum
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Algebra.Order.Floor.Semiring
 

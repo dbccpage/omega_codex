@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.ProjectiveEquationLoci
-import algebraic_geometry.pel_moduli.integral_model.presentations.EquationBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.ProjectiveEquationLoci
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.EquationBaseChange
 
 /-! # Projective Fixed Equation Locus -/
 

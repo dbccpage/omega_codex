@@ -1,14 +1,14 @@
-import category_theory.thomason.chains.FiniteChainMesh
-import category_theory.thomason.chains.NerveFaceChains
-import category_theory.thomason.gray.SimplicialHomotopyWhiskering
-import category_theory.thomason.simplicial.BarycentricSupportInclusion
-import category_theory.thomason.simplicial.InfiniteExtensionBaseChange
-import category_theory.thomason.simplicial.KanBaseChangeExhaustion
-import category_theory.thomason.simplicial.KanFinitePosetExtension
-import category_theory.thomason.simplicial.SimplicialApproximation
-import category_theory.thomason.simplicial.SubdivisionFaceImages
-import category_theory.thomason.simplicial.TopologicalDeformationTransport
-import category_theory.thomason.simplicial.WeakPathSurjectivity
+import CategoryTheory.Thomason.Chains.FiniteChainMesh
+import CategoryTheory.Thomason.Chains.NerveFaceChains
+import CategoryTheory.Thomason.Gray.SimplicialHomotopyWhiskering
+import CategoryTheory.Thomason.Simplicial.BarycentricSupportInclusion
+import CategoryTheory.Thomason.Simplicial.InfiniteExtensionBaseChange
+import CategoryTheory.Thomason.Simplicial.KanBaseChangeExhaustion
+import CategoryTheory.Thomason.Simplicial.KanFinitePosetExtension
+import CategoryTheory.Thomason.Simplicial.SimplicialApproximation
+import CategoryTheory.Thomason.Simplicial.SubdivisionFaceImages
+import CategoryTheory.Thomason.Simplicial.TopologicalDeformationTransport
+import CategoryTheory.Thomason.Simplicial.WeakPathSurjectivity
 
 namespace OAI
 

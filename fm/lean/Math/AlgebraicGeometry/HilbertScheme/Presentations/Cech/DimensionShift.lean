@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.ExactSequences
-import algebraic_geometry.hilbert_scheme.presentations.FreeModuleCechExactness
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.ExactSequences
+import AlgebraicGeometry.HilbertScheme.Presentations.FreeModuleCechExactness
 
 /-! # Dimension Shift -/
 

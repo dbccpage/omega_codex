@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.dual.SectionEvaluation
-import representation_theory.theta.geometric.dual.CoefficientHolomorphic
+import RepresentationTheory.Theta.Geometric.Dual.SectionEvaluation
+import RepresentationTheory.Theta.Geometric.Dual.CoefficientHolomorphic
 
 /-! # Tensor Local Holomorphic -/
 

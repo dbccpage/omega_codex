@@ -1,4 +1,4 @@
-import number_theory.ostmann.conclusion.FinalRateAbsorptionBasic
+import NumberTheory.Ostmann.Conclusion.FinalRateAbsorptionBasic
 
 namespace OAI
 

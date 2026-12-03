@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.NormalizedTripleGram
-import measure_theory.falconer.angular.AngularTubes
+import MeasureTheory.Falconer.Geometry.NormalizedTripleGram
+import MeasureTheory.Falconer.Angular.AngularTubes
 
 namespace OAI
 

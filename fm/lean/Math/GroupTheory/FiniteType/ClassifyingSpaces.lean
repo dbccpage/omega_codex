@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.AscendingTorus
+import GroupTheory.FiniteType.AscendingTorus
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.elasticity.PhysicalCGO
+import MathematicalPhysics.Elasticity.PhysicalCGO
 
 namespace OAI
 

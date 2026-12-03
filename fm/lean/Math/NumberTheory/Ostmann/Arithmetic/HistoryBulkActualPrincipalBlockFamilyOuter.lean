@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreOriginalReferenceLaws
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagPrincipalBulkSamples
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagPrincipalOuter
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreOriginalReferenceLaws
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagPrincipalBulkSamples
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagPrincipalOuter
 
 namespace OAI
 

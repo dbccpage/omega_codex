@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.ExceptionalPrimeLayer
-import number_theory.totient_asymptotic.PrimeDiscardCutoff
-import number_theory.totient_asymptotic.RestrictedWitnessCount
+import NumberTheory.TotientAsymptotic.ExceptionalPrimeLayer
+import NumberTheory.TotientAsymptotic.PrimeDiscardCutoff
+import NumberTheory.TotientAsymptotic.RestrictedWitnessCount
 
 namespace OAI
 

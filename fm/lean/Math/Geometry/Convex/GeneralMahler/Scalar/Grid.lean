@@ -1,6 +1,6 @@
-import geometry.convex.general_mahler.intervals.Chord
-import geometry.convex.general_mahler.scalar.QuantJ
-import geometry.convex.general_mahler.linear.Powers
+import Geometry.Convex.GeneralMahler.Intervals.Chord
+import Geometry.Convex.GeneralMahler.Scalar.QuantJ
+import Geometry.Convex.GeneralMahler.Linear.Powers
 
 namespace OAI
 /-! Finite interval cells of appendix §07. Actual tagged values. -/

@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.shell.Convolution
-import analysis.fourier.square_function.ConvolutionDensity
+import Analysis.Fourier.SquareFunction.Shell.Convolution
+import Analysis.Fourier.SquareFunction.ConvolutionDensity
 
 open OAI.Analysis.Fourier.Wave
 

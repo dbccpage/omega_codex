@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateHeader
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentPrivateHeader
+import Hierarchy.ProtocolRAMCheapCode
 import Mathlib.Tactic.FinCases
 
 namespace OAI

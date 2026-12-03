@@ -1,11 +1,11 @@
-import number_theory.dirichlet_l.energy.AmplifiedChildWidth
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceFixedSource
-import number_theory.dirichlet_l.moments.FirstPhysicalDyadicRows
-import number_theory.dirichlet_l.moments.FirstAmplifiedRadiusLower
-import number_theory.dirichlet_l.moments.FirstSecondCommonGates
-import number_theory.dirichlet_l.moments.FirstSourceConductorCaps
-import number_theory.dirichlet_l.moments.SecondInputCapacitySource
-import number_theory.dirichlet_l.energy.InputParentCapacity
+import NumberTheory.DirichletL.Energy.AmplifiedChildWidth
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceFixedSource
+import NumberTheory.DirichletL.Moments.FirstPhysicalDyadicRows
+import NumberTheory.DirichletL.Moments.FirstAmplifiedRadiusLower
+import NumberTheory.DirichletL.Moments.FirstSecondCommonGates
+import NumberTheory.DirichletL.Moments.FirstSourceConductorCaps
+import NumberTheory.DirichletL.Moments.SecondInputCapacitySource
+import NumberTheory.DirichletL.Energy.InputParentCapacity
 
 namespace OAI
 

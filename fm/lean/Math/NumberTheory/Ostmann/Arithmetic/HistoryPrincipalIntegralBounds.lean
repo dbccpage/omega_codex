@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryPrincipalIntegralBoundsBulk
-import number_theory.ostmann.arithmetic.HistoryPrincipalIntegralBoundsGiant
-import number_theory.ostmann.arithmetic.HistoryPrincipalIntegralBoundsMixed
-import number_theory.ostmann.construction.LogCellPrimePrior
+import NumberTheory.Ostmann.Arithmetic.HistoryPrincipalIntegralBoundsBulk
+import NumberTheory.Ostmann.Arithmetic.HistoryPrincipalIntegralBoundsGiant
+import NumberTheory.Ostmann.Arithmetic.HistoryPrincipalIntegralBoundsMixed
+import NumberTheory.Ostmann.Construction.LogCellPrimePrior
 
 namespace OAI
 

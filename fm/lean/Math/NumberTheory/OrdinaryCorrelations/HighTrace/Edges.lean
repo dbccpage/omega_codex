@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.UncutTreeEdges
-import number_theory.ordinary_correlations.high_trace.PathTop
+import NumberTheory.OrdinaryCorrelations.HighTrace.UncutTreeEdges
+import NumberTheory.OrdinaryCorrelations.HighTrace.PathTop
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.unique_games.pcp.CloudRoundingLemmas
-import computability.unique_games.pcp.VertexPadding
+import Computability.UniqueGames.PCP.CloudRoundingLemmas
+import Computability.UniqueGames.PCP.VertexPadding
 
 namespace OAI
 

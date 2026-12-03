@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.ZariskiComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.HomologyScalars
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.CohomologyFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.ZariskiComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.HomologyScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.CohomologyFunctor
 
 /-! # Zariski Linearity -/
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MinorArcRamareError
-import number_theory.two_point.fourier.MinorArcBilinearWindow
+import NumberTheory.TwoPoint.Fourier.MinorArcRamareError
+import NumberTheory.TwoPoint.Fourier.MinorArcBilinearWindow
 
 namespace OAI
 

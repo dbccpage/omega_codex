@@ -1,5 +1,5 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.divisor_class.chern.CircleArcWinding
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.DivisorClass.Chern.CircleArcWinding
 import Mathlib.Algebra.Homology.HomologicalComplexBiprod
 
 /-! # Small Circle Positive Cycle -/

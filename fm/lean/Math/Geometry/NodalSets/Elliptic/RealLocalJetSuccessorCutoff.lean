@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealFiniteJetIntegrals
-import geometry.nodal_sets.elliptic.RealLocalJetClosedCutoff
+import Geometry.NodalSets.Elliptic.RealFiniteJetIntegrals
+import Geometry.NodalSets.Elliptic.RealLocalJetClosedCutoff
 
 namespace OAI
 

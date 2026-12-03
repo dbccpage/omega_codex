@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScatterPacket
+import Computability.BorderVNP.CubeScatterPacket
 
 /-! # Recovering owned private choices from an actual packet return -/
 

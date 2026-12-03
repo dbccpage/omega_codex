@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawTermProgram
-import mathematical_physics.continuum_coulomb.programs.RationalSumProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawTermProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.RationalSumProgram
 
 namespace OAI
 

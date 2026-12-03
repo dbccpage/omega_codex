@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.ChainResolutionExactFunctor
-import number_theory.padic_hodge.integral_comparison.ChainResolutionOppositeNaturality
-import number_theory.padic_hodge.integral_comparison.contravariant.ExactFunctorCohomology
-import number_theory.padic_hodge.integral_comparison.contravariant.ResolutionNaturality
-import number_theory.padic_hodge.integral_comparison.acyclic.ChainCohomology
+import NumberTheory.PadicHodge.IntegralComparison.ChainResolutionExactFunctor
+import NumberTheory.PadicHodge.IntegralComparison.ChainResolutionOppositeNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ExactFunctorCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ResolutionNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ChainCohomology
 
 /-! # Chain Functor Naturality -/
 

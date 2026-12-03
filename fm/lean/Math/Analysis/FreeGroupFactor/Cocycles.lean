@@ -1,4 +1,4 @@
-import analysis.free_group_factor.FreeSum
+import Analysis.FreeGroupFactor.FreeSum
 
 namespace OAI
 

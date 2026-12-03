@@ -1,5 +1,5 @@
-import combinatorics.sunflower.CorrectionSpec
-import combinatorics.sunflower.Broadcast
+import Combinatorics.Sunflower.CorrectionSpec
+import Combinatorics.Sunflower.Broadcast
 
 /-! The error correction in one equality-test step. A row of the output contains
 a proposed direction at each site. At a target this row and the external symbol

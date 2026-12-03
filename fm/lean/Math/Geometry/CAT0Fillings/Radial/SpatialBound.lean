@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.geometry.Determinant
-import geometry.cat0_fillings.radial.SpatialForm
+import Geometry.CAT0Fillings.Geometry.Determinant
+import Geometry.CAT0Fillings.Radial.SpatialForm
 
 namespace OAI
 

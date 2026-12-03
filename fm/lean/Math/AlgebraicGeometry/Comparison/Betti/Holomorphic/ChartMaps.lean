@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.ChartEquiv
-import analysis.differential_forms.manifold.ComplexCharts
+import Analysis.DifferentialForms.Manifold.ChartEquiv
+import Analysis.DifferentialForms.Manifold.ComplexCharts
 
 /-! # Chart Maps -/
 

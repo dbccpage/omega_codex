@@ -1,6 +1,6 @@
-import hierarchy.DescentRetainedHomePrefix
-import hierarchy.DescentRetainedIssuedSelectors
-import hierarchy.DescentNativeRangePadding
+import Hierarchy.DescentRetainedHomePrefix
+import Hierarchy.DescentRetainedIssuedSelectors
+import Hierarchy.DescentNativeRangePadding
 
 namespace OAI
 /-! # Live range fields and padding at the transmitted chronological primary node -/

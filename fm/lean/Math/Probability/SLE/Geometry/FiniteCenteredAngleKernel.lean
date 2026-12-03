@@ -1,8 +1,8 @@
-import probability.sle.angle.CanonicalAngleKernel
-import probability.sle.geometry.ActualMarkedCell
-import probability.sle.geometry.PastDensityIntegral
-import probability.sle.geometry.FiniteDensityAtRadiusState
-import probability.sle.geometry.RestartWeightedKernel
+import Probability.SLE.Angle.CanonicalAngleKernel
+import Probability.SLE.Geometry.ActualMarkedCell
+import Probability.SLE.Geometry.PastDensityIntegral
+import Probability.SLE.Geometry.FiniteDensityAtRadiusState
+import Probability.SLE.Geometry.RestartWeightedKernel
 
 namespace OAI
 

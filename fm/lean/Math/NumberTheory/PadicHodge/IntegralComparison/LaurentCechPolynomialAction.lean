@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.LaurentPolynomialAction
+import NumberTheory.PadicHodge.IntegralComparison.LaurentPolynomialAction
 
 /-! # Laurent Cech Polynomial Action -/
 

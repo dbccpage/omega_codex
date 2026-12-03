@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.encoding.SumEncodingSize
-import analysis.matrix_signing.complexity.PolynomialScalar
-import analysis.matrix_signing.complexity.PolynomialLists
-import analysis.matrix_signing.realization.VectorRealization
+import Analysis.MatrixSigning.Encoding.SumEncodingSize
+import Analysis.MatrixSigning.Complexity.PolynomialScalar
+import Analysis.MatrixSigning.Complexity.PolynomialLists
+import Analysis.MatrixSigning.Realization.VectorRealization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.InverseImageMates
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.SheafInverseImageComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.InverseImageMates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.SheafInverseImageComposition
 
 /-! # Inverse Image Composition -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.IdealBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.ProjectiveFamilies
-import algebraic_geometry.hilbert_scheme.presentations.saturation.Polynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.IdealBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.ProjectiveFamilies
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.Polynomial
 
 /-! # Saturation Base Change -/
 

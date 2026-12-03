@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMAdviceLocal
-import hierarchy.TaggedWireHeaderRestore
+import Hierarchy.ProtocolRAMAdviceLocal
+import Hierarchy.TaggedWireHeaderRestore
 
 namespace OAI
 /-! # Commuting fixed public ROM loading with chronological private bits -/

@@ -1,6 +1,6 @@
 import Mathlib.Logic.Function.Basic
-import computability.bin_packing.computation.MachineExpanderRowDivision
-import computability.bin_packing.cook_levin.PostfixBounds
+import Computability.BinPacking.Computation.MachineExpanderRowDivision
+import Computability.BinPacking.CookLevin.PostfixBounds
 
 namespace OAI
 

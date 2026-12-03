@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.Model
+import NumberTheory.GaussianMoat.Model
 
 namespace OAI
 

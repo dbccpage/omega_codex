@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawOutputBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawOutputBounds
 
 namespace OAI
 

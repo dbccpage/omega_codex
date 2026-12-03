@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.RationalFiberTorus
-import combinatorics.chromatic.walls.RationalPureCocycle
+import Combinatorics.Chromatic.QuantumTorus.RationalFiberTorus
+import Combinatorics.Chromatic.Walls.RationalPureCocycle
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.PositiveFourier
-import measure_theory.falconer.shells.PositiveTerminal
-import measure_theory.falconer.estimates.RegularizedCellCounts
+import MeasureTheory.Falconer.Fourier.PositiveFourier
+import MeasureTheory.Falconer.Shells.PositiveTerminal
+import MeasureTheory.Falconer.Estimates.RegularizedCellCounts
 
 namespace OAI
 

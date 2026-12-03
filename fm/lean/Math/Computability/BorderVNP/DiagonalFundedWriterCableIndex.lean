@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedReportCableTransport
+import Computability.BorderVNP.PackedReportCableTransport
 
 /-! # Cable indices in the funded writer's native table -/
 

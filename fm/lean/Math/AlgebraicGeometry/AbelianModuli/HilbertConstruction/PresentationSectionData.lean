@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationSectionData
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionBundleTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.power_embedding.Sections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationSectionData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionBundleTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PowerEmbedding.Sections
 
 /-! # Presentation Section Data -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.amplification.AmplifierSize
-import combinatorics.k_median.machines.Box
+import Combinatorics.KMedian.Amplification.AmplifierSize
+import Combinatorics.KMedian.Machines.Box
 
 namespace OAI
 

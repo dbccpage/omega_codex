@@ -1,4 +1,4 @@
-import topology.coarse_assembly.FredholmParametrix
+import Topology.CoarseAssembly.FredholmParametrix
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.OperatorCalculus
-import geometry.taming_compatibility.differential_forms.Dpos2
+import Geometry.TamingCompatibility.Elliptic.OperatorCalculus
+import Geometry.TamingCompatibility.DifferentialForms.Dpos2
 
 namespace OAI
 

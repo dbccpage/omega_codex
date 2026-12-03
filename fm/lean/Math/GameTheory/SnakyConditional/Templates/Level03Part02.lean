@@ -1,4 +1,4 @@
-import game_theory.snaky_conditional.templates.Operations
+import GameTheory.SnakyConditional.Templates.Operations
 
 namespace OAI
 

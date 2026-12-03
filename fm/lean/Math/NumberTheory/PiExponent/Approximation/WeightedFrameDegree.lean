@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.WeightedSliceDegree
-import number_theory.pi_exponent.polynomials.FrameCoefficients
+import NumberTheory.PiExponent.Approximation.WeightedSliceDegree
+import NumberTheory.PiExponent.Polynomials.FrameCoefficients
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.AnnularCellGeometryBarrier
-import analysis.coulomb_ionization.localization.FiniteCellObservation
+import Analysis.CoulombIonization.RadialBounds.AnnularCellGeometryBarrier
+import Analysis.CoulombIonization.Localization.FiniteCellObservation
 
 namespace OAI
 

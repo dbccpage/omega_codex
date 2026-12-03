@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.polarization_kernel.Has
+import AlgebraicGeometry.FormalGeometry.Completion.PolarizationKernel.Has
 
 /-! # Over Representation -/
 

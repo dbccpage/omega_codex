@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.DensityDerivative
+import Probability.Perceptron.Variational.DensityDerivative
 
 namespace OAI
 

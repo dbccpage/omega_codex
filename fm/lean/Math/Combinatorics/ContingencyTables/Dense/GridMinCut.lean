@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.dense.GridConductance
-import combinatorics.contingency_tables.dense.GridPartition
-import combinatorics.contingency_tables.dense.DenseGrid
-import combinatorics.contingency_tables.dense.DenseCutParameters
+import Combinatorics.ContingencyTables.Dense.GridConductance
+import Combinatorics.ContingencyTables.Dense.GridPartition
+import Combinatorics.ContingencyTables.Dense.DenseGrid
+import Combinatorics.ContingencyTables.Dense.DenseCutParameters
 
 namespace OAI
 

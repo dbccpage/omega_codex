@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Model
+import Combinatorics.ThinTrees.Model
 
 namespace OAI
 

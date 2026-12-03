@@ -1,5 +1,5 @@
-import geometry.einstein_four.RadialIntegrals
-import geometry.einstein_four.RadialCoefficient
+import Geometry.EinsteinFour.RadialIntegrals
+import Geometry.EinsteinFour.RadialCoefficient
 
 namespace OAI
 

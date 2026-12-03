@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.routing.algorithm.Computability
-import linear_algebra.matrix_exponent.routing.algorithm.Matching
-import linear_algebra.matrix_exponent.routing.algorithm.Inverse
-import linear_algebra.matrix_exponent.routing.algorithm.Code
-import linear_algebra.matrix_exponent.install.Weight
-import linear_algebra.matrix_exponent.routing.control.Rig
-import linear_algebra.matrix_exponent.transport.System
-import linear_algebra.matrix_exponent.routing.Dual
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Computability
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Matching
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Inverse
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Code
+import LinearAlgebra.MatrixExponent.Install.Weight
+import LinearAlgebra.MatrixExponent.Routing.Control.Rig
+import LinearAlgebra.MatrixExponent.Transport.System
+import LinearAlgebra.MatrixExponent.Routing.Dual
 
 section
 /-!

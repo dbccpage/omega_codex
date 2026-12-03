@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PicardHomomorphism
-import algebraic_geometry.abelian_moduli.reference_family.reference.InfinitesimalPicardKernel
-import algebraic_geometry.abelian_moduli.reference_family.reference.PicardInjectivity
-import representation_theory.theta.geometric.dual.PicardInjectivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PicardHomomorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.InfinitesimalPicardKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PicardInjectivity
+import RepresentationTheory.Theta.Geometric.Dual.PicardInjectivity
 
 /-! # Dual Picard Injectivity -/
 

@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.PositiveContinuation
-import analysis.pde.dirichlet.C2HolderQuaternionPeriodicity
+import Analysis.PDE.Dirichlet.PositiveContinuation
+import Analysis.PDE.Dirichlet.C2HolderQuaternionPeriodicity
 
 open Set Filter Module
 open scoped Topology Matrix.Norms.Elementwise ComplexOrder

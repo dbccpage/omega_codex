@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.closed.ImmersionSupport
-import algebraic_geometry.cycle_class.geometric.StratumClosure
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.ImmersionSupport
+import AlgebraicGeometry.CycleClass.Geometric.StratumClosure
 
 /-! # Point Closure Dimension -/
 

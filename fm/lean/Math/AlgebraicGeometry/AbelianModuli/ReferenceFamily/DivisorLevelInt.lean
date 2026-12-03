@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.LevelFamilies
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionCoefficientGroupIsomorphism
-import algebraic_geometry.abelian_moduli.reference_family.frame.FrameRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.LevelFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionCoefficientGroupIsomorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.FrameRestriction
 
 /-! # Divisor Level Int -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.ImmersionNormalRecenter
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologySections
+import AlgebraicGeometry.CycleClass.Geometric.ImmersionNormalRecenter
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologySections
 
 /-! # Normal Restriction -/
 

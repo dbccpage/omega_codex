@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.AffineCompactness
-import geometry.rcd.harmonic.AffineProjection
+import Geometry.RCD.Harmonic.AffineCompactness
+import Geometry.RCD.Harmonic.AffineProjection
 
 namespace OAI
 

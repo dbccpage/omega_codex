@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.GlobalPhaseGerms
-import geometry.surface_immersion.atlas.AtlasQuadraticTargets
-import geometry.surface_immersion.geometry.QuadraticOverlapSupports
-import geometry.immersion.closed_surface.LengthMargins
+import Geometry.SurfaceImmersion.Atlas.GlobalPhaseGerms
+import Geometry.SurfaceImmersion.Atlas.AtlasQuadraticTargets
+import Geometry.SurfaceImmersion.Geometry.QuadraticOverlapSupports
+import Geometry.Immersion.ClosedSurface.LengthMargins
 
 namespace OAI
 

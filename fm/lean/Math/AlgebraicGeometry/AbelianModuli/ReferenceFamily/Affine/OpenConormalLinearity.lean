@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.OpenConormalCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.regular.CoefficientConormalLinearity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.OpenConormalCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.CoefficientConormalLinearity
 
 /-! # Open Conormal Linearity -/
 

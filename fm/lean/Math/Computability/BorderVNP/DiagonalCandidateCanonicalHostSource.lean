@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedCandidateSite
-import computability.border_vnp.DiagonalPublishedCanonicalHost
-import computability.border_vnp.DiagonalReportSourcePlacement
+import Computability.BorderVNP.DiagonalSignedCandidateSite
+import Computability.BorderVNP.DiagonalPublishedCanonicalHost
+import Computability.BorderVNP.DiagonalReportSourcePlacement
 
 /-! # The canonical host directory on a candidate's original returned pin -/
 

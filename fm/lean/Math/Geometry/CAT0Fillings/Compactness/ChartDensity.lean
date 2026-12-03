@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.gradient.Pairing
-import geometry.cat0_fillings.compactness.IntrinsicBV
+import Geometry.CAT0Fillings.Gradient.Pairing
+import Geometry.CAT0Fillings.Compactness.IntrinsicBV
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import dynamics.standard_map.EntropyConjugacy
+import Dynamics.StandardMap.EntropyConjugacy
 
 namespace OAI
 

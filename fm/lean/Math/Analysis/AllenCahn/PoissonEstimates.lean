@@ -1,4 +1,4 @@
-import analysis.allen_cahn.PoissonMaximum
+import Analysis.AllenCahn.PoissonMaximum
 
 namespace OAI
 

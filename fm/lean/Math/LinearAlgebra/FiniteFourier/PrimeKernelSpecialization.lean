@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.IntegralGridInputs
-import linear_algebra.finite_fourier.PrimeBatchDescent
+import LinearAlgebra.FiniteFourier.IntegralGridInputs
+import LinearAlgebra.FiniteFourier.PrimeBatchDescent
 
 /-! # Specializing a fixed-prime Fourier circuit along a coefficient homomorphism -/
 

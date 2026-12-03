@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.weak.Signed
+import Analysis.FourierLLogL.Weak.Signed
 
 noncomputable section
 open MeasureTheory Filter Set Function

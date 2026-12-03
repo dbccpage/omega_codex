@@ -1,5 +1,5 @@
-import three_flat.ram.TraceMountedSeed
-import three_flat.ram.PhysicalInputPhases
+import ThreeFlat.RAM.TraceMountedSeed
+import ThreeFlat.RAM.PhysicalInputPhases
 
 namespace OAI
 /-! # Packing the mounted H gate table into private words for selected reads -/

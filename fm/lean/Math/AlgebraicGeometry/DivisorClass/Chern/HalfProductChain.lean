@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.PuncturedHalfSet
-import algebraic_geometry.divisor_class.chern.rational.HalfBoundaries
+import AlgebraicGeometry.DivisorClass.Chern.PuncturedHalfSet
+import AlgebraicGeometry.DivisorClass.Chern.Rational.HalfBoundaries
 
 /-! # Half Product Chain -/
 

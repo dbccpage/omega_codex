@@ -1,6 +1,6 @@
-import probability.matroid_prophet.WeightGroups
-import probability.matroid_prophet.WeightedPayoff
-import probability.matroid_prophet.maximum.Score
+import Probability.MatroidProphet.WeightGroups
+import Probability.MatroidProphet.WeightedPayoff
+import Probability.MatroidProphet.Maximum.Score
 
 namespace OAI
 

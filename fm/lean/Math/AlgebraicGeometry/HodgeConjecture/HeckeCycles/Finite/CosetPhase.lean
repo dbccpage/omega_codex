@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.PhaseAction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.PhaseAction
 
 /-! # Coset Phase -/
 

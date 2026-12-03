@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeLabelISAChooser
-import computability.border_vnp.CubeLabelISATicks
+import Computability.BorderVNP.CubeLabelISAChooser
+import Computability.BorderVNP.CubeLabelISATicks
 
 /-! # Physical execution of the complete sparse label scan
 

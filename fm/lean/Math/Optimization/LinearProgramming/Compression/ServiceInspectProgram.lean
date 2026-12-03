@@ -1,8 +1,8 @@
-import optimization.linear_programming.compression.ServiceIngress
-import optimization.linear_programming.compression.ServiceCandidateDet
-import optimization.linear_programming.compression.ServiceLookupProgram
-import optimization.linear_programming.compression.ServiceSlotCompare
-import optimization.linear_programming.compression.ServiceGather
+import Optimization.LinearProgramming.Compression.ServiceIngress
+import Optimization.LinearProgramming.Compression.ServiceCandidateDet
+import Optimization.LinearProgramming.Compression.ServiceLookupProgram
+import Optimization.LinearProgramming.Compression.ServiceSlotCompare
+import Optimization.LinearProgramming.Compression.ServiceGather
 
 /-! The request, determinant lookup and gathered solver input use the same program over both scalar fields. -/
 namespace OAI

@@ -1,5 +1,5 @@
-import geometry.einstein_four.TopologicalNumbers
-import geometry.einstein_four.Statement
+import Geometry.EinsteinFour.TopologicalNumbers
+import Geometry.EinsteinFour.Statement
 import Mathlib.AlgebraicTopology.SingularHomology.HomologyZero
 import Mathlib.LinearAlgebra.Dimension.Constructions
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HigherBiasSourceFixedConfigurationDefs
-import number_theory.ostmann.characters.SourceTemplateShells
+import NumberTheory.Ostmann.Characters.HigherBiasSourceFixedConfigurationDefs
+import NumberTheory.Ostmann.Characters.SourceTemplateShells
 
 namespace OAI
 

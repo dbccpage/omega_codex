@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.BigOperators
-import number_theory.ostmann.arithmetic.ArithmeticLines
+import NumberTheory.Ostmann.Arithmetic.ArithmeticLines
 
 namespace OAI
 

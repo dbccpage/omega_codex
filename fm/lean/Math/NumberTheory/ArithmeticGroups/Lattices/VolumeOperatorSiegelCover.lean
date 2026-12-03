@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.StandardSiegelOperatorRegion
-import number_theory.arithmetic_groups.lattices.OrthonormalLatticeSiegelCover
-import number_theory.arithmetic_groups.lattices.CovolumeTransport
+import NumberTheory.ArithmeticGroups.Lattices.StandardSiegelOperatorRegion
+import NumberTheory.ArithmeticGroups.Lattices.OrthonormalLatticeSiegelCover
+import NumberTheory.ArithmeticGroups.Lattices.CovolumeTransport
 
 /-! # Volume Operator Siegel Cover -/
 

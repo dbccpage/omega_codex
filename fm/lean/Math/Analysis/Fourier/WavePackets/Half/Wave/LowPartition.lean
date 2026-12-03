@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.half.wave.LowAnnulus
-import analysis.fourier.local_smoothing.DyadicCutoff
-import analysis.fourier.local_smoothing.DyadicReconstruction
+import Analysis.Fourier.WavePackets.Half.Wave.LowAnnulus
+import Analysis.Fourier.LocalSmoothing.DyadicCutoff
+import Analysis.Fourier.LocalSmoothing.DyadicReconstruction
 
 open OAI.Analysis.Fourier.Wave
 

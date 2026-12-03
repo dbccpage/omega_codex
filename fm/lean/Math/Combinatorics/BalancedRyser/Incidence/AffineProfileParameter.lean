@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.incidence.AffinePlaneOrderExposure
-import combinatorics.balanced_ryser.profiles.ProfileDetectionBridge
+import Combinatorics.BalancedRyser.Incidence.AffinePlaneOrderExposure
+import Combinatorics.BalancedRyser.Profiles.ProfileDetectionBridge
 
 namespace OAI
 

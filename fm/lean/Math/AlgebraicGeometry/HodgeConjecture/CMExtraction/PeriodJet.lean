@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.PeriodJets
-import representation_theory.theta.geometric.Geometry
-import algebraic_geometry.complex_points.analytic.SchemePointUnderlying
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PeriodJets
+import RepresentationTheory.Theta.Geometric.Geometry
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointUnderlying
 
 /-! # Period Jet -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.Arithmetic
-import algebraic_geometry.complex_multiplication.CommonCMField
+import AlgebraicGeometry.PELModuli.CMPoints.Arithmetic
+import AlgebraicGeometry.ComplexMultiplication.CommonCMField
 
 /-! # Splitting -/
 

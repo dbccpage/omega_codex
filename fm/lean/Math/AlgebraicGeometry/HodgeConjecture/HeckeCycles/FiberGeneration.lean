@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.Detection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AbelianDimension
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.BaseChange
-import algebraic_geometry.pel_moduli.integral_model.Components
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.Detection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AbelianDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.BaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Components
 
 /-! # Fiber Generation -/
 

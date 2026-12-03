@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.IndependentPhaseBounds
+import Combinatorics.HadwigerCounterexample.IndependentPhaseBounds
 
 namespace OAI
 

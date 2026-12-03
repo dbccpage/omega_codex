@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.RowZeroRefinementClosureProfileDistanceEqZeroOfTests
+import Probability.JammingConcavity.RowZeroRefinementClosureProfileDistanceEqZeroOfTests
 
 namespace OAI
 

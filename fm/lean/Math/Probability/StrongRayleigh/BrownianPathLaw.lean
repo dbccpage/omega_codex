@@ -1,4 +1,4 @@
-import probability.strong_rayleigh.ContinuousPathLaw
+import Probability.StrongRayleigh.ContinuousPathLaw
 
 namespace OAI
 

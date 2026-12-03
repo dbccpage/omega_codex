@@ -1,4 +1,4 @@
-import combinatorics.crossing.NormalizedPolygonalDrawing
+import Combinatorics.Crossing.NormalizedPolygonalDrawing
 import Mathlib.Data.Finset.Max
 
 namespace OAI

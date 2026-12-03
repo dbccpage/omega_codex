@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCellPassages
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortLinks
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathCoverageReverse
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCellPassages
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortLinks
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathCoverageReverse
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicArchimedeanIndependence
+import RepresentationTheory.Theta.Kernel.IntrinsicArchimedeanIndependence
 
 /-! # Intrinsic Multiplicity Operator -/
 

@@ -1,6 +1,6 @@
-import analysis.modular_theory.GaussianRegularizers
-import analysis.modular_recovery.StrongLimits
-import analysis.modular_theory.HalfGraphCutoff
+import Analysis.ModularTheory.GaussianRegularizers
+import Analysis.ModularRecovery.StrongLimits
+import Analysis.ModularTheory.HalfGraphCutoff
 
 namespace OAI
 

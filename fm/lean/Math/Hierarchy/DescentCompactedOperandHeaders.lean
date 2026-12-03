@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryRegisteredOperands
-import hierarchy.DescentPackedLocalAtoms
+import Hierarchy.DescentOrdinaryRegisteredOperands
+import Hierarchy.DescentPackedLocalAtoms
 
 namespace OAI
 /-! # A packed actor compaction selects the same donor in every operand column -/

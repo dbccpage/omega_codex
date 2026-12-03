@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryOnlineParameters
-import combinatorics.edit_approximation.refinement.ComputedCacheWords
+import Combinatorics.EditApproximation.Binary.BinaryOnlineParameters
+import Combinatorics.EditApproximation.Refinement.ComputedCacheWords
 
 namespace OAI
 

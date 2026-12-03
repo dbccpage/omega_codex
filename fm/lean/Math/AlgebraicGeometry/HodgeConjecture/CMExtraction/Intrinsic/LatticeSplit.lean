@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.LatticePrimeCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.LatticePadic
-import algebraic_geometry.hodge_conjecture.cm_extraction.AwayLatticeCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.LocalizedLatticeMaps
-import algebraic_geometry.hodge_conjecture.cm_extraction.LatticeCoordinateSplit
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.LatticePrimeCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LatticePadic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AwayLatticeCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LocalizedLatticeMaps
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LatticeCoordinateSplit
 
 /-! # Lattice Split -/
 

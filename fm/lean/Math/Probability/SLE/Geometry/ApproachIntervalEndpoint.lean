@@ -1,4 +1,4 @@
-import probability.sle.loewner.SlitSegmentParameter
+import Probability.SLE.Loewner.SlitSegmentParameter
 
 namespace OAI
 

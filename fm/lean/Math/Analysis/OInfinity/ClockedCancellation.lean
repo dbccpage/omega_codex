@@ -1,4 +1,4 @@
-import analysis.o_infinity.JointClock
+import Analysis.OInfinity.JointClock
 
 namespace OAI
 

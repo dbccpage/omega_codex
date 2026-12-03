@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.nonlinear.FixedCutoffProfileTaylor
-import mathematical_physics.defocusing_nls.profile.CartesianTransportSymbol
-import mathematical_physics.defocusing_nls.nonlinear.CutoffSymbolSampling
-import mathematical_physics.defocusing_nls.profile.RadialMatchedProfileBounds
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FixedCutoffProfileTaylor
+import MathematicalPhysics.DefocusingNLS.Profile.CartesianTransportSymbol
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffSymbolSampling
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedProfileBounds
 
 namespace OAI
 

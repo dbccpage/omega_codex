@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenNamedInstall
-import computability.border_vnp.PackedNamedPortSave
+import Computability.BorderVNP.PackedFrozenNamedInstall
+import Computability.BorderVNP.PackedNamedPortSave
 
 /-! # The fixed schedule's cable rectangle installs the attained private program -/
 

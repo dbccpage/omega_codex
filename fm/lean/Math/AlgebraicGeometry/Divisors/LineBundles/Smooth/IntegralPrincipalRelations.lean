@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.smooth.IntegralDivisorPullback
-import algebraic_geometry.divisors.line_bundles.integral.PulledSupport
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.IntegralDivisorPullback
+import AlgebraicGeometry.Divisors.LineBundles.Integral.PulledSupport
 
 /-! # Integral Principal Relations -/
 

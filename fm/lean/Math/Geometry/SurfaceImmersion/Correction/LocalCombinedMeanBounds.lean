@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.LocalCombinedMean
+import Geometry.SurfaceImmersion.Correction.LocalCombinedMean
 
 namespace OAI
 

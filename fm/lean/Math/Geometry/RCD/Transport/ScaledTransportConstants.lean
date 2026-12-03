@@ -1,4 +1,4 @@
-import geometry.rcd.transport.ScaledRadialTransport
+import Geometry.RCD.Transport.ScaledRadialTransport
 
 namespace OAI
 

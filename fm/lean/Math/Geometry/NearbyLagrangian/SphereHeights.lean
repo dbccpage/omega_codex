@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.nearby_lagrangian.Stabilization
-import geometry.nearby_lagrangian.Radialization
-import geometry.nearby_lagrangian.SmoothCore
-import geometry.nearby_lagrangian.MomentumSeparation
+import Geometry.NearbyLagrangian.Stabilization
+import Geometry.NearbyLagrangian.Radialization
+import Geometry.NearbyLagrangian.SmoothCore
+import Geometry.NearbyLagrangian.MomentumSeparation
 
 namespace OAI
 

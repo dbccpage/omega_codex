@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.SmoothingKernel
+import Combinatorics.EuclideanRamsey.SmoothingKernel
 
 namespace OAI
 

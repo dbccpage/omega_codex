@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.MarkedSubdivisions
+import RingTheory.BassTrace.MarkedSubdivisions
 
 namespace OAI
 

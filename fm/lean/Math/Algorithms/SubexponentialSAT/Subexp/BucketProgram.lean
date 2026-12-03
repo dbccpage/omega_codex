@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpRecordScan
-import algorithms.subexponential_sat.subexp.ConstructivePacking
-import algorithms.subexponential_sat.subexp.CollisionProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpRecordScan
+import Algorithms.SubexponentialSAT.Subexp.ConstructivePacking
+import Algorithms.SubexponentialSAT.Subexp.CollisionProgram
 
 namespace OAI.Algorithms
 

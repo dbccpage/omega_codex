@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.TypeIHeightIntegral
+import NumberTheory.CubicMoment.Estimates.TypeIHeightIntegral
 
 namespace OAI
 

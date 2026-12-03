@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.ChartModuleBases
-import algebraic_geometry.comparison.betti.pure.CovectorExteriorEquiv
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ChartModuleBases
+import AlgebraicGeometry.Comparison.Betti.Pure.CovectorExteriorEquiv
 
 /-! # Chart Open Rank -/
 

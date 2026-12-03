@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallyBits
-import computability.border_vnp.DiagonalTallyRAMTotals
-import computability.border_vnp.RoutingISANatural
+import Computability.BorderVNP.DiagonalTallyBits
+import Computability.BorderVNP.DiagonalTallyRAMTotals
+import Computability.BorderVNP.RoutingISANatural
 
 /-!
 # The tally stage of the common team evaluator

@@ -1,5 +1,5 @@
-import computability.vpvnp.SliceArithmetic
-import computability.vpvnp.SliceEvaluator
+import Computability.VPVNP.SliceArithmetic
+import Computability.VPVNP.SliceEvaluator
 
 /-!
 # Recovering the evaluator's functional from its advised polynomial

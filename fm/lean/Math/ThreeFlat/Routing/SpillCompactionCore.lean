@@ -1,5 +1,5 @@
-import three_flat.routing.SpillSlots
-import three_flat.bit_network.PinMap
+import ThreeFlat.Routing.SpillSlots
+import ThreeFlat.BitNetwork.PinMap
 import Mathlib.Tactic.Ring
 
 namespace OAI

@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.CornerPhaseSelectionCore
-import analysis.commutator.NormalSubalgebra
-import analysis.commutator.NormalTraceProjection
-import analysis.commutator.PartialUnitaryAlgebra
-import analysis.commutator.TracialL2Continuity
+import Analysis.Commutator.CornerPhaseSelectionCore
+import Analysis.Commutator.NormalSubalgebra
+import Analysis.Commutator.NormalTraceProjection
+import Analysis.Commutator.PartialUnitaryAlgebra
+import Analysis.Commutator.TracialL2Continuity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.OrientedPurityBaseChange
-import number_theory.padic_hodge.integral_comparison.OrientedPurityTargetFrame
+import NumberTheory.PadicHodge.IntegralComparison.OrientedPurityBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.OrientedPurityTargetFrame
 
 /-! # Linear Hom Base Change -/
 

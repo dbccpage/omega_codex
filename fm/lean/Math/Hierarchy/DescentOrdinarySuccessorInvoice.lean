@@ -1,6 +1,6 @@
-import hierarchy.DescentNativePhaseInvoice
-import hierarchy.DescentDatedOrdinaryFinal
-import hierarchy.DescentOrdinaryWordTariff
+import Hierarchy.DescentNativePhaseInvoice
+import Hierarchy.DescentDatedOrdinaryFinal
+import Hierarchy.DescentOrdinaryWordTariff
 
 namespace OAI
 /-! # Exact instruction and execution charge of the public ordinary successor -/

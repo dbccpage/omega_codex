@@ -1,5 +1,5 @@
-import probability.sle.SausageSeedAll
-import probability.sle.geometry.AccessGuideCollapse
+import Probability.SLE.SausageSeedAll
+import Probability.SLE.Geometry.AccessGuideCollapse
 
 namespace OAI
 

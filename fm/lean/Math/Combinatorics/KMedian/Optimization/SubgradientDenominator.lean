@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.optimization.SimplexDiameter
-import combinatorics.k_median.rounding.IntegerSimplexProjection
-import combinatorics.k_median.optimization.GradientDenominator
+import Combinatorics.KMedian.Optimization.SimplexDiameter
+import Combinatorics.KMedian.Rounding.IntegerSimplexProjection
+import Combinatorics.KMedian.Optimization.GradientDenominator
 
 namespace OAI
 

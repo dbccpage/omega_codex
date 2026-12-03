@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.RelativeSigmaSchemas
+import Computability.DegreeRigidity.Constructibility.RelativeSigmaSchemas
 
 namespace OAI
 

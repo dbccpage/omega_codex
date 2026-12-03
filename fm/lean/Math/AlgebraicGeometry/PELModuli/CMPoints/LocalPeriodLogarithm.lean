@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.LocalPeriod
-import algebraic_geometry.pel_moduli.cm_points.ContinuousFamilyPeriods
+import ArithmeticGeometry.Descent.CMVariety.LocalPeriod
+import AlgebraicGeometry.PELModuli.CMPoints.ContinuousFamilyPeriods
 
 /-! # Local Period Logarithm -/
 

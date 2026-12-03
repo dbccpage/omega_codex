@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.RankedMemoWork
-import combinatorics.edit_approximation.numerics.NumericalWork
-import combinatorics.edit_approximation.geometry.SourceRankedProgram
+import Combinatorics.EditApproximation.Geometry.RankedMemoWork
+import Combinatorics.EditApproximation.Numerics.NumericalWork
+import Combinatorics.EditApproximation.Geometry.SourceRankedProgram
 
 namespace OAI
 

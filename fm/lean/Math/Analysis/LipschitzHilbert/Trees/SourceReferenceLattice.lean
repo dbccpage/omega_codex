@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceLatticeSpectrum
+import Analysis.LipschitzHilbert.Trees.SourceLatticeSpectrum
 
 namespace OAI
 

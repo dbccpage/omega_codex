@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.integral.TateEquivalence
-import number_theory.padic_hodge.integral_comparison.AdditiveLinearity
-import number_theory.padic_hodge.integral_comparison.finite.EndomorphismNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Integral.TateEquivalence
+import NumberTheory.PadicHodge.IntegralComparison.AdditiveLinearity
+import NumberTheory.PadicHodge.IntegralComparison.Finite.EndomorphismNaturality
 
 /-! # Tate Naturality -/
 

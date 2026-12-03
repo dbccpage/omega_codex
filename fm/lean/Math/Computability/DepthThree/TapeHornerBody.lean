@@ -1,7 +1,7 @@
-import computability.depth_three.TapeHornerExtract
-import computability.depth_three.TapeHornerMultiply
-import computability.depth_three.TapeXor
-import computability.depth_three.LanguageBitHornerLoop
+import Computability.DepthThree.TapeHornerExtract
+import Computability.DepthThree.TapeHornerMultiply
+import Computability.DepthThree.TapeXor
+import Computability.DepthThree.LanguageBitHornerLoop
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.field_quotient.DualAt
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ComplementaryIsogeny
+import AlgebraicGeometry.Isogenies.NeighborCounting.FieldQuotient.DualAt
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ComplementaryIsogeny
 
 /-! # Dual Existence -/
 

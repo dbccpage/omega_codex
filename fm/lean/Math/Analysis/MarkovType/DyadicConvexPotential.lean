@@ -1,8 +1,8 @@
-import analysis.markov_type.DyadicTree
-import analysis.markov_type.HomogeneousPotential
-import analysis.markov_type.MidpointPotential
-import analysis.markov_type.RenormingBasic
-import analysis.markov_type.PowerConvexity
+import Analysis.MarkovType.DyadicTree
+import Analysis.MarkovType.HomogeneousPotential
+import Analysis.MarkovType.MidpointPotential
+import Analysis.MarkovType.RenormingBasic
+import Analysis.MarkovType.PowerConvexity
 import Mathlib.Order.ConditionallyCompleteLattice.Basic
 import Mathlib.Tactic.Module
 

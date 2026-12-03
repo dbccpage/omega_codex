@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Log
-import number_theory.ostmann.preliminaries.PrimeSums
+import NumberTheory.Ostmann.Preliminaries.PrimeSums
 
 namespace OAI
 

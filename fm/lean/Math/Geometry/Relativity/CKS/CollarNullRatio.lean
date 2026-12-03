@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CollarNullMap
+import Geometry.Relativity.CKS.CollarNullMap
 
 namespace OAI
 

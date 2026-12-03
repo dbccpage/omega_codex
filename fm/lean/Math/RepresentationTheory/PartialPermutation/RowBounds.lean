@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.partial_permutation.FillingExtensions
-import representation_theory.partial_permutation.Interleavings
+import RepresentationTheory.PartialPermutation.FillingExtensions
+import RepresentationTheory.PartialPermutation.Interleavings
 
 namespace OAI
 

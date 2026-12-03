@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.DualPicard
-import algebraic_geometry.abelian_scheme.tate_comparison.PELIsogenies
+import AlgebraicGeometry.AbelianScheme.CentralAction.DualPicard
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELIsogenies
 
 /-! # Dual Factorization -/
 

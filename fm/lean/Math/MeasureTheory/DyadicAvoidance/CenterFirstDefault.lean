@@ -1,6 +1,6 @@
-import measure_theory.dyadic_avoidance.FiniteTableModel
-import measure_theory.dyadic_avoidance.FiniteTableFirstDefault
-import measure_theory.dyadic_avoidance.ConcreteLabelMeasures
+import MeasureTheory.DyadicAvoidance.FiniteTableModel
+import MeasureTheory.DyadicAvoidance.FiniteTableFirstDefault
+import MeasureTheory.DyadicAvoidance.ConcreteLabelMeasures
 
 namespace OAI
 

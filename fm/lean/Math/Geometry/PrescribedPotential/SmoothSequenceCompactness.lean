@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.CircleRadialCalculus
-import geometry.prescribed_potential.EvenRellich
-import geometry.prescribed_potential.GlobalSmooth
-import geometry.prescribed_potential.PatchCutoffs
+import Geometry.PrescribedPotential.CircleRadialCalculus
+import Geometry.PrescribedPotential.EvenRellich
+import Geometry.PrescribedPotential.GlobalSmooth
+import Geometry.PrescribedPotential.PatchCutoffs
 
 namespace OAI
 

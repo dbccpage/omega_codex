@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.FractionalHorizontalJump
-import number_theory.joint_dickman.analysis.FractionalVerticalIntegral
+import NumberTheory.JointDickman.Analysis.FractionalHorizontalJump
+import NumberTheory.JointDickman.Analysis.FractionalVerticalIntegral
 
 namespace OAI
 

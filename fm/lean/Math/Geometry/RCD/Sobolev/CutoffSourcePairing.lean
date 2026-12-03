@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.AveragedCutoffError
-import geometry.rcd.metric.AverageMassInitial
+import Geometry.RCD.Sobolev.AveragedCutoffError
+import Geometry.RCD.Metric.AverageMassInitial
 
 namespace OAI
 

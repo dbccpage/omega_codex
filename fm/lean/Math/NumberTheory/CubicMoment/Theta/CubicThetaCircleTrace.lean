@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCircleExtraction
-import number_theory.cubic_moment.theta.CubicThetaAngularFrequency
+import NumberTheory.CubicMoment.Theta.CubicThetaCircleExtraction
+import NumberTheory.CubicMoment.Theta.CubicThetaAngularFrequency
 
 namespace OAI
 

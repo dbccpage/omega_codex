@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ActiveAwayProjection
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ActiveAwayProjection
 
 /-! # Dense Hom Closure -/
 

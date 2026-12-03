@@ -1,5 +1,5 @@
-import geometry.einstein_four.Matrix
-import geometry.einstein_four.MomentObstruction
+import Geometry.EinsteinFour.Matrix
+import Geometry.EinsteinFour.MomentObstruction
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.Calculus.Deriv.Add

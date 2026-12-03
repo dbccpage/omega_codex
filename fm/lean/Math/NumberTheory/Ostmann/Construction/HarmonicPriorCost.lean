@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.HarmonicProductDomination
+import NumberTheory.Ostmann.Construction.HarmonicProductDomination
 
 namespace OAI
 

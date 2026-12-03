@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CountingBoxFeatures
-import number_theory.joint_dickman.amplification.AmplificationDyadicIdentity
+import NumberTheory.JointDickman.Counting.CountingBoxFeatures
+import NumberTheory.JointDickman.Amplification.AmplificationDyadicIdentity
 
 namespace OAI
 

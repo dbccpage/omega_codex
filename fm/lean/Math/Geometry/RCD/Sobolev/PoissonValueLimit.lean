@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.DyadicPoissonL2Limit
-import geometry.rcd.sobolev.AnnularPoincare
-import geometry.rcd.metric.AnnularVolume
+import Geometry.RCD.Sobolev.DyadicPoissonL2Limit
+import Geometry.RCD.Sobolev.AnnularPoincare
+import Geometry.RCD.Metric.AnnularVolume
 
 namespace OAI
 

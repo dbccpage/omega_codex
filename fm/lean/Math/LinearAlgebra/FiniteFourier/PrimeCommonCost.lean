@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.PrimeCommonCostPhase
-import linear_algebra.finite_fourier.PrimeCommonKernel
-import linear_algebra.finite_fourier.PrimeEndpointCost
-import linear_algebra.finite_fourier.PrimeTemplatePass
+import LinearAlgebra.FiniteFourier.PrimeCommonCostPhase
+import LinearAlgebra.FiniteFourier.PrimeCommonKernel
+import LinearAlgebra.FiniteFourier.PrimeEndpointCost
+import LinearAlgebra.FiniteFourier.PrimeTemplatePass
 
 /-! # Cost of the charged common kernel
 

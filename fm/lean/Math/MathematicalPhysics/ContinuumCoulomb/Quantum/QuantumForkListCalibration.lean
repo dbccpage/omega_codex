@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListSites
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListSum
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListBackground
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListSites
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListSum
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListBackground
 
 namespace OAI
 

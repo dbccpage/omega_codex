@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordRefreshScan
+import Computability.VPVNP.CompressorRecordRefreshScan
 
 /-!
 # External segment arrays on the actual dyadic refresh graph

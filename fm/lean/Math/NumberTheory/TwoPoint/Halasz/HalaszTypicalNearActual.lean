@@ -1,7 +1,7 @@
-import number_theory.two_point.halasz.HalaszTypicalPrefix
-import number_theory.two_point.halasz.HalaszTypicalNearBound
-import number_theory.two_point.halasz.HalaszBandDensity
-import number_theory.two_point.short_intervals.MRTNearBandSum
+import NumberTheory.TwoPoint.Halasz.HalaszTypicalPrefix
+import NumberTheory.TwoPoint.Halasz.HalaszTypicalNearBound
+import NumberTheory.TwoPoint.Halasz.HalaszBandDensity
+import NumberTheory.TwoPoint.ShortIntervals.MRTNearBandSum
 
 namespace OAI
 

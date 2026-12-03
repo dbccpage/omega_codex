@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.replicas.ProductMerge
-import probability.sk_barriers.replicas.TripleRetained
-import probability.sk_barriers.hierarchy.IncrementListAnalytic
+import Probability.SKBarriers.Replicas.ProductMerge
+import Probability.SKBarriers.Replicas.TripleRetained
+import Probability.SKBarriers.Hierarchy.IncrementListAnalytic
 
 namespace OAI
 

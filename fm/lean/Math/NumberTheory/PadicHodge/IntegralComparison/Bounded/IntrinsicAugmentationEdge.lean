@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded.SheafAugmentationNormalization
-import number_theory.padic_hodge.integral_comparison.presheaf.AugmentationPrecompose
-import number_theory.padic_hodge.integral_comparison.frame_cech.IntrinsicTotalCoordinates
-import number_theory.padic_hodge.integral_comparison.bounded_frame.CechComplex
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.SheafAugmentationNormalization
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.AugmentationPrecompose
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.IntrinsicTotalCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.CechComplex
 
 /-! # Intrinsic Augmentation Edge -/
 

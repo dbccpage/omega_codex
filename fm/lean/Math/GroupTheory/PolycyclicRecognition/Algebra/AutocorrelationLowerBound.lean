@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AutocorrelationRecurrence
-import group_theory.polycyclic_recognition.analysis.RecurrenceIntegralBounds
+import GroupTheory.PolycyclicRecognition.Algebra.AutocorrelationRecurrence
+import GroupTheory.PolycyclicRecognition.Analysis.RecurrenceIntegralBounds
 
 namespace OAI
 

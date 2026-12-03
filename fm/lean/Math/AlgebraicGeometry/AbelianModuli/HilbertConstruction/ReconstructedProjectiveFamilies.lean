@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.QuotientFlatness
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.Projective
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.QuotientFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.Projective
 
 /-! # Reconstructed Projective Families -/
 

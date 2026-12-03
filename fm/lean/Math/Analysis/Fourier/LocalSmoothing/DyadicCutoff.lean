@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.Projection
+import Analysis.Fourier.BochnerRiesz.Projection
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 
 open OAI.Analysis.Fourier.Wave

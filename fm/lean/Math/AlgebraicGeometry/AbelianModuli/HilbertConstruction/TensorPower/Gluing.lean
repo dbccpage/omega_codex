@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.TensorPowerValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.OpenIsomorphismGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.TensorPowerValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.OpenIsomorphismGluing
 
 /-! # Gluing -/
 

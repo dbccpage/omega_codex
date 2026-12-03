@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedEncodedCellSlabs
+import Computability.BorderVNP.PackedEncodedCellSlabs
 
 /-! # The true finite owner's incoming wire and port bits at the native cell numeral -/
 

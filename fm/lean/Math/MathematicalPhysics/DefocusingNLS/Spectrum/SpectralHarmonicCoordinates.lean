@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicForm
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialRepresentative
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialCoreTrace
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicForm
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialRepresentative
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialCoreTrace
 
 namespace OAI
 

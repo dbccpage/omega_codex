@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialHeckeWeight
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialHeckeWeight
 
 namespace OAI
 

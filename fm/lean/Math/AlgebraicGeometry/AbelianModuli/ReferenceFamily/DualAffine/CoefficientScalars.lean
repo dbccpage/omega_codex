@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_affine.CoefficientNaturality
-import algebraic_geometry.abelian_moduli.reference_family.dual.CoefficientScalars
-import algebraic_geometry.abelian_moduli.reference_family.dual.ScalarSectionValues
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualAffine.CoefficientNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CoefficientScalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ScalarSectionValues
 
 /-! # Coefficient Scalars -/
 

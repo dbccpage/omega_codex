@@ -1,4 +1,4 @@
-import number_theory.ostmann.dirichlet.SmoothedExplicitInversion
+import NumberTheory.Ostmann.Dirichlet.SmoothedExplicitInversion
 
 namespace OAI
 

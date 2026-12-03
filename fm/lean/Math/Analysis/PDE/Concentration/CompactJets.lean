@@ -1,4 +1,4 @@
-import analysis.pde.concentration.InverseGaussian
+import Analysis.PDE.Concentration.InverseGaussian
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

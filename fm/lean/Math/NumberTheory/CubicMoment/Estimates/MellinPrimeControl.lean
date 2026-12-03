@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.MellinFiniteSeminorm
+import NumberTheory.CubicMoment.Estimates.MellinFiniteSeminorm
 
 namespace OAI
 

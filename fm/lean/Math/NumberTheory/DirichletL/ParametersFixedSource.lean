@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.ParametersHighData
-import number_theory.dirichlet_l.ParametersProbeWindows
-import number_theory.dirichlet_l.prime_rows.FirstTail
+import NumberTheory.DirichletL.ParametersHighData
+import NumberTheory.DirichletL.ParametersProbeWindows
+import NumberTheory.DirichletL.PrimeRows.FirstTail
 
 namespace OAI
 

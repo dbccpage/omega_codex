@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.HeightKernelCoordinates
-import group_theory.polycyclic_recognition.geometry.HeightKernelDeterminant
-import group_theory.polycyclic_recognition.geometry.AdjointDeterminant
-import group_theory.polycyclic_recognition.geometry.ExponentialRepresentationInput
+import GroupTheory.PolycyclicRecognition.Geometry.HeightKernelCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.HeightKernelDeterminant
+import GroupTheory.PolycyclicRecognition.Geometry.AdjointDeterminant
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialRepresentationInput
 
 namespace OAI
 

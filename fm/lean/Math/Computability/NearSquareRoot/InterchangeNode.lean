@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeMixed
-import computability.near_square_root.InterchangePackedRequest
-import computability.near_square_root.InterchangeOuterReserves
+import Computability.NearSquareRoot.InterchangeMixed
+import Computability.NearSquareRoot.InterchangePackedRequest
+import Computability.NearSquareRoot.InterchangeOuterReserves
 
 /-! # A recursive node with both padded bank calls and full-volume reserve calls -/
 

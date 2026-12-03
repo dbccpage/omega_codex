@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedSelectorGoodSet
-import analysis.lipschitz_hilbert.packets.PacketDataJetControl
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedSelectorGoodSet
+import Analysis.LipschitzHilbert.Packets.PacketDataJetControl
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.TransverseTestFormula
+import Geometry.RCD.Sobolev.TransverseTestFormula
 
 namespace OAI
 

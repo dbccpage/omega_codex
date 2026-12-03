@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.CechComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.CohomologyNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.CechComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.CohomologyNaturality
 
 /-! # Cech Naturality -/
 

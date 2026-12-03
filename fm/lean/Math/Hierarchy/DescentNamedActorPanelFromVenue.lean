@@ -1,8 +1,8 @@
-import hierarchy.DescentResetActorDirectoryOperands
-import hierarchy.DescentNamedActorDirectory
-import hierarchy.DescentNamedActorModel
-import hierarchy.DescentPhysicalRootSpectra
-import hierarchy.DescentStencilNativeRoom
+import Hierarchy.DescentResetActorDirectoryOperands
+import Hierarchy.DescentNamedActorDirectory
+import Hierarchy.DescentNamedActorModel
+import Hierarchy.DescentPhysicalRootSpectra
+import Hierarchy.DescentStencilNativeRoom
 
 namespace OAI
 /-! The counted native venue reaches the named date's original measured actor header. -/

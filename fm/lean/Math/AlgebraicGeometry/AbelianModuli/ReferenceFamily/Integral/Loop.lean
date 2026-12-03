@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Naturality
-import algebraic_geometry.hodge_conjecture.degree_two.PeriodEdges
-import algebraic_topology.duality.poincare.IntegralHomologyCoefficients
-import algebraic_topology.kunneth.ComparisonLow
-import algebraic_topology.products.CupCohomology
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Naturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PeriodEdges
+import AlgebraicTopology.Duality.Poincare.IntegralHomologyCoefficients
+import AlgebraicTopology.Kunneth.ComparisonLow
+import AlgebraicTopology.Products.CupCohomology
 import Mathlib.Tactic.FinCases
 
 /-! # Loop -/

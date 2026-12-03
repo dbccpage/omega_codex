@@ -1,5 +1,5 @@
-import computability.unique_games.pcp.Addresses
-import computability.unique_games.pcp.Table
+import Computability.UniqueGames.PCP.Addresses
+import Computability.UniqueGames.PCP.Table
 
 namespace OAI
 

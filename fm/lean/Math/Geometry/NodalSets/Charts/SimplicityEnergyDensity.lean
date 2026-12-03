@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.SimplicityRoundCoordinatePerturbation
+import Geometry.NodalSets.Elliptic.SimplicityRoundCoordinatePerturbation
 
 namespace OAI
 

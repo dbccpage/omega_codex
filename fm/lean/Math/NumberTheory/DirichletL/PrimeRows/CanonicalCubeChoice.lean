@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.CanonicalCubeBins
+import NumberTheory.DirichletL.PrimeRows.CanonicalCubeBins
 
 namespace OAI
 

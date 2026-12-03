@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.NonUnitalClosedRange
-import analysis.weak_infiniteness.TensorFoundations
+import Analysis.WeakInfiniteness.NonUnitalClosedRange
+import Analysis.WeakInfiniteness.TensorFoundations
 
 namespace OAI
 

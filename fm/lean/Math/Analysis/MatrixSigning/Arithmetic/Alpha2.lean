@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.Alpha
+import Analysis.MatrixSigning.Arithmetic.Alpha
 
 namespace OAI
 

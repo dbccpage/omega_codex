@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.IndexedFillingValue
+import Geometry.HyperbolicGroups.IndexedFillingValue
 
 namespace OAI
 

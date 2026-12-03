@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.radial.SweepDefinitions
-import geometry.cylinder_covering.radial.ActualSweep
-import geometry.cylinder_covering.radial.PartitionCover
-import geometry.cylinder_covering.radial.Assembly
+import Geometry.CylinderCovering.Radial.SweepDefinitions
+import Geometry.CylinderCovering.Radial.ActualSweep
+import Geometry.CylinderCovering.Radial.PartitionCover
+import Geometry.CylinderCovering.Radial.Assembly
 
 namespace OAI
 

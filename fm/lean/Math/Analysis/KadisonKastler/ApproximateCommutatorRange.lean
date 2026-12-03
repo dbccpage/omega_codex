@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.NormUltraproductDerivation
+import Analysis.KadisonKastler.NormUltraproductDerivation
 
 namespace OAI
 

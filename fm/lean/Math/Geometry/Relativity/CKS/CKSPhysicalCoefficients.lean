@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CKSMassInputBounds
-import geometry.relativity.cks.CollarExpansionGeometry
+import Geometry.Relativity.CKS.CKSMassInputBounds
+import Geometry.Relativity.CKS.CollarExpansionGeometry
 
 namespace OAI
 

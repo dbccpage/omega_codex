@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.OverlayFiber
+import Dynamics.ConditionalShuffle.OverlayFiber
 
 namespace OAI
 

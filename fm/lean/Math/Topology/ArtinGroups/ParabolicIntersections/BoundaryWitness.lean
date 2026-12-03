@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.ConnectedSupport
-import topology.artin_groups.harmonic.DimensionPosMultiplicityPos
-import topology.artin_groups.complexes.LevelArrayMinimalApply
+import Topology.ArtinGroups.ParabolicIntersections.ConnectedSupport
+import Topology.ArtinGroups.Harmonic.DimensionPosMultiplicityPos
+import Topology.ArtinGroups.Complexes.LevelArrayMinimalApply
 
 namespace OAI
 

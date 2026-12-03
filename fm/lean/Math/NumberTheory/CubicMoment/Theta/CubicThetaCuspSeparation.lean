@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaProperAction
-import number_theory.cubic_moment.theta.CubicThetaKubotaCharacter
+import NumberTheory.CubicMoment.Theta.CubicThetaProperAction
+import NumberTheory.CubicMoment.Theta.CubicThetaKubotaCharacter
 
 namespace OAI
 

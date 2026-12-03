@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.MarkingClassDomains
+import Combinatorics.RamseyFive.Marking.MarkingClassDomains
 
 namespace OAI
 

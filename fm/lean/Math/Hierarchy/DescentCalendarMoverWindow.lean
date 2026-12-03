@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarRetainedSensors
-import hierarchy.DescentCalendarPrimaryPrimitive
-import hierarchy.DescentRetainedPacketMask
+import Hierarchy.DescentCalendarRetainedSensors
+import Hierarchy.DescentCalendarPrimaryPrimitive
+import Hierarchy.DescentRetainedPacketMask
 
 namespace OAI
 /-! # Original measured low word and chronological comparator for the retained primitive -/

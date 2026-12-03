@@ -1,8 +1,8 @@
-import representation_theory.hecke.OrdinaryBlockGeometry
-import representation_theory.hecke.EtaleLieRank
-import representation_theory.hecke.MultiplicativeLieRank
-import representation_theory.hecke.BlockCharacters
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsAt
+import RepresentationTheory.Hecke.OrdinaryBlockGeometry
+import RepresentationTheory.Hecke.EtaleLieRank
+import RepresentationTheory.Hecke.MultiplicativeLieRank
+import RepresentationTheory.Hecke.BlockCharacters
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsAt
 
 /-! # Ordinary Compact Type -/
 

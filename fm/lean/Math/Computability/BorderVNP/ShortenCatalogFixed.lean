@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenWireCap
+import Computability.BorderVNP.ShortenWireCap
 
 /-!
 # A successor catalog at the fixed epoch cap

@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.OperatorQRVal
-import number_theory.arithmetic_groups.lattices.MatrixKANUniqueness
-import number_theory.arithmetic_groups.lattices.UpperDiagonalConjugation
+import NumberTheory.ArithmeticGroups.Lattices.OperatorQRVal
+import NumberTheory.ArithmeticGroups.Lattices.MatrixKANUniqueness
+import NumberTheory.ArithmeticGroups.Lattices.UpperDiagonalConjugation
 
 /-! # Operator QR Diagonal Translation -/
 

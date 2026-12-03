@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.ShrinkingWeightMultiplier
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
-import geometry.surface_immersion.geometry.CompactSectionBounds
+import Geometry.SurfaceImmersion.Atlas.ShrinkingWeightMultiplier
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Geometry.CompactSectionBounds
 
 namespace OAI
 

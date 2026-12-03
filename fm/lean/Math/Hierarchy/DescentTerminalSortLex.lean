@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalOrder
+import Hierarchy.DescentTerminalOrder
 
 namespace OAI
 /-! # The exact stable order of the physical terminal keys -/

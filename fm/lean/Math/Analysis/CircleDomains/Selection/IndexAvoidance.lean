@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.MeanIndexContinuity
+import Analysis.CircleDomains.Selection.MeanIndexContinuity
 
 namespace OAI
 

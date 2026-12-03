@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.ConfigurationMeasurableEquiv
-import analysis.coulomb_radii.field_analysis.WeakDirectionalUnique
+import Analysis.CoulombRadii.FieldAnalysis.ConfigurationMeasurableEquiv
+import Analysis.CoulombRadii.FieldAnalysis.WeakDirectionalUnique
 
 namespace OAI
 

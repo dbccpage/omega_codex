@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ChartCoefficientSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.GlobalFunctionDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ChartCoefficientSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.GlobalFunctionDimension
 
 /-! # Global Function Dimension -/
 

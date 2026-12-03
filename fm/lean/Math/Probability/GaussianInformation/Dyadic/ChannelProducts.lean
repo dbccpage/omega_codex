@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.dyadic.PosteriorChannels
+import Probability.GaussianInformation.Dyadic.PosteriorChannels
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Set

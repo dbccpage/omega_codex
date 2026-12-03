@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedTerminalSelectedWidth
-import computability.border_vnp.PackedTerminalSignedHosts
-import computability.border_vnp.PackedTerminalCompiledExport
+import Computability.BorderVNP.PackedTerminalSelectedWidth
+import Computability.BorderVNP.PackedTerminalSignedHosts
+import Computability.BorderVNP.PackedTerminalCompiledExport
 
 /-! # Canonical signed terminal rows on the selected native profile -/
 

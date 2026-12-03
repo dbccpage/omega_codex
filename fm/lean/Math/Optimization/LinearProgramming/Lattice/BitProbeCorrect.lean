@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.BitProbeDyadic
+import Optimization.LinearProgramming.Lattice.BitProbeDyadic
 
 /-! The packed finite continuation gives exactly the hidden-vector residual probe, including
 its chronological signed rows, for every possible Boolean oracle. -/

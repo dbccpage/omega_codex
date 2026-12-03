@@ -1,8 +1,8 @@
-import hierarchy.DescentPackedChildNeighborMachine
-import hierarchy.DescentPackedParentFilter
-import hierarchy.DescentIssuedHostRoster
-import hierarchy.DescentFullHostOrdinal
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPackedChildNeighborMachine
+import Hierarchy.DescentPackedParentFilter
+import Hierarchy.DescentIssuedHostRoster
+import Hierarchy.DescentFullHostOrdinal
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! The measured eight-hop parent ticket resolves through the physical successor roster. -/

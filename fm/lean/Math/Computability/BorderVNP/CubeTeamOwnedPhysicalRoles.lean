@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeTeamOwnedPhysicalSetup
-import computability.border_vnp.CubeTeamOwnedRoleCosts
+import Computability.BorderVNP.CubeTeamOwnedPhysicalSetup
+import Computability.BorderVNP.CubeTeamOwnedRoleCosts
 
 /-! # Genuine native role histories for every physical row -/
 

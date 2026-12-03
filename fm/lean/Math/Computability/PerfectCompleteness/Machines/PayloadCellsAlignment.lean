@@ -1,4 +1,4 @@
-import computability.perfect_completeness.machines.PayloadCellsMachine
+import Computability.PerfectCompleteness.Machines.PayloadCellsMachine
 
 namespace OAI
 

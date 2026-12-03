@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.ReesRootInclusion
+import RingTheory.Multiplicity.ReesRootInclusion
 
 namespace OAI
 

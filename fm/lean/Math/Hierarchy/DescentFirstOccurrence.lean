@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalOrder
-import hierarchy.TraceIntervalScanner
+import Hierarchy.DescentPhysicalOrder
+import Hierarchy.TraceIntervalScanner
 
 namespace OAI
 /-! # First occurrence of each occupied cell in the physical site directory -/

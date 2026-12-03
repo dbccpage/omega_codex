@@ -1,6 +1,6 @@
-import representation_theory.weil.local.ComplexLevi
-import representation_theory.weil.local.GaussianSquareClasses
-import representation_theory.weil.local.RealWeyl
+import RepresentationTheory.Weil.Local.ComplexLevi
+import RepresentationTheory.Weil.Local.GaussianSquareClasses
+import RepresentationTheory.Weil.Local.RealWeyl
 
 /-! # Square Determinant Lift -/
 

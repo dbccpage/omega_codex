@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateActualPivotFactors
+import NumberTheory.Ostmann.Characters.TemplateActualPivotFactors
 
 namespace OAI
 

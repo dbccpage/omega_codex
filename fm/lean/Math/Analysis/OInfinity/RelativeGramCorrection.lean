@@ -1,5 +1,5 @@
-import analysis.weak_infiniteness.CuntzPairCorrection
-import analysis.o_infinity.MaskedBandRows
+import Analysis.WeakInfiniteness.CuntzPairCorrection
+import Analysis.OInfinity.MaskedBandRows
 
 namespace OAI
 

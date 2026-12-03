@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalNativeHost
-import hierarchy.DescentNativeInput
+import Hierarchy.DescentTerminalNativeHost
+import Hierarchy.DescentNativeInput
 
 namespace OAI
 /-! # From true observed terminal words to the externally exposed graph contraction -/

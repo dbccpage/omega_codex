@@ -1,5 +1,5 @@
 import Mathlib.Data.List.OfFn
-import computability.perfect_completeness.machines.TransitionTemplate
+import Computability.PerfectCompleteness.Machines.TransitionTemplate
 
 namespace OAI
 

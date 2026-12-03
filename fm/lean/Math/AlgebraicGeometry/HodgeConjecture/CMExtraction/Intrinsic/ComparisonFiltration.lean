@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ComparisonIntrinsicClass
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Albanese
-import number_theory.padic_hodge.IntrinsicModel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ComparisonIntrinsicClass
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Albanese
+import NumberTheory.PadicHodge.IntrinsicModel
 
 /-! # Comparison Filtration -/
 

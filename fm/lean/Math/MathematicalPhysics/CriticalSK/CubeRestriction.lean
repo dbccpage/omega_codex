@@ -1,5 +1,5 @@
-import mathematical_physics.critical_sk.CubeOverlap
-import mathematical_physics.critical_sk.OverlapMoments
+import MathematicalPhysics.CriticalSK.CubeOverlap
+import MathematicalPhysics.CriticalSK.OverlapMoments
 
 namespace OAI
 

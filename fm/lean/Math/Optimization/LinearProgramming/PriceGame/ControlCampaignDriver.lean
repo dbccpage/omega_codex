@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlCampaign
-import optimization.linear_programming.price_game.ControlTrialMachine
+import Optimization.LinearProgramming.PriceGame.ControlCampaign
+import Optimization.LinearProgramming.PriceGame.ControlTrialMachine
 
 /-! # The combined data-only campaign and recursive trial program counter -/
 namespace OAI

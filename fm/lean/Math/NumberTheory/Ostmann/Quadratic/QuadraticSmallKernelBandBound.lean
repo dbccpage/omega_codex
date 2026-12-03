@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticSmallKernelWindow
-import number_theory.ostmann.quadratic.QuadraticUniformBilinear
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallKernelWindow
+import NumberTheory.Ostmann.Quadratic.QuadraticUniformBilinear
 
 namespace OAI
 

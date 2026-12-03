@@ -1,9 +1,9 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.SmoothSurfaceDimension
-import algebraic_geometry.seshadri.blowup.FiniteCenters
-import algebraic_geometry.seshadri.blowup.BlowupProper
-import algebraic_geometry.seshadri.blowup.BlowupIntegral
-import algebraic_geometry.seshadri.geometry.RelativeProjectivity
+import AlgebraicGeometry.Seshadri.Geometry.SmoothSurfaceDimension
+import AlgebraicGeometry.Seshadri.Blowup.FiniteCenters
+import AlgebraicGeometry.Seshadri.Blowup.BlowupProper
+import AlgebraicGeometry.Seshadri.Blowup.BlowupIntegral
+import AlgebraicGeometry.Seshadri.Geometry.RelativeProjectivity
 
 namespace OAI
 

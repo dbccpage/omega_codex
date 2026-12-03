@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.deformation.Calibration
+import Probability.UnimodularPercolation.Deformation.Calibration
 
 namespace OAI
 

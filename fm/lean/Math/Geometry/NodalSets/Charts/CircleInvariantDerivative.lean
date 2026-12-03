@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.BaseChartFlux
+import Geometry.NodalSets.Charts.BaseChartFlux
 
 namespace OAI
 

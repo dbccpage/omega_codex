@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialEigenpairGauge
-import mathematical_physics.defocusing_nls.profile.RadialJordanChannels
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialEigenpairGauge
+import MathematicalPhysics.DefocusingNLS.Profile.RadialJordanChannels
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.polar_products.RadialMap
+import Geometry.PolarProducts.RadialMap
 
 namespace OAI
 

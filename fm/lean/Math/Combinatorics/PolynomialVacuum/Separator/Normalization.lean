@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.separator.Polynomial
-import combinatorics.polynomial_vacuum.separator.EstimateTarget
+import Combinatorics.PolynomialVacuum.Separator.Polynomial
+import Combinatorics.PolynomialVacuum.Separator.EstimateTarget
 
 namespace OAI
 

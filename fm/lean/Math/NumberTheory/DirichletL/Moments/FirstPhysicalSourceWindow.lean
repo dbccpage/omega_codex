@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceOriginalColumn
-import number_theory.dirichlet_l.moments.HeckeWindowEnergy
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceOriginalColumn
+import NumberTheory.DirichletL.Moments.HeckeWindowEnergy
 
 namespace OAI
 

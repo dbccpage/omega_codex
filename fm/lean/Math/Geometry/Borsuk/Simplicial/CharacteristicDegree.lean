@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.simplicial.SignedVertex
-import geometry.borsuk.smith_theory.CharacteristicCochains
+import Geometry.Borsuk.Simplicial.SignedVertex
+import Geometry.Borsuk.SmithTheory.CharacteristicCochains
 
 namespace OAI
 

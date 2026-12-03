@@ -1,6 +1,6 @@
-import hierarchy.DescentResetAtlasDirections
-import hierarchy.DescentRecordedRotorLayers
-import hierarchy.DescentGrainCalendar
+import Hierarchy.DescentResetAtlasDirections
+import Hierarchy.DescentRecordedRotorLayers
+import Hierarchy.DescentGrainCalendar
 
 namespace OAI
 /-! The finite rotor opcodes, layer budget and batch width of a dated reset. -/

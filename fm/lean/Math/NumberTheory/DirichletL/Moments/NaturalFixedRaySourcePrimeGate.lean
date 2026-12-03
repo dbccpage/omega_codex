@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceFreeExceptional
-import number_theory.dirichlet_l.moments.PrimeHeight
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceFreeExceptional
+import NumberTheory.DirichletL.Moments.PrimeHeight
 
 namespace OAI
 

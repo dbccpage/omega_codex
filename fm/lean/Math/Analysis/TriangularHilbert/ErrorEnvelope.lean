@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.SmoothFormula
+import Analysis.TriangularHilbert.SmoothFormula
 
 namespace OAI
 

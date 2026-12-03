@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMFinalInstalledWidths
-import hierarchy.ProtocolRAMPaidScatterWork
+import Hierarchy.ProtocolRAMFinalInstalledWidths
+import Hierarchy.ProtocolRAMPaidScatterWork
 
 namespace OAI
 /-! # Native expression work of all five issued sparse-width column types -/

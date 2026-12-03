@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.BoundedMulLp
-import geometry.weak_hessian.measure.AeNonnegCompactIntegral
+import Geometry.WeakHessian.LocalBounds.BoundedMulLp
+import Geometry.WeakHessian.Measure.AeNonnegCompactIntegral
 
 namespace OAI
 

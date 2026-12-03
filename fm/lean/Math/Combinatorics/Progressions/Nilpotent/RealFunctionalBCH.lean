@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeCentralSeed
+import Combinatorics.Progressions.Estimates.NativeCentralSeed
 
 namespace OAI
 

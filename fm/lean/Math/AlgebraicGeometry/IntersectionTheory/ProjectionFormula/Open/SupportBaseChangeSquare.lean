@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.open.StalkSupport
-import algebraic_geometry.intersection_theory.projection_formula.stalk.KernelSquare
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportDimension
-import algebraic_geometry.intersection_theory.projection_formula.closed.ImmersionSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.StalkSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.KernelSquare
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.ImmersionSupport
 
 /-! # Support Base Change Square -/
 

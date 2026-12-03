@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HistoryArchimedeanVariationCost
-import number_theory.ostmann.characters.OneSidedScaleGapMajorant
+import NumberTheory.Ostmann.Characters.HistoryArchimedeanVariationCost
+import NumberTheory.Ostmann.Characters.OneSidedScaleGapMajorant
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ZeroDimensionalCoefficientPermissibility
-import algebraic_geometry.resolution.blowups.coefficient.UnitCriterion
+import AlgebraicGeometry.Resolution.Blowups.ZeroDimensionalCoefficientPermissibility
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.UnitCriterion
 
 /-! # Zero Dimensional Canonical Center -/
 

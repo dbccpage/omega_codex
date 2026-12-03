@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.duality.LinearHomologyDuality
+import Algebra.AuslanderReiten.Duality.LinearHomologyDuality
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.LinearAlgebra.Prod
 

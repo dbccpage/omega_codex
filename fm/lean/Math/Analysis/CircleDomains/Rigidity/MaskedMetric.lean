@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MaskedCoordinates
-import analysis.circle_domains.selection.UpperPairs
+import Analysis.CircleDomains.Rigidity.MaskedCoordinates
+import Analysis.CircleDomains.Selection.UpperPairs
 
 namespace OAI
 

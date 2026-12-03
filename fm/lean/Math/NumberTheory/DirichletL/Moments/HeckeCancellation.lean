@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.HeckeVolume
-import number_theory.dirichlet_l.moments.Cancellation
+import NumberTheory.DirichletL.Moments.HeckeVolume
+import NumberTheory.DirichletL.Moments.Cancellation
 
 namespace OAI
 

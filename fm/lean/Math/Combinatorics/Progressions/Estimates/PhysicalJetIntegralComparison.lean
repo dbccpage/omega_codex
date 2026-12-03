@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedReferenceJetMass
+import Combinatorics.Progressions.Probability.AllocatedReferenceJetMass
 
 namespace OAI
 

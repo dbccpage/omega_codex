@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.rough.packet.Boundary
-import analysis.fourier.wave_packets.rough.packet.SmoothGluing
+import Analysis.Fourier.WavePackets.Rough.Packet.Boundary
+import Analysis.Fourier.WavePackets.Rough.Packet.SmoothGluing
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

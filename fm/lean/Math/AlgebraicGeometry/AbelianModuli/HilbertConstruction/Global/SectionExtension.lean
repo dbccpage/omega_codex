@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.chart.NumeratorGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.FromSectionValue
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chart.NumeratorGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.FromSectionValue
 
 /-! # Section Extension -/
 

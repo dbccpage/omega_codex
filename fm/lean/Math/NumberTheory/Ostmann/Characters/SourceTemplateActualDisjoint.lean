@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HigherBiasSourceAmplitudeData
-import number_theory.ostmann.characters.SourceTemplateShellsDisjoint
+import NumberTheory.Ostmann.Characters.HigherBiasSourceAmplitudeData
+import NumberTheory.Ostmann.Characters.SourceTemplateShellsDisjoint
 
 namespace OAI
 

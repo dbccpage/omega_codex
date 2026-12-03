@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.NonTripodSlope
-import linear_algebra.spectral_books.BookCAT0
-import linear_algebra.spectral_books.BookComparison
+import LinearAlgebra.SpectralBooks.NonTripodSlope
+import LinearAlgebra.SpectralBooks.BookCAT0
+import LinearAlgebra.SpectralBooks.BookComparison
 
 namespace OAI
 /-! # A transverse geodesic with a non-unit slope

@@ -1,5 +1,5 @@
-import probability.diluted_spin.FullRootIncrement
-import probability.diluted_spin.PhysicalCavitySplit
+import Probability.DilutedSpin.FullRootIncrement
+import Probability.DilutedSpin.PhysicalCavitySplit
 
 namespace OAI
 

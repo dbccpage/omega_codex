@@ -1,8 +1,8 @@
 import Mathlib.Algebra.Lie.Ideal
 import Mathlib.LinearAlgebra.Matrix.ToLin
-import combinatorics.progressions.dynamics.QuotientDetectorHeightBudget
-import combinatorics.progressions.estimates.CommonRefilteredFactorization
-import combinatorics.progressions.estimates.NativeBoundedSubalgebraRepresentatives
+import Combinatorics.Progressions.Dynamics.QuotientDetectorHeightBudget
+import Combinatorics.Progressions.Estimates.CommonRefilteredFactorization
+import Combinatorics.Progressions.Estimates.NativeBoundedSubalgebraRepresentatives
 
 namespace OAI
 

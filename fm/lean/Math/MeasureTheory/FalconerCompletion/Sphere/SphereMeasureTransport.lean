@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.DiagonalBinMassLe
-import measure_theory.falconer_completion.sphere.SphereSupportedRapid
+import MeasureTheory.FalconerCompletion.Graphs.DiagonalBinMassLe
+import MeasureTheory.FalconerCompletion.Sphere.SphereSupportedRapid
 
 namespace OAI
 

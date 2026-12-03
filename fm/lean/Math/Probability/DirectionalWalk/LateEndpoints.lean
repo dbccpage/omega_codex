@@ -1,4 +1,4 @@
-import probability.directional_walk.FiniteContacts
+import Probability.DirectionalWalk.FiniteContacts
 
 namespace OAI
 

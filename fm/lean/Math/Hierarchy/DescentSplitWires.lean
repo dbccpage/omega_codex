@@ -1,5 +1,5 @@
-import hierarchy.DescentSixPartySeed
-import computability.border_vnp.CrossingNetwork
+import Hierarchy.DescentSixPartySeed
+import Computability.BorderVNP.CrossingNetwork
 
 namespace OAI
 /-! # Splitting selected actual old wires into ordered six-party demand endpoints -/

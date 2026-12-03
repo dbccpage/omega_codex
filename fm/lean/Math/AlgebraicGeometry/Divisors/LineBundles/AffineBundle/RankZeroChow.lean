@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine_space.BundleRankZero
-import algebraic_geometry.divisors.line_bundles.affine_bundle.SourceChowComparison
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowIsomorphismInverse
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.BundleRankZero
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.SourceChowComparison
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowIsomorphismInverse
 
 /-! # Rank Zero Chow -/
 

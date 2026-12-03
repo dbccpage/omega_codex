@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsABGraph
-import computability.vpvnp.CompressorRecordsBundlePrefixGraph
+import Computability.VPVNP.CompressorRecordsABGraph
+import Computability.VPVNP.CompressorRecordsBundlePrefixGraph
 
 /-!
 # Simultaneous demand and thick-wire width columns

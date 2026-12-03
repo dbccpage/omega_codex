@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.Ancestry
+import Analysis.DiamondDistortion.Ancestry
 
 namespace OAI
 

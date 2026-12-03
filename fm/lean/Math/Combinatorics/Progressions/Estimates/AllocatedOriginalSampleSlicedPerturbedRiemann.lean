@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedFixedPathSlicedKernelResidueRiemann
+import Combinatorics.Progressions.Lattices.AllocatedFixedPathSlicedKernelResidueRiemann
 
 namespace OAI
 

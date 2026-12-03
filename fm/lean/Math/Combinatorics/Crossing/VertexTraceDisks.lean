@@ -1,5 +1,5 @@
-import combinatorics.crossing.VertexPieceClearance
-import combinatorics.crossing.ChainTracePieces
+import Combinatorics.Crossing.VertexPieceClearance
+import Combinatorics.Crossing.ChainTracePieces
 
 namespace OAI
 

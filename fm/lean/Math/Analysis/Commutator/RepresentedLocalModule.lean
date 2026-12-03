@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.CyclicLocalModule
+import Analysis.Commutator.CyclicLocalModule
 
 namespace OAI
 

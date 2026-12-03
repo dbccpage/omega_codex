@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.holomorphic.Int
-import algebraic_geometry.comparison.betti.analytic.De
-import algebraic_geometry.comparison.betti.holomorphic.SheafQuasiIso
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.Int
+import AlgebraicGeometry.Comparison.Betti.Analytic.De
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.SheafQuasiIso
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 
 /-! # Int Quasi Iso -/

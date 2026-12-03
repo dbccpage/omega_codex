@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingGateGeometry
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarHamiltonian
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingGateGeometry
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarHamiltonian
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.ryser.construction.PoolThinGeometry
-import combinatorics.ryser.probability.Product
+import Combinatorics.Ryser.Construction.PoolThinGeometry
+import Combinatorics.Ryser.Probability.Product
 import Mathlib.Data.Finset.Powerset
 import Mathlib.Data.Nat.Choose.Bounds
 import Mathlib.Tactic.Positivity

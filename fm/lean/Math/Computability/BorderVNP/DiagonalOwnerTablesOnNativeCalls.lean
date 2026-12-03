@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSourceRosterIssuer
-import computability.border_vnp.DiagonalBeforeIssuedCalls
-import computability.border_vnp.DiagonalIssuedFactFamily
-import computability.border_vnp.DiagonalPreparedOwnerTableBase
+import Computability.BorderVNP.DiagonalSourceRosterIssuer
+import Computability.BorderVNP.DiagonalBeforeIssuedCalls
+import Computability.BorderVNP.DiagonalIssuedFactFamily
+import Computability.BorderVNP.DiagonalPreparedOwnerTableBase
 
 /-! # The returned owner tables on a measured native call -/
 

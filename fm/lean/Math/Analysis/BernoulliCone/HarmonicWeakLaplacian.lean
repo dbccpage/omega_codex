@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.HarmonicCaccioppoli
+import Analysis.BernoulliCone.HarmonicCaccioppoli
 
 namespace OAI
 

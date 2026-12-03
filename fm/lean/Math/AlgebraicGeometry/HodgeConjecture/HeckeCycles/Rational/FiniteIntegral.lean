@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.IntegralVacuum
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.NatVolume
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.IntegralVacuum
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.NatVolume
 
 /-! # Finite Integral -/
 

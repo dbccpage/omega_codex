@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.affine.DimensionBridge
-import algebraic_geometry.cycle_class.thom.tensor.TranscendenceDimension
-import algebraic_geometry.cycle_class.thom.affine.ProductIs
+import AlgebraicGeometry.CycleClass.Thom.Affine.DimensionBridge
+import AlgebraicGeometry.CycleClass.Thom.Tensor.TranscendenceDimension
+import AlgebraicGeometry.CycleClass.Thom.Affine.ProductIs
 
 /-! # Product Dimension -/
 

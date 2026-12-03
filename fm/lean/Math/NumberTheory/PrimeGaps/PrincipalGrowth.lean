@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.ZeroFreeBounds
+import NumberTheory.PrimeGaps.ZeroFreeBounds
 
 namespace OAI
 

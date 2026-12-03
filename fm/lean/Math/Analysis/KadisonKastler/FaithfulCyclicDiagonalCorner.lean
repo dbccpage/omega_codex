@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.CountableDiagonalAlgebra
-import analysis.kadison_kastler.CyclicStandardTracialPosition
-import analysis.kadison_kastler.SpatialReducingProjection
-import analysis.kadison_kastler.ReducingCommutantCorner
+import Analysis.KadisonKastler.CountableDiagonalAlgebra
+import Analysis.KadisonKastler.CyclicStandardTracialPosition
+import Analysis.KadisonKastler.SpatialReducingProjection
+import Analysis.KadisonKastler.ReducingCommutantCorner
 
 namespace OAI
 

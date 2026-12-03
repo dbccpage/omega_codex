@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceTopGood
-import analysis.lipschitz_hilbert.estimates.TopIntervalHorizontalRescale
+import Analysis.LipschitzHilbert.Trees.SourceTopGood
+import Analysis.LipschitzHilbert.Estimates.TopIntervalHorizontalRescale
 
 namespace OAI
 

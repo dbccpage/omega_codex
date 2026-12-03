@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.measures.RadialPhaseIntegral
-import measure_theory.falconer_completion.sphere.SpherePlaneWave
+import MeasureTheory.FalconerCompletion.Measures.RadialPhaseIntegral
+import MeasureTheory.FalconerCompletion.Sphere.SpherePlaneWave
 
 namespace OAI
 

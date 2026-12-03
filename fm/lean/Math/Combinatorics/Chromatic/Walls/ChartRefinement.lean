@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.IncomingDisplacement
-import combinatorics.chromatic.graded_algebra.TruncatedChart
+import Combinatorics.Chromatic.Walls.IncomingDisplacement
+import Combinatorics.Chromatic.GradedAlgebra.TruncatedChart
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.OffsetTable
-import combinatorics.uniform_k_server.OffsetComparison
+import Combinatorics.UniformKServer.OffsetTable
+import Combinatorics.UniformKServer.OffsetComparison
 
 namespace OAI
 

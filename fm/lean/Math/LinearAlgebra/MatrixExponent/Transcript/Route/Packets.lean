@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.install.Products
-import linear_algebra.matrix_exponent.tagged.SortBack
+import LinearAlgebra.MatrixExponent.Install.Products
+import LinearAlgebra.MatrixExponent.Tagged.SortBack
 import Mathlib.Data.List.OfFn
 
 section

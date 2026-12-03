@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.semilattice.LocalCechAugmentation
-import number_theory.padic_hodge.geometric_comparison.HorizontalHomotopyEdge
-import number_theory.padic_hodge.geometric_comparison.cech_cone.Total
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.LocalCechAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.HorizontalHomotopyEdge
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.Total
 
 /-! # Local Cech Total -/
 

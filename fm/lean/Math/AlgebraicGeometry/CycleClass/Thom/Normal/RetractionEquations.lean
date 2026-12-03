@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.normal_pair.AnalyticRetraction
-import algebraic_geometry.cycle_class.thom.normal_pair.Differential
-import algebraic_geometry.cycle_class.thom.SplitSubmersion
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.cycle_class.thom.normal.IntersectionCup
+import AlgebraicGeometry.CycleClass.Thom.NormalPair.AnalyticRetraction
+import AlgebraicGeometry.CycleClass.Thom.NormalPair.Differential
+import AlgebraicGeometry.CycleClass.Thom.SplitSubmersion
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.Normal.IntersectionCup
 
 /-! # Retraction Equations -/
 

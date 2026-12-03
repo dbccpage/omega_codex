@@ -1,7 +1,7 @@
 import Mathlib
-import set_theory.partition_consistency.models.ComponentGluing
-import set_theory.partition_consistency.construction.SaturatedMonoids
-import set_theory.partition_consistency.forcing.ChoiceFailure
+import SetTheory.PartitionConsistency.Models.ComponentGluing
+import SetTheory.PartitionConsistency.Construction.SaturatedMonoids
+import SetTheory.PartitionConsistency.Forcing.ChoiceFailure
 
 namespace OAI
 

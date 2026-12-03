@@ -1,7 +1,7 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.ComplexLocalMaps
-import linear_algebra.matrix_fields.construction.ComplexSharedAuxiliaryBank
-import linear_algebra.matrix_fields.entropy.JointExtractionRates
+import LinearAlgebra.MatrixFields.Construction.ComplexLocalMaps
+import LinearAlgebra.MatrixFields.Construction.ComplexSharedAuxiliaryBank
+import LinearAlgebra.MatrixFields.Entropy.JointExtractionRates
 
 namespace OAI
 

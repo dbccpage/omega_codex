@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.geometric.SmallMayerVietoris
-import algebraic_geometry.cycle_class.geometric.SphereCover
-import algebraic_geometry.cycle_class.geometric.ZeroSphere
-import algebraic_geometry.cycle_class.geometric.HomologyZeroNaturality
+import AlgebraicGeometry.CycleClass.Geometric.SmallMayerVietoris
+import AlgebraicGeometry.CycleClass.Geometric.SphereCover
+import AlgebraicGeometry.CycleClass.Geometric.ZeroSphere
+import AlgebraicGeometry.CycleClass.Geometric.HomologyZeroNaturality
 
 /-! # Small Circle Homology -/
 

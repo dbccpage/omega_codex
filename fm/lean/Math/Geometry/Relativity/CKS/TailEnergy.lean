@@ -1,7 +1,7 @@
-import geometry.relativity.cks.ComparatorDefinitions
-import geometry.relativity.cks.OuterRealization
-import geometry.relativity.cks.MetricSymbols
-import geometry.relativity.cks.TailTensor
+import Geometry.Relativity.CKS.ComparatorDefinitions
+import Geometry.Relativity.CKS.OuterRealization
+import Geometry.Relativity.CKS.MetricSymbols
+import Geometry.Relativity.CKS.TailTensor
 
 namespace OAI
 

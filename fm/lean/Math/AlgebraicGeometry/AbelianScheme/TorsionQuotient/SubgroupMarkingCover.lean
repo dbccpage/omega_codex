@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.SubgroupMarkingIs
-import algebraic_geometry.abelian_scheme.torsion_quotient.FieldMarkingsOf
-import algebraic_geometry.abelian_scheme.torsion_quotient.FiniteSubgroup
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SubgroupMarkingIs
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.FieldMarkingsOf
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.FiniteSubgroup
 
 /-! # Subgroup Marking Cover -/
 

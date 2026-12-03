@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.ExteriorDerivative
+import Analysis.DifferentialForms.Manifold.ExteriorDerivative
 import Mathlib.Topology.Algebra.Monoid
 import Mathlib.Topology.Algebra.Support
 

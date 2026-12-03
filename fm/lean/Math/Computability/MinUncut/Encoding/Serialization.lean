@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.Folding
-import computability.min_uncut.games.Target
+import Computability.MinUncut.PCP.Folding
+import Computability.MinUncut.Games.Target
 
 namespace OAI
 

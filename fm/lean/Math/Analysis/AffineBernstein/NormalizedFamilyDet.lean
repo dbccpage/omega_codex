@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.DetInteriorBall
-import analysis.affine_bernstein.EntireGraphComplete
+import Analysis.AffineBernstein.DetInteriorBall
+import Analysis.AffineBernstein.EntireGraphComplete
 
 namespace OAI
 

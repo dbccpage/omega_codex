@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.module.Fractions
+import AlgebraicGeometry.HilbertScheme.Presentations.Module.Fractions
 import Mathlib.Algebra.Module.LocalizedModule.IsLocalization
 import Mathlib.RingTheory.Localization.Away.Basic
 

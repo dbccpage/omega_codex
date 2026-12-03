@@ -1,5 +1,5 @@
 import Mathlib.Probability.ProbabilityMassFunction.Constructions
-import combinatorics.balanced_ryser.local.InjectionExposure
+import Combinatorics.BalancedRyser.Local.InjectionExposure
 
 namespace OAI
 

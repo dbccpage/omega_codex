@@ -1,7 +1,7 @@
-import hierarchy.DescentProfiledAcquireTags
-import hierarchy.DescentProfiledOrdinaryAcquiredArchive
-import hierarchy.DescentProfiledOrdinaryHeaders
-import hierarchy.DescentProfiledSelfArchive
+import Hierarchy.DescentProfiledAcquireTags
+import Hierarchy.DescentProfiledOrdinaryAcquiredArchive
+import Hierarchy.DescentProfiledOrdinaryHeaders
+import Hierarchy.DescentProfiledSelfArchive
 
 namespace OAI
 /-! # The padded archive tags acquired from the actual ordinary and reset shelves on an earned cut -/

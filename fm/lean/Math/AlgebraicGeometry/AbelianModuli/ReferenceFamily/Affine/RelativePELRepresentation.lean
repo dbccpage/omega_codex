@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.BoundedRelativePELAction
-import algebraic_geometry.pel_moduli.integral_model.relative.ActionFunctor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.BoundedRelativePELAction
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.ActionFunctor
 
 /-! # Relative PEL Representation -/
 

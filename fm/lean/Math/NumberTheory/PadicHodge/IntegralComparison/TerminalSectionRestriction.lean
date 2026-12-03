@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.DegreeZeroSections
-import number_theory.padic_hodge.period_invariants.ConstantRestrictionCoherence
+import NumberTheory.PadicHodge.PeriodInvariants.DegreeZeroSections
+import NumberTheory.PadicHodge.PeriodInvariants.ConstantRestrictionCoherence
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
 
 /-! # Terminal Section Restriction -/

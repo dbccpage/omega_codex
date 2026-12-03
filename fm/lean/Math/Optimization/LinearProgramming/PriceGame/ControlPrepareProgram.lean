@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlPrepareTables
-import optimization.linear_programming.price_game.ControlPrepareFrame
-import optimization.linear_programming.price_game.ControlPrepareReadout
+import Optimization.LinearProgramming.PriceGame.ControlPrepareTables
+import Optimization.LinearProgramming.PriceGame.ControlPrepareFrame
+import Optimization.LinearProgramming.PriceGame.ControlPrepareReadout
 
 /-! A single finite binary-stack program connects both numerical branches of
 the recursive trial's prepare operation to a word-level market clearer. -/

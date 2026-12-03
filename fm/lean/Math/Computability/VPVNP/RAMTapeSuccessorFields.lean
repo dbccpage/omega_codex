@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeRoutinePorts
-import computability.vpvnp.RAMWordBits
+import Computability.VPVNP.RAMTapeRoutinePorts
+import Computability.VPVNP.RAMWordBits
 
 /-!
 # Splitting the successor wire on the physical incident tape

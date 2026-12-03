@@ -1,5 +1,5 @@
-import hierarchy.DescentChronologicalWordReads
-import hierarchy.DescentPhysicalDateHistory
+import Hierarchy.DescentChronologicalWordReads
+import Hierarchy.DescentPhysicalDateHistory
 
 namespace OAI
 /-! # The word observations consumed by the original funded capture -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.IdealExtension
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.QuotientFinitePresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceReindex
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.Families
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.IdealExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.QuotientFinitePresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceReindex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.Families
 
 /-! # Projective Family -/
 

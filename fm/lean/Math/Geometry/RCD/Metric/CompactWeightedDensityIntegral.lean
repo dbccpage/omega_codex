@@ -1,4 +1,4 @@
-import geometry.rcd.metric.CompactFactorExtension
+import Geometry.RCD.Metric.CompactFactorExtension
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 namespace OAI

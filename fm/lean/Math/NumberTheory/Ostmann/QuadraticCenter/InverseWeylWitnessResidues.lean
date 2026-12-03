@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.QuadraticSmallSum
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticSmallSum
 
 namespace OAI
 

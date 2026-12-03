@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanWeylAnalysis
-import representation_theory.weil.adelic_splitting.WeylSynthesisAnalysis
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanWeylAnalysis
+import RepresentationTheory.Weil.AdelicSplitting.WeylSynthesisAnalysis
 
 /-! # Archimedean Weyl Resolution -/
 

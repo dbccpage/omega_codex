@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.BlockNewton
-import analysis.affine_bernstein.NewtonTensor
+import Analysis.AffineBernstein.BlockNewton
+import Analysis.AffineBernstein.NewtonTensor
 
 namespace OAI
 

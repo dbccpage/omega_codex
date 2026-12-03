@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.OneComplexComponents
-import algebraic_geometry.hodge_conjecture.cm_extraction.OneDiagonalNormalizer
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OneComplexComponents
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OneDiagonalNormalizer
 
 /-! # One Component Scales -/
 

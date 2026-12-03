@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FiniteIndependentSamples
-import analysis.kadison_kastler.VectorStateFourthMoment
+import Analysis.KadisonKastler.FiniteIndependentSamples
+import Analysis.KadisonKastler.VectorStateFourthMoment
 
 namespace OAI
 

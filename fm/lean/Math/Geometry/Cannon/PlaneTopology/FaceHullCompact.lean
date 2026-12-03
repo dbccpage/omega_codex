@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.plane_topology.ClosedInsideSegment
-import geometry.cannon.conformal.SphereTile
-import geometry.cannon.modulus.BoundaryNormalizedAnnularCarriers
+import Geometry.Cannon.PlaneTopology.ClosedInsideSegment
+import Geometry.Cannon.Conformal.SphereTile
+import Geometry.Cannon.Modulus.BoundaryNormalizedAnnularCarriers
 
 namespace OAI
 

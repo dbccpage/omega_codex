@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.seshadri.divisors.SectionCurveBound
-import algebraic_geometry.seshadri.interpolation.SeshadriUpperNumerics
-import algebraic_geometry.seshadri.jets.EffectiveJets
-import algebraic_geometry.seshadri.interpolation.AllCurveLowerBound
+import AlgebraicGeometry.Seshadri.Divisors.SectionCurveBound
+import AlgebraicGeometry.Seshadri.Interpolation.SeshadriUpperNumerics
+import AlgebraicGeometry.Seshadri.Jets.EffectiveJets
+import AlgebraicGeometry.Seshadri.Interpolation.AllCurveLowerBound
 
 namespace OAI
 

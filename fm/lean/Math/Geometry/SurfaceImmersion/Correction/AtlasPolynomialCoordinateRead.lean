@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.LocalizedCoordinatePullback
-import geometry.surface_immersion.atlas.CompactCoordinatePullback
-import geometry.surface_immersion.atlas.AtlasJetCoordinateRelation
+import Geometry.SurfaceImmersion.Atlas.LocalizedCoordinatePullback
+import Geometry.SurfaceImmersion.Atlas.CompactCoordinatePullback
+import Geometry.SurfaceImmersion.Atlas.AtlasJetCoordinateRelation
 
 namespace OAI
 

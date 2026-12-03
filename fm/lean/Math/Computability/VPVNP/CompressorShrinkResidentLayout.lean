@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsShrinkHistory
-import computability.vpvnp.CompressorShrinkSelectedPlan
+import Computability.VPVNP.CompressorRecordsShrinkHistory
+import Computability.VPVNP.CompressorShrinkSelectedPlan
 
 /-!
 # Workspace for the shrinking history's two resident directories

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.SeedChainCounting
+import Analysis.RieszRectifiability.Foundations.SeedChainCounting
 
 namespace OAI
 

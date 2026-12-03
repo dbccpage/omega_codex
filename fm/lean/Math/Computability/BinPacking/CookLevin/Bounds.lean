@@ -1,5 +1,5 @@
-import computability.bin_packing.computation.MachineUnaryLessAt
-import computability.bin_packing.cook_levin.ConfigIndex
+import Computability.BinPacking.Computation.MachineUnaryLessAt
+import Computability.BinPacking.CookLevin.ConfigIndex
 
 namespace OAI
 

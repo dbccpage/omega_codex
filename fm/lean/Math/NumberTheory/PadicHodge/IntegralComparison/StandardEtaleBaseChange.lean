@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.StandardEtaleFilteredDescent
+import NumberTheory.PadicHodge.IntegralComparison.StandardEtaleFilteredDescent
 
 /-! # Standard Etale Base Change -/
 

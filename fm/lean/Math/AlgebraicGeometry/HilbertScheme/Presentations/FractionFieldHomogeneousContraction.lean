@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.ContractedIdealLocalization
+import AlgebraicGeometry.HilbertScheme.Presentations.ContractedIdealLocalization
 
 /-! # Fraction Field Homogeneous Contraction -/
 

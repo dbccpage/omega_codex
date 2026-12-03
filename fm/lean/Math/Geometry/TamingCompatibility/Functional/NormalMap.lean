@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.currents.NormalDensityJacobian
-import geometry.taming_compatibility.elliptic.WeightedPrincipal
+import Geometry.TamingCompatibility.Currents.NormalDensityJacobian
+import Geometry.TamingCompatibility.Elliptic.WeightedPrincipal
 
 namespace OAI
 

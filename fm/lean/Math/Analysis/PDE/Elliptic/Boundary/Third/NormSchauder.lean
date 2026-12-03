@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.third.LocalSchauder
-import analysis.pde.schauder.calculus.interior.ThirdJet
-import analysis.pde.dirichlet.periodic.chart.LocalizationUniform
+import Analysis.PDE.Elliptic.Boundary.Third.LocalSchauder
+import Analysis.PDE.Schauder.Calculus.Interior.ThirdJet
+import Analysis.PDE.Dirichlet.Periodic.Chart.LocalizationUniform
 
 /-! The boundary third-order estimate with the actual global third-jet norm
 as its small error. The artificial cutoff seminorm has been eliminated. -/

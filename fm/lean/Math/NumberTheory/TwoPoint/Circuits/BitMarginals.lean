@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.BitEncoding
-import number_theory.two_point.bounds.FiniteAverages
+import NumberTheory.TwoPoint.Circuits.BitEncoding
+import NumberTheory.TwoPoint.Bounds.FiniteAverages
 
 namespace OAI
 

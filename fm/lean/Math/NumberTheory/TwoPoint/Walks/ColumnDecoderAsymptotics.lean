@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ForestCodeAsymptotics
-import number_theory.two_point.walks.ColumnDecoder
+import NumberTheory.TwoPoint.Walks.ForestCodeAsymptotics
+import NumberTheory.TwoPoint.Walks.ColumnDecoder
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.Taylor
+import Probability.GaussianPropeller.Taylor
 
 namespace OAI
 

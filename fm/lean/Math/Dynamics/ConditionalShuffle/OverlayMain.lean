@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.ScheduledTransport
+import Dynamics.ConditionalShuffle.ScheduledTransport
 
 namespace OAI
 

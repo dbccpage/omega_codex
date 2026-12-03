@@ -1,4 +1,4 @@
-import hierarchy.DescentRetainedMovedRange
+import Hierarchy.DescentRetainedMovedRange
 
 namespace OAI
 /-! # Native out-of-arity words in ordinary and reset retention -/

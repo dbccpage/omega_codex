@@ -1,6 +1,6 @@
-import measure_theory.falconer.slicing.OscillatoryGaussian
-import measure_theory.falconer.fourier.StationaryInverse
-import measure_theory.falconer.fourier.OscillatoryTaylor
+import MeasureTheory.Falconer.Slicing.OscillatoryGaussian
+import MeasureTheory.Falconer.Fourier.StationaryInverse
+import MeasureTheory.Falconer.Fourier.OscillatoryTaylor
 
 namespace OAI
 

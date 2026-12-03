@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.EmbeddedCoherentCech
-import algebraic_geometry.comparison.betti.ReferenceFormCechTotal
+import AlgebraicGeometry.Comparison.Betti.EmbeddedCoherentCech
+import AlgebraicGeometry.Comparison.Betti.ReferenceFormCechTotal
 
 /-! # Embedded Reference Form -/
 

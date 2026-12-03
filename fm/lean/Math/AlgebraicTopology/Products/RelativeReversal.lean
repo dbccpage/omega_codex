@@ -1,5 +1,5 @@
-import algebraic_topology.products.RelativeCochainEndomorphism
-import algebraic_topology.products.SingularReversalHomotopy
+import AlgebraicTopology.Products.RelativeCochainEndomorphism
+import AlgebraicTopology.Products.SingularReversalHomotopy
 
 /-! # Relative Reversal -/
 

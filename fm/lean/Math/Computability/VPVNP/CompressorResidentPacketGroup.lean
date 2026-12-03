@@ -1,11 +1,11 @@
-import computability.vpvnp.CompressorResidentNativeWalk
-import computability.vpvnp.CompressorShrinkResidentFinal
-import computability.vpvnp.CompressorShrinkSelectedReadback
-import computability.vpvnp.CompressorShrinkSlotPacketGroup
-import computability.vpvnp.CompressorShrinkSlotOperandTransport
-import computability.vpvnp.CompressorWindowPackets
-import computability.vpvnp.CompressorBlockHeadReads
-import computability.vpvnp.CompressorSourceScanned
+import Computability.VPVNP.CompressorResidentNativeWalk
+import Computability.VPVNP.CompressorShrinkResidentFinal
+import Computability.VPVNP.CompressorShrinkSelectedReadback
+import Computability.VPVNP.CompressorShrinkSlotPacketGroup
+import Computability.VPVNP.CompressorShrinkSlotOperandTransport
+import Computability.VPVNP.CompressorWindowPackets
+import Computability.VPVNP.CompressorBlockHeadReads
+import Computability.VPVNP.CompressorSourceScanned
 
 /-! # Launching the resident directory group in the repeated block
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.RelationPresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.RelationPresentation
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 /-! # Presentation Base Change -/

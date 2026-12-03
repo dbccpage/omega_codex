@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.VectorHierarchy
-import probability.sk_barriers.scalar.ScalarTiltedExpectation
+import Probability.SKBarriers.Scalar.VectorHierarchy
+import Probability.SKBarriers.Scalar.ScalarTiltedExpectation
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.matrices.PivotControllerLoop
-import analysis.matrix_signing.machines.ControllerReachable
-import analysis.matrix_signing.matrices.PivotScannerBounds
-import analysis.matrix_signing.optimization.PivotDescentBounds
+import Analysis.MatrixSigning.Matrices.PivotControllerLoop
+import Analysis.MatrixSigning.Machines.ControllerReachable
+import Analysis.MatrixSigning.Matrices.PivotScannerBounds
+import Analysis.MatrixSigning.Optimization.PivotDescentBounds
 
 namespace OAI
 

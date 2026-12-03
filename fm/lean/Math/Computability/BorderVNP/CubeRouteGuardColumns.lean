@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRouteEmitterInputs
-import computability.border_vnp.PackedCableColumns
+import Computability.BorderVNP.CubeRouteEmitterInputs
+import Computability.BorderVNP.PackedCableColumns
 
 /-! # The exact source-row columns of the label and budget guards -/
 

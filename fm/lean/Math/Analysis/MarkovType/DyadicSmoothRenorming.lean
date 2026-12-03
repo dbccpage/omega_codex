@@ -1,6 +1,6 @@
-import analysis.markov_type.DyadicBellman
-import analysis.markov_type.HomogeneousPotential
-import analysis.markov_type.SmoothnessBounds
+import Analysis.MarkovType.DyadicBellman
+import Analysis.MarkovType.HomogeneousPotential
+import Analysis.MarkovType.SmoothnessBounds
 
 namespace OAI
 

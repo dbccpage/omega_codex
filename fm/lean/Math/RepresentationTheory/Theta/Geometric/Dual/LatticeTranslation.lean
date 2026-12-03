@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.PolarizationAutomorphy
-import representation_theory.theta.geometric.AutomorphicFamilies
+import RepresentationTheory.Theta.Geometric.PolarizationAutomorphy
+import RepresentationTheory.Theta.Geometric.AutomorphicFamilies
 
 /-! # Lattice Translation -/
 

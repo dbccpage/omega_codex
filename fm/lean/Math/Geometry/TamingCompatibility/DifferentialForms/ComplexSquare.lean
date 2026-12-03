@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.ComplexReal
+import Geometry.TamingCompatibility.DifferentialForms.ComplexReal
 
 namespace OAI
 

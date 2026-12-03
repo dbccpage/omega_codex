@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.RpowTaylor
-import number_theory.joint_dickman.amplification.CorrectionTails
+import NumberTheory.JointDickman.Arithmetic.RpowTaylor
+import NumberTheory.JointDickman.Amplification.CorrectionTails
 
 namespace OAI
 

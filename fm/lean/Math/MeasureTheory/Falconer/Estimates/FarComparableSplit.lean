@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ActualNoncomparableFar
-import measure_theory.falconer.estimates.ActualComparableFarError
+import MeasureTheory.Falconer.Estimates.ActualNoncomparableFar
+import MeasureTheory.Falconer.Estimates.ActualComparableFarError
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.ContinuousRepresentative
+import Analysis.LiebThirring.ContinuousRepresentative
 
 namespace OAI
 

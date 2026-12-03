@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.UnitValueDetection
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterLineNaturality
+import AlgebraicGeometry.AbelianScheme.CartierDuality.UnitValueDetection
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterLineNaturality
 
 /-! # Character Line Faithfulness -/
 

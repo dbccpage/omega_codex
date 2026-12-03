@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.AxisCutSequences
+import GroupTheory.SimpleAmenable.PolygonGeometry.AxisCutSequences
 
 namespace OAI
 

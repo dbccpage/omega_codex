@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.Perfect
+import RingTheory.Tachikawa.Perfect
 
 namespace OAI
 

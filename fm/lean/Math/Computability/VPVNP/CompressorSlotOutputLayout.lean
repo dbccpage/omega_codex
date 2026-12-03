@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSlotLevel
-import computability.vpvnp.CompressorRecordIncidenceLayout
+import Computability.VPVNP.CompressorSlotLevel
+import Computability.VPVNP.CompressorRecordIncidenceLayout
 
 /-!
 # The six shared columns of a shrinking output

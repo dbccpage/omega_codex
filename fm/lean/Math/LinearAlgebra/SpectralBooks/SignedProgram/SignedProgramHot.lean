@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.signed_program.SignedProgramCells
-import computability.quantum_factoring.BooleanFold
-import computability.quantum_factoring.BooleanVector
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramCells
+import Computability.QuantumFactoring.BooleanFold
+import Computability.QuantumFactoring.BooleanVector
 
 /-! # One-hot Boolean guesses for the decoder
 

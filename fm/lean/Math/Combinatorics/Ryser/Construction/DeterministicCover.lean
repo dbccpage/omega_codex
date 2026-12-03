@@ -1,10 +1,10 @@
-import combinatorics.ryser.construction.InfiniteCover
-import combinatorics.ryser.construction.FiniteInsideCover
-import combinatorics.ryser.construction.FiniteOutsideCover
-import combinatorics.ryser.construction.DeletionUnionInside
-import combinatorics.ryser.construction.DeletionParallel
-import combinatorics.ryser.construction.GroupBounds
-import combinatorics.ryser.construction.GadgetGood
+import Combinatorics.Ryser.Construction.InfiniteCover
+import Combinatorics.Ryser.Construction.FiniteInsideCover
+import Combinatorics.Ryser.Construction.FiniteOutsideCover
+import Combinatorics.Ryser.Construction.DeletionUnionInside
+import Combinatorics.Ryser.Construction.DeletionParallel
+import Combinatorics.Ryser.Construction.GroupBounds
+import Combinatorics.Ryser.Construction.GadgetGood
 import Mathlib.Tactic.Linarith
 
 namespace OAI

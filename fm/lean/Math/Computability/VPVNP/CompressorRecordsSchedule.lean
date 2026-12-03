@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorRecordFrame
-import computability.vpvnp.LiveHeaderBoundedRun
-import computability.vpvnp.LiveStageLinkPaths
-import computability.vpvnp.CompressorRecordsCursorScan
-import computability.vpvnp.CompressorRecordRefreshRAM
+import Computability.VPVNP.CompressorRecordFrame
+import Computability.VPVNP.LiveHeaderBoundedRun
+import Computability.VPVNP.LiveStageLinkPaths
+import Computability.VPVNP.CompressorRecordsCursorScan
+import Computability.VPVNP.CompressorRecordRefreshRAM
 
 /-!
 # A fixed dispatcher for the compressor descriptor passes

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBottomCoreChoices
-import computability.border_vnp.PackedBottomSupplementRows
-import computability.border_vnp.PackedBankSortedCell
+import Computability.BorderVNP.PackedBottomCoreChoices
+import Computability.BorderVNP.PackedBottomSupplementRows
+import Computability.BorderVNP.PackedBankSortedCell
 
 /-! # Recovering the original bottom checks in the true final merged cell
 

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.weak_infiniteness.CentralCopiesTensor
-import analysis.weak_infiniteness.CentralCuntzWords
-import analysis.weak_infiniteness.CentralExactPair
-import analysis.weak_infiniteness.UnitalCuntzEmbedding
+import Analysis.WeakInfiniteness.CentralCopiesTensor
+import Analysis.WeakInfiniteness.CentralCuntzWords
+import Analysis.WeakInfiniteness.CentralExactPair
+import Analysis.WeakInfiniteness.UnitalCuntzEmbedding
 
 namespace OAI
 

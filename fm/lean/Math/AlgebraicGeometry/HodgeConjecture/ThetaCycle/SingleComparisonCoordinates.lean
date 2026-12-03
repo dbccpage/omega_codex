@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ComparisonRationalTensor
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleLineTransition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ComparisonRationalTensor
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleLineTransition
 
 /-! # Single Comparison Coordinates -/
 

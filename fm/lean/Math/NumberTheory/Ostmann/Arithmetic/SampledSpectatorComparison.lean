@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingGiantSamples
-import number_theory.ostmann.arithmetic.MovingGiantSpectator
-import number_theory.ostmann.construction.NormalizedSpectatorComparison
+import NumberTheory.Ostmann.Arithmetic.MovingGiantSamples
+import NumberTheory.Ostmann.Arithmetic.MovingGiantSpectator
+import NumberTheory.Ostmann.Construction.NormalizedSpectatorComparison
 
 namespace OAI
 

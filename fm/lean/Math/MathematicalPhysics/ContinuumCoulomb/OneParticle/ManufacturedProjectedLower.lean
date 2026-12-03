@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.OneElectronProjectedLower
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.OneElectronProjectedLower
 
 namespace OAI
 

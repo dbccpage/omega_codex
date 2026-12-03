@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.BaseChange
-import algebraic_geometry.abelian_moduli.reference_family.PicardSquareComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.BaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PicardSquareComparison
 
 /-! # Iso Poincare Local -/
 

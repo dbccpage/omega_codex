@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.DegreeParameterTorsion
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative_picard.GeometricKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.UnramifiedTorsionDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.DegreeParameterTorsion
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RelativePicard.GeometricKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UnramifiedTorsionDetection
 
 /-! # Zero Picard Kernel Exactness -/
 

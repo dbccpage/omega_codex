@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HigherBiasContradictionAssembly
-import number_theory.ostmann.characters.HigherBiasHarmonicTransfer
+import NumberTheory.Ostmann.Characters.HigherBiasContradictionAssembly
+import NumberTheory.Ostmann.Characters.HigherBiasHarmonicTransfer
 
 namespace OAI
 

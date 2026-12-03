@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.product.Covers
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Covers
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 
 /-! # Parameter Square -/

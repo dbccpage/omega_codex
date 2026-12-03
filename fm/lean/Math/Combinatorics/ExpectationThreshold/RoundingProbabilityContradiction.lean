@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.ProbabilityFinite
+import Combinatorics.ExpectationThreshold.ProbabilityFinite
 import Mathlib.Tactic.NormNum
 
 namespace OAI

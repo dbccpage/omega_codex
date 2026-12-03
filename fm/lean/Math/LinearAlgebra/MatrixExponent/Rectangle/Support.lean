@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.FieldExtension
-import linear_algebra.matrix_exponent.rectangle.Rows
+import LinearAlgebra.MatrixExponent.FieldExtension
+import LinearAlgebra.MatrixExponent.Rectangle.Rows
 
 
 /-!

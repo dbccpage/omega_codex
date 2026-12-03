@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundLinkedProfileTransitionRecognition
+import SetTheory.PartitionPrinciple.Geometry.GroundLinkedProfileTransitionRecognition
 
 namespace OAI
 

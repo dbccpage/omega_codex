@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.flows.VaryingMetricChosenFlow
-import geometry.isometric_immersion.caps.UpperCapWords
+import Geometry.IsometricImmersion.Flows.VaryingMetricChosenFlow
+import Geometry.IsometricImmersion.Caps.UpperCapWords
 
 namespace OAI
 

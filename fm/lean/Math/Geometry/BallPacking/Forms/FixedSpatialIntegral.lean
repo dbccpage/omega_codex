@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.forms.SpatialOneForm
+import Geometry.BallPacking.Forms.SpatialOneForm
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverTaskShape
-import hierarchy.TraceReceiverPreparation
+import Hierarchy.TraceReceiverTaskShape
+import Hierarchy.TraceReceiverPreparation
 
 namespace OAI
 /-! # Exact hardware count for the five-word terminal task preparation -/

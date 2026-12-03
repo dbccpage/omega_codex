@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.affine.ConormalRestriction
-import algebraic_geometry.pel_moduli.integral_model.section.ActionCharts
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.ConormalRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.ActionCharts
 
 /-! # Conormal Action -/
 

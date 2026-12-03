@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.GeometricIrreducibility
-import number_theory.arithmetic_groups.lattices.BaseChange
+import NumberTheory.ArithmeticGroups.Lattices.GeometricIrreducibility
+import NumberTheory.ArithmeticGroups.Lattices.BaseChange
 
 /-! # Separable Coordinate Ideal -/
 

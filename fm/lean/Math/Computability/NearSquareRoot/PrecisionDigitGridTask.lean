@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionDigitEncoding
-import computability.integer_multiplication.code.Dup
-import computability.integer_multiplication.Match
+import Computability.NearSquareRoot.PrecisionDigitEncoding
+import Computability.IntegerMultiplication.Code.Dup
+import Computability.IntegerMultiplication.Match
 
 /-! # Loading variable-width radix digits into uniform complex records
 

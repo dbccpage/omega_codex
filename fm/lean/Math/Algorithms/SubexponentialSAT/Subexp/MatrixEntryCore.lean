@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.MatrixPaddingProgram
-import algorithms.subexponential_sat.subexp.MatrixPascalProgram
-import algorithms.subexponential_sat.subexp.MatrixWordSelectProgram
-import algorithms.subexponential_sat.subexp.MatrixSignedWordProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.MatrixPaddingProgram
+import Algorithms.SubexponentialSAT.Subexp.MatrixPascalProgram
+import Algorithms.SubexponentialSAT.Subexp.MatrixWordSelectProgram
+import Algorithms.SubexponentialSAT.Subexp.MatrixSignedWordProgram
 
 namespace OAI.Algorithms
 

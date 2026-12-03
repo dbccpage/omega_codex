@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.ContractionPrice
+import LinearAlgebra.SpectralBooks.ContractionPrice
 
 /-! # Detecting a nonzero tensor by contraction at the new party -/
 

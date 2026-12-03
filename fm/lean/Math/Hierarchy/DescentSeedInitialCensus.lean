@@ -1,8 +1,8 @@
-import hierarchy.DescentHostMaskCore
-import hierarchy.DescentSeedInitialRoster
-import hierarchy.DescentSeedOriginIdentity
-import hierarchy.DescentPaidSeedSites
-import hierarchy.DescentPaidCensusRead
+import Hierarchy.DescentHostMaskCore
+import Hierarchy.DescentSeedInitialRoster
+import Hierarchy.DescentSeedOriginIdentity
+import Hierarchy.DescentPaidSeedSites
+import Hierarchy.DescentPaidCensusRead
 
 namespace OAI
 /-! # The prior host, paid atom and occupation cells of the physically named seed -/

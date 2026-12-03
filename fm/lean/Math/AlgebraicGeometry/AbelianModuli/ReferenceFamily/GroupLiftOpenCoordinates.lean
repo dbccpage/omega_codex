@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.GroupLiftTranslation
-import algebraic_geometry.abelian_moduli.reference_family.open.ImmersionLiftFibers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GroupLiftTranslation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.ImmersionLiftFibers
 
 /-! # Group Lift Open Coordinates -/
 

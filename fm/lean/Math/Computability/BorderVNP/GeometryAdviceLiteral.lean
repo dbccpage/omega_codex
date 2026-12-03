@@ -1,6 +1,6 @@
-import computability.border_vnp.GeometryAdviceStripe
-import computability.border_vnp.GeometryOutput
-import computability.border_vnp.TransmissionPinsInput
+import Computability.BorderVNP.GeometryAdviceStripe
+import Computability.BorderVNP.GeometryOutput
+import Computability.BorderVNP.TransmissionPinsInput
 
 /-! # Installing the shared gate payload in the physical processor literals -/
 

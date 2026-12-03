@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.de_rham.ScalarDerivedNaturality
-import number_theory.padic_hodge.geometric_comparison.ConstantScalar
-import number_theory.padic_hodge.geometric_comparison.de_rham.Composition
-import algebraic_geometry.comparison.betti.derived.SingleSquare
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.ScalarDerivedNaturality
+import NumberTheory.PadicHodge.GeometricComparison.ConstantScalar
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.Composition
+import AlgebraicGeometry.Comparison.Betti.Derived.SingleSquare
 
 /-! # Scalar Cohomology Naturality -/
 

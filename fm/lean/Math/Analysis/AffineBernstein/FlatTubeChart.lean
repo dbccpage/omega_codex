@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.ActualFlatWeakEuler
-import analysis.affine_bernstein.FlatTubeEuler
-import analysis.affine_bernstein.FlatTestHessian
+import Analysis.AffineBernstein.ActualFlatWeakEuler
+import Analysis.AffineBernstein.FlatTubeEuler
+import Analysis.AffineBernstein.FlatTestHessian
 
 namespace OAI
 

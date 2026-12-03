@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.foundations.Semigroup
+import Probability.SKSupport.Foundations.Semigroup
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.TranslatedBoxMass
+import GroupTheory.PolycyclicRecognition.Analysis.TranslatedBoxMass
 
 namespace OAI
 

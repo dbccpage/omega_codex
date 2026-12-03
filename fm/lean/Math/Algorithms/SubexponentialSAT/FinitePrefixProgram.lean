@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.StructuredCalls
-import algorithms.subexponential_sat.BitProgramBound
-import algorithms.subexponential_sat.SubexpOverhead
-import algorithms.subexponential_sat.FixedParameters
-import algorithms.subexponential_sat.ParserProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.StructuredCalls
+import Algorithms.SubexponentialSAT.BitProgramBound
+import Algorithms.SubexponentialSAT.SubexpOverhead
+import Algorithms.SubexponentialSAT.FixedParameters
+import Algorithms.SubexponentialSAT.ParserProgram
 
 namespace OAI.Algorithms
 

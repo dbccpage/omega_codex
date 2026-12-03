@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.sampling.DiscreteLadderSteps
-import combinatorics.matching_count.machines.TreeBottleneck
+import Combinatorics.MatchingCount.Sampling.DiscreteLadderSteps
+import Combinatorics.MatchingCount.Machines.TreeBottleneck
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.Ord
+import AlgebraicGeometry.Divisors.LineBundles.Ord
 
 /-! # Rational Support Units -/
 

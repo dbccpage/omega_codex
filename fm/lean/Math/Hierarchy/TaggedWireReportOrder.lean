@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireSettledMatrix
-import hierarchy.TaggedWireNativeOrder
+import Hierarchy.TaggedWireSettledMatrix
+import Hierarchy.TaggedWireNativeOrder
 
 namespace OAI
 

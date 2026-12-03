@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.CountableSubmersionFiber
+import AlgebraicGeometry.PELModuli.CMPoints.CountableSubmersionFiber
 import Mathlib.Data.Set.Finite.Lemmas
-import geometry.complex_torus.riemann_projectivity.FiniteBranchesAt
+import Geometry.ComplexTorus.RiemannProjectivity.FiniteBranchesAt
 
 /-! # Countable Holomorphic Image -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBottomReportCursors
-import computability.border_vnp.CellPacketFieldMonotone
-import computability.border_vnp.CellProfileWidths
+import Computability.BorderVNP.PackedBottomReportCursors
+import Computability.BorderVNP.CellPacketFieldMonotone
+import Computability.BorderVNP.CellProfileWidths
 
 /-! # Numeric and static bounds on the original-weight report supplement -/
 

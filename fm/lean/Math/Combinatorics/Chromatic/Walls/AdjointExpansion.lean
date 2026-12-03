@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.CompletedInverse
-import combinatorics.chromatic.graded_algebra.RootTruncation
+import Combinatorics.Chromatic.Walls.CompletedInverse
+import Combinatorics.Chromatic.GradedAlgebra.RootTruncation
 
 namespace OAI
 

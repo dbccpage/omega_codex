@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFTimeModulus
+import Probability.SKBarriers.Parisi.CDFTimeModulus
 
 namespace OAI
 

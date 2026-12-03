@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.BaseChange
 
 /-! # Compatibility Base Change -/
 

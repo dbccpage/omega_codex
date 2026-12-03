@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ExpandedScheduleHistory
-import number_theory.ostmann.construction.WordTransferUniformCoefficient
+import NumberTheory.Ostmann.Construction.ExpandedScheduleHistory
+import NumberTheory.Ostmann.Construction.WordTransferUniformCoefficient
 
 namespace OAI
 

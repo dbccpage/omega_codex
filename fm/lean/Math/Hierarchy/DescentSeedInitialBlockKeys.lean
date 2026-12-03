@@ -1,4 +1,4 @@
-import hierarchy.DescentAtomSchedule
+import Hierarchy.DescentAtomSchedule
 
 namespace OAI
 /-! # The physical census ordinal for the seed packet's original group and block -/

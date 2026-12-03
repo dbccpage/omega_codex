@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CompactSobolevCore
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CompactSobolevCore
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.ActualNoncomparableRadial
+import MeasureTheory.Falconer.Radial.ActualNoncomparableRadial
 
 namespace OAI
 

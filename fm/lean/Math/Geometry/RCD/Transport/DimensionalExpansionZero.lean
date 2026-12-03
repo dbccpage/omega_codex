@@ -1,5 +1,5 @@
-import geometry.rcd.transport.DimensionalExpansion
-import geometry.rcd.metric.EvolutionInitialLimit
+import Geometry.RCD.Transport.DimensionalExpansion
+import Geometry.RCD.Metric.EvolutionInitialLimit
 
 namespace OAI
 

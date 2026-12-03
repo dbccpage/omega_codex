@@ -1,6 +1,6 @@
-import set_theory.partition_principle.forcing.GroundPairNameFamilies
-import set_theory.partition_principle.forcing.RefinementAssignmentLabelNames
-import set_theory.partition_principle.transfinite.FiniteFamilyRankBounds
+import SetTheory.PartitionPrinciple.Forcing.GroundPairNameFamilies
+import SetTheory.PartitionPrinciple.Forcing.RefinementAssignmentLabelNames
+import SetTheory.PartitionPrinciple.Transfinite.FiniteFamilyRankBounds
 
 namespace OAI
 

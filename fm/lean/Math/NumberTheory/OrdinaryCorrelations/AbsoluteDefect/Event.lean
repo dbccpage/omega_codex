@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.TruncationComparison
-import number_theory.ordinary_correlations.absolute_defect.ProductNeZero
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.TruncationComparison
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ProductNeZero
 
 namespace OAI
 

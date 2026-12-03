@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.FiniteConditioning
-import combinatorics.hadwiger_counterexample.ConditionalProductLaws
+import Combinatorics.HadwigerCounterexample.FiniteConditioning
+import Combinatorics.HadwigerCounterexample.ConditionalProductLaws
 
 namespace OAI
 

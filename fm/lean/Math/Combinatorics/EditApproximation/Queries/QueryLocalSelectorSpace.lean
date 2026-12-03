@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryLocalGroupSourceSpace
-import combinatorics.edit_approximation.binary.BinaryLocalOnlineSourceSpace
-import combinatorics.edit_approximation.queries.QueryLocalSelectors
+import Combinatorics.EditApproximation.Binary.BinaryLocalGroupSourceSpace
+import Combinatorics.EditApproximation.Binary.BinaryLocalOnlineSourceSpace
+import Combinatorics.EditApproximation.Queries.QueryLocalSelectors
 
 namespace OAI
 

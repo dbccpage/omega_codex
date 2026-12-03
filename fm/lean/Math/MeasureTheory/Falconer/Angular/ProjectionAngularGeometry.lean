@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularMeanAssembly
+import MeasureTheory.Falconer.Angular.AngularMeanAssembly
 
 namespace OAI
 

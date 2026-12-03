@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.criticality.DescendingFan
-import probability.critical_percolation.criticality.UniformDescendingFan
-import probability.critical_percolation.gluing.DomainFreshExit
-import probability.critical_percolation.graph_geometry.NestedLayerGeometry
+import Probability.CriticalPercolation.Criticality.DescendingFan
+import Probability.CriticalPercolation.Criticality.UniformDescendingFan
+import Probability.CriticalPercolation.Gluing.DomainFreshExit
+import Probability.CriticalPercolation.GraphGeometry.NestedLayerGeometry
 
 namespace OAI
 

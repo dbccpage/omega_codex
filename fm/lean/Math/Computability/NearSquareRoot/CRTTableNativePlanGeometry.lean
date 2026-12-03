@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTTableNumericPorts
-import computability.near_square_root.SynchronizedPermutationActivePorts
+import Computability.NearSquareRoot.CRTTableNumericPorts
+import Computability.NearSquareRoot.SynchronizedPermutationActivePorts
 
 /-! # Distinct natural bit ports for a physical CRT subbatch -/
 

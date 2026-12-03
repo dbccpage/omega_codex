@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousLogCoefficients
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLogCoefficients
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.Algebra
-import analysis.kadison_kastler.ScalarRecovery
-import analysis.kadison_kastler.TraceCompressionPolar
-import analysis.factor_generation.Supports
+import Analysis.KadisonKastler.Algebra
+import Analysis.KadisonKastler.ScalarRecovery
+import Analysis.KadisonKastler.TraceCompressionPolar
+import Analysis.FactorGeneration.Supports
 
 namespace OAI
 

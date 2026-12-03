@@ -1,9 +1,9 @@
 import Mathlib
-import computability.vertex_cover.machines.NatLog
-import computability.vertex_cover.machines.LoopFrom
-import computability.vertex_cover.machines.Round
-import computability.vertex_cover.machines.TableCodeBound
-import computability.vertex_cover.machines.InitialCorrect
+import Computability.VertexCover.Machines.NatLog
+import Computability.VertexCover.Machines.LoopFrom
+import Computability.VertexCover.Machines.Round
+import Computability.VertexCover.Machines.TableCodeBound
+import Computability.VertexCover.Machines.InitialCorrect
 
 namespace OAI
 

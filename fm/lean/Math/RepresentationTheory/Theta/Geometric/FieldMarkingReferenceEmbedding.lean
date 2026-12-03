@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.FieldMarkingReferenceHermitian
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.IsometryEmbedding
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddedLinearGroup
+import RepresentationTheory.Theta.Geometric.FieldMarkingReferenceHermitian
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.IsometryEmbedding
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddedLinearGroup
 
 /-! # Field Marking Reference Embedding -/
 

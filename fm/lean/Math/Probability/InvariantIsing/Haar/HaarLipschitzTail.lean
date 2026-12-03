@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.HaarLipschitzMoment
-import probability.invariant_ising.haar.HaarLipschitzContinuity
+import Probability.InvariantIsing.Haar.HaarLipschitzMoment
+import Probability.InvariantIsing.Haar.HaarLipschitzContinuity
 
 namespace OAI
 

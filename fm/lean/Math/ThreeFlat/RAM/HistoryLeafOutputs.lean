@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryLeafROM
-import three_flat.ram.StableCompactROMNative
+import ThreeFlat.RAM.HistoryLeafROM
+import ThreeFlat.RAM.StableCompactROMNative
 
 namespace OAI
 /-! # Concrete source rows at each kind of a selected history leaf -/

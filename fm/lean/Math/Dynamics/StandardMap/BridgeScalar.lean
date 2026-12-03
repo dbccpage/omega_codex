@@ -1,4 +1,4 @@
-import dynamics.standard_map.BridgeLinear
+import Dynamics.StandardMap.BridgeLinear
 
 namespace OAI
 

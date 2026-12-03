@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicKernelSumDeterminant
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallConnected
-import representation_theory.theta.adelic.BallHolomorphicSquare
-import representation_theory.theta.adelic.ContinuousSquareRoot
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicKernelSumDeterminant
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallConnected
+import RepresentationTheory.Theta.Adelic.BallHolomorphicSquare
+import RepresentationTheory.Theta.Adelic.ContinuousSquareRoot
 
 /-! # Kernel Sum Half Ratio -/
 

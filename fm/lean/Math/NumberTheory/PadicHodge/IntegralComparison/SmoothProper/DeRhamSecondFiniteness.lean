@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.DeRhamHomologyCech
-import number_theory.padic_hodge.integral_comparison.cech.PresheafExactness
-import number_theory.padic_hodge.integral_comparison.BicomplexHomology
-import number_theory.padic_hodge.integral_comparison.module.TotalSecondFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.DeRhamHomologyCech
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresheafExactness
+import NumberTheory.PadicHodge.IntegralComparison.BicomplexHomology
+import NumberTheory.PadicHodge.IntegralComparison.Module.TotalSecondFiniteness
 
 /-! # De Rham Second Finiteness -/
 

@@ -1,5 +1,5 @@
 import Mathlib.Data.Finset.Sigma
-import number_theory.ostmann.zero_density.DensityLocalMultiplicity
+import NumberTheory.Ostmann.ZeroDensity.DensityLocalMultiplicity
 
 namespace OAI
 

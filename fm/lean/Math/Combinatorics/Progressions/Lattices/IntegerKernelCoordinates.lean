@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.LinearQuotientCoverAverage
+import Combinatorics.Progressions.Estimates.LinearQuotientCoverAverage
 
 namespace OAI
 

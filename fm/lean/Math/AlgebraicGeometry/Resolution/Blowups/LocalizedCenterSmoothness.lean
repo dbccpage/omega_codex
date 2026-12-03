@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.smooth.TransformedCoordinateHypersurface
+import AlgebraicGeometry.Resolution.Blowups.Smooth.TransformedCoordinateHypersurface
 import Mathlib.RingTheory.Localization.Ideal
 import Mathlib.RingTheory.RingHom.Smooth
 

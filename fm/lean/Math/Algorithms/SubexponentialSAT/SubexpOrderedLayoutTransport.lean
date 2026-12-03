@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.OrderedScopeSystem
-import algorithms.subexponential_sat.SubexpCRTAtZero
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.OrderedScopeSystem
+import Algorithms.SubexponentialSAT.SubexpCRTAtZero
 
 namespace OAI.Algorithms
 

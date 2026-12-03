@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.OpenChart
-import algebraic_geometry.divisors.line_bundles.finite_support.SupportRange
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.OpenChart
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.SupportRange
 
 /-! # Affine Graph Range -/
 

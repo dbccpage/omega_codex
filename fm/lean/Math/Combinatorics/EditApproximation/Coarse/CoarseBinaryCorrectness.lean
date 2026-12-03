@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.coarse.CoarseChildrenSimulation
+import Combinatorics.EditApproximation.Coarse.CoarseChildrenSimulation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.depth_three.HardSliceEventual
-import computability.depth_three.WideCorrelation
+import Computability.DepthThree.HardSliceEventual
+import Computability.DepthThree.WideCorrelation
 
 namespace OAI
 

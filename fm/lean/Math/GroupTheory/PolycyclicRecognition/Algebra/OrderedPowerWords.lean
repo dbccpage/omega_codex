@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.WordLieProjection
+import GroupTheory.PolycyclicRecognition.Geometry.WordLieProjection
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.Group.TypeTags.Basic
 

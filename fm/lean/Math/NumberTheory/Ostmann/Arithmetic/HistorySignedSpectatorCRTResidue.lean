@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorCRTBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorCRTBasic
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.NonzeroSection
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.OppositeTranslations
-import algebraic_geometry.abelian_moduli.hilbert_construction.OppositeTranslateOpenPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReducedSectionNonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.SectionNonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.NonzeroSection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.OppositeTranslations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OppositeTranslateOpenPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReducedSectionNonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.SectionNonvanishing
 
 /-! # Square Generation -/
 

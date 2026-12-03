@@ -1,5 +1,5 @@
-import combinatorics.crossing.IncidentSpokePorts
-import combinatorics.crossing.CircleOffsetLine
+import Combinatorics.Crossing.IncidentSpokePorts
+import Combinatorics.Crossing.CircleOffsetLine
 
 namespace OAI
 

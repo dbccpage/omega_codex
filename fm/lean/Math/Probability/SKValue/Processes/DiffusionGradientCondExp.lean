@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.equations.Shift
+import Probability.SKValue.Equations.Shift
 
 namespace OAI
 

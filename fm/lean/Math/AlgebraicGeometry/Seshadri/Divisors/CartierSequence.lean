@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.OpenChartDegree
-import algebraic_geometry.seshadri.geometry.LineClosedUnit
-import algebraic_geometry.seshadri.geometry.PrincipalSequence
+import AlgebraicGeometry.Seshadri.Intersection.OpenChartDegree
+import AlgebraicGeometry.Seshadri.Geometry.LineClosedUnit
+import AlgebraicGeometry.Seshadri.Geometry.PrincipalSequence
 
 namespace OAI
 

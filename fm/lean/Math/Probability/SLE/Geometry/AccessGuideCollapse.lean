@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitSupport
-import probability.sle.StripProbabilities
+import Probability.SLE.Loewner.SlitSupport
+import Probability.SLE.StripProbabilities
 
 namespace OAI
 

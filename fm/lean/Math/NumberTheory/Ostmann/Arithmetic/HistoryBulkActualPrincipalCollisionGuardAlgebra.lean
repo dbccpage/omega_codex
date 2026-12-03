@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualGoodPrincipalDensity
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantApproximationCollisionGuard
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualGoodPrincipalDensity
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantApproximationCollisionGuard
 
 namespace OAI
 

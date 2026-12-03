@@ -1,6 +1,6 @@
-import hierarchy.ProbeStripBroadcastTree
-import hierarchy.ProbeStripOccupancy
-import hierarchy.TaggedWireWalkOrientation
+import Hierarchy.ProbeStripBroadcastTree
+import Hierarchy.ProbeStripOccupancy
+import Hierarchy.TaggedWireWalkOrientation
 
 namespace OAI
 /-! # The actual one-hop strip wires and two-hop catalyst replacements -/

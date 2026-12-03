@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CompactKernels
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryEtaleTransport
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EtaleMapsFromPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CompactKernels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryEtaleTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EtaleMapsFromPoints
 
 /-! # Compact Ordinary Point Type -/
 

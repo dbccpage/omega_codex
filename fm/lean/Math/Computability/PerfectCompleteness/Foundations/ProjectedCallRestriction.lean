@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.ProjectedPrefixComparison
-import computability.perfect_completeness.sampling.RationalFiniteLawLemmas
+import Computability.PerfectCompleteness.Foundations.ProjectedPrefixComparison
+import Computability.PerfectCompleteness.Sampling.RationalFiniteLawLemmas
 
 namespace OAI
 

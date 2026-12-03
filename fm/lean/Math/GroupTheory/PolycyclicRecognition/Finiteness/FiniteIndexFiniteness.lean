@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.FiniteIndexRestriction
-import group_theory.polycyclic_recognition.algebra.GroupFiniteGenerationFromFP
-import group_theory.polycyclic_recognition.finiteness.CoarseFiniteness
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteIndexRestriction
+import GroupTheory.PolycyclicRecognition.Algebra.GroupFiniteGenerationFromFP
+import GroupTheory.PolycyclicRecognition.Finiteness.CoarseFiniteness
 
 namespace OAI
 

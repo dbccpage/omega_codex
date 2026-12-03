@@ -1,5 +1,5 @@
-import combinatorics.progressions.sampling.AllocatedExternalCandidatePhysicalScore
-import combinatorics.progressions.sampling.FrozenMarkedRightOrbitGrid
+import Combinatorics.Progressions.Sampling.AllocatedExternalCandidatePhysicalScore
+import Combinatorics.Progressions.Sampling.FrozenMarkedRightOrbitGrid
 
 namespace OAI
 

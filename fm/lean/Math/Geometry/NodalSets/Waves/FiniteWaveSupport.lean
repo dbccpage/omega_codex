@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.OperatorLocality
-import geometry.nodal_sets.waves.FiniteWaveDerivativeBounds
+import Geometry.NodalSets.Elliptic.OperatorLocality
+import Geometry.NodalSets.Waves.FiniteWaveDerivativeBounds
 
 namespace OAI
 

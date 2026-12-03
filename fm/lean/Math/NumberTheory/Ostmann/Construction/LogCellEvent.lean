@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.HarmonicPriorEvent
-import number_theory.ostmann.construction.LogCellPrior
+import NumberTheory.Ostmann.Construction.HarmonicPriorEvent
+import NumberTheory.Ostmann.Construction.LogCellPrior
 
 namespace OAI
 

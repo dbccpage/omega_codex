@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.Q
-import combinatorics.ramsey_five.entropy.SubsetMixture
-import combinatorics.ramsey_five.entropy.BlockSelected
+import Combinatorics.RamseyFive.Geometry.Q
+import Combinatorics.RamseyFive.Entropy.SubsetMixture
+import Combinatorics.RamseyFive.Entropy.BlockSelected
 
 namespace OAI
 

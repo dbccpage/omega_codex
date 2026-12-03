@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticLongCounting
-import number_theory.cubic_moment.estimates.StructuredCoefficientEnergy
+import NumberTheory.CubicMoment.Transform.MetaplecticLongCounting
+import NumberTheory.CubicMoment.Estimates.StructuredCoefficientEnergy
 
 namespace OAI
 

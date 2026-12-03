@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.ScaledProjectionData
-import geometry.rcd.harmonic.RadialVolumeUnits
-import geometry.rcd.harmonic.ForcingCoefficient
+import Geometry.RCD.Harmonic.ScaledProjectionData
+import Geometry.RCD.Harmonic.RadialVolumeUnits
+import Geometry.RCD.Harmonic.ForcingCoefficient
 
 namespace OAI
 

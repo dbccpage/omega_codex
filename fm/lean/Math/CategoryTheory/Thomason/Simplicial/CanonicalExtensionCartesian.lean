@@ -1,4 +1,4 @@
-import category_theory.thomason.simplicial.FaceSimplexLift
+import CategoryTheory.Thomason.Simplicial.FaceSimplexLift
 import Mathlib.AlgebraicTopology.SimplicialSet.Homotopy
 import Mathlib.CategoryTheory.Adjunction.Limits
 import Mathlib.CategoryTheory.Limits.Presheaf

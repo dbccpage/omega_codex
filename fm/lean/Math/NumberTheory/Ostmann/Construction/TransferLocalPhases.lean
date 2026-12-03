@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TupleCharacterPoisson
-import number_theory.ostmann.construction.TransferArithmetic
+import NumberTheory.Ostmann.Characters.TupleCharacterPoisson
+import NumberTheory.Ostmann.Construction.TransferArithmetic
 
 namespace OAI
 

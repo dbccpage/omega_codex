@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAAdviceProof
-import computability.border_vnp.TransmissionPinsInput
+import Computability.BorderVNP.RoutingISAAdviceProof
+import Computability.BorderVNP.TransmissionPinsInput
 
 /-! # The advice array contains bits of the actual initialized processor literals -/
 

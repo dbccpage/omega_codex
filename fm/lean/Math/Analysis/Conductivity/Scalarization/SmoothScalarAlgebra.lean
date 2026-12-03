@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.Model
+import Analysis.Conductivity.Model
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.gibbs.Convexity
-import probability.spherical_field.gibbs.Energy
+import Probability.SphericalField.Gibbs.Convexity
+import Probability.SphericalField.Gibbs.Energy
 
 namespace OAI
 

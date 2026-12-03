@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.profiles.ProfileDetectionLimit
-import combinatorics.balanced_ryser.profiles.ProfileMarkedError
-import combinatorics.balanced_ryser.profiles.ProfileScheduledMarks
+import Combinatorics.BalancedRyser.Profiles.ProfileDetectionLimit
+import Combinatorics.BalancedRyser.Profiles.ProfileMarkedError
+import Combinatorics.BalancedRyser.Profiles.ProfileScheduledMarks
 
 namespace OAI
 

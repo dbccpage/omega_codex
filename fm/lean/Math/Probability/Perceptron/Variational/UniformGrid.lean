@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.FieldWord
+import Probability.Perceptron.Variational.FieldWord
 
 namespace OAI
 

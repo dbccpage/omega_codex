@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.PeriodDomain
-import representation_theory.theta.geometric.period.Ne
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.PeriodDomain
+import RepresentationTheory.Theta.Geometric.Period.Ne
 
 /-! # Period Action -/
 

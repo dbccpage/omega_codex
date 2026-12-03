@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.FirstPaperImplementedLaw
-import combinatorics.contingency_tables.sampling.FirstPaperBooleanProposal
-import combinatorics.contingency_tables.machines.FiniteWordDependent
+import Combinatorics.ContingencyTables.Sampling.FirstPaperImplementedLaw
+import Combinatorics.ContingencyTables.Sampling.FirstPaperBooleanProposal
+import Combinatorics.ContingencyTables.Machines.FiniteWordDependent
 
 namespace OAI
 

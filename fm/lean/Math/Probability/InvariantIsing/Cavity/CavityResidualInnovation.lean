@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityResidualLeafLaw
+import Probability.InvariantIsing.Cavity.CavityResidualLeafLaw
 
 namespace OAI
 

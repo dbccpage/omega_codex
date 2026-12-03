@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundPreparedWitnessSelections
-import set_theory.partition_principle.forcing.PreparedWitnessCertificateGraphs
+import SetTheory.PartitionPrinciple.Forcing.GroundPreparedWitnessSelections
+import SetTheory.PartitionPrinciple.Forcing.PreparedWitnessCertificateGraphs
 
 namespace OAI
 

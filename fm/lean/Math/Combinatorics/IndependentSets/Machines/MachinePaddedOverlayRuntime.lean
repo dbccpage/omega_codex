@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachinePaddedOverlay
+import Combinatorics.IndependentSets.Machines.MachinePaddedOverlay
 
 namespace OAI
 

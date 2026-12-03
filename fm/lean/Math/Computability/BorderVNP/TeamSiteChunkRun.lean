@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteBudget
+import Computability.BorderVNP.TeamSiteBudget
 
 /-! # Exact physical replay of every guarded processor chunk -/
 

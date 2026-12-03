@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FiniteTrace
+import Analysis.Commutator.FiniteTrace
 
 namespace OAI
 

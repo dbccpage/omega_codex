@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.SheafAugmentation
-import number_theory.padic_hodge.integral_comparison.bounded.IntrinsicAugmentationEdge
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.SheafAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.IntrinsicAugmentationEdge
 
 /-! # Augmentation -/
 

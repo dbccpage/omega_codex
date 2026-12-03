@@ -1,6 +1,6 @@
-import hierarchy.TaggedPhysicalAssembly
-import hierarchy.TaggedScheduledPass
-import hierarchy.TaggedPassEval
+import Hierarchy.TaggedPhysicalAssembly
+import Hierarchy.TaggedScheduledPass
+import Hierarchy.TaggedPassEval
 
 namespace OAI
 /-! # Evaluation and cost of the physical packed radix schedule -/

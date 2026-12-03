@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.PhysicalChildIntegral
-import analysis.conductivity.flux.PhysicalBlockTensor
+import Analysis.Conductivity.Branching.PhysicalChildIntegral
+import Analysis.Conductivity.Flux.PhysicalBlockTensor
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_topology.integral_homology.Simplex
+import AlgebraicTopology.IntegralHomology.Simplex
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AffineCoveredJetDensity
+import Combinatorics.Progressions.Lattices.AffineCoveredJetDensity
 
 namespace OAI
 

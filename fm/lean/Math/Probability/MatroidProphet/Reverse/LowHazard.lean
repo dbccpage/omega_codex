@@ -1,6 +1,6 @@
-import probability.matroid_prophet.reverse.Bands
-import probability.matroid_prophet.reverse.Trace
-import probability.matroid_prophet.HazardCover
+import Probability.MatroidProphet.Reverse.Bands
+import Probability.MatroidProphet.Reverse.Trace
+import Probability.MatroidProphet.HazardCover
 
 namespace OAI
 

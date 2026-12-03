@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.BinHits
-import analysis.vlasov_maxwell.population.ContDiffDyadicMultiFactor
+import Analysis.VlasovMaxwell.Population.BinHits
+import Analysis.VlasovMaxwell.Population.ContDiffDyadicMultiFactor
 
 namespace OAI
 

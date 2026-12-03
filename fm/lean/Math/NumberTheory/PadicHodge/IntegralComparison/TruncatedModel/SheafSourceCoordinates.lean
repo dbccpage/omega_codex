@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.SheafGlobalData
-import number_theory.padic_hodge.integral_comparison.small.OrdinaryCechCoefficientUnit
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.CoefficientCoordinates
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.CoefficientComposition
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SheafGlobalData
+import NumberTheory.PadicHodge.IntegralComparison.Small.OrdinaryCechCoefficientUnit
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.CoefficientCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.CoefficientComposition
 
 /-! # Sheaf Source Coordinates -/
 

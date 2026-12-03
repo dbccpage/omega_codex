@@ -1,4 +1,4 @@
-import geometry.rcd.heat.KernelHeatTimeDifference
+import Geometry.RCD.Heat.KernelHeatTimeDifference
 
 namespace OAI
 

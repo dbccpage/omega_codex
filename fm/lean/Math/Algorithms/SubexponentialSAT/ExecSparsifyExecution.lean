@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecSparsifyObserved
-import algorithms.subexponential_sat.ExecSparsifySearchFrame
-import algorithms.subexponential_sat.ExecWorklistLoopBounded
-import algorithms.subexponential_sat.BitProgramSelectedSpace
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecSparsifyObserved
+import Algorithms.SubexponentialSAT.ExecSparsifySearchFrame
+import Algorithms.SubexponentialSAT.ExecWorklistLoopBounded
+import Algorithms.SubexponentialSAT.BitProgramSelectedSpace
 
 namespace OAI.Algorithms
 

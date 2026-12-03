@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedCanonicalLaw
-import probability.invariant_ising.magnetic.RestrictedOriginalGroupLimit
+import Probability.InvariantIsing.Magnetic.RestrictedCanonicalLaw
+import Probability.InvariantIsing.Magnetic.RestrictedOriginalGroupLimit
 
 namespace OAI
 

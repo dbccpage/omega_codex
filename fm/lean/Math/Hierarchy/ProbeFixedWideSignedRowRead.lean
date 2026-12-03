@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSignedRow
-import hierarchy.ProbeFixedPartyIndex
-import hierarchy.TaggedWideCalendarPartyRead
+import Hierarchy.ProbeFixedWideSignedRow
+import Hierarchy.ProbeFixedPartyIndex
+import Hierarchy.TaggedWideCalendarPartyRead
 
 namespace OAI
 /-! # Native reads of the retained local packet under the paired gathers -/

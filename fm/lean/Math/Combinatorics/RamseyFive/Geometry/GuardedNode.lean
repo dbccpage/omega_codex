@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.GuardedNodeOriginal
-import combinatorics.ramsey_five.geometry.ReadyRefinement
+import Combinatorics.RamseyFive.Entropy.GuardedNodeOriginal
+import Combinatorics.RamseyFive.Geometry.ReadyRefinement
 
 namespace OAI
 

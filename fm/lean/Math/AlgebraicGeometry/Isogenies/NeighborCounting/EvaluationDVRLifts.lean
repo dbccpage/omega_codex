@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.EvaluationIntegersHenselian
+import AlgebraicGeometry.Isogenies.NeighborCounting.EvaluationIntegersHenselian
 
 /-! # Evaluation DVR Lifts -/
 

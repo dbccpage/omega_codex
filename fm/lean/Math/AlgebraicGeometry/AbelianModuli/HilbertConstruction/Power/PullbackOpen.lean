@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.PullbackComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.PullbackComparison
 
 /-! # Pullback Open -/
 

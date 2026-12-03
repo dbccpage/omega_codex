@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.EndpointTail
-import analysis.hard_sphere.path_bounds.VisitCounts
+import Analysis.HardSphere.Bridges.EndpointTail
+import Analysis.HardSphere.PathBounds.VisitCounts
 
 namespace OAI
 

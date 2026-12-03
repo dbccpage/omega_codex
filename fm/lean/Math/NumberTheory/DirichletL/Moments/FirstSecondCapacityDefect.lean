@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FirstSecondCapacityShift
+import NumberTheory.DirichletL.Moments.FirstSecondCapacityShift
 
 namespace OAI
 

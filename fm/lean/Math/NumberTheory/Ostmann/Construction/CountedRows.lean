@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.GroupedRows
+import NumberTheory.Ostmann.Construction.GroupedRows
 
 namespace OAI
 

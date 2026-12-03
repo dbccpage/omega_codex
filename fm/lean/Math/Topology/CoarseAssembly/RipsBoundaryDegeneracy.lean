@@ -1,5 +1,5 @@
-import topology.coarse_assembly.AmpleRipsFamily
-import topology.coarse_assembly.MultiplierBoundaryHomotopy
+import Topology.CoarseAssembly.AmpleRipsFamily
+import Topology.CoarseAssembly.MultiplierBoundaryHomotopy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.normal.CompactUniformCentral
-import geometry.ball_packing.moser.SmoothManifoldIntegral
+import Geometry.BallPacking.Normal.CompactUniformCentral
+import Geometry.BallPacking.Moser.SmoothManifoldIntegral
 
 namespace OAI
 

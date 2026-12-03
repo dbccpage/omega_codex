@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.joint.ClassicalJets
-import analysis.pde.elliptic.boundary.ChainRule
+import Analysis.PDE.Dirichlet.Rough.Joint.ClassicalJets
+import Analysis.PDE.Elliptic.Boundary.ChainRule
 
 noncomputable section
 open Set

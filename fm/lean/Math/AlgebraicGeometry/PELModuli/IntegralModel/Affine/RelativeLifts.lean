@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.affine.StalkLifts
-import algebraic_geometry.pel_moduli.integral_model.relative.LiftDerivations
-import algebraic_geometry.hilbert_scheme.presentations.global.GermNaturality
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.StalkLifts
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.LiftDerivations
+import AlgebraicGeometry.HilbertScheme.Presentations.Global.GermNaturality
 
 /-! # Relative Lifts -/
 

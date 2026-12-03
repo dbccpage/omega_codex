@@ -1,5 +1,5 @@
-import information_theory.entanglement.HilbertMeasure
-import information_theory.entanglement.HilbertEmbeddingOrder
+import InformationTheory.Entanglement.HilbertMeasure
+import InformationTheory.Entanglement.HilbertEmbeddingOrder
 
 namespace OAI
 

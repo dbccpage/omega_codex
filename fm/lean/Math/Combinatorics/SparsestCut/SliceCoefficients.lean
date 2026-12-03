@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.InterfaceStep
+import Combinatorics.SparsestCut.InterfaceStep
 
 namespace OAI
 

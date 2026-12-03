@@ -1,4 +1,4 @@
-import three_flat.ram.BucketScanROM
+import ThreeFlat.RAM.BucketScanROM
 
 namespace OAI
 /-! # Initializing the bucket scanner from the five runtime header words -/

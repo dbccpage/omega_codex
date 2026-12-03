@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.open.SupportRestriction
-import algebraic_geometry.divisors.line_bundles.graded.GlobalSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.Open.SupportRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Graded.GlobalSpecialization
 
 /-! # Principal Restriction -/
 

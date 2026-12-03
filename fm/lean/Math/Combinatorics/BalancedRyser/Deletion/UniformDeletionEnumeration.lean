@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.deletion.Deletion
-import combinatorics.balanced_ryser.probability.CountingExposurePosterior
+import Combinatorics.BalancedRyser.Deletion.Deletion
+import Combinatorics.BalancedRyser.Probability.CountingExposurePosterior
 
 namespace OAI
 

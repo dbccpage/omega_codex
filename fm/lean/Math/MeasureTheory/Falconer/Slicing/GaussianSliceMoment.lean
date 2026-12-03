@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianRows
-import measure_theory.falconer.recursion.PotentialFrostman
+import MeasureTheory.Falconer.Slicing.GaussianRows
+import MeasureTheory.Falconer.Recursion.PotentialFrostman
 
 namespace OAI
 

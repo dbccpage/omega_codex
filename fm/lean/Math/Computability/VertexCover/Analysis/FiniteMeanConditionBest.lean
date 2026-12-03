@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.analysis.SelectedIntegralAbs
-import computability.vertex_cover.analysis.StarMeanContinuous
+import Computability.VertexCover.Analysis.SelectedIntegralAbs
+import Computability.VertexCover.Analysis.StarMeanContinuous
 
 namespace OAI
 

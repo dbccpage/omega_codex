@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.framed.TowerSectionLifting
+import AlgebraicGeometry.Crystalline.Cohomology.Framed.TowerSectionLifting
 
 /-! # Cycle Transitions -/
 

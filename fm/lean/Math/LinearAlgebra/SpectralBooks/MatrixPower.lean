@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.Flattening
+import LinearAlgebra.SpectralBooks.Flattening
 
 /-! # Tensor powers of rectangular matrix multiplication -/
 

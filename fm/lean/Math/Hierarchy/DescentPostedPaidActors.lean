@@ -1,11 +1,11 @@
-import hierarchy.DescentRecordedResetPaidSource
-import hierarchy.DescentNamedCapturedActorBounds
-import hierarchy.DescentRecordedFundedReturn
-import hierarchy.DescentNamedMeasuredActorMemory
-import hierarchy.DescentNamedOperandActorGeometry
-import hierarchy.DescentNamedRecordedVenue
-import hierarchy.DescentDatedVenueBelow
-import hierarchy.DescentPhysicalDateHistory
+import Hierarchy.DescentRecordedResetPaidSource
+import Hierarchy.DescentNamedCapturedActorBounds
+import Hierarchy.DescentRecordedFundedReturn
+import Hierarchy.DescentNamedMeasuredActorMemory
+import Hierarchy.DescentNamedOperandActorGeometry
+import Hierarchy.DescentNamedRecordedVenue
+import Hierarchy.DescentDatedVenueBelow
+import Hierarchy.DescentPhysicalDateHistory
 
 namespace OAI
 /-! # Joint census and four actor-directory words at the selected original reset -/

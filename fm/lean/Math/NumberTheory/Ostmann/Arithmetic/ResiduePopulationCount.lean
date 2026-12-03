@@ -1,7 +1,7 @@
 import Mathlib.Data.Finset.Max
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Data.Nat.Dist
-import number_theory.ostmann.construction.IntegerIntervalDistribution
+import NumberTheory.Ostmann.Construction.IntegerIntervalDistribution
 
 namespace OAI
 

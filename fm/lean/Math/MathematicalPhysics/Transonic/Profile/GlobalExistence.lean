@@ -1,6 +1,6 @@
-import mathematical_physics.transonic.profile.GlobalRadialProfile
-import mathematical_physics.transonic.exterior.CoverAll
-import mathematical_physics.transonic.shooting.MatchedExistence
+import MathematicalPhysics.Transonic.Profile.GlobalRadialProfile
+import MathematicalPhysics.Transonic.Exterior.CoverAll
+import MathematicalPhysics.Transonic.Shooting.MatchedExistence
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
-import geometry.nodal_sets.charts.IntrinsicChartTensor
-import geometry.nodal_sets.charts.RoundCotangentSmooth
-import geometry.nodal_sets.charts.SphereChartConformal
+import Geometry.NodalSets.Charts.IntrinsicChartTensor
+import Geometry.NodalSets.Charts.RoundCotangentSmooth
+import Geometry.NodalSets.Charts.SphereChartConformal
 
 namespace OAI
 

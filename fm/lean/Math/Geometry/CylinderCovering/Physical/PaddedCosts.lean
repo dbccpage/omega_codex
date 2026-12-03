@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.physical.CostVariants
+import Geometry.CylinderCovering.Physical.CostVariants
 
 namespace OAI
 

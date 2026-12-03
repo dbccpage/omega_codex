@@ -1,6 +1,6 @@
-import hierarchy.DescentExposedRoleFields
-import hierarchy.DescentFreshRoleHeaderData
-import hierarchy.DescentGadgetHistory
+import Hierarchy.DescentExposedRoleFields
+import Hierarchy.DescentFreshRoleHeaderData
+import Hierarchy.DescentGadgetHistory
 
 namespace OAI
 /-! # Computing all six fresh scalar headers directly from the selected profile -/

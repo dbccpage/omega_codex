@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RationalSmallDescent
-import algebraic_topology.duality.poincare.LocallyFiniteRestrictionCoefficients
-import algebraic_topology.duality.poincare.RelativeRationalEvaluationComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RationalSmallDescent
+import AlgebraicTopology.Duality.Poincare.LocallyFiniteRestrictionCoefficients
+import AlgebraicTopology.Duality.Poincare.RelativeRationalEvaluationComparison
 
 /-! # Small Coefficient Comparison -/
 

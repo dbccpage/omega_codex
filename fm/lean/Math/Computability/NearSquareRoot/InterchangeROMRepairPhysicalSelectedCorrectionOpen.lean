@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalCorrectionSelected
-import computability.near_square_root.InterchangeROMRepairPhysicalSelectedLeafStep
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalCorrectionSelected
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSelectedLeafStep
 
 /-! # The empty recursive ledger of the selected Hermite correction -/
 

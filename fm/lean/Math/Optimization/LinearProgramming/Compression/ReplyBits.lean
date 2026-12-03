@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.AdaptiveRequests
-import optimization.linear_programming.ram.Basic
+import Optimization.LinearProgramming.Compression.AdaptiveRequests
+import Optimization.LinearProgramming.RAM.Basic
 
 namespace OAI
 namespace Optimization

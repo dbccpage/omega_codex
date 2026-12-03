@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingNodeUnits
-import number_theory.ostmann.construction.CompensatedAdaptiveSupport
-import number_theory.ostmann.arithmetic.ForwardHistorySupport
+import NumberTheory.Ostmann.Arithmetic.MovingNodeUnits
+import NumberTheory.Ostmann.Construction.CompensatedAdaptiveSupport
+import NumberTheory.Ostmann.Arithmetic.ForwardHistorySupport
 
 namespace OAI
 

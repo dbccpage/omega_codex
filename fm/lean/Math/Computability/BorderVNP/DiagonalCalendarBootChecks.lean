@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarSourceRoom
-import computability.border_vnp.DiagonalDeployedFrozenColumns
+import Computability.BorderVNP.DiagonalCalendarSourceRoom
+import Computability.BorderVNP.DiagonalDeployedFrozenColumns
 
 /-! # Signed packet modes and boot clock on the frozen calendar deployment -/
 

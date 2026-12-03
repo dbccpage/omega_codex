@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszBandNearEnergy
+import NumberTheory.TwoPoint.Halasz.HalaszBandNearEnergy
 
 namespace OAI
 

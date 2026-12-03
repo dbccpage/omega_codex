@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.FrobeniusSq
-import probability.sk_gap.stability.ImplicitLinear
+import Probability.SKGap.Localization.FrobeniusSq
+import Probability.SKGap.Stability.ImplicitLinear
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.CechTensorExactness
-import algebraic_geometry.hilbert_scheme.presentations.saturation.PositiveCech
-import algebraic_geometry.hilbert_scheme.presentations.uniform.FieldCechBound
-import algebraic_geometry.hilbert_scheme.presentations.FiberwiseModuleCech
-import algebraic_geometry.hilbert_scheme.presentations.flat.ProjectiveCoordinatePieces
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.CechTensorExactness
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.PositiveCech
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.FieldCechBound
+import AlgebraicGeometry.HilbertScheme.Presentations.FiberwiseModuleCech
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.ProjectiveCoordinatePieces
 import Mathlib.RingTheory.Flat.EquationalCriterion
 
 /-! # Projective Sections -/

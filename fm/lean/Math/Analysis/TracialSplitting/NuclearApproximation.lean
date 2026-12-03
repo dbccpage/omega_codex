@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.TraceConvexity
+import Analysis.TracialSplitting.TraceConvexity
 
 namespace OAI
 

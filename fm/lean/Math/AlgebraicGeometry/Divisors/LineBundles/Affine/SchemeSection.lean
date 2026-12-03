@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.affine.SectionNormalCone
+import AlgebraicGeometry.Divisors.LineBundles.Affine.SectionNormalCone
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Scheme Section -/

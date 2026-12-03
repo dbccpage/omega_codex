@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ComplexFinalScale
-import number_theory.two_point.bounds.ComplexCanonicalDeletion
-import number_theory.two_point.bounds.FinalCorrelationBound
+import NumberTheory.TwoPoint.Bounds.ComplexFinalScale
+import NumberTheory.TwoPoint.Bounds.ComplexCanonicalDeletion
+import NumberTheory.TwoPoint.Bounds.FinalCorrelationBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.RelativeHessianBound
-import analysis.biholder_transport.regularity.CenteredQuadratic
+import Analysis.BiholderTransport.LinearAlgebra.RelativeHessianBound
+import Analysis.BiholderTransport.Regularity.CenteredQuadratic
 
 namespace OAI
 

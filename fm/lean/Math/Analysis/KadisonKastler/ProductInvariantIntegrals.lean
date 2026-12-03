@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ProductIntegralUniqueness
-import analysis.kadison_kastler.ShiftInvariantSigma
+import Analysis.KadisonKastler.ProductIntegralUniqueness
+import Analysis.KadisonKastler.ShiftInvariantSigma
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.Unique
 
 namespace OAI

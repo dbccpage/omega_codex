@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphGlobalPhase
-import measure_theory.falconer.graphs.GraphChartRegularity
+import MeasureTheory.Falconer.Graphs.GraphGlobalPhase
+import MeasureTheory.Falconer.Graphs.GraphChartRegularity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.lattice_surface.convexity.AffineVolume
-import probability.lattice_surface.geometry.StrictFilling
+import Probability.LatticeSurface.Convexity.AffineVolume
+import Probability.LatticeSurface.Geometry.StrictFilling
 
 namespace OAI
 

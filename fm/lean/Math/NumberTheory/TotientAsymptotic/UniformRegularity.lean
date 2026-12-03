@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.RegularValueCount
-import number_theory.totient_asymptotic.UniformNonNormalCount
+import NumberTheory.TotientAsymptotic.RegularValueCount
+import NumberTheory.TotientAsymptotic.UniformNonNormalCount
 
 namespace OAI
 

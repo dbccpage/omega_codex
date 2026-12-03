@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.brouwer.Ghost
+import Geometry.Convex.GeneralMahler.Brouwer.Ghost
 
 namespace OAI
 /-! Incidence parity implies a full room for every coloring. -/

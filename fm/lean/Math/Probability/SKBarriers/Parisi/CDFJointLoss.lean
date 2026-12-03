@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFJointBridge
-import probability.sk_barriers.parisi.CDFIdentityStability
-import probability.sk_barriers.replicas.TripleContinuumTrial
+import Probability.SKBarriers.Parisi.CDFJointBridge
+import Probability.SKBarriers.Parisi.CDFIdentityStability
+import Probability.SKBarriers.Replicas.TripleContinuumTrial
 
 namespace OAI
 

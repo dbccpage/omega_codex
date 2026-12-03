@@ -1,8 +1,8 @@
-import hierarchy.DescentOriginalRangeRegister
-import hierarchy.DescentArchiveRegisterCoordinates
-import hierarchy.DescentRangeRegisterRAM
-import hierarchy.DescentDatedRegisterState
-import hierarchy.DescentReachedNodeCells
+import Hierarchy.DescentOriginalRangeRegister
+import Hierarchy.DescentArchiveRegisterCoordinates
+import Hierarchy.DescentRangeRegisterRAM
+import Hierarchy.DescentDatedRegisterState
+import Hierarchy.DescentReachedNodeCells
 
 namespace OAI
 /-! # The three carried range fields on an original dated register snapshot -/

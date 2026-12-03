@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.MonotoneGermDiffeomorphism
-import geometry.surface_immersion.atlas.SurfaceCurveCoordinates
+import Geometry.SurfaceImmersion.Geometry.MonotoneGermDiffeomorphism
+import Geometry.SurfaceImmersion.Atlas.SurfaceCurveCoordinates
 
 namespace OAI
 

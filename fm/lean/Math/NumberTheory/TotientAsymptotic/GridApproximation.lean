@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.BandGrid
-import number_theory.totient_asymptotic.BandPrimeError
+import NumberTheory.TotientAsymptotic.BandGrid
+import NumberTheory.TotientAsymptotic.BandPrimeError
 
 namespace OAI
 

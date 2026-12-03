@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.taming_compatibility.charts.ChartMetricBounds
-import geometry.taming_compatibility.hodge.HodgeGeometricGarding
-import geometry.taming_compatibility.hodge.HodgeChartScalar
-import geometry.taming_compatibility.hodge.HodgeWedgeEnergy
+import Geometry.TamingCompatibility.Charts.ChartMetricBounds
+import Geometry.TamingCompatibility.Hodge.HodgeGeometricGarding
+import Geometry.TamingCompatibility.Hodge.HodgeChartScalar
+import Geometry.TamingCompatibility.Hodge.HodgeWedgeEnergy
 
 namespace OAI
 

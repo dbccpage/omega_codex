@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanCharacters
-import representation_theory.weil.adelic_splitting.LocalKernel
-import representation_theory.weil.local.ArchimedeanClassification
-import representation_theory.weil.local.OscillatorSchur
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanCharacters
+import RepresentationTheory.Weil.AdelicSplitting.LocalKernel
+import RepresentationTheory.Weil.Local.ArchimedeanClassification
+import RepresentationTheory.Weil.Local.OscillatorSchur
 
 /-! # Bruhat Products -/
 

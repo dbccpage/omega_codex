@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.FiberTotal
+import Analysis.FiniteFactor.CrossedProduct.FiberTotal
 
 namespace OAI
 

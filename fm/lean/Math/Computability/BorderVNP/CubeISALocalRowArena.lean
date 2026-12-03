@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISALocalRowGeometrySpace
-import computability.border_vnp.RoutingISACubeArena
+import Computability.BorderVNP.CubeISALocalRowGeometrySpace
+import Computability.BorderVNP.RoutingISACubeArena
 
 /-! # Local declaration workspace within the full concrete evaluation arena -/
 

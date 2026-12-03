@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.projection.SliceLocalInverse
-import algebraic_geometry.cycle_class.thom.open.ProductSimpleZero
+import AlgebraicGeometry.CycleClass.Thom.Projection.SliceLocalInverse
+import AlgebraicGeometry.CycleClass.Thom.Open.ProductSimpleZero
 
 /-! # Slice Point -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.global_coefficient.ComponentGluing
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.ComponentGluing
 
 /-! # Ideal Overlap Equality -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SliceTorsionCoordinates
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SliceTorsionCoordinates
 
 /-! # Slice Identity Units -/
 

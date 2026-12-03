@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_coordinate.ConnectedOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.HomogeneousCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.IsoMorphismProperty
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveCoordinate.ConnectedOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.HomogeneousCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.IsoMorphismProperty
 
 /-! # Connected Open -/
 

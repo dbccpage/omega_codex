@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.NarrowBandCutoff
-import analysis.lipschitz_hilbert.estimates.ProductSlopePrincipalValueBound
-import analysis.lipschitz_hilbert.estimates.PlaneSlopeLipschitz
+import Analysis.LipschitzHilbert.Fourier.NarrowBandCutoff
+import Analysis.LipschitzHilbert.Estimates.ProductSlopePrincipalValueBound
+import Analysis.LipschitzHilbert.Estimates.PlaneSlopeLipschitz
 
 namespace OAI
 

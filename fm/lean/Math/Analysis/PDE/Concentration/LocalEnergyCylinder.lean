@@ -1,5 +1,5 @@
-import analysis.pde.concentration.lattice.Cylinder
-import analysis.pde.concentration.packet.LocalEnergy
+import Analysis.PDE.Concentration.Lattice.Cylinder
+import Analysis.PDE.Concentration.Packet.LocalEnergy
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

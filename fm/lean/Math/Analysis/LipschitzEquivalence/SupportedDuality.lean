@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.CompleteContinuity
+import Analysis.LipschitzEquivalence.CompleteContinuity
 
 namespace OAI
 

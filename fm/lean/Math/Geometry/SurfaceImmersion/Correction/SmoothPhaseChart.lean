@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.LinearPhaseChart
+import Geometry.SurfaceImmersion.Atlas.LinearPhaseChart
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 
 namespace OAI

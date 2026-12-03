@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeRouteCommonOwners
+import Computability.BorderVNP.CubeRouteCommonOwners
 
 /-! # Common source and receiving teams in the native schedules of all processors -/
 

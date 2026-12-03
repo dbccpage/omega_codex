@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Neighbors
+import AlgebraicGeometry.AbelianScheme.TateComparison.Neighbors
 
 /-! # Branch Enumeration -/
 

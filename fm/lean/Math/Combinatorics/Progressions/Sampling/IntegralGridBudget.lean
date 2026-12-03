@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.BCHOuterGridChangeBasis
+import Combinatorics.Progressions.Nilpotent.BCHOuterGridChangeBasis
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.LieRankPullbackComposition
-import algebraic_geometry.pel_moduli.integral_model.integral.ActionScheme
+import AlgebraicGeometry.PELModuli.IntegralModel.LieRankPullbackComposition
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.ActionScheme
 
 /-! # Lie Rank Restriction -/
 

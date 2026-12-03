@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.thomas_fermi.PatchNegativeCost
-import analysis.coulomb_radii.field_analysis.BallCloudDuality
+import Analysis.CoulombRadii.ThomasFermi.PatchNegativeCost
+import Analysis.CoulombRadii.FieldAnalysis.BallCloudDuality
 
 namespace OAI
 

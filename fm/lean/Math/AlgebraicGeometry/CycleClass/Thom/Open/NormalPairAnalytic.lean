@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.open.NormalNeighborhoodInverse
+import AlgebraicGeometry.CycleClass.Thom.Open.NormalNeighborhoodInverse
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import Mathlib.Geometry.Manifold.ContMDiff.Basic
 

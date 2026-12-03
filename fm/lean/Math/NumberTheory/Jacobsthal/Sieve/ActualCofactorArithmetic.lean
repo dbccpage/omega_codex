@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.SourceDenseCellContradiction
+import NumberTheory.Jacobsthal.Partitions.SourceDenseCellContradiction
 
 namespace OAI
 

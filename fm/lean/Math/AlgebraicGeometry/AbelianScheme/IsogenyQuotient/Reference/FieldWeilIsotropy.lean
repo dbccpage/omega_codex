@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.FieldAlternation
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AlternatingOrthogonality
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.Bundle
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.FieldAlternation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AlternatingOrthogonality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.Bundle
 
 /-! # Field Weil Isotropy -/
 

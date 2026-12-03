@@ -1,5 +1,5 @@
-import analysis.mahler.HomogeneousPrimitiveRegularity
-import analysis.mahler.ExactSphereStokes
+import Analysis.Mahler.HomogeneousPrimitiveRegularity
+import Analysis.Mahler.ExactSphereStokes
 
 namespace OAI
 

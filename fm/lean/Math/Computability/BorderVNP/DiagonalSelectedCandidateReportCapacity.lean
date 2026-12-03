@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalReplayReportStages
-import computability.border_vnp.DiagonalSignedReplayReportSources
-import computability.border_vnp.PackedReportCableTransport
-import computability.border_vnp.DiagonalPrefixFinishCalibration
+import Computability.BorderVNP.DiagonalReplayReportStages
+import Computability.BorderVNP.DiagonalSignedReplayReportSources
+import Computability.BorderVNP.PackedReportCableTransport
+import Computability.BorderVNP.DiagonalPrefixFinishCalibration
 
 /-! # The selected replay's native report capacity at the original frozen layout -/
 

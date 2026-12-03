@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.FieldMarkingReferenceEmbedding
-import representation_theory.theta.geometric.FieldMarkingKernelRank
-import representation_theory.theta.geometric.reference.BallSigns
+import RepresentationTheory.Theta.Geometric.FieldMarkingReferenceEmbedding
+import RepresentationTheory.Theta.Geometric.FieldMarkingKernelRank
+import RepresentationTheory.Theta.Geometric.Reference.BallSigns
 
 /-! # Field Marking Ball -/
 

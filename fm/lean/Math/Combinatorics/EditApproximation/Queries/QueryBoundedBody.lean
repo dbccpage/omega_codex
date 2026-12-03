@@ -1,9 +1,9 @@
-import combinatorics.edit_approximation.binary.BitQueryKeys
-import combinatorics.edit_approximation.geometry.SourceRankedRestriction
-import combinatorics.edit_approximation.refinement.PhysicalDependencyRank
-import combinatorics.edit_approximation.queries.QueryPhysicalScalarGuards
-import combinatorics.edit_approximation.binary.BinaryArithmeticWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BitQueryKeys
+import Combinatorics.EditApproximation.Geometry.SourceRankedRestriction
+import Combinatorics.EditApproximation.Refinement.PhysicalDependencyRank
+import Combinatorics.EditApproximation.Queries.QueryPhysicalScalarGuards
+import Combinatorics.EditApproximation.Binary.BinaryArithmeticWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

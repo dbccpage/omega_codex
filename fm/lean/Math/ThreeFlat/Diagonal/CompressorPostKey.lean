@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorPostImage
+import ThreeFlat.Diagonal.CompressorPostImage
 
 namespace OAI
 /-! # Key words retained by the native graph, key and width passes -/

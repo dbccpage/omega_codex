@@ -1,4 +1,4 @@
-import probability.classical_on.ResponseTransfer
+import Probability.ClassicalON.ResponseTransfer
 
 namespace OAI
 

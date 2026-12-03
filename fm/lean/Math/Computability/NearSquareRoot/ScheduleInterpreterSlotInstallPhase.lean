@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleInterpreterInit
+import Computability.NearSquareRoot.ScheduleInterpreterInit
 
 /-!
 # One signed fence-installation sweep

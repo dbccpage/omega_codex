@@ -1,4 +1,4 @@
-import probability.random_sat.FiniteMean
+import Probability.RandomSAT.FiniteMean
 
 namespace OAI
 

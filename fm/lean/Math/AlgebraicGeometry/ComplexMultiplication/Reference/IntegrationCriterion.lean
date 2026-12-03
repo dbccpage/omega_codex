@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.reference_smooth.GlobalClassComparison
-import algebraic_geometry.complex_multiplication.reference.GlobalIntegrationClasses
-import algebraic_geometry.complex_multiplication.reference.ClosedGlobalRepresentatives
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.GlobalClassComparison
+import AlgebraicGeometry.ComplexMultiplication.Reference.GlobalIntegrationClasses
+import AlgebraicGeometry.ComplexMultiplication.Reference.ClosedGlobalRepresentatives
 
 /-! # Integration Criterion -/
 

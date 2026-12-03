@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.AttractionBasinIUnion
+import Probability.SKGap.Localization.AttractionBasinIUnion
 
 namespace OAI
 

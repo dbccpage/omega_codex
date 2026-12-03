@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.cech.Pushforward
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.Pushforward
 
 /-! # Contraction Lift -/
 

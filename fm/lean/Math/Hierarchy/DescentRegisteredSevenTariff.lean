@@ -1,9 +1,9 @@
-import hierarchy.DescentRegisteredSheetParts
-import hierarchy.DescentRegisteredResetPrimitiveRegions
-import hierarchy.DescentInitialArgumentCapacity
-import hierarchy.DescentOriginalSevenDimensions
-import hierarchy.DescentOriginalSevenApertures
-import hierarchy.DescentResetSelectedSevenPrice
+import Hierarchy.DescentRegisteredSheetParts
+import Hierarchy.DescentRegisteredResetPrimitiveRegions
+import Hierarchy.DescentInitialArgumentCapacity
+import Hierarchy.DescentOriginalSevenDimensions
+import Hierarchy.DescentOriginalSevenApertures
+import Hierarchy.DescentResetSelectedSevenPrice
 
 namespace OAI
 /-! # Calendar price of copying the seven true operand fields on reset -/

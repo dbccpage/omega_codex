@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.MarkingTwoEntropy
+import Combinatorics.SharpRamsey.Entropy.MarkingTwoEntropy
 
 namespace OAI
 

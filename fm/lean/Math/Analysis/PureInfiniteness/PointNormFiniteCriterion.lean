@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.OneStepPointNormClosure
+import Analysis.PureInfiniteness.OneStepPointNormClosure
 
 namespace OAI
 

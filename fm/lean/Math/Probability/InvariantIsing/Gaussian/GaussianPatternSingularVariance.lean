@@ -1,6 +1,6 @@
-import probability.invariant_ising.gaussian.GaussianPatternEuclideanNorm
-import probability.invariant_ising.gaussian.GaussianPatternSingularMinimum
-import probability.invariant_ising.gaussian.GaussianVarianceInput
+import Probability.InvariantIsing.Gaussian.GaussianPatternEuclideanNorm
+import Probability.InvariantIsing.Gaussian.GaussianPatternSingularMinimum
+import Probability.InvariantIsing.Gaussian.GaussianVarianceInput
 
 namespace OAI
 

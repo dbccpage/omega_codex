@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.regular.EquationDimensionDrop
-import algebraic_geometry.cycle_class.thom.regular.EquationQuotientSupport
-import algebraic_geometry.cycle_class.thom.regular.EquationQuotients
+import AlgebraicGeometry.CycleClass.Thom.Regular.EquationDimensionDrop
+import AlgebraicGeometry.CycleClass.Thom.Regular.EquationQuotientSupport
+import AlgebraicGeometry.CycleClass.Thom.Regular.EquationQuotients
 
 /-! # Prime Equation -/
 

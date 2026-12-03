@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.LaurentZeroComponentCoefficients
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentZeroComponentCoefficients
 
 /-! # Laurent Zero Component Expansion -/
 

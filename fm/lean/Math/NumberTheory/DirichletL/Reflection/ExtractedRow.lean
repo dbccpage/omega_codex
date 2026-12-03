@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.ExtractedKernel
+import NumberTheory.DirichletL.Reflection.ExtractedKernel
 
 namespace OAI
 

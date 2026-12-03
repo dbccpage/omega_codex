@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveSurfaceCharts
-import analysis.riesz_rectifiability.nets.SupportCellRoot
-import analysis.riesz_rectifiability.surfaces.FittingPlaneInputChart
+import Analysis.RieszRectifiability.Restart.ActiveSurfaceCharts
+import Analysis.RieszRectifiability.Nets.SupportCellRoot
+import Analysis.RieszRectifiability.Surfaces.FittingPlaneInputChart
 
 namespace OAI
 

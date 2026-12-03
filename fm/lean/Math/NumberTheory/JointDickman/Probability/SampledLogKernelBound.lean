@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.probability.HistogramFourierRegularity
-import number_theory.joint_dickman.probability.LogSampledKernel
-import number_theory.joint_dickman.probability.GeometricHistogramErrors
+import NumberTheory.JointDickman.Probability.HistogramFourierRegularity
+import NumberTheory.JointDickman.Probability.LogSampledKernel
+import NumberTheory.JointDickman.Probability.GeometricHistogramErrors
 
 namespace OAI
 

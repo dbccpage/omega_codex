@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.linear.ProjectiveComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.CoordinateTransform
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.CoordinateTransformationUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Linear.ProjectiveComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.CoordinateTransform
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.CoordinateTransformationUniqueness
 
 /-! # Point Coordinate Projective Action -/
 

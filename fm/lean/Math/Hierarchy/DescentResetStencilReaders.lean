@@ -1,7 +1,7 @@
-import hierarchy.DescentResetPackedOrder
-import hierarchy.DescentResetPackedSplit
-import hierarchy.DescentPackedCensusRAM
-import hierarchy.DescentResetCutoffTable
+import Hierarchy.DescentResetPackedOrder
+import Hierarchy.DescentResetPackedSplit
+import Hierarchy.DescentPackedCensusRAM
+import Hierarchy.DescentResetCutoffTable
 
 namespace OAI
 /-! # Actual packed read expressions for weights, split votes and the shared host parameters -/

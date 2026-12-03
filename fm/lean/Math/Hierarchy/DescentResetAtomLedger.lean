@@ -1,5 +1,5 @@
-import hierarchy.DescentTrunkReadout
-import hierarchy.DescentStageAtoms
+import Hierarchy.DescentTrunkReadout
+import Hierarchy.DescentStageAtoms
 
 namespace OAI
 /-! # Keeping every old record once in the grouped reset and recording the installed router tables -/

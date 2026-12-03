@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ScalarEnergyMeasure
-import analysis.circle_domains.sobolev.LocalSobolevNullLevels
+import Analysis.CircleDomains.Sobolev.ScalarEnergyMeasure
+import Analysis.CircleDomains.Sobolev.LocalSobolevNullLevels
 
 namespace OAI
 

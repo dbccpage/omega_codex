@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.Basic
-import number_theory.ostmann.characters.TransferRows
+import NumberTheory.Ostmann.Characters.Basic
+import NumberTheory.Ostmann.Characters.TransferRows
 
 namespace OAI
 

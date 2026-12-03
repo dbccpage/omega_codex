@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.family.EmbeddingIsometry
-import algebraic_geometry.abelian_moduli.reference_family.normalized.HodgeLine
+import RepresentationTheory.Theta.Geometric.Family.EmbeddingIsometry
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Normalized.HodgeLine
 
 /-! # Normalized Hodge Lines -/
 

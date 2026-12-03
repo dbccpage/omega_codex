@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CircleQuantileArcs
+import Analysis.CircleDomains.Topology.CircleQuantileArcs
 import Mathlib.Data.Set.Countable
 
 namespace OAI

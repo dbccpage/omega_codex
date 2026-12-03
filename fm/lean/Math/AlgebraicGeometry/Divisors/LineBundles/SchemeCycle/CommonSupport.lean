@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.CommonPair
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.LocalThom
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.CommonPair
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.LocalThom
 
 /-! # Common Support -/
 

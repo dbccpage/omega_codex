@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedEnteredProgram
-import hierarchy.DescentScheduledResetChart
-import hierarchy.DescentPriorResetArchive
+import Hierarchy.DescentNamedEnteredProgram
+import Hierarchy.DescentScheduledResetChart
+import Hierarchy.DescentPriorResetArchive
 
 namespace OAI
 /-! # The scheduled reset instruction, clock and scratch intervals are fixed before the tape is read -/

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.GlobalConvolutionQuotient
-import combinatorics.chromatic.graded_algebra.NilpotentLogarithm
-import combinatorics.chromatic.graded_algebra.ConvolutionPostcomposition
+import Combinatorics.Chromatic.Shuffle.GlobalConvolutionQuotient
+import Combinatorics.Chromatic.GradedAlgebra.NilpotentLogarithm
+import Combinatorics.Chromatic.GradedAlgebra.ConvolutionPostcomposition
 
 namespace OAI
 

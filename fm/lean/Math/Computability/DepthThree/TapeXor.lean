@@ -1,5 +1,5 @@
-import computability.depth_three.TapeStoreRepresentation
-import computability.depth_three.LanguageBitConvolution
+import Computability.DepthThree.TapeStoreRepresentation
+import Computability.DepthThree.LanguageBitConvolution
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.etale.FixedControlDrop
+import AlgebraicGeometry.Resolution.Blowups.Etale.FixedControlDrop
 
 /-! # Fixed Control Drop -/
 

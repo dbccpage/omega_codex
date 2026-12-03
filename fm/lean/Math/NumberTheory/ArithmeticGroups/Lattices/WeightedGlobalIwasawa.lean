@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.KillingSplit
-import number_theory.arithmetic_groups.lattices.bracket.GlobalIwasawa
+import NumberTheory.ArithmeticGroups.Lattices.KillingSplit
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.GlobalIwasawa
 
 /-! # Weighted Global Iwasawa -/
 

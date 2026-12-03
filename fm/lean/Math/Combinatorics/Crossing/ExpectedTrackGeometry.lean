@@ -1,5 +1,5 @@
-import combinatorics.crossing.UniformTrackPerturbation
-import combinatorics.crossing.LocallyTransverseNormalization
+import Combinatorics.Crossing.UniformTrackPerturbation
+import Combinatorics.Crossing.LocallyTransverseNormalization
 
 namespace OAI
 

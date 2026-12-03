@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Expect
-import computability.unique_games.foundations.SamplingLemmas
-import computability.unique_games.soundness.PartnerMapCoordinates
+import Computability.UniqueGames.Foundations.SamplingLemmas
+import Computability.UniqueGames.Soundness.PartnerMapCoordinates
 
 namespace OAI
 

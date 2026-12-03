@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ServiceCanonicalWords
-import optimization.linear_programming.oracle_spec.Companion
+import Optimization.LinearProgramming.Compression.ServiceCanonicalWords
+import Optimization.LinearProgramming.OracleSpec.Companion
 
 namespace OAI
 namespace Optimization

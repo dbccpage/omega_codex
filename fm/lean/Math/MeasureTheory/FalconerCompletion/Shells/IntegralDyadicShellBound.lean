@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.fourier.LintegralBiUnionFinsetLe
+import MeasureTheory.FalconerCompletion.Fourier.LintegralBiUnionFinsetLe
 
 namespace OAI
 

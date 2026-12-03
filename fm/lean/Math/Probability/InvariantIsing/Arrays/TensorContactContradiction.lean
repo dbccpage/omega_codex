@@ -1,8 +1,8 @@
-import probability.invariant_ising.arrays.TensorContactTailOrder
-import probability.invariant_ising.arrays.TensorContactTemperature
-import probability.invariant_ising.arrays.TensorSingleObservable
-import probability.invariant_ising.arrays.TensorEnergyLimit
-import probability.invariant_ising.spectral.SpectralContactContradiction
+import Probability.InvariantIsing.Arrays.TensorContactTailOrder
+import Probability.InvariantIsing.Arrays.TensorContactTemperature
+import Probability.InvariantIsing.Arrays.TensorSingleObservable
+import Probability.InvariantIsing.Arrays.TensorEnergyLimit
+import Probability.InvariantIsing.Spectral.SpectralContactContradiction
 
 namespace OAI
 

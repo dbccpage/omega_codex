@@ -1,6 +1,6 @@
-import probability.spanning_forest.IntrinsicExhaustion
-import probability.spanning_forest.GraphDomain
-import probability.spanning_forest.EdgeAction
+import Probability.SpanningForest.IntrinsicExhaustion
+import Probability.SpanningForest.GraphDomain
+import Probability.SpanningForest.EdgeAction
 
 namespace OAI
 

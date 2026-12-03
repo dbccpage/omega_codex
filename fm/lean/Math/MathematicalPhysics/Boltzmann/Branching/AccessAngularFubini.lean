@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.ReferenceGrowthBlocks
-import mathematical_physics.boltzmann.branching.WeightedPairUniformIntegrability
+import MathematicalPhysics.Boltzmann.Branching.ReferenceGrowthBlocks
+import MathematicalPhysics.Boltzmann.Branching.WeightedPairUniformIntegrability
 
 namespace OAI
 

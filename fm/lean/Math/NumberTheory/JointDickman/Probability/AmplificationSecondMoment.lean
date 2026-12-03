@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.OrientedMoments
-import number_theory.joint_dickman.probability.NoChangeMoment
+import NumberTheory.JointDickman.Probability.OrientedMoments
+import NumberTheory.JointDickman.Probability.NoChangeMoment
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.bin_packing.pcp.PreprocessingGuarantees
+import Computability.BinPacking.PCP.PreprocessingGuarantees
 
 namespace OAI
 

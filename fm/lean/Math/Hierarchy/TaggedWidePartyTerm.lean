@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideTraceBits
-import hierarchy.TaggedWirePhysicalTerm
+import Hierarchy.TaggedWideTraceBits
+import Hierarchy.TaggedWirePhysicalTerm
 
 namespace OAI
 /-! # Summing the actual fixed site apertures at a retained term -/

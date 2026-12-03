@@ -1,4 +1,4 @@
-import analysis.segment_lenses.AtomicBalls
+import Analysis.SegmentLenses.AtomicBalls
 
 namespace OAI
 

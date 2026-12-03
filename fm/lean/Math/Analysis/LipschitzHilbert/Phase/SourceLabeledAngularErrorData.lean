@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledRawEnvelope
-import analysis.lipschitz_hilbert.trees.SourceLabeledErrorFamily
-import analysis.lipschitz_hilbert.trees.SourcePhysicalCoefficient
+import Analysis.LipschitzHilbert.Trees.SourceLabeledRawEnvelope
+import Analysis.LipschitzHilbert.Trees.SourceLabeledErrorFamily
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalCoefficient
 
 namespace OAI
 

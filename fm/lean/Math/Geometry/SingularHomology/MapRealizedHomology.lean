@@ -1,7 +1,7 @@
-import geometry.singular_homology.MapHomology
-import dynamics.entropy_counterexample.RealizedConstruction
-import dynamics.entropy_counterexample.HomotopySpectrum
-import dynamics.entropy_counterexample.SpectralRadius
+import Geometry.SingularHomology.MapHomology
+import Dynamics.EntropyCounterexample.RealizedConstruction
+import Dynamics.EntropyCounterexample.HomotopySpectrum
+import Dynamics.EntropyCounterexample.SpectralRadius
 
 namespace OAI
 

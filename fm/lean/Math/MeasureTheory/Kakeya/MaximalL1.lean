@@ -1,4 +1,4 @@
-import measure_theory.kakeya.CoverVolume
+import MeasureTheory.Kakeya.CoverVolume
 import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
 
 open OAI.Analysis.Fourier.Wave

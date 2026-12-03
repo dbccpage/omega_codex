@@ -1,7 +1,7 @@
-import computability.border_vnp.TransmissionJointProgram
-import computability.border_vnp.GeometryAdviceRate
-import computability.border_vnp.PackedTailCapacity
-import computability.border_vnp.TeamProcessorLiteralScale
+import Computability.BorderVNP.TransmissionJointProgram
+import Computability.BorderVNP.GeometryAdviceRate
+import Computability.BorderVNP.PackedTailCapacity
+import Computability.BorderVNP.TeamProcessorLiteralScale
 
 /-! # Fitting the joint signed processor, wide geometry and private half-tail -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.CuntzComparison
-import analysis.weak_infiniteness.MatrixHilbert
-import analysis.weak_infiniteness.MatrixMaps
+import Analysis.WeakInfiniteness.CuntzComparison
+import Analysis.WeakInfiniteness.MatrixHilbert
+import Analysis.WeakInfiniteness.MatrixMaps
 
 namespace OAI
 

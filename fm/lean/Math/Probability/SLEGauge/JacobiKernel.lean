@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.AngleGenerators
-import probability.sle_gauge.AngleMeasure
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.AngleGenerators
+import Probability.SLEGauge.AngleMeasure
 
 namespace OAI
 

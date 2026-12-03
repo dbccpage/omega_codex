@@ -1,10 +1,10 @@
-import algebraic_topology.de_rham.comparison.ManifoldCubeIntegration
-import algebraic_topology.de_rham.comparison.CubePullbackLocality
-import algebraic_topology.de_rham.comparison.CubicalSupport
-import algebraic_topology.de_rham.comparison.SmoothSimplexIntegration
-import algebraic_topology.de_rham.comparison.DuffyFaces
-import algebraic_topology.de_rham.comparison.DuffyDegenerateFaces
-import algebraic_topology.cohomology.singular.ManifoldSmooth
+import AlgebraicTopology.DeRham.Comparison.ManifoldCubeIntegration
+import AlgebraicTopology.DeRham.Comparison.CubePullbackLocality
+import AlgebraicTopology.DeRham.Comparison.CubicalSupport
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexIntegration
+import AlgebraicTopology.DeRham.Comparison.DuffyFaces
+import AlgebraicTopology.DeRham.Comparison.DuffyDegenerateFaces
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmooth
 import Mathlib.Algebra.BigOperators.Fin
 
 /-! # Smooth Simplex Stokes -/

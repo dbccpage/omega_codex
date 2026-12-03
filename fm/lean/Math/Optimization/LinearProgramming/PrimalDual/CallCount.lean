@@ -1,5 +1,5 @@
-import optimization.linear_programming.Feasibility
-import optimization.linear_programming.primal_dual.UniformCalls
+import Optimization.LinearProgramming.Feasibility
+import Optimization.LinearProgramming.PrimalDual.UniformCalls
 
 namespace OAI
 namespace Optimization

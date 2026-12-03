@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.assembly.Phase
+import Analysis.FourierLLogL.Assembly.Phase
 /-! # The uniform output path -/
 
 open Function Set Filter

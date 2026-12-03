@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.Growth
+import Combinatorics.ProgressionColoring.Growth
 import Mathlib.Order.ConditionallyCompleteLattice.Indexed
 
 namespace OAI

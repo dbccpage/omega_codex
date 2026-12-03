@@ -1,8 +1,8 @@
-import three_flat.diagonal.TraceInputCircuit
-import three_flat.diagonal.TracePhysicalAddress
-import three_flat.diagonal.TraceClockSites
-import three_flat.diagonal.TraceMemoryCircuit
-import three_flat.diagonal.TraceFormulaPacket
+import ThreeFlat.Diagonal.TraceInputCircuit
+import ThreeFlat.Diagonal.TracePhysicalAddress
+import ThreeFlat.Diagonal.TraceClockSites
+import ThreeFlat.Diagonal.TraceMemoryCircuit
+import ThreeFlat.Diagonal.TraceFormulaPacket
 
 namespace OAI
 /-! # Raw CPU, header, and shared sorting pins feeding one memory-check site -/

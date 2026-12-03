@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.Etale.Kaehler
-import number_theory.padic_hodge.integral_comparison.smooth.ConormalRank
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ConormalRank
 
 /-! # Conormal Base Change -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.FrequencyApprox
-import geometry.prescribed_potential.GlobalSmooth
-import geometry.prescribed_potential.PatchCutoffs
+import Geometry.PrescribedPotential.FrequencyApprox
+import Geometry.PrescribedPotential.GlobalSmooth
+import Geometry.PrescribedPotential.PatchCutoffs
 
 namespace OAI
 

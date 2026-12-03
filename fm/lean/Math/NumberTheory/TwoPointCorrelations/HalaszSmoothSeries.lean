@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTSmoothEuler
-import number_theory.two_point_correlations.ModFiveSmoothedPsi
+import NumberTheory.TwoPointCorrelations.MRTSmoothEuler
+import NumberTheory.TwoPointCorrelations.ModFiveSmoothedPsi
 import Mathlib.NumberTheory.LSeries.Convolution
 
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.realization.FixedSubroutineBridge
-import analysis.matrix_signing.machines.CopyInput
+import Analysis.MatrixSigning.Realization.FixedSubroutineBridge
+import Analysis.MatrixSigning.Machines.CopyInput
 
 namespace OAI
 

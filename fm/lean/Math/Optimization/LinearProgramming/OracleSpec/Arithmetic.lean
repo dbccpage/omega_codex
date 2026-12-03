@@ -1,8 +1,8 @@
-import computability.quantum_factoring.BitStackGCD
-import computability.quantum_factoring.BitStackListIndex
-import computability.quantum_factoring.BitStackListLength
-import computability.quantum_factoring.BitStackTabulate
-import computability.quantum_factoring.BitStackRationalFloor
+import Computability.QuantumFactoring.BitStackGCD
+import Computability.QuantumFactoring.BitStackListIndex
+import Computability.QuantumFactoring.BitStackListLength
+import Computability.QuantumFactoring.BitStackTabulate
+import Computability.QuantumFactoring.BitStackRationalFloor
 
 namespace OAI
 namespace Optimization

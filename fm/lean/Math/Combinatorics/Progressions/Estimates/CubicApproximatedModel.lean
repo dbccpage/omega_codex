@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.CubicBoxGlobalExpansion
-import combinatorics.progressions.linear.CubicKernelApproximation
+import Combinatorics.Progressions.Geometry.CubicBoxGlobalExpansion
+import Combinatorics.Progressions.Linear.CubicKernelApproximation
 
 namespace OAI
 

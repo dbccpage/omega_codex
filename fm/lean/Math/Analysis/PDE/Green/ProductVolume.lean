@@ -1,4 +1,4 @@
-import analysis.pde.green.FiberCoordinates
+import Analysis.PDE.Green.FiberCoordinates
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 
 /-! Volume-preserving real/complex separation of the three spatial slots. -/

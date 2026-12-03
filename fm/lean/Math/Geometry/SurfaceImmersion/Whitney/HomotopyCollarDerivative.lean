@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.SlowCollarCutoff
-import geometry.surface_immersion.geometry.C1ImmersionJets
+import Geometry.SurfaceImmersion.Whitney.SlowCollarCutoff
+import Geometry.SurfaceImmersion.Geometry.C1ImmersionJets
 
 namespace OAI
 

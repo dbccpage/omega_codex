@@ -1,5 +1,5 @@
-import hierarchy.DescentHaloChartHeader
-import hierarchy.DescentHaloRebaseRAM
+import Hierarchy.DescentHaloChartHeader
+import Hierarchy.DescentHaloRebaseRAM
 
 namespace OAI
 /-! # A raw forward path reads the actual reverse rank in its receiver's chart -/

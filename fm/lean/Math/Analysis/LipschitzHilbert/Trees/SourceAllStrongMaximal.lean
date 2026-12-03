@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceAllDyadicMaximal
+import Analysis.LipschitzHilbert.Trees.SourceAllDyadicMaximal
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_finite.EtalePointResidue
-import number_theory.padic_hodge.integral_comparison.projective_point.PointParameterData
-import number_theory.padic_hodge.integral_comparison.finite_etale.FiberSectionSupport
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.EtalePointResidue
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.PointParameterData
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.FiberSectionSupport
 
 /-! # Etale Point Supported Residue -/
 

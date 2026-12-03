@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalCellCoordinates
-import hierarchy.DescentTerminalClippedFields
-import hierarchy.DescentPackedLocalAtoms
+import Hierarchy.DescentTerminalCellCoordinates
+import Hierarchy.DescentTerminalClippedFields
+import Hierarchy.DescentPackedLocalAtoms
 
 namespace OAI
 /-! # Packing the measured live cells into a single terminal page -/

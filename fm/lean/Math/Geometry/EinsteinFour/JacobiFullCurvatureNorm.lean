@@ -1,4 +1,4 @@
-import geometry.einstein_four.JacobiTraceProducts
+import Geometry.EinsteinFour.JacobiTraceProducts
 
 namespace OAI
 

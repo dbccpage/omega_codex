@@ -1,12 +1,12 @@
 import Mathlib.LinearAlgebra.Basis.Basic
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.RingTheory.MvPolynomial.Basic
-import combinatorics.progressions.estimates.DerivativeIndexBounds
-import combinatorics.progressions.estimates.IndependentColumnsMinor
-import combinatorics.progressions.estimates.PartiallyBoundedNormalization
-import combinatorics.progressions.lattices.LatticeMinorNormBound
-import combinatorics.progressions.linear.RationalTagConstraintBasis
-import combinatorics.progressions.linear.TaggedSubmoduleBasis
+import Combinatorics.Progressions.Estimates.DerivativeIndexBounds
+import Combinatorics.Progressions.Estimates.IndependentColumnsMinor
+import Combinatorics.Progressions.Estimates.PartiallyBoundedNormalization
+import Combinatorics.Progressions.Lattices.LatticeMinorNormBound
+import Combinatorics.Progressions.Linear.RationalTagConstraintBasis
+import Combinatorics.Progressions.Linear.TaggedSubmoduleBasis
 
 namespace OAI
 

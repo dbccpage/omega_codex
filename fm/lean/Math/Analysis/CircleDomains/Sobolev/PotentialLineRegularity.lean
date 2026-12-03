@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.PotentialPhysicalPaths
-import analysis.circle_domains.sobolev.LineLIntegralAbsoluteContinuity
+import Analysis.CircleDomains.Topology.PotentialPhysicalPaths
+import Analysis.CircleDomains.Sobolev.LineLIntegralAbsoluteContinuity
 
 namespace OAI
 

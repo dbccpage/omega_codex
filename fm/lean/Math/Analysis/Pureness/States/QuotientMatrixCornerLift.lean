@@ -1,4 +1,4 @@
-import analysis.pureness.cuntz.MatrixTraceCorrespondence
+import Analysis.Pureness.Cuntz.MatrixTraceCorrespondence
 
 namespace OAI
 noncomputable section

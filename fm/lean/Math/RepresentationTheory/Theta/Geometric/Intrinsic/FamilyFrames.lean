@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicFamilyCharts
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicHolomorphicPeriods
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicFamilyCharts
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicHolomorphicPeriods
 
 /-! # Family Frames -/
 

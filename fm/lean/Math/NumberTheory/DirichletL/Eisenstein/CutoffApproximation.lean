@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.row_completion.ThetaNonvanishing
+import NumberTheory.DirichletL.RowCompletion.ThetaNonvanishing
 
 namespace OAI
 

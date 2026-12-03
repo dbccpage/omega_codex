@@ -1,4 +1,4 @@
-import probability.invariant_ising.pressure.PressureCoordinateMinimum
+import Probability.InvariantIsing.Pressure.PressureCoordinateMinimum
 
 namespace OAI
 

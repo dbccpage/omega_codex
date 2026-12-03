@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.AffineFormsUnit
-import number_theory.padic_hodge.geometric_comparison.SheafificationSectionComplexIso
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.AffineFormsUnit
+import NumberTheory.PadicHodge.GeometricComparison.SheafificationSectionComplexIso
 
 /-! # Affine Section Complex -/
 

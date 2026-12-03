@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledHomogeneous
-import algebraic_geometry.picard.homomorphisms.GroupFunctor
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledHomogeneous
+import AlgebraicGeometry.Picard.Homomorphisms.GroupFunctor
 
 /-! # Unbundled Group -/
 

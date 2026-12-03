@@ -1,8 +1,8 @@
-import hierarchy.DescentOriginalRoleMount
-import hierarchy.DescentNamedFinalOperandRoom
-import hierarchy.DescentNamedWidePrimitiveSources
-import hierarchy.DescentNamedScheduledEarnedPages
-import hierarchy.DescentEarnedScalarArguments
+import Hierarchy.DescentOriginalRoleMount
+import Hierarchy.DescentNamedFinalOperandRoom
+import Hierarchy.DescentNamedWidePrimitiveSources
+import Hierarchy.DescentNamedScheduledEarnedPages
+import Hierarchy.DescentEarnedScalarArguments
 
 namespace OAI
 /-! # Native terminal Book and original roster inputs on the selected chronological heap -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.PairSymmetry
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.RelativePicardInjectivity
-import algebraic_geometry.abelian_scheme.cartier_duality.FppfCoverDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.GroupDivisionLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.PairSymmetry
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.RelativePicardInjectivity
+import AlgebraicGeometry.AbelianScheme.CartierDuality.FppfCoverDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.GroupDivisionLocus
 
 /-! # Divided Polarization Symmetry -/
 

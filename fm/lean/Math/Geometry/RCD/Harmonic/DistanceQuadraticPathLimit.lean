@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.PoissonPathDefectLimit
-import geometry.rcd.sobolev.DistancePoissonAbsoluteValues
-import geometry.rcd.harmonic.InteriorQuadraticComparison
+import Geometry.RCD.Sobolev.PoissonPathDefectLimit
+import Geometry.RCD.Sobolev.DistancePoissonAbsoluteValues
+import Geometry.RCD.Harmonic.InteriorQuadraticComparison
 
 namespace OAI
 

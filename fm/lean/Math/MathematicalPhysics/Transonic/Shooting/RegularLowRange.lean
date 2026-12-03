@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.shooting.RegularGlobalRange
-import mathematical_physics.transonic.shooting.RegularLowEndpoint
+import MathematicalPhysics.Transonic.Shooting.RegularGlobalRange
+import MathematicalPhysics.Transonic.Shooting.RegularLowEndpoint
 
 namespace OAI
 

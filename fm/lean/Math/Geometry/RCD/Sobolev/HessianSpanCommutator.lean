@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.HessianActionInput
-import geometry.rcd.sobolev.HessianCommutatorEnergy
+import Geometry.RCD.Sobolev.HessianActionInput
+import Geometry.RCD.Sobolev.HessianCommutatorEnergy
 
 namespace OAI
 

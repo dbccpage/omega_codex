@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.TVTransport
+import Dynamics.ConditionalShuffle.TVTransport
 
 namespace OAI
 

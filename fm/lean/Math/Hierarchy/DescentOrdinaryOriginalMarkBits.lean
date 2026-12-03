@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateNativeDate
-import hierarchy.DescentOrdinaryMarkPhase
-import hierarchy.DescentOrdinaryResidentMark
+import Hierarchy.DescentPrivateNativeDate
+import Hierarchy.DescentOrdinaryMarkPhase
+import Hierarchy.DescentOrdinaryResidentMark
 
 namespace OAI
 /-! The old signed panel and the scheduled group determine the mark input for every ordinary socket. -/

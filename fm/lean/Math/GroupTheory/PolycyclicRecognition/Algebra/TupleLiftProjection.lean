@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.HaarPrefixCoordinates
+import GroupTheory.PolycyclicRecognition.Analysis.HaarPrefixCoordinates
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 
 namespace OAI

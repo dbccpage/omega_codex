@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.RawRows
+import Combinatorics.UniformKServer.RawRows
 
 namespace OAI
 

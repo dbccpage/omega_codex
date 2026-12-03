@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.AmplificationGlobal
-import number_theory.dirichlet_l.CenteredExceptionalCount
+import NumberTheory.DirichletL.Moments.AmplificationGlobal
+import NumberTheory.DirichletL.CenteredExceptionalCount
 
 namespace OAI
 

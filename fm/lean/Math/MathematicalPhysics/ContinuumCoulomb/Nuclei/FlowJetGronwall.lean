@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.FlowHigherComposition
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowHigherComposition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.GaloisCMType
-import algebraic_geometry.complex_multiplication.KnownAlgebraicity
+import AlgebraicGeometry.ComplexMultiplication.GaloisCMType
+import AlgebraicGeometry.ComplexMultiplication.KnownAlgebraicity
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-! # Lefschetz Normalization -/

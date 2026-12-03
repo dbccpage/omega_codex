@@ -1,8 +1,8 @@
-import analysis.nuclearity.QuotientCommutingBound
-import analysis.nuclearity.DenseUnitalCompletion
-import analysis.nuclearity.UnitalFaithfulRepresentation
-import analysis.nuclearity.MinimalTensorKernelFaithful
-import analysis.jiang_su.c_star_algebras.CStarNormCompletion
+import Analysis.Nuclearity.QuotientCommutingBound
+import Analysis.Nuclearity.DenseUnitalCompletion
+import Analysis.Nuclearity.UnitalFaithfulRepresentation
+import Analysis.Nuclearity.MinimalTensorKernelFaithful
+import Analysis.JiangSu.CStarAlgebras.CStarNormCompletion
 
 namespace OAI
 

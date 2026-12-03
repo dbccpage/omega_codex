@@ -1,4 +1,4 @@
-import analysis.strict_means.RectangleLog
+import Analysis.StrictMeans.RectangleLog
 
 namespace OAI
 

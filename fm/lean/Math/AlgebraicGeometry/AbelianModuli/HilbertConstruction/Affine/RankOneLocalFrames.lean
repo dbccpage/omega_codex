@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PrincipalRankOneSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.RankOneLocalBasis
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ModuleFrameFromSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.RestrictedSectionBases
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PrincipalRankOneSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.RankOneLocalBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ModuleFrameFromSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.RestrictedSectionBases
 
 /-! # Rank One Local Frames -/
 

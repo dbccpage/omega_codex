@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.rational.DictionaryDefinitions
-import geometry.cylinder_covering.rational.FieldDefinitions
-import geometry.cylinder_covering.rational.Similarity
+import Geometry.CylinderCovering.Rational.DictionaryDefinitions
+import Geometry.CylinderCovering.Rational.FieldDefinitions
+import Geometry.CylinderCovering.Rational.Similarity
 
 namespace OAI
 

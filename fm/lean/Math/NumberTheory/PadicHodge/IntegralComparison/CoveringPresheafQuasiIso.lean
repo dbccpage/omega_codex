@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.CoveringObjectsQuasiIso
-import number_theory.padic_hodge.integral_comparison.QuasiIsoFunctorIso
+import NumberTheory.PadicHodge.IntegralComparison.CoveringObjectsQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.QuasiIsoFunctorIso
 
 /-! # Covering Presheaf Quasi Iso -/
 

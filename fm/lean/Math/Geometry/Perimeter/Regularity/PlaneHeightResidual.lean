@@ -1,6 +1,6 @@
-import geometry.perimeter.regularity.ActualFiberMoments
-import geometry.perimeter.regularity.FiberLocalization
-import geometry.perimeter.regularity.PlaneWindowLift
+import Geometry.Perimeter.Regularity.ActualFiberMoments
+import Geometry.Perimeter.Regularity.FiberLocalization
+import Geometry.Perimeter.Regularity.PlaneWindowLift
 
 namespace OAI
 

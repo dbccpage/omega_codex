@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.LocalizedEvaluationStructure
+import Algebra.Finitistic.Localization.LocalizedEvaluationStructure
 
 namespace OAI
 noncomputable section

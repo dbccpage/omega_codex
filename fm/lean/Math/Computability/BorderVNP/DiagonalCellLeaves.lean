@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCellEntries
-import computability.border_vnp.CrossingProfileValue
-import computability.border_vnp.CrossingProfileScan
+import Computability.BorderVNP.DiagonalCellEntries
+import Computability.BorderVNP.CrossingProfileValue
+import Computability.BorderVNP.CrossingProfileScan
 
 /-! # Reading the expanded factors in one private cell -/
 

@@ -1,6 +1,6 @@
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
-import analysis.differential_forms.manifold.Algebra
-import analysis.differential_forms.manifold.SquareZero
+import Analysis.DifferentialForms.Manifold.Algebra
+import Analysis.DifferentialForms.Manifold.SquareZero
 import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
 import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 

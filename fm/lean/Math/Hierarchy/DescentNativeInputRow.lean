@@ -1,6 +1,6 @@
-import hierarchy.DescentCumulativeInputRows
-import hierarchy.DescentOrderedOffsetRAM
-import hierarchy.DescentPortFlowRAM
+import Hierarchy.DescentCumulativeInputRows
+import Hierarchy.DescentOrderedOffsetRAM
+import Hierarchy.DescentPortFlowRAM
 import Mathlib.Algebra.Order.Floor.Semifield
 
 namespace OAI

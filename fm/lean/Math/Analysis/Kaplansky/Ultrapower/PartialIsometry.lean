@@ -1,5 +1,5 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.stable_finiteness.Definitions
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.StableFiniteness.Definitions
 
 namespace OAI
 

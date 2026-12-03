@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Matrix.Hermitian
 import Mathlib.LinearAlgebra.Complex.Module
-import analysis.mutually_unbiased.completion.Superoperator
-import analysis.mutually_unbiased.completion.JointBasis
+import Analysis.MutuallyUnbiased.Completion.Superoperator
+import Analysis.MutuallyUnbiased.Completion.JointBasis
 
 namespace OAI
 

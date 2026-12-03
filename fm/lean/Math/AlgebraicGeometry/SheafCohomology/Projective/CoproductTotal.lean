@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.CoproductMatrixComponents
+import AlgebraicGeometry.SheafCohomology.Projective.CoproductMatrixComponents
 
 /-! # Coproduct Total -/
 

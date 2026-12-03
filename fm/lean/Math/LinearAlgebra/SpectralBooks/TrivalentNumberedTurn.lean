@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.planar_patch.TrivalentNamedForest
+import LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentNamedForest
 
 /-! # Vertex rotations of numbered trivalent pieces
 

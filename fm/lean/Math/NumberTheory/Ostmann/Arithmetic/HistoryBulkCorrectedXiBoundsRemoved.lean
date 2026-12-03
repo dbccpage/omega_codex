@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkCorrectedXiBoundsSupport
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkCorrectedXiBoundsSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingNetwork
-import computability.border_vnp.CrossingLayout
+import Computability.BorderVNP.CrossingNetwork
+import Computability.BorderVNP.CrossingLayout
 
 /-!
 # Three-junction networks for the balanced crossing terms

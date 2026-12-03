@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.Metric
-import algebraic_geometry.abelian_moduli.reference_family.reference.ModelDerivative
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.Metric
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.ModelDerivative
 
 /-! # Intrinsic Metric -/
 

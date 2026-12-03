@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.StandardSiegelMatrix
+import NumberTheory.ArithmeticGroups.Lattices.StandardSiegelMatrix
 import Mathlib.Order.Fin.Basic
 
 /-! # Diagonal Chamber Ratios -/

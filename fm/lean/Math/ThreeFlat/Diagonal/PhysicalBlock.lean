@@ -1,5 +1,5 @@
-import three_flat.diagonal.HalfMemory
-import three_flat.diagonal.AuxiliaryPath
+import ThreeFlat.Diagonal.HalfMemory
+import ThreeFlat.Diagonal.AuxiliaryPath
 
 namespace OAI
 /-! # Fixings and exact matrix of one block

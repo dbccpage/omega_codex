@@ -1,5 +1,5 @@
-import computability.border_vnp.CellLocalVisitMeter
-import computability.border_vnp.CellEmitSequenceCost
+import Computability.BorderVNP.CellLocalVisitMeter
+import Computability.BorderVNP.CellEmitSequenceCost
 
 /-! # Operational clock for traversing resolved private boxes -/
 

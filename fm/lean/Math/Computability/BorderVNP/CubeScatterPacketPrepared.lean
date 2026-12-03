@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterTrialPrefix
-import computability.border_vnp.CubeScatterVisits
-import computability.border_vnp.CubeISAOwnedPacketRowModel
+import Computability.BorderVNP.CubeScatterTrialPrefix
+import Computability.BorderVNP.CubeScatterVisits
+import Computability.BorderVNP.CubeISAOwnedPacketRowModel
 
 /-! # Feeding every native packet trial from the common row streams -/
 

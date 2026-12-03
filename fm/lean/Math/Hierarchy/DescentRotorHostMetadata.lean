@@ -1,5 +1,5 @@
-import hierarchy.DescentRotorWindowArchive
-import hierarchy.DescentGroupPeerOrder
+import Hierarchy.DescentRotorWindowArchive
+import Hierarchy.DescentGroupPeerOrder
 
 namespace OAI
 /-! # Short rotor reservation operands indexed by the real predecessor host roster -/

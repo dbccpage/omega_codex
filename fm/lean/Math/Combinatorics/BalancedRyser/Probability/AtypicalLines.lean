@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.incidence.AffineSecondMoment
-import combinatorics.balanced_ryser.incidence.ElementaryIncidence
+import Combinatorics.BalancedRyser.Incidence.AffineSecondMoment
+import Combinatorics.BalancedRyser.Incidence.ElementaryIncidence
 
 namespace OAI
 

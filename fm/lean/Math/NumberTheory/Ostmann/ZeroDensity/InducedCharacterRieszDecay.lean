@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.PrimitiveRieszErrorDecay
-import number_theory.ostmann.zero_density.PrincipalRieszDecay
+import NumberTheory.Ostmann.ZeroDensity.PrimitiveRieszErrorDecay
+import NumberTheory.Ostmann.ZeroDensity.PrincipalRieszDecay
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.global.PureIntrinsicCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Global.PureIntrinsicCoordinates
 
 /-! # Pure Adjunction Coordinates -/
 

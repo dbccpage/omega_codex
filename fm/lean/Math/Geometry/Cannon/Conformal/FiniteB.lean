@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.conformal.Normalizer
+import Geometry.Cannon.Conformal.Normalizer
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.ampleness.CoherentAffineFinite
-import number_theory.pi_exponent.approximation.IntegralLineSections
-import number_theory.pi_exponent.cohomology.CurveEuler
-import number_theory.pi_exponent.geometry.LineBundleCoherent
+import NumberTheory.PiExponent.Ampleness.CoherentAffineFinite
+import NumberTheory.PiExponent.Approximation.IntegralLineSections
+import NumberTheory.PiExponent.Cohomology.CurveEuler
+import NumberTheory.PiExponent.Geometry.LineBundleCoherent
 
 namespace OAI
 

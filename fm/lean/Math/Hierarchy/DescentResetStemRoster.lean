@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalFallbackPanel
-import hierarchy.DescentRotorInstalledMatrix
+import Hierarchy.DescentPhysicalFallbackPanel
+import Hierarchy.DescentRotorInstalledMatrix
 
 namespace OAI
 /-! # Stored signed donors for every public reset half-stem at its terminal -/

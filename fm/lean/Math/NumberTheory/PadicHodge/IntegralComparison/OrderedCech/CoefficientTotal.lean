@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.CoefficientChange
-import algebraic_geometry.crystalline.cohomology.finite.TotalComparison
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.CoefficientChange
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.TotalComparison
 import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology
 
 /-! # Coefficient Total -/

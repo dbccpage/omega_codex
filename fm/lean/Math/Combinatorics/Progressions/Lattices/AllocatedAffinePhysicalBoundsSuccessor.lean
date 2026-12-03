@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateRoundedThresholdSuccessor
-import combinatorics.progressions.lattices.AllocatedAffineCanonicalBackendBudget
-import combinatorics.progressions.nilpotent.NativeResetBracketGeometry
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateRoundedThresholdSuccessor
+import Combinatorics.Progressions.Lattices.AllocatedAffineCanonicalBackendBudget
+import Combinatorics.Progressions.Nilpotent.NativeResetBracketGeometry
 
 namespace OAI
 

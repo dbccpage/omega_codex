@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.dynamics.Crossing
+import Probability.SKBarriers.Dynamics.Crossing
 
 namespace OAI
 

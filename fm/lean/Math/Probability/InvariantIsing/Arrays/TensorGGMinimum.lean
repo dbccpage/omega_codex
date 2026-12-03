@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorCoordinateMinimum
-import probability.invariant_ising.arrays.TensorFiniteGG
+import Probability.InvariantIsing.Arrays.TensorCoordinateMinimum
+import Probability.InvariantIsing.Arrays.TensorFiniteGG
 
 namespace OAI
 

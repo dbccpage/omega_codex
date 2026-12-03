@@ -1,5 +1,5 @@
-import hierarchy.DescentOrderedRotorItems
-import hierarchy.DescentGoodBase
+import Hierarchy.DescentOrderedRotorItems
+import Hierarchy.DescentGoodBase
 
 namespace OAI
 /-! # Reading one public digit of a configured rotor packet row -/

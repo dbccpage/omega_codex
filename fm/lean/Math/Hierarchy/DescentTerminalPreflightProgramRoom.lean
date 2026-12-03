@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPreflightInvoice
-import hierarchy.DescentTerminalPreflightCalibration
-import hierarchy.DescentTerminalPreflightBook
+import Hierarchy.DescentTerminalPreflightInvoice
+import Hierarchy.DescentTerminalPreflightCalibration
+import Hierarchy.DescentTerminalPreflightBook
 
 namespace OAI
 /-! # Paying the actual preflight program from the selected room for its numeric registers -/

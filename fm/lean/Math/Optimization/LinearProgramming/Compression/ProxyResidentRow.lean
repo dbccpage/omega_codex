@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.ProxyResidentEncode
+import Optimization.LinearProgramming.Compression.ProxyResidentEncode
 
 /-! A descending in-place expansion of one logical numerical cache word into the
 two separate even physical lanes. The still-unread logical prefix is preserved. -/

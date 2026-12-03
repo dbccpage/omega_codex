@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.FinSuccessorBasisLift
-import number_theory.arithmetic_groups.lattices.FractionalBasisLift
-import number_theory.arithmetic_groups.lattices.OrthogonalBasisLift
+import NumberTheory.ArithmeticGroups.Lattices.FinSuccessorBasisLift
+import NumberTheory.ArithmeticGroups.Lattices.FractionalBasisLift
+import NumberTheory.ArithmeticGroups.Lattices.OrthogonalBasisLift
 
 /-! # Reduced Lattice Basis Existence -/
 

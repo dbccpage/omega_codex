@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.projections.NeighborProjectionEstimates
+import Analysis.RieszRectifiability.Projections.NeighborProjectionEstimates
 
 namespace OAI
 

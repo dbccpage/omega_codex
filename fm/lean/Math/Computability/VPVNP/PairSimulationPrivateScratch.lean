@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationHistogramFrame
+import Computability.VPVNP.PairSimulationHistogramFrame
 
 /-!
 # Private arrays and pointwise dependence on the incoming memory

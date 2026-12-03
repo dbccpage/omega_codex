@@ -1,6 +1,6 @@
-import probability.free_ising.brownian.ArrayLaw
-import probability.free_ising.estimates.BoundedInnovationDrift
-import probability.free_ising.factors.ContinuousRecovery
+import Probability.FreeIsing.Brownian.ArrayLaw
+import Probability.FreeIsing.Estimates.BoundedInnovationDrift
+import Probability.FreeIsing.Factors.ContinuousRecovery
 
 namespace OAI
 

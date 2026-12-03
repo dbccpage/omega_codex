@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.CutOuterLaw
+import Analysis.CoulombIonization.Localization.CutOuterLaw
 
 namespace OAI
 

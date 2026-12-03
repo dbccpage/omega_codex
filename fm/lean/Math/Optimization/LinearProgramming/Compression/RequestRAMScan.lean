@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.RequestRAM
+import Optimization.LinearProgramming.Compression.RequestRAM
 import Mathlib.Data.List.OfFn
 
 /-! The fixed-order scan of the whole reduced graph basis on the scalar RAM. -/

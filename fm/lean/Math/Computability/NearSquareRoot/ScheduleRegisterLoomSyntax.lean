@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRegisterLoomAligned
-import computability.near_square_root.InterchangeROMEffectiveSeries
+import Computability.NearSquareRoot.ScheduleRegisterLoomAligned
+import Computability.NearSquareRoot.InterchangeROMEffectiveSeries
 
 /-! # Computable syntax of aligned columns and record operations -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousFourierPairing
-import mathematical_physics.defocusing_nls.linear.HomogeneousFreePhysical
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFourierPairing
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFreePhysical
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.three_state.Projection
-import probability.three_state.ScalarBounds
+import Probability.ThreeState.Projection
+import Probability.ThreeState.ScalarBounds
 
 namespace OAI
 

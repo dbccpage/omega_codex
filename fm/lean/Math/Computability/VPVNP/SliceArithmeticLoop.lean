@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeISAPorts
-import computability.vpvnp.StructuredStackLoop
+import Computability.VPVNP.RAMTapeISAPorts
+import Computability.VPVNP.StructuredStackLoop
 
 /-!
 # A finite-control counted scan of a coefficient stream

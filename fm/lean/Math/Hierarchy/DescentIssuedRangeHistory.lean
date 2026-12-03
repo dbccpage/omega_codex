@@ -1,6 +1,6 @@
-import hierarchy.DescentRangeHistoryCuts
-import hierarchy.DescentRangePaddingCuts
-import hierarchy.DescentDatedBranchEvents
+import Hierarchy.DescentRangeHistoryCuts
+import Hierarchy.DescentRangePaddingCuts
+import Hierarchy.DescentDatedBranchEvents
 
 namespace OAI
 /-! Recover all three retained range digits from the registered events of a single branch. -/

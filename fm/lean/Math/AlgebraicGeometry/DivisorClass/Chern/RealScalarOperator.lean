@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ScalarOneFormDerivative
-import analysis.differential_forms.manifold.ComplexDerivativeParts
+import AlgebraicGeometry.DivisorClass.Chern.ScalarOneFormDerivative
+import Analysis.DifferentialForms.Manifold.ComplexDerivativeParts
 
 /-! # Real Scalar Operator -/
 

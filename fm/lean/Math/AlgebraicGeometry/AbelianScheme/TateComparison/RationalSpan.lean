@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Cartan
-import algebraic_geometry.abelian_scheme.tate_comparison.HeckeKernel
+import AlgebraicGeometry.AbelianScheme.TateComparison.Cartan
+import AlgebraicGeometry.AbelianScheme.TateComparison.HeckeKernel
 
 /-! # Rational Span -/
 

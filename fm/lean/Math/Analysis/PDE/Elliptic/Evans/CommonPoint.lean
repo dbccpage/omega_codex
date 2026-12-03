@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.HarnackSource
+import Analysis.PDE.Elliptic.HarnackSource
 
 open Set _root_.MeasureTheory
 open scoped ENNReal

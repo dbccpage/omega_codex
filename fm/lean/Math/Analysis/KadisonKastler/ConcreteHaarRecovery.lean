@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ConcreteHaarArc
-import analysis.kadison_kastler.HaarProjectionApproximation
-import analysis.kadison_kastler.HaarRecovery
+import Analysis.KadisonKastler.ConcreteHaarArc
+import Analysis.KadisonKastler.HaarProjectionApproximation
+import Analysis.KadisonKastler.HaarRecovery
 
 namespace OAI
 

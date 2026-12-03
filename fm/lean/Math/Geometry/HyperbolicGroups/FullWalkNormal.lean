@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.FrozenWalk
-import geometry.hyperbolic_groups.WalkRadial
-import geometry.hyperbolic_groups.FrozenCancel
+import Geometry.HyperbolicGroups.FrozenWalk
+import Geometry.HyperbolicGroups.WalkRadial
+import Geometry.HyperbolicGroups.FrozenCancel
 
 namespace OAI
 

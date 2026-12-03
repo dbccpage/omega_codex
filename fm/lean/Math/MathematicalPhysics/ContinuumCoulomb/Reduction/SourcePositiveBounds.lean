@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.programs.MediatorUnaryProgram
-import mathematical_physics.continuum_coulomb.programs.PolynomialUnaryBounds
-import mathematical_physics.continuum_coulomb.reduction.SourceNormalizationCorrectness
-import mathematical_physics.continuum_coulomb.reduction.SourceEncodingSize
+import MathematicalPhysics.ContinuumCoulomb.Programs.MediatorUnaryProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.PolynomialUnaryBounds
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceNormalizationCorrectness
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceEncodingSize
 
 namespace OAI
 

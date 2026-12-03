@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateOneSidedBudgetFrequency
-import number_theory.ostmann.characters.TemplateOneSidedRelabelSampled
-import number_theory.ostmann.characters.TemplateOneSidedSupportSurvivingExpressions
+import NumberTheory.Ostmann.Characters.TemplateOneSidedBudgetFrequency
+import NumberTheory.Ostmann.Characters.TemplateOneSidedRelabelSampled
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSupportSurvivingExpressions
 
 namespace OAI
 

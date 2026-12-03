@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SpinAverageBoundary
+import MathematicalPhysics.Heisenberg.SpinAverageBoundary
 
 namespace OAI
 

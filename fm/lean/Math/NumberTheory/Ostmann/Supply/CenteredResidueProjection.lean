@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.SparseResidueProjection
+import NumberTheory.Ostmann.Characters.SparseResidueProjection
 
 namespace OAI
 

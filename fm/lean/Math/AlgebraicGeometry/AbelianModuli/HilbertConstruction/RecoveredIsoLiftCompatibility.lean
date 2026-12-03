@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RecoveredIsoLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RecoveredIsoLift
 
 /-! # Recovered Iso Lift Compatibility -/
 

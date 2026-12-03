@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.SplitUnitary
+import RepresentationTheory.Theta.Adelic.SplitUnitary
 
 /-! # Split Inverse Continuous -/
 

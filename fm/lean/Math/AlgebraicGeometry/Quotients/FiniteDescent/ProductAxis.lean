@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.StructureCech
-import algebraic_geometry.quotients.finite_descent.ProductSliceCechMaps
-import algebraic_geometry.quotients.finite_descent.PointedProductCechBoundary
+import AlgebraicGeometry.Quotients.FiniteDescent.StructureCech
+import AlgebraicGeometry.Quotients.FiniteDescent.ProductSliceCechMaps
+import AlgebraicGeometry.Quotients.FiniteDescent.PointedProductCechBoundary
 
 /-! # Product Axis -/
 

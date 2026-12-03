@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMStageSelectWordBound
-import computability.near_square_root.InterchangeROMStageVerifySelected
-import computability.near_square_root.InterchangePayloadBank
+import Computability.NearSquareRoot.InterchangeROMStageSelectWordBound
+import Computability.NearSquareRoot.InterchangeROMStageVerifySelected
+import Computability.NearSquareRoot.InterchangePayloadBank
 
 /-! # Actual child ledgers between successive typed sparse movement states
 

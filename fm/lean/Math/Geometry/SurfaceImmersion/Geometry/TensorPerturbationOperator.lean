@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialPerturbationOperator
+import Geometry.SurfaceImmersion.Correction.PolynomialPerturbationOperator
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.RootNotDestination
-import number_theory.ordinary_correlations.high_trace.SourcePivotAbsorb
+import NumberTheory.OrdinaryCorrelations.HighTrace.RootNotDestination
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourcePivotAbsorb
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentOperandSourceAddressPieces
-import hierarchy.DescentDatedOperandRootSize
-import hierarchy.DescentDatedOperandHeadBill
-import hierarchy.DescentDatedPriorOperandRate
-import hierarchy.DescentDatedMaterialExtent
+import Hierarchy.DescentOperandSourceAddressPieces
+import Hierarchy.DescentDatedOperandRootSize
+import Hierarchy.DescentDatedOperandHeadBill
+import Hierarchy.DescentDatedPriorOperandRate
+import Hierarchy.DescentDatedMaterialExtent
 
 namespace OAI
 /-! All physical pages from the newborn mouth through the final ticket resolver input. -/

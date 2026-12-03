@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PartialComplexScaledQuadrature
+import Combinatorics.Progressions.Estimates.PartialComplexScaledQuadrature
 
 namespace OAI
 

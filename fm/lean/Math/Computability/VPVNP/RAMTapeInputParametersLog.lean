@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeWordSlice
-import computability.vpvnp.RAMTapeStacks
+import Computability.VPVNP.RAMTapeWordSlice
+import Computability.VPVNP.RAMTapeStacks
 import Mathlib.Tactic.DeriveFintype
 import Mathlib.Data.Nat.Log
 

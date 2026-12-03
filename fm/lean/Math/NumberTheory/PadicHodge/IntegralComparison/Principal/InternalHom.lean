@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.LiteralHomEquiv
-import number_theory.padic_hodge.integral_comparison.principal.ModuleFunctor
-import number_theory.padic_hodge.integral_comparison.HomCoefficientFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Principal.LiteralHomEquiv
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ModuleFunctor
+import NumberTheory.PadicHodge.IntegralComparison.HomCoefficientFunctor
 
 /-! # Internal Hom -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.sampling.ActualForecastDataNativeProductBudget
-import combinatorics.progressions.sampling.ForecastInactiveSlicedCappedContinuousSource
+import Combinatorics.Progressions.Sampling.ActualForecastDataNativeProductBudget
+import Combinatorics.Progressions.Sampling.ForecastInactiveSlicedCappedContinuousSource
 
 namespace OAI
 

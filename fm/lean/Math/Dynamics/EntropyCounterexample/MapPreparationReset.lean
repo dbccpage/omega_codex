@@ -1,6 +1,6 @@
-import dynamics.entropy_counterexample.MapSignals
-import dynamics.entropy_counterexample.RegisterReset
-import dynamics.entropy_counterexample.ClockDynamics
+import Dynamics.EntropyCounterexample.MapSignals
+import Dynamics.EntropyCounterexample.RegisterReset
+import Dynamics.EntropyCounterexample.ClockDynamics
 
 namespace OAI
 

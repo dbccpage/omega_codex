@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseGraphLaw
+import Combinatorics.KMedian.Sparse.SparseGraphLaw
 
 namespace OAI
 

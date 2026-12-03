@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.Isomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.Isomorphisms
 
 /-! # Multilinear Restriction -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.ProductComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.OfPowersComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.ProductComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.OfPowersComposition
 
 /-! # Tensor Power Comparison -/
 

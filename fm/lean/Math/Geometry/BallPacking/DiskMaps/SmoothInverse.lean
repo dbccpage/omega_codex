@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.residues.AreaPolarChart
+import Geometry.BallPacking.Residues.AreaPolarChart
 
 namespace OAI
 

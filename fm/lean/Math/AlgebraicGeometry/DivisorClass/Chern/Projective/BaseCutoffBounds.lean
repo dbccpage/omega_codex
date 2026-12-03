@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective.BaseChartCutoffs
-import algebraic_geometry.divisor_class.chern.projective.CutoffEnergy
-import algebraic_geometry.divisor_class.chern.positive.BochnerCutoff
+import AlgebraicGeometry.DivisorClass.Chern.Projective.BaseChartCutoffs
+import AlgebraicGeometry.DivisorClass.Chern.Projective.CutoffEnergy
+import AlgebraicGeometry.DivisorClass.Chern.Positive.BochnerCutoff
 
 /-! # Base Cutoff Bounds -/
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ProfileTransitionProgram
-import combinatorics.contingency_tables.transport.ListedReferenceDecision
+import Combinatorics.ContingencyTables.Sampling.ProfileTransitionProgram
+import Combinatorics.ContingencyTables.Transport.ListedReferenceDecision
 
 namespace OAI
 

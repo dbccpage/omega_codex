@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth.StandardEtaleCoordinates
-import number_theory.padic_hodge.integral_comparison.smooth_proper.ZeroFrames
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.StandardEtaleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.ZeroFrames
 
 /-! # Standard Cover -/
 

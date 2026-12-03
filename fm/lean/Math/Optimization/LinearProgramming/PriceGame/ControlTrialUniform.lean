@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlTrialLiveParts
+import Optimization.LinearProgramming.PriceGame.ControlTrialLiveParts
 
 /-! The complete arbitrary-reply run and returned packet depend on the local
 numerical market specification. The concrete market discharges it in NativeCorrect. -/

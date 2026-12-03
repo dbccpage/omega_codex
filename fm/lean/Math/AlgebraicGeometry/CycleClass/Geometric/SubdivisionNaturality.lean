@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.SubdivisionOperator
-import algebraic_geometry.cycle_class.geometric.SimplexFillings
+import AlgebraicGeometry.CycleClass.Geometric.SubdivisionOperator
+import AlgebraicGeometry.CycleClass.Geometric.SimplexFillings
 
 /-! # Subdivision Naturality -/
 

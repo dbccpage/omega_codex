@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedState
+import Computability.BorderVNP.PackedInheritedState
 
 /-! # Unique staging for an inherited interval layer
 

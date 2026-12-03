@@ -1,5 +1,5 @@
-import hierarchy.DescentInstalledFreshArgument
-import hierarchy.DescentRetainedRelayFee
+import Hierarchy.DescentInstalledFreshArgument
+import Hierarchy.DescentRetainedRelayFee
 
 namespace OAI
 /-! # A dated fresh reset node reads its own original ordered relay or selected router socket -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ComplexRealFundamental
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntegralChartPartition
-import algebraic_geometry.hodge_conjecture.theta_cycle.RealCoordinateMeasure
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ComplexRealFundamental
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntegralChartPartition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RealCoordinateMeasure
 
 /-! # Canonical Real Integral -/
 

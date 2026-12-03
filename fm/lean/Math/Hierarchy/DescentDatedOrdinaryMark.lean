@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryMarkPortHeader
-import hierarchy.DescentOrdinaryMarkNative
-import hierarchy.DescentDatedMaterialPhase
-import hierarchy.DescentDatedPriorHeaderProgram
+import Hierarchy.DescentOrdinaryMarkPortHeader
+import Hierarchy.DescentOrdinaryMarkNative
+import Hierarchy.DescentDatedMaterialPhase
+import Hierarchy.DescentDatedPriorHeaderProgram
 
 namespace OAI
 /-! The original wire-to-mark publisher between the venue roster and the signed ordinary program. -/

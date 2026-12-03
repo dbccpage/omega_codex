@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.GramDirectionalError
-import geometry.rcd.coordinates.SplittingApproximation
+import Geometry.RCD.Harmonic.GramDirectionalError
+import Geometry.RCD.Coordinates.SplittingApproximation
 
 namespace OAI
 

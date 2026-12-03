@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.geometry.SmoothCollarTrace
+import Analysis.Conductivity.Geometry.SmoothCollarTrace
 
 namespace OAI
 

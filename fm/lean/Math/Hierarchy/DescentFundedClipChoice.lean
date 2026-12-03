@@ -1,10 +1,10 @@
-import hierarchy.DescentFundedClipNumbers
-import hierarchy.DescentFundedRasterScaled
-import hierarchy.DescentOrdinaryVenueClipDensity
-import hierarchy.DescentOrdinaryAfterSigned
-import hierarchy.DescentPhysicalSignedFormat
-import hierarchy.DescentIssuedPublicDonor
-import hierarchy.DescentDatedSignedInput
+import Hierarchy.DescentFundedClipNumbers
+import Hierarchy.DescentFundedRasterScaled
+import Hierarchy.DescentOrdinaryVenueClipDensity
+import Hierarchy.DescentOrdinaryAfterSigned
+import Hierarchy.DescentPhysicalSignedFormat
+import Hierarchy.DescentIssuedPublicDonor
+import Hierarchy.DescentDatedSignedInput
 
 namespace OAI
 /-! # The funded physical date at the pitches of its actual two incoming banks -/

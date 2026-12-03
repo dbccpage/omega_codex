@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanCellProfileAffinity
-import group_theory.polycyclic_recognition.geometry.CartanCellPairLaws
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCellProfileAffinity
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCellPairLaws
 
 namespace OAI
 

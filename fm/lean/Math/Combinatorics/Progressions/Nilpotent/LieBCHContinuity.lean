@@ -7,9 +7,9 @@ import Mathlib.GroupTheory.Nilpotent
 import Mathlib.RingTheory.Adjoin.Polynomial.Basic
 import Mathlib.RingTheory.Nilpotent.Exp
 import Mathlib.Topology.Algebra.Module.FiniteDimension
-import combinatorics.progressions.estimates.FormalExpLog
-import combinatorics.progressions.estimates.FreeLieTreeCoefficientBounds
-import combinatorics.progressions.nilpotent.NilpotentBilinearExponential
+import Combinatorics.Progressions.Estimates.FormalExpLog
+import Combinatorics.Progressions.Estimates.FreeLieTreeCoefficientBounds
+import Combinatorics.Progressions.Nilpotent.NilpotentBilinearExponential
 
 namespace OAI
 

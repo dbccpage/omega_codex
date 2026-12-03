@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.QuasicoherentPushforward
-import algebraic_geometry.sheaf_cohomology.cech.Comparison
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechAllDegrees
+import AlgebraicGeometry.PELModuli.IntegralModel.QuasicoherentPushforward
+import AlgebraicGeometry.SheafCohomology.Cech.Comparison
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechAllDegrees
 
 /-! # Acyclic Pushforward Comparison -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.AmpleTriviality
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointLineBundleTriviality
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.AffinePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.AmpleTriviality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointLineBundleTriviality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.AffinePullback
 
 /-! # Contracted Ample Pullbacks -/
 

@@ -1,4 +1,4 @@
-import analysis.backward_intertwiners.OperatorTransport
+import Analysis.BackwardIntertwiners.OperatorTransport
 
 namespace OAI
 

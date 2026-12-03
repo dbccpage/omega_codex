@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.RationalCocycleExt
-import combinatorics.chromatic.graded_algebra.RationalShearCocycle
-import combinatorics.chromatic.quantum_torus.RationalPureAction
+import Combinatorics.Chromatic.Walls.RationalCocycleExt
+import Combinatorics.Chromatic.GradedAlgebra.RationalShearCocycle
+import Combinatorics.Chromatic.QuantumTorus.RationalPureAction
 
 namespace OAI
 

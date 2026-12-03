@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.moore.Divergence
-import analysis.normed.function.holder.banach.Composition
+import Analysis.PDE.Dirichlet.Moore.Divergence
+import Analysis.Normed.Function.Holder.Banach.Composition
 
 open Set Filter InnerProductSpace
 open scoped Topology Matrix Matrix.Norms.Elementwise MatrixOrder ComplexOrder ContDiff

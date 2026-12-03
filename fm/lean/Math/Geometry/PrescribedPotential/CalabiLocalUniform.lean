@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.prescribed_potential.CalabiCutoffFrames
-import geometry.prescribed_potential.CalabiCutoffPoint
-import geometry.prescribed_potential.CalabiFrameScalars
-import geometry.prescribed_potential.CalabiPointInequalities
-import geometry.prescribed_potential.CalabiRicciFrames
-import geometry.prescribed_potential.MatrixFrameNormalization
+import Geometry.PrescribedPotential.CalabiCutoffFrames
+import Geometry.PrescribedPotential.CalabiCutoffPoint
+import Geometry.PrescribedPotential.CalabiFrameScalars
+import Geometry.PrescribedPotential.CalabiPointInequalities
+import Geometry.PrescribedPotential.CalabiRicciFrames
+import Geometry.PrescribedPotential.MatrixFrameNormalization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.PolynomialEtale
+import AlgebraicGeometry.Resolution.Blowups.PolynomialEtale
 import Mathlib.Logic.Equiv.Option
 
 /-! # At Variable -/

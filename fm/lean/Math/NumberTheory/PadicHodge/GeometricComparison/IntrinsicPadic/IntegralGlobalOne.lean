@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.InjectiveCechGlobal
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralCechOne
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.InjectiveCechGlobal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralCechOne
 
 /-! # Integral Global One -/
 

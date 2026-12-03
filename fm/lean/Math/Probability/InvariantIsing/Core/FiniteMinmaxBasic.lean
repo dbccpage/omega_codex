@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.FiniteMinmax
+import Probability.InvariantIsing.Core.FiniteMinmax
 
 namespace OAI
 

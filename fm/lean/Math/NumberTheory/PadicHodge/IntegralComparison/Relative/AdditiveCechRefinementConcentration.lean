@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.relative.AdditiveCechConcentration
-import number_theory.padic_hodge.integral_comparison.ConcentrationLocalRecovery
+import NumberTheory.PadicHodge.IntegralComparison.Relative.AdditiveCechConcentration
+import NumberTheory.PadicHodge.IntegralComparison.ConcentrationLocalRecovery
 
 /-! # Additive Cech Refinement Concentration -/
 

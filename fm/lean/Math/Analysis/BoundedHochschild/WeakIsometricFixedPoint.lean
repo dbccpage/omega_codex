@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.MinimalIsometricOrbit
-import analysis.bounded_hochschild.CompactConvexCenter
+import Analysis.BoundedHochschild.MinimalIsometricOrbit
+import Analysis.BoundedHochschild.CompactConvexCenter
 
 namespace OAI
 

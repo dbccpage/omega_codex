@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.InitialPairBounds
-import optimization.linear_programming.recovery.PairBuilderProgram
+import Optimization.LinearProgramming.Recovery.InitialPairBounds
+import Optimization.LinearProgramming.Recovery.PairBuilderProgram
 
 /-! Public layout, retained source data, and the actual initial pair-building ROM
 common to the rational and ordered-field executions. -/

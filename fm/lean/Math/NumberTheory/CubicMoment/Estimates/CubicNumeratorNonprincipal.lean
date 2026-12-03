@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubicNumeratorOrder
-import number_theory.cubic_moment.estimates.PrimaryCharacterNonprincipal
+import NumberTheory.CubicMoment.Estimates.CubicNumeratorOrder
+import NumberTheory.CubicMoment.Estimates.PrimaryCharacterNonprincipal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousProductCompact
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearization
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousProductCompact
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearization
 
 namespace OAI
 

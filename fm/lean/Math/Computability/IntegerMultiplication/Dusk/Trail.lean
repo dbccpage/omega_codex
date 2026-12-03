@@ -1,5 +1,5 @@
-import computability.integer_multiplication.dusk.Moat
-import computability.integer_multiplication.net.Second
+import Computability.IntegerMultiplication.Dusk.Moat
+import Computability.IntegerMultiplication.Net.Second
 
 namespace OAI
 namespace Computability

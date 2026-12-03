@@ -1,7 +1,7 @@
-import arithmetic_geometry.ordinary_locus.openness.BaseRingCohomologyScalars
-import arithmetic_geometry.ordinary_locus.openness.LineBundleQuasicoherent
-import algebraic_geometry.sheaf_cohomology.projective.TwistCechFinite
-import algebraic_geometry.sheaf_cohomology.projective.BaseFiniteness
+import ArithmeticGeometry.OrdinaryLocus.Openness.BaseRingCohomologyScalars
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundleQuasicoherent
+import AlgebraicGeometry.SheafCohomology.Projective.TwistCechFinite
+import AlgebraicGeometry.SheafCohomology.Projective.BaseFiniteness
 
 /-! # Projective Cohomology Finiteness -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.jets.PolynomialJets
+import AlgebraicGeometry.Seshadri.Jets.PolynomialJets
 
 namespace OAI
 

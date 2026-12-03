@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledBudget
-import computability.near_square_root.CRTControlledBenes
+import Computability.NearSquareRoot.CRTControlledBudget
+import Computability.NearSquareRoot.CRTControlledBenes
 
 /-! # Allocating address space for synchronized switch stages
 

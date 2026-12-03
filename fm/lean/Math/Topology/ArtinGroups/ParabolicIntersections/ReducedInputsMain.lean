@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.ConditionalMain
-import topology.artin_groups.parabolic_intersections.FoldingGcd
+import Topology.ArtinGroups.ParabolicIntersections.ConditionalMain
+import Topology.ArtinGroups.ParabolicIntersections.FoldingGcd
 
 namespace OAI
 

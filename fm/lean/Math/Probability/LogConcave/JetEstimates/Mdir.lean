@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.jet_estimates.MixedJetAdd
+import Probability.LogConcave.JetEstimates.MixedJetAdd
 
 namespace OAI
 

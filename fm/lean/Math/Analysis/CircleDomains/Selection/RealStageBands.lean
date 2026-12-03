@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.RealTransferStage
+import Analysis.CircleDomains.Transfer.RealTransferStage
 
 namespace OAI
 

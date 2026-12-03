@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaInversionFiniteCompletion
+import NumberTheory.CubicMoment.Theta.CubicThetaInversionFiniteCompletion
 
 namespace OAI
 

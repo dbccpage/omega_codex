@@ -1,4 +1,4 @@
-import probability.free_ising.trees.BroadcastLocality
+import Probability.FreeIsing.Trees.BroadcastLocality
 
 namespace OAI
 

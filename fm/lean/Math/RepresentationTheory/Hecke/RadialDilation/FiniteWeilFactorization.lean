@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.FiniteBlockIntertwiner
-import representation_theory.hecke.radial_dilation.PadicTensorCommutant
-import representation_theory.hecke.radial_dilation.TensorCommutant
+import RepresentationTheory.Hecke.RadialDilation.FiniteBlockIntertwiner
+import RepresentationTheory.Hecke.RadialDilation.PadicTensorCommutant
+import RepresentationTheory.Hecke.RadialDilation.TensorCommutant
 
 /-! # Finite Weil Factorization -/
 

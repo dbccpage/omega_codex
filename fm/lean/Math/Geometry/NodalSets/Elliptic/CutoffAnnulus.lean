@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.SmoothCutoff
+import Geometry.NodalSets.Elliptic.SmoothCutoff
 
 namespace OAI
 

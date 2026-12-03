@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarIssuedEvidence
+import Computability.BorderVNP.DiagonalCalendarIssuedEvidence
 
 /-! # Native issuing evidence with the calendar's actual saved placement -/
 

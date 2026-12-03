@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaPeriodComparison
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.ThetaThetaCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.theta.Reindex
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PoissonAutomorphy
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaPeriodComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.ThetaThetaCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Theta.Reindex
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PoissonAutomorphy
 
 /-! # Theta Theta Comparison -/
 

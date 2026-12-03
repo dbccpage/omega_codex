@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryCapacity
-import computability.border_vnp.PackedHistoryEpoch
+import Computability.BorderVNP.PackedHistoryCapacity
+import Computability.BorderVNP.PackedHistoryEpoch
 
 /-! # Forgetting auxiliary state in a physical histogram tree
 

@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.Basic
-import algebra.auslander_reiten.base_change.ScalarExtensionHomExact
-import algebra.auslander_reiten.base_change.ScalarExtensionCokernel
+import Algebra.AuslanderReiten.Basic
+import Algebra.AuslanderReiten.BaseChange.ScalarExtensionHomExact
+import Algebra.AuslanderReiten.BaseChange.ScalarExtensionCokernel
 
 namespace OAI
 

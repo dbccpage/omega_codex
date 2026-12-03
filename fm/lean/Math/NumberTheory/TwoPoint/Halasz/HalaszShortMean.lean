@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszShortL1
+import NumberTheory.TwoPoint.Halasz.HalaszShortL1
 
 namespace OAI
 

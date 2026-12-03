@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.open.PullbackImmersion
-import algebraic_geometry.cycle_class.thom.CommutingSquare
+import AlgebraicGeometry.Divisors.LineBundles.Open.PullbackImmersion
+import AlgebraicGeometry.CycleClass.Thom.CommutingSquare
 
 /-! # Thom Open Pullback -/
 

@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.PartitionRank
+import Combinatorics.ThinTrees.PartitionRank
 
 namespace OAI
 

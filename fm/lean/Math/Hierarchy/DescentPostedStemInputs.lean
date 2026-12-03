@@ -1,7 +1,7 @@
-import hierarchy.DescentDateStemRegisterRead
-import hierarchy.DescentCalendarOriginalStems
-import hierarchy.DescentPhysicalPublicOriginalFrame
-import hierarchy.DescentOriginalStemWordIssue
+import Hierarchy.DescentDateStemRegisterRead
+import Hierarchy.DescentCalendarOriginalStems
+import Hierarchy.DescentPhysicalPublicOriginalFrame
+import Hierarchy.DescentOriginalStemWordIssue
 
 namespace OAI
 /-! # The six acquired stem inputs in the memory read by the numbered stem pass -/

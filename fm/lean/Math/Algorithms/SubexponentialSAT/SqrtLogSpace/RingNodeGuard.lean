@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.RingNodeSetup
+import Algorithms.SubexponentialSAT.SqrtLogSpace.RingNodeSetup
 
 /-! A fresh physical peek restores the outer node-loop guard after arbitrary
 query callbacks. The encoded cursor is preserved, so `readNode` consumes its

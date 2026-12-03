@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.periodic.SchauderAbsorption
-import analysis.pde.schauder.dirichlet.PointwiseSchauderCover
+import Analysis.PDE.Dirichlet.Periodic.SchauderAbsorption
+import Analysis.PDE.Schauder.Dirichlet.PointwiseSchauderCover
 
 open Set Metric Module
 noncomputable section

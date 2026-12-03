@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.CascadePair
+import Probability.IsingPerceptron.CascadePair
 
 namespace OAI
 

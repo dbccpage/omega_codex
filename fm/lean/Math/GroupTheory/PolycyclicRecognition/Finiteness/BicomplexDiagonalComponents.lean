@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.BicomplexDiagonalDifferential
+import GroupTheory.PolycyclicRecognition.Finiteness.BicomplexDiagonalDifferential
 
 namespace OAI
 

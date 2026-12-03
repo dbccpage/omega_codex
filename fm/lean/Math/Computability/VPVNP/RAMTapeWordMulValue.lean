@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeWord
+import Computability.VPVNP.RAMTapeWord
 import Mathlib.Data.Nat.ModEq
 
 /-!

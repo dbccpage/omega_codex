@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.fermion.Fock
-import linear_algebra.spectral_books.fermion.WickContraction
+import LinearAlgebra.SpectralBooks.Fermion.Fock
+import LinearAlgebra.SpectralBooks.Fermion.WickContraction
 
 /-! # Finite exterior-algebra matrices for the Laurent fields -/
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothImageArea
-import analysis.circle_domains.rigidity.PrincipalCircleFlux
+import Analysis.CircleDomains.Sobolev.SmoothImageArea
+import Analysis.CircleDomains.Rigidity.PrincipalCircleFlux
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.OmegaPowerSyntax
-import computability.degree_rigidity.set_models.InternalOrdinalCodes
+import Computability.DegreeRigidity.OrdinalCodes.OmegaPowerSyntax
+import Computability.DegreeRigidity.SetModels.InternalOrdinalCodes
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.AmplitudeApproximation
+import Analysis.LipschitzHilbert.Estimates.AmplitudeApproximation
 
 namespace OAI
 

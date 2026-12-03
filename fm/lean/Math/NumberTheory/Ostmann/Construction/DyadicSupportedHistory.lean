@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.SupportedHistoryCancellation
-import number_theory.ostmann.construction.HarmonicBlockRecombination
-import number_theory.ostmann.construction.DyadicPrimeRange
+import NumberTheory.Ostmann.Arithmetic.SupportedHistoryCancellation
+import NumberTheory.Ostmann.Construction.HarmonicBlockRecombination
+import NumberTheory.Ostmann.Construction.DyadicPrimeRange
 
 namespace OAI
 

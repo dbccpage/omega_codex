@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.period_invariants.CrystallineTwistCohomology
-import number_theory.padic_hodge.period_invariants.WittFrobeniusGeometry
-import number_theory.padic_hodge.period_invariants.SemilinearBaseChange
-import number_theory.padic_hodge.integral_comparison.global.Crystalline
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallineTwistCohomology
+import NumberTheory.PadicHodge.PeriodInvariants.WittFrobeniusGeometry
+import NumberTheory.PadicHodge.PeriodInvariants.SemilinearBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Global.Crystalline
 
 /-! # Crystalline Frobenius -/
 

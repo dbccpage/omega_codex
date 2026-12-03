@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.finite.DifferenceConstraints
-import number_theory.arithmetic_groups.lattices.AdjacentWeightBounds
+import NumberTheory.ArithmeticGroups.Lattices.Finite.DifferenceConstraints
+import NumberTheory.ArithmeticGroups.Lattices.AdjacentWeightBounds
 
 /-! # Permuted Chamber Approximation -/
 

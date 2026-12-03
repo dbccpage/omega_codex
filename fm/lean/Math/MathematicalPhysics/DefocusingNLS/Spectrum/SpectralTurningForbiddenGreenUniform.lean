@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningForbiddenGreen
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningResidualUniform
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningForbiddenGreen
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningResidualUniform
 
 namespace OAI
 

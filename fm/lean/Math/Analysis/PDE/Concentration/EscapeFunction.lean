@@ -1,8 +1,8 @@
-import analysis.pde.concentration.Separable
-import analysis.pde.concentration.EscapeBarrier
-import analysis.pde.concentration.TimeWeight
-import analysis.pde.concentration.cylinder.Boundary
-import analysis.pde.concentration.Maximum
+import Analysis.PDE.Concentration.Separable
+import Analysis.PDE.Concentration.EscapeBarrier
+import Analysis.PDE.Concentration.TimeWeight
+import Analysis.PDE.Concentration.Cylinder.Boundary
+import Analysis.PDE.Concentration.Maximum
 
 namespace OAI.Analysis.PDE.Concentration
 

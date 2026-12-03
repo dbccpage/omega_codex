@@ -1,8 +1,8 @@
-import geometry.cylinder_covering.simplex.ProjectionDefinitions
-import geometry.cylinder_covering.convexity.AffineSimplexChord
-import geometry.cylinder_covering.simplex.LayerCake
-import geometry.cylinder_covering.ruled.Fubini
-import geometry.cylinder_covering.simplex.DiameterBridge
+import Geometry.CylinderCovering.Simplex.ProjectionDefinitions
+import Geometry.CylinderCovering.Convexity.AffineSimplexChord
+import Geometry.CylinderCovering.Simplex.LayerCake
+import Geometry.CylinderCovering.Ruled.Fubini
+import Geometry.CylinderCovering.Simplex.DiameterBridge
 
 namespace OAI
 

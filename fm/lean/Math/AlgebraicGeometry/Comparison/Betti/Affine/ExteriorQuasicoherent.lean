@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.affine.ExteriorBases
-import algebraic_geometry.comparison.betti.FreeSheafHom
+import AlgebraicGeometry.Comparison.Betti.Affine.ExteriorBases
+import AlgebraicGeometry.Comparison.Betti.FreeSheafHom
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
 import Mathlib.RingTheory.Smooth.StandardSmoothCotangent
 

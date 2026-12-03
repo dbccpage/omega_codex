@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveStageSegments
-import computability.vpvnp.LiveHeaderBoundedRun
+import Computability.VPVNP.LiveStageSegments
+import Computability.VPVNP.LiveHeaderBoundedRun
 
 /-!
 # Frames of continuing live-header scan calls

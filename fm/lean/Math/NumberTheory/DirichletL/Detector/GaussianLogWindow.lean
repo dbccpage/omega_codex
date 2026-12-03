@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GaussianFlow
+import NumberTheory.DirichletL.Detector.GaussianFlow
 
 namespace OAI
 

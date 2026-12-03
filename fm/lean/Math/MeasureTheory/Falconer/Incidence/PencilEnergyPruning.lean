@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.FiniteEnergyRegularity
-import measure_theory.falconer.incidence.FiniteBallBounds
+import MeasureTheory.Falconer.Estimates.FiniteEnergyRegularity
+import MeasureTheory.Falconer.Incidence.FiniteBallBounds
 
 namespace OAI
 

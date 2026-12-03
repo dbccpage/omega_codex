@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.VanishingIdealPrime
-import analysis.symmetric_domains.IndependentConormals
-import analysis.symmetric_domains.PrimeBoundaryGenericFiber
+import Analysis.SymmetricDomains.VanishingIdealPrime
+import Analysis.SymmetricDomains.IndependentConormals
+import Analysis.SymmetricDomains.PrimeBoundaryGenericFiber
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningState
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningCoefficient
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarReflection
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarFlux
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningState
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningCoefficient
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarReflection
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarFlux
 
 namespace OAI
 

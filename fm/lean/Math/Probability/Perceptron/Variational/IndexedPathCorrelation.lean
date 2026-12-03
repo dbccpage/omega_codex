@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.AtomicPairVisitLaw
+import Probability.Perceptron.Variational.AtomicPairVisitLaw
 
 namespace OAI
 

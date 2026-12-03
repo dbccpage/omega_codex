@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.SelfSupportDeformation
-import algebraic_geometry.divisors.line_bundles.support.Projection
-import algebraic_geometry.divisors.line_bundles.support.Specialization
+import AlgebraicGeometry.Divisors.LineBundles.SelfSupportDeformation
+import AlgebraicGeometry.Divisors.LineBundles.Support.Projection
+import AlgebraicGeometry.Divisors.LineBundles.Support.Specialization
 
 /-! # Center Deformation -/
 

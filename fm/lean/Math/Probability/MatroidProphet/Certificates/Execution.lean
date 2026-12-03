@@ -1,4 +1,4 @@
-import probability.matroid_prophet.certificates.Budget
+import Probability.MatroidProphet.Certificates.Budget
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.kadison_similarity.derivation.CyclicColumnPolar
-import analysis.kadison_similarity.derivation.DicksonDischarge
-import analysis.kadison_similarity.derivation.CyclicDerivations
-import analysis.kadison_similarity.tracial.FullColumnTheorem
+import Analysis.KadisonSimilarity.Derivation.CyclicColumnPolar
+import Analysis.KadisonSimilarity.Derivation.DicksonDischarge
+import Analysis.KadisonSimilarity.Derivation.CyclicDerivations
+import Analysis.KadisonSimilarity.Tracial.FullColumnTheorem
 
 namespace OAI
 

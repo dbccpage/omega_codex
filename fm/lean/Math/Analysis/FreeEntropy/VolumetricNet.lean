@@ -1,4 +1,4 @@
-import analysis.free_entropy.SpectralBlockMask
+import Analysis.FreeEntropy.SpectralBlockMask
 
 namespace OAI
 

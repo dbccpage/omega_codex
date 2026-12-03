@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.derivation.DiagonalMatrixNorm
-import analysis.kadison_similarity.representation.SquareArrayPadding
+import Analysis.KadisonSimilarity.Derivation.DiagonalMatrixNorm
+import Analysis.KadisonSimilarity.Representation.SquareArrayPadding
 import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Idempotent
 
 namespace OAI

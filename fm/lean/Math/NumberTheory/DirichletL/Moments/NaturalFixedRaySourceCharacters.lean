@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.NaturalRowSourceDictionary
-import number_theory.dirichlet_l.moments.DetectorDictionaryRelativeSlots
-import number_theory.dirichlet_l.moments.FixedRayInducingTransport
-import number_theory.dirichlet_l.hecke.PrimeScale
+import NumberTheory.DirichletL.Moments.NaturalRowSourceDictionary
+import NumberTheory.DirichletL.Moments.DetectorDictionaryRelativeSlots
+import NumberTheory.DirichletL.Moments.FixedRayInducingTransport
+import NumberTheory.DirichletL.Hecke.PrimeScale
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryComplexAction
+import Algebra.Finitistic.Ordinary.OrdinaryComplexAction
 import Mathlib.Algebra.Homology.HomologicalComplex
 import Mathlib.Algebra.Category.ModuleCat.Basic
 

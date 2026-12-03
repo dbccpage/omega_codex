@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.proper.PrincipalExpansion
-import algebraic_geometry.intersection_theory.projection_formula.principal.ChartComponentSum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Proper.PrincipalExpansion
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ChartComponentSum
 
 /-! # Principal Chart Euler -/
 

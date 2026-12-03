@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.Network
+import Combinatorics.Hamiltonian.Network
 
 namespace OAI
 

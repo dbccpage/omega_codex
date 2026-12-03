@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.integral_fillings.slicing.NormalRestriction
-import geometry.integral_fillings.optimality.BallCurrent
+import Geometry.IntegralFillings.Slicing.NormalRestriction
+import Geometry.IntegralFillings.Optimality.BallCurrent
 
 namespace OAI
 

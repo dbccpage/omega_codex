@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.couplings.ProductPairIdentity
-import analysis.irrational_rotation.rotation.CocycleWindowBounds
-import analysis.irrational_rotation.analysis.ConvolutionRatios
+import Analysis.IrrationalRotation.Couplings.ProductPairIdentity
+import Analysis.IrrationalRotation.Rotation.CocycleWindowBounds
+import Analysis.IrrationalRotation.Analysis.ConvolutionRatios
 
 namespace OAI
 

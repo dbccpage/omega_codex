@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.FreeTensorPureMem
+import GroupTheory.FiniteType.FreeTensorPureMem
 
 namespace OAI
 

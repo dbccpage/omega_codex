@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWindowBudgetBasic
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWindowBudgetBasic
 
 namespace OAI
 

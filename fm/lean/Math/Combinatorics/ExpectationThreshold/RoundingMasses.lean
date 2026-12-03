@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.Basic
+import Combinatorics.ExpectationThreshold.Basic
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring

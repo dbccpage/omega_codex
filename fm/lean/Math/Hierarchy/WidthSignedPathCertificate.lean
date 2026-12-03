@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireReportedPath
-import hierarchy.TaggedWideCursorReportRows
+import Hierarchy.TaggedWireReportedPath
+import Hierarchy.TaggedWideCursorReportRows
 
 namespace OAI
 /-! # Complete report and geometry from the original signed terminal state -/

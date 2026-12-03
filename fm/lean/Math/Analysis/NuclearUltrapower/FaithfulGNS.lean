@@ -1,4 +1,4 @@
-import analysis.nuclear_ultrapower.FullGroupAlgebra
+import Analysis.NuclearUltrapower.FullGroupAlgebra
 
 namespace OAI
 

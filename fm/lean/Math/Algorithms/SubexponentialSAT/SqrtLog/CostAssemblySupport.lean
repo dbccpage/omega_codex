@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.BranchTree
-import algorithms.subexponential_sat.sqrt_log.SupportProgramCount
-import algorithms.subexponential_sat.sqrt_log.AsymptoticLayoutCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.BranchTree
+import Algorithms.SubexponentialSAT.SqrtLog.SupportProgramCount
+import Algorithms.SubexponentialSAT.SqrtLog.AsymptoticLayoutCost
 
 namespace OAI.Algorithms
 

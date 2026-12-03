@@ -1,5 +1,5 @@
-import hierarchy.DescentSparseBinDedup
-import hierarchy.DescentFirstColonyPadding
+import Hierarchy.DescentSparseBinDedup
+import Hierarchy.DescentFirstColonyPadding
 
 namespace OAI
 /-! # Reading occupied target names from the actual first-site issuer -/

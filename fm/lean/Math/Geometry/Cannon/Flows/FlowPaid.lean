@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.circle_packing.SplitRadiusRatioTendsto
+import Geometry.Cannon.CirclePacking.SplitRadiusRatioTendsto
 
 namespace OAI
 

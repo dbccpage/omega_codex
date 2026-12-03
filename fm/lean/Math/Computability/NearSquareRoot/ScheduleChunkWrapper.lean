@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleChunkPhysical
-import computability.near_square_root.ScheduleChunkVisited
-import computability.near_square_root.ScheduleChunkCalleeSpace
-import computability.near_square_root.ScheduleChunkTapeCount
+import Computability.NearSquareRoot.ScheduleChunkPhysical
+import Computability.NearSquareRoot.ScheduleChunkVisited
+import Computability.NearSquareRoot.ScheduleChunkCalleeSpace
+import Computability.NearSquareRoot.ScheduleChunkTapeCount
 
 /-!
 # Composition of guarded chunked multiplication

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.machines.MachineExpanderTableProgram
+import Computability.MinUncut.Machines.MachineExpanderTableProgram
 
 namespace OAI
 

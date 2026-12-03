@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.CompactQuadratic
-import analysis.biholder_transport.cost_geometry.CrossingUniform
+import Analysis.BiholderTransport.LinearAlgebra.CompactQuadratic
+import Analysis.BiholderTransport.CostGeometry.CrossingUniform
 
 namespace OAI
 

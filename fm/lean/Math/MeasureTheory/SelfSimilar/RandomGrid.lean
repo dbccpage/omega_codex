@@ -1,4 +1,4 @@
-import measure_theory.self_similar.EntropyBounds
+import MeasureTheory.SelfSimilar.EntropyBounds
 
 namespace OAI
 

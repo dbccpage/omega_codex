@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.PreparedDoubleCurve
-import geometry.surface_immersion.geometry.UnorderedPairMap
+import Geometry.SurfaceImmersion.Whitney.PreparedDoubleCurve
+import Geometry.SurfaceImmersion.Geometry.UnorderedPairMap
 
 namespace OAI
 

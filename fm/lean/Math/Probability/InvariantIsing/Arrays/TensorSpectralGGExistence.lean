@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorGGExistence
-import probability.invariant_ising.arrays.TensorSpectralIdentification
+import Probability.InvariantIsing.Arrays.TensorGGExistence
+import Probability.InvariantIsing.Arrays.TensorSpectralIdentification
 
 namespace OAI
 

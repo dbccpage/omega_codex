@@ -1,4 +1,4 @@
-import hierarchy.DescentMeasuredTreeRange
+import Hierarchy.DescentMeasuredTreeRange
 
 namespace OAI
 /-! # Fallback range with the recorded original input width -/

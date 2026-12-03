@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.OpenLineBundleLocalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_pullback.Localization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenLineBundleLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenPullback.Localization
 
 /-! # Restriction Localization -/
 

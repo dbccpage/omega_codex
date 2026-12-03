@@ -1,7 +1,7 @@
-import algebraic_geometry.sheaf_cohomology.projective.TwistedCoproductPolynomialMap
-import algebraic_geometry.sheaf_cohomology.projective.ProjectiveSectionDegreeCokernel
-import algebraic_geometry.sheaf_cohomology.projective.PresentationDegreeMap
-import algebraic_geometry.sheaf_cohomology.projective.PresentationCoordinateMapEquality
+import AlgebraicGeometry.SheafCohomology.Projective.TwistedCoproductPolynomialMap
+import AlgebraicGeometry.SheafCohomology.Projective.ProjectiveSectionDegreeCokernel
+import AlgebraicGeometry.SheafCohomology.Projective.PresentationDegreeMap
+import AlgebraicGeometry.SheafCohomology.Projective.PresentationCoordinateMapEquality
 
 /-! # Section Polynomial Map -/
 

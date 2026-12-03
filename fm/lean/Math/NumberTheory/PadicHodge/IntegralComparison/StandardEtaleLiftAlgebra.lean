@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.StandardEtaleLift
-import number_theory.padic_hodge.integral_comparison.StandardEtaleBaseChange
-import number_theory.padic_hodge.integral_comparison.SurjectiveBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.StandardEtaleLift
+import NumberTheory.PadicHodge.IntegralComparison.StandardEtaleBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.SurjectiveBaseChange
 import Mathlib.RingTheory.Smooth.Flat
 
 /-! # Standard Etale Lift Algebra -/

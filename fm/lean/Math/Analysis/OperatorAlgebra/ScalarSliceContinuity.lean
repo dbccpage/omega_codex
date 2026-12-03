@@ -1,4 +1,4 @@
-import analysis.operator_algebra.ScalarOperatorSlices
+import Analysis.OperatorAlgebra.ScalarOperatorSlices
 
 namespace OAI
 

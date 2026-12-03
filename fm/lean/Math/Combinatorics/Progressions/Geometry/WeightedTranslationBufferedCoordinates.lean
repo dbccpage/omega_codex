@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.BufferedTranslationIncrement
+import Combinatorics.Progressions.Estimates.BufferedTranslationIncrement
 
 namespace OAI
 

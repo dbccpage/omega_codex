@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.framed_crystalline.RestrictionInjectives
-import algebraic_geometry.crystalline.cohomology.ExactInjective
-import algebraic_geometry.crystalline.cohomology.EmptyFrame
+import AlgebraicGeometry.Crystalline.Cohomology.FramedCrystalline.RestrictionInjectives
+import AlgebraicGeometry.Crystalline.Cohomology.ExactInjective
+import AlgebraicGeometry.Crystalline.Cohomology.EmptyFrame
 
 /-! # Derived Evaluation -/
 

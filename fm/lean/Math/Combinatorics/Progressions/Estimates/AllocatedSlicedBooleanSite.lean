@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.AllocatedSlicedIdealDensity
-import combinatorics.progressions.probability.SlicedDensityBudget
+import Combinatorics.Progressions.Probability.AllocatedSlicedIdealDensity
+import Combinatorics.Progressions.Probability.SlicedDensityBudget
 
 namespace OAI
 

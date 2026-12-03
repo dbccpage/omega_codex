@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatMeasureAbsoluteContinuity
-import geometry.rcd.heat.HeatMeasureProbability
+import Geometry.RCD.Heat.HeatMeasureAbsoluteContinuity
+import Geometry.RCD.Heat.HeatMeasureProbability
 
 namespace OAI
 

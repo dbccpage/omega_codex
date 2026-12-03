@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CStarRangeLifts
-import analysis.commutator.KaplanskyDensity
+import Analysis.Commutator.CStarRangeLifts
+import Analysis.Commutator.KaplanskyDensity
 
 namespace OAI
 

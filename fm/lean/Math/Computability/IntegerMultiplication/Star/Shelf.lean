@@ -1,5 +1,5 @@
-import computability.integer_multiplication.star.Stroke
-import computability.integer_multiplication.grid.Stage
+import Computability.IntegerMultiplication.Star.Stroke
+import Computability.IntegerMultiplication.Grid.Stage
 
 namespace OAI
 namespace Computability

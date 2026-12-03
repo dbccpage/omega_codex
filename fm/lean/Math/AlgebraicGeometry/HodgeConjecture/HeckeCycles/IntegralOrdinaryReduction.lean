@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ArithmeticPackage
-import algebraic_geometry.hodge_conjecture.hecke_cycles.LabeledLocalFrames
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ArithmeticPackage
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.LabeledLocalFrames
 
 /-! # Integral Ordinary Reduction -/
 

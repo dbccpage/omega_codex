@@ -1,4 +1,4 @@
-import hierarchy.DescentCapAtAge
+import Hierarchy.DescentCapAtAge
 
 namespace OAI
 /-! # Products of the actual scheduled ordinary and reset capacity factors -/

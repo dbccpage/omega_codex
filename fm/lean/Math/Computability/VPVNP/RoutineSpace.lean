@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeRoutinePorts
-import computability.vpvnp.SpaceRunMonotone
+import Computability.VPVNP.RAMTapeRoutinePorts
+import Computability.VPVNP.SpaceRunMonotone
 
 /-! # Preserving stack space across nested calls
 

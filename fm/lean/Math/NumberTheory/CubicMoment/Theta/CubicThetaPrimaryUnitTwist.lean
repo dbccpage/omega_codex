@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedResiduePeriodicity
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedResiduePeriodicity
 
 namespace OAI
 

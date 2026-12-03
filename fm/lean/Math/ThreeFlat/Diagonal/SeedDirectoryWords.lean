@@ -1,5 +1,5 @@
-import three_flat.diagonal.InitialSeedProcedure
-import three_flat.diagonal.PhysicalRecordFamily
+import ThreeFlat.Diagonal.InitialSeedProcedure
+import ThreeFlat.Diagonal.PhysicalRecordFamily
 
 namespace OAI
 /-! # Public directory field bounds for the physical archive -/

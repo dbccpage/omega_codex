@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.UnitalGrade
+import Combinatorics.Chromatic.Shuffle.UnitalGrade
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.AlphaTracker
-import combinatorics.uniform_k_server.SideTracker
+import Combinatorics.UniformKServer.AlphaTracker
+import Combinatorics.UniformKServer.SideTracker
 
 namespace OAI
 

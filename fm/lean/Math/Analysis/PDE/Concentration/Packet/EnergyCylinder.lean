@@ -1,6 +1,6 @@
-import analysis.pde.concentration.packet.Hessian
-import analysis.pde.concentration.packet.Propagation
-import analysis.pde.concentration.packet.Cylinder
+import Analysis.PDE.Concentration.Packet.Hessian
+import Analysis.PDE.Concentration.Packet.Propagation
+import Analysis.PDE.Concentration.Packet.Cylinder
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

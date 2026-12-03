@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.MoserBounds
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserBounds
 import Mathlib.Analysis.ODE.ExistUnique
 
 namespace OAI

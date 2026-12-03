@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSelectedPhaseWindows
-import computability.border_vnp.DiagonalJointLength
-import computability.border_vnp.RoutingISAScheduleClockSourceWindows
+import Computability.BorderVNP.DiagonalSelectedPhaseWindows
+import Computability.BorderVNP.DiagonalJointLength
+import Computability.BorderVNP.RoutingISAScheduleClockSourceWindows
 
 /-! # The measured signed source on the selected physical team and grid parameters -/
 

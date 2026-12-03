@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.RadialIntegral
+import Analysis.PDE.Schauder.Calculus.Schauder.RadialIntegral
 
 /-! Integrability and exact scaling of the far-field radial majorant. -/
 

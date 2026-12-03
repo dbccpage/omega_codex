@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialModel
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalSupported
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialModel
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalSupported
 
 namespace OAI
 

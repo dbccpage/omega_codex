@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ShiftBoundaryScalarMaps
-import analysis.kadison_kastler.ScalarSectionSelection
+import Analysis.KadisonKastler.ShiftBoundaryScalarMaps
+import Analysis.KadisonKastler.ScalarSectionSelection
 
 namespace OAI
 

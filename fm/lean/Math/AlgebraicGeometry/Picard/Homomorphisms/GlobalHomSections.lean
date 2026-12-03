@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.InternalHom
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.Sections
+import AlgebraicGeometry.Picard.Homomorphisms.InternalHom
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.Sections
 
 /-! # Global Hom Sections -/
 

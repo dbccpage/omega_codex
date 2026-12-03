@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.reference.AbelianInvariantLocal
-import algebraic_geometry.complex_multiplication.IntrinsicAbelianRealGroup
-import algebraic_geometry.complex_multiplication.InvariantPullback
-import algebraic_geometry.complex_multiplication.reference_smooth.OpenForms
+import AlgebraicGeometry.ComplexMultiplication.Reference.AbelianInvariantLocal
+import AlgebraicGeometry.ComplexMultiplication.IntrinsicAbelianRealGroup
+import AlgebraicGeometry.ComplexMultiplication.InvariantPullback
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.OpenForms
 
 /-! # Abelian Invariant Smooth -/
 

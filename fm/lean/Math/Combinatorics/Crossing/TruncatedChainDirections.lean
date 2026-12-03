@@ -1,4 +1,4 @@
-import combinatorics.crossing.TruncatedChainVertices
+import Combinatorics.Crossing.TruncatedChainVertices
 
 namespace OAI
 

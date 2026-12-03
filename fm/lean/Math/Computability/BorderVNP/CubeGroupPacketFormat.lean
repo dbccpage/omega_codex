@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeIdentity
-import computability.border_vnp.TeamScales
+import Computability.BorderVNP.CubeIdentity
+import Computability.BorderVNP.TeamScales
 
 /-! # Fixed packet identities for group assignment over a field -/
 

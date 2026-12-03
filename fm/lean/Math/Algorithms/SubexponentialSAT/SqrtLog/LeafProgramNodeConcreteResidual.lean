@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcreteJets
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcreteTarget
-import algorithms.subexponential_sat.sqrt_log.ResidualEmbeddingMoments
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcreteJets
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcreteTarget
+import Algorithms.SubexponentialSAT.SqrtLog.ResidualEmbeddingMoments
 
 namespace OAI.Algorithms
 

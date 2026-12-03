@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.TupleBarProductPrism
+import GroupTheory.PolycyclicRecognition.Algebra.TupleBarProductPrism
 import Mathlib.LinearAlgebra.ExteriorPower.Basic
 
 namespace OAI

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.InjectiveHomotopy
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SectionMap
-import number_theory.padic_hodge.geometric_comparison.section.PullbackHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.InjectiveHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SectionMap
+import NumberTheory.PadicHodge.GeometricComparison.Section.PullbackHomotopy
 
 /-! # Section Homotopy -/
 

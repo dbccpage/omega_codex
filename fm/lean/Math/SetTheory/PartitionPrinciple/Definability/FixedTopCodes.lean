@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundFilterCopies
-import set_theory.partition_principle.geometry.GroundAttachmentEmbeddings
+import SetTheory.PartitionPrinciple.Forcing.GroundFilterCopies
+import SetTheory.PartitionPrinciple.Geometry.GroundAttachmentEmbeddings
 
 namespace OAI
 

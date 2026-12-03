@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedTicketRank
-import hierarchy.DescentDatedTicketNativeKeys
-import hierarchy.DescentDatedTicketSockets
+import Hierarchy.DescentDatedTicketRank
+import Hierarchy.DescentDatedTicketNativeKeys
+import Hierarchy.DescentDatedTicketSockets
 
 namespace OAI
 /-! # The active native ticket at its selected matcher and material rows -/

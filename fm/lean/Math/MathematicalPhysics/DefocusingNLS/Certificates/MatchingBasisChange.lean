@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchingAnalytic
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchingAnalytic
 import Mathlib.Analysis.Analytic.Order
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.RationalLocal
-import algebraic_geometry.pel_moduli.cm_points.LocalPadic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.RationalLocal
+import AlgebraicGeometry.PELModuli.CMPoints.LocalPadic
 
 /-! # Qadic Place -/
 

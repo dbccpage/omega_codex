@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.PreparedFreezingEarlyLogBudget
-import combinatorics.progressions.geometry.CertifiedFullChartFrozenTerminal
-import combinatorics.progressions.lattices.LayerSamplerIntegerBox
+import Combinatorics.Progressions.Dynamics.PreparedFreezingEarlyLogBudget
+import Combinatorics.Progressions.Geometry.CertifiedFullChartFrozenTerminal
+import Combinatorics.Progressions.Lattices.LayerSamplerIntegerBox
 
 namespace OAI
 

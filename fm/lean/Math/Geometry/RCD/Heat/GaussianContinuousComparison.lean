@@ -1,5 +1,5 @@
-import geometry.rcd.heat.GaussianHyperbolicComparison
-import geometry.rcd.transport.HyperbolicChordLimit
+import Geometry.RCD.Heat.GaussianHyperbolicComparison
+import Geometry.RCD.Transport.HyperbolicChordLimit
 
 namespace OAI
 

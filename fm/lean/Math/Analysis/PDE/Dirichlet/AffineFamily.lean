@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.AdaptedContinuous
-import analysis.pde.dirichlet.FixedData
+import Analysis.PDE.Dirichlet.AdaptedContinuous
+import Analysis.PDE.Dirichlet.FixedData
 
 open Set Filter
 open scoped Topology Matrix Matrix.Norms.Elementwise

@@ -5,8 +5,8 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
-import computability.unique_games.reduction.ActualCanonicalLemmas
-import computability.unique_games.reduction.WeightRounding
+import Computability.UniqueGames.Reduction.ActualCanonicalLemmas
+import Computability.UniqueGames.Reduction.WeightRounding
 
 namespace OAI
 

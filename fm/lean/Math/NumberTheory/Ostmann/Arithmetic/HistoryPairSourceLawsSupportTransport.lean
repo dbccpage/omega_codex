@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPairSourceLawsSupportBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceLawsSupportBasic
 
 namespace OAI
 

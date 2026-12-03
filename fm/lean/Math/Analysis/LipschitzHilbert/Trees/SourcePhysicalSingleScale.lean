@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorEnvelope
-import analysis.lipschitz_hilbert.trees.SourceLabeledCrossIdentity
+import Analysis.LipschitzHilbert.Packets.SourceSelectorEnvelope
+import Analysis.LipschitzHilbert.Trees.SourceLabeledCrossIdentity
 
 namespace OAI
 

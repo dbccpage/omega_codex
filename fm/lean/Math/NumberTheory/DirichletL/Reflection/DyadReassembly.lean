@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.DyadSelection
-import number_theory.dirichlet_l.reflection.InactiveRows
+import NumberTheory.DirichletL.Reflection.DyadSelection
+import NumberTheory.DirichletL.Reflection.InactiveRows
 
 namespace OAI
 

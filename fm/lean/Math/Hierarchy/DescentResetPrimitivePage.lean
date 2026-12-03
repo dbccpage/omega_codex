@@ -1,6 +1,6 @@
-import hierarchy.DescentResetEmissionPalette
-import hierarchy.DescentContactWidthPage
-import hierarchy.DescentOperandFieldJoin
+import Hierarchy.DescentResetEmissionPalette
+import Hierarchy.DescentContactWidthPage
+import Hierarchy.DescentOperandFieldJoin
 
 namespace OAI
 /-! # Translating compact reset roles into the global literal coefficient dictionary -/

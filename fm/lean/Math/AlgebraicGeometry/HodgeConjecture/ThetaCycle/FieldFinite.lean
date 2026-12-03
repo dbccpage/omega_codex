@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.BasisTransport
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicAnalysis
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.BasisTransport
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicAnalysis
 
 /-! # Field Finite -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.mixed.CenterDividedMembership
-import algebraic_geometry.resolution.blowups.affine.OpenBoundaryTransport
+import AlgebraicGeometry.Resolution.Blowups.Mixed.CenterDividedMembership
+import AlgebraicGeometry.Resolution.Blowups.Affine.OpenBoundaryTransport
 
 /-! # Atlas From Affine Cover -/
 

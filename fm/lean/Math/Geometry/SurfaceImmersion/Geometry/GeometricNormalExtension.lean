@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.SurfaceCurveNormalGluing
-import geometry.surface_immersion.geometry.SurfaceBoundaryMatching
+import Geometry.SurfaceImmersion.Geometry.SurfaceCurveNormalGluing
+import Geometry.SurfaceImmersion.Geometry.SurfaceBoundaryMatching
 
 namespace OAI
 

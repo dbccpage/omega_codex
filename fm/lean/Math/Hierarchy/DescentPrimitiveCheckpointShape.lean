@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedNodeMetadataRate
+import Hierarchy.DescentDatedNodeMetadataRate
 
 namespace OAI
 /-! # Addresses for the immutable global primitive-role archive after a reset -/

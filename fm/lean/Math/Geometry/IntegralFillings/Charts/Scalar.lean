@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.integral_fillings.charts.Differentiability
+import Geometry.IntegralFillings.Charts.Differentiability
 
 namespace OAI
 

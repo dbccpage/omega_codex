@@ -1,4 +1,4 @@
-import number_theory.power_free.ResidueRelations
+import NumberTheory.PowerFree.ResidueRelations
 
 namespace OAI
 

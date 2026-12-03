@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReceivedCoreSound
-import computability.border_vnp.DiagonalReceivedReportUseReadback
+import Computability.BorderVNP.DiagonalReceivedCoreSound
+import Computability.BorderVNP.DiagonalReceivedReportUseReadback
 
 /-! # The initial source guard and bit extent of an actual received cell -/
 

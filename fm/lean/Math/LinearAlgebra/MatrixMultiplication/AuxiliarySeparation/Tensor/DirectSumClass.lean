@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.tensor.Semiring
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Tensor.Semiring
 import Mathlib.Data.Fintype.Option
 
 namespace OAI

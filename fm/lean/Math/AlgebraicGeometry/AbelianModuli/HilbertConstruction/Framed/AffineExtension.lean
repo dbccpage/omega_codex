@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.AffineLocalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.FrameCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.AffineLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.FrameCoordinates
 
 /-! # Affine Extension -/
 

@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.GroupBridge
+import Analysis.InterpolatedFactors.GroupBridge
 
 namespace OAI
 

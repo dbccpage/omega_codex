@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.pcp.ClauseVerifierLemmas
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.PCP.ClauseVerifierLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireTurnShelf
-import computability.vpvnp.LiveHeaderBits
+import Hierarchy.TaggedWireTurnShelf
+import Computability.VPVNP.LiveHeaderBits
 
 namespace OAI
 /-! # Ordinary circuit pins for the actual five field-major RAM words -/

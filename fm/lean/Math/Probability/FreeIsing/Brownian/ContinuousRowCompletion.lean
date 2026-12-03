@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.ContinuousSpatialIntegral
-import probability.free_ising.brownian.RowEnergyCompletion
+import Probability.FreeIsing.Brownian.ContinuousSpatialIntegral
+import Probability.FreeIsing.Brownian.RowEnergyCompletion
 
 namespace OAI
 

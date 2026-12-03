@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CompactPositiveMetricJets
-import geometry.surface_immersion.geometry.UniformMetricPathBounds
+import Geometry.SurfaceImmersion.Geometry.CompactPositiveMetricJets
+import Geometry.SurfaceImmersion.Geometry.UniformMetricPathBounds
 
 namespace OAI
 

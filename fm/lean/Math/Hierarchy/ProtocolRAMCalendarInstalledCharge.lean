@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarPaidSlices
-import hierarchy.ProtocolRAMCalendarPhysicalCharges
+import Hierarchy.ProtocolRAMCalendarPaidSlices
+import Hierarchy.ProtocolRAMCalendarPhysicalCharges
 
 namespace OAI
 /-! # Reading an attempt's actual prepaid installed-width charges from terminal RAM -/

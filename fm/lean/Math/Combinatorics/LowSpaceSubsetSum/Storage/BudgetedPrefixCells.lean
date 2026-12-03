@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.search.BudgetedPrefixController
-import combinatorics.low_space_subset_sum.storage.PreparedCollectCells
-import combinatorics.low_space_subset_sum.search.BudgetedParentCollector
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedPrefixController
+import Combinatorics.LowSpaceSubsetSum.Storage.PreparedCollectCells
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedParentCollector
 
 namespace OAI
 

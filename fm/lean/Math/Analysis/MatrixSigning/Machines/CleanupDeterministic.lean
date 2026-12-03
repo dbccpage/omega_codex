@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.encoding.ReusableArrayLookup
-import analysis.matrix_signing.arithmetic.CleanRationalCompare
-import analysis.matrix_signing.machines.BinaryStackDeterministic
+import Analysis.MatrixSigning.Encoding.ReusableArrayLookup
+import Analysis.MatrixSigning.Arithmetic.CleanRationalCompare
+import Analysis.MatrixSigning.Machines.BinaryStackDeterministic
 
 namespace OAI
 

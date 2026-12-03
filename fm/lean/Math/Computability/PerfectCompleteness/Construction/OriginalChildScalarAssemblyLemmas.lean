@@ -1,10 +1,10 @@
 import Mathlib.Data.Fintype.BigOperators
-import computability.perfect_completeness.construction.AscendingBranchingLemmas
-import computability.perfect_completeness.construction.OriginalChildScalars
-import computability.perfect_completeness.construction.SourceQuestionOrderLemmas
-import computability.perfect_completeness.reduction.FixedRows
-import computability.perfect_completeness.sampling.UniformChildSum
-import computability.perfect_completeness.sampling.UniformLatent
+import Computability.PerfectCompleteness.Construction.AscendingBranchingLemmas
+import Computability.PerfectCompleteness.Construction.OriginalChildScalars
+import Computability.PerfectCompleteness.Construction.SourceQuestionOrderLemmas
+import Computability.PerfectCompleteness.Reduction.FixedRows
+import Computability.PerfectCompleteness.Sampling.UniformChildSum
+import Computability.PerfectCompleteness.Sampling.UniformLatent
 
 namespace OAI
 

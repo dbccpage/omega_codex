@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.RetainedGraphOrientation
-import number_theory.two_point.walks.RetainedActiveEdges
-import number_theory.two_point.walks.BlockFormPrefixBound
+import NumberTheory.TwoPoint.Walks.RetainedGraphOrientation
+import NumberTheory.TwoPoint.Walks.RetainedActiveEdges
+import NumberTheory.TwoPoint.Walks.BlockFormPrefixBound
 
 namespace OAI
 

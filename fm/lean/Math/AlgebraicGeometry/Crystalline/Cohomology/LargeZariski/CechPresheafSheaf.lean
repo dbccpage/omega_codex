@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.large_zariski.CechTerms
+import AlgebraicGeometry.Crystalline.Cohomology.LargeZariski.CechTerms
 
 /-! # Cech Presheaf Sheaf -/
 

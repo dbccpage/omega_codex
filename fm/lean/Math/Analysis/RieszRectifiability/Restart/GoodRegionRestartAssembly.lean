@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.RestartChartStepBounds
+import Analysis.RieszRectifiability.Restart.RestartChartStepBounds
 
 namespace OAI
 

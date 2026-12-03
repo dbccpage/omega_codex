@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.OpenDiagram
-import algebraic_geometry.abelian_moduli.reference_family.PointFiberTensorLifts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.OpenDiagram
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PointFiberTensorLifts
 
 /-! # Affine Tangent Lifts -/
 

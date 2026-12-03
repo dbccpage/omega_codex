@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.ordinary.QuotientTransport
-import algebraic_geometry.picard.poincare_bundle.RectangularTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.QuotientTransport
+import AlgebraicGeometry.Picard.PoincareBundle.RectangularTransport
 
 /-! # Axis Data Of Ordinary -/
 

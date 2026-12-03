@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.PointwiseRationalBranches
-import representation_theory.theta.geometric.projective.ModelSelection
-import representation_theory.theta.geometric.active.BranchTraceModels
-import representation_theory.theta.geometric.rational.DomainSmooth
+import RepresentationTheory.Theta.Geometric.PointwiseRationalBranches
+import RepresentationTheory.Theta.Geometric.Projective.ModelSelection
+import RepresentationTheory.Theta.Geometric.Active.BranchTraceModels
+import RepresentationTheory.Theta.Geometric.Rational.DomainSmooth
 
 /-! # Global Rational Branch Occurrence -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.DenseUnitBallGap
-import analysis.factor_generation.Bicommutant
+import Analysis.KadisonKastler.DenseUnitBallGap
+import Analysis.FactorGeneration.Bicommutant
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import optimization.linear_programming.geometry.AfterPrefixCode
-import optimization.linear_programming.geometry.LabelControl
-import optimization.linear_programming.geometry.PivotPrefixContract
-import optimization.linear_programming.oracle_spec.Compression
+import Optimization.LinearProgramming.Geometry.AfterPrefixCode
+import Optimization.LinearProgramming.Geometry.LabelControl
+import Optimization.LinearProgramming.Geometry.PivotPrefixContract
+import Optimization.LinearProgramming.OracleSpec.Compression
 
 /-! Shared geometric label ROM, public register frame, and dimension-only time budget. -/
 namespace OAI

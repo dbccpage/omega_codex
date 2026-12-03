@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.functional.SobolevSpace
+import Geometry.TamingCompatibility.Functional.SobolevSpace
 
 namespace OAI
 

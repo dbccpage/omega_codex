@@ -1,9 +1,9 @@
-import hierarchy.DescentPhysicalOperandSetupRoom
-import hierarchy.DescentNamedResetDateInputs
-import hierarchy.DescentPhysicalOperandCuts
-import hierarchy.DescentDatedOperandPacketRows
-import hierarchy.DescentNamedResetRootPagesFit
-import hierarchy.DescentResetControlCuts
+import Hierarchy.DescentPhysicalOperandSetupRoom
+import Hierarchy.DescentNamedResetDateInputs
+import Hierarchy.DescentPhysicalOperandCuts
+import Hierarchy.DescentDatedOperandPacketRows
+import Hierarchy.DescentNamedResetRootPagesFit
+import Hierarchy.DescentResetControlCuts
 
 namespace OAI
 /-! # Original reset bounds for the named, physically mounted operand menu -/

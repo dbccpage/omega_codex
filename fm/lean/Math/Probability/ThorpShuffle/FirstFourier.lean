@@ -1,6 +1,6 @@
-import probability.thorp_shuffle.ExceptionalShapes
-import probability.thorp_shuffle.BlockEmbedding
-import probability.thorp_shuffle.Model
+import Probability.ThorpShuffle.ExceptionalShapes
+import Probability.ThorpShuffle.BlockEmbedding
+import Probability.ThorpShuffle.Model
 
 namespace OAI
 

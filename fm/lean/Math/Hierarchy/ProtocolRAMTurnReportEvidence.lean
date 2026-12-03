@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMPaidOriginalEndpoints
-import hierarchy.ProtocolRAMPaidUsedWalk
-import hierarchy.ProtocolRAMPaidTurnCoordinates
-import hierarchy.TaggedWireLiveRoleSides
+import Hierarchy.ProtocolRAMPaidOriginalEndpoints
+import Hierarchy.ProtocolRAMPaidUsedWalk
+import Hierarchy.ProtocolRAMPaidTurnCoordinates
+import Hierarchy.TaggedWireLiveRoleSides
 
 namespace OAI
 /-! # The actual settled report supplies all endpoint and live-incidence checks -/

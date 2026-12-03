@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.RotationalTwistInvariantField
-import group_theory.polycyclic_recognition.algebra.PullbackVectorFieldCoordinates
-import group_theory.polycyclic_recognition.algebra.FiniteFrameDifferentiation
-import group_theory.polycyclic_recognition.algebra.ReweightedFrameBracket
+import GroupTheory.PolycyclicRecognition.Geometry.RotationalTwistInvariantField
+import GroupTheory.PolycyclicRecognition.Algebra.PullbackVectorFieldCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteFrameDifferentiation
+import GroupTheory.PolycyclicRecognition.Algebra.ReweightedFrameBracket
 
 namespace OAI
 

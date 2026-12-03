@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.Quasicoherence
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.ExtensionSectionDimension
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.SectionPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.CoherentCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.DegreeZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.Quasicoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.ExtensionSectionDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.SectionPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.CoherentCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.DegreeZero
 
 /-! # Field Section Polynomial -/
 

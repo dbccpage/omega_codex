@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.cutting.BoundarySurgery
+import AlgebraicGeometry.CharacterVarieties.Cutting.BoundarySurgery
 
 namespace OAI
 

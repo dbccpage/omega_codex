@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.UniformHarmonicDimensionBound
+import GroupTheory.PolycyclicRecognition.Analysis.UniformHarmonicDimensionBound
 import Mathlib.LinearAlgebra.Dimension.Free
 
 namespace OAI

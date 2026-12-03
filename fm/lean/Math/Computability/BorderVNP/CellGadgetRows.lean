@@ -1,6 +1,6 @@
-import computability.border_vnp.CellGadgetSteps
-import computability.border_vnp.CellGadgetAux
-import computability.border_vnp.CellRecordGuards
+import Computability.BorderVNP.CellGadgetSteps
+import Computability.BorderVNP.CellGadgetAux
+import Computability.BorderVNP.CellRecordGuards
 
 /-! # Exact multiplicity-one compilation of announced gadget subtotals -/
 

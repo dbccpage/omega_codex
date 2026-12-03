@@ -1,5 +1,5 @@
-import computability.unique_games.pcp.DriverLemmas
-import computability.unique_games.pcp.LoopState
+import Computability.UniqueGames.PCP.DriverLemmas
+import Computability.UniqueGames.PCP.LoopState
 
 namespace OAI
 

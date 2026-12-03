@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AugmentedMatrixCokernels
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.RankAffineCriterion
-import algebraic_geometry.hilbert_scheme.presentations.matrix_rank.QuasiCompact
-import algebraic_geometry.hilbert_scheme.presentations.finite.LocusIntersections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AugmentedMatrixCokernels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.RankAffineCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixRank.QuasiCompact
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.LocusIntersections
 
 /-! # Prescribed Matrix Rank Loci -/
 

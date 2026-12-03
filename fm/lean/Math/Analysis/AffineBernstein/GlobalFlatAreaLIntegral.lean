@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.affine_bernstein.FlatParametricArea
-import analysis.affine_bernstein.GlobalGraphChart
-import analysis.affine_bernstein.FlatChartInjective
-import analysis.affine_bernstein.WeightedChartLIntegral
+import Analysis.AffineBernstein.FlatParametricArea
+import Analysis.AffineBernstein.GlobalGraphChart
+import Analysis.AffineBernstein.FlatChartInjective
+import Analysis.AffineBernstein.WeightedChartLIntegral
 
 namespace OAI
 

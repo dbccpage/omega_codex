@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.boundary.Reflection
-import analysis.pde.elliptic.boundary.NormalJet
+import Analysis.PDE.Schauder.Calculus.Boundary.Reflection
+import Analysis.PDE.Elliptic.Boundary.NormalJet
 
 /-! The exact boundary jets that make odd reflection twice differentiable. -/
 

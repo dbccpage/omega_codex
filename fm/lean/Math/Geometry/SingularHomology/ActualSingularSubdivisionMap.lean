@@ -1,5 +1,5 @@
-import geometry.singular_homology.ActualSingularSubdivision
-import geometry.singular_homology.SingularUniversalChainMap
+import Geometry.SingularHomology.ActualSingularSubdivision
+import Geometry.SingularHomology.SingularUniversalChainMap
 
 namespace OAI
 

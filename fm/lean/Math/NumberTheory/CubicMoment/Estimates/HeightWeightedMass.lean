@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HeightFullVariance
+import NumberTheory.CubicMoment.Estimates.HeightFullVariance
 
 namespace OAI
 

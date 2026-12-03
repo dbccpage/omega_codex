@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.KMSFourthMomentMixedRestriction
-import computability.max_cut.games.OperatorNorm
+import Computability.MaxCut.Games.KMSFourthMomentMixedRestriction
+import Computability.MaxCut.Games.OperatorNorm
 
 namespace OAI
 

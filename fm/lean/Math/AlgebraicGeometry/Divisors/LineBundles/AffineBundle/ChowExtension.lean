@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine_bundle.CycleGrading
-import algebraic_geometry.divisors.line_bundles.AffineSpacePrincipalRelations
-import algebraic_geometry.divisors.line_bundles.DimensionChow
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.CycleGrading
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpacePrincipalRelations
+import AlgebraicGeometry.Divisors.LineBundles.DimensionChow
 
 /-! # Chow Extension -/
 

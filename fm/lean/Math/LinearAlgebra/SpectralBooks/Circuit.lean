@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.FormalCircuit
-import linear_algebra.spectral_books.Tensor
+import LinearAlgebra.SpectralBooks.FormalCircuit
+import LinearAlgebra.SpectralBooks.Tensor
 import Mathlib.Algebra.MvPolynomial.PDeriv
 
 /-! # From formal scalar circuits to tensor rank

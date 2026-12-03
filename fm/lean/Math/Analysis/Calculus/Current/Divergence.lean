@@ -1,4 +1,4 @@
-import analysis.calculus.current.Holomorphic
+import Analysis.Calculus.Current.Holomorphic
 
 /-! Differential ingredients for the wave-current divergence calculation.
 The Gaussian pair is defined by its actual scalar expression. The calculus

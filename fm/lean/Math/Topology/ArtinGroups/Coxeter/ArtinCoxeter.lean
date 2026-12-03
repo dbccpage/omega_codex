@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.realizations.FullSphericalCell
+import Topology.ArtinGroups.Realizations.FullSphericalCell
 
 namespace OAI
 

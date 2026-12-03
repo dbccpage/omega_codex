@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.TangentCarrierBoundaryReindex
-import algebraic_geometry.resolution.blowups.ideal_sheaf.CongruencePullback
-import algebraic_geometry.resolution.blowups.boundary.RefinementNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.TangentCarrierBoundaryReindex
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.CongruencePullback
+import AlgebraicGeometry.Resolution.Blowups.Boundary.RefinementNeighborhood
 
 /-! # Tangent Carrier Inactive Boundary -/
 

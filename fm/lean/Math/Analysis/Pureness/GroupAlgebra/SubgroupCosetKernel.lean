@@ -1,4 +1,4 @@
-import analysis.pureness.group_algebra.ReducedGroupMatrixCoefficients
+import Analysis.Pureness.GroupAlgebra.ReducedGroupMatrixCoefficients
 import Mathlib.GroupTheory.Coset.Defs
 
 namespace OAI

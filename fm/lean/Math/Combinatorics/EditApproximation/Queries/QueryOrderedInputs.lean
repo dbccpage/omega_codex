@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryListWork
-import combinatorics.edit_approximation.geometry.GatheredLocalStep
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryListWork
+import Combinatorics.EditApproximation.Geometry.GatheredLocalStep
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Operators
+import Analysis.C0Absorption.Operators
 
 namespace OAI
 

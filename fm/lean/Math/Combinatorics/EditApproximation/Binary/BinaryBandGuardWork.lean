@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BinaryPrefixWork
-import combinatorics.edit_approximation.binary.BinaryAffineGuard
-import combinatorics.edit_approximation.refinement.ComputedBands
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryPrefixWork
+import Combinatorics.EditApproximation.Binary.BinaryAffineGuard
+import Combinatorics.EditApproximation.Refinement.ComputedBands
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

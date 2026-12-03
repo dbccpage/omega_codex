@@ -1,6 +1,6 @@
-import hierarchy.DescentPublicDonorPhase
-import hierarchy.DescentOrdinaryPhysicalProgram
-import hierarchy.DescentDatedOrdinaryBirthArea
+import Hierarchy.DescentPublicDonorPhase
+import Hierarchy.DescentOrdinaryPhysicalProgram
+import Hierarchy.DescentDatedOrdinaryBirthArea
 
 namespace OAI
 /-! # Literal matcher output addresses for every donor operand and the next free word -/

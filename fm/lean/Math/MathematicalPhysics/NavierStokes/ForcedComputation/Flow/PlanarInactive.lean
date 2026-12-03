@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarClearance
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarClearance
 
 namespace OAI
 

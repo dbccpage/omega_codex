@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.HotQuadraticGain
-import mathematical_physics.boltzmann.branching.RegularChart
+import MathematicalPhysics.Boltzmann.Branching.HotQuadraticGain
+import MathematicalPhysics.Boltzmann.Branching.RegularChart
 
 namespace OAI
 

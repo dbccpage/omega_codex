@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.Comparison
-import analysis.pde.dirichlet.Continuity
+import Analysis.PDE.Dirichlet.Comparison
+import Analysis.PDE.Dirichlet.Continuity
 
 open Set
 open scoped Matrix ComplexOrder

@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalPaidColumns
-import linear_algebra.finite_fourier.companion.CompanionProfile
-import linear_algebra.finite_fourier.companion_border.CompanionBorderSize
-import linear_algebra.finite_fourier.companion_cnf.CompanionSignedWitnessPresentation
-import linear_algebra.finite_fourier.CharacteristicWitness
-import linear_algebra.spectral_books.TreeProfileShortening
+import Computability.BorderVNP.DiagonalPaidColumns
+import LinearAlgebra.FiniteFourier.Companion.CompanionProfile
+import LinearAlgebra.FiniteFourier.CompanionBorder.CompanionBorderSize
+import LinearAlgebra.FiniteFourier.CompanionCNF.CompanionSignedWitnessPresentation
+import LinearAlgebra.FiniteFourier.CharacteristicWitness
+import LinearAlgebra.SpectralBooks.TreeProfileShortening
 
 /-! # Spectral witnesses from the paid-column stretch theorem -/
 

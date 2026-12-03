@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.AtlasPhases
-import geometry.immersion.closed_surface.AtlasLabels
+import Geometry.Immersion.ClosedSurface.AtlasPhases
+import Geometry.Immersion.ClosedSurface.AtlasLabels
 
 namespace OAI
 

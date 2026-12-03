@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.BVPlaneAreaCoordinates
+import Geometry.CubicTorus.Regularity.BVPlaneAreaCoordinates
 
 namespace OAI
 

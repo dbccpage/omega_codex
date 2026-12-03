@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.RationalPhaseColumn
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RationalPhaseColumn
 
 /-! # Rational Unitary Faithful -/
 

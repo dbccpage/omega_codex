@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective.ResidueTrace
-import algebraic_geometry.sheaf_cohomology.projective.HomogeneousPolynomialCoefficientFormula
-import algebraic_geometry.sheaf_cohomology.projective.DegreeZeroPolynomials
+import NumberTheory.PadicHodge.IntegralComparison.Projective.ResidueTrace
+import AlgebraicGeometry.SheafCohomology.Projective.HomogeneousPolynomialCoefficientFormula
+import AlgebraicGeometry.SheafCohomology.Projective.DegreeZeroPolynomials
 import Mathlib.LinearAlgebra.Dual.Defs
 
 /-! # Twist Residue Duality -/

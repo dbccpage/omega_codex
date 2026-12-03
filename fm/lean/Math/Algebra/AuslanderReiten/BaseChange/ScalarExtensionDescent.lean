@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.base_change.ScalarExtensionPresentation
+import Algebra.AuslanderReiten.BaseChange.ScalarExtensionPresentation
 
 namespace OAI
 

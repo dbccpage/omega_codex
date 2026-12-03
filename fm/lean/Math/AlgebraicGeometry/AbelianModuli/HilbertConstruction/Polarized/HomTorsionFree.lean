@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.GroupObjects
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.HomDivisionUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.GroupObjects
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.HomDivisionUniqueness
 import Mathlib.Algebra.Module.Torsion.Free
 
 /-! # Hom Torsion Free -/

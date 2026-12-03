@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetRoleFrames
-import hierarchy.DescentRetainedHomeMoverRead
+import Hierarchy.DescentPhysicalResetRoleFrames
+import Hierarchy.DescentRetainedHomeMoverRead
 
 namespace OAI
 /-! # The physical retained operand at the final primitive instruction -/

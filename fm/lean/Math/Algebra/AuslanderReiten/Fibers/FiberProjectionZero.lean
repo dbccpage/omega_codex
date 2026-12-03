@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.fibers.FiberProjectionProfile
-import algebra.auslander_reiten.coordinates.TwoTwistLinear
+import Algebra.AuslanderReiten.Fibers.FiberProjectionProfile
+import Algebra.AuslanderReiten.Coordinates.TwoTwistLinear
 import Mathlib.Algebra.CharP.Two
 
 namespace OAI

@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.LocalizationStalks
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LocalizationStalks
 import Mathlib.AlgebraicGeometry.Morphisms.Preimmersion
 
 /-! # Localization -/

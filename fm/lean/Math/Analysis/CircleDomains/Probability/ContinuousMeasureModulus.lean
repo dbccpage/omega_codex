@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.MeasureFamilyModulusBasic
+import Analysis.CircleDomains.Probability.MeasureFamilyModulusBasic
 import Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Integral.BoundedContinuousFunction

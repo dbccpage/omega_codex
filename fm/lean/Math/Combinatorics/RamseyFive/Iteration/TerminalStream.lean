@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.CompressionStage
-import combinatorics.ramsey_five.entropy.FinalMarking
+import Combinatorics.RamseyFive.Marking.CompressionStage
+import Combinatorics.RamseyFive.Entropy.FinalMarking
 
 namespace OAI
 

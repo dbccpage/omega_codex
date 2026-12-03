@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.FiniteBoundaryCrossingSets
+import Geometry.SurfaceImmersion.Primitive.FiniteBoundaryCrossingSets
 
 namespace OAI
 

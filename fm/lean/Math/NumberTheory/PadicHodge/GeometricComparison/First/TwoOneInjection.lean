@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.first.TwoQuotient
-import number_theory.padic_hodge.geometric_comparison.ExtendShort
+import NumberTheory.PadicHodge.GeometricComparison.First.TwoQuotient
+import NumberTheory.PadicHodge.GeometricComparison.ExtendShort
 import Mathlib.Algebra.Homology.DerivedCategory.ShortExact
 
 /-! # Two One Injection -/

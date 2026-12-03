@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.flux.PhysicalTensorPatch
-import analysis.conductivity.geometry.RegularPatchTranslation
-import analysis.conductivity.flux.LinearFluxWeakTransport
+import Analysis.Conductivity.Flux.PhysicalTensorPatch
+import Analysis.Conductivity.Geometry.RegularPatchTranslation
+import Analysis.Conductivity.Flux.LinearFluxWeakTransport
 
 namespace OAI
 

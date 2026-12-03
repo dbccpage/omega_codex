@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CompactFramedCurveTube
+import Geometry.SurfaceImmersion.Whitney.CompactFramedCurveTube
 
 namespace OAI
 

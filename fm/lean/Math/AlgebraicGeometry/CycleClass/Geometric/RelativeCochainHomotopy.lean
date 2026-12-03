@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.InjectiveHomotopyRestrictionBetween
-import algebraic_geometry.cycle_class.geometric.RelativeCochainFunctoriality
-import algebraic_topology.cohomology.singular.PullbackHomotopyNaturality
+import AlgebraicGeometry.CycleClass.Geometric.InjectiveHomotopyRestrictionBetween
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCochainFunctoriality
+import AlgebraicTopology.Cohomology.Singular.PullbackHomotopyNaturality
 
 /-! # Relative Cochain Homotopy -/
 

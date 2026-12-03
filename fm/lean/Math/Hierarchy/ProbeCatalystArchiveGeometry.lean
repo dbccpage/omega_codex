@@ -1,6 +1,6 @@
-import hierarchy.ProbeColumnWires
-import hierarchy.ProbeDisjointStrips
-import hierarchy.ProbePayloadPlacement
+import Hierarchy.ProbeColumnWires
+import Hierarchy.ProbeDisjointStrips
+import Hierarchy.ProbePayloadPlacement
 
 namespace OAI
 /-! # Identifying the unique physical source of an external catalyst debit -/

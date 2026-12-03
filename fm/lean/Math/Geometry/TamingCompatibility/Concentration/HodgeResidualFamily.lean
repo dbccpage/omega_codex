@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeCutoffBounds
-import geometry.taming_compatibility.hodge.HodgeParametrixGaussian
+import Geometry.TamingCompatibility.Hodge.HodgeCutoffBounds
+import Geometry.TamingCompatibility.Hodge.HodgeParametrixGaussian
 
 namespace OAI
 

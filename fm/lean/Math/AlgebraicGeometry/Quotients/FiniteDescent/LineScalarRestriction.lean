@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.LineScalarsEq
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.LineBundles
+import AlgebraicGeometry.Quotients.FiniteDescent.LineScalarsEq
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.LineBundles
 
 /-! # Line Scalar Restriction -/
 

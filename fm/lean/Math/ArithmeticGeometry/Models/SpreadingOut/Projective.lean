@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.DehomogenizationC
-import algebraic_geometry.foundations.scheme.HomogeneousEvalMap
+import AlgebraicGeometry.Foundations.Scheme.DehomogenizationC
+import AlgebraicGeometry.Foundations.Scheme.HomogeneousEvalMap
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper
 import Mathlib.AlgebraicGeometry.AffineSpace
 import Mathlib.RingTheory.MvPolynomial.Ideal

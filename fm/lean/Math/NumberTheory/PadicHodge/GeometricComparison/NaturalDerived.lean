@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.LinearAcyclicNaturality
+import NumberTheory.PadicHodge.GeometricComparison.LinearAcyclicNaturality
 
 /-! # Natural Derived -/
 

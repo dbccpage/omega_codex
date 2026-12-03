@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.FirstOrderAbsoluteAffineMean
-import geometry.rcd.harmonic.FirstOrderCompactRepresentative
-import geometry.rcd.harmonic.PathAffineResidual
+import Geometry.RCD.Harmonic.FirstOrderAbsoluteAffineMean
+import Geometry.RCD.Harmonic.FirstOrderCompactRepresentative
+import Geometry.RCD.Harmonic.PathAffineResidual
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumEvenTapeWeights
-import mathematical_physics.continuum_coulomb.quantum.QuantumListRouteOutputBounds
-import mathematical_physics.continuum_coulomb.quantum.QuantumCoefficientPrograms
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumEvenTapeWeights
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListRouteOutputBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCoefficientPrograms
 
 namespace OAI
 

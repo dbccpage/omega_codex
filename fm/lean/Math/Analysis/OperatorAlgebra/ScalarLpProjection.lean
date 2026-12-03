@@ -1,4 +1,4 @@
-import analysis.operator_algebra.ScalarLpMultiplier
+import Analysis.OperatorAlgebra.ScalarLpMultiplier
 
 namespace OAI
 

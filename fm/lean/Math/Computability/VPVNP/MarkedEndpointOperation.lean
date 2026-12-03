@@ -1,4 +1,4 @@
-import computability.vpvnp.TwoMarkedSplit
+import Computability.VPVNP.TwoMarkedSplit
 
 /-!
 # Acting at a single endpoint of a marked tensor

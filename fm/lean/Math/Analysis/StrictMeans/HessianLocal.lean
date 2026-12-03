@@ -1,4 +1,4 @@
-import analysis.strict_means.QuadraticHomotopy
+import Analysis.StrictMeans.QuadraticHomotopy
 
 namespace OAI
 

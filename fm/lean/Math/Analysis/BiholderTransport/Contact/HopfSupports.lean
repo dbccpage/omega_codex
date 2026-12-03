@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.Calculus
-import analysis.biholder_transport.linear_algebra.HalfCostUniform
-import analysis.biholder_transport.duality.GeometricEnvelope
-import analysis.biholder_transport.contact.MatchedSupports
+import Analysis.BiholderTransport.LinearAlgebra.Calculus
+import Analysis.BiholderTransport.LinearAlgebra.HalfCostUniform
+import Analysis.BiholderTransport.Duality.GeometricEnvelope
+import Analysis.BiholderTransport.Contact.MatchedSupports
 
 namespace OAI
 

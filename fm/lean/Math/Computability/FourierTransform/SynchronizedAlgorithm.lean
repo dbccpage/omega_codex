@@ -1,4 +1,4 @@
-import computability.fourier_transform.SectorAlgorithm
+import Computability.FourierTransform.SectorAlgorithm
 
 namespace OAI
 

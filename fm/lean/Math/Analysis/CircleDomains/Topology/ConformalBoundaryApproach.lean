@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.ProperBoundaryApproach
-import analysis.circle_domains.uniformization.PrincipalJordanCircleMap
-import analysis.circle_domains.topology.SphereJordanCoordinates
-import analysis.circle_domains.transfer.SourceAnchor
+import Analysis.CircleDomains.Topology.ProperBoundaryApproach
+import Analysis.CircleDomains.Uniformization.PrincipalJordanCircleMap
+import Analysis.CircleDomains.Topology.SphereJordanCoordinates
+import Analysis.CircleDomains.Transfer.SourceAnchor
 
 namespace OAI
 

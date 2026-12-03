@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.FrameEvaluation
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.IntrinsicMetric
-import algebraic_geometry.abelian_moduli.reference_family.frame.ChernComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.FrameEvaluation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.IntrinsicMetric
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.ChernComparison
 
 /-! # Chern Frames -/
 

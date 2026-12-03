@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.KernelAverageEnergy
+import Analysis.LipschitzHilbert.Fourier.KernelAverageEnergy
 
 namespace OAI
 

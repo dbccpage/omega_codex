@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.FreeConstant
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.FreeConstant
 
 /-! # Action Composition -/
 

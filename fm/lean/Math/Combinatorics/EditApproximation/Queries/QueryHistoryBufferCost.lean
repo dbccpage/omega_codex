@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryHistoryInputCost
-import combinatorics.edit_approximation.queries.QueryDataBuffers
+import Combinatorics.EditApproximation.Queries.QueryHistoryInputCost
+import Combinatorics.EditApproximation.Queries.QueryDataBuffers
 
 namespace OAI
 

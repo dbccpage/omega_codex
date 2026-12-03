@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedCompleteRoutes
-import computability.border_vnp.ShortenEnrichedNamedProgram
+import Computability.BorderVNP.PackedCompleteRoutes
+import Computability.BorderVNP.ShortenEnrichedNamedProgram
 
 /-! # Complete physical charge masks in a measured stable-order stage -/
 

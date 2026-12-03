@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.ConditionQuantifiers
-import set_theory.partition_principle.geometry.AtomicEqualitySteps
+import SetTheory.PartitionPrinciple.Forcing.ConditionQuantifiers
+import SetTheory.PartitionPrinciple.Geometry.AtomicEqualitySteps
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.blowup.Equivalence
-import algebraic_geometry.resolution.blowups.global_blowup.MapGluing
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Equivalence
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.MapGluing
 import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 
 /-! # Open Map -/

@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.StandardMinkowskiFrames
-import number_theory.quaternion.arithmetic.AdelicGap
+import NumberTheory.Quaternion.Arithmetic.StandardMinkowskiFrames
+import NumberTheory.Quaternion.Arithmetic.AdelicGap
 
 /-! # Adelic Lattice Mahler -/
 

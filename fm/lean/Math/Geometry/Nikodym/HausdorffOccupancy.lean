@@ -1,6 +1,6 @@
-import geometry.nikodym.Definitions
-import measure_theory.kakeya.DyadicCover
-import measure_theory.kakeya.HausdorffCovers
+import Geometry.Nikodym.Definitions
+import MeasureTheory.Kakeya.DyadicCover
+import MeasureTheory.Kakeya.HausdorffCovers
 
 open OAI.Analysis.Fourier.Wave
 

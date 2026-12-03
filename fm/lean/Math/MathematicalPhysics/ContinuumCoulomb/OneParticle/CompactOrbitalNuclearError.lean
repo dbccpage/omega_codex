@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.CompactOrbitalQuadrature
-import mathematical_physics.continuum_coulomb.one_particle.CompactNuclearPairing
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CompactOrbitalQuadrature
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CompactNuclearPairing
 
 namespace OAI
 

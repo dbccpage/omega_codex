@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundChronologicalTransitionTransport
-import set_theory.partition_principle.transfinite.LinkedSuccessorOutputFieldEquality
+import SetTheory.PartitionPrinciple.Forcing.GroundChronologicalTransitionTransport
+import SetTheory.PartitionPrinciple.Transfinite.LinkedSuccessorOutputFieldEquality
 
 namespace OAI
 

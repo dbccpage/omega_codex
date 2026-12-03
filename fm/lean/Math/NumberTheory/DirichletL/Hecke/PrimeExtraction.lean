@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.LocalEulerIdentities
+import NumberTheory.DirichletL.Hecke.LocalEulerIdentities
 
 namespace OAI
 

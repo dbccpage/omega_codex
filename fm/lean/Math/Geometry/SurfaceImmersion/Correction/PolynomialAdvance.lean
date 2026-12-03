@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialForcingRepresentation
-import geometry.surface_immersion.primitive.LocalPeriodicTriangularRecursion
+import Geometry.SurfaceImmersion.Correction.PolynomialForcingRepresentation
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicTriangularRecursion
 
 namespace OAI
 

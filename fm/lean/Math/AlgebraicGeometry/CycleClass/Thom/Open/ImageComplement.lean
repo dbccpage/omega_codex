@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.OpenRestriction
-import algebraic_geometry.cycle_class.thom.AmbientNaturality
+import AlgebraicGeometry.CycleClass.Thom.OpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.AmbientNaturality
 
 /-! # Image Complement -/
 

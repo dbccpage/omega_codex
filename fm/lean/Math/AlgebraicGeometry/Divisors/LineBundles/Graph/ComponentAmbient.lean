@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.graph.OpenSquare
-import algebraic_geometry.divisors.line_bundles.projective.MorphismComponents
-import algebraic_geometry.complex_points.analytic.ProjectiveComponent
+import AlgebraicGeometry.Divisors.LineBundles.Graph.OpenSquare
+import AlgebraicGeometry.Divisors.LineBundles.Projective.MorphismComponents
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveComponent
 
 /-! # Component Ambient -/
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.DistinguishedCoefficients
-import number_theory.cubic_moment.estimates.BoundedPrimeTuples
+import NumberTheory.CubicMoment.Decomposition.DistinguishedCoefficients
+import NumberTheory.CubicMoment.Estimates.BoundedPrimeTuples
 
 namespace OAI
 

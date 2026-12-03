@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.SecondaryMeshLogBudget
-import combinatorics.progressions.lattices.ConcreteAffineMeshBoundary
+import Combinatorics.Progressions.Dynamics.SecondaryMeshLogBudget
+import Combinatorics.Progressions.Lattices.ConcreteAffineMeshBoundary
 
 namespace OAI
 

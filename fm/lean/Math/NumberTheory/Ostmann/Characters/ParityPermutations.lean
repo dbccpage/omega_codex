@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.AnchorCodes
+import NumberTheory.Ostmann.Characters.AnchorCodes
 
 namespace OAI
 

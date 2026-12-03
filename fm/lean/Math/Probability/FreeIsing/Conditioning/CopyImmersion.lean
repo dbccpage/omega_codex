@@ -1,7 +1,7 @@
-import probability.free_ising.conditioning.Copies
-import probability.free_ising.conditioning.KernelExtensionConditionalExpectation
-import probability.free_ising.conditioning.Pullback
-import probability.free_ising.estimates.KernelCompatibility
+import Probability.FreeIsing.Conditioning.Copies
+import Probability.FreeIsing.Conditioning.KernelExtensionConditionalExpectation
+import Probability.FreeIsing.Conditioning.Pullback
+import Probability.FreeIsing.Estimates.KernelCompatibility
 
 namespace OAI
 

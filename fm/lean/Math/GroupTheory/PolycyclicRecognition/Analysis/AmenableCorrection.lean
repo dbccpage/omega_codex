@@ -1,4 +1,4 @@
-import group_theory.thompson.InvariantMean
+import GroupTheory.Thompson.InvariantMean
 import Mathlib.Analysis.Normed.Group.Constructions
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Tactic.Linarith

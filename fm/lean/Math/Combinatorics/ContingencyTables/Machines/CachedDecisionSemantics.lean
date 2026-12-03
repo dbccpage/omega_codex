@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.CachedProfileDecision
+import Combinatorics.ContingencyTables.Machines.CachedProfileDecision
 
 namespace OAI
 

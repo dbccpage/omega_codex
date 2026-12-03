@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshNodeIO
-import computability.near_square_root.PhysicalWalshContext
-import computability.near_square_root.PhysicalWalshFrameScan
+import Computability.NearSquareRoot.PhysicalWalshNodeIO
+import Computability.NearSquareRoot.PhysicalWalshContext
+import Computability.NearSquareRoot.PhysicalWalshFrameScan
 
 /-! # Entering and leaving the recursive Walsh template's bank layout
 

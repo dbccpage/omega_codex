@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.MatchedRoundDisks
+import Analysis.CircleDomains.Rigidity.MatchedRoundDisks
 
 namespace OAI
 

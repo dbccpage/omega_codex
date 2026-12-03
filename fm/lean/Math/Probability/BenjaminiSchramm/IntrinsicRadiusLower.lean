@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.IntrinsicBallGrowth
-import probability.benjamini_schramm.VolumeLower
+import Probability.BenjaminiSchramm.IntrinsicBallGrowth
+import Probability.BenjaminiSchramm.VolumeLower
 
 namespace OAI
 

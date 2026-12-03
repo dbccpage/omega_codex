@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.coarse.CoarseIndexedControlSpace
-import combinatorics.edit_approximation.coarse.CoarseIndexedInitial
-import combinatorics.edit_approximation.refinement.ComputedCoarsePolynomial
+import Combinatorics.EditApproximation.Coarse.CoarseIndexedControlSpace
+import Combinatorics.EditApproximation.Coarse.CoarseIndexedInitial
+import Combinatorics.EditApproximation.Refinement.ComputedCoarsePolynomial
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.normalization.Field
+import AlgebraicGeometry.CycleClass.Thom.Normalization.Field
 import Mathlib.RingTheory.RamificationInertia.Inertia
 
 /-! # Residue Degree -/

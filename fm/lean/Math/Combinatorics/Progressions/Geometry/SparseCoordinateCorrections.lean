@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SelectedImageCorrections
-import combinatorics.progressions.linear.RealSparseFourProjection
+import Combinatorics.Progressions.Estimates.SelectedImageCorrections
+import Combinatorics.Progressions.Linear.RealSparseFourProjection
 
 namespace OAI
 

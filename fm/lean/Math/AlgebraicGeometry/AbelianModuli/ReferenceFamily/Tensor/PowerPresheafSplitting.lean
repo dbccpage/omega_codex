@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.tensor.PowerSplitting
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.PowerSplitting
 
 /-! # Power Presheaf Splitting -/
 

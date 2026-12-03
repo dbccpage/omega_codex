@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeRectangleSystem
-import linear_algebra.finite_fourier.PrimeRectangleFreeCounts
+import LinearAlgebra.FiniteFourier.PrimeRectangleSystem
+import LinearAlgebra.FiniteFourier.PrimeRectangleFreeCounts
 import Mathlib.RingTheory.Localization.Away.Basic
 
 /-! # Specialization of the prime routing system

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FinePELTarget
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Specialization
-import algebraic_geometry.abelian_scheme.tate_comparison.Lattices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FinePELTarget
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Specialization
+import AlgebraicGeometry.AbelianScheme.TateComparison.Lattices
 
 /-! # Tate Transport -/
 

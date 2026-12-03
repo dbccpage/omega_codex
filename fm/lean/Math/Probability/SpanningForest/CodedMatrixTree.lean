@@ -1,6 +1,6 @@
-import probability.spanning_forest.CodeLaplacian
-import probability.spanning_forest.CodedIncidenceMinors
-import probability.spanning_forest.SubtypeSubsetSums
+import Probability.SpanningForest.CodeLaplacian
+import Probability.SpanningForest.CodedIncidenceMinors
+import Probability.SpanningForest.SubtypeSubsetSums
 
 namespace OAI
 

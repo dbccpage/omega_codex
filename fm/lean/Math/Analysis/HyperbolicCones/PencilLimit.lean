@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.BlockScaling
-import analysis.hyperbolic_cones.FiniteTopology
+import Analysis.HyperbolicCones.BlockScaling
+import Analysis.HyperbolicCones.FiniteTopology
 
 namespace OAI
 

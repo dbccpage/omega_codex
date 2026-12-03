@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.BinaryGCDRAM
-import optimization.linear_programming.compression.BinaryDivisionBlock
+import Optimization.LinearProgramming.Compression.BinaryGCDRAM
+import Optimization.LinearProgramming.Compression.BinaryDivisionBlock
 
 /-! # Executing the Euclidean algorithm on the fixed arithmetic RAM -/
 

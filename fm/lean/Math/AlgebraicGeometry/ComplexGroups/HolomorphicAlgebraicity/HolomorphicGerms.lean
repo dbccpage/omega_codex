@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.HolomorphicIdentity
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.HolomorphicIdentity
 import Mathlib.Order.Filter.Germ.Basic
 import Mathlib.Algebra.Ring.Subring.Basic
 import Mathlib.Algebra.Ring.Basic

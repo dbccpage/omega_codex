@@ -1,5 +1,5 @@
-import hierarchy.DescentMatcherCensusRoom
-import hierarchy.DescentPrivateDonorUniform
+import Hierarchy.DescentMatcherCensusRoom
+import Hierarchy.DescentPrivateDonorUniform
 
 namespace OAI
 /-! # The authentic native matcher pitch accommodates the current signed census field -/

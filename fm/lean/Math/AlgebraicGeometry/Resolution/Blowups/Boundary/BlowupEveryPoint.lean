@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.modeled.BoundaryBlowupPreservation
-import algebraic_geometry.resolution.blowups.boundary.OutsideCenter
+import AlgebraicGeometry.Resolution.Blowups.Modeled.BoundaryBlowupPreservation
+import AlgebraicGeometry.Resolution.Blowups.Boundary.OutsideCenter
 
 /-! # Blowup Every Point -/
 

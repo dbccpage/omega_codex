@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.IntersectionLengths
-import algebraic_geometry.numerical_dimension.SmoothParameters
+import AlgebraicGeometry.NumericalDimension.IntersectionLengths
+import AlgebraicGeometry.NumericalDimension.SmoothParameters
 
 namespace OAI
 

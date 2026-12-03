@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.TransferIntegerPhases
-import number_theory.ostmann.characters.PivotRowPhase
+import NumberTheory.Ostmann.Construction.TransferIntegerPhases
+import NumberTheory.Ostmann.Characters.PivotRowPhase
 
 namespace OAI
 

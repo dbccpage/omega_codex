@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.RestoredPhaseGeometry
-import geometry.surface_immersion.atlas.AtlasPureMargins
-import geometry.surface_immersion.correction.GoodSmoothingAtlas
-import geometry.immersion.closed_surface.GoodAtlas
+import Geometry.SurfaceImmersion.Atlas.RestoredPhaseGeometry
+import Geometry.SurfaceImmersion.Atlas.AtlasPureMargins
+import Geometry.SurfaceImmersion.Correction.GoodSmoothingAtlas
+import Geometry.Immersion.ClosedSurface.GoodAtlas
 
 namespace OAI
 

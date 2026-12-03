@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianBaseComparison
+import Probability.InvariantIsing.Gaussian.GaussianBaseComparison
 
 namespace OAI
 

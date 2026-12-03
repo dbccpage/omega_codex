@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.geometric.CechRecovery
-import algebraic_geometry.picard.poincare_bundle.GluingReflection
-import algebraic_geometry.picard.poincare_bundle.affine.PresentedMapFullness
-import algebraic_geometry.picard.poincare_bundle.affine.NaturalGluingCompatibility
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.CechRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.GluingReflection
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.PresentedMapFullness
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.NaturalGluingCompatibility
 
 /-! # Cech Morphism Coordinates -/
 

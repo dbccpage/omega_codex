@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.PencilGeometry
+import Analysis.Quantum.PPTSquare.PencilGeometry
 
 namespace OAI
 

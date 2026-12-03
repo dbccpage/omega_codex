@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.geometry.UniformCoordinatePacketsEndpointRatios
-import geometry.smooth_yau.limits.PhaseImagVector
+import Geometry.SmoothYau.Geometry.UniformCoordinatePacketsEndpointRatios
+import Geometry.SmoothYau.Limits.PhaseImagVector
 
 namespace OAI
 

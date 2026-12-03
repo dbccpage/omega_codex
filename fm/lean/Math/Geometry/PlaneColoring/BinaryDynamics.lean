@@ -1,4 +1,4 @@
-import geometry.plane_coloring.Expansion
+import Geometry.PlaneColoring.Expansion
 
 namespace OAI
 

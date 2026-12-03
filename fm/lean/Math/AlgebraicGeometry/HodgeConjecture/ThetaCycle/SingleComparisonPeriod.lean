@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleComparisonCoordinates
-import algebraic_geometry.hodge_conjecture.theta_cycle.ComparisonIndexedGraphs
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourcePeriodAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleComparisonCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ComparisonIndexedGraphs
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourcePeriodAction
 
 /-! # Single Comparison Period -/
 

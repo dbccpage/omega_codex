@@ -1,8 +1,8 @@
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Tactic.Positivity
-import computability.bin_packing.games.GameConditioning
-import computability.bin_packing.information.GamesAdapter
-import computability.bin_packing.information.SharedProfiles
+import Computability.BinPacking.Games.GameConditioning
+import Computability.BinPacking.Information.GamesAdapter
+import Computability.BinPacking.Information.SharedProfiles
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.CWCylinder
+import GroupTheory.FiniteType.CWCylinder
 
 namespace OAI
 

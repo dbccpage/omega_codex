@@ -1,4 +1,4 @@
-import analysis.rotation_weights.ProjectionFields
+import Analysis.RotationWeights.ProjectionFields
 
 namespace OAI
 

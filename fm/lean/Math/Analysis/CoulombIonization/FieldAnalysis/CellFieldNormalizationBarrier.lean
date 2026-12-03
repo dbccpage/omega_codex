@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.CellCountSupremumBarrier
-import analysis.coulomb_ionization.field_analysis.ThinFieldConstantsBarrier
-import analysis.coulomb_ionization.radial_bounds.CellScaleBarrier
+import Analysis.CoulombIonization.RadialBounds.CellCountSupremumBarrier
+import Analysis.CoulombIonization.FieldAnalysis.ThinFieldConstantsBarrier
+import Analysis.CoulombIonization.RadialBounds.CellScaleBarrier
 
 namespace OAI
 

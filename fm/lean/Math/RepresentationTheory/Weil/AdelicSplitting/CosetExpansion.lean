@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.CosetTestFamilies
-import representation_theory.weil.adelic_splitting.ThetaTest
+import RepresentationTheory.Weil.AdelicSplitting.CosetTestFamilies
+import RepresentationTheory.Weil.AdelicSplitting.ThetaTest
 
 /-! # Coset Expansion -/
 

@@ -1,6 +1,6 @@
-import analysis.calculus.finite_extension.halfspace.extension.Sublevel
-import analysis.calculus.smooth_extension.periodic.extension.Sublevel
-import analysis.pde.dirichlet.moore.GlobalSchauderGeometry
+import Analysis.Calculus.FiniteExtension.Halfspace.Extension.Sublevel
+import Analysis.Calculus.SmoothExtension.Periodic.Extension.Sublevel
+import Analysis.PDE.Dirichlet.Moore.GlobalSchauderGeometry
 
 /-! Finite-order periodic extension from a regular closed domain. -/
 

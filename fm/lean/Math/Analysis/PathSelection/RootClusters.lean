@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.path_selection.CompactProfiles
-import analysis.path_selection.ContourDivision
+import Analysis.PathSelection.CompactProfiles
+import Analysis.PathSelection.ContourDivision
 
 namespace OAI
 

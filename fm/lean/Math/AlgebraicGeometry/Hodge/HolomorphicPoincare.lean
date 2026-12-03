@@ -14,9 +14,9 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_geometry.hodge.AnalyticDifferentialLt
-import analysis.differential_forms.HolomorphicPoincare
-import analysis.foundations.NormedSpaceWedgeCovectors
+import AlgebraicGeometry.Hodge.AnalyticDifferentialLt
+import Analysis.DifferentialForms.HolomorphicPoincare
+import Analysis.Foundations.NormedSpaceWedgeCovectors
 import Mathlib.LinearAlgebra.ExteriorAlgebra.OfAlternating
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 

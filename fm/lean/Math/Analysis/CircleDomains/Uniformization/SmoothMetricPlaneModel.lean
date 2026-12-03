@@ -1,6 +1,6 @@
-import analysis.circle_domains.uniformization.SmoothMetricCoefficient
-import analysis.circle_domains.uniformization.MetricConformality
-import geometry.cannon.beltrami.TwoPointNormalize
+import Analysis.CircleDomains.Uniformization.SmoothMetricCoefficient
+import Analysis.CircleDomains.Uniformization.MetricConformality
+import Geometry.Cannon.Beltrami.TwoPointNormalize
 
 namespace OAI
 

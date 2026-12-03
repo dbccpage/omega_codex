@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.ExteriorContractionCoe
+import AlgebraicGeometry.Crystalline.Cohomology.ExteriorContractionCoe
 import Mathlib.LinearAlgebra.TensorProduct.Map
 import Mathlib.Algebra.Homology.Single
 import Mathlib.Algebra.Category.ModuleCat.Basic

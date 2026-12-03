@@ -1,4 +1,4 @@
-import geometry.einstein_four.TopologicalNumbers
+import Geometry.EinsteinFour.TopologicalNumbers
 
 namespace OAI
 

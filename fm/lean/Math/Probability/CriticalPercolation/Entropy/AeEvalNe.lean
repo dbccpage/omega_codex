@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.entropy.FreshSet
+import Probability.CriticalPercolation.Entropy.FreshSet
 
 namespace OAI
 

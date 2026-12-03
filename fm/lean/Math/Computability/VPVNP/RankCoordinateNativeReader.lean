@@ -1,5 +1,5 @@
-import computability.vpvnp.RankCoordinateReaderSpace
-import computability.vpvnp.RankQueryRoutineSpace
+import Computability.VPVNP.RankCoordinateReaderSpace
+import Computability.VPVNP.RankQueryRoutineSpace
 
 /-! # Returning a Cramer quotient to the native evaluator
 

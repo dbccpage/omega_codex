@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.RetainedPatchDensity
-import analysis.coulomb_ionization.localization.FormRawLaw
+import Analysis.CoulombIonization.FieldAnalysis.RetainedPatchDensity
+import Analysis.CoulombIonization.Localization.FormRawLaw
 
 namespace OAI
 

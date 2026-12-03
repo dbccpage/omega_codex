@@ -1,5 +1,5 @@
-import probability.free_ising.trees.PathRerooting
-import probability.free_ising.trees.WordCancellation
+import Probability.FreeIsing.Trees.PathRerooting
+import Probability.FreeIsing.Trees.WordCancellation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.LatticeCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LatticeCoordinates
 
 /-! # Integral Coordinates -/
 

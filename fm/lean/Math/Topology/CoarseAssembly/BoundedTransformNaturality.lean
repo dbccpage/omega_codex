@@ -1,6 +1,6 @@
-import topology.coarse_assembly.BoundedTransform
-import topology.coarse_assembly.CayleyNaturality
-import topology.coarse_assembly.ScalarCutDown
+import Topology.CoarseAssembly.BoundedTransform
+import Topology.CoarseAssembly.CayleyNaturality
+import Topology.CoarseAssembly.ScalarCutDown
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.hirsch.Polytope
+import Geometry.Hirsch.Polytope
 
 noncomputable section
 

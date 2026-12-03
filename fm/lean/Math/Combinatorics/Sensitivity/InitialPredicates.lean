@@ -1,6 +1,6 @@
-import combinatorics.sensitivity.HammingBase
-import combinatorics.sensitivity.RecursiveProfiles
-import combinatorics.sensitivity.Basic
+import Combinatorics.Sensitivity.HammingBase
+import Combinatorics.Sensitivity.RecursiveProfiles
+import Combinatorics.Sensitivity.Basic
 
 namespace OAI
 

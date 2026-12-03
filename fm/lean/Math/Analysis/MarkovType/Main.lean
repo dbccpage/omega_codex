@@ -1,7 +1,7 @@
-import analysis.markov_type.MarkovReflexivity
-import analysis.markov_type.OrderedNormStructural
-import analysis.markov_type.PisierPowerRenorming
-import analysis.markov_type.SmoothRenormed
+import Analysis.MarkovType.MarkovReflexivity
+import Analysis.MarkovType.OrderedNormStructural
+import Analysis.MarkovType.PisierPowerRenorming
+import Analysis.MarkovType.SmoothRenormed
 
 namespace OAI
 

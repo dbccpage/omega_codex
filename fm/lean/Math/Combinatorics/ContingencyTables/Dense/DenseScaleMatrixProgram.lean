@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseScaleCellProgram
+import Combinatorics.ContingencyTables.Dense.DenseScaleCellProgram
 
 namespace OAI
 

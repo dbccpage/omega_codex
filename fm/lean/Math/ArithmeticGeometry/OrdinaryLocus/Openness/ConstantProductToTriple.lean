@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.ConstantProductAssociativity
-import arithmetic_geometry.ordinary_locus.openness.ConstantProductCubicalFaces
-import arithmetic_geometry.ordinary_locus.openness.TripleCube
+import ArithmeticGeometry.OrdinaryLocus.Openness.ConstantProductAssociativity
+import ArithmeticGeometry.OrdinaryLocus.Openness.ConstantProductCubicalFaces
+import ArithmeticGeometry.OrdinaryLocus.Openness.TripleCube
 
 /-! # Constant Product To Triple -/
 

@@ -1,5 +1,5 @@
-import probability.sle.gauge.RibbonPassageScaling
-import probability.sle.loewner.ScaleTraceLaw
+import Probability.SLE.Gauge.RibbonPassageScaling
+import Probability.SLE.Loewner.ScaleTraceLaw
 
 namespace OAI
 

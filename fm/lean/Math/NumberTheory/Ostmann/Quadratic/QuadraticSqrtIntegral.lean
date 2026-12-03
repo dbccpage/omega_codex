@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
-import number_theory.ostmann.quadratic.QuadraticFresnelLimit
+import NumberTheory.Ostmann.Quadratic.QuadraticFresnelLimit
 
 namespace OAI
 

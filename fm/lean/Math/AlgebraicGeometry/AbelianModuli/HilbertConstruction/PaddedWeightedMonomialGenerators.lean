@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.WeightedDegreeMonomials
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.GeneratorMonomialPresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.WeightedDegreeMonomials
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.GeneratorMonomialPresentation
 
 /-! # Padded Weighted Monomial Generators -/
 

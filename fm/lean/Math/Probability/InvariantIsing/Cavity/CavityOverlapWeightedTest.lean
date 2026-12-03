@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityOriginalFullOverlap
+import Probability.InvariantIsing.Cavity.CavityOriginalFullOverlap
 
 namespace OAI
 

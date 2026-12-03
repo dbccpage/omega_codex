@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialFiniteMeanFamily
+import Geometry.SurfaceImmersion.Correction.PolynomialFiniteMeanFamily
 
 namespace OAI
 

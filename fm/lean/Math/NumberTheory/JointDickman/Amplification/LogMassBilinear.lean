@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.CoarseKernelComparison
-import number_theory.joint_dickman.probability.FineGridKernel
+import NumberTheory.JointDickman.Probability.CoarseKernelComparison
+import NumberTheory.JointDickman.Probability.FineGridKernel
 
 namespace OAI
 

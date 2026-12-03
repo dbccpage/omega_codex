@@ -1,4 +1,4 @@
-import analysis.pde.concentration.input.Sector
+import Analysis.PDE.Concentration.Input.Sector
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

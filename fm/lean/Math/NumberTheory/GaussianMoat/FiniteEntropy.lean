@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.DifferenceSampling
+import NumberTheory.GaussianMoat.DifferenceSampling
 
 namespace OAI
 

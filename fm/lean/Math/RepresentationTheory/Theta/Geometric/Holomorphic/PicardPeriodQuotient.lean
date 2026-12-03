@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.holomorphic.PicardZero
+import RepresentationTheory.Theta.Geometric.Holomorphic.PicardZero
 import Mathlib.GroupTheory.QuotientGroup.Basic
 
 /-! # Picard Period Quotient -/

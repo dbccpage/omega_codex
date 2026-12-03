@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaTwistFourier
-import number_theory.cubic_moment.estimates.PrimaryHeckeCharacter
-import number_theory.cubic_gram.MixedPoisson
+import NumberTheory.CubicMoment.Theta.CubicThetaTwistFourier
+import NumberTheory.CubicMoment.Estimates.PrimaryHeckeCharacter
+import NumberTheory.CubicGram.MixedPoisson
 
 namespace OAI
 

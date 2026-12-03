@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchVerifierTreesAssembly
-import computability.border_vnp.ParseBatchCheckPacked
+import Computability.BorderVNP.ParseBatchVerifierTreesAssembly
+import Computability.BorderVNP.ParseBatchCheckPacked
 
 /-! # Structure validity on raw bit arrays, field arrays and decoded record lists -/
 

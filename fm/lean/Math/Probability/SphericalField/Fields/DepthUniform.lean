@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.fields.GridGap
-import probability.spherical_field.quantiles.RoundGrid
+import Probability.SphericalField.Fields.GridGap
+import Probability.SphericalField.Quantiles.RoundGrid
 
 namespace OAI
 

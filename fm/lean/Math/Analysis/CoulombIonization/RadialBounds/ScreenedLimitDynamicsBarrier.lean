@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.RotationIntegralBarrier
-import analysis.coulomb_ionization.radial_bounds.NonlinearLocalLimitBarrier
-import analysis.coulomb_ionization.field_analysis.WeakExteriorDecayBarrier
+import Analysis.CoulombIonization.RadialBounds.RotationIntegralBarrier
+import Analysis.CoulombIonization.RadialBounds.NonlinearLocalLimitBarrier
+import Analysis.CoulombIonization.FieldAnalysis.WeakExteriorDecayBarrier
 
 namespace OAI
 

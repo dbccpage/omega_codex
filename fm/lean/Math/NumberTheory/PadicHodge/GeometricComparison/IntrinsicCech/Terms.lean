@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Resolution
-import number_theory.padic_hodge.geometric_comparison.functor.ResolutionInteger
-import number_theory.padic_hodge.geometric_comparison.ResolvedHypercohomologyEquiv
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Resolution
+import NumberTheory.PadicHodge.GeometricComparison.Functor.ResolutionInteger
+import NumberTheory.PadicHodge.GeometricComparison.ResolvedHypercohomologyEquiv
 
 /-! # Terms -/
 

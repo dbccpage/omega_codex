@@ -1,4 +1,4 @@
-import category_theory.globular.Expansion
+import CategoryTheory.Globular.Expansion
 
 namespace OAI
 

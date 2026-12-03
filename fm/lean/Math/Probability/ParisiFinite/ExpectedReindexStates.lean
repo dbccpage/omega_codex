@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.IntegrableExpField
+import Probability.ParisiFinite.IntegrableExpField
 
 namespace OAI
 

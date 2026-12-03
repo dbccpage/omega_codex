@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.UniformResidueSmallPeriod
+import Combinatorics.Progressions.Lattices.UniformResidueSmallPeriod
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.finite_type.AscendingHNNInnerTwist
-import group_theory.finite_type.BinaryPrefixOperators
-import group_theory.finite_type.TwistedBrinGermBrick
-import group_theory.simple_overgroups.EnlargementCore
+import GroupTheory.FiniteType.AscendingHNNInnerTwist
+import GroupTheory.FiniteType.BinaryPrefixOperators
+import GroupTheory.FiniteType.TwistedBrinGermBrick
+import GroupTheory.SimpleOvergroups.EnlargementCore
 
 namespace OAI
 

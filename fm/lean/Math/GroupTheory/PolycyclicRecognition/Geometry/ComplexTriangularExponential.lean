@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.TriangularMatrixExponential
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularMatrixExponential
 import Mathlib.Analysis.Complex.Exponential
 
 namespace OAI

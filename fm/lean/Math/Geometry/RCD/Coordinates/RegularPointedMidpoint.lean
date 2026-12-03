@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularNearbyMidpoints
-import geometry.rcd.transport.QuadraticMidpointLimit
-import geometry.rcd.metric.PointedNearbyLifts
+import Geometry.RCD.Coordinates.RegularNearbyMidpoints
+import Geometry.RCD.Transport.QuadraticMidpointLimit
+import Geometry.RCD.Metric.PointedNearbyLifts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceFrozenCellIntegral
-import analysis.lipschitz_hilbert.trees.SourcePlanarPolynomial
+import Analysis.LipschitzHilbert.Packets.SourceFrozenCellIntegral
+import Analysis.LipschitzHilbert.Trees.SourcePlanarPolynomial
 
 namespace OAI
 

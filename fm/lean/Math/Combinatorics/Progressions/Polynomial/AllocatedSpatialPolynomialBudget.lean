@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedComparisonScale
+import Combinatorics.Progressions.Estimates.AllocatedComparisonScale
 
 namespace OAI
 

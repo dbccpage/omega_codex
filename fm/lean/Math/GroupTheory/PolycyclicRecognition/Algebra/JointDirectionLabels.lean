@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.FiniteLabelTransport
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteLabelTransport
 import Mathlib.MeasureTheory.Measure.Haar.Basic
 import Mathlib.MeasureTheory.Measure.Prod
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic

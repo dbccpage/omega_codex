@@ -1,5 +1,5 @@
-import analysis.mahler.FiberEndpoint
-import analysis.mahler.ConformalInverse
+import Analysis.Mahler.FiberEndpoint
+import Analysis.Mahler.ConformalInverse
 import Mathlib.Topology.Order.LeftRight
 
 namespace OAI

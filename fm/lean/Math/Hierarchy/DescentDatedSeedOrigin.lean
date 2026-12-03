@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedOriginCapacity
-import hierarchy.DescentDatedStageVenue
-import hierarchy.DescentDatedSeedResident
+import Hierarchy.DescentSeedOriginCapacity
+import Hierarchy.DescentDatedStageVenue
+import Hierarchy.DescentDatedSeedResident
 
 namespace OAI
 /-! # Native zero-date input after identifying the original named world -/

@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.SlicedPairDensity
+import Combinatorics.Progressions.Probability.SlicedPairDensity
 
 namespace OAI
 

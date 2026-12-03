@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalStructureCollapse
+import Computability.DegreeRigidity.SetModels.InternalStructureCollapse
 
 namespace OAI
 

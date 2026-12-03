@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.Realization
-import algebraic_geometry.hodge_conjecture.degree_two.Transport
-import representation_theory.theta.geometric.torus.Derivative
+import AlgebraicGeometry.Picard.ThetaConstruction.Realization
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.Transport
+import RepresentationTheory.Theta.Geometric.Torus.Derivative
 import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 
 /-! # Period Model -/

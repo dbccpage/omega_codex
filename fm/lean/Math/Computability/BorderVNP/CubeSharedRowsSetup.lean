@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeSharedRowsPass
+import Computability.BorderVNP.CubeSharedRowsPass
 
 /-! # Reading the real group, declaration and bank frames before shared-row emission -/
 

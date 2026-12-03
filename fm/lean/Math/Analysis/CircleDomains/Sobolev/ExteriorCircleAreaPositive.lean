@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ExteriorCircleAreaContinuity
-import analysis.circle_domains.sobolev.PrincipalCircleAreaLimit
+import Analysis.CircleDomains.Sobolev.ExteriorCircleAreaContinuity
+import Analysis.CircleDomains.Sobolev.PrincipalCircleAreaLimit
 
 namespace OAI
 

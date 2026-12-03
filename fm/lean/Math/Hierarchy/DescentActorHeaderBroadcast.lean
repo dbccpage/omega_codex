@@ -1,5 +1,5 @@
-import hierarchy.DescentSharedLeafImage
-import hierarchy.DescentActorHeaderRAM
+import Hierarchy.DescentSharedLeafImage
+import Hierarchy.DescentActorHeaderRAM
 
 namespace OAI
 /-! # Publishing one physical header over every surviving high-block lane -/

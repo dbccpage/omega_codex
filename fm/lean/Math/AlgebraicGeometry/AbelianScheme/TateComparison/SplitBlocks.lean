@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitAction
-import algebraic_geometry.abelian_scheme.tate_comparison.ProductActionDecomposition
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitAction
+import AlgebraicGeometry.AbelianScheme.TateComparison.ProductActionDecomposition
 
 /-! # Split Blocks -/
 

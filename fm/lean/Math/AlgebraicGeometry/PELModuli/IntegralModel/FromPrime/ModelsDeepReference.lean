@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.ReferenceFamily
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ModelsReducedProjective
+import AlgebraicGeometry.PELModuli.IntegralModel.ReferenceFamily
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ModelsReducedProjective
 
 /-! # Models Deep Reference -/
 

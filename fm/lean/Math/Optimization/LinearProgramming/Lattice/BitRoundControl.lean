@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.BitProbeRatios
-import optimization.linear_programming.lattice.BitRoundCodes
-import optimization.linear_programming.oracle_spec.WordDialogueDeployment
+import Optimization.LinearProgramming.Lattice.BitProbeRatios
+import Optimization.LinearProgramming.Lattice.BitRoundCodes
+import Optimization.LinearProgramming.OracleSpec.WordDialogueDeployment
 
 /-! One adaptive transition table for every ambient dimension and every binary radius.
 Each outgoing request carries the exact signed row, and the persistent continuation

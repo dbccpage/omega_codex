@@ -1,7 +1,7 @@
 import Mathlib.Tactic.Ring
-import computability.unique_games.analysis.Identities
-import computability.unique_games.analysis.MatrixSubspaceCount
-import computability.unique_games.analysis.RestrictionLemmas
+import Computability.UniqueGames.Analysis.Identities
+import Computability.UniqueGames.Analysis.MatrixSubspaceCount
+import Computability.UniqueGames.Analysis.RestrictionLemmas
 
 namespace OAI
 

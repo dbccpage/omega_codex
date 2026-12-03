@@ -3,7 +3,7 @@ Portions of this file have been adapted from an external source.
 The source copyright header and license information are preserved below.
 -/
 
-import algebra.determinantal.CoordinateFields
+import Algebra.Determinantal.CoordinateFields
 
 namespace OAI
 

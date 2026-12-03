@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.EquationPeriodicComplex
-import algebraic_geometry.divisors.line_bundles.periodic.PeriodicComplex
+import AlgebraicGeometry.Divisors.LineBundles.EquationPeriodicComplex
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.PeriodicComplex
 import Mathlib.Algebra.Homology.Homotopy
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 

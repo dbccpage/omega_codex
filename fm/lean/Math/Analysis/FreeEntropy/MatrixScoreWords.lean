@@ -1,4 +1,4 @@
-import analysis.free_entropy.FisherVariational
+import Analysis.FreeEntropy.FisherVariational
 
 namespace OAI
 

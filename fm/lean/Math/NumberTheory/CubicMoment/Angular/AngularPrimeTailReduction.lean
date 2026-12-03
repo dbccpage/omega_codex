@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.angular.AngularScaleFirstCentralNegligible
+import NumberTheory.CubicMoment.Angular.AngularScaleFirstCentralNegligible
 
 namespace OAI
 

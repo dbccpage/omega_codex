@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ScheduledPrimeCutoffs
+import NumberTheory.Ostmann.Construction.ScheduledPrimeCutoffs
 
 namespace OAI
 

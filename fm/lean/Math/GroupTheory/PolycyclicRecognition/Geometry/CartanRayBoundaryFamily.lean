@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanRayBoundaryModel
-import group_theory.polycyclic_recognition.geometry.CartanBoundaryFamilyShadow
-import group_theory.polycyclic_recognition.geometry.CartanBoundaryTopology
-import group_theory.polycyclic_recognition.geometry.BoundaryMapFamily
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRayBoundaryModel
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoundaryFamilyShadow
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoundaryTopology
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryMapFamily
 
 namespace OAI
 

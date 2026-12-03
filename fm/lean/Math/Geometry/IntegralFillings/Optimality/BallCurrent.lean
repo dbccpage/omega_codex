@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.integral_fillings.charts.Scalar
-import geometry.integral_fillings.charts.LinearMass
-import geometry.integral_fillings.geometry.Comparison
-import geometry.integral_fillings.geometry.Determinant
-import geometry.integral_fillings.charts.CurrentAxioms
-import geometry.integral_fillings.currents.IntegralPush
+import Geometry.IntegralFillings.Charts.Scalar
+import Geometry.IntegralFillings.Charts.LinearMass
+import Geometry.IntegralFillings.Geometry.Comparison
+import Geometry.IntegralFillings.Geometry.Determinant
+import Geometry.IntegralFillings.Charts.CurrentAxioms
+import Geometry.IntegralFillings.Currents.IntegralPush
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.primal_dual.ArrayRAM
-import optimization.linear_programming.recovery.InitialPairCopy
+import Optimization.LinearProgramming.PrimalDual.ArrayRAM
+import Optimization.LinearProgramming.Recovery.InitialPairCopy
 
 namespace OAI
 namespace Optimization

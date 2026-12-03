@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSelectedPacketOrders
-import computability.vpvnp.PairTreeEmissions
+import Computability.VPVNP.PairSelectedPacketOrders
+import Computability.VPVNP.PairTreeEmissions
 
 /-!
 # Joining the native shrink and refresh row checks along a selected branch

@@ -1,4 +1,4 @@
-import information_theory.photon_number.ThermalMetric
+import InformationTheory.PhotonNumber.ThermalMetric
 
 namespace OAI
 

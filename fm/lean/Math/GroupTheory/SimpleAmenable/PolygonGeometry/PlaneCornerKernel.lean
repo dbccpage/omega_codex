@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.arithmetic.ConcurrentDenominators
-import group_theory.simple_amenable.polygon_geometry.PlaneCornerInjectivity
+import GroupTheory.SimpleAmenable.Arithmetic.ConcurrentDenominators
+import GroupTheory.SimpleAmenable.PolygonGeometry.PlaneCornerInjectivity
 
 namespace OAI
 

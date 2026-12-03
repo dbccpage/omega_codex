@@ -1,4 +1,4 @@
-import analysis.triangular.construction.ActualCorrection
+import Analysis.Triangular.Construction.ActualCorrection
 
 namespace OAI
 

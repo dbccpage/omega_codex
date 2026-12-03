@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.MainBirthExtensions
+import SetTheory.PartitionPrinciple.Transfinite.MainBirthExtensions
 
 namespace OAI
 

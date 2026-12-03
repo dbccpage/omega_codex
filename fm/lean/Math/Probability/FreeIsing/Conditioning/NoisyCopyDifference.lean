@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.CenteredCopyDifference
-import probability.free_ising.spectral.NoisyLawSpectral
+import Probability.FreeIsing.Conditioning.CenteredCopyDifference
+import Probability.FreeIsing.Spectral.NoisyLawSpectral
 
 namespace OAI
 

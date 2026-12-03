@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.RelativeZeroGroup
-import algebraic_geometry.picard.theta_construction.RelativeDifferenceEq
-import algebraic_geometry.picard.theta_construction.RelativeDifferenceZeroScheme
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeZeroGroup
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeDifferenceEq
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeDifferenceZeroScheme
 
 /-! # Relative Difference Group -/
 

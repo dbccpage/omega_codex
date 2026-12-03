@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.FixedSlopeLimit
+import Analysis.LienardCycles.FixedSlopeLimit
 
 namespace OAI
 

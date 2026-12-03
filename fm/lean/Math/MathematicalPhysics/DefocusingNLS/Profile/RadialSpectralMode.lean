@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousMatchedBoundedPair
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousMatchedBoundedPair
 
 namespace OAI
 

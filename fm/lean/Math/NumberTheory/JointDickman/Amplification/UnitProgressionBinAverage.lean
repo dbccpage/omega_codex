@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.CharacterBinShort
+import NumberTheory.JointDickman.Analysis.CharacterBinShort
 import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
 import Mathlib.Analysis.Complex.Polynomial.Basic
 

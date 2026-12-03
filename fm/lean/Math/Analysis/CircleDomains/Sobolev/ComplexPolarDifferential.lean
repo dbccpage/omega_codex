@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.PlanarFormPullback
+import Analysis.CircleDomains.Topology.PlanarFormPullback
 import Mathlib.Analysis.SpecialFunctions.PolarCoord
 
 namespace OAI

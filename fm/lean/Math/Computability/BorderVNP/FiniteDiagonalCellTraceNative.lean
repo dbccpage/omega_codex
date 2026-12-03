@@ -1,5 +1,5 @@
-import computability.border_vnp.CellStackTape
-import computability.border_vnp.FinitePrivateReturnTape
+import Computability.BorderVNP.CellStackTape
+import Computability.BorderVNP.FinitePrivateReturnTape
 
 /-! # Individual field returns of the cell's private stack-to-tape compiler
 

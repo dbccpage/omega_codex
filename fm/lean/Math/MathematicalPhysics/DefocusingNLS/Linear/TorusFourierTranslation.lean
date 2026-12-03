@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.TorusL2Product
-import mathematical_physics.defocusing_nls.linear.FourierConvolution
+import MathematicalPhysics.DefocusingNLS.Linear.TorusL2Product
+import MathematicalPhysics.DefocusingNLS.Linear.FourierConvolution
 
 namespace OAI
 

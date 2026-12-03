@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.Intertwining
-import analysis.weak_infiniteness.SeparationScalarBounds
+import Analysis.WeakInfiniteness.Intertwining
+import Analysis.WeakInfiniteness.SeparationScalarBounds
 
 namespace OAI
 

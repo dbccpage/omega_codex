@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzPeriodizationIntegral
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzPeriodizationIntegral
 
 namespace OAI
 

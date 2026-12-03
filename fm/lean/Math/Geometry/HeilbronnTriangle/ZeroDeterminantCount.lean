@@ -1,7 +1,7 @@
-import geometry.heilbronn_triangle.MatrixAffineShell
-import geometry.heilbronn_triangle.RowLatticeEqualShell
-import geometry.heilbronn_triangle.MatrixSpecialRankTwo
-import geometry.heilbronn_triangle.ZeroThreeCasePartition
+import Geometry.HeilbronnTriangle.MatrixAffineShell
+import Geometry.HeilbronnTriangle.RowLatticeEqualShell
+import Geometry.HeilbronnTriangle.MatrixSpecialRankTwo
+import Geometry.HeilbronnTriangle.ZeroThreeCasePartition
 
 namespace OAI
 

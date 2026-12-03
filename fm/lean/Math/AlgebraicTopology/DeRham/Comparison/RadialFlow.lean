@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.RadialOne
+import AlgebraicTopology.DeRham.Comparison.RadialOne
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 /-! # Radial Flow -/

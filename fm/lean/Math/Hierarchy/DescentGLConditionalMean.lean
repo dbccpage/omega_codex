@@ -1,5 +1,5 @@
-import hierarchy.DescentGLConditional
-import hierarchy.DescentGLSelection
+import Hierarchy.DescentGLConditional
+import Hierarchy.DescentGLSelection
 import Mathlib.Algebra.BigOperators.Field
 
 namespace OAI

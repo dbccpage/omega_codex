@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationCohomologyPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ProductBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.PowerBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.TensorPowers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationCohomologyPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ProductBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.PowerBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.TensorPowers
 
 /-! # Presentation Tensor Twists -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledOrdinaryKernel
-import algebraic_geometry.picard.homomorphisms.MultiplicativeSubgroup
-import algebraic_geometry.picard.homomorphisms.AbelianSchemes
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledOrdinaryKernel
+import AlgebraicGeometry.Picard.Homomorphisms.MultiplicativeSubgroup
+import AlgebraicGeometry.Picard.Homomorphisms.AbelianSchemes
 
 /-! # Unbundled Ordinary Fiber -/
 

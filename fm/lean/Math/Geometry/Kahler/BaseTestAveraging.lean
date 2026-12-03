@@ -1,4 +1,4 @@
-import geometry.kahler.BaseShiftAveraging
+import Geometry.Kahler.BaseShiftAveraging
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.Coefficients
+import AlgebraicTopology.Cohomology.Singular.Coefficients
 import Mathlib.Algebra.Category.ModuleCat.EpiMono
 import Mathlib.CategoryTheory.EpiMono
 

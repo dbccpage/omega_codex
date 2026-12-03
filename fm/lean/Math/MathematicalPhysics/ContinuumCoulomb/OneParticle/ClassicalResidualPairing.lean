@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.WeakComplexLaplacian
-import mathematical_physics.continuum_coulomb.one_particle.BoundedFormCross
-import mathematical_physics.continuum_coulomb.many_body.TensorTotalReplacement
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.WeakComplexLaplacian
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.BoundedFormCross
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.TensorTotalReplacement
 
 namespace OAI
 

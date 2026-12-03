@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_cech.CechLift
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.SheafCech
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineCech.CechLift
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.SheafCech
 
 /-! # Section Lifting -/
 

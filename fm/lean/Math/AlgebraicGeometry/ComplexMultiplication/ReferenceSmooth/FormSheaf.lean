@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.reference_smooth.OpenForms
-import algebraic_geometry.hodge.HolomorphicDeRham
-import analysis.differential_forms.manifold.SheafDeRham
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.OpenForms
+import AlgebraicGeometry.Hodge.HolomorphicDeRham
+import Analysis.DifferentialForms.Manifold.SheafDeRham
 
 /-! # Form Sheaf -/
 

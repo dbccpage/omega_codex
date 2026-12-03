@@ -1,7 +1,7 @@
-import optimization.linear_programming.geometry.OracleBudget
-import optimization.linear_programming.geometry.BorderLocalBudget
-import optimization.linear_programming.geometry.OracleAssembly
-import optimization.linear_programming.geometry.BorderBatchCode
+import Optimization.LinearProgramming.Geometry.OracleBudget
+import Optimization.LinearProgramming.Geometry.BorderLocalBudget
+import Optimization.LinearProgramming.Geometry.OracleAssembly
+import Optimization.LinearProgramming.Geometry.BorderBatchCode
 
 /-! Closed bounds for the fixed geometric label segment, including its concrete
 candidate-batch implementation and repeated calls in the same caller memory. -/

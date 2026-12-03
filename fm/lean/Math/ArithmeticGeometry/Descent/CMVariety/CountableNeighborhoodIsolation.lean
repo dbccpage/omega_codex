@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.SmoothBaseNeighborhood
-import arithmetic_geometry.descent.cm_variety.FiberChartProjection
+import ArithmeticGeometry.Descent.CMVariety.SmoothBaseNeighborhood
+import ArithmeticGeometry.Descent.CMVariety.FiberChartProjection
 import Mathlib.Topology.Algebra.Module.PerfectSpace
 import Mathlib.Topology.Baire.CompleteMetrizable
 import Mathlib.Topology.Baire.Lemmas

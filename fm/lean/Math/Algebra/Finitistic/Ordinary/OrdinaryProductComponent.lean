@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryRestrictionHomology
+import Algebra.Finitistic.Ordinary.OrdinaryRestrictionHomology
 import Mathlib.Algebra.Category.ModuleCat.Projective
 
 namespace OAI

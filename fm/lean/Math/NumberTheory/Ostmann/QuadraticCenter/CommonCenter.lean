@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.RationalReduction
+import NumberTheory.Ostmann.QuadraticCenter.RationalReduction
 
 namespace OAI
 

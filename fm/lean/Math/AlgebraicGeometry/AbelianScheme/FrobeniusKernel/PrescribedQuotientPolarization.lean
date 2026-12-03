@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalQuotientPELData
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedQuotientDualData
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalQuotientPELData
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedQuotientDualData
 
 /-! # Prescribed Quotient Polarization -/
 

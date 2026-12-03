@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryMountedInlet
-import hierarchy.DescentOrdinaryBornHeader
+import Hierarchy.DescentOrdinaryMountedInlet
+import Hierarchy.DescentOrdinaryBornHeader
 
 namespace OAI
 /-! # The six physical newborn operand rows from the registered matcher chip -/

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.UnconditionedArbitraryNormalizedBase
+import Combinatorics.Progressions.Estimates.UnconditionedArbitraryNormalizedBase
 
 namespace OAI
 

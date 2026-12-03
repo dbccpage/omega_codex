@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.ReturnTowerMass
-import number_theory.prime_packets.ShannonEntropy
+import NumberTheory.DukePrimeDegree.Dynamics.ReturnTowerMass
+import NumberTheory.PrimePackets.ShannonEntropy
 
 namespace OAI
 

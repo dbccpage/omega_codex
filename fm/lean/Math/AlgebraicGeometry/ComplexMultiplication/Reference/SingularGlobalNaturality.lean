@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.reference.GlobalAdjunction
-import algebraic_geometry.complex_multiplication.reference.SingularInverseImage
-import algebraic_geometry.complex_multiplication.reference.GlobalHypercohomologyNaturality
-import algebraic_topology.singular.GlobalRestriction
+import AlgebraicGeometry.ComplexMultiplication.Reference.GlobalAdjunction
+import AlgebraicGeometry.ComplexMultiplication.Reference.SingularInverseImage
+import AlgebraicGeometry.ComplexMultiplication.Reference.GlobalHypercohomologyNaturality
+import AlgebraicTopology.Singular.GlobalRestriction
 
 /-! # Singular Global Naturality -/
 

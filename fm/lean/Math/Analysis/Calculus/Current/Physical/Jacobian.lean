@@ -1,4 +1,4 @@
-import analysis.calculus.current.physical.Inverse
+import Analysis.Calculus.Current.Physical.Inverse
 
 /-! The real Jacobian of the inverse physical fiber coordinates. -/
 

@@ -1,5 +1,5 @@
-import probability.spanning_forest.WeightedTreeBorel
-import probability.spanning_forest.USTResponse
+import Probability.SpanningForest.WeightedTreeBorel
+import Probability.SpanningForest.USTResponse
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralGaugeCoordinateEnergy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGaugeCoordinateEnergy
 
 namespace OAI
 

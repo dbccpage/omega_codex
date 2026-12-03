@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.Map
-import dynamics.entropy_counterexample.ClockPrediction
+import Dynamics.EntropyCounterexample.Map
+import Dynamics.EntropyCounterexample.ClockPrediction
 
 namespace OAI
 

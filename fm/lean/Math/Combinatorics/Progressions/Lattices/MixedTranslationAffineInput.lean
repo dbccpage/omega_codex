@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.MixedEvaluationCoordinates
+import Combinatorics.Progressions.Geometry.MixedEvaluationCoordinates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.UnitaryEq
-import algebraic_geometry.hodge_conjecture.hecke_cycles.theta.Projection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PoissonAutomorphy
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.UnitaryEq
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Theta.Projection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PoissonAutomorphy
 
 /-! # Theta Covariance -/
 

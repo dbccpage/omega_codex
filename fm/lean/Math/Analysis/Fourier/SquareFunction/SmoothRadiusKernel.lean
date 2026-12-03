@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.amplitude.Kernel
-import analysis.fourier.bochner_riesz.MultiplierCompatibility
+import Analysis.Fourier.SquareFunction.Amplitude.Kernel
+import Analysis.Fourier.BochnerRiesz.MultiplierCompatibility
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.product.ProductWeightBridge
-import analysis.irrational_rotation.spectral.PolarStructure
+import Analysis.IrrationalRotation.Product.ProductWeightBridge
+import Analysis.IrrationalRotation.Spectral.PolarStructure
 
 namespace OAI
 

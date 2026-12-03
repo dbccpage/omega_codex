@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingGiantPhase
+import NumberTheory.Ostmann.Arithmetic.MovingGiantPhase
 
 namespace OAI
 

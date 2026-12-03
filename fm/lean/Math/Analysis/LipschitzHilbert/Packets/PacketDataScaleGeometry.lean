@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataDensity
-import analysis.lipschitz_hilbert.estimates.StoppingScaleIntervals
-import analysis.lipschitz_hilbert.geometry.SourceScalePacking
+import Analysis.LipschitzHilbert.Packets.PacketDataDensity
+import Analysis.LipschitzHilbert.Estimates.StoppingScaleIntervals
+import Analysis.LipschitzHilbert.Geometry.SourceScalePacking
 
 namespace OAI
 

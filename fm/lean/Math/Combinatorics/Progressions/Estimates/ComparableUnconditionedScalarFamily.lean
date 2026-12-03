@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ComparableUnconditionedScalarTransfer
-import combinatorics.progressions.geometry.CanonicalScalarFullBoxDiscrepancy
+import Combinatorics.Progressions.Estimates.ComparableUnconditionedScalarTransfer
+import Combinatorics.Progressions.Geometry.CanonicalScalarFullBoxDiscrepancy
 
 namespace OAI
 

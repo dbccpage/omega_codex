@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalSewEnriched
-import computability.border_vnp.PackedHistoryNormalizedMachine
+import Computability.BorderVNP.DiagonalExternalSewEnriched
+import Computability.BorderVNP.PackedHistoryNormalizedMachine
 
 /-! # Host ancestry on the complete assigned outer state -/
 

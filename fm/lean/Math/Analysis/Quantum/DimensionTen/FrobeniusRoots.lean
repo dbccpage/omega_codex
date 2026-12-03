@@ -1,4 +1,4 @@
-import analysis.quantum.dimension_ten.RootReduction
+import Analysis.Quantum.DimensionTen.RootReduction
 
 namespace OAI
 

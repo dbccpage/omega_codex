@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.RetainedFavorable
-import computability.quantum_factoring.NetworkAtArithmetic
-import computability.quantum_factoring.RetainedNetworkAt
+import Computability.QuantumFactoring.RetainedFavorable
+import Computability.QuantumFactoring.NetworkAtArithmetic
+import Computability.QuantumFactoring.RetainedNetworkAt
 
 namespace OAI
 

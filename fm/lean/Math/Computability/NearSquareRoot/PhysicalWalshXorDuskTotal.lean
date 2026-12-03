@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshXorDuskCommand
-import computability.near_square_root.PhysicalWalshXorGateTotal
+import Computability.NearSquareRoot.PhysicalWalshXorDuskCommand
+import Computability.NearSquareRoot.PhysicalWalshXorGateTotal
 
 /-! # Total execution of a specified Dusk XOR record command
 

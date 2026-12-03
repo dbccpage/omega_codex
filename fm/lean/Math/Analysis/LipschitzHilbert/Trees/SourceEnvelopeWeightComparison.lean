@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceShearedEnvelopeEnergy
-import analysis.lipschitz_hilbert.trees.SourceWeightedTreeEnergy
+import Analysis.LipschitzHilbert.Trees.SourceShearedEnvelopeEnergy
+import Analysis.LipschitzHilbert.Trees.SourceWeightedTreeEnergy
 
 namespace OAI
 

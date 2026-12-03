@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.GraphScaleDirection
+import Analysis.KadisonKastler.GraphScaleDirection
 
 namespace OAI
 

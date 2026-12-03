@@ -1,5 +1,5 @@
-import hierarchy.DescentColonyWinningSlabRead
-import hierarchy.DescentColonyCandidateHardware
+import Hierarchy.DescentColonyWinningSlabRead
+import Hierarchy.DescentColonyCandidateHardware
 
 namespace OAI
 /-! # Instruction and ROM costs for the full selected outgoing slab tape -/

@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.SmithPlaneData
-import geometry.heilbronn_triangle.RowLatticeEqualShell
+import Geometry.HeilbronnTriangle.SmithPlaneData
+import Geometry.HeilbronnTriangle.RowLatticeEqualShell
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.RelativeAffineNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.TestGluingRecognition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.RelativeAffineNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.TestGluingRecognition
 
 /-! # Relative Classifying Map -/
 

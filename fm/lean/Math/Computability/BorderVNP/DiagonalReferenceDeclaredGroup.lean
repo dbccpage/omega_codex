@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedReferenceFrame
-import computability.border_vnp.CubeScatterReturnedOwnedFamily
+import Computability.BorderVNP.DiagonalSignedReferenceFrame
+import Computability.BorderVNP.CubeScatterReturnedOwnedFamily
 
 /-! # The native reference group's owner on every matching declared selector -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AlbaneseMapCompatibility
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ModelNeighborFormula
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Presentation
-import algebraic_geometry.abelian_scheme.tate_comparison.Interface
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AlbaneseMapCompatibility
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ModelNeighborFormula
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Presentation
+import AlgebraicGeometry.AbelianScheme.TateComparison.Interface
 
 /-! # Local Neighbors -/
 

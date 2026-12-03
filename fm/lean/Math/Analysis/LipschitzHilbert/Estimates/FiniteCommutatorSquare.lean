@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.FiniteSignedEnergy
+import Analysis.LipschitzHilbert.Estimates.FiniteSignedEnergy
 import Mathlib.Analysis.Normed.Operator.Basic
 
 namespace OAI

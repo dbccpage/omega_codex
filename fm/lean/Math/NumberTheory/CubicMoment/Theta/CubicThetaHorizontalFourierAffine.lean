@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaHorizontalFourierAlgebra
-import number_theory.cubic_moment.theta.CubicThetaHorizontalFourierVanishing
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalFourierAlgebra
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalFourierVanishing
 
 namespace OAI
 

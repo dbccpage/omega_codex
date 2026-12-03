@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.exterior.ModuleForget
-import algebraic_geometry.comparison.betti.ForgetSheafification
+import AlgebraicGeometry.Comparison.Betti.Exterior.ModuleForget
+import AlgebraicGeometry.Comparison.Betti.ForgetSheafification
 
 /-! # Module Forget Normalization -/
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.RootLeafHopf
+import NumberTheory.DukePrimeDegree.Dynamics.RootLeafHopf
 import Mathlib.FieldTheory.Minpoly.IsConjRoot
 import Mathlib.RingTheory.Polynomial.RationalRoot
 

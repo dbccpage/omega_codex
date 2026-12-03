@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalExternalFragmentPadding
-import computability.border_vnp.DiagonalExternalFragmentBoundaryRead
-import computability.border_vnp.PackedInheritedMergedEnds
+import Computability.BorderVNP.DiagonalExternalFragmentPadding
+import Computability.BorderVNP.DiagonalExternalFragmentBoundaryRead
+import Computability.BorderVNP.PackedInheritedMergedEnds
 
 /-! # The true supplied bits indexed by the numeric fragment operands -/
 

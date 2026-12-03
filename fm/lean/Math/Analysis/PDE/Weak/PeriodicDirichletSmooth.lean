@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.GlobalBoundaryCell
-import analysis.pde.weak.elliptic.classical.Periodicity
+import Analysis.PDE.Weak.Elliptic.GlobalBoundaryCell
+import Analysis.PDE.Weak.Elliptic.Classical.Periodicity
 
 open Set Filter _root_.MeasureTheory
 open scoped Topology ContDiff

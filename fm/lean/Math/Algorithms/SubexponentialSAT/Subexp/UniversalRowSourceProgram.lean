@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.UniversalRowDataProgram
-import algorithms.subexponential_sat.subexp.UniversalRowEmitCall
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.UniversalRowDataProgram
+import Algorithms.SubexponentialSAT.Subexp.UniversalRowEmitCall
 
 namespace OAI.Algorithms
 

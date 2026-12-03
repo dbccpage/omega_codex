@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.AugmentedVolume
-import geometry.prescribed_potential.CompletedResolvent
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.AugmentedVolume
+import Geometry.PrescribedPotential.CompletedResolvent
 
 namespace OAI
 

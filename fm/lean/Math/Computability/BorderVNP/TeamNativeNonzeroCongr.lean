@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamContractionPaths
+import Computability.BorderVNP.TeamContractionPaths
 
 /-! # Native signed values after adding zero-returning timeouts
 

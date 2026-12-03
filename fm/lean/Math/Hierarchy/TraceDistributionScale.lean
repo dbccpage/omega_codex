@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressionBudget
+import Computability.VPVNP.CompressionBudget
 
 namespace OAI
 /-! # Work and communication estimates at the paired-input trace scale -/

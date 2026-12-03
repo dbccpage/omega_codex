@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FourthMomentClipping
-import analysis.kadison_kastler.RandomizedRMS
+import Analysis.KadisonKastler.FourthMomentClipping
+import Analysis.KadisonKastler.RandomizedRMS
 
 namespace OAI
 

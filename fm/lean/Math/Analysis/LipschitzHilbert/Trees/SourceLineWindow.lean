@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.FiniteLineCells
+import Analysis.LipschitzHilbert.Fourier.FiniteLineCells
 
 namespace OAI
 

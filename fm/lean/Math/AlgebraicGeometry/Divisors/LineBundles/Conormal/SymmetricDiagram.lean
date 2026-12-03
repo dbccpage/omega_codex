@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.conormal.ConormalRestriction
-import algebraic_geometry.divisors.line_bundles.normal.ConeConormalNaturality
-import algebraic_geometry.divisors.line_bundles.global.SpecialFiber
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.ConormalRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Normal.ConeConormalNaturality
+import AlgebraicGeometry.Divisors.LineBundles.Global.SpecialFiber
 
 /-! # Symmetric Diagram -/
 

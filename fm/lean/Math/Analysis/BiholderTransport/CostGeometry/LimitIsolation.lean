@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.contact.GraphCompact
-import analysis.biholder_transport.cost_geometry.BranchActiveGrowth
-import analysis.biholder_transport.coordinates.CutCharacterization
-import analysis.biholder_transport.regularity.LimitGeometry
+import Analysis.BiholderTransport.Contact.GraphCompact
+import Analysis.BiholderTransport.CostGeometry.BranchActiveGrowth
+import Analysis.BiholderTransport.Coordinates.CutCharacterization
+import Analysis.BiholderTransport.Regularity.LimitGeometry
 
 namespace OAI
 

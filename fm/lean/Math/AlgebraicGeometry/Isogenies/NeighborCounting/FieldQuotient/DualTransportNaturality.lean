@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.field_quotient.DualNormalizedTransport
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FamilyNormalizedPullback
+import AlgebraicGeometry.Isogenies.NeighborCounting.FieldQuotient.DualNormalizedTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FamilyNormalizedPullback
 
 /-! # Dual Transport Naturality -/
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.RamanujanSum
+import NumberTheory.JointDickman.Amplification.RamanujanSum
 import Mathlib.Analysis.Fourier.ZMod
 
 namespace OAI

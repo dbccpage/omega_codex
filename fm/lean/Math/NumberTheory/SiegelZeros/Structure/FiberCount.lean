@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Data.Finset.Prod
 import Mathlib.Tactic.FinCases
-import number_theory.siegel_zeros.selection.SelectionBridge
+import NumberTheory.SiegelZeros.Selection.SelectionBridge
 
 namespace OAI
 

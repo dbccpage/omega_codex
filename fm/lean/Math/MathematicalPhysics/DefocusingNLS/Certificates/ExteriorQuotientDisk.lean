@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.ExteriorSlowCone
-import mathematical_physics.defocusing_nls.certificates.ExteriorFormDeterminant
+import MathematicalPhysics.DefocusingNLS.Certificates.ExteriorSlowCone
+import MathematicalPhysics.DefocusingNLS.Certificates.ExteriorFormDeterminant
 
 namespace OAI
 

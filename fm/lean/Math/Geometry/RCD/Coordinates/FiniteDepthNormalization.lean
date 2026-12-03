@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.ComparableRadiusSplitting
+import Geometry.RCD.Coordinates.ComparableRadiusSplitting
 
 namespace OAI
 

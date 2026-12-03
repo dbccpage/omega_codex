@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalObservedDispatchReportRows
-import computability.border_vnp.DiagonalReturnedPreparedOriginalRows
+import Computability.BorderVNP.DiagonalObservedDispatchReportRows
+import Computability.BorderVNP.DiagonalReturnedPreparedOriginalRows
 
 /-! # The report source and sampled roster on a registered candidate's own return -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.SlowForce
-import mathematical_physics.navier_stokes.forced_computation.programs.MixedNormalFormData
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.SlowForce
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.MixedNormalFormData
 
 namespace OAI
 

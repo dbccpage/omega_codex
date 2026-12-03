@@ -1,5 +1,5 @@
-import hierarchy.DescentHubDirectory
-import hierarchy.DescentRecordedCore
+import Hierarchy.DescentHubDirectory
+import Hierarchy.DescentRecordedCore
 
 namespace OAI
 /-! # The physical marked graph after coalescing the external hub prefixes -/

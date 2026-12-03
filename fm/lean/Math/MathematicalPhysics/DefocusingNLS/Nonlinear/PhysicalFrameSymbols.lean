@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialSymbolProducts
-import mathematical_physics.defocusing_nls.profile.CartesianTransportSymbol
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalFrame
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSymbolProducts
+import MathematicalPhysics.DefocusingNLS.Profile.CartesianTransportSymbol
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalFrame
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaChartTransition
+import NumberTheory.CubicMoment.Theta.CubicThetaChartTransition
 import Mathlib.Geometry.Manifold.IsManifold.Basic
 
 namespace OAI

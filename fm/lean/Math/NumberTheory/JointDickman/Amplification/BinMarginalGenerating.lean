@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.BinStateLimit
+import NumberTheory.JointDickman.Amplification.BinStateLimit
 
 namespace OAI
 

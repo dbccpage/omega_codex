@@ -1,4 +1,4 @@
-import analysis.structural_crouzeix.Model
+import Analysis.StructuralCrouzeix.Model
 
 namespace OAI
 

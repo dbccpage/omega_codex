@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.analytic.ConvergentSeries
+import AlgebraicGeometry.Seshadri.Analytic.ConvergentSeries
 
 namespace OAI
 

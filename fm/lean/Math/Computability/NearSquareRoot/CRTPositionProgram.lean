@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionProgramStream
-import computability.near_square_root.CRTPositionProgramPassAction
+import Computability.NearSquareRoot.CRTPositionProgramStream
+import Computability.NearSquareRoot.CRTPositionProgramPassAction
 
 /-! # Execution and preparation cost of the emitted position-permutation stream -/
 

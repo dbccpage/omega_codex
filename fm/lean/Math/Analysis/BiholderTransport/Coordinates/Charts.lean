@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.LocalMetricCharts
-import analysis.biholder_transport.geodesics.ChartLipschitz
+import Analysis.BiholderTransport.Coordinates.LocalMetricCharts
+import Analysis.BiholderTransport.Geodesics.ChartLipschitz
 
 namespace OAI
 

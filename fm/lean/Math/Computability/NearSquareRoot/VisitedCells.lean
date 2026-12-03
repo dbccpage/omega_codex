@@ -1,4 +1,4 @@
-import computability.near_square_root.Specification
+import Computability.NearSquareRoot.Specification
 import Mathlib.Data.Set.Card
 import Mathlib.Data.Int.Interval
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic

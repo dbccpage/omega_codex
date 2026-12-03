@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceBoundaryPacketError
-import analysis.lipschitz_hilbert.trees.SourceResidualVariation
+import Analysis.LipschitzHilbert.Packets.SourceBoundaryPacketError
+import Analysis.LipschitzHilbert.Trees.SourceResidualVariation
 
 namespace OAI
 

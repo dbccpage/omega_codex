@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.concentration.ConcentrationCutoff
-import geometry.taming_compatibility.functional.CompactProfilePoint
+import Geometry.TamingCompatibility.Concentration.ConcentrationCutoff
+import Geometry.TamingCompatibility.Functional.CompactProfilePoint
 
 namespace OAI
 

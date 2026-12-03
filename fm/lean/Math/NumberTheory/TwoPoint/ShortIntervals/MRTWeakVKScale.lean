@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTWeakVKPrimeTail
-import number_theory.two_point.short_intervals.MRTCharacterSmallHeight
+import NumberTheory.TwoPoint.ShortIntervals.MRTWeakVKPrimeTail
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterSmallHeight
 
 namespace OAI
 

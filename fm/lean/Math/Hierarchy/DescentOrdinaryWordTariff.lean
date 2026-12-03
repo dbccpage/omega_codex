@@ -1,5 +1,5 @@
-import hierarchy.DescentDateBillVolume
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentDateBillVolume
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Whole-word date costs for compiled procedures with genuine instruction tables -/

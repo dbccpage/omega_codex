@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingOuterKernelRates
-import number_theory.ostmann.arithmetic.MovingIntegerPairRate
+import NumberTheory.Ostmann.Arithmetic.MovingOuterKernelRates
+import NumberTheory.Ostmann.Arithmetic.MovingIntegerPairRate
 
 namespace OAI
 

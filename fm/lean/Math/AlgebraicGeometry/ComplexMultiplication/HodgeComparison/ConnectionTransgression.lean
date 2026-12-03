@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.CechDeRham
+import Analysis.DifferentialForms.Manifold.CechDeRham
 
 /-! # Connection Transgression -/
 

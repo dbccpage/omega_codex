@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantApproximationBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantApproximationBasic
 
 namespace OAI
 

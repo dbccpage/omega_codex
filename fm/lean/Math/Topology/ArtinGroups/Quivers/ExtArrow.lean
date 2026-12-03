@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.quivers.SimpleEdge
+import Topology.ArtinGroups.Quivers.SimpleEdge
 
 namespace OAI
 

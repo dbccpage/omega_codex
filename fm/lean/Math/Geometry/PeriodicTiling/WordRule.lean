@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.TilingBasic
+import Geometry.PeriodicTiling.TilingBasic
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.Fintype.Sum

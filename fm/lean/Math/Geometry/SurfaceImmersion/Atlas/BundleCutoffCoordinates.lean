@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.BundleAtlasBounds
+import Geometry.SurfaceImmersion.Atlas.BundleAtlasBounds
 
 namespace OAI
 

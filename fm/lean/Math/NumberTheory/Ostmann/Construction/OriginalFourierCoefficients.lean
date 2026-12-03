@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.DivisorFrequencyExpansion
-import number_theory.ostmann.quadratic.QuadraticArrayApproximation
+import NumberTheory.Ostmann.QuadraticCenter.DivisorFrequencyExpansion
+import NumberTheory.Ostmann.Quadratic.QuadraticArrayApproximation
 
 namespace OAI
 

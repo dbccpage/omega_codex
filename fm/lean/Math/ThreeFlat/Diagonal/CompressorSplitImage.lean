@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorPreFrame
+import ThreeFlat.Diagonal.CompressorPreFrame
 
 namespace OAI
 /-! # The first native prepass publishes all eight sliced old displacement columns -/

@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.InterpolationNodes
+import Combinatorics.PolynomialVacuum.Algebra.InterpolationNodes
 
 namespace OAI
 

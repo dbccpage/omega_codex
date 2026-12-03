@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreeCechScalarTotal
-import number_theory.padic_hodge.geometric_comparison.FlatFiltered
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreeCechScalarTotal
+import NumberTheory.PadicHodge.GeometricComparison.FlatFiltered
 
 /-! # Three Cech Scalar Filtration -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.CopyEdgeLoad
-import combinatorics.triangle_removal.process.HistoryAdditive
+import Combinatorics.TriangleRemoval.Process.CopyEdgeLoad
+import Combinatorics.TriangleRemoval.Process.HistoryAdditive
 
 namespace OAI
 

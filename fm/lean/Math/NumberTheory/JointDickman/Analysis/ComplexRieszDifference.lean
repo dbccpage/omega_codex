@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.RieszHingeBounds
+import NumberTheory.JointDickman.Analysis.RieszHingeBounds
 import Mathlib.Analysis.Complex.Basic
 
 namespace OAI

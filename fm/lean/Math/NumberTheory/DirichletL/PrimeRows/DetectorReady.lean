@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.TargetPrincipal
+import NumberTheory.DirichletL.PrimeRows.TargetPrincipal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.ClosedLine
-import number_theory.ordinary_correlations.high_trace.Avg
+import NumberTheory.OrdinaryCorrelations.HighTrace.ClosedLine
+import NumberTheory.OrdinaryCorrelations.HighTrace.Avg
 
 namespace OAI
 

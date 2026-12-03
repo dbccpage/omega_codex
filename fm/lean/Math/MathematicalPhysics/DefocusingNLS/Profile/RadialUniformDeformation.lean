@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialInnerDeformation
-import mathematical_physics.defocusing_nls.profile.RadialUniformExteriorDeformation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialInnerDeformation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformExteriorDeformation
 
 namespace OAI
 

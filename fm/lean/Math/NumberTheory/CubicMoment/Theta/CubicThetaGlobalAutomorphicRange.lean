@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaGlobalResolventWeak
+import NumberTheory.CubicMoment.Theta.CubicThetaGlobalResolventWeak
 
 namespace OAI
 

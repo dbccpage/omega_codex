@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireSocketFits
-import hierarchy.ProtocolRAMCatalogueRowBounds
-import hierarchy.TaggedWireOriginalSocketExpr
+import Hierarchy.TaggedWireSocketFits
+import Hierarchy.ProtocolRAMCatalogueRowBounds
+import Hierarchy.TaggedWireOriginalSocketExpr
 
 namespace OAI
 /-! # Range checks on every original signed turn input, including the speculative cases -/

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.CachedTerminalCount
-import combinatorics.contingency_tables.sampling.ProfileMatrixEntryRuntime
-import combinatorics.contingency_tables.transport.MeasuredMap
+import Combinatorics.ContingencyTables.Machines.CachedTerminalCount
+import Combinatorics.ContingencyTables.Sampling.ProfileMatrixEntryRuntime
+import Combinatorics.ContingencyTables.Transport.MeasuredMap
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.nonlinear.FirstJetExtension
-import analysis.normed.function.holder.banach.Composition
+import Analysis.PDE.Nonlinear.FirstJetExtension
+import Analysis.Normed.Function.Holder.Banach.Composition
 
 /-! Smooth maps preserve genuine bounded C¹,α jets. -/
 

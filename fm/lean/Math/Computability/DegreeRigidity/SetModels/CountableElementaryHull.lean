@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.ElementaryLanguage
+import Computability.DegreeRigidity.SetModels.ElementaryLanguage
 import Mathlib.Data.Set.Countable
 
 namespace OAI

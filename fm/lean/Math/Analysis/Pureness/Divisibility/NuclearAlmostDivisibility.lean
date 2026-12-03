@@ -1,6 +1,6 @@
-import analysis.pureness.divisibility.NuclearStabilizedComparison
-import analysis.pureness.divisibility.NuclearTracelessAlmostDivisibility
-import analysis.pureness.divisibility.SharedSandwichGaps
+import Analysis.Pureness.Divisibility.NuclearStabilizedComparison
+import Analysis.Pureness.Divisibility.NuclearTracelessAlmostDivisibility
+import Analysis.Pureness.Divisibility.SharedSandwichGaps
 
 namespace OAI
 noncomputable section

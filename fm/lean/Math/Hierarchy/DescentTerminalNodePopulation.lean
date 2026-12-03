@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalNativeCaps
-import hierarchy.DescentPackedCensusFromSigned
-import hierarchy.DescentTerminalPopulationDigits
+import Hierarchy.DescentTerminalNativeCaps
+import Hierarchy.DescentPackedCensusFromSigned
+import Hierarchy.DescentTerminalPopulationDigits
 
 namespace OAI
 /-! # Charged recipe records and attached pins give all terminal nodes -/

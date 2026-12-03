@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.AffineTangentLifts
-import algebraic_geometry.abelian_moduli.reference_family.PointFiberEtaleMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.AffineTangentLifts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PointFiberEtaleMap
 
 /-! # Affine Derivation Restriction -/
 

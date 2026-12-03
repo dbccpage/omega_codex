@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.smooth.SectionConormalRank
-import algebraic_geometry.divisors.line_bundles.section.QuotientProjective
-import algebraic_geometry.divisors.line_bundles.ScalarSurjectionModuleRank
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.SectionConormalRank
+import AlgebraicGeometry.Divisors.LineBundles.Section.QuotientProjective
+import AlgebraicGeometry.Divisors.LineBundles.ScalarSurjectionModuleRank
 
 /-! # Quotient Conormal Rank -/
 

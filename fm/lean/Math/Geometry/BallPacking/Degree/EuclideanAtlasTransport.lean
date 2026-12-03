@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.degree.BoxContinuation
+import Geometry.BallPacking.Degree.BoxContinuation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.QuadraticCrosscapFactorization
+import Geometry.SurfaceImmersion.Whitney.QuadraticCrosscapFactorization
 
 namespace OAI
 

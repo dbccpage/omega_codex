@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.dynamics.ProjectionLimitSupport
+import Probability.LatticeSurface.Dynamics.ProjectionLimitSupport
 
 namespace OAI
 

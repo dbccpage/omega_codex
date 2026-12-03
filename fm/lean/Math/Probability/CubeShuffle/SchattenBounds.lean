@@ -1,4 +1,4 @@
-import probability.cube_shuffle.WeightedModel
+import Probability.CubeShuffle.WeightedModel
 
 namespace OAI
 

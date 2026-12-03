@@ -1,4 +1,4 @@
-import hierarchy.DescentCalendarLiveOperand
+import Hierarchy.DescentCalendarLiveOperand
 
 namespace OAI
 /-! The signed candidate word before resizing it to the receiver's destination bank. -/

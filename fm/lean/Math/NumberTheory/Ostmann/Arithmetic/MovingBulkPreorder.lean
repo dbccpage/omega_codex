@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingBulkFrames
+import NumberTheory.Ostmann.Arithmetic.MovingBulkFrames
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.BooleanCubeGoodTest
-import combinatorics.progressions.estimates.CanonicalCubeMinorThreshold
+import Combinatorics.Progressions.Estimates.BooleanCubeGoodTest
+import Combinatorics.Progressions.Estimates.CanonicalCubeMinorThreshold
 
 namespace OAI
 

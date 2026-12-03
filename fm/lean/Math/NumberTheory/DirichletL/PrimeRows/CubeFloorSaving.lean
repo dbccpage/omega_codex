@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.CubeFloorNormalized
+import NumberTheory.DirichletL.PrimeRows.CubeFloorNormalized
 
 namespace OAI
 

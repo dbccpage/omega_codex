@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.HeadSumAssembly
-import algorithms.subexponential_sat.sqrt_log_space.FactorAssignmentProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSumAssembly
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorAssignmentProgram
 
 noncomputable section
 

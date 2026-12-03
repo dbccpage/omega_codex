@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenSeedInitial
-import computability.border_vnp.PackedFrozenRowCapacity
+import Computability.BorderVNP.PackedFrozenSeedInitial
+import Computability.BorderVNP.PackedFrozenRowCapacity
 
 /-! # The size of the initial immutable row directory
 

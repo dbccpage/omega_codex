@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.DihedralWordColumn
+import Analysis.KadisonSimilarity.FreeProduct.DihedralWordColumn
 
 namespace OAI
 

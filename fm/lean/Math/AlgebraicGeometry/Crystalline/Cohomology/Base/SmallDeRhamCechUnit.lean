@@ -1,10 +1,10 @@
-import algebraic_geometry.crystalline.cohomology.NonemptyCechAdditive
-import algebraic_geometry.crystalline.cohomology.base.SmallDeRhamCech
-import algebraic_geometry.crystalline.cohomology.base_affine.OpenOrdinaryFormUnit
-import algebraic_geometry.crystalline.cohomology.base.EtaleSubchartCoordinates
-import algebraic_geometry.crystalline.cohomology.affine.OpenFiniteProductPreservation
-import number_theory.padic_hodge.geometric_comparison.SheafificationComplex
-import number_theory.padic_hodge.geometric_comparison.cech.TermwiseIso
+import AlgebraicGeometry.Crystalline.Cohomology.NonemptyCechAdditive
+import AlgebraicGeometry.Crystalline.Cohomology.Base.SmallDeRhamCech
+import AlgebraicGeometry.Crystalline.Cohomology.BaseAffine.OpenOrdinaryFormUnit
+import AlgebraicGeometry.Crystalline.Cohomology.Base.EtaleSubchartCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.OpenFiniteProductPreservation
+import NumberTheory.PadicHodge.GeometricComparison.SheafificationComplex
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TermwiseIso
 
 /-! # Small De Rham Cech Unit -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredResetSample
-import hierarchy.DescentScheduledControlTariff
+import Hierarchy.DescentRegisteredResetSample
+import Hierarchy.DescentScheduledControlTariff
 
 namespace OAI
 /-! The selected control-register invoice at the genuine, archive-prefixed registered date. -/

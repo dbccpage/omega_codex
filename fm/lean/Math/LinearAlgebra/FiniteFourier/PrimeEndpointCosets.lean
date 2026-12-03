@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Group.AddChar
-import linear_algebra.finite_fourier.CircuitReindex
+import LinearAlgebra.FiniteFourier.CircuitReindex
 
 /-! # Changing representatives at a partial Fourier endpoint
 

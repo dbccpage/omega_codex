@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.VanishingPresheafFilteredG
-import algebraic_geometry.sheaf_cohomology.ClosedImmersionCohomology
-import algebraic_geometry.sheaf_cohomology.GeneratedSubsheaf
+import AlgebraicGeometry.SheafCohomology.VanishingPresheafFilteredG
+import AlgebraicGeometry.SheafCohomology.ClosedImmersionCohomology
+import AlgebraicGeometry.SheafCohomology.GeneratedSubsheaf
 
 /-! # Finitely Generated Vanishing -/
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.MatrixEntryExtract
-import algorithms.subexponential_sat.subexp.MatrixAnchorGuardProgram
-import algorithms.subexponential_sat.subexp.MatrixExtendedEntrySemantics
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.MatrixEntryExtract
+import Algorithms.SubexponentialSAT.Subexp.MatrixAnchorGuardProgram
+import Algorithms.SubexponentialSAT.Subexp.MatrixExtendedEntrySemantics
 
 namespace OAI.Algorithms
 

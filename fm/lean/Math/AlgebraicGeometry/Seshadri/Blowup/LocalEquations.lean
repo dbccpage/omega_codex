@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.PowerExtension
-import algebraic_geometry.seshadri.blowup.Uniqueness
+import AlgebraicGeometry.Seshadri.Sheaves.PowerExtension
+import AlgebraicGeometry.Seshadri.Blowup.Uniqueness
 
 namespace OAI
 

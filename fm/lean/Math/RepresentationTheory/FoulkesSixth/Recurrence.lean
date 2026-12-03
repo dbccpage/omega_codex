@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.foulkes_sixth.NewtonUniqueness
-import representation_theory.foulkes_sixth.FastLookupExact
-import representation_theory.foulkes_sixth.CompositionEnumeration
+import RepresentationTheory.FoulkesSixth.NewtonUniqueness
+import RepresentationTheory.FoulkesSixth.FastLookupExact
+import RepresentationTheory.FoulkesSixth.CompositionEnumeration
 
 namespace OAI
 

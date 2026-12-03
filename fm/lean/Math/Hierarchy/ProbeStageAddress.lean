@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageAdviceSize
+import Hierarchy.ProbeStageAdviceSize
 
 namespace OAI
 /-! # Disjoint address ranges across subdivision levels -/

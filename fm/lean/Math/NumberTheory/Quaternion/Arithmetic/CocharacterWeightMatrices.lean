@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.LaurentEvaluation
-import number_theory.arithmetic_groups.lattices.compact.Place
-import number_theory.quaternion.arithmetic.PolynomialGaloisNorm
+import NumberTheory.Quaternion.Arithmetic.LaurentEvaluation
+import NumberTheory.ArithmeticGroups.Lattices.Compact.Place
+import NumberTheory.Quaternion.Arithmetic.PolynomialGaloisNorm
 
 /-! # Cocharacter Weight Matrices -/
 

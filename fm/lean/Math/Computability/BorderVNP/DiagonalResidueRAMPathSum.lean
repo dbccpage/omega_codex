@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalResidueRAMRealization
+import Computability.BorderVNP.DiagonalResidueRAMRealization
 
 /-! # The finite signed sum of staged residue traces used by the enclosing evaluator -/
 

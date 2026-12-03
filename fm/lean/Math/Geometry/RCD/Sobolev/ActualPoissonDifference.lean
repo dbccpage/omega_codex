@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.ActualPoissonMass
+import Geometry.RCD.Sobolev.ActualPoissonMass
 
 namespace OAI
 

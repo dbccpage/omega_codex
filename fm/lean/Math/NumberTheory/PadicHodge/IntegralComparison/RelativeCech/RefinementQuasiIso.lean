@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.CechOpenCoverRefinement
-import number_theory.padic_hodge.integral_comparison.cech.RefinementProductCoordinates
-import number_theory.padic_hodge.integral_comparison.relative_cech.Intersections
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechRefinementTotal
+import NumberTheory.PadicHodge.IntegralComparison.CechOpenCoverRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Cech.RefinementProductCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.Intersections
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechRefinementTotal
 
 /-! # Refinement Quasi Iso -/
 

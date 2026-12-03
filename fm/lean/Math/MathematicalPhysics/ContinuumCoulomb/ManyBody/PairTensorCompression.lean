@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.many_body.FockTwoBodyIntegral
-import mathematical_physics.continuum_coulomb.nuclei.NuclearTensorCompression
-import mathematical_physics.continuum_coulomb.many_body.RepulsionCross
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockTwoBodyIntegral
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearTensorCompression
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.RepulsionCross
 
 namespace OAI
 

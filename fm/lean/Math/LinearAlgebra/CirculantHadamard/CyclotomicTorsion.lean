@@ -1,5 +1,5 @@
-import linear_algebra.circulant_hadamard.CyclotomicRings
-import linear_algebra.circulant_hadamard.Kronecker
+import LinearAlgebra.CirculantHadamard.CyclotomicRings
+import LinearAlgebra.CirculantHadamard.Kronecker
 
 namespace OAI
 

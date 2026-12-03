@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepPriceHeader
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepPriceHeader
 
 /-! # Template-computable linear time and peak space for a compiled spectral sweep -/
 

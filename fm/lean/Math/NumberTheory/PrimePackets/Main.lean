@@ -1,5 +1,5 @@
-import number_theory.prime_packets.AdelicFinal
-import number_theory.prime_packets.FrobeniusSurjective
-import number_theory.prime_packets.MonomialSeries
-import number_theory.prime_packets.RationalLattices
-import number_theory.prime_packets.RayRealization
+import NumberTheory.PrimePackets.AdelicFinal
+import NumberTheory.PrimePackets.FrobeniusSurjective
+import NumberTheory.PrimePackets.MonomialSeries
+import NumberTheory.PrimePackets.RationalLattices
+import NumberTheory.PrimePackets.RayRealization

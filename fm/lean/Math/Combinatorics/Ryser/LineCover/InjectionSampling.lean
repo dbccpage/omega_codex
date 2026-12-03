@@ -1,4 +1,4 @@
-import combinatorics.ryser.probability.Product
+import Combinatorics.Ryser.Probability.Product
 import Mathlib.Logic.Equiv.Fintype
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.Fintype.CardEmbedding

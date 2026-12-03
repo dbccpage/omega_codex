@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.DivisorGram
-import number_theory.ostmann.quadratic_center.QuadraticCorrelation
+import NumberTheory.Ostmann.QuadraticCenter.DivisorGram
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticCorrelation
 
 namespace OAI
 

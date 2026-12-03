@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.homomorphisms.DescentMatching
-import algebraic_geometry.picard.homomorphisms.OpenFrameDescent
-import algebraic_geometry.picard.homomorphisms.FaithfulLineMorphisms
+import AlgebraicGeometry.Picard.Homomorphisms.DescentMatching
+import AlgebraicGeometry.Picard.Homomorphisms.OpenFrameDescent
+import AlgebraicGeometry.Picard.Homomorphisms.FaithfulLineMorphisms
 
 /-! # Open Descent Matching -/
 

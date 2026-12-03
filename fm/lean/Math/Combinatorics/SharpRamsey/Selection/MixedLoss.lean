@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.execution.ExecutedReplacement
-import combinatorics.sharp_ramsey.exposure.MixtureRealization
+import Combinatorics.SharpRamsey.Execution.ExecutedReplacement
+import Combinatorics.SharpRamsey.Exposure.MixtureRealization
 
 namespace OAI
 

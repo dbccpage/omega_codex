@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.intersection.Gysin
-import algebraic_geometry.cycle_class.thom.EvenIntersectionAssociativity
+import AlgebraicGeometry.CycleClass.Thom.Intersection.Gysin
+import AlgebraicGeometry.CycleClass.Thom.EvenIntersectionAssociativity
 
 /-! # Gysin Degree -/
 

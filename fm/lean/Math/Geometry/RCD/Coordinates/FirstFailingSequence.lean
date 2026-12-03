@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.DyadicRootEventualSplitting
-import geometry.rcd.coordinates.FirstFailingRootFrame
-import geometry.rcd.metric.CommonMeasuredApproximations
-import geometry.rcd.metric.DyadicFlatnessLimit
+import Geometry.RCD.Coordinates.DyadicRootEventualSplitting
+import Geometry.RCD.Coordinates.FirstFailingRootFrame
+import Geometry.RCD.Metric.CommonMeasuredApproximations
+import Geometry.RCD.Metric.DyadicFlatnessLimit
 
 namespace OAI
 

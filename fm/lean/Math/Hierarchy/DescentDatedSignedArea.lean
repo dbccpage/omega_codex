@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSignedFields
-import hierarchy.DescentDatedResetArea
+import Hierarchy.DescentDatedSignedFields
+import Hierarchy.DescentDatedResetArea
 
 namespace OAI
 /-! # The fresh paid reset pass on the actual previous signed-port words -/

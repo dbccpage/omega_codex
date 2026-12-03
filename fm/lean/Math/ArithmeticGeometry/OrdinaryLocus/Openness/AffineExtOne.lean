@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.ModuleSheafInjectives
+import ArithmeticGeometry.OrdinaryLocus.Openness.ModuleSheafInjectives
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughInjectives
 import Mathlib.Algebra.Category.ModuleCat.Projective
 

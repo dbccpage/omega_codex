@@ -1,4 +1,4 @@
-import analysis.modular_theory.DualUnitary
+import Analysis.ModularTheory.DualUnitary
 
 namespace OAI
 

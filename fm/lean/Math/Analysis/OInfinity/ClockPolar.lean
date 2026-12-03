@@ -1,5 +1,5 @@
-import analysis.o_infinity.ClockGram
-import analysis.o_infinity.RohlinPolar
+import Analysis.OInfinity.ClockGram
+import Analysis.OInfinity.RohlinPolar
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExternalFragmentLanes
+import Computability.BorderVNP.DiagonalExternalFragmentLanes
 
 /-! # Exact coverage of the live literal and secondary-pin fragment pass
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.limits.CompactExteriorBackgroundDomination
-import geometry.smooth_yau.limits.CompactStrictProfileRatio
-import geometry.smooth_yau.limits.ScalarCauchyCross
+import Geometry.SmoothYau.Limits.CompactExteriorBackgroundDomination
+import Geometry.SmoothYau.Limits.CompactStrictProfileRatio
+import Geometry.SmoothYau.Limits.ScalarCauchyCross
 
 namespace OAI
 

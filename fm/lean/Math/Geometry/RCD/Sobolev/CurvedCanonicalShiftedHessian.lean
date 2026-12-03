@@ -1,8 +1,8 @@
-import geometry.rcd.coordinates.CurvedRegularShiftedHessian
-import geometry.rcd.heat.HeatCompactUniform
-import geometry.rcd.heat.CanonicalHeatHessian
-import geometry.rcd.harmonic.GramL1Continuity
-import geometry.rcd.sobolev.L1DifferenceLimit
+import Geometry.RCD.Coordinates.CurvedRegularShiftedHessian
+import Geometry.RCD.Heat.HeatCompactUniform
+import Geometry.RCD.Heat.CanonicalHeatHessian
+import Geometry.RCD.Harmonic.GramL1Continuity
+import Geometry.RCD.Sobolev.L1DifferenceLimit
 
 namespace OAI
 

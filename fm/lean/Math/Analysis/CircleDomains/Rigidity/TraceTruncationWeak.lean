@@ -1,7 +1,7 @@
-import analysis.circle_domains.sobolev.LocalBoundedSobolevChain
-import analysis.circle_domains.sobolev.CompactWeakExtension
-import analysis.circle_domains.rigidity.SmoothTraceTruncation
-import analysis.circle_domains.sobolev.SobolevRepresentative
+import Analysis.CircleDomains.Sobolev.LocalBoundedSobolevChain
+import Analysis.CircleDomains.Sobolev.CompactWeakExtension
+import Analysis.CircleDomains.Rigidity.SmoothTraceTruncation
+import Analysis.CircleDomains.Sobolev.SobolevRepresentative
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.holomorphic.DeRhamComplex
-import analysis.differential_forms.manifold.PurePullback
-import analysis.differential_forms.manifold.ManifoldDeRhamPullback
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.DeRhamComplex
+import Analysis.DifferentialForms.Manifold.PurePullback
+import Analysis.DifferentialForms.Manifold.ManifoldDeRhamPullback
 
 /-! # Holomorphic Pullback -/
 

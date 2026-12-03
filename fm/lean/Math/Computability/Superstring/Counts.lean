@@ -1,4 +1,4 @@
-import computability.superstring.Hierarchical
+import Computability.Superstring.Hierarchical
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.ChronologicalTransport
+import SetTheory.PartitionPrinciple.Forcing.ChronologicalTransport
 
 namespace OAI
 

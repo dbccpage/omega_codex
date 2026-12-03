@@ -1,4 +1,4 @@
-import analysis.cotype.ProjectionSemigroup
+import Analysis.Cotype.ProjectionSemigroup
 
 namespace OAI
 

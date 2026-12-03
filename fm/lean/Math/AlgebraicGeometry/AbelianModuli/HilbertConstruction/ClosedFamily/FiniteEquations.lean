@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.PresentationCancellation
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.Families
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.PresentationCancellation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.Families
 
 /-! # Finite Equations -/
 

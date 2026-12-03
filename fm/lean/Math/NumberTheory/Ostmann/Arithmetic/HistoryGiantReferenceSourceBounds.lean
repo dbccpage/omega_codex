@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceSourceBoundsSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceSourceBoundsSelected
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.NameEncoding
+import Computability.DegreeRigidity.SetModels.NameEncoding
 
 namespace OAI
 

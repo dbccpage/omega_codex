@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.prescribed_ricci.LocalDeterminantGain
-import geometry.prescribed_ricci.MatrixCompactBounds
-import geometry.prescribed_ricci.PathLocalizedDensity
-import geometry.prescribed_ricci.PathLocalizedMetricBounds
-import geometry.prescribed_ricci.PathUniformAtlas
-import geometry.prescribed_ricci.UniformLocalGain
+import Geometry.PrescribedRicci.LocalDeterminantGain
+import Geometry.PrescribedRicci.MatrixCompactBounds
+import Geometry.PrescribedRicci.PathLocalizedDensity
+import Geometry.PrescribedRicci.PathLocalizedMetricBounds
+import Geometry.PrescribedRicci.PathUniformAtlas
+import Geometry.PrescribedRicci.UniformLocalGain
 
 namespace OAI
 

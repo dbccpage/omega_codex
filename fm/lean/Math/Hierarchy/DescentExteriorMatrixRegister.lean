@@ -1,8 +1,8 @@
-import hierarchy.DescentExteriorMatrixDateCore
+import Hierarchy.DescentExteriorMatrixDateCore
 
-import hierarchy.DescentExteriorStageMatrix
-import hierarchy.DescentExteriorMatrixROM
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentExteriorStageMatrix
+import Hierarchy.DescentExteriorMatrixROM
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 

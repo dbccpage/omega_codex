@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedSampledMaterialValues
-import hierarchy.DescentDatedMaterialFits
-import hierarchy.DescentDatedOperandOriginalHeads
+import Hierarchy.DescentDatedSampledMaterialValues
+import Hierarchy.DescentDatedMaterialFits
+import Hierarchy.DescentDatedOperandOriginalHeads
 
 namespace OAI
 /-! # The six raw candidate fields come from the original measured material pass -/

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.BilateralTwistedErgodicity
+import Analysis.KadisonKastler.BilateralTwistedErgodicity
 
 namespace OAI
 

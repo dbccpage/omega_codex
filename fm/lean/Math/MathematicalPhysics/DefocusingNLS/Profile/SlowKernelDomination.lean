@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowKernelDerivative
+import MathematicalPhysics.DefocusingNLS.Profile.SlowKernelDerivative
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.SmoothMultiplier
+import Analysis.LipschitzEquivalence.SmoothMultiplier
 
 namespace OAI
 

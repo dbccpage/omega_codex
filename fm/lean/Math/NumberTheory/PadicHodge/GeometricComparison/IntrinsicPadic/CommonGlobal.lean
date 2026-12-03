@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.GlobalCone
-import number_theory.padic_hodge.geometric_comparison.bounded.CechConeGlobal
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.Cover
-import number_theory.padic_hodge.geometric_comparison.affine.MapPairProducts
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ConeNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.GlobalCone
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.CechConeGlobal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.Cover
+import NumberTheory.PadicHodge.GeometricComparison.Affine.MapPairProducts
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ConeNaturality
 
 /-! # Common Global -/
 

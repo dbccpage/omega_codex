@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.ProjectiveEquationLoci
-import algebraic_geometry.hilbert_scheme.presentations.RepresentedSubfunctorRange
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.ProjectiveEquationLoci
+import AlgebraicGeometry.HilbertScheme.Presentations.RepresentedSubfunctorRange
 
 /-! # Represented Projective Equation Locus -/
 

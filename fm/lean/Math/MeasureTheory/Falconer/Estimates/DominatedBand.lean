@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.DistanceBandKernelBound
-import measure_theory.falconer.geometry.BinEstimates
+import MeasureTheory.Falconer.Fourier.DistanceBandKernelBound
+import MeasureTheory.Falconer.Geometry.BinEstimates
 
 namespace OAI
 

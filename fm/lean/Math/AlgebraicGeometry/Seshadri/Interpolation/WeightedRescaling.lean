@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.lattice.InitialWeights
-import algebraic_geometry.seshadri.interpolation.CompressionRanks
-import algebraic_geometry.seshadri.interpolation.ConvergentSeries
+import AlgebraicGeometry.Seshadri.Lattice.InitialWeights
+import AlgebraicGeometry.Seshadri.Interpolation.CompressionRanks
+import AlgebraicGeometry.Seshadri.Interpolation.ConvergentSeries
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.formula_hitting.Program
+import Algebra.FormulaHitting.Program
 
 namespace OAI
 

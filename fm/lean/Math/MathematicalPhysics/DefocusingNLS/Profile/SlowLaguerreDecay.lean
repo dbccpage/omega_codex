@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.LaguerreHilbert
-import mathematical_physics.defocusing_nls.profile.SlowLaguerreCone
+import MathematicalPhysics.DefocusingNLS.Certificates.LaguerreHilbert
+import MathematicalPhysics.DefocusingNLS.Profile.SlowLaguerreCone
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.GrammarDiagonal
-import computability.vpvnp.PrimedCounterData
-import computability.vpvnp.PrimedInputRAMCapacity
+import Computability.VPVNP.GrammarDiagonal
+import Computability.VPVNP.PrimedCounterData
+import Computability.VPVNP.PrimedInputRAMCapacity
 
 /-!
 # Bounded nominations and initial header words

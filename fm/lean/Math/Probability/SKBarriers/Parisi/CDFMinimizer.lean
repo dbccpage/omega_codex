@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarLimitCandidate
-import probability.sk_barriers.spin_glass.FiniteLaw
-import probability.sk_barriers.parisi.CDFUniformQuantiles
-import probability.sk_barriers.parisi.CDFParisiContinuity
+import Probability.SKBarriers.Scalar.ScalarLimitCandidate
+import Probability.SKBarriers.SpinGlass.FiniteLaw
+import Probability.SKBarriers.Parisi.CDFUniformQuantiles
+import Probability.SKBarriers.Parisi.CDFParisiContinuity
 
 namespace OAI
 

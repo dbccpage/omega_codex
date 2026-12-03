@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanCommonBundlePaths
-import group_theory.polycyclic_recognition.analysis.ReachableTuplePaths
-import group_theory.polycyclic_recognition.algebra.PairAction
-import group_theory.polycyclic_recognition.analysis.BasedImagePaths
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCommonBundlePaths
+import GroupTheory.PolycyclicRecognition.Analysis.ReachableTuplePaths
+import GroupTheory.PolycyclicRecognition.Algebra.PairAction
+import GroupTheory.PolycyclicRecognition.Analysis.BasedImagePaths
 
 namespace OAI
 

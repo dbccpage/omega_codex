@@ -1,4 +1,4 @@
-import analysis.laughlin.asymptotics.Convergence
+import Analysis.Laughlin.Asymptotics.Convergence
 
 namespace OAI
 

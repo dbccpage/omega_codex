@@ -1,5 +1,5 @@
-import algebraic_geometry.albanese.construction.EtaleGeneric
-import algebraic_geometry.albanese.construction.GeneratingWords
+import AlgebraicGeometry.Albanese.Construction.EtaleGeneric
+import AlgebraicGeometry.Albanese.Construction.GeneratingWords
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 import Mathlib.Topology.Separation.Hausdorff
 import Mathlib.RingTheory.Unramified.LocalStructure

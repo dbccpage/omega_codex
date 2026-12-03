@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.AbelianSecondHomologyPairing
+import GroupTheory.PolycyclicRecognition.Finiteness.AbelianSecondHomologyPairing
 import Mathlib.GroupTheory.Commutator.Basic
 
 namespace OAI

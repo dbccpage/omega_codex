@@ -1,5 +1,5 @@
-import geometry.bundle_tests.Normalized
-import geometry.complex_bundle.LineStage
+import Geometry.BundleTests.Normalized
+import Geometry.ComplexBundle.LineStage
 
 namespace OAI
 

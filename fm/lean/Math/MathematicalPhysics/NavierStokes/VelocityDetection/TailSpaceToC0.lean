@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.CompactTails
+import MathematicalPhysics.NavierStokes.VelocityDetection.CompactTails
 
 namespace OAI
 

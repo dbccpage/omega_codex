@@ -1,6 +1,6 @@
-import computability.vpvnp.GrassmannSampling
-import computability.vpvnp.SparseParameters
-import computability.vpvnp.SparseWalkIteration
+import Computability.VPVNP.GrassmannSampling
+import Computability.VPVNP.SparseParameters
+import Computability.VPVNP.SparseWalkIteration
 
 /-!
 # The rounded sparse Grassmann family

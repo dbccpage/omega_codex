@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.DetectedTranslationPhaseDegree
+import Combinatorics.Progressions.Polynomial.DetectedTranslationPhaseDegree
 
 namespace OAI
 

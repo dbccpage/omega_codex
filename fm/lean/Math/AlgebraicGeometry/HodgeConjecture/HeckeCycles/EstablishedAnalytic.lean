@@ -1,6 +1,6 @@
-import representation_theory.theta.CompletionAnalysis
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CotangentBundleTransport
-import algebraic_geometry.hodge_conjecture.hecke_cycles.theta.Transport
+import RepresentationTheory.Theta.CompletionAnalysis
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CotangentBundleTransport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Theta.Transport
 
 /-! # Established Analytic -/
 

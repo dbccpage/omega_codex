@@ -1,5 +1,5 @@
-import representation_theory.weil.local.RealNormalization
-import representation_theory.weil.local.RealCover
+import RepresentationTheory.Weil.Local.RealNormalization
+import RepresentationTheory.Weil.Local.RealCover
 
 /-! # Real Fourier Family -/
 

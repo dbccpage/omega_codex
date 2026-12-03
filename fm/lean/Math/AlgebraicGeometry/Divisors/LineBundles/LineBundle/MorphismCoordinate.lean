@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.GlobalFrame
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.GlobalFrame
 
 /-! # Morphism Coordinate -/
 

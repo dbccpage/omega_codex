@@ -1,5 +1,5 @@
-import probability.spanning_forest.Picard
-import probability.spanning_forest.PicardBounds
+import Probability.SpanningForest.Picard
+import Probability.SpanningForest.PicardBounds
 
 namespace OAI
 

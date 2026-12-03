@@ -1,6 +1,6 @@
-import probability.free_ising.gaussian.TreeResponseObservedPosterior
-import probability.free_ising.gaussian.TreeResponsePlanted
-import probability.free_ising.gaussian.TreeResponseRootEnergy
+import Probability.FreeIsing.Gaussian.TreeResponseObservedPosterior
+import Probability.FreeIsing.Gaussian.TreeResponsePlanted
+import Probability.FreeIsing.Gaussian.TreeResponseRootEnergy
 
 namespace OAI
 

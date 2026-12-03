@@ -1,10 +1,10 @@
-import mathematical_physics.boltzmann.approximation.SubcapCapLocalAdmissibility
-import mathematical_physics.boltzmann.approximation.SubcapMildLimits
-import mathematical_physics.boltzmann.approximation.SubcapColdControl
-import mathematical_physics.boltzmann.branching.TimeSliceIntegration
-import mathematical_physics.boltzmann.compactness.WeakTimeSurvival
-import mathematical_physics.boltzmann.jets.ColdCentralVanishing
-import mathematical_physics.boltzmann.jets.JetFiniteCap
+import MathematicalPhysics.Boltzmann.Approximation.SubcapCapLocalAdmissibility
+import MathematicalPhysics.Boltzmann.Approximation.SubcapMildLimits
+import MathematicalPhysics.Boltzmann.Approximation.SubcapColdControl
+import MathematicalPhysics.Boltzmann.Branching.TimeSliceIntegration
+import MathematicalPhysics.Boltzmann.Compactness.WeakTimeSurvival
+import MathematicalPhysics.Boltzmann.Jets.ColdCentralVanishing
+import MathematicalPhysics.Boltzmann.Jets.JetFiniteCap
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 
 namespace OAI

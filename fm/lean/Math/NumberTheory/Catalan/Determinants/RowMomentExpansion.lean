@@ -1,5 +1,5 @@
-import number_theory.catalan.polynomial.MixedPolynomial
-import number_theory.catalan.polynomial.ZetaPolynomial
+import NumberTheory.Catalan.Polynomial.MixedPolynomial
+import NumberTheory.Catalan.Polynomial.ZetaPolynomial
 
 namespace OAI
 

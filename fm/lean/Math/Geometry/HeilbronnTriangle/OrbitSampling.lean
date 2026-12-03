@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.OrbitUniform
-import geometry.heilbronn_triangle.IntegerSampling
+import Geometry.HeilbronnTriangle.OrbitUniform
+import Geometry.HeilbronnTriangle.IntegerSampling
 
 namespace OAI
 

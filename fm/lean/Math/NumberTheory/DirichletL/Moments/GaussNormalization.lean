@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.OriginalChildEnergy
-import number_theory.dirichlet_l.moments.DivisorRawEnergy
+import NumberTheory.DirichletL.Moments.OriginalChildEnergy
+import NumberTheory.DirichletL.Moments.DivisorRawEnergy
 
 namespace OAI
 

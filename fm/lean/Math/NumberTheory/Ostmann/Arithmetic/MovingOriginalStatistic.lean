@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingOriginalSymmetrization
-import number_theory.ostmann.characters.MixedExternalStatistic
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalSymmetrization
+import NumberTheory.Ostmann.Characters.MixedExternalStatistic
 
 namespace OAI
 

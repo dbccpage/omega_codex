@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_coefficient.UnitEvaluation
-import number_theory.padic_hodge.integral_comparison.sheaf.HomUnitEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveCoefficient.UnitEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.HomUnitEvaluation
 
 /-! # Unit Map -/
 

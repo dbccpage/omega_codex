@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularFiniteSpan
+import Geometry.RCD.Coordinates.RegularFiniteSpan
 
 namespace OAI
 

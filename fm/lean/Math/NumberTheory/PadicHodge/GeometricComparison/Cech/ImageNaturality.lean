@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.cech.Image
-import number_theory.padic_hodge.geometric_comparison.cech.OpenBaseChangeNaturality
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChangeNaturality
-import number_theory.padic_hodge.geometric_comparison.section.Hypercohomology
+import NumberTheory.PadicHodge.GeometricComparison.Cech.Image
+import NumberTheory.PadicHodge.GeometricComparison.Cech.OpenBaseChangeNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChangeNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Section.Hypercohomology
 
 /-! # Image Naturality -/
 

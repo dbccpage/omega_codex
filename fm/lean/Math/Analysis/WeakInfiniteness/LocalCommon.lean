@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.FiniteComparison
-import analysis.weak_infiniteness.LocalConnection2
+import Analysis.WeakInfiniteness.FiniteComparison
+import Analysis.WeakInfiniteness.LocalConnection2
 
 namespace OAI
 

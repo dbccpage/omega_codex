@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.HarmonicGrams
+import Geometry.RCD.Harmonic.HarmonicGrams
 import Mathlib.Topology.Sequences
 
 namespace OAI

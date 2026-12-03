@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.matrix_algebras.MatrixProjectionTests
-import analysis.jiang_su.matrix_algebras.TracialMatrixCorners
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.MatrixAlgebras.MatrixProjectionTests
+import Analysis.JiangSu.MatrixAlgebras.TracialMatrixCorners
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.AdjointConjugation
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.AdjointConjugation
 
 /-! # Exterior Metric Low Degree -/
 

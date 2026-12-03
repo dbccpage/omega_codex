@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.LabeledDeterminantPolynomials
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.MonomialAlgebra
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LabeledDeterminantPolynomials
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.MonomialAlgebra
 import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
 
 /-! # Determinant Block Degrees -/

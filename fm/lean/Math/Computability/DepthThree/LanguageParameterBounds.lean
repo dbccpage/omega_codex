@@ -1,4 +1,4 @@
-import computability.depth_three.LanguageParameters
+import Computability.DepthThree.LanguageParameters
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum

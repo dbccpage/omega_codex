@@ -1,7 +1,7 @@
-import computability.border_vnp.BranchChartIndependent
-import computability.border_vnp.BranchGrid
-import computability.border_vnp.BranchGridExtension
-import computability.border_vnp.BranchJacobianGeneric
+import Computability.BorderVNP.BranchChartIndependent
+import Computability.BorderVNP.BranchGrid
+import Computability.BorderVNP.BranchGridExtension
+import Computability.BorderVNP.BranchJacobianGeneric
 
 /-! # Choosing the constant displacement in Proposition 9.2
 

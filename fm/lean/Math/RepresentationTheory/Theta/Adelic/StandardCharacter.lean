@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.CharacterUniqueness
-import representation_theory.theta.adelic.TotallyRealData
-import representation_theory.theta.adelic.DataTheta
-import algebraic_geometry.hodge_conjecture.theta_cycle.RealCharacterNormalization
+import RepresentationTheory.Theta.Adelic.CharacterUniqueness
+import RepresentationTheory.Theta.Adelic.TotallyRealData
+import RepresentationTheory.Theta.Adelic.DataTheta
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RealCharacterNormalization
 
 /-! # Standard Character -/
 

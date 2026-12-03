@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.similarity.CompletelyBounded
-import analysis.kadison_similarity.derivation.Derivations
+import Analysis.KadisonSimilarity.Similarity.CompletelyBounded
+import Analysis.KadisonSimilarity.Derivation.Derivations
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPreviousPageFrame
-import hierarchy.DescentDatedOrdinaryArgumentExit
+import Hierarchy.DescentDatedPreviousPageFrame
+import Hierarchy.DescentDatedOrdinaryArgumentExit
 
 namespace OAI
 /-! All seven previous operand columns still contain their gathered words immediately before registration. -/

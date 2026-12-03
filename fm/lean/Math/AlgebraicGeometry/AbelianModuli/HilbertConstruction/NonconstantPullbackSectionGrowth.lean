@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.NonconstantMapSectionRatios
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.PowerDimensionGrowth
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NonconstantMapSectionRatios
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.PowerDimensionGrowth
 
 /-! # Nonconstant Pullback Section Growth -/
 

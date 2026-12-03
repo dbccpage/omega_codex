@@ -1,4 +1,4 @@
-import analysis.laughlin.tensor.ExteriorRotation
+import Analysis.Laughlin.Tensor.ExteriorRotation
 
 namespace OAI
 

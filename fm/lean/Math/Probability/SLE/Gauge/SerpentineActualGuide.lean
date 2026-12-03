@@ -1,6 +1,6 @@
-import probability.sle.gauge.SerpentinePhysicalGeometry
-import probability.sle.gauge.SerpentineMarkedRouteClearance
-import probability.sle.geometry.ActualWaypointStraightening
+import Probability.SLE.Gauge.SerpentinePhysicalGeometry
+import Probability.SLE.Gauge.SerpentineMarkedRouteClearance
+import Probability.SLE.Geometry.ActualWaypointStraightening
 
 namespace OAI
 

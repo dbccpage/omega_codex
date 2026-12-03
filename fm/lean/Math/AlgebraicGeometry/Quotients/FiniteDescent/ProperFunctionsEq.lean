@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.Proper
+import AlgebraicGeometry.Quotients.FiniteDescent.Proper
 import Mathlib.AlgebraicGeometry.IdealSheaf.Subscheme
 import Mathlib.AlgebraicGeometry.Morphisms.Integral
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite

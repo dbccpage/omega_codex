@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.RenewalTail
+import NumberTheory.TotientAsymptotic.RenewalTail
 
 namespace OAI
 

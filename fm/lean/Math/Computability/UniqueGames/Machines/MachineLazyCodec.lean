@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineCanonicalOutputLemmas
-import computability.unique_games.pcp.PreprocessingLazyWords
+import Computability.UniqueGames.Machines.MachineCanonicalOutputLemmas
+import Computability.UniqueGames.PCP.PreprocessingLazyWords
 
 namespace OAI
 

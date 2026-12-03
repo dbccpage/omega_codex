@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.ColoredExpansion
-import analysis.free_words.PartialUnitaryNorm
-import analysis.free_words.PatchingGapWords
+import Analysis.FreeWords.ColoredExpansion
+import Analysis.FreeWords.PartialUnitaryNorm
+import Analysis.FreeWords.PatchingGapWords
 
 namespace OAI
 

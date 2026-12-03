@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalDatedScanBefore
-import hierarchy.DescentTerminalFixedSlices
+import Hierarchy.DescentTerminalDatedScanBefore
+import Hierarchy.DescentTerminalFixedSlices
 
 namespace OAI
 /-! # Bank placement at the original last scheduled reset -/

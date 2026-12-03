@@ -1,5 +1,5 @@
-import probability.sat_computability.SignLaw
-import probability.sat_computability.VariableDeletion
+import Probability.SATComputability.SignLaw
+import Probability.SATComputability.VariableDeletion
 
 namespace OAI
 

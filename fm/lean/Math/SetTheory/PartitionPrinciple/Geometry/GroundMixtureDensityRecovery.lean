@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundPrincipalSupportZF
-import set_theory.partition_principle.forcing.NameFamilySetTransport
+import SetTheory.PartitionPrinciple.Forcing.GroundPrincipalSupportZF
+import SetTheory.PartitionPrinciple.Forcing.NameFamilySetTransport
 
 namespace OAI
 

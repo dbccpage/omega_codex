@@ -1,4 +1,4 @@
-import computability.wl_identification.LocalImages
+import Computability.WLIdentification.LocalImages
 
 namespace OAI
 

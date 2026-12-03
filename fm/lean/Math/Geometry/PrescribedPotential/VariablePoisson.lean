@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.SobolevParametrix
+import Geometry.PrescribedPotential.SobolevParametrix
 
 namespace OAI
 

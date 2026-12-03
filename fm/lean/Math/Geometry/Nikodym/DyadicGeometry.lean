@@ -1,4 +1,4 @@
-import geometry.nikodym.ProjectiveTube
+import Geometry.Nikodym.ProjectiveTube
 import Mathlib.Analysis.SpecificLimits.Basic
 
 open Set Metric

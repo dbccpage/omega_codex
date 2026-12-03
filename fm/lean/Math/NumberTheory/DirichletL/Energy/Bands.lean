@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.Floor
-import number_theory.dirichlet_l.moments.RayMaskedFloorState
+import NumberTheory.DirichletL.Energy.Floor
+import NumberTheory.DirichletL.Moments.RayMaskedFloorState
 
 namespace OAI
 

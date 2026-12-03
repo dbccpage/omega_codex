@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.SemialgebraicBoundaryFiniteNash
-import analysis.symmetric_domains.TendstoAmbientLocallyUniformly
+import Analysis.SymmetricDomains.SemialgebraicBoundaryFiniteNash
+import Analysis.SymmetricDomains.TendstoAmbientLocallyUniformly
 
 namespace OAI
 

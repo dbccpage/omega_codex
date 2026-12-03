@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.weak_admissibility.FilteredRepresentations
+import NumberTheory.PadicHodge.WeakAdmissibility.FilteredRepresentations
 
 /-! # Linear -/
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszPhaseTranslation
-import number_theory.two_point.short_intervals.MRTRestrictedEnergy
+import NumberTheory.TwoPoint.Halasz.HalaszPhaseTranslation
+import NumberTheory.TwoPoint.ShortIntervals.MRTRestrictedEnergy
 
 namespace OAI
 

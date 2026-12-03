@@ -1,4 +1,4 @@
-import probability.diluted_spin.UpperInsertion
+import Probability.DilutedSpin.UpperInsertion
 
 namespace OAI
 

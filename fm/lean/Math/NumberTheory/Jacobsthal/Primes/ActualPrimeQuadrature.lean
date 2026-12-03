@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.jacobsthal.analysis.HarmonicReferenceMeasure
-import number_theory.jacobsthal.analysis.LipschitzMeasureQuadrature
+import NumberTheory.Jacobsthal.Analysis.HarmonicReferenceMeasure
+import NumberTheory.Jacobsthal.Analysis.LipschitzMeasureQuadrature
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialLogGeometry
-import number_theory.ostmann.construction.TemplateLabels
+import NumberTheory.Ostmann.Construction.InitialLogGeometry
+import NumberTheory.Ostmann.Construction.TemplateLabels
 
 namespace OAI
 

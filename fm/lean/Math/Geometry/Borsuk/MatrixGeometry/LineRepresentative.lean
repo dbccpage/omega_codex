@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.SpectralChart
+import Geometry.Borsuk.MatrixGeometry.SpectralChart
 
 namespace OAI
 

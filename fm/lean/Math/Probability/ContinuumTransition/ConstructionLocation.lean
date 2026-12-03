@@ -1,4 +1,4 @@
-import probability.continuum_transition.ConstructionMasses
+import Probability.ContinuumTransition.ConstructionMasses
 
 namespace OAI
 

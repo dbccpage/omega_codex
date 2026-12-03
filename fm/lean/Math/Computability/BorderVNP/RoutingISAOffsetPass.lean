@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAOffsetLoops
-import computability.border_vnp.RoutingISAScheduledLength
+import Computability.BorderVNP.RoutingISAOffsetLoops
+import Computability.BorderVNP.RoutingISAScheduledLength
 
 /-! # Certified native construction of the complete partner-offset table
 

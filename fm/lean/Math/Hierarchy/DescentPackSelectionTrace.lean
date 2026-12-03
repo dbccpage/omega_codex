@@ -1,5 +1,5 @@
-import hierarchy.DescentWholePackPrefix
-import hierarchy.DescentMatchedPrefixRAM
+import Hierarchy.DescentWholePackPrefix
+import Hierarchy.DescentMatchedPrefixRAM
 
 namespace OAI
 /-! # Width-bounded packing and immutable source, decision and offset receipts -/

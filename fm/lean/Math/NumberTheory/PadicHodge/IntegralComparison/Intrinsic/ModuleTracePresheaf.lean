@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.EtaleModuleTraceComparison
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.TopEdge
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.EtaleModuleTraceComparison
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.TopEdge
 
 /-! # Module Trace Presheaf -/
 

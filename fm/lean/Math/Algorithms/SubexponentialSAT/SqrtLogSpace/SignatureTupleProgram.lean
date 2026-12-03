@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleDFS
-import algorithms.subexponential_sat.sqrt_log_space.StructuredSpace
-import algorithms.subexponential_sat.sqrt_log_space.Counters
-import algorithms.subexponential_sat.ParserProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleDFS
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StructuredSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.Counters
+import Algorithms.SubexponentialSAT.ParserProgram
 
 /-!
 # Fixed-control interpreter for streaming signature tuples

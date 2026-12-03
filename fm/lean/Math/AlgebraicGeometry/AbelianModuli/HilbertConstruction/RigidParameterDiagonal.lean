@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.ConnectedComponents
-import algebraic_geometry.abelian_moduli.hilbert_construction.MonomorphismLocalSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.ConnectedComponents
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MonomorphismLocalSections
 import Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified
 
 /-! # Rigid Parameter Diagonal -/

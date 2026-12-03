@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryNatural
-import combinatorics.k_median.binary.BinarySubtraction
+import Combinatorics.KMedian.Binary.BinaryNatural
+import Combinatorics.KMedian.Binary.BinarySubtraction
 
 namespace OAI
 

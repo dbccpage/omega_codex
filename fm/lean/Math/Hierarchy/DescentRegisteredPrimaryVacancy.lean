@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredPrimaryCoordinates
-import hierarchy.DescentRetainedPrimaryCompleteness
+import Hierarchy.DescentRegisteredPrimaryCoordinates
+import Hierarchy.DescentRetainedPrimaryCompleteness
 
 namespace OAI
 /-! # Original primary geometry at an empty registered scalar coordinate -/

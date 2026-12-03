@@ -1,4 +1,4 @@
-import computability.quantum_factoring.BooleanNetworkFurther
+import Computability.QuantumFactoring.BooleanNetworkFurther
 
 /-! # Unrolling signed-verifier circuits on shrinking frames
 

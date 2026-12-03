@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundPairCompositions
-import set_theory.partition_principle.definability.MapFamilyApplicationGraphs
-import set_theory.partition_principle.definability.TaggedExtensionCodes
+import SetTheory.PartitionPrinciple.Definability.GroundPairCompositions
+import SetTheory.PartitionPrinciple.Definability.MapFamilyApplicationGraphs
+import SetTheory.PartitionPrinciple.Definability.TaggedExtensionCodes
 
 namespace OAI
 

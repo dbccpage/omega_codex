@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMBatch
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMBatch
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Compiling local decisions to the common endpoint descriptor array -/

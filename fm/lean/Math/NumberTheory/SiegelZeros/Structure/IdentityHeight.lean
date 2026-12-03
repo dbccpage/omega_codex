@@ -1,7 +1,7 @@
 import Mathlib.Algebra.MvPolynomial.Equiv
 import Mathlib.RingTheory.KrullDimension.Polynomial
 import Mathlib.Tactic.NormNum
-import number_theory.siegel_zeros.intersection.TorusProjectiveClosure
+import NumberTheory.SiegelZeros.Intersection.TorusProjectiveClosure
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.fourier_transform.RAM
+import Computability.FourierTransform.RAM
 
 namespace OAI
 

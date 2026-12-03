@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRecursion
-import computability.near_square_root.InterchangeCenterRetype
+import Computability.NearSquareRoot.InterchangeROMRecursion
+import Computability.NearSquareRoot.InterchangeCenterRetype
 
 /-! # Unscaled stage clocks for a fixed recursive parent -/
 

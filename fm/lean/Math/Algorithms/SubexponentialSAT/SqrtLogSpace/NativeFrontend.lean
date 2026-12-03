@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeCorrect
-import algorithms.subexponential_sat.sqrt_log_space.NativeSpace
-import algorithms.subexponential_sat.SubexpNormalizationCorrectness
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeCorrect
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeSpace
+import Algorithms.SubexponentialSAT.SubexpNormalizationCorrectness
 
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.Native
 

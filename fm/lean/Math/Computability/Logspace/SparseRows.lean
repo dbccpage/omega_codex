@@ -1,5 +1,5 @@
-import computability.logspace.CompressionPrograms
-import computability.logspace.ProbabilityAtoms
+import Computability.Logspace.CompressionPrograms
+import Computability.Logspace.ProbabilityAtoms
 
 namespace OAI
 

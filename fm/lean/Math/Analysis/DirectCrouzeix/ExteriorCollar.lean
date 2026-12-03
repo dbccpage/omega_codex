@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.FaberCalculus
+import Analysis.DirectCrouzeix.FaberCalculus
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.PhysicalSubpaths
-import analysis.circle_domains.probability.PathPortionMeasure
-import analysis.circle_domains.probability.RectifiableOccupationCode
+import Analysis.CircleDomains.Selection.PhysicalSubpaths
+import Analysis.CircleDomains.Probability.PathPortionMeasure
+import Analysis.CircleDomains.Probability.RectifiableOccupationCode
 
 namespace OAI
 

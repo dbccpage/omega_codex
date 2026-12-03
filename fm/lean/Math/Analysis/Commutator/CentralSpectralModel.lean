@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CentralRepresentationModel
-import analysis.commutator.ClosedCStarOrder
-import analysis.commutator.PointwiseStarHom
+import Analysis.Commutator.CentralRepresentationModel
+import Analysis.Commutator.ClosedCStarOrder
+import Analysis.Commutator.PointwiseStarHom
 
 namespace OAI
 

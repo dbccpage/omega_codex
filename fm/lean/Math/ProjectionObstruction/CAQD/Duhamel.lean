@@ -1,4 +1,4 @@
-import projection_obstruction.caqd.Core
+import ProjectionObstruction.CAQD.Core
 
 namespace ProjectionObstruction.CAQD
 

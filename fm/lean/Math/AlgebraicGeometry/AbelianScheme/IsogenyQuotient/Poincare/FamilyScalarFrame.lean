@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PointFrameSection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberPointEquality
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.TorsionPullbackFrame
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PointFrameSection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberPointEquality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.TorsionPullbackFrame
 
 /-! # Family Scalar Frame -/
 

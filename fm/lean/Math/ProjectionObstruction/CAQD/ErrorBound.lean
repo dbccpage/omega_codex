@@ -1,4 +1,4 @@
-import projection_obstruction.caqd.LocalDecomposition
+import ProjectionObstruction.CAQD.LocalDecomposition
 
 namespace ProjectionObstruction.CAQD
 

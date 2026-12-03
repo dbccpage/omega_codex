@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.SlotSums
+import NumberTheory.DirichletL.PrimeRows.SlotSums
 
 namespace OAI
 

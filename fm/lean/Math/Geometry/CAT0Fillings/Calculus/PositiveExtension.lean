@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.calculus.ClosedBivariate
+import Geometry.CAT0Fillings.Calculus.ClosedBivariate
 
 namespace OAI
 

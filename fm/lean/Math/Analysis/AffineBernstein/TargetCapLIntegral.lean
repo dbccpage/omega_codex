@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.AffineCapLIntegral
+import Analysis.AffineBernstein.AffineCapLIntegral
 
 namespace OAI
 

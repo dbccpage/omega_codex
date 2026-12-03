@@ -1,5 +1,5 @@
-import hierarchy.DescentResetOriginalDonors
-import hierarchy.DescentResetStemProjectExprTariff
+import Hierarchy.DescentResetOriginalDonors
+import Hierarchy.DescentResetStemProjectExprTariff
 
 namespace OAI
 /-! # Literal ticks and controller text of the three original donor columns -/

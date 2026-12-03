@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.PrefixMaximumBootstrap
-import probability.benjamini_schramm.LayerMomentFekete
+import Probability.BenjaminiSchramm.PrefixMaximumBootstrap
+import Probability.BenjaminiSchramm.LayerMomentFekete
 
 namespace OAI
 

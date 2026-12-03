@@ -1,6 +1,6 @@
 import Mathlib.Data.List.Pairwise
-import number_theory.ostmann.construction.ScheduledPrimeRanges
-import number_theory.ostmann.construction.CompensationCellSeparation
+import NumberTheory.Ostmann.Construction.ScheduledPrimeRanges
+import NumberTheory.Ostmann.Construction.CompensationCellSeparation
 
 namespace OAI
 

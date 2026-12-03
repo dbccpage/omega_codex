@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.RelationReindex
-import number_theory.two_point.walks.WitnessSystemDecoding
+import NumberTheory.TwoPoint.Bounds.RelationReindex
+import NumberTheory.TwoPoint.Walks.WitnessSystemDecoding
 
 namespace OAI
 

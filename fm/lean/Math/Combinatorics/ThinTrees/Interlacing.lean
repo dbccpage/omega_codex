@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.OptionalDirections
+import Combinatorics.ThinTrees.OptionalDirections
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCorePointwise
-import hierarchy.ProtocolRAMEconomicPointwise
-import hierarchy.ProtocolRAMCatalystArchiveMasterAll
+import Hierarchy.ProtocolRAMCorePointwise
+import Hierarchy.ProtocolRAMEconomicPointwise
+import Hierarchy.ProtocolRAMCatalystArchiveMasterAll
 
 namespace OAI
 /-! # The complete charged input loader is pointwise in the incoming raw tape -/

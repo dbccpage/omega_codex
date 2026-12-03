@@ -1,7 +1,7 @@
-import analysis.pde.concentration.AwayZeroExtension
-import analysis.pde.concentration.physical.Geometry
-import analysis.pde.concentration.packet.Frequency
-import analysis.calculus.current.physical.Compact
+import Analysis.PDE.Concentration.AwayZeroExtension
+import Analysis.PDE.Concentration.Physical.Geometry
+import Analysis.PDE.Concentration.Packet.Frequency
+import Analysis.Calculus.Current.Physical.Compact
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

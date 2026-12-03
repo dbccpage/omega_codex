@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingCutoffReserve
+import NumberTheory.Ostmann.Arithmetic.MovingCutoffReserve
 
 namespace OAI
 

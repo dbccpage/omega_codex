@@ -1,4 +1,4 @@
-import combinatorics.graph_threshold.BernoulliUnion
+import Combinatorics.GraphThreshold.BernoulliUnion
 
 namespace OAI
 

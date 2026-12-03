@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteProfileSlottedFrame
-import computability.border_vnp.PackedRoutingPrefix
-import computability.border_vnp.PackedRoutingTeamAgreement
+import Computability.BorderVNP.FiniteProfileSlottedFrame
+import Computability.BorderVNP.PackedRoutingPrefix
+import Computability.BorderVNP.PackedRoutingTeamAgreement
 
 /-! # Genuine seven-word receiving slots on a finite candidate's selected network -/
 

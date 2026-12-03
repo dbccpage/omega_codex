@@ -1,6 +1,6 @@
-import analysis.pde.concentration.GaussianKernel
-import analysis.pde.concentration.KernelScale
-import analysis.pde.concentration.RotatedKernel
+import Analysis.PDE.Concentration.GaussianKernel
+import Analysis.PDE.Concentration.KernelScale
+import Analysis.PDE.Concentration.RotatedKernel
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

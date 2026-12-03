@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationSectionData
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationTensorTwisting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationSectionData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationTensorTwisting
 
 /-! # Presentation Section Recovery -/
 

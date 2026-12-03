@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateHistoryRatioBasic
-import number_theory.ostmann.construction.JoinedRemaining
+import NumberTheory.Ostmann.Characters.DiagonalEstimateHistoryRatioBasic
+import NumberTheory.Ostmann.Construction.JoinedRemaining
 
 namespace OAI
 

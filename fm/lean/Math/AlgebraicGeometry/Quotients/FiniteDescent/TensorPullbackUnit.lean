@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.TensorPullbackSpec
-import algebraic_geometry.quotients.finite_descent.PullbackScalarsValue
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorPullbackSpec
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackScalarsValue
 
 /-! # Tensor Pullback Unit -/
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularUpperNoStopNegligible
-import number_theory.cubic_moment.theta.CubicThetaUpperNoStopRow
+import NumberTheory.CubicMoment.Angular.AngularUpperNoStopNegligible
+import NumberTheory.CubicMoment.Theta.CubicThetaUpperNoStopRow
 
 namespace OAI
 

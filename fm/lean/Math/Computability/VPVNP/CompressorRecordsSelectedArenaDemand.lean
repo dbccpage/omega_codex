@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsSelectedArena
+import Computability.VPVNP.CompressorRecordsSelectedArena
 
 /-! # Data-dependent reads and the absolute demand-role arena -/
 

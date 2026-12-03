@@ -1,6 +1,6 @@
-import probability.free_ising.energy.DiscrepancyRowEnergy
-import probability.free_ising.energy.NormalizedResponseLimit
-import probability.free_ising.posterior.InfinitePosteriorField
+import Probability.FreeIsing.Energy.DiscrepancyRowEnergy
+import Probability.FreeIsing.Energy.NormalizedResponseLimit
+import Probability.FreeIsing.Posterior.InfinitePosteriorField
 
 namespace OAI
 

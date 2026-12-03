@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.BoundedMeshStep
-import mathematical_physics.boltzmann.branching.WeightedPairUniformIntegrability
-import mathematical_physics.boltzmann.compactness.PhysicalEvolution
+import MathematicalPhysics.Boltzmann.Branching.BoundedMeshStep
+import MathematicalPhysics.Boltzmann.Branching.WeightedPairUniformIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalEvolution
 
 namespace OAI
 

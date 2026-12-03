@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.FlagExchangeAction
+import GroupTheory.SimpleAmenable.Configurations.FlagExchangeAction
 
 namespace OAI
 

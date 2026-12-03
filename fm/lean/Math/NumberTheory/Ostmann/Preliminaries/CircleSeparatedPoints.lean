@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.SeparatedSetSquares
-import number_theory.ostmann.preliminaries.CosecantDistanceBound
+import NumberTheory.Ostmann.Preliminaries.SeparatedSetSquares
+import NumberTheory.Ostmann.Preliminaries.CosecantDistanceBound
 
 namespace OAI
 

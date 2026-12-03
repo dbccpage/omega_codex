@@ -1,8 +1,8 @@
 import Mathlib
-import computability.min_uncut.estimates.FirstError
-import computability.min_uncut.analysis.FreshCorrelation
-import computability.min_uncut.graphs.HonestRows
-import computability.min_uncut.analysis.GaussianPacking
+import Computability.MinUncut.Estimates.FirstError
+import Computability.MinUncut.Analysis.FreshCorrelation
+import Computability.MinUncut.Graphs.HonestRows
+import Computability.MinUncut.Analysis.GaussianPacking
 
 namespace OAI
 

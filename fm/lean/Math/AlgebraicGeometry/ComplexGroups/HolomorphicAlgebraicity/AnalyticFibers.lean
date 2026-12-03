@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.Projection
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ZeroLocus
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.Projection
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ZeroLocus
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Topology.Connected.Clopen
 import Mathlib.Analysis.Complex.CauchyIntegral

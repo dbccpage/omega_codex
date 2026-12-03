@@ -1,4 +1,4 @@
-import analysis.pureness.operators.FiniteGramSchur
+import Analysis.Pureness.Operators.FiniteGramSchur
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective.TopResidueValues
-import algebraic_geometry.comparison.betti.projective_twist.ZeroCycles
+import AlgebraicGeometry.Comparison.Betti.Projective.TopResidueValues
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.ZeroCycles
 
 /-! # Zero Coefficient Values -/
 

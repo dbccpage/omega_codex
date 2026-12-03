@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.programs.PrefactorCalibrationProgram
-import mathematical_physics.continuum_coulomb.reduction.SourceContactCorrectness
-import mathematical_physics.continuum_coulomb.one_particle.CalibrationMesh
+import MathematicalPhysics.ContinuumCoulomb.Programs.PrefactorCalibrationProgram
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceContactCorrectness
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CalibrationMesh
 
 namespace OAI
 

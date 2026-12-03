@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.Array
 
 /-! Address-bank initialization and the memory layout of the uniform Gram projector. -/
 

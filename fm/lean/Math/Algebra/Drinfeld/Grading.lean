@@ -1,4 +1,4 @@
-import algebra.drinfeld.Ordering
+import Algebra.Drinfeld.Ordering
 
 namespace OAI
 

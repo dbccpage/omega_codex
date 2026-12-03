@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedCounterData
-import computability.vpvnp.PrimedCounterFoldOrder
-import computability.vpvnp.PrimedScheduleRAM
+import Computability.VPVNP.PrimedCounterData
+import Computability.VPVNP.PrimedCounterFoldOrder
+import Computability.VPVNP.PrimedScheduleRAM
 
 /-!
 # Lifting a per-call memory invariant through a native RAM history

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.MatrixModules
+import Analysis.Commutator.MatrixModules
 
 namespace OAI
 

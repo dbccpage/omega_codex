@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.CanonicalZeroLayerBudgetedInitialization
+import Combinatorics.Progressions.Dynamics.CanonicalZeroLayerBudgetedInitialization
 
 namespace OAI
 

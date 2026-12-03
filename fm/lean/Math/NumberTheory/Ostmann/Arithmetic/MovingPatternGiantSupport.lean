@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternPrimeSupport
-import number_theory.ostmann.zero_density.PageConductorProjection
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPrimeSupport
+import NumberTheory.Ostmann.ZeroDensity.PageConductorProjection
 
 namespace OAI
 

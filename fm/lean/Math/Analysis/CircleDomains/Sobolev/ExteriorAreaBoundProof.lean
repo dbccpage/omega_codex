@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.ExteriorCircleAreaPositive
-import analysis.circle_domains.sobolev.ExteriorAnnulusArea
-import analysis.circle_domains.sobolev.ExteriorOmittedAreaInput
+import Analysis.CircleDomains.Sobolev.ExteriorCircleAreaPositive
+import Analysis.CircleDomains.Sobolev.ExteriorAnnulusArea
+import Analysis.CircleDomains.Sobolev.ExteriorOmittedAreaInput
 
 namespace OAI
 

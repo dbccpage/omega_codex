@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.GraphBalls
-import probability.critical_percolation.growth.SuperpolynomialRadius
-import probability.critical_percolation.graph_geometry.UniformGeometry
-import probability.critical_percolation.criticality.SubexponentialVolumes
+import Probability.CriticalPercolation.GraphGeometry.GraphBalls
+import Probability.CriticalPercolation.Growth.SuperpolynomialRadius
+import Probability.CriticalPercolation.GraphGeometry.UniformGeometry
+import Probability.CriticalPercolation.Criticality.SubexponentialVolumes
 
 namespace OAI
 

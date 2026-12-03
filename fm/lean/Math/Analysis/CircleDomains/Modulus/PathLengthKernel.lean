@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.PathLengthMeasure
+import Analysis.CircleDomains.Probability.PathLengthMeasure
 import Mathlib.MeasureTheory.Measure.GiryMonad
 
 namespace OAI

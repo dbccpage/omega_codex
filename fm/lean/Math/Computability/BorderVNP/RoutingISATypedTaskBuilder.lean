@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISATypedBatchEntry
-import computability.border_vnp.RoutingISATableSetup
-import computability.border_vnp.PackedDirectoryISA
+import Computability.BorderVNP.RoutingISATypedBatchEntry
+import Computability.BorderVNP.RoutingISATableSetup
+import Computability.BorderVNP.PackedDirectoryISA
 
 /-! # Native producer of the compact owned-cell task table
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.GermPolynomialNe
-import algebraic_geometry.comparison.betti.GermPolynomialCoefficients
-import algebraic_geometry.comparison.betti.DistinguishedPreparation
+import AlgebraicGeometry.Comparison.Betti.GermPolynomialNe
+import AlgebraicGeometry.Comparison.Betti.GermPolynomialCoefficients
+import AlgebraicGeometry.Comparison.Betti.DistinguishedPreparation
 
 /-! # Germ Preparation -/
 

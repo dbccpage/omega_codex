@@ -1,5 +1,5 @@
-import probability.switch_chain.Definitions
-import probability.switch_chain.FiniteConnectivity
+import Probability.SwitchChain.Definitions
+import Probability.SwitchChain.FiniteConnectivity
 
 namespace OAI
 

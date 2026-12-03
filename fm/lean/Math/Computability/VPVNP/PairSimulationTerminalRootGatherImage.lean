@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationTerminalRootGather
-import computability.vpvnp.PairSimulationTerminalRootGatherLinked
+import Computability.VPVNP.PairSimulationTerminalRootGather
+import Computability.VPVNP.PairSimulationTerminalRootGatherLinked
 
 /-! # Executing the installed root gather in the final-vertex call -/
 

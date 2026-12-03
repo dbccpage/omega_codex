@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.CoherentAnnihilator
-import algebraic_geometry.sheaf_cohomology.projective.CoherentQuotientFiniteType
+import AlgebraicGeometry.PELModuli.IntegralModel.CoherentAnnihilator
+import AlgebraicGeometry.SheafCohomology.Projective.CoherentQuotientFiniteType
 
 /-! # Annihilator Subobjects -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.LittleGrothendieck
+import Analysis.Commutator.LittleGrothendieck
 
 namespace OAI
 

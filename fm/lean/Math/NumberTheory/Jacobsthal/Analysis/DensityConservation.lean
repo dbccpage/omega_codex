@@ -1,5 +1,5 @@
 import Mathlib.Probability.Kernel.Composition.MeasureComp
-import number_theory.jacobsthal.estimates.InvariantFiniteness
+import NumberTheory.Jacobsthal.Estimates.InvariantFiniteness
 
 namespace OAI
 

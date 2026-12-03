@@ -1,6 +1,6 @@
-import hierarchy.DescentResetHeaderPlacement
-import hierarchy.DescentResetWindowScope
-import hierarchy.DescentResetPublicCensus
+import Hierarchy.DescentResetHeaderPlacement
+import Hierarchy.DescentResetWindowScope
+import Hierarchy.DescentResetPublicCensus
 
 namespace OAI
 /-! # Comparing actual published reset headers in the physical source order -/

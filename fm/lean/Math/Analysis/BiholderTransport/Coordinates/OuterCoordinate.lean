@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.MinimizingChartParameters
-import analysis.biholder_transport.coordinates.LocalOuterLog
+import Analysis.BiholderTransport.Geodesics.MinimizingChartParameters
+import Analysis.BiholderTransport.Coordinates.LocalOuterLog
 
 namespace OAI
 

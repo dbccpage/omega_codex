@@ -4,8 +4,8 @@ Derived from AINTLIB:
 The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.ProductForget
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.CoefficientCechComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.ProductForget
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.CoefficientCechComplex
 
 /-! # Formal Coproduct Forget -/
 

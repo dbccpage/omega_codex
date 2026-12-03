@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.DerivedZeroNaturality
-import algebraic_geometry.intersection_theory.projection_formula.tor.FirstShift
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DerivedZeroNaturality
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.FirstShift
 import Mathlib.Algebra.Category.ModuleCat.Kernels
 
 /-! # One First -/

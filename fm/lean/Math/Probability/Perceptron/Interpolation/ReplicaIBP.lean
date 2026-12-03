@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.variational.GaussianCoupling
-import probability.perceptron.variational.IndexedGaussianCovariance
-import probability.perceptron.variational.CountableGaussianFullIBP
+import Probability.Perceptron.Variational.GaussianCoupling
+import Probability.Perceptron.Variational.IndexedGaussianCovariance
+import Probability.Perceptron.Variational.CountableGaussianFullIBP
 
 namespace OAI
 

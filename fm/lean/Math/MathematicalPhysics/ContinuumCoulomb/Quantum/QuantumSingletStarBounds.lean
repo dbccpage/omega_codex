@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSingletStar
-import mathematical_physics.continuum_coulomb.many_body.SpinMatrixNorm
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSingletStar
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.SpinMatrixNorm
 
 namespace OAI
 

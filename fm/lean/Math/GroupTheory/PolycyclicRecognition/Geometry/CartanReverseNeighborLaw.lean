@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanCellPairLaws
-import group_theory.polycyclic_recognition.geometry.CartanNeighborSuffixRate
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCellPairLaws
+import GroupTheory.PolycyclicRecognition.Geometry.CartanNeighborSuffixRate
 
 namespace OAI
 

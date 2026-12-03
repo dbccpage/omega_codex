@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.ComponentLaplacian
-import analysis.hodge_theory.decomposition.ComponentRotation
+import Analysis.HodgeTheory.Decomposition.ComponentLaplacian
+import Analysis.HodgeTheory.Decomposition.ComponentRotation
 
 /-! # Component Harmonic Types -/
 

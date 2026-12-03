@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismFrameTypedMaps
-import number_theory.padic_hodge.integral_comparison.truncated_model.NewCechMapCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismFrameTypedMaps
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.NewCechMapCoordinates
 
 /-! # Typed Cech Map Coordinates -/
 

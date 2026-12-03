@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.FiniteProductTrace
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteProductTrace
 import Mathlib.RingTheory.Etale.Field
 
 /-! # Finite Etale Integral Trace -/

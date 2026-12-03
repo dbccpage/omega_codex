@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.DiagramSchemeModels
-import algebraic_geometry.abelian_moduli.hilbert_construction.SchemeTensorDiagramIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.TensorDiagramIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.DiagramOpenIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.DiagramSchemeModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SchemeTensorDiagramIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.TensorDiagramIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.DiagramOpenIso
 
 /-! # Diagram Ambient Iso -/
 

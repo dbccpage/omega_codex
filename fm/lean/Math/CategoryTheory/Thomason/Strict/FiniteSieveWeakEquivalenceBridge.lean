@@ -1,5 +1,5 @@
-import category_theory.thomason.simplicial.SubdivisionUnions
-import category_theory.thomason.strict.FiniteSieveNaturality
+import CategoryTheory.Thomason.Simplicial.SubdivisionUnions
+import CategoryTheory.Thomason.Strict.FiniteSieveNaturality
 
 namespace OAI
 

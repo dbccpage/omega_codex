@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ChargingTransferSplit
-import optimization.linear_programming.price_game.ChargingInduction
+import Optimization.LinearProgramming.PriceGame.ChargingTransferSplit
+import Optimization.LinearProgramming.PriceGame.ChargingInduction
 
 /-! # Child-state charge on the fixed list of deeper experts -/
 namespace OAI

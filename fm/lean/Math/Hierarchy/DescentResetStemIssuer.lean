@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemMuxROM
-import hierarchy.ProbeStageProgramSize
+import Hierarchy.DescentResetStemMuxROM
+import Hierarchy.ProbeStageProgramSize
 
 namespace OAI
 /-! # One shared descriptor dictionary followed by every actor ticket column -/

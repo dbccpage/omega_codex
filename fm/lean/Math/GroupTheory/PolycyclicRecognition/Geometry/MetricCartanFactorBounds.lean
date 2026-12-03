@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.MetricFactorBounds
+import GroupTheory.PolycyclicRecognition.Analysis.MetricFactorBounds
 
 namespace OAI
 

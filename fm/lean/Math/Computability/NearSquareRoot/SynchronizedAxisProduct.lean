@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedFiberWord
-import computability.near_square_root.SynchronizedLayerTensor
-import computability.near_square_root.SynchronizedCirculant
+import Computability.NearSquareRoot.SynchronizedFiberWord
+import Computability.NearSquareRoot.SynchronizedLayerTensor
+import Computability.NearSquareRoot.SynchronizedCirculant
 
 /-! Successive transforms of the individual axes of one small block. -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedCutTaggedShelf
-import hierarchy.DescentOrdinarySignedArchiveTags
+import Hierarchy.DescentNamedCutTaggedShelf
+import Hierarchy.DescentOrdinarySignedArchiveTags
 
 namespace OAI
 /-! On the paid signed return, the previous archive supplies all tags for the W and newborn pages. -/

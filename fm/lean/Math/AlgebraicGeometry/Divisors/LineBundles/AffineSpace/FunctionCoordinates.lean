@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.SpaceProperties
-import algebraic_geometry.divisors.line_bundles.affine_space.CoordinateEquiv
-import algebraic_geometry.divisors.line_bundles.integral.FiberFieldNaturality
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.SpaceProperties
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.CoordinateEquiv
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberFieldNaturality
 
 /-! # Function Coordinates -/
 

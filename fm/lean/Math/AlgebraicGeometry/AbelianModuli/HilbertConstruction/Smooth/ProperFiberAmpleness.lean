@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.ProperNoetherianDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.NoetherianLineModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.NoetherianModelRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.ProperNoetherianDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.NoetherianLineModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.NoetherianModelRecovery
 
 /-! # Proper Fiber Ampleness -/
 

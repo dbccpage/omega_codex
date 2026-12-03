@@ -1,7 +1,7 @@
-import topology.artin_groups.parabolic_intersections.DynamicsDefinitions
-import topology.artin_groups.parabolic_intersections.GraphRealizationGeodesic
-import topology.artin_groups.parabolic_intersections.GraphRealizationAcylindrical
-import topology.artin_groups.parabolic_intersections.TreeShortcutAcylindrical
+import Topology.ArtinGroups.ParabolicIntersections.DynamicsDefinitions
+import Topology.ArtinGroups.ParabolicIntersections.GraphRealizationGeodesic
+import Topology.ArtinGroups.ParabolicIntersections.GraphRealizationAcylindrical
+import Topology.ArtinGroups.ParabolicIntersections.TreeShortcutAcylindrical
 
 namespace OAI
 

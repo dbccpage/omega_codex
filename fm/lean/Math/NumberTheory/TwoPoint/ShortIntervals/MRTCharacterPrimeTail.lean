@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTCharacterEulerShift
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterEulerShift
 
 namespace OAI
 

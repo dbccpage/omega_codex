@@ -1,4 +1,4 @@
-import geometry.relativity.cks.PhysicalCurvatureOperator
+import Geometry.Relativity.CKS.PhysicalCurvatureOperator
 
 namespace OAI
 

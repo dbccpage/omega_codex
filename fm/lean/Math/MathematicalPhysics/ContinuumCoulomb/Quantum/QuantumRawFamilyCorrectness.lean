@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawCorrectness
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawFamilyProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumSampleBudget
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawCorrectness
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawFamilyProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSampleBudget
 
 namespace OAI
 

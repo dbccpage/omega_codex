@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkCallFrameStores
+import Computability.VPVNP.PairShrinkCallFrameStores
 
 /-!
 # Vertex frame, counters and packet cells after both shrinking field stores

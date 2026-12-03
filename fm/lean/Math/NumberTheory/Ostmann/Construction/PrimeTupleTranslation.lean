@@ -1,8 +1,8 @@
 import Mathlib.Data.Nat.ChineseRemainder
-import number_theory.ostmann.quadratic.CommonCenterLiftBounds
-import number_theory.ostmann.quadratic.QuadraticAmplificationIdentity
-import number_theory.ostmann.quadratic_center.PrimeSetDivisorSum
-import number_theory.ostmann.quadratic_sieve.JacobiCharacter
+import NumberTheory.Ostmann.Quadratic.CommonCenterLiftBounds
+import NumberTheory.Ostmann.Quadratic.QuadraticAmplificationIdentity
+import NumberTheory.Ostmann.QuadraticCenter.PrimeSetDivisorSum
+import NumberTheory.Ostmann.QuadraticSieve.JacobiCharacter
 
 namespace OAI
 

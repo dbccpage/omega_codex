@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.AreaBounds
+import Geometry.KahlerSplitting.AreaBounds
 
 namespace OAI
 

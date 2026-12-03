@@ -1,6 +1,6 @@
-import computability.vpvnp.RankQueryUniformResources
-import computability.vpvnp.RankCoordinatePrepareCost
-import computability.vpvnp.RankCoordinateSelectedAdvice
+import Computability.VPVNP.RankQueryUniformResources
+import Computability.VPVNP.RankCoordinatePrepareCost
+import Computability.VPVNP.RankCoordinateSelectedAdvice
 
 /-! # Uniform time and peak of the prepared evaluator coordinate machine -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.PELTargetComparison
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientWitnessConstruction
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ClassifyingDataIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.PELTargetComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientWitnessConstruction
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ClassifyingDataIso
 
 /-! # Quotient Targets -/
 

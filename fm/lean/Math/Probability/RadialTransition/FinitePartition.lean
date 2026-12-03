@@ -1,4 +1,4 @@
-import probability.radial_transition.LatticeStability
+import Probability.RadialTransition.LatticeStability
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.VelocityCircleLift
+import Geometry.SurfaceImmersion.Primitive.VelocityCircleLift
 
 namespace OAI
 

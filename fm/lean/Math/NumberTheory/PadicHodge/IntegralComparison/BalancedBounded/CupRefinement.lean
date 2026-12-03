@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded.CupFamilyRefinement
-import number_theory.padic_hodge.integral_comparison.balanced_bounded.PresheafRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.CupFamilyRefinement
+import NumberTheory.PadicHodge.IntegralComparison.BalancedBounded.PresheafRefinement
 
 /-! # Cup Refinement -/
 

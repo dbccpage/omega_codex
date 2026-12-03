@@ -1,5 +1,5 @@
-import computability.integer_multiplication.wave.Chart
-import computability.integer_multiplication.curtain.Scanner
+import Computability.IntegerMultiplication.Wave.Chart
+import Computability.IntegerMultiplication.Curtain.Scanner
 
 namespace OAI
 namespace Computability

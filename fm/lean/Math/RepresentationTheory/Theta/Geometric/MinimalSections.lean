@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.local.ProjectiveCechModel
-import algebraic_geometry.quotients.finite_descent.CechModelSections
+import RepresentationTheory.Theta.Geometric.Local.ProjectiveCechModel
+import AlgebraicGeometry.Quotients.FiniteDescent.CechModelSections
 
 /-! # Minimal Sections -/
 

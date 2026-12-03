@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairSourceFlagReplacementLaws
-import number_theory.ostmann.arithmetic.HistoryPairSourceFlagReplacementTerms
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceFlagReplacementLaws
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceFlagReplacementTerms
 
 namespace OAI
 

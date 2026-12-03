@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.FiniteFlatKernelTransport
-import algebraic_geometry.isogenies.neighbor_counting.GroupPointBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.FiniteFlatKernelTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.GroupPointBaseChange
 
 /-! # Point Base Change -/
 

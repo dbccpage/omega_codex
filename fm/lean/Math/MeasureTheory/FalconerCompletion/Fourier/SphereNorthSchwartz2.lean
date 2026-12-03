@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.sphere.SpherePartsDerivativeBound2
+import MeasureTheory.FalconerCompletion.Sphere.SpherePartsDerivativeBound2
 
 namespace OAI
 

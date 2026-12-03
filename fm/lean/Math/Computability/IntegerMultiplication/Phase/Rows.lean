@@ -1,5 +1,5 @@
-import computability.integer_multiplication.dusk.Nerve
-import computability.integer_multiplication.phase.Wing
+import Computability.IntegerMultiplication.Dusk.Nerve
+import Computability.IntegerMultiplication.Phase.Wing
 
 namespace OAI
 namespace Computability

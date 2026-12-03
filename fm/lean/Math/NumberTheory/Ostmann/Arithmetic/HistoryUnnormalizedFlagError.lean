@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryUnnormalizedFlagErrorBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryUnnormalizedFlagErrorBasic
 
 namespace OAI
 

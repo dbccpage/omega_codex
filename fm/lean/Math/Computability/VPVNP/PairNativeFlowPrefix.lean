@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMFlowEval
-import computability.vpvnp.PrimedCounterGuessWord
+import Computability.VPVNP.PrimedInputRAMFlowEval
+import Computability.VPVNP.PrimedCounterGuessWord
 
 /-!
 # From a tick-only structured flow to a native configuration prefix

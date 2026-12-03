@@ -1,6 +1,6 @@
-import computability.vpvnp.RankQueryStackBorrow
-import computability.vpvnp.RankQueryStackActivate
-import computability.vpvnp.SliceArithmeticCallClear
+import Computability.VPVNP.RankQueryStackBorrow
+import Computability.VPVNP.RankQueryStackActivate
+import Computability.VPVNP.SliceArithmeticCallClear
 
 /-! # Preparing a child call or a completed Schur sum -/
 

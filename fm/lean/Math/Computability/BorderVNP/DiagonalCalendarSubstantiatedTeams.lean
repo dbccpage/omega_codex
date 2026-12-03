@@ -1,10 +1,10 @@
-import computability.border_vnp.DiagonalCalendarOriginalHeader
-import computability.border_vnp.DiagonalCalendarOriginalSourceFacts
-import computability.border_vnp.DiagonalCalendarIssuedAllocation
-import computability.border_vnp.DiagonalSelectedSubstantiatedSourceFacts
-import computability.border_vnp.DiagonalFrozenReportArena
-import computability.border_vnp.DiagonalFrozenSourceParameters
-import computability.border_vnp.PackedFrozenSeedInputs
+import Computability.BorderVNP.DiagonalCalendarOriginalHeader
+import Computability.BorderVNP.DiagonalCalendarOriginalSourceFacts
+import Computability.BorderVNP.DiagonalCalendarIssuedAllocation
+import Computability.BorderVNP.DiagonalSelectedSubstantiatedSourceFacts
+import Computability.BorderVNP.DiagonalFrozenReportArena
+import Computability.BorderVNP.DiagonalFrozenSourceParameters
+import Computability.BorderVNP.PackedFrozenSeedInputs
 
 /-! # Guarded completion for the issued teams at a fixed calendar frame -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale_line.RetractionStep
-import algebraic_geometry.resolution.blowups.retracted.CoefficientTransport
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.RetractionStep
+import AlgebraicGeometry.Resolution.Blowups.Retracted.CoefficientTransport
 
 /-! # Ratio Retraction -/
 

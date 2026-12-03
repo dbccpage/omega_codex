@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.LocalSobolevLipschitz
-import geometry.weak_hessian.entropy.LocalGradientParallelogram
-import geometry.weak_hessian.measure.IntegralExponentialMeasure
+import Geometry.WeakHessian.Sobolev.LocalSobolevLipschitz
+import Geometry.WeakHessian.Entropy.LocalGradientParallelogram
+import Geometry.WeakHessian.Measure.IntegralExponentialMeasure
 
 namespace OAI
 

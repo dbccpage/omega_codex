@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.CoverRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.CoverRefinement
 
 /-! # Big Crystalline Principal Topology -/
 

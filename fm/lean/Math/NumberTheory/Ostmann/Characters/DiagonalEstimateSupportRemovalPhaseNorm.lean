@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateSupportRemovalPhaseDefs
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceSurvivorNorm
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSupportRemovalPhaseDefs
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceSurvivorNorm
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.large.FiniteTensorCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.Large.FiniteTensorCoordinates
 import Mathlib.Algebra.Category.ModuleCat.Limits
 import Mathlib.CategoryTheory.Adjunction.Limits
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.QueryPrefix
-import computability.vpvnp.Pinning
-import computability.vpvnp.PolynomialBounds
-import computability.vpvnp.ProjectionComposition
+import Computability.VPVNP.QueryPrefix
+import Computability.VPVNP.Pinning
+import Computability.VPVNP.PolynomialBounds
+import Computability.VPVNP.ProjectionComposition
 
 /-!
 # Weighted Boolean predicates as projections of the universal family

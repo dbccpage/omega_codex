@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.sphere.surface.Cardinality
-import linear_algebra.matrix_exponent.sphere.scalar.Term
-import linear_algebra.matrix_exponent.sphere.layout.Squares
-import linear_algebra.matrix_exponent.sphere.footprint.Load
-import linear_algebra.matrix_exponent.sphere.install.Ledger
-import linear_algebra.matrix_exponent.sphere.surface.Pull
-import linear_algebra.matrix_exponent.sphere.layout.Host
-import linear_algebra.matrix_exponent.sphere.order.History
-import linear_algebra.matrix_exponent.sphere.surface.Remnants
-import linear_algebra.matrix_exponent.sphere.surface.Accounting
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Cardinality
+import LinearAlgebra.MatrixExponent.Sphere.Scalar.Term
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Squares
+import LinearAlgebra.MatrixExponent.Sphere.Footprint.Load
+import LinearAlgebra.MatrixExponent.Sphere.Install.Ledger
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Pull
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Host
+import LinearAlgebra.MatrixExponent.Sphere.Order.History
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Remnants
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Accounting
 
 /-! # Initial energy estimates at the chosen public and private scales -/
 

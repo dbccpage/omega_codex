@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_surface.Center
-import algebraic_geometry.resolution.blowups.global_component.CenterRestriction
+import AlgebraicGeometry.Resolution.Blowups.GlobalSurface.Center
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.CenterRestriction
 
 /-! # Center Independence -/
 

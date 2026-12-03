@@ -1,7 +1,7 @@
-import hierarchy.TraceReceiverCofinalHalves
-import hierarchy.TraceReceiverCofinalPrices
-import hierarchy.TraceReceiverOriginalVisit
-import hierarchy.TraceReceiverRunCost
+import Hierarchy.TraceReceiverCofinalHalves
+import Hierarchy.TraceReceiverCofinalPrices
+import Hierarchy.TraceReceiverOriginalVisit
+import Hierarchy.TraceReceiverRunCost
 
 namespace OAI
 /-! # The compact receiver's elected seed and stage procedures at the aligned word width -/

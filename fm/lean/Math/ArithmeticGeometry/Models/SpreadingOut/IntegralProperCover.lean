@@ -1,8 +1,8 @@
-import arithmetic_geometry.models.spreading_out.ChowCriterion
-import arithmetic_geometry.models.spreading_out.ProperProducts
-import arithmetic_geometry.models.spreading_out.FiniteAffineCover
-import arithmetic_geometry.models.spreading_out.AffineProjectiveChart
-import arithmetic_geometry.models.spreading_out.Cover
+import ArithmeticGeometry.Models.SpreadingOut.ChowCriterion
+import ArithmeticGeometry.Models.SpreadingOut.ProperProducts
+import ArithmeticGeometry.Models.SpreadingOut.FiniteAffineCover
+import ArithmeticGeometry.Models.SpreadingOut.AffineProjectiveChart
+import ArithmeticGeometry.Models.SpreadingOut.Cover
 
 /-! # Integral Proper Cover -/
 

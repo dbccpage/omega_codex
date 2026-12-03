@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.PatternModelCancellation
+import Combinatorics.BalancedRyser.Probability.PatternModelCancellation
 
 namespace OAI
 

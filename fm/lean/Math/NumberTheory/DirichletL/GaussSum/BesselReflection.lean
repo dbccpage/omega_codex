@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.eisenstein.SourceMellinInversion
-import number_theory.dirichlet_l.mellin.VerticalContourShift
+import NumberTheory.DirichletL.Eisenstein.SourceMellinInversion
+import NumberTheory.DirichletL.Mellin.VerticalContourShift
 
 namespace OAI
 

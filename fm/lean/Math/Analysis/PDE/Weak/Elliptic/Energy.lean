@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.Difference
+import Analysis.PDE.Weak.Elliptic.Difference
 
 /-! The concrete cutoff energy and the coefficient commutator. -/
 

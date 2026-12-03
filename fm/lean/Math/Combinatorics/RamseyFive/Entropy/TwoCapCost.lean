@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.probability.PublicCapLaw
+import Combinatorics.RamseyFive.Probability.PublicCapLaw
 
 namespace OAI
 

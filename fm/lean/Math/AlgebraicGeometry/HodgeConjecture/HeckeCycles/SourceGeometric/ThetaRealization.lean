@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.ThetaNamed
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_geometric.ThetaFiniteCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_geometric.ThetaHolomorphy
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceDatum
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.ThetaNamed
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceGeometric.ThetaFiniteCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceGeometric.ThetaHolomorphy
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceDatum
 
 /-! # Theta Realization -/
 

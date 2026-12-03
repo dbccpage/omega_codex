@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsRowRecipe
-import computability.vpvnp.CompressorRecordsController
+import Computability.VPVNP.CompressorRecordsRowRecipe
+import Computability.VPVNP.CompressorRecordsController
 import Mathlib.Algebra.BigOperators.Fin
 
 /-!

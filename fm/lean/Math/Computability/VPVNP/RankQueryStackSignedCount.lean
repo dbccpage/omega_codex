@@ -1,7 +1,7 @@
-import computability.vpvnp.RankQueryStackSignedScalar
-import computability.vpvnp.RankQueryStackNativeFrames
-import computability.vpvnp.SliceArithmeticSignedCount
-import computability.vpvnp.UniversalCountStackBounds
+import Computability.VPVNP.RankQueryStackSignedScalar
+import Computability.VPVNP.RankQueryStackNativeFrames
+import Computability.VPVNP.SliceArithmeticSignedCount
+import Computability.VPVNP.UniversalCountStackBounds
 
 /-!
 # Feeding an integer equation coefficient to the native rank-query stack

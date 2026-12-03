@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FixedFrameRationalConjugation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.rational.CoefficientTransport
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ComplexAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FixedFrameRationalConjugation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Rational.CoefficientTransport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ComplexAction
 
 /-! # Coordinate Block Matrix -/
 

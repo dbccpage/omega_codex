@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TraceProjectionLimits
-import analysis.kadison_kastler.UnitaryFunctionalCalculus
-import analysis.kadison_kastler.HaarArc
+import Analysis.KadisonKastler.TraceProjectionLimits
+import Analysis.KadisonKastler.UnitaryFunctionalCalculus
+import Analysis.KadisonKastler.HaarArc
 
 namespace OAI
 

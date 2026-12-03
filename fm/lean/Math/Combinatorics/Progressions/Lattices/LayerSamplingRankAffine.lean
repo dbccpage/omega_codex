@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AlgebraicMajorWeightedAffineTopPullback
-import combinatorics.progressions.sampling.SamplingRankProjectedContainment
+import Combinatorics.Progressions.Lattices.AlgebraicMajorWeightedAffineTopPullback
+import Combinatorics.Progressions.Sampling.SamplingRankProjectedContainment
 
 namespace OAI
 

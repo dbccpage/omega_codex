@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlTrialNativeBase
-import optimization.linear_programming.price_game.ControlPrepareConcrete
+import Optimization.LinearProgramming.PriceGame.ControlTrialNativeBase
+import Optimization.LinearProgramming.PriceGame.ControlPrepareConcrete
 
 /-! The uniform finite recursive stack instruction with the actual binary
 transshipment clearing procedure installed. -/

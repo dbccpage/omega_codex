@@ -1,6 +1,6 @@
-import analysis.fourier.square_function.VectorConvolution
-import analysis.fourier.bochner_riesz.Multiplier
-import analysis.fourier.bochner_riesz.Projection
+import Analysis.Fourier.SquareFunction.VectorConvolution
+import Analysis.Fourier.BochnerRiesz.Multiplier
+import Analysis.Fourier.BochnerRiesz.Projection
 
 open OAI.Analysis.Fourier.Wave
 

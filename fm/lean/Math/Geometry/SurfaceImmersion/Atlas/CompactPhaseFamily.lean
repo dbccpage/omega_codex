@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.GoodPhaseCover
-import geometry.surface_immersion.geometry.SplitSupportedBounds
-import geometry.surface_immersion.atlas.PhaseSupportCoordinates
-import geometry.surface_immersion.atlas.CoordinateQuadraticExpansion
+import Geometry.SurfaceImmersion.Atlas.GoodPhaseCover
+import Geometry.SurfaceImmersion.Geometry.SplitSupportedBounds
+import Geometry.SurfaceImmersion.Atlas.PhaseSupportCoordinates
+import Geometry.SurfaceImmersion.Atlas.CoordinateQuadraticExpansion
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.structure.DegreeMap
+import NumberTheory.SiegelZeros.Structure.DegreeMap
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.conormal.RestrictionSpan
-import algebraic_geometry.divisors.line_bundles.projective.MapCongr
-import algebraic_geometry.divisors.line_bundles.conormal.GradedRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.RestrictionSpan
+import AlgebraicGeometry.Divisors.LineBundles.Projective.MapCongr
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.GradedRestriction
 
 /-! # Infinity Diagram -/
 

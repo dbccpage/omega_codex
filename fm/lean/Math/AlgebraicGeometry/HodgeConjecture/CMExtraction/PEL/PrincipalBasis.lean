@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.LatticeGenerators
-import algebraic_geometry.hodge_conjecture.cm_extraction.PrincipalLatticeDivision
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LatticeGenerators
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PrincipalLatticeDivision
 
 /-! # Principal Basis -/
 

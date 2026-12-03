@@ -1,7 +1,7 @@
-import hierarchy.DescentVenueSlabPhase
-import hierarchy.DescentStageVenueChange
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentTerminalExecUnique
+import Hierarchy.DescentVenueSlabPhase
+import Hierarchy.DescentStageVenueChange
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentTerminalExecUnique
 
 namespace OAI
 /-! # The identical fixed successor clock on arbitrary protocol memories -/

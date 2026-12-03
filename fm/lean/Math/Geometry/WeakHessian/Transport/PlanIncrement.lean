@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.transport.ScaledPlanYoung
-import geometry.weak_hessian.transport.PlanHamiltonJacobiAction
+import Geometry.WeakHessian.Transport.ScaledPlanYoung
+import Geometry.WeakHessian.Transport.PlanHamiltonJacobiAction
 
 namespace OAI
 

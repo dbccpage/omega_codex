@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.CubeApprox
+import Probability.SKGap.Localization.CubeApprox
 
 namespace OAI
 

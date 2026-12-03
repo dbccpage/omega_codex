@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.RationalArcVolume
+import NumberTheory.EgyptianFractions.RationalArcVolume
 
 namespace OAI
 noncomputable section

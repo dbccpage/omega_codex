@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.reflection.SiblingAxialProjection
+import Geometry.CubicTorus.Reflection.SiblingAxialProjection
 
 namespace OAI
 

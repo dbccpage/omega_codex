@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.analytic.OpenPullback
-import algebraic_geometry.comparison.betti.SingularGlobalNaturality
+import AlgebraicGeometry.Comparison.Betti.Analytic.OpenPullback
+import AlgebraicGeometry.Comparison.Betti.SingularGlobalNaturality
 
 /-! # Sheaf Pullback -/
 

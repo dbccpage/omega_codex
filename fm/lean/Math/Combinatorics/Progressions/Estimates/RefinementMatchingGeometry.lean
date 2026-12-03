@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.ParentControlledMatching
-import combinatorics.progressions.fourier.BohrMatchedContraction
-import combinatorics.progressions.polynomial.UnbalancedPolynomialBudget
+import Combinatorics.Progressions.Estimates.ParentControlledMatching
+import Combinatorics.Progressions.Fourier.BohrMatchedContraction
+import Combinatorics.Progressions.Polynomial.UnbalancedPolynomialBudget
 
 namespace OAI
 

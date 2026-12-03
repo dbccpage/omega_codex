@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.equations.CoupledComparison
+import Probability.SKValue.Equations.CoupledComparison
 
 namespace OAI
 

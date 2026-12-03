@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveSuccessorFiveBall
-import analysis.riesz_rectifiability.nets.LatticeRadiusAbove
+import Analysis.RieszRectifiability.Restart.ActiveSuccessorFiveBall
+import Analysis.RieszRectifiability.Nets.LatticeRadiusAbove
 
 namespace OAI
 

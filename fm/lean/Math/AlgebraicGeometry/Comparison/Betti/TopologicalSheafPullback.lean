@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.ConstantSheafSections
-import algebraic_geometry.comparison.betti.ResolutionExactImage
-import algebraic_geometry.comparison.betti.SingularInjective
-import algebraic_geometry.comparison.betti.complex.Adjunction
+import AlgebraicGeometry.Comparison.Betti.ConstantSheafSections
+import AlgebraicGeometry.Comparison.Betti.ResolutionExactImage
+import AlgebraicGeometry.Comparison.Betti.SingularInjective
+import AlgebraicGeometry.Comparison.Betti.Complex.Adjunction
 
 /-! # Topological Sheaf Pullback -/
 

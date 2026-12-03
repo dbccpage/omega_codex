@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricOppositeLattices
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricTargetDetermination
-import algebraic_geometry.abelian_scheme.tate_comparison.ConcreteChosenFlags
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricOppositeLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricTargetDetermination
+import AlgebraicGeometry.AbelianScheme.TateComparison.ConcreteChosenFlags
 
 /-! # Geometric Lattice Targets -/
 

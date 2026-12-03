@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.PhysicalSubboxResidueSlice
+import Combinatorics.Progressions.Lattices.PhysicalSubboxResidueSlice
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicCone
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicPeriodChartAlgebra
-import algebraic_geometry.hodge_conjecture.cm_variety.PeriodCone
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicCone
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicPeriodChartAlgebra
+import AlgebraicGeometry.HodgeConjecture.CMVariety.PeriodCone
 
 /-! # Algebraic Smooth Chart Embedding -/
 

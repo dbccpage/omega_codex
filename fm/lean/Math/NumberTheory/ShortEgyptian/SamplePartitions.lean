@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.HammingDistance
+import NumberTheory.ShortEgyptian.HammingDistance
 
 namespace OAI
 

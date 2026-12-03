@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.ComplexIntrinsicAction
-import representation_theory.theta.PoissonAutomorphyGaussianParabolic
+import RepresentationTheory.Theta.Adelic.ComplexIntrinsicAction
+import RepresentationTheory.Theta.PoissonAutomorphyGaussianParabolic
 
 /-! # Symplectic Composition -/
 

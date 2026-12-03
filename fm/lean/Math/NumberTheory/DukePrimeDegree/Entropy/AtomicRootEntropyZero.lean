@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.entropy.AtomicFutureCover
-import number_theory.duke_prime_degree.entropy.SmallFutureObservation
-import number_theory.duke_prime_degree.entropy.CountablePatchEntropy
-import number_theory.duke_prime_degree.entropy.PredecessorFutureInformation
+import NumberTheory.DukePrimeDegree.Entropy.AtomicFutureCover
+import NumberTheory.DukePrimeDegree.Entropy.SmallFutureObservation
+import NumberTheory.DukePrimeDegree.Entropy.CountablePatchEntropy
+import NumberTheory.DukePrimeDegree.Entropy.PredecessorFutureInformation
 
 namespace OAI
 

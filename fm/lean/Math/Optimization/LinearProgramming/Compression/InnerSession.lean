@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.InnerSessionRound
+import Optimization.LinearProgramming.Compression.InnerSessionRound
 
 /-! Compose the measured rounding and graph sessions in the controller's chronological
 order, including the early return on a stored generator. -/

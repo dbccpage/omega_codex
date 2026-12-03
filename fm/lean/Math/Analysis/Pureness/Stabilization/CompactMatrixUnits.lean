@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.CompactOperators
+import Analysis.Pureness.Stabilization.CompactOperators
 import Mathlib.Tactic.FinCases
 
 namespace OAI

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.CMProjectiveCharts
+import AlgebraicGeometry.ComplexMultiplication.CMProjectiveCharts
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Functor
 import Mathlib.RingTheory.MvPolynomial.Ideal
 

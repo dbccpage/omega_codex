@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.amenability.ComponentChartContainment
-import group_theory.simple_amenable.amenability.BarrierFiniteMenu
-import group_theory.simple_amenable.amenability.PartitionArrows
-import group_theory.simple_amenable.polygon_geometry.ShapeTranslationUnique
+import GroupTheory.SimpleAmenable.Amenability.ComponentChartContainment
+import GroupTheory.SimpleAmenable.Amenability.BarrierFiniteMenu
+import GroupTheory.SimpleAmenable.Amenability.PartitionArrows
+import GroupTheory.SimpleAmenable.PolygonGeometry.ShapeTranslationUnique
 
 namespace OAI
 

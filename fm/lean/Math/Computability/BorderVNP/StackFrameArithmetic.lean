@@ -1,7 +1,7 @@
-import computability.border_vnp.CrossingParallelFrame
-import computability.border_vnp.StackFrameCodec
-import computability.border_vnp.StackFramePairCode
-import computability.rational_hitting.Feasibility
+import Computability.BorderVNP.CrossingParallelFrame
+import Computability.BorderVNP.StackFrameCodec
+import Computability.BorderVNP.StackFramePairCode
+import Computability.RationalHitting.Feasibility
 
 /-!
 # Compiling binary arithmetic on fixed-width numerical words

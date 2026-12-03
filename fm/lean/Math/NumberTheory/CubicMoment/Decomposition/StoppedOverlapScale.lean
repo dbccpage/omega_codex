@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedBilinearOverlap
+import NumberTheory.CubicMoment.Decomposition.StoppedBilinearOverlap
 
 namespace OAI
 

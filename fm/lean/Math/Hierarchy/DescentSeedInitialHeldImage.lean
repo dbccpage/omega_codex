@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisterHeld
-import hierarchy.DescentSeedRegisterPorts
+import Hierarchy.DescentRegisterHeld
+import Hierarchy.DescentSeedRegisterPorts
 
 namespace OAI
 /-! # The occupied host count and numerical venue operands of the initial register -/

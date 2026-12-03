@@ -1,8 +1,8 @@
 import Mathlib
-import computability.vertex_cover.pcp.AlphabetTableTable
-import computability.vertex_cover.machines.ListNat
-import computability.vertex_cover.machines.ListParam
-import computability.vertex_cover.machines.Option
+import Computability.VertexCover.PCP.AlphabetTableTable
+import Computability.VertexCover.Machines.ListNat
+import Computability.VertexCover.Machines.ListParam
+import Computability.VertexCover.Machines.Option
 
 namespace OAI
 

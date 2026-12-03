@@ -1,7 +1,7 @@
 import Mathlib
-import set_theory.partition_consistency.forcing.SymmetricSets
-import set_theory.partition_consistency.models.OrbitNames
-import set_theory.partition_consistency.models.UniformNames
+import SetTheory.PartitionConsistency.Forcing.SymmetricSets
+import SetTheory.PartitionConsistency.Models.OrbitNames
+import SetTheory.PartitionConsistency.Models.UniformNames
 
 namespace OAI
 

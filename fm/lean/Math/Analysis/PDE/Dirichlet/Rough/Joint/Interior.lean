@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.joint.ParameterExtraction
+import Analysis.PDE.Dirichlet.Rough.Joint.ParameterExtraction
 
 noncomputable section
 open Set Filter

@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.QuotientParameters
+import RingTheory.Multiplicity.QuotientParameters
 
 namespace OAI
 

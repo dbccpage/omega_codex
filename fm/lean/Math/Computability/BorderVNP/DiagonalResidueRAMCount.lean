@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalResidueRAMReplay
-import computability.border_vnp.RoutingISADeterministic
+import Computability.BorderVNP.DiagonalResidueRAMReplay
+import Computability.BorderVNP.RoutingISADeterministic
 
 /-! # Exact native path multiplicity of the advised residue-entry circuit -/
 

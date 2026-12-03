@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.CompletedParentInterval
+import NumberTheory.Jacobsthal.Partitions.CompletedParentInterval
 
 namespace OAI
 

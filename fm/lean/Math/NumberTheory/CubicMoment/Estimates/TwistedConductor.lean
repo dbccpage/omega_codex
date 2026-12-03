@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ConductorLocal
-import number_theory.cubic_moment.estimates.ResidueProducts
+import NumberTheory.CubicMoment.Estimates.ConductorLocal
+import NumberTheory.CubicMoment.Estimates.ResidueProducts
 
 namespace OAI
 

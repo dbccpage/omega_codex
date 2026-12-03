@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryLocalWarmupWork
-import combinatorics.edit_approximation.geometry.PreparedCachedKernelWork
+import Combinatorics.EditApproximation.Binary.BinaryLocalWarmupWork
+import Combinatorics.EditApproximation.Geometry.PreparedCachedKernelWork
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Choose.Sum
-import number_theory.ostmann.characters.PublishedBonami
+import NumberTheory.Ostmann.Characters.PublishedBonami
 
 namespace OAI
 

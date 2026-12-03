@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SmoothLogCellProfile
+import NumberTheory.Ostmann.Construction.SmoothLogCellProfile
 
 namespace OAI
 

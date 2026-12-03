@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineUnaryEqualityBit
-import combinatorics.independent_sets.machines.Block
-import combinatorics.independent_sets.machines.PoweringMachineLoop
+import Combinatorics.IndependentSets.Machines.MachineUnaryEqualityBit
+import Combinatorics.IndependentSets.Machines.Block
+import Combinatorics.IndependentSets.Machines.PoweringMachineLoop
 
 namespace OAI
 

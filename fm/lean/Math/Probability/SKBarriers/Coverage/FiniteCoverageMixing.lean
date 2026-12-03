@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.replicas.ReplicaSampling
-import probability.sk_barriers.spin_glass.FiniteSampling
+import Probability.SKBarriers.Replicas.ReplicaSampling
+import Probability.SKBarriers.SpinGlass.FiniteSampling
 
 namespace OAI
 

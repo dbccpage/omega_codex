@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.DyadicCorrectionProgress
+import Geometry.TamingCompatibility.Hodge.DyadicCorrectionProgress
 
 namespace OAI
 

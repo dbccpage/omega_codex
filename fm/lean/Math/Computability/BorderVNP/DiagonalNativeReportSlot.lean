@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalNativeDemandCore
+import Computability.BorderVNP.DiagonalNativeDemandCore
 
 /-! # The native cube report uses the selected history's directed crossing slots -/
 

@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.FractionalSampling
+import Combinatorics.ListHadwiger.FractionalSampling
 
 namespace OAI
 

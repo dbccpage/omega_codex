@@ -1,16 +1,16 @@
-import linear_algebra.matrix_exponent.rounds.Costs
-import linear_algebra.matrix_exponent.sphere.panel.Wave
-import linear_algebra.matrix_exponent.sphere.surface.Cardinality
-import linear_algebra.matrix_exponent.rounds.contraction.reset.WindowCost
-import linear_algebra.matrix_exponent.rounds.contraction.beat.Fanout
-import linear_algebra.matrix_exponent.assembly.reset.child.Headers
-import linear_algebra.matrix_exponent.assembly.reset.attachment.WriteNet
-import linear_algebra.matrix_exponent.rounds.contraction.reset.Label
-import linear_algebra.matrix_exponent.assembly.attachment.Carry
-import linear_algebra.matrix_exponent.rounds.contraction.Pass
-import linear_algebra.matrix_exponent.rounds.contraction.Shipment
-import linear_algebra.matrix_exponent.rounds.contraction.Restart
-import linear_algebra.matrix_exponent.rounds.contraction.Subround
+import LinearAlgebra.MatrixExponent.Rounds.Costs
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Wave
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Cardinality
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Reset.WindowCost
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Beat.Fanout
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Headers
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Attachment.WriteNet
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Reset.Label
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Carry
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Pass
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Restart
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Subround
 
 /-!
 # One working subfield and a common range of round widths

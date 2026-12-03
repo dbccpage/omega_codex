@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.InitialTest
-import algebraic_geometry.hodge_conjecture.cm_extraction.CofinalModuli
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.InitialTest
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CofinalModuli
 
 /-! # Initial Cofinal Moduli -/
 

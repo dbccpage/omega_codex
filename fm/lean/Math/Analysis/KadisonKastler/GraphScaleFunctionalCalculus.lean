@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.GraphScaleResolvent
-import analysis.kadison_kastler.GraphResolventFunctionalCalculus
+import Analysis.KadisonKastler.GraphScaleResolvent
+import Analysis.KadisonKastler.GraphResolventFunctionalCalculus
 
 namespace OAI
 

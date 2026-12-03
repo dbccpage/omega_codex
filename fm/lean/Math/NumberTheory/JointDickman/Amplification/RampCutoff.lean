@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.HighExclusiveThreshold
+import NumberTheory.JointDickman.Amplification.HighExclusiveThreshold
 import Mathlib.Topology.MetricSpace.Lipschitz
 
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.BitStackProducts
-import computability.quantum_factoring.BitStackConstants
+import Computability.QuantumFactoring.BitStackProducts
+import Computability.QuantumFactoring.BitStackConstants
 
 namespace OAI
 

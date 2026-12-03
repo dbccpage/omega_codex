@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.fourier.LogDensity
-import number_theory.dirichlet_l.cubic_sieve.TwistedProfiles
+import NumberTheory.DirichletL.Fourier.LogDensity
+import NumberTheory.DirichletL.CubicSieve.TwistedProfiles
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.SupportSectionGerm
+import AlgebraicGeometry.CycleClass.Thom.SupportSectionGerm
 
 /-! # Stalk Sections -/
 

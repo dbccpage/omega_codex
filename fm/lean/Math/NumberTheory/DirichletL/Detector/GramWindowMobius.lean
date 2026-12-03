@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.GramMobiusPool
-import number_theory.dirichlet_l.detector.GramMobiusLattice
-import number_theory.dirichlet_l.detector.GramShell
+import NumberTheory.DirichletL.Detector.GramMobiusPool
+import NumberTheory.DirichletL.Detector.GramMobiusLattice
+import NumberTheory.DirichletL.Detector.GramShell
 
 namespace OAI
 

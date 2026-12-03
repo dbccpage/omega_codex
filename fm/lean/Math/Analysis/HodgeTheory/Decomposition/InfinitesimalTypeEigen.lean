@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.MetricPullbackCurve
-import analysis.differential_forms.manifold.Bidegree
-import analysis.hodge_theory.decomposition.Projectors
+import Analysis.HodgeTheory.Decomposition.MetricPullbackCurve
+import Analysis.DifferentialForms.Manifold.Bidegree
+import Analysis.HodgeTheory.Decomposition.Projectors
 
 /-! # Infinitesimal Type Eigen -/
 

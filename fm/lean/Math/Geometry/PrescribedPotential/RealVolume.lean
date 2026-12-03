@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.RealSmoothOperator
-import geometry.prescribed_potential.CompletedVolume
-import geometry.prescribed_potential.RealPoisson
+import Geometry.PrescribedPotential.RealSmoothOperator
+import Geometry.PrescribedPotential.CompletedVolume
+import Geometry.PrescribedPotential.RealPoisson
 
 namespace OAI
 

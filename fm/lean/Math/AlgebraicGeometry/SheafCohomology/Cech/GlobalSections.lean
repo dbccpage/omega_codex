@@ -5,8 +5,8 @@ The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
 import Mathlib.CategoryTheory.Adjunction.Additive
-import algebraic_geometry.sheaf_cohomology.cech.Resolution
-import algebraic_geometry.sheaf_cohomology.cech.GlobalSectionsFunctor
+import AlgebraicGeometry.SheafCohomology.Cech.Resolution
+import AlgebraicGeometry.SheafCohomology.Cech.GlobalSectionsFunctor
 
 /-! # Global Sections -/
 

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.resolutions.ResolutionProductCompatibility
+import Algebra.AuslanderReiten.Resolutions.ResolutionProductCompatibility
 
 namespace OAI
 

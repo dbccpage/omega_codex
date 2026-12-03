@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.FlowGlobalRegularity
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowGlobalRegularity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finite_tensor.BoxCoefficients
+import Algebra.FiniteTensor.BoxCoefficients
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.AffinePlaneFrostman
-import measure_theory.falconer.slicing.SliceCoordinates
+import MeasureTheory.Falconer.Radial.AffinePlaneFrostman
+import MeasureTheory.Falconer.Slicing.SliceCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedWeightBounds
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedLabelCompile
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedWeightBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedLabelCompile
 
 namespace OAI
 

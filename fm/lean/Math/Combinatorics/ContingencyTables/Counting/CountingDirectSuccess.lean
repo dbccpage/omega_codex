@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CountingDirectLaw
+import Combinatorics.ContingencyTables.Counting.CountingDirectLaw
 
 namespace OAI
 

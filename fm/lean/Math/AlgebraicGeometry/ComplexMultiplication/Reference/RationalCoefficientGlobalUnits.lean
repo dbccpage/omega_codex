@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.RationalCoefficient
-import algebraic_geometry.complex_multiplication.IntrinsicReferenceGlobalCohomology
+import AlgebraicGeometry.ComplexMultiplication.Reference.RationalCoefficient
+import AlgebraicGeometry.ComplexMultiplication.IntrinsicReferenceGlobalCohomology
 
 /-! # Rational Coefficient Global Units -/
 

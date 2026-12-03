@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.PrimeHash
-import combinatorics.low_space_subset_sum.counting.ResidueCoverage
+import Combinatorics.LowSpaceSubsetSum.Counting.PrimeHash
+import Combinatorics.LowSpaceSubsetSum.Counting.ResidueCoverage
 import Mathlib.Data.Int.ModEq
 
 namespace OAI

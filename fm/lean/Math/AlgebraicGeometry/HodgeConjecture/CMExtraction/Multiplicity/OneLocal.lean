@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.OneFrames
-import algebraic_geometry.hodge_conjecture.theta_cycle.CMOrthonormalFrames
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.OneFrames
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CMOrthonormalFrames
 
 /-! # One Local -/
 

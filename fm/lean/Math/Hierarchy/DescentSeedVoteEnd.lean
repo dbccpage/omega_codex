@@ -1,4 +1,4 @@
-import hierarchy.DescentSeedHeaderFloorNumbers
+import Hierarchy.DescentSeedHeaderFloorNumbers
 
 namespace OAI
 /-! # End of the physically allocated sequence of vote counters -/

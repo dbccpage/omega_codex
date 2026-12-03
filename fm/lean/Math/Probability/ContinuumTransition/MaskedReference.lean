@@ -1,4 +1,4 @@
-import probability.continuum_transition.TailComparison
+import Probability.ContinuumTransition.TailComparison
 
 namespace OAI
 

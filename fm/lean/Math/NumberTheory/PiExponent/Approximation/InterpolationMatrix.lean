@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.polynomials.SimplexCounting
+import NumberTheory.PiExponent.Polynomials.SimplexCounting
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalBookBitPrice
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentTerminalBookBitPrice
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Total padded shelves for terminal book lookups and printed weights -/

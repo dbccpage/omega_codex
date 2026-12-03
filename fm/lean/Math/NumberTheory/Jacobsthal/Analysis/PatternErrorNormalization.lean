@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.PatternCardGrowth
-import number_theory.jacobsthal.estimates.SourceExtensionScale
+import NumberTheory.Jacobsthal.Estimates.PatternCardGrowth
+import NumberTheory.Jacobsthal.Estimates.SourceExtensionScale
 
 namespace OAI
 

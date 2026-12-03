@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.inverse_limit.LineDescent
-import algebraic_geometry.abelian_moduli.reference_family.finite.CoefficientFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.InverseLimit.LineDescent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.CoefficientFrames
 
 /-! # Coefficient Line Descent -/
 

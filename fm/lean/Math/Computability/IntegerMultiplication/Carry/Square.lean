@@ -1,4 +1,4 @@
-import computability.integer_multiplication.carry.Remainder
+import Computability.IntegerMultiplication.Carry.Remainder
 import Mathlib.Data.List.OfFn
 import Mathlib.Data.Nat.Sqrt
 

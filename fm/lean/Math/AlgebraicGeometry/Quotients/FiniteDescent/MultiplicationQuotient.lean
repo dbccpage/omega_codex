@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.RelativeFinitenessIs
+import AlgebraicGeometry.Quotients.FiniteDescent.RelativeFinitenessIs
 
 /-! # Multiplication Quotient -/
 

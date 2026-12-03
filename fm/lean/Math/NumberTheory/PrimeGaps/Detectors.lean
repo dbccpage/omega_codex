@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.EqualityPatterns
+import NumberTheory.PrimeGaps.EqualityPatterns
 
 namespace OAI
 

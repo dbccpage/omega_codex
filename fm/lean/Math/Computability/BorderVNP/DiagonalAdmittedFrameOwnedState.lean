@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSupportedParsedFields
-import computability.border_vnp.DiagonalAdmittedReportCut
-import computability.border_vnp.DiagonalPinnedLookupMemory
+import Computability.BorderVNP.DiagonalSupportedParsedFields
+import Computability.BorderVNP.DiagonalAdmittedReportCut
+import Computability.BorderVNP.DiagonalPinnedLookupMemory
 
 /-! # Reading the native ownership return on the source of an admitted frame -/
 

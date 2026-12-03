@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.AffineComplexPoints
-import algebraic_geometry.foundations.scheme.ProjectiveSpace
+import AlgebraicGeometry.Foundations.Scheme.AffineComplexPoints
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveSpace
 
 /-! # Affine Scheme Complex Points -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.ActualFixedSpatialSlicedSourceLog
-import combinatorics.progressions.sampling.PreparedActualSlicedForecastSetup
+import Combinatorics.Progressions.Geometry.ActualFixedSpatialSlicedSourceLog
+import Combinatorics.Progressions.Sampling.PreparedActualSlicedForecastSetup
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.continuum_transition.ModifiedInsertion
+import Probability.ContinuumTransition.ModifiedInsertion
 
 namespace OAI
 

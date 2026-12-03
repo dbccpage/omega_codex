@@ -1,4 +1,4 @@
-import probability.continuum_transition.MomentExpectations
+import Probability.ContinuumTransition.MomentExpectations
 
 namespace OAI
 

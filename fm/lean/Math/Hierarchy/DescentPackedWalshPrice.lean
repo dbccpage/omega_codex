@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedWalshLanes
-import hierarchy.DescentPackedWalshPasses
-import hierarchy.DescentPackedPayloadBudget
+import Hierarchy.DescentPackedWalshLanes
+import Hierarchy.DescentPackedWalshPasses
+import Hierarchy.DescentPackedPayloadBudget
 
 namespace OAI
 /-! # One load vector costs a linear number of packed digit bits per Walsh layer -/

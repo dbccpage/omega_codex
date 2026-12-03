@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.ZeroNormalDyadic
+import Geometry.HeilbronnTriangle.ZeroNormalDyadic
 
 namespace OAI
 

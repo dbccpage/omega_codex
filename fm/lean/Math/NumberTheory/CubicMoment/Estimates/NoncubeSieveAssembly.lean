@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.NoncubeOrdinaryBounds
-import number_theory.cubic_moment.estimates.NoncubeFrequencyBounds
+import NumberTheory.CubicMoment.Estimates.NoncubeOrdinaryBounds
+import NumberTheory.CubicMoment.Estimates.NoncubeFrequencyBounds
 
 namespace OAI
 

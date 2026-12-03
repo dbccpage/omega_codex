@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.HoppingProgram
-import mathematical_physics.continuum_coulomb.one_particle.ContactQuotientBounds
+import MathematicalPhysics.ContinuumCoulomb.Programs.HoppingProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactQuotientBounds
 
 namespace OAI
 

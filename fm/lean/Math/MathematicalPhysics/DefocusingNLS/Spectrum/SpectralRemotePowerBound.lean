@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteEnergy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteEnergy
 import Mathlib.Analysis.ODE.Gronwall
 
 namespace OAI

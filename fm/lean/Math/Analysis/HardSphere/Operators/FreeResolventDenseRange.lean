@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.fourier.CharacterDerivativeFactor
-import analysis.hard_sphere.geometry.GraphLiftHeatBound
+import Analysis.HardSphere.Fourier.CharacterDerivativeFactor
+import Analysis.HardSphere.Geometry.GraphLiftHeatBound
 
 namespace OAI
 

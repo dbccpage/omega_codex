@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.compactness.PairPatchCover
-import mathematical_physics.boltzmann.compactness.NormalizedPairCompactness
+import MathematicalPhysics.Boltzmann.Compactness.PairPatchCover
+import MathematicalPhysics.Boltzmann.Compactness.NormalizedPairCompactness
 
 namespace OAI
 

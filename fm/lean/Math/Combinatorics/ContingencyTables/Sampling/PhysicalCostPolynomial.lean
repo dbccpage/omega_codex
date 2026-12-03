@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.LiteralProgram
-import combinatorics.matching_count.complexity.TreePolynomial
+import Combinatorics.ContingencyTables.Machines.LiteralProgram
+import Combinatorics.MatchingCount.Complexity.TreePolynomial
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.WeightedThetaError
-import number_theory.two_point_correlations.PaddingCharacteristic
+import NumberTheory.TwoPointCorrelations.WeightedThetaError
+import NumberTheory.TwoPointCorrelations.PaddingCharacteristic
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 
 namespace OAI

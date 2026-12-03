@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_line.AntiForms
-import algebraic_geometry.divisor_class.chern.manifold.OneFormProjection
-import analysis.differential_forms.manifold.SectionCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.AntiForms
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.OneFormProjection
+import Analysis.DifferentialForms.Manifold.SectionCoordinates
 
 /-! # One Form Projection -/
 

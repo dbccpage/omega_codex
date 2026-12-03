@@ -1,5 +1,5 @@
-import computability.integer_multiplication.atoll.Gramme
-import computability.integer_multiplication.cap.Inverse
+import Computability.IntegerMultiplication.Atoll.Gramme
+import Computability.IntegerMultiplication.Cap.Inverse
 
 namespace OAI
 namespace Computability

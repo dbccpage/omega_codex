@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceForwardBSource
-import number_theory.ostmann.arithmetic.HistoryBulkSourceCollisionAncestors
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceForwardBSource
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSourceCollisionAncestors
 
 namespace OAI
 

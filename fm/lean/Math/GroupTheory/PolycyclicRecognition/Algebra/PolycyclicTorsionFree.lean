@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.TorsionFreeCyclicExtension
+import GroupTheory.PolycyclicRecognition.Algebra.TorsionFreeCyclicExtension
 
 namespace OAI
 

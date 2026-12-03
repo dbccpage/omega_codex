@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.CrossingTails
+import MathematicalPhysics.Heisenberg.CrossingTails
 
 namespace OAI
 

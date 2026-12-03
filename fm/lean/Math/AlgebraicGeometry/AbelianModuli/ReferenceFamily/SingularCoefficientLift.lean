@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.SingularPeriodCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SingularPeriodCoefficients
 import Mathlib.LinearAlgebra.FreeModule.Basic
 
 /-! # Singular Coefficient Lift -/

@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.BasePathCodes
-import analysis.circle_domains.probability.AtomicVisitMeasure
-import analysis.circle_domains.probability.TagTupleMeasure
+import Analysis.CircleDomains.Topology.BasePathCodes
+import Analysis.CircleDomains.Probability.AtomicVisitMeasure
+import Analysis.CircleDomains.Probability.TagTupleMeasure
 
 namespace OAI
 

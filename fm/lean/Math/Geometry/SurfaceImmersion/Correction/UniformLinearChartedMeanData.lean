@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.UniformLinearPhaseBudgets
-import geometry.surface_immersion.geometry.LowJetCompactRange
-import geometry.surface_immersion.correction.ChartedMeanProfile
-import geometry.surface_immersion.geometry.UnperturbedGeometricSolver
+import Geometry.SurfaceImmersion.Atlas.UniformLinearPhaseBudgets
+import Geometry.SurfaceImmersion.Geometry.LowJetCompactRange
+import Geometry.SurfaceImmersion.Correction.ChartedMeanProfile
+import Geometry.SurfaceImmersion.Geometry.UnperturbedGeometricSolver
 
 namespace OAI
 

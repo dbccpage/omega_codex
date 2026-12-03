@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.SmoothLocalSection
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothLocalSection
 
 namespace OAI
 

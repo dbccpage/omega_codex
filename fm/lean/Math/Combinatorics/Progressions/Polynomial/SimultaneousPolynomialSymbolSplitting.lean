@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SimultaneousSymbolSplitting
+import Combinatorics.Progressions.Estimates.SimultaneousSymbolSplitting
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.InitialCollarPrescribedLimits
-import analysis.circle_domains.topology.FinalCollarPrescribedLimits
-import analysis.circle_domains.selection.FivePieceSplicing
+import Analysis.CircleDomains.Topology.InitialCollarPrescribedLimits
+import Analysis.CircleDomains.Topology.FinalCollarPrescribedLimits
+import Analysis.CircleDomains.Selection.FivePieceSplicing
 
 namespace OAI
 

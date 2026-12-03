@@ -1,4 +1,4 @@
-import probability.free_ising.brownian.GridRefinement
+import Probability.FreeIsing.Brownian.GridRefinement
 
 namespace OAI
 

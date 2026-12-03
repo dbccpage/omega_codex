@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorShrinkPassSegments
+import Computability.VPVNP.CompressorShrinkPassSegments
 
 /-! # Running the native shrinking pass from a reachable graph -/
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorFieldTailBridge
-import probability.invariant_ising.arrays.TensorTreeLevels
-import probability.invariant_ising.core.FiniteTailOrder
+import Probability.InvariantIsing.Arrays.TensorFieldTailBridge
+import Probability.InvariantIsing.Arrays.TensorTreeLevels
+import Probability.InvariantIsing.Core.FiniteTailOrder
 
 namespace OAI
 

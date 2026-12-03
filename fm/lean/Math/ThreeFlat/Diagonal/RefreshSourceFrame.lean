@@ -1,4 +1,4 @@
-import three_flat.diagonal.RefreshInputBounds
+import ThreeFlat.Diagonal.RefreshInputBounds
 
 namespace OAI
 /-! # Retaining the true refresh source through writes to later directory arrays -/

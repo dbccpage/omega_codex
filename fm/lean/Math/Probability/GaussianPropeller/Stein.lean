@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.Translation
+import Probability.GaussianPropeller.Translation
 
 namespace OAI
 

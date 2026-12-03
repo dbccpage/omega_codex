@@ -1,9 +1,9 @@
-import analysis.pde.schauder.calculus.schauder.AffineBounds
-import analysis.pde.schauder.calculus.boundary.FrozenOperator
-import analysis.pde.schauder.calculus.boundary.ScaledEquiv
-import analysis.pde.schauder.calculus.boundary.JetTransform
-import analysis.pde.schauder.dirichlet.RadialDriftSchauder
-import analysis.pde.schauder.dirichlet.AffineDrift
+import Analysis.PDE.Schauder.Calculus.Schauder.AffineBounds
+import Analysis.PDE.Schauder.Calculus.Boundary.FrozenOperator
+import Analysis.PDE.Schauder.Calculus.Boundary.ScaledEquiv
+import Analysis.PDE.Schauder.Calculus.Boundary.JetTransform
+import Analysis.PDE.Schauder.Dirichlet.RadialDriftSchauder
+import Analysis.PDE.Schauder.Dirichlet.AffineDrift
 
 /-! Uniform flat-boundary estimates including a Hölder drift. The drift
 is transported by the actual affine normalization and absorbed by lower-jet

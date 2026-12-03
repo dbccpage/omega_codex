@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.InputProduct
-import combinatorics.chromatic.walls.FiniteWallPositive
-import combinatorics.chromatic.walls.WeightedInverseAdjoint
+import Combinatorics.Chromatic.Shuffle.InputProduct
+import Combinatorics.Chromatic.Walls.FiniteWallPositive
+import Combinatorics.Chromatic.Walls.WeightedInverseAdjoint
 
 namespace OAI
 

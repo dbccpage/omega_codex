@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.MaskedVariation
+import Combinatorics.IndependentSets.Repetition.MaskedVariation
 
 namespace OAI
 

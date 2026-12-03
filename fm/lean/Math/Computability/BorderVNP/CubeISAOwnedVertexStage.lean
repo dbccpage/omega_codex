@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedPacketStage
-import computability.border_vnp.CubeISAOwnedVertexRow
+import Computability.BorderVNP.CubeISAOwnedPacketStage
+import Computability.BorderVNP.CubeISAOwnedVertexRow
 
 /-! # Writing the owned vertices from the actual packet-bank selector words -/
 

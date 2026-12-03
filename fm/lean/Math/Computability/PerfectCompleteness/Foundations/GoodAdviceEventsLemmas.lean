@@ -1,7 +1,7 @@
-import computability.perfect_completeness.foundations.ManyGoodRowsLemmas
-import computability.perfect_completeness.foundations.TupleIndexEmitterLemmas
-import computability.perfect_completeness.reduction.CompletionSoundness
-import computability.perfect_completeness.sampling.GoodRowSampling
+import Computability.PerfectCompleteness.Foundations.ManyGoodRowsLemmas
+import Computability.PerfectCompleteness.Foundations.TupleIndexEmitterLemmas
+import Computability.PerfectCompleteness.Reduction.CompletionSoundness
+import Computability.PerfectCompleteness.Sampling.GoodRowSampling
 
 namespace OAI
 

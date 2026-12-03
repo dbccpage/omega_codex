@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.Basic
+import Combinatorics.ProgressionColoring.Basic
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Tactic.Ring
 

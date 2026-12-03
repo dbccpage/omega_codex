@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.HighWeight
-import number_theory.ostmann.quadratic_center.QuadraticEnergyMean
+import NumberTheory.Ostmann.QuadraticCenter.HighWeight
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticEnergyMean
 
 namespace OAI
 

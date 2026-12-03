@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.prescribed_potential.CircleRadialCalculus
-import geometry.prescribed_potential.ComplexHessian
-import geometry.prescribed_potential.GlobalCompletion
-import geometry.prescribed_potential.GlobalParametrix
-import geometry.prescribed_potential.GlobalProduct
-import geometry.prescribed_potential.KaehlerClosedDerivatives
+import Geometry.PrescribedPotential.CircleRadialCalculus
+import Geometry.PrescribedPotential.ComplexHessian
+import Geometry.PrescribedPotential.GlobalCompletion
+import Geometry.PrescribedPotential.GlobalParametrix
+import Geometry.PrescribedPotential.GlobalProduct
+import Geometry.PrescribedPotential.KaehlerClosedDerivatives
 
 namespace OAI
 

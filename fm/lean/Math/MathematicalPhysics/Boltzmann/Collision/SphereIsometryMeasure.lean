@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.NormalReflectionGeometry
+import MathematicalPhysics.Boltzmann.Branching.NormalReflectionGeometry
 
 namespace OAI
 

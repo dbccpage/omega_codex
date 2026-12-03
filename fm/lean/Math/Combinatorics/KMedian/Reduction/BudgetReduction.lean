@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseReduction
-import combinatorics.k_median.reduction.SparsifyEnumeration
+import Combinatorics.KMedian.Sparse.SparseReduction
+import Combinatorics.KMedian.Reduction.SparsifyEnumeration
 
 namespace OAI
 

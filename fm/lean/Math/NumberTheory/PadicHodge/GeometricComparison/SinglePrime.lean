@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.first.TwoPrimeTorsion
+import NumberTheory.PadicHodge.GeometricComparison.First.TwoPrimeTorsion
 import Mathlib.Algebra.Homology.HomologicalComplexLimits
 
 /-! # Single Prime -/

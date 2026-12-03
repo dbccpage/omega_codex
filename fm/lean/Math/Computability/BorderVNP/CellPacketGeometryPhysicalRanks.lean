@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryHistoryOutput
-import computability.border_vnp.CellPacketGeometryDescriptorInverse
+import Computability.BorderVNP.CellPacketGeometryHistoryOutput
+import Computability.BorderVNP.CellPacketGeometryDescriptorInverse
 
 /-! # Exclusive ends of physical descriptor sections in the native history packet -/
 

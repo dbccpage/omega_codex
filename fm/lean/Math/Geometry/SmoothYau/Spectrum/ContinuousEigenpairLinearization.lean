@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.smooth_yau.geometry.CoefficientGradientApply
-import geometry.smooth_yau.geometry.CoordinateGradientPairScalarCorrection
-import geometry.smooth_yau.geometry.LocalizeRepresentative
-import geometry.smooth_yau.spectrum.SpectralResolvent
+import Geometry.SmoothYau.Geometry.CoefficientGradientApply
+import Geometry.SmoothYau.Geometry.CoordinateGradientPairScalarCorrection
+import Geometry.SmoothYau.Geometry.LocalizeRepresentative
+import Geometry.SmoothYau.Spectrum.SpectralResolvent
 
 namespace OAI
 

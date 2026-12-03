@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.machines.FiniteFilterProgram
+import Combinatorics.KMedian.Machines.FiniteFilterProgram
 
 namespace OAI
 

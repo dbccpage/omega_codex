@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedDirectoryNative
-import computability.border_vnp.TransmissionDataKeys
+import Computability.BorderVNP.PackedDirectoryNative
+import Computability.BorderVNP.TransmissionDataKeys
 
 /-! # Native directory safety on its real private and live entries
 

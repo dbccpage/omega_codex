@@ -1,5 +1,5 @@
-import hierarchy.ProbePaidNativeRows
-import hierarchy.ProtocolRAMCatalogueActiveBill
+import Hierarchy.ProbePaidNativeRows
+import Hierarchy.ProtocolRAMCatalogueActiveBill
 
 namespace OAI
 /-! # Original row endpoints and the simultaneous placement of all live balls -/

@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.NonprincipalBinShort
-import number_theory.joint_dickman.counting.TwistedInterpolantShort
-import number_theory.joint_dickman.counting.FiniteShortComponents
+import NumberTheory.JointDickman.Counting.NonprincipalBinShort
+import NumberTheory.JointDickman.Counting.TwistedInterpolantShort
+import NumberTheory.JointDickman.Counting.FiniteShortComponents
 
 namespace OAI
 

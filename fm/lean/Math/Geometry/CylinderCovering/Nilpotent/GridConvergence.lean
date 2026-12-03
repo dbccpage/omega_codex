@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.convexity.CompactOuterConvergence
-import geometry.cylinder_covering.nilpotent.Grid
+import Geometry.CylinderCovering.Convexity.CompactOuterConvergence
+import Geometry.CylinderCovering.Nilpotent.Grid
 
 namespace OAI
 

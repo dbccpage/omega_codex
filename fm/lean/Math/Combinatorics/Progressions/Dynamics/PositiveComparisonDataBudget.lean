@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedModularProductivityPrecision
+import Combinatorics.Progressions.Estimates.PreparedModularProductivityPrecision
 
 namespace OAI
 

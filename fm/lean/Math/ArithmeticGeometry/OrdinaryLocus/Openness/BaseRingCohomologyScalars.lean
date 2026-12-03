@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.AffineCohomologyComparison
-import arithmetic_geometry.ordinary_locus.openness.BaseRingModuleSheaf
-import arithmetic_geometry.ordinary_locus.openness.OpenCechCoefficientMap
+import ArithmeticGeometry.OrdinaryLocus.Openness.AffineCohomologyComparison
+import ArithmeticGeometry.OrdinaryLocus.Openness.BaseRingModuleSheaf
+import ArithmeticGeometry.OrdinaryLocus.Openness.OpenCechCoefficientMap
 import Mathlib.Algebra.Homology.ShortComplex.Linear
 
 /-! # Base Ring Cohomology Scalars -/

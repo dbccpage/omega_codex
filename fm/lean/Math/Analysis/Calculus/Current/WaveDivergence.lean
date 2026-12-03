@@ -1,4 +1,4 @@
-import analysis.calculus.current.Phase
+import Analysis.Calculus.Current.Phase
 
 /-! The paired divergence equations for the actual oscillatory current fields. -/
 

@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMPurchaseDispatch
-import hierarchy.ProtocolRAMStockAccounts
-import hierarchy.ProtocolRAMAttemptThresholds
-import hierarchy.ProtocolRAMVerdicts
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMPurchaseDispatch
+import Hierarchy.ProtocolRAMStockAccounts
+import Hierarchy.ProtocolRAMAttemptThresholds
+import Hierarchy.ProtocolRAMVerdicts
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Audited purchase and repair at a fixed mesh tick

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.DualDerivationCoefficientMaps
-import algebraic_geometry.abelian_moduli.reference_family.dual.CoefficientLiftNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.DualDerivationCoefficientMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CoefficientLiftNaturality
 
 /-! # Dual Lift Precomposition -/
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.Hidden
-import optimization.linear_programming.geometry.Projection
+import Optimization.LinearProgramming.Geometry.Hidden
+import Optimization.LinearProgramming.Geometry.Projection
 
 /-! Base change for the row-space alternative and its determinant circuits. -/
 namespace OAI

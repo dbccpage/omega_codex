@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.CheckedCode
-import computability.degree_rigidity.set_models.NameUnionCode
+import Computability.DegreeRigidity.Syntax.CheckedCode
+import Computability.DegreeRigidity.SetModels.NameUnionCode
 
 namespace OAI
 

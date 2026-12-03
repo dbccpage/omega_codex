@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PointedTestRecovery
-import geometry.rcd.sobolev.NestedBallCutoff
+import Geometry.RCD.Sobolev.PointedTestRecovery
+import Geometry.RCD.Sobolev.NestedBallCutoff
 
 namespace OAI
 

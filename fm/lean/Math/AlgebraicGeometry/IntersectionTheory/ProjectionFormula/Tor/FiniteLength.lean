@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.Tor
-import algebraic_geometry.intersection_theory.projection_formula.tor.Support
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.Tor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Support
 import Mathlib.RingTheory.KrullDimension.Module
 import Mathlib.RingTheory.HopkinsLevitzki
 import Mathlib.Algebra.Module.Torsion.Basic

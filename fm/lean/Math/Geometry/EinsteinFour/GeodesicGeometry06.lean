@@ -1,5 +1,5 @@
-import geometry.einstein_four.GeodesicGeometry04
-import geometry.einstein_four.GeodesicGeometry05
+import Geometry.EinsteinFour.GeodesicGeometry04
+import Geometry.EinsteinFour.GeodesicGeometry05
 
 namespace OAI
 

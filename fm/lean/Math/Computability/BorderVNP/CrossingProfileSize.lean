@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingProfileValue
+import Computability.BorderVNP.CrossingProfileValue
 
 /-!
 # Description and expanded size of a profile

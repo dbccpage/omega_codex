@@ -2,7 +2,7 @@ import Mathlib.Algebra.CharZero.Infinite
 import Mathlib.Algebra.Polynomial.BigOperators
 import Mathlib.Data.Fintype.Perm
 import Mathlib.Tactic.FinCases
-import algebraic_geometry.plane_curves.PolynomialAvoidance
+import AlgebraicGeometry.PlaneCurves.PolynomialAvoidance
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Lie
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.LiftDifferential
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IntegralAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Lie
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.LiftDifferential
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IntegralAction
 
 /-! # Period Action Lie Ranks -/
 

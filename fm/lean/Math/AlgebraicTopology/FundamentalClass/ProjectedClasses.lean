@@ -1,5 +1,5 @@
-import algebraic_topology.fundamental_class.RelativeCoefficients
-import algebraic_geometry.cycle_class.geometric.CompactSupportCharts
+import AlgebraicTopology.FundamentalClass.RelativeCoefficients
+import AlgebraicGeometry.CycleClass.Geometric.CompactSupportCharts
 
 /-! # Projected Classes -/
 

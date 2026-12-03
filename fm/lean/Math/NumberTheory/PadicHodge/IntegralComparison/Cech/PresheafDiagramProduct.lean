@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.cech.DiagramSectionCoordinates
-import number_theory.padic_hodge.integral_comparison.cochain.PairingTransport
-import number_theory.padic_hodge.integral_comparison.presheaf.TotalLeibniz
-import number_theory.padic_hodge.integral_comparison.presheaf.CechProductNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Cech.DiagramSectionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.PairingTransport
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.TotalLeibniz
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.CechProductNaturality
 
 /-! # Presheaf Diagram Product -/
 

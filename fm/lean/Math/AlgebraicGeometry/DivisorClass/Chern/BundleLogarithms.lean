@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.Cocycle
-import algebraic_geometry.divisor_class.chern.LogRefinementOpen
-import algebraic_geometry.complex_points.analytic.ProjectiveVarietyCompactness
+import AlgebraicGeometry.DivisorClass.Chern.Cocycle
+import AlgebraicGeometry.DivisorClass.Chern.LogRefinementOpen
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveVarietyCompactness
 
 /-! # Bundle Logarithms -/
 

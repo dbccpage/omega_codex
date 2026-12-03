@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.GroupFunctionField
-import arithmetic_geometry.ordinary_locus.openness.MultiplicationDifferential
+import ArithmeticGeometry.OrdinaryLocus.Openness.GroupFunctionField
+import ArithmeticGeometry.OrdinaryLocus.Openness.MultiplicationDifferential
 
 /-! # Chart Algebras -/
 

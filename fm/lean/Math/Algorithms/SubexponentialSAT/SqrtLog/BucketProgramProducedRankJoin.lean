@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.BucketProgramProducedRankLiteral
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramSemantics
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramProducedRankLiteral
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramSemantics
 
 namespace OAI.Algorithms
 

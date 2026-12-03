@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.ChartSections
-import number_theory.padic_hodge.integral_comparison.bounded.ChartOpenImage
-import number_theory.padic_hodge.integral_comparison.bounded_open.FlasqueComplex
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.ChartSections
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.ChartOpenImage
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.FlasqueComplex
 
 /-! # De Rham Zariski -/
 

@@ -1,8 +1,8 @@
-import computability.perfect_completeness.machines.CircuitProducerStagesLemmas
-import computability.perfect_completeness.machines.PostfixBounds
-import computability.perfect_completeness.machines.ProducerBootstrapLemmas
-import computability.unique_games.machines.MachineControlLemmas
-import computability.unique_games.machines.MachineSubroutineLemmas
+import Computability.PerfectCompleteness.Machines.CircuitProducerStagesLemmas
+import Computability.PerfectCompleteness.Machines.PostfixBounds
+import Computability.PerfectCompleteness.Machines.ProducerBootstrapLemmas
+import Computability.UniqueGames.Machines.MachineControlLemmas
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
 
 namespace OAI
 

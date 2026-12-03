@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.IndependentPairLaw
+import Probability.Ballisticity.Estimates.IndependentPairLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.classical.Periodicity
-import analysis.pde.variational.GlobalWeakSolution
+import Analysis.PDE.Weak.Elliptic.Classical.Periodicity
+import Analysis.PDE.Variational.GlobalWeakSolution
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarPairGrouping
+import MeasureTheory.Falconer.Estimates.ScalarPairGrouping
 
 namespace OAI
 

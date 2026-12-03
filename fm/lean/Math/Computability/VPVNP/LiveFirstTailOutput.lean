@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveLinkedEvaluatorTransport
-import computability.vpvnp.LiveProgramAdviceInputLayout
+import Computability.VPVNP.LiveLinkedEvaluatorTransport
+import Computability.VPVNP.LiveProgramAdviceInputLayout
 
 /-!
 # Preserving the outgoing cut during midpoint initialization

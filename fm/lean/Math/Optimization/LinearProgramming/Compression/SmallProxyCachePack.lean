@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.SmallProxyPackFramed
-import optimization.linear_programming.ram.CallableRawTapes
-import optimization.linear_programming.ram.CallableReturn
+import Optimization.LinearProgramming.Compression.SmallProxyPackFramed
+import Optimization.LinearProgramming.RAM.CallableRawTapes
+import Optimization.LinearProgramming.RAM.CallableReturn
 
 /-! Pack an affine row from the permanent service headers. The resulting raw
 pair tape is valid for both the numerical sign and the mixed product's offset. -/

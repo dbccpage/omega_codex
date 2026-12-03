@@ -1,4 +1,4 @@
-import geometry.complex_ball.PrescribedSignsPeriodTransport
+import Geometry.ComplexBall.PrescribedSignsPeriodTransport
 
 /-! # Dual Transport -/
 

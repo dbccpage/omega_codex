@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.FieldWeylTransport
-import representation_theory.weil.local.FieldFourier
+import RepresentationTheory.Theta.Adelic.FieldWeylTransport
+import RepresentationTheory.Weil.Local.FieldFourier
 
 /-! # Field Measures -/
 

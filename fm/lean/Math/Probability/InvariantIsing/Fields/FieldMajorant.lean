@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.Field
-import probability.ising_perceptron.VariationalDefs
-import probability.ising_perceptron.ConvexDerivativeFluctuation
+import Probability.InvariantIsing.Fields.Field
+import Probability.IsingPerceptron.VariationalDefs
+import Probability.IsingPerceptron.ConvexDerivativeFluctuation
 import Mathlib.Analysis.MeanInequalitiesPow
 
 namespace OAI

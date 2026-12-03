@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.annuli.CircleHandleBump
+import Geometry.BallPacking.Annuli.CircleHandleBump
 
 namespace OAI
 

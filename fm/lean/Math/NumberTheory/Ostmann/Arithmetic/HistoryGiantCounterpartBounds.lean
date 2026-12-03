@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryGiantCounterpartBoundsSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantCounterpartBoundsSelected
 
 namespace OAI
 

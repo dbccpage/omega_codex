@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.chart.DriftSource
-import analysis.pde.elliptic.boundary.VectorFieldLocal
+import Analysis.PDE.Elliptic.Boundary.Chart.DriftSource
+import Analysis.PDE.Elliptic.Boundary.VectorFieldLocal
 
 /-! A genuine C^α source for the differentiated nonlinear chart equation.
 All solution-dependent source bounds use only the original C²,α norm. -/

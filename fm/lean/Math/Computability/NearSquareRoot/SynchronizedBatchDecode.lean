@@ -1,7 +1,7 @@
-import computability.near_square_root.SynchronizedBatchPlacement
-import computability.near_square_root.SynchronizedBatchSlots
-import computability.near_square_root.SynchronizedFixedScheduleSemantics
-import computability.near_square_root.SynchronizedPlacedSlots
+import Computability.NearSquareRoot.SynchronizedBatchPlacement
+import Computability.NearSquareRoot.SynchronizedBatchSlots
+import Computability.NearSquareRoot.SynchronizedFixedScheduleSemantics
+import Computability.NearSquareRoot.SynchronizedPlacedSlots
 
 /-! # Reading a lowered instruction from the prepared physical block word
 

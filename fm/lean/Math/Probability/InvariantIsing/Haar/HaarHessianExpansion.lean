@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.HaarCorrectedHessian
+import Probability.InvariantIsing.Haar.HaarCorrectedHessian
 
 namespace OAI
 

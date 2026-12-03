@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.FutureSigmaAlgebra
-import number_theory.duke_prime_degree.entropy.ConditionalSigmaLimit
+import NumberTheory.DukePrimeDegree.Entropy.FutureSigmaAlgebra
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalSigmaLimit
 
 namespace OAI
 

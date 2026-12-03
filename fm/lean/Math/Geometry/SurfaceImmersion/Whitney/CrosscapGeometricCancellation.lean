@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CrosscapFormalPair
-import geometry.surface_immersion.whitney.SurfaceFormalImmersion
+import Geometry.SurfaceImmersion.Whitney.CrosscapFormalPair
+import Geometry.SurfaceImmersion.Whitney.SurfaceFormalImmersion
 
 namespace OAI
 

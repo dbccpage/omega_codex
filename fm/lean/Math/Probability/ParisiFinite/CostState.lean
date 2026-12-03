@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.RestrictLeft
+import Probability.ParisiFinite.RestrictLeft
 
 namespace OAI
 

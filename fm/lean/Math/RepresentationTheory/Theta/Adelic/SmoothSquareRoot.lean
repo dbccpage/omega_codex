@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.BallHolomorphicSquare
+import RepresentationTheory.Theta.Adelic.BallHolomorphicSquare
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 
 /-! # Smooth Square Root -/

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.EpochAlphaCharge
+import Combinatorics.UniformKServer.EpochAlphaCharge
 
 namespace OAI
 

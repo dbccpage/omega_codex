@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.interpolation.TriangleJets
+import AlgebraicGeometry.Seshadri.Interpolation.TriangleJets
 
 namespace OAI
 

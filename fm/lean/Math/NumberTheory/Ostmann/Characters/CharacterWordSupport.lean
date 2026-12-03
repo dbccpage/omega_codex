@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.CharacterWordBinSelection
-import number_theory.ostmann.construction.HarmonicWordPriors
-import number_theory.ostmann.construction.InitialWordCoordinates
+import NumberTheory.Ostmann.Characters.CharacterWordBinSelection
+import NumberTheory.Ostmann.Construction.HarmonicWordPriors
+import NumberTheory.Ostmann.Construction.InitialWordCoordinates
 
 namespace OAI
 

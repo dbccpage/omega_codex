@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.RawTrialFieldsEmission
+import Computability.QuantumFactoring.RawTrialFieldsEmission
 
 namespace OAI
 

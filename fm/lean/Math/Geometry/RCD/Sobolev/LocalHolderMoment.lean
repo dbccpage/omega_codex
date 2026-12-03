@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.InhomogeneousSobolev
+import Geometry.RCD.Sobolev.InhomogeneousSobolev
 
 namespace OAI
 

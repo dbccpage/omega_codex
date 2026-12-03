@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereSmoothGreenLocal
-import geometry.nodal_sets.charts.SphereWeightedL1Bound
+import Geometry.NodalSets.Charts.SphereSmoothGreenLocal
+import Geometry.NodalSets.Charts.SphereWeightedL1Bound
 
 namespace OAI
 

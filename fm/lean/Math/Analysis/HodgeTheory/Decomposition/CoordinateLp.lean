@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.Coordinate
+import Analysis.HodgeTheory.Decomposition.Coordinate
 import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 import Mathlib.MeasureTheory.Function.L2Space
 

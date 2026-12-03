@@ -1,8 +1,8 @@
-import hierarchy.DescentRecordedPaddedMixer
-import hierarchy.DescentRecordedPaddedFirst
-import hierarchy.DescentPackedCanvasValues
-import hierarchy.DescentPackedCanvasRun
-import hierarchy.DescentEstimatorLiteralIssue
+import Hierarchy.DescentRecordedPaddedMixer
+import Hierarchy.DescentRecordedPaddedFirst
+import Hierarchy.DescentPackedCanvasValues
+import Hierarchy.DescentPackedCanvasRun
+import Hierarchy.DescentEstimatorLiteralIssue
 
 namespace OAI
 /-! # Preserve the original packed signed-state channels in the genuine chosen reset basis execution -/

@@ -1,5 +1,5 @@
-import hierarchy.ProbeCatalystArchiveGeometry
-import hierarchy.ProbeCoreReserve
+import Hierarchy.ProbeCatalystArchiveGeometry
+import Hierarchy.ProbeCoreReserve
 
 namespace OAI
 /-! # Disjoint chronological intervals in the original column reserves -/

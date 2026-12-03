@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.OuterNativeQuerySize
-import algorithms.subexponential_sat.sqrt_log.OuterQueryCountMass
-import algorithms.subexponential_sat.sqrt_log.LeafOuterNativeMeaning
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.OuterNativeQuerySize
+import Algorithms.SubexponentialSAT.SqrtLog.OuterQueryCountMass
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterNativeMeaning
 
 namespace OAI.Algorithms
 

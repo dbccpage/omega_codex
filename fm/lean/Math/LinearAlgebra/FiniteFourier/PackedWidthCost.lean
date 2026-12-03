@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PackedDescent
+import LinearAlgebra.FiniteFourier.PackedDescent
 import Mathlib.Analysis.Complex.ExponentialBounds
 
 /-! # Using the whole array width in a synchronized kernel bound

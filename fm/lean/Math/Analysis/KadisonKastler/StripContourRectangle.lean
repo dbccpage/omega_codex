@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.StripSineQuotient
+import Analysis.KadisonKastler.StripSineQuotient
 
 namespace OAI
 

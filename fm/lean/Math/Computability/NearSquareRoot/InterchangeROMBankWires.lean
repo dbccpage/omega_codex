@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMBankPack
-import computability.near_square_root.InterchangeROMBankUnpad
-import computability.near_square_root.InterchangeROMBankOpen
+import Computability.NearSquareRoot.InterchangeROMBankPack
+import Computability.NearSquareRoot.InterchangeROMBankUnpad
+import Computability.NearSquareRoot.InterchangeROMBankOpen
 
 /-! # The inverse bank and the effective time coefficients for both adapters -/
 

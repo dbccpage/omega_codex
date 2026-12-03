@@ -1,5 +1,5 @@
-import hierarchy.DescentScheduledResetAtPorts
-import hierarchy.DescentDatedSavedRotation
+import Hierarchy.DescentScheduledResetAtPorts
+import Hierarchy.DescentDatedSavedRotation
 
 namespace OAI
 /-! # The saved rotation matrix belongs to the reset that issued it -/

@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.DiskStartLaw
+import Analysis.CircleDomains.Probability.DiskStartLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AnchoredSamplerDomination
+import Combinatorics.Progressions.Sampling.AnchoredSamplerDomination
 
 namespace OAI
 

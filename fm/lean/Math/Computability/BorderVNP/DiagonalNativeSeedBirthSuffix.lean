@@ -1,10 +1,10 @@
-import computability.border_vnp.DiagonalBottomSeedPhysicalBits
-import computability.border_vnp.DiagonalSewnBirthInputs
-import computability.border_vnp.DiagonalOuterBirthInputs
-import computability.border_vnp.DiagonalSewnSeedPowerRead
-import computability.border_vnp.PackedBankWiredSeedState
-import computability.border_vnp.PackedSelectedPrivateFieldRows
-import computability.border_vnp.PackedFrozenNativePort
+import Computability.BorderVNP.DiagonalBottomSeedPhysicalBits
+import Computability.BorderVNP.DiagonalSewnBirthInputs
+import Computability.BorderVNP.DiagonalOuterBirthInputs
+import Computability.BorderVNP.DiagonalSewnSeedPowerRead
+import Computability.BorderVNP.PackedBankWiredSeedState
+import Computability.BorderVNP.PackedSelectedPrivateFieldRows
+import Computability.BorderVNP.PackedFrozenNativePort
 
 /-! # The immutable seed-checker suffix on the actual sewn computation path
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.BaseChangeRightExact
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.BaseChangeRightExact
 
 /-! # Tensor Cancel -/
 

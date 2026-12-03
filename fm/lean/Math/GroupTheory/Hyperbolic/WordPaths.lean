@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.Presentation
+import GroupTheory.Hyperbolic.Presentation
 
 namespace OAI
 

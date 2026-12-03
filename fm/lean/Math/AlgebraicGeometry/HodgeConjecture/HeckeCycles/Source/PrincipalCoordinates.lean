@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.FilledLattice
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.FilledLocalLattice
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.PrincipalBasis
-import algebraic_geometry.hodge_conjecture.cm_extraction.PrincipalCoordinateGluing
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.FilledLattice
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.FilledLocalLattice
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.PrincipalBasis
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PrincipalCoordinateGluing
 
 /-! # Principal Coordinates -/
 

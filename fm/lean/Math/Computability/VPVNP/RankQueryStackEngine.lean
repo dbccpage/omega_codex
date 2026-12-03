@@ -1,4 +1,4 @@
-import computability.vpvnp.RankQueryStackFrames
+import Computability.VPVNP.RankQueryStackFrames
 
 /-!
 # Return control for the physical determinant stack

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.OneSidedScaleGapRows
+import NumberTheory.Ostmann.Characters.OneSidedScaleGapRows
 
 namespace OAI
 

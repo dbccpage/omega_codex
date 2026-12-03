@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.ShiftedSlots
-import group_theory.simple_amenable.central_covers.BoundedRelationCover
-import group_theory.simple_amenable.configurations.FiveTrackGeneration
-import group_theory.simple_amenable.central_covers.PrimitiveGeometricGeneration
+import GroupTheory.SimpleAmenable.PolygonGeometry.ShiftedSlots
+import GroupTheory.SimpleAmenable.CentralCovers.BoundedRelationCover
+import GroupTheory.SimpleAmenable.Configurations.FiveTrackGeneration
+import GroupTheory.SimpleAmenable.CentralCovers.PrimitiveGeometricGeneration
 
 namespace OAI
 

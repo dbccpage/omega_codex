@@ -1,4 +1,4 @@
-import dynamics.three_torus.DynamicsLimit
+import Dynamics.ThreeTorus.DynamicsLimit
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import geometry.cylinder_covering.beams.NeighborhoodRealizationDefinitions
-import geometry.cylinder_covering.beams.NeighborhoodEnclosure
-import geometry.cylinder_covering.radial.Projection
-import geometry.cylinder_covering.radial.ActualSweep
-import geometry.cylinder_covering.radial.Riemann
+import Geometry.CylinderCovering.Beams.NeighborhoodRealizationDefinitions
+import Geometry.CylinderCovering.Beams.NeighborhoodEnclosure
+import Geometry.CylinderCovering.Radial.Projection
+import Geometry.CylinderCovering.Radial.ActualSweep
+import Geometry.CylinderCovering.Radial.Riemann
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.quivers.Iso
-import topology.artin_groups.complexes.PacketPermReindex
-import topology.artin_groups.functors.TestIndex
+import Topology.ArtinGroups.Quivers.Iso
+import Topology.ArtinGroups.Complexes.PacketPermReindex
+import Topology.ArtinGroups.Functors.TestIndex
 
 namespace OAI
 

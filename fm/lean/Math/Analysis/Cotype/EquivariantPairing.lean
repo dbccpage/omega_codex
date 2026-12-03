@@ -1,5 +1,5 @@
-import analysis.cotype.WalshSymmetry
-import analysis.cotype.DualAction
+import Analysis.Cotype.WalshSymmetry
+import Analysis.Cotype.DualAction
 
 namespace OAI
 

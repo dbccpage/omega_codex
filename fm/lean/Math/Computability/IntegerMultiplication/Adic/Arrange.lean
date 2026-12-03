@@ -1,4 +1,4 @@
-import computability.integer_multiplication.adic.Words
+import Computability.IntegerMultiplication.Adic.Words
 
 namespace OAI
 namespace Computability

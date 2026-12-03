@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.Q
+import Combinatorics.RamseyFive.Geometry.Q
 
 namespace OAI
 

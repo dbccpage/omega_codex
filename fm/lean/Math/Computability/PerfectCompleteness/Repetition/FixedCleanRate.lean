@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.OriginalChildScalarAssemblyLemmas
-import computability.perfect_completeness.reduction.FixedCallBudgetLemmas
-import computability.perfect_completeness.repetition.CutChildCleanLawLemmas
+import Computability.PerfectCompleteness.Construction.OriginalChildScalarAssemblyLemmas
+import Computability.PerfectCompleteness.Reduction.FixedCallBudgetLemmas
+import Computability.PerfectCompleteness.Repetition.CutChildCleanLawLemmas
 
 namespace OAI
 

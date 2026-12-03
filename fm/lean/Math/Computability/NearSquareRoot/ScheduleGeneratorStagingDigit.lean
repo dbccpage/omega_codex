@@ -1,6 +1,6 @@
-import computability.near_square_root.CommonAlphabetPublicNumbering
-import computability.near_square_root.ScheduleGeneratorStagingCore
-import computability.near_square_root.ScheduleStagingDigit
+import Computability.NearSquareRoot.CommonAlphabetPublicNumbering
+import Computability.NearSquareRoot.ScheduleGeneratorStagingCore
+import Computability.NearSquareRoot.ScheduleStagingDigit
 
 /-! # Effective physical digit-call rows on the staging bank -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalVertexFields
+import Hierarchy.DescentTerminalVertexFields
 
 namespace OAI
 /-! # Numerical meaning of each occupied primitive vertex-record field -/

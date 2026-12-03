@@ -1,7 +1,7 @@
-import optimization.linear_programming.geometry.PivotBasis
-import optimization.linear_programming.geometry.GramAlgorithm
-import optimization.linear_programming.geometry.FrankWolfeDenominator
-import optimization.linear_programming.compression.PowerBits
+import Optimization.LinearProgramming.Geometry.PivotBasis
+import Optimization.LinearProgramming.Geometry.GramAlgorithm
+import Optimization.LinearProgramming.Geometry.FrankWolfeDenominator
+import Optimization.LinearProgramming.Compression.PowerBits
 
 /-! Dimension-only bounds on the rounded projection data and its common
 denominator. The coefficients at unrequested minors never enter these bounds. -/

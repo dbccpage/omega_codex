@@ -1,8 +1,8 @@
-import hierarchy.DescentPriorNodePresenceShape
-import hierarchy.DescentOrdinaryRoleRetileRate
-import hierarchy.DescentOrdinaryOverlapReserve
-import hierarchy.DescentRetainedMovementBits
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentPriorNodePresenceShape
+import Hierarchy.DescentOrdinaryRoleRetileRate
+import Hierarchy.DescentOrdinaryOverlapReserve
+import Hierarchy.DescentRetainedMovementBits
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! The original role-to-node census uses separate pitches for its archived role

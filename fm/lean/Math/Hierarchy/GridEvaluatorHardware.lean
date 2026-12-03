@@ -1,9 +1,9 @@
-import hierarchy.GridNativeImage
-import hierarchy.GridRegisteredPublication
-import hierarchy.TraceResourceHardware
-import hierarchy.GridPhysicalAdmission
-import three_flat.diagonal.InitialMetadataCost
-import three_flat.diagonal.NavigationRepeatedSize
+import Hierarchy.GridNativeImage
+import Hierarchy.GridRegisteredPublication
+import Hierarchy.TraceResourceHardware
+import Hierarchy.GridPhysicalAdmission
+import ThreeFlat.Diagonal.InitialMetadataCost
+import ThreeFlat.Diagonal.NavigationRepeatedSize
 
 namespace OAI
 /-! # Hardware of the installed original-grid evaluator

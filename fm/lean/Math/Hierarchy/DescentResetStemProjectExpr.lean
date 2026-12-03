@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemProjectExprGather
-import hierarchy.DescentResetStemProject
+import Hierarchy.DescentResetStemProjectExprGather
+import Hierarchy.DescentResetStemProject
 
 namespace OAI
 /-! # Projecting the original signed one-hop and receiver expressions directly -/

@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.BinGeneratingLimit
-import number_theory.joint_dickman.arithmetic.PrimeBinProduct
-import number_theory.joint_dickman.arithmetic.DistinctBinGenerating
+import NumberTheory.JointDickman.Arithmetic.BinGeneratingLimit
+import NumberTheory.JointDickman.Arithmetic.PrimeBinProduct
+import NumberTheory.JointDickman.Arithmetic.DistinctBinGenerating
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.StageReserveSchedule
-import number_theory.dirichlet_l.energy.FirstGaussianProfileWeights
-import number_theory.dirichlet_l.moments.FirstAmplifiedFourCoefficients
+import NumberTheory.DirichletL.Energy.StageReserveSchedule
+import NumberTheory.DirichletL.Energy.FirstGaussianProfileWeights
+import NumberTheory.DirichletL.Moments.FirstAmplifiedFourCoefficients
 
 namespace OAI
 

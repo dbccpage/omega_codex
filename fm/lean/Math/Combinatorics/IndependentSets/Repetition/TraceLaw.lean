@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.Basic2
-import combinatorics.independent_sets.repetition.FiniteTrials
+import Combinatorics.IndependentSets.Repetition.Basic2
+import Combinatorics.IndependentSets.Repetition.FiniteTrials
 
 namespace OAI
 

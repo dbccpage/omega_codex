@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootObservationProjection
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootCuspLift
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootDilationL2
-import number_theory.cubic_moment.theta.CubicThetaFourierRadialScaling
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootObservationProjection
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootCuspLift
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootDilationL2
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierRadialScaling
 
 namespace OAI
 

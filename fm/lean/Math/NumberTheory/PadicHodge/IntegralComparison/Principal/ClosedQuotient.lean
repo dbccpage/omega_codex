@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.principal.SectionPresheaf
-import number_theory.padic_hodge.integral_comparison.koszul.QuotientCoefficientPresheaf
-import number_theory.padic_hodge.integral_comparison.closed.QuotientSectionNormalization
-import number_theory.padic_hodge.integral_comparison.IdealSheafPrincipalEquations
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SectionPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.QuotientCoefficientPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.Closed.QuotientSectionNormalization
+import NumberTheory.PadicHodge.IntegralComparison.IdealSheafPrincipalEquations
 
 /-! # Closed Quotient -/
 

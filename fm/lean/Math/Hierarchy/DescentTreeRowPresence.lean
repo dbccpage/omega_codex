@@ -1,5 +1,5 @@
-import hierarchy.DescentFallbackRootSocket
-import hierarchy.DescentResetActorPlanes
+import Hierarchy.DescentFallbackRootSocket
+import Hierarchy.DescentResetActorPlanes
 
 namespace OAI
 /-! # The occupied native receiver of an installed fallback tree site -/

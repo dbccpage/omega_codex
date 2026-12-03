@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.first.TwoFunctor
-import number_theory.padic_hodge.geometric_comparison.ConnectiveSectionOn
+import NumberTheory.PadicHodge.GeometricComparison.First.TwoFunctor
+import NumberTheory.PadicHodge.GeometricComparison.ConnectiveSectionOn
 
 /-! # Two Zero Surjectivity -/
 

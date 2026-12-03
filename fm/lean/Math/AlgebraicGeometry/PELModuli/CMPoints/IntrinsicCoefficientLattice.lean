@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicLattice
-import algebraic_geometry.pel_moduli.cm_points.CoordinateLatticeQuotients
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicLattice
+import AlgebraicGeometry.PELModuli.CMPoints.CoordinateLatticeQuotients
 
 /-! # Intrinsic Coefficient Lattice -/
 

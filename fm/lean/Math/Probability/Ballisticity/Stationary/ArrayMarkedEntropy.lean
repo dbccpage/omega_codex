@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.stationary.StationaryMarking
-import probability.ballisticity.entropy.DominatedEntropy
+import Probability.Ballisticity.Stationary.StationaryMarking
+import Probability.Ballisticity.Entropy.DominatedEntropy
 
 namespace OAI
 

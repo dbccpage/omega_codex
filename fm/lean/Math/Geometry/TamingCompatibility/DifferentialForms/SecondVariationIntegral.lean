@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.SecondPlaneVariation
+import Geometry.TamingCompatibility.DifferentialForms.SecondPlaneVariation
 
 namespace OAI
 

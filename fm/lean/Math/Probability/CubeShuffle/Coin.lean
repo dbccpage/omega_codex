@@ -1,4 +1,4 @@
-import probability.cube_shuffle.Basic
+import Probability.CubeShuffle.Basic
 
 namespace OAI
 

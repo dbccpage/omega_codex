@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FlagComposites
-import algebraic_geometry.abelian_scheme.tate_comparison.Lattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.FlagComposites
+import AlgebraicGeometry.AbelianScheme.TateComparison.Lattices
 
 /-! # Initial Flag Lattice -/
 

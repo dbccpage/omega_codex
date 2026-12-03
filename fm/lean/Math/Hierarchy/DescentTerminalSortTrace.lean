@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalStageSort
+import Hierarchy.DescentTerminalStageSort
 import Mathlib.Data.List.OfFn
 
 namespace OAI

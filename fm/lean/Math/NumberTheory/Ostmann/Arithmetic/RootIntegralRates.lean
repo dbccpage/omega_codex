@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.RootMeshIntegral
-import number_theory.ostmann.arithmetic.RootCellErrorRates
+import NumberTheory.Ostmann.Arithmetic.RootMeshIntegral
+import NumberTheory.Ostmann.Arithmetic.RootCellErrorRates
 
 namespace OAI
 

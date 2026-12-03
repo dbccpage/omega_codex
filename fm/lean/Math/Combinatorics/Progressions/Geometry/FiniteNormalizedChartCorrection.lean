@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.FiniteEnumerationFilter
-import combinatorics.progressions.linear.FiniteRankTriangularFinset
-import combinatorics.progressions.polynomial.FiniteSupportedPolynomialSubstitution
-import combinatorics.progressions.polynomial.MajorWeightedDegreeTools
+import Combinatorics.Progressions.Estimates.FiniteEnumerationFilter
+import Combinatorics.Progressions.Linear.FiniteRankTriangularFinset
+import Combinatorics.Progressions.Polynomial.FiniteSupportedPolynomialSubstitution
+import Combinatorics.Progressions.Polynomial.MajorWeightedDegreeTools
 
 namespace OAI
 

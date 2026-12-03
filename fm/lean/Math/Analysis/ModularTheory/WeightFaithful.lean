@@ -1,6 +1,6 @@
-import analysis.modular_theory.WeightMonotone
-import analysis.modular_theory.CoreSeparation
-import analysis.operator_algebra.ScalarLpLocalizedFunctions
+import Analysis.ModularTheory.WeightMonotone
+import Analysis.ModularTheory.CoreSeparation
+import Analysis.OperatorAlgebra.ScalarLpLocalizedFunctions
 import Mathlib.MeasureTheory.Function.ContinuousMapDense
 
 namespace OAI

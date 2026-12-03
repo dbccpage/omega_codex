@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.CircleNormalFilling
-import algebraic_geometry.divisor_class.chern.CircleOrientationCoefficient
+import AlgebraicGeometry.DivisorClass.Chern.CircleNormalFilling
+import AlgebraicGeometry.DivisorClass.Chern.CircleOrientationCoefficient
 
 /-! # Normal Geometric Trace -/
 

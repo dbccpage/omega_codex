@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalPublishedFrontWindows
-import computability.border_vnp.DiagonalChargedFrozenOutput
-import computability.border_vnp.DiagonalFrozenSignedTask
-import computability.border_vnp.PackedLocatedFrozenTable
+import Computability.BorderVNP.DiagonalPublishedFrontWindows
+import Computability.BorderVNP.DiagonalChargedFrozenOutput
+import Computability.BorderVNP.DiagonalFrozenSignedTask
+import Computability.BorderVNP.PackedLocatedFrozenTable
 
 /-! # A located frozen packet pays its own pre-call route windows -/
 

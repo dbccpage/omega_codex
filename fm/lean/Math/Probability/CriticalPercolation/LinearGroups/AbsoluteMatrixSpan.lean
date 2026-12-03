@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.linear_groups.FieldSpanTransfer
-import probability.critical_percolation.linear_groups.FullSpanAlternative
+import Probability.CriticalPercolation.LinearGroups.FieldSpanTransfer
+import Probability.CriticalPercolation.LinearGroups.FullSpanAlternative
 
 namespace OAI
 

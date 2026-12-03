@@ -1,4 +1,4 @@
-import analysis.fourier.cone.InterpolationPower
+import Analysis.Fourier.Cone.InterpolationPower
 
 open _root_.MeasureTheory Set
 open scoped ENNReal

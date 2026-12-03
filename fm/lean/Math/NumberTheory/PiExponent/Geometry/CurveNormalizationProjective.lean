@@ -1,10 +1,10 @@
-import number_theory.pi_exponent.ampleness.CurveNormalizationPolarization
-import number_theory.pi_exponent.cohomology.AmpleCohomologyFinite
-import number_theory.pi_exponent.cohomology.CurveTwoAffineVanishing
-import number_theory.pi_exponent.geometry.CurveNormalizationInvariance
-import number_theory.pi_exponent.geometry.CurveNormalizationMorphism
-import number_theory.pi_exponent.geometry.ProjectiveCurveTwoAffine
-import number_theory.pi_exponent.geometry.ProjectiveFiniteCoordinates
+import NumberTheory.PiExponent.Ampleness.CurveNormalizationPolarization
+import NumberTheory.PiExponent.Cohomology.AmpleCohomologyFinite
+import NumberTheory.PiExponent.Cohomology.CurveTwoAffineVanishing
+import NumberTheory.PiExponent.Geometry.CurveNormalizationInvariance
+import NumberTheory.PiExponent.Geometry.CurveNormalizationMorphism
+import NumberTheory.PiExponent.Geometry.ProjectiveCurveTwoAffine
+import NumberTheory.PiExponent.Geometry.ProjectiveFiniteCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.HessianBilinear
-import algebraic_geometry.divisor_class.chern.CovariantDolbeaultAlternation
+import AlgebraicGeometry.DivisorClass.Chern.Line.HessianBilinear
+import AlgebraicGeometry.DivisorClass.Chern.CovariantDolbeaultAlternation
 
 /-! # Cutoff -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.CellChainComposition
-import analysis.riesz_rectifiability.foundations.IndexedSeedChainCounting
-import analysis.riesz_rectifiability.foundations.SeedMultiplicityIntegration
+import Analysis.RieszRectifiability.Nets.CellChainComposition
+import Analysis.RieszRectifiability.Foundations.IndexedSeedChainCounting
+import Analysis.RieszRectifiability.Foundations.SeedMultiplicityIntegration
 
 namespace OAI
 

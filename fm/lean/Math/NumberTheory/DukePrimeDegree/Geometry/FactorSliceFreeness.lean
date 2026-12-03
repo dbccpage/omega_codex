@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.FactorPivotCylinder
-import number_theory.duke_prime_degree.geometry.RemainingProductCoordinates
+import NumberTheory.DukePrimeDegree.Geometry.FactorPivotCylinder
+import NumberTheory.DukePrimeDegree.Geometry.RemainingProductCoordinates
 
 namespace OAI
 

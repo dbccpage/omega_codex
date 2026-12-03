@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorCoherence
 
 /-! # Tensor Equivalence Coherence -/
 

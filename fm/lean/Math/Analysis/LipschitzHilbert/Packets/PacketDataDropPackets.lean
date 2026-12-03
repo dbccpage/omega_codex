@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataScaleRestrictionSums
-import analysis.lipschitz_hilbert.packets.PacketDataDropDensity
+import Analysis.LipschitzHilbert.Packets.PacketDataScaleRestrictionSums
+import Analysis.LipschitzHilbert.Packets.PacketDataDropDensity
 
 namespace OAI
 

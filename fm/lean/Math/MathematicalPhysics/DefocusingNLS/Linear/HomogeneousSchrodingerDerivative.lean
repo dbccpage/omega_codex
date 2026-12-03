@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSchrodingerContinuity
-import mathematical_physics.defocusing_nls.linear.HomogeneousLaplacianFrequency
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalDifferentiation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSchrodingerContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLaplacianFrequency
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalDifferentiation
 import Mathlib.Analysis.Calculus.ParametricIntegral
 
 namespace OAI

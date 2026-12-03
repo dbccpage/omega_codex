@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.DiagonalCounterpartReindexCoordinates
-import number_theory.ostmann.construction.SourceRangeSeparationPriors
+import NumberTheory.Ostmann.Construction.DiagonalCounterpartReindexCoordinates
+import NumberTheory.Ostmann.Construction.SourceRangeSeparationPriors
 
 namespace OAI
 

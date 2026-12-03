@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.replicas.OverlapCode
-import probability.sk_barriers.replicas.ReplicaFlip
+import Probability.SKBarriers.Replicas.OverlapCode
+import Probability.SKBarriers.Replicas.ReplicaFlip
 
 namespace OAI
 

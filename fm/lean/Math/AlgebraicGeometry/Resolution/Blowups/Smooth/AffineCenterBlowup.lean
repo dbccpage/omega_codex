@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.ConormalLocalBasis
-import algebraic_geometry.resolution.blowups.FreeConormalCenterBlowup
-import algebraic_geometry.resolution.blowups.smooth.ExtendedQuotient
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ConormalLocalBasis
+import AlgebraicGeometry.Resolution.Blowups.FreeConormalCenterBlowup
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ExtendedQuotient
 
 /-! # Affine Center Blowup -/
 

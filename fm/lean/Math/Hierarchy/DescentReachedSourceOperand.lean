@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedPrivateBasis
-import hierarchy.DescentQuotientSourceOperand
+import Hierarchy.DescentReachedPrivateBasis
+import Hierarchy.DescentQuotientSourceOperand
 
 namespace OAI
 /-! The selected origin, operand index and p-word at each genuinely occupied ordinary row. -/

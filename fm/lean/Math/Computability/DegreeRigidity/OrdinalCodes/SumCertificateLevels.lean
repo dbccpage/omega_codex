@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.SumCertificates
-import computability.degree_rigidity.ordinal_codes.OrdinalSumLevels
+import Computability.DegreeRigidity.OrdinalCodes.SumCertificates
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalSumLevels
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.matrix.ClosedErrorTrace
-import probability.sk_gap.localization.StartedMarked
-import probability.sk_gap.stability.LocalStartedImplicit
+import Probability.SKGap.Matrix.ClosedErrorTrace
+import Probability.SKGap.Localization.StartedMarked
+import Probability.SKGap.Stability.LocalStartedImplicit
 
 namespace OAI
 

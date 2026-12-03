@@ -1,5 +1,5 @@
-import representation_theory.hecke.BlockCharacters
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BlockTangentCoordinates
+import RepresentationTheory.Hecke.BlockCharacters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BlockTangentCoordinates
 
 /-! # Block Lie Character -/
 

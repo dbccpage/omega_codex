@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.NaturalPrimitiveRecursion
-import computability.degree_rigidity.syntax.SentenceCodeDefinability
+import Computability.DegreeRigidity.OrdinalCodes.NaturalPrimitiveRecursion
+import Computability.DegreeRigidity.Syntax.SentenceCodeDefinability
 
 namespace OAI
 

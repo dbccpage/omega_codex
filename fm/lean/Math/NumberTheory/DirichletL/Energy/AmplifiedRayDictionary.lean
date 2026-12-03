@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstAnnularActiveInput
-import number_theory.dirichlet_l.moments.AllocatedRayDictionary
-import number_theory.dirichlet_l.moments.AmplificationChildSourceCaps
+import NumberTheory.DirichletL.Moments.FirstAnnularActiveInput
+import NumberTheory.DirichletL.Moments.AllocatedRayDictionary
+import NumberTheory.DirichletL.Moments.AmplificationChildSourceCaps
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.tree_potential.StartMass
+import Analysis.TreePotential.StartMass
 
 namespace OAI
 

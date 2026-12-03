@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.RadialDyadicBudget
+import Geometry.RCD.Harmonic.RadialDyadicBudget
 
 namespace OAI
 

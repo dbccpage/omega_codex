@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.SprayDistanceBound
+import Analysis.BiholderTransport.Geodesics.SprayDistanceBound
 
 namespace OAI
 

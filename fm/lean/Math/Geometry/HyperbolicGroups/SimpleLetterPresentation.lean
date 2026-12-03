@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.CoreWordGraph
+import Geometry.HyperbolicGroups.CoreWordGraph
 
 namespace OAI
 

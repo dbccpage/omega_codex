@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.RadialMeanCenterBarrier
-import analysis.coulomb_ionization.localization.PosteriorFreshTestBarrier
+import Analysis.CoulombIonization.RadialBounds.RadialMeanCenterBarrier
+import Analysis.CoulombIonization.Localization.PosteriorFreshTestBarrier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.ModFiveStripBound
-import number_theory.two_point.fourier.ModFiveContourKernel
+import NumberTheory.TwoPoint.Fourier.ModFiveStripBound
+import NumberTheory.TwoPoint.Fourier.ModFiveContourKernel
 
 namespace OAI
 

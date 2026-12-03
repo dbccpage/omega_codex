@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CentralExtensionTransgressionExact
-import group_theory.polycyclic_recognition.geometry.IntegralAbelianBarBoundary
+import GroupTheory.PolycyclicRecognition.Algebra.CentralExtensionTransgressionExact
+import GroupTheory.PolycyclicRecognition.Geometry.IntegralAbelianBarBoundary
 
 namespace OAI
 

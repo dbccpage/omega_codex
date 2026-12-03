@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideSignedCore
-import hierarchy.ProtocolRAMChargedCoreHeader
+import Hierarchy.ProbeFixedWideSignedCore
+import Hierarchy.ProtocolRAMChargedCoreHeader
 
 namespace OAI
 /-! # Every original core header field on the replayed terminal memory -/

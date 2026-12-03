@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.CalabiCutoffAlgebra
-import geometry.prescribed_potential.RealFrameScalar
+import Geometry.PrescribedPotential.CalabiCutoffAlgebra
+import Geometry.PrescribedPotential.RealFrameScalar
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import topology.coarse_assembly.StructureQuotient
+import Topology.CoarseAssembly.StructureQuotient
 import Mathlib.Analysis.CStarAlgebra.Spectrum
 
 namespace OAI

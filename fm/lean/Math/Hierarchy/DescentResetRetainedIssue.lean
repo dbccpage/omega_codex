@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRetainedRead
-import hierarchy.DescentResetRetainedNames
+import Hierarchy.DescentResetRetainedRead
+import Hierarchy.DescentResetRetainedNames
 
 namespace OAI
 /-! # Reset operand source closure from the seven previous fields and primitive node records -/

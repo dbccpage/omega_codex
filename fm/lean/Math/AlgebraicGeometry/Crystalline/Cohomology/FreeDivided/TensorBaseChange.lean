@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.free_divided.Basis
+import AlgebraicGeometry.Crystalline.Cohomology.FreeDivided.Basis
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.RingTheory.TensorProduct.Basic
 import Mathlib.RingTheory.Localization.BaseChange

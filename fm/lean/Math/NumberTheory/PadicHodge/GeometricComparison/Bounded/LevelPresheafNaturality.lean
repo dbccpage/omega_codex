@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.bounded.LevelDiagramNaturality
-import number_theory.padic_hodge.geometric_comparison.RelativeComplex
-import number_theory.padic_hodge.integral_comparison.bounded_level.FrameRestriction
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.LevelDiagramNaturality
+import NumberTheory.PadicHodge.GeometricComparison.RelativeComplex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.FrameRestriction
 
 /-! # Level Presheaf Naturality -/
 

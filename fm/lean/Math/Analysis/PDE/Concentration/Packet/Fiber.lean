@@ -1,6 +1,6 @@
-import analysis.pde.concentration.physical.LatticeCurrent
-import analysis.pde.concentration.SpatialSplit
-import analysis.pde.concentration.RegularizedDensity
+import Analysis.PDE.Concentration.Physical.LatticeCurrent
+import Analysis.PDE.Concentration.SpatialSplit
+import Analysis.PDE.Concentration.RegularizedDensity
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

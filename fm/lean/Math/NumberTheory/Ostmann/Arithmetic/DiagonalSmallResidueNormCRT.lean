@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.DiagonalSmallResidueNormProduct
+import NumberTheory.Ostmann.Arithmetic.DiagonalSmallResidueNormProduct
 
 namespace OAI
 

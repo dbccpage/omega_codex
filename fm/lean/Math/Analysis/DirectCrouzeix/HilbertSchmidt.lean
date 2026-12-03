@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.PolynomialCalculus
+import Analysis.DirectCrouzeix.PolynomialCalculus
 
 namespace OAI
 

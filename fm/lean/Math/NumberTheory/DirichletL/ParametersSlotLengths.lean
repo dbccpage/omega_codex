@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.Parameters
+import NumberTheory.DirichletL.Parameters
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.BigOperators.Field
 

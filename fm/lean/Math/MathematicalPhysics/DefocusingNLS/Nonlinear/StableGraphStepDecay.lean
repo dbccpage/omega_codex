@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffGlobalOrbit
-import mathematical_physics.defocusing_nls.nonlinear.CutoffStepRemainder
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffGlobalOrbit
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffStepRemainder
 
 namespace OAI
 

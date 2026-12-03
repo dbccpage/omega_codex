@@ -1,5 +1,5 @@
-import analysis.pde.concentration.CompactJets
-import analysis.pde.green.LocalExtension
+import Analysis.PDE.Concentration.CompactJets
+import Analysis.PDE.Green.LocalExtension
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.calculus.FieldTails
+import Probability.SKRatio.Calculus.FieldTails
 
 namespace OAI
 

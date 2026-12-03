@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMTapeSortBoundary
-import computability.vpvnp.RAMTapeSortLayerDispatch
-import computability.vpvnp.RAMTapeSortLayerRowsPorts
-import computability.vpvnp.RAMTapeSortSchedule
+import Computability.VPVNP.RAMTapeSortBoundary
+import Computability.VPVNP.RAMTapeSortLayerDispatch
+import Computability.VPVNP.RAMTapeSortLayerRowsPorts
+import Computability.VPVNP.RAMTapeSortSchedule
 
 /-! # Registers shared by the boundary moves and row traversal of a sorting stage
 

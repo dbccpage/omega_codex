@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.Coproduct
-import algebraic_geometry.abelian_scheme.tate_comparison.FormsAffineLocality
-import representation_theory.theta.geometric.Geometry
+import AlgebraicGeometry.PELModuli.IntegralModel.Coproduct
+import AlgebraicGeometry.AbelianScheme.TateComparison.FormsAffineLocality
+import RepresentationTheory.Theta.Geometric.Geometry
 
 /-! # Component Form Faithfulness -/
 

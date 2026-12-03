@@ -1,4 +1,4 @@
-import analysis.naimark.CAR
+import Analysis.Naimark.CAR
 
 namespace OAI
 

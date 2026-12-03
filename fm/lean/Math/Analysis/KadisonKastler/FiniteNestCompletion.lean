@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.NestCornerExtension
+import Analysis.KadisonKastler.NestCornerExtension
 
 namespace OAI
 

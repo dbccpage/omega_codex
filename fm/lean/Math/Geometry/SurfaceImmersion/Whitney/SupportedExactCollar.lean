@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.CompactExactCollar
-import geometry.surface_immersion.whitney.AxisCollarJet
-import geometry.surface_immersion.geometry.CompactAxisRectangle
+import Geometry.SurfaceImmersion.Whitney.CompactExactCollar
+import Geometry.SurfaceImmersion.Whitney.AxisCollarJet
+import Geometry.SurfaceImmersion.Geometry.CompactAxisRectangle
 
 namespace OAI
 

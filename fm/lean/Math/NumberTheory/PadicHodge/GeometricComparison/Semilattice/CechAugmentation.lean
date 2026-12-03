@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.semilattice.CechContraction
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.Augmentation
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.CechContraction
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.Augmentation
 import Mathlib.Algebra.Homology.QuasiIso
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 import Mathlib.Algebra.Homology.ShortComplex.Abelian

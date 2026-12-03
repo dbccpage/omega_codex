@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.packing.Frame
-import linear_algebra.matrix_exponent.sphere.install.Ledger
-import linear_algebra.matrix_exponent.sphere.surface.Remnants
+import LinearAlgebra.MatrixExponent.Packing.Frame
+import LinearAlgebra.MatrixExponent.Sphere.Install.Ledger
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Remnants
 
 /-! # Inserting a finite family of isolated scalar tables -/
 

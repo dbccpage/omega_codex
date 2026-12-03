@@ -1,5 +1,5 @@
-import hierarchy.DegreeBorder
-import computability.border_vnp.TransferIntegerGraph
+import Hierarchy.DegreeBorder
+import Computability.BorderVNP.TransferIntegerGraph
 
 namespace OAI
 /-! # Projecting a homogeneous target in the degree-component border model -/

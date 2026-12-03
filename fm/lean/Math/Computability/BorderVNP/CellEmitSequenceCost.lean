@@ -1,5 +1,5 @@
-import computability.border_vnp.CellEmitListCost
-import computability.border_vnp.CellEmitLists
+import Computability.BorderVNP.CellEmitListCost
+import Computability.BorderVNP.CellEmitLists
 
 /-! # Indexed command sequences on the actual native compiler -/
 

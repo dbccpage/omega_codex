@@ -1,4 +1,4 @@
-import analysis.henon_emden.UniformBounds
+import Analysis.HenonEmden.UniformBounds
 
 namespace OAI
 

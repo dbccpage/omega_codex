@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.LayerVector
+import Topology.ArtinGroups.Complexes.LayerVector
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalMixedObservation
+import Analysis.HardSphere.Allocation.PhysicalMixedObservation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.HomologyNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.CechNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.HomologyNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.CechNaturality
 
 /-! # Zariski Comparison -/
 

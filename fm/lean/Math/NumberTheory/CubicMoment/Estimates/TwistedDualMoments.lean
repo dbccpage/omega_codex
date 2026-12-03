@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TwistedIdealMatch
-import number_theory.cubic_moment.estimates.PrimaryIdealMoments
+import NumberTheory.CubicMoment.Estimates.TwistedIdealMatch
+import NumberTheory.CubicMoment.Estimates.PrimaryIdealMoments
 
 namespace OAI
 

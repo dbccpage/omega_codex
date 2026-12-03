@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MonoStalkSections
-import algebraic_geometry.picard.theta_construction.RelativeFrameClassification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MonoStalkSections
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeFrameClassification
 
 /-! # Stalk Frames -/
 

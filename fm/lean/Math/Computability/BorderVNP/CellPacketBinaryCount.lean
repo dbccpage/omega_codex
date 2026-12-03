@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketReadMany
+import Computability.BorderVNP.CellPacketReadMany
 
 /-! # Reading a binary list length into a private unary counter
 

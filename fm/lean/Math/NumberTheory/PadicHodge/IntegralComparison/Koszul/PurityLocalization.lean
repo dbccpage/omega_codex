@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.koszul.CoordinateBaseChange
-import number_theory.padic_hodge.integral_comparison.TopCycleBaseChange
-import number_theory.padic_hodge.integral_comparison.koszul.DeterminantTransition
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.CoordinateBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.TopCycleBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.DeterminantTransition
 
 /-! # Purity Localization -/
 

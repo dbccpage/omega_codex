@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.CubicBoxOrbitFactors
+import Combinatorics.Progressions.Geometry.CubicBoxOrbitFactors
 
 namespace OAI
 

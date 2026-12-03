@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittFrameReduction
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittTupleFlatness
-import number_theory.padic_hodge.integral_comparison.crystalline.ReductionIsoKernel
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittFrameReduction
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittTupleFlatness
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ReductionIsoKernel
 
 /-! # Witt Tuple Reduction -/
 

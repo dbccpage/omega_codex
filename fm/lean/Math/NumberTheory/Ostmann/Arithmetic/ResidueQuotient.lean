@@ -1,5 +1,5 @@
 import Mathlib.Data.ZMod.Basic
-import number_theory.ostmann.arithmetic.ArithmeticPrecision
+import NumberTheory.Ostmann.Arithmetic.ArithmeticPrecision
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.FixedLoop
-import analysis.matrix_signing.encoding.BinaryEncoding
+import Analysis.MatrixSigning.Machines.FixedLoop
+import Analysis.MatrixSigning.Encoding.BinaryEncoding
 
 namespace OAI
 

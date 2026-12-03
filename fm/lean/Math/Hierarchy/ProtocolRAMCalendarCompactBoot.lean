@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarCompactRun
-import hierarchy.ProbeStageCompact
+import Hierarchy.ProtocolRAMCalendarCompactRun
+import Hierarchy.ProbeStageCompact
 
 namespace OAI
 /-! # Operations used by the counted calendar admission program -/

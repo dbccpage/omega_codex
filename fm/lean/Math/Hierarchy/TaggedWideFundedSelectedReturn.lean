@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideFundedLocalReturn
-import hierarchy.TaggedWideFundedPrivateCells
-import hierarchy.TaggedWideFundedPathCases
-import hierarchy.TaggedWideSelectedReturnRoom
-import hierarchy.TaggedWideParentFullCPUs
+import Hierarchy.TaggedWideFundedLocalReturn
+import Hierarchy.TaggedWideFundedPrivateCells
+import Hierarchy.TaggedWideFundedPathCases
+import Hierarchy.TaggedWideSelectedReturnRoom
+import Hierarchy.TaggedWideParentFullCPUs
 
 namespace OAI
 /-! # The original paid CPU on a selected path of its installed zero-filled tape -/

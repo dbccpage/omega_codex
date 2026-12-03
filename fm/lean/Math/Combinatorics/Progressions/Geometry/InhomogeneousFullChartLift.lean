@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.FullChartPolynomialLiftControl
+import Combinatorics.Progressions.Polynomial.FullChartPolynomialLiftControl
 
 namespace OAI
 

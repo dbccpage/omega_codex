@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.ElementaryIntertwining
-import analysis.weak_infiniteness.TensorNorm
+import Analysis.WeakInfiniteness.ElementaryIntertwining
+import Analysis.WeakInfiniteness.TensorNorm
 
 namespace OAI
 

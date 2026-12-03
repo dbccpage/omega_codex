@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.OneCovectorAntiProjection
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.InsertionCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.OneCovectorAntiProjection
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.InsertionCoordinates
 
 /-! # Projection Coordinates -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_drop.Limit
-import analysis.jiang_su.dimension_drop.TraceExistence
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionDrop.Limit
+import Analysis.JiangSu.DimensionDrop.TraceExistence
 
 namespace OAI
 

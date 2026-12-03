@@ -1,4 +1,4 @@
-import probability.sle.loewner.ActualRadiusStops
+import Probability.SLE.Loewner.ActualRadiusStops
 
 namespace OAI
 

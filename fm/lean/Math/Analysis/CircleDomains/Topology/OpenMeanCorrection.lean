@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.OpenMeanCircleSmoothing
-import analysis.circle_domains.topology.LocalPlaneCorrection
+import Analysis.CircleDomains.Sobolev.OpenMeanCircleSmoothing
+import Analysis.CircleDomains.Topology.LocalPlaneCorrection
 
 namespace OAI
 

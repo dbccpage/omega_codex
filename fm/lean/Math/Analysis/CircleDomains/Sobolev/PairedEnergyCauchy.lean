@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.StrongGradientEnergyLimit
+import Analysis.CircleDomains.Sobolev.StrongGradientEnergyLimit
 
 namespace OAI
 

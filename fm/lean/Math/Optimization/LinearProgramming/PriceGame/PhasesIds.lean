@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.PhasesTrace
-import optimization.linear_programming.price_game.PhasesSegment
+import Optimization.LinearProgramming.PriceGame.PhasesTrace
+import Optimization.LinearProgramming.PriceGame.PhasesSegment
 
 /-! Canonical permanent identifiers for all representatives selected for the charging proof.
 Two distinct skeletons have distinct IDs even if their numerical raw values are identical. -/

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.RecordedEnsemble
-import analysis.coulomb_radii.random_fields.EnsembleCauchy
-import analysis.coulomb_radii.field_analysis.RawRMS
+import Analysis.CoulombRadii.RandomFields.RecordedEnsemble
+import Analysis.CoulombRadii.RandomFields.EnsembleCauchy
+import Analysis.CoulombRadii.FieldAnalysis.RawRMS
 
 namespace OAI
 

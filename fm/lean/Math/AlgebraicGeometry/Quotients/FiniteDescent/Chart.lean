@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.GlobalQuotientOf
-import algebraic_geometry.quotients.finite_descent.QuotientTransitionsOpen
+import AlgebraicGeometry.Quotients.FiniteDescent.GlobalQuotientOf
+import AlgebraicGeometry.Quotients.FiniteDescent.QuotientTransitionsOpen
 
 /-! # Chart -/
 

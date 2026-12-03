@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.HighRankTraceTotal
-import number_theory.two_point.bounds.TraceCatalogMaps
+import NumberTheory.TwoPoint.Walks.HighRankTraceTotal
+import NumberTheory.TwoPoint.Bounds.TraceCatalogMaps
 
 namespace OAI
 

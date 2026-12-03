@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumManhattanRoute
-import computability.quantum_factoring.Procedure
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumManhattanRoute
+import Computability.QuantumFactoring.Procedure
 
 namespace OAI
 

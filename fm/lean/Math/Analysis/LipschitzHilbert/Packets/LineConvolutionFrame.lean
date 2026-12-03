@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineConvolutionContinuity
+import Analysis.LipschitzHilbert.Fourier.LineConvolutionContinuity
 
 namespace OAI
 

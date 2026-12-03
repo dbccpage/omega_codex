@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.SectionProjectiveCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SectionBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.SectionProjectiveCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SectionBaseChange
 
 /-! # Coordinate Projective Base Change -/
 

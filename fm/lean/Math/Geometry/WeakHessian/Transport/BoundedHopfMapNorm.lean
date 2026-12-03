@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.UpperGradientTendstoNorm
-import geometry.weak_hessian.transport.BoundedHopfMapLipschitz
+import Geometry.WeakHessian.Sobolev.UpperGradientTendstoNorm
+import Geometry.WeakHessian.Transport.BoundedHopfMapLipschitz
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.WeightedSupport
-import algorithms.subexponential_sat.NilpotentDefect
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.WeightedSupport
+import Algorithms.SubexponentialSAT.NilpotentDefect
 
 namespace OAI.Algorithms
 

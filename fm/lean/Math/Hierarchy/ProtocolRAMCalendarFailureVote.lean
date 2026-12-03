@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarThreshold
-import hierarchy.ProtocolRAMCalendarPriced
+import Hierarchy.ProtocolRAMCalendarThreshold
+import Hierarchy.ProtocolRAMCalendarPriced
 
 namespace OAI
 /-! # A repair vote measures the original failed-strip score words -/

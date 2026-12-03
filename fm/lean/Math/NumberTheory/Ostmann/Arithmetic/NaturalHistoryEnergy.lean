@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.NaturalFixedPivotEnergy
-import number_theory.ostmann.construction.UniformFixedPivotHistoryEnergy
+import NumberTheory.Ostmann.Construction.NaturalFixedPivotEnergy
+import NumberTheory.Ostmann.Construction.UniformFixedPivotHistoryEnergy
 
 namespace OAI
 

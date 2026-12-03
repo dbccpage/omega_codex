@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.FlatAnnularAlternativeEvents
+import Analysis.RieszRectifiability.Flatness.FlatAnnularAlternativeEvents
 
 namespace OAI
 

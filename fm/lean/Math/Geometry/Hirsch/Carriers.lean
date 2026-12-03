@@ -1,4 +1,4 @@
-import geometry.hirsch.Envelopes
+import Geometry.Hirsch.Envelopes
 
 noncomputable section
 

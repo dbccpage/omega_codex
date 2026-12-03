@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.boundary.Normal
-import analysis.pde.dirichlet.Derivative
+import Analysis.PDE.Dirichlet.Boundary.Normal
+import Analysis.PDE.Dirichlet.Derivative
 import Mathlib.Analysis.Calculus.Implicit
 
 open Filter Set

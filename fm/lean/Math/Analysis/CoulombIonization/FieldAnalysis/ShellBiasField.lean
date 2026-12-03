@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.ShellMeanStatistic
-import analysis.coulomb_ionization.radial_bounds.ShellBiasEnergy
+import Analysis.CoulombIonization.FieldAnalysis.ShellMeanStatistic
+import Analysis.CoulombIonization.RadialBounds.ShellBiasEnergy
 
 namespace OAI
 

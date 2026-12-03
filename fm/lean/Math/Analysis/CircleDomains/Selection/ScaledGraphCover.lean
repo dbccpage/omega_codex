@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.GraphCylinderCover
+import Analysis.CircleDomains.Selection.GraphCylinderCover
 import Mathlib.Analysis.Normed.Group.Basic
 
 namespace OAI

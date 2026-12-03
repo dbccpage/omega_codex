@@ -1,4 +1,4 @@
-import analysis.unitarizability.Regular
+import Analysis.Unitarizability.Regular
 import Mathlib.Analysis.InnerProductSpace.Basic
 import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 

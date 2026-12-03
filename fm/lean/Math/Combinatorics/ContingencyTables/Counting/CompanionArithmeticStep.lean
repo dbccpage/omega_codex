@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionArithmeticProposal
-import combinatorics.contingency_tables.counting.CompanionPhaseTrajectory
+import Combinatorics.ContingencyTables.Counting.CompanionArithmeticProposal
+import Combinatorics.ContingencyTables.Counting.CompanionPhaseTrajectory
 
 namespace OAI
 

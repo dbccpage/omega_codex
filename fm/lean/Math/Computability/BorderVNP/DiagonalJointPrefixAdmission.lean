@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalJointSparseWindow
-import computability.border_vnp.DiagonalNativeBootPinStart
-import computability.border_vnp.DiagonalPreparedBroadcastAdmission
-import computability.border_vnp.DiagonalSignedPublishedWriter
+import Computability.BorderVNP.DiagonalJointSparseWindow
+import Computability.BorderVNP.DiagonalNativeBootPinStart
+import Computability.BorderVNP.DiagonalPreparedBroadcastAdmission
+import Computability.BorderVNP.DiagonalSignedPublishedWriter
 
 /-! # Admission of the directory reached by a joint signed prefix -/
 

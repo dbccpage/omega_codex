@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.calculus.PartialDerivatives
-import analysis.biholder_transport.linear_algebra.Calculus
+import Analysis.BiholderTransport.Calculus.PartialDerivatives
+import Analysis.BiholderTransport.LinearAlgebra.Calculus
 
 namespace OAI
 

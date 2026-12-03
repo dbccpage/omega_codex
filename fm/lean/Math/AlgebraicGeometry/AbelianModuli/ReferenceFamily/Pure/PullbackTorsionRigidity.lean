@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.pure.GeometricRigidity
-import algebraic_geometry.abelian_moduli.reference_family.PureTorsionRigidity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.GeometricRigidity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PureTorsionRigidity
 
 /-! # Pullback Torsion Rigidity -/
 

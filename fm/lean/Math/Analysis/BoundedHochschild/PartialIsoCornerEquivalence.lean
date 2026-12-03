@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.CornerEquivalences
+import Analysis.BoundedHochschild.CornerEquivalences
 
 namespace OAI
 

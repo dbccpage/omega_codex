@@ -1,4 +1,4 @@
-import probability.spanning_forest.WeightedTreeTransport
+import Probability.SpanningForest.WeightedTreeTransport
 
 namespace OAI
 

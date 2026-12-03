@@ -1,4 +1,4 @@
-import algebraic_geometry.albanese.construction.GeneratedClosed
+import AlgebraicGeometry.Albanese.Construction.GeneratedClosed
 
 /-! # Generating Words -/
 

@@ -1,5 +1,5 @@
-import measure_theory.dyadic_avoidance.GridStability
-import measure_theory.dyadic_avoidance.GridSeparation
+import MeasureTheory.DyadicAvoidance.GridStability
+import MeasureTheory.DyadicAvoidance.GridSeparation
 
 namespace OAI
 

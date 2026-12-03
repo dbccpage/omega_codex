@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DegreeGeneratedRelations
-import algebraic_geometry.abelian_moduli.hilbert_construction.free.HomogeneousQuotients
-import algebraic_geometry.abelian_moduli.hilbert_construction.TruncationReconstruction
-import algebraic_geometry.hilbert_scheme.presentations.uniform.FamilyGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DegreeGeneratedRelations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Free.HomogeneousQuotients
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TruncationReconstruction
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.FamilyGeneration
 
 /-! # Generated Coordinates -/
 

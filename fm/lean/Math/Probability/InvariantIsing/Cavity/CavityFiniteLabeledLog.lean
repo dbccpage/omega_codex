@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteLogEvaluation
-import probability.invariant_ising.cavity.CavityLabeledLog
+import Probability.InvariantIsing.Cavity.CavityFiniteLogEvaluation
+import Probability.InvariantIsing.Cavity.CavityLabeledLog
 
 namespace OAI
 

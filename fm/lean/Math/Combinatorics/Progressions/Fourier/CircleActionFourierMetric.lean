@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CircleFejerAverage
+import Combinatorics.Progressions.Estimates.CircleFejerAverage
 
 namespace OAI
 

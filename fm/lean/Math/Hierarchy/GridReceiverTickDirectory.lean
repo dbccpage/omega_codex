@@ -1,9 +1,9 @@
-import hierarchy.GridReceiverDirectoryFrame
-import hierarchy.GridReceiverDirectoryOrder
-import hierarchy.GridPinNativeLoops
-import hierarchy.GridReceiverDirectoryROM
-import hierarchy.GridSimulationAssign
-import hierarchy.GridRegisteredCosts
+import Hierarchy.GridReceiverDirectoryFrame
+import Hierarchy.GridReceiverDirectoryOrder
+import Hierarchy.GridPinNativeLoops
+import Hierarchy.GridReceiverDirectoryROM
+import Hierarchy.GridSimulationAssign
+import Hierarchy.GridRegisteredCosts
 
 namespace OAI
 /-! # Native class-major selection of the receiving tick's terminal roots

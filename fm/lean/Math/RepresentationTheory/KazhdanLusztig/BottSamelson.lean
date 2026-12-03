@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.Frobenius
+import RepresentationTheory.KazhdanLusztig.Frobenius
 
 namespace OAI
 

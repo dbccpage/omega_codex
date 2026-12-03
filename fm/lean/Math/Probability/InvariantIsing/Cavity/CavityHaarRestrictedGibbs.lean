@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavitySampledBlocks
-import probability.invariant_ising.cavity.CavityHaarRestrictedModel
-import probability.invariant_ising.cavity.CavityHaarRestrictedNumerator
+import Probability.InvariantIsing.Cavity.CavitySampledBlocks
+import Probability.InvariantIsing.Cavity.CavityHaarRestrictedModel
+import Probability.InvariantIsing.Cavity.CavityHaarRestrictedNumerator
 
 namespace OAI
 

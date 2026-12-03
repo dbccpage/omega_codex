@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.OmegaPowerSyntax
+import Computability.DegreeRigidity.OrdinalCodes.OmegaPowerSyntax
 
 namespace OAI
 

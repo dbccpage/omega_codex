@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.SmallAdditionCount
-import number_theory.joint_dickman.amplification.CandidateMultiplicity
-import number_theory.joint_dickman.amplification.MarkovRemainders
+import NumberTheory.JointDickman.Amplification.SmallAdditionCount
+import NumberTheory.JointDickman.Amplification.CandidateMultiplicity
+import NumberTheory.JointDickman.Amplification.MarkovRemainders
 
 namespace OAI
 

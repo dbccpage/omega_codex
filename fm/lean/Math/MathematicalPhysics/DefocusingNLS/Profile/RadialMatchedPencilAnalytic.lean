@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakOperator
-import mathematical_physics.defocusing_nls.spectrum.SpectralLowerOrderAnalytic
-import mathematical_physics.defocusing_nls.spectrum.SpectralCompactPencil
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakOperator
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLowerOrderAnalytic
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCompactPencil
 
 namespace OAI
 

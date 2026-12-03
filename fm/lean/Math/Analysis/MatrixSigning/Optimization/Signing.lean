@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.optimization.NormalizedRun
-import analysis.matrix_signing.optimization.Coordinates
+import Analysis.MatrixSigning.Optimization.NormalizedRun
+import Analysis.MatrixSigning.Optimization.Coordinates
 
 namespace OAI
 

@@ -1,12 +1,12 @@
 import Mathlib.Analysis.Convex.SpecificFunctions.Basic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Series
 import Mathlib.Data.Fintype.BigOperators
-import linear_algebra.matrix_exponent.prices.motion.TreePrice
+import LinearAlgebra.MatrixExponent.Prices.Motion.TreePrice
 import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.LinearAlgebra.Matrix.Kronecker
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Algebra.BigOperators.Fin
-import linear_algebra.matrix_exponent.rectangle.speedup.Dense
+import LinearAlgebra.MatrixExponent.Rectangle.Speedup.Dense
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-! # Concentration of additive grades on finite words -/

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.PreparedCachedKernelWork
-import combinatorics.edit_approximation.refinement.PhysicalCachedWords
+import Combinatorics.EditApproximation.Geometry.PreparedCachedKernelWork
+import Combinatorics.EditApproximation.Refinement.PhysicalCachedWords
 
 namespace OAI
 

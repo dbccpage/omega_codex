@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.GraphHilbertBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.GraphHilbertBaseChange
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Embedded Graph Families -/

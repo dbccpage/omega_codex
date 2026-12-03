@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.IntegralFrameCoordinates
-import representation_theory.weil.adelic_splitting.QuadraticTopology
+import RepresentationTheory.Theta.Adelic.IntegralFrameCoordinates
+import RepresentationTheory.Weil.AdelicSplitting.QuadraticTopology
 
 /-! # Tensor Frame Topology -/
 

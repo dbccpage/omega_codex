@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_module.MatchingRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_module.MapValueFunctoriality
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_module.IsoValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_module.MapRefinement
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.IsoSlicePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenModule.MatchingRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenModule.MapValueFunctoriality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenModule.IsoValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenModule.MapRefinement
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.IsoSlicePullback
 
 /-! # Cech Object Descent -/
 

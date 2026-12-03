@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.HaarPolynomialMomentShift
+import Probability.InvariantIsing.Haar.HaarPolynomialMomentShift
 
 namespace OAI
 

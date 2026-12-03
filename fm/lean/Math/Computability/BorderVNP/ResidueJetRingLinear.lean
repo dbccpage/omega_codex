@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueJetRing
+import Computability.BorderVNP.ResidueJetRing
 
 /-! # Discarding higher-order terms in the top coordinate product
 

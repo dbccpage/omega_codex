@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ComplexCharacterLift
-import group_theory.polycyclic_recognition.geometry.ComplexTriangularExponential
+import GroupTheory.PolycyclicRecognition.Algebra.ComplexCharacterLift
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexTriangularExponential
 
 namespace OAI
 

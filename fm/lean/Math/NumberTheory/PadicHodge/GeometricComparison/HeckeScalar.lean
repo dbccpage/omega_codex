@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.Geometry
-import number_theory.padic_hodge.geometric_comparison.de_rham.Int
-import number_theory.padic_hodge.geometric_comparison.Linear
-import algebraic_geometry.betti.ProjectivePresentationCohomology
+import NumberTheory.PadicHodge.GeometricComparison.Geometry
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.Int
+import NumberTheory.PadicHodge.GeometricComparison.Linear
+import AlgebraicGeometry.Betti.ProjectivePresentationCohomology
 
 /-! # Hecke Scalar -/
 

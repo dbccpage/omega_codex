@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CompactPointedTestRecovery
-import geometry.rcd.sobolev.LocalGradientLipschitz
+import Geometry.RCD.Sobolev.CompactPointedTestRecovery
+import Geometry.RCD.Sobolev.LocalGradientLipschitz
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.GlobalBoundaryGlue
-import analysis.pde.variational.PeriodicLocalL2
+import Analysis.PDE.Weak.Elliptic.GlobalBoundaryGlue
+import Analysis.PDE.Variational.PeriodicLocalL2
 
 open Set Filter _root_.MeasureTheory
 open scoped Topology ContDiff

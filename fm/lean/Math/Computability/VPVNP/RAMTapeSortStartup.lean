@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMTapeCeilLog
-import computability.vpvnp.RAMTapeSortOffsets
-import computability.vpvnp.RAMTapeSortSchedule
-import computability.vpvnp.RAMTapeValidatorSetup
+import Computability.VPVNP.RAMTapeCeilLog
+import Computability.VPVNP.RAMTapeSortOffsets
+import Computability.VPVNP.RAMTapeSortSchedule
+import Computability.VPVNP.RAMTapeValidatorSetup
 
 /-! # Preparing the bitonic sorter from the site's public registers
 

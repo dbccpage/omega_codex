@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTerminalPrefixLayout
-import computability.vpvnp.PairTerminalStageReverse
+import Computability.VPVNP.PairTerminalPrefixLayout
+import Computability.VPVNP.PairTerminalStageReverse
 
 /-!
 # The first two stages of the linked terminal pair program

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.HomotopyCollarDerivative
-import geometry.surface_immersion.whitney.TransverseRuledSurface
+import Geometry.SurfaceImmersion.Whitney.HomotopyCollarDerivative
+import Geometry.SurfaceImmersion.Whitney.TransverseRuledSurface
 
 namespace OAI
 

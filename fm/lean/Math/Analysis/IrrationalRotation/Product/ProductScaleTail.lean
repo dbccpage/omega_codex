@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.product.ProductScaleConsequences
-import analysis.irrational_rotation.sampling.BlockPhaseConstruction
+import Analysis.IrrationalRotation.Product.ProductScaleConsequences
+import Analysis.IrrationalRotation.Sampling.BlockPhaseConstruction
 
 namespace OAI
 

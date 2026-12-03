@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.Folding
-import computability.min_uncut.encoding.BinaryLinear
+import Computability.MinUncut.PCP.Folding
+import Computability.MinUncut.Encoding.BinaryLinear
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.near_square_root.InterchangeROMBinaryBudget
-import computability.near_square_root.InterchangeROMBinaryFamily
-import computability.near_square_root.InterchangeROMRecursionThick
-import computability.near_square_root.InterchangePackedRequest
-import computability.near_square_root.InterchangeROMTableArithmetic
+import Computability.NearSquareRoot.InterchangeROMBinaryBudget
+import Computability.NearSquareRoot.InterchangeROMBinaryFamily
+import Computability.NearSquareRoot.InterchangeROMRecursionThick
+import Computability.NearSquareRoot.InterchangePackedRequest
+import Computability.NearSquareRoot.InterchangeROMTableArithmetic
 
 /-! # Native thick requests in a selected family of binary rectangle programs -/
 

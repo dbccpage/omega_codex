@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPublicEndpoint
-import computability.border_vnp.ShortenStaticRowsAccess
-import computability.border_vnp.ParseBatchRawWord
+import Computability.BorderVNP.ShortenPublicEndpoint
+import Computability.BorderVNP.ShortenStaticRowsAccess
+import Computability.BorderVNP.ParseBatchRawWord
 
 /-!
 # Endpoint reads in the public rows of a sewn pack

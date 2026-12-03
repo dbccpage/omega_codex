@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryTensorVertex
-import algebra.finitistic.ordinary.OrdinaryBalancedActions
+import Algebra.Finitistic.Ordinary.OrdinaryTensorVertex
+import Algebra.Finitistic.Ordinary.OrdinaryBalancedActions
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarCandidateEmissionInputs
-import computability.border_vnp.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalCalendarCandidateEmissionInputs
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
 
 /-! # The registered geometry header and range on the signed planner -/
 

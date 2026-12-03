@@ -1,4 +1,4 @@
-import algebra.determinantal.DeterminantFields
+import Algebra.Determinantal.DeterminantFields
 
 namespace OAI
 

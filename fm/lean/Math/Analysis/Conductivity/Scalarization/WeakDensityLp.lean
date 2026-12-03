@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.CompactUpdateLp
-import analysis.conductivity.scalarization.WeakCellFast
+import Analysis.Conductivity.Sobolev.CompactUpdateLp
+import Analysis.Conductivity.Scalarization.WeakCellFast
 
 namespace OAI
 

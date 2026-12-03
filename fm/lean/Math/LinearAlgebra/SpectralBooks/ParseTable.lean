@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.BorderCircuit
+import LinearAlgebra.SpectralBooks.BorderCircuit
 import Mathlib.Algebra.MvPolynomial.Degrees
 
 /-! # Integral graded parse tables for homogeneous circuit outputs

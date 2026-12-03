@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.LocalizedComponentSection
-import algebraic_geometry.pel_moduli.integral_model.ComponentAlbaneseBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.LocalizedComponentSection
+import AlgebraicGeometry.PELModuli.IntegralModel.ComponentAlbaneseBaseChange
 
 /-! # Localized Component Comparison -/
 

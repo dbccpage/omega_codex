@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.site_tensor.SumDef
+import LinearAlgebra.SpectralBooks.SiteTensor.SumDef
 import Mathlib.Logic.Equiv.Sum
 
 /-! # Tensor product distributes over the direct sum

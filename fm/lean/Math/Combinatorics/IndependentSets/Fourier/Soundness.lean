@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.fourier.Game
-import combinatorics.independent_sets.encoding.Concrete
+import Combinatorics.IndependentSets.Fourier.Game
+import Combinatorics.IndependentSets.Encoding.Concrete
 
 namespace OAI
 

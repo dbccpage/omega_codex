@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.RationalHomologyDimension
-import group_theory.polycyclic_recognition.algebra.NilpotentAbelianQuotientRank
-import group_theory.polycyclic_recognition.lattices.IntegralLatticePowerIndex
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalHomologyDimension
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentAbelianQuotientRank
+import GroupTheory.PolycyclicRecognition.Lattices.IntegralLatticePowerIndex
 
 namespace OAI
 

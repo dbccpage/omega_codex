@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SpinTranslations
+import MathematicalPhysics.Heisenberg.SpinTranslations
 
 namespace OAI
 

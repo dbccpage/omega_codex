@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.ResidualCoefficientTransform
-import algebraic_geometry.resolution.blowups.etale.Monomial
-import algebraic_geometry.resolution.blowups.etale.CoefficientStep
+import AlgebraicGeometry.Resolution.Blowups.ResidualCoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.Etale.Monomial
+import AlgebraicGeometry.Resolution.Blowups.Etale.CoefficientStep
 
 /-! # Monomial Residual Transform -/
 

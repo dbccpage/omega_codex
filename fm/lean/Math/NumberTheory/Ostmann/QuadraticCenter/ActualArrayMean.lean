@@ -1,8 +1,8 @@
-import number_theory.ostmann.quadratic_center.ActualAmplifiedDistinct
-import number_theory.ostmann.quadratic_center.ActualArrayMeanScales
-import number_theory.ostmann.quadratic_center.ActualArrayResidues
-import number_theory.ostmann.quadratic_center.PrimeBlockCenter
-import number_theory.ostmann.quadratic_center.PrimeProductArrays
+import NumberTheory.Ostmann.QuadraticCenter.ActualAmplifiedDistinct
+import NumberTheory.Ostmann.QuadraticCenter.ActualArrayMeanScales
+import NumberTheory.Ostmann.QuadraticCenter.ActualArrayResidues
+import NumberTheory.Ostmann.QuadraticCenter.PrimeBlockCenter
+import NumberTheory.Ostmann.QuadraticCenter.PrimeProductArrays
 
 namespace OAI
 

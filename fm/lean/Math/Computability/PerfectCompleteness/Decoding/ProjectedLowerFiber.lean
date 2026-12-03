@@ -1,7 +1,7 @@
-import computability.perfect_completeness.construction.ProjectedNodeEmbedding
-import computability.perfect_completeness.decoding.RightDecoderLemmas
-import computability.perfect_completeness.machines.LowerCutDecoderInput
-import computability.perfect_completeness.machines.LowerCutOwnInput
+import Computability.PerfectCompleteness.Construction.ProjectedNodeEmbedding
+import Computability.PerfectCompleteness.Decoding.RightDecoderLemmas
+import Computability.PerfectCompleteness.Machines.LowerCutDecoderInput
+import Computability.PerfectCompleteness.Machines.LowerCutOwnInput
 
 namespace OAI
 

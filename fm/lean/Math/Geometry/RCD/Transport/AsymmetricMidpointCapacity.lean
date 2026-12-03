@@ -1,5 +1,5 @@
-import geometry.rcd.transport.AsymmetricMidpointCompression
-import geometry.rcd.coordinates.Proper
+import Geometry.RCD.Transport.AsymmetricMidpointCompression
+import Geometry.RCD.Coordinates.Proper
 
 namespace OAI
 

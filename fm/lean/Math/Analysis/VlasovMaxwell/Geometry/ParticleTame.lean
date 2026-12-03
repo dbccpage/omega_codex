@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.flow.HighFlow
+import Analysis.VlasovMaxwell.Flow.HighFlow
 
 namespace OAI
 

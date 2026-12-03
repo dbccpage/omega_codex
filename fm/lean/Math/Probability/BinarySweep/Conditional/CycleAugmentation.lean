@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.conditional.PlacementCycleMoment
-import probability.binary_sweep.conditional.WeightedCycle
+import Probability.BinarySweep.Conditional.PlacementCycleMoment
+import Probability.BinarySweep.Conditional.WeightedCycle
 
 namespace OAI
 

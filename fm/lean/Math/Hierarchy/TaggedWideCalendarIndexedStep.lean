@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCalendarDatedState
-import hierarchy.TaggedWideCalendarSites
+import Hierarchy.TaggedWideCalendarDatedState
+import Hierarchy.TaggedWideCalendarSites
 
 namespace OAI
 /-! # Reading the two neighboring actual states at an indexed event -/

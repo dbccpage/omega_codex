@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.CheckedMembershipSeparation
-import computability.degree_rigidity.representation.CountableGroundGeneric
+import Computability.DegreeRigidity.Syntax.CheckedMembershipSeparation
+import Computability.DegreeRigidity.Representation.CountableGroundGeneric
 
 namespace OAI
 

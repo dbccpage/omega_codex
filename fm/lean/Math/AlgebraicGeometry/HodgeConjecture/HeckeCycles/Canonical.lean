@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AnalyticPullback
-import algebraic_geometry.complex_multiplication.hodge_comparison.OneSpanning
-import algebraic_geometry.complex_multiplication.hodge_comparison.Intersection
-import algebraic_geometry.complex_multiplication.hodge_comparison.BettiConjugation
-import algebraic_geometry.complex_multiplication.hodge_comparison.PositiveCohomologyConjugation
-import algebraic_topology.kunneth.ProjectiveFinitenessLe
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AnalyticPullback
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.OneSpanning
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Intersection
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.BettiConjugation
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PositiveCohomologyConjugation
+import AlgebraicTopology.Kunneth.ProjectiveFinitenessLe
 
 /-! # Canonical -/
 

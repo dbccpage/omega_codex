@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AnalyticPullback
-import algebraic_geometry.hodge_conjecture.hecke_cycles.theta.Matching
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AnalyticPullback
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Theta.Matching
 
 /-! # Theta Restriction -/
 

@@ -1,6 +1,6 @@
-import hierarchy.GridPinPublisherLayout
-import hierarchy.GridPinHeaderNative
-import hierarchy.GridSelfHeader
+import Hierarchy.GridPinPublisherLayout
+import Hierarchy.GridPinHeaderNative
+import Hierarchy.GridSelfHeader
 import Mathlib.Data.List.OfFn
 
 namespace OAI

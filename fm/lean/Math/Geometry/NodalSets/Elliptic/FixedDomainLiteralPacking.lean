@@ -1,5 +1,5 @@
-import geometry.nodal_sets.hausdorff.PlacedNodalCertificate
-import geometry.nodal_sets.waves.FixedDomainLatticeSuccessfulPacking
+import Geometry.NodalSets.Hausdorff.PlacedNodalCertificate
+import Geometry.NodalSets.Waves.FixedDomainLatticeSuccessfulPacking
 
 namespace OAI
 

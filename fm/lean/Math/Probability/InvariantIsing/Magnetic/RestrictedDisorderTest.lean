@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityDisorderMean
-import probability.invariant_ising.magnetic.RestrictedHaarSymmetry
+import Probability.InvariantIsing.Cavity.CavityDisorderMean
+import Probability.InvariantIsing.Magnetic.RestrictedHaarSymmetry
 
 namespace OAI
 

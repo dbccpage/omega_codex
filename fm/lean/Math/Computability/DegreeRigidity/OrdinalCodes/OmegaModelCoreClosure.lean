@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.OmegaModelCollapse
+import Computability.DegreeRigidity.OrdinalCodes.OmegaModelCollapse
 
 namespace OAI
 

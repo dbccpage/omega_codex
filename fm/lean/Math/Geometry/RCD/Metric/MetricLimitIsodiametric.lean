@@ -1,5 +1,5 @@
-import geometry.rcd.transport.MetricLimitCompactMidpoint
-import geometry.rcd.transport.ReflectedMidpointMass
+import Geometry.RCD.Transport.MetricLimitCompactMidpoint
+import Geometry.RCD.Transport.ReflectedMidpointMass
 
 namespace OAI
 

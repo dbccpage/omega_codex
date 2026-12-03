@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanWordLifts
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWordLifts
 
 namespace OAI
 

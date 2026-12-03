@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PermutationDiagramComparisonUniversal
-import number_theory.ostmann.conclusion.LowLevelBadPairs
+import NumberTheory.Ostmann.Arithmetic.PermutationDiagramComparisonUniversal
+import NumberTheory.Ostmann.Conclusion.LowLevelBadPairs
 
 namespace OAI
 

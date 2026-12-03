@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_zariski.CechBicomplex
-import algebraic_geometry.crystalline.cohomology.large.SheafTotalComparison
-import algebraic_geometry.crystalline.cohomology.SingleAugmentation
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineZariski.CechBicomplex
+import AlgebraicGeometry.Crystalline.Cohomology.Large.SheafTotalComparison
+import AlgebraicGeometry.Crystalline.Cohomology.SingleAugmentation
 
 /-! # Cech Total -/
 

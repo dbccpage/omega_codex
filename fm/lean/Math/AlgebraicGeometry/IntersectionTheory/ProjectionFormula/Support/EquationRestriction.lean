@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.stalk.PrimeQuotient
-import algebraic_geometry.intersection_theory.projection_formula.Supports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.PrimeQuotient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
 
 /-! # Equation Restriction -/
 

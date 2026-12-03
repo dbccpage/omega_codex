@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.RelativeDefectFilling
-import geometry.surface_immersion.whitney.OppositeIndexFrameFilling
+import Geometry.SurfaceImmersion.Geometry.RelativeDefectFilling
+import Geometry.SurfaceImmersion.Whitney.OppositeIndexFrameFilling
 
 namespace OAI
 

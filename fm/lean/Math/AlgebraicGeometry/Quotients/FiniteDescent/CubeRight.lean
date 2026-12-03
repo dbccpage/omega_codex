@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CubeLeft
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeLeft
 
 /-! # Cube Right -/
 

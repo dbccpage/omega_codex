@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.SquareCaseSum
-import number_theory.totient_asymptotic.SquareDiscardDecay
-import number_theory.totient_asymptotic.NormalInternalDiscard
+import NumberTheory.TotientAsymptotic.SquareCaseSum
+import NumberTheory.TotientAsymptotic.SquareDiscardDecay
+import NumberTheory.TotientAsymptotic.NormalInternalDiscard
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.ProjectionReflectionOrbit
-import analysis.kadison_kastler.UniformProjectionGap
-import analysis.kadison_kastler.PositiveConeFaithfulApproximation
-import analysis.kadison_kastler.PositiveReferenceModular
+import Analysis.KadisonKastler.ProjectionReflectionOrbit
+import Analysis.KadisonKastler.UniformProjectionGap
+import Analysis.KadisonKastler.PositiveConeFaithfulApproximation
+import Analysis.KadisonKastler.PositiveReferenceModular
 
 namespace OAI
 

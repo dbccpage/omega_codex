@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GroupBaseChange
-import algebraic_geometry.abelian_scheme.HomExtension
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GroupBaseChange
+import AlgebraicGeometry.AbelianScheme.HomExtension
 
 /-! # Neron Specialization -/
 

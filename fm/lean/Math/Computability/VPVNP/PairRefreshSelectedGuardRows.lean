@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshSelectedParser
-import computability.vpvnp.PairRefreshHookSelectedGuardLayout
+import Computability.VPVNP.PairRefreshSelectedParser
+import Computability.VPVNP.PairRefreshHookSelectedGuardLayout
 
 /-! # Published guard layouts of chronological refresh rows -/
 

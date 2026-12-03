@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.comparison.TracialProjectionStrictComparison
-import analysis.jiang_su.central_sequences.TracialIsometrySaturation
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Comparison.TracialProjectionStrictComparison
+import Analysis.JiangSu.CentralSequences.TracialIsometrySaturation
 
 namespace OAI
 

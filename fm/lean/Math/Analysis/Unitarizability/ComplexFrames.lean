@@ -1,5 +1,5 @@
-import analysis.unitarizability.FiniteSynthesis
-import analysis.unitarizability.SignMatrix
+import Analysis.Unitarizability.FiniteSynthesis
+import Analysis.Unitarizability.SignMatrix
 
 namespace OAI
 

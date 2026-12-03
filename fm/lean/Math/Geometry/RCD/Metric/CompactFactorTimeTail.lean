@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactEndpointKernelBounds
-import geometry.rcd.heat.CompactHeatFactors
+import Geometry.RCD.Heat.CompactEndpointKernelBounds
+import Geometry.RCD.Heat.CompactHeatFactors
 
 namespace OAI
 

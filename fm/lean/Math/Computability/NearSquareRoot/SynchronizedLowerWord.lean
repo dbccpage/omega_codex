@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedAxisWord
+import Computability.NearSquareRoot.SynchronizedAxisWord
 
 /-! # Expanding local pair stages into unconditional Walsh and phase slots
 

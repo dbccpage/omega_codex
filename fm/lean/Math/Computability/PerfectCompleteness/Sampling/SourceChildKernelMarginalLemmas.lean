@@ -1,7 +1,7 @@
-import computability.perfect_completeness.construction.SourceChildKernelLemmas
-import computability.perfect_completeness.decoding.ChildAssemblyProjection
-import computability.perfect_completeness.sampling.RationalFiniteLawLemmas
-import computability.perfect_completeness.sampling.SourceChildKernelLaw
+import Computability.PerfectCompleteness.Construction.SourceChildKernelLemmas
+import Computability.PerfectCompleteness.Decoding.ChildAssemblyProjection
+import Computability.PerfectCompleteness.Sampling.RationalFiniteLawLemmas
+import Computability.PerfectCompleteness.Sampling.SourceChildKernelLaw
 
 namespace OAI
 

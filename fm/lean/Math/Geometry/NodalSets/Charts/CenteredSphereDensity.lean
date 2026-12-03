@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.BaseChartFlux
-import geometry.nodal_sets.charts.CenteredSphereMetricLemmas
-import geometry.nodal_sets.elliptic.IndependentWeightedSmooth
+import Geometry.NodalSets.Charts.BaseChartFlux
+import Geometry.NodalSets.Charts.CenteredSphereMetricLemmas
+import Geometry.NodalSets.Elliptic.IndependentWeightedSmooth
 
 namespace OAI
 

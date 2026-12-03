@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.OrdinaryKernelSpecialization
+import AlgebraicGeometry.Isogenies.NeighborCounting.OrdinaryKernelSpecialization
 import Mathlib.Algebra.CharP.Algebra
 
 /-! # Residue Graph Specialization -/

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.process.TriangleHypergraphReindex
-import combinatorics.triangle_removal.stability.CavityWeight
-import combinatorics.triangle_removal.process.PathRequired
+import Combinatorics.TriangleRemoval.Process.TriangleHypergraphReindex
+import Combinatorics.TriangleRemoval.Stability.CavityWeight
+import Combinatorics.TriangleRemoval.Process.PathRequired
 
 namespace OAI
 

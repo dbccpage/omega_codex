@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.MatrixNearInclusion
-import analysis.kadison_kastler.MatrixCommutantDistance
-import analysis.kadison_kastler.NearInclusionDistance
+import Analysis.KadisonKastler.MatrixNearInclusion
+import Analysis.KadisonKastler.MatrixCommutantDistance
+import Analysis.KadisonKastler.NearInclusionDistance
 
 namespace OAI
 

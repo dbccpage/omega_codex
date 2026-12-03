@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.BilinearCube
+import NumberTheory.Ostmann.Supply.BilinearCube
 
 namespace OAI
 

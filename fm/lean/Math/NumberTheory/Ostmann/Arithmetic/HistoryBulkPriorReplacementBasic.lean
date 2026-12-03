@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPriorGrid
-import number_theory.ostmann.arithmetic.PrimeCellSmoothFreezing
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPriorGrid
+import NumberTheory.Ostmann.Arithmetic.PrimeCellSmoothFreezing
 
 namespace OAI
 

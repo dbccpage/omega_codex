@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.OppositeKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.Tuples
-import algebraic_geometry.isogenies.neighbor_counting.QuotientGraphs
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.OppositeKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.Tuples
+import AlgebraicGeometry.Isogenies.NeighborCounting.QuotientGraphs
 
 /-! # Base -/
 

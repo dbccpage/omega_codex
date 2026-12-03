@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredOperandSource
-import hierarchy.DescentDatedOperandProgram
+import Hierarchy.DescentRegisteredOperandSource
+import Hierarchy.DescentDatedOperandProgram
 
 namespace OAI
 /-! # Every fixed ordinary operand slot reads its genuine predecessor and preserves earlier returns -/

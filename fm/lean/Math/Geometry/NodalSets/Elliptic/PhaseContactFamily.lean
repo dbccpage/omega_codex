@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.EnvelopeContactJet
-import geometry.nodal_sets.elliptic.QuadraticFamily
+import Geometry.NodalSets.Elliptic.EnvelopeContactJet
+import Geometry.NodalSets.Elliptic.QuadraticFamily
 
 namespace OAI
 

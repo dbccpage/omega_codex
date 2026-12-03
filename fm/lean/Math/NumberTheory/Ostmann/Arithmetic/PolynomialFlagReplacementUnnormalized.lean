@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PolynomialFlagReplacementFiniteFamily
-import number_theory.ostmann.arithmetic.PolynomialFlagReplacementUnnormalizedFinite
+import NumberTheory.Ostmann.Arithmetic.PolynomialFlagReplacementFiniteFamily
+import NumberTheory.Ostmann.Arithmetic.PolynomialFlagReplacementUnnormalizedFinite
 
 namespace OAI
 

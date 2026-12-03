@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.AllocatedGeometricInputBudget
-import combinatorics.progressions.linear.JointRationalSpaceDefiningMatrix
-import combinatorics.progressions.linear.RankPreparationSizes
+import Combinatorics.Progressions.Geometry.AllocatedGeometricInputBudget
+import Combinatorics.Progressions.Linear.JointRationalSpaceDefiningMatrix
+import Combinatorics.Progressions.Linear.RankPreparationSizes
 
 namespace OAI
 

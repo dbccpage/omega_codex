@@ -1,6 +1,6 @@
-import computability.near_square_root.KernelPassFreeGeometry
-import computability.near_square_root.KernelPassChargedLabels
-import computability.near_square_root.KernelBinaryQueryTransfer
+import Computability.NearSquareRoot.KernelPassFreeGeometry
+import Computability.NearSquareRoot.KernelPassChargedLabels
+import Computability.NearSquareRoot.KernelBinaryQueryTransfer
 
 /-! # The compiled binary rectangle pencil
 

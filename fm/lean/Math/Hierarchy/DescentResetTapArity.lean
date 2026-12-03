@@ -1,4 +1,4 @@
-import hierarchy.DescentResetTapEmission
+import Hierarchy.DescentResetTapEmission
 
 namespace OAI
 /-! # Arity of the two physical reset tap instructions -/

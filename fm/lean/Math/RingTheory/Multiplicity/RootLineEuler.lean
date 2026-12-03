@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.RootHomogeneousCoordinates
+import RingTheory.Multiplicity.RootHomogeneousCoordinates
 
 namespace OAI
 

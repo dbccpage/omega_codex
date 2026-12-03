@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.PeriodicOval
+import Analysis.LienardCycles.PeriodicOval
 
 namespace OAI
 

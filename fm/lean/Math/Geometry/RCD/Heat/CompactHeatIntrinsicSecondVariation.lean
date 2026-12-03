@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatSecondVariationLimit
-import geometry.rcd.heat.CompactHeatLimitMeanDerivative
-import geometry.rcd.heat.CompactHeatIntrinsicSecondDerivative
+import Geometry.RCD.Heat.CompactHeatSecondVariationLimit
+import Geometry.RCD.Heat.CompactHeatLimitMeanDerivative
+import Geometry.RCD.Heat.CompactHeatIntrinsicSecondDerivative
 
 namespace OAI
 

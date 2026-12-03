@@ -1,4 +1,4 @@
-import algebra.modules.ElementaryDivisors
+import Algebra.Modules.ElementaryDivisors
 
 /-! # Lattice Bounds -/
 

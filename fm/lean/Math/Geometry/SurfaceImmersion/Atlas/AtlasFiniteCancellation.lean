@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.AtlasLinearizedMetric
-import geometry.surface_immersion.geometry.UnperturbedSolverFacts
-import geometry.surface_immersion.correction.FinitePolynomialCancellation
+import Geometry.SurfaceImmersion.Correction.AtlasLinearizedMetric
+import Geometry.SurfaceImmersion.Geometry.UnperturbedSolverFacts
+import Geometry.SurfaceImmersion.Correction.FinitePolynomialCancellation
 
 namespace OAI
 

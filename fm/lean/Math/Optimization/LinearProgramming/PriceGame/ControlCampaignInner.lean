@@ -1,8 +1,8 @@
-import optimization.linear_programming.price_game.ControlCampaignInnerRoot
-import optimization.linear_programming.price_game.ControlCampaignTrace
-import optimization.linear_programming.price_game.ControlCampaignGuardIntersection
-import optimization.linear_programming.price_game.ControlCampaignSafe
-import optimization.linear_programming.price_game.ControlCampaignTrialMarks
+import Optimization.LinearProgramming.PriceGame.ControlCampaignInnerRoot
+import Optimization.LinearProgramming.PriceGame.ControlCampaignTrace
+import Optimization.LinearProgramming.PriceGame.ControlCampaignGuardIntersection
+import Optimization.LinearProgramming.PriceGame.ControlCampaignSafe
+import Optimization.LinearProgramming.PriceGame.ControlCampaignTrialMarks
 
 /-! # Lifting verified per-trial kernel conditions to the whole adaptive controller -/
 namespace OAI

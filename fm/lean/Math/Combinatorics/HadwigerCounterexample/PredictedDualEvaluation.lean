@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.PredictedDualCoefficients
+import Combinatorics.HadwigerCounterexample.PredictedDualCoefficients
 
 namespace OAI
 

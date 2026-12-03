@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cascade.WeightedTrialLaw
-import probability.perceptron.variational.QuantileUpperTail
-import probability.perceptron.variational.GlobalContactLimit
+import Probability.Perceptron.Cascade.WeightedTrialLaw
+import Probability.Perceptron.Variational.QuantileUpperTail
+import Probability.Perceptron.Variational.GlobalContactLimit
 
 namespace OAI
 

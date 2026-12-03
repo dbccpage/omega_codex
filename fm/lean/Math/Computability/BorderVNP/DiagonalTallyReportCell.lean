@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallyReportCost
-import computability.border_vnp.DiagonalTallyReportPublish
-import computability.border_vnp.RoutingISATableEvents
+import Computability.BorderVNP.DiagonalTallyReportCost
+import Computability.BorderVNP.DiagonalTallyReportPublish
+import Computability.BorderVNP.RoutingISATableEvents
 
 /-! # Native execution and exact chronological choices of one owned cell -/
 

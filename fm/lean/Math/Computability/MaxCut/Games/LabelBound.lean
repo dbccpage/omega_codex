@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.Basic2
+import Computability.MaxCut.Games.Basic2
 
 namespace OAI
 

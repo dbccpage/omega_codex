@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorTerminalReplicaTransport
+import Probability.InvariantIsing.Arrays.TensorTerminalReplicaTransport
 
 namespace OAI
 

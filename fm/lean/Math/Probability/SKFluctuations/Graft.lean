@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.BoundaryCostCongr
+import Probability.SKFluctuations.BoundaryCostCongr
 
 namespace OAI
 

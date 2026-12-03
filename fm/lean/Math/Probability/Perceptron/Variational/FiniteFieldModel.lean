@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.pressure.PressureTransport
+import Probability.Perceptron.Pressure.PressureTransport
 
 namespace OAI
 

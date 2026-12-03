@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.RestrictedSimplexIntegration
-import algebraic_topology.products.Cup
+import AlgebraicTopology.Kunneth.RestrictedSimplexIntegration
+import AlgebraicTopology.Products.Cup
 
 /-! # Simplex Form Cochain -/
 

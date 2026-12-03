@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.CharacterTwists
-import number_theory.two_point.short_intervals.MRTTypicalCoarse
+import NumberTheory.TwoPoint.Bounds.CharacterTwists
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalCoarse
 import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamContractionPhysical
+import Computability.BorderVNP.TeamContractionPhysical
 
 /-! # Integer readout after the checked row dictionary -/
 

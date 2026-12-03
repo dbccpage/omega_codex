@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.TranslationInvariantProduct
+import NumberTheory.DukePrimeDegree.Dynamics.TranslationInvariantProduct
 
 namespace OAI
 

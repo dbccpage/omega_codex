@@ -1,5 +1,5 @@
-import geometry.coboundary.Chambers
-import combinatorics.coboundary.Joins
+import Geometry.Coboundary.Chambers
+import Combinatorics.Coboundary.Joins
 
 namespace OAI
 

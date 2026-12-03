@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistorySubdivisionSites
-import computability.border_vnp.PackedHistorySubdivisionHoles
+import Computability.BorderVNP.PackedHistorySubdivisionSites
+import Computability.BorderVNP.PackedHistorySubdivisionHoles
 
 /-! # A complete public Boolean subdivision of the actual site-routed input -/
 

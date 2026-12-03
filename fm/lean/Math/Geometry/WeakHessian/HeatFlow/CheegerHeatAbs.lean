@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.CheegerHeatMassNonneg
-import geometry.weak_hessian.measure.TendstoIntegralNormSub
+import Geometry.WeakHessian.HeatFlow.CheegerHeatMassNonneg
+import Geometry.WeakHessian.Measure.TendstoIntegralNormSub
 
 namespace OAI
 

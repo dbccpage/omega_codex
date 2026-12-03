@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.growth.Product
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Growth.Product
 
 namespace OAI
 

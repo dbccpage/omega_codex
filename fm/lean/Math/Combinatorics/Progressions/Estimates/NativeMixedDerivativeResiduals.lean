@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.CubicResidualPhase
+import Combinatorics.Progressions.Polynomial.CubicResidualPhase
 
 namespace OAI
 

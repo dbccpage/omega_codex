@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.BoundedRealifiedSquareOrbit
-import combinatorics.progressions.estimates.NativeCentralSeed
+import Combinatorics.Progressions.Estimates.BoundedRealifiedSquareOrbit
+import Combinatorics.Progressions.Estimates.NativeCentralSeed
 
 namespace OAI
 

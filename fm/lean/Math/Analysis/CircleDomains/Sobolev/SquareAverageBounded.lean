@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.SquareAverageLimit
+import Analysis.CircleDomains.Uniformization.SquareAverageLimit
 import Mathlib.MeasureTheory.Covering.DensityTheorem
 
 namespace OAI

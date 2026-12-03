@@ -1,4 +1,4 @@
-import hierarchy.DescentStageUnitCap
+import Hierarchy.DescentStageUnitCap
 
 namespace OAI
 /-! # Preserving each physical endpoint column under core unbundling -/

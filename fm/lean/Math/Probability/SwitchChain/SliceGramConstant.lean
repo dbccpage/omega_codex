@@ -1,5 +1,5 @@
-import probability.switch_chain.SliceCoefficientAlgebra
-import probability.switch_chain.SliceGramScalars
+import Probability.SwitchChain.SliceCoefficientAlgebra
+import Probability.SwitchChain.SliceGramScalars
 
 namespace OAI
 

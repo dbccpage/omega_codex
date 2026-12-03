@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.smooth.AffineDualProduct
-import algebraic_geometry.abelian_moduli.reference_family.product.FiberNormalization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.AffineDualProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.FiberNormalization
 
 /-! # Smooth Affine Dual Product -/
 

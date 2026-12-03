@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.EnhancementRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationTensorTwisting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.EnhancementRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationTensorTwisting
 
 /-! # Projective Restriction -/
 

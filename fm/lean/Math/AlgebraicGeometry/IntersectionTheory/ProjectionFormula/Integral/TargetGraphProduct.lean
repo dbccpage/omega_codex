@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.GraphPullbackReconstruction
-import algebraic_geometry.intersection_theory.projection_formula.integral.FiberGraphSection
-import algebraic_geometry.intersection_theory.projection_formula.ChowInnerSwap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GraphPullbackReconstruction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.FiberGraphSection
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ChowInnerSwap
 
 /-! # Target Graph Product -/
 

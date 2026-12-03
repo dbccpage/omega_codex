@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedOriginalSampleSlicedPerturbedRiemann
+import Combinatorics.Progressions.Estimates.AllocatedOriginalSampleSlicedPerturbedRiemann
 
 namespace OAI
 

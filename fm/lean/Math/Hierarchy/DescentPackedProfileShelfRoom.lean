@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedEpochShelfLayout
+import Hierarchy.DescentPackedEpochShelfLayout
 
 namespace OAI
 /-! # The entire power-of-two original shelf lies in the retained input prefix -/

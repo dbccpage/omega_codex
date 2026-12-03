@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.integral.CohomologyProjection
-import number_theory.padic_hodge.geometric_comparison.integral_cech.CoordinatePullback
+import NumberTheory.PadicHodge.GeometricComparison.Integral.CohomologyProjection
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.CoordinatePullback
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 
 /-! # Naturality -/

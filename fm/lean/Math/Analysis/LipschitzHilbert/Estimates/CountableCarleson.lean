@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.CarlesonExponential
+import Analysis.LipschitzHilbert.Estimates.CarlesonExponential
 import Mathlib.MeasureTheory.Measure.Continuity
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 

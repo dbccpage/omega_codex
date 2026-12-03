@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavitySchurLogDeterminant
+import Probability.InvariantIsing.Cavity.CavitySchurLogDeterminant
 
 namespace OAI
 

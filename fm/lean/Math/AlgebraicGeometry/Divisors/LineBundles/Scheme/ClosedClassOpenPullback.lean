@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme.ClosedCycleOpenRestriction
-import algebraic_geometry.divisors.line_bundles.scheme.ClosedClassPullbackGenerator
-import algebraic_geometry.divisors.line_bundles.scheme.ClosedSupportedLift
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.ClosedCycleOpenRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.ClosedClassPullbackGenerator
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.ClosedSupportedLift
 
 /-! # Closed Class Open Pullback -/
 

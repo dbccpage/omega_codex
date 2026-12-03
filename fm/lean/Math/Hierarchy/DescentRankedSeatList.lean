@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalEpochRoutes
+import Hierarchy.DescentTerminalEpochRoutes
 import Mathlib.Data.List.Forall2
 
 namespace OAI

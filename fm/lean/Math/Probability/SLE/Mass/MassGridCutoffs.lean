@@ -1,5 +1,5 @@
-import probability.sle.mass.MassGridOverlap
-import probability.sle.mass.LevelRadonMoments
+import Probability.SLE.Mass.MassGridOverlap
+import Probability.SLE.Mass.LevelRadonMoments
 
 namespace OAI
 

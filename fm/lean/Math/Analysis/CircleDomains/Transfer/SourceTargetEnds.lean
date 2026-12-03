@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.MatchedEndChains
+import Analysis.CircleDomains.Rigidity.MatchedEndChains
 
 namespace OAI
 

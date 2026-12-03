@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.holomorphic.Restrictions
-import algebraic_geometry.comparison.betti.holomorphic.FormFrames
-import algebraic_geometry.comparison.betti.holomorphic.HolomorphicPullback
-import algebraic_geometry.comparison.betti.open.ManifoldRestriction
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.Restrictions
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FormFrames
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.HolomorphicPullback
+import AlgebraicGeometry.Comparison.Betti.Open.ManifoldRestriction
 
 /-! # Coefficient Restriction -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MatchedHistoryEnergy
-import number_theory.ostmann.construction.ConstituentUniqueRootEnergy
+import NumberTheory.Ostmann.Arithmetic.MatchedHistoryEnergy
+import NumberTheory.Ostmann.Construction.ConstituentUniqueRootEnergy
 
 namespace OAI
 

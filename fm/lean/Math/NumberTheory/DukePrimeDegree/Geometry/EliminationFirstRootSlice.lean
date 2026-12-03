@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.UpperRootEuclideanCoordinates
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootEuclideanCoordinates
 
 namespace OAI
 

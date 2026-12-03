@@ -1,7 +1,7 @@
-import probability.diluted_spin.CavityAllocatedMean
-import probability.diluted_spin.CavitySeparable
-import probability.diluted_spin.FirstMomentCount
-import probability.diluted_spin.PoissonReplacement
+import Probability.DilutedSpin.CavityAllocatedMean
+import Probability.DilutedSpin.CavitySeparable
+import Probability.DilutedSpin.FirstMomentCount
+import Probability.DilutedSpin.PoissonReplacement
 
 namespace OAI
 

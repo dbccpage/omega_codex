@@ -1,9 +1,9 @@
 import Mathlib.Basic.ENNReal.BigOperators
 import Mathlib.Probability.ProbabilityMassFunction.Constructions
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.incidence.Affine
-import combinatorics.balanced_ryser.incidence.AffineSecondMoment
-import combinatorics.balanced_ryser.profiles.MarkedExposure
+import Combinatorics.BalancedRyser.Incidence.Affine
+import Combinatorics.BalancedRyser.Incidence.AffineSecondMoment
+import Combinatorics.BalancedRyser.Profiles.MarkedExposure
 
 namespace OAI
 

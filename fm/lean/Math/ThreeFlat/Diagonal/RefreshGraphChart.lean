@@ -1,5 +1,5 @@
-import three_flat.diagonal.SlotBaseChart
-import three_flat.diagonal.CompressorUnionImage
+import ThreeFlat.Diagonal.SlotBaseChart
+import ThreeFlat.Diagonal.CompressorUnionImage
 
 namespace OAI
 /-! # Naturality of the refresh output slot graph under base numbering -/

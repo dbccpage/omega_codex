@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.LocalCoefficientRing
-import algebraic_geometry.hilbert_scheme.presentations.projective.BaseChangeObstructionFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.LocalCoefficientRing
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.BaseChangeObstructionFlatness
 
 /-! # Local Projective Flat Model -/
 

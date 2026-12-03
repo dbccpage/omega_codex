@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.BaseChange
-import algebraic_geometry.formal_geometry.completion.finite.CoefficientSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.BaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CoefficientSheaf
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 import Mathlib.Topology.ContinuousMap.LocallyConstant
 

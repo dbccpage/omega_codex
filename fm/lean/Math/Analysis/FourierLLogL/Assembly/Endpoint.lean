@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.assembly.Weighted
+import Analysis.FourierLLogL.Assembly.Weighted
 
 /-!
 # The grid bound

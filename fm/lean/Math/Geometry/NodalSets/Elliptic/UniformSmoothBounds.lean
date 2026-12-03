@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Normed.Group.Bounded
-import geometry.nodal_sets.waves.UniformWaveJet
-import geometry.nodal_sets.waves.WaveSize
+import Geometry.NodalSets.Waves.UniformWaveJet
+import Geometry.NodalSets.Waves.WaveSize
 
 namespace OAI
 

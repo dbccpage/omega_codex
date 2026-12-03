@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateRefinementLabels
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateRefinementLabels
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.ryser.construction.GadgetAlgebra
+import Combinatorics.Ryser.Construction.GadgetAlgebra
 
 namespace OAI
 

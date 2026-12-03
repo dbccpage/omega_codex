@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.bar.CanonicalBarEvaluation
-import algebra.auslander_reiten.bar.ModuleBarScalarTransport
-import algebra.auslander_reiten.homology.ChainComparisonIso
+import Algebra.AuslanderReiten.Bar.CanonicalBarEvaluation
+import Algebra.AuslanderReiten.Bar.ModuleBarScalarTransport
+import Algebra.AuslanderReiten.Homology.ChainComparisonIso
 
 namespace OAI
 

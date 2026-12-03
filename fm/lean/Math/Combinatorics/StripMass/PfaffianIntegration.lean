@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.PairCoordinates
+import Combinatorics.StripMass.PairCoordinates
 
 namespace OAI
 

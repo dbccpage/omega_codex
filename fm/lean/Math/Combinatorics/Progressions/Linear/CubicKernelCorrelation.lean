@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CubicAnchorExpansion
+import Combinatorics.Progressions.Estimates.CubicAnchorExpansion
 
 namespace OAI
 

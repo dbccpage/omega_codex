@@ -1,4 +1,4 @@
-import geometry.arnold.Exterior
+import Geometry.Arnold.Exterior
 
 namespace OAI
 

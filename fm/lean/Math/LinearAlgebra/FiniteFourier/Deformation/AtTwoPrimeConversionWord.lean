@@ -1,8 +1,8 @@
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeAxis
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeDecomposition
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeRawWord
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeResidualWord
-import linear_algebra.finite_fourier.DyadicFourierWord
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeAxis
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeDecomposition
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeRawWord
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeResidualWord
+import LinearAlgebra.FiniteFourier.DyadicFourierWord
 
 /-! # Protected words for conversion on a whole prime cyclic axis
 

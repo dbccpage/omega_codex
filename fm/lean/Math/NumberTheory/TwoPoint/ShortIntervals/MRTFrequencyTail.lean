@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTShortEnergy
+import NumberTheory.TwoPoint.ShortIntervals.MRTShortEnergy
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 

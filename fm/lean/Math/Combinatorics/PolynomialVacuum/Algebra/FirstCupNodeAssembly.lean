@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.NaturalCandidateEndpoints
-import combinatorics.polynomial_vacuum.algebra.FirstCupRegularNode
+import Combinatorics.PolynomialVacuum.Algebra.NaturalCandidateEndpoints
+import Combinatorics.PolynomialVacuum.Algebra.FirstCupRegularNode
 
 namespace OAI
 

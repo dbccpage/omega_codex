@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.IntegerKernelScale
-import number_theory.ostmann.quadratic_center.SmallKernelScales
-import number_theory.ostmann.quadratic_center.OffWitnessEnergy
+import NumberTheory.Ostmann.QuadraticCenter.IntegerKernelScale
+import NumberTheory.Ostmann.QuadraticCenter.SmallKernelScales
+import NumberTheory.Ostmann.QuadraticCenter.OffWitnessEnergy
 
 namespace OAI
 

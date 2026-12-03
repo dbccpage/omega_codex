@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.realization.Realization
-import analysis.matrix_signing.encoding.WordOperations
+import Analysis.MatrixSigning.Realization.Realization
+import Analysis.MatrixSigning.Encoding.WordOperations
 
 namespace OAI
 

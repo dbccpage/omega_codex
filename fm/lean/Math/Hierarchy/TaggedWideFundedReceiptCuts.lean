@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideFundedReceiptCore
+import Hierarchy.TaggedWideFundedReceiptCore
 
 namespace OAI
 noncomputable section

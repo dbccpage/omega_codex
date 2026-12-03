@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.SplitLatticeProduct
-import algebraic_geometry.hodge_conjecture.cm_extraction.LocalEmbedding
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SplitLatticeProduct
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LocalEmbedding
 
 /-! # Split Lattice -/
 

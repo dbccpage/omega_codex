@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideDatedControls
-import hierarchy.TaggedWideDatedRows
+import Hierarchy.TaggedWideDatedControls
+import Hierarchy.TaggedWideDatedRows
 
 namespace OAI
 /-! # The native neighbor-prefix scan uses the same order as the signed incidence tensor -/

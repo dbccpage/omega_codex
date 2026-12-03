@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryPalettePaidRows
-import hierarchy.DescentDatedPrimitivePitch
+import Hierarchy.DescentOrdinaryPalettePaidRows
+import Hierarchy.DescentDatedPrimitivePitch
 
 namespace OAI
 /-! Actual canonical ordinary working and returned lanes discharge the internal ROM widths and row fill. -/

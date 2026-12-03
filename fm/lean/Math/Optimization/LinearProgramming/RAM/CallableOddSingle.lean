@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.CallableOddBase
+import Optimization.LinearProgramming.RAM.CallableOddBase
 
 namespace OAI
 namespace Optimization

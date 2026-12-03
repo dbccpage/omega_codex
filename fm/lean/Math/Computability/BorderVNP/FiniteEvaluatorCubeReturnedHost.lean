@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCubeOwnedOpen
-import computability.border_vnp.FiniteEvaluatorCubeHostPointers
+import Computability.BorderVNP.FiniteEvaluatorCubeOwnedOpen
+import Computability.BorderVNP.FiniteEvaluatorCubeHostPointers
 
 /-! # The host cable scatter at an actual all-team owned return
 

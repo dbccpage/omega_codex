@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PhysicalBaseInjection
+import Combinatorics.Progressions.Estimates.PhysicalBaseInjection
 
 namespace OAI
 

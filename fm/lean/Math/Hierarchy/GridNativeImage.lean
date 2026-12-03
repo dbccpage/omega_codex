@@ -1,6 +1,6 @@
-import hierarchy.GridNativeImageLayout
-import hierarchy.GridNativeController
-import hierarchy.GridEvaluatorBudget
+import Hierarchy.GridNativeImageLayout
+import Hierarchy.GridNativeController
+import Hierarchy.GridEvaluatorBudget
 
 namespace OAI
 /-! # The single controller image installed in the diagonal evaluator -/

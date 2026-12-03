@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.RelativeOmegaCertificates
+import Computability.DegreeRigidity.Constructibility.RelativeOmegaCertificates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSubdivisionGateFields
-import computability.border_vnp.PackedSubdivisionGateNames
+import Computability.BorderVNP.PackedSubdivisionGateFields
+import Computability.BorderVNP.PackedSubdivisionGateNames
 
 /-! # Exact live row names of the physical subdivision frame -/
 

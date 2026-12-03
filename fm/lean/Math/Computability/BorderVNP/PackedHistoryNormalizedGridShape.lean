@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalSewNumericName
-import computability.border_vnp.PackedHistoryScheduleBudget
+import Computability.BorderVNP.DiagonalExternalSewNumericName
+import Computability.BorderVNP.PackedHistoryScheduleBudget
 
 /-! # The grouped deck grid at the initial schedule boundary -/
 

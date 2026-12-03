@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PerturbationMaskProgram
-import algorithms.subexponential_sat.sqrt_log.PerturbationEmitProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationMaskProgram
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationEmitProgram
 
 namespace OAI.Algorithms
 

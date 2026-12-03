@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.decoding.RichCenters
-import combinatorics.ramsey_five.geometry.CardIndexed
+import Combinatorics.RamseyFive.Decoding.RichCenters
+import Combinatorics.RamseyFive.Geometry.CardIndexed
 
 namespace OAI
 

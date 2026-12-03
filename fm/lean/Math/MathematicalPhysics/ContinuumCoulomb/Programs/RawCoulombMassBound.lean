@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedRawDensity
-import mathematical_physics.continuum_coulomb.programs.CoulombNormalizationProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedRawDensity
+import MathematicalPhysics.ContinuumCoulomb.Programs.CoulombNormalizationProgram
 
 namespace OAI
 

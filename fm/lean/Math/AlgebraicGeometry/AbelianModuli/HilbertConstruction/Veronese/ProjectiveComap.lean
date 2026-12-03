@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.veronese.ProjectiveChartCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Veronese.ProjectiveChartCover
 
 /-! # Projective Comap -/
 

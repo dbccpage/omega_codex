@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.ComplexWeakGradient
-import analysis.circle_domains.transfer.ModelFlattenedSelection
-import analysis.circle_domains.transfer.ModelWorkingCoordinates
+import Analysis.CircleDomains.Sobolev.ComplexWeakGradient
+import Analysis.CircleDomains.Transfer.ModelFlattenedSelection
+import Analysis.CircleDomains.Transfer.ModelWorkingCoordinates
 
 namespace OAI
 

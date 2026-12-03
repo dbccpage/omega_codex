@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.exterior.CoordinateSplit
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.CoordinateSplit
 import Mathlib.Algebra.Homology.HomotopyCofiber
 import Mathlib.Algebra.Category.ModuleCat.Biproducts
 

@@ -1,7 +1,7 @@
-import representation_theory.restricted_tilting.SteinbergRegular
-import representation_theory.restricted_tilting.ProjectiveRegular
-import representation_theory.restricted_tilting.ProjectiveFactor
-import representation_theory.restricted_tilting.TensorExactness
+import RepresentationTheory.RestrictedTilting.SteinbergRegular
+import RepresentationTheory.RestrictedTilting.ProjectiveRegular
+import RepresentationTheory.RestrictedTilting.ProjectiveFactor
+import RepresentationTheory.RestrictedTilting.TensorExactness
 
 namespace OAI
 

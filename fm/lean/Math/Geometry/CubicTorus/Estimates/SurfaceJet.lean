@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.rigidity.LocalGraphSphere
+import Geometry.CubicTorus.Rigidity.LocalGraphSphere
 
 namespace OAI
 

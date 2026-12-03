@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.RadialNorm
-import geometry.taming_compatibility.functional.HermitianRadialProfiles
+import Geometry.TamingCompatibility.Functional.RadialNorm
+import Geometry.TamingCompatibility.Functional.HermitianRadialProfiles
 
 namespace OAI
 

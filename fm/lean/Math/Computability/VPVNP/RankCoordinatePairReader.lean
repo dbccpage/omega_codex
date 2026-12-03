@@ -1,5 +1,5 @@
-import computability.vpvnp.RankCoordinateNativeReader
-import computability.vpvnp.RankQueryPlainRoot
+import Computability.VPVNP.RankCoordinateNativeReader
+import Computability.VPVNP.RankQueryPlainRoot
 
 /-! # Running two ordinary determinant queries inside the evaluator reader -/
 

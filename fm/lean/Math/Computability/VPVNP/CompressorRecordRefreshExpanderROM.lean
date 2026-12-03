@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordRefreshAllSlots
+import Computability.VPVNP.CompressorRecordRefreshAllSlots
 
 /-!
 # Initializing the fixed expander incidence table

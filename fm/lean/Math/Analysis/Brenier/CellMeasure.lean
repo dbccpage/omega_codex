@@ -1,4 +1,4 @@
-import analysis.brenier.CellGeometry
+import Analysis.Brenier.CellGeometry
 
 namespace OAI
 

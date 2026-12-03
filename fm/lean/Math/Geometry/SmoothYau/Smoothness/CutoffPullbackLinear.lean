@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.estimates.CutoffPullbackSobolevBound
+import Geometry.SmoothYau.Estimates.CutoffPullbackSobolevBound
 
 namespace OAI
 

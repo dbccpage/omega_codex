@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized.FrameCoverFromUnits
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.ReductionFrameIndependence
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.FrameIndependence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Normalized.FrameCoverFromUnits
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.ReductionFrameIndependence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.FrameIndependence
 
 /-! # Class From Open Frames -/
 

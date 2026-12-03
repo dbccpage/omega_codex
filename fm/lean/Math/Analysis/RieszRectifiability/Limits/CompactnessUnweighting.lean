@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CompactWeakConvergence
-import analysis.riesz_rectifiability.limits.CompactnessWeightedMeasure
+import Analysis.RieszRectifiability.Limits.CompactWeakConvergence
+import Analysis.RieszRectifiability.Limits.CompactnessWeightedMeasure
 
 namespace OAI
 

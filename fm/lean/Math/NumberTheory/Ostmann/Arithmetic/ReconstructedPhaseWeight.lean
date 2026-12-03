@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.CopiedDirectedPhase
-import number_theory.ostmann.construction.OriginalAveragedTransfer
+import NumberTheory.Ostmann.Construction.CopiedDirectedPhase
+import NumberTheory.Ostmann.Construction.OriginalAveragedTransfer
 
 namespace OAI
 

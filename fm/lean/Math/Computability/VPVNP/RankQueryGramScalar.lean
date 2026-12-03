@@ -1,8 +1,8 @@
-import computability.vpvnp.RankQueryGramRead
-import computability.vpvnp.RankQueryStackPhysical
-import computability.vpvnp.RankQueryTagRouter
-import computability.vpvnp.SliceArithmeticConstant
-import computability.vpvnp.SliceArithmeticNeg
+import Computability.VPVNP.RankQueryGramRead
+import Computability.VPVNP.RankQueryStackPhysical
+import Computability.VPVNP.RankQueryTagRouter
+import Computability.VPVNP.SliceArithmeticConstant
+import Computability.VPVNP.SliceArithmeticNeg
 
 /-! # The signed Gram-entry call of the physical Schur interpreter
 

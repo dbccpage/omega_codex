@@ -1,5 +1,5 @@
-import computability.vpvnp.SlotIncidence
-import computability.vpvnp.SlotBitCounts
+import Computability.VPVNP.SlotIncidence
+import Computability.VPVNP.SlotBitCounts
 import Mathlib.Tactic.Ring
 
 /-!

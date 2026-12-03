@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.PolynomialBudgetAlgebra
-import geometry.immersion.closed_surface.MeanError
-import geometry.surface_immersion.geometry.PerturbedForcedSize
+import Geometry.SurfaceImmersion.Correction.PolynomialBudgetAlgebra
+import Geometry.Immersion.ClosedSurface.MeanError
+import Geometry.SurfaceImmersion.Geometry.PerturbedForcedSize
 
 namespace OAI
 

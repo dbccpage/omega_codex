@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CommonHomologyMaps
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.HomologyMaps
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CommonHomologyMaps
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.HomologyMaps
 
 /-! # Refinement One Aliases -/
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.StateUnitaryCentralizer
+import Analysis.KadisonKastler.StateUnitaryCentralizer
 
 namespace OAI
 

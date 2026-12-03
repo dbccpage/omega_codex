@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.ShrinkingSmoothCutoffs
-import analysis.riesz_rectifiability.rigidity.ShrinkingJetSeminorms
+import Analysis.RieszRectifiability.Kernel.ShrinkingSmoothCutoffs
+import Analysis.RieszRectifiability.Rigidity.ShrinkingJetSeminorms
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.posterior_replicas.regression.AePiLast
-import probability.posterior_replicas.regression.GramFactorization
-import probability.posterior_replicas.regression.ReplicaMoments
+import Probability.PosteriorReplicas.Regression.AePiLast
+import Probability.PosteriorReplicas.Regression.GramFactorization
+import Probability.PosteriorReplicas.Regression.ReplicaMoments
 
 namespace OAI
 

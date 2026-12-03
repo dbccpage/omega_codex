@@ -3,8 +3,8 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import computability.bin_packing.pcp.FinalConstants
-import computability.bin_packing.pcp.PoweringTableSemantics
+import Computability.BinPacking.PCP.FinalConstants
+import Computability.BinPacking.PCP.PoweringTableSemantics
 
 namespace OAI
 

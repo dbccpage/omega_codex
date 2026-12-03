@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.WeightedAugment
-import probability.sk_barriers.locking.FourBlockTent
+import Probability.SKBarriers.Hierarchy.WeightedAugment
+import Probability.SKBarriers.Locking.FourBlockTent
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Prescription
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Prescription
 
 /-! # Intrinsic Multiplication Point Comparison -/
 

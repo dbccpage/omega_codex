@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.ClassConditioning
+import Combinatorics.SharpRamsey.Marking.ClassConditioning
 
 namespace OAI
 

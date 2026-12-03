@@ -1,4 +1,4 @@
-import probability.free_ising.trees.ResponseRowEnergy
+import Probability.FreeIsing.Trees.ResponseRowEnergy
 
 namespace OAI
 

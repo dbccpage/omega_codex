@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.terminal.FiniteSpinCalculus
+import Probability.SKGap.Terminal.FiniteSpinCalculus
 
 namespace OAI
 

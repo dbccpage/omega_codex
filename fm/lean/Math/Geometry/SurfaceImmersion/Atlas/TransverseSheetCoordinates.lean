@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.AdaptedDoubleSheetModels
-import geometry.surface_immersion.atlas.RegularThreeChart
-import geometry.surface_immersion.primitive.CrossingPlanes
+import Geometry.SurfaceImmersion.Whitney.AdaptedDoubleSheetModels
+import Geometry.SurfaceImmersion.Atlas.RegularThreeChart
+import Geometry.SurfaceImmersion.Primitive.CrossingPlanes
 
 namespace OAI
 

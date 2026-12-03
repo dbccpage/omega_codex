@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.RankEfficientDecomposition
+import Combinatorics.HadwigerCounterexample.RankEfficientDecomposition
 
 namespace OAI
 

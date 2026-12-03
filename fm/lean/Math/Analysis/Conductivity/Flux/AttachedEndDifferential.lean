@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.geometry.CollarAE
-import analysis.conductivity.fourier.AttachedEndPoisson
+import Analysis.Conductivity.Geometry.CollarAE
+import Analysis.Conductivity.Fourier.AttachedEndPoisson
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.progressions.lattices.PreparedIntegerRemainder
-import combinatorics.progressions.lattices.TriangularAffineReset
-import combinatorics.progressions.polynomial.PolynomialCoordinatePartition
-import combinatorics.progressions.polynomial.SingleParameterPolynomial
+import Combinatorics.Progressions.Lattices.PreparedIntegerRemainder
+import Combinatorics.Progressions.Lattices.TriangularAffineReset
+import Combinatorics.Progressions.Polynomial.PolynomialCoordinatePartition
+import Combinatorics.Progressions.Polynomial.SingleParameterPolynomial
 
 namespace OAI
 

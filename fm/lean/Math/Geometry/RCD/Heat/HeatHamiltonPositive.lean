@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.HeatHamiltonRegularized
+import Geometry.RCD.Coordinates.HeatHamiltonRegularized
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.IsoSchemeSectionEquiv
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.SectionBundleTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.FramedSectionEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.SectionPullbackComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IsoSchemeSectionEquiv
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.SectionBundleTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.FramedSectionEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.SectionPullbackComposition
 
 /-! # Source Bundle Framed Evaluation -/
 

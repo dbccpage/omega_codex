@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSignedNativePacketSeeds
-import computability.border_vnp.DiagonalNativeReportBindings
-import computability.border_vnp.DiagonalReceivedReportExtent
-import computability.border_vnp.DiagonalNativeOwnedCellInputs
+import Computability.BorderVNP.DiagonalSignedNativePacketSeeds
+import Computability.BorderVNP.DiagonalNativeReportBindings
+import Computability.BorderVNP.DiagonalReceivedReportExtent
+import Computability.BorderVNP.DiagonalNativeOwnedCellInputs
 
 /-! # The sparse argument with the actual selected report's supplemental rows -/
 

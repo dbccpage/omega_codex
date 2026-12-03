@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.FlatLength
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.FlatLength
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Quotient Base Change -/

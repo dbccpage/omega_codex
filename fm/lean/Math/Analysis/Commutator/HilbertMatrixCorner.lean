@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.ChoiGNS
-import analysis.commutator.MatrixEntryWOT
+import Analysis.Commutator.ChoiGNS
+import Analysis.Commutator.MatrixEntryWOT
 
 namespace OAI
 

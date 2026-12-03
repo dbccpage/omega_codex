@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.witt.CechTotalMapFactorization
-import algebraic_geometry.crystalline.cohomology.cech.PresheafRefined
+import NumberTheory.PadicHodge.IntegralComparison.Witt.CechTotalMapFactorization
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.PresheafRefined
 
 /-! # Refined Cech Map Coordinates -/
 

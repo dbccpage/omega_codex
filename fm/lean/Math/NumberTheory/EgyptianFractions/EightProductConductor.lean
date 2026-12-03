@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.CompositeConductorBudget
-import number_theory.egyptian_fractions.ReducedCollisionFourier
+import NumberTheory.EgyptianFractions.CompositeConductorBudget
+import NumberTheory.EgyptianFractions.ReducedCollisionFourier
 
 namespace OAI
 /-!

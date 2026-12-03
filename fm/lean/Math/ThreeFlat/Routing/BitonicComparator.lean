@@ -1,4 +1,4 @@
-import three_flat.routing.CompareWord
+import ThreeFlat.Routing.CompareWord
 
 namespace OAI
 /-! # A linear-size compare-and-exchange network for unsigned binary words -/

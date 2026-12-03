@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.PrefixCoordinates
-import number_theory.totient_asymptotic.RenewalRatios
-import number_theory.totient_asymptotic.SimplexVolume
+import NumberTheory.TotientAsymptotic.PrefixCoordinates
+import NumberTheory.TotientAsymptotic.RenewalRatios
+import NumberTheory.TotientAsymptotic.SimplexVolume
 
 namespace OAI
 

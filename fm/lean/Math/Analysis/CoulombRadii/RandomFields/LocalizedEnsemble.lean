@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ConditionalPositiveField
-import analysis.coulomb_radii.form_domain.SortedCut
-import analysis.coulomb_radii.localization.RadialCut
+import Analysis.CoulombRadii.RandomFields.ConditionalPositiveField
+import Analysis.CoulombRadii.FormDomain.SortedCut
+import Analysis.CoulombRadii.Localization.RadialCut
 
 namespace OAI
 

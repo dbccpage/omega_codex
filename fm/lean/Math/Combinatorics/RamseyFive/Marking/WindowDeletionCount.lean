@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.WindowReadiness
-import combinatorics.ramsey_five.marking.SurvivingWindowCode
-import combinatorics.ramsey_five.geometry.EmptyVariableTree
+import Combinatorics.RamseyFive.Entropy.WindowReadiness
+import Combinatorics.RamseyFive.Marking.SurvivingWindowCode
+import Combinatorics.RamseyFive.Geometry.EmptyVariableTree
 
 namespace OAI
 

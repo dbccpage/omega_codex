@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialSpliceDerivative
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpliceDerivative
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Calculus.Deriv.Mul
 

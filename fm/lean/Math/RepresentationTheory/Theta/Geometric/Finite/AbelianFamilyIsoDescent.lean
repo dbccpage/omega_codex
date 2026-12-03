@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.complex.AlgebraParameterMap
-import representation_theory.theta.geometric.finite.ParameterLineIsoDescent
-import algebraic_geometry.isogenies.neighbor_counting.FramedPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
+import RepresentationTheory.Theta.Geometric.Complex.AlgebraParameterMap
+import RepresentationTheory.Theta.Geometric.Finite.ParameterLineIsoDescent
+import AlgebraicGeometry.Isogenies.NeighborCounting.FramedPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
 
 /-! # Abelian Family Iso Descent -/
 

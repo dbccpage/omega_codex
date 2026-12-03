@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.PrimePowerId
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralAlgebraFunctor
-import number_theory.padic_hodge.geometric_comparison.crystalline.FrameRingFunctor
+import NumberTheory.PadicHodge.GeometricComparison.PrimePowerId
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralAlgebraFunctor
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.FrameRingFunctor
 
 /-! # Algebra Quotient -/
 

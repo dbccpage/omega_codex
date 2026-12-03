@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.FarKernelDifference
-import analysis.riesz_rectifiability.rigidity.FractionalBilinear
-import analysis.riesz_rectifiability.kernel.LipschitzTests
+import Analysis.RieszRectifiability.Kernel.FarKernelDifference
+import Analysis.RieszRectifiability.Rigidity.FractionalBilinear
+import Analysis.RieszRectifiability.Kernel.LipschitzTests
 
 namespace OAI
 

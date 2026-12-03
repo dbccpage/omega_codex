@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CornerHomogeneityApplication
-import analysis.kadison_kastler.SpatialVectorTransport
-import analysis.kadison_kastler.StateBicentralizerTests
+import Analysis.KadisonKastler.CornerHomogeneityApplication
+import Analysis.KadisonKastler.SpatialVectorTransport
+import Analysis.KadisonKastler.StateBicentralizerTests
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.GrassmannSeeds
+import Computability.VPVNP.GrassmannSeeds
 import Mathlib.Tactic.Linarith
 
 /-!

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideControlFieldCost
-import hierarchy.TaggedWideSpillLayout
+import Hierarchy.TaggedWideControlFieldCost
+import Hierarchy.TaggedWideSpillLayout
 
 namespace OAI
 /-! # Binary support and intersection checks on the additional spill-only tables -/

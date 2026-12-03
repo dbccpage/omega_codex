@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RandomWalkShiftLaw
-import analysis.kadison_kastler.ShiftInvariantFunctions
+import Analysis.KadisonKastler.RandomWalkShiftLaw
+import Analysis.KadisonKastler.ShiftInvariantFunctions
 
 namespace OAI
 

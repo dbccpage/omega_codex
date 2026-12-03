@@ -1,11 +1,11 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.traces.TraceRankApproximation
-import analysis.jiang_su.comparison.CornerComparison
-import analysis.jiang_su.matrix_algebras.CompletedCornerRange
-import analysis.jiang_su.matrix_algebras.FinOneMatrixTransport
-import analysis.jiang_su.c_star_algebras.CompletedRootRank
-import analysis.jiang_su.comparison.Ranks
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Traces.TraceRankApproximation
+import Analysis.JiangSu.Comparison.CornerComparison
+import Analysis.JiangSu.MatrixAlgebras.CompletedCornerRange
+import Analysis.JiangSu.MatrixAlgebras.FinOneMatrixTransport
+import Analysis.JiangSu.CStarAlgebras.CompletedRootRank
+import Analysis.JiangSu.Comparison.Ranks
 
 namespace OAI
 

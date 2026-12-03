@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.NearInclusionDistance
-import analysis.kadison_kastler.NormalRepresentationRange
+import Analysis.KadisonKastler.NearInclusionDistance
+import Analysis.KadisonKastler.NormalRepresentationRange
 
 namespace OAI
 

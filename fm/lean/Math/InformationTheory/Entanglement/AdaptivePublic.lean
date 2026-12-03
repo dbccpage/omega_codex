@@ -1,5 +1,5 @@
-import information_theory.entanglement.TranscriptClassical
-import information_theory.entanglement.CausalPublic
+import InformationTheory.Entanglement.TranscriptClassical
+import InformationTheory.Entanglement.CausalPublic
 
 namespace OAI
 

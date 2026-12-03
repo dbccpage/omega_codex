@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.AugmentationMatrices
+import Algebra.OddKaplansky.AugmentationMatrices
 
 namespace OAI
 

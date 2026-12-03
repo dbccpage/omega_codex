@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.MarkedRelocation
-import linear_algebra.spectral_books.site_tensor.Nodes
+import LinearAlgebra.SpectralBooks.MarkedRelocation
+import LinearAlgebra.SpectralBooks.SiteTensor.Nodes
 
 /-! # Reindexing an exterior child as a new two-mark node -/
 

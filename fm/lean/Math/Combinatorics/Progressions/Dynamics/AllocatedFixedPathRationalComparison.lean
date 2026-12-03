@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedJointRationalReference
-import combinatorics.progressions.lattices.AllocatedAffineFixedPathRationalReference
-import combinatorics.progressions.lattices.AllocatedFixedPathSlicedKernelResidueRiemann
+import Combinatorics.Progressions.Estimates.AllocatedJointRationalReference
+import Combinatorics.Progressions.Lattices.AllocatedAffineFixedPathRationalReference
+import Combinatorics.Progressions.Lattices.AllocatedFixedPathSlicedKernelResidueRiemann
 
 namespace OAI
 

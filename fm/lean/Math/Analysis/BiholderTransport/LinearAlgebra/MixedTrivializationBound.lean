@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.HessianMixedOperator
-import analysis.biholder_transport.coordinates.MovingNormalEndpointJoin
+import Analysis.BiholderTransport.LinearAlgebra.HessianMixedOperator
+import Analysis.BiholderTransport.Coordinates.MovingNormalEndpointJoin
 
 namespace OAI
 

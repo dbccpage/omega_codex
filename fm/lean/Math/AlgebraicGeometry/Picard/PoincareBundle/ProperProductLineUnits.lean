@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.line.AutomorphismUnits
-import algebraic_geometry.pel_moduli.integral_model.picard.GlobalFunctions
+import AlgebraicGeometry.Picard.PoincareBundle.Line.AutomorphismUnits
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.GlobalFunctions
 
 /-! # Proper Product Line Units -/
 

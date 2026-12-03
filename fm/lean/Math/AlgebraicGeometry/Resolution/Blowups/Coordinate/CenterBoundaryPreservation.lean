@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.coordinate.BoundaryChartExistence
-import algebraic_geometry.resolution.blowups.boundary.WithExceptional
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.BoundaryChartExistence
+import AlgebraicGeometry.Resolution.Blowups.Boundary.WithExceptional
 
 /-! # Center Boundary Preservation -/
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RootPrefixProductKernel
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixProductKernel
 
 namespace OAI
 

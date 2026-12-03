@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.QuotientDilation
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.Characters
-import algebraic_geometry.hodge_conjecture.cm_extraction.CyclicOperators
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.QuotientDilation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.Characters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CyclicOperators
 
 /-! # Quotient Radial -/
 

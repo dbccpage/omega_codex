@@ -1,7 +1,7 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.AnalyticFamilyIndex
-import topology.coarse_assembly.RipsFamilyRestriction
-import topology.coarse_assembly.CompactHomotopy
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.AnalyticFamilyIndex
+import Topology.CoarseAssembly.RipsFamilyRestriction
+import Topology.CoarseAssembly.CompactHomotopy
 
 namespace OAI
 

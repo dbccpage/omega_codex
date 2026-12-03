@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.FarSourceScaleRegime
+import MeasureTheory.FalconerCompletion.Estimates.FarSourceScaleRegime
 
 namespace OAI
 

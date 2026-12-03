@@ -1,5 +1,5 @@
-import geometry.rcd.transport.LengthBinIntegral
-import geometry.rcd.transport.RenyiSubmeasureBound
+import Geometry.RCD.Transport.LengthBinIntegral
+import Geometry.RCD.Transport.RenyiSubmeasureBound
 
 namespace OAI
 

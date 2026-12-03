@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.DolbeaultContractionAlgebra
-import algebraic_geometry.comparison.betti.AntilinearCoefficientMap
+import AlgebraicGeometry.Comparison.Betti.DolbeaultContractionAlgebra
+import AlgebraicGeometry.Comparison.Betti.AntilinearCoefficientMap
 
 /-! # Antiholomorphic Cartan -/
 

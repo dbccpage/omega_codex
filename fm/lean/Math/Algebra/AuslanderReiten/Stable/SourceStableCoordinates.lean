@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.stable.SourceStableShift
-import algebra.auslander_reiten.cones.CokernelShiftCoordinates
-import algebra.auslander_reiten.resolutions.NatResolutionCochain
+import Algebra.AuslanderReiten.Stable.SourceStableShift
+import Algebra.AuslanderReiten.Cones.CokernelShiftCoordinates
+import Algebra.AuslanderReiten.Resolutions.NatResolutionCochain
 
 namespace OAI
 

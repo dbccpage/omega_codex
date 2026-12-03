@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.PropagationAverageAE
+import Analysis.CoulombRadii.Propagation.PropagationAverageAE
 
 namespace OAI
 

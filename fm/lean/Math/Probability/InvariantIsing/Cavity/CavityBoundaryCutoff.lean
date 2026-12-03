@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityWeakApproximation
+import Probability.InvariantIsing.Cavity.CavityWeakApproximation
 
 namespace OAI
 

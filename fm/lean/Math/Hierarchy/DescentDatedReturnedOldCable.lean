@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedReturnedCableJobs
-import hierarchy.DescentPackedOperandPublic
-import hierarchy.DescentDatedOriginalOldSocket
-import hierarchy.DescentDatedOriginalPreferredHeaders
+import Hierarchy.DescentDatedReturnedCableJobs
+import Hierarchy.DescentPackedOperandPublic
+import Hierarchy.DescentDatedOriginalOldSocket
+import Hierarchy.DescentDatedOriginalPreferredHeaders
 
 namespace OAI
 /-! # The genuine old cable operand at an elected signed-material row -/

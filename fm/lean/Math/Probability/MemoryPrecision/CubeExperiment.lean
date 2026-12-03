@@ -1,7 +1,7 @@
 import Mathlib
-import probability.gaussian_regression.Main
-import probability.memory_precision.CubeCaps
-import probability.memory_precision.PriorMeasurability
+import Probability.GaussianRegression.Main
+import Probability.MemoryPrecision.CubeCaps
+import Probability.MemoryPrecision.PriorMeasurability
 
 namespace OAI
 

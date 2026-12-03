@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.FiniteExchangeDegree
+import Combinatorics.ContingencyTables.Transport.FiniteExchangeDegree
 
 namespace OAI
 

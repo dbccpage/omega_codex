@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathIteratedBound
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingCoefficientBound
-import mathematical_physics.continuum_coulomb.programs.PolynomialUnaryBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathIteratedBound
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingCoefficientBound
+import MathematicalPhysics.ContinuumCoulomb.Programs.PolynomialUnaryBounds
 
 namespace OAI
 

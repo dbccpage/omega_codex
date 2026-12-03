@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISATypedBatchModel
-import computability.border_vnp.RoutingISATableState
+import Computability.BorderVNP.RoutingISATypedBatchModel
+import Computability.BorderVNP.RoutingISATableState
 
 /-! # Fetch, initialize and publish one typed cell in the native team RAM -/
 

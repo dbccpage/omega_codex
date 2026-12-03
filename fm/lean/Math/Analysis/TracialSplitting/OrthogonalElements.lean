@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.SimpleIdeals
+import Analysis.TracialSplitting.SimpleIdeals
 
 namespace OAI
 

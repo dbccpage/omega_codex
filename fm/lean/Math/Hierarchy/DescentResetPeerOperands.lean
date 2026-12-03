@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPeerMeasured
-import hierarchy.DescentResetPeerOldBanks
-import hierarchy.DescentContactPreROMRead
+import Hierarchy.DescentResetPeerMeasured
+import Hierarchy.DescentResetPeerOldBanks
+import Hierarchy.DescentContactPreROMRead
 
 namespace OAI
 /-! # The actual operand expressions and packed sheets consumed by the reset's peer scanner -/

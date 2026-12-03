@@ -1,4 +1,4 @@
-import probability.continuum_transition.Regroup
+import Probability.ContinuumTransition.Regroup
 
 namespace OAI
 

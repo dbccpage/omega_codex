@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Reindex
-import number_theory.padic_hodge.integral_comparison.cech.TupleReindex
-import number_theory.padic_hodge.integral_comparison.cech.BaseChangeRefinement
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Refinement
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Reindex
+import NumberTheory.PadicHodge.IntegralComparison.Cech.TupleReindex
+import NumberTheory.PadicHodge.IntegralComparison.Cech.BaseChangeRefinement
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Refinement
 
 /-! # Reindex Refinement -/
 

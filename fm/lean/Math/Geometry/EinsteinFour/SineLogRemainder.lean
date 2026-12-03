@@ -1,4 +1,4 @@
-import geometry.einstein_four.SineLogPolynomial
+import Geometry.EinsteinFour.SineLogPolynomial
 import Mathlib.Analysis.Real.Pi.Bounds
 
 namespace OAI

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TracialCornerCoreCenter
-import analysis.kadison_kastler.TypeICyclicRepresentation
-import analysis.kadison_kastler.TypeIFactorStability
+import Analysis.KadisonKastler.TracialCornerCoreCenter
+import Analysis.KadisonKastler.TypeICyclicRepresentation
+import Analysis.KadisonKastler.TypeIFactorStability
 
 namespace OAI
 

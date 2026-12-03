@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.SlopeScaling
-import analysis.pde.elliptic.boundary.Quotient
-import analysis.pde.elliptic.evans.HolderDecay
+import Analysis.PDE.Elliptic.Boundary.SlopeScaling
+import Analysis.PDE.Elliptic.Boundary.Quotient
+import Analysis.PDE.Elliptic.Evans.HolderDecay
 
 /-! Boundary Hölder decay of the actual quotient u(x)/height(x).
 The estimate follows from the proved PDE slope contraction at every scale. -/

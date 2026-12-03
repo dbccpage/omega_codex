@@ -1,4 +1,4 @@
-import analysis.calculus.coefficients.PeriodicMooreBarrierApproximation
+import Analysis.Calculus.Coefficients.PeriodicMooreBarrierApproximation
 
 open Set Filter Module Metric InnerProductSpace
 open scoped Topology ContDiff Matrix.Norms.Elementwise ComplexOrder

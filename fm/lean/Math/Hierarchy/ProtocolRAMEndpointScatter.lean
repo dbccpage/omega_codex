@@ -1,5 +1,5 @@
-import three_flat.ram.OrdinalOpLoop
-import computability.border_vnp.FragmentBucketOrder
+import ThreeFlat.RAM.OrdinalOpLoop
+import Computability.BorderVNP.FragmentBucketOrder
 
 namespace OAI
 /-! # Stable scatter of original row numbers into their endpoint-site buckets -/

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.AbelianInvariantMean
-import analysis.kadison_kastler.ModularActionCorrection
-import analysis.kadison_kastler.CoreMatrixDescent
+import Analysis.KadisonKastler.AbelianInvariantMean
+import Analysis.KadisonKastler.ModularActionCorrection
+import Analysis.KadisonKastler.CoreMatrixDescent
 
 namespace OAI
 

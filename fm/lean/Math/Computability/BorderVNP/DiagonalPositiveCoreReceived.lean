@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPositiveUncheckedCores
+import Computability.BorderVNP.DiagonalPositiveUncheckedCores
 
 /-! # Original private banks at their physical report ordinals -/
 

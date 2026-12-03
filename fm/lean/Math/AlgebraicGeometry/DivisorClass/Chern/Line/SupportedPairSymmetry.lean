@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.RealPairSymmetry
-import algebraic_geometry.divisor_class.chern.line.EnergySupport
+import AlgebraicGeometry.DivisorClass.Chern.Line.RealPairSymmetry
+import AlgebraicGeometry.DivisorClass.Chern.Line.EnergySupport
 
 /-! # Supported Pair Symmetry -/
 

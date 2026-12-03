@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.CatalogGlobalQuadraticCorrection
-import geometry.surface_immersion.atlas.GridRestoredGeometry
+import Geometry.SurfaceImmersion.Correction.CatalogGlobalQuadraticCorrection
+import Geometry.SurfaceImmersion.Atlas.GridRestoredGeometry
 
 namespace OAI
 

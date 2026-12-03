@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.criticality.GeometricFourth
-import probability.critical_percolation.modular.NormalizedDiscrepancy
-import probability.critical_percolation.modular.PeakVolumeBand
-import probability.critical_percolation.modular.WeightedPeakBand
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.Criticality.GeometricFourth
+import Probability.CriticalPercolation.Modular.NormalizedDiscrepancy
+import Probability.CriticalPercolation.Modular.PeakVolumeBand
+import Probability.CriticalPercolation.Modular.WeightedPeakBand
 
 namespace OAI
 

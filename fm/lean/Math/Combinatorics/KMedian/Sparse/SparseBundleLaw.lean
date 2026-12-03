@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.preparation.PreparationMoments
-import combinatorics.k_median.sparse.SparseRealLaw
-import combinatorics.k_median.sparse.SparseGridRounding
-import combinatorics.k_median.sparse.SparseCountRun
+import Combinatorics.KMedian.Preparation.PreparationMoments
+import Combinatorics.KMedian.Sparse.SparseRealLaw
+import Combinatorics.KMedian.Sparse.SparseGridRounding
+import Combinatorics.KMedian.Sparse.SparseCountRun
 
 namespace OAI
 

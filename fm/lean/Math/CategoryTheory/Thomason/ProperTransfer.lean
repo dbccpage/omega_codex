@@ -1,7 +1,7 @@
 import Mathlib
-import category_theory.thomason.AttachmentComparison
-import category_theory.thomason.GlobularGeneration
-import category_theory.thomason.ModelTransfer
+import CategoryTheory.Thomason.AttachmentComparison
+import CategoryTheory.Thomason.GlobularGeneration
+import CategoryTheory.Thomason.ModelTransfer
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
-import computability.unique_games.decoding.UniformConditioning
-import computability.unique_games.foundations.Conditioning
-import computability.unique_games.foundations.MixtureLemmas
+import Computability.UniqueGames.Decoding.UniformConditioning
+import Computability.UniqueGames.Foundations.Conditioning
+import Computability.UniqueGames.Foundations.MixtureLemmas
 
 namespace OAI
 

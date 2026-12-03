@@ -1,4 +1,4 @@
-import probability.sle.geometry.HarmonicPathMaximum
+import Probability.SLE.Geometry.HarmonicPathMaximum
 
 namespace OAI
 

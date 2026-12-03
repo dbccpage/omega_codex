@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ArbitraryTestPicardKernel
-import representation_theory.theta.geometric.picard.HomKernelInjectivity
+import RepresentationTheory.Theta.Geometric.ArbitraryTestPicardKernel
+import RepresentationTheory.Theta.Geometric.Picard.HomKernelInjectivity
 
 /-! # Arbitrary Test Picard Injectivity -/
 

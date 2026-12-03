@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.FilteredSections
-import algebraic_geometry.comparison.betti.holomorphic.SheafSections
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FilteredSections
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.SheafSections
 
 /-! # Filtered Sheaf -/
 

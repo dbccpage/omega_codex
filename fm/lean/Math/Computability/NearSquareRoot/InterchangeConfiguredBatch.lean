@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeContractedFrame
-import computability.near_square_root.InterchangeCompiledPivot
-import computability.near_square_root.InterchangePackedPencil
+import Computability.NearSquareRoot.InterchangeContractedFrame
+import Computability.NearSquareRoot.InterchangeCompiledPivot
+import Computability.NearSquareRoot.InterchangePackedPencil
 
 /-!
 # Fixed control data and recursive cost of a Hamming interchange node

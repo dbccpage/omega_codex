@@ -1,5 +1,5 @@
-import geometry.relativity.cks.SurfaceVolume
-import geometry.relativity.cks.SurfaceDeterminant
+import Geometry.Relativity.CKS.SurfaceVolume
+import Geometry.Relativity.CKS.SurfaceDeterminant
 
 namespace OAI
 

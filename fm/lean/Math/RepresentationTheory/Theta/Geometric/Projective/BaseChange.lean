@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.projective.Naturality
-import representation_theory.theta.geometric.PolynomialBaseChange
+import RepresentationTheory.Theta.Geometric.Projective.Naturality
+import RepresentationTheory.Theta.Geometric.PolynomialBaseChange
 
 /-! # Base Change -/
 

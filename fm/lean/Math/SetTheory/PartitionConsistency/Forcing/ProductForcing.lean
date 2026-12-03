@@ -1,8 +1,8 @@
 import Mathlib
-import set_theory.partition_consistency.forcing.Diagrams
-import set_theory.partition_consistency.forcing.CohenForcing
-import set_theory.partition_consistency.forcing.SupportFilter
-import set_theory.partition_consistency.algebra.Placements
+import SetTheory.PartitionConsistency.Forcing.Diagrams
+import SetTheory.PartitionConsistency.Forcing.CohenForcing
+import SetTheory.PartitionConsistency.Forcing.SupportFilter
+import SetTheory.PartitionConsistency.Algebra.Placements
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.IntegralCover
+import NumberTheory.DirichletL.Eisenstein.IntegralCover
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.TriangularPaths
+import Computability.QuantumFactoring.TriangularPaths
 
 namespace OAI
 

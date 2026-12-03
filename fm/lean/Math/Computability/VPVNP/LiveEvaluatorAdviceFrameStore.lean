@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedCounterAdminExec
+import Computability.VPVNP.PrimedCounterAdminExec
 import Mathlib.Data.ZMod.Defs
 import Mathlib.Tactic.Ring
 

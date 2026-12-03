@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRouteLeafProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumInflatedPath
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkGridProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumListRoutePieces
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRouteLeafProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumInflatedPath
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkGridProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListRoutePieces
 
 namespace OAI
 

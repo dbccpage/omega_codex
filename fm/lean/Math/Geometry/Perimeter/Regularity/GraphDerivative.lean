@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.SingleGraph
+import Geometry.Perimeter.Regularity.SingleGraph
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.QuadraticUnitary
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.UnitaryPresentation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.QuadraticUnitary
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.UnitaryPresentation
 
 /-! # Quaternion Subgroup -/
 

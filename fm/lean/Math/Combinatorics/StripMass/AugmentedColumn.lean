@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.strip_mass.ColumnSew
-import combinatorics.strip_mass.PhysicalStationarity
+import Combinatorics.StripMass.ColumnSew
+import Combinatorics.StripMass.PhysicalStationarity
 
 namespace OAI
 

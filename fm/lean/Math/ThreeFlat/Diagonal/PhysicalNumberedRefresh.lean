@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalRefreshBranches
-import three_flat.diagonal.RefreshWidthPhysical
-import three_flat.diagonal.RefreshGraphChart
+import ThreeFlat.Diagonal.PhysicalRefreshBranches
+import ThreeFlat.Diagonal.RefreshWidthPhysical
+import ThreeFlat.Diagonal.RefreshGraphChart
 
 namespace OAI
 /-! # The emitted arc widths are the exact next state's labels in its numerical chart -/

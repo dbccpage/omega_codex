@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.compactness.LocalizedGainSmoothingAE
+import MathematicalPhysics.Boltzmann.Compactness.LocalizedGainSmoothingAE
 
 namespace OAI
 

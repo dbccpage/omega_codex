@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.theta_construction.FiberSectionSpecialization
-import algebraic_geometry.picard.theta_construction.ReducedLocalFiberTriviality
-import algebraic_geometry.quotients.finite_descent.SectionPair
-import algebraic_geometry.formal_geometry.completion.SmoothGeometricIntegrality
-import algebraic_geometry.picard.homomorphisms.SchemeGroup
+import AlgebraicGeometry.Picard.ThetaConstruction.FiberSectionSpecialization
+import AlgebraicGeometry.Picard.ThetaConstruction.ReducedLocalFiberTriviality
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionPair
+import AlgebraicGeometry.FormalGeometry.Completion.SmoothGeometricIntegrality
+import AlgebraicGeometry.Picard.Homomorphisms.SchemeGroup
 
 /-! # Generic Fiber Line Triviality -/
 

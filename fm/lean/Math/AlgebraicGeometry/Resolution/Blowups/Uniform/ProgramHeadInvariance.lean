@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.uniform.ControlProgramSystem
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonFactorizationTo
+import AlgebraicGeometry.Resolution.Blowups.Uniform.ControlProgramSystem
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonFactorizationTo
 
 /-! # Program Head Invariance -/
 

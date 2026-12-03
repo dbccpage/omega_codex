@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameFunctor
-import number_theory.padic_hodge.integral_comparison.open.CrystallineDiagram
-import number_theory.padic_hodge.geometric_comparison.SmallCrystallineDpow
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Open.CrystallineDiagram
+import NumberTheory.PadicHodge.GeometricComparison.SmallCrystallineDpow
 
 /-! # Small Frame -/
 

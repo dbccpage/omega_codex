@@ -1,4 +1,4 @@
-import combinatorics.matroid_counting.CommonBases
+import Combinatorics.MatroidCounting.CommonBases
 
 namespace OAI
 

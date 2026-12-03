@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.local_algebra.RamifiedLocalization
-import number_theory.pi_exponent.local_algebra.RamifiedPointMap
-import number_theory.pi_exponent.polynomials.TranslatedPowerCover
+import NumberTheory.PiExponent.LocalAlgebra.RamifiedLocalization
+import NumberTheory.PiExponent.LocalAlgebra.RamifiedPointMap
+import NumberTheory.PiExponent.Polynomials.TranslatedPowerCover
 
 namespace OAI
 

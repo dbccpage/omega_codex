@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.WeightedEnergySpace
-import geometry.weak_hessian.local_bounds.EnergyIdentification
-import geometry.weak_hessian.local_bounds.DriftQuantitative
+import Geometry.WeakHessian.LocalBounds.WeightedEnergySpace
+import Geometry.WeakHessian.LocalBounds.EnergyIdentification
+import Geometry.WeakHessian.LocalBounds.DriftQuantitative
 
 namespace OAI
 

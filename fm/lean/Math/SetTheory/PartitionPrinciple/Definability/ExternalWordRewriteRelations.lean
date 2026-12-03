@@ -1,6 +1,6 @@
 import Mathlib.GroupTheory.CoprodI
 import Mathlib.GroupTheory.FreeGroup.Reduce
-import set_theory.partition_principle.geometry.RectangleTile
+import SetTheory.PartitionPrinciple.Geometry.RectangleTile
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.IntrinsicConnection
+import Probability.BenjaminiSchramm.IntrinsicConnection
 
 namespace OAI
 

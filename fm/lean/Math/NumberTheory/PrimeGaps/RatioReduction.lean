@@ -1,5 +1,5 @@
-import number_theory.prime_gaps.Density
-import number_theory.prime_gaps.RatioAlgebra
+import NumberTheory.PrimeGaps.Density
+import NumberTheory.PrimeGaps.RatioAlgebra
 
 namespace OAI
 

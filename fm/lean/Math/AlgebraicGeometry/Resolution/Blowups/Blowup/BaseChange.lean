@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.blowup.BaseOpen
-import algebraic_geometry.resolution.blowups.blowup.Birational
+import AlgebraicGeometry.Resolution.Blowups.Blowup.BaseOpen
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Birational
 
 /-! # Base Change -/
 

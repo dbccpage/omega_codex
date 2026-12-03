@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.signed_program.SignedProgramSlotCircuit
-import linear_algebra.spectral_books.signed_program.SignedProgramDistinctCircuit
-import linear_algebra.spectral_books.signed_program.SignedProgramOneHot
-import linear_algebra.spectral_books.signed_program.SignedProgramZeroPadding
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramSlotCircuit
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramDistinctCircuit
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramOneHot
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramZeroPadding
 
 /-! # Parser circuit for the signed universal machine
 

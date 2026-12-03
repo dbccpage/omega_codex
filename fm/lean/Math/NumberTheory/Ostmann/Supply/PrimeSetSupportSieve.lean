@@ -1,6 +1,6 @@
-import number_theory.ostmann.supply.PrimeSubsetMainTerm
-import number_theory.ostmann.preliminaries.BoundedSieveSubsets
-import number_theory.ostmann.preliminaries.AdditiveSieveProof
+import NumberTheory.Ostmann.Supply.PrimeSubsetMainTerm
+import NumberTheory.Ostmann.Preliminaries.BoundedSieveSubsets
+import NumberTheory.Ostmann.Preliminaries.AdditiveSieveProof
 
 namespace OAI
 

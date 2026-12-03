@@ -1,6 +1,6 @@
-import hierarchy.DescentNativeSocketScale
-import hierarchy.DescentIncomingCalendarFactors
-import hierarchy.DescentSignedCableFields
+import Hierarchy.DescentNativeSocketScale
+import Hierarchy.DescentIncomingCalendarFactors
+import Hierarchy.DescentSignedCableFields
 
 namespace OAI
 /-! # Printed socket and signed cable bits on the terminal book -/

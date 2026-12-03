@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumMergeEdges
-import mathematical_physics.continuum_coulomb.quantum.QuantumGridWalk
-import mathematical_physics.continuum_coulomb.reduction.SourceMatrix
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumMergeEdges
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGridWalk
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceMatrix
 
 namespace OAI
 

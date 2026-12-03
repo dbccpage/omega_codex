@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.proper_image.Open
-import algebraic_geometry.cycle_class.thom.cycle.RegularOpenImmersion
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.Open
+import AlgebraicGeometry.CycleClass.Thom.Cycle.RegularOpenImmersion
 
 /-! # Dense Open Image -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.geometry.BadComponent
-import analysis.hard_sphere.conditioning.Phase
-import analysis.hard_sphere.conditioning.PhaseTransfer
+import Analysis.HardSphere.Geometry.BadComponent
+import Analysis.HardSphere.Conditioning.Phase
+import Analysis.HardSphere.Conditioning.PhaseTransfer
 
 namespace OAI
 

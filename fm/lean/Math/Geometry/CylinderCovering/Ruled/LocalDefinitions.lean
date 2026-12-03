@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.ruled.CellsDefinitions
-import geometry.ruled_covering.Model
+import Geometry.CylinderCovering.Ruled.CellsDefinitions
+import Geometry.RuledCovering.Model
 
 namespace OAI
 

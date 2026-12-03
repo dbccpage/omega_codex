@@ -1,9 +1,9 @@
-import hierarchy.DescentDatedRetainedSevenRate
-import hierarchy.DescentOperandPreparedPacketRate
-import hierarchy.DescentResetOperandSetupChart
-import hierarchy.DescentDatedRetainedSetupRate
-import hierarchy.DescentDatedRetainedPlacementRate
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentDatedRetainedSevenRate
+import Hierarchy.DescentOperandPreparedPacketRate
+import Hierarchy.DescentResetOperandSetupChart
+import Hierarchy.DescentDatedRetainedSetupRate
+import Hierarchy.DescentDatedRetainedPlacementRate
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # Word-address bound for the physical reset-operand setup -/

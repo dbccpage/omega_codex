@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticSpatialThird
+import Probability.InvariantIsing.Magnetic.MagneticSpatialThird
 
 namespace OAI
 

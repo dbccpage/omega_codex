@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.FirstLiveStepScalars
+import NumberTheory.DirichletL.Descent.FirstLiveStepScalars
 
 namespace OAI
 

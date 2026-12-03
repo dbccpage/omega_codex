@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CentralProductSupport
+import NumberTheory.CubicMoment.Estimates.CentralProductSupport
 
 namespace OAI
 

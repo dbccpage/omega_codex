@@ -1,4 +1,4 @@
-import analysis.disk_maximal.SpatialLaws
+import Analysis.DiskMaximal.SpatialLaws
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingProductCommutatorBound
-import mathematical_physics.defocusing_nls.linear.LatticeMomentAlgebra
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProductCommutatorBound
+import MathematicalPhysics.DefocusingNLS.Linear.LatticeMomentAlgebra
 
 namespace OAI
 

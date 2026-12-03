@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.locking.NarrowScaleAlgebra
+import Probability.SKBarriers.Locking.NarrowScaleAlgebra
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionCappedReturn
-import combinatorics.contingency_tables.counting.CompanionTraceProgram
+import Combinatorics.ContingencyTables.Counting.CompanionCappedReturn
+import Combinatorics.ContingencyTables.Counting.CompanionTraceProgram
 
 namespace OAI
 

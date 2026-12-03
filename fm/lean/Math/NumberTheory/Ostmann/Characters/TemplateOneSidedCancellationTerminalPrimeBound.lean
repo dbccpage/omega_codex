@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationPrimePriorsGridDefs
-import number_theory.ostmann.characters.TemplateOneSidedCancellationTerminalDataBudget
-import number_theory.ostmann.characters.TemplateOneSidedNumericInputsRows
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationPrimePriorsGridDefs
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationTerminalDataBudget
+import NumberTheory.Ostmann.Characters.TemplateOneSidedNumericInputsRows
 
 namespace OAI
 

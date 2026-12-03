@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaFiniteEnergyClosure
-import number_theory.cubic_moment.theta.CubicThetaC1GradientLinear
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteEnergyClosure
+import NumberTheory.CubicMoment.Theta.CubicThetaC1GradientLinear
 
 namespace OAI
 

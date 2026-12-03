@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.incidence.LocalLargePencils
-import combinatorics.balanced_ryser.local.LocalAlignedReuseCounting
-import combinatorics.balanced_ryser.local.LocalPatternEvents
+import Combinatorics.BalancedRyser.Incidence.LocalLargePencils
+import Combinatorics.BalancedRyser.Local.LocalAlignedReuseCounting
+import Combinatorics.BalancedRyser.Local.LocalPatternEvents
 
 namespace OAI
 

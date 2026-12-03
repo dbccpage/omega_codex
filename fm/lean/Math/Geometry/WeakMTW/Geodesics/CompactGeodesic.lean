@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.IntrinsicExistence
-import geometry.weak_mtw.geodesics.IntrinsicGlue
+import Geometry.WeakMTW.Geodesics.IntrinsicExistence
+import Geometry.WeakMTW.Geodesics.IntrinsicGlue
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ScheduledAmplitude
-import number_theory.ostmann.construction.InitialAmplitudeAlphabet
-import number_theory.ostmann.construction.ScheduledPrimeRanges
+import NumberTheory.Ostmann.Construction.ScheduledAmplitude
+import NumberTheory.Ostmann.Construction.InitialAmplitudeAlphabet
+import NumberTheory.Ostmann.Construction.ScheduledPrimeRanges
 
 namespace OAI
 

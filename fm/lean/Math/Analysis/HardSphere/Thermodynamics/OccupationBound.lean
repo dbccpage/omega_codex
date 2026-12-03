@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.thermodynamics.PhysicalRescaleDomain
-import analysis.hard_sphere.thermodynamics.ThermodynamicCalibration
-import analysis.hard_sphere.thermodynamics.PhysicalPhaseWindow
+import Analysis.HardSphere.Thermodynamics.PhysicalRescaleDomain
+import Analysis.HardSphere.Thermodynamics.ThermodynamicCalibration
+import Analysis.HardSphere.Thermodynamics.PhysicalPhaseWindow
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.operator_algebra.FunctionalCommutant
+import Analysis.OperatorAlgebra.FunctionalCommutant
 
 namespace OAI
 

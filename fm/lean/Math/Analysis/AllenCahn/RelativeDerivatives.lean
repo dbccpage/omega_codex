@@ -1,4 +1,4 @@
-import analysis.allen_cahn.Bernstein
+import Analysis.AllenCahn.Bernstein
 
 namespace OAI
 

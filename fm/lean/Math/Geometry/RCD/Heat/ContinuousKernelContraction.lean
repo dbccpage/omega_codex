@@ -1,6 +1,6 @@
-import geometry.rcd.heat.ContinuousKernelLog
-import geometry.rcd.heat.PositiveKernelOscillation
-import geometry.rcd.sobolev.ContinuousDifferenceSpace
+import Geometry.RCD.Heat.ContinuousKernelLog
+import Geometry.RCD.Heat.PositiveKernelOscillation
+import Geometry.RCD.Sobolev.ContinuousDifferenceSpace
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import probability.diluted_spin.InsertionPoissonAlgebra
-import probability.diluted_spin.MarkSiteCoupling
-import probability.diluted_spin.PerturbedEnergyMean
-import probability.diluted_spin.RootProductLaw
+import Probability.DilutedSpin.InsertionPoissonAlgebra
+import Probability.DilutedSpin.MarkSiteCoupling
+import Probability.DilutedSpin.PerturbedEnergyMean
+import Probability.DilutedSpin.RootProductLaw
 
 namespace OAI
 

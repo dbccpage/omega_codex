@@ -1,6 +1,6 @@
 import Mathlib.FieldTheory.Finiteness
-import computability.unique_games.gadgets.ConcatenationLemmas
-import computability.unique_games.quadratic.OrientedRestrictionLemmas
+import Computability.UniqueGames.Gadgets.ConcatenationLemmas
+import Computability.UniqueGames.Quadratic.OrientedRestrictionLemmas
 
 namespace OAI
 

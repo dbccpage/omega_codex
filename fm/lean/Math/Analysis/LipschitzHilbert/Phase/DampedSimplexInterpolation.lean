@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.SimplexBarycenter
-import analysis.lipschitz_hilbert.phase.GaussianPhaseDamping
+import Analysis.LipschitzHilbert.Estimates.SimplexBarycenter
+import Analysis.LipschitzHilbert.Phase.GaussianPhaseDamping
 
 namespace OAI
 

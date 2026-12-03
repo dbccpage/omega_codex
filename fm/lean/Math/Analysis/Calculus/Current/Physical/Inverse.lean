@@ -1,5 +1,5 @@
-import analysis.calculus.current.physical.Compact
-import analysis.calculus.current.physical.Hessian
+import Analysis.Calculus.Current.Physical.Compact
+import Analysis.Calculus.Current.Physical.Hessian
 
 /-! The explicit biholomorphic inverse in physical fixed-time coordinates. -/
 

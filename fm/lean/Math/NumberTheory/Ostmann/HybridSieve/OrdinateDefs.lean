@@ -1,5 +1,5 @@
-import number_theory.ostmann.hybrid_sieve.CharacterFamily
-import number_theory.ostmann.hybrid_sieve.Integral
+import NumberTheory.Ostmann.HybridSieve.CharacterFamily
+import NumberTheory.Ostmann.HybridSieve.Integral
 
 namespace OAI
 

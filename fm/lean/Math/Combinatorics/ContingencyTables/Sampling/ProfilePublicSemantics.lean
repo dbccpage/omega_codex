@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ProfilePublicProgram
-import combinatorics.contingency_tables.sampling.ProfileScheduleSemantics
+import Combinatorics.ContingencyTables.Sampling.ProfilePublicProgram
+import Combinatorics.ContingencyTables.Sampling.ProfileScheduleSemantics
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorBlockGroups
-import computability.vpvnp.CompressorRefreshStageVisits
-import computability.vpvnp.CompressorScriptWindow
+import Computability.VPVNP.CompressorBlockGroups
+import Computability.VPVNP.CompressorRefreshStageVisits
+import Computability.VPVNP.CompressorScriptWindow
 
 /-!
 # Actual expander-refresh packets in the complete compressor script

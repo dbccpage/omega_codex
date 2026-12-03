@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubicFrequencyMassSplit
-import number_theory.cubic_moment.transform.MetaplecticRetainedPowers
+import NumberTheory.CubicMoment.Estimates.CubicFrequencyMassSplit
+import NumberTheory.CubicMoment.Transform.MetaplecticRetainedPowers
 
 namespace OAI
 

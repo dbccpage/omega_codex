@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.ControlOpen
-import algebraic_geometry.hodge_conjecture.cm_extraction.EigenlineStabilizer
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.ControlOpen
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.EigenlineStabilizer
 
 /-! # Projective Level -/
 

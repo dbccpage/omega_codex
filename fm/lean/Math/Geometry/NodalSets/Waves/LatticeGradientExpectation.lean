@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RescaledGradientExpectation
+import Geometry.NodalSets.Elliptic.RescaledGradientExpectation
 
 namespace OAI
 

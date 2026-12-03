@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.PolicyPositiveRecurrence
+import MeasureTheory.Falconer.Shells.PolicyPositiveRecurrence
 
 namespace OAI
 

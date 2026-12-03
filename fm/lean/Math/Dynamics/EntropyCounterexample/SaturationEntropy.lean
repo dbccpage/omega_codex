@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.Saturation
-import dynamics.entropy_counterexample.RadialRegisterEntropy
+import Dynamics.EntropyCounterexample.Saturation
+import Dynamics.EntropyCounterexample.RadialRegisterEntropy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarized.DualProductPoincare
-import algebraic_geometry.abelian_moduli.reference_family.dual.ProductNormalizationFromPoincare
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.ProductMorphisms
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.DualProductPoincare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ProductNormalizationFromPoincare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.ProductMorphisms
 
 /-! # Dual Product Comparison -/
 

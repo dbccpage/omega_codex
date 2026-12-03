@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.BoundarySystems
+import Combinatorics.HoneycombChords.BoundarySystems
 
 namespace OAI
 

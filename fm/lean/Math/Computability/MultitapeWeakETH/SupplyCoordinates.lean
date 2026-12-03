@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.ShrinkSupplyTape
-import computability.vpvnp.PairShrinkRoleMapLabels
+import Computability.MultitapeWeakETH.ShrinkSupplyTape
+import Computability.VPVNP.PairShrinkRoleMapLabels
 
 /-! # The incident supply coordinates of a selected resident map -/
 

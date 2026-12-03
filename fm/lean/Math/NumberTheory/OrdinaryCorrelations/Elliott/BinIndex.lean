@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.elliott.SubsetCost
+import NumberTheory.OrdinaryCorrelations.Elliott.SubsetCost
 
 namespace OAI
 

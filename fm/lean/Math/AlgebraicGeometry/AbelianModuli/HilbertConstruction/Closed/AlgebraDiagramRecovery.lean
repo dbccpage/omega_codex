@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.AlgebraDiagramDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.DescendedTensorIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.AlgebraDiagramDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DescendedTensorIsomorphisms
 
 /-! # Algebra Diagram Recovery -/
 

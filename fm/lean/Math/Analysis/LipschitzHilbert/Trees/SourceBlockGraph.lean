@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceBlockChildren
-import analysis.lipschitz_hilbert.phase.SourceAngularPrediction
-import analysis.lipschitz_hilbert.trees.SourceBoundaryScales
+import Analysis.LipschitzHilbert.Trees.SourceBlockChildren
+import Analysis.LipschitzHilbert.Phase.SourceAngularPrediction
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryScales
 
 namespace OAI
 

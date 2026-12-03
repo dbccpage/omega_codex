@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SmoothedNormalizerLimit
-import analysis.kadison_kastler.TypeIIINormalizerPath
+import Analysis.KadisonKastler.SmoothedNormalizerLimit
+import Analysis.KadisonKastler.TypeIIINormalizerPath
 
 namespace OAI
 

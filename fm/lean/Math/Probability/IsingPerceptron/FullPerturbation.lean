@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.GaussianGibbs
+import Probability.IsingPerceptron.GaussianGibbs
 
 namespace OAI
 

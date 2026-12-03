@@ -1,6 +1,6 @@
-import combinatorics.progression_coloring.CyclicWitness
-import combinatorics.progression_coloring.UniformTransfer
-import combinatorics.progression_coloring.LargeColorConsequences
+import Combinatorics.ProgressionColoring.CyclicWitness
+import Combinatorics.ProgressionColoring.UniformTransfer
+import Combinatorics.ProgressionColoring.LargeColorConsequences
 
 namespace OAI
 

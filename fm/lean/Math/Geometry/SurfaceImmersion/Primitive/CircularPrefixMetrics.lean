@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.CircularMetricSequence
-import geometry.surface_immersion.primitive.PrimitiveCycleAssembly
+import Geometry.SurfaceImmersion.Primitive.CircularMetricSequence
+import Geometry.SurfaceImmersion.Primitive.PrimitiveCycleAssembly
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.RealCoordinatePolynomialSymbol
+import Combinatorics.Progressions.Polynomial.RealCoordinatePolynomialSymbol
 
 namespace OAI
 

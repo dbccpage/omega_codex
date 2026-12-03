@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.SecondFderivAdd
-import analysis.biholder_transport.coordinates.NormalLowerTaylorBound
-import analysis.biholder_transport.calculus.SecondTaylorComposition
+import Analysis.BiholderTransport.Regularity.SecondFderivAdd
+import Analysis.BiholderTransport.Coordinates.NormalLowerTaylorBound
+import Analysis.BiholderTransport.Calculus.SecondTaylorComposition
 
 namespace OAI
 

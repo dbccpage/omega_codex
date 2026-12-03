@@ -1,4 +1,4 @@
-import dynamics.standard_map.GridBridge
+import Dynamics.StandardMap.GridBridge
 
 namespace OAI
 

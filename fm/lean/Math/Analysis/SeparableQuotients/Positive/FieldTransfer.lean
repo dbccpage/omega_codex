@@ -1,4 +1,4 @@
-import analysis.separable_quotients.positive.ComplexPerturbation
+import Analysis.SeparableQuotients.Positive.ComplexPerturbation
 
 namespace OAI
 

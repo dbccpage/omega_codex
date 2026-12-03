@@ -1,6 +1,6 @@
-import hierarchy.DescentSixParty
-import hierarchy.DescentSixPartySeed
-import three_flat.diagonal.MotifKernel
+import Hierarchy.DescentSixParty
+import Hierarchy.DescentSixPartySeed
+import ThreeFlat.Diagonal.MotifKernel
 
 namespace OAI
 /-! # The six-party powered gadget and its common-layout contraction -/

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneScalarInput
-import mathematical_physics.navier_stokes.forced_computation.scalar.ScalarMassCalculus
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneScalarInput
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.ScalarMassCalculus
 
 namespace OAI
 

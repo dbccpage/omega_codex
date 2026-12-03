@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.SpectralSteps
-import analysis.factor_generation.Bicommutant
+import Analysis.KadisonSimilarity.Representation.SpectralSteps
+import Analysis.FactorGeneration.Bicommutant
 import Mathlib.Analysis.CStarAlgebra.Commutative.PosPart
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
 import Mathlib.Analysis.InnerProductSpace.StarOrder

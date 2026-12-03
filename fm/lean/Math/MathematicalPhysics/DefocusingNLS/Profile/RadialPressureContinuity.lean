@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialPressureSmallness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPressureSmallness
 
 namespace OAI
 

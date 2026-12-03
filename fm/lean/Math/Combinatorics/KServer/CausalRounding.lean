@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_server.JointBudget
-import combinatorics.k_server.MetricService
+import Combinatorics.KServer.JointBudget
+import Combinatorics.KServer.MetricService
 
 namespace OAI
 

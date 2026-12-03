@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PrimePredictor
-import linear_algebra.finite_fourier.PrimeWindowHoeffding
-import linear_algebra.finite_fourier.PrimeWindowSize
+import LinearAlgebra.FiniteFourier.PrimePredictor
+import LinearAlgebra.FiniteFourier.PrimeWindowHoeffding
+import LinearAlgebra.FiniteFourier.PrimeWindowSize
 
 /-! # The exceptional shifts in the spectral-repair window
 

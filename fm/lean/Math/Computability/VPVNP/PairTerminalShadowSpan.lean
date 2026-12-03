@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveProgramPairPreparation
-import computability.vpvnp.PairTraversalTerminalBootstrap
+import Computability.VPVNP.LiveProgramPairPreparation
+import Computability.VPVNP.PairTraversalTerminalBootstrap
 
 /-! # The auxiliary header length recovered by the terminal pair program
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.StructuredStackRuns
-import computability.vpvnp.StructuredStackLoop
+import Computability.VPVNP.StructuredStackRuns
+import Computability.VPVNP.StructuredStackLoop
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 /-! # Unary registers in a fixed bit-stack program

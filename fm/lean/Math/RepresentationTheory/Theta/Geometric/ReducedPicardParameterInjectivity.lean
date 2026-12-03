@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.ParameterizedPicardClass
-import algebraic_geometry.albanese.construction.ClosedPoints
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
+import RepresentationTheory.Theta.Geometric.ParameterizedPicardClass
+import AlgebraicGeometry.Albanese.Construction.ClosedPoints
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
 
 /-! # Reduced Picard Parameter Injectivity -/
 

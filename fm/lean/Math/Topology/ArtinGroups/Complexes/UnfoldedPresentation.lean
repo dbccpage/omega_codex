@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.Model
-import topology.artin_groups.complexes.FiniteHomotopySetoid
+import Topology.ArtinGroups.Model
+import Topology.ArtinGroups.Complexes.FiniteHomotopySetoid
 
 namespace OAI
 

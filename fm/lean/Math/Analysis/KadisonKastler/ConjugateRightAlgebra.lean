@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PreparedRightGraphBridge
-import analysis.kadison_kastler.ProductBoundaryCocycle
+import Analysis.KadisonKastler.PreparedRightGraphBridge
+import Analysis.KadisonKastler.ProductBoundaryCocycle
 
 namespace OAI
 

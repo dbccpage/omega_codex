@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorTransferredStartup
-import computability.vpvnp.CompressorBlockHeaderRun
+import Computability.VPVNP.CompressorTransferredStartup
+import Computability.VPVNP.CompressorBlockHeaderRun
 
 /-!
 # First descriptor header after the pair startup

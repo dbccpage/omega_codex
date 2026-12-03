@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.DiagonalSum
-import probability.sk_gap.matrix.MatrixQuad
+import Probability.SKGap.Localization.DiagonalSum
+import Probability.SKGap.Matrix.MatrixQuad
 
 namespace OAI
 

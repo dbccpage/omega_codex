@@ -1,5 +1,5 @@
-import probability.free_ising.critical.Percolation
-import probability.free_ising.trees.CodedPercolation
+import Probability.FreeIsing.Critical.Percolation
+import Probability.FreeIsing.Trees.CodedPercolation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import dynamics.standard_map.SampleLaws
+import Dynamics.StandardMap.SampleLaws
 
 namespace OAI
 

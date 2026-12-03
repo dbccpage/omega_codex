@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsDirectory
+import Computability.VPVNP.CompressorRecordsDirectory
 
 /-!
 # Ordinal worker scans inside the guarded compressor dispatcher

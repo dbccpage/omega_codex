@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.AmplificationArithmeticFeatures
-import number_theory.joint_dickman.arithmetic.PrimeKernelMeanBound
+import NumberTheory.JointDickman.Amplification.AmplificationArithmeticFeatures
+import NumberTheory.JointDickman.Arithmetic.PrimeKernelMeanBound
 
 namespace OAI
 

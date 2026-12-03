@@ -1,4 +1,4 @@
-import measure_theory.self_similar.GridCoupling
+import MeasureTheory.SelfSimilar.GridCoupling
 
 namespace OAI
 

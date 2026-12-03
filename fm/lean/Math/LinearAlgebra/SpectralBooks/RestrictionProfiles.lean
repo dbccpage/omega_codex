@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.GroupedPower
+import LinearAlgebra.SpectralBooks.GroupedPower
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 
 /-! # Matrix-entry histograms in a power of a restriction

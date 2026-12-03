@@ -1,4 +1,4 @@
-import analysis.quantum.dimension_ten.EvaluationMinors
+import Analysis.Quantum.DimensionTen.EvaluationMinors
 
 namespace OAI
 

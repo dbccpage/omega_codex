@@ -14,10 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebra.homology.MapExtendNaturality
-import algebraic_geometry.cohomology.GlobalSections
-import algebraic_topology.singular.GlobalRestriction
-import algebraic_topology.singular.RelativeCochainG
+import Algebra.Homology.MapExtendNaturality
+import AlgebraicGeometry.Cohomology.GlobalSections
+import AlgebraicTopology.Singular.GlobalRestriction
+import AlgebraicTopology.Singular.RelativeCochainG
 
 /-! # Support Singular Global -/
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.CanonicalRayCube
+import NumberTheory.DirichletL.PrimeRows.CanonicalRayCube
 
 namespace OAI
 

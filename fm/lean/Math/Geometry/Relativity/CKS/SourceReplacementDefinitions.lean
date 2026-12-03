@@ -1,6 +1,6 @@
-import geometry.relativity.cks.ComparatorDefinitions
-import geometry.relativity.cks.CutArea
-import geometry.relativity.cks.IntrinsicReplacementDefinitions
+import Geometry.Relativity.CKS.ComparatorDefinitions
+import Geometry.Relativity.CKS.CutArea
+import Geometry.Relativity.CKS.IntrinsicReplacementDefinitions
 
 namespace OAI
 

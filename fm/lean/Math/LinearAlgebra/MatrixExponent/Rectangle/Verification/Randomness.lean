@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.FieldFormula
-import linear_algebra.matrix_exponent.rectangle.verification.Lower
-import linear_algebra.matrix_exponent.rectangle.verification.Upper
+import LinearAlgebra.MatrixExponent.FieldFormula
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Lower
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Upper
 
 /-!
 # Sharp public-randomness bounds for matrix verification

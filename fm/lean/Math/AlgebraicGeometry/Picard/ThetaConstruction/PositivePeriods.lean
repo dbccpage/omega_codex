@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.IntrinsicChernPairing
-import algebraic_geometry.picard.theta_construction.IntrinsicPolarization
+import AlgebraicGeometry.Picard.ThetaConstruction.IntrinsicChernPairing
+import AlgebraicGeometry.Picard.ThetaConstruction.IntrinsicPolarization
 
 /-! # Positive Periods -/
 

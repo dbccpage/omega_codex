@@ -1,7 +1,7 @@
-import computability.perfect_completeness.construction.HierarchicalBucketFamily
-import computability.perfect_completeness.reduction.CanonicalGameLemmas
-import computability.perfect_completeness.reduction.FixedComparisonErrorsLemmas
-import computability.perfect_completeness.sampling.CandidateCoupling
+import Computability.PerfectCompleteness.Construction.HierarchicalBucketFamily
+import Computability.PerfectCompleteness.Reduction.CanonicalGameLemmas
+import Computability.PerfectCompleteness.Reduction.FixedComparisonErrorsLemmas
+import Computability.PerfectCompleteness.Sampling.CandidateCoupling
 
 namespace OAI
 

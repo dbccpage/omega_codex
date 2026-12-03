@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.Albanese
-import algebraic_geometry.abelian_moduli.reference_family.ComponentUniformization
-import number_theory.arithmetic_groups.Diagonal
-import algebraic_geometry.abelian_variety.AnalyticGroup
+import AlgebraicGeometry.PELModuli.IntegralModel.Albanese
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ComponentUniformization
+import NumberTheory.ArithmeticGroups.Diagonal
+import AlgebraicGeometry.AbelianVariety.AnalyticGroup
 import Mathlib.Analysis.Convex.PathConnected
 
 /-! # Albanese Topology -/

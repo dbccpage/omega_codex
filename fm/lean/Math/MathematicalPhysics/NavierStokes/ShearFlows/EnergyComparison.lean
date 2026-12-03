@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.shear_flows.EnergyCalculus
+import MathematicalPhysics.NavierStokes.ShearFlows.EnergyCalculus
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.CanonicalDrawTabulation
-import combinatorics.contingency_tables.transport.IntegerEquivLaw
+import Combinatorics.ContingencyTables.Transport.CanonicalDrawTabulation
+import Combinatorics.ContingencyTables.Transport.IntegerEquivLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.RescalePair
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.EnergyCoercivity
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Potential
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.RescalePair
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.EnergyCoercivity
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Potential
 
 /-! # Weighted Norm -/
 

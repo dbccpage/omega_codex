@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialIntegerGrid
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialIntegerGrid
 
 namespace OAI
 

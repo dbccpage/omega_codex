@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.geometry.RegularPatch
-import analysis.conductivity.scalarization.CascadeConstitution
+import Analysis.Conductivity.Geometry.RegularPatch
+import Analysis.Conductivity.Scalarization.CascadeConstitution
 
 namespace OAI
 

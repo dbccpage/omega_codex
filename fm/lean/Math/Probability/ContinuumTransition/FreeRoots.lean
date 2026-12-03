@@ -1,4 +1,4 @@
-import probability.continuum_transition.FreeGeometry
+import Probability.ContinuumTransition.FreeGeometry
 
 namespace OAI
 

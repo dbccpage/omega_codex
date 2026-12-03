@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ScheduledWordLeafPrior
+import NumberTheory.Ostmann.Construction.ScheduledWordLeafPrior
 
 namespace OAI
 

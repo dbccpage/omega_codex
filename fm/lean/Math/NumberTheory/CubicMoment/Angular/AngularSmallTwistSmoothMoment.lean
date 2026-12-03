@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularTwistedEuler
-import number_theory.cubic_moment.estimates.SmallEulerDivisors
-import number_theory.cubic_moment.angular.AngularTwistedPrimitiveFamily
-import number_theory.cubic_moment.angular.AngularTwistedSmoothBound
+import NumberTheory.CubicMoment.Angular.AngularTwistedEuler
+import NumberTheory.CubicMoment.Estimates.SmallEulerDivisors
+import NumberTheory.CubicMoment.Angular.AngularTwistedPrimitiveFamily
+import NumberTheory.CubicMoment.Angular.AngularTwistedSmoothBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.boone_higman.Trees
+import GroupTheory.BooneHigman.Trees
 
 namespace OAI
 

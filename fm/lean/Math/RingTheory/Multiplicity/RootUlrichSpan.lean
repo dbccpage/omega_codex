@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.OrderedRootBasis
+import RingTheory.Multiplicity.OrderedRootBasis
 
 namespace OAI
 

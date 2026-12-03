@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.inverse.GreedyOrder
+import Probability.GaussianInformation.Inverse.GreedyOrder
 
 namespace OAI
 open MeasureTheory Metric

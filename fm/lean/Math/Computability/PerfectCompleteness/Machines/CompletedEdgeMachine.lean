@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.DescriptorKeyTemplate
-import computability.perfect_completeness.machines.CanonicalEndpointMachine
-import computability.perfect_completeness.machines.DescriptorProjectionMachine
+import Computability.PerfectCompleteness.Foundations.DescriptorKeyTemplate
+import Computability.PerfectCompleteness.Machines.CanonicalEndpointMachine
+import Computability.PerfectCompleteness.Machines.DescriptorProjectionMachine
 
 namespace OAI
 

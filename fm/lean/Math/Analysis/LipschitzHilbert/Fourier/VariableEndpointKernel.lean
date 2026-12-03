@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.TimeEndpointComparison
-import analysis.lipschitz_hilbert.fourier.DominatedKernelAverage
-import analysis.lipschitz_hilbert.estimates.ShortSlopeLp
+import Analysis.LipschitzHilbert.Estimates.TimeEndpointComparison
+import Analysis.LipschitzHilbert.Fourier.DominatedKernelAverage
+import Analysis.LipschitzHilbert.Estimates.ShortSlopeLp
 
 namespace OAI
 

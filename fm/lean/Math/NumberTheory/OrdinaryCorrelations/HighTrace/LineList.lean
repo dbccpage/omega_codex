@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.ReturnCountLe
-import number_theory.ordinary_correlations.high_trace.SignedAssignedSum
+import NumberTheory.OrdinaryCorrelations.HighTrace.ReturnCountLe
+import NumberTheory.OrdinaryCorrelations.HighTrace.SignedAssignedSum
 
 namespace OAI
 

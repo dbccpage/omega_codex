@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.FreeFiniteRepresentations
-import analysis.weak_infiniteness.UniversalGroupNorm
+import Analysis.WeakInfiniteness.FreeFiniteRepresentations
+import Analysis.WeakInfiniteness.UniversalGroupNorm
 
 namespace OAI
 

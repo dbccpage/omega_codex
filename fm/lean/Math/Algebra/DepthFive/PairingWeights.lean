@@ -1,5 +1,5 @@
-import algebra.depth_five.RelaxedPaths
-import algebra.depth_five.IndependentCoordinates
+import Algebra.DepthFive.RelaxedPaths
+import Algebra.DepthFive.IndependentCoordinates
 
 namespace OAI
 

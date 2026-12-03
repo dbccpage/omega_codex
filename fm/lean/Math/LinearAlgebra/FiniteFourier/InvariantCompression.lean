@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.CyclicAnnihilator
-import linear_algebra.finite_fourier.KrylovCut
+import LinearAlgebra.FiniteFourier.CyclicAnnihilator
+import LinearAlgebra.FiniteFourier.KrylovCut
 import Mathlib
 
 /-! # Compression by cutting independent Krylov chains

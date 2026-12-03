@@ -1,10 +1,10 @@
-import computability.border_vnp.DiagonalRecordedApplicationTerm
-import computability.border_vnp.DiagonalRegisteredHostPrefix
-import computability.border_vnp.DiagonalRoutedOriginalOwnerWords
-import computability.border_vnp.DiagonalCalendarRouteInputsOnOriginalReports
-import computability.border_vnp.DiagonalCalendarOwnerAdmission
-import computability.border_vnp.DiagonalCheckedFieldNativeWriter
-import computability.border_vnp.DiagonalCheckedReportOnRoute
+import Computability.BorderVNP.DiagonalRecordedApplicationTerm
+import Computability.BorderVNP.DiagonalRegisteredHostPrefix
+import Computability.BorderVNP.DiagonalRoutedOriginalOwnerWords
+import Computability.BorderVNP.DiagonalCalendarRouteInputsOnOriginalReports
+import Computability.BorderVNP.DiagonalCalendarOwnerAdmission
+import Computability.BorderVNP.DiagonalCheckedFieldNativeWriter
+import Computability.BorderVNP.DiagonalCheckedReportOnRoute
 
 /-! # The original submitted report reads its frozen private bundle at the issued host -/
 

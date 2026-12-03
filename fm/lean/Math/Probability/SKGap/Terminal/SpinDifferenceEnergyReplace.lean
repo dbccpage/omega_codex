@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_gap.matrix.NormalizedInfluence
-import probability.sk_gap.entropy.BoundGood
-import probability.sk_gap.terminal.SpinDifferenceEnergy
-import probability.sk_gap.localization.ComponentRefresh
+import Probability.SKGap.Matrix.NormalizedInfluence
+import Probability.SKGap.Entropy.BoundGood
+import Probability.SKGap.Terminal.SpinDifferenceEnergy
+import Probability.SKGap.Localization.ComponentRefresh
 
 namespace OAI
 

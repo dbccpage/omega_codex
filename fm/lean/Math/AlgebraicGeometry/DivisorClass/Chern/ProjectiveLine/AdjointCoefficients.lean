@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective_line.AdjointNumerator
-import algebraic_geometry.divisor_class.chern.line.ConnectionOperator
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.AdjointNumerator
+import AlgebraicGeometry.DivisorClass.Chern.Line.ConnectionOperator
 
 /-! # Adjoint Coefficients -/
 

@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.LayerRemovalBudgets
-import combinatorics.progressions.estimates.ModeShiftLengths
-import combinatorics.progressions.estimates.SubspaceLayeredModeSmoothRemoval
-import combinatorics.progressions.fourier.AffineFrequencyLift
+import Combinatorics.Progressions.Dynamics.LayerRemovalBudgets
+import Combinatorics.Progressions.Estimates.ModeShiftLengths
+import Combinatorics.Progressions.Estimates.SubspaceLayeredModeSmoothRemoval
+import Combinatorics.Progressions.Fourier.AffineFrequencyLift
 
 namespace OAI
 

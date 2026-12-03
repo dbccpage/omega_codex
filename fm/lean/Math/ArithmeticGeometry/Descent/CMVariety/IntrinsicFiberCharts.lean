@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.FiberSliceCharts
-import arithmetic_geometry.descent.cm_variety.AbelianFamilyPoints
+import ArithmeticGeometry.Descent.CMVariety.FiberSliceCharts
+import ArithmeticGeometry.Descent.CMVariety.AbelianFamilyPoints
 
 /-! # Intrinsic Fiber Charts -/
 

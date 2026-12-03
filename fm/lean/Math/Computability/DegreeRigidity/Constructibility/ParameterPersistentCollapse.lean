@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.ParameterCoveringModels
-import computability.degree_rigidity.representation.GroundDegreeCollapse
+import Computability.DegreeRigidity.Representation.ParameterCoveringModels
+import Computability.DegreeRigidity.Representation.GroundDegreeCollapse
 
 namespace OAI
 

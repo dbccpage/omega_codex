@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySignedFrequencyIndependentPair
-import number_theory.ostmann.arithmetic.HistorySignedResidueFactorizationStatic
-import number_theory.ostmann.arithmetic.HistorySignedResiduesLift
+import NumberTheory.Ostmann.Arithmetic.HistorySignedFrequencyIndependentPair
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueFactorizationStatic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesLift
 
 namespace OAI
 

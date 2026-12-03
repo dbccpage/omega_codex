@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.IntegrableGibbs
-import probability.perceptron.cascade.EnrichedPoissonVariance
+import Probability.Perceptron.Variational.IntegrableGibbs
+import Probability.Perceptron.Cascade.EnrichedPoissonVariance
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.NonconstantPullbackSectionGrowth
-import algebraic_geometry.abelian_moduli.hilbert_construction.DifferenceDivisionPowerSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.DifferenceSectionBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NonconstantPullbackSectionGrowth
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DifferenceDivisionPowerSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.DifferenceSectionBound
 
 /-! # Difference Divisibility Bound -/
 

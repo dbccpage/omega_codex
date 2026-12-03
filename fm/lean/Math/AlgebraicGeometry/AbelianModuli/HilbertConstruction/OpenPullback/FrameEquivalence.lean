@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_pullback.ModuleValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenPullback.ModuleValues
 
 /-! # Frame Equivalence -/
 

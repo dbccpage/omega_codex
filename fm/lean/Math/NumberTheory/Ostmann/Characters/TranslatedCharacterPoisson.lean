@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CRTFourier
-import number_theory.ostmann.quadratic_center.IntegerPoissonTransform
+import NumberTheory.Ostmann.Characters.CRTFourier
+import NumberTheory.Ostmann.QuadraticCenter.IntegerPoissonTransform
 
 namespace OAI
 

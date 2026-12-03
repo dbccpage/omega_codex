@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.ConfigurationDeterminesIdeal
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.TensorPowers
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.ProjectiveFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.ConfigurationDeterminesIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.TensorPowers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.ProjectiveFamilies
 
 /-! # Embedded Torsion Detection -/
 

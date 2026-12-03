@@ -1,7 +1,7 @@
-import combinatorics.ryser.line_cover.PairSampling
-import combinatorics.ryser.line_cover.SamplingDefinitions
-import combinatorics.ryser.line_cover.DisjointPairs
-import combinatorics.ryser.geometry.ProjectiveJoins
+import Combinatorics.Ryser.LineCover.PairSampling
+import Combinatorics.Ryser.LineCover.SamplingDefinitions
+import Combinatorics.Ryser.LineCover.DisjointPairs
+import Combinatorics.Ryser.Geometry.ProjectiveJoins
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 namespace OAI

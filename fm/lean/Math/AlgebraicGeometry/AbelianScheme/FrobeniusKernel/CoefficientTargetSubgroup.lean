@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.HigherProjectorOnBlock
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.HigherProjectorOnBlock
 
 /-! # Coefficient Target Subgroup -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismIntrinsicComparisonSource
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismIntrinsicComparisonTarget
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismIntrinsicComparisonSource
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismIntrinsicComparisonTarget
 
 /-! # Morphism Intrinsic -/
 

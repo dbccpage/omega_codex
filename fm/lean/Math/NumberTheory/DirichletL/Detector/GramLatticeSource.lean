@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GramPrimaryLattice
+import NumberTheory.DirichletL.Detector.GramPrimaryLattice
 
 namespace OAI
 

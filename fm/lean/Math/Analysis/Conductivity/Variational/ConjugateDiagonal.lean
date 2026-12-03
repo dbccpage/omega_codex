@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.MatrixFiniteLaminate
-import analysis.conductivity.variational.QuantitativeLocalTwoFieldSplit
+import Analysis.Conductivity.Variational.MatrixFiniteLaminate
+import Analysis.Conductivity.Variational.QuantitativeLocalTwoFieldSplit
 
 namespace OAI
 

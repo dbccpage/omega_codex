@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxFamily
-import computability.near_square_root.ScheduleGeneratorAlphabet
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxFamily
+import Computability.NearSquareRoot.ScheduleGeneratorAlphabet
 
 /-! # A computable literal ROM for a family of P192 programs -/
 

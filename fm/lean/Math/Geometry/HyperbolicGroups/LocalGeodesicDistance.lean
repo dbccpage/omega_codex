@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.LocalGeodesicContraction
-import geometry.hyperbolic_groups.LocalGeodesicRebase
-import geometry.hyperbolic_groups.LocalGeodesicLength
+import Geometry.HyperbolicGroups.LocalGeodesicContraction
+import Geometry.HyperbolicGroups.LocalGeodesicRebase
+import Geometry.HyperbolicGroups.LocalGeodesicLength
 
 namespace OAI
 

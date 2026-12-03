@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.machines.LoopInput2
+import Combinatorics.KMedianRecovery.Machines.LoopInput2
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.calculus.current.Operations
+import Analysis.Calculus.Current.Operations
 
 namespace OAI.Analysis.Calculus.Current
 

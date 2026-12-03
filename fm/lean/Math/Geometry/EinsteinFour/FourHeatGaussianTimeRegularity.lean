@@ -1,4 +1,4 @@
-import geometry.einstein_four.FourHeatGaussianEquation
+import Geometry.EinsteinFour.FourHeatGaussianEquation
 
 namespace OAI
 

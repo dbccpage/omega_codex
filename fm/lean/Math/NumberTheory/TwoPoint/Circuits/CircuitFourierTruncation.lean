@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitWalshExpansion
+import NumberTheory.TwoPoint.Circuits.CircuitWalshExpansion
 
 namespace OAI
 

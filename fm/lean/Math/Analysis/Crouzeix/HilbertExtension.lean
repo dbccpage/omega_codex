@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.crouzeix.HomologicalCauchy
-import analysis.crouzeix.PolynomialApproximation
-import analysis.crouzeix.Sharpness
+import Analysis.Crouzeix.HomologicalCauchy
+import Analysis.Crouzeix.PolynomialApproximation
+import Analysis.Crouzeix.Sharpness
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.GrassmannFourPoint
+import Computability.VPVNP.GrassmannFourPoint
 
 /-!
 # CAT(0) quadrilaterals

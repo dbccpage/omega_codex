@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.AtlasWeightedBounds
+import Geometry.SurfaceImmersion.Atlas.AtlasWeightedBounds
 
 namespace OAI
 

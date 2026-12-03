@@ -1,5 +1,5 @@
-import probability.sle.mass.CanonicalMassRestart
-import probability.sle.geometry.ExtendedStopLocalization
+import Probability.SLE.Mass.CanonicalMassRestart
+import Probability.SLE.Geometry.ExtendedStopLocalization
 
 namespace OAI
 

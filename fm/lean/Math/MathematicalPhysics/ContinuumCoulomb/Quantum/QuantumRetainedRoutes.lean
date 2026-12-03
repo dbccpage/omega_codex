@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRetainedGeometry
-import mathematical_physics.continuum_coulomb.quantum.QuantumCellRouteCatalog
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRetainedGeometry
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCellRouteCatalog
 
 namespace OAI
 

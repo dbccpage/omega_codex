@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.polynomial.Place
-import algebraic_geometry.intersection_theory.projection_formula.parameter.Branches
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Polynomial.Place
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.Branches
 
 /-! # Local Map -/
 

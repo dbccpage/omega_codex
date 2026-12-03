@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionChosenPhysical
+import Computability.BorderVNP.TransmissionChosenPhysical
 
 /-! # The chosen reference packet and both real pin arrays on any substituted tape -/
 

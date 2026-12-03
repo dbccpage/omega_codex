@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.HyperplanePullbackAmpleness
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.ProjectivePresentation
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ProjectiveAdapter
-import algebraic_geometry.foundations.scheme.ClosedProjective
+import RepresentationTheory.Theta.Geometric.HyperplanePullbackAmpleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.ProjectivePresentation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ProjectiveAdapter
+import AlgebraicGeometry.Foundations.Scheme.ClosedProjective
 
 /-! # Projective Presentation -/
 

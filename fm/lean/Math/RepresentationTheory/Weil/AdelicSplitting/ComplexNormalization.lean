@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.ComplexFourier
-import representation_theory.weil.adelic_splitting.CharacterScaling
-import representation_theory.weil.adelic_splitting.FourierIntertwiner
+import RepresentationTheory.Weil.AdelicSplitting.ComplexFourier
+import RepresentationTheory.Weil.AdelicSplitting.CharacterScaling
+import RepresentationTheory.Weil.AdelicSplitting.FourierIntertwiner
 
 /-! # Complex Normalization -/
 

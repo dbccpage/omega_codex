@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.PowerFrameCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.AnalyticFrameTransitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PowerFrameCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AnalyticFrameTransitions
 
 /-! # Power Frame Transitions -/
 

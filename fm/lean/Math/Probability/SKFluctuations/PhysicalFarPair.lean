@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_fluctuations.PhysicalSusceptibility
-import probability.sk_fluctuations.RadiusGridCount
+import Probability.SKFluctuations.PhysicalSusceptibility
+import Probability.SKFluctuations.RadiusGridCount
 
 namespace OAI
 

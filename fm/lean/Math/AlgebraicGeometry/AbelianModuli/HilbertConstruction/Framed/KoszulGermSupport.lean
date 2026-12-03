@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MixedKoszulGeometricSupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.Nonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.FiberScalar
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.ParameterKoszulResolution
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MixedKoszulGeometricSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.Nonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiberScalar
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.ParameterKoszulResolution
 
 /-! # Koszul Germ Support -/
 

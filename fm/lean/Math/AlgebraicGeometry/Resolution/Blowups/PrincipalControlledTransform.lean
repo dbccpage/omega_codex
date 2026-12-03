@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ControlledTransform
-import algebraic_geometry.resolution.blowups.ResidualCoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.ControlledTransform
+import AlgebraicGeometry.Resolution.Blowups.ResidualCoefficientTransform
 
 /-! # Principal Controlled Transform -/
 

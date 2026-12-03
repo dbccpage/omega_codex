@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.PlanarPartitionBridge
-import geometry.hyperbolic_groups.SeparatorGrouping
-import geometry.hyperbolic_groups.SeparatorComponents
-import geometry.hyperbolic_groups.PictureComponentGraph
+import Geometry.HyperbolicGroups.PlanarPartitionBridge
+import Geometry.HyperbolicGroups.SeparatorGrouping
+import Geometry.HyperbolicGroups.SeparatorComponents
+import Geometry.HyperbolicGroups.PictureComponentGraph
 
 namespace OAI
 

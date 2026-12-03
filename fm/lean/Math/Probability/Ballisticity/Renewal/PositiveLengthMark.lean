@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.estimates.OperationalLengthMarks
-import probability.ballisticity.stationary.ArrayMarkTests
-import probability.ballisticity.stationary.BadArraySampling
+import Probability.Ballisticity.Estimates.OperationalLengthMarks
+import Probability.Ballisticity.Stationary.ArrayMarkTests
+import Probability.Ballisticity.Stationary.BadArraySampling
 
 namespace OAI
 

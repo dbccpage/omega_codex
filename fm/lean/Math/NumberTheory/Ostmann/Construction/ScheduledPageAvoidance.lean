@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ScheduledPageDeletions
-import number_theory.ostmann.construction.ScheduledPrimeRanges
-import number_theory.ostmann.construction.FrozenInitialSpectatorData
+import NumberTheory.Ostmann.Construction.ScheduledPageDeletions
+import NumberTheory.Ostmann.Construction.ScheduledPrimeRanges
+import NumberTheory.Ostmann.Construction.FrozenInitialSpectatorData
 
 namespace OAI
 

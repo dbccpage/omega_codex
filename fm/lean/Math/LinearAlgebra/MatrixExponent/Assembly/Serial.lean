@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.assembly.Boundary
-import linear_algebra.matrix_exponent.transcript.match.Reciprocal
-import linear_algebra.matrix_exponent.packing.Frame
-import linear_algebra.matrix_exponent.assembly.Matching
-import linear_algebra.matrix_exponent.assembly.Neighborhood
-import linear_algebra.matrix_exponent.assembly.Compute
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
+import LinearAlgebra.MatrixExponent.Transcript.Match.Reciprocal
+import LinearAlgebra.MatrixExponent.Packing.Frame
+import LinearAlgebra.MatrixExponent.Assembly.Matching
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.Assembly.Compute
 
 /-!
 # Freezing hosts

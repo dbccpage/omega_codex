@@ -1,4 +1,4 @@
-import mathematical_physics.rapid_forcing.SchwartzRestriction
+import MathematicalPhysics.RapidForcing.SchwartzRestriction
 
 namespace OAI
 

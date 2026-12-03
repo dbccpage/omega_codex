@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PicardPoints
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HomogeneousPointClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PicardPoints
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HomogeneousPointClass
 
 /-! # Complex Picard Bijection -/
 

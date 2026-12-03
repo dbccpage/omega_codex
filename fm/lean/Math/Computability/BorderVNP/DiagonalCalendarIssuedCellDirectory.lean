@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedFrozenIssuedCellDirectory
-import computability.border_vnp.DiagonalCalendarIssuedDirectoryWidth
-import computability.border_vnp.DiagonalSelectedReachedPacket
-import computability.border_vnp.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.PackedFrozenIssuedCellDirectory
+import Computability.BorderVNP.DiagonalCalendarIssuedDirectoryWidth
+import Computability.BorderVNP.DiagonalSelectedReachedPacket
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
 
 /-! # Original program records and count words in the issued calendar cells -/
 

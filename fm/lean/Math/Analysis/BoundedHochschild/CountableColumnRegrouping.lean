@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.InfiniteMatrixColumns
+import Analysis.BoundedHochschild.InfiniteMatrixColumns
 
 namespace OAI
 

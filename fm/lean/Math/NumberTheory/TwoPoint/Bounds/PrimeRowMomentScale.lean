@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PrimeRowMoments
+import NumberTheory.TwoPoint.Bounds.PrimeRowMoments
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.SqrtPaths
+import Analysis.LienardCycles.SqrtPaths
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import model_theory.choiceless.FullLanguage
+import ModelTheory.Choiceless.FullLanguage
 
 namespace OAI
 

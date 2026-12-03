@@ -1,4 +1,4 @@
-import hierarchy.GridSelfHeader
+import Hierarchy.GridSelfHeader
 
 namespace OAI
 /-! # Room for the original input, compact network and selector at one width -/

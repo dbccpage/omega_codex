@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionDeliveryReturns
-import computability.border_vnp.DiagonalNativeRoute
+import Computability.BorderVNP.TransmissionDeliveryReturns
+import Computability.BorderVNP.DiagonalNativeRoute
 
 /-! # Complete native routes entering and returning from the allocated cell banks -/
 

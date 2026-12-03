@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialHighFrequencyTailFiber
-import number_theory.dirichlet_l.inversion.InitialHighFrequencyTailAggregate
+import NumberTheory.DirichletL.Inversion.InitialHighFrequencyTailFiber
+import NumberTheory.DirichletL.Inversion.InitialHighFrequencyTailAggregate
 
 namespace OAI
 

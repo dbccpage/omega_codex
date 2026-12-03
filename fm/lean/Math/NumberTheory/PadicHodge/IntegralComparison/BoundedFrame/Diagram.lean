@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.Products
-import number_theory.padic_hodge.integral_comparison.relative_crystalline.ModuleComplex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.Products
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCrystalline.ModuleComplex
 
 /-! # Diagram -/
 

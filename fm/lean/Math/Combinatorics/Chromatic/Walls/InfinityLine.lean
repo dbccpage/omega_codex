@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.InfinityCutCharts
+import Combinatorics.Chromatic.Walls.InfinityCutCharts
 
 namespace OAI
 

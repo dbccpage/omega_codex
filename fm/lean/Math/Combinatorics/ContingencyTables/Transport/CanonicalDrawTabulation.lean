@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseSuppliedFallback
+import Combinatorics.ContingencyTables.Dense.DenseSuppliedFallback
 
 namespace OAI
 

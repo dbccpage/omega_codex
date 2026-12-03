@@ -1,5 +1,5 @@
-import combinatorics.ryser.line_cover.CountEvents
-import combinatorics.ryser.line_cover.CountTailNumerics
+import Combinatorics.Ryser.LineCover.CountEvents
+import Combinatorics.Ryser.LineCover.CountTailNumerics
 
 namespace OAI
 

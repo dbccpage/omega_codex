@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.cycle.VectorFormulaTransport
-import algebraic_geometry.cycle_class.thom.cycle.VectorFilter
-import algebraic_geometry.cycle_class.thom.section.StalkMap
+import AlgebraicGeometry.CycleClass.Thom.Cycle.VectorFormulaTransport
+import AlgebraicGeometry.CycleClass.Thom.Cycle.VectorFilter
+import AlgebraicGeometry.CycleClass.Thom.Section.StalkMap
 
 /-! # Vector Local Formula -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EndomorphismTorsionAction
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.GroupMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EndomorphismTorsionAction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.GroupMaps
 
 /-! # Endomorphism Torsion Naturality -/
 

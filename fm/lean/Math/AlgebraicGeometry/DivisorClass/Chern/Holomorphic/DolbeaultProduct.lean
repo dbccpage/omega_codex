@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.DolbeaultOpen
-import algebraic_geometry.divisor_class.chern.DolbeaultFunctionKernel
+import AlgebraicGeometry.DivisorClass.Chern.DolbeaultOpen
+import AlgebraicGeometry.DivisorClass.Chern.DolbeaultFunctionKernel
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 
 /-! # Dolbeault Product -/

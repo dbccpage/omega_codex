@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.WirePredicates
-import optimization.linear_programming.contraction.MachineExchange
+import Optimization.LinearProgramming.Geometry.WirePredicates
+import Optimization.LinearProgramming.Contraction.MachineExchange
 
 /-! A named final transcript certifies the actual packet at each executed oracle edge. -/
 namespace OAI

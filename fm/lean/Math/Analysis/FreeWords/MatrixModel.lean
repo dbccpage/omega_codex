@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.free_words.CoordinateConstantFree
-import analysis.free_words.MatrixExtendSize
-import analysis.free_words.MatrixModelDefinitions
-import analysis.free_words.VariableMatrixUltra
+import Analysis.FreeWords.CoordinateConstantFree
+import Analysis.FreeWords.MatrixExtendSize
+import Analysis.FreeWords.MatrixModelDefinitions
+import Analysis.FreeWords.VariableMatrixUltra
 
 namespace OAI
 

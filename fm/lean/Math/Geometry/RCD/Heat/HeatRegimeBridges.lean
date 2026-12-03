@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatBlockVolumes
-import geometry.rcd.heat.UniformHeatCumulative
+import Geometry.RCD.Heat.HeatBlockVolumes
+import Geometry.RCD.Heat.UniformHeatCumulative
 
 namespace OAI
 

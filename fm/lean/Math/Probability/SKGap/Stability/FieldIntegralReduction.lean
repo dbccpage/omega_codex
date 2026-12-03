@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_gap.localization.CubeApprox
-import probability.sk_gap.localization.LocalVolumeChange
-import probability.sk_gap.matrix.ConditionalMiddleNorm
-import probability.sk_gap.gaussian.GaussianReductionPointwise
+import Probability.SKGap.Localization.CubeApprox
+import Probability.SKGap.Localization.LocalVolumeChange
+import Probability.SKGap.Matrix.ConditionalMiddleNorm
+import Probability.SKGap.Gaussian.GaussianReductionPointwise
 
 namespace OAI
 

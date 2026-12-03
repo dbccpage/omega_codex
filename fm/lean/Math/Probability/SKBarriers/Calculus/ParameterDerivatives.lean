@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.gaussian.LogDerivatives
-import probability.sk_barriers.calculus.ParameterGrowth
+import Probability.SKBarriers.Gaussian.LogDerivatives
+import Probability.SKBarriers.Calculus.ParameterGrowth
 
 namespace OAI
 

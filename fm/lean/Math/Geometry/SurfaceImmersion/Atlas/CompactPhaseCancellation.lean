@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.CompactPhaseSolvers
-import geometry.surface_immersion.geometry.UnperturbedScaleNorm
-import geometry.surface_immersion.correction.FinitePolynomialCancellation
-import geometry.surface_immersion.geometry.DisplacementSum
+import Geometry.SurfaceImmersion.Atlas.CompactPhaseSolvers
+import Geometry.SurfaceImmersion.Geometry.UnperturbedScaleNorm
+import Geometry.SurfaceImmersion.Correction.FinitePolynomialCancellation
+import Geometry.SurfaceImmersion.Geometry.DisplacementSum
 
 namespace OAI
 

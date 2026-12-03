@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.CoefficientExtension
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.CoefficientExtension
 
 /-! # Coefficient Common Extension -/
 

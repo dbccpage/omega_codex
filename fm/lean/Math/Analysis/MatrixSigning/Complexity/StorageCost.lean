@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.matrices.DenseRatMatrix
-import analysis.matrix_signing.complexity.RationalCost
+import Analysis.MatrixSigning.Matrices.DenseRatMatrix
+import Analysis.MatrixSigning.Complexity.RationalCost
 
 namespace OAI
 

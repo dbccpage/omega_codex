@@ -1,7 +1,7 @@
-import analysis.pde.weak.elliptic.H1Subspace
-import analysis.pde.weak.elliptic.SubspaceCompactness
-import analysis.pde.weak.elliptic.Derivative
-import analysis.pde.weak.boundary.H1Translation
+import Analysis.PDE.Weak.Elliptic.H1Subspace
+import Analysis.PDE.Weak.Elliptic.SubspaceCompactness
+import Analysis.PDE.Weak.Elliptic.Derivative
+import Analysis.PDE.Weak.Boundary.H1Translation
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

@@ -1,8 +1,8 @@
-import algebra.formula_hitting.Series
-import algebra.formula_hitting.RationalTransfer
-import algebra.formula_hitting.Generator
-import algebra.formula_hitting.Evaluation
-import algebra.formula_hitting.FormulaSeries
+import Algebra.FormulaHitting.Series
+import Algebra.FormulaHitting.RationalTransfer
+import Algebra.FormulaHitting.Generator
+import Algebra.FormulaHitting.Evaluation
+import Algebra.FormulaHitting.FormulaSeries
 import Mathlib.Data.Rat.Cast.Lemmas
 
 namespace OAI

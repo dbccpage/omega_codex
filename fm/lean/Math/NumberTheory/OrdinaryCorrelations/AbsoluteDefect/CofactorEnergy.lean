@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.PrimeCountRoughZero
-import number_theory.ordinary_correlations.absolute_defect.ActualMassOne
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeCountRoughZero
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ActualMassOne
 
 namespace OAI
 

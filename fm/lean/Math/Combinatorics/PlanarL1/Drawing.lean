@@ -1,5 +1,5 @@
-import combinatorics.planar_l1.Statement
-import combinatorics.planar_l1.DiskCrossing
+import Combinatorics.PlanarL1.Statement
+import Combinatorics.PlanarL1.DiskCrossing
 
 namespace OAI
 

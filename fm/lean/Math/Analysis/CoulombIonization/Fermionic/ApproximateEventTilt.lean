@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.QuantumEventTilt
-import analysis.coulomb_ionization.form_domain.ApproximateLipschitz
+import Analysis.CoulombIonization.Fermionic.QuantumEventTilt
+import Analysis.CoulombIonization.FormDomain.ApproximateLipschitz
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPeerMeasured
-import hierarchy.DescentTerminalWidthRowsRAM
-import hierarchy.DescentTerminalDenseHeaderBoot
+import Hierarchy.DescentTerminalPeerMeasured
+import Hierarchy.DescentTerminalWidthRowsRAM
+import Hierarchy.DescentTerminalDenseHeaderBoot
 
 namespace OAI
 /-! # A single fixed RAM program from the original packed signed cables to the width tape -/

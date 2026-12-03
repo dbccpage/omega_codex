@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarVerdict
+import Hierarchy.ProtocolRAMCalendarVerdict
 
 namespace OAI
 /-! # Two-sided protection of the work ranges of a chronological market event -/

@@ -1,4 +1,4 @@
-import analysis.modular_recovery.StrongIntegrals
+import Analysis.ModularRecovery.StrongIntegrals
 
 namespace OAI
 

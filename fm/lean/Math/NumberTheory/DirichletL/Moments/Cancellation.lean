@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.MaskedVolume
+import NumberTheory.DirichletL.Moments.MaskedVolume
 
 namespace OAI
 

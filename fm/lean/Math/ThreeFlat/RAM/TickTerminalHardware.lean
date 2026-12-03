@@ -1,4 +1,4 @@
-import three_flat.ram.TickTerminalRootPrice
+import ThreeFlat.RAM.TickTerminalRootPrice
 
 namespace OAI
 /-! # Hardware counts of the original four compiled terms in the selected-root loop -/

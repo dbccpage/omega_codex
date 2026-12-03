@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.PlaneLocalization
+import RepresentationTheory.KazhdanLusztig.PlaneLocalization
 
 namespace OAI
 

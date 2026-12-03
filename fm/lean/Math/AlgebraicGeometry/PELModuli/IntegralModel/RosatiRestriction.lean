@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.RosatiIsoTransport
-import algebraic_geometry.pel_moduli.integral_model.integral.ActionScheme
-import algebraic_geometry.abelian_moduli.reference_family.RosatiBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Coherence
+import AlgebraicGeometry.PELModuli.IntegralModel.RosatiIsoTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.ActionScheme
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RosatiBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Coherence
 
 /-! # Rosati Restriction -/
 

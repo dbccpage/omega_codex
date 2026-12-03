@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.QuotientUnitBall
-import analysis.kadison_kastler.PublishedKaplansky
-import analysis.kadison_kastler.SequentialConjugacyTests
+import Analysis.KadisonKastler.QuotientUnitBall
+import Analysis.KadisonKastler.PublishedKaplansky
+import Analysis.KadisonKastler.SequentialConjugacyTests
 
 namespace OAI
 

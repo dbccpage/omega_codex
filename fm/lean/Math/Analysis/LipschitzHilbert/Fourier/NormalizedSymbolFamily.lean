@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.SymbolSlice
-import analysis.lipschitz_hilbert.fourier.NormalizedBandSymbol
+import Analysis.LipschitzHilbert.Fourier.SymbolSlice
+import Analysis.LipschitzHilbert.Fourier.NormalizedBandSymbol
 
 namespace OAI
 

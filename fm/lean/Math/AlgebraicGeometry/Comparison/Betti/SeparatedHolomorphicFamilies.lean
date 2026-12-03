@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.CircleIntegralNaturality
+import AlgebraicGeometry.Comparison.Betti.CircleIntegralNaturality
 
 /-! # Separated Holomorphic Families -/
 

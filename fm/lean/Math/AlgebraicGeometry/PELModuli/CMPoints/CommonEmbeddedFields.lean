@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.Splitting
+import AlgebraicGeometry.PELModuli.CMPoints.Splitting
 
 /-! # Common Embedded Fields -/
 

@@ -1,6 +1,6 @@
-import algebraic_topology.fundamental_class.EvaluationLocalization
-import algebraic_topology.fundamental_class.Integration
-import analysis.differential_forms.manifold.DimensionVanishing
+import AlgebraicTopology.FundamentalClass.EvaluationLocalization
+import AlgebraicTopology.FundamentalClass.Integration
+import Analysis.DifferentialForms.Manifold.DimensionVanishing
 
 /-! # Top Evaluation -/
 

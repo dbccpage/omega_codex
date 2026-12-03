@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.geometry.LocalizeRepresentative
-import geometry.smooth_yau.smoothness.TotallyBoundedCauchySubsequence
+import Geometry.SmoothYau.Geometry.LocalizeRepresentative
+import Geometry.SmoothYau.Smoothness.TotallyBoundedCauchySubsequence
 
 namespace OAI
 

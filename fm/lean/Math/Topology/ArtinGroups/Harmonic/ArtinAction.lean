@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.SphericalPair
-import topology.artin_groups.harmonic.SphericalPacketWordProperty
-import topology.artin_groups.coxeter.AlternatingLiftProd
+import Topology.ArtinGroups.Harmonic.SphericalPair
+import Topology.ArtinGroups.Harmonic.SphericalPacketWordProperty
+import Topology.ArtinGroups.Coxeter.AlternatingLiftProd
 
 namespace OAI
 

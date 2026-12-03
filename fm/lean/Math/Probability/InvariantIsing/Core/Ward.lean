@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.HaarDerivative
-import probability.ising_perceptron.GaussianIntegration
+import Probability.InvariantIsing.Haar.HaarDerivative
+import Probability.IsingPerceptron.GaussianIntegration
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.MatrixActions
+import Algebra.OddKaplansky.MatrixActions
 
 namespace OAI
 

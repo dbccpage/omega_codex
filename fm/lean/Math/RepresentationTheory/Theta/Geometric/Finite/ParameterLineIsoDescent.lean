@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.LineIsoUnitDescent
-import representation_theory.theta.geometric.finite.ParameterOpenUnits
-import representation_theory.theta.geometric.finite.CommonFrames
+import RepresentationTheory.Theta.Geometric.LineIsoUnitDescent
+import RepresentationTheory.Theta.Geometric.Finite.ParameterOpenUnits
+import RepresentationTheory.Theta.Geometric.Finite.CommonFrames
 
 /-! # Parameter Line Iso Descent -/
 

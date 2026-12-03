@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSelectedRecordRanges
-import computability.border_vnp.PackedSeedSewnCaps
+import Computability.BorderVNP.PackedSelectedRecordRanges
+import Computability.BorderVNP.PackedSeedSewnCaps
 
 /-! # The true repeated seed payload supplies the calibrated selector word
 

@@ -1,6 +1,6 @@
-import geometry.singular_homology.SimplexCoordinates
-import geometry.singular_homology.HomologyCycle
-import geometry.singular_homology.SingularChainsFinsupp
+import Geometry.SingularHomology.SimplexCoordinates
+import Geometry.SingularHomology.HomologyCycle
+import Geometry.SingularHomology.SingularChainsFinsupp
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ArchSymmetries
+import Analysis.LienardCycles.ArchSymmetries
 
 namespace OAI
 

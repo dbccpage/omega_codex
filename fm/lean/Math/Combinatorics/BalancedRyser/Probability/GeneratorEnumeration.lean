@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Data.Fintype.BigOperators
-import combinatorics.balanced_ryser.probability.TupleExposure
+import Combinatorics.BalancedRyser.Probability.TupleExposure
 
 namespace OAI
 

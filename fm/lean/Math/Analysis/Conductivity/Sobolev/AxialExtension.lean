@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.flux.TorusBoxFlux
+import Analysis.Conductivity.Flux.TorusBoxFlux
 
 namespace OAI
 

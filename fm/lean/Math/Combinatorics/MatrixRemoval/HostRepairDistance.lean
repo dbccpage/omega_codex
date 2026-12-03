@@ -1,5 +1,5 @@
-import combinatorics.matrix_removal.HostSampledSelection
-import combinatorics.matrix_removal.HostSamplingCompatibility
+import Combinatorics.MatrixRemoval.HostSampledSelection
+import Combinatorics.MatrixRemoval.HostSamplingCompatibility
 
 namespace OAI
 

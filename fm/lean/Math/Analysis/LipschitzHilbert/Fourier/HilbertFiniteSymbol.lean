@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.HilbertTimeProfile
-import analysis.lipschitz_hilbert.fourier.LineKernelScaling
+import Analysis.LipschitzHilbert.Estimates.HilbertTimeProfile
+import Analysis.LipschitzHilbert.Fourier.LineKernelScaling
 
 namespace OAI
 

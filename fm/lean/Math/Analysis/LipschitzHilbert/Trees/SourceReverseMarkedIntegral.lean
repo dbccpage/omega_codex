@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceMarkedFactorsIntegral
-import analysis.lipschitz_hilbert.trees.SourceReverseCellMarking
+import Analysis.LipschitzHilbert.Trees.SourceMarkedFactorsIntegral
+import Analysis.LipschitzHilbert.Trees.SourceReverseCellMarking
 
 namespace OAI
 

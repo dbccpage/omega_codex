@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.branching.MatchedEndingWeak
-import analysis.conductivity.fourier.EndingJoinPeriodicity
-import analysis.conductivity.branching.MatchedEndingRegularity
+import Analysis.Conductivity.Branching.MatchedEndingWeak
+import Analysis.Conductivity.Fourier.EndingJoinPeriodicity
+import Analysis.Conductivity.Branching.MatchedEndingRegularity
 
 namespace OAI
 

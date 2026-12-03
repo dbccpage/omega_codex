@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedLayerWalshTemplate
-import computability.near_square_root.FixedLayerEffectiveWalshAt
+import Computability.NearSquareRoot.FixedLayerWalshTemplate
+import Computability.NearSquareRoot.FixedLayerEffectiveWalshAt
 
 /-! # Resource profiles for one emitted selected-Walsh program
 

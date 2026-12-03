@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.RegularTuplePoisson
-import number_theory.ostmann.construction.RepeatedPhysicalPrior
-import number_theory.ostmann.construction.PrimePhysicalTest
+import NumberTheory.Ostmann.Characters.RegularTuplePoisson
+import NumberTheory.Ostmann.Construction.RepeatedPhysicalPrior
+import NumberTheory.Ostmann.Construction.PrimePhysicalTest
 
 namespace OAI
 

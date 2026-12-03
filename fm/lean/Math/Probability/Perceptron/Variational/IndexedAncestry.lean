@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.IndexedGaussianMarks
+import Probability.Perceptron.Variational.IndexedGaussianMarks
 
 namespace OAI
 

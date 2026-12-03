@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMTurnCursor
-import hierarchy.ProtocolRAMTurnOccurrence
+import Hierarchy.ProtocolRAMTurnCursor
+import Hierarchy.ProtocolRAMTurnOccurrence
 
 namespace OAI
 /-! # The native pointer and endpoint scans follow the original CT route rows -/

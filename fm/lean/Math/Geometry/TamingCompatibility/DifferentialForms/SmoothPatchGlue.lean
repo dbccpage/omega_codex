@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.AntiSmoothMultiply
+import Geometry.TamingCompatibility.DifferentialForms.AntiSmoothMultiply
 
 namespace OAI
 

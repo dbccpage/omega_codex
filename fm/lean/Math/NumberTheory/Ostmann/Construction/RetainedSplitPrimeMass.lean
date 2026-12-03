@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.RetainedKernelPrimeBound
-import number_theory.ostmann.construction.InfiniteSplitMass
+import NumberTheory.Ostmann.Construction.RetainedKernelPrimeBound
+import NumberTheory.Ostmann.Construction.InfiniteSplitMass
 
 namespace OAI
 

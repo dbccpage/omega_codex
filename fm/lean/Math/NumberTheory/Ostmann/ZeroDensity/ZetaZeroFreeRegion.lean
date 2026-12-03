@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.ZetaTrigonometric
-import number_theory.ostmann.zero_density.ZeroFreeNumerics
+import NumberTheory.Ostmann.ZeroDensity.ZetaTrigonometric
+import NumberTheory.Ostmann.ZeroDensity.ZeroFreeNumerics
 
 namespace OAI
 

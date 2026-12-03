@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.PositiveCycleMoving
-import algebraic_geometry.intersection_theory.projection_formula.RightZero
-import algebraic_geometry.intersection_theory.projection_formula.Supports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PositiveCycleMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.RightZero
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
 
 /-! # Cycle Moving -/
 

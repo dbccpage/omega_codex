@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal_point.SingleCoordinates
-import number_theory.padic_hodge.integral_comparison.principal_reference.Concentration
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.SingleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.Concentration
 
 /-! # Pure Coordinates -/
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpFieldRowPreparation
-import algorithms.subexponential_sat.SubexpTaylorFrames
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpFieldRowPreparation
+import Algorithms.SubexponentialSAT.SubexpTaylorFrames
 
 namespace OAI.Algorithms
 

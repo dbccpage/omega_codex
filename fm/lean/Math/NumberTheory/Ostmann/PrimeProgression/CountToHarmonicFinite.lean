@@ -1,6 +1,6 @@
-import number_theory.ostmann.prime_progression.CountToHarmonicEndpoint
-import number_theory.ostmann.prime_progression.CountToHarmonicError
-import number_theory.ostmann.prime_progression.CountToHarmonicLog
+import NumberTheory.Ostmann.PrimeProgression.CountToHarmonicEndpoint
+import NumberTheory.Ostmann.PrimeProgression.CountToHarmonicError
+import NumberTheory.Ostmann.PrimeProgression.CountToHarmonicLog
 
 namespace OAI
 

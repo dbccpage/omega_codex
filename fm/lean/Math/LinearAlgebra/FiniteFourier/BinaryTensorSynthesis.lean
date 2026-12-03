@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.BinaryTensorLocal
-import linear_algebra.finite_fourier.LocalKernelEmbedding
-import linear_algebra.finite_fourier.ProtectedTensorSynthesis
+import LinearAlgebra.FiniteFourier.BinaryTensorLocal
+import LinearAlgebra.FiniteFourier.LocalKernelEmbedding
+import LinearAlgebra.FiniteFourier.ProtectedTensorSynthesis
 
 /-! # Bounded-width integral tensors over the protected eighth-root extension -/
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cochain.HomAcyclic
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.HomAcyclic
 
 /-! # Hom Acyclic Products -/
 

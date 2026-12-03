@@ -1,4 +1,4 @@
-import probability.strong_rayleigh.InnovationAdapted
+import Probability.StrongRayleigh.InnovationAdapted
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentRegisteredReelAddresses
-import hierarchy.DescentOrdinaryReelCells
-import hierarchy.DescentResetReelCell
-import hierarchy.DescentNamedPrefixState
-import hierarchy.DescentRegisteredFinalEvent
+import Hierarchy.DescentRegisteredReelAddresses
+import Hierarchy.DescentOrdinaryReelCells
+import Hierarchy.DescentResetReelCell
+import Hierarchy.DescentNamedPrefixState
+import Hierarchy.DescentRegisteredFinalEvent
 
 namespace OAI
 /-! # The two observed words lie inside the allocation of their own date -/

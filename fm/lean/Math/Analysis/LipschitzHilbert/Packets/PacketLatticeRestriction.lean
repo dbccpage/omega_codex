@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketLatticeData
+import Analysis.LipschitzHilbert.Packets.PacketLatticeData
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 
 namespace OAI

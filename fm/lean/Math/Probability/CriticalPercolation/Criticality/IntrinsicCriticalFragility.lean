@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.VertexBall
-import probability.critical_percolation.criticality.CriticalFragility
-import probability.critical_percolation.graph_geometry.HitEvent
+import Probability.CriticalPercolation.GraphGeometry.VertexBall
+import Probability.CriticalPercolation.Criticality.CriticalFragility
+import Probability.CriticalPercolation.GraphGeometry.HitEvent
 
 namespace OAI
 

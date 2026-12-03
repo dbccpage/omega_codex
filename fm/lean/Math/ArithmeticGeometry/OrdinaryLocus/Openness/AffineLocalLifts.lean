@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.AffineCechGluing
+import ArithmeticGeometry.OrdinaryLocus.Openness.AffineCechGluing
 
 /-! # Affine Local Lifts -/
 

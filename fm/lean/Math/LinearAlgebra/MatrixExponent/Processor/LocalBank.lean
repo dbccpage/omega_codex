@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.processor.PacketNet
-import linear_algebra.matrix_exponent.processor.LocalReceive
-import linear_algebra.matrix_exponent.processor.Capacity
-import linear_algebra.matrix_exponent.processor.Guard
-import linear_algebra.matrix_exponent.processor.vector.Cases
-import linear_algebra.matrix_exponent.processor.Skip
+import LinearAlgebra.MatrixExponent.Processor.PacketNet
+import LinearAlgebra.MatrixExponent.Processor.LocalReceive
+import LinearAlgebra.MatrixExponent.Processor.Capacity
+import LinearAlgebra.MatrixExponent.Processor.Guard
+import LinearAlgebra.MatrixExponent.Processor.Vector.Cases
+import LinearAlgebra.MatrixExponent.Processor.Skip
 
 /-!
 # Uniform classes and their member order

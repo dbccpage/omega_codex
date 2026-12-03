@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundFairPreparationMonotonicity
+import SetTheory.PartitionPrinciple.Geometry.GroundFairPreparationMonotonicity
 
 namespace OAI
 

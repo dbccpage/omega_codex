@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.ProjectiveSection
-import algebraic_geometry.quotients.finite_descent.SectionPair
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveSection
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionPair
 
 /-! # Projective Triviality -/
 

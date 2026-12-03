@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.HardyCauchyKernel
-import analysis.kadison_kastler.FrequencySupport
-import analysis.kadison_kastler.RegularCoreHilbertSum
+import Analysis.KadisonKastler.HardyCauchyKernel
+import Analysis.KadisonKastler.FrequencySupport
+import Analysis.KadisonKastler.RegularCoreHilbertSum
 
 namespace OAI
 

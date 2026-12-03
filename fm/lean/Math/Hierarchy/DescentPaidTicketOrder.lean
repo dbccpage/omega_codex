@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalMatrix
-import hierarchy.DescentOrderedOffsetTable
+import Hierarchy.DescentTerminalMatrix
+import Hierarchy.DescentOrderedOffsetTable
 
 namespace OAI
 /-! # Chronological numbering of the original bundles of a direct contact -/

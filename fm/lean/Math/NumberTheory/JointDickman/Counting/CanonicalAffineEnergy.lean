@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.CanonicalFullEnergy
-import number_theory.joint_dickman.analysis.SelectedMellinDensity
-import number_theory.joint_dickman.amplification.CanonicalAffineCost
+import NumberTheory.JointDickman.Counting.CanonicalFullEnergy
+import NumberTheory.JointDickman.Analysis.SelectedMellinDensity
+import NumberTheory.JointDickman.Amplification.CanonicalAffineCost
 
 namespace OAI
 

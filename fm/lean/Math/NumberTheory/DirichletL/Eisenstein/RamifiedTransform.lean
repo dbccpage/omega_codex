@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.gauss_sum.MellinSupport
-import number_theory.dirichlet_l.gauss_sum.FiniteTranslations
+import NumberTheory.DirichletL.GaussSum.MellinSupport
+import NumberTheory.DirichletL.GaussSum.FiniteTranslations
 
 namespace OAI
 

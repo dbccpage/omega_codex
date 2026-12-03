@@ -1,4 +1,4 @@
-import category_theory.globular.ShapeFrame
+import CategoryTheory.Globular.ShapeFrame
 
 namespace OAI
 

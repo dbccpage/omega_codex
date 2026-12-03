@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialWeightScaling
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialWeightScaling
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 
 namespace OAI

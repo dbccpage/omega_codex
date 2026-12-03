@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.dimension.LogarithmicProgramPullback
-import algebraic_geometry.resolution.blowups.dimension.HistoryProgramAuxiliary
+import AlgebraicGeometry.Resolution.Blowups.Dimension.LogarithmicProgramPullback
+import AlgebraicGeometry.Resolution.Blowups.Dimension.HistoryProgramAuxiliary
 
 /-! # Auxiliary Program Pullback -/
 

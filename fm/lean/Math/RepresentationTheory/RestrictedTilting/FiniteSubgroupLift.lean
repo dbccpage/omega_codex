@@ -1,5 +1,5 @@
-import representation_theory.restricted_tilting.RestrictedLift
-import representation_theory.restricted_tilting.CoordinateTensor
+import RepresentationTheory.RestrictedTilting.RestrictedLift
+import RepresentationTheory.RestrictedTilting.CoordinateTensor
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.ScaleSums
+import Analysis.Fourier.SquareFunction.ScaleSums
 
 /-! Choosing the logarithmic width in the combining-dilates argument. -/
 

@@ -1,4 +1,4 @@
-import analysis.planar_packing.Barrier
+import Analysis.PlanarPacking.Barrier
 
 namespace OAI
 

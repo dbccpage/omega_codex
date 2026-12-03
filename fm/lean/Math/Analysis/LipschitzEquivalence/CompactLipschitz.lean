@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.ShrinkingCutoffs
+import Analysis.LipschitzEquivalence.ShrinkingCutoffs
 
 namespace OAI
 

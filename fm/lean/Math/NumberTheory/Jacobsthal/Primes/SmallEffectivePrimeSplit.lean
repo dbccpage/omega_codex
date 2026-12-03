@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.EffectiveAvoidance
+import NumberTheory.Jacobsthal.Estimates.EffectiveAvoidance
 
 namespace OAI
 

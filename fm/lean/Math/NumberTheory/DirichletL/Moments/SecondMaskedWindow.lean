@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SecondReducedEnergy
+import NumberTheory.DirichletL.Moments.SecondReducedEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SemiprimeBlockEstimate
-import number_theory.cubic_moment.theta.CubicThetaCentralSemiprimePrimeEstimate
+import NumberTheory.CubicMoment.Estimates.SemiprimeBlockEstimate
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralSemiprimePrimeEstimate
 
 namespace OAI
 

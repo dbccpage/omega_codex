@@ -1,4 +1,4 @@
-import computability.fourier_transform.RoleArrays
+import Computability.FourierTransform.RoleArrays
 
 namespace OAI
 namespace PowerSaving.RAM

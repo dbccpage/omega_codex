@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.laughlin_gap.HighestRatios
-import analysis.laughlin_gap.IntertwiningSpin
-import analysis.laughlin_gap.NormalOrder
-import analysis.laughlin_gap.PairSpin
+import Analysis.LaughlinGap.HighestRatios
+import Analysis.LaughlinGap.IntertwiningSpin
+import Analysis.LaughlinGap.NormalOrder
+import Analysis.LaughlinGap.PairSpin
 
 namespace OAI
 

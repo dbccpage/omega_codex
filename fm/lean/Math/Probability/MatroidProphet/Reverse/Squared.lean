@@ -1,4 +1,4 @@
-import probability.matroid_prophet.reverse.LowHazard
+import Probability.MatroidProphet.Reverse.LowHazard
 
 namespace OAI
 

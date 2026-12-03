@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PrescribedBlockSplitting
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OperatorSpecification
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointDatumTorsion
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PrescribedBlockSplitting
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OperatorSpecification
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointDatumTorsion
 
 /-! # Ordinary Kernel Construction -/
 

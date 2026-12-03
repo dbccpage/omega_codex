@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.SpectrumProductOpenCover
-import algebraic_geometry.hilbert_scheme.presentations.SpectrumIdealPullback
-import algebraic_geometry.hilbert_scheme.presentations.affine.CoefficientOpenCover
+import AlgebraicGeometry.HilbertScheme.Presentations.SpectrumProductOpenCover
+import AlgebraicGeometry.HilbertScheme.Presentations.SpectrumIdealPullback
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.CoefficientOpenCover
 import Mathlib.RingTheory.Ideal.Prod
 
 /-! # Product Base Coefficients -/

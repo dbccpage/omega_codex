@@ -1,4 +1,4 @@
-import computability.depth_three.TapeMultiRoutines
+import Computability.DepthThree.TapeMultiRoutines
 
 namespace OAI
 

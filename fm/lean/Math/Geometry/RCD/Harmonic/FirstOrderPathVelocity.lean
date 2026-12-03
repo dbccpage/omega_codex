@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.LocalFramePathVelocity
-import geometry.rcd.coordinates.FirstOrderRegularFamily
+import Geometry.RCD.Coordinates.LocalFramePathVelocity
+import Geometry.RCD.Coordinates.FirstOrderRegularFamily
 
 namespace OAI
 

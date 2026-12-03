@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.LogarithmicGammaBound
+import NumberTheory.Ostmann.ZeroDensity.LogarithmicGammaBound
 
 namespace OAI
 

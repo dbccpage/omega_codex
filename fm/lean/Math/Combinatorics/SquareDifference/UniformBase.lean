@@ -1,4 +1,4 @@
-import combinatorics.square_difference.PrimeSetup
+import Combinatorics.SquareDifference.PrimeSetup
 
 namespace OAI
 

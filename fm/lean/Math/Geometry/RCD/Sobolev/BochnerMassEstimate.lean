@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.WeightedBilinearMeasure
-import geometry.rcd.harmonic.HarmonicGrams
-import geometry.rcd.sobolev.CompactLaplacian
-import geometry.rcd.harmonic.GramDirectionalError
+import Geometry.RCD.Coordinates.WeightedBilinearMeasure
+import Geometry.RCD.Harmonic.HarmonicGrams
+import Geometry.RCD.Sobolev.CompactLaplacian
+import Geometry.RCD.Harmonic.GramDirectionalError
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.RationalExpressions
-import computability.quantum_factoring.BitStackIntegers
-import computability.quantum_factoring.EmissionCombinators
+import Computability.QuantumFactoring.RationalExpressions
+import Computability.QuantumFactoring.BitStackIntegers
+import Computability.QuantumFactoring.EmissionCombinators
 
 namespace OAI
 

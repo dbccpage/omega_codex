@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.OrderedWordRows
-import analysis.kadison_kastler.IndexedCuts
-import analysis.kadison_kastler.TupleSplitting
+import Analysis.KadisonKastler.OrderedWordRows
+import Analysis.KadisonKastler.IndexedCuts
+import Analysis.KadisonKastler.TupleSplitting
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.log_concave.jet_estimates.Slice
-import probability.log_concave.jet_estimates.SmoothTensorCurve
-import probability.log_concave.sampling.NormalizedTensorMajorantScale
-import probability.log_concave.sampling.SpatialTransport
+import Probability.LogConcave.JetEstimates.Slice
+import Probability.LogConcave.JetEstimates.SmoothTensorCurve
+import Probability.LogConcave.Sampling.NormalizedTensorMajorantScale
+import Probability.LogConcave.Sampling.SpatialTransport
 
 namespace OAI
 

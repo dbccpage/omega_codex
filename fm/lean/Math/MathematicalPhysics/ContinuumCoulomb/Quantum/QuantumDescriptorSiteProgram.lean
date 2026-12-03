@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumDescriptorSites
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedDescriptorProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumSupportDedup
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumDescriptorSites
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedDescriptorProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSupportDedup
 
 namespace OAI
 

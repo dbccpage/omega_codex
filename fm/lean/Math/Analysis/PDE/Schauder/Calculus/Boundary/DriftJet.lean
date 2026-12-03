@@ -1,5 +1,5 @@
-import analysis.pde.schauder.dirichlet.BoundaryDriftSchauder
-import analysis.pde.schauder.calculus.boundary.LocalBounds
+import Analysis.PDE.Schauder.Dirichlet.BoundaryDriftSchauder
+import Analysis.PDE.Schauder.Calculus.Boundary.LocalBounds
 
 noncomputable section
 open Set Metric Filter

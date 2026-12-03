@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.EmbeddedGroupParameters
-import algebraic_geometry.pel_moduli.integral_model.PointedCoefficientMorphisms
-import algebraic_geometry.pel_moduli.integral_model.section.Comparisons
-import algebraic_geometry.pel_moduli.integral_model.PointedDiagramTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.EmbeddedGroupParameters
+import AlgebraicGeometry.PELModuli.IntegralModel.PointedCoefficientMorphisms
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.Comparisons
+import AlgebraicGeometry.PELModuli.IntegralModel.PointedDiagramTransport
 
 /-! # Pointed Group Family -/
 

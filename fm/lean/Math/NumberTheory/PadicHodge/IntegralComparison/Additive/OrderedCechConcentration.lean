@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_ordered.CechAdditiveCoordinates
-import number_theory.padic_hodge.integral_comparison.functor.ConcentrationMap
-import number_theory.padic_hodge.integral_comparison.ConcentrationLocalRecovery
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicOrdered.CechAdditiveCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Functor.ConcentrationMap
+import NumberTheory.PadicHodge.IntegralComparison.ConcentrationLocalRecovery
 
 /-! # Ordered Cech Concentration -/
 

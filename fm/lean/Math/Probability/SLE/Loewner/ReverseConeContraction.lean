@@ -1,5 +1,5 @@
-import probability.sle.geometry.ComplexDissipation
-import probability.sle.loewner.LocalReverseCone
+import Probability.SLE.Geometry.ComplexDissipation
+import Probability.SLE.Loewner.LocalReverseCone
 
 namespace OAI
 

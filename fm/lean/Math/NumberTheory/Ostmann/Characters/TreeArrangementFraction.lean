@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.ArrangementReindex
-import number_theory.ostmann.tree.BadArrangementFraction
-import number_theory.ostmann.characters.TreeLeafIndex
+import NumberTheory.Ostmann.Tree.ArrangementReindex
+import NumberTheory.Ostmann.Tree.BadArrangementFraction
+import NumberTheory.Ostmann.Characters.TreeLeafIndex
 
 namespace OAI
 

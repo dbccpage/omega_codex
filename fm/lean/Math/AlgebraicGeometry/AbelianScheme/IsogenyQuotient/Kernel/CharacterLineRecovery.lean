@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.ScalarUnitCharacter
-import algebraic_geometry.picard.homomorphisms.LineKernelCocycle
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterLineProducts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.ScalarUnitCharacter
+import AlgebraicGeometry.Picard.Homomorphisms.LineKernelCocycle
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterLineProducts
 
 /-! # Character Line Recovery -/
 

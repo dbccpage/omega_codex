@@ -2,7 +2,7 @@ import Mathlib.Analysis.Fourier.ZMod
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
 import Mathlib.NumberTheory.MulChar.Lemmas
 import Mathlib.RingTheory.IntegralClosure.IsIntegral.Basic
-import number_theory.siegel_zeros.structure.GaussLegendre
+import NumberTheory.SiegelZeros.Structure.GaussLegendre
 
 namespace OAI
 

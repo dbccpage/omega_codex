@@ -1,5 +1,5 @@
-import hierarchy.GridSelector
-import hierarchy.GridSelectorPadding
+import Hierarchy.GridSelector
+import Hierarchy.GridSelectorPadding
 
 namespace OAI
 /-! # Identifying the admitted short history with the selected full grid summand -/

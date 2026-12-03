@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.MetricConnectionFamilyLemmas
-import geometry.nodal_sets.elliptic.TaylorPolynomial
-import geometry.nodal_sets.spectral.OrthonormalMetricFrame
+import Geometry.NodalSets.Charts.MetricConnectionFamilyLemmas
+import Geometry.NodalSets.Elliptic.TaylorPolynomial
+import Geometry.NodalSets.Spectral.OrthonormalMetricFrame
 
 namespace OAI
 

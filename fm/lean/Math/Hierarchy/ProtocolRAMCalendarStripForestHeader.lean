@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarStripPorts
+import Hierarchy.ProtocolRAMCalendarStripPorts
 
 namespace OAI
 /-! # Catalyst traversal through the installed occurrence directory -/

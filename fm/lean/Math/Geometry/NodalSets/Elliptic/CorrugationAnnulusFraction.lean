@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.CorrugationFrameVolume
-import geometry.nodal_sets.elliptic.CorrugationAnnulusPacking
-import geometry.nodal_sets.elliptic.CorrugationFixedCutoff
-import geometry.nodal_sets.elliptic.CorrugationScaledJetsLemmas
+import Geometry.NodalSets.Charts.CorrugationFrameVolume
+import Geometry.NodalSets.Elliptic.CorrugationAnnulusPacking
+import Geometry.NodalSets.Elliptic.CorrugationFixedCutoff
+import Geometry.NodalSets.Elliptic.CorrugationScaledJetsLemmas
 
 namespace OAI
 

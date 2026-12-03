@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PolarizedKernel
-import algebraic_geometry.abelian_scheme.tate_comparison.BlockMaps
-import algebraic_geometry.abelian_scheme.tate_comparison.ChosenTorsionKernel
-import algebraic_geometry.abelian_scheme.tate_comparison.BlockExactness
+import AlgebraicGeometry.AbelianScheme.TateComparison.PolarizedKernel
+import AlgebraicGeometry.AbelianScheme.TateComparison.BlockMaps
+import AlgebraicGeometry.AbelianScheme.TateComparison.ChosenTorsionKernel
+import AlgebraicGeometry.AbelianScheme.TateComparison.BlockExactness
 
 /-! # Polarized Block Kernel -/
 

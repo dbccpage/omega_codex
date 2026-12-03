@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchVerifierCountWords
-import computability.border_vnp.ParseBatchVerifierConjunction
+import Computability.BorderVNP.ParseBatchVerifierCountWords
+import Computability.BorderVNP.ParseBatchVerifierConjunction
 
 /-!
 # Sparse histogram verification by sorted end markers

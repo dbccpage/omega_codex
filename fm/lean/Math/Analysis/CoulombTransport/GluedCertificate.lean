@@ -1,6 +1,6 @@
-import analysis.coulomb_transport.ComponentCertificate
-import analysis.coulomb_transport.LocalPotentialBounds
-import analysis.coulomb_transport.NeighborhoodCertificate
+import Analysis.CoulombTransport.ComponentCertificate
+import Analysis.CoulombTransport.LocalPotentialBounds
+import Analysis.CoulombTransport.NeighborhoodCertificate
 
 namespace OAI
 

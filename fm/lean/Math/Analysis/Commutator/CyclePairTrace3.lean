@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CycleInvariants3
-import analysis.commutator.CyclePairTrace2
+import Analysis.Commutator.CycleInvariants3
+import Analysis.Commutator.CyclePairTrace2
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.PublishedCheeger
+import Combinatorics.ContingencyTables.Dense.PublishedCheeger
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 namespace OAI

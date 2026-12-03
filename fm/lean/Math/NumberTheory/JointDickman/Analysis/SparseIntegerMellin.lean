@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.MellinIntegerKernel
+import NumberTheory.JointDickman.Analysis.MellinIntegerKernel
 
 namespace OAI
 

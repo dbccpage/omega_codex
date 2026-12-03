@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.NormMellinSeminorm
-import number_theory.cubic_moment.estimates.WideMellinControl
-import number_theory.cubic_moment.estimates.NormMassHeightControl
+import NumberTheory.CubicMoment.Estimates.NormMellinSeminorm
+import NumberTheory.CubicMoment.Estimates.WideMellinControl
+import NumberTheory.CubicMoment.Estimates.NormMassHeightControl
 
 namespace OAI
 

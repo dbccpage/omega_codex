@@ -1,4 +1,4 @@
-import analysis.factor_generation.SpectralStates
+import Analysis.FactorGeneration.SpectralStates
 
 namespace OAI
 

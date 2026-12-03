@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sources.AngularTrace
+import Analysis.Conductivity.Sources.AngularTrace
 
 namespace OAI
 

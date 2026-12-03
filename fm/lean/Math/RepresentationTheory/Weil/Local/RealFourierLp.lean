@@ -1,5 +1,5 @@
-import representation_theory.weil.local.RealTestSpace
-import representation_theory.weil.local.FourierTools
+import RepresentationTheory.Weil.Local.RealTestSpace
+import RepresentationTheory.Weil.Local.FourierTools
 
 /-! # Real Fourier Lp -/
 

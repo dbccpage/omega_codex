@@ -1,6 +1,6 @@
-import analysis.markov_type.TriangularBasic
-import analysis.markov_type.FiniteAnnihilator
-import analysis.markov_type.FiniteMatching
+import Analysis.MarkovType.TriangularBasic
+import Analysis.MarkovType.FiniteAnnihilator
+import Analysis.MarkovType.FiniteMatching
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Data.Set.Finite.Range
 import Mathlib.Algebra.Module.Submodule.Equiv

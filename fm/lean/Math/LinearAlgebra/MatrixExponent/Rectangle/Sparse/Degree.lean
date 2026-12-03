@@ -1,12 +1,12 @@
-import linear_algebra.matrix_exponent.upper.character.Tag
+import LinearAlgebra.MatrixExponent.Upper.Character.Tag
 import Mathlib.Analysis.MeanInequalities
-import linear_algebra.matrix_exponent.rectangle.sparse.Model
-import linear_algebra.matrix_exponent.upper.character.PermutationPowers
-import linear_algebra.matrix_exponent.rectangle.sparse.Law
-import linear_algebra.matrix_exponent.rectangle.CharacterRank
-import linear_algebra.matrix_exponent.rectangle.Weights
-import linear_algebra.matrix_exponent.rectangle.Mask
-import linear_algebra.matrix_exponent.rectangle.Rows
+import LinearAlgebra.MatrixExponent.Rectangle.Sparse.Model
+import LinearAlgebra.MatrixExponent.Upper.Character.PermutationPowers
+import LinearAlgebra.MatrixExponent.Rectangle.Sparse.Law
+import LinearAlgebra.MatrixExponent.Rectangle.CharacterRank
+import LinearAlgebra.MatrixExponent.Rectangle.Weights
+import LinearAlgebra.MatrixExponent.Rectangle.Mask
+import LinearAlgebra.MatrixExponent.Rectangle.Rows
 
 section
 /-! # A mean bound for a shared label, including zero branches -/

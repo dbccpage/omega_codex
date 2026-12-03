@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISALocalRowLabelPrefix
-import computability.border_vnp.CubeGroupDirectoryWords
-import computability.border_vnp.RoutingISABlockAppend
+import Computability.BorderVNP.CubeISALocalRowLabelPrefix
+import Computability.BorderVNP.CubeGroupDirectoryWords
+import Computability.BorderVNP.RoutingISABlockAppend
 
 /-! # Winning labels and incoming demands in the actual two-stage native return -/
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.SliceImage
-import number_theory.padic_hodge.integral_comparison.crystalline.SliceAcyclicity
-import number_theory.padic_hodge.integral_comparison.ExactInjectiveResolution
-import number_theory.padic_hodge.integral_comparison.module.SheafResolutionSections
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SliceImage
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SliceAcyclicity
+import NumberTheory.PadicHodge.IntegralComparison.ExactInjectiveResolution
+import NumberTheory.PadicHodge.IntegralComparison.Module.SheafResolutionSections
 
 /-! # Resolution Sections -/
 

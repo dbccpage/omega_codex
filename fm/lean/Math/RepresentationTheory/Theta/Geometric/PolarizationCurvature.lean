@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.PolarizationConnection
-import analysis.differential_forms.manifold.Bidegree
-import analysis.differential_forms.manifold.SquareZeroD
+import RepresentationTheory.Theta.Geometric.PolarizationConnection
+import Analysis.DifferentialForms.Manifold.Bidegree
+import Analysis.DifferentialForms.Manifold.SquareZeroD
 
 /-! # Polarization Curvature -/
 

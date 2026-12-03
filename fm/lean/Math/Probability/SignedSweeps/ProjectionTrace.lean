@@ -1,5 +1,5 @@
-import probability.signed_sweeps.Imprimitivity
-import probability.signed_sweeps.InjectionRestriction
+import Probability.SignedSweeps.Imprimitivity
+import Probability.SignedSweeps.InjectionRestriction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.SpectralLocalizationCone
+import Computability.VPVNP.SpectralLocalizationCone
 
 /-!
 # Removing additive slack in strict spectral comparison

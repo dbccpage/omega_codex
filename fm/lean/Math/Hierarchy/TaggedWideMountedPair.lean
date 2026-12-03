@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideInstalledBudget
-import hierarchy.TaggedWideInstalledGates
-import hierarchy.TaggedWideInstalledCheap
+import Hierarchy.TaggedWideInstalledBudget
+import Hierarchy.TaggedWideInstalledGates
+import Hierarchy.TaggedWideInstalledCheap
 
 namespace OAI
 /-! # A single public price coefficient for the authentic pair of mounted CPU circuits -/

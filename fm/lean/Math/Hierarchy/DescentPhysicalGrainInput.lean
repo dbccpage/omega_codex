@@ -1,17 +1,17 @@
-import hierarchy.DescentPaidResetLayout
-import hierarchy.DescentOrderedResetRows
-import hierarchy.DescentActualWholeRows
-import hierarchy.DescentHubCoverage
-import hierarchy.DescentUnitReset
-import hierarchy.DescentGrainMeasurements
-import hierarchy.DescentInstalledEpoch
-import hierarchy.DescentInstalledHops
-import hierarchy.DescentFineGoodLeaf
-import hierarchy.DescentSharedRows
-import hierarchy.DescentTrunkReadout
-import hierarchy.DescentCanonicalFallback
-import hierarchy.DescentTerminalBudget
-import hierarchy.DescentResetSourceFrame
+import Hierarchy.DescentPaidResetLayout
+import Hierarchy.DescentOrderedResetRows
+import Hierarchy.DescentActualWholeRows
+import Hierarchy.DescentHubCoverage
+import Hierarchy.DescentUnitReset
+import Hierarchy.DescentGrainMeasurements
+import Hierarchy.DescentInstalledEpoch
+import Hierarchy.DescentInstalledHops
+import Hierarchy.DescentFineGoodLeaf
+import Hierarchy.DescentSharedRows
+import Hierarchy.DescentTrunkReadout
+import Hierarchy.DescentCanonicalFallback
+import Hierarchy.DescentTerminalBudget
+import Hierarchy.DescentResetSourceFrame
 
 namespace OAI
 /-! # Construct the reset receipt in arbitrary integral physical cable quanta -/

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularPrimeMomentCoefficient
-import number_theory.cubic_moment.angular.AngularCommonFirstSmallSecondConductor
+import NumberTheory.CubicMoment.Angular.AngularPrimeMomentCoefficient
+import NumberTheory.CubicMoment.Angular.AngularCommonFirstSmallSecondConductor
 
 namespace OAI
 

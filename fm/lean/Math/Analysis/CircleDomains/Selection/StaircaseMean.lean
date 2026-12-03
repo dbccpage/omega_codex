@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.LinePayment
+import Analysis.CircleDomains.Modulus.LinePayment
 
 namespace OAI
 

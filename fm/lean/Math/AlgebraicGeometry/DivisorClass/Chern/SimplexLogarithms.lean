@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.Logarithms
-import algebraic_geometry.cycle_class.geometric.SimplexFillings
+import AlgebraicGeometry.DivisorClass.Chern.Logarithms
+import AlgebraicGeometry.CycleClass.Geometric.SimplexFillings
 import Mathlib.Analysis.Complex.CoveringMap
 import Mathlib.Topology.Homotopy.Lifting
 import Mathlib.Topology.Algebra.Module.LocallyConvex

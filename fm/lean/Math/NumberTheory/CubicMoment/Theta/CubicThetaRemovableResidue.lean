@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaResidueVanishing
+import NumberTheory.CubicMoment.Theta.CubicThetaResidueVanishing
 
 namespace OAI
 

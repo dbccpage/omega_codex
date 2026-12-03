@@ -1,4 +1,4 @@
-import computability.fourier_circuit.TensorCostAlgebra
+import Computability.FourierCircuit.TensorCostAlgebra
 
 namespace OAI
 

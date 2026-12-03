@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.GlobalTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.GlobalTensorComparison
 
 /-! # Global Functions Pushout -/
 

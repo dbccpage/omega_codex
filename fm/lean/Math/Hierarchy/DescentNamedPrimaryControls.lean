@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedIncomingOperandRead
-import hierarchy.DescentNamedRetainedFeeVolume
+import Hierarchy.DescentNamedIncomingOperandRead
+import Hierarchy.DescentNamedRetainedFeeVolume
 
 namespace OAI
 /-! # Original terminal and grain values on both physical correction sources -/

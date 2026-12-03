@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.MixedResolutionCohomology
-import number_theory.padic_hodge.integral_comparison.acyclic.ChainFunctorNaturality
+import NumberTheory.PadicHodge.IntegralComparison.MixedResolutionCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ChainFunctorNaturality
 
 /-! # Chain Mixed Naturality -/
 

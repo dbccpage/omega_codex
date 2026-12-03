@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.DenseDyadic
+import Probability.Contingency.DenseDyadic
 
 namespace OAI
 

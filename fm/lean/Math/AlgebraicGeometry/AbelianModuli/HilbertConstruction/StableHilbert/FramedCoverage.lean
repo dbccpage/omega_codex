@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.EvaluationCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.EvaluationCoverage
 
 /-! # Framed Coverage -/
 

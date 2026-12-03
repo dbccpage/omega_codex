@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ProjectiveFieldExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.linear.KernelExactCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ProjectiveFieldExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Linear.KernelExactCriterion
 
 /-! # Kernel Field Criterion -/
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.RefreshSplitNative
-import three_flat.diagonal.SlotImageViews
-import three_flat.ram.SweepSegment
+import ThreeFlat.Diagonal.RefreshSplitNative
+import ThreeFlat.Diagonal.SlotImageViews
+import ThreeFlat.RAM.SweepSegment
 
 namespace OAI
 /-! # The first refresh scan materializes all three separated shift columns -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.GradedCechHomology
-import algebraic_geometry.hilbert_scheme.presentations.FiberwiseExactness
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.GradedCechHomology
+import AlgebraicGeometry.HilbertScheme.Presentations.FiberwiseExactness
 
 /-! # Cech Kernel Quotients -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamLocalClockStartup
-import computability.border_vnp.TeamLocalClockFinish
+import Computability.BorderVNP.TeamLocalClockStartup
+import Computability.BorderVNP.TeamLocalClockFinish
 
 /-!
 # Exact physical startup on a verified shared message

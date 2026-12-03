@@ -1,4 +1,4 @@
-import computability.fourier_transform.ChunkCompiler
+import Computability.FourierTransform.ChunkCompiler
 
 namespace OAI
 

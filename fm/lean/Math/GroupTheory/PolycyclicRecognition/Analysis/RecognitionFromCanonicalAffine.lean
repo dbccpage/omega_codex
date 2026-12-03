@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.analysis.IntrinsicKernelPacking
-import group_theory.polycyclic_recognition.lattices.RecognitionLatticeAssembly
-import group_theory.polycyclic_recognition.geometry.RecognitionInLieModel
-import group_theory.polycyclic_recognition.algebra.TemplateSymmetries
+import GroupTheory.PolycyclicRecognition.Analysis.IntrinsicKernelPacking
+import GroupTheory.PolycyclicRecognition.Lattices.RecognitionLatticeAssembly
+import GroupTheory.PolycyclicRecognition.Geometry.RecognitionInLieModel
+import GroupTheory.PolycyclicRecognition.Algebra.TemplateSymmetries
 
 namespace OAI
 

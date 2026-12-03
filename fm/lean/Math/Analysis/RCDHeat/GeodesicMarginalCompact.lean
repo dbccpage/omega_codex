@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.rcd_heat.CDSubplan
-import analysis.rcd_heat.CompactKantorovich
-import analysis.rcd_heat.SobolevTestPlan
+import Analysis.RCDHeat.CDSubplan
+import Analysis.RCDHeat.CompactKantorovich
+import Analysis.RCDHeat.SobolevTestPlan
 
 namespace OAI
 

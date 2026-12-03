@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.TangentExpansion
-import analysis.pde.elliptic.boundary.chart.Interior
-import analysis.pde.elliptic.boundary.FlatApproach
+import Analysis.PDE.Elliptic.Boundary.TangentExpansion
+import Analysis.PDE.Elliptic.Boundary.Chart.Interior
+import Analysis.PDE.Elliptic.Boundary.FlatApproach
 
 /-! Actual nonlinear PDE estimates imply quantitative approach to the
 boundary for every non-normal Hessian component in flattened coordinates. -/

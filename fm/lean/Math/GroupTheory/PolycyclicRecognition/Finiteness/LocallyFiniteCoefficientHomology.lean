@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.CoefficientNormalHomology
-import group_theory.polycyclic_recognition.algebra.RationalNilpotentRank
-import group_theory.polycyclic_recognition.algebra.NilpotentTorsionSubgroup
+import GroupTheory.PolycyclicRecognition.Finiteness.CoefficientNormalHomology
+import GroupTheory.PolycyclicRecognition.Algebra.RationalNilpotentRank
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentTorsionSubgroup
 
 namespace OAI
 

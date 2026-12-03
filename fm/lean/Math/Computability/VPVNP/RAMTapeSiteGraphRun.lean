@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeSiteGraphInput
+import Computability.VPVNP.RAMTapeSiteGraphInput
 
 /-!
 # Complete physical simulation of a site's capped native burst calls

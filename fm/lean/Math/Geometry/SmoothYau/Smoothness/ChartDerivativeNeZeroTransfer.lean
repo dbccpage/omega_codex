@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.smooth_yau.estimates.RescaledCommutatorSobolev
-import geometry.smooth_yau.geometry.ContMDiffComplexMul
-import geometry.smooth_yau.geometry.MetricPatchSource
-import geometry.smooth_yau.spectrum.ScalarCompDirectional
+import Geometry.SmoothYau.Estimates.RescaledCommutatorSobolev
+import Geometry.SmoothYau.Geometry.ContMDiffComplexMul
+import Geometry.SmoothYau.Geometry.MetricPatchSource
+import Geometry.SmoothYau.Spectrum.ScalarCompDirectional
 
 namespace OAI
 

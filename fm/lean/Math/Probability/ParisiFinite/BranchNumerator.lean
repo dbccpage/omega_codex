@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.OrderedCode
+import Probability.ParisiFinite.OrderedCode
 
 namespace OAI
 

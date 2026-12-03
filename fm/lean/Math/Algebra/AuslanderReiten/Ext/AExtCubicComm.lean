@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.ext.AExtActions
-import algebra.auslander_reiten.bar.ModuleBarTensorProducts
+import Algebra.AuslanderReiten.Ext.AExtActions
+import Algebra.AuslanderReiten.Bar.ModuleBarTensorProducts
 
 namespace OAI
 

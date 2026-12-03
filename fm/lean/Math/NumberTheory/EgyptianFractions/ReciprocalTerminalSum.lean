@@ -1,7 +1,7 @@
-import number_theory.egyptian_fractions.ReciprocalPhasePreparation
-import number_theory.egyptian_fractions.ReciprocalPhaseRegularity
-import number_theory.egyptian_fractions.SecondDerivativeTest
-import number_theory.egyptian_fractions.CorrelationPhase
+import NumberTheory.EgyptianFractions.ReciprocalPhasePreparation
+import NumberTheory.EgyptianFractions.ReciprocalPhaseRegularity
+import NumberTheory.EgyptianFractions.SecondDerivativeTest
+import NumberTheory.EgyptianFractions.CorrelationPhase
 
 namespace OAI
 noncomputable section

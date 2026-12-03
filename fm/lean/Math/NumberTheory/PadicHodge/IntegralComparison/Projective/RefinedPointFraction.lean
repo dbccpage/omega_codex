@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.Fraction
-import number_theory.padic_hodge.integral_comparison.projective_point.KoszulLeft
-import number_theory.padic_hodge.integral_comparison.koszul.RefinedPointCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.Fraction
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.KoszulLeft
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.RefinedPointCoordinates
 
 /-! # Refined Point Fraction -/
 

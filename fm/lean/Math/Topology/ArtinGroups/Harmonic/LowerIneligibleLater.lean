@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.TieCode
-import topology.artin_groups.harmonic.Eligible
+import Topology.ArtinGroups.Harmonic.TieCode
+import Topology.ArtinGroups.Harmonic.Eligible
 
 namespace OAI
 

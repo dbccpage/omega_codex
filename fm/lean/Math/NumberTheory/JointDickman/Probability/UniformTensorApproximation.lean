@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.SmoothArithmeticError
+import NumberTheory.JointDickman.Arithmetic.SmoothArithmeticError
 
 namespace OAI
 

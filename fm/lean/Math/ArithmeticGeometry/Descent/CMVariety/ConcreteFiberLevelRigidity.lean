@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.FixedSmoothLevelRigidity
+import ArithmeticGeometry.Descent.CMVariety.FixedSmoothLevelRigidity
 
 /-! # Concrete Fiber Level Rigidity -/
 

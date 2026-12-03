@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SchedulePivotSlots
-import number_theory.ostmann.construction.WordTransferTemplate
+import NumberTheory.Ostmann.Construction.SchedulePivotSlots
+import NumberTheory.Ostmann.Construction.WordTransferTemplate
 
 namespace OAI
 

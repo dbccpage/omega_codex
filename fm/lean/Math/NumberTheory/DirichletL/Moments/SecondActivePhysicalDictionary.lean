@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondPhysicalBlock
-import number_theory.dirichlet_l.moments.ActiveSource
+import NumberTheory.DirichletL.Moments.SecondPhysicalBlock
+import NumberTheory.DirichletL.Moments.ActiveSource
 
 namespace OAI
 

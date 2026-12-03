@@ -1,6 +1,6 @@
 import Mathlib.Probability.Kernel.Composition.Comp
 import Mathlib.Probability.Kernel.WithDensity
-import number_theory.jacobsthal.estimates.EvenInverseBands
+import NumberTheory.Jacobsthal.Estimates.EvenInverseBands
 
 namespace OAI
 

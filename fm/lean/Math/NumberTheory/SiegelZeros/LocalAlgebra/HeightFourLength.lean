@@ -3,11 +3,11 @@ import Mathlib.RingTheory.Ideal.Quotient.Defs
 import Mathlib.RingTheory.Length
 import Mathlib.RingTheory.LocalRing.Basic
 import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
-import number_theory.siegel_zeros.determinants.NormalSelection
-import number_theory.siegel_zeros.differentials.CotangentGeneration
-import number_theory.siegel_zeros.differentials.RectangleCotangentBasis
-import number_theory.siegel_zeros.structure.HeightFourIdentity
-import number_theory.siegel_zeros.structure.RectanglePresentation
+import NumberTheory.SiegelZeros.Determinants.NormalSelection
+import NumberTheory.SiegelZeros.Differentials.CotangentGeneration
+import NumberTheory.SiegelZeros.Differentials.RectangleCotangentBasis
+import NumberTheory.SiegelZeros.Structure.HeightFourIdentity
+import NumberTheory.SiegelZeros.Structure.RectanglePresentation
 
 namespace OAI
 

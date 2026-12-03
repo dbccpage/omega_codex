@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.StarTrackerBudgets
-import combinatorics.uniform_k_server.StarAllSteps
+import Combinatorics.UniformKServer.StarTrackerBudgets
+import Combinatorics.UniformKServer.StarAllSteps
 
 namespace OAI
 

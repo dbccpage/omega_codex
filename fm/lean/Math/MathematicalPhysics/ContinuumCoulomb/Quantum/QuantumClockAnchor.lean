@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumClockPath
-import mathematical_physics.continuum_coulomb.quantum.QuantumSparseFirstUse
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumClockPath
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSparseFirstUse
 
 namespace OAI
 

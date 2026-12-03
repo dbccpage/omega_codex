@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_compact.ChartField
-import algebraic_geometry.divisor_class.chern.LinearNormIntegral
-import algebraic_geometry.divisor_class.chern.projective.DerivativeIntegralBound
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicCompact.ChartField
+import AlgebraicGeometry.DivisorClass.Chern.LinearNormIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Projective.DerivativeIntegralBound
 
 /-! # Coefficient Derivative -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.BulkMarkedTangentLimit
-import probability.perceptron.variational.MarkedTangentCanonical
+import Probability.Perceptron.Cavity.BulkMarkedTangentLimit
+import Probability.Perceptron.Variational.MarkedTangentCanonical
 
 namespace OAI
 

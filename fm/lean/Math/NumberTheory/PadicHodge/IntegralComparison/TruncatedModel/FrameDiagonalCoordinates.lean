@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameDiagonalMap
-import number_theory.padic_hodge.geometric_comparison.ConstantComplexF
-import number_theory.padic_hodge.geometric_comparison.frame.OpenSectionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameDiagonalMap
+import NumberTheory.PadicHodge.GeometricComparison.ConstantComplexF
+import NumberTheory.PadicHodge.GeometricComparison.Frame.OpenSectionCoordinates
 
 /-! # Frame Diagonal Coordinates -/
 

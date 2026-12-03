@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RealModelExhaustion
-import analysis.circle_domains.modulus.NormalizedAssignedEnds
+import Analysis.CircleDomains.Topology.RealModelExhaustion
+import Analysis.CircleDomains.Modulus.NormalizedAssignedEnds
 
 namespace OAI
 

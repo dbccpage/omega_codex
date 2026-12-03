@@ -1,9 +1,9 @@
-import hierarchy.DescentResetAtlasDirections
-import hierarchy.DescentPhysicalRootHeaderHeads
-import hierarchy.DescentPhysicalRootSpectra
-import hierarchy.DescentResetOldOrderRoom
-import hierarchy.DescentIssuedRootRoom
-import hierarchy.DescentResetRootWord
+import Hierarchy.DescentResetAtlasDirections
+import Hierarchy.DescentPhysicalRootHeaderHeads
+import Hierarchy.DescentPhysicalRootSpectra
+import Hierarchy.DescentResetOldOrderRoom
+import Hierarchy.DescentIssuedRootRoom
+import Hierarchy.DescentResetRootWord
 
 namespace OAI
 /-! # Date-local numeric legality of every instruction in the authentic reset atlas -/

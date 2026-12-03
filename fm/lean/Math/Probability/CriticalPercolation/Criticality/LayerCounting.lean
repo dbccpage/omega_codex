@@ -1,11 +1,11 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.graph_geometry.FiniteInduced
-import probability.critical_percolation.exploration.BallIncidence
-import probability.critical_percolation.exploration.LayerExposure
-import probability.critical_percolation.gluing.StripMoves
-import probability.critical_percolation.criticality.BlockLocalization
-import probability.critical_percolation.modular.ModularClusterMass
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.GraphGeometry.FiniteInduced
+import Probability.CriticalPercolation.Exploration.BallIncidence
+import Probability.CriticalPercolation.Exploration.LayerExposure
+import Probability.CriticalPercolation.Gluing.StripMoves
+import Probability.CriticalPercolation.Criticality.BlockLocalization
+import Probability.CriticalPercolation.Modular.ModularClusterMass
 
 namespace OAI
 

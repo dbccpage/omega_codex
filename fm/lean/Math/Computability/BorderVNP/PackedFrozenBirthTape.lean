@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFrozenBirthOwner
+import Computability.BorderVNP.PackedFrozenBirthOwner
 
 /-! # Exact main birth tape at every physical public owner
 

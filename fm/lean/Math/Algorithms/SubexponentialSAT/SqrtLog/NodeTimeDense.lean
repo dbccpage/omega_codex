@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeNativeCost
-import algorithms.subexponential_sat.sqrt_log.MomentsNativeCostBridge
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeNativeCost
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsNativeCostBridge
 
 namespace OAI.Algorithms
 

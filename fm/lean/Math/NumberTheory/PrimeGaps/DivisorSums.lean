@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.Indices
+import NumberTheory.PrimeGaps.Indices
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.Homotopy
-import algebraic_topology.cohomology.singular.Representatives
+import AlgebraicTopology.Cohomology.Singular.Homotopy
+import AlgebraicTopology.Cohomology.Singular.Representatives
 import Mathlib.Analysis.Convex.Contractible
 import Mathlib.Analysis.Normed.Module.Convex
 

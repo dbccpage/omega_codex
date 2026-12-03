@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.CriticalPotential
+import MeasureTheory.Falconer.Recursion.CriticalPotential
 import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 
 namespace OAI

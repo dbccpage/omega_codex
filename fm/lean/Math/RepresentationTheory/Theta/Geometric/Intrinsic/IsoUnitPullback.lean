@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ModuleIsoFrameUnits
-import representation_theory.theta.geometric.pullback.FrameComposition
+import RepresentationTheory.Theta.Geometric.ModuleIsoFrameUnits
+import RepresentationTheory.Theta.Geometric.Pullback.FrameComposition
 
 /-! # Iso Unit Pullback -/
 

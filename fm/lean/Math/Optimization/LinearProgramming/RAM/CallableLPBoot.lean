@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableTwoBoot
-import optimization.linear_programming.ram.FrameFirstHeader
+import Optimization.LinearProgramming.RAM.CallableTwoBoot
+import Optimization.LinearProgramming.RAM.FrameFirstHeader
 
 namespace OAI
 namespace Optimization

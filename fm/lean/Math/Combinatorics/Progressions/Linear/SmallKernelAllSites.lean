@@ -1,8 +1,8 @@
 import Mathlib.Analysis.SpecialFunctions.Exp
-import combinatorics.progressions.estimates.AnchoredFixedCenterDomination
-import combinatorics.progressions.estimates.CenteredFullParameterGeometry
-import combinatorics.progressions.estimates.ScaledFloorPerturbation
-import combinatorics.progressions.sampling.SmallKernelSamplerThreshold
+import Combinatorics.Progressions.Estimates.AnchoredFixedCenterDomination
+import Combinatorics.Progressions.Estimates.CenteredFullParameterGeometry
+import Combinatorics.Progressions.Estimates.ScaledFloorPerturbation
+import Combinatorics.Progressions.Sampling.SmallKernelSamplerThreshold
 
 namespace OAI
 

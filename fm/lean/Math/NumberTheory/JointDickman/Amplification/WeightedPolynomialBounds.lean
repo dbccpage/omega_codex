@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.WeightedPolynomialFeatures
-import number_theory.joint_dickman.amplification.GeometricFeatureBounds
+import NumberTheory.JointDickman.Amplification.WeightedPolynomialFeatures
+import NumberTheory.JointDickman.Amplification.GeometricFeatureBounds
 
 namespace OAI
 

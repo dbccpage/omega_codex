@@ -1,5 +1,5 @@
-import computability.vpvnp.MacaulayReduction
-import computability.vpvnp.SliceGeometryPinning
+import Computability.VPVNP.MacaulayReduction
+import Computability.VPVNP.SliceGeometryPinning
 
 /-!
 # Coordinate projections through a Macaulay matrix pencil

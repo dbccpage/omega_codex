@@ -1,6 +1,6 @@
-import analysis.planar_endpoint.information.FiniteTables
-import analysis.planar_endpoint.information.Logarithms
-import analysis.planar_endpoint.information.TailBounds
+import Analysis.PlanarEndpoint.Information.FiniteTables
+import Analysis.PlanarEndpoint.Information.Logarithms
+import Analysis.PlanarEndpoint.Information.TailBounds
 
 namespace OAI
 

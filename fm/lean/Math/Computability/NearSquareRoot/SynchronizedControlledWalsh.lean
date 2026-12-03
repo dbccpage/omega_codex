@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedIdleWalsh
-import computability.near_square_root.SynchronizedRadixAddress
-import computability.near_square_root.SynchronizedDilation
+import Computability.NearSquareRoot.SynchronizedIdleWalsh
+import Computability.NearSquareRoot.SynchronizedRadixAddress
+import Computability.NearSquareRoot.SynchronizedDilation
 
 /-! # Lowering an internal radix butterfly controlled by the half bit
 

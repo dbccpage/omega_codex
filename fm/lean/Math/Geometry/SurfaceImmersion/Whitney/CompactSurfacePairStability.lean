@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.SurfaceChartPairStability
-import geometry.surface_immersion.atlas.SurfaceChartRepresentative
+import Geometry.SurfaceImmersion.Atlas.SurfaceChartPairStability
+import Geometry.SurfaceImmersion.Atlas.SurfaceChartRepresentative
 
 namespace OAI
 

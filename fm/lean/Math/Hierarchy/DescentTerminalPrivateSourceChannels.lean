@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalIssuedPrivateCount
-import hierarchy.DescentTerminalMaskAllocation
+import Hierarchy.DescentTerminalIssuedPrivateCount
+import Hierarchy.DescentTerminalMaskAllocation
 
 namespace OAI
 /-! # The distinct-private-word scan reads the three reached scalar channels -/

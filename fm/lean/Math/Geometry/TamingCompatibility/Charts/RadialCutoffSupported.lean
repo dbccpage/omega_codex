@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.RadialObserverScale
-import geometry.taming_compatibility.differential_forms.RadialErrorEstimates
+import Geometry.TamingCompatibility.DifferentialForms.RadialObserverScale
+import Geometry.TamingCompatibility.DifferentialForms.RadialErrorEstimates
 
 namespace OAI
 

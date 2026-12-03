@@ -1,4 +1,4 @@
-import analysis.triangular.certificate.WaveExpData
+import Analysis.Triangular.Certificate.WaveExpData
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.FieldSpecialization
-import algebraic_geometry.abelian_moduli.hilbert_construction.CohomologyPullbackIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.FieldSpecialization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CohomologyPullbackIso
 
 /-! # Field Fiber Cohomology -/
 

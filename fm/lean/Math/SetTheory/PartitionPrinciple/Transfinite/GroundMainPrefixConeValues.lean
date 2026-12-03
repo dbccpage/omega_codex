@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundMainPrefixLimitCoverageConstruction
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixLimitCoverageConstruction
 
 namespace OAI
 

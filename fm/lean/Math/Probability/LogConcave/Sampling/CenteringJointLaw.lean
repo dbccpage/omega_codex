@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.analysis.CenteringPotential
+import Probability.LogConcave.Analysis.CenteringPotential
 
 namespace OAI
 

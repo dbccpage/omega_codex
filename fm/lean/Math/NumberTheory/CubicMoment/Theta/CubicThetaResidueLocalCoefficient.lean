@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaInverseResidues
-import number_theory.cubic_moment.theta.CubicThetaAveragedVoronoi
+import NumberTheory.CubicMoment.Theta.CubicThetaInverseResidues
+import NumberTheory.CubicMoment.Theta.CubicThetaAveragedVoronoi
 
 namespace OAI
 

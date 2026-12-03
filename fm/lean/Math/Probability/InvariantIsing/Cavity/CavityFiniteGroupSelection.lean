@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityFiniteReplicaLaw
-import probability.invariant_ising.cavity.CavityGaussianCoordinateMap
-import probability.invariant_ising.cavity.CavityGroupBlockGaussian
+import Probability.InvariantIsing.Cavity.CavityFiniteReplicaLaw
+import Probability.InvariantIsing.Cavity.CavityGaussianCoordinateMap
+import Probability.InvariantIsing.Cavity.CavityGroupBlockGaussian
 
 namespace OAI
 

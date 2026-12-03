@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitRoundState
-import optimization.linear_programming.lattice.BitProbeCodes
+import Optimization.LinearProgramming.Lattice.BitRoundState
+import Optimization.LinearProgramming.Lattice.BitProbeCodes
 
 /-! Physical framing of persistent rounding calls. -/
 namespace OAI

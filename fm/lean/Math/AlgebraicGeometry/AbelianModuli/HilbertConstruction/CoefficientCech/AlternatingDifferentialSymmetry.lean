@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.AlternatingCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.AlternatingCoordinates
 
 /-! # Alternating Differential Symmetry -/
 

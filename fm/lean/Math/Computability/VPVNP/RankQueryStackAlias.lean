@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryStackEngineSpec
-import computability.vpvnp.RankQueryStackPhysical
+import Computability.VPVNP.RankQueryStackEngineSpec
+import Computability.VPVNP.RankQueryStackPhysical
 
 /-!
 # Register aliases between the determinant engine and its arithmetic bank

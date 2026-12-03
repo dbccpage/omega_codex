@@ -1,8 +1,8 @@
-import optimization.linear_programming.native_price.BitRAM
-import optimization.linear_programming.native_price.Bounds
-import optimization.linear_programming.native_price.Designation
-import optimization.linear_programming.native_price.VectorRAM
-import optimization.linear_programming.native_price.PacketBits
+import Optimization.LinearProgramming.NativePrice.BitRAM
+import Optimization.LinearProgramming.NativePrice.Bounds
+import Optimization.LinearProgramming.NativePrice.Designation
+import Optimization.LinearProgramming.NativePrice.VectorRAM
+import Optimization.LinearProgramming.NativePrice.PacketBits
 
 /-! One uniform ordered-field program for decoding the designated PCG price packet
 on the scalar bit tape produced at an actual oracle exchange. -/

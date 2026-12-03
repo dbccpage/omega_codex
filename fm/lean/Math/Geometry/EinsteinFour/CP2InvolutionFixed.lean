@@ -1,5 +1,5 @@
-import geometry.einstein_four.CP2NonorthogonalFixed
-import geometry.einstein_four.CP2OddOrthogonality
+import Geometry.EinsteinFour.CP2NonorthogonalFixed
+import Geometry.EinsteinFour.CP2OddOrthogonality
 
 namespace OAI
 

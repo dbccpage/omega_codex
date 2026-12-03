@@ -1,4 +1,4 @@
-import analysis.character_criterion.ConeCube
+import Analysis.CharacterCriterion.ConeCube
 
 namespace OAI
 

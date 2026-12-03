@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.BoundedSparseGenerators
-import combinatorics.progressions.estimates.RationalImageIntersections
+import Combinatorics.Progressions.Estimates.BoundedSparseGenerators
+import Combinatorics.Progressions.Estimates.RationalImageIntersections
 
 namespace OAI
 

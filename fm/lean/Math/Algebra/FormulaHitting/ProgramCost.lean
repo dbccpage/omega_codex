@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Size
-import algebra.formula_hitting.BitModel
+import Algebra.FormulaHitting.BitModel
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

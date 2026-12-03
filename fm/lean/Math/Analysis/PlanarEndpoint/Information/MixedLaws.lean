@@ -1,8 +1,8 @@
-import analysis.planar_endpoint.information.CountableCompactness
-import analysis.planar_endpoint.information.FiniteLaws
-import analysis.planar_endpoint.information.JointLaws
-import analysis.planar_endpoint.information.Sampling
-import analysis.planar_endpoint.information.TailBounds
+import Analysis.PlanarEndpoint.Information.CountableCompactness
+import Analysis.PlanarEndpoint.Information.FiniteLaws
+import Analysis.PlanarEndpoint.Information.JointLaws
+import Analysis.PlanarEndpoint.Information.Sampling
+import Analysis.PlanarEndpoint.Information.TailBounds
 
 namespace OAI
 

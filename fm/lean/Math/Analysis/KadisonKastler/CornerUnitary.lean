@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RepresentedCorner
+import Analysis.KadisonKastler.RepresentedCorner
 
 namespace OAI
 

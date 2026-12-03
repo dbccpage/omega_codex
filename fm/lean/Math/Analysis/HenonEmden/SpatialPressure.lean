@@ -1,4 +1,4 @@
-import analysis.henon_emden.Interaction
+import Analysis.HenonEmden.Interaction
 
 namespace OAI
 

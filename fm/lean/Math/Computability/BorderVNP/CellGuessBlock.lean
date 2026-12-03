@@ -1,4 +1,4 @@
-import computability.border_vnp.CellBooleanBytecode
+import Computability.BorderVNP.CellBooleanBytecode
 import Mathlib.Algebra.BigOperators.Fin
 
 /-! # Guessing and discharging finite private flag blocks

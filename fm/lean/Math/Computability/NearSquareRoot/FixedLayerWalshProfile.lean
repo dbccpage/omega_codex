@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedLayerWalshSource
-import computability.near_square_root.SynchronizedPermutationBudgetTotal
-import computability.near_square_root.BoundedProgramForget
+import Computability.NearSquareRoot.FixedLayerWalshSource
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetTotal
+import Computability.NearSquareRoot.BoundedProgramForget
 
 /-! # Walsh row execution under a guessed machine cost
 

@@ -1,4 +1,4 @@
-import analysis.integral_means.HalfPlane
+import Analysis.IntegralMeans.HalfPlane
 
 namespace OAI
 

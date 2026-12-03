@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PaddingDegreeTail
-import number_theory.two_point.bounds.WeightedThetaError
+import NumberTheory.TwoPoint.Bounds.PaddingDegreeTail
+import NumberTheory.TwoPoint.Bounds.WeightedThetaError
 
 namespace OAI
 

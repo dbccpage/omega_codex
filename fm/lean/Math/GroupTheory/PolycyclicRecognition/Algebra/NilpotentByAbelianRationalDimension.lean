@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.RationalExtensionDimension
-import group_theory.polycyclic_recognition.finiteness.LocallyFiniteCoefficientHomology
-import group_theory.polycyclic_recognition.algebra.NilpotentTorsionQuotientEndgame
+import GroupTheory.PolycyclicRecognition.Algebra.RationalExtensionDimension
+import GroupTheory.PolycyclicRecognition.Finiteness.LocallyFiniteCoefficientHomology
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentTorsionQuotientEndgame
 
 namespace OAI
 

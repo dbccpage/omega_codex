@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.PhaseSourceMeasure
+import MathematicalPhysics.Boltzmann.Branching.PhaseSourceMeasure
 
 namespace OAI
 

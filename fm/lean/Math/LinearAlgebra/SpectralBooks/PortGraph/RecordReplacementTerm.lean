@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.port_graph.RecordReplacementOrder
-import linear_algebra.spectral_books.port_graph.RecordReplacementContourWord
-import linear_algebra.spectral_books.planar_patch.PlanarPatchFormula
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementOrder
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementContourWord
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchFormula
 
 /-! # Direct and trivalent terms in a patch record's tree list
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.rank_graph.StackFinite
+import Computability.DirectedFeedback.RankGraph.StackFinite
 
 namespace OAI
 

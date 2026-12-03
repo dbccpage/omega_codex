@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.prices.motion.ScaleSlope
-import linear_algebra.matrix_exponent.routing.GeometryTerms
-import linear_algebra.matrix_exponent.prices.motion.TreePrice
+import LinearAlgebra.MatrixExponent.Prices.Motion.ScaleSlope
+import LinearAlgebra.MatrixExponent.Routing.GeometryTerms
+import LinearAlgebra.MatrixExponent.Prices.Motion.TreePrice
 
 /-!
 # First displacement in a decreasing filtration of isometric actions

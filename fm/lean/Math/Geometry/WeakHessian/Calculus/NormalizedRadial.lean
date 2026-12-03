@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.calculus.NormalizedRoots
-import geometry.weak_hessian.local_bounds.RadialRoots
+import Geometry.WeakHessian.Calculus.NormalizedRoots
+import Geometry.WeakHessian.LocalBounds.RadialRoots
 
 namespace OAI
 

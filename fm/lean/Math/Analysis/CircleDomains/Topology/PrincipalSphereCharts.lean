@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.PrincipalInversionGerm
-import analysis.circle_domains.sobolev.SmoothSphereCharts
+import Analysis.CircleDomains.Selection.PrincipalInversionGerm
+import Analysis.CircleDomains.Sobolev.SmoothSphereCharts
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.Analytic
 
 namespace OAI

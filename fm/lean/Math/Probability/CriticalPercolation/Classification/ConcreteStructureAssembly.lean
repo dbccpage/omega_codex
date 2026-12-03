@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.criticality.MainSparseBoundary
-import probability.critical_percolation.modular.ModularLevelGeometry
-import probability.critical_percolation.nilpotent.StructuredVirtuallyNilpotent
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.Criticality.MainSparseBoundary
+import Probability.CriticalPercolation.Modular.ModularLevelGeometry
+import Probability.CriticalPercolation.Nilpotent.StructuredVirtuallyNilpotent
 
 namespace OAI
 

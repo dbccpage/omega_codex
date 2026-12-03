@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.RayMaskedFloorShared
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalControl
-import number_theory.dirichlet_l.moments.InductionEnergy
+import NumberTheory.DirichletL.Moments.RayMaskedFloorShared
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalControl
+import NumberTheory.DirichletL.Moments.InductionEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.ConcreteFiberLevelRigidity
-import arithmetic_geometry.descent.cm_variety.EnhancementExtension
+import ArithmeticGeometry.Descent.CMVariety.ConcreteFiberLevelRigidity
+import ArithmeticGeometry.Descent.CMVariety.EnhancementExtension
 
 /-! # Family Rigidity -/
 

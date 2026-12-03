@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.IndependentKernelSplit
-import number_theory.joint_dickman.probability.TwoSplitKernelComparison
+import NumberTheory.JointDickman.Probability.IndependentKernelSplit
+import NumberTheory.JointDickman.Probability.TwoSplitKernelComparison
 
 namespace OAI
 

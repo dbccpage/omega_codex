@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.TwoConeVerdier
+import Algebra.Finitistic.Localization.TwoConeVerdier
 
 namespace OAI
 noncomputable section

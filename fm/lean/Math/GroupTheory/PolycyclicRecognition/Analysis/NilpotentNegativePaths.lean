@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.NilpotentConjugationMetric
-import group_theory.polycyclic_recognition.analysis.PolynomialNegativePaths
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentConjugationMetric
+import GroupTheory.PolycyclicRecognition.Analysis.PolynomialNegativePaths
 
 namespace OAI
 

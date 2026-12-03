@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BinaryCellSourceSpace
-import combinatorics.edit_approximation.binary.BinaryLocalGroupSource
-import combinatorics.edit_approximation.queries.QueryGroupSetupSpace
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryCellSourceSpace
+import Combinatorics.EditApproximation.Binary.BinaryLocalGroupSource
+import Combinatorics.EditApproximation.Queries.QueryGroupSetupSpace
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

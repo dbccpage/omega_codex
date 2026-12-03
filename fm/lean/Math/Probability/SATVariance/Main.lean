@@ -1,6 +1,6 @@
-import probability.sat_variance.LinearLower
-import probability.sat_variance.ReplacementSharpness
-import probability.sat_variance.Sharpness
+import Probability.SATVariance.LinearLower
+import Probability.SATVariance.ReplacementSharpness
+import Probability.SATVariance.Sharpness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.FourierTools
-import representation_theory.weil.adelic_splitting.NonarchimedeanIntertwiner
+import RepresentationTheory.Weil.AdelicSplitting.FourierTools
+import RepresentationTheory.Weil.AdelicSplitting.NonarchimedeanIntertwiner
 
 /-! # Fourier Intertwiner -/
 

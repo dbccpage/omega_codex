@@ -1,6 +1,6 @@
 import Mathlib
-import probability.three_state.Couplings
-import probability.three_state.Noise
+import Probability.ThreeState.Couplings
+import Probability.ThreeState.Noise
 
 namespace OAI
 

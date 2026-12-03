@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.sampling.DiscreteLadderSteps
-import combinatorics.matching_count.machines.TreeSum
+import Combinatorics.MatchingCount.Sampling.DiscreteLadderSteps
+import Combinatorics.MatchingCount.Machines.TreeSum
 
 namespace OAI
 

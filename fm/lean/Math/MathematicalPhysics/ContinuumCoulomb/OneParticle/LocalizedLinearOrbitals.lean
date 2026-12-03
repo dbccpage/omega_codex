@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedModeDerivatives
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedTransition
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedModeDerivatives
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedTransition
 
 namespace OAI
 

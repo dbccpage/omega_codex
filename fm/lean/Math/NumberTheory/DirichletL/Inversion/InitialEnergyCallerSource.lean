@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerModes
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerModes
 
 namespace OAI
 

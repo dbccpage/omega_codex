@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.AdmissibleMatrixGeometry
-import number_theory.pi_exponent.approximation.InterpolationConsequence
+import NumberTheory.PiExponent.Approximation.AdmissibleMatrixGeometry
+import NumberTheory.PiExponent.Approximation.InterpolationConsequence
 
 namespace OAI
 

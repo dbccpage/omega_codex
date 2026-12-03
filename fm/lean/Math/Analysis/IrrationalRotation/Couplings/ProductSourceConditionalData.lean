@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.couplings.ProductConditionalData
-import analysis.irrational_rotation.analysis.BlockedSourceTransport
+import Analysis.IrrationalRotation.Couplings.ProductConditionalData
+import Analysis.IrrationalRotation.Analysis.BlockedSourceTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.TaggedPassRead
+import Hierarchy.TaggedPassRead
 
 namespace OAI
 /-! # Regrouping the retained row stream into contiguous wide words -/

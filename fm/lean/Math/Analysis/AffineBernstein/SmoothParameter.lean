@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.NewtonTensor
+import Analysis.AffineBernstein.NewtonTensor
 
 namespace OAI
 

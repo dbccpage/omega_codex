@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.RegularPrimeDevissage
-import algebraic_geometry.cycle_class.thom.regular.PrimeEquation
-import algebraic_geometry.cycle_class.thom.tor_algebra.SequenceChangeOfRings
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.RegularPrimeDevissage
+import AlgebraicGeometry.CycleClass.Thom.Regular.PrimeEquation
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.SequenceChangeOfRings
 
 /-! # Regular Sequence Vanishing -/
 

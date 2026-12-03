@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PadicFrameRestriction
-import number_theory.padic_hodge.geometric_comparison.PrimePowerIdeal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PadicFrameRestriction
+import NumberTheory.PadicHodge.GeometricComparison.PrimePowerIdeal
 
 /-! # Frame Ambient -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.coordinate.LaurentSections
-import algebraic_geometry.comparison.betti.laurent.FiberVanishing
+import AlgebraicGeometry.Comparison.Betti.Coordinate.LaurentSections
+import AlgebraicGeometry.Comparison.Betti.Laurent.FiberVanishing
 
 /-! # Laurent Vanishing -/
 

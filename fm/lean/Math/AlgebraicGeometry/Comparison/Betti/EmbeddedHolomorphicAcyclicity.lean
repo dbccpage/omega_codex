@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.EmbeddedCoherentAnalyticAcyclicity
-import algebraic_geometry.comparison.betti.EmbeddedReferenceForm
+import AlgebraicGeometry.Comparison.Betti.EmbeddedCoherentAnalyticAcyclicity
+import AlgebraicGeometry.Comparison.Betti.EmbeddedReferenceForm
 
 /-! # Embedded Holomorphic Acyclicity -/
 

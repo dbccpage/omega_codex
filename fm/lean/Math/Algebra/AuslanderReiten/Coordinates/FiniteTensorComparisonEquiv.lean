@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.coordinates.FiniteTensorComparison
-import algebra.auslander_reiten.hom_complex.FullHomCompositionLinear
+import Algebra.AuslanderReiten.Coordinates.FiniteTensorComparison
+import Algebra.AuslanderReiten.HomComplex.FullHomCompositionLinear
 
 namespace OAI
 

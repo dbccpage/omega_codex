@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SelectedSmallPrimes
+import NumberTheory.Ostmann.Construction.SelectedSmallPrimes
 
 namespace OAI
 

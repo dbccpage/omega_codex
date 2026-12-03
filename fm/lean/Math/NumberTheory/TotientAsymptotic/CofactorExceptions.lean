@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CofactorDiscard
-import number_theory.totient_asymptotic.CanonicalCoverage
+import NumberTheory.TotientAsymptotic.CofactorDiscard
+import NumberTheory.TotientAsymptotic.CanonicalCoverage
 
 namespace OAI
 

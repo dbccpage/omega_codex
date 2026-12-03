@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAScheduleClockSourceWindows
-import computability.border_vnp.RoutingISASignedTaskArena
+import Computability.BorderVNP.RoutingISAScheduleClockSourceWindows
+import Computability.BorderVNP.RoutingISASignedTaskArena
 
 /-! # The three capacities of a returning signed subtotal in the common clock -/
 

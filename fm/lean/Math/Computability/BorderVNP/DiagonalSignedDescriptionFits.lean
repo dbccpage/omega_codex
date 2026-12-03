@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGridSeedWordsFit
-import computability.border_vnp.DiagonalJointSeedStorage
+import Computability.BorderVNP.PackedGridSeedWordsFit
+import Computability.BorderVNP.DiagonalJointSeedStorage
 
 /-! # Length and representability of each opaque body at its signed descriptor pointer -/
 

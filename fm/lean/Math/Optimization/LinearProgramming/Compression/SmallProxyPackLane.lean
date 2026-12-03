@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.StrideCopy
+import Optimization.LinearProgramming.RAM.StrideCopy
 import Mathlib.Tactic
 
 /-! Transfer a contiguous proxy column into one parity of a staged output buffer. -/

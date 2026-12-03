@@ -1,6 +1,6 @@
-import computability.border_vnp.CrossingSignedModes
-import computability.vpvnp.VerifierMachineNetwork
-import computability.vpvnp.BitSlotIndex
+import Computability.BorderVNP.CrossingSignedModes
+import Computability.VPVNP.VerifierMachineNetwork
+import Computability.VPVNP.BitSlotIndex
 
 /-!
 # Boolean circuits for integer multiplicities on fermion paths

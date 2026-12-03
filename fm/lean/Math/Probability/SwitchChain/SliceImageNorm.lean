@@ -1,7 +1,7 @@
-import probability.switch_chain.SliceEquality
-import probability.switch_chain.SliceMoments
-import probability.switch_chain.SliceCoefficientAlgebra
-import probability.switch_chain.SliceBounds
+import Probability.SwitchChain.SliceEquality
+import Probability.SwitchChain.SliceMoments
+import Probability.SwitchChain.SliceCoefficientAlgebra
+import Probability.SwitchChain.SliceBounds
 
 namespace OAI
 

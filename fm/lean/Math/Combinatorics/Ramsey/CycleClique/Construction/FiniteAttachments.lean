@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.FiniteBad
+import Combinatorics.Ramsey.CycleClique.Construction.FiniteBad
 
 namespace OAI
 

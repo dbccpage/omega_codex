@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.InjectionExposure
-import combinatorics.balanced_ryser.probability.FiniteUniformConditioning
+import Combinatorics.BalancedRyser.Local.InjectionExposure
+import Combinatorics.BalancedRyser.Probability.FiniteUniformConditioning
 
 namespace OAI
 

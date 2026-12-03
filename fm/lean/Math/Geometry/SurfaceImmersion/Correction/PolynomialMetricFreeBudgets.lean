@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialMetricForcedBudgets
-import geometry.surface_immersion.correction.ChartedFreeResidual
+import Geometry.SurfaceImmersion.Correction.PolynomialMetricForcedBudgets
+import Geometry.SurfaceImmersion.Correction.ChartedFreeResidual
 
 namespace OAI
 

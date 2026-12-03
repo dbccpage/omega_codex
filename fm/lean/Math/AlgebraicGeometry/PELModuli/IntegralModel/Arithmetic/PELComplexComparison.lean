@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.GenericFamilyComparison
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ComplexComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.GenericFamilyComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ComplexComparison
 
 /-! # PEL Complex Comparison -/
 

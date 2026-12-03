@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.EtalePullback
-import number_theory.padic_hodge.integral_comparison.crystalline.EtaleAlgebraMap
-import number_theory.padic_hodge.integral_comparison.crystalline.SectionPullback
-import number_theory.padic_hodge.integral_comparison.global_function.WittFrobenius
-import number_theory.padic_hodge.integral_comparison.smooth_proper.GlobalFunctionConstants
-import number_theory.padic_hodge.integral_comparison.global.CrystallineFrobenius
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.EtalePullback
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.EtaleAlgebraMap
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SectionPullback
+import NumberTheory.PadicHodge.IntegralComparison.GlobalFunction.WittFrobenius
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.GlobalFunctionConstants
+import NumberTheory.PadicHodge.IntegralComparison.Global.CrystallineFrobenius
 
 /-! # Crystalline Frobenius -/
 

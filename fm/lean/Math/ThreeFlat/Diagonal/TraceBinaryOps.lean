@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceArithmeticOps
-import three_flat.diagonal.TraceBitwiseOps
+import ThreeFlat.Diagonal.TraceArithmeticOps
+import ThreeFlat.Diagonal.TraceBitwiseOps
 
 namespace OAI
 /-! # A polynomial-size Boolean network for every binary RAM opcode -/

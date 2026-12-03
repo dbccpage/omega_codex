@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Exp
-import combinatorics.progressions.probability.FiniteProbabilityLipschitz
+import Combinatorics.Progressions.Probability.FiniteProbabilityLipschitz
 
 namespace OAI
 

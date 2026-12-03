@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.global.CenterFamilyParameter
-import algebraic_geometry.divisors.line_bundles.ReducedClosedFactor
+import AlgebraicGeometry.Divisors.LineBundles.Global.CenterFamilyParameter
+import AlgebraicGeometry.Divisors.LineBundles.ReducedClosedFactor
 
 /-! # Center Endpoint Fibers -/
 

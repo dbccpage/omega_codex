@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.AdaptedNormalChart
-import geometry.nodal_sets.charts.ChartedEnvelope
-import geometry.nodal_sets.elliptic.PositiveBilinearBound
+import Geometry.NodalSets.Charts.AdaptedNormalChart
+import Geometry.NodalSets.Charts.ChartedEnvelope
+import Geometry.NodalSets.Elliptic.PositiveBilinearBound
 
 namespace OAI
 

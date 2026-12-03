@@ -1,5 +1,5 @@
-import hierarchy.DescentForcedBases
-import hierarchy.DescentColonyLoads
+import Hierarchy.DescentForcedBases
+import Hierarchy.DescentColonyLoads
 
 namespace OAI
 /-! # Charging the actual forced base IDs to the selected layout's estimator -/

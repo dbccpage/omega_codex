@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.acyclic.HomologyDataExactFunctor
-import algebraic_geometry.crystalline.cohomology.acyclic.CycleShiftExactFunctor
-import number_theory.padic_hodge.integral_comparison.acyclic.Resolution
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.HomologyDataExactFunctor
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.CycleShiftExactFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.Resolution
 
 /-! # Resolution Exact Functor -/
 

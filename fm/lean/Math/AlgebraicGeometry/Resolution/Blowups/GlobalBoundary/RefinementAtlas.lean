@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.RefinementNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Boundary.RefinementNeighborhood
 
 /-! # Refinement Atlas -/
 

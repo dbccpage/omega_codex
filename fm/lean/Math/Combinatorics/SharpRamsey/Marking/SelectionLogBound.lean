@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.FinalMarking
+import Combinatorics.SharpRamsey.Marking.FinalMarking
 
 namespace OAI
 

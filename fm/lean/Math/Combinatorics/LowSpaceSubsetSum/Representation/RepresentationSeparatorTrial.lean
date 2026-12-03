@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationBucketWitness
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationBucketWitness
 
 namespace OAI
 

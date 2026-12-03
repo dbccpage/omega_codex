@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.RootCollisions
-import number_theory.ostmann.quadratic_center.SplitCollision
+import NumberTheory.Ostmann.QuadraticCenter.RootCollisions
+import NumberTheory.Ostmann.QuadraticCenter.SplitCollision
 
 namespace OAI
 

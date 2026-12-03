@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.AuxiliaryPowerSeparation
-import number_theory.joint_dickman.analysis.CharacterCofactorWindow
-import number_theory.joint_dickman.amplification.TwistedBinInterpolants
+import NumberTheory.JointDickman.Amplification.AuxiliaryPowerSeparation
+import NumberTheory.JointDickman.Analysis.CharacterCofactorWindow
+import NumberTheory.JointDickman.Amplification.TwistedBinInterpolants
 
 namespace OAI
 

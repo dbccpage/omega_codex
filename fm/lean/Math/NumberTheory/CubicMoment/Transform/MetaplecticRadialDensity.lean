@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticTotient
-import number_theory.cubic_moment.transform.MetaplecticRadialCentered
+import NumberTheory.CubicMoment.Transform.MetaplecticTotient
+import NumberTheory.CubicMoment.Transform.MetaplecticRadialCentered
 
 namespace OAI
 

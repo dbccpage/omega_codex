@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.StripContourLimit
-import analysis.kadison_kastler.StripContourBoundary
-import analysis.kadison_kastler.StripKernelMass
+import Analysis.KadisonKastler.StripContourLimit
+import Analysis.KadisonKastler.StripContourBoundary
+import Analysis.KadisonKastler.StripKernelMass
 
 namespace OAI
 

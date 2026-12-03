@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.PhaseAlignment
+import Dynamics.EntropyCounterexample.PhaseAlignment
 
 namespace OAI
 

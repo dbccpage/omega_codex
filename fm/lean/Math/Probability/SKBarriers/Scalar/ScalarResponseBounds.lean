@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFOverlap
-import probability.sk_barriers.scalar.ScalarSpatialAverage
-import probability.sk_barriers.scalar.ScalarEarlyMoment
+import Probability.SKBarriers.Parisi.CDFOverlap
+import Probability.SKBarriers.Scalar.ScalarSpatialAverage
+import Probability.SKBarriers.Scalar.ScalarEarlyMoment
 
 namespace OAI
 

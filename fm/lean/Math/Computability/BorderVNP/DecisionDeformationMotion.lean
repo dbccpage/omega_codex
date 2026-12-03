@@ -1,5 +1,5 @@
-import computability.border_vnp.DecisionDeformationCurve
-import computability.border_vnp.DecisionDeformationIncidence
+import Computability.BorderVNP.DecisionDeformationCurve
+import Computability.BorderVNP.DecisionDeformationIncidence
 
 /-! # Moving the isolated zero into a dense open
 

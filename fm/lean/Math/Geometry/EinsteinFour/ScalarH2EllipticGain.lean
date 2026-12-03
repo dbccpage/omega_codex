@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarH1EllipticGain
+import Geometry.EinsteinFour.ScalarH1EllipticGain
 
 namespace OAI
 

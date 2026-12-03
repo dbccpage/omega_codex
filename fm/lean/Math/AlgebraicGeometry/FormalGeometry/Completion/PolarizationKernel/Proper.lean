@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.polarization_kernel.Subgroup
-import algebraic_geometry.formal_geometry.completion.GroupMonomorphismClosed
+import AlgebraicGeometry.FormalGeometry.Completion.PolarizationKernel.Subgroup
+import AlgebraicGeometry.FormalGeometry.Completion.GroupMonomorphismClosed
 
 /-! # Proper -/
 

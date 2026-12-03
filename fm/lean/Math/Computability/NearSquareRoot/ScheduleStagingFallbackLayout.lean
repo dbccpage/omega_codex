@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleStagingSerialize
-import computability.near_square_root.ScheduleChunkFallback
+import Computability.NearSquareRoot.ScheduleStagingSerialize
+import Computability.NearSquareRoot.ScheduleChunkFallback
 
 /-! # A single finite bank for generated staged attempts and the schoolbook fallback -/
 

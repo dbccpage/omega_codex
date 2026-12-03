@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.LocalPeriodicExpansionStep
-import geometry.surface_immersion.correction.JetPolynomialVector
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicExpansionStep
+import Geometry.SurfaceImmersion.Correction.JetPolynomialVector
 
 namespace OAI
 

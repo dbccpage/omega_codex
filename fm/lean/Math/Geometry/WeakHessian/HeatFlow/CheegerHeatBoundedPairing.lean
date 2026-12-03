@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.measure.IntegralBoundedCutoffInner
-import geometry.weak_hessian.transport.BoundedHopfMapLipschitz
+import Geometry.WeakHessian.Measure.IntegralBoundedCutoffInner
+import Geometry.WeakHessian.Transport.BoundedHopfMapLipschitz
 
 namespace OAI
 

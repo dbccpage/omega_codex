@@ -1,6 +1,6 @@
 import Mathlib
-import computability.finite_compiler.Quotients
-import group_theory.finite_type.SequentialLimit
+import Computability.FiniteCompiler.Quotients
+import GroupTheory.FiniteType.SequentialLimit
 
 namespace OAI
 

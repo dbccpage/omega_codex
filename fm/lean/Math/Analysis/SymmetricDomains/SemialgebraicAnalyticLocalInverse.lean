@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.AffineInverseGermSemialgebraic
+import Analysis.SymmetricDomains.AffineInverseGermSemialgebraic
 
 namespace OAI
 

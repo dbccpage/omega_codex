@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.PacketLabel
+import Probability.ParisiFinite.PacketLabel
 
 namespace OAI
 

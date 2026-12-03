@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPowerSites
+import Computability.BorderVNP.DiagonalPowerSites
 
 /-! # Reading per-team tallies after the two ends of a packet are separated -/
 

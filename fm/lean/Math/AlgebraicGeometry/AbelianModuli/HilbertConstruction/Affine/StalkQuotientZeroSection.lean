@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuotientCoefficientMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.StalkQuotientZeroSection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuotientCoefficientMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StalkQuotientZeroSection
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
 
 /-! # Stalk Quotient Zero Section -/

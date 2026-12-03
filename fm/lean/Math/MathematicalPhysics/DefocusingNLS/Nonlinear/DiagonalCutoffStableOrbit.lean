@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffStableOrbit
-import mathematical_physics.defocusing_nls.linear.TorusLinearStepAssembly
-import mathematical_physics.defocusing_nls.nonlinear.FiniteCoordinateComplete
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffStableOrbit
+import MathematicalPhysics.DefocusingNLS.Linear.TorusLinearStepAssembly
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FiniteCoordinateComplete
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveHeaderUnique
+import Computability.VPVNP.LiveHeaderUnique
 
 /-!
 # Deterministic prefixes of accepting RAM paths

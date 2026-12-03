@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CommonHeightCoefficient
-import number_theory.cubic_moment.estimates.PrimeGroupTailCoprimeDispersion
+import NumberTheory.CubicMoment.Estimates.CommonHeightCoefficient
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailCoprimeDispersion
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.NativeProductPartition
-import combinatorics.progressions.estimates.ProjectedNativeCoefficient
-import combinatorics.progressions.estimates.TranslatedShiftTesting
+import Combinatorics.Progressions.Estimates.NativeProductPartition
+import Combinatorics.Progressions.Estimates.ProjectedNativeCoefficient
+import Combinatorics.Progressions.Estimates.TranslatedShiftTesting
 
 namespace OAI
 

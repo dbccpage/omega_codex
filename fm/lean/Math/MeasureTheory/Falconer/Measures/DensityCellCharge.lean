@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.FiberDensityPruning
+import MeasureTheory.Falconer.Measures.FiberDensityPruning
 
 namespace OAI
 

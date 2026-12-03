@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Grid
+import Analysis.C0Absorption.Grid
 
 namespace OAI
 

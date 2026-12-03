@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.LowNumericAdditionClass
+import NumberTheory.JointDickman.Amplification.LowNumericAdditionClass
 
 namespace OAI
 

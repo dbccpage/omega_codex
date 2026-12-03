@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.IdentityQuotientKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.KernelBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.IdentityQuotientKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.KernelBaseChange
 
 /-! # Quotient Base Change Kernel -/
 

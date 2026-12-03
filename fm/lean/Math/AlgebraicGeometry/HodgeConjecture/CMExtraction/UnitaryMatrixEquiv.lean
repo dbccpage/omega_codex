@@ -1,5 +1,5 @@
-import geometry.complex_ball.ArithmeticQuotientSplitUnitary
-import representation_theory.theta.adelic.SpecialUnitary
+import Geometry.ComplexBall.ArithmeticQuotientSplitUnitary
+import RepresentationTheory.Theta.Adelic.SpecialUnitary
 
 /-! # Unitary Matrix Equiv -/
 

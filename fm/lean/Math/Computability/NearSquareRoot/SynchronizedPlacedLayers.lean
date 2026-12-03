@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPrimitive
-import computability.near_square_root.SynchronizedPadding
+import Computability.NearSquareRoot.SynchronizedPrimitive
+import Computability.NearSquareRoot.SynchronizedPadding
 import Mathlib.Logic.Equiv.Fintype
 import Mathlib.Tactic
 

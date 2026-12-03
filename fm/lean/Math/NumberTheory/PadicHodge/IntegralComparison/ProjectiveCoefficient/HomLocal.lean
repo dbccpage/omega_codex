@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.affine.IntrinsicCoefficientHom
-import number_theory.padic_hodge.integral_comparison.finite_coefficient.RestrictionNormalization
-import number_theory.padic_hodge.integral_comparison.projective.AdjunctionGlobal
-import number_theory.padic_hodge.integral_comparison.projective_finite.CoefficientLocalPurity
-import number_theory.padic_hodge.integral_comparison.affine.ProjectiveResolutionFree
+import NumberTheory.PadicHodge.IntegralComparison.Affine.IntrinsicCoefficientHom
+import NumberTheory.PadicHodge.IntegralComparison.FiniteCoefficient.RestrictionNormalization
+import NumberTheory.PadicHodge.IntegralComparison.Projective.AdjunctionGlobal
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.CoefficientLocalPurity
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ProjectiveResolutionFree
 
 /-! # Hom Local -/
 

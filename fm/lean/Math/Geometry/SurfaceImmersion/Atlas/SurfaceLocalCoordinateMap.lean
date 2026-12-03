@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.RegularPlaneChart
-import geometry.surface_immersion.correction.SmoothingAtlas
+import Geometry.SurfaceImmersion.Atlas.RegularPlaneChart
+import Geometry.SurfaceImmersion.Correction.SmoothingAtlas
 
 namespace OAI
 

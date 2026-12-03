@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.BoundaryIntertwiner
-import analysis.kadison_kastler.AmenableEmbedding
-import analysis.kadison_kastler.Algebra
+import Analysis.KadisonKastler.BoundaryIntertwiner
+import Analysis.KadisonKastler.AmenableEmbedding
+import Analysis.KadisonKastler.Algebra
 
 namespace OAI
 

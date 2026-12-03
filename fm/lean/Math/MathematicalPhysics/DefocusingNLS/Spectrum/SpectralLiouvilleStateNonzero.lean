@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalLiouvillePair
-import mathematical_physics.defocusing_nls.linear.HarmonicRadialNonvanishing
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalLiouvillePair
+import MathematicalPhysics.DefocusingNLS.Linear.HarmonicRadialNonvanishing
 
 namespace OAI
 

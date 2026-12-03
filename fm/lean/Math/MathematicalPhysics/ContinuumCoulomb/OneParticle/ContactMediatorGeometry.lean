@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ContactMediator
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactMediator
 
 namespace OAI
 

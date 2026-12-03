@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.estimates.BufferChanceData
-import probability.ballisticity.estimates.Buffer
-import probability.ballisticity.walk.BufferGrowthArithmetic
+import Probability.Ballisticity.Estimates.BufferChanceData
+import Probability.Ballisticity.Estimates.Buffer
+import Probability.Ballisticity.Walk.BufferGrowthArithmetic
 
 namespace OAI
 

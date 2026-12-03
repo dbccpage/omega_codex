@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.SublatticeOrbitMetric
-import combinatorics.progressions.nilpotent.CoveredAnchoredSquareNiltests
+import Combinatorics.Progressions.Geometry.SublatticeOrbitMetric
+import Combinatorics.Progressions.Nilpotent.CoveredAnchoredSquareNiltests
 
 namespace OAI
 

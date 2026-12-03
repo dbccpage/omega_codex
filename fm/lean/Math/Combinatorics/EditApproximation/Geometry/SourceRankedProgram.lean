@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.probability.FiniteQueryRestriction
-import combinatorics.edit_approximation.geometry.RankedMemoSimulation
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Probability.FiniteQueryRestriction
+import Combinatorics.EditApproximation.Geometry.RankedMemoSimulation
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

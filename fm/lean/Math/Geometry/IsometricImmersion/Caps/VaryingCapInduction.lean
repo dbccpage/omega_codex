@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.caps.LowerCapInduction
-import geometry.isometric_immersion.energy.LocalizedRemainderL2
+import Geometry.IsometricImmersion.Caps.LowerCapInduction
+import Geometry.IsometricImmersion.Energy.LocalizedRemainderL2
 
 namespace OAI
 

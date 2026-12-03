@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.PointDerivations
-import algebraic_geometry.abelian_moduli.reference_family.smooth.AffineDualChart
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PointDerivations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.AffineDualChart
 
 /-! # Chart Derivations Linear -/
 

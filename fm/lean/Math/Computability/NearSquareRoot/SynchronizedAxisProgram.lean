@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedAxisWord
-import computability.near_square_root.PhaseProgramRelease
+import Computability.NearSquareRoot.SynchronizedAxisWord
+import Computability.NearSquareRoot.PhaseProgramRelease
 
 /-! # Generating the short-axis circuit on fixed tapes
 

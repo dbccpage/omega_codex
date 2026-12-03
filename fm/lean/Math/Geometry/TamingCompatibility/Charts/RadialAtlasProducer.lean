@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.HermitianTestFactory
-import geometry.taming_compatibility.concentration.RadialDefectFinite
+import Geometry.TamingCompatibility.DifferentialForms.HermitianTestFactory
+import Geometry.TamingCompatibility.Concentration.RadialDefectFinite
 
 namespace OAI
 

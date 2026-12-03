@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.kernels.FiniteKernelPi
-import analysis.hard_sphere.geometry.LocalCheck
+import Analysis.HardSphere.Kernels.FiniteKernelPi
+import Analysis.HardSphere.Geometry.LocalCheck
 
 namespace OAI
 

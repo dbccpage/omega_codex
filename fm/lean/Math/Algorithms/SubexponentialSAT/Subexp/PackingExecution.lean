@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.PackingExecutionCore
-import algorithms.subexponential_sat.subexp.PackingFrontend
-import algorithms.subexponential_sat.subexp.PackingLeftoverStage
-import algorithms.subexponential_sat.subexp.PackingInverseStage
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.PackingExecutionCore
+import Algorithms.SubexponentialSAT.Subexp.PackingFrontend
+import Algorithms.SubexponentialSAT.Subexp.PackingLeftoverStage
+import Algorithms.SubexponentialSAT.Subexp.PackingInverseStage
 
 namespace OAI.Algorithms
 

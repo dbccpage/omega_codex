@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarLiveOperand
-import hierarchy.DescentClosedRosterCoverage
+import Hierarchy.DescentCalendarLiveOperand
+import Hierarchy.DescentClosedRosterCoverage
 
 namespace OAI
 /-! A donor/slot result denotes the actual signed old-stem or trunk occurrence at the receiver. -/

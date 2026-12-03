@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.NormalizedLocalFunctions
-import algebraic_geometry.formal_geometry.completion.proper.SmoothFiniteEtaleNormalization
-import algebraic_geometry.formal_geometry.completion.proper.SmoothToNormalization
-import algebraic_geometry.formal_geometry.completion.ComparisonInjective
+import AlgebraicGeometry.FormalGeometry.Completion.NormalizedLocalFunctions
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.SmoothFiniteEtaleNormalization
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.SmoothToNormalization
+import AlgebraicGeometry.FormalGeometry.Completion.ComparisonInjective
 
 /-! # Normalized Local Setup -/
 

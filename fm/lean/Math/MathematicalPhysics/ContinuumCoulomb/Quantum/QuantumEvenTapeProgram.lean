@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPlanarTapeProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumEvenListPieces
-import mathematical_physics.continuum_coulomb.quantum.QuantumListSchedule
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPlanarTapeProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumEvenListPieces
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListSchedule
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import number_theory.ostmann.arithmetic.SmoothPolynomialWeight
+import NumberTheory.Ostmann.Arithmetic.SmoothPolynomialWeight
 
 namespace OAI
 

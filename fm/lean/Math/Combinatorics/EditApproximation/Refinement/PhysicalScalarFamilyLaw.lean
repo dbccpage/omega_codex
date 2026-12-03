@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.PhysicalScalarFamily
+import Combinatorics.EditApproximation.Refinement.PhysicalScalarFamily
 
 namespace OAI
 

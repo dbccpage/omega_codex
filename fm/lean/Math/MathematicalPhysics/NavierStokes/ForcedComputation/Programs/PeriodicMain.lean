@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.PeriodicObservation
-import mathematical_physics.navier_stokes.shear_flows.ForceEvaluation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.PeriodicObservation
+import MathematicalPhysics.NavierStokes.ShearFlows.ForceEvaluation
 
 namespace OAI
 

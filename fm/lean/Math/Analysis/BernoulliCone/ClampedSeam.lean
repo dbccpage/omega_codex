@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.CompactLipschitzDivergence
+import Analysis.BernoulliCone.CompactLipschitzDivergence
 
 namespace OAI
 

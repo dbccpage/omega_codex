@@ -1,9 +1,9 @@
-import geometry.rcd.coordinates.RegularCenterRadialData
-import geometry.rcd.sobolev.ActualPoissonDifference
-import geometry.rcd.sobolev.PoissonPairSpan
-import geometry.rcd.sobolev.PoissonSpanLift
-import geometry.rcd.sobolev.BochnerMassComparison
-import geometry.rcd.transport.LocalBochnerTransport
+import Geometry.RCD.Coordinates.RegularCenterRadialData
+import Geometry.RCD.Sobolev.ActualPoissonDifference
+import Geometry.RCD.Sobolev.PoissonPairSpan
+import Geometry.RCD.Sobolev.PoissonSpanLift
+import Geometry.RCD.Sobolev.BochnerMassComparison
+import Geometry.RCD.Transport.LocalBochnerTransport
 
 namespace OAI
 

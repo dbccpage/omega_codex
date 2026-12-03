@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.cech_prism.DiagonalComplex
-import number_theory.padic_hodge.integral_comparison.cech_prism.Differentials
-import algebraic_geometry.sheaf_cohomology.cech.UpNatVerticalEdge
-import algebraic_geometry.comparison.betti.TotalExists
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.DiagonalComplex
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.Differentials
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatVerticalEdge
+import AlgebraicGeometry.Comparison.Betti.TotalExists
 
 /-! # Diagonal Augmentation -/
 

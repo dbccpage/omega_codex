@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeGroupWeightSemantic
-import computability.border_vnp.CubeSharedRowsPhysical
+import Computability.BorderVNP.CubeGroupWeightSemantic
+import Computability.BorderVNP.CubeSharedRowsPhysical
 
 /-! # Group-weight words for the strict shared-record schedule
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistoryContraction
-import three_flat.ram.HistoryNodeDirectory
+import ThreeFlat.Diagonal.HistoryContraction
+import ThreeFlat.RAM.HistoryNodeDirectory
 
 namespace OAI
 /-! # Chronological parent records from the actual history placement maps -/

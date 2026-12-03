@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.DyadicLineCountableTail
-import analysis.lipschitz_hilbert.fourier.DyadicLineCount
+import Analysis.LipschitzHilbert.Fourier.DyadicLineCountableTail
+import Analysis.LipschitzHilbert.Fourier.DyadicLineCount
 
 namespace OAI
 

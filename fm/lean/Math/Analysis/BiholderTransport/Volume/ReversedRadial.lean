@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.ReverseSpectrum
+import Analysis.BiholderTransport.Geodesics.ReverseSpectrum
 
 namespace OAI
 

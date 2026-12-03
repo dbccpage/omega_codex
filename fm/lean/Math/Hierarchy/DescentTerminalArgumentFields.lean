@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalClippedFields
+import Hierarchy.DescentTerminalClippedFields
 
 namespace OAI
 /-! # Only node counts, live arities and live operand slots affect the private argument fields -/

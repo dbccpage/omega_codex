@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.WeakDirectionalLinearity
+import GroupTheory.PolycyclicRecognition.Algebra.WeakDirectionalLinearity
 
 namespace OAI
 

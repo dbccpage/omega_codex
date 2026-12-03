@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTTypicalSieveScale
+import NumberTheory.TwoPointCorrelations.MRTTypicalSieveScale
 import Mathlib.Analysis.PSeries
 
 namespace OAI

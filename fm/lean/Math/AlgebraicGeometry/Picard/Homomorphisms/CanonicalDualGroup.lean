@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.GroupFunctor
-import algebraic_geometry.picard.homomorphisms.HomogeneousPowers
+import AlgebraicGeometry.Picard.Homomorphisms.GroupFunctor
+import AlgebraicGeometry.Picard.Homomorphisms.HomogeneousPowers
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-! # Canonical Dual Group -/

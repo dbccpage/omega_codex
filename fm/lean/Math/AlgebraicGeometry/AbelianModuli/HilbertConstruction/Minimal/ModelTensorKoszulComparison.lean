@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.minimal.ModelKoszulDualComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Minimal.ModelKoszulDualComparison
 
 /-! # Model Tensor Koszul Comparison -/
 

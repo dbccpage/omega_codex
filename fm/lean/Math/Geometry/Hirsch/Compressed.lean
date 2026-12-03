@@ -1,4 +1,4 @@
-import geometry.hirsch.LiftTrip
+import Geometry.Hirsch.LiftTrip
 
 noncomputable section
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.ShrinkDemands
+import ThreeFlat.Diagonal.ShrinkDemands
 
 namespace OAI
 /-! # Energy of the actual six-party demand assignment -/

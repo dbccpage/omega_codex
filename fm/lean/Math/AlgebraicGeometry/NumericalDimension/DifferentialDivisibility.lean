@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.DifferentialBaseChange
+import AlgebraicGeometry.NumericalDimension.DifferentialBaseChange
 
 namespace OAI
 

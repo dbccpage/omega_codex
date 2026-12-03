@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_controlled.DifferentialBound
-import algebraic_geometry.resolution.blowups.global_controlled.Factorization
-import algebraic_geometry.resolution.blowups.relative.DifferentialBlowup
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.DifferentialBound
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Factorization
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialBlowup
 
 /-! # Differential Transform -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.RealFrameScalar
+import Geometry.PrescribedPotential.RealFrameScalar
 
 namespace OAI
 

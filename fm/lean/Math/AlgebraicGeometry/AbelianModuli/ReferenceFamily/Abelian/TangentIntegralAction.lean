@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.SheafMorphism
-import algebraic_geometry.abelian_moduli.reference_family.constructed.ConormalIntegralAction
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.IntrinsicVanishing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.SheafMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.ConormalIntegralAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.IntrinsicVanishing
 
 /-! # Tangent Integral Action -/
 

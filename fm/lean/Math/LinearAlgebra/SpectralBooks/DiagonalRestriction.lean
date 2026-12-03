@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.IncrementDegeneration
-import linear_algebra.spectral_books.SourceRestrictions
-import linear_algebra.spectral_books.ZariskiCurve
+import LinearAlgebra.SpectralBooks.IncrementDegeneration
+import LinearAlgebra.SpectralBooks.SourceRestrictions
+import LinearAlgebra.SpectralBooks.ZariskiCurve
 
 /-! # Degenerating to the product of independent diagonals
 

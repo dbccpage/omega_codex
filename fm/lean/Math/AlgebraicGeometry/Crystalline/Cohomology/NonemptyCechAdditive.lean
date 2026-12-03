@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.NonemptyCechNerve
-import algebraic_geometry.crystalline.cohomology.cech.CochainLimits
+import NumberTheory.PadicHodge.IntegralComparison.NonemptyCechNerve
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CochainLimits
 
 /-! # Nonempty Cech Additive -/
 

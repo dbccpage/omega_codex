@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.RestrictExtendLayerMul
-import topology.artin_groups.complexes.LeftMatrix
+import Topology.ArtinGroups.Complexes.RestrictExtendLayerMul
+import Topology.ArtinGroups.Complexes.LeftMatrix
 
 namespace OAI
 

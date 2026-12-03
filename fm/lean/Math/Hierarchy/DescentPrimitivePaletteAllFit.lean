@@ -1,4 +1,4 @@
-import hierarchy.DescentPrimitivePaletteToken
+import Hierarchy.DescentPrimitivePaletteToken
 
 namespace OAI
 /-! Every original primitive label fits its physical palette codec. -/

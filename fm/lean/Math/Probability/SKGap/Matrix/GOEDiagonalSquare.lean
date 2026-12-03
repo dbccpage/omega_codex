@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.gaussian.GOEGaussian
-import probability.sk_gap.matrix.WordBiasCutoff
+import Probability.SKGap.Gaussian.GOEGaussian
+import Probability.SKGap.Matrix.WordBiasCutoff
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.HeadLoaderBudgets
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramNativeAddressedQuery
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadLoaderBudgets
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramNativeAddressedQuery
 
 /-! Canonical addressed-query rows retain the original ambient and factor counts. -/
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.HeadLoaderBudgets

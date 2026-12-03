@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.FiniteCornerGroups
-import analysis.bounded_hochschild.CountableMatrixSubalgebra
+import Analysis.BoundedHochschild.FiniteCornerGroups
+import Analysis.BoundedHochschild.CountableMatrixSubalgebra
 
 namespace OAI
 

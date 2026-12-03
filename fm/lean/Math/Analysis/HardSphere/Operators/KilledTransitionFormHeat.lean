@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.operators.SemigroupLaplaceCommute
+import Analysis.HardSphere.Operators.SemigroupLaplaceCommute
 
 namespace OAI
 

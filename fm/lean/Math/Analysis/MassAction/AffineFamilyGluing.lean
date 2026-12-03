@@ -1,6 +1,6 @@
-import analysis.mass_action.AffineNeighborhood
-import analysis.mass_action.AffineGluing
-import analysis.mass_action.ExponentAsymptotics
+import Analysis.MassAction.AffineNeighborhood
+import Analysis.MassAction.AffineGluing
+import Analysis.MassAction.ExponentAsymptotics
 
 namespace OAI
 

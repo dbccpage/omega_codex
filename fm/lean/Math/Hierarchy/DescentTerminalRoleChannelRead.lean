@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalCellCoordinates
-import hierarchy.DescentTerminalRoleLookup
-import hierarchy.DescentTerminalRecordFields
+import Hierarchy.DescentTerminalCellCoordinates
+import Hierarchy.DescentTerminalRoleLookup
+import Hierarchy.DescentTerminalRecordFields
 
 namespace OAI
 /-! # Reading the role written to the measured terminal channel -/

@@ -1,4 +1,4 @@
-import geometry.nikodym.DyadicTube
+import Geometry.Nikodym.DyadicTube
 
 open OAI.Analysis.Fourier.Wave
 

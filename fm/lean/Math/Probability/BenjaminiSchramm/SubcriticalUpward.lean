@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.CriticalUpwardDecay
+import Probability.BenjaminiSchramm.CriticalUpwardDecay
 
 namespace OAI
 

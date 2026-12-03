@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Pullbacks
-import algebraic_geometry.crystalline.cohomology.crystalline_open.Isomorphisms
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Pullbacks
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineOpen.Isomorphisms
 
 /-! # Open Refinement -/
 

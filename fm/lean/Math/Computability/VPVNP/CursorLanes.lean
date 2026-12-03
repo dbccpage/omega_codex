@@ -1,5 +1,5 @@
-import computability.vpvnp.CursorPadding
-import computability.vpvnp.SlotPacking
+import Computability.VPVNP.CursorPadding
+import Computability.VPVNP.SlotPacking
 
 /-!
 # Designating lane coordinates on the cursor graph

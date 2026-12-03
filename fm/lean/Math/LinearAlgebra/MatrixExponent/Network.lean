@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.ListBounds
+import LinearAlgebra.MatrixExponent.ListBounds
 
 /-!
 # Trivalent bit networks

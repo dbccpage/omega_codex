@@ -1,4 +1,4 @@
-import probability.gamma_passage.Quantile
+import Probability.GammaPassage.Quantile
 import Mathlib.Topology.Order.Basic
 
 namespace OAI

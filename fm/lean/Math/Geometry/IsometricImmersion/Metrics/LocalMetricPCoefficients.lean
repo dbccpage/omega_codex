@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.metrics.MetricPBundleBounds
-import geometry.isometric_immersion.metrics.RemainderCoefficientBounds
+import Geometry.IsometricImmersion.Metrics.MetricPBundleBounds
+import Geometry.IsometricImmersion.Metrics.RemainderCoefficientBounds
 
 namespace OAI
 

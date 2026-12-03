@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicFamilyPeriodMatrices
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicFamilyPeriodMatrices
 
 /-! # Points Intrinsic Family Matrices -/
 

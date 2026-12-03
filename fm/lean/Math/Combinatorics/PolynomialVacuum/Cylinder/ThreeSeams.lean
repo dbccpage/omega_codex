@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.cylinder.Turning
-import combinatorics.polynomial_vacuum.cylinder.Separation
-import combinatorics.polynomial_vacuum.algebra.Scalars
+import Combinatorics.PolynomialVacuum.Cylinder.Turning
+import Combinatorics.PolynomialVacuum.Cylinder.Separation
+import Combinatorics.PolynomialVacuum.Algebra.Scalars
 
 namespace OAI
 

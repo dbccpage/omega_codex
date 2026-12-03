@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.QuartetFamilyValue
-import number_theory.ostmann.tree.QuartetRatioConvolution
+import NumberTheory.Ostmann.Tree.QuartetFamilyValue
+import NumberTheory.Ostmann.Tree.QuartetRatioConvolution
 
 namespace OAI
 

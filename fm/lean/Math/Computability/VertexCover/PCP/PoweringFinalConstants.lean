@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.FinalConstants
-import computability.vertex_cover.pcp.PoweringSoundness
+import Computability.VertexCover.PCP.FinalConstants
+import Computability.VertexCover.PCP.PoweringSoundness
 
 namespace OAI
 

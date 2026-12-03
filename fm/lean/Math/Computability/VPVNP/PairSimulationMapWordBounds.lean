@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationMapStream
-import computability.vpvnp.CompressorRecordsCursorCapacity
+import Computability.VPVNP.PairSimulationMapStream
+import Computability.VPVNP.CompressorRecordsCursorCapacity
 
 /-!
 # Word capacity for the motif's private field reads

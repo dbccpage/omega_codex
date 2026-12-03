@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.CStarClosedRange
+import Analysis.WeakInfiniteness.CStarClosedRange
 
 namespace OAI
 

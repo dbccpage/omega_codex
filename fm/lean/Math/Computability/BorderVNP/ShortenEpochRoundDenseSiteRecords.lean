@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenEpochRoundDenseReplay
-import computability.border_vnp.ShortenDenseSiteHistory
+import Computability.BorderVNP.ShortenEpochRoundDenseReplay
+import Computability.BorderVNP.ShortenDenseSiteHistory
 
 /-!
 # Original and returned site records for the normalized dense program

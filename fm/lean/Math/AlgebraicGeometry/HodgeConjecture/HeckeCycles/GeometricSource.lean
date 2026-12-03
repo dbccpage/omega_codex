@@ -1,10 +1,10 @@
 import Mathlib
-import algebraic_geometry.complex_multiplication.GaloisCMType
-import algebraic_geometry.complex_multiplication.CohomologyBaseChange
-import algebraic_geometry.complex_multiplication.ThetaCompletion
-import algebraic_geometry.complex_multiplication.ThetaCoordinates
-import algebraic_topology.de_rham.comparison.ProjectiveHodgeQuotient
-import algebraic_topology.de_rham.comparison.ProjectiveHodgeNaturality
+import AlgebraicGeometry.ComplexMultiplication.GaloisCMType
+import AlgebraicGeometry.ComplexMultiplication.CohomologyBaseChange
+import AlgebraicGeometry.ComplexMultiplication.ThetaCompletion
+import AlgebraicGeometry.ComplexMultiplication.ThetaCoordinates
+import AlgebraicTopology.DeRham.Comparison.ProjectiveHodgeQuotient
+import AlgebraicTopology.DeRham.Comparison.ProjectiveHodgeNaturality
 
 /-! # Geometric Source -/
 

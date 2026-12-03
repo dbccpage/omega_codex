@@ -1,4 +1,4 @@
-import probability.sle.loewner.FutureCapacityAdditive
+import Probability.SLE.Loewner.FutureCapacityAdditive
 
 namespace OAI
 

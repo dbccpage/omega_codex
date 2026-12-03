@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.GraphChartTangent
-import algebraic_geometry.complex_points.analytic.JacobianRegularity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GraphChartTangent
+import AlgebraicGeometry.ComplexPoints.Analytic.JacobianRegularity
 
 /-! # Polynomial Chart Tangent -/
 

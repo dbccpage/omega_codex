@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketInitializer
-import computability.border_vnp.CellPacketSources
+import Computability.BorderVNP.CellPacketInitializer
+import Computability.BorderVNP.CellPacketSources
 
 /-! # The placed cell's physical packet and original site tables -/
 

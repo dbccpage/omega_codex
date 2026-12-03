@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.FieldSpinSampling
-import probability.invariant_ising.magnetic.MagneticFieldInverse
-import probability.invariant_ising.fields.SpinGroupCountVariance
+import Probability.InvariantIsing.Fields.FieldSpinSampling
+import Probability.InvariantIsing.Magnetic.MagneticFieldInverse
+import Probability.InvariantIsing.Fields.SpinGroupCountVariance
 
 namespace OAI
 

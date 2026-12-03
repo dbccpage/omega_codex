@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalSiteControlBanks
+import Hierarchy.DescentTerminalSiteControlBanks
 
 namespace OAI
 /-! # One bill for the primitive header controls, including all public tables -/

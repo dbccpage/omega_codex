@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredFinalEvent
-import hierarchy.DescentDatePortTaggedRead
-import hierarchy.DescentOrdinaryAllPointerRows
-import hierarchy.DescentDatedOrdinaryRegisteredOperand
+import Hierarchy.DescentRegisteredFinalEvent
+import Hierarchy.DescentDatePortTaggedRead
+import Hierarchy.DescentOrdinaryAllPointerRows
+import Hierarchy.DescentDatedOrdinaryRegisteredOperand
 
 namespace OAI
 /-! # All tagged rows on the history state returned by the registered ordinary date -/

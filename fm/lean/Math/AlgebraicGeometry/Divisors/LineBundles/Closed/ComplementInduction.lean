@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.open.ClosedComplement
+import AlgebraicGeometry.Divisors.LineBundles.Open.ClosedComplement
 
 /-! # Complement Induction -/
 

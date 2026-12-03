@@ -1,7 +1,7 @@
-import geometry.surface_immersion.primitive.CircularSupportedPrimitivePatch
-import geometry.surface_immersion.primitive.PrimitivePatchBoundaryStep
-import geometry.surface_immersion.primitive.PrimitivePatchDefiners
-import geometry.surface_immersion.atlas.PhaseTargetCongruence
+import Geometry.SurfaceImmersion.Primitive.CircularSupportedPrimitivePatch
+import Geometry.SurfaceImmersion.Primitive.PrimitivePatchBoundaryStep
+import Geometry.SurfaceImmersion.Primitive.PrimitivePatchDefiners
+import Geometry.SurfaceImmersion.Atlas.PhaseTargetCongruence
 
 namespace OAI
 

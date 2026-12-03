@@ -1,5 +1,5 @@
-import hierarchy.DescentPublicDateMachine
-import hierarchy.DescentOrdinaryWordTariff
+import Hierarchy.DescentPublicDateMachine
+import Hierarchy.DescentOrdinaryWordTariff
 
 namespace OAI
 /-! Exact word charges of the two compiled bodies of an ordinary public date. -/

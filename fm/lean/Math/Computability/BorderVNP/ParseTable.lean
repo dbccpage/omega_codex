@@ -1,7 +1,7 @@
-import computability.border_vnp.Model
-import computability.vpvnp.CircuitGrammar
-import computability.vpvnp.GrammarSize
-import computability.vpvnp.ParseHistogram
+import Computability.BorderVNP.Model
+import Computability.VPVNP.CircuitGrammar
+import Computability.VPVNP.GrammarSize
+import Computability.VPVNP.ParseHistogram
 
 /-! # The integral coefficient map of Lemma 2.2
 

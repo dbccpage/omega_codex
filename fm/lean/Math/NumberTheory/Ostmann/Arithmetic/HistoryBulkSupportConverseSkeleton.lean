@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFrequencyTransport
-import number_theory.ostmann.arithmetic.HistorySignedFrequencyGuardContextConverse
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFrequencyTransport
+import NumberTheory.Ostmann.Arithmetic.HistorySignedFrequencyGuardContextConverse
 
 namespace OAI
 

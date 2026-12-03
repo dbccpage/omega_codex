@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.Foundation
-import number_theory.dirichlet_l.cubic_sieve.Algebra
-import number_theory.dirichlet_l.cubic_sieve.Factorization
-import number_theory.dirichlet_l.cubic_sieve.Blocks
+import NumberTheory.DirichletL.Foundation
+import NumberTheory.DirichletL.CubicSieve.Algebra
+import NumberTheory.DirichletL.CubicSieve.Factorization
+import NumberTheory.DirichletL.CubicSieve.Blocks
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularMovingVolume
+import Geometry.RCD.Coordinates.RegularMovingVolume
 
 namespace OAI
 

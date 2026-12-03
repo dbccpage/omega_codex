@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.sphere.ScalarCapPartition2
+import MeasureTheory.FalconerCompletion.Sphere.ScalarCapPartition2
 
 namespace OAI
 

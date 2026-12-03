@@ -1,5 +1,5 @@
 import Mathlib.Data.List.FinRange
-import number_theory.ostmann.construction.ActualAmplitude
+import NumberTheory.Ostmann.Construction.ActualAmplitude
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.SliceRepresentativeMaps
+import AlgebraicGeometry.FormalGeometry.Completion.SliceRepresentativeMaps
 
 /-! # Slice Section Maps -/
 

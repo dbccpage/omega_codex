@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.FrozenSideExists
-import geometry.hyperbolic_groups.RelativeApexLocal
+import Geometry.HyperbolicGroups.FrozenSideExists
+import Geometry.HyperbolicGroups.RelativeApexLocal
 
 namespace OAI
 

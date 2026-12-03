@@ -1,4 +1,4 @@
-import hierarchy.DescentResetDateStencil
+import Hierarchy.DescentResetDateStencil
 
 namespace OAI
 /-! The comparison expression of the issued stencil fits its dated address

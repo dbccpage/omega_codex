@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.LogarithmicCoordinatePower
-import algebraic_geometry.resolution.blowups.CompanionCenter
-import algebraic_geometry.resolution.blowups.etale.CoefficientStep
+import AlgebraicGeometry.Resolution.Blowups.LogarithmicCoordinatePower
+import AlgebraicGeometry.Resolution.Blowups.CompanionCenter
+import AlgebraicGeometry.Resolution.Blowups.Etale.CoefficientStep
 
 /-! # Auxiliary Ideal -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.CenterRayLimit
-import analysis.biholder_transport.regularity.MaximumActiveCompact
-import analysis.biholder_transport.regularity.FrameOutwardLimit
+import Analysis.BiholderTransport.Regularity.CenterRayLimit
+import Analysis.BiholderTransport.Regularity.MaximumActiveCompact
+import Analysis.BiholderTransport.Regularity.FrameOutwardLimit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryFiniteTotal
+import Algebra.Finitistic.Ordinary.OrdinaryFiniteTotal
 
 namespace OAI
 noncomputable section

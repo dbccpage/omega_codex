@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.JordanIntersectionConnectivity
-import analysis.circle_domains.topology.ImageCoreJordan
-import analysis.circle_domains.topology.ClosedJordanCore
+import Analysis.CircleDomains.Topology.JordanIntersectionConnectivity
+import Analysis.CircleDomains.Topology.ImageCoreJordan
+import Analysis.CircleDomains.Topology.ClosedJordanCore
 
 namespace OAI
 

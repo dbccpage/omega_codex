@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularizedModularGroup
+import Analysis.KadisonKastler.RegularizedModularGroup
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 
 namespace OAI

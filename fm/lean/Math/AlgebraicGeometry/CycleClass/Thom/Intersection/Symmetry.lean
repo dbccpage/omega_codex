@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.Symmetry
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.Symmetry
 
 /-! # Symmetry -/
 

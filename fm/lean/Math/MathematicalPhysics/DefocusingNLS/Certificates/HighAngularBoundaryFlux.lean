@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowGaugeGrowth
+import MathematicalPhysics.DefocusingNLS.Profile.SlowGaugeGrowth
 
 namespace OAI
 

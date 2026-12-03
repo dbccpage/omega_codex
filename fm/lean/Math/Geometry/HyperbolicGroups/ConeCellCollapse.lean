@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConeTopCollapse
-import geometry.hyperbolic_groups.ConePresentationGroup
-import geometry.hyperbolic_groups.WordSubstitution
+import Geometry.HyperbolicGroups.ConeTopCollapse
+import Geometry.HyperbolicGroups.ConePresentationGroup
+import Geometry.HyperbolicGroups.WordSubstitution
 
 namespace OAI
 

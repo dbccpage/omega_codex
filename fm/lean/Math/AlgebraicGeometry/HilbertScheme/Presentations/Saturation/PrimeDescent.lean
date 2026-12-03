@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.IdealPrimeDescent
-import algebraic_geometry.hilbert_scheme.presentations.projective.Saturation
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.GeneratorsBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.projective.SaturationOrder
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.IdealPrimeDescent
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Saturation
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.GeneratorsBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.SaturationOrder
 
 /-! # Prime Descent -/
 

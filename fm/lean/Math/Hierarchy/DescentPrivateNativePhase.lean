@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCheapCode
-import three_flat.ram.PhysicalExactRun
+import Hierarchy.ProtocolRAMCheapCode
+import ThreeFlat.RAM.PhysicalExactRun
 
 namespace OAI
 /-! # Deterministic native phases interleaved with the chronological meter -/

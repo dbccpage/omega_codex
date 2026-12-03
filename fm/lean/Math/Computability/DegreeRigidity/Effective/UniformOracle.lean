@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.BranchMachine
+import Computability.DegreeRigidity.Computability.BranchMachine
 
 namespace OAI
 

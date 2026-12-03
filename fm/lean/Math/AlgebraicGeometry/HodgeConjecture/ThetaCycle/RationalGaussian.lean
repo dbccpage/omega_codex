@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SiegelGaussian
-import algebraic_geometry.hodge_conjecture.theta_cycle.RealCharacterNormalization
-import representation_theory.theta.adelic.ThetaEvaluation
-import representation_theory.theta.kernel.Definitions
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SiegelGaussian
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RealCharacterNormalization
+import RepresentationTheory.Theta.Adelic.ThetaEvaluation
+import RepresentationTheory.Theta.Kernel.Definitions
 
 /-! # Rational Gaussian -/
 

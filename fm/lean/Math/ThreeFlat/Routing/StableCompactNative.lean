@@ -1,7 +1,7 @@
-import three_flat.routing.StableCompactLocal
-import three_flat.routing.StableCompactSite
-import three_flat.routing.StableCompactSources
-import computability.vpvnp.RAMSortCostLayout
+import ThreeFlat.Routing.StableCompactLocal
+import ThreeFlat.Routing.StableCompactSite
+import ThreeFlat.Routing.StableCompactSources
+import Computability.VPVNP.RAMSortCostLayout
 
 namespace OAI
 /-! # Native stable compaction with one polynomial-size template shared by all sites

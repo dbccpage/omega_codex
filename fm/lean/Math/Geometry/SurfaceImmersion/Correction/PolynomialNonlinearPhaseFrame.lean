@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.PhaseChartJetTransfer
-import geometry.surface_immersion.atlas.NonlinearPhaseFrameMargins
+import Geometry.SurfaceImmersion.Atlas.PhaseChartJetTransfer
+import Geometry.SurfaceImmersion.Atlas.NonlinearPhaseFrameMargins
 
 namespace OAI
 

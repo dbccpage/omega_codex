@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.DualDerivationCoefficientMaps
-import algebraic_geometry.abelian_moduli.reference_family.affine.ChartCoefficientConormal
-import algebraic_geometry.abelian_moduli.reference_family.dual.CoefficientMapSquares
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.DualDerivationCoefficientMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ChartCoefficientConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CoefficientMapSquares
 
 /-! # Chart Coefficient Naturality -/
 

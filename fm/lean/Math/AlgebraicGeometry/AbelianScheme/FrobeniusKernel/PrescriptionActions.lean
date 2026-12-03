@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Prescription
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicMultiplicationSheafMaps
-import algebraic_geometry.pel_moduli.cm_points.DualityPairing
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Prescription
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicMultiplicationSheafMaps
+import AlgebraicGeometry.PELModuli.CMPoints.DualityPairing
 
 /-! # Prescription Actions -/
 

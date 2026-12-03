@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.ProbabilityScales
-import combinatorics.progression_coloring.PrimeScale
+import Combinatorics.ProgressionColoring.ProbabilityScales
+import Combinatorics.ProgressionColoring.PrimeScale
 
 namespace OAI
 

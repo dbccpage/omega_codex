@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.tensor.StablePage
-import algebraic_geometry.intersection_theory.projection_formula.SpectralFiltrationLength
-import algebraic_geometry.intersection_theory.projection_formula.ZeroSourceCone
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.StablePage
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SpectralFiltrationLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ZeroSourceCone
 
 /-! # Convergence Length -/
 

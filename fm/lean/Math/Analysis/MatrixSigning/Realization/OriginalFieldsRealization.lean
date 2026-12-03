@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.optimization.Coordinates
-import analysis.matrix_signing.realization.DependentRealization
-import analysis.matrix_signing.encoding.FlattenLookup
-import analysis.matrix_signing.realization.DenseInputArrays
+import Analysis.MatrixSigning.Optimization.Coordinates
+import Analysis.MatrixSigning.Realization.DependentRealization
+import Analysis.MatrixSigning.Encoding.FlattenLookup
+import Analysis.MatrixSigning.Realization.DenseInputArrays
 
 namespace OAI
 

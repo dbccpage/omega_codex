@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedWideSignedOutput
+import Hierarchy.ProbeFixedWideSignedOutput
 
 namespace OAI
 /-! # The role pages retained by the signed program with a larger original header -/

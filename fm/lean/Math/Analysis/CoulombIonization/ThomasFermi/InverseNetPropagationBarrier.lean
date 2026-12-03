@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.NetFieldVariationBarrier
+import Analysis.CoulombIonization.ThomasFermi.NetFieldVariationBarrier
 
 namespace OAI
 

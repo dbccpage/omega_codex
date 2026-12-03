@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialExcludedGeometry
-import number_theory.dirichlet_l.hecke.RowClosure
+import NumberTheory.DirichletL.Inversion.InitialExcludedGeometry
+import NumberTheory.DirichletL.Hecke.RowClosure
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.joint.IntrinsicEvaluation
-import algebraic_geometry.isogenies.neighbor_counting.parameter.EvaluationDVR
-import algebraic_geometry.isogenies.neighbor_counting.ConstructedEvaluation
+import AlgebraicGeometry.Isogenies.NeighborCounting.Joint.IntrinsicEvaluation
+import AlgebraicGeometry.Isogenies.NeighborCounting.Parameter.EvaluationDVR
+import AlgebraicGeometry.Isogenies.NeighborCounting.ConstructedEvaluation
 
 /-! # Evaluation DVR -/
 

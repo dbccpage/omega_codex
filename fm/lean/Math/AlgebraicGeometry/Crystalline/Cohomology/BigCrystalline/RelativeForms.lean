@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameResolution
-import algebraic_geometry.crystalline.cohomology.free_relative.ScalarNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameResolution
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.ScalarNaturality
 
 /-! # Relative Forms -/
 

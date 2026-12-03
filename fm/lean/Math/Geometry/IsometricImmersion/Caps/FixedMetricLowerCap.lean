@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.caps.LowerCapInduction
+import Geometry.IsometricImmersion.Caps.LowerCapInduction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.level_zero.FrameFrobeniusForms
-import number_theory.padic_hodge.integral_comparison.bounded_frame.SectionChange
+import NumberTheory.PadicHodge.GeometricComparison.LevelZero.FrameFrobeniusForms
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.SectionChange
 
 /-! # Frame Frobenius Coefficient Forms -/
 

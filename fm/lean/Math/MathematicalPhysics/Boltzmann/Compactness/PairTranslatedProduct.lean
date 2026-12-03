@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.WeightedTranslationTests
+import MathematicalPhysics.Boltzmann.Branching.WeightedTranslationTests
 
 namespace OAI
 

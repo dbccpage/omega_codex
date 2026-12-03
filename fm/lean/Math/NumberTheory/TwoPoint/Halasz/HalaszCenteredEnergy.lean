@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszNearScales
-import number_theory.two_point.halasz.HalaszTypicalNearEnergy
+import NumberTheory.TwoPoint.Halasz.HalaszNearScales
+import NumberTheory.TwoPoint.Halasz.HalaszTypicalNearEnergy
 
 namespace OAI
 

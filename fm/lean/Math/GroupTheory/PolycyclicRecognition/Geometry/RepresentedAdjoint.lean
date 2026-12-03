@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.IntrinsicAdjointExponential
-import group_theory.polycyclic_recognition.geometry.ConjugationFlow
-import group_theory.polycyclic_recognition.geometry.AlgebraExponential
+import GroupTheory.PolycyclicRecognition.Geometry.IntrinsicAdjointExponential
+import GroupTheory.PolycyclicRecognition.Geometry.ConjugationFlow
+import GroupTheory.PolycyclicRecognition.Geometry.AlgebraExponential
 
 namespace OAI
 

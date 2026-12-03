@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.IdealDirichletHolomorphic
-import number_theory.cubic_moment.estimates.IdealVonMangoldt
+import NumberTheory.CubicMoment.Estimates.IdealDirichletHolomorphic
+import NumberTheory.CubicMoment.Estimates.IdealVonMangoldt
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.affine.OpenProducts
+import NumberTheory.PadicHodge.GeometricComparison.Affine.OpenProducts
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 import Mathlib.CategoryTheory.Limits.Preserves.Lattice
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.HomogeneousGradedProjectionFrequency
-import combinatorics.progressions.sampling.RationalPowerGrid
+import Combinatorics.Progressions.Fourier.HomogeneousGradedProjectionFrequency
+import Combinatorics.Progressions.Sampling.RationalPowerGrid
 
 namespace OAI
 

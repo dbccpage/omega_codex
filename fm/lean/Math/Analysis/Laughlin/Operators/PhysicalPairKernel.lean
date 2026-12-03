@@ -1,5 +1,5 @@
-import analysis.laughlin.operators.Energy
-import analysis.laughlin.pair.AffineKernel
+import Analysis.Laughlin.Operators.Energy
+import Analysis.Laughlin.Pair.AffineKernel
 
 namespace OAI
 

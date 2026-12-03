@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.NormalizedExponentialLaws
-import group_theory.polycyclic_recognition.algebra.DifferenceAmplitudeWord
+import GroupTheory.PolycyclicRecognition.Geometry.NormalizedExponentialLaws
+import GroupTheory.PolycyclicRecognition.Algebra.DifferenceAmplitudeWord
 import Mathlib.Topology.Sequences
 
 namespace OAI

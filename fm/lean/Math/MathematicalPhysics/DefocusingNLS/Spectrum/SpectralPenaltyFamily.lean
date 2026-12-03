@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPenaltyWeakEquation
-import mathematical_physics.defocusing_nls.spectrum.SpectralPenaltyEquation
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicPenaltyLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralWeightedCoreWeak
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPenaltyWeakEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPenaltyEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicPenaltyLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWeightedCoreWeak
 
 namespace OAI
 

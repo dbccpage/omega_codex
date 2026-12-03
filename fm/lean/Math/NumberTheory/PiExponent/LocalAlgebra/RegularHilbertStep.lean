@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Isomorphisms
-import number_theory.pi_exponent.polynomials.HomogeneousIdealStep
+import NumberTheory.PiExponent.Polynomials.HomogeneousIdealStep
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.DyadicSchedule
-import algorithms.subexponential_sat.SubexpLayoutSpec
-import algorithms.subexponential_sat.subexp.TailInterval
-import algorithms.subexponential_sat.subexp.SpectralRank
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.DyadicSchedule
+import Algorithms.SubexponentialSAT.SubexpLayoutSpec
+import Algorithms.SubexponentialSAT.Subexp.TailInterval
+import Algorithms.SubexponentialSAT.Subexp.SpectralRank
 
 namespace OAI.Algorithms
 

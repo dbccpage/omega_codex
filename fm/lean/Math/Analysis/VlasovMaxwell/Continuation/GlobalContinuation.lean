@@ -1,12 +1,12 @@
 import Mathlib
-import analysis.vlasov_maxwell.regularity.SlabEvolutionRegularity
-import analysis.vlasov_maxwell.regularity.VolterraSup
-import analysis.vlasov_maxwell.regularity.PhysicalGradient
-import analysis.vlasov_maxwell.maxwell.FieldGradientNorm
-import analysis.vlasov_maxwell.regularity.LowBoundaryControl
-import analysis.vlasov_maxwell.population.UniformPopulation
-import analysis.vlasov_maxwell.local_pde.SmoothLocalExistence
-import analysis.vlasov_maxwell.continuation.PrefixUniqueness
+import Analysis.VlasovMaxwell.Regularity.SlabEvolutionRegularity
+import Analysis.VlasovMaxwell.Regularity.VolterraSup
+import Analysis.VlasovMaxwell.Regularity.PhysicalGradient
+import Analysis.VlasovMaxwell.Maxwell.FieldGradientNorm
+import Analysis.VlasovMaxwell.Regularity.LowBoundaryControl
+import Analysis.VlasovMaxwell.Population.UniformPopulation
+import Analysis.VlasovMaxwell.LocalPDE.SmoothLocalExistence
+import Analysis.VlasovMaxwell.Continuation.PrefixUniqueness
 
 namespace OAI
 

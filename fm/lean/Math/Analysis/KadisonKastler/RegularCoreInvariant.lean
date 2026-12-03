@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.HilbertCoefficientMeasurable
+import Analysis.KadisonKastler.HilbertCoefficientMeasurable
 import Mathlib.MeasureTheory.Group.Prod
 import Mathlib.MeasureTheory.Measure.Prod
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic

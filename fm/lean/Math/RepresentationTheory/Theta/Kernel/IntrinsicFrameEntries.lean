@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicSecondProjection
-import representation_theory.theta.OneFormsIntrinsicLattice
+import RepresentationTheory.Theta.Kernel.IntrinsicSecondProjection
+import RepresentationTheory.Theta.OneFormsIntrinsicLattice
 
 /-! # Intrinsic Frame Entries -/
 

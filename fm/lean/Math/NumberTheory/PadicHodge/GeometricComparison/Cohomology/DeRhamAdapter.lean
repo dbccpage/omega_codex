@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.de_rham.FiltrationPullback
-import algebraic_geometry.crystalline.cohomology.DeRhamPullbackTo
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.FiltrationPullback
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamPullbackTo
 
 /-! # De Rham Adapter -/
 

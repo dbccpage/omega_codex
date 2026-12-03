@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_variety.LogDerivative
-import algebraic_topology.de_rham.comparison.SmoothSimplexIntegration
+import AlgebraicGeometry.AbelianVariety.LogDerivative
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexIntegration
 import Mathlib.MeasureTheory.Integral.Prod
 
 /-! # Average Periods -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.module.RingLocalization
-import algebraic_geometry.hilbert_scheme.presentations.localized.DegreePieces
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.LocalizationFlat
+import AlgebraicGeometry.HilbertScheme.Presentations.Module.RingLocalization
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.DegreePieces
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.LocalizationFlat
 
 /-! # Chart Module -/
 

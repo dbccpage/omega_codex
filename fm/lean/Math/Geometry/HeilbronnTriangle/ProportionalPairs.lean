@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.GcdPairCount
+import Geometry.HeilbronnTriangle.GcdPairCount
 
 namespace OAI
 

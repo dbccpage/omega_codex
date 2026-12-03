@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.RatioSectionProportionality
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlgebraicallyClosedConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.RatioSectionProportionality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlgebraicallyClosedConstants
 
 /-! # Generating Ratios -/
 

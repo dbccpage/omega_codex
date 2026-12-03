@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.RawRepresentative
-import geometry.taming_compatibility.functional.LocalPatchConstruction
-import geometry.taming_compatibility.charts.LocalSmoothPairing
-import geometry.taming_compatibility.differential_forms.TestLinear
-import geometry.taming_compatibility.differential_forms.AntiSmoothMultiply
+import Geometry.TamingCompatibility.DifferentialForms.RawRepresentative
+import Geometry.TamingCompatibility.Functional.LocalPatchConstruction
+import Geometry.TamingCompatibility.Charts.LocalSmoothPairing
+import Geometry.TamingCompatibility.DifferentialForms.TestLinear
+import Geometry.TamingCompatibility.DifferentialForms.AntiSmoothMultiply
 
 namespace OAI
 

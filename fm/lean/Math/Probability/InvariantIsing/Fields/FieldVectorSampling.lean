@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldGaussianProduct
-import probability.invariant_ising.fields.FieldSpinProduct
+import Probability.InvariantIsing.Fields.FieldGaussianProduct
+import Probability.InvariantIsing.Fields.FieldSpinProduct
 
 namespace OAI
 

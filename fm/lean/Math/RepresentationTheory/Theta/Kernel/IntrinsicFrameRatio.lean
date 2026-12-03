@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicFrameOn
+import RepresentationTheory.Theta.Kernel.IntrinsicFrameOn
 
 /-! # Intrinsic Frame Ratio -/
 

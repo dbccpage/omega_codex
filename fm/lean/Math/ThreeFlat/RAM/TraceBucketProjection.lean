@@ -1,4 +1,4 @@
-import three_flat.ram.TraceBucketAtom
+import ThreeFlat.RAM.TraceBucketAtom
 
 namespace OAI
 /-! # Projecting the selected native term of an initial physical bucket -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.support.PrincipalLaws
+import AlgebraicGeometry.Divisors.LineBundles.Support.PrincipalLaws
 
 /-! # Divisor Sign -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.StrideSelectedResidueBadProduct
+import Combinatorics.Progressions.Lattices.StrideSelectedResidueBadProduct
 
 namespace OAI
 

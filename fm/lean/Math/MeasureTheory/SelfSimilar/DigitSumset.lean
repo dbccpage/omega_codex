@@ -1,4 +1,4 @@
-import measure_theory.self_similar.WordTypes
+import MeasureTheory.SelfSimilar.WordTypes
 
 namespace OAI
 

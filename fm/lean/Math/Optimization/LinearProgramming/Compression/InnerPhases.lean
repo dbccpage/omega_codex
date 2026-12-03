@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.InnerControl
-import optimization.linear_programming.lattice.BitRoundingMachine
+import Optimization.LinearProgramming.Compression.InnerControl
+import Optimization.LinearProgramming.Lattice.BitRoundingMachine
 
 /-! Polynomial bit-stack procedures for the three branches of the minor service. -/
 namespace OAI

@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalOpen
-import computability.near_square_root.InterchangeROMRepairPhysicalOpenModel
-import computability.near_square_root.InterchangeROMRepairPhysicalSelectedCaseRelease
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalOpen
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalOpenModel
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSelectedCaseRelease
 
 /-! # The selected interchange with an exact ledger for a nonuniform recursive parent -/
 

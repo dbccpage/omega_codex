@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.collision.VelocitySmoothingError
-import mathematical_physics.boltzmann.compactness.StrongPairMoment
+import MathematicalPhysics.Boltzmann.Collision.VelocitySmoothingError
+import MathematicalPhysics.Boltzmann.Compactness.StrongPairMoment
 
 namespace OAI
 

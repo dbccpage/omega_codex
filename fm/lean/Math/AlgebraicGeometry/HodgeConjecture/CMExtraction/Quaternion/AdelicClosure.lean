@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.HermitianAdeles
-import algebraic_geometry.hodge_conjecture.cm_extraction.ActiveAwayProjection
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.HermitianAdeles
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ActiveAwayProjection
 
 /-! # Adelic Closure -/
 

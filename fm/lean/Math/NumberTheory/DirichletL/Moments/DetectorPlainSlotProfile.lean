@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.DetectorDictionaryUniformHeight
-import number_theory.dirichlet_l.moments.DetectorDictionarySlots
-import number_theory.dirichlet_l.detector.FinalAssemblyData
-import number_theory.dirichlet_l.moments.RetainedEnergy
+import NumberTheory.DirichletL.Moments.DetectorDictionaryUniformHeight
+import NumberTheory.DirichletL.Moments.DetectorDictionarySlots
+import NumberTheory.DirichletL.Detector.FinalAssemblyData
+import NumberTheory.DirichletL.Moments.RetainedEnergy
 
 namespace OAI
 

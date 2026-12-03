@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.FiniteCenteredPatternLemmas
+import Combinatorics.BalancedRyser.Probability.FiniteCenteredPatternLemmas
 
 namespace OAI
 

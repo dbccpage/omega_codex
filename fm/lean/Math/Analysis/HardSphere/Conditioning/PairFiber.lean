@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.bridges.JointCollision
-import analysis.hard_sphere.geometry.EndpointLift
-import analysis.hard_sphere.conditioning.ProductNormalize
+import Analysis.HardSphere.Bridges.JointCollision
+import Analysis.HardSphere.Geometry.EndpointLift
+import Analysis.HardSphere.Conditioning.ProductNormalize
 
 namespace OAI
 

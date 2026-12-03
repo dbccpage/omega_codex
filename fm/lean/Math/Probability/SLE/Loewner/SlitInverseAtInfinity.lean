@@ -1,4 +1,4 @@
-import probability.sle.geometry.ReciprocalInverseLimit
+import Probability.SLE.Geometry.ReciprocalInverseLimit
 
 namespace OAI
 

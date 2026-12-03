@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.NatCast
-import optimization.linear_programming.ram.Array
-import optimization.linear_programming.geometry.FrankWolfe
+import Optimization.LinearProgramming.RAM.NatCast
+import Optimization.LinearProgramming.RAM.Array
+import Optimization.LinearProgramming.Geometry.FrankWolfe
 
 namespace OAI
 namespace Optimization

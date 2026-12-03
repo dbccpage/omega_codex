@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.RelativeSupportedNaturality
+import AlgebraicTopology.Cohomology.Singular.RelativeSupportedNaturality
 
 /-! # Sheaf Complex Lift -/
 

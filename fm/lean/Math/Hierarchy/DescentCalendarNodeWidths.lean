@@ -1,5 +1,5 @@
-import hierarchy.DescentRetainedNodeWidths
-import hierarchy.DescentIssuedChronology
+import Hierarchy.DescentRetainedNodeWidths
+import Hierarchy.DescentIssuedChronology
 
 namespace OAI
 /-! # A uniform node-width ceiling for the actual chronological archive -/

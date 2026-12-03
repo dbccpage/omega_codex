@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBankRoundSites
+import Computability.BorderVNP.PackedBankRoundSites
 
 /-!
 # The public part of each sparse site directory

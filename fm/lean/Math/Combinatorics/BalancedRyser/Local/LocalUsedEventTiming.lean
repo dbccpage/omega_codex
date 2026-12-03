@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.AlignedUsedTestTransport
-import combinatorics.balanced_ryser.local.LocalUsedEventMean
+import Combinatorics.BalancedRyser.Local.AlignedUsedTestTransport
+import Combinatorics.BalancedRyser.Local.LocalUsedEventMean
 
 namespace OAI
 

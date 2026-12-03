@@ -1,5 +1,5 @@
-import hierarchy.DescentZipBook
-import hierarchy.ProbeStageColumnScan
+import Hierarchy.DescentZipBook
+import Hierarchy.ProbeStageColumnScan
 
 namespace OAI
 /-! # Converting each packed lane to the common width used by the operand decoder -/

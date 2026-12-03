@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.CapChangeOfVariables
+import Analysis.AffineBernstein.CapChangeOfVariables
 
 namespace OAI
 

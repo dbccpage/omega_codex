@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkResidueNormSumFrequency
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkResidueNormSumFrequency
 
 namespace OAI
 

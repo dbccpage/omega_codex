@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeBQuestBank
-import computability.near_square_root.InterchangeRepairRun
+import Computability.NearSquareRoot.InterchangeBQuestBank
+import Computability.NearSquareRoot.InterchangeRepairRun
 
 /-!
 # Bounded bank operations for the Hermite correction

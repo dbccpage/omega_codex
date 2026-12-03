@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.CanonicalRayCube
-import number_theory.dirichlet_l.prime_rows.CubeNormalizer
+import NumberTheory.DirichletL.PrimeRows.CanonicalRayCube
+import NumberTheory.DirichletL.PrimeRows.CubeNormalizer
 
 namespace OAI
 

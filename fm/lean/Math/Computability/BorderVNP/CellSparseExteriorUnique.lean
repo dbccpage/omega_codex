@@ -1,6 +1,6 @@
-import computability.border_vnp.CellSparseExteriorDriver
-import computability.border_vnp.DiagonalNativePackedProduct
-import computability.border_vnp.CoverAddressCoding
+import Computability.BorderVNP.CellSparseExteriorDriver
+import Computability.BorderVNP.DiagonalNativePackedProduct
+import Computability.BorderVNP.CoverAddressCoding
 
 /-! # Uniqueness of the logical signed input on an occupied physical call row -/
 

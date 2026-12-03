@@ -1,4 +1,4 @@
-import analysis.hot_spots.Eigenfunction
+import Analysis.HotSpots.Eigenfunction
 
 namespace OAI
 

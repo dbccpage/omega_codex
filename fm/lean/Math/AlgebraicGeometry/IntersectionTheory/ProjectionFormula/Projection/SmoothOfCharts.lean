@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.StandardSmooth
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.StandardSmooth
 
 /-! # Smooth Of Charts -/
 

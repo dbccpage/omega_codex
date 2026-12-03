@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.finite.ExtVanishing
-import algebraic_geometry.comparison.betti.finite.TotalDiagonal
-import algebraic_geometry.comparison.betti.TotalExists
+import NumberTheory.PadicHodge.GeometricComparison.Finite.ExtVanishing
+import AlgebraicGeometry.Comparison.Betti.Finite.TotalDiagonal
+import AlgebraicGeometry.Comparison.Betti.TotalExists
 
 /-! # Total Ext -/
 

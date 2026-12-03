@@ -1,5 +1,5 @@
-import probability.sle.loewner.ForwardCapacityError
-import probability.sle.loewner.RawForwardHeight
+import Probability.SLE.Loewner.ForwardCapacityError
+import Probability.SLE.Loewner.RawForwardHeight
 
 namespace OAI
 

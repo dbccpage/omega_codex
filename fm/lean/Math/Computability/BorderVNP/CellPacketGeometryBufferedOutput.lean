@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryFixed
+import Computability.BorderVNP.CellPacketGeometryFixed
 
 /-! # Reading the sparse cell buffers out of the joint Boolean geometry output
 

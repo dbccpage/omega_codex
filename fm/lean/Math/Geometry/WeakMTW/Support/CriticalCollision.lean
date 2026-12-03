@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.support.BranchCollisionLimits
-import geometry.weak_mtw.support.CollisionStrictGap
+import Geometry.WeakMTW.Support.BranchCollisionLimits
+import Geometry.WeakMTW.Support.CollisionStrictGap
 
 namespace OAI
 

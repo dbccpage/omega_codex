@@ -1,10 +1,10 @@
-import probability.diluted_spin.CavityOldNewMean
-import probability.diluted_spin.FullRootIncrement
-import probability.diluted_spin.PerturbedEnergyMean
-import probability.diluted_spin.PhysicalCavityPoisson
-import probability.diluted_spin.RootMapLaw
-import probability.diluted_spin.TerminalMeanField
-import probability.diluted_spin.UpperPoissonBound
+import Probability.DilutedSpin.CavityOldNewMean
+import Probability.DilutedSpin.FullRootIncrement
+import Probability.DilutedSpin.PerturbedEnergyMean
+import Probability.DilutedSpin.PhysicalCavityPoisson
+import Probability.DilutedSpin.RootMapLaw
+import Probability.DilutedSpin.TerminalMeanField
+import Probability.DilutedSpin.UpperPoissonBound
 
 namespace OAI
 

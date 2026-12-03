@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangePayloadBank
-import computability.near_square_root.InterchangePayloadSeed
-import computability.near_square_root.InterchangeBankRun
-import computability.near_square_root.InterchangeMatrixGood
+import Computability.NearSquareRoot.InterchangePayloadBank
+import Computability.NearSquareRoot.InterchangePayloadSeed
+import Computability.NearSquareRoot.InterchangeBankRun
+import Computability.NearSquareRoot.InterchangeMatrixGood
 
 /-!
 # The script compiler on arrays with a packed payload axis

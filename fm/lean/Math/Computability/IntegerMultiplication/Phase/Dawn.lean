@@ -1,4 +1,4 @@
-import computability.integer_multiplication.phase.Hammer
+import Computability.IntegerMultiplication.Phase.Hammer
 
 namespace OAI
 namespace Computability

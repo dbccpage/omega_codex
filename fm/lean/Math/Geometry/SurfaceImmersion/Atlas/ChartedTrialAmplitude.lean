@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.ChartedCombinedMeanBounds
-import geometry.surface_immersion.geometry.SupportedTrialAmplitude
+import Geometry.SurfaceImmersion.Correction.ChartedCombinedMeanBounds
+import Geometry.SurfaceImmersion.Geometry.SupportedTrialAmplitude
 
 namespace OAI
 

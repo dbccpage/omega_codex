@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPositionPages
+import Hierarchy.DescentTerminalPositionPages
 
 namespace OAI
 /-! # A fixed one-word page for every common position and one terminal sentinel -/

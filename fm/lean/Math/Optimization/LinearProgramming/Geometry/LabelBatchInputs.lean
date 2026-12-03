@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.LabelInputsUse
-import optimization.linear_programming.geometry.BorderBatchInput
+import Optimization.LinearProgramming.Geometry.LabelInputsUse
+import Optimization.LinearProgramming.Geometry.BorderBatchInput
 
 /-! The raw and relative initializer's concrete batch and projection preconditions. -/
 namespace OAI

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.spectral.SphereWeakResolvent
+import Geometry.NodalSets.Spectral.SphereWeakResolvent
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CompanionFactorialApplication
+import Combinatorics.ContingencyTables.Counting.CompanionFactorialApplication
 
 namespace OAI
 

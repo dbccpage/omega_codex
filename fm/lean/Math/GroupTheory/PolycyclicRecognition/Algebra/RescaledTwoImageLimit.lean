@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.BoxCoordinateChanges
-import group_theory.polycyclic_recognition.algebra.TwoImageLimits
+import GroupTheory.PolycyclicRecognition.Analysis.BoxCoordinateChanges
+import GroupTheory.PolycyclicRecognition.Algebra.TwoImageLimits
 
 namespace OAI
 

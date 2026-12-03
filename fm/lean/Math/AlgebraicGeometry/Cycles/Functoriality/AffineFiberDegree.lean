@@ -1,5 +1,5 @@
-import algebraic_geometry.cycles.functoriality.EtaleFiberDegree
-import algebraic_geometry.complex_points.analytic.AffinePointMaps
+import AlgebraicGeometry.Cycles.Functoriality.EtaleFiberDegree
+import AlgebraicGeometry.ComplexPoints.Analytic.AffinePointMaps
 import Mathlib.RingTheory.RingHom.Etale
 import Mathlib.RingTheory.RingHom.Finite
 import Mathlib.Analysis.Complex.Polynomial.Basic

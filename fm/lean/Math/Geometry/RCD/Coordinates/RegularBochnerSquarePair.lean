@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.RegularBochnerSquare
-import geometry.rcd.sobolev.HessianSquareCross
-import geometry.rcd.sobolev.LocalBochnerDensityProduct
-import geometry.rcd.sobolev.BochnerRadonDensity
+import Geometry.RCD.Coordinates.RegularBochnerSquare
+import Geometry.RCD.Sobolev.HessianSquareCross
+import Geometry.RCD.Sobolev.LocalBochnerDensityProduct
+import Geometry.RCD.Sobolev.BochnerRadonDensity
 
 namespace OAI
 

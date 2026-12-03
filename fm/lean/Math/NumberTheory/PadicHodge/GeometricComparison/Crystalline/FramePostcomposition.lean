@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.PostcomposeComposition
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.PostcomposeComposition
 
 /-! # Frame Postcomposition -/
 

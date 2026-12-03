@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.integral.ModeledNormalChart
-import algebraic_geometry.resolution.blowups.global.NormalChartIntrinsicData
+import AlgebraicGeometry.Resolution.Blowups.Integral.ModeledNormalChart
+import AlgebraicGeometry.Resolution.Blowups.Global.NormalChartIntrinsicData
 
 /-! # Integral Normal Chart Cover -/
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Complex.Basic
-import combinatorics.progressions.estimates.PartialComplexScaledQuadrature
+import Combinatorics.Progressions.Estimates.PartialComplexScaledQuadrature
 
 namespace OAI
 

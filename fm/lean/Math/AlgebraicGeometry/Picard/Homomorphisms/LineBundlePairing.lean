@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.LineBundleDual
-import algebraic_geometry.picard.homomorphisms.LineBundleEpi
+import AlgebraicGeometry.Picard.Homomorphisms.LineBundleDual
+import AlgebraicGeometry.Picard.Homomorphisms.LineBundleEpi
 
 /-! # Line Bundle Pairing -/
 

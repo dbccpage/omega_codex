@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalNativeClaims
-import computability.border_vnp.DiagonalTallyAlignedEvaluation
+import Computability.BorderVNP.CubePhysicalNativeClaims
+import Computability.BorderVNP.DiagonalTallyAlignedEvaluation
 
 /-! # Common tally claims at the length-only native output address
 

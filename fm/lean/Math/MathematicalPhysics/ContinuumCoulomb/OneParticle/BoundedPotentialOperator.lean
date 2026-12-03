@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.H1BoundedForm
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.H1BoundedForm
 
 namespace OAI
 

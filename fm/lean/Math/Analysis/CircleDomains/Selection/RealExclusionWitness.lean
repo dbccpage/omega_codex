@@ -1,7 +1,7 @@
-import analysis.circle_domains.modulus.LevelBarrierSlackExclusion
-import analysis.circle_domains.modulus.SelectedRealBandNorm
-import analysis.circle_domains.topology.MapDiskExclusion
-import analysis.circle_domains.uniformization.MixedLimitRealProjection
+import Analysis.CircleDomains.Modulus.LevelBarrierSlackExclusion
+import Analysis.CircleDomains.Modulus.SelectedRealBandNorm
+import Analysis.CircleDomains.Topology.MapDiskExclusion
+import Analysis.CircleDomains.Uniformization.MixedLimitRealProjection
 
 namespace OAI
 

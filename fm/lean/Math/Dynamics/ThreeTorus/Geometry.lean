@@ -1,6 +1,6 @@
-import dynamics.three_torus.Basic
-import dynamics.three_torus.PositiveLaws
-import dynamics.three_torus.Twists
+import Dynamics.ThreeTorus.Basic
+import Dynamics.ThreeTorus.PositiveLaws
+import Dynamics.ThreeTorus.Twists
 
 namespace OAI
 

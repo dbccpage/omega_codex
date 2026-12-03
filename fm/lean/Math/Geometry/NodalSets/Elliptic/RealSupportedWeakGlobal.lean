@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CompactSmoothExtension
-import geometry.nodal_sets.elliptic.RealLocalWeakCutoff
+import Geometry.NodalSets.Elliptic.CompactSmoothExtension
+import Geometry.NodalSets.Elliptic.RealLocalWeakCutoff
 
 namespace OAI
 

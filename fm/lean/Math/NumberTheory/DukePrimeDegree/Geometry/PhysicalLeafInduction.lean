@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.PhysicalWindowIntrinsic
-import number_theory.duke_prime_degree.geometry.PrefixWindowProportionality
-import number_theory.duke_prime_degree.geometry.RemainingProductMass
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalWindowIntrinsic
+import NumberTheory.DukePrimeDegree.Geometry.PrefixWindowProportionality
+import NumberTheory.DukePrimeDegree.Geometry.RemainingProductMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.ryser.construction.GroupPlacement
-import combinatorics.ryser.geometry.Cardinality
+import Combinatorics.Ryser.Construction.GroupPlacement
+import Combinatorics.Ryser.Geometry.Cardinality
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

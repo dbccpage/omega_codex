@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.IntersectionZero
-import algebraic_geometry.intersection_theory.projection_formula.principal.ClosedSectionCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IntersectionZero
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ClosedSectionCycle
 
 /-! # Action -/
 

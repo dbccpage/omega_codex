@@ -1,7 +1,7 @@
-import hierarchy.DescentReachedOrdinaryRange
-import hierarchy.DescentPaidSweepTargetPadding
-import hierarchy.DescentOrdinaryRangeHostPadding
-import hierarchy.DescentRegisteredOperandReshape
+import Hierarchy.DescentReachedOrdinaryRange
+import Hierarchy.DescentPaidSweepTargetPadding
+import Hierarchy.DescentOrdinaryRangeHostPadding
+import Hierarchy.DescentRegisteredOperandReshape
 
 namespace OAI
 /-! The six components of each real seven-page W row on the original old population. -/

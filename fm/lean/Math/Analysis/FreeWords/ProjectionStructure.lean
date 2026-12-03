@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.free_words.FactorCorners
-import analysis.free_words.PartialIsoChain
-import analysis.free_words.PartialIsoResidual
-import analysis.free_words.PolarBounds
+import Analysis.FreeWords.FactorCorners
+import Analysis.FreeWords.PartialIsoChain
+import Analysis.FreeWords.PartialIsoResidual
+import Analysis.FreeWords.PolarBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.GeneralAnnularComparison
-import analysis.lipschitz_hilbert.geometry.GeometricSpectralOverlap
-import analysis.lipschitz_hilbert.fourier.HilbertAnnularVariation
+import Analysis.LipschitzHilbert.Fourier.GeneralAnnularComparison
+import Analysis.LipschitzHilbert.Geometry.GeometricSpectralOverlap
+import Analysis.LipschitzHilbert.Fourier.HilbertAnnularVariation
 
 namespace OAI
 

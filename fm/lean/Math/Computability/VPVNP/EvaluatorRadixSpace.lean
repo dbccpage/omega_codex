@@ -1,4 +1,4 @@
-import computability.vpvnp.EvaluatorRadixDivision
+import Computability.VPVNP.EvaluatorRadixDivision
 
 /-!
 # Peak storage of the radix conversion

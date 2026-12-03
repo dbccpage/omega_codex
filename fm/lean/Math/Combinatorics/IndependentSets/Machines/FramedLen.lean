@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.BitValue
+import Combinatorics.IndependentSets.Machines.BitValue
 
 namespace OAI
 

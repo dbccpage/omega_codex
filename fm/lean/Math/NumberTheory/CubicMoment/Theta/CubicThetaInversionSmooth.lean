@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaInversionCharacter
-import number_theory.cubic_moment.theta.CubicThetaIntegralQuotient
-import number_theory.cubic_moment.theta.CubicThetaSectionDifferential
+import NumberTheory.CubicMoment.Theta.CubicThetaInversionCharacter
+import NumberTheory.CubicMoment.Theta.CubicThetaIntegralQuotient
+import NumberTheory.CubicMoment.Theta.CubicThetaSectionDifferential
 
 namespace OAI
 

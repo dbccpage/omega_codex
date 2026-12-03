@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PositivePartitionSmoothing
+import Analysis.CircleDomains.Sobolev.PositivePartitionSmoothing
 
 namespace OAI
 

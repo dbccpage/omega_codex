@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FordStructureCount
-import number_theory.totient_asymptotic.FordSimplexGoodCount
+import NumberTheory.TotientAsymptotic.FordStructureCount
+import NumberTheory.TotientAsymptotic.FordSimplexGoodCount
 
 namespace OAI
 

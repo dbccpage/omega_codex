@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEpochMatching
+import Computability.BorderVNP.ShortenEpochMatching
 
 /-!
 # Consecutive pools and matched prefixes

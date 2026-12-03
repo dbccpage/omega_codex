@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.Polycyclic
+import GroupTheory.PolycyclicRecognition.Algebra.Polycyclic
 import Mathlib.Topology.MetricSpace.Bounded
 
 namespace OAI

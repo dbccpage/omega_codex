@@ -1,5 +1,5 @@
-import analysis.mass_action.CanonicalLocalConstructor
-import analysis.mass_action.AffineCertificateGluing
+import Analysis.MassAction.CanonicalLocalConstructor
+import Analysis.MassAction.AffineCertificateGluing
 
 namespace OAI
 

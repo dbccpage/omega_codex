@@ -1,4 +1,4 @@
-import information_theory.entanglement.PhysicalAdaptiveStep
+import InformationTheory.Entanglement.PhysicalAdaptiveStep
 
 namespace OAI
 

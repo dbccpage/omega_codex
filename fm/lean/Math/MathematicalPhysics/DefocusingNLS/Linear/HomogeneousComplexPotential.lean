@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousComplexification
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearization
-import mathematical_physics.defocusing_nls.spectrum.SpectralPolynomialEquation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousComplexification
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearization
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPolynomialEquation
 
 namespace OAI
 

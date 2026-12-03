@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.ContractionAlgebra
+import Analysis.HodgeTheory.Decomposition.ContractionAlgebra
 
 /-! # Bivector Contraction -/
 

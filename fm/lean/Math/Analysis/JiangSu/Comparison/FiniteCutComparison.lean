@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.trace_cone.CuntzIdentities
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.TraceCone.CuntzIdentities
 
 namespace OAI
 

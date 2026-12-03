@@ -1,5 +1,5 @@
-import hierarchy.DescentNodeLocalEnumeration
-import hierarchy.DescentReached
+import Hierarchy.DescentNodeLocalEnumeration
+import Hierarchy.DescentReached
 
 namespace OAI
 /-! # Physical packed cell of every reached scalar node, including vacant rows -/

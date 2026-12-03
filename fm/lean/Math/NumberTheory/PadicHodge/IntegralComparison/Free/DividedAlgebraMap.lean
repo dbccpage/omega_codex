@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.free_relative.Universal
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.Universal
 
 /-! # Divided Algebra Map -/
 

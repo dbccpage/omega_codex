@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.UnitaryLocalGarding
+import Geometry.TamingCompatibility.Elliptic.UnitaryLocalGarding
 
 namespace OAI
 

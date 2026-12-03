@@ -1,4 +1,4 @@
-import geometry.rcd.metric.CommonDensityMinorization
+import Geometry.RCD.Metric.CommonDensityMinorization
 
 namespace OAI
 

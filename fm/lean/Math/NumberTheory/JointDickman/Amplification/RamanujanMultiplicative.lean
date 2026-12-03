@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.RamanujanDivisorFormula
+import NumberTheory.JointDickman.Arithmetic.RamanujanDivisorFormula
 
 namespace OAI
 

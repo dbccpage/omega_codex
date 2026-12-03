@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.AllocatedModularRankTaggedPolynomials
+import Combinatorics.Progressions.Polynomial.AllocatedModularRankTaggedPolynomials
 
 namespace OAI
 

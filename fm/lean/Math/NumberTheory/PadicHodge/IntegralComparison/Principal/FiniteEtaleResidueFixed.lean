@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.FiniteEtaleResidueDetection
-import number_theory.padic_hodge.integral_comparison.principal_source.ScalarAction
-import number_theory.padic_hodge.integral_comparison.finite_etale.AdditiveSelectedClass
+import NumberTheory.PadicHodge.IntegralComparison.Principal.FiniteEtaleResidueDetection
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.ScalarAction
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.AdditiveSelectedClass
 
 /-! # Finite Etale Residue Fixed -/
 

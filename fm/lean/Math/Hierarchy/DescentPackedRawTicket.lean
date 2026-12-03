@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredOperandFields
-import hierarchy.DescentPackedZip
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentRegisteredOperandFields
+import Hierarchy.DescentPackedZip
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Packed physical reconstruction of the eleven original edge roles -/

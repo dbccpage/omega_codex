@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.FiniteBarCancellation
+import Analysis.BoundedHochschild.FiniteBarCancellation
 
 namespace OAI
 

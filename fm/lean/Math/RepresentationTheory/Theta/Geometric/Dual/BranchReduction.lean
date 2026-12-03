@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.SingletonBranchFibers
+import RepresentationTheory.Theta.Geometric.SingletonBranchFibers
 
 /-! # Branch Reduction -/
 

@@ -1,5 +1,5 @@
-import probability.sat_computability.DisorderEnumeration
-import probability.sat_computability.SATVariational
+import Probability.SATComputability.DisorderEnumeration
+import Probability.SATComputability.SATVariational
 
 namespace OAI
 

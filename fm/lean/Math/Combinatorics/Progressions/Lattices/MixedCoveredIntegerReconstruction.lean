@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.MixedCoveredChart
+import Combinatorics.Progressions.Geometry.MixedCoveredChart
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.QuadraticLocalField
-import representation_theory.weil.unitary_splitting.ArchimedeanNormCoordinates
+import RepresentationTheory.Theta.Adelic.QuadraticLocalField
+import RepresentationTheory.Weil.UnitarySplitting.ArchimedeanNormCoordinates
 
 /-! # Real Quadratic Field -/
 

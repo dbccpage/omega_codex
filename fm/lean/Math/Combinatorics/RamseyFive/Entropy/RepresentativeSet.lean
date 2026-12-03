@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.SplitLaw
-import combinatorics.ramsey_five.decoding.Swap
+import Combinatorics.RamseyFive.Entropy.SplitLaw
+import Combinatorics.RamseyFive.Decoding.Swap
 
 namespace OAI
 

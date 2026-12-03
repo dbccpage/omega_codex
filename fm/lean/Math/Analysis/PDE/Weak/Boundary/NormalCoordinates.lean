@@ -1,4 +1,4 @@
-import analysis.pde.weak.boundary.OperatorEntries
+import Analysis.PDE.Weak.Boundary.OperatorEntries
 
 noncomputable section
 open Set

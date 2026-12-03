@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.routing.uniform.System
-import linear_algebra.matrix_exponent.routing.PartitionsPlane
+import LinearAlgebra.MatrixExponent.Routing.Uniform.System
+import LinearAlgebra.MatrixExponent.Routing.PartitionsPlane
 import Mathlib.LinearAlgebra.Projection
-import linear_algebra.matrix_exponent.routing.GeometrySharp
-import linear_algebra.matrix_exponent.routing.uniform.Recipe
-import linear_algebra.matrix_exponent.routing.GeometryEfficient
+import LinearAlgebra.MatrixExponent.Routing.GeometrySharp
+import LinearAlgebra.MatrixExponent.Routing.Uniform.Recipe
+import LinearAlgebra.MatrixExponent.Routing.GeometryEfficient
 import Mathlib.Tactic.DeriveCountable
-import linear_algebra.matrix_exponent.routing.uniform.Blueprint
-import linear_algebra.matrix_exponent.routing.algorithm.Padding
-import linear_algebra.matrix_exponent.routing.Dual
+import LinearAlgebra.MatrixExponent.Routing.Uniform.Blueprint
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Padding
+import LinearAlgebra.MatrixExponent.Routing.Dual
 import Mathlib.FieldTheory.Finite.Extension
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 

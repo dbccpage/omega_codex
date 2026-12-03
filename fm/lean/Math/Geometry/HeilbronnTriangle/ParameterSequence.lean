@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.PrimeParameters
-import geometry.heilbronn_triangle.Parameters
+import Geometry.HeilbronnTriangle.PrimeParameters
+import Geometry.HeilbronnTriangle.Parameters
 
 namespace OAI
 

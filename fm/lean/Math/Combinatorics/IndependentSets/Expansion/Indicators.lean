@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.SpectralReturn
+import Combinatorics.IndependentSets.Expansion.SpectralReturn
 
 namespace OAI
 

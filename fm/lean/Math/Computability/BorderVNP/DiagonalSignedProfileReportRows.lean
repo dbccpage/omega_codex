@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedFrozenReportRows
-import computability.border_vnp.DiagonalReportPublishedExtent
-import computability.border_vnp.FiniteEvaluatorCellKey
+import Computability.BorderVNP.DiagonalSignedFrozenReportRows
+import Computability.BorderVNP.DiagonalReportPublishedExtent
+import Computability.BorderVNP.FiniteEvaluatorCellKey
 
 /-! # The signed source report list on the actual published geometric network -/
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.CrossingThreeJunction
-import computability.border_vnp.CrossingBalancedLayouts
-import computability.border_vnp.CrossingSplit
-import computability.border_vnp.CrossingClosure
+import Computability.BorderVNP.CrossingThreeJunction
+import Computability.BorderVNP.CrossingBalancedLayouts
+import Computability.BorderVNP.CrossingSplit
+import Computability.BorderVNP.CrossingClosure
 
 /-!
 # Closure of the three-junction layouts

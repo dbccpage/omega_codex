@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.RestrictedDensity
+import Analysis.RCDHeat.RestrictedDensity
 
 namespace OAI
 

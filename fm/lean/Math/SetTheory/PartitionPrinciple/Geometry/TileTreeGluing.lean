@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.IdealChain
+import SetTheory.PartitionPrinciple.Forcing.IdealChain
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitUniformForwardBound
-import probability.sle.loewner.InitialChartIdentities
+import Probability.SLE.Loewner.SlitUniformForwardBound
+import Probability.SLE.Loewner.InitialChartIdentities
 
 namespace OAI
 

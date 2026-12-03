@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.PositiveDensityReparam
+import Geometry.SurfaceImmersion.Geometry.PositiveDensityReparam
 
 namespace OAI
 

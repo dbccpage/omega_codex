@@ -1,6 +1,6 @@
-import probability.gamma_passage.RealDirectionGeometry
-import probability.gamma_passage.MeanNorm
-import probability.gamma_passage.SpatialModulus
+import Probability.GammaPassage.RealDirectionGeometry
+import Probability.GammaPassage.MeanNorm
+import Probability.GammaPassage.SpatialModulus
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentBadVolume
+import Hierarchy.DescentBadVolume
 
 namespace OAI
 /-! # Exceptional load of the chosen layout in the physical reset -/

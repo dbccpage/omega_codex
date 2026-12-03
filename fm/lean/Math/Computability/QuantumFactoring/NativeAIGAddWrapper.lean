@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.NativeAIGAddProcedure
-import computability.quantum_factoring.NativeAIGKnownProcedure
+import Computability.QuantumFactoring.NativeAIGAddProcedure
+import Computability.QuantumFactoring.NativeAIGKnownProcedure
 
 namespace OAI
 

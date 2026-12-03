@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveDualCorrelationsTransform
-import number_theory.ostmann.QuadraticSieveRootGaussMellinScale
+import NumberTheory.Ostmann.QuadraticSieveDualCorrelationsTransform
+import NumberTheory.Ostmann.QuadraticSieveRootGaussMellinScale
 
 namespace OAI
 

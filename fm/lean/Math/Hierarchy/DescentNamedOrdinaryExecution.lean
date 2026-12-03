@@ -1,11 +1,11 @@
-import hierarchy.DescentRegisteredOrdinaryMeterRoom
-import hierarchy.DescentRegisteredMatcherSpace
-import hierarchy.DescentRegisteredOrdinaryExecution
-import hierarchy.DescentMatchedReadRoom
-import hierarchy.DescentNamedCutTicketAdmission
-import hierarchy.DescentDatedNativeTicketHeadRoom
-import hierarchy.DescentOrdinaryPreparedLimit
-import hierarchy.DescentRegisteredArgumentGatherRoom
+import Hierarchy.DescentRegisteredOrdinaryMeterRoom
+import Hierarchy.DescentRegisteredMatcherSpace
+import Hierarchy.DescentRegisteredOrdinaryExecution
+import Hierarchy.DescentMatchedReadRoom
+import Hierarchy.DescentNamedCutTicketAdmission
+import Hierarchy.DescentDatedNativeTicketHeadRoom
+import Hierarchy.DescentOrdinaryPreparedLimit
+import Hierarchy.DescentRegisteredArgumentGatherRoom
 
 namespace OAI
 /-! Executing the registered ordinary date on any contents of the originally selected addresses. -/

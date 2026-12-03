@@ -1,4 +1,4 @@
-import information_theory.entanglement.MatrixTraceMeasure
+import InformationTheory.Entanglement.MatrixTraceMeasure
 
 namespace OAI
 

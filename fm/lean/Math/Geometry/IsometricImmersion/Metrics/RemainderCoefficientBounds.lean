@@ -1,7 +1,7 @@
-import geometry.isometric_immersion.energy.ActualRemainderL2
-import geometry.isometric_immersion.metrics.StateCoefficientTube
-import geometry.isometric_immersion.immersions.HeightCoefficientClosedBounds
-import geometry.isometric_immersion.calculus.CoordinateJetNorm
+import Geometry.IsometricImmersion.Energy.ActualRemainderL2
+import Geometry.IsometricImmersion.Metrics.StateCoefficientTube
+import Geometry.IsometricImmersion.Immersions.HeightCoefficientClosedBounds
+import Geometry.IsometricImmersion.Calculus.CoordinateJetNorm
 
 namespace OAI
 

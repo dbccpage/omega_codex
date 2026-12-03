@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.JetPolynomialScalar
-import geometry.surface_immersion.primitive.LocalPeriodicMetricCoefficients
+import Geometry.SurfaceImmersion.Correction.JetPolynomialScalar
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicMetricCoefficients
 
 namespace OAI
 

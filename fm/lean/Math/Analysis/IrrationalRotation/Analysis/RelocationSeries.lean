@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.ContinuityCoboundary
-import analysis.irrational_rotation.analysis.TransferSupport
+import Analysis.IrrationalRotation.Analysis.ContinuityCoboundary
+import Analysis.IrrationalRotation.Analysis.TransferSupport
 
 namespace OAI
 

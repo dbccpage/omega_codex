@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.ZeroMeanBridge
-import number_theory.dirichlet_l.moments.SourceMass
+import NumberTheory.DirichletL.Moments.ZeroMeanBridge
+import NumberTheory.DirichletL.Moments.SourceMass
 
 namespace OAI
 

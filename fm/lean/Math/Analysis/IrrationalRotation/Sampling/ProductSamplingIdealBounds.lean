@@ -1,9 +1,9 @@
-import analysis.irrational_rotation.sampling.ProductSamplingWeightTests
-import analysis.irrational_rotation.sampling.ProductSamplingEstimates
-import analysis.irrational_rotation.couplings.ProductDensity
-import analysis.irrational_rotation.analysis.ScalarKernelMomentRates
-import analysis.irrational_rotation.rotation.CircleRepresentative
-import analysis.irrational_rotation.product.ProductScaleConsequences
+import Analysis.IrrationalRotation.Sampling.ProductSamplingWeightTests
+import Analysis.IrrationalRotation.Sampling.ProductSamplingEstimates
+import Analysis.IrrationalRotation.Couplings.ProductDensity
+import Analysis.IrrationalRotation.Analysis.ScalarKernelMomentRates
+import Analysis.IrrationalRotation.Rotation.CircleRepresentative
+import Analysis.IrrationalRotation.Product.ProductScaleConsequences
 
 namespace OAI
 

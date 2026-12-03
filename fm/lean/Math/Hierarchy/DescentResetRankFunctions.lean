@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSourceSlotCode
-import hierarchy.DescentResetRosterFunctions
+import Hierarchy.DescentResetSourceSlotCode
+import Hierarchy.DescentResetRosterFunctions
 
 namespace OAI
 /-! # Rank programs computed solely from the numerical reset calendar -/

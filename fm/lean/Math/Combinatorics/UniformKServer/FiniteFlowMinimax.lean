@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.FiniteSeparation
-import combinatorics.uniform_k_server.FiniteFlowCompact
+import Combinatorics.UniformKServer.FiniteSeparation
+import Combinatorics.UniformKServer.FiniteFlowCompact
 
 namespace OAI
 

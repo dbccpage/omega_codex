@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAHeaderDecodeFrame
-import computability.border_vnp.CubeISAHeaderDecodeTotals
+import Computability.BorderVNP.CubeISAHeaderDecodeFrame
+import Computability.BorderVNP.CubeISAHeaderDecodeTotals
 
 /-! # The complete native common-header declaration decoder
 

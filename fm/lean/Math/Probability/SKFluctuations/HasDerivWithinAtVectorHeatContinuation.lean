@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_fluctuations.EventuallyNatPos
-import probability.sk_fluctuations.LineDerivativesSignEquivVolume
+import Probability.SKFluctuations.EventuallyNatPos
+import Probability.SKFluctuations.LineDerivativesSignEquivVolume
 
 namespace OAI
 

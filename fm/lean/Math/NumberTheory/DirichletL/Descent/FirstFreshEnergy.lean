@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.FirstCommonChild
+import NumberTheory.DirichletL.Descent.FirstCommonChild
 
 namespace OAI
 

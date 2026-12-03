@@ -1,4 +1,4 @@
-import probability.free_ising.energy.ProgressiveIsingCovariance
+import Probability.FreeIsing.Energy.ProgressiveIsingCovariance
 
 namespace OAI
 

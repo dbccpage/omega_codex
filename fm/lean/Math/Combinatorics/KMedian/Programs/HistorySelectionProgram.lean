@@ -1,10 +1,10 @@
 import Mathlib
-import combinatorics.k_median.process.PhysicalHistoriesProgram
-import combinatorics.k_median.geometry.RationalHistoryCompletion
-import combinatorics.k_median.geometry.RationalHistorySelection
-import combinatorics.k_median.rounding.RationalRoundParameters
-import combinatorics.k_median.programs.MaskBestProgram
-import combinatorics.k_median.reduction.CompletionProgram
+import Combinatorics.KMedian.Process.PhysicalHistoriesProgram
+import Combinatorics.KMedian.Geometry.RationalHistoryCompletion
+import Combinatorics.KMedian.Geometry.RationalHistorySelection
+import Combinatorics.KMedian.Rounding.RationalRoundParameters
+import Combinatorics.KMedian.Programs.MaskBestProgram
+import Combinatorics.KMedian.Reduction.CompletionProgram
 
 namespace OAI
 

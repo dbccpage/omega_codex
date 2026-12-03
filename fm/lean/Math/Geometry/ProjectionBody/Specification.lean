@@ -1,4 +1,4 @@
-import geometry.projection_body.Counterexample
+import Geometry.ProjectionBody.Counterexample
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.hermite.Pair
-import geometry.convex.general_mahler.Entropy
+import Geometry.Convex.GeneralMahler.Hermite.Pair
+import Geometry.Convex.GeneralMahler.Entropy
 
 namespace OAI
 /-! The centered fields W_f from §02,04. We use coefficient

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.OneSidedBilinearGram
-import number_theory.ostmann.characters.OneSidedBilinearRows
+import NumberTheory.Ostmann.Characters.OneSidedBilinearGram
+import NumberTheory.Ostmann.Characters.OneSidedBilinearRows
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.periodic.FactorEuler
-import algebraic_geometry.divisors.line_bundles.periodic.Exact
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.FactorEuler
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.Exact
 
 /-! # Nilpotent Periodic -/
 

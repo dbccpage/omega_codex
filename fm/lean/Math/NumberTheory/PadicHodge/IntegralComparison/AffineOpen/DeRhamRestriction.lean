@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine_open.SectionRestriction
-import number_theory.padic_hodge.integral_comparison.affine_open.DeRham
-import number_theory.padic_hodge.integral_comparison.etale_zero.ComplexMaps
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.SectionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.DeRham
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.ComplexMaps
 import Mathlib.Algebra.Homology.Functor
 
 /-! # De Rham Restriction -/

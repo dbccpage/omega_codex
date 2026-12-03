@@ -1,5 +1,5 @@
-import hierarchy.DescentHaloPairRanks
-import hierarchy.DescentHaloPackedGather
+import Hierarchy.DescentHaloPairRanks
+import Hierarchy.DescentHaloPackedGather
 
 namespace OAI
 /-! # Locate the old source of an inherited cable from its selected actor

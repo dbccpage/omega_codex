@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.NumericPrefixHarmonic
+import NumberTheory.JointDickman.Arithmetic.NumericPrefixHarmonic
 import Mathlib.Data.Nat.ModEq
 import Mathlib.Data.Nat.GCD.BigOperators
 

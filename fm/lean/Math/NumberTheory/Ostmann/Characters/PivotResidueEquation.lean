@@ -1,5 +1,5 @@
 import Mathlib.Data.ZMod.Basic
-import number_theory.ostmann.construction.TransferArithmetic
+import NumberTheory.Ostmann.Construction.TransferArithmetic
 
 namespace OAI
 

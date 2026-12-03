@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.FineTarget
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.PolarizationCancellation
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TateTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.FineTarget
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.PolarizationCancellation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TateTransport
 
 /-! # Intrinsic Fine Target Data -/
 

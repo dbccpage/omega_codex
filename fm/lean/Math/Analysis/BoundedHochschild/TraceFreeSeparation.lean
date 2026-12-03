@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.ProjectionChainSuprema
-import analysis.bounded_hochschild.OperatorPrimitives
-import analysis.bounded_hochschild.TypeIIDefinitions
+import Analysis.BoundedHochschild.ProjectionChainSuprema
+import Analysis.BoundedHochschild.OperatorPrimitives
+import Analysis.BoundedHochschild.TypeIIDefinitions
 
 namespace OAI
 

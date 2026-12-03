@@ -1,4 +1,4 @@
-import probability.posterior_replicas.regression.SupportVolume
+import Probability.PosteriorReplicas.Regression.SupportVolume
 
 namespace OAI
 

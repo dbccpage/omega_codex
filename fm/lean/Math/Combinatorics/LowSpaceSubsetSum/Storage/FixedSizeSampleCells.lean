@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.storage.PermutationSamplerCells
-import combinatorics.low_space_subset_sum.storage.FixedSizeCodeExecution
-import combinatorics.low_space_subset_sum.storage.StoredQueryCells
-import combinatorics.low_space_subset_sum.storage.MeasuredFilterCells
+import Combinatorics.LowSpaceSubsetSum.Storage.PermutationSamplerCells
+import Combinatorics.LowSpaceSubsetSum.Storage.FixedSizeCodeExecution
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredQueryCells
+import Combinatorics.LowSpaceSubsetSum.Storage.MeasuredFilterCells
 
 namespace OAI
 

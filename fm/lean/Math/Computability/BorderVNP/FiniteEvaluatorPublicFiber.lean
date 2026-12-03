@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCubeRawDictionary
-import computability.border_vnp.FiniteDiagonalPublicTerms
+import Computability.BorderVNP.FiniteEvaluatorCubeRawDictionary
+import Computability.BorderVNP.FiniteDiagonalPublicTerms
 
 /-! # Accepted transmissions over a fixed common broadcast
 

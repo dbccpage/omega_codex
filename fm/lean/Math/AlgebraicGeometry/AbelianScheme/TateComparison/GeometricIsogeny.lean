@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Isogeny
-import algebraic_geometry.abelian_scheme.frobenius_kernel.GeometricIsogeny
+import AlgebraicGeometry.AbelianScheme.TateComparison.Isogeny
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.GeometricIsogeny
 
 /-! # Geometric Isogeny -/
 

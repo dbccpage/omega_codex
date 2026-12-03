@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.joint.GeometricFamilies
-import analysis.normed.function.holder.C2HolderJointExtension
+import Analysis.PDE.Dirichlet.Rough.Joint.GeometricFamilies
+import Analysis.Normed.Function.Holder.C2HolderJointExtension
 
 noncomputable section
 open Set Filter Module

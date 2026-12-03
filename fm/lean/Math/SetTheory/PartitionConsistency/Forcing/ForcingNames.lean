@@ -1,7 +1,7 @@
 import Mathlib
-import set_theory.partition_consistency.forcing.ForcingQuotient
-import set_theory.partition_consistency.logic.GroundModels
-import set_theory.partition_consistency.forcing.SupportFilter
+import SetTheory.PartitionConsistency.Forcing.ForcingQuotient
+import SetTheory.PartitionConsistency.Logic.GroundModels
+import SetTheory.PartitionConsistency.Forcing.SupportFilter
 
 namespace OAI
 

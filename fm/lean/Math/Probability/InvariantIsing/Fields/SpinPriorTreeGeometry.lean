@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.SpinPriorGeometricLimit
-import probability.invariant_ising.fields.SpinPriorLeafTail
-import probability.invariant_ising.arrays.TensorTreeLevels
+import Probability.InvariantIsing.Fields.SpinPriorGeometricLimit
+import Probability.InvariantIsing.Fields.SpinPriorLeafTail
+import Probability.InvariantIsing.Arrays.TensorTreeLevels
 
 namespace OAI
 

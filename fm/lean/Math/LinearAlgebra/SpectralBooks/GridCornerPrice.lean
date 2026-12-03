@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.DoubledCubes
-import linear_algebra.spectral_books.BookIndependence
+import LinearAlgebra.SpectralBooks.DoubledCubes
+import LinearAlgebra.SpectralBooks.BookIndependence
 
 /-! # The mixed diagonal price on finite grids
 

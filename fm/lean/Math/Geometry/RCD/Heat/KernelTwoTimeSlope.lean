@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatPointwiseTwoTimeDual
-import geometry.rcd.heat.KernelHeatOrder
+import Geometry.RCD.Heat.HeatPointwiseTwoTimeDual
+import Geometry.RCD.Heat.KernelHeatOrder
 
 namespace OAI
 

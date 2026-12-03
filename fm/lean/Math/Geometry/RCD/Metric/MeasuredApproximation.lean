@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.SplittingApproximation
-import geometry.rcd.coordinates.RegularTangents
+import Geometry.RCD.Coordinates.SplittingApproximation
+import Geometry.RCD.Coordinates.RegularTangents
 
 namespace OAI
 

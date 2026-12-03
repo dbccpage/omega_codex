@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.snapshot.Activate
+import Analysis.FourierLLogL.Snapshot.Activate
 /-! # The uniform output path -/
 
 open Function Set Filter

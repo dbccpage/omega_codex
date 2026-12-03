@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.CompactTransfer
+import Analysis.IrrationalRotation.Model.CompactTransfer
 import Mathlib.MeasureTheory.Measure.Map
 import Mathlib.Topology.Instances.ENNReal.Lemmas
 

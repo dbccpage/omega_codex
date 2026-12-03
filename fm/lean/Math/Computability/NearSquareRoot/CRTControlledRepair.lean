@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTControlledRotate
+import Computability.NearSquareRoot.CRTControlledRotate
 
 /-! # Sparse tape repair for two chunks with an external control
 

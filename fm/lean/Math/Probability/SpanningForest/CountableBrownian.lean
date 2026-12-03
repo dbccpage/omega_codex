@@ -1,4 +1,4 @@
-import probability.spanning_forest.CountableProjective
+import Probability.SpanningForest.CountableProjective
 
 namespace OAI
 

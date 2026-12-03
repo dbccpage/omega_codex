@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.ThirdHolderHalf
+import Analysis.PDE.Dirichlet.ThirdHolderHalf
 
 noncomputable section
 open Set Module

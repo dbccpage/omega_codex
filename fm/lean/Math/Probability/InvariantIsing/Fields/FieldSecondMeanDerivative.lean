@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldSecondCovariance
-import probability.invariant_ising.fields.FieldAffineMoments
+import Probability.InvariantIsing.Fields.FieldSecondCovariance
+import Probability.InvariantIsing.Fields.FieldAffineMoments
 
 namespace OAI
 

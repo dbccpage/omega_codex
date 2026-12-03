@@ -1,8 +1,8 @@
-import computability.border_vnp.CubeScatterRawPacket
-import computability.border_vnp.CubeISAOwnedPacketStage
-import computability.border_vnp.CubeScatterRawPrefixChunks
-import computability.border_vnp.RoutingISALoops
-import computability.border_vnp.RoutingISACallInversion
+import Computability.BorderVNP.CubeScatterRawPacket
+import Computability.BorderVNP.CubeISAOwnedPacketStage
+import Computability.BorderVNP.CubeScatterRawPrefixChunks
+import Computability.BorderVNP.RoutingISALoops
+import Computability.BorderVNP.RoutingISACallInversion
 
 /-! # Recovering every copied selector chunk from a returning native packet scan
 

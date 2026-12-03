@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.SchwarzReflectionInteriorInjectivity
-import analysis.circle_domains.reflection.CayleySides
+import Analysis.CircleDomains.Reflection.SchwarzReflectionInteriorInjectivity
+import Analysis.CircleDomains.Reflection.CayleySides
 
 namespace OAI
 

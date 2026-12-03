@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.Site
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.Site
 
 /-! # Ambient Formula -/
 

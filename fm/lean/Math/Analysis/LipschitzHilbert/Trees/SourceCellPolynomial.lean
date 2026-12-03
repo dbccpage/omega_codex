@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceBoxSupremum
-import analysis.lipschitz_hilbert.estimates.BoxPolynomialWeight
+import Analysis.LipschitzHilbert.Trees.SourceBoxSupremum
+import Analysis.LipschitzHilbert.Estimates.BoxPolynomialWeight
 
 namespace OAI
 

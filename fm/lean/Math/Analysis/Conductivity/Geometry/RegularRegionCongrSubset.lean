@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.fourier.SpectralExtensionNonemptyNonempty
-import analysis.conductivity.branching.MeasurableDisjointGluingMeasurable
+import Analysis.Conductivity.Fourier.SpectralExtensionNonemptyNonempty
+import Analysis.Conductivity.Branching.MeasurableDisjointGluingMeasurable
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.OutsideTemplate
+import Combinatorics.Ramsey.CycleClique.Construction.OutsideTemplate
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.ram.TickReadFields
-import three_flat.ram.TickReadBits
+import ThreeFlat.RAM.TickReadFields
+import ThreeFlat.RAM.TickReadBits
 
 namespace OAI
 /-! # Loading both public identifiers of a tick into native word registers -/

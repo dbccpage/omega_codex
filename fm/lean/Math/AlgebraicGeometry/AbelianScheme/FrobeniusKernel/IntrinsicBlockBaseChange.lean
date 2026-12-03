@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsBlockRepresentation
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BlockBaseChangePoints
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsBlockRepresentation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BlockBaseChangePoints
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterBaseChange
 
 /-! # Intrinsic Block Base Change -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PointedMetricBallTestError
-import geometry.rcd.sobolev.WeakLimitAnnuli
+import Geometry.RCD.Sobolev.PointedMetricBallTestError
+import Geometry.RCD.Sobolev.WeakLimitAnnuli
 
 namespace OAI
 

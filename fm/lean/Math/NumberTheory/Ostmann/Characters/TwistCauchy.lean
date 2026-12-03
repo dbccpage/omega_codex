@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.FourthMomentFamily
+import NumberTheory.Ostmann.QuadraticCenter.FourthMomentFamily
 
 namespace OAI
 

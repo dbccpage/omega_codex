@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalWidthRowLast
-import hierarchy.ProtocolRAMIndexedWrite
+import Hierarchy.DescentTerminalWidthRowLast
+import Hierarchy.ProtocolRAMIndexedWrite
 
 namespace OAI
 /-! # One sparse correction per group in the concatenated padded profile column -/

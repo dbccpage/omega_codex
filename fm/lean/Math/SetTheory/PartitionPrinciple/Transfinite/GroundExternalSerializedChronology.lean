@@ -1,7 +1,7 @@
-import set_theory.partition_principle.forcing.GroundChronologyWitnessSelection
-import set_theory.partition_principle.forcing.GroundExternalLayerWitnessRanks
-import set_theory.partition_principle.forcing.GroundMainPrefixLimitLayerWitnesses
-import set_theory.partition_principle.geometry.GroundExternalSerializedCore
+import SetTheory.PartitionPrinciple.Forcing.GroundChronologyWitnessSelection
+import SetTheory.PartitionPrinciple.Forcing.GroundExternalLayerWitnessRanks
+import SetTheory.PartitionPrinciple.Forcing.GroundMainPrefixLimitLayerWitnesses
+import SetTheory.PartitionPrinciple.Geometry.GroundExternalSerializedCore
 
 namespace OAI
 

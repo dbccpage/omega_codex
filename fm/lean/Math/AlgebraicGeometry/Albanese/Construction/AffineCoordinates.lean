@@ -1,5 +1,5 @@
-import algebraic_geometry.albanese.construction.ProjectiveCoordinates
-import algebraic_geometry.foundations.scheme.ProjectivePointSurjective
+import AlgebraicGeometry.Albanese.Construction.ProjectiveCoordinates
+import AlgebraicGeometry.Foundations.Scheme.ProjectivePointSurjective
 
 /-! # Affine Coordinates -/
 

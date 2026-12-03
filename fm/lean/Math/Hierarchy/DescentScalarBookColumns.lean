@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedScalarDonorOperands
-import hierarchy.DescentColumnHardware
+import Hierarchy.DescentPackedScalarDonorOperands
+import Hierarchy.DescentColumnHardware
 
 namespace OAI
 /-! # One native old-geometry book run for all primitive pages and all venues -/

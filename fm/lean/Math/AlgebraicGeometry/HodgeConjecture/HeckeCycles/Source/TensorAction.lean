@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.TensorPairing
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.UnitaryMatrix
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.TensorPairing
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.UnitaryMatrix
 
 /-! # Tensor Action -/
 

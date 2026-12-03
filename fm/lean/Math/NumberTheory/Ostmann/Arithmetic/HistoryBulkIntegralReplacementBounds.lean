@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkIntegralReplacementBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIntegralReplacementBasic
 
 namespace OAI
 

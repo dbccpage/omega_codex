@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.EndpointDyadicScale
-import measure_theory.falconer.radial.PublishedHeavyPlates
+import MeasureTheory.Falconer.Estimates.EndpointDyadicScale
+import MeasureTheory.Falconer.Radial.PublishedHeavyPlates
 
 namespace OAI
 

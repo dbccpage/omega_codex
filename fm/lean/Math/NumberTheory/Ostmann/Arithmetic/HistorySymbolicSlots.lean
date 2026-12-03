@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySymbolicStep
-import number_theory.ostmann.arithmetic.OccurrencePermutation
+import NumberTheory.Ostmann.Arithmetic.HistorySymbolicStep
+import NumberTheory.Ostmann.Arithmetic.OccurrencePermutation
 
 namespace OAI
 

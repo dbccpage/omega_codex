@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.ScalarClosureProjections
-import measure_theory.falconer.geometry.ScalarNetIteration
-import measure_theory.falconer.geometry.ScalarNormalizedCoefficients
+import MeasureTheory.Falconer.Geometry.ScalarClosureProjections
+import MeasureTheory.Falconer.Geometry.ScalarNetIteration
+import MeasureTheory.Falconer.Geometry.ScalarNormalizedCoefficients
 
 namespace OAI
 

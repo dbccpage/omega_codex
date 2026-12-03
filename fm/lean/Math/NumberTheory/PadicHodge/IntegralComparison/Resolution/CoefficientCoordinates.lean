@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.resolution.CohomologyMaps
-import number_theory.padic_hodge.integral_comparison.projective_resolution.Transport
+import NumberTheory.PadicHodge.IntegralComparison.Resolution.CohomologyMaps
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveResolution.Transport
 
 /-! # Coefficient Coordinates -/
 

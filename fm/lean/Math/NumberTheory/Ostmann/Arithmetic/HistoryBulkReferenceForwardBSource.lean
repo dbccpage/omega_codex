@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceForwardBBasic
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceForwardBRows
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceTestsSourceRight
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceForwardBBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceForwardBRows
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceTestsSourceRight
 
 namespace OAI
 

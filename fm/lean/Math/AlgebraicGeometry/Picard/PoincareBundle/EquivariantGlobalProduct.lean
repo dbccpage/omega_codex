@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.product.RecoveryCompatibility
+import AlgebraicGeometry.Picard.PoincareBundle.Product.RecoveryCompatibility
 
 /-! # Equivariant Global Product -/
 

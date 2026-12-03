@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedPanelPublicCapacity
-import hierarchy.DescentNamedTaggedOperandRows
-import hierarchy.DescentDateTaggedOrdinals
+import Hierarchy.DescentNamedPanelPublicCapacity
+import Hierarchy.DescentNamedTaggedOperandRows
+import Hierarchy.DescentDateTaggedOrdinals
 
 namespace OAI
 /-! The packed reset tags and their reads on the one attained post-actor memory. -/

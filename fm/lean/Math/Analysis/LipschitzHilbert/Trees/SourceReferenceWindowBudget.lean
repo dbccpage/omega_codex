@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceCountParameters
+import Analysis.LipschitzHilbert.Trees.SourceCountParameters
 
 namespace OAI
 

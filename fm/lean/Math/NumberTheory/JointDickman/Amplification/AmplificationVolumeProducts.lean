@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.probability.ResidueProductMean
-import number_theory.joint_dickman.amplification.ArithmeticPeriod
-import number_theory.joint_dickman.amplification.AuxiliaryOdds
+import NumberTheory.JointDickman.Probability.ResidueProductMean
+import NumberTheory.JointDickman.Amplification.ArithmeticPeriod
+import NumberTheory.JointDickman.Amplification.AuxiliaryOdds
 
 namespace OAI
 

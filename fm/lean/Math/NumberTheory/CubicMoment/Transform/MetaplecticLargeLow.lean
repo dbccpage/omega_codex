@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.transform.MetaplecticLongSieve
-import number_theory.cubic_moment.transform.MetaplecticLongCard
-import number_theory.cubic_moment.transform.MetaplecticCutoffPowers
+import NumberTheory.CubicMoment.Transform.MetaplecticLongSieve
+import NumberTheory.CubicMoment.Transform.MetaplecticLongCard
+import NumberTheory.CubicMoment.Transform.MetaplecticCutoffPowers
 
 namespace OAI
 

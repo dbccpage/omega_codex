@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SmallEulerProduct
+import NumberTheory.CubicMoment.Estimates.SmallEulerProduct
 
 namespace OAI
 

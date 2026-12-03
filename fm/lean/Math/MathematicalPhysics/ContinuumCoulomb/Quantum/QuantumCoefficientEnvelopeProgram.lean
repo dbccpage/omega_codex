@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawEnvelope
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedFinalBounds
-import mathematical_physics.continuum_coulomb.quantum.QuantumLatticeEnvelope
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawEnvelope
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedFinalBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLatticeEnvelope
 
 namespace OAI
 

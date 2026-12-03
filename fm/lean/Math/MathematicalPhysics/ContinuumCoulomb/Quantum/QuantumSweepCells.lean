@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSweepListProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumSweepCongestion
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSweepListProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSweepCongestion
 
 namespace OAI
 

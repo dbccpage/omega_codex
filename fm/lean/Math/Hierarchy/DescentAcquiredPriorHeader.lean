@@ -1,6 +1,6 @@
-import hierarchy.DescentReachedPhysicalPinJob
-import hierarchy.DescentOrdinaryArchivedInput
-import hierarchy.DescentRegisteredRangeWord
+import Hierarchy.DescentReachedPhysicalPinJob
+import Hierarchy.DescentOrdinaryArchivedInput
+import Hierarchy.DescentRegisteredRangeWord
 
 namespace OAI
 /-! # The four W header inputs at a signed cut read the preceding physical operand archive -/

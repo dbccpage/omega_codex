@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.AtomicLevelFiniteness
-import analysis.circle_domains.sobolev.CoareaLevels
+import Analysis.CircleDomains.Selection.AtomicLevelFiniteness
+import Analysis.CircleDomains.Sobolev.CoareaLevels
 
 namespace OAI
 

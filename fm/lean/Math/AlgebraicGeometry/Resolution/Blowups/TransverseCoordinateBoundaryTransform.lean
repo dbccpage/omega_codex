@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.SubsetCoordinateBlowup
-import algebraic_geometry.resolution.blowups.PolynomialTransformIdeals
+import AlgebraicGeometry.Resolution.Blowups.SubsetCoordinateBlowup
+import AlgebraicGeometry.Resolution.Blowups.PolynomialTransformIdeals
 import Mathlib.Algebra.MvPolynomial.Division
 
 /-! # Transverse Coordinate Boundary Transform -/

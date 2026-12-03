@@ -1,5 +1,5 @@
-import hierarchy.DescentPaidResetRecipes
-import hierarchy.DescentBatchedReentry
+import Hierarchy.DescentPaidResetRecipes
+import Hierarchy.DescentBatchedReentry
 
 namespace OAI
 /-! # The actual scheduled, powered reset preserves its full recipe-node allowance -/

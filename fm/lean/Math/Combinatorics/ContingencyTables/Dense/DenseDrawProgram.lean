@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseTrialProgram
-import combinatorics.contingency_tables.machines.FirstSuccessProgram
+import Combinatorics.ContingencyTables.Dense.DenseTrialProgram
+import Combinatorics.ContingencyTables.Machines.FirstSuccessProgram
 
 namespace OAI
 

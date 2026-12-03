@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.PairSpectrum
+import NumberTheory.Ostmann.Tree.PairSpectrum
 
 namespace OAI
 

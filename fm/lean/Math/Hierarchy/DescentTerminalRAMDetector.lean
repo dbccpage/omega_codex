@@ -1,6 +1,6 @@
-import hierarchy.TaggedShorterControlCost
-import hierarchy.TaggedShorterControlUnique
-import hierarchy.TaggedWideHost
+import Hierarchy.TaggedShorterControlCost
+import Hierarchy.TaggedShorterControlUnique
+import Hierarchy.TaggedWideHost
 
 namespace OAI
 /-! # The native CPU and predecessor detector with two public memory arrays -/

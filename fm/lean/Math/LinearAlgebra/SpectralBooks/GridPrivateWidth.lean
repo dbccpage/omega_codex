@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.DoubledGridPrices
+import LinearAlgebra.SpectralBooks.DoubledGridPrices
 
 /-! # Diagonal price on an arbitrary subset of one private grid -/
 

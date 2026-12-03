@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.AllocatedProductRadiusBudget
-import combinatorics.progressions.estimates.AllocatedNormalizedIdealCover
-import combinatorics.progressions.estimates.AllocatedNormalizedProductCover
-import combinatorics.progressions.sampling.AllocatedFullGridSpatialWeighted
+import Combinatorics.Progressions.Dynamics.AllocatedProductRadiusBudget
+import Combinatorics.Progressions.Estimates.AllocatedNormalizedIdealCover
+import Combinatorics.Progressions.Estimates.AllocatedNormalizedProductCover
+import Combinatorics.Progressions.Sampling.AllocatedFullGridSpatialWeighted
 
 namespace OAI
 

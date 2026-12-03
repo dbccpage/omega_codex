@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.RaySlots
+import NumberTheory.DirichletL.Detector.RaySlots
 
 namespace OAI
 

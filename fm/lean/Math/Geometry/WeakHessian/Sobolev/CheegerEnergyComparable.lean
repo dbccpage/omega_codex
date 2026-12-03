@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.ChangeLpLp
-import geometry.weak_hessian.sobolev.UpperGradientNormTendsto
+import Geometry.WeakHessian.LocalBounds.ChangeLpLp
+import Geometry.WeakHessian.Sobolev.UpperGradientNormTendsto
 
 namespace OAI
 

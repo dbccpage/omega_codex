@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.NormalRepresentationRange
-import analysis.kadison_kastler.ConcreteTraceHilbert
-import analysis.factor_generation.TraceTransport
+import Analysis.KadisonKastler.NormalRepresentationRange
+import Analysis.KadisonKastler.ConcreteTraceHilbert
+import Analysis.FactorGeneration.TraceTransport
 
 namespace OAI
 

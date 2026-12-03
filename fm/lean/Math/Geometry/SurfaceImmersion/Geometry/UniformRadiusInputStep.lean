@@ -1,9 +1,9 @@
-import geometry.surface_immersion.geometry.UniformRadiusFixedOrderStep
-import geometry.surface_immersion.geometry.ExactInputRecurrence
-import geometry.surface_immersion.atlas.AtlasInputBaseline
-import geometry.surface_immersion.geometry.NormalizedStepEnvelope
-import geometry.surface_immersion.geometry.FixedOrderThreshold
-import geometry.surface_immersion.geometry.ExactScaleOrdering
+import Geometry.SurfaceImmersion.Geometry.UniformRadiusFixedOrderStep
+import Geometry.SurfaceImmersion.Geometry.ExactInputRecurrence
+import Geometry.SurfaceImmersion.Atlas.AtlasInputBaseline
+import Geometry.SurfaceImmersion.Geometry.NormalizedStepEnvelope
+import Geometry.SurfaceImmersion.Geometry.FixedOrderThreshold
+import Geometry.SurfaceImmersion.Geometry.ExactScaleOrdering
 
 namespace OAI
 

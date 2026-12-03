@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.StripSubdivision
+import Analysis.LipschitzHilbert.Estimates.StripSubdivision
 
 namespace OAI
 

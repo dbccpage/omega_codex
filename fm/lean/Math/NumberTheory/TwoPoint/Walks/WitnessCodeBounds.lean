@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.WitnessSystemCodes
+import NumberTheory.TwoPoint.Walks.WitnessSystemCodes
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 namespace OAI

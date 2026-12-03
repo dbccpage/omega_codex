@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledBenesParallel
-import computability.near_square_root.PrecisionGridPassSpace
+import Computability.NearSquareRoot.CRTControlledBenesParallel
+import Computability.NearSquareRoot.PrecisionGridPassSpace
 
 /-! # A bounded physical sweep of strongly typed stages
 

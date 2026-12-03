@@ -1,6 +1,6 @@
-import analysis.fourier.square_function.Multiplier
-import analysis.fourier.square_function.Scaling
-import analysis.fourier.Estimates
+import Analysis.Fourier.SquareFunction.Multiplier
+import Analysis.Fourier.SquareFunction.Scaling
+import Analysis.Fourier.Estimates
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 noncomputable section

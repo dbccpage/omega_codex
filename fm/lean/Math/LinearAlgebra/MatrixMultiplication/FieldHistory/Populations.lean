@@ -1,8 +1,8 @@
-import linear_algebra.matrix_multiplication.field_construction.StageCLaw
-import linear_algebra.matrix_multiplication.field_construction.PopulationCounts
-import linear_algebra.matrix_multiplication.joint_extraction.Population
-import linear_algebra.matrix_multiplication.recovery.FiniteSchedule
-import linear_algebra.matrix_multiplication.recovery.PhysicalOrders
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.StageCLaw
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.PopulationCounts
+import LinearAlgebra.MatrixMultiplication.JointExtraction.Population
+import LinearAlgebra.MatrixMultiplication.Recovery.FiniteSchedule
+import LinearAlgebra.MatrixMultiplication.Recovery.PhysicalOrders
 import Mathlib.Data.Fintype.Sigma
 import Mathlib.Data.Fintype.Sum
 import Mathlib.Data.Fintype.Sets

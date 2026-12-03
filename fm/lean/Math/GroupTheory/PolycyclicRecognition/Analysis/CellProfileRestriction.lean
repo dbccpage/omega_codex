@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.OccupationSampling
-import group_theory.polycyclic_recognition.analysis.SupportedProbabilityRestriction
+import GroupTheory.PolycyclicRecognition.Analysis.OccupationSampling
+import GroupTheory.PolycyclicRecognition.Analysis.SupportedProbabilityRestriction
 
 namespace OAI
 

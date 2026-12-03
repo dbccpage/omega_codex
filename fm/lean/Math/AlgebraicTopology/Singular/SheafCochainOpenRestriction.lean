@@ -3,8 +3,8 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebraic_topology.sheaf.OpenSheafification
-import algebraic_topology.singular.SheafSubdivisionCochain
+import AlgebraicTopology.Sheaf.OpenSheafification
+import AlgebraicTopology.Singular.SheafSubdivisionCochain
 
 /-! # Sheaf Cochain Open Restriction -/
 

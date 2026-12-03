@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.EnlargementCost
+import NumberTheory.TotientAsymptotic.EnlargementCost
 import Mathlib.Analysis.PSeries
 
 namespace OAI

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.machines.MachineHorner
-import computability.max_cut.pcp.ProfileBridge
-import computability.max_cut.machines.MachineStateFrame
+import Computability.MaxCut.Machines.MachineHorner
+import Computability.MaxCut.PCP.ProfileBridge
+import Computability.MaxCut.Machines.MachineStateFrame
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.SwitchColumn
-import computability.multitape_weak_eth.FormulaExpansion
+import Computability.MultitapeWeakETH.SwitchColumn
+import Computability.MultitapeWeakETH.FormulaExpansion
 
 /-! # Recovering an original factor's Boolean value from its physical switch rows -/
 

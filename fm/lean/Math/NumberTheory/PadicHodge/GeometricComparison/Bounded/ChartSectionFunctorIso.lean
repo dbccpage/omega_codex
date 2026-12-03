@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded.GeometricOpenSections
-import number_theory.padic_hodge.integral_comparison.bounded.ChartOpenImage
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.GeometricOpenSections
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.ChartOpenImage
 
 /-! # Chart Section Functor Iso -/
 

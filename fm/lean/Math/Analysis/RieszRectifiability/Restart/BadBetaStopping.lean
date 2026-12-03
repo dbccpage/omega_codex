@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.SupportDescendantCountable
-import analysis.riesz_rectifiability.packing.OriginalADBetaPacking
-import analysis.riesz_rectifiability.nets.CountableCellMultiplicity
+import Analysis.RieszRectifiability.Foundations.SupportDescendantCountable
+import Analysis.RieszRectifiability.Packing.OriginalADBetaPacking
+import Analysis.RieszRectifiability.Nets.CountableCellMultiplicity
 
 namespace OAI
 

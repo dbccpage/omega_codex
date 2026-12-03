@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.SuppliedDivisorCircuit
-import computability.quantum_factoring.UniversalSplit
+import Computability.QuantumFactoring.SuppliedDivisorCircuit
+import Computability.QuantumFactoring.UniversalSplit
 
 namespace OAI
 

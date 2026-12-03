@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.LoopDensityCompact
+import Geometry.SurfaceImmersion.Primitive.LoopDensityCompact
 
 namespace OAI
 

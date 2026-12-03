@@ -1,9 +1,9 @@
 import Mathlib
-import ring_theory.multiplicity.ComplexEstimateAllModule
-import ring_theory.multiplicity.DuttaPerfectionValue
-import ring_theory.multiplicity.ReductionMultiplicity
-import ring_theory.multiplicity.ScalarExtensionDepth
-import ring_theory.multiplicity.ShortRankEuler
+import RingTheory.Multiplicity.ComplexEstimateAllModule
+import RingTheory.Multiplicity.DuttaPerfectionValue
+import RingTheory.Multiplicity.ReductionMultiplicity
+import RingTheory.Multiplicity.ScalarExtensionDepth
+import RingTheory.Multiplicity.ShortRankEuler
 
 namespace OAI
 

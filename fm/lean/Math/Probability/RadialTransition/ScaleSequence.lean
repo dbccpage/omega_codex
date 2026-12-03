@@ -1,4 +1,4 @@
-import probability.radial_transition.FamilyControls
+import Probability.RadialTransition.FamilyControls
 
 namespace OAI
 

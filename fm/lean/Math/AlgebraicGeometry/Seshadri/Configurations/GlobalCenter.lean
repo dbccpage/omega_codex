@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.divisors.CenteredSections
-import algebraic_geometry.seshadri.projective.QuarticSubsystem
-import algebraic_geometry.seshadri.configurations.AffineCenter
+import AlgebraicGeometry.Seshadri.Divisors.CenteredSections
+import AlgebraicGeometry.Seshadri.Projective.QuarticSubsystem
+import AlgebraicGeometry.Seshadri.Configurations.AffineCenter
 
 namespace OAI
 

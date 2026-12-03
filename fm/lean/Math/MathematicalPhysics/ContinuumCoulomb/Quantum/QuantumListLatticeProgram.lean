@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumListLattice
-import mathematical_physics.continuum_coulomb.quantum.QuantumListMergeProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListLattice
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListMergeProgram
 
 namespace OAI
 

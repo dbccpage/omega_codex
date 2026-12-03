@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterCompletedRightGrowth
-import number_theory.ostmann.characters.CharacterRootNumberBound
+import NumberTheory.Ostmann.Characters.CharacterCompletedRightGrowth
+import NumberTheory.Ostmann.Characters.CharacterRootNumberBound
 
 namespace OAI
 

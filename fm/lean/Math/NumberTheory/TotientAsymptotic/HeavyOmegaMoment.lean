@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FullOmegaMoment
+import NumberTheory.TotientAsymptotic.FullOmegaMoment
 
 namespace OAI
 

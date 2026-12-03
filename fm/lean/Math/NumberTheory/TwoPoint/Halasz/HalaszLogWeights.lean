@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszNormalizedDoubleMoment
-import number_theory.two_point.halasz.HalaszLogCoefficients
+import NumberTheory.TwoPoint.Halasz.HalaszNormalizedDoubleMoment
+import NumberTheory.TwoPoint.Halasz.HalaszLogCoefficients
 
 namespace OAI
 

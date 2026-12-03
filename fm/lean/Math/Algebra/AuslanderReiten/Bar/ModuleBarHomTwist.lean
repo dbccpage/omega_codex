@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.bar.ModuleBarTwistCocycle
-import algebra.auslander_reiten.hom_complex.HomCochainScalar
+import Algebra.AuslanderReiten.Bar.ModuleBarTwistCocycle
+import Algebra.AuslanderReiten.HomComplex.HomCochainScalar
 
 namespace OAI
 

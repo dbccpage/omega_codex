@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PairedMatrixProjection
+import Analysis.KadisonKastler.PairedMatrixProjection
 
 namespace OAI
 

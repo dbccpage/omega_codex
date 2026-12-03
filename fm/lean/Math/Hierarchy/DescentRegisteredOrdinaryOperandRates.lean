@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredOrdinaryStep
-import hierarchy.DescentDatedOrdinaryOperands
-import hierarchy.DescentDatedPriorOperandRate
-import hierarchy.DescentOrdinaryFinalRate
+import Hierarchy.DescentRegisteredOrdinaryStep
+import Hierarchy.DescentDatedOrdinaryOperands
+import Hierarchy.DescentDatedPriorOperandRate
+import Hierarchy.DescentOrdinaryFinalRate
 
 namespace OAI
 /-! # Finite address rates for the three ordinary operand books at their actual pitches -/

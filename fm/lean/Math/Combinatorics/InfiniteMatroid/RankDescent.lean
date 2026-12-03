@@ -1,4 +1,4 @@
-import combinatorics.infinite_matroid.DoubleRay
+import Combinatorics.InfiniteMatroid.DoubleRay
 
 namespace OAI
 

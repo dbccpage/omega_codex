@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.BooleanCubeGoodMass
+import Combinatorics.Progressions.Probability.BooleanCubeGoodMass
 
 namespace OAI
 

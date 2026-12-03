@@ -1,5 +1,5 @@
-import group_theory.boone_higman.Affine
-import group_theory.boone_higman.AlgebraPresentations
+import GroupTheory.BooneHigman.Affine
+import GroupTheory.BooneHigman.AlgebraPresentations
 
 namespace OAI
 

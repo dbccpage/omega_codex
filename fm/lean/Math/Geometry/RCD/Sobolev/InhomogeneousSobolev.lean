@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.NormalizedL2SobolevMoment
+import Geometry.RCD.Coordinates.NormalizedL2SobolevMoment
 
 namespace OAI
 

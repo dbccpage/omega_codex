@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.SmoothHilbert
+import Analysis.LipschitzEquivalence.SmoothHilbert
 
 namespace OAI
 

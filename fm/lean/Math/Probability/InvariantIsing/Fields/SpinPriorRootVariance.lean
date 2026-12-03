@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.SpinPriorLabeledMoments
-import probability.invariant_ising.arrays.NSpinTensorRootVariance
+import Probability.InvariantIsing.Fields.SpinPriorLabeledMoments
+import Probability.InvariantIsing.Arrays.NSpinTensorRootVariance
 
 namespace OAI
 

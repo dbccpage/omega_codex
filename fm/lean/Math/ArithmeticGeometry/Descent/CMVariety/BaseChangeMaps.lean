@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.ComplexParameter
-import arithmetic_geometry.descent.cm_variety.SmoothIntrinsicPointMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import ArithmeticGeometry.Descent.CMVariety.ComplexParameter
+import ArithmeticGeometry.Descent.CMVariety.SmoothIntrinsicPointMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Base Change Maps -/
 

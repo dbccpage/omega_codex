@@ -1,4 +1,4 @@
-import computability.border_vnp.DecisionRecipe
+import Computability.BorderVNP.DecisionRecipe
 import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
 
 /-! # Finite component decomposition in affine recipe coordinates

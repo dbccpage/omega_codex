@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTCharacterLambert
-import number_theory.two_point.short_intervals.MRTCharacterHarmonic
-import number_theory.two_point.short_intervals.MRTQuadraticKernel
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterLambert
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterHarmonic
+import NumberTheory.TwoPoint.ShortIntervals.MRTQuadraticKernel
 
 namespace OAI
 

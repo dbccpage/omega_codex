@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.CoefficientCoordinates
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.RefinedCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.CoefficientCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.RefinedCoefficient
 
 /-! # Refined Coefficient -/
 

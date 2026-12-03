@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.geometric.AffineHomology
-import number_theory.padic_hodge.integral_comparison.FormalCoproductQuasiIso
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Total
-import number_theory.padic_hodge.geometric_comparison.TotalFlip
-import algebraic_topology.de_rham.comparison.DoubleComplexMap
+import NumberTheory.PadicHodge.IntegralComparison.Geometric.AffineHomology
+import NumberTheory.PadicHodge.IntegralComparison.FormalCoproductQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Total
+import NumberTheory.PadicHodge.GeometricComparison.TotalFlip
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexMap
 
 /-! # Quasi Iso -/
 

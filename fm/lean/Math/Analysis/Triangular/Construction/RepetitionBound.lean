@@ -1,4 +1,4 @@
-import analysis.triangular.construction.Repetition
+import Analysis.Triangular.Construction.Repetition
 
 namespace OAI
 

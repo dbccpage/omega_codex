@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.replicas.TripleTailValue
-import probability.sk_barriers.scalar.VectorAverageRegular
+import Probability.SKBarriers.Replicas.TripleTailValue
+import Probability.SKBarriers.Scalar.VectorAverageRegular
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPublicParentRaster
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentResetPublicParentRaster
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # The two shared public geometry words used by every reset parent raster -/

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.VelocityClosedGraph
-import number_theory.duke_prime_degree.geometry.CountableWeakKernel
+import NumberTheory.DukePrimeDegree.Dynamics.VelocityClosedGraph
+import NumberTheory.DukePrimeDegree.Geometry.CountableWeakKernel
 
 namespace OAI
 

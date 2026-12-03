@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.StripProjection
+import Combinatorics.HoneycombChords.StripProjection
 
 namespace OAI
 

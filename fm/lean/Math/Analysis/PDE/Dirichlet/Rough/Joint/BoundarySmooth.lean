@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.parameter.HalfspaceSmooth
-import analysis.pde.dirichlet.ParameterTangentJetReindex
+import Analysis.PDE.Dirichlet.Rough.Parameter.HalfspaceSmooth
+import Analysis.PDE.Dirichlet.ParameterTangentJetReindex
 
 noncomputable section
 open Set

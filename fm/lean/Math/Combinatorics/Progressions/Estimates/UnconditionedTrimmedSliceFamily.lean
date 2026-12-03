@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CanonicalUnconditionedScalarTransfer
-import combinatorics.progressions.probability.CanonicalScalarFamilyMass
+import Combinatorics.Progressions.Estimates.CanonicalUnconditionedScalarTransfer
+import Combinatorics.Progressions.Probability.CanonicalScalarFamilyMass
 
 namespace OAI
 

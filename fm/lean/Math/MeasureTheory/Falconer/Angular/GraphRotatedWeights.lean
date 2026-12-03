@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphActualTransport
+import MeasureTheory.Falconer.Graphs.GraphActualTransport
 
 namespace OAI
 

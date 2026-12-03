@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.PointClass
-import algebraic_geometry.abelian_moduli.reference_family.reference.DualHolomorphicInjection
-import algebraic_geometry.abelian_moduli.reference_family.reference.IsogenyKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.PointClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.DualHolomorphicInjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.IsogenyKernel
 
 /-! # Descended Holomorphic Class -/
 

@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.RestrictedWedge
-import algebraic_topology.kunneth.RestrictedFormsZero
+import AlgebraicTopology.Kunneth.RestrictedWedge
+import AlgebraicTopology.Kunneth.RestrictedFormsZero
 
 /-! # Restricted Wedge Naturality -/
 

@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.PositiveFoliation
+import Analysis.BernoulliCone.PositiveFoliation
 
 namespace OAI
 

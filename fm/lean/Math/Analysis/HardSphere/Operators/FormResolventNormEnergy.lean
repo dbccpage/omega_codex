@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.operators.KilledTransitionFormHeat
-import analysis.hard_sphere.collisions.IteratedInsertion
+import Analysis.HardSphere.Operators.KilledTransitionFormHeat
+import Analysis.HardSphere.Collisions.IteratedInsertion
 
 namespace OAI
 

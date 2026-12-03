@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.IntGeometricSum
-import analysis.lipschitz_hilbert.estimates.FiniteEnergySchur
-import analysis.lipschitz_hilbert.trees.DyadicLineGrid
+import Analysis.LipschitzHilbert.Estimates.IntGeometricSum
+import Analysis.LipschitzHilbert.Estimates.FiniteEnergySchur
+import Analysis.LipschitzHilbert.Trees.DyadicLineGrid
 
 namespace OAI
 

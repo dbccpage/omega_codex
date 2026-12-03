@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.kernel_frame.Comparison
-import algebraic_geometry.picard.poincare_bundle.line.SymmetryFibers
+import AlgebraicGeometry.Picard.PoincareBundle.KernelFrame.Comparison
+import AlgebraicGeometry.Picard.PoincareBundle.Line.SymmetryFibers
 
 /-! # Kernel Frame Symmetry Value -/
 

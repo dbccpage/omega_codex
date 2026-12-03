@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.FirstPaperContextTransport
-import combinatorics.contingency_tables.transport.IntegerGraphTruncation
+import Combinatorics.ContingencyTables.Sampling.FirstPaperContextTransport
+import Combinatorics.ContingencyTables.Transport.IntegerGraphTruncation
 
 namespace OAI
 

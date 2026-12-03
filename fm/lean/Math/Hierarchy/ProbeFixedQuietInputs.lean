@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedNativeStockRun
-import hierarchy.ProtocolRAMCalendarRemainders
+import Hierarchy.ProbeFixedNativeStockRun
+import Hierarchy.ProtocolRAMCalendarRemainders
 
 namespace OAI
 /-! # Original static tables at a particular slot of the fixed chronological run -/

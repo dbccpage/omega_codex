@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.GlobalFunctionResidue
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CrystallineDegreeZeroTorsion
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CrystallineFiniteness
-import number_theory.padic_hodge.period_invariants.PrincipalAdicLinearCriterion
-import number_theory.padic_hodge.integral_comparison.global_function.CrystallineGeneration
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.GlobalFunctionResidue
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CrystallineDegreeZeroTorsion
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CrystallineFiniteness
+import NumberTheory.PadicHodge.PeriodInvariants.PrincipalAdicLinearCriterion
+import NumberTheory.PadicHodge.IntegralComparison.GlobalFunction.CrystallineGeneration
 
 /-! # Crystalline Equivalence -/
 

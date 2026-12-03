@@ -1,6 +1,6 @@
-import probability.sle.gauge.PrescribedRadiusLevels
-import probability.sle.geometry.ArbitraryDiskTail
-import probability.sle.geometry.CenteredCellTail
+import Probability.SLE.Gauge.PrescribedRadiusLevels
+import Probability.SLE.Geometry.ArbitraryDiskTail
+import Probability.SLE.Geometry.CenteredCellTail
 
 namespace OAI
 

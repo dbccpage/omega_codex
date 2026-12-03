@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceMaskPair
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceMaskSpectator
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceMaskPair
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceMaskSpectator
 
 namespace OAI
 

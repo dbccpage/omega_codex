@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometrySignedMetadata
-import computability.border_vnp.CellPacketGeometryOriginalDelivery
+import Computability.BorderVNP.CellPacketGeometrySignedMetadata
+import Computability.BorderVNP.CellPacketGeometryOriginalDelivery
 
 /-! # Published signed pointers and cell-local received source metadata
 

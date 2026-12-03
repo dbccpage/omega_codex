@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.machines.BinaryExchangeProgram
-import combinatorics.contingency_tables.counting.CompanionBooleanPhase
-import combinatorics.contingency_tables.machines.ListWordProgram
-import combinatorics.contingency_tables.machines.FiniteWordDependent
+import Combinatorics.ContingencyTables.Machines.BinaryExchangeProgram
+import Combinatorics.ContingencyTables.Counting.CompanionBooleanPhase
+import Combinatorics.ContingencyTables.Machines.ListWordProgram
+import Combinatorics.ContingencyTables.Machines.FiniteWordDependent
 
 namespace OAI
 

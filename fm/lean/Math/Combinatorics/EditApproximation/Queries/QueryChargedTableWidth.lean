@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryChargedFamily
-import combinatorics.edit_approximation.queries.QueryWarmupWidth
-import combinatorics.edit_approximation.queries.QueryBoundedActiveCost
+import Combinatorics.EditApproximation.Queries.QueryChargedFamily
+import Combinatorics.EditApproximation.Queries.QueryWarmupWidth
+import Combinatorics.EditApproximation.Queries.QueryBoundedActiveCost
 
 namespace OAI
 

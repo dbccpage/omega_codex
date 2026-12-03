@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.SourceNormalRestriction
-import algebraic_geometry.cycle_class.thom.TangentNormalRestriction
-import algebraic_geometry.cycle_class.thom.Degree
+import AlgebraicGeometry.CycleClass.Thom.SourceNormalRestriction
+import AlgebraicGeometry.CycleClass.Thom.TangentNormalRestriction
+import AlgebraicGeometry.CycleClass.Thom.Degree
 
 /-! # Source Naturality -/
 

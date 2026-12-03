@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeDirectedInterval
+import Computability.BorderVNP.CubeDirectedInterval
 
 /-! # Native initialization of the directed cable interval scan
 

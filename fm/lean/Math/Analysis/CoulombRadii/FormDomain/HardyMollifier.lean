@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.RegularizedHardyField
+import Analysis.CoulombRadii.FormDomain.RegularizedHardyField
 
 namespace OAI
 

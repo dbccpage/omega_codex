@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.MutatedPureLine
+import Combinatorics.Chromatic.Walls.MutatedPureLine
 
 namespace OAI
 

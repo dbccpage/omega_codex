@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumManhattanSupport
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumManhattanSupport
 
 namespace OAI
 

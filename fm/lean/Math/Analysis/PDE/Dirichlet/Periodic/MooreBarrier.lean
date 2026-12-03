@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.periodic.Linearized
-import analysis.pde.dirichlet.periodic.Data
-import analysis.pde.dirichlet.moore.Divergence
-import analysis.pde.dirichlet.Continuity
+import Analysis.PDE.Dirichlet.Periodic.Linearized
+import Analysis.PDE.Dirichlet.Periodic.Data
+import Analysis.PDE.Dirichlet.Moore.Divergence
+import Analysis.PDE.Dirichlet.Continuity
 
 open Set Filter Module
 open scoped Topology Matrix.Norms.Elementwise ComplexOrder

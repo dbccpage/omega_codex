@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.OrderedTimes
-import probability.ballisticity.estimates.MartingaleExponentialSubmartingale
+import Probability.Ballisticity.Estimates.OrderedTimes
+import Probability.Ballisticity.Estimates.MartingaleExponentialSubmartingale
 
 namespace OAI
 

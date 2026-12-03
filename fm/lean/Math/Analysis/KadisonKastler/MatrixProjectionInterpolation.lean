@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TracialProjectionInterpolation
-import analysis.kadison_kastler.MatrixProjectionCuts
+import Analysis.KadisonKastler.TracialProjectionInterpolation
+import Analysis.KadisonKastler.MatrixProjectionCuts
 
 namespace OAI
 

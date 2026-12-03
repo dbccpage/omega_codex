@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded.SliceImage
-import number_theory.padic_hodge.integral_comparison.crystalline.ResolutionSections
-import number_theory.padic_hodge.integral_comparison.module.SheafExactSections
-import number_theory.padic_hodge.integral_comparison.LeftExactResolution
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.SliceImage
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ResolutionSections
+import NumberTheory.PadicHodge.IntegralComparison.Module.SheafExactSections
+import NumberTheory.PadicHodge.IntegralComparison.LeftExactResolution
 
 /-! # Image Resolution -/
 

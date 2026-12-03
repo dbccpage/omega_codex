@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.PathTolls
+import Analysis.CircleDomains.Topology.PathTolls
 import Mathlib.MeasureTheory.Measure.Sum
 import Mathlib.MeasureTheory.Measure.Dirac.Def
 import Mathlib.MeasureTheory.Measure.Dirac.Basic

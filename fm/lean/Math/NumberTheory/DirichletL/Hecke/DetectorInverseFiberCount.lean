@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DetectorFiberEnergy
-import number_theory.dirichlet_l.hecke.DetectorRowCount
+import NumberTheory.DirichletL.Hecke.DetectorFiberEnergy
+import NumberTheory.DirichletL.Hecke.DetectorRowCount
 
 namespace OAI
 

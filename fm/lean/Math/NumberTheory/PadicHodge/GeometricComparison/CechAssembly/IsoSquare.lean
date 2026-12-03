@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.Iso
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.TotalFunctor
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.Iso
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.TotalFunctor
 
 /-! # Iso Square -/
 

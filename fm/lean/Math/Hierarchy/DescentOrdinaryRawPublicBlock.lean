@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryModelPublicBooks
-import hierarchy.DescentQuotientPublicNumber
-import hierarchy.DescentReachedSourceOperand
+import Hierarchy.DescentOrdinaryModelPublicBooks
+import Hierarchy.DescentQuotientPublicNumber
+import Hierarchy.DescentReachedSourceOperand
 
 namespace OAI
 namespace Hierarchy.DescentBundleHistory

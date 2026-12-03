@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSignedSeedDecay
-import computability.border_vnp.DiagonalJointPlacement
-import computability.border_vnp.DiagonalExternalSewEnrichedLayout
+import Computability.BorderVNP.PackedSignedSeedDecay
+import Computability.BorderVNP.DiagonalJointPlacement
+import Computability.BorderVNP.DiagonalExternalSewEnrichedLayout
 
 /-! # The signed shortening processor fits the cube's full crossing budget
 

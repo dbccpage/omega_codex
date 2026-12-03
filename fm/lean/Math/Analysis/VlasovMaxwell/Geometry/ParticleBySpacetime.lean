@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.flow.ExtendedLorentz
+import Analysis.VlasovMaxwell.Flow.ExtendedLorentz
 
 namespace OAI
 

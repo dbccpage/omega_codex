@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleComparisonHalfRatio
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicComparison
-import algebraic_geometry.hodge_conjecture.theta_cycle.Comparison
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleComparisonHalfRatio
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicComparison
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Comparison
 
 /-! # Single Comparison -/
 

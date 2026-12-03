@@ -1,7 +1,7 @@
-import hierarchy.DescentScheduledReachedVenue
-import hierarchy.DescentProfiledResetControls
-import hierarchy.DescentProfiledSnapshotWordRoom
-import hierarchy.DescentScheduledCutPower
+import Hierarchy.DescentScheduledReachedVenue
+import Hierarchy.DescentProfiledResetControls
+import Hierarchy.DescentProfiledSnapshotWordRoom
+import Hierarchy.DescentScheduledCutPower
 
 namespace OAI
 /-! # A real profiled reset advances the signed and paid calendar in one common memory -/

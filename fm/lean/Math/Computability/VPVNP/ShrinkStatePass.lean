@@ -1,7 +1,7 @@
-import computability.vpvnp.ShrinkStep
-import computability.vpvnp.ShrinkingSlots
-import computability.vpvnp.SlotBundleNumbering
-import computability.vpvnp.ShrinkStateOutput
+import Computability.VPVNP.ShrinkStep
+import Computability.VPVNP.ShrinkingSlots
+import Computability.VPVNP.SlotBundleNumbering
+import Computability.VPVNP.ShrinkStateOutput
 
 /-!
 # A shrinking pass on a compressor state

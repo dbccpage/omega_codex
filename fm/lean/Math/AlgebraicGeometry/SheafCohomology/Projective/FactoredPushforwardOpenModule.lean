@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.FiniteFlatChartModule
-import arithmetic_geometry.ordinary_locus.openness.BaseOpenModuleTower
+import AlgebraicGeometry.SheafCohomology.Projective.FiniteFlatChartModule
+import ArithmeticGeometry.OrdinaryLocus.Openness.BaseOpenModuleTower
 
 /-! # Factored Pushforward Open Module -/
 

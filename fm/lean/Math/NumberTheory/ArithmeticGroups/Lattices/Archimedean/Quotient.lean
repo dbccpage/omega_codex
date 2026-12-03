@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.archimedean.ClosedImage
-import number_theory.arithmetic_groups.lattices.archimedean.IntegralDiscrete
+import NumberTheory.ArithmeticGroups.Lattices.Archimedean.ClosedImage
+import NumberTheory.ArithmeticGroups.Lattices.Archimedean.IntegralDiscrete
 
 /-! # Quotient -/
 

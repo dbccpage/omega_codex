@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MajorArcRational
-import number_theory.two_point.fourier.MajorArcPerturbation
+import NumberTheory.TwoPoint.Fourier.MajorArcRational
+import NumberTheory.TwoPoint.Fourier.MajorArcPerturbation
 
 namespace OAI
 

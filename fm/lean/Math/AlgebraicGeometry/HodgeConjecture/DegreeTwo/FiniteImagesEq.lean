@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
-import algebraic_geometry.foundations.scheme.ComplexPointExistence
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.Foundations.Scheme.ComplexPointExistence
 import Mathlib.Topology.Irreducible
 
 /-! # Finite Images Eq -/

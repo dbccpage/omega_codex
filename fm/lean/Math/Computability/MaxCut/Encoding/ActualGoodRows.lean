@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.encoding.MatrixCoordinates
-import computability.max_cut.games.RowErasureConcentration
+import Computability.MaxCut.Encoding.MatrixCoordinates
+import Computability.MaxCut.Games.RowErasureConcentration
 
 namespace OAI
 

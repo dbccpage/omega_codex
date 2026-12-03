@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTMeanSquare
-import number_theory.joint_dickman.analysis.MellinAngularEnergy
+import NumberTheory.TwoPointCorrelations.MRTMeanSquare
+import NumberTheory.JointDickman.Analysis.MellinAngularEnergy
 
 namespace OAI
 

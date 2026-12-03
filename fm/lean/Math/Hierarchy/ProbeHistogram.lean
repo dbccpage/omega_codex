@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.RawTiledTables
-import three_flat.diagonal.MotifHistogram
+import LinearAlgebra.SpectralBooks.RawTiledTables
+import ThreeFlat.Diagonal.MotifHistogram
 
 namespace OAI
 /-! # Histogram batching of the finite local replacements

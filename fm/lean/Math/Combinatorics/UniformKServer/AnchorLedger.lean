@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.ActualAnchorStep
-import combinatorics.uniform_k_server.ActualAnchorFiltering
-import combinatorics.uniform_k_server.LabelParkVariation
+import Combinatorics.UniformKServer.ActualAnchorStep
+import Combinatorics.UniformKServer.ActualAnchorFiltering
+import Combinatorics.UniformKServer.LabelParkVariation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.BoundedSupport
+import Computability.DegreeRigidity.Syntax.BoundedSupport
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.NormalizedCovariance
-import algebraic_geometry.hodge_conjecture.theta_cycle.SparseSpanning
-import algebraic_geometry.hodge_conjecture.theta_cycle.MovingTotalPeriod
-import algebraic_geometry.hodge_conjecture.theta_cycle.OscillatorPhaseOrder
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.NormalizedCovariance
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SparseSpanning
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.MovingTotalPeriod
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.OscillatorPhaseOrder
 
 /-! # Reindex Theta -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.thomas_fermi.TfExtendNonneg
-import analysis.coulomb_radii.random_fields.JointSlice
+import Analysis.CoulombRadii.ThomasFermi.TfExtendNonneg
+import Analysis.CoulombRadii.RandomFields.JointSlice
 
 namespace OAI
 

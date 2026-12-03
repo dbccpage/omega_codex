@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.ActualBaseMinors
-import analysis.affine_bernstein.LogMassWeight
-import analysis.affine_bernstein.WeightedMassUpper
+import Analysis.AffineBernstein.ActualBaseMinors
+import Analysis.AffineBernstein.LogMassWeight
+import Analysis.AffineBernstein.WeightedMassUpper
 
 namespace OAI
 

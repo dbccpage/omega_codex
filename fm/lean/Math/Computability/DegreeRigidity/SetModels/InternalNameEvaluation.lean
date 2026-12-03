@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.SourceTheory
-import computability.degree_rigidity.set_models.MostowskiCollapse
+import Computability.DegreeRigidity.Representation.SourceTheory
+import Computability.DegreeRigidity.SetModels.MostowskiCollapse
 
 namespace OAI
 

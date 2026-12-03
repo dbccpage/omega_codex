@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.LaminarTransport
-import combinatorics.uniform_k_server.TreeLeaves
+import Combinatorics.UniformKServer.LaminarTransport
+import Combinatorics.UniformKServer.TreeLeaves
 
 namespace OAI
 

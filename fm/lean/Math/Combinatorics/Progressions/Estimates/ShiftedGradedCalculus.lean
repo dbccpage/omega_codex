@@ -1,6 +1,6 @@
-import combinatorics.progressions.linear.DualLogarithmicDifferential
-import combinatorics.progressions.nilpotent.RealizedDualBCH
-import combinatorics.progressions.polynomial.ShiftedGradedPolynomial
+import Combinatorics.Progressions.Linear.DualLogarithmicDifferential
+import Combinatorics.Progressions.Nilpotent.RealizedDualBCH
+import Combinatorics.Progressions.Polynomial.ShiftedGradedPolynomial
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourcePhysicalAmplitudeMotion
-import analysis.lipschitz_hilbert.phase.SourcePredictableDecay
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalAmplitudeMotion
+import Analysis.LipschitzHilbert.Phase.SourcePredictableDecay
 
 namespace OAI
 

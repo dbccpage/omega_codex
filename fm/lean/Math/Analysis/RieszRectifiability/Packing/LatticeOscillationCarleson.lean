@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.LatticeMassPacking
-import analysis.riesz_rectifiability.nets.BadCellTestFamily
-import analysis.riesz_rectifiability.packing.RieszOscillationPacking
+import Analysis.RieszRectifiability.Packing.LatticeMassPacking
+import Analysis.RieszRectifiability.Nets.BadCellTestFamily
+import Analysis.RieszRectifiability.Packing.RieszOscillationPacking
 
 namespace OAI
 

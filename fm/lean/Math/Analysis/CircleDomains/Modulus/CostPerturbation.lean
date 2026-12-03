@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.AdmissiblePathCost
-import analysis.circle_domains.probability.CountableVisitNorm
-import analysis.circle_domains.selection.CodeBarycenterDensities
+import Analysis.CircleDomains.Modulus.AdmissiblePathCost
+import Analysis.CircleDomains.Probability.CountableVisitNorm
+import Analysis.CircleDomains.Selection.CodeBarycenterDensities
 
 namespace OAI
 

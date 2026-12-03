@@ -1,4 +1,4 @@
-import hierarchy.DescentSparseWordOrder
+import Hierarchy.DescentSparseWordOrder
 
 namespace OAI
 /-! # One pass over all sorted items computes every local contact offset -/

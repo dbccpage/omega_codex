@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.split_tangent.FoliationLeaves
+import Geometry.SplitTangent.FoliationLeaves
 
 namespace OAI
 

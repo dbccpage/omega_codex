@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.ExternalTensorModule
+import Algebra.AuslanderReiten.Tensor.ExternalTensorModule
 import Mathlib.Algebra.Module.Projective
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 import Mathlib.LinearAlgebra.Finsupp.Pi

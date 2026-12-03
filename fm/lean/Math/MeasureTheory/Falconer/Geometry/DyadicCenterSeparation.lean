@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ScaledDyadicPacking
+import MeasureTheory.Falconer.Geometry.ScaledDyadicPacking
 
 namespace OAI
 

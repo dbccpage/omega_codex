@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ScheduleGraphInvariants
-import number_theory.ostmann.construction.ScheduleWordSlots
-import number_theory.ostmann.construction.TransferCompletePhase
+import NumberTheory.Ostmann.Construction.ScheduleGraphInvariants
+import NumberTheory.Ostmann.Construction.ScheduleWordSlots
+import NumberTheory.Ostmann.Construction.TransferCompletePhase
 
 namespace OAI
 

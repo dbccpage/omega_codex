@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.HistogramWindowOverlap
+import NumberTheory.JointDickman.Counting.HistogramWindowOverlap
 
 namespace OAI
 

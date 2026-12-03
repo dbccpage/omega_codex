@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.TangentChartTemplates
-import group_theory.simple_amenable.arithmetic.ConcurrentDenominators
+import GroupTheory.SimpleAmenable.PolygonGeometry.TangentChartTemplates
+import GroupTheory.SimpleAmenable.Arithmetic.ConcurrentDenominators
 
 namespace OAI
 

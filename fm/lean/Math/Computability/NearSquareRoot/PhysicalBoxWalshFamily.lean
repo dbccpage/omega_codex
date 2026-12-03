@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalBoxWalshFrames
-import computability.near_square_root.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.PhysicalBoxWalshFrames
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
 
 /-! # One generated Walsh ticket command across all template indices
 

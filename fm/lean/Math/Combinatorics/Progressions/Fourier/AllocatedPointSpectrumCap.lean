@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedPhysicalPointMixture
+import Combinatorics.Progressions.Probability.AllocatedPhysicalPointMixture
 
 namespace OAI
 

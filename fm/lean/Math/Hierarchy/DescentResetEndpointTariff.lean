@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStencilCalendar
-import hierarchy.DescentGlobalControlRoom
+import Hierarchy.DescentResetStencilCalendar
+import Hierarchy.DescentGlobalControlRoom
 
 namespace OAI
 /-! # Bit cost of the post-Walsh re-packing and endpoint instructions at the selected public date -/

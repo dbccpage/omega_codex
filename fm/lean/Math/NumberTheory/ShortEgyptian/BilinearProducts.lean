@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.SamplePartitions
+import NumberTheory.ShortEgyptian.SamplePartitions
 
 namespace OAI
 

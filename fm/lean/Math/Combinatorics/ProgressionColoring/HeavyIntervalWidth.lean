@@ -1,7 +1,7 @@
-import combinatorics.progression_coloring.Dichotomy
-import combinatorics.progression_coloring.ClosestReturnEstimates
-import combinatorics.progression_coloring.ResidueFiber
-import combinatorics.progression_coloring.LabelFiber
+import Combinatorics.ProgressionColoring.Dichotomy
+import Combinatorics.ProgressionColoring.ClosestReturnEstimates
+import Combinatorics.ProgressionColoring.ResidueFiber
+import Combinatorics.ProgressionColoring.LabelFiber
 import Mathlib.Tactic.FieldSimp
 
 namespace OAI

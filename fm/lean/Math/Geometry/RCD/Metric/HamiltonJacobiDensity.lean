@@ -1,5 +1,5 @@
-import geometry.rcd.metric.LocalDensityOrder
-import analysis.rcd_heat.ExistingAnalytic
+import Geometry.RCD.Metric.LocalDensityOrder
+import Analysis.RCDHeat.ExistingAnalytic
 
 namespace OAI
 

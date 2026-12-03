@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.quadratic_sieve.SpatialDerivatives
-import number_theory.dirichlet_l.cubic_sieve.FirstCoreCutoff
+import NumberTheory.DirichletL.QuadraticSieve.SpatialDerivatives
+import NumberTheory.DirichletL.CubicSieve.FirstCoreCutoff
 
 namespace OAI
 

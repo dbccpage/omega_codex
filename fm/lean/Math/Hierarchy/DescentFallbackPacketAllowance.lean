@@ -1,5 +1,5 @@
-import hierarchy.DescentFallbackPeriodInputs
-import hierarchy.DescentPackedFallbackAllowance
+import Hierarchy.DescentFallbackPeriodInputs
+import Hierarchy.DescentPackedFallbackAllowance
 
 namespace OAI
 /-! # Width of the actual fallback source packet and of its five private output fields -/

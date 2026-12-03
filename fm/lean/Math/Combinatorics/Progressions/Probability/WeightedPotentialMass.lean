@@ -1,6 +1,6 @@
 import Mathlib.Algebra.MvPolynomial.Eval
-import combinatorics.progressions.polynomial.RealPolynomialEvaluationMass
-import combinatorics.progressions.polynomial.WeightedPolynomialPotential
+import Combinatorics.Progressions.Polynomial.RealPolynomialEvaluationMass
+import Combinatorics.Progressions.Polynomial.WeightedPolynomialPotential
 
 namespace OAI
 

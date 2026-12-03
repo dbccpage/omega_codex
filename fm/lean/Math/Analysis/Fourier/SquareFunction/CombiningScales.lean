@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.CombiningEnvelopes
+import Analysis.Fourier.SquareFunction.CombiningEnvelopes
 
 open OAI.Analysis.Fourier.Wave
 

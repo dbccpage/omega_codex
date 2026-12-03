@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.L2WeakSubsequence
-import analysis.circle_domains.sobolev.SphericalGradientEnergyNorm
+import Analysis.CircleDomains.Sobolev.L2WeakSubsequence
+import Analysis.CircleDomains.Sobolev.SphericalGradientEnergyNorm
 
 namespace OAI
 

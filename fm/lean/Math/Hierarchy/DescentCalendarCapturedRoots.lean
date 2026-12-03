@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarCandidateCapture
-import hierarchy.DescentCalendarOriginalPeers
-import hierarchy.DescentCalendarPrivatePages
+import Hierarchy.DescentCalendarCandidateCapture
+import Hierarchy.DescentCalendarOriginalPeers
+import Hierarchy.DescentCalendarPrivatePages
 
 namespace OAI
 /-! # Capture the original private root tables on the reached peer-prefix memory -/

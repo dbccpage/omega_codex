@@ -1,6 +1,6 @@
-import analysis.nonexpansive.CandidateLabels
-import analysis.nonexpansive.CandidateLevelHistory
-import analysis.nonexpansive.CandidateLedger
+import Analysis.Nonexpansive.CandidateLabels
+import Analysis.Nonexpansive.CandidateLevelHistory
+import Analysis.Nonexpansive.CandidateLedger
 
 namespace OAI
 

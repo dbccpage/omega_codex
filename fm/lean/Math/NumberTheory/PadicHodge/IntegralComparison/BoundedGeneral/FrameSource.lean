@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_general.FrameConstants
-import number_theory.padic_hodge.integral_comparison.constant_section.ComplexRestriction
-import number_theory.padic_hodge.integral_comparison.bounded_general.FrameGeometricSections
+import NumberTheory.PadicHodge.IntegralComparison.BoundedGeneral.FrameConstants
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.ComplexRestriction
+import NumberTheory.PadicHodge.IntegralComparison.BoundedGeneral.FrameGeometricSections
 
 /-! # Frame Source -/
 

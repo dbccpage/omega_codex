@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.tagged.Tags
+import LinearAlgebra.MatrixExponent.Tagged.Tags
 
 namespace OAI.LinearAlgebra.MatrixExponent.Lookup
 

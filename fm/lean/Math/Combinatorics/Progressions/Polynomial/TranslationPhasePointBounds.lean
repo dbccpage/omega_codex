@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.TranslationPhaseCharacterBounds
+import Combinatorics.Progressions.Fourier.TranslationPhaseCharacterBounds
 
 namespace OAI
 

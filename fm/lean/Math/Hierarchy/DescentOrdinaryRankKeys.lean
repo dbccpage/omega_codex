@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryDonorSources
-import hierarchy.DescentOrdinaryDonorPathWord
-import hierarchy.DescentParentFilterSource
+import Hierarchy.DescentOrdinaryDonorSources
+import Hierarchy.DescentOrdinaryDonorPathWord
+import Hierarchy.DescentParentFilterSource
 
 namespace OAI
 /-! The two original one-based path words are the only selector bits for

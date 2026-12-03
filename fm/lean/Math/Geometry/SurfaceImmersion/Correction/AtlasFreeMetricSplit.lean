@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.AtlasMetricExpansion
-import geometry.surface_immersion.correction.ChartedFreeMetricSplit
-import geometry.surface_immersion.correction.AtlasFreeOscillation
-import geometry.surface_immersion.geometry.TensorPlaneReconstruction
+import Geometry.SurfaceImmersion.Atlas.AtlasMetricExpansion
+import Geometry.SurfaceImmersion.Correction.ChartedFreeMetricSplit
+import Geometry.SurfaceImmersion.Correction.AtlasFreeOscillation
+import Geometry.SurfaceImmersion.Geometry.TensorPlaneReconstruction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaGaussianTail
-import number_theory.cubic_moment.estimates.ThetaHeatKernelBound
-import number_theory.cubic_moment.estimates.NormSeries
+import NumberTheory.CubicMoment.Theta.CubicThetaGaussianTail
+import NumberTheory.CubicMoment.Estimates.ThetaHeatKernelBound
+import NumberTheory.CubicMoment.Estimates.NormSeries
 
 namespace OAI
 

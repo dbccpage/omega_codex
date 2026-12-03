@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.JacobiLinearization
-import number_theory.arithmetic_groups.lattices.lie.DerivationDefect
+import NumberTheory.ArithmeticGroups.Lattices.JacobiLinearization
+import NumberTheory.ArithmeticGroups.Lattices.Lie.DerivationDefect
 
 /-! # Jacobi Tangent -/
 

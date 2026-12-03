@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereChartDifferenceBound
-import geometry.nodal_sets.charts.SphereChartFluxL2
+import Geometry.NodalSets.Charts.SphereChartDifferenceBound
+import Geometry.NodalSets.Charts.SphereChartFluxL2
 
 namespace OAI
 

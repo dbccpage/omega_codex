@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.AmbientDegreeActual
-import computability.degree_rigidity.set_models.ElementaryModelIdeal
+import Computability.DegreeRigidity.Representation.AmbientDegreeActual
+import Computability.DegreeRigidity.SetModels.ElementaryModelIdeal
 
 namespace OAI
 

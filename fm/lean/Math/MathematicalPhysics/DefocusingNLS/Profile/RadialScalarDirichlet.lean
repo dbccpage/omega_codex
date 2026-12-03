@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialTruncatedNonlinearity
-import mathematical_physics.defocusing_nls.profile.RadialShootingBarrier
-import mathematical_physics.defocusing_nls.profile.RadialMinimumPrinciple
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTruncatedNonlinearity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialShootingBarrier
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMinimumPrinciple
 import Mathlib.Topology.Order.IntermediateValue
 
 namespace OAI

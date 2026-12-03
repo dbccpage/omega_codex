@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.EigenvalueSum
+import Analysis.LiebThirring.EigenvalueSum
 
 namespace OAI
 

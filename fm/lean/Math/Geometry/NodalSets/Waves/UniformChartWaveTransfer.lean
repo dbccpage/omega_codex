@@ -1,9 +1,9 @@
-import geometry.nodal_sets.charts.ChartDerivativeTransfer
-import geometry.nodal_sets.charts.ChartNormComparison
-import geometry.nodal_sets.charts.UniformInverseChartBounds
-import geometry.nodal_sets.coefficients.LocalCoordinateResidual
-import geometry.nodal_sets.elliptic.OperatorLocality
-import geometry.nodal_sets.waves.ConstructedCoordinateWaves
+import Geometry.NodalSets.Charts.ChartDerivativeTransfer
+import Geometry.NodalSets.Charts.ChartNormComparison
+import Geometry.NodalSets.Charts.UniformInverseChartBounds
+import Geometry.NodalSets.Coefficients.LocalCoordinateResidual
+import Geometry.NodalSets.Elliptic.OperatorLocality
+import Geometry.NodalSets.Waves.ConstructedCoordinateWaves
 
 namespace OAI
 

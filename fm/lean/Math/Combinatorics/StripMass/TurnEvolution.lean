@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.TurnRhombus
+import Combinatorics.StripMass.TurnRhombus
 
 namespace OAI
 

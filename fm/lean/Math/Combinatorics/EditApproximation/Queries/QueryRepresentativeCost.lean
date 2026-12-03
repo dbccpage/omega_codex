@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryInitialSupportCost
-import combinatorics.edit_approximation.binary.BinaryCellReads
-import combinatorics.edit_approximation.binary.BinaryRepresentativeReads
+import Combinatorics.EditApproximation.Queries.QueryInitialSupportCost
+import Combinatorics.EditApproximation.Binary.BinaryCellReads
+import Combinatorics.EditApproximation.Binary.BinaryRepresentativeReads
 
 namespace OAI
 

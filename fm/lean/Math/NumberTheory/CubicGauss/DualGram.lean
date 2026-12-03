@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gauss.GramPoisson
-import number_theory.cubic_gauss.LaplaceBounds
+import NumberTheory.CubicGauss.GramPoisson
+import NumberTheory.CubicGauss.LaplaceBounds
 
 namespace OAI
 

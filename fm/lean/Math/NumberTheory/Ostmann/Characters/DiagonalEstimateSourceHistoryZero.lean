@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateCopiedCodesShells
-import number_theory.ostmann.characters.DiagonalEstimateSourceHistory
+import NumberTheory.Ostmann.Characters.DiagonalEstimateCopiedCodesShells
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSourceHistory
 
 namespace OAI
 

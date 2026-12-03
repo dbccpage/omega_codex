@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.PositiveSimpleLiftMul
-import topology.artin_groups.coxeter.CommonWeakPrefixMaximal
+import Topology.ArtinGroups.Harmonic.PositiveSimpleLiftMul
+import Topology.ArtinGroups.Coxeter.CommonWeakPrefixMaximal
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.RegularEvaluation
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.RegularEvaluation
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackContinuous
 
 /-! # Module Analytification -/

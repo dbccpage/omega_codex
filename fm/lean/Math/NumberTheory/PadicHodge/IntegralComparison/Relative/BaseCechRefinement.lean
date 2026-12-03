@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.relative_cech.RefinementQuasiIso
-import number_theory.padic_hodge.integral_comparison.relative_cech.Refinement
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.RefinementQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.Refinement
 
 /-! # Base Cech Refinement -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.BigCrystallineCohomology
-import number_theory.padic_hodge.geometric_comparison.crystalline.Topology
-import algebraic_geometry.crystalline.cohomology.witt.DividedPowers
+import NumberTheory.PadicHodge.IntegralComparison.BigCrystallineCohomology
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.Topology
+import AlgebraicGeometry.Crystalline.Cohomology.Witt.DividedPowers
 import Mathlib.RingTheory.WittVector.Compare
 
 /-! # Coefficient Adapter -/

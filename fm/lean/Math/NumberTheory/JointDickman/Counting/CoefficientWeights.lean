@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.ResidueSummatory
-import number_theory.joint_dickman.arithmetic.RoughDensityDerivative
+import NumberTheory.JointDickman.Probability.ResidueSummatory
+import NumberTheory.JointDickman.Arithmetic.RoughDensityDerivative
 
 namespace OAI
 

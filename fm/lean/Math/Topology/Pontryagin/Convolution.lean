@@ -1,5 +1,5 @@
-import topology.pontryagin.CcFubini
-import topology.pontryagin.Translation
+import Topology.Pontryagin.CcFubini
+import Topology.Pontryagin.Translation
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import Mathlib.Analysis.InnerProductSpace.Continuous

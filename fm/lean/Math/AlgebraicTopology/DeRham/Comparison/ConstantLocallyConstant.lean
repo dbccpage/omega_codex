@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.LocallyConstantSheaf
+import AlgebraicTopology.DeRham.Comparison.LocallyConstantSheaf
 import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 import Mathlib.CategoryTheory.Sites.LeftExact
 import Mathlib.CategoryTheory.Sites.ConstantSheaf

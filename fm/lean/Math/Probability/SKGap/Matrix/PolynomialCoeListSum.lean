@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.WordDiagUniform
-import probability.sk_gap.localization.LiteralSeriesLiftAppend
+import Probability.SKGap.Matrix.WordDiagUniform
+import Probability.SKGap.Localization.LiteralSeriesLiftAppend
 
 namespace OAI
 

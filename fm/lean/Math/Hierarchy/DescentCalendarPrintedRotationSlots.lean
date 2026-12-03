@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorRotationSlot
-import hierarchy.DescentPublicRotationROM
+import Hierarchy.DescentExteriorRotationSlot
+import Hierarchy.DescentPublicRotationROM
 
 namespace OAI
 /-! # The installed table and saved rotation for a scheduled ordinary or reset date -/

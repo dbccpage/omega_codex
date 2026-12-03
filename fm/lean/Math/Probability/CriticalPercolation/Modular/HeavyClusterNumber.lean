@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.clusters.FiniteClusterCover
-import probability.critical_percolation.clusters.GraphErgodicity
-import probability.critical_percolation.clusters.PercolationTail
-import probability.critical_percolation.criticality.FiniteEnergy
-import probability.critical_percolation.modular.ModularClusterMass
+import Probability.CriticalPercolation.Clusters.FiniteClusterCover
+import Probability.CriticalPercolation.Clusters.GraphErgodicity
+import Probability.CriticalPercolation.Clusters.PercolationTail
+import Probability.CriticalPercolation.Criticality.FiniteEnergy
+import Probability.CriticalPercolation.Modular.ModularClusterMass
 
 namespace OAI
 

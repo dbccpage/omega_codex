@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionDataReceipt
-import computability.border_vnp.TransmissionSourceRegion
+import Computability.BorderVNP.TransmissionDataReceipt
+import Computability.BorderVNP.TransmissionSourceRegion
 
 /-! # Reading the placed directory using the common public scheduler -/
 

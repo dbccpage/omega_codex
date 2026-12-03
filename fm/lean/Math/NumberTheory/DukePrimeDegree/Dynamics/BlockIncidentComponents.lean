@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.dynamics.BlockIncidentMautner
-import number_theory.duke_prime_degree.dynamics.AlmostInvariantComponents
-import number_theory.duke_prime_degree.dynamics.KernelStabilizerMeasurable
+import NumberTheory.DukePrimeDegree.Dynamics.BlockIncidentMautner
+import NumberTheory.DukePrimeDegree.Dynamics.AlmostInvariantComponents
+import NumberTheory.DukePrimeDegree.Dynamics.KernelStabilizerMeasurable
 
 namespace OAI
 

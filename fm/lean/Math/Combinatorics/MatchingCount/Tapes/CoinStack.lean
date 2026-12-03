@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.complexity.StackCompilerCost
-import combinatorics.matching_count.graphs.SafeTrace
+import Combinatorics.MatchingCount.Complexity.StackCompilerCost
+import Combinatorics.MatchingCount.Graphs.SafeTrace
 
 namespace OAI
 

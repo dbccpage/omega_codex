@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTNoSmallCount
-import number_theory.two_point.short_intervals.MRTFinalBinCount
-import number_theory.two_point.halasz.HalaszSparseCost
+import NumberTheory.TwoPoint.ShortIntervals.MRTNoSmallCount
+import NumberTheory.TwoPoint.ShortIntervals.MRTFinalBinCount
+import NumberTheory.TwoPoint.Halasz.HalaszSparseCost
 
 namespace OAI
 

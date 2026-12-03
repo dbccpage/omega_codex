@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.encoding.InputExpansion
-import combinatorics.thin_trees.sparsification.IterationRealization
+import Combinatorics.ThinTrees.Encoding.InputExpansion
+import Combinatorics.ThinTrees.Sparsification.IterationRealization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.IntegralKernelParameterChange
-import algebraic_geometry.isogenies.neighbor_counting.QuotientBaseChangeKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.IntegralKernelParameterChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.QuotientBaseChangeKernel
 
 /-! # Integral Canonical Quotient Kernel -/
 

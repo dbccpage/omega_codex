@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelPassMatrixTable
-import computability.near_square_root.KernelPassHermite
+import Computability.NearSquareRoot.KernelPassMatrixTable
+import Computability.NearSquareRoot.KernelPassHermite
 
 /-! # Frequency coordinates for streamed repair stages
 

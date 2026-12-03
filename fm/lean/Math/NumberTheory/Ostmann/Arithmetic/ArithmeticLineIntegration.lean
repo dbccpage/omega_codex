@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Totient
-import number_theory.ostmann.characters.PolynomialLineFlags
+import NumberTheory.Ostmann.Characters.PolynomialLineFlags
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.ballisticity.stationary.StationaryProfile
-import probability.ballisticity.stationary.ArrayMarkedIterate
-import probability.ballisticity.estimates.ProfileMeasureUpdate
-import probability.ballisticity.entropy.EntropyDensity
+import Probability.Ballisticity.Stationary.StationaryProfile
+import Probability.Ballisticity.Stationary.ArrayMarkedIterate
+import Probability.Ballisticity.Estimates.ProfileMeasureUpdate
+import Probability.Ballisticity.Entropy.EntropyDensity
 
 namespace OAI
 

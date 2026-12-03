@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.AdjointAlgebra
+import Analysis.HodgeTheory.Decomposition.AdjointAlgebra
 
 /-! # Adjoint Locality -/
 

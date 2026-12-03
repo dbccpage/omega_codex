@@ -1,6 +1,6 @@
-import hierarchy.DescentStaticTablePages
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentTerminalHeaderPrefixRAM
+import Hierarchy.DescentStaticTablePages
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentTerminalHeaderPrefixRAM
 
 namespace OAI
 /-! # Count the real matching pairs from the retained topology words -/

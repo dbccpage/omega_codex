@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.vertical.BilinearEquivariance
-import algebraic_geometry.picard.poincare_bundle.product.TransportGluing
-import algebraic_geometry.picard.poincare_bundle.vertical.ProductParameters
-import algebraic_geometry.picard.poincare_bundle.FiberBilinearGluing
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.BilinearEquivariance
+import AlgebraicGeometry.Picard.PoincareBundle.Product.TransportGluing
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.ProductParameters
+import AlgebraicGeometry.Picard.PoincareBundle.FiberBilinearGluing
 
 /-! # Product Gluing -/
 

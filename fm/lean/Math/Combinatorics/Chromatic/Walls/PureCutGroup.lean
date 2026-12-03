@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.NearCutGeometry
+import Combinatorics.Chromatic.QuantumTorus.NearCutGeometry
 
 namespace OAI
 

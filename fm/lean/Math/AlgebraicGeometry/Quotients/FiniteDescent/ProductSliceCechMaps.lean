@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.CubeSchemeCechPullback
-import algebraic_geometry.quotients.finite_descent.CubeProductRightSlice
-import algebraic_geometry.quotients.finite_descent.CubeProductCechCocycles
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeSchemeCechPullback
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductRightSlice
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductCechCocycles
 
 /-! # Product Slice Cech Maps -/
 

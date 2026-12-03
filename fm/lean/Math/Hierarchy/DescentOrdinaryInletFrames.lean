@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryAfterSigned
+import Hierarchy.DescentOrdinaryAfterSigned
 
 namespace OAI
 /-! # Readable intermediate memories of the native ordinary argument entrance -/

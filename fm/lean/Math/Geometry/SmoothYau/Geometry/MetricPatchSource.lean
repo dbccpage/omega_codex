@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.estimates.ScalarAffineDetNeZero
-import geometry.smooth_yau.limits.LocalMetricInverse
-import geometry.smooth_yau.smoothness.SobolevRepresentativeOrderCongr
+import Geometry.SmoothYau.Estimates.ScalarAffineDetNeZero
+import Geometry.SmoothYau.Limits.LocalMetricInverse
+import Geometry.SmoothYau.Smoothness.SobolevRepresentativeOrderCongr
 
 namespace OAI
 

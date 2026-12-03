@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.AugmentedRegularJet
-import algebraic_geometry.intersection_theory.projection_formula.JetProduct
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.AugmentedRegularJet
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.JetProduct
 
 /-! # Jet Ideal Generators -/
 

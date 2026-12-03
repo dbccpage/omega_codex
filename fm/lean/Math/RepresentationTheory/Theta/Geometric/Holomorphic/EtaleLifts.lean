@@ -1,5 +1,5 @@
-import algebraic_geometry.cycles.functoriality.IntrinsicEtale
-import geometry.complex_torus.riemann_projectivity.HolomorphicManifold
+import AlgebraicGeometry.Cycles.Functoriality.IntrinsicEtale
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicManifold
 
 /-! # Etale Lifts -/
 

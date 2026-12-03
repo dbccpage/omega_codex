@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.necessity.DensityResidual
-import geometry.ball_packing.necessity.OrbitRegularity
+import Geometry.BallPacking.Necessity.DensityResidual
+import Geometry.BallPacking.Necessity.OrbitRegularity
 
 namespace OAI
 

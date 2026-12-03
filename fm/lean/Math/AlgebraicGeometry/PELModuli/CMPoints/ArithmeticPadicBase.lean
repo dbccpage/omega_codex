@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.PointSpecialization
-import algebraic_geometry.pel_moduli.cm_points.ArithmeticBaseMaps
+import AlgebraicGeometry.PELModuli.CMPoints.PointSpecialization
+import AlgebraicGeometry.PELModuli.CMPoints.ArithmeticBaseMaps
 
 /-! # Arithmetic Padic Base -/
 

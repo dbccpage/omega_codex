@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ComplexWeightedConvolution
-import number_theory.cubic_moment.estimates.FirstUnsplitNeighborhood
-import number_theory.cubic_moment.estimates.BalancedUnsplitNeighborhood
+import NumberTheory.CubicMoment.Estimates.ComplexWeightedConvolution
+import NumberTheory.CubicMoment.Estimates.FirstUnsplitNeighborhood
+import NumberTheory.CubicMoment.Estimates.BalancedUnsplitNeighborhood
 
 namespace OAI
 

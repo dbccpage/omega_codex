@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.RealFiniteCoefficientL2Bound
-import geometry.nodal_sets.spectral.SphereEigenResolventForcing
+import Geometry.NodalSets.Coefficients.RealFiniteCoefficientL2Bound
+import Geometry.NodalSets.Spectral.SphereEigenResolventForcing
 
 namespace OAI
 

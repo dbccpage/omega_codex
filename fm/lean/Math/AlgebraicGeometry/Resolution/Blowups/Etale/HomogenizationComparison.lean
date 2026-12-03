@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.TaylorShift
-import algebraic_geometry.resolution.blowups.TaylorHomogenization
+import AlgebraicGeometry.Resolution.Blowups.Etale.TaylorShift
+import AlgebraicGeometry.Resolution.Blowups.TaylorHomogenization
 
 /-! # Homogenization Comparison -/
 

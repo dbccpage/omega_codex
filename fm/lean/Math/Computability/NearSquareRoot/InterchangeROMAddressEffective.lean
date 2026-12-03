@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMAddressCommand
-import computability.near_square_root.InterchangeROMEffectiveCell
-import computability.near_square_root.ScheduleGeneratorSyntaxFold
+import Computability.NearSquareRoot.InterchangeROMAddressCommand
+import Computability.NearSquareRoot.InterchangeROMEffectiveCell
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxFold
 
 /-! # Effective generation of variable pivot code
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.AnnihilatorRepresentation
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Assembly
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.AnnihilatorRepresentation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Assembly
 
 /-! # Paired Kernels -/
 

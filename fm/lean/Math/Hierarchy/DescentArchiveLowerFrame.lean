@@ -1,5 +1,5 @@
-import hierarchy.DescentArchivePadInputs
-import hierarchy.DescentPreviousOperandLimit
+import Hierarchy.DescentArchivePadInputs
+import Hierarchy.DescentPreviousOperandLimit
 
 namespace OAI
 /-! # All previous register values survive the lower-address frame of the next date -/

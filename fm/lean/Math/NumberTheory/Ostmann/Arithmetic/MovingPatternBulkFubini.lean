@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingPatternFrozenMultiplier
+import NumberTheory.Ostmann.Arithmetic.MovingPatternFrozenMultiplier
 
 namespace OAI
 

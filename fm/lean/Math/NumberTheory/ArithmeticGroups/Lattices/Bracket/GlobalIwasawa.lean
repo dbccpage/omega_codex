@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.GlobalSplitFilteredProduct
-import number_theory.arithmetic_groups.lattices.split.FilteredUnipotentDecomposition
+import NumberTheory.ArithmeticGroups.Lattices.GlobalSplitFilteredProduct
+import NumberTheory.ArithmeticGroups.Lattices.Split.FilteredUnipotentDecomposition
 
 /-! # Global Iwasawa -/
 

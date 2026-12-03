@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.AnnularResolutionSymbols
-import analysis.lipschitz_hilbert.fourier.VerticalBinReconstruction
-import analysis.lipschitz_hilbert.estimates.CompactMollificationL2
+import Analysis.LipschitzHilbert.Fourier.AnnularResolutionSymbols
+import Analysis.LipschitzHilbert.Fourier.VerticalBinReconstruction
+import Analysis.LipschitzHilbert.Estimates.CompactMollificationL2
 
 namespace OAI
 

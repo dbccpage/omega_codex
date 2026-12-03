@@ -1,5 +1,5 @@
-import three_flat.ram.TraceRawLookup
-import three_flat.ram.PhysicalInputPhases
+import ThreeFlat.RAM.TraceRawLookup
+import ThreeFlat.RAM.PhysicalInputPhases
 
 namespace OAI
 /-! # Installing the fixed native H row-reader arguments -/

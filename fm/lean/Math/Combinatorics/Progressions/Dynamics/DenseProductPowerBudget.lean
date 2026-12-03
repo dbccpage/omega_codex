@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.NearIntegerMultiples
+import Combinatorics.Progressions.Lattices.NearIntegerMultiples
 
 namespace OAI
 

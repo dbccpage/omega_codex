@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.ConstantSectionsOn
-import algebraic_geometry.abelian_moduli.reference_family.frame.Labels
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.GeometricLevel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ConstantSectionsOn
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.Labels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.GeometricLevel
 
 /-! # Universal Frames -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.PlanarPullbackMeasure
-import analysis.riesz_rectifiability.kernel.OscillationTests
+import Analysis.RieszRectifiability.Foundations.PlanarPullbackMeasure
+import Analysis.RieszRectifiability.Kernel.OscillationTests
 
 namespace OAI
 

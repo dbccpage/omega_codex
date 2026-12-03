@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.thomas_fermi.FirstFiber
+import Analysis.CoulombRadii.ThomasFermi.FirstFiber
 
 namespace OAI
 

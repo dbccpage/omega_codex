@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCrossProduct
-import algebraic_geometry.hodge_conjecture.degree_two.CrossQuotientSupport
-import algebraic_geometry.hodge_conjecture.degree_two.RationalSmallDescent
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeAlexanderWhitney
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCrossProduct
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CrossQuotientSupport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RationalSmallDescent
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeAlexanderWhitney
 
 /-! # Small Product Comparison -/
 

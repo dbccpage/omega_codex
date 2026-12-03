@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.AntiholomorphicDivergence
-import analysis.hodge_theory.decomposition.LocalAdjoint
-import analysis.hodge_theory.decomposition.LocalAdjointForm
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.AntiholomorphicDivergence
+import Analysis.HodgeTheory.Decomposition.LocalAdjoint
+import Analysis.HodgeTheory.Decomposition.LocalAdjointForm
 
 /-! # Holomorphic Integration By Parts -/
 

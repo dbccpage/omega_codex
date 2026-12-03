@@ -1,7 +1,7 @@
-import hierarchy.GridTopologyRAM
-import three_flat.ram.PhysicalExactRun
-import hierarchy.GridThroughOrdered
-import hierarchy.GridWiringNetwork
+import Hierarchy.GridTopologyRAM
+import ThreeFlat.RAM.PhysicalExactRun
+import Hierarchy.GridThroughOrdered
+import Hierarchy.GridWiringNetwork
 
 namespace OAI
 /-! # Native generation of every physical equality pointer -/

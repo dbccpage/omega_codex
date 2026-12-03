@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.SamplerAttempts
-import combinatorics.low_space_subset_sum.representation.RepresentationHistoryCoupling
+import Combinatorics.LowSpaceSubsetSum.Counting.SamplerAttempts
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationHistoryCoupling
 
 namespace OAI
 

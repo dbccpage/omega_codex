@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalExternalFragmentCables
-import computability.border_vnp.DiagonalReportPublishedExtent
-import computability.border_vnp.FiniteEvaluatorCubeHostRetention
+import Computability.BorderVNP.DiagonalExternalFragmentCables
+import Computability.BorderVNP.DiagonalReportPublishedExtent
+import Computability.BorderVNP.FiniteEvaluatorCubeHostRetention
 
 /-! # The host's cable rows after the actual placement, publication, and owned pass -/
 

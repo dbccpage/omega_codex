@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.BitRoundState
+import Optimization.LinearProgramming.Lattice.BitRoundState
 
 /-! Physical requests paired with their exact live continuations. -/
 namespace OAI

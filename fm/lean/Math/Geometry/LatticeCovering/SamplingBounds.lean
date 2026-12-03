@@ -1,4 +1,4 @@
-import geometry.lattice_covering.Sampling
+import Geometry.LatticeCovering.Sampling
 
 namespace OAI
 

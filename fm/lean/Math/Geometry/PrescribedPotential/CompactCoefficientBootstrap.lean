@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.QuasilinearFamilyBootstrap
+import Geometry.PrescribedPotential.QuasilinearFamilyBootstrap
 
 namespace OAI
 

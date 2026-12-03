@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorFixedMinimumLimit
-import probability.invariant_ising.cavity.CavityBasePerturbedLaw
+import Probability.InvariantIsing.Arrays.TensorFixedMinimumLimit
+import Probability.InvariantIsing.Cavity.CavityBasePerturbedLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.QuadraticBudget
-import measure_theory.falconer.angular.RadialStationaryProfile
+import MeasureTheory.Falconer.Estimates.QuadraticBudget
+import MeasureTheory.Falconer.Angular.RadialStationaryProfile
 
 namespace OAI
 

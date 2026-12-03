@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.ProjectiveClosedModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.RingMapBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.Families
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.ProjectiveClosedModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.RingMapBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.Families
 
 /-! # Model Projective Embedding -/
 

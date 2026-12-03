@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.cech.TermTensorInclusion
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.TermTensorInclusion
 
 /-! # Homogeneous Projection -/
 

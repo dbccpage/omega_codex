@@ -1,4 +1,4 @@
-import hierarchy.DescentCanonicalPeerProgram
+import Hierarchy.DescentCanonicalPeerProgram
 
 namespace OAI
 /-! # The three genuine observed raw peers survive on the compact trunk scalar input -/

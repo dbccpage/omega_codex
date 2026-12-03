@@ -1,5 +1,5 @@
-import probability.sle.PhysicalTransport
-import probability.sle.gauge.RibbonSurvival
+import Probability.SLE.PhysicalTransport
+import Probability.SLE.Gauge.RibbonSurvival
 
 namespace OAI
 

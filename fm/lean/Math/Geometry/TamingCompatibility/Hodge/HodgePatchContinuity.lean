@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.FourthMomentKernel
-import geometry.taming_compatibility.hodge.HodgeActualAngular
+import Geometry.TamingCompatibility.DifferentialForms.FourthMomentKernel
+import Geometry.TamingCompatibility.Hodge.HodgeActualAngular
 
 namespace OAI
 

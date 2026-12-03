@@ -1,4 +1,4 @@
-import computability.vpvnp.SlotPacking
+import Computability.VPVNP.SlotPacking
 
 /-!
 # Directed incidences at the thin endpoint

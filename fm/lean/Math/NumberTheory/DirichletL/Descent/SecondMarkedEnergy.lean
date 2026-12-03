@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondAssignedSum
+import NumberTheory.DirichletL.Descent.SecondAssignedSum
 
 namespace OAI
 

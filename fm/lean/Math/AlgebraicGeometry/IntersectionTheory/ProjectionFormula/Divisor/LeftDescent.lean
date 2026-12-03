@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.principal.Integral
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.Integral
 
 /-! # Left Descent -/
 

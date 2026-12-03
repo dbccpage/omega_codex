@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TracialSpatialGeometry
+import Analysis.KadisonKastler.TracialSpatialGeometry
 
 namespace OAI
 

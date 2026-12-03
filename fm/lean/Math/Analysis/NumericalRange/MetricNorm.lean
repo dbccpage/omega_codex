@@ -1,4 +1,4 @@
-import analysis.numerical_range.DensityComparison
+import Analysis.NumericalRange.DensityComparison
 
 namespace OAI
 

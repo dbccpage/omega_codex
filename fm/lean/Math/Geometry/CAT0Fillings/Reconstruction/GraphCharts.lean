@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.bv.JointPoincare
-import geometry.cat0_fillings.reconstruction.BorelAtoms
-import geometry.cat0_fillings.reconstruction.AtomCarrier
+import Geometry.CAT0Fillings.BV.JointPoincare
+import Geometry.CAT0Fillings.Reconstruction.BorelAtoms
+import Geometry.CAT0Fillings.Reconstruction.AtomCarrier
 
 namespace OAI
 

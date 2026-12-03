@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.CoordinatePartialFourier
-import representation_theory.weil.unitary_splitting.ArchimedeanQuadratic
-import representation_theory.weil.unitary_splitting.WeylMatrixCoefficients
+import RepresentationTheory.Weil.UnitarySplitting.CoordinatePartialFourier
+import RepresentationTheory.Weil.UnitarySplitting.ArchimedeanQuadratic
+import RepresentationTheory.Weil.UnitarySplitting.WeylMatrixCoefficients
 
 /-! # Real Weyl Coefficients -/
 

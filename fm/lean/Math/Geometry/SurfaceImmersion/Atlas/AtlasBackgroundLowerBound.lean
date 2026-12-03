@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.AtlasMetricLowerBound
-import geometry.surface_immersion.atlas.MetricReadBounds
-import geometry.surface_immersion.geometry.TensorPullbackNorm
-import geometry.surface_immersion.correction.GoodSmoothingAtlas
+import Geometry.SurfaceImmersion.Atlas.AtlasMetricLowerBound
+import Geometry.SurfaceImmersion.Atlas.MetricReadBounds
+import Geometry.SurfaceImmersion.Geometry.TensorPullbackNorm
+import Geometry.SurfaceImmersion.Correction.GoodSmoothingAtlas
 
 namespace OAI
 

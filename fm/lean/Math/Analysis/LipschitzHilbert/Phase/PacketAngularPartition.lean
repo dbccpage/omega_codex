@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.PacketAngularModel
-import analysis.lipschitz_hilbert.packets.PacketDataCrossValue
+import Analysis.LipschitzHilbert.Phase.PacketAngularModel
+import Analysis.LipschitzHilbert.Packets.PacketDataCrossValue
 
 namespace OAI
 

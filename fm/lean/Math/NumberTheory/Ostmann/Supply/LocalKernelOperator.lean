@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.KernelMoments
-import number_theory.ostmann.supply.LocalBlock
+import NumberTheory.Ostmann.Supply.KernelMoments
+import NumberTheory.Ostmann.Supply.LocalBlock
 
 namespace OAI
 

@@ -16,9 +16,9 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebra.de_rham.Basic
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.AnalyticSheaf
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.analysis.calculus.differential_form.ExactWedge
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.Algebra.DeRham.Basic
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.AnalyticSheaf
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.Analysis.Calculus.DifferentialForm.ExactWedge
 
 namespace OAI.AlgebraicGeometry.Hodge.AnalyticDifferentialForms
 

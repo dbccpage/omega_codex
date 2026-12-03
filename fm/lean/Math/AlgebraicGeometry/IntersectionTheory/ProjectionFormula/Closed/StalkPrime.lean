@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.TotalTorCoefficient
-import algebraic_geometry.intersection_theory.projection_formula.Truncation
-import algebraic_geometry.intersection_theory.projection_formula.stalk.DivisorSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.TotalTorCoefficient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Truncation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.DivisorSupport
 
 /-! # Stalk Prime -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.CanonicalGlobalCoefficientBound
-import algebraic_geometry.resolution.blowups.global.MinimalCoefficientBound
-import algebraic_geometry.resolution.blowups.global_surface.CenterIndependence
+import AlgebraicGeometry.Resolution.Blowups.CanonicalGlobalCoefficientBound
+import AlgebraicGeometry.Resolution.Blowups.Global.MinimalCoefficientBound
+import AlgebraicGeometry.Resolution.Blowups.GlobalSurface.CenterIndependence
 
 /-! # Canonical Surface Center -/
 

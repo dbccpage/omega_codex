@@ -1,4 +1,4 @@
-import combinatorics.second_neighborhood.Reindex
+import Combinatorics.SecondNeighborhood.Reindex
 import Mathlib.Data.Nat.Find
 
 namespace OAI

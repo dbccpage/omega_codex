@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationResidentMapLoop
-import computability.vpvnp.PairShrinkRoleStages
+import Computability.VPVNP.PairSimulationResidentMapLoop
+import Computability.VPVNP.PairShrinkRoleStages
 
 /-!
 # Exact parsing of a resident map loop

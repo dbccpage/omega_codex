@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryArgumentClippedFrame
-import hierarchy.DescentOrdinaryInletControls
-import hierarchy.DescentPhysicalOrdinaryReturn
-import hierarchy.DescentDatedOrdinaryFinal
+import Hierarchy.DescentOrdinaryArgumentClippedFrame
+import Hierarchy.DescentOrdinaryInletControls
+import Hierarchy.DescentPhysicalOrdinaryReturn
+import Hierarchy.DescentDatedOrdinaryFinal
 
 namespace OAI
 /-! Carry the issued prior role and donor chip banks to the actual ordinary primitive input. -/

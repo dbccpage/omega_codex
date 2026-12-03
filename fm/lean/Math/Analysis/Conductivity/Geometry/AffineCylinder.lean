@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.CollarLpPullback
-import analysis.conductivity.variational.AxialDecayL2
+import Analysis.Conductivity.Sobolev.CollarLpPullback
+import Analysis.Conductivity.Variational.AxialDecayL2
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentBundleScalar
+import Hierarchy.DescentBundleScalar
 
 namespace OAI
 /-! # Recovering actual affine slices from the per-reference occurrence fields -/

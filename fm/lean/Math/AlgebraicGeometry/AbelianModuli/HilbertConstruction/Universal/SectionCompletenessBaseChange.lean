@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.CompletenessPullbackComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.SectionFiberCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.CompletenessPullbackComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.SectionFiberCriterion
 
 /-! # Section Completeness Base Change -/
 

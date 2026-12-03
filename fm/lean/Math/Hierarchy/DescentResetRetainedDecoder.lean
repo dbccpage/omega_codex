@@ -1,6 +1,6 @@
-import hierarchy.DescentResetRetainedChart
-import hierarchy.DescentPackedNodeDigit
-import hierarchy.ProtocolRAMPortRanks
+import Hierarchy.DescentResetRetainedChart
+import Hierarchy.DescentPackedNodeDigit
+import Hierarchy.ProtocolRAMPortRanks
 
 namespace OAI
 /-! # Decode a compact chronological donor position and its first local hidden occurrence -/

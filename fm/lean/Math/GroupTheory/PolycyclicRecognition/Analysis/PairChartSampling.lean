@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.PairErgodic
+import GroupTheory.PolycyclicRecognition.Analysis.PairErgodic
 
 namespace OAI
 

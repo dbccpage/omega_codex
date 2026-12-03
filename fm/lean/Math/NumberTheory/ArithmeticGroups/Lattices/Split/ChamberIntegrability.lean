@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.KillingSplit
-import number_theory.arithmetic_groups.lattices.PolyhedralExponentialIntegrability
+import NumberTheory.ArithmeticGroups.Lattices.KillingSplit
+import NumberTheory.ArithmeticGroups.Lattices.PolyhedralExponentialIntegrability
 
 /-! # Chamber Integrability -/
 

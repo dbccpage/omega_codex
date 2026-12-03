@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedResidueSpatialDensity
+import Combinatorics.Progressions.Lattices.AllocatedResidueSpatialDensity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.scheme.FiniteDivisorDetection
-import algebraic_geometry.cycle_class.thom.Point
-import algebraic_geometry.cycle_class.thom.RationalFunctionBoundary
+import AlgebraicGeometry.CycleClass.Thom.Scheme.FiniteDivisorDetection
+import AlgebraicGeometry.CycleClass.Thom.Point
+import AlgebraicGeometry.CycleClass.Thom.RationalFunctionBoundary
 
 /-! # Principal Point Sum -/
 

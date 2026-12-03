@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationTensorTwists
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ZariskiSerreVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationTensorTwists
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ZariskiSerreVanishing
 
 /-! # Projective Serre Vanishing -/
 

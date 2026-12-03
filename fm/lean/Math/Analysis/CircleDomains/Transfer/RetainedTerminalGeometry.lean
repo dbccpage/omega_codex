@@ -1,6 +1,6 @@
-import analysis.circle_domains.transfer.GeometricCompletion
-import analysis.circle_domains.topology.CutoffCore
-import analysis.circle_domains.uniformization.FiniteCompletionUniformization
+import Analysis.CircleDomains.Transfer.GeometricCompletion
+import Analysis.CircleDomains.Topology.CutoffCore
+import Analysis.CircleDomains.Uniformization.FiniteCompletionUniformization
 
 namespace OAI
 

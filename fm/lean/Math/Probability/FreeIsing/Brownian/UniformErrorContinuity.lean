@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.UniformGrid
-import probability.free_ising.martingales.StrongMaximal
+import Probability.FreeIsing.Brownian.UniformGrid
+import Probability.FreeIsing.Martingales.StrongMaximal
 
 namespace OAI
 

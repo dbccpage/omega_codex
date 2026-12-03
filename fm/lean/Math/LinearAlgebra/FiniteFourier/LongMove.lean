@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.Force
+import LinearAlgebra.FiniteFourier.Force
 import Mathlib
 
 /-! # Moving the two input legs of the first phase to infinity -/

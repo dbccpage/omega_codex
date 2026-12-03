@@ -1,4 +1,4 @@
-import geometry.lattice_covering.Transport
+import Geometry.LatticeCovering.Transport
 
 namespace OAI
 

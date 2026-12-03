@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.MixedBounds
+import NumberTheory.Ostmann.Characters.MixedBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.sle.angle.TargetDiskVisit
-import probability.sle.mass.PositiveTraceMass
-import probability.sle.gauge.CenteredMomentJensen
+import Probability.SLE.Angle.TargetDiskVisit
+import Probability.SLE.Mass.PositiveTraceMass
+import Probability.SLE.Gauge.CenteredMomentJensen
 
 namespace OAI
 

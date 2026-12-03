@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalProjectedReportObservation
-import computability.border_vnp.DiagonalReplayReportAssembly
+import Computability.BorderVNP.DiagonalProjectedReportObservation
+import Computability.BorderVNP.DiagonalReplayReportAssembly
 
 /-! # The report opening and full report family at the selected physical writer -/
 

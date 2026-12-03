@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.GaloisCMType
-import algebraic_geometry.complex_multiplication.cm.PeriodHermitian
-import algebraic_geometry.complex_multiplication.cm.PeriodTorus
-import algebraic_geometry.complex_points.analytic.ProjectiveCharts
+import AlgebraicGeometry.ComplexMultiplication.GaloisCMType
+import AlgebraicGeometry.ComplexMultiplication.CM.PeriodHermitian
+import AlgebraicGeometry.ComplexMultiplication.CM.PeriodTorus
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveCharts
 import Mathlib.LinearAlgebra.SesquilinearForm.Star
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 

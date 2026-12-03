@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorSparseCellSections
-import computability.border_vnp.RoutingISAScheduleClockProducedInput
+import Computability.BorderVNP.FiniteEvaluatorSparseCellSections
+import Computability.BorderVNP.RoutingISAScheduleClockProducedInput
 
 /-! # Source intervals of the actual signed sparse tasks
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.MapRangeCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.MapRangeCriterion
 
 /-! # Iso Descent Criterion -/
 

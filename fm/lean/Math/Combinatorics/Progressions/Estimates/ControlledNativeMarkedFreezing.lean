@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.MarkedNativeFreezingBudget
-import combinatorics.progressions.lattices.UniformExternalMarkedAffineSliceFreezingDictionary
+import Combinatorics.Progressions.Dynamics.MarkedNativeFreezingBudget
+import Combinatorics.Progressions.Lattices.UniformExternalMarkedAffineSliceFreezingDictionary
 
 namespace OAI
 

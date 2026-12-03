@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.HessianScaledVelocity
-import geometry.rcd.sobolev.HessianActionLocality
-import geometry.rcd.metric.InwardLocality
+import Geometry.RCD.Sobolev.HessianScaledVelocity
+import Geometry.RCD.Sobolev.HessianActionLocality
+import Geometry.RCD.Metric.InwardLocality
 
 namespace OAI
 

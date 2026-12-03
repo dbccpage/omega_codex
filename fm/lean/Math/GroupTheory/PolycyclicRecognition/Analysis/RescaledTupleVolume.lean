@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialTupleCoordinates
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponentialOperations
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialTupleCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponentialOperations
 
 namespace OAI
 

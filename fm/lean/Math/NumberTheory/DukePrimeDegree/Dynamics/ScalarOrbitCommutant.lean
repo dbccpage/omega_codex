@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.PairedRootCentralizer
+import NumberTheory.DukePrimeDegree.Dynamics.PairedRootCentralizer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationMapResidentAgreement
-import computability.vpvnp.PairSimulationAnchorDecode
+import Computability.VPVNP.PairSimulationMapResidentAgreement
+import Computability.VPVNP.PairSimulationAnchorDecode
 
 /-!
 # Executing the grouped motif's selector phase in private memory

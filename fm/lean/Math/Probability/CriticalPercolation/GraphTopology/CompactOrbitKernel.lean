@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.graph_topology.GraphNeighborhoodCompact
-import probability.critical_percolation.graph_geometry.NormalOrbitAction
-import probability.critical_percolation.graph_geometry.LocallyConnectedActionKernel
+import Probability.CriticalPercolation.GraphTopology.GraphNeighborhoodCompact
+import Probability.CriticalPercolation.GraphGeometry.NormalOrbitAction
+import Probability.CriticalPercolation.GraphGeometry.LocallyConnectedActionKernel
 
 namespace OAI
 

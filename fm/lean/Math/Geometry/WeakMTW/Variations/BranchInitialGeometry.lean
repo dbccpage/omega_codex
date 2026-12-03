@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.variations.BranchAction
-import geometry.weak_mtw.variations.CovariantActionHessian
+import Geometry.WeakMTW.Variations.BranchAction
+import Geometry.WeakMTW.Variations.CovariantActionHessian
 
 namespace OAI
 

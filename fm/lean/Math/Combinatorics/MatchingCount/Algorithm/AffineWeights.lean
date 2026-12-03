@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.graphs.PathStrength
+import Combinatorics.MatchingCount.Graphs.PathStrength
 
 namespace OAI
 

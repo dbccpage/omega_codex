@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityReplicaCovarianceLaw
+import Probability.InvariantIsing.Cavity.CavityReplicaCovarianceLaw
 
 namespace OAI
 

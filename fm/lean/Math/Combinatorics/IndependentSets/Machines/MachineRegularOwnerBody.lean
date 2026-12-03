@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PreprocessingRegularLoopWords
-import combinatorics.independent_sets.machines.MachineRegularOwnerProgram
+import Combinatorics.IndependentSets.Expansion.PreprocessingRegularLoopWords
+import Combinatorics.IndependentSets.Machines.MachineRegularOwnerProgram
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.ManifoldDolbeault
+import AlgebraicTopology.DeRham.Comparison.ManifoldDolbeault
 
 /-! # Dolbeault Second Sum -/
 

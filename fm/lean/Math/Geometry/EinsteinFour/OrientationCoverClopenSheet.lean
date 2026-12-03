@@ -1,4 +1,4 @@
-import geometry.einstein_four.OrientationCoverClosed
+import Geometry.EinsteinFour.OrientationCoverClosed
 import Mathlib.Topology.Connected.Clopen
 
 namespace OAI

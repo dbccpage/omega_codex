@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite.CochainKernelAlgebra
-import algebraic_geometry.quotients.finite_descent.TensorExtensionQuasi
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CochainKernelAlgebra
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorExtensionQuasi
 
 /-! # Scalar Extension Kernel -/
 

@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.analysis.AnalyticCollision
+import NumberTheory.PiExponent.Analysis.AnalyticCollision
 
 namespace OAI
 

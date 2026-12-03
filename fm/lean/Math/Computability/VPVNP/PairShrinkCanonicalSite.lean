@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkCanonicalWorkspaceFit
-import computability.vpvnp.PairShrinkRoleChild
-import computability.vpvnp.PairShrinkSiteBank
-import computability.vpvnp.PairSimulationShrinkGatherSource
+import Computability.VPVNP.PairShrinkCanonicalWorkspaceFit
+import Computability.VPVNP.PairShrinkRoleChild
+import Computability.VPVNP.PairShrinkSiteBank
+import Computability.VPVNP.PairSimulationShrinkGatherSource
 
 /-! # Physical directories and workspace bounds at a selected shrinking site -/
 

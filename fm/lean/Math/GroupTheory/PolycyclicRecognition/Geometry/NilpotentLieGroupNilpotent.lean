@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.DiscreteNilpotentLieGroup
-import group_theory.polycyclic_recognition.algebra.UnipotentGroupNilpotent
+import GroupTheory.PolycyclicRecognition.Geometry.DiscreteNilpotentLieGroup
+import GroupTheory.PolycyclicRecognition.Algebra.UnipotentGroupNilpotent
 import Mathlib.Topology.Metrizable.Uniformity
 
 namespace OAI

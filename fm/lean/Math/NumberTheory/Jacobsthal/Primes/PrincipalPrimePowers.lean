@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.harmonic.SharpCharacterLogPower
+import NumberTheory.Jacobsthal.Harmonic.SharpCharacterLogPower
 
 namespace OAI
 

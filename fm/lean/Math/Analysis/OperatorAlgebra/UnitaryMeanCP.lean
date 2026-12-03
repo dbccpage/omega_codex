@@ -1,6 +1,6 @@
-import analysis.operator_algebra.UnitaryMeanProperties
-import analysis.operator_algebra.FiniteHilbertCompression
-import analysis.nuclearity.MatrixCPMapExtension
+import Analysis.OperatorAlgebra.UnitaryMeanProperties
+import Analysis.OperatorAlgebra.FiniteHilbertCompression
+import Analysis.Nuclearity.MatrixCPMapExtension
 
 namespace OAI
 

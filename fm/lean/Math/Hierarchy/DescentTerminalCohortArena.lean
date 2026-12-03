@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalFrozenLiterals
+import Hierarchy.DescentTerminalFrozenLiterals
 
 namespace OAI
 /-! # Consecutive physical banks for an entire stable-sorted frozen cohort census -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteDiagonalCellTraceNative
-import computability.border_vnp.FiniteCellCopiesScan
+import Computability.BorderVNP.FiniteDiagonalCellTraceNative
+import Computability.BorderVNP.FiniteCellCopiesScan
 
 /-! # A terminal field return for the cell multiplicity scanner
 

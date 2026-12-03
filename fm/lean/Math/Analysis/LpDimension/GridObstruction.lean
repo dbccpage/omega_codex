@@ -1,4 +1,4 @@
-import analysis.lp_dimension.Parallelogram
+import Analysis.LpDimension.Parallelogram
 
 namespace OAI
 

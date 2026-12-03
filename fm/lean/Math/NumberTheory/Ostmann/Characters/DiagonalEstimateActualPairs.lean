@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateMatchingPairs
-import number_theory.ostmann.characters.DiagonalEstimateSupportTags
-import number_theory.ostmann.characters.TemplateHistoryRootNorm
+import NumberTheory.Ostmann.Characters.DiagonalEstimateMatchingPairs
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSupportTags
+import NumberTheory.Ostmann.Characters.TemplateHistoryRootNorm
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.TokenBoundary
-import topology.artin_groups.parabolic_intersections.PathImages
+import Topology.ArtinGroups.ParabolicIntersections.TokenBoundary
+import Topology.ArtinGroups.ParabolicIntersections.PathImages
 
 namespace OAI
 

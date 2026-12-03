@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FiniteSieveMass
+import NumberTheory.TotientAsymptotic.FiniteSieveMass
 import Mathlib.Data.Nat.Squarefree
 
 namespace OAI

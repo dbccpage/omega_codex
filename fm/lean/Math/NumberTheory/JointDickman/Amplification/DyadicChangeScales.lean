@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.AmplificationHighCoins
+import NumberTheory.JointDickman.Probability.AmplificationHighCoins
 import Mathlib.Algebra.Order.Archimedean.Basic
 
 namespace OAI

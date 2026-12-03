@@ -1,5 +1,5 @@
-import hierarchy.DescentForcedBudget
-import hierarchy.DescentLayoutEstimator
+import Hierarchy.DescentForcedBudget
+import Hierarchy.DescentLayoutEstimator
 
 namespace OAI
 /-! # Light bad bases, overloaded bases and both endpoints of capacity failures -/

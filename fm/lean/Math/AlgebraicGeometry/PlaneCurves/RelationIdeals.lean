@@ -1,5 +1,5 @@
-import algebraic_geometry.plane_curves.AnalyticFactorization
-import algebraic_geometry.plane_curves.CubicGeometry
+import AlgebraicGeometry.PlaneCurves.AnalyticFactorization
+import AlgebraicGeometry.PlaneCurves.CubicGeometry
 
 namespace OAI
 

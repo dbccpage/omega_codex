@@ -1,5 +1,5 @@
-import probability.signed_sweeps.PairDensityLower
-import probability.signed_sweeps.NormalizedColors
+import Probability.SignedSweeps.PairDensityLower
+import Probability.SignedSweeps.NormalizedColors
 
 namespace OAI
 

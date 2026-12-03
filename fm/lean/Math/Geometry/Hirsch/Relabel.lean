@@ -1,4 +1,4 @@
-import geometry.hirsch.LocalTests
+import Geometry.Hirsch.LocalTests
 
 noncomputable section
 

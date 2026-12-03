@@ -1,4 +1,4 @@
-import probability.sle.angle.AngleLogGeneratorCoefficients
+import Probability.SLE.Angle.AngleLogGeneratorCoefficients
 
 namespace OAI
 

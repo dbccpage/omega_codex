@@ -1,7 +1,7 @@
-import mathematical_physics.navier_stokes.velocity_detection.PeriodicMildContDiffScalar
-import mathematical_physics.navier_stokes.velocity_detection.PeriodicComparison
-import mathematical_physics.navier_stokes.velocity_detection.BurstBlock
-import mathematical_physics.navier_stokes.velocity_detection.TimeBlocks
+import MathematicalPhysics.NavierStokes.VelocityDetection.PeriodicMildContDiffScalar
+import MathematicalPhysics.NavierStokes.VelocityDetection.PeriodicComparison
+import MathematicalPhysics.NavierStokes.VelocityDetection.BurstBlock
+import MathematicalPhysics.NavierStokes.VelocityDetection.TimeBlocks
 
 namespace OAI
 

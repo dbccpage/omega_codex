@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.ConstructedCoreTypeIIInfinity
-import analysis.kadison_kastler.SameSpaceCoreIsomorphism
-import analysis.kadison_kastler.HilbertConjugation
-import analysis.kadison_kastler.PublishedModularCoreType
+import Analysis.KadisonKastler.ConstructedCoreTypeIIInfinity
+import Analysis.KadisonKastler.SameSpaceCoreIsomorphism
+import Analysis.KadisonKastler.HilbertConjugation
+import Analysis.KadisonKastler.PublishedModularCoreType
 
 namespace OAI
 

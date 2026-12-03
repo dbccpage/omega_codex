@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.AffineIntervalImages
+import Analysis.CircleDomains.Topology.AffineIntervalImages
 import Mathlib.MeasureTheory.Measure.Map
 
 namespace OAI

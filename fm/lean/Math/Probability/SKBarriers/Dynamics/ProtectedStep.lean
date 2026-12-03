@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.dynamics.ProtectedBlock
+import Probability.SKBarriers.Dynamics.ProtectedBlock
 
 namespace OAI
 

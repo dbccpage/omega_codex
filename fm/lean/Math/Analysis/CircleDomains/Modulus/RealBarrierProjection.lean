@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.RealSequenceRetention
-import analysis.circle_domains.rigidity.MatchedEndChains
+import Analysis.CircleDomains.Selection.RealSequenceRetention
+import Analysis.CircleDomains.Rigidity.MatchedEndChains
 
 namespace OAI
 

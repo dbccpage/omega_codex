@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaTotientConvolution
-import number_theory.cubic_moment.estimates.PrincipalZetaPole
-import number_theory.cubic_moment.estimates.IdealDirichletInverse
+import NumberTheory.CubicMoment.Theta.CubicThetaTotientConvolution
+import NumberTheory.CubicMoment.Estimates.PrincipalZetaPole
+import NumberTheory.CubicMoment.Estimates.IdealDirichletInverse
 
 namespace OAI
 

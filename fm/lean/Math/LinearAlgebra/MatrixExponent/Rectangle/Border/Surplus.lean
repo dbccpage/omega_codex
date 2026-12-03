@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.rectangle.Rows
-import linear_algebra.matrix_exponent.rectangle.Dual
-import linear_algebra.matrix_exponent.rectangle.border.Price
-import linear_algebra.matrix_exponent.rectangle.sparse.Law
-import linear_algebra.tensor_spectrum.TagGrowth
-import linear_algebra.matrix_exponent.rectangle.Mask
+import LinearAlgebra.MatrixExponent.Rectangle.Rows
+import LinearAlgebra.MatrixExponent.Rectangle.Dual
+import LinearAlgebra.MatrixExponent.Rectangle.Border.Price
+import LinearAlgebra.MatrixExponent.Rectangle.Sparse.Law
+import LinearAlgebra.TensorSpectrum.TagGrowth
+import LinearAlgebra.MatrixExponent.Rectangle.Mask
 
 /-!
 # Geometric border rank

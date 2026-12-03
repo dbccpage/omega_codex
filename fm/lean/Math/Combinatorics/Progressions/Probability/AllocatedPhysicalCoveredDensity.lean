@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.AllocatedPhysicalChartBounds
-import combinatorics.progressions.geometry.PhysicalChartRadiusBudget
-import combinatorics.progressions.sampling.CoveredSamplerGlobalDensity
+import Combinatorics.Progressions.Geometry.AllocatedPhysicalChartBounds
+import Combinatorics.Progressions.Geometry.PhysicalChartRadiusBudget
+import Combinatorics.Progressions.Sampling.CoveredSamplerGlobalDensity
 
 namespace OAI
 

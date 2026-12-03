@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.material.Machines
+import MathematicalPhysics.NavierStokes.Material.Machines
 
 namespace OAI
 

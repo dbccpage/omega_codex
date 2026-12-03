@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.FactorChartControl
-import measure_theory.falconer.geometry.SeparationOrder
-import measure_theory.falconer.fourier.StationaryScales
+import MeasureTheory.Falconer.Geometry.FactorChartControl
+import MeasureTheory.Falconer.Geometry.SeparationOrder
+import MeasureTheory.Falconer.Fourier.StationaryScales
 
 namespace OAI
 

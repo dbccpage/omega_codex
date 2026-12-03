@@ -1,5 +1,5 @@
-import geometry.symplectic.morse_bounds.ManifoldFlow
-import geometry.symplectic.morse_bounds.Cotangent
+import Geometry.Symplectic.MorseBounds.ManifoldFlow
+import Geometry.Symplectic.MorseBounds.Cotangent
 
 namespace OAI
 

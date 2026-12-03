@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SharedTracialRightAction
-import analysis.kadison_kastler.PreparedPairCyclicity
+import Analysis.KadisonKastler.SharedTracialRightAction
+import Analysis.KadisonKastler.PreparedPairCyclicity
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer.geometry.BinBands
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.measures.LocalDistanceCollisionBound
+import MeasureTheory.Falconer.Geometry.BinBands
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Measures.LocalDistanceCollisionBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_move.EntropyBounds
+import MathematicalPhysics.PEPSMove.EntropyBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.FiniteTensorProjection
-import mathematical_physics.continuum_coulomb.many_body.RepulsionCross
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteTensorProjection
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.RepulsionCross
 
 namespace OAI
 

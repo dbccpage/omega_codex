@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.cm.KnownRealization
-import algebraic_topology.kunneth.CupPullbackSingular
-import algebraic_geometry.cycles.functoriality.SupportClass
+import AlgebraicGeometry.ComplexMultiplication.CM.KnownRealization
+import AlgebraicTopology.Kunneth.CupPullbackSingular
+import AlgebraicGeometry.Cycles.Functoriality.SupportClass
 import Mathlib.CategoryTheory.Limits.Shapes.Products
 
 /-! # Surface Construction Q -/

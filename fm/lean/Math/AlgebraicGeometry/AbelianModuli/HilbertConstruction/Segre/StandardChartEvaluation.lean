@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.StandardChartRingMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.StandardChartRingMap
 
 /-! # Standard Chart Evaluation -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingOneGiant
-import number_theory.ostmann.arithmetic.MovingDiagonalEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingOneGiant
+import NumberTheory.Ostmann.Arithmetic.MovingDiagonalEnergy
 
 namespace OAI
 

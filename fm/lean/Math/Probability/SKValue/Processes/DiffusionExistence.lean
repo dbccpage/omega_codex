@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.processes.EulerLimitProcess
+import Probability.SKValue.Processes.EulerLimitProcess
 
 namespace OAI
 

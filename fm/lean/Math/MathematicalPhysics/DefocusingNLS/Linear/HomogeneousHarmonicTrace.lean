@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSpecifiedRadialMode
-import mathematical_physics.defocusing_nls.profile.RadialModeTrace
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSpecifiedRadialMode
+import MathematicalPhysics.DefocusingNLS.Profile.RadialModeTrace
 
 namespace OAI
 

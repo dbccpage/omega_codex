@@ -1,4 +1,4 @@
-import analysis.character_criterion.CubeField
+import Analysis.CharacterCriterion.CubeField
 
 namespace OAI
 

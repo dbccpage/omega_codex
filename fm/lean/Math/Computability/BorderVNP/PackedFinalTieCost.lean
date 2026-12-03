@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFinalTieTerminal
-import computability.border_vnp.PackedFrozenLayerCost
+import Computability.BorderVNP.PackedFinalTieTerminal
+import Computability.BorderVNP.PackedFrozenLayerCost
 
 /-! # Sparse cost of the final physical binding tape -/
 

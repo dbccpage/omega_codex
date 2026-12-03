@@ -1,5 +1,5 @@
-import hierarchy.DescentInstalledPublicHeader
-import hierarchy.DescentResetLocalOrder
+import Hierarchy.DescentInstalledPublicHeader
+import Hierarchy.DescentResetLocalOrder
 
 namespace OAI
 /-! # The original-edge tally of reset stems, hub limbs and contact wires -/

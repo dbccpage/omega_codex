@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.AffinePrescribedPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.AffineLevelTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.AffinePrescribedPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.AffineLevelTransport
 
 /-! # Affine Marked Transport -/
 

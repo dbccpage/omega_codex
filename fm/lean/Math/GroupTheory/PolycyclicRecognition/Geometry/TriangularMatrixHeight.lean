@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.TriangularProducts
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularProducts
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 namespace OAI

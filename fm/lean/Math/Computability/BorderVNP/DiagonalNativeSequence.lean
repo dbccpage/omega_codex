@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalResidueRAMReplay
-import computability.border_vnp.RoutingISABlockAppend
-import computability.border_vnp.TeamContractionPaths
+import Computability.BorderVNP.DiagonalResidueRAMReplay
+import Computability.BorderVNP.RoutingISABlockAppend
+import Computability.BorderVNP.TeamContractionPaths
 
 /-!
 # Factoring native returning paths at a sequence boundary

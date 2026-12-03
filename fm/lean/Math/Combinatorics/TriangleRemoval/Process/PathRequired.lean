@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.queries.MarkedChildKernelProspective
-import combinatorics.triangle_removal.tracking.PrefixWeight
+import Combinatorics.TriangleRemoval.Queries.MarkedChildKernelProspective
+import Combinatorics.TriangleRemoval.Tracking.PrefixWeight
 
 namespace OAI
 

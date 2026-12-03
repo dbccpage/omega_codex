@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedOriginalSampleForecastAtom
+import Combinatorics.Progressions.Sampling.AllocatedOriginalSampleForecastAtom
 
 namespace OAI
 

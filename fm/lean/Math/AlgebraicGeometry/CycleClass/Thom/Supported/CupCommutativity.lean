@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.EvenIntersectionAssociativity
-import algebraic_geometry.cycle_class.thom.BinarySmallCupReversal
+import AlgebraicGeometry.CycleClass.Thom.EvenIntersectionAssociativity
+import AlgebraicGeometry.CycleClass.Thom.BinarySmallCupReversal
 
 /-! # Cup Commutativity -/
 

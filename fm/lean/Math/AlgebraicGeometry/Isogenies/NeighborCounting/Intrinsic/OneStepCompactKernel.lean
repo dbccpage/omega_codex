@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ActiveRestriction
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.CompactKernelComponents
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.CoefficientNondegeneracy
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ActiveRestriction
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.CompactKernelComponents
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.CoefficientNondegeneracy
 
 /-! # One Step Compact Kernel -/
 

@@ -1,5 +1,5 @@
-import analysis.coulomb_transport.FiveComponentGeometry
-import analysis.coulomb_transport.GoodTypePermutation
+import Analysis.CoulombTransport.FiveComponentGeometry
+import Analysis.CoulombTransport.GoodTypePermutation
 
 namespace OAI
 

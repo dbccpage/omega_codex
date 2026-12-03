@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.ProductCoupling
-import analysis.irrational_rotation.product.OneCoordinateDensity
-import analysis.irrational_rotation.couplings.ProductDensityLimit
+import Analysis.IrrationalRotation.Model.ProductCoupling
+import Analysis.IrrationalRotation.Product.OneCoordinateDensity
+import Analysis.IrrationalRotation.Couplings.ProductDensityLimit
 
 namespace OAI
 

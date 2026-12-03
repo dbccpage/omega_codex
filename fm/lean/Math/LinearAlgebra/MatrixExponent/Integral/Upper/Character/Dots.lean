@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.integral.upper.Coefficients
-import linear_algebra.matrix_exponent.integral.upper.tensor.Matrix
-import linear_algebra.matrix_exponent.integral.upper.tensor.RankOrder
+import LinearAlgebra.MatrixExponent.Integral.Upper.Coefficients
+import LinearAlgebra.MatrixExponent.Integral.Upper.Tensor.Matrix
+import LinearAlgebra.MatrixExponent.Integral.Upper.Tensor.RankOrder
 
 open OAI.LinearAlgebra.MatrixExponent.Integral OAI.LinearAlgebra.TensorSpectrum
 

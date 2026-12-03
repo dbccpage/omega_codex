@@ -1,9 +1,9 @@
-import hierarchy.TaggedWireFeedRepartition
-import hierarchy.TaggedWidePacketHidden
-import hierarchy.TaggedWireFeedMatrix
-import hierarchy.TaggedWireSiteBits
-import hierarchy.TaggedWideHost
-import hierarchy.TaggedWidePadding
+import Hierarchy.TaggedWireFeedRepartition
+import Hierarchy.TaggedWidePacketHidden
+import Hierarchy.TaggedWireFeedMatrix
+import Hierarchy.TaggedWireSiteBits
+import Hierarchy.TaggedWideHost
+import Hierarchy.TaggedWidePadding
 
 namespace OAI
 /-! # Physical feed repartition and the shared middle state of a repaired attempt -/

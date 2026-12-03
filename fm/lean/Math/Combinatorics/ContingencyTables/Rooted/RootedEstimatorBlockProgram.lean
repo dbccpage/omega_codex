@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedCorrectionSampleProgram
-import combinatorics.contingency_tables.rooted.RootedRatioSampleProgram
-import combinatorics.contingency_tables.machines.FractionAggregateProgram
+import Combinatorics.ContingencyTables.Rooted.RootedCorrectionSampleProgram
+import Combinatorics.ContingencyTables.Rooted.RootedRatioSampleProgram
+import Combinatorics.ContingencyTables.Machines.FractionAggregateProgram
 
 namespace OAI
 

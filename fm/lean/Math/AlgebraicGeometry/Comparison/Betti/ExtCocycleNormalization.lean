@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.ResolutionCocycleClass
+import AlgebraicGeometry.Comparison.Betti.ResolutionCocycleClass
 
 /-! # Ext Cocycle Normalization -/
 

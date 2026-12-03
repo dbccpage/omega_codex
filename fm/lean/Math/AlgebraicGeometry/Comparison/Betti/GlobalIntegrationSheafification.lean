@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.IntegrationSheafMap
-import algebraic_geometry.comparison.betti.smooth.GlobalSheafification
-import analysis.differential_forms.manifold.SheafDeRham
+import AlgebraicGeometry.Comparison.Betti.IntegrationSheafMap
+import AlgebraicGeometry.Comparison.Betti.Smooth.GlobalSheafification
+import Analysis.DifferentialForms.Manifold.SheafDeRham
 
 /-! # Global Integration Sheafification -/
 

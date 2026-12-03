@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.SignScaleSeed
-import geometry.nodal_sets.waves.LatticeActualDerivativeEnergy
+import Geometry.NodalSets.Elliptic.SignScaleSeed
+import Geometry.NodalSets.Waves.LatticeActualDerivativeEnergy
 
 namespace OAI
 

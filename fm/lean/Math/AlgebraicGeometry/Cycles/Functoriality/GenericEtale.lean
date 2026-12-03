@@ -1,9 +1,9 @@
-import algebraic_geometry.cycles.functoriality.GenericFiber
-import algebraic_geometry.cycles.functoriality.EtaleLocus
-import algebraic_geometry.cycles.functoriality.SupportFields
+import AlgebraicGeometry.Cycles.Functoriality.GenericFiber
+import AlgebraicGeometry.Cycles.Functoriality.EtaleLocus
+import AlgebraicGeometry.Cycles.Functoriality.SupportFields
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.RingTheory.Unramified.LocalStructure
-import algebraic_geometry.cycle_class.geometric.SmoothStratum
+import AlgebraicGeometry.CycleClass.Geometric.SmoothStratum
 
 /-! # Generic Etale -/
 

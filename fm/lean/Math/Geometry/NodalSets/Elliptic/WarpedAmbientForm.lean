@@ -1,6 +1,6 @@
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Geometry.Manifold.Algebra.LieGroup
-import geometry.nodal_sets.elliptic.SmoothBilinearPullback
+import Geometry.NodalSets.Elliptic.SmoothBilinearPullback
 
 namespace OAI
 

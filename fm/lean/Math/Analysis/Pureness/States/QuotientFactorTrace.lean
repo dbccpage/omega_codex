@@ -1,9 +1,9 @@
-import analysis.pureness.projections.QuotientProjectionComparison
-import analysis.pureness.projections.QuotientEquivalentSubprojections
-import analysis.pureness.states.QuotientAWStar
-import analysis.pureness.projections.AWFactorCorners
-import analysis.pureness.projections.ProjectionDimensionQuasitrace
-import analysis.pureness.projections.QuotientProjectionDeterminesValue
+import Analysis.Pureness.Projections.QuotientProjectionComparison
+import Analysis.Pureness.Projections.QuotientEquivalentSubprojections
+import Analysis.Pureness.States.QuotientAWStar
+import Analysis.Pureness.Projections.AWFactorCorners
+import Analysis.Pureness.Projections.ProjectionDimensionQuasitrace
+import Analysis.Pureness.Projections.QuotientProjectionDeterminesValue
 
 namespace OAI
 noncomputable section

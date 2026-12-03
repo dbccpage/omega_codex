@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.RieszMellinInversion
-import number_theory.ostmann.zero_density.SmoothVerticalKernel
+import NumberTheory.Ostmann.ZeroDensity.RieszMellinInversion
+import NumberTheory.Ostmann.ZeroDensity.SmoothVerticalKernel
 
 namespace OAI
 

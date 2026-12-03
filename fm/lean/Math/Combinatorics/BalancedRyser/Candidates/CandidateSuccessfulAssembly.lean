@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateCountAssembly
-import combinatorics.balanced_ryser.candidates.CandidateRetentionTransport
+import Combinatorics.BalancedRyser.Candidates.CandidateCountAssembly
+import Combinatorics.BalancedRyser.Candidates.CandidateRetentionTransport
 
 namespace OAI
 

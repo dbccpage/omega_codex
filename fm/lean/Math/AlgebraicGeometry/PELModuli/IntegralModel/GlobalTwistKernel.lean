@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.ClosedTwistKernel
-import algebraic_geometry.sheaf_cohomology.projective.FrameSections
+import AlgebraicGeometry.PELModuli.IntegralModel.ClosedTwistKernel
+import AlgebraicGeometry.SheafCohomology.Projective.FrameSections
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Global Twist Kernel -/

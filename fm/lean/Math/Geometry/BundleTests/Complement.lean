@@ -1,5 +1,5 @@
-import analysis.kaplansky.PolynomialTest
-import geometry.complex_bundle.Complement
+import Analysis.Kaplansky.PolynomialTest
+import Geometry.ComplexBundle.Complement
 
 namespace OAI
 

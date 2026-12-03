@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.assembly.history.FaceNames
-import linear_algebra.matrix_exponent.assembly.Matching
-import linear_algebra.matrix_exponent.assembly.Serial
-import linear_algebra.matrix_exponent.assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.Assembly.History.FaceNames
+import LinearAlgebra.MatrixExponent.Assembly.Matching
+import LinearAlgebra.MatrixExponent.Assembly.Serial
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
 
 /-!
 # Emitting raw history keys

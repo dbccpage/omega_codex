@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RiemannianLipschitz
-import combinatorics.progressions.estimates.TangentModelVector
+import Combinatorics.Progressions.Estimates.RiemannianLipschitz
+import Combinatorics.Progressions.Estimates.TangentModelVector
 
 namespace OAI
 

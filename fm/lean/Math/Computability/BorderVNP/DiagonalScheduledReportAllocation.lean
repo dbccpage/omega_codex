@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPrepReportRows
-import computability.border_vnp.DiagonalTallyAllocatedInputsTape
+import Computability.BorderVNP.RoutingISASignedPrepReportRows
+import Computability.BorderVNP.DiagonalTallyAllocatedInputsTape
 
 /-! # One physical scanner allocation for all sampled source rows -/
 

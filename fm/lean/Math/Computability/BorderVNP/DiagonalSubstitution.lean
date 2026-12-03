@@ -1,6 +1,6 @@
-import computability.border_vnp.Diagonal
-import computability.border_vnp.ParseTable
-import computability.border_vnp.SignedFamily
+import Computability.BorderVNP.Diagonal
+import Computability.BorderVNP.ParseTable
+import Computability.BorderVNP.SignedFamily
 
 /-!
 # Substitution in the signed contraction

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cones.TwoConeModuleTriangles
-import algebra.auslander_reiten.stable.CanonicalCosyzygyShift
+import Algebra.AuslanderReiten.Cones.TwoConeModuleTriangles
+import Algebra.AuslanderReiten.Stable.CanonicalCosyzygyShift
 
 namespace OAI
 

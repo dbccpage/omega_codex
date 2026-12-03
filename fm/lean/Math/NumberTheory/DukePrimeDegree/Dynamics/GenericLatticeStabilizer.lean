@@ -1,4 +1,4 @@
-import number_theory.prime_packets.RootRelations
+import NumberTheory.PrimePackets.RootRelations
 
 namespace OAI
 

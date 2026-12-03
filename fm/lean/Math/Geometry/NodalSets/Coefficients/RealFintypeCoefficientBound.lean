@@ -1,4 +1,4 @@
-import geometry.nodal_sets.coefficients.RealFiniteCoefficientL2Bound
+import Geometry.NodalSets.Coefficients.RealFiniteCoefficientL2Bound
 
 namespace OAI
 

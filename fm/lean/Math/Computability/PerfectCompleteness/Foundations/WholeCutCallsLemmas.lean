@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.TerminalCalls
-import computability.perfect_completeness.sampling.BucketSampler
+import Computability.PerfectCompleteness.Foundations.TerminalCalls
+import Computability.PerfectCompleteness.Sampling.BucketSampler
 
 namespace OAI
 

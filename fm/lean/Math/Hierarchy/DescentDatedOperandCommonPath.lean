@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedSourcePathAtPort
-import hierarchy.DescentDatedReversePath
-import hierarchy.DescentHaloReversePath
+import Hierarchy.DescentDatedSourcePathAtPort
+import Hierarchy.DescentDatedReversePath
+import Hierarchy.DescentHaloReversePath
 
 namespace OAI
 /-! # The receiver's prior signed lookup and the raw donor rebase name the same slot -/

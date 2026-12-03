@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.ProjectiveCoefficientsId
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ProjectiveCoefficientsId
 
 /-! # Projective Coefficient Base -/
 

@@ -1,6 +1,6 @@
 import Mathlib.Tactic.FinCases
-import computability.unique_games.machines.MachineLookupLemmas
-import computability.unique_games.pcp.PortTableLookup
+import Computability.UniqueGames.Machines.MachineLookupLemmas
+import Computability.UniqueGames.PCP.PortTableLookup
 
 namespace OAI
 

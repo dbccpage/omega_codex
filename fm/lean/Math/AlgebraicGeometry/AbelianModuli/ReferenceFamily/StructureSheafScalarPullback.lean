@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.StructurePullback
-import algebraic_geometry.abelian_moduli.reference_family.affine.CoordinateComplexConstants
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StructurePullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.CoordinateComplexConstants
 
 /-! # Structure Sheaf Scalar Pullback -/
 

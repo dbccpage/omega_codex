@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.IntermediateProfiles
+import MeasureTheory.Falconer.Estimates.IntermediateProfiles
 
 namespace OAI
 

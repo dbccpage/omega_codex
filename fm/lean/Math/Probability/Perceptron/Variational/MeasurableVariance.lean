@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.VarianceProdMemLp
+import Probability.Perceptron.Variational.VarianceProdMemLp
 
 namespace OAI
 

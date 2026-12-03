@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelSwapRepair
+import Computability.NearSquareRoot.KernelSwapRepair
 
 /-!
 # Testing a repair table on the binary address alphabet

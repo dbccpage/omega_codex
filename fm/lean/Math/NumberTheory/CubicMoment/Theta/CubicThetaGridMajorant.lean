@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaGridAnalytic
-import number_theory.cubic_moment.theta.CubicThetaEisensteinHolomorphic
+import NumberTheory.CubicMoment.Theta.CubicThetaGridAnalytic
+import NumberTheory.CubicMoment.Theta.CubicThetaEisensteinHolomorphic
 
 namespace OAI
 

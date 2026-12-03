@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteInnovation
-import probability.invariant_ising.cavity.CavityDiagonalSpectralPrecision
+import Probability.InvariantIsing.Cavity.CavityFiniteInnovation
+import Probability.InvariantIsing.Cavity.CavityDiagonalSpectralPrecision
 
 namespace OAI
 

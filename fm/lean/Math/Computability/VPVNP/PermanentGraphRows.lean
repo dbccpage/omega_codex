@@ -1,4 +1,4 @@
-import computability.vpvnp.PermanentGraph
+import Computability.VPVNP.PermanentGraph
 
 /-!
 # Row factors of the exact-one cycle-cover graph

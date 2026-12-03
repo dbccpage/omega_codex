@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularCoreOperators
+import Analysis.KadisonKastler.RegularCoreOperators
 import Mathlib.MeasureTheory.Group.Measure
 import Mathlib.MeasureTheory.Function.LpSpace.ContinuousCompMeasurePreserving
 

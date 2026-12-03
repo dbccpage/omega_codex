@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.SubsetPointLinear
+import Analysis.HardSphere.Geometry.SubsetPointLinear
 
 namespace OAI
 

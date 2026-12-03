@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.FppfPicardLocality
+import RepresentationTheory.Theta.Geometric.FppfPicardLocality
 import Mathlib.CategoryTheory.Sites.LocallySurjective
 
 /-! # Cover Local Surjectivity -/

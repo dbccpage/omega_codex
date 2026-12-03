@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundSemanticAugmentedClassRequests
-import set_theory.partition_principle.geometry.GroundAssignmentRequestBatches
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticAugmentedClassRequests
+import SetTheory.PartitionPrinciple.Geometry.GroundAssignmentRequestBatches
 
 namespace OAI
 

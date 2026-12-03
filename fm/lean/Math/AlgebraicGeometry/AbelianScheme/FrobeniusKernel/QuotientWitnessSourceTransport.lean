@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientWitnessConstruction
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SourceTransport
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardGroupMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.FamilyTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientWitnessConstruction
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SourceTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardGroupMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.FamilyTransport
 
 /-! # Quotient Witness Source Transport -/
 

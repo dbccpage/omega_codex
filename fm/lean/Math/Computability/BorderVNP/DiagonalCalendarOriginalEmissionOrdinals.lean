@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarFundedReturnedFields
+import Computability.BorderVNP.DiagonalCalendarFundedReturnedFields
 import Lean.Util.CollectFVars
 
 /-! # Original sparse field values and their global ordinals -/

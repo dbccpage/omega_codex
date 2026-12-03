@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.SourceCenteredGap
+import NumberTheory.Jacobsthal.Estimates.SourceCenteredGap
 
 namespace OAI
 

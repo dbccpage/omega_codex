@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphWeightedSource
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphWeightedSource
 
 namespace OAI
 

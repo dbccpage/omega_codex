@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.SmoothBaseOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.FiberPointCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.RecoveredSmoothFibers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.SmoothBaseOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.FiberPointCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RecoveredSmoothFibers
 
 /-! # Smooth Open Recovery -/
 

@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.ContinuousPresentedPeriods
-import arithmetic_geometry.descent.cm_variety.TorsionPeriodCoordinates
-import arithmetic_geometry.descent.cm_variety.LevelComparison
+import ArithmeticGeometry.Descent.CMVariety.ContinuousPresentedPeriods
+import ArithmeticGeometry.Descent.CMVariety.TorsionPeriodCoordinates
+import ArithmeticGeometry.Descent.CMVariety.LevelComparison
 
 /-! # Presented Torsion Periods -/
 

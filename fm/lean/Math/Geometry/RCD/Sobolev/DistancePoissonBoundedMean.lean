@@ -1,5 +1,5 @@
-import geometry.rcd.transport.DistancePoissonOptimalMean
-import geometry.rcd.metric.DominatedCompactProbability
+import Geometry.RCD.Transport.DistancePoissonOptimalMean
+import Geometry.RCD.Metric.DominatedCompactProbability
 
 namespace OAI
 

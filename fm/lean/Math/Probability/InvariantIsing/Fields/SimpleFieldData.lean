@@ -1,6 +1,6 @@
-import probability.invariant_ising.core.FiniteIndexDistribution
-import probability.invariant_ising.spectral.CompactSpectralPartition
-import probability.invariant_ising.spectral.MeasureMagneticTransport
+import Probability.InvariantIsing.Core.FiniteIndexDistribution
+import Probability.InvariantIsing.Spectral.CompactSpectralPartition
+import Probability.InvariantIsing.Spectral.MeasureMagneticTransport
 import Mathlib.MeasureTheory.Function.SimpleFuncDenseLp
 
 namespace OAI

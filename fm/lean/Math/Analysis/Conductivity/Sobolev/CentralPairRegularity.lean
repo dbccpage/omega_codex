@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.WeakHarmonicClassical
-import analysis.conductivity.variational.CentralEuclideanBridge
+import Analysis.Conductivity.Variational.WeakHarmonicClassical
+import Analysis.Conductivity.Variational.CentralEuclideanBridge
 
 namespace OAI
 

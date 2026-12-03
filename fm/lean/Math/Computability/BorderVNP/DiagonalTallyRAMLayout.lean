@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyRAMResult
+import Computability.BorderVNP.DiagonalTallyRAMResult
 
 /-!
 # Installing the native tally stage on disjoint word intervals

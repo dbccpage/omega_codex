@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.ReplicaCovariance
+import Probability.InvariantIsing.Arrays.ReplicaCovariance
 
 namespace OAI
 

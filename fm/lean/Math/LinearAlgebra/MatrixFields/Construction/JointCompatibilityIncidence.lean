@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.extraction.JointTypeCounts
+import LinearAlgebra.MatrixFields.Extraction.JointTypeCounts
 
 namespace OAI
 

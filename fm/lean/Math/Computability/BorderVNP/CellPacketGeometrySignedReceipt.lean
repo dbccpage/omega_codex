@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometrySignedMetadata
-import computability.border_vnp.CellPacketGeometryOpaqueDelivery
+import Computability.BorderVNP.CellPacketGeometrySignedMetadata
+import Computability.BorderVNP.CellPacketGeometryOpaqueDelivery
 
 /-! # The signed descriptor reads the original body received by the native processor -/
 

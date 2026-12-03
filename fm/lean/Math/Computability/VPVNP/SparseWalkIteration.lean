@@ -1,4 +1,4 @@
-import computability.vpvnp.GrassmannWalkTransfer
+import Computability.VPVNP.GrassmannWalkTransfer
 
 /-!
 # Iterating and rounding the sparse walk

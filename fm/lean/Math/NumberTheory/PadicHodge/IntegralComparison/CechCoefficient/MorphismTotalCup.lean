@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.MorphismCup
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.TotalCup
-import number_theory.padic_hodge.integral_comparison.presheaf.CechProductNaturality
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.MorphismCup
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.TotalCup
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.CechProductNaturality
 
 /-! # Morphism Total Cup -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.Slack
-import analysis.biholder_transport.coordinates.NormalCoordinates3
+import Analysis.BiholderTransport.CostGeometry.Slack
+import Analysis.BiholderTransport.Coordinates.NormalCoordinates3
 
 namespace OAI
 

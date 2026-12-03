@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.regularity.MaximumCenterCompact
-import analysis.biholder_transport.duality.DualCompact
+import Analysis.BiholderTransport.Regularity.MaximumCenterCompact
+import Analysis.BiholderTransport.Duality.DualCompact
 
 namespace OAI
 

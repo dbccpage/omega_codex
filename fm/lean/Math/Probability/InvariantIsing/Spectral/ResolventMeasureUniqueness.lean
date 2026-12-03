@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.UnitIntervalMomentUniqueness
+import Probability.InvariantIsing.Core.UnitIntervalMomentUniqueness
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryRetainedBimodule
+import Algebra.Finitistic.Ordinary.OrdinaryRetainedBimodule
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 namespace OAI

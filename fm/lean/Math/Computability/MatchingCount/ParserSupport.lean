@@ -1,4 +1,4 @@
-import computability.matching_count.RawBitsBridge
+import Computability.MatchingCount.RawBitsBridge
 
 namespace OAI
 

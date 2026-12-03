@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.BatchCharacters
+import Combinatorics.HadwigerCounterexample.BatchCharacters
 
 namespace OAI
 

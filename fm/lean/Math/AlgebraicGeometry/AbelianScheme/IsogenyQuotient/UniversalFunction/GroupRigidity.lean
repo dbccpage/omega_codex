@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.Products
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.GroupRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.Products
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.GroupRigidity
 
 /-! # Group Rigidity -/
 

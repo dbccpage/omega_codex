@@ -1,6 +1,6 @@
-import mathematical_physics.rapid_forcing.VelocitySyntax
-import mathematical_physics.rapid_forcing.RecursiveComputable
-import mathematical_physics.rapid_forcing.RatOperations
+import MathematicalPhysics.RapidForcing.VelocitySyntax
+import MathematicalPhysics.RapidForcing.RecursiveComputable
+import MathematicalPhysics.RapidForcing.RatOperations
 
 namespace OAI
 

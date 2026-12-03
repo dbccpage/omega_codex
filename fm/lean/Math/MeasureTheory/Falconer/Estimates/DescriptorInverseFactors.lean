@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.CellClassifier
-import measure_theory.falconer.estimates.FiniteClassFactors
+import MeasureTheory.Falconer.Estimates.CellClassifier
+import MeasureTheory.Falconer.Estimates.FiniteClassFactors
 
 namespace OAI
 

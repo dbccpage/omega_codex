@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismDiagram
-import number_theory.padic_hodge.integral_comparison.truncated_model.ResolutionDiagram
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.DiagramPullback
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismDiagram
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ResolutionDiagram
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.DiagramPullback
 
 /-! # Morphism Resolution -/
 

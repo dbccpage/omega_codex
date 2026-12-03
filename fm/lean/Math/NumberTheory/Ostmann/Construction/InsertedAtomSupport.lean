@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ConstituentOriginalAmplitude
-import number_theory.ostmann.construction.ConstituentBlockProducts
-import number_theory.ostmann.construction.FullAtomWeightSupport
+import NumberTheory.Ostmann.Construction.ConstituentOriginalAmplitude
+import NumberTheory.Ostmann.Construction.ConstituentBlockProducts
+import NumberTheory.Ostmann.Construction.FullAtomWeightSupport
 
 namespace OAI
 

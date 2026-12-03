@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.BoundaryOrderExtension
-import analysis.circle_domains.topology.PhysicalCollarCoordinates
+import Analysis.CircleDomains.Topology.BoundaryOrderExtension
+import Analysis.CircleDomains.Topology.PhysicalCollarCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.ProjectiveRefinement
+import AlgebraicGeometry.Seshadri.Projective.ProjectiveRefinement
 
 namespace OAI
 

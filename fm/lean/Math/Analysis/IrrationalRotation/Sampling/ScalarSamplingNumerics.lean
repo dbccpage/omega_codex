@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.ScalarSamplingEstimates
+import Analysis.IrrationalRotation.Model.ScalarSamplingEstimates
 import Mathlib.Tactic
 
 namespace OAI

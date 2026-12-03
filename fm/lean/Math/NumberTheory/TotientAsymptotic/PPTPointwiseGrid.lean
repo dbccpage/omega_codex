@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.PPTTerminalPreimage
-import number_theory.totient_asymptotic.PPTHeadEdge
-import number_theory.totient_asymptotic.PPTResidualFamily
+import NumberTheory.TotientAsymptotic.PPTTerminalPreimage
+import NumberTheory.TotientAsymptotic.PPTHeadEdge
+import NumberTheory.TotientAsymptotic.PPTResidualFamily
 
 namespace OAI
 

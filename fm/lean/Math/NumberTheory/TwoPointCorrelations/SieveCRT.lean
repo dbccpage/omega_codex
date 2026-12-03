@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.SieveModel
-import number_theory.two_point_correlations.ResidueBox
+import NumberTheory.TwoPointCorrelations.SieveModel
+import NumberTheory.TwoPointCorrelations.ResidueBox
 
 namespace OAI
 

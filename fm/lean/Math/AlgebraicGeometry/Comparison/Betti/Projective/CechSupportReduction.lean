@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective.SectorSupportDifferential
-import algebraic_geometry.comparison.betti.SectorProperSupportContraction
+import AlgebraicGeometry.Comparison.Betti.Projective.SectorSupportDifferential
+import AlgebraicGeometry.Comparison.Betti.SectorProperSupportContraction
 
 /-! # Cech Support Reduction -/
 

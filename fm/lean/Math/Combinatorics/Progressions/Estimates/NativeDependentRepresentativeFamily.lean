@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.NativeDependentSelectionBudget
-import combinatorics.progressions.linear.CommonRealDependentProjection
-import combinatorics.progressions.polynomial.NativeDegreePowerBound
+import Combinatorics.Progressions.Dynamics.NativeDependentSelectionBudget
+import Combinatorics.Progressions.Linear.CommonRealDependentProjection
+import Combinatorics.Progressions.Polynomial.NativeDegreePowerBound
 
 namespace OAI
 

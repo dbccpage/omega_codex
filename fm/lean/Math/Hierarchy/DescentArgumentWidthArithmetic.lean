@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryRefsShape
+import Hierarchy.DescentOrdinaryRefsShape
 import Mathlib.Tactic
 
 namespace OAI

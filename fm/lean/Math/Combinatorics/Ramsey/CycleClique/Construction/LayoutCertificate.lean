@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.LayoutRefutation
-import combinatorics.ramsey.cycle_clique.construction.ClosureSteps
+import Combinatorics.Ramsey.CycleClique.Construction.LayoutRefutation
+import Combinatorics.Ramsey.CycleClique.Construction.ClosureSteps
 
 namespace OAI
 

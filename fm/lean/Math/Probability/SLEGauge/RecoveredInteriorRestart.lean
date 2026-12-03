@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.NormalizedMarkedMoment
-import probability.sle_gauge.FiniteVariationMartingale
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.NormalizedMarkedMoment
+import Probability.SLEGauge.FiniteVariationMartingale
 
 namespace OAI
 

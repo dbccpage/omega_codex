@@ -1,5 +1,5 @@
-import three_flat.diagonal.NavigationSlotSchedule
-import three_flat.ram.TickLedgerTerminal
+import ThreeFlat.Diagonal.NavigationSlotSchedule
+import ThreeFlat.RAM.TickLedgerTerminal
 
 namespace OAI
 /-! # The chronological selected loop's physical controls and unchanged directories -/

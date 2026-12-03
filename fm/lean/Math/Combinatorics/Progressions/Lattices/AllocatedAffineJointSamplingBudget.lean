@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.AllocatedFiniteIdealMaskBudget
-import combinatorics.progressions.estimates.AllocatedProjectedAmbientLogBounds
+import Combinatorics.Progressions.Dynamics.AllocatedFiniteIdealMaskBudget
+import Combinatorics.Progressions.Estimates.AllocatedProjectedAmbientLogBounds
 
 namespace OAI
 

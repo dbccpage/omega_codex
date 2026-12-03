@@ -1,6 +1,6 @@
-import hierarchy.DescentGLNielsen
-import hierarchy.DescentExteriorSelectedMatrix
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentGLNielsen
+import Hierarchy.DescentExteriorSelectedMatrix
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # Native issue of the elementary row controls from the physically selected matrix -/

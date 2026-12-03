@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedMarkedDictionaryRecovery
+import Combinatorics.Progressions.Estimates.AllocatedMarkedDictionaryRecovery
 
 namespace OAI
 

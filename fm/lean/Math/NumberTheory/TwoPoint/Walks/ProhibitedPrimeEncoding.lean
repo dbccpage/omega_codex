@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PrimeWordEncoding
-import number_theory.two_point.bounds.SplitBadWordSum
+import NumberTheory.TwoPoint.Bounds.PrimeWordEncoding
+import NumberTheory.TwoPoint.Bounds.SplitBadWordSum
 
 namespace OAI
 

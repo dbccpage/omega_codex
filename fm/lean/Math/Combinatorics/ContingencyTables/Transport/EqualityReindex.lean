@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.ReflectedSlices
+import Combinatorics.ContingencyTables.Transport.ReflectedSlices
 
 namespace OAI
 

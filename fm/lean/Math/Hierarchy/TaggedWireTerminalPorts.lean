@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireTransportAt
-import hierarchy.TaggedWireArchiveAperture
-import hierarchy.TaggedWireReportMatrix
+import Hierarchy.TaggedWireTransportAt
+import Hierarchy.TaggedWireArchiveAperture
+import Hierarchy.TaggedWireReportMatrix
 
 namespace OAI
 /-! # Exact final turn bits in the reporter's original native row order -/

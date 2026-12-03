@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialShootingContinuity
-import mathematical_physics.defocusing_nls.profile.RadialVolterraCalculus
+import MathematicalPhysics.DefocusingNLS.Profile.RadialShootingContinuity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialVolterraCalculus
 
 namespace OAI
 

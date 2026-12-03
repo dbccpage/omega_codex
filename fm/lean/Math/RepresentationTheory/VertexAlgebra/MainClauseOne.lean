@@ -1,5 +1,5 @@
-import representation_theory.vertex_algebra.ConformalNetContinuation
-import representation_theory.vertex_algebra.SourceStrongRationality
+import RepresentationTheory.VertexAlgebra.ConformalNetContinuation
+import RepresentationTheory.VertexAlgebra.SourceStrongRationality
 
 namespace OAI
 

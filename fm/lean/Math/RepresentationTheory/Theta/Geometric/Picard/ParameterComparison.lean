@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.picard.ComparisonScheme
-import representation_theory.theta.geometric.RigidifiedParameterPullback
+import RepresentationTheory.Theta.Geometric.Picard.ComparisonScheme
+import RepresentationTheory.Theta.Geometric.RigidifiedParameterPullback
 
 /-! # Parameter Comparison -/
 

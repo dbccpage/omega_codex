@@ -6,7 +6,7 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import computability.bin_packing.games.SelectedProfiles
+import Computability.BinPacking.Games.SelectedProfiles
 
 namespace OAI
 

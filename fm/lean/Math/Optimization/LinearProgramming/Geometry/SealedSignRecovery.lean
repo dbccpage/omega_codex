@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.WireEpoch
-import optimization.linear_programming.recovery.WireGeometry
+import Optimization.LinearProgramming.Geometry.WireEpoch
+import Optimization.LinearProgramming.Recovery.WireGeometry
 
 /-! Sealed bit-level price recovery connected to the persistent minor-service program. -/
 namespace OAI

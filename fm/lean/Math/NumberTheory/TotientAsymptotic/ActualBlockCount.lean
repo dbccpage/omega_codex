@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.ActualClassSum
-import number_theory.totient_asymptotic.CollisionChoiceAbsorption
-import number_theory.totient_asymptotic.CollisionGridCount
+import NumberTheory.TotientAsymptotic.ActualClassSum
+import NumberTheory.TotientAsymptotic.CollisionChoiceAbsorption
+import NumberTheory.TotientAsymptotic.CollisionGridCount
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.TemplateMatrix
-import combinatorics.ramsey.cycle_clique.construction.RequiredCertificates
+import Combinatorics.Ramsey.CycleClique.Construction.TemplateMatrix
+import Combinatorics.Ramsey.CycleClique.Construction.RequiredCertificates
 import Mathlib.Data.Nat.Bitwise
 
 namespace OAI

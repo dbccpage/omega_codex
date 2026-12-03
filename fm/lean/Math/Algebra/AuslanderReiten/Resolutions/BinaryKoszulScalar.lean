@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.resolutions.BinaryKoszulDual
+import Algebra.AuslanderReiten.Resolutions.BinaryKoszulDual
 
 namespace OAI
 

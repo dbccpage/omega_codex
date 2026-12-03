@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireFixedAdmission
-import hierarchy.TaggedWideSelectorBill
-import hierarchy.TaggedWireBoardLayout
-import hierarchy.ProtocolRAMCoreRouteImage
+import Hierarchy.TaggedWireFixedAdmission
+import Hierarchy.TaggedWideSelectorBill
+import Hierarchy.TaggedWireBoardLayout
+import Hierarchy.ProtocolRAMCoreRouteImage
 
 namespace OAI
 /-! # The actual selector and exterior pin counts of the fixed pair of native programs -/

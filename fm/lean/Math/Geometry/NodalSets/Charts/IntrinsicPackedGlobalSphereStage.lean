@@ -1,14 +1,14 @@
-import geometry.nodal_sets.charts.GlobalSphereEquation
-import geometry.nodal_sets.charts.IntrinsicCorrectedChart
-import geometry.nodal_sets.charts.IntrinsicGlobalSphereStage
-import geometry.nodal_sets.charts.IntrinsicPackedPositiveSphereStage
-import geometry.nodal_sets.coefficients.PositiveSphereCorrection
-import geometry.nodal_sets.elliptic.ExteriorCorrectedEquation
-import geometry.nodal_sets.elliptic.InverseSquareSmallness
-import geometry.nodal_sets.elliptic.RoundTensorCoordinateBounds
-import geometry.nodal_sets.hausdorff.PerturbedNodalTransfer
-import geometry.nodal_sets.persistence.LiteralNodalUniformPersistence
-import geometry.nodal_sets.waves.LatticeSphereExtension
+import Geometry.NodalSets.Charts.GlobalSphereEquation
+import Geometry.NodalSets.Charts.IntrinsicCorrectedChart
+import Geometry.NodalSets.Charts.IntrinsicGlobalSphereStage
+import Geometry.NodalSets.Charts.IntrinsicPackedPositiveSphereStage
+import Geometry.NodalSets.Coefficients.PositiveSphereCorrection
+import Geometry.NodalSets.Elliptic.ExteriorCorrectedEquation
+import Geometry.NodalSets.Elliptic.InverseSquareSmallness
+import Geometry.NodalSets.Elliptic.RoundTensorCoordinateBounds
+import Geometry.NodalSets.Hausdorff.PerturbedNodalTransfer
+import Geometry.NodalSets.Persistence.LiteralNodalUniformPersistence
+import Geometry.NodalSets.Waves.LatticeSphereExtension
 
 namespace OAI
 

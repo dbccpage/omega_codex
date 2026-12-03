@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product.PullbackKernelTorsion
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RigidifiedBundleRelativeZero
-import algebraic_geometry.formal_geometry.completion.geometric.IntegralConnected
-import algebraic_geometry.picard.homomorphisms.SheafMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Product.PullbackKernelTorsion
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RigidifiedBundleRelativeZero
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.IntegralConnected
+import AlgebraicGeometry.Picard.Homomorphisms.SheafMaps
 
 /-! # Rigidified Pullback Kernel Torsion -/
 

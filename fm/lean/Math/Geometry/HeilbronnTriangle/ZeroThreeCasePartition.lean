@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.EqualCoordinatePlane
-import geometry.heilbronn_triangle.AuxiliaryAffineWeights
+import Geometry.HeilbronnTriangle.EqualCoordinatePlane
+import Geometry.HeilbronnTriangle.AuxiliaryAffineWeights
 
 namespace OAI
 

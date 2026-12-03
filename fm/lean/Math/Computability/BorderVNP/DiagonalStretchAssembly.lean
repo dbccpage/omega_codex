@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalChosenReader
-import computability.border_vnp.DiagonalFixedCube
-import computability.border_vnp.DiagonalUniformResources
+import Computability.BorderVNP.DiagonalChosenReader
+import Computability.BorderVNP.DiagonalFixedCube
+import Computability.BorderVNP.DiagonalUniformResources
 
 /-! # The final scale and quantifier inference of the border stretch theorem
 

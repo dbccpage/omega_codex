@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.ZeroReferenceGeometry
+import NumberTheory.DirichletL.Energy.ZeroReferenceGeometry
 
 namespace OAI
 

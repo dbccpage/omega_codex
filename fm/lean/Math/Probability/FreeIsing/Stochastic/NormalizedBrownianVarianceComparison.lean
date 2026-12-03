@@ -1,5 +1,5 @@
-import probability.free_ising.energy.NormalizedInfiniteTimeEnergy
-import probability.free_ising.gaussian.TreeResponseVarianceMixture
+import Probability.FreeIsing.Energy.NormalizedInfiniteTimeEnergy
+import Probability.FreeIsing.Gaussian.TreeResponseVarianceMixture
 
 namespace OAI
 

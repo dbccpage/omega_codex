@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleStagingSerialize
+import Computability.NearSquareRoot.ScheduleStagingSerialize
 
 /-! # Absolute contents and the streaming write instruction -/
 

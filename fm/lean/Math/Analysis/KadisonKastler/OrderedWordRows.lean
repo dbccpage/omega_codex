@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FockRelations
-import analysis.kadison_kastler.HilbertColumns
-import analysis.kadison_kastler.OrderedTuples
+import Analysis.KadisonKastler.FockRelations
+import Analysis.KadisonKastler.HilbertColumns
+import Analysis.KadisonKastler.OrderedTuples
 
 namespace OAI
 

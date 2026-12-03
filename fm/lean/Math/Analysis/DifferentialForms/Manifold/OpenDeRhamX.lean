@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.OpenD
-import analysis.differential_forms.manifold.DeRham
+import Analysis.DifferentialForms.Manifold.OpenD
+import Analysis.DifferentialForms.Manifold.DeRham
 
 /-! # Open De Rham X -/
 

@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.FiniteSelectedClass
-import number_theory.padic_hodge.integral_comparison.truncated_model.IntrinsicCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.TransportedPrincipalFraction
-import number_theory.padic_hodge.integral_comparison.projective.SelectedFraction
-import number_theory.padic_hodge.integral_comparison.projective.ParameterOpenEtale
-import number_theory.padic_hodge.integral_comparison.truncated_model.SerreGlobal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FiniteSelectedClass
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IntrinsicCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.TransportedPrincipalFraction
+import NumberTheory.PadicHodge.IntegralComparison.Projective.SelectedFraction
+import NumberTheory.PadicHodge.IntegralComparison.Projective.ParameterOpenEtale
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SerreGlobal
 
 /-! # Finite Point Value Data -/
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepBankFields
-import computability.near_square_root.InterchangeROMRepairPhysicalPayload
-import computability.near_square_root.InterchangeROMRepairPhysicalLocalBank
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepNative
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepBankFields
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalPayload
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalLocalBank
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepNative
 
 /-! # Packed forward and reverse sweeps on both auxiliary check banks -/
 

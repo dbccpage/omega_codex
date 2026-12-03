@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.sampling.ProductSamplingTailReindex
-import analysis.irrational_rotation.sampling.ProductSamplingScaleTrimming
-import analysis.irrational_rotation.sampling.ProductSamplingWeightAssembly
-import analysis.irrational_rotation.model.ProductScaleSampling
+import Analysis.IrrationalRotation.Sampling.ProductSamplingTailReindex
+import Analysis.IrrationalRotation.Sampling.ProductSamplingScaleTrimming
+import Analysis.IrrationalRotation.Sampling.ProductSamplingWeightAssembly
+import Analysis.IrrationalRotation.Model.ProductScaleSampling
 
 namespace OAI
 

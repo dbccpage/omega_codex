@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ScaledDerivative
+import Analysis.LienardCycles.ScaledDerivative
 
 namespace OAI
 

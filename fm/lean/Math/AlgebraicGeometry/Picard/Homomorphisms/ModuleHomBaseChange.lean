@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.CanonicalDescentFrames
+import AlgebraicGeometry.Picard.Homomorphisms.CanonicalDescentFrames
 
 /-! # Module Hom Base Change -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.ExposedEnergy
+import MathematicalPhysics.Heisenberg.ExposedEnergy
 
 namespace OAI
 

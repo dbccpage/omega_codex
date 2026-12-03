@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.NativeIntegerHalving
+import Combinatorics.Progressions.Lattices.NativeIntegerHalving
 
 namespace OAI
 

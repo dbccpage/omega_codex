@@ -1,4 +1,4 @@
-import probability.first_passage.ExponentialTiltLaw
+import Probability.FirstPassage.ExponentialTiltLaw
 import Mathlib.Probability.Independence.Integration
 
 namespace OAI

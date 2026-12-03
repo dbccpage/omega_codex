@@ -1,4 +1,4 @@
-import hierarchy.DescentLaneProgram
+import Hierarchy.DescentLaneProgram
 
 namespace OAI
 /-! # Consecutive complete payload bundles covering each strided rotor operand -/

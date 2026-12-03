@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealCountableCompactness
-import geometry.nodal_sets.elliptic.RealPartialJetLipschitz
+import Geometry.NodalSets.Elliptic.RealCountableCompactness
+import Geometry.NodalSets.Elliptic.RealPartialJetLipschitz
 
 namespace OAI
 

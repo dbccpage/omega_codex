@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CornerSymmetrization
-import analysis.commutator.NormalTraceProjection
+import Analysis.Commutator.CornerSymmetrization
+import Analysis.Commutator.NormalTraceProjection
 
 namespace OAI
 

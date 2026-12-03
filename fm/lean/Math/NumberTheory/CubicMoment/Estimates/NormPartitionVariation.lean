@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SmoothNormPartition
+import NumberTheory.CubicMoment.Estimates.SmoothNormPartition
 import Mathlib.Analysis.Calculus.Deriv.Comp
 
 namespace OAI

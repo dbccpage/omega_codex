@@ -1,8 +1,8 @@
-import hierarchy.DescentOrdinaryVenueClipNumbers
-import hierarchy.DescentMaterialRegisterJoin
-import hierarchy.DescentSignedRoleScans
-import hierarchy.DescentScalarOwnerBoardRead
-import hierarchy.DescentDonorNativeParts
+import Hierarchy.DescentOrdinaryVenueClipNumbers
+import Hierarchy.DescentMaterialRegisterJoin
+import Hierarchy.DescentSignedRoleScans
+import Hierarchy.DescentScalarOwnerBoardRead
+import Hierarchy.DescentDonorNativeParts
 
 namespace OAI
 /-! Print all real old and six-party actor tickets without storing any expanded owner/head word. -/

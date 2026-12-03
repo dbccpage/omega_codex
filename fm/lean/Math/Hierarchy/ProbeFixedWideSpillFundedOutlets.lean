@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedWideSpillFundedBases
+import Hierarchy.ProbeFixedWideSpillFundedBases
 
 namespace OAI
 /-! # Positive paid and goods outlet roles on their actual whole date tables -/

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.OperatorMeanStar
+import Analysis.KadisonKastler.OperatorMeanStar
 
 namespace OAI
 

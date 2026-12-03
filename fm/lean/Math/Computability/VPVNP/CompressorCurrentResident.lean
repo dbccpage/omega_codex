@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorCurrentGraphFrame
-import computability.vpvnp.CompressorCurrentGraphInitial
-import computability.vpvnp.CompressorSelectedDirectoryHistory
-import computability.vpvnp.CompressorScheduledTraceData
+import Computability.VPVNP.CompressorCurrentGraphFrame
+import Computability.VPVNP.CompressorCurrentGraphInitial
+import Computability.VPVNP.CompressorSelectedDirectoryHistory
+import Computability.VPVNP.CompressorScheduledTraceData
 
 /-!
 # The graph and selected directory history at a calendar boundary

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.entropy.ExponentiallyRare
+import Probability.SKGap.Entropy.ExponentiallyRare
 
 namespace OAI
 

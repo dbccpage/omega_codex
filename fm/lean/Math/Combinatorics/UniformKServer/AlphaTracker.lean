@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.LogPrimitive
-import combinatorics.uniform_k_server.SimplexTracker
+import Combinatorics.UniformKServer.LogPrimitive
+import Combinatorics.UniformKServer.SimplexTracker
 
 namespace OAI
 

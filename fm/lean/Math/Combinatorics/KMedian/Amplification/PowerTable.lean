@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.amplification.PowerSpec
-import combinatorics.k_median.amplification.RegularSpec
-import combinatorics.k_median.machines.AdviceInstances
-import combinatorics.k_median.machines.GridTables
+import Combinatorics.KMedian.Amplification.PowerSpec
+import Combinatorics.KMedian.Amplification.RegularSpec
+import Combinatorics.KMedian.Machines.AdviceInstances
+import Combinatorics.KMedian.Machines.GridTables
 
 namespace OAI
 

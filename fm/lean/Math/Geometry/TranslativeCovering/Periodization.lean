@@ -1,4 +1,4 @@
-import geometry.translative_covering.AllLatticeExclusion
+import Geometry.TranslativeCovering.AllLatticeExclusion
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PublishedTypeIInjectivity
-import analysis.kadison_kastler.InjectiveStability
-import analysis.kadison_kastler.TypeIEmbedding
+import Analysis.KadisonKastler.PublishedTypeIInjectivity
+import Analysis.KadisonKastler.InjectiveStability
+import Analysis.KadisonKastler.TypeIEmbedding
 
 namespace OAI
 

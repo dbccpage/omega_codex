@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.ActiveGaussFactorization
-import number_theory.dirichlet_l.poisson.RadialFourier
+import NumberTheory.DirichletL.PrimeRows.ActiveGaussFactorization
+import NumberTheory.DirichletL.Poisson.RadialFourier
 
 namespace OAI
 

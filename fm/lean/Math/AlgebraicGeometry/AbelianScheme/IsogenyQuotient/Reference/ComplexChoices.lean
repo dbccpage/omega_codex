@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.PELTateAdapter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PolarizedTupleChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.PELTateAdapter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PolarizedTupleChoices
 
 /-! # Complex Choices -/
 

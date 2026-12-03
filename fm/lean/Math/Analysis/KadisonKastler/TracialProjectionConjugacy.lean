@@ -1,6 +1,6 @@
-import analysis.factor_generation.ProjectionComparison
-import analysis.factor_generation.FiniteComparison
-import analysis.kadison_kastler.Algebra
+import Analysis.FactorGeneration.ProjectionComparison
+import Analysis.FactorGeneration.FiniteComparison
+import Analysis.KadisonKastler.Algebra
 
 namespace OAI
 

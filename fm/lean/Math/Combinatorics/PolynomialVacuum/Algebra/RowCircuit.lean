@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.AllSizeInduction
+import Combinatorics.PolynomialVacuum.Algebra.AllSizeInduction
 
 namespace OAI
 

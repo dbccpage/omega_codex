@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.II1CommutantSpatialSplit
-import analysis.kadison_kastler.FiniteTypeICommutantSpatialSplit
+import Analysis.KadisonKastler.II1CommutantSpatialSplit
+import Analysis.KadisonKastler.FiniteTypeICommutantSpatialSplit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.AffineWitnessFiniteDensity
-import computability.max_cut.games.RowErasureSelection
+import Computability.MaxCut.Games.AffineWitnessFiniteDensity
+import Computability.MaxCut.Games.RowErasureSelection
 
 namespace OAI
 

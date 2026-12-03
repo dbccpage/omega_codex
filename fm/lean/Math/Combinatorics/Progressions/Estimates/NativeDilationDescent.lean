@@ -1,10 +1,10 @@
-import combinatorics.progressions.estimates.NativeDilationOrbit
-import combinatorics.progressions.estimates.SourceUnitCover
-import combinatorics.progressions.fourier.DilationFrequencyPhase
-import combinatorics.progressions.geometry.FiniteSumCoordinate
-import combinatorics.progressions.linear.NativeTripleProjections
-import combinatorics.progressions.nilpotent.TopInvariantNiltestBudget
-import combinatorics.progressions.polynomial.TriplePhaseCancellation
+import Combinatorics.Progressions.Estimates.NativeDilationOrbit
+import Combinatorics.Progressions.Estimates.SourceUnitCover
+import Combinatorics.Progressions.Fourier.DilationFrequencyPhase
+import Combinatorics.Progressions.Geometry.FiniteSumCoordinate
+import Combinatorics.Progressions.Linear.NativeTripleProjections
+import Combinatorics.Progressions.Nilpotent.TopInvariantNiltestBudget
+import Combinatorics.Progressions.Polynomial.TriplePhaseCancellation
 
 namespace OAI
 

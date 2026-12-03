@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.ScalarScheduleProgram
-import combinatorics.contingency_tables.rooted.RootedCountingSchedule
+import Combinatorics.ContingencyTables.Machines.ScalarScheduleProgram
+import Combinatorics.ContingencyTables.Rooted.RootedCountingSchedule
 
 namespace OAI
 

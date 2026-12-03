@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.exploration.BallIncidence
-import probability.critical_percolation.criticality.CylinderApproximation
-import probability.critical_percolation.exploration.FrontierDivergence
-import probability.critical_percolation.exploration.OpenFrontierDivergence
-import probability.critical_percolation.exploration.SliceExploration
+import Probability.CriticalPercolation.Exploration.BallIncidence
+import Probability.CriticalPercolation.Criticality.CylinderApproximation
+import Probability.CriticalPercolation.Exploration.FrontierDivergence
+import Probability.CriticalPercolation.Exploration.OpenFrontierDivergence
+import Probability.CriticalPercolation.Exploration.SliceExploration
 
 namespace OAI
 

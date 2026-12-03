@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FreeDiagonalLetters
-import analysis.kadison_kastler.FockRelations
+import Analysis.KadisonKastler.FreeDiagonalLetters
+import Analysis.KadisonKastler.FockRelations
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceSpatialSubdivision
+import Analysis.LipschitzHilbert.Trees.SourceSpatialSubdivision
 
 namespace OAI
 

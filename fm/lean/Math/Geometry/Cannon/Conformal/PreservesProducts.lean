@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.uniformization.SurjectiveRealizationHomeomorphLimit
-import geometry.cannon.boundary.BoundaryEventualRelativeShrink
+import Geometry.Cannon.Uniformization.SurjectiveRealizationHomeomorphLimit
+import Geometry.Cannon.Boundary.BoundaryEventualRelativeShrink
 
 namespace OAI
 

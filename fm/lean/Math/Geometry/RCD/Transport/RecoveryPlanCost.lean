@@ -1,5 +1,5 @@
-import geometry.rcd.transport.BoundedOptimalRecovery
-import geometry.rcd.transport.WeakPlanCost
+import Geometry.RCD.Transport.BoundedOptimalRecovery
+import Geometry.RCD.Transport.WeakPlanCost
 
 namespace OAI
 

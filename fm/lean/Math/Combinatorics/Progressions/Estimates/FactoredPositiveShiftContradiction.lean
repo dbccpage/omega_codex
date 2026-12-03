@@ -1,9 +1,9 @@
 import Mathlib.Analysis.SpecialFunctions.Exp
-import combinatorics.progressions.dynamics.FixedListPowerBudget
-import combinatorics.progressions.dynamics.PartitionFixedListLogBudget
-import combinatorics.progressions.estimates.NativeDetectorContradictionSpec
-import combinatorics.progressions.estimates.PositiveShiftRefilteredExpansion
-import combinatorics.progressions.polynomial.DegreeOneShiftComparison
+import Combinatorics.Progressions.Dynamics.FixedListPowerBudget
+import Combinatorics.Progressions.Dynamics.PartitionFixedListLogBudget
+import Combinatorics.Progressions.Estimates.NativeDetectorContradictionSpec
+import Combinatorics.Progressions.Estimates.PositiveShiftRefilteredExpansion
+import Combinatorics.Progressions.Polynomial.DegreeOneShiftComparison
 
 namespace OAI
 

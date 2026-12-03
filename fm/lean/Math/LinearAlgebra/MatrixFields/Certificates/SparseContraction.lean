@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.entropy.InitialEntropy
+import LinearAlgebra.MatrixFields.Entropy.InitialEntropy
 
 namespace OAI
 

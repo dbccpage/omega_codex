@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMTurnEdges
-import hierarchy.ProtocolRAMTurnDictionary
+import Hierarchy.ProtocolRAMTurnEdges
+import Hierarchy.ProtocolRAMTurnDictionary
 
 namespace OAI
 /-! # Original-order paid edge lookup at the public turn header address -/

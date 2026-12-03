@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.HistoryCoprimalityRemoval
-import number_theory.ostmann.construction.HistoryPolynomialSpecialization
+import NumberTheory.Ostmann.Construction.HistoryCoprimalityRemoval
+import NumberTheory.Ostmann.Construction.HistoryPolynomialSpecialization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Algebra.MvPolynomial.Derivation
-import combinatorics.progressions.estimates.VectorAlgebraicMajorDecomposition
+import Combinatorics.Progressions.Estimates.VectorAlgebraicMajorDecomposition
 
 namespace OAI
 

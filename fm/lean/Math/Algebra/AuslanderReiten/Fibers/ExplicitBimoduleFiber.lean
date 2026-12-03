@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.coordinates.TensorFiniteLift
+import Algebra.AuslanderReiten.Coordinates.TensorFiniteLift
 
 namespace OAI
 

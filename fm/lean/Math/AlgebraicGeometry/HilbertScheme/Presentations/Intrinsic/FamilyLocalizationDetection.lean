@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.FlatCoefficientCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.IdealLocalizationDetection
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.HomogeneousFamilyConstruction
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.FlatCoefficientCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.IdealLocalizationDetection
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.HomogeneousFamilyConstruction
 import Mathlib.RingTheory.Flat.Localization
 
 /-! # Family Localization Detection -/

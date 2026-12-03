@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationTerminalFive
-import computability.vpvnp.LiveHeaderProtectedCore
+import Computability.VPVNP.PairSimulationTerminalFive
+import Computability.VPVNP.LiveHeaderProtectedCore
 
 /-!
 # Recovering deterministic terminal stages on arbitrary accepting tapes

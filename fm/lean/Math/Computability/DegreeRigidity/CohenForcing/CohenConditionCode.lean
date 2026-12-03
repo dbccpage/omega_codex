@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.InternalFiniteSubsets
-import computability.degree_rigidity.cohen_forcing.InternalCohenConditions
-import computability.degree_rigidity.cohen_forcing.CohenCoordinates
+import Computability.DegreeRigidity.SetModels.InternalFiniteSubsets
+import Computability.DegreeRigidity.CohenForcing.InternalCohenConditions
+import Computability.DegreeRigidity.CohenForcing.CohenCoordinates
 
 namespace OAI
 

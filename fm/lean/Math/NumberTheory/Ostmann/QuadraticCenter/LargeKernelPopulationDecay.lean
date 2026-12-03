@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.ostmann.quadratic.KernelDiscardBound
+import NumberTheory.Ostmann.Quadratic.KernelDiscardBound
 
 namespace OAI
 

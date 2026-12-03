@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.rational.EqualityCoverDefinitions
-import geometry.cylinder_covering.rational.Normalization
-import geometry.cylinder_covering.convexity.TriangularSimilarity
+import Geometry.CylinderCovering.Rational.EqualityCoverDefinitions
+import Geometry.CylinderCovering.Rational.Normalization
+import Geometry.CylinderCovering.Convexity.TriangularSimilarity
 
 namespace OAI
 

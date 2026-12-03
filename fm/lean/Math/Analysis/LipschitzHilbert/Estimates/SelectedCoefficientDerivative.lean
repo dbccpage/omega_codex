@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.TopEnvelopeDerivative
-import analysis.lipschitz_hilbert.estimates.PlanarCoefficientNorm
+import Analysis.LipschitzHilbert.Estimates.TopEnvelopeDerivative
+import Analysis.LipschitzHilbert.Estimates.PlanarCoefficientNorm
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.numerics.NormSubSqTwo
+import Probability.LogConcave.Numerics.NormSubSqTwo
 
 namespace OAI
 

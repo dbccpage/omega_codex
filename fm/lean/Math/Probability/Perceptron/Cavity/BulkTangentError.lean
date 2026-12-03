@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.interpolation.TerminalReplicaRestoration
-import probability.perceptron.cavity.AmbientBulkFeature
-import probability.perceptron.interpolation.VectorReplicaDirectionBound
+import Probability.Perceptron.Interpolation.TerminalReplicaRestoration
+import Probability.Perceptron.Cavity.AmbientBulkFeature
+import Probability.Perceptron.Interpolation.VectorReplicaDirectionBound
 
 namespace OAI
 

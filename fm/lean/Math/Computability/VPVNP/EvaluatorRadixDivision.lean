@@ -1,7 +1,7 @@
-import computability.vpvnp.PrimedCounterBits
-import computability.vpvnp.RAMTapeDivision
-import computability.vpvnp.RAMTapeRoutinePorts
-import computability.vpvnp.StructuredStackLoop
+import Computability.VPVNP.PrimedCounterBits
+import Computability.VPVNP.RAMTapeDivision
+import Computability.VPVNP.RAMTapeRoutinePorts
+import Computability.VPVNP.StructuredStackLoop
 
 /-!
 # Binary-to-radix conversion for the streamed evaluator

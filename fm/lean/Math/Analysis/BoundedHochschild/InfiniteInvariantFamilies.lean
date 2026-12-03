@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.InfiniteAveragingLimits
-import analysis.bounded_hochschild.MinimalRightAverages
+import Analysis.BoundedHochschild.InfiniteAveragingLimits
+import Analysis.BoundedHochschild.MinimalRightAverages
 
 namespace OAI
 

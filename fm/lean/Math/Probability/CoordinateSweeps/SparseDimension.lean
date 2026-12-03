@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.placement.Occurrence
-import probability.coordinate_sweeps.SparseMoment
+import RepresentationTheory.Placement.Occurrence
+import Probability.CoordinateSweeps.SparseMoment
 
 namespace OAI
 

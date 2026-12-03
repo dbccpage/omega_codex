@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalBookPrivateCell
-import hierarchy.DescentTerminalBookGraphFields
+import Hierarchy.DescentTerminalBookPrivateCell
+import Hierarchy.DescentTerminalBookGraphFields
 
 namespace OAI
 /-! # Lifting a recovered physical pointer to its actual opposite home and socket -/

@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireOriginalWork
-import hierarchy.TaggedWireTurnClock
-import hierarchy.TaggedWireLinearRoleRoom
-import hierarchy.TaggedWireRoleTurnBoard
+import Hierarchy.TaggedWireOriginalWork
+import Hierarchy.TaggedWireTurnClock
+import Hierarchy.TaggedWireLinearRoleRoom
+import Hierarchy.TaggedWireRoleTurnBoard
 
 namespace OAI
 /-! # A fixed linear clock for the actual eleven-column signed turn program -/

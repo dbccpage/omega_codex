@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.PhysicalKernelUtilities
-import probability.sle.WindowGeometry
+import Probability.SLE.PhysicalKernelUtilities
+import Probability.SLE.WindowGeometry
 
 namespace OAI
 

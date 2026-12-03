@@ -1,4 +1,4 @@
-import dynamics.standard_map.StrictGraphCalculus
+import Dynamics.StandardMap.StrictGraphCalculus
 
 namespace OAI
 

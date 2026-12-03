@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.open.ActionMatchingCompatibility
+import AlgebraicGeometry.PELModuli.IntegralModel.Open.ActionMatchingCompatibility
 
 /-! # Action Matching Compatibility -/
 

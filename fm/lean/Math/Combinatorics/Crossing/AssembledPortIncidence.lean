@@ -1,4 +1,4 @@
-import combinatorics.crossing.AssembledCrossings
+import Combinatorics.Crossing.AssembledCrossings
 
 namespace OAI
 

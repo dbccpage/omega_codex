@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.deformation.DyadicDeformationStages
-import linear_algebra.finite_fourier.JetOpenAssembly
+import LinearAlgebra.FiniteFourier.Deformation.DyadicDeformationStages
+import LinearAlgebra.FiniteFourier.JetOpenAssembly
 
 /-! # Assembly of the prime grid and its deformation sectors
 

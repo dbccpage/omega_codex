@@ -1,4 +1,4 @@
-import probability.sle.angle.AngleEigenPolynomials
+import Probability.SLE.Angle.AngleEigenPolynomials
 import Mathlib.Algebra.Polynomial.Sequence
 
 namespace OAI

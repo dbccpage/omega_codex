@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Correspondences
+import AlgebraicGeometry.AbelianScheme.TateComparison.Correspondences
 
 /-! # Unique Fiber Transport -/
 

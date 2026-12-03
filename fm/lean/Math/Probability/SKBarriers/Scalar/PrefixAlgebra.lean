@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.ThermalMoments
-import probability.sk_barriers.gaussian.GaussianAverageProduct
-import probability.sk_barriers.gaussian.SmoothObservables
+import Probability.SKBarriers.Scalar.ThermalMoments
+import Probability.SKBarriers.Gaussian.GaussianAverageProduct
+import Probability.SKBarriers.Gaussian.SmoothObservables
 
 namespace OAI
 

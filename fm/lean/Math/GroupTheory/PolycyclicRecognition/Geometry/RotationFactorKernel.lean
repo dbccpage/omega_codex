@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.RotationFactorProduct
-import group_theory.polycyclic_recognition.geometry.RotationalTwistCharacter
+import GroupTheory.PolycyclicRecognition.Geometry.RotationFactorProduct
+import GroupTheory.PolycyclicRecognition.Geometry.RotationalTwistCharacter
 
 namespace OAI
 

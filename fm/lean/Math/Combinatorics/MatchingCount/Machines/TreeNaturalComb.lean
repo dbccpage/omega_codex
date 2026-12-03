@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.arithmetic.TreeNatDivision
-import combinatorics.matching_count.machines.TreeRepeat
+import Combinatorics.MatchingCount.Arithmetic.TreeNatDivision
+import Combinatorics.MatchingCount.Machines.TreeRepeat
 
 namespace OAI
 

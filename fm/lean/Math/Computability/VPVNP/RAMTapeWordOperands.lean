@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeWordScan
+import Computability.VPVNP.RAMTapeWordScan
 
 /-!
 # Loading register, public-word and fixed-literal operands

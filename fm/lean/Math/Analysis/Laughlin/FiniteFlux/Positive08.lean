@@ -1,4 +1,4 @@
-import analysis.laughlin.finite_flux.LDL08
+import Analysis.Laughlin.FiniteFlux.LDL08
 
 namespace OAI
 

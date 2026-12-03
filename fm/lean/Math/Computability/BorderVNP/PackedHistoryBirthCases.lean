@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryOuterPrivateSites
+import Computability.BorderVNP.PackedHistoryOuterPrivateSites
 
 /-! # The original or fixed-template source of every private birth box
 

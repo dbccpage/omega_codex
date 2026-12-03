@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_controlled.Chart
-import algebraic_geometry.resolution.blowups.blowup.OverlapGlobalIntersection
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Chart
+import AlgebraicGeometry.Resolution.Blowups.Blowup.OverlapGlobalIntersection
 
 /-! # Overlap Chart -/
 

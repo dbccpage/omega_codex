@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityRandomCutoff
-import probability.invariant_ising.cavity.CavityFullTightness
-import probability.invariant_ising.cavity.CavityBaseExhaustion
+import Probability.InvariantIsing.Cavity.CavityRandomCutoff
+import Probability.InvariantIsing.Cavity.CavityFullTightness
+import Probability.InvariantIsing.Cavity.CavityBaseExhaustion
 
 namespace OAI
 

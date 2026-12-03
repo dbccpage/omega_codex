@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.geometric.SquareComponents
-import algebraic_geometry.picard.poincare_bundle.product.RecoverySquares
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.SquareComponents
+import AlgebraicGeometry.Picard.PoincareBundle.Product.RecoverySquares
 
 /-! # Square Recovery Formula -/
 

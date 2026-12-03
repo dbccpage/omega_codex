@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DispersionAbsoluteModel
-import number_theory.cubic_moment.angular.AngularHeightCoefficient
+import NumberTheory.CubicMoment.Estimates.DispersionAbsoluteModel
+import NumberTheory.CubicMoment.Angular.AngularHeightCoefficient
 
 namespace OAI
 noncomputable section

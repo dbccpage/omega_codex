@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.linear.SpectralIBP
+import Geometry.Convex.GeneralMahler.Linear.SpectralIBP
 
 namespace OAI
 /-! Eq25 scalar-functional profiles. -/

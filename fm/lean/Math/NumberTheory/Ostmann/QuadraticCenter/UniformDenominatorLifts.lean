@@ -1,5 +1,5 @@
 import Mathlib.Combinatorics.Pigeonhole
-import number_theory.ostmann.quadratic.CommonCenterFromTuples
+import NumberTheory.Ostmann.Quadratic.CommonCenterFromTuples
 
 namespace OAI
 

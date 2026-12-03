@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.encoding.Normalizer
-import combinatorics.independent_sets.geometry.Uniform
+import Combinatorics.IndependentSets.Encoding.Normalizer
+import Combinatorics.IndependentSets.Geometry.Uniform
 
 namespace OAI
 

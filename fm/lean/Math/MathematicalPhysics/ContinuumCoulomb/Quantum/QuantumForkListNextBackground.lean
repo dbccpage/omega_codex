@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListNextValid
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListNextValid
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.UnitVerticalMeanRowCorrelation
-import combinatorics.progressions.lattices.MultidegreeIntegerTranslation
+import Combinatorics.Progressions.Estimates.UnitVerticalMeanRowCorrelation
+import Combinatorics.Progressions.Lattices.MultidegreeIntegerTranslation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.LayerCrossingComparison
-import probability.benjamini_schramm.MinimumHeightHit
+import Probability.BenjaminiSchramm.LayerCrossingComparison
+import Probability.BenjaminiSchramm.MinimumHeightHit
 
 namespace OAI
 

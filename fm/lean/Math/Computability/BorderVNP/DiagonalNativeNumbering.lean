@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalRoutedTallies
-import computability.border_vnp.DiagonalNumberedTallies
+import Computability.BorderVNP.CubePhysicalRoutedTallies
+import Computability.BorderVNP.DiagonalNumberedTallies
 
 /-! # Transport of the actual selected unary slots and scalar lookup positions -/
 

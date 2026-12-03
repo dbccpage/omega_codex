@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.ProductEmbeddingTwisting
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.GraphTwistingInvariance
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.EmbeddedMorphismFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.ProductEmbeddingTwisting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.GraphTwistingInvariance
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.EmbeddedMorphismFunctor
 
 /-! # Product Graph Embedding Comparison -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RadialFitRecurrence
-import geometry.rcd.metric.PositiveDistanceLocality
+import Geometry.RCD.Coordinates.RadialFitRecurrence
+import Geometry.RCD.Metric.PositiveDistanceLocality
 
 namespace OAI
 

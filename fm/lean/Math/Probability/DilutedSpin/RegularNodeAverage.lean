@@ -1,4 +1,4 @@
-import probability.diluted_spin.RegularNodeProducer
+import Probability.DilutedSpin.RegularNodeProducer
 
 namespace OAI
 

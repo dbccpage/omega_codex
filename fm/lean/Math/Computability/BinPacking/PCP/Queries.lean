@@ -7,8 +7,8 @@ import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Basic.Real.Basic
 import Mathlib.Logic.Equiv.Prod
-import computability.bin_packing.information.GameDecoder
-import computability.bin_packing.pcp.AlphabetRetraction
+import Computability.BinPacking.Information.GameDecoder
+import Computability.BinPacking.PCP.AlphabetRetraction
 
 namespace OAI
 

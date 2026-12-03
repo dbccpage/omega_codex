@@ -1,5 +1,5 @@
-import computability.integer_multiplication.ask.Search
-import computability.integer_multiplication.strip.Index
+import Computability.IntegerMultiplication.Ask.Search
+import Computability.IntegerMultiplication.Strip.Index
 
 namespace OAI
 namespace Computability

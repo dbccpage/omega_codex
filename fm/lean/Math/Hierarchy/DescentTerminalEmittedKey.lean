@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalEmittedCells
-import hierarchy.DescentTerminalEmitterBoot
-import hierarchy.DescentTerminalEmitterInputFrames
-import hierarchy.DescentTerminalPackedLeafRAM
-import hierarchy.DescentTerminalChronologicalChip
+import Hierarchy.DescentTerminalEmittedCells
+import Hierarchy.DescentTerminalEmitterBoot
+import Hierarchy.DescentTerminalEmitterInputFrames
+import Hierarchy.DescentTerminalPackedLeafRAM
+import Hierarchy.DescentTerminalChronologicalChip
 
 namespace OAI
 /-! # Genuine surviving graph-row keys at the universal static chip address -/

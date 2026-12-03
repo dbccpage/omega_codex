@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.exterior.Forms
+import AlgebraicGeometry.Comparison.Betti.Exterior.Forms
 
 /-! # Coefficient Action -/
 

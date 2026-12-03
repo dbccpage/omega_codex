@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.FoliationGraph
+import Analysis.BernoulliCone.FoliationGraph
 
 namespace OAI
 

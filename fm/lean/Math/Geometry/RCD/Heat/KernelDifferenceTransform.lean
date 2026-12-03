@@ -1,4 +1,4 @@
-import geometry.rcd.heat.ContinuousKernelContraction
+import Geometry.RCD.Heat.ContinuousKernelContraction
 
 namespace OAI
 

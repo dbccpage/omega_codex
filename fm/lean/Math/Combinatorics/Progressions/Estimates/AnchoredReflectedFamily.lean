@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.TailReflectionInduction
-import combinatorics.progressions.geometry.MissingCoordinateProducts
+import Combinatorics.Progressions.Estimates.TailReflectionInduction
+import Combinatorics.Progressions.Geometry.MissingCoordinateProducts
 
 namespace OAI
 

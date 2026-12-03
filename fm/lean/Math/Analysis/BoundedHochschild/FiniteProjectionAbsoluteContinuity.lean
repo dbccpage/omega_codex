@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.OrthogonalProjectionTails
+import Analysis.BoundedHochschild.OrthogonalProjectionTails
 
 namespace OAI
 

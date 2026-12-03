@@ -1,7 +1,7 @@
-import computability.near_square_root.KernelEffectiveFamilyMapping
-import computability.near_square_root.ScheduleRegisterSelect
-import computability.near_square_root.ScheduleRegisterAlignEffectiveTask
-import computability.integer_multiplication.strip.Cars
+import Computability.NearSquareRoot.KernelEffectiveFamilyMapping
+import Computability.NearSquareRoot.ScheduleRegisterSelect
+import Computability.NearSquareRoot.ScheduleRegisterAlignEffectiveTask
+import Computability.IntegerMultiplication.Strip.Cars
 
 /-! # A named program for mapping an arbitrary compiled row command over a strip -/
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.DiscardedRegionBound
+import NumberTheory.JointDickman.Amplification.DiscardedRegionBound
 
 namespace OAI
 

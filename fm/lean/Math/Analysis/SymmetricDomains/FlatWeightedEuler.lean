@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.ModelNormalTranslationAd
-import analysis.symmetric_domains.LieBracketIndicatorConst
+import Analysis.SymmetricDomains.ModelNormalTranslationAd
+import Analysis.SymmetricDomains.LieBracketIndicatorConst
 
 namespace OAI
 

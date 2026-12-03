@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.DiskHalfPlane
-import probability.sle.StoppedMeasures
+import Probability.SLE.DiskHalfPlane
+import Probability.SLE.StoppedMeasures
 
 namespace OAI
 

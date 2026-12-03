@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SpectralWardPaths
-import probability.invariant_ising.spectral.SpectralDiagonalWardLimits
+import Probability.InvariantIsing.Spectral.SpectralWardPaths
+import Probability.InvariantIsing.Spectral.SpectralDiagonalWardLimits
 
 namespace OAI
 

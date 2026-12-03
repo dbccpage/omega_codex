@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.harmonic.GraphWalkEnergy
-import probability.critical_percolation.harmonic.GraphWalkProbability
+import Probability.CriticalPercolation.Harmonic.GraphWalkEnergy
+import Probability.CriticalPercolation.Harmonic.GraphWalkProbability
 
 namespace OAI
 

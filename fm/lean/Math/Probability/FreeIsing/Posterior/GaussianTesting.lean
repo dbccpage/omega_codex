@@ -1,5 +1,5 @@
-import probability.free_ising.gaussian.FiniteGaussianPlanted
-import probability.free_ising.posterior.Fields
+import Probability.FreeIsing.Gaussian.FiniteGaussianPlanted
+import Probability.FreeIsing.Posterior.Fields
 
 namespace OAI
 

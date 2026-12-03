@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.pel.Objects
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.Objects
 import Mathlib.FieldTheory.Galois.Basic
 
 /-! # Embedding Lie Indices -/

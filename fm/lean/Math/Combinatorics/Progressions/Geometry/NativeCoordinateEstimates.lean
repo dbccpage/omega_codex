@@ -1,6 +1,6 @@
-import combinatorics.progressions.linear.FixedAdaptedSymbolFactorizationBasis
-import combinatorics.progressions.linear.RankDependentInputBudget
-import combinatorics.progressions.linear.RefiltrationLayerBasis
+import Combinatorics.Progressions.Linear.FixedAdaptedSymbolFactorizationBasis
+import Combinatorics.Progressions.Linear.RankDependentInputBudget
+import Combinatorics.Progressions.Linear.RefiltrationLayerBasis
 
 namespace OAI
 

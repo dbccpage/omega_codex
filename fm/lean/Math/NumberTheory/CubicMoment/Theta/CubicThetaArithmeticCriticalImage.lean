@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeResiduePeriodicity
-import number_theory.cubic_moment.theta.CubicThetaPrimeSquareResidueZero
-import number_theory.cubic_moment.theta.CubicThetaPrimeResidueDefect
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeResiduePeriodicity
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeSquareResidueZero
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeResidueDefect
 
 namespace OAI
 

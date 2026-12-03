@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.QuadraticMean
+import Geometry.Immersion.ClosedSurface.QuadraticMean
 
 namespace OAI
 

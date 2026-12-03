@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.realizations.SalvettiCoverContractible
+import Topology.ArtinGroups.Realizations.SalvettiCoverContractible
 
 namespace OAI
 

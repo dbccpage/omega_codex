@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gram.SieveBase
-import number_theory.cubic_gram.SieveExponent
+import NumberTheory.CubicGram.SieveBase
+import NumberTheory.CubicGram.SieveExponent
 
 namespace OAI
 

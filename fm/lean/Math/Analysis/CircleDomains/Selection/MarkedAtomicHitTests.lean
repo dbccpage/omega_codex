@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.MarkedFusionSmallSets
-import analysis.circle_domains.selection.AtomicHitTests
+import Analysis.CircleDomains.Probability.MarkedFusionSmallSets
+import Analysis.CircleDomains.Selection.AtomicHitTests
 import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 
 namespace OAI

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log_space.FactorTableProgram
-import algorithms.subexponential_sat.sqrt_log_space.QueryIncidenceSpace
-import algorithms.subexponential_sat.sqrt_log.PerturbationAssemblySource
-import algorithms.subexponential_sat.sqrt_log.PerturbationAssemblyRelInput
-import algorithms.subexponential_sat.sqrt_log.SquarefreeMaskDecode
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorTableProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryIncidenceSpace
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationAssemblySource
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationAssemblyRelInput
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeMaskDecode
 
 /-! The unchanged actual specialized payload and its source witness predicate.
 Execution and resource theorems remain in FactorTableNative. -/

@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.ServiceCopy
-import optimization.linear_programming.compression.UniformIndex
-import optimization.linear_programming.ram.NatCast
-import optimization.linear_programming.oracle_spec.Compression
+import Optimization.LinearProgramming.Compression.ServiceCopy
+import Optimization.LinearProgramming.Compression.UniformIndex
+import Optimization.LinearProgramming.RAM.NatCast
+import Optimization.LinearProgramming.OracleSpec.Compression
 
 /-! Uniform initialization from the matrix input of the online minor service. The seven
 low scalar registers are freed before writing the persistent header. Address-register

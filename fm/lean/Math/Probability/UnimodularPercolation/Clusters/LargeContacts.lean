@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.exploration.TailBounds
+import Probability.UnimodularPercolation.Exploration.TailBounds
 
 namespace OAI
 

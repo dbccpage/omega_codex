@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.LieScalarSimplicity
+import NumberTheory.Quaternion.Arithmetic.LieScalarSimplicity
 import Mathlib.Order.CompactlyGenerated.Basic
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 

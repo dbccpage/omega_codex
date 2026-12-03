@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.LocallyNilpotentRationalEndgame
-import group_theory.polycyclic_recognition.algebra.RationalNilpotentRank
-import group_theory.polycyclic_recognition.algebra.NilpotentTorsionQuotientEndgame
+import GroupTheory.PolycyclicRecognition.Algebra.LocallyNilpotentRationalEndgame
+import GroupTheory.PolycyclicRecognition.Algebra.RationalNilpotentRank
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentTorsionQuotientEndgame
 
 namespace OAI
 

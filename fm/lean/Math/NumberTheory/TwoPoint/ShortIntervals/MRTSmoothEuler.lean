@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTEulerProducts
-import number_theory.two_point.short_intervals.MRTTypicalRamare
-import number_theory.two_point.short_intervals.MRTDyadicMeanSquare
+import NumberTheory.TwoPoint.ShortIntervals.MRTEulerProducts
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalRamare
+import NumberTheory.TwoPoint.ShortIntervals.MRTDyadicMeanSquare
 import Mathlib.NumberTheory.EulerProduct.Basic
 
 namespace OAI

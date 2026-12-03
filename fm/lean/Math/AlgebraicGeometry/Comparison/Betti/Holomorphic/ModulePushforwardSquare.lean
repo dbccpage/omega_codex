@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.holomorphic.RingedMap
-import algebraic_geometry.comparison.betti.holomorphic.StructureMorphism
-import algebraic_geometry.comparison.betti.open.EvaluationNaturality
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.RingedMap
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.StructureMorphism
+import AlgebraicGeometry.Comparison.Betti.Open.EvaluationNaturality
 
 /-! # Module Pushforward Square -/
 

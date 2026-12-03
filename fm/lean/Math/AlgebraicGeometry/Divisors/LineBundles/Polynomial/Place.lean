@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.BranchOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BranchOrder
 import Mathlib.RingTheory.Polynomial.Quotient
 
 /-! # Place -/

@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.RankOnePerturbation
+import Analysis.BernoulliCone.RankOnePerturbation
 
 namespace OAI
 

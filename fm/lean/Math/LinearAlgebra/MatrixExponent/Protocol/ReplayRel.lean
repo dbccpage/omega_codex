@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.protocol.Alignment
-import linear_algebra.matrix_exponent.protocol.Focus
-import linear_algebra.matrix_exponent.protocol.Replay
+import LinearAlgebra.MatrixExponent.Protocol.Alignment
+import LinearAlgebra.MatrixExponent.Protocol.Focus
+import LinearAlgebra.MatrixExponent.Protocol.Replay
 
 /-! # Commuting local reindexings of inventories -/
 

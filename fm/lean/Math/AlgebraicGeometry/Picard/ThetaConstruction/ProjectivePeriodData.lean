@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.DefinitionsIntegral
-import representation_theory.theta.geometric.torus.Data
+import AlgebraicGeometry.Picard.ThetaConstruction.DefinitionsIntegral
+import RepresentationTheory.Theta.Geometric.Torus.Data
 
 /-! # Projective Period Data -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.FamilyEquationOperations
-import algebraic_geometry.hilbert_scheme.presentations.EqualizerIdealCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.FamilyEquationOperations
+import AlgebraicGeometry.HilbertScheme.Presentations.EqualizerIdealCriterion
 
 /-! # Family Equation Universal Ideal -/
 

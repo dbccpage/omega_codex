@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.InitializedVelocityEvaluation
-import mathematical_physics.navier_stokes.forced_computation.programs.LogarithmicBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.InitializedVelocityEvaluation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.LogarithmicBounds
 
 namespace OAI
 

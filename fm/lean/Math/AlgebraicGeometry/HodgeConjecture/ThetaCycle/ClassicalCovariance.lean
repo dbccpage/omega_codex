@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RationalGaussianCovariance
-import algebraic_geometry.hodge_conjecture.theta_cycle.ClassicalModel
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RationalGaussianCovariance
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ClassicalModel
 
 /-! # Classical Covariance -/
 

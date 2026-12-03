@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.interpolation.TerminalReplicaRestoration
+import Probability.Perceptron.Interpolation.TerminalReplicaRestoration
 
 namespace OAI
 

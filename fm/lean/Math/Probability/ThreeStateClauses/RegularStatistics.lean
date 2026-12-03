@@ -1,5 +1,5 @@
 import Mathlib
-import probability.three_state_clauses.RegularCritical
+import Probability.ThreeStateClauses.RegularCritical
 
 namespace OAI
 

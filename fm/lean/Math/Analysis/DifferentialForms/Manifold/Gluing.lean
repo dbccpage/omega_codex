@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.OpenD
+import Analysis.DifferentialForms.Manifold.OpenD
 import Mathlib.Data.Set.UnionLift
 
 /-! # Gluing -/

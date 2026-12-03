@@ -1,5 +1,5 @@
-import computability.vpvnp.VerifierMembership
-import computability.vpvnp.VerifierMachine
+import Computability.VPVNP.VerifierMembership
+import Computability.VPVNP.VerifierMachine
 
 /-! # VNP membership of the integer family of Theorem 1.1 -/
 

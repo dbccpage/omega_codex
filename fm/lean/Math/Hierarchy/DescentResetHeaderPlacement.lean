@@ -1,6 +1,6 @@
-import hierarchy.DescentResetParentWindows
-import hierarchy.DescentPackedPrivateHardware
-import hierarchy.DescentInstalledPublicHeader
+import Hierarchy.DescentResetParentWindows
+import Hierarchy.DescentPackedPrivateHardware
+import Hierarchy.DescentInstalledPublicHeader
 
 namespace OAI
 /-! # Installed row identifiers and oriented fields on the actual named successor -/

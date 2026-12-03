@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalLiouvillePair
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarModulus
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalLiouvillePair
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarModulus
 
 namespace OAI
 

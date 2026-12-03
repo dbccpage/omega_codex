@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.path.LimitProperties
+import Analysis.PDE.Dirichlet.Path.LimitProperties
 
 open Set Module Filter
 open scoped Topology BoundedContinuousFunction Matrix.Norms.Elementwise ComplexOrder

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ScaledMarkedPELQuotients
-import algebraic_geometry.abelian_moduli.reference_family.polarized.ComparisonMarkedLevel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ScaledMarkedPELQuotients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.ComparisonMarkedLevel
 
 /-! # Scaled Period PEL Quotients -/
 

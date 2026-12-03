@@ -1,6 +1,6 @@
-import analysis.modular_theory.TranslationCalculus
-import analysis.operator_algebra.LpFourierCoefficients
-import analysis.modular_theory.CoreSquareWeight
+import Analysis.ModularTheory.TranslationCalculus
+import Analysis.OperatorAlgebra.LpFourierCoefficients
+import Analysis.ModularTheory.CoreSquareWeight
 
 namespace OAI
 

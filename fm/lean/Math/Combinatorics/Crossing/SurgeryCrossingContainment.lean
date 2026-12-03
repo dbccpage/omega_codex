@@ -1,6 +1,6 @@
-import combinatorics.crossing.SurgeryRouteIntersections
-import combinatorics.crossing.ReplaceDrawingRangeCases
-import combinatorics.crossing.DrawingRangeCrossings
+import Combinatorics.Crossing.SurgeryRouteIntersections
+import Combinatorics.Crossing.ReplaceDrawingRangeCases
+import Combinatorics.Crossing.DrawingRangeCrossings
 
 namespace OAI
 

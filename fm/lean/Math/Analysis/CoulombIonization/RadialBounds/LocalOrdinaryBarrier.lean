@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.BarrierOrdinaryGlobalBarrier
-import analysis.coulomb_ionization.radial_bounds.LocalFermionDensityBarrier
-import analysis.coulomb_ionization.field_analysis.FreshKineticBudgetBarrier
-import analysis.coulomb_ionization.radial_bounds.FockKineticReindexBarrier
+import Analysis.CoulombIonization.Localization.BarrierOrdinaryGlobalBarrier
+import Analysis.CoulombIonization.RadialBounds.LocalFermionDensityBarrier
+import Analysis.CoulombIonization.FieldAnalysis.FreshKineticBudgetBarrier
+import Analysis.CoulombIonization.RadialBounds.FockKineticReindexBarrier
 
 namespace OAI
 

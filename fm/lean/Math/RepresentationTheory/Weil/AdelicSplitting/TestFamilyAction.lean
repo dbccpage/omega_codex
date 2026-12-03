@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.ThetaTest
+import RepresentationTheory.Weil.AdelicSplitting.ThetaTest
 
 /-! # Test Family Action -/
 

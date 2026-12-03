@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.conormal.ProjectiveDiagram
-import algebraic_geometry.divisors.line_bundles.conormal.ProjectivePullback
-import algebraic_geometry.divisors.line_bundles.support.CoefficientDiagram
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.ProjectiveDiagram
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.ProjectivePullback
+import AlgebraicGeometry.Divisors.LineBundles.Support.CoefficientDiagram
 
 /-! # Projective Gluing -/
 

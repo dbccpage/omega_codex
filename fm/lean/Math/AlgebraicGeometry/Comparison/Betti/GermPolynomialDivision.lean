@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.MonicGermRepresentative
-import algebraic_geometry.comparison.betti.GermPolynomialNe
-import algebraic_geometry.comparison.betti.coordinate.Division
-import algebraic_geometry.comparison.betti.holomorphic.DivisionParameters
+import AlgebraicGeometry.Comparison.Betti.MonicGermRepresentative
+import AlgebraicGeometry.Comparison.Betti.GermPolynomialNe
+import AlgebraicGeometry.Comparison.Betti.Coordinate.Division
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.DivisionParameters
 
 /-! # Germ Polynomial Division -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.RoundingPolynomialBudget
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.RoundingPolynomialBudget
 
 namespace OAI
 

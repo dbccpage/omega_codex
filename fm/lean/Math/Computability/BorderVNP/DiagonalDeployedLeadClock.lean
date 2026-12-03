@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalFrozenSignedDeployment
-import computability.border_vnp.DiagonalBootedLeadPacket
-import computability.border_vnp.DiagonalDeployedReaderHeader
-import computability.border_vnp.DiagonalBootedSupportedReaderClock
-import computability.border_vnp.DiagonalUniformPostReceipt
+import Computability.BorderVNP.DiagonalFrozenSignedDeployment
+import Computability.BorderVNP.DiagonalBootedLeadPacket
+import Computability.BorderVNP.DiagonalDeployedReaderHeader
+import Computability.BorderVNP.DiagonalBootedSupportedReaderClock
+import Computability.BorderVNP.DiagonalUniformPostReceipt
 
 /-! # The lead reader clock on the physically installed frozen signed tape -/
 

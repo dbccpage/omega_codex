@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.ConfigurationEvaluation
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.CoordinateBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.ConfigurationEvaluation
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.CoordinateBasis
 
 /-! # Monomial Matrix -/
 

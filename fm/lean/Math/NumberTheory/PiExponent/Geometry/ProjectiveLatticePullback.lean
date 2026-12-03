@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.WeightedSectionOrder
-import number_theory.pi_exponent.geometry.ProjectiveLocalCoefficients
+import NumberTheory.PiExponent.Approximation.WeightedSectionOrder
+import NumberTheory.PiExponent.Geometry.ProjectiveLocalCoefficients
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.NamespaceSplit
+import Probability.IsingPerceptron.NamespaceSplit
 
 namespace OAI
 

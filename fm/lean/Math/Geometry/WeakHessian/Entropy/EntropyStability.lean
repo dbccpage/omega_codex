@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.entropy.LogAddTwoSqrt
-import geometry.weak_hessian.local_bounds.SqrtWeighted
+import Geometry.WeakHessian.Entropy.LogAddTwoSqrt
+import Geometry.WeakHessian.LocalBounds.SqrtWeighted
 
 namespace OAI
 

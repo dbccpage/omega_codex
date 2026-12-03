@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalLocalSelectedReportIntervals
+import Computability.BorderVNP.DiagonalLocalSelectedReportIntervals
 
 /-! # Bounds at the canonical compiler input for every retained original cell -/
 

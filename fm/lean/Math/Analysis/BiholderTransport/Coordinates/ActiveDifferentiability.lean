@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.ActiveHull
-import analysis.biholder_transport.coordinates.LocalMetricCharts
+import Analysis.BiholderTransport.Coordinates.ActiveHull
+import Analysis.BiholderTransport.Coordinates.LocalMetricCharts
 
 namespace OAI
 

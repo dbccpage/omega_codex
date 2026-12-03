@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FieldEndomorphismDescent
+import AlgebraicGeometry.AbelianScheme.TateComparison.FieldEndomorphismDescent
 import Mathlib.AlgebraicGeometry.Morphisms.FlatDescent
 
 /-! # Field Automorphism Descent -/

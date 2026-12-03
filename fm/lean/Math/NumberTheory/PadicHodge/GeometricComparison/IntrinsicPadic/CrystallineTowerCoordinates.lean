@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.BoundedExtTower
-import number_theory.padic_hodge.geometric_comparison.OpSequence
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CoefficientLimit
-import number_theory.padic_hodge.integral_comparison.crystalline.FiniteInverseLimit
-import number_theory.padic_hodge.integral_comparison.crystalline.InverseTransitionCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.BoundedExtTower
+import NumberTheory.PadicHodge.GeometricComparison.OpSequence
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CoefficientLimit
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.FiniteInverseLimit
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.InverseTransitionCoordinates
 
 /-! # Crystalline Tower Coordinates -/
 

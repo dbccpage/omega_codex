@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.install.Weight
-import linear_algebra.matrix_exponent.control.Address
+import LinearAlgebra.MatrixExponent.Install.Weight
+import LinearAlgebra.MatrixExponent.Control.Address
 
 /-!
 # Circuits on encoded data

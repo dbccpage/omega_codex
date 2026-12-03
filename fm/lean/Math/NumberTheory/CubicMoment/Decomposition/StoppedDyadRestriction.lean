@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedIntervalRestriction
+import NumberTheory.CubicMoment.Decomposition.StoppedIntervalRestriction
 
 namespace OAI
 

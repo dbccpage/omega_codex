@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Ring.Finset
-import number_theory.ostmann.arithmetic.ArithmeticResidueReversal
+import NumberTheory.Ostmann.Arithmetic.ArithmeticResidueReversal
 
 namespace OAI
 

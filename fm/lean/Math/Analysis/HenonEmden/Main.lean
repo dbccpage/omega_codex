@@ -1,4 +1,4 @@
-import analysis.henon_emden.UniformEnergy
+import Analysis.HenonEmden.UniformEnergy
 
 namespace OAI
 

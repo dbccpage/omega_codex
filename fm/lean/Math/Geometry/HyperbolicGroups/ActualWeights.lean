@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.hyperbolic_groups.RestrictOccurrence
-import geometry.hyperbolic_groups.ActualPosition
-import geometry.hyperbolic_groups.WalkMultiplicity
-import geometry.hyperbolic_groups.IndexedFanCounts
-import geometry.hyperbolic_groups.ConeApexProducer
+import Geometry.HyperbolicGroups.RestrictOccurrence
+import Geometry.HyperbolicGroups.ActualPosition
+import Geometry.HyperbolicGroups.WalkMultiplicity
+import Geometry.HyperbolicGroups.IndexedFanCounts
+import Geometry.HyperbolicGroups.ConeApexProducer
 
 namespace OAI
 

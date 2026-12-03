@@ -1,4 +1,4 @@
-import computability.scheduling.Parser
+import Computability.Scheduling.Parser
 
 namespace OAI
 

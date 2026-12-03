@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.ProperGlobalSections
-import arithmetic_geometry.ordinary_locus.openness.LineBundle
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProperGlobalSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundle
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! # Universal Global Sections -/

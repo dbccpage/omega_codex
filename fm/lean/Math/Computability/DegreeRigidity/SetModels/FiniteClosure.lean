@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.TupleRelation
+import Computability.DegreeRigidity.Effective.TupleRelation
 
 namespace OAI
 

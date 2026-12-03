@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ConstantSubgroups
-import algebraic_geometry.pel_moduli.integral_model.ConstantGroupBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ConstantSubgroups
+import AlgebraicGeometry.PELModuli.IntegralModel.ConstantGroupBaseChange
 
 /-! # Etale Subgroup Descent -/
 

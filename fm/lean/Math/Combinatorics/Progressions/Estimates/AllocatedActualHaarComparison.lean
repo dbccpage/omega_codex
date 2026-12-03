@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.AllocatedCoveredSiteExpansion
-import combinatorics.progressions.estimates.AllocatedFiniteProxyRegularity
-import combinatorics.progressions.estimates.AllocatedSlicedDiscreteIdeal
-import combinatorics.progressions.probability.DensityComparisonComposition
+import Combinatorics.Progressions.Estimates.AllocatedCoveredSiteExpansion
+import Combinatorics.Progressions.Estimates.AllocatedFiniteProxyRegularity
+import Combinatorics.Progressions.Estimates.AllocatedSlicedDiscreteIdeal
+import Combinatorics.Progressions.Probability.DensityComparisonComposition
 
 namespace OAI
 

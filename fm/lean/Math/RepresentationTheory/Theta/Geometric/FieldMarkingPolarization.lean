@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.FieldMarkingComplexCoordinates
-import representation_theory.theta.geometric.family.MarkedPolarization
+import RepresentationTheory.Theta.Geometric.FieldMarkingComplexCoordinates
+import RepresentationTheory.Theta.Geometric.Family.MarkedPolarization
 
 /-! # Field Marking Polarization -/
 

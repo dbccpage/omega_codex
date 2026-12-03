@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.gaussian.FourierMoment
+import Probability.SKGap.Gaussian.FourierMoment
 
 namespace OAI
 

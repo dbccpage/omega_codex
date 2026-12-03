@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.EndRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.EndTransferRing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.EndRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.EndTransferRing
 
 /-! # End Ring -/
 

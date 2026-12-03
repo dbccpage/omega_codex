@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.section_fields.Constants
+import AlgebraicGeometry.SectionFields.Constants
 
 namespace OAI
 

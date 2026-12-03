@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.CycleQuartets
-import number_theory.ostmann.tree.QuartetActions
-import number_theory.ostmann.tree.QuartetFactorizationLeaves
+import NumberTheory.Ostmann.Tree.CycleQuartets
+import NumberTheory.Ostmann.Tree.QuartetActions
+import NumberTheory.Ostmann.Tree.QuartetFactorizationLeaves
 
 namespace OAI
 

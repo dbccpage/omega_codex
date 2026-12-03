@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.ScalarBankProgram
-import algorithms.subexponential_sat.subexp.MatrixProgramSemantics
-import algorithms.subexponential_sat.subexp.BlockCoefficientContext
-import algorithms.subexponential_sat.subexp.BlockSearchPredicate
-import algorithms.subexponential_sat.SubexpTupleRefinement
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.ScalarBankProgram
+import Algorithms.SubexponentialSAT.Subexp.MatrixProgramSemantics
+import Algorithms.SubexponentialSAT.Subexp.BlockCoefficientContext
+import Algorithms.SubexponentialSAT.Subexp.BlockSearchPredicate
+import Algorithms.SubexponentialSAT.SubexpTupleRefinement
 
 namespace OAI.Algorithms
 

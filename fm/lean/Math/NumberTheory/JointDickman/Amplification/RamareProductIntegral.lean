@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.IntegralFromSamples
-import number_theory.joint_dickman.analysis.MellinProductSamples
+import NumberTheory.JointDickman.Amplification.IntegralFromSamples
+import NumberTheory.JointDickman.Analysis.MellinProductSamples
 
 namespace OAI
 

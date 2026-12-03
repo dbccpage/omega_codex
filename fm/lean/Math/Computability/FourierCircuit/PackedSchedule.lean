@@ -1,4 +1,4 @@
-import computability.fourier_circuit.ComparisonRename
+import Computability.FourierCircuit.ComparisonRename
 
 namespace OAI
 

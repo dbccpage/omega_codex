@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.CechProduct
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PrincipalComplex
-import number_theory.padic_hodge.geometric_comparison.frame.SectionNaturalTransformation
-import number_theory.padic_hodge.integral_comparison.relative_frame.Product
-import number_theory.padic_hodge.integral_comparison.cech.PresheafDiagramCone
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.CechProduct
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PrincipalComplex
+import NumberTheory.PadicHodge.GeometricComparison.Frame.SectionNaturalTransformation
+import NumberTheory.PadicHodge.IntegralComparison.RelativeFrame.Product
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresheafDiagramCone
 
 /-! # Frame Product Map -/
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleRun
-import algorithms.subexponential_sat.sqrt_log_space.QuerySourceTarget
-import algorithms.subexponential_sat.sqrt_log_space.SignatureKeySource
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleSourceAlignment
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleRun
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QuerySourceTarget
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureKeySource
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleSourceAlignment
 
 /-! The exact completed native tuple aggregate, with the same bounded numeric
 representatives and the same physical factor IDs, has the source-target value. -/

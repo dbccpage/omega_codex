@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.UniversalUniqueness
-import algebraic_geometry.abelian_scheme.torsion_quotient.SubgroupMarkingCover
-import algebraic_geometry.abelian_scheme.torsion_quotient.SubgroupDetection
-import algebraic_geometry.abelian_scheme.torsion_quotient.OverDescentUnique
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.UniversalUniqueness
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SubgroupMarkingCover
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SubgroupDetection
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.OverDescentUnique
 
 /-! # Classifying Map -/
 

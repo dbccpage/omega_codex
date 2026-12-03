@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.Target
-import number_theory.padic_hodge.geometric_comparison.de_rham.AdapterNaturality
-import number_theory.padic_hodge.geometric_comparison.BettiFinite
+import AlgebraicGeometry.Comparison.Betti.Target
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.AdapterNaturality
+import NumberTheory.PadicHodge.GeometricComparison.BettiFinite
 
 /-! # Betti -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.machines.InverseHeight
+import Analysis.MatrixSigning.Machines.InverseHeight
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.DegreeCast
-import algebraic_geometry.intersection_theory.projection_formula.general.GeneralChowIntersection
-import algebraic_geometry.intersection_theory.projection_formula.ProductDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DegreeCast
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.GeneralChowIntersection
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProductDimension
 
 /-! # Pullback On Cycles -/
 

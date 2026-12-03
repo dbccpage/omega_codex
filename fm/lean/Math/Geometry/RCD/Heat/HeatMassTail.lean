@@ -1,4 +1,4 @@
-import geometry.rcd.heat.GaussianLinearGrowth
+import Geometry.RCD.Heat.GaussianLinearGrowth
 
 namespace OAI
 

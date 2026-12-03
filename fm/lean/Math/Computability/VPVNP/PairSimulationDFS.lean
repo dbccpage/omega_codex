@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationEndpointBits
-import computability.vpvnp.PairSimulationHistory
+import Computability.VPVNP.PairSimulationEndpointBits
+import Computability.VPVNP.PairSimulationHistory
 
 /-!
 # Traversing stored child lists inside a final-vertex burst

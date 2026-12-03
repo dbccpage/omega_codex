@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.BinarySmallCochains
-import algebraic_geometry.cycle_class.geometric.RelativeUniversalCoefficientNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.BinarySmallCochains
+import AlgebraicGeometry.CycleClass.Geometric.RelativeUniversalCoefficientNaturality
 
 /-! # Binary Small Relative Comparison -/
 

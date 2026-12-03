@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.optimization.Variables
+import Analysis.MatrixSigning.Optimization.Variables
 
 namespace OAI
 

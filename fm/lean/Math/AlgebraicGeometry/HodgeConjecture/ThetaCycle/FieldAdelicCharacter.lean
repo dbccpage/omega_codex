@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.AdelicCharacter
-import algebraic_geometry.hodge_conjecture.theta_cycle.ArchimedeanTrace
-import representation_theory.weil.adelic_splitting.CompactQuotient
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.AdelicCharacter
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ArchimedeanTrace
+import RepresentationTheory.Weil.AdelicSplitting.CompactQuotient
 
 /-! # Field Adelic Character -/
 

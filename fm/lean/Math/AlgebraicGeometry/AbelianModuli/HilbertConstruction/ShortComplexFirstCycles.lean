@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ShortComplexEndpointHomotopy
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ShortComplexEndpointHomotopy
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-! # Short Complex First Cycles -/

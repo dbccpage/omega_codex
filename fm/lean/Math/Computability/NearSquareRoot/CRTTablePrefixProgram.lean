@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTTablePrefix
+import Computability.NearSquareRoot.CRTTablePrefix
 
 /-! # Computing the prefix reader's position fields from the padded widths
 

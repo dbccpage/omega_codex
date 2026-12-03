@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.BettiGroupAction
+import NumberTheory.PadicHodge.GeometricComparison.BettiGroupAction
 import Mathlib.Algebra.Algebra.Opposite
 
 /-! # Hecke Action -/

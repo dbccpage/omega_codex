@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.Codes
+import Combinatorics.FiniteCircle.Codes
 
 namespace OAI
 

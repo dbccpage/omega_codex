@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.FrostmanDimension
+import MeasureTheory.Falconer.Measures.FrostmanDimension
 
 namespace OAI
 

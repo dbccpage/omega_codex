@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.screening.UniformCountConsequences
-import analysis.coulomb_radii.localization.ShellIMS
-import analysis.coulomb_radii.localization.AnnularCut
+import Analysis.CoulombRadii.Screening.UniformCountConsequences
+import Analysis.CoulombRadii.Localization.ShellIMS
+import Analysis.CoulombRadii.Localization.AnnularCut
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.AllocatedFixedScaleJointMarginal
-import combinatorics.progressions.probability.AllocatedChartDensityRadius
-import combinatorics.progressions.probability.AllocatedDensitySourceFamily
-import combinatorics.progressions.sampling.AllocatedScalarSamplingBudget
+import Combinatorics.Progressions.Estimates.AllocatedFixedScaleJointMarginal
+import Combinatorics.Progressions.Probability.AllocatedChartDensityRadius
+import Combinatorics.Progressions.Probability.AllocatedDensitySourceFamily
+import Combinatorics.Progressions.Sampling.AllocatedScalarSamplingBudget
 
 namespace OAI
 

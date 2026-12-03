@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.OrientedTreePotential
+import Combinatorics.RamseyFive.Geometry.OrientedTreePotential
 
 namespace OAI
 

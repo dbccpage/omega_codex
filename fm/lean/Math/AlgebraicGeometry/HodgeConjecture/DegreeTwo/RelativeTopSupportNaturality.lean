@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.IntersectSupportNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntersectSupportNaturality
 
 /-! # Relative Top Support Naturality -/
 

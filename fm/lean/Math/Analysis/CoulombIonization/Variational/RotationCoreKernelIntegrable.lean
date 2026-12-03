@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.PacketInsert
-import analysis.coulomb_ionization.localization.PacketDensityRadius
+import Analysis.CoulombIonization.Localization.PacketInsert
+import Analysis.CoulombIonization.Localization.PacketDensityRadius
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTraversalArena
-import computability.vpvnp.PairTraversalNodeBounds
-import computability.vpvnp.PairTraversalReadFootprint
+import Computability.VPVNP.PairTraversalArena
+import Computability.VPVNP.PairTraversalNodeBounds
+import Computability.VPVNP.PairTraversalReadFootprint
 
 /-!
 # Physical child-list bounds for every selected DFS visit

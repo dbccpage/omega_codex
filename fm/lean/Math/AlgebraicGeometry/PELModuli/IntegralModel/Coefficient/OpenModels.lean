@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Models
-import arithmetic_geometry.models.Descent
-import arithmetic_geometry.models.FoundationsPullback
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Models
+import ArithmeticGeometry.Models.Descent
+import ArithmeticGeometry.Models.FoundationsPullback
 
 /-! # Open Models -/
 

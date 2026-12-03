@@ -1,4 +1,4 @@
-import probability.continuum_transition.TrialConfigurations
+import Probability.ContinuumTransition.TrialConfigurations
 
 namespace OAI
 

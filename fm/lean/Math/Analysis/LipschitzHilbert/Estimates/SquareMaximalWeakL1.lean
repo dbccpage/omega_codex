@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.DyadicSquareWeakL1
+import Analysis.LipschitzHilbert.Estimates.DyadicSquareWeakL1
 
 namespace OAI
 

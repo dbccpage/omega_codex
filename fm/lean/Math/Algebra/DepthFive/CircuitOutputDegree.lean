@@ -1,5 +1,5 @@
-import algebra.depth_five.Homogeneity
-import algebra.depth_five.ImmDegree
+import Algebra.DepthFive.Homogeneity
+import Algebra.DepthFive.ImmDegree
 
 namespace OAI
 

@@ -1,17 +1,17 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureSum
-import geometry.hyperbolic_groups.PictureMirror
-import geometry.hyperbolic_groups.WordPictureLiteral
-import geometry.hyperbolic_groups.ElementaryCover
-import geometry.hyperbolic_groups.VoltagePrismGluing
-import geometry.hyperbolic_groups.HSpaceFundamental
-import geometry.hyperbolic_groups.Polygons
-import geometry.hyperbolic_groups.PolygonTriangleCochains
-import geometry.hyperbolic_groups.PolygonContraction
-import geometry.hyperbolic_groups.IndexedPictureClosed
-import geometry.hyperbolic_groups.IndexedDiskUniqueness
-import geometry.hyperbolic_groups.IndexedPictureExistence
-import geometry.hyperbolic_groups.IndexedPictureBasic
+import Geometry.HyperbolicGroups.PictureSum
+import Geometry.HyperbolicGroups.PictureMirror
+import Geometry.HyperbolicGroups.WordPictureLiteral
+import Geometry.HyperbolicGroups.ElementaryCover
+import Geometry.HyperbolicGroups.VoltagePrismGluing
+import Geometry.HyperbolicGroups.HSpaceFundamental
+import Geometry.HyperbolicGroups.Polygons
+import Geometry.HyperbolicGroups.PolygonTriangleCochains
+import Geometry.HyperbolicGroups.PolygonContraction
+import Geometry.HyperbolicGroups.IndexedPictureClosed
+import Geometry.HyperbolicGroups.IndexedDiskUniqueness
+import Geometry.HyperbolicGroups.IndexedPictureExistence
+import Geometry.HyperbolicGroups.IndexedPictureBasic
 
 namespace OAI
 

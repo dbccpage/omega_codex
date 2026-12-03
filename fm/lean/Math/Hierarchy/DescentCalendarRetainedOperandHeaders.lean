@@ -1,8 +1,8 @@
-import hierarchy.DescentCalendarPrimaryPrivateKeys
-import hierarchy.DescentRetainedOriginalHeaders
-import hierarchy.DescentRegisteredCarriedHeader
-import hierarchy.DescentRetainedArchivedCable
-import hierarchy.DescentCarriedOriginFields
+import Hierarchy.DescentCalendarPrimaryPrivateKeys
+import Hierarchy.DescentRetainedOriginalHeaders
+import Hierarchy.DescentRegisteredCarriedHeader
+import Hierarchy.DescentRetainedArchivedCable
+import Hierarchy.DescentCarriedOriginFields
 
 namespace OAI
 /-! Native scalar header values on true retained primary private and pin operands. -/

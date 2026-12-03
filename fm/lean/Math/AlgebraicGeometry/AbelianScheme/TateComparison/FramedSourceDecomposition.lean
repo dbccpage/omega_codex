@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FrameBlockCoordinates
-import algebraic_geometry.abelian_scheme.tate_comparison.Isogeny
-import algebraic_geometry.abelian_scheme.tate_comparison.LatticeTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.FrameBlockCoordinates
+import AlgebraicGeometry.AbelianScheme.TateComparison.Isogeny
+import AlgebraicGeometry.AbelianScheme.TateComparison.LatticeTransport
 
 /-! # Framed Source Decomposition -/
 

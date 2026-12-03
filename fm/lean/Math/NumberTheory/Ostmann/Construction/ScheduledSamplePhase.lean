@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledCurrentAmplitude
-import number_theory.ostmann.construction.ConstituentPriorAssembly
+import NumberTheory.Ostmann.Construction.ScheduledCurrentAmplitude
+import NumberTheory.Ostmann.Construction.ConstituentPriorAssembly
 
 namespace OAI
 

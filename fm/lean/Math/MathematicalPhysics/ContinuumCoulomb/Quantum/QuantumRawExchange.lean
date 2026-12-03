@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumExchangeSampleProgram
-import mathematical_physics.continuum_coulomb.programs.MediatorListProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumExchangeSampleProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.MediatorListProgram
 
 namespace OAI
 

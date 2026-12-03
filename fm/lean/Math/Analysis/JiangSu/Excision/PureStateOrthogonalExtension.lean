@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.excision.PureStateExcisionNormUltrapower
-import analysis.jiang_su.c_star_algebras.UnitalKernelCutoff
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Excision.PureStateExcisionNormUltrapower
+import Analysis.JiangSu.CStarAlgebras.UnitalKernelCutoff
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentBaseDepthKernels
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentBaseDepthKernels
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # A fixed sweep of scalar instructions at public addresses -/

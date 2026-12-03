@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.graphs.GraphSize
-import computability.min_uncut.estimates.BlocksEffectivity
+import Computability.MinUncut.Graphs.GraphSize
+import Computability.MinUncut.Estimates.BlocksEffectivity
 
 namespace OAI
 

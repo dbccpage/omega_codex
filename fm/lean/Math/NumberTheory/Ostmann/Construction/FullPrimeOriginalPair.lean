@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PrimeOriginalPair
-import number_theory.ostmann.arithmetic.TopPrimePairSupport
+import NumberTheory.Ostmann.Construction.PrimeOriginalPair
+import NumberTheory.Ostmann.Arithmetic.TopPrimePairSupport
 
 namespace OAI
 

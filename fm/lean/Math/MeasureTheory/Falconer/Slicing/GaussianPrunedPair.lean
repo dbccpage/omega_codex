@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianSelectPruned
+import MeasureTheory.Falconer.Slicing.GaussianSelectPruned
 
 namespace OAI
 

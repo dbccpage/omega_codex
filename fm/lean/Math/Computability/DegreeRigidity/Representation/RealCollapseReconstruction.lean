@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.CountedRealsPresentation
-import computability.degree_rigidity.syntax.WeakExtensionContext
-import computability.degree_rigidity.set_models.CollapseInternalCountingWithoutChoice
+import Computability.DegreeRigidity.SetModels.CountedRealsPresentation
+import Computability.DegreeRigidity.Syntax.WeakExtensionContext
+import Computability.DegreeRigidity.SetModels.CollapseInternalCountingWithoutChoice
 
 namespace OAI
 

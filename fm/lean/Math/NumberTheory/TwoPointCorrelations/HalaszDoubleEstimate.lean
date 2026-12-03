@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.HalaszGroupedEstimate
-import number_theory.two_point_correlations.HalaszBandSummation
+import NumberTheory.TwoPointCorrelations.HalaszGroupedEstimate
+import NumberTheory.TwoPointCorrelations.HalaszBandSummation
 
 namespace OAI
 

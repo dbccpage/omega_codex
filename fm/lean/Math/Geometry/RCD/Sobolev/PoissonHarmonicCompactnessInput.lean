@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.HarmonicMomentCompactnessInput
-import geometry.rcd.sobolev.ConstantLaplacianBochnerInput
+import Geometry.RCD.Harmonic.HarmonicMomentCompactnessInput
+import Geometry.RCD.Sobolev.ConstantLaplacianBochnerInput
 
 namespace OAI
 

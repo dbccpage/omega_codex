@@ -1,7 +1,7 @@
-import combinatorics.ryser.line_cover.SurvivorSampling
-import combinatorics.ryser.line_cover.LowDegeneracy
-import combinatorics.ryser.line_cover.LowOccupancy
-import combinatorics.ryser.line_cover.TupleGeometry
+import Combinatorics.Ryser.LineCover.SurvivorSampling
+import Combinatorics.Ryser.LineCover.LowDegeneracy
+import Combinatorics.Ryser.LineCover.LowOccupancy
+import Combinatorics.Ryser.LineCover.TupleGeometry
 
 namespace OAI
 

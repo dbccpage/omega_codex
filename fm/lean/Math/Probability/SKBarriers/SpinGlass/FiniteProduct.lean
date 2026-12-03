@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.FiniteLaw
+import Probability.SKBarriers.SpinGlass.FiniteLaw
 
 namespace OAI
 

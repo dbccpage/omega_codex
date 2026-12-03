@@ -1,6 +1,6 @@
-import hierarchy.ProbeShapeMenus
-import hierarchy.ProbeStripPlacedBoard
-import hierarchy.ProbeStripGeometryFormats
+import Hierarchy.ProbeShapeMenus
+import Hierarchy.ProbeStripPlacedBoard
+import Hierarchy.ProbeStripGeometryFormats
 
 namespace OAI
 /-! # The two actual strip catalogues in the homogeneous physical calendar -/

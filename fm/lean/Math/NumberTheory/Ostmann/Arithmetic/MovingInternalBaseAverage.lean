@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPrimeOccurrences
-import number_theory.ostmann.arithmetic.ArithmeticLineIntegration
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeOccurrences
+import NumberTheory.Ostmann.Arithmetic.ArithmeticLineIntegration
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib.Logic.Equiv.Prod
-import computability.unique_games.foundations.SamplingLemmas
-import computability.unique_games.pcp.ClauseVerifierLemmas
-import computability.unique_games.pcp.FourierResponseLemmas
-import computability.unique_games.pcp.SourceNoiseParameterLemmas
-import computability.unique_games.reduction.ExplicitLemmas
+import Computability.UniqueGames.Foundations.SamplingLemmas
+import Computability.UniqueGames.PCP.ClauseVerifierLemmas
+import Computability.UniqueGames.PCP.FourierResponseLemmas
+import Computability.UniqueGames.PCP.SourceNoiseParameterLemmas
+import Computability.UniqueGames.Reduction.ExplicitLemmas
 
 namespace OAI
 

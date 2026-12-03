@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_supported.Pushforward
-import number_theory.padic_hodge.integral_comparison.supported.OrderedCechPushforwardCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSupported.Pushforward
+import NumberTheory.PadicHodge.IntegralComparison.Supported.OrderedCechPushforwardCoordinates
 
 /-! # Pushforward Identity -/
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentMaterialDateBill
-import hierarchy.DescentMaterialPopulation
-import hierarchy.DescentSelectedSignedRates
-import hierarchy.DescentSelectedMaterialRates
+import Hierarchy.DescentMaterialDateBill
+import Hierarchy.DescentMaterialPopulation
+import Hierarchy.DescentSelectedSignedRates
+import Hierarchy.DescentSelectedMaterialRates
 
 namespace OAI
 /-! # Word cost of the actual previous header and full fifteen-field signed-material emitter -/

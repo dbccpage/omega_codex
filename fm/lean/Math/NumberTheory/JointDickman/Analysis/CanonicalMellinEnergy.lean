@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeBandExtractionCost
+import NumberTheory.JointDickman.Arithmetic.PrimeBandExtractionCost
 
 namespace OAI
 

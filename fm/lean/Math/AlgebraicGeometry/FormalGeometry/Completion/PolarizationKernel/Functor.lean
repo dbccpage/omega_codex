@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.polarization.PicardMap
+import AlgebraicGeometry.FormalGeometry.Completion.Polarization.PicardMap
 import Mathlib.CategoryTheory.Sites.Subsheaf
 import Mathlib.CategoryTheory.Sites.SubcanonicalOver
 

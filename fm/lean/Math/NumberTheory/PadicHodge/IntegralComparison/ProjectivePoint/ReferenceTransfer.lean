@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.CanonicalTransfer
-import number_theory.padic_hodge.integral_comparison.principal_reference.CoverTransfer
-import number_theory.padic_hodge.integral_comparison.projective_point.GlobalNormalization
-import number_theory.padic_hodge.integral_comparison.NormalizedClassTransfer
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.CanonicalTransfer
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.CoverTransfer
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.GlobalNormalization
+import NumberTheory.PadicHodge.IntegralComparison.NormalizedClassTransfer
 
 /-! # Reference Transfer -/
 

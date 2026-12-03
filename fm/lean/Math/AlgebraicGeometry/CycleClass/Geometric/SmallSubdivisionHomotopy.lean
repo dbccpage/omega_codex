@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.geometric.InjectiveHomotopyRestriction
-import algebraic_geometry.cycle_class.geometric.SmallSubdivision
-import algebraic_geometry.cycle_class.geometric.SubdivisionHomotopy
-import algebraic_topology.cohomology.singular.NaturalSmallChains
+import AlgebraicGeometry.CycleClass.Geometric.InjectiveHomotopyRestriction
+import AlgebraicGeometry.CycleClass.Geometric.SmallSubdivision
+import AlgebraicGeometry.CycleClass.Geometric.SubdivisionHomotopy
+import AlgebraicTopology.Cohomology.Singular.NaturalSmallChains
 
 /-! # Small Subdivision Homotopy -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.DecomposableLimit
-import analysis.commutator.TightField
+import Analysis.Commutator.DecomposableLimit
+import Analysis.Commutator.TightField
 
 namespace OAI
 

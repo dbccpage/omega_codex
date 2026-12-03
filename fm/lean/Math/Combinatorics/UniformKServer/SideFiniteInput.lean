@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.StarSchedules
-import combinatorics.uniform_k_server.SideRecurrence
+import Combinatorics.UniformKServer.StarSchedules
+import Combinatorics.UniformKServer.SideRecurrence
 
 namespace OAI
 

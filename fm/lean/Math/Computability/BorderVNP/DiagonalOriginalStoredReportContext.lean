@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarCheckedOperation
-import computability.border_vnp.DiagonalCalendarFundedPayloadMarks
-import computability.border_vnp.DiagonalCalendarOriginalReportOperation
-import computability.border_vnp.DiagonalCalendarRegisteredSiteOperator
-import computability.border_vnp.DiagonalCalendarRouteInputsOnOriginalReports
+import Computability.BorderVNP.DiagonalCalendarCheckedOperation
+import Computability.BorderVNP.DiagonalCalendarFundedPayloadMarks
+import Computability.BorderVNP.DiagonalCalendarOriginalReportOperation
+import Computability.BorderVNP.DiagonalCalendarRegisteredSiteOperator
+import Computability.BorderVNP.DiagonalCalendarRouteInputsOnOriginalReports
 
 /-! # The original funded report at the field and team of its payer -/
 

@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.ChildAssemblyProjection
-import computability.perfect_completeness.foundations.MultiplicationFormInjectiveLemmas
-import computability.perfect_completeness.foundations.ProjectedPrefixComparison
+import Computability.PerfectCompleteness.Decoding.ChildAssemblyProjection
+import Computability.PerfectCompleteness.Foundations.MultiplicationFormInjectiveLemmas
+import Computability.PerfectCompleteness.Foundations.ProjectedPrefixComparison
 
 namespace OAI
 

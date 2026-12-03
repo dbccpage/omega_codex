@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.FinitePositionInsert
-import representation_theory.weil.adelic_splitting.FiniteTensorFourier
-import representation_theory.weil.adelic_splitting.TestFamilyAction
+import RepresentationTheory.Weil.AdelicSplitting.FinitePositionInsert
+import RepresentationTheory.Weil.AdelicSplitting.FiniteTensorFourier
+import RepresentationTheory.Weil.AdelicSplitting.TestFamilyAction
 
 /-! # Finite Fourier Relations -/
 

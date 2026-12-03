@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.NormalInductionTensor
-import group_theory.polycyclic_recognition.algebra.CountableFreeRetract
-import group_theory.polycyclic_recognition.finiteness.FinsuppCompleteVanishing
-import group_theory.polycyclic_recognition.algebra.ExactTensorCoefficient
+import GroupTheory.PolycyclicRecognition.Algebra.NormalInductionTensor
+import GroupTheory.PolycyclicRecognition.Algebra.CountableFreeRetract
+import GroupTheory.PolycyclicRecognition.Finiteness.FinsuppCompleteVanishing
+import GroupTheory.PolycyclicRecognition.Algebra.ExactTensorCoefficient
 
 namespace OAI
 

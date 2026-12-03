@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterPacketPrepared
-import computability.border_vnp.CubeScatterSinglePrepared
-import computability.border_vnp.CubeScatterSharedStreams
+import Computability.BorderVNP.CubeScatterPacketPrepared
+import Computability.BorderVNP.CubeScatterSinglePrepared
+import Computability.BorderVNP.CubeScatterSharedStreams
 
 /-! # Three physical scatter passes on the actual delivered strict-row words -/
 

@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.budget.Segment
-import geometry.convex.general_mahler.LFun
+import Geometry.Convex.GeneralMahler.Budget.Segment
+import Geometry.Convex.GeneralMahler.LFun
 
 namespace OAI
 /-! Algebra of the positive layer blocks (with no commutation

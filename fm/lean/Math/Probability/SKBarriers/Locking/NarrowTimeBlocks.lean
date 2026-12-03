@@ -1,10 +1,10 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.WeightedAugment
-import probability.sk_barriers.hierarchy.TimeChainOn
-import probability.sk_barriers.hierarchy.ConstantWeightStats
-import probability.sk_barriers.hierarchy.ConstantWeightMean
-import probability.sk_barriers.hierarchy.WeightedListMean
-import probability.sk_barriers.locking.NarrowRetainedStats
+import Probability.SKBarriers.Hierarchy.WeightedAugment
+import Probability.SKBarriers.Hierarchy.TimeChainOn
+import Probability.SKBarriers.Hierarchy.ConstantWeightStats
+import Probability.SKBarriers.Hierarchy.ConstantWeightMean
+import Probability.SKBarriers.Hierarchy.WeightedListMean
+import Probability.SKBarriers.Locking.NarrowRetainedStats
 
 namespace OAI
 

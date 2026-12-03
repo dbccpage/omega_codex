@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.mumford_shah.Model
+import Analysis.MumfordShah.Model
 
 namespace OAI
 

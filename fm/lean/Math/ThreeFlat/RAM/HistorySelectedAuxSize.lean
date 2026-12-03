@@ -1,7 +1,7 @@
-import three_flat.ram.HistoryOperandScan
-import three_flat.ram.HistoryBatchTape
-import three_flat.ram.HistoryPortMap
-import three_flat.ram.HistoryPairSeeds
+import ThreeFlat.RAM.HistoryOperandScan
+import ThreeFlat.RAM.HistoryBatchTape
+import ThreeFlat.RAM.HistoryPortMap
+import ThreeFlat.RAM.HistoryPairSeeds
 
 namespace OAI
 /-! # Width independence of the six auxiliary history opcodes -/

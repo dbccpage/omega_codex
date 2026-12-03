@@ -1,5 +1,5 @@
-import analysis.nuclearity.PositiveConeIdeal
-import analysis.jiang_su.nonunital.ClosedIdealBasic
+import Analysis.Nuclearity.PositiveConeIdeal
+import Analysis.JiangSu.Nonunital.ClosedIdealBasic
 
 namespace OAI
 

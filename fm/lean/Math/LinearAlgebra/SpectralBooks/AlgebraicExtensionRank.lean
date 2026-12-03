@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.FiniteExtensionRank
-import linear_algebra.spectral_books.RankCoefficients
-import linear_algebra.spectral_books.PowerRank
+import LinearAlgebra.SpectralBooks.FiniteExtensionRank
+import LinearAlgebra.SpectralBooks.RankCoefficients
+import LinearAlgebra.SpectralBooks.PowerRank
 
 /-! # Asymptotic rank is invariant under algebraic scalar extension
 

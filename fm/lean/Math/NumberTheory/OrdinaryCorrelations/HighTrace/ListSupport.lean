@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.LocalWithList
-import number_theory.ordinary_correlations.high_trace.VertexWeight
+import NumberTheory.OrdinaryCorrelations.HighTrace.LocalWithList
+import NumberTheory.OrdinaryCorrelations.HighTrace.VertexWeight
 
 namespace OAI
 

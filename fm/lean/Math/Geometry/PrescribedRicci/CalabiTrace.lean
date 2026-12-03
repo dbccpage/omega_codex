@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_ricci.CalabiTensorAlgebra
-import geometry.prescribed_ricci.CalabiTensorMetric
-import geometry.prescribed_ricci.ChernConnection
-import geometry.prescribed_ricci.HermitianTensorEnergy
-import geometry.prescribed_ricci.KahlerGradientEnergy
+import Geometry.PrescribedRicci.CalabiTensorAlgebra
+import Geometry.PrescribedRicci.CalabiTensorMetric
+import Geometry.PrescribedRicci.ChernConnection
+import Geometry.PrescribedRicci.HermitianTensorEnergy
+import Geometry.PrescribedRicci.KahlerGradientEnergy
 
 namespace OAI
 

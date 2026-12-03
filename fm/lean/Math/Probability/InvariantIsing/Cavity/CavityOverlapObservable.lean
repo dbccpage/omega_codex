@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityLabeledSpinObservable
-import probability.invariant_ising.cavity.CavityLabeledDepthMean
+import Probability.InvariantIsing.Cavity.CavityLabeledSpinObservable
+import Probability.InvariantIsing.Cavity.CavityLabeledDepthMean
 
 namespace OAI
 

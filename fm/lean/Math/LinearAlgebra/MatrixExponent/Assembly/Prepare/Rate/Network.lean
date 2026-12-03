@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.assembly.prepare.Status
-import linear_algebra.matrix_exponent.assembly.template.Presents
-import linear_algebra.matrix_exponent.assembly.Neighborhood
-import linear_algebra.matrix_exponent.assembly.group.ChildPaths
-import linear_algebra.matrix_exponent.batch_descent.trail.Compact
-import linear_algebra.matrix_exponent.rounds.contraction.Access
+import LinearAlgebra.MatrixExponent.Assembly.Prepare.Status
+import LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.Assembly.Group.ChildPaths
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.Compact
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
 
 /-!
 # Transmitting the grouped sheets

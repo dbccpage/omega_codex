@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GramCommonActual
+import NumberTheory.DirichletL.Detector.GramCommonActual
 
 namespace OAI
 

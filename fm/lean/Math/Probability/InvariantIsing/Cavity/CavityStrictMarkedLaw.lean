@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityBlockMarkedLaw
-import probability.invariant_ising.cavity.CavityHaarStrictCascade
+import Probability.InvariantIsing.Cavity.CavityBlockMarkedLaw
+import Probability.InvariantIsing.Cavity.CavityHaarStrictCascade
 
 namespace OAI
 

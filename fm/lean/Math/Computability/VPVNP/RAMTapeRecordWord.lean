@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeMapWord
+import Computability.VPVNP.RAMTapeMapWord
 import Mathlib.Tactic.DeriveFintype
 
 /-!

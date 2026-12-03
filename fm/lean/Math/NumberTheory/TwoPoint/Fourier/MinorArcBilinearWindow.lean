@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MinorArcHolder
+import NumberTheory.TwoPoint.Fourier.MinorArcHolder
 
 namespace OAI
 

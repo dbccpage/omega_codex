@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.MetricDensityDerivative
-import analysis.hodge_theory.decomposition.ProjectiveConnectionSmooth
+import Analysis.HodgeTheory.Decomposition.MetricDensityDerivative
+import Analysis.HodgeTheory.Decomposition.ProjectiveConnectionSmooth
 
 /-! # Projective Density Derivative -/
 

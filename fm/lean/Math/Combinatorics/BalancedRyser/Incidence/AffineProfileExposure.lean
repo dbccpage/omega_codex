@@ -1,9 +1,9 @@
-import combinatorics.balanced_ryser.incidence.AffineProfileIncidence
-import combinatorics.balanced_ryser.incidence.AffineTargetError
-import combinatorics.balanced_ryser.probability.UniformSubsetExposure
-import combinatorics.balanced_ryser.profiles.Profile
-import combinatorics.balanced_ryser.profiles.ProfileEmpirical
-import combinatorics.balanced_ryser.profiles.ProfileTargetExclusion
+import Combinatorics.BalancedRyser.Incidence.AffineProfileIncidence
+import Combinatorics.BalancedRyser.Incidence.AffineTargetError
+import Combinatorics.BalancedRyser.Probability.UniformSubsetExposure
+import Combinatorics.BalancedRyser.Profiles.Profile
+import Combinatorics.BalancedRyser.Profiles.ProfileEmpirical
+import Combinatorics.BalancedRyser.Profiles.ProfileTargetExclusion
 
 namespace OAI
 

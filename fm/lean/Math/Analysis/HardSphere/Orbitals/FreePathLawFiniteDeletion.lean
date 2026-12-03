@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.SliceNormSq
+import Analysis.HardSphere.Geometry.SliceNormSq
 
 namespace OAI
 

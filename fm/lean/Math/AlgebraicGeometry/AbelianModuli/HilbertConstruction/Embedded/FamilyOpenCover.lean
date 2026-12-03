@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.OpenEquality
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.FamilyFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.OpenEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.FamilyFunctor
 
 /-! # Family Open Cover -/
 

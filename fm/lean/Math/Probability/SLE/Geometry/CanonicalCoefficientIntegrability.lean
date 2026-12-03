@@ -1,7 +1,7 @@
-import probability.sle.gauge.DensityWeightedMoments
-import probability.sle.geometry.NormalizedStoppedDisk
-import probability.sle.geometry.OuterCoefficientLimit
-import probability.sle.gauge.MomentUnclipping
+import Probability.SLE.Gauge.DensityWeightedMoments
+import Probability.SLE.Geometry.NormalizedStoppedDisk
+import Probability.SLE.Geometry.OuterCoefficientLimit
+import Probability.SLE.Gauge.MomentUnclipping
 
 namespace OAI
 

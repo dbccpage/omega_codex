@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.LateralLength
-import combinatorics.honeycomb_corridor.Bridges
+import Combinatorics.HoneycombCorridor.LateralLength
+import Combinatorics.HoneycombCorridor.Bridges
 
 namespace OAI
 

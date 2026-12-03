@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicComplexTransport
+import RepresentationTheory.Theta.Kernel.IntrinsicComplexTransport
 
 /-! # Intrinsic Tensor Components -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.RegisterEncoded
-import computability.quantum_factoring.OracleLayout
+import Computability.QuantumFactoring.RegisterEncoded
+import Computability.QuantumFactoring.OracleLayout
 
 namespace OAI
 

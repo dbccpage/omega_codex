@@ -1,4 +1,4 @@
-import probability.spanning_forest.DenseBrownian
+import Probability.SpanningForest.DenseBrownian
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceClockFactors
-import three_flat.diagonal.TracePairCorrect
+import ThreeFlat.Diagonal.TraceClockFactors
+import ThreeFlat.Diagonal.TracePairCorrect
 
 namespace OAI
 /-! # Physical CPU validation, adjacency and terminal weights -/

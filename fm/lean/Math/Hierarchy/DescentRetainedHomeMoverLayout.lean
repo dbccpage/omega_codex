@@ -1,6 +1,6 @@
-import hierarchy.DescentPrimitiveMoverLayout
-import hierarchy.DescentRetainedControlLayout
-import hierarchy.DescentDatedRetainedTargetRate
+import Hierarchy.DescentPrimitiveMoverLayout
+import Hierarchy.DescentRetainedControlLayout
+import Hierarchy.DescentDatedRetainedTargetRate
 
 namespace OAI
 /-! # Address diagram of the ordered per-home primitive handoff -/

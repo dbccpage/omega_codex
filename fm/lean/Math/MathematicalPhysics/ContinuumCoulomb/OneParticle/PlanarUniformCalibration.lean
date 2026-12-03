@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarScaleChoice
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarScaleChoice
 
 namespace OAI
 

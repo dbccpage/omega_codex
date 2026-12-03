@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.RowAssignmentTransitionFormulas
+import SetTheory.PartitionPrinciple.Definability.RowAssignmentTransitionFormulas
 
 namespace OAI
 

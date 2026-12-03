@@ -1,4 +1,4 @@
-import dynamics.standard_map.TruncationArrays
+import Dynamics.StandardMap.TruncationArrays
 
 namespace OAI
 

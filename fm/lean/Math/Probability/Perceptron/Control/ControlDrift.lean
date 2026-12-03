@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.Trial
+import Probability.Perceptron.Variational.Trial
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.TensorCofaces
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered.CoefficientCechComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.TensorCofaces
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ordered.CoefficientCechComplex
 import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 
 /-! # Tensor Differential -/

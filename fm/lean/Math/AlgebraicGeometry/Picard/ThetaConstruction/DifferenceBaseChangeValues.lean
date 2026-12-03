@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.ReferenceLineTranslation
-import algebraic_geometry.picard.theta_construction.SameChernDifferenceValues
+import AlgebraicGeometry.Picard.ThetaConstruction.ReferenceLineTranslation
+import AlgebraicGeometry.Picard.ThetaConstruction.SameChernDifferenceValues
 
 /-! # Difference Base Change Values -/
 

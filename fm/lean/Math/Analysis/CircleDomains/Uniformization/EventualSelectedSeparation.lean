@@ -1,6 +1,6 @@
-import analysis.circle_domains.uniformization.CircularizationShift
-import analysis.circle_domains.uniformization.SelectedHoleSeparation
-import analysis.circle_domains.selection.SelectedRadiusLowerBound
+import Analysis.CircleDomains.Uniformization.CircularizationShift
+import Analysis.CircleDomains.Uniformization.SelectedHoleSeparation
+import Analysis.CircleDomains.Selection.SelectedRadiusLowerBound
 
 namespace OAI
 

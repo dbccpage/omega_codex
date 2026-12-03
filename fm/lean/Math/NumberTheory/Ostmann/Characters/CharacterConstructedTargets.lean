@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterBackwardsWords
+import NumberTheory.Ostmann.Characters.CharacterBackwardsWords
 
 namespace OAI
 

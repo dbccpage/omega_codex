@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.flat_base.AffineOpenPushforwardAcyclic
-import algebraic_geometry.crystalline.cohomology.ZariskiCechInjective
-import number_theory.padic_hodge.geometric_comparison.finite.ExtVanishing
-import algebraic_geometry.sheaf_cohomology.cech.Cochains
+import AlgebraicGeometry.Crystalline.Cohomology.FlatBase.AffineOpenPushforwardAcyclic
+import AlgebraicGeometry.Crystalline.Cohomology.ZariskiCechInjective
+import NumberTheory.PadicHodge.GeometricComparison.Finite.ExtVanishing
+import AlgebraicGeometry.SheafCohomology.Cech.Cochains
 
 /-! # Finite Affine Cech Acyclic -/
 

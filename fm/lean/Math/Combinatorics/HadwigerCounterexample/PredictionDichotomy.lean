@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.PreliminaryRestrictions
+import Combinatorics.HadwigerCounterexample.PreliminaryRestrictions
 
 namespace OAI
 

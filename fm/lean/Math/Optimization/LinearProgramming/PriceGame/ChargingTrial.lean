@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.Charging
+import Optimization.LinearProgramming.PriceGame.Charging
 
 /-! # Median price tests in a failed trial -/
 namespace OAI

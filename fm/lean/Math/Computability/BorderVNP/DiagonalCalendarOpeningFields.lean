@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarReportOpenRoom
-import computability.border_vnp.FiniteEvaluatorCubeOpenBoot
-import computability.border_vnp.DiagonalCalendarPublishOperands
-import computability.border_vnp.DiagonalCalendarPublicationRoom
-import computability.border_vnp.DiagonalSignedPublicationFields
+import Computability.BorderVNP.DiagonalCalendarReportOpenRoom
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenBoot
+import Computability.BorderVNP.DiagonalCalendarPublishOperands
+import Computability.BorderVNP.DiagonalCalendarPublicationRoom
+import Computability.BorderVNP.DiagonalSignedPublicationFields
 
 /-! # Opener controls on the resident RAM of the selected calendar -/
 

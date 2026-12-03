@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.TopWindowMoments
+import Analysis.LipschitzHilbert.Estimates.TopWindowMoments
 
 namespace OAI
 

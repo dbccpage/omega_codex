@@ -1,6 +1,6 @@
-import computability.near_square_root.KernelEffectiveFamily
-import computability.near_square_root.ScheduleGeneratorSyntaxFold
-import computability.integer_multiplication.code.Slice
+import Computability.NearSquareRoot.KernelEffectiveFamily
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxFold
+import Computability.IntegerMultiplication.Code.Slice
 
 /-! # Effective compilation of tagged scalar actions
 

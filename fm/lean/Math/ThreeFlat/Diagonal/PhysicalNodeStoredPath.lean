@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalNodeArchiveRun
-import three_flat.diagonal.PhysicalArchiveRows
+import ThreeFlat.Diagonal.PhysicalNodeArchiveRun
+import ThreeFlat.Diagonal.PhysicalArchiveRows
 
 namespace OAI
 /-! # The selected history's literal outgoing node and charge banks -/

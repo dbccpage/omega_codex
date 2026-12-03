@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.ground_state.EmpiricalEnergyLimit
-import probability.sk_value.ground_state.EmpiricalCalculus
-import probability.sk_value.ground_state.GaussianTranspose
+import Probability.SKValue.GroundState.EmpiricalEnergyLimit
+import Probability.SKValue.GroundState.EmpiricalCalculus
+import Probability.SKValue.GroundState.GaussianTranspose
 
 namespace OAI
 

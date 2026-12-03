@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.pulses.PulseMomentError
-import geometry.isometric_immersion.caps.EnergyCauchySchwarz
-import geometry.isometric_immersion.pulses.PulseDerivativeBounds
+import Geometry.IsometricImmersion.Pulses.PulseMomentError
+import Geometry.IsometricImmersion.Caps.EnergyCauchySchwarz
+import Geometry.IsometricImmersion.Pulses.PulseDerivativeBounds
 
 namespace OAI
 

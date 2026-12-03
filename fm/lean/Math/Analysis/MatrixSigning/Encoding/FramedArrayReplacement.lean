@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.machines.FixedPortRunSpec
-import analysis.matrix_signing.machines.StackTransferSpecs
-import analysis.matrix_signing.encoding.ReusableArrayLookup
-import analysis.matrix_signing.encoding.FramedArrayPrefix
+import Analysis.MatrixSigning.Machines.FixedPortRunSpec
+import Analysis.MatrixSigning.Machines.StackTransferSpecs
+import Analysis.MatrixSigning.Encoding.ReusableArrayLookup
+import Analysis.MatrixSigning.Encoding.FramedArrayPrefix
 
 namespace OAI
 

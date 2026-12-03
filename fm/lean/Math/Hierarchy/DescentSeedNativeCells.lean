@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedIncidenceLoad
-import hierarchy.DescentSeedSiteGeometry
-import hierarchy.DescentSeedMarkedGraph
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentSeedIncidenceLoad
+import Hierarchy.DescentSeedSiteGeometry
+import Hierarchy.DescentSeedMarkedGraph
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! Packed original census and actor cells on each padded host. -/

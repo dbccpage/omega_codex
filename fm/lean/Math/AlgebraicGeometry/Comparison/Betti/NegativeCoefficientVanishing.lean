@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.HomogeneousSectorSingle
+import AlgebraicGeometry.Comparison.Betti.HomogeneousSectorSingle
 
 /-! # Negative Coefficient Vanishing -/
 

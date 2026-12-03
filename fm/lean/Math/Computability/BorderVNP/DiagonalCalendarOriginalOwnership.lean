@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarIssuingRoutes
-import computability.border_vnp.DiagonalCalendarReturnedOwner
-import computability.border_vnp.DiagonalRoutedBareOwnerHistory
+import Computability.BorderVNP.DiagonalCalendarIssuingRoutes
+import Computability.BorderVNP.DiagonalCalendarReturnedOwner
+import Computability.BorderVNP.DiagonalRoutedBareOwnerHistory
 
 /-! # The observed native owner on the original signed tuple -/
 

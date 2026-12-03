@@ -1,5 +1,5 @@
-import probability.first_passage.ConvexC1
-import probability.first_passage.UniqueSupports
+import Probability.FirstPassage.ConvexC1
+import Probability.FirstPassage.UniqueSupports
 
 namespace OAI
 

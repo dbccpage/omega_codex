@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalOriginalSnapshotPlannerTerm
+import Computability.BorderVNP.DiagonalOriginalSnapshotPlannerTerm
 
 /-! # Issuance from a returned native source
 

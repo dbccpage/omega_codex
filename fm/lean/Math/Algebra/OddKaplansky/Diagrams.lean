@@ -1,5 +1,5 @@
-import algebra.odd_kaplansky.CoefficientOrder
-import ring_theory.direct_finiteness.ReducedWalks
+import Algebra.OddKaplansky.CoefficientOrder
+import RingTheory.DirectFiniteness.ReducedWalks
 
 namespace OAI
 

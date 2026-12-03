@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternSelectedRate
-import number_theory.ostmann.construction.WordCellBulkGeometry
+import NumberTheory.Ostmann.Arithmetic.MovingPatternSelectedRate
+import NumberTheory.Ostmann.Construction.WordCellBulkGeometry
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.pde.weak.boundary.NormalVector
-import analysis.pde.weak.boundary.OperatorEntries
-import analysis.pde.weak.boundary.TangentialLocalH2
+import Analysis.PDE.Weak.Boundary.NormalVector
+import Analysis.PDE.Weak.Boundary.OperatorEntries
+import Analysis.PDE.Weak.Boundary.TangentialLocalH2
 
 /-! Local H² regularity right up to a flat zero-Dirichlet boundary.
 Tangential derivatives come from the boundary difference quotient estimate;

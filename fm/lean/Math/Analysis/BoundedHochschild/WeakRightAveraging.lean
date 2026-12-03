@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.RightAveragingAlgebra
-import analysis.bounded_hochschild.WeakOperatorCompactness
+import Analysis.BoundedHochschild.RightAveragingAlgebra
+import Analysis.BoundedHochschild.WeakOperatorCompactness
 
 namespace OAI
 

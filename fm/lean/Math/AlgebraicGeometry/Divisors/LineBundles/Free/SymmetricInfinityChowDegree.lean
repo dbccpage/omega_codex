@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.FiniteBasisIteratedEquiv
-import algebraic_geometry.divisors.line_bundles.IteratedProjectiveChowDegree
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.Equiv
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowDegreeIso
+import AlgebraicGeometry.Divisors.LineBundles.FiniteBasisIteratedEquiv
+import AlgebraicGeometry.Divisors.LineBundles.IteratedProjectiveChowDegree
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.Equiv
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowDegreeIso
 
 /-! # Symmetric Infinity Chow Degree -/
 

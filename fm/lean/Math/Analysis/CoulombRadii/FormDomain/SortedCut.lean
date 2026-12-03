@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.NuclearPotential
-import analysis.coulomb_radii.localization.CutCore
-import analysis.coulomb_radii.field_analysis.BinaryOrder
+import Analysis.CoulombRadii.Propagation.NuclearPotential
+import Analysis.CoulombRadii.Localization.CutCore
+import Analysis.CoulombRadii.FieldAnalysis.BinaryOrder
 
 namespace OAI
 

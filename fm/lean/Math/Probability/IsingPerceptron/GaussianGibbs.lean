@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.GaussianVariance
+import Probability.IsingPerceptron.GaussianVariance
 
 namespace OAI
 

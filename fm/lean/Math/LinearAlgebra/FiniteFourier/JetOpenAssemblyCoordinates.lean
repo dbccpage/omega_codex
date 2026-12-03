@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.ConvolutionJetCyclotomic
+import LinearAlgebra.FiniteFourier.ConvolutionJetCyclotomic
 
 /-! # Power-basis coordinates of a quadratic jet block
 

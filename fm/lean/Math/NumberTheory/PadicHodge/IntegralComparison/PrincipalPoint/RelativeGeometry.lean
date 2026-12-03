@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.closed.PointParameterCover
-import number_theory.padic_hodge.integral_comparison.principal.RelativeConcentration
-import number_theory.padic_hodge.integral_comparison.principal_point.Fraction
-import number_theory.padic_hodge.integral_comparison.principal.TerminalScalars
-import number_theory.padic_hodge.integral_comparison.relative.PurePushforwardRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Closed.PointParameterCover
+import NumberTheory.PadicHodge.IntegralComparison.Principal.RelativeConcentration
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.Fraction
+import NumberTheory.PadicHodge.IntegralComparison.Principal.TerminalScalars
+import NumberTheory.PadicHodge.IntegralComparison.Relative.PurePushforwardRefinement
 
 /-! # Relative Geometry -/
 

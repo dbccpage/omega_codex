@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.ConstantConormalLift
-import algebraic_geometry.abelian_moduli.reference_family.affine.ChartLiftInclusion
-import algebraic_geometry.abelian_moduli.reference_family.dual.UnitRatioLogarithms
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ConstantConormalLift
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ChartLiftInclusion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.UnitRatioLogarithms
 
 /-! # Constant Conormal Naturality -/
 

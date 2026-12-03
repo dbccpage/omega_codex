@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.ChartCoefficientFaithful
-import analysis.hodge_theory.decomposition.SchwartzLocalization
-import algebraic_geometry.complex_multiplication.hodge_comparison.NestedCutoffExistence
+import Analysis.HodgeTheory.Decomposition.ChartCoefficientFaithful
+import Analysis.HodgeTheory.Decomposition.SchwartzLocalization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.NestedCutoffExistence
 
 /-! # Chart Reconstruction Smooth -/
 

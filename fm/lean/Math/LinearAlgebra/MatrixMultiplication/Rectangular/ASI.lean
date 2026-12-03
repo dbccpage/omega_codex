@@ -1,9 +1,9 @@
-import linear_algebra.matrix_multiplication.rectangular.Recursion
-import linear_algebra.matrix_multiplication.rectangular.Growth
-import linear_algebra.matrix_multiplication.arithmetic.RecursiveBlockPrograms
-import linear_algebra.matrix_multiplication.arithmetic.LowerBound
-import linear_algebra.matrix_multiplication.tensor.FieldCoefficientExtraction
-import linear_algebra.matrix_multiplication.rectangular.ComplexASI
+import LinearAlgebra.MatrixMultiplication.Rectangular.Recursion
+import LinearAlgebra.MatrixMultiplication.Rectangular.Growth
+import LinearAlgebra.MatrixMultiplication.Arithmetic.RecursiveBlockPrograms
+import LinearAlgebra.MatrixMultiplication.Arithmetic.LowerBound
+import LinearAlgebra.MatrixMultiplication.Tensor.FieldCoefficientExtraction
+import LinearAlgebra.MatrixMultiplication.Rectangular.ComplexASI
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.WalkEnergy
+import Computability.VPVNP.WalkEnergy
 import Mathlib.Algebra.Order.Floor.Semiring
 import Mathlib.Data.Nat.Log
 

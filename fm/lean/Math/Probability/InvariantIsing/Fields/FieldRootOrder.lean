@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.FieldTerminalOrder
-import probability.invariant_ising.fields.FieldScalarOverlap
-import probability.invariant_ising.fields.FieldSquarePrefix
+import Probability.InvariantIsing.Fields.FieldTerminalOrder
+import Probability.InvariantIsing.Fields.FieldScalarOverlap
+import Probability.InvariantIsing.Fields.FieldSquarePrefix
 
 namespace OAI
 

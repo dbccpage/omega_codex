@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.SurfaceChartTranslationBound
+import Geometry.SurfaceImmersion.Atlas.SurfaceChartTranslationBound
 
 namespace OAI
 

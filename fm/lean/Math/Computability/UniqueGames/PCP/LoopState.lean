@@ -1,5 +1,5 @@
-import computability.unique_games.pcp.EmitRows
-import computability.unique_games.pcp.RuntimeModel
+import Computability.UniqueGames.PCP.EmitRows
+import Computability.UniqueGames.PCP.RuntimeModel
 
 namespace OAI
 

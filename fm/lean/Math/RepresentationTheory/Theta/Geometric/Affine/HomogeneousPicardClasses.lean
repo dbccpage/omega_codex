@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.affine.PicardUniversality
-import representation_theory.theta.geometric.HomogeneousNormalization
-import representation_theory.theta.geometric.HomogeneousSheafInjection
+import RepresentationTheory.Theta.Geometric.Affine.PicardUniversality
+import RepresentationTheory.Theta.Geometric.HomogeneousNormalization
+import RepresentationTheory.Theta.Geometric.HomogeneousSheafInjection
 
 /-! # Homogeneous Picard Classes -/
 

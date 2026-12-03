@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.rounds.contraction.reset.Label
-import linear_algebra.matrix_exponent.assembly.reset.attachment.WriteNet
-import linear_algebra.matrix_exponent.assembly.reset.child.Described
-import linear_algebra.matrix_exponent.assembly.attachment.Apply
-import linear_algebra.matrix_exponent.rounds.contraction.Access
-import linear_algebra.matrix_exponent.assembly.template.Sweep
-import linear_algebra.matrix_exponent.assembly.attachment.ShortNet
-import linear_algebra.matrix_exponent.assembly.attachment.Factor
-import linear_algebra.matrix_exponent.rounds.contraction.Shipment
-import linear_algebra.matrix_exponent.batch_descent.restore.Elect
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Reset.Label
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Attachment.WriteNet
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Described
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Apply
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+import LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.ShortNet
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Factor
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
+import LinearAlgebra.MatrixExponent.BatchDescent.Restore.Elect
 
 /-! # Attaching the frozen border to the elected reset -/
 

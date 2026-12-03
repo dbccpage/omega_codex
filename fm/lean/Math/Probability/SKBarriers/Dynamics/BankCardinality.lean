@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.dynamics.BankPool
+import Probability.SKBarriers.Dynamics.BankPool
 
 namespace OAI
 

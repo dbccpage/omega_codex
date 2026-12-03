@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.Form
+import Analysis.HodgeTheory.Decomposition.Form
 
 /-! # Local Metric -/
 

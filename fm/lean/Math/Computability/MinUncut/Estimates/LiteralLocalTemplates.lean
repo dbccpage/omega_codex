@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.graphs.DemandExpressions
+import Computability.MinUncut.Graphs.DemandExpressions
 
 namespace OAI
 

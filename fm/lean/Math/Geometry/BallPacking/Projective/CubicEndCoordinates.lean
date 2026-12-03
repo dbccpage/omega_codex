@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.projective.AnnularChartHelpers
+import Geometry.BallPacking.Projective.AnnularChartHelpers
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentFundedCalendar
-import hierarchy.DescentMatcherCensusRoom
+import Hierarchy.DescentFundedCalendar
+import Hierarchy.DescentMatcherCensusRoom
 
 namespace OAI
 /-! # Local digit widths of every actual scheduled funded reset -/

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.FairSplitPairRegularity
+import NumberTheory.JointDickman.Probability.FairSplitPairRegularity
 
 namespace OAI
 

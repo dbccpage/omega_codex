@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.free_relative.BaseChange
-import algebraic_geometry.crystalline.cohomology.free_relative.Derivation
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.BaseChange
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.Derivation
 
 /-! # Affine Maps -/
 

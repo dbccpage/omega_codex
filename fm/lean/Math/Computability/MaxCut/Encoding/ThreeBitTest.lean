@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.pcp.ContextLoad
+import Computability.MaxCut.PCP.ContextLoad
 
 namespace OAI
 

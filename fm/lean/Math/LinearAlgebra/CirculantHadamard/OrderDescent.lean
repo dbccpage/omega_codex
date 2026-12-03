@@ -1,5 +1,5 @@
-import linear_algebra.circulant_hadamard.OrderHalving
-import linear_algebra.circulant_hadamard.ModEight
+import LinearAlgebra.CirculantHadamard.OrderHalving
+import LinearAlgebra.CirculantHadamard.ModEight
 
 namespace OAI
 

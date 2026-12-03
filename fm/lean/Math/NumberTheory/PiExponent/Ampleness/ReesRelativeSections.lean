@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.GlobalBlowupGluing
-import number_theory.pi_exponent.approximation.SectionDivision
-import number_theory.pi_exponent.geometry.LineBundleProduct
+import NumberTheory.PiExponent.Ampleness.GlobalBlowupGluing
+import NumberTheory.PiExponent.Approximation.SectionDivision
+import NumberTheory.PiExponent.Geometry.LineBundleProduct
 
 namespace OAI
 

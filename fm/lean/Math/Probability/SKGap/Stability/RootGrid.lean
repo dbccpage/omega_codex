@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_gap.localization.FixedTimeQuenched
-import probability.sk_gap.localization.OperatorQuenched
-import probability.sk_gap.localization.GridSteps
-import probability.sk_gap.localization.QuenchedHelpers
+import Probability.SKGap.Localization.FixedTimeQuenched
+import Probability.SKGap.Localization.OperatorQuenched
+import Probability.SKGap.Localization.GridSteps
+import Probability.SKGap.Localization.QuenchedHelpers
 
 namespace OAI
 

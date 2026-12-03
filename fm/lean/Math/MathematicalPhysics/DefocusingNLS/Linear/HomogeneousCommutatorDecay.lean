@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousCommutatorRows
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousCommutatorRows
 
 namespace OAI
 

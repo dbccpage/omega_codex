@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.comparison.ActiveLabels
+import Analysis.HardSphere.Comparison.ActiveLabels
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CellProfileAux
-import computability.border_vnp.CellSparseFactorCode
+import Computability.BorderVNP.CellProfileAux
+import Computability.BorderVNP.CellSparseFactorCode
 import Mathlib.Data.List.TakeDrop
 
 /-!

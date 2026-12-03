@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.ManifoldFormFiltration
-import analysis.differential_forms.manifold.PurePullback
+import AlgebraicGeometry.Comparison.Betti.ManifoldFormFiltration
+import Analysis.DifferentialForms.Manifold.PurePullback
 
 /-! # Manifold Filtration Pullback -/
 

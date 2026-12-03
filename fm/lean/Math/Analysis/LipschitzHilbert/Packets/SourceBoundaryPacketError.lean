@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceBoundaryExpectedLoss
-import analysis.lipschitz_hilbert.estimates.MonotoneCoefficientSum
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryExpectedLoss
+import Analysis.LipschitzHilbert.Estimates.MonotoneCoefficientSum
 
 namespace OAI
 

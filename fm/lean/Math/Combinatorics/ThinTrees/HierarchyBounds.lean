@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.MatrixDomain
+import Combinatorics.ThinTrees.MatrixDomain
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairVertexStageSegment
-import computability.vpvnp.PairVertexLevelSchedule
+import Computability.VPVNP.PairVertexStageSegment
+import Computability.VPVNP.PairVertexLevelSchedule
 
 /-!
 # Native prefix through the level locator and shrink-stage selector

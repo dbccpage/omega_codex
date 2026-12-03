@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.ClassSlotsMem
-import combinatorics.k_median_recovery.recovery.Threshold
+import Combinatorics.KMedianRecovery.Recovery.ClassSlotsMem
+import Combinatorics.KMedianRecovery.Recovery.Threshold
 
 namespace OAI
 

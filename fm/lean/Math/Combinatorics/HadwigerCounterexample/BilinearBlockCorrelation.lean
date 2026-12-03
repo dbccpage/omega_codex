@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.OppositeEndpointForms
+import Combinatorics.HadwigerCounterexample.OppositeEndpointForms
 
 namespace OAI
 

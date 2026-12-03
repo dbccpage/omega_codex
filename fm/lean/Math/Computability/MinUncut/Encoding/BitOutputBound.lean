@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.machines.Runtime
-import computability.min_uncut.estimates.OutputSize
+import Computability.MinUncut.Machines.Runtime
+import Computability.MinUncut.Estimates.OutputSize
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.TensorFrames
+import AlgebraicGeometry.AbelianScheme.CartierDuality.TensorFrames
 
 /-! # Tensor Canonical Descent -/
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.FractionalCutJump
+import NumberTheory.JointDickman.Analysis.FractionalCutJump
 import PrimeNumberTheoremAnd.ResidueCalcOnRectangles
 
 namespace OAI

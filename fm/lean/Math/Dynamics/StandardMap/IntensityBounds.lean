@@ -1,4 +1,4 @@
-import dynamics.standard_map.BandCap
+import Dynamics.StandardMap.BandCap
 
 namespace OAI
 

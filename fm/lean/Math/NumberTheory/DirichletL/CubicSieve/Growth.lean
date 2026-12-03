@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.ExtractionOptimization
+import NumberTheory.DirichletL.CubicSieve.ExtractionOptimization
 
 namespace OAI
 

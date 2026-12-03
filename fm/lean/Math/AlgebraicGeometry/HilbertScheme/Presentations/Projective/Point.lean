@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.ProjectiveBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.PointCoefficients
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.ProjectiveBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.PointCoefficients
 
 /-! # Point -/
 

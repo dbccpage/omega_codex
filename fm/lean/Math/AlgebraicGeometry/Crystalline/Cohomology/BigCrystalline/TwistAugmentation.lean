@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.TwistPresheafSource
-import algebraic_geometry.crystalline.cohomology.big_crystalline.RelativeAugmentation
-import algebraic_geometry.crystalline.cohomology.mapped.AugmentationZero
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.TwistPresheafSource
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.RelativeAugmentation
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.AugmentationZero
 
 /-! # Twist Augmentation -/
 

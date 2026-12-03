@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.AlgebraDeterminantPreserver
-import number_theory.arithmetic_groups.lattices.minkowski.IntegralAction
+import NumberTheory.ArithmeticGroups.Lattices.AlgebraDeterminantPreserver
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.IntegralAction
 
 /-! # Tensor Stabilizer -/
 

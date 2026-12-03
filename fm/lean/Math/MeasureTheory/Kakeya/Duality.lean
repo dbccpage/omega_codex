@@ -1,4 +1,4 @@
-import measure_theory.kakeya.Overlap
+import MeasureTheory.Kakeya.Overlap
 
 open _root_.MeasureTheory
 open scoped ENNReal BigOperators

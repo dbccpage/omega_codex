@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularDominantNeighborhood
-import number_theory.cubic_moment.angular.AngularSmoothShortMoments
-import number_theory.cubic_moment.estimates.NeighborhoodGeometry
-import number_theory.cubic_moment.angular.AngularSmoothShortNeighborhoods
+import NumberTheory.CubicMoment.Angular.AngularDominantNeighborhood
+import NumberTheory.CubicMoment.Angular.AngularSmoothShortMoments
+import NumberTheory.CubicMoment.Estimates.NeighborhoodGeometry
+import NumberTheory.CubicMoment.Angular.AngularSmoothShortNeighborhoods
 
 namespace OAI
 

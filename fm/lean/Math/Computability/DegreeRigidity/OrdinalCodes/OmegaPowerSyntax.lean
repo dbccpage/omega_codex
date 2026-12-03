@@ -1,6 +1,6 @@
-import computability.degree_rigidity.ordinal_codes.OmegaGraphSyntax
-import computability.degree_rigidity.ordinal_codes.CanonicalOmegaSyntax
-import computability.degree_rigidity.ordinal_codes.OmegaGraphRestriction
+import Computability.DegreeRigidity.OrdinalCodes.OmegaGraphSyntax
+import Computability.DegreeRigidity.OrdinalCodes.CanonicalOmegaSyntax
+import Computability.DegreeRigidity.OrdinalCodes.OmegaGraphRestriction
 
 namespace OAI
 

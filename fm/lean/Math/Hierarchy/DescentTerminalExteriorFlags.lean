@@ -1,4 +1,4 @@
-import hierarchy.DescentExteriorUniversal
+import Hierarchy.DescentExteriorUniversal
 
 namespace OAI
 /-! # The chronological exterior failure word and its complete decoding law -/

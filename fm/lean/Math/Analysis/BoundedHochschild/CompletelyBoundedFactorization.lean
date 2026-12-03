@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.PaulsenEntries
-import analysis.bounded_hochschild.StinespringEmbedding
+import Analysis.BoundedHochschild.PaulsenEntries
+import Analysis.BoundedHochschild.StinespringEmbedding
 
 namespace OAI
 

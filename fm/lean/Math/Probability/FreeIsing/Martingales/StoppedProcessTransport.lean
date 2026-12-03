@@ -1,4 +1,4 @@
-import probability.free_ising.factors.ContinuousRecovery
+import Probability.FreeIsing.Factors.ContinuousRecovery
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.RequestGraphPrepare
-import optimization.linear_programming.compression.RequestProbeDialogue
+import Optimization.LinearProgramming.Compression.RequestGraphPrepare
+import Optimization.LinearProgramming.Compression.RequestProbeDialogue
 
 /-! One fixed finite graph request machine for every dimension. -/
 

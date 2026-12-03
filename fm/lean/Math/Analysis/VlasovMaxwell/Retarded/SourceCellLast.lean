@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.continuation.DerivMovingEnergy
-import analysis.vlasov_maxwell.flow.PhaseAcceleration
+import Analysis.VlasovMaxwell.Continuation.DerivMovingEnergy
+import Analysis.VlasovMaxwell.Flow.PhaseAcceleration
 
 namespace OAI
 

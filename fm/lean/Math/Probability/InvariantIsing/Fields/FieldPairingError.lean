@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldFiniteDomain
-import probability.invariant_ising.fields.FieldMagnetization
+import Probability.InvariantIsing.Fields.FieldFiniteDomain
+import Probability.InvariantIsing.Fields.FieldMagnetization
 
 namespace OAI
 

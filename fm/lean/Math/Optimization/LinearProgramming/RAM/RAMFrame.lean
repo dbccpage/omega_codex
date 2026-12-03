@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Code
+import Optimization.LinearProgramming.RAM.Code
 
 /-! A static frame for caller-owned address registers above the fixed temporaries of a block. -/
 namespace OAI

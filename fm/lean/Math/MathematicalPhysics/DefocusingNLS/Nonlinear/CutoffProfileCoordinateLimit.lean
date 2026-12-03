@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffProfilePhysicalLimit
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalWeakLimit
-import mathematical_physics.defocusing_nls.linear.HomogeneousLocalizationPhysical
-import mathematical_physics.defocusing_nls.linear.WeakLinearCoordinates
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffProfilePhysicalLimit
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalWeakLimit
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLocalizationPhysical
+import MathematicalPhysics.DefocusingNLS.Linear.WeakLinearCoordinates
 
 namespace OAI
 

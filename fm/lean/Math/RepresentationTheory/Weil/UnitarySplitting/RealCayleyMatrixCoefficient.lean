@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.RealCayleyOperator
-import representation_theory.weil.unitary_splitting.CayleyCompositionPhase
+import RepresentationTheory.Weil.UnitarySplitting.RealCayleyOperator
+import RepresentationTheory.Weil.UnitarySplitting.CayleyCompositionPhase
 
 /-! # Real Cayley Matrix Coefficient -/
 

@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.arithmetic.ExponentComparison
-import linear_algebra.matrix_multiplication.auxiliary_separation.character.Basic
-import linear_algebra.matrix_multiplication.auxiliary_separation.arithmetic.RankExponent
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Arithmetic.ExponentComparison
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Character.Basic
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Arithmetic.RankExponent
 import Mathlib.Algebra.Order.Floor.Ring
 
 namespace OAI

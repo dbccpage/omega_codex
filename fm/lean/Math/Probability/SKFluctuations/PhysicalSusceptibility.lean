@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ComparisonMinimumMassCenter
+import Probability.SKFluctuations.ComparisonMinimumMassCenter
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.crossing.DrawingDefinition
+import Combinatorics.Crossing.DrawingDefinition
 import Mathlib.Topology.OpenPartialHomeomorph.IsImage
 
 namespace OAI

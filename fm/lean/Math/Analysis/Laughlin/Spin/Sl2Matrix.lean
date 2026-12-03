@@ -1,4 +1,4 @@
-import analysis.laughlin.spin.LadderMatrix
+import Analysis.Laughlin.Spin.LadderMatrix
 
 namespace OAI
 

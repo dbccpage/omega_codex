@@ -1,5 +1,5 @@
-import probability.sle.loewner.InitialDrivingIncrement
-import probability.sle.loewner.FutureSlitRadius
+import Probability.SLE.Loewner.InitialDrivingIncrement
+import Probability.SLE.Loewner.FutureSlitRadius
 
 namespace OAI
 

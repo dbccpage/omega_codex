@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarResidentRoutingHeader
-import computability.border_vnp.DiagonalCalendarFinishShape
-import computability.border_vnp.DiagonalSignedCandidateSiteSelection
+import Computability.BorderVNP.DiagonalCalendarResidentRoutingHeader
+import Computability.BorderVNP.DiagonalCalendarFinishShape
+import Computability.BorderVNP.DiagonalSignedCandidateSiteSelection
 
 /-! # The emitted address, gate count and original header on a returned calendar candidate -/
 

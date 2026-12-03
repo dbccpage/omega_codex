@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.ComplexifyReal
-import geometry.weak_hessian.heat_flow.HeatInverseSymbol
+import Geometry.WeakHessian.LocalBounds.ComplexifyReal
+import Geometry.WeakHessian.HeatFlow.HeatInverseSymbol
 
 namespace OAI
 

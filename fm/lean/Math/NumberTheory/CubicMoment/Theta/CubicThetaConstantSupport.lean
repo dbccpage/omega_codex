@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaConstantCharacter
-import number_theory.cubic_moment.estimates.CubicNumeratorNoncube
-import number_theory.cubic_moment.estimates.CubicSupplementaryPeriodicityProof
+import NumberTheory.CubicMoment.Theta.CubicThetaConstantCharacter
+import NumberTheory.CubicMoment.Estimates.CubicNumeratorNoncube
+import NumberTheory.CubicMoment.Estimates.CubicSupplementaryPeriodicityProof
 
 namespace OAI
 

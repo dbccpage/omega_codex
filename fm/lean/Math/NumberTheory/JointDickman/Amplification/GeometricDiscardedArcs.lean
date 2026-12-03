@@ -1,8 +1,8 @@
-import number_theory.joint_dickman.amplification.DischargedMinorArcBox
-import number_theory.joint_dickman.amplification.GeometricBoxErrors
-import number_theory.joint_dickman.amplification.MinorArcBoxBound
-import number_theory.joint_dickman.amplification.LargeMajorBoxBound
-import number_theory.joint_dickman.probability.SignedChannelMass
+import NumberTheory.JointDickman.Amplification.DischargedMinorArcBox
+import NumberTheory.JointDickman.Amplification.GeometricBoxErrors
+import NumberTheory.JointDickman.Amplification.MinorArcBoxBound
+import NumberTheory.JointDickman.Amplification.LargeMajorBoxBound
+import NumberTheory.JointDickman.Probability.SignedChannelMass
 
 namespace OAI
 

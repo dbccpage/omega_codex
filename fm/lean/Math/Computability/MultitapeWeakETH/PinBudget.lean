@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.InputCharge
-import computability.multitape_weak_eth.MaskCharge
+import Computability.MultitapeWeakETH.InputCharge
+import Computability.MultitapeWeakETH.MaskCharge
 
 /-! # Joint pin budget for one fixed high input part and four columns -/
 

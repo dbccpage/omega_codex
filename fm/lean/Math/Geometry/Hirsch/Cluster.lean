@@ -1,4 +1,4 @@
-import geometry.hirsch.Direction
+import Geometry.Hirsch.Direction
 
 noncomputable section
 

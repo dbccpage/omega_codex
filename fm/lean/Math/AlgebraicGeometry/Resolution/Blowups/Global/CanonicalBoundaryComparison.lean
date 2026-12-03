@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_blowup.BoundaryComparison
-import algebraic_geometry.resolution.blowups.integral.SchemeImage
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.BoundaryComparison
+import AlgebraicGeometry.Resolution.Blowups.Integral.SchemeImage
 
 /-! # Canonical Boundary Comparison -/
 

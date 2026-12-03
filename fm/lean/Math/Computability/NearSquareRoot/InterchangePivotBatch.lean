@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeTailBatch
-import computability.near_square_root.InterchangeRequestHeader
+import Computability.NearSquareRoot.InterchangeTailBatch
+import Computability.NearSquareRoot.InterchangeRequestHeader
 
 /-! # Preparing a full-volume pivot schedule
 

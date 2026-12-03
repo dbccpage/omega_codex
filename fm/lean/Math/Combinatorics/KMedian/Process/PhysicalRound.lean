@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.process.ForceBatchBound
-import combinatorics.k_median.process.GroupCap
-import combinatorics.k_median.process.CopyTransport
+import Combinatorics.KMedian.Process.ForceBatchBound
+import Combinatorics.KMedian.Process.GroupCap
+import Combinatorics.KMedian.Process.CopyTransport
 
 namespace OAI
 

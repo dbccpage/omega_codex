@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.WitnessRelabel
-import number_theory.two_point.bounds.EncodedWitnessSum
+import NumberTheory.TwoPoint.Walks.WitnessRelabel
+import NumberTheory.TwoPoint.Bounds.EncodedWitnessSum
 
 namespace OAI
 

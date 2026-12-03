@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ControlledPrismIdentity
+import GroupTheory.PolycyclicRecognition.Algebra.ControlledPrismIdentity
 
 namespace OAI
 

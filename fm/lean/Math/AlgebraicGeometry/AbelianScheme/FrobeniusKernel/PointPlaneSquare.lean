@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ChosenSourceIso
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OperatorSpecification
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointActiveData
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointBlockLevels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ChosenSourceIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OperatorSpecification
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointActiveData
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointBlockLevels
 
 /-! # Point Plane Square -/
 

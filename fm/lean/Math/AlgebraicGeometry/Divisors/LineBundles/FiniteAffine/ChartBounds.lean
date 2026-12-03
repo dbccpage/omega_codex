@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.OpenChart
-import algebraic_geometry.cycle_class.thom.finite.AffineSchemeGraph
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.OpenChart
+import AlgebraicGeometry.CycleClass.Thom.Finite.AffineSchemeGraph
 
 /-! # Chart Bounds -/
 

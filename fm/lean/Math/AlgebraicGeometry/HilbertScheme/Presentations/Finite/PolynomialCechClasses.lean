@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.CechResidueIdentity
-import algebraic_geometry.hilbert_scheme.presentations.finite.PolynomialResidues
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.CechResidueIdentity
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.PolynomialResidues
 
 /-! # Polynomial Cech Classes -/
 

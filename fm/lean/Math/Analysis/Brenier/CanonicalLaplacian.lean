@@ -1,8 +1,8 @@
-import analysis.brenier.CellContinuity
-import analysis.brenier.CellFaces
-import analysis.brenier.FaceContinuity
-import analysis.brenier.FacetConnectivity
-import analysis.brenier.Laplacian
+import Analysis.Brenier.CellContinuity
+import Analysis.Brenier.CellFaces
+import Analysis.Brenier.FaceContinuity
+import Analysis.Brenier.FacetConnectivity
+import Analysis.Brenier.Laplacian
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceAssignedTopEnvelope
-import analysis.lipschitz_hilbert.trees.SourceAssignedTopOffchild
-import analysis.lipschitz_hilbert.trees.SourcePhysicalOffchildGrouping
+import Analysis.LipschitzHilbert.Trees.SourceAssignedTopEnvelope
+import Analysis.LipschitzHilbert.Trees.SourceAssignedTopOffchild
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalOffchildGrouping
 
 namespace OAI
 

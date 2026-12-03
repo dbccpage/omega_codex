@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaAngularFunctionalEquation
-import number_theory.cubic_moment.transform.MetaplecticVoronoi
+import NumberTheory.CubicMoment.Theta.CubicThetaAngularFunctionalEquation
+import NumberTheory.CubicMoment.Transform.MetaplecticVoronoi
 
 namespace OAI
 

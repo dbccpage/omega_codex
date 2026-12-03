@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.LocalizedPrimeLength
+import AlgebraicGeometry.CycleClass.Thom.LocalizedPrimeLength
 import Mathlib.RingTheory.Ideal.MinimalPrime.Basic
 import Mathlib.Algebra.BigOperators.Group.List.Lemmas
 

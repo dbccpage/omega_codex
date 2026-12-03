@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.triangle_removal.process.TriangleThird
-import combinatorics.triangle_removal.process.Attachment
-import combinatorics.triangle_removal.process.EdgeMatching
-import combinatorics.triangle_removal.embeddings.TriangleGrowth2
+import Combinatorics.TriangleRemoval.Process.TriangleThird
+import Combinatorics.TriangleRemoval.Process.Attachment
+import Combinatorics.TriangleRemoval.Process.EdgeMatching
+import Combinatorics.TriangleRemoval.Embeddings.TriangleGrowth2
 
 namespace OAI
 

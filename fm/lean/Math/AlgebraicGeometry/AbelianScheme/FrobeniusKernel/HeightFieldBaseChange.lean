@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DivisibleFieldBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BlockFieldBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DivisibleFieldBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BlockFieldBaseChange
 
 /-! # Height Field Base Change -/
 

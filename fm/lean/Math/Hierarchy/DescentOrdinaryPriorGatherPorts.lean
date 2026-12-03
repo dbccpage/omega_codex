@@ -1,4 +1,4 @@
-import hierarchy.DescentScalarHaloProgram
+import Hierarchy.DescentScalarHaloProgram
 
 namespace OAI
 /-! A later operand bank can reuse the sorted donor roster and its static address columns. -/

@@ -1,4 +1,4 @@
-import computability.mean_payoff.TreeDevices
+import Computability.MeanPayoff.TreeDevices
 
 namespace OAI
 

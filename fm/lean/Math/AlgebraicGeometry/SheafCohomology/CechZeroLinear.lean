@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.cech.TopZero
-import algebraic_geometry.sheaf_cohomology.CechScalars
+import AlgebraicGeometry.SheafCohomology.Cech.TopZero
+import AlgebraicGeometry.SheafCohomology.CechScalars
 
 /-! # Cech Zero Linear -/
 

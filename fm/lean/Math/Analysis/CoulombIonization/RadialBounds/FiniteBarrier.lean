@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.SelectedScreenedProfileBarrier
-import analysis.coulomb_ionization.radial_bounds.BarrierActualInitializationBarrier
-import analysis.coulomb_ionization.localization.ActualPointInverseBarrier
-import analysis.coulomb_ionization.radial_bounds.BarrierChargeBound
+import Analysis.CoulombIonization.ThomasFermi.SelectedScreenedProfileBarrier
+import Analysis.CoulombIonization.RadialBounds.BarrierActualInitializationBarrier
+import Analysis.CoulombIonization.Localization.ActualPointInverseBarrier
+import Analysis.CoulombIonization.RadialBounds.BarrierChargeBound
 
 namespace OAI
 

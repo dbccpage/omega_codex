@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryDatedEntry
-import hierarchy.DescentOrdinaryStaticCore
+import Hierarchy.DescentOrdinaryDatedEntry
+import Hierarchy.DescentOrdinaryStaticCore
 
 namespace OAI
 /-! # The ordinary register books at the purchased working and return pitches -/

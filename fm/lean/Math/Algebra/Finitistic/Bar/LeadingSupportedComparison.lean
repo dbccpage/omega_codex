@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.SupportedOuterCoordinates
-import algebra.finitistic.bar.RecursivePrefixInclusions
+import Algebra.Finitistic.Bar.SupportedOuterCoordinates
+import Algebra.Finitistic.Bar.RecursivePrefixInclusions
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits TensorProduct TrivSqZeroExt

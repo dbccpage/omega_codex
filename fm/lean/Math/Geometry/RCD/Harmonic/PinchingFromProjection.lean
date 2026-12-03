@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.MeanGradient
-import geometry.rcd.sobolev.ScalarAbsorption
+import Geometry.RCD.Sobolev.MeanGradient
+import Geometry.RCD.Sobolev.ScalarAbsorption
 
 namespace OAI
 

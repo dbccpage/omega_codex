@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.calculus.TaylorBound
+import Analysis.BiholderTransport.Calculus.TaylorBound
 
 namespace OAI
 

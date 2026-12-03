@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMMarkLoad
-import hierarchy.ProtocolRAMPurchaseGateColumns
+import Hierarchy.ProtocolRAMMarkLoad
+import Hierarchy.ProtocolRAMPurchaseGateColumns
 
 namespace OAI
 /-! # Native DFS path decoding followed by the greedy purchase scan

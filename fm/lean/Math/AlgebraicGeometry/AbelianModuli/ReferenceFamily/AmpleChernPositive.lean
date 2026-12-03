@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.SectionEmbeddedVariety
-import algebraic_geometry.abelian_moduli.reference_family.ChernTensorPowers
-import algebraic_geometry.foundations.scheme.ClosedProjective
-import algebraic_geometry.complex_multiplication.hodge_comparison.VarietyMetric
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SectionEmbeddedVariety
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ChernTensorPowers
+import AlgebraicGeometry.Foundations.Scheme.ClosedProjective
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.VarietyMetric
 
 /-! # Ample Chern Positive -/
 

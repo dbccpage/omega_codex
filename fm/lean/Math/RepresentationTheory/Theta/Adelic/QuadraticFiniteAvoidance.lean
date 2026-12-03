@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.FinitePolynomialAvoidance
-import representation_theory.theta.adelic.QuadraticResidueRoots
+import RepresentationTheory.Theta.Adelic.FinitePolynomialAvoidance
+import RepresentationTheory.Theta.Adelic.QuadraticResidueRoots
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 
 /-! # Quadratic Finite Avoidance -/

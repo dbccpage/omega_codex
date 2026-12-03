@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.CanonicalIdentity
-import arithmetic_geometry.descent.cm_variety.LocalizedFamily
+import ArithmeticGeometry.Descent.CMVariety.CanonicalIdentity
+import ArithmeticGeometry.Descent.CMVariety.LocalizedFamily
 
 /-! # Localized Canonical Identity Charts -/
 

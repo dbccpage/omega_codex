@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceCommonTerminalIntegral
-import analysis.lipschitz_hilbert.trees.SourceTerminalScale
-import analysis.lipschitz_hilbert.estimates.TopWeight
+import Analysis.LipschitzHilbert.Trees.SourceCommonTerminalIntegral
+import Analysis.LipschitzHilbert.Trees.SourceTerminalScale
+import Analysis.LipschitzHilbert.Estimates.TopWeight
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 namespace OAI

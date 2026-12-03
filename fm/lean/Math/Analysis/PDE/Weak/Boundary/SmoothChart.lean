@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.SmoothInverse
-import analysis.pde.weak.boundary.NormalCoordinates
+import Analysis.PDE.Elliptic.Boundary.SmoothInverse
+import Analysis.PDE.Weak.Boundary.NormalCoordinates
 
 noncomputable section
 open Set Filter Metric

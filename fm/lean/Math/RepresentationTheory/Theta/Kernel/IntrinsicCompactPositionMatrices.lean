@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicCompactSymplecticTransport
-import representation_theory.theta.kernel.IntrinsicPositionMatrices
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactSymplecticTransport
+import RepresentationTheory.Theta.Kernel.IntrinsicPositionMatrices
 
 /-! # Intrinsic Compact Position Matrices -/
 

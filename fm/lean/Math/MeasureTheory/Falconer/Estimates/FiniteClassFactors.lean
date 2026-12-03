@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.SeparatedSupport
+import MeasureTheory.Falconer.Measures.SeparatedSupport
 import Mathlib.MeasureTheory.MeasurableSpace.Constructions
 
 namespace OAI

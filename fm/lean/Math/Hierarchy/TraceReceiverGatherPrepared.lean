@@ -1,4 +1,4 @@
-import hierarchy.TraceReceiverLiveRows
+import Hierarchy.TraceReceiverLiveRows
 
 namespace OAI
 /-! # Completing the physical gather precondition from selected per-root word receipts -/

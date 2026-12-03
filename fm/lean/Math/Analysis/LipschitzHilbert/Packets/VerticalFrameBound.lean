@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.VerticalL2Projection
-import analysis.lipschitz_hilbert.fourier.VerticalBinEnergy
+import Analysis.LipschitzHilbert.Fourier.VerticalL2Projection
+import Analysis.LipschitzHilbert.Fourier.VerticalBinEnergy
 import Mathlib.Topology.DenseEmbedding
 
 namespace OAI

@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.GhostPivotalSum
+import Probability.BenjaminiSchramm.GhostPivotalSum
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PlanarPacketDifferentiation
+import Analysis.LipschitzHilbert.Packets.PlanarPacketDifferentiation
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

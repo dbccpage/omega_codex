@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.ModelDegreeUniverse
+import Computability.DegreeRigidity.SetModels.ModelDegreeUniverse
 
 namespace OAI
 

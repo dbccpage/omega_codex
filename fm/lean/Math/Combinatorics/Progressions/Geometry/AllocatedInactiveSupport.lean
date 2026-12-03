@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedInactivePointCap
+import Combinatorics.Progressions.Estimates.AllocatedInactivePointCap
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.bracket.MinimumStationary
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.MinimumStationary
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-! # Stationary Stabilizer Adjoint -/

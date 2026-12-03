@@ -1,5 +1,5 @@
-import analysis.triangular.signs.RemainderBoxes
-import analysis.triangular.signs.RemainderNorm
+import Analysis.Triangular.Signs.RemainderBoxes
+import Analysis.Triangular.Signs.RemainderNorm
 
 namespace OAI
 

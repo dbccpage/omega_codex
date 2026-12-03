@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.simplex.Chord
+import Geometry.CylinderCovering.Simplex.Chord
 
 namespace OAI
 

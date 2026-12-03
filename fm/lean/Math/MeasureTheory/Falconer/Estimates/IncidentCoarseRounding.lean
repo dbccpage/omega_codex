@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.CoarsePlanarRounding
+import MeasureTheory.Falconer.Estimates.CoarsePlanarRounding
 
 namespace OAI
 

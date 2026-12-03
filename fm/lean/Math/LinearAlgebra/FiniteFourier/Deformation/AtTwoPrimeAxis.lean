@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeMatrix
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeCoefficients
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeMatrix
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeCoefficients
 
 /-! # The prime-axis transform over the cyclotomic coefficient order at two
 

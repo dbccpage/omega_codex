@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.CountableAxialDiskTolls
+import Analysis.CircleDomains.Rigidity.CountableAxialDiskTolls
 
 namespace OAI
 

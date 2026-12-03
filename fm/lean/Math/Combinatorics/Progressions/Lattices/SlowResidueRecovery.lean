@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeSquareRecovery
-import combinatorics.progressions.estimates.SlowInverseControl
+import Combinatorics.Progressions.Estimates.NativeSquareRecovery
+import Combinatorics.Progressions.Estimates.SlowInverseControl
 
 namespace OAI
 

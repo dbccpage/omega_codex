@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimeGroupTailBilinear
-import number_theory.cubic_moment.decomposition.StoppedDyadPartition
-import number_theory.cubic_moment.estimates.OverlapScale
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailBilinear
+import NumberTheory.CubicMoment.Decomposition.StoppedDyadPartition
+import NumberTheory.CubicMoment.Estimates.OverlapScale
 
 namespace OAI
 

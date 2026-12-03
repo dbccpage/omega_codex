@@ -1,6 +1,6 @@
-import hierarchy.TaggedData
-import three_flat.bit_network.PinMap
-import three_flat.routing.SortNetwork
+import Hierarchy.TaggedData
+import ThreeFlat.BitNetwork.PinMap
+import ThreeFlat.Routing.SortNetwork
 
 namespace OAI
 /-! # A stable radix digit as a trivalent contraction

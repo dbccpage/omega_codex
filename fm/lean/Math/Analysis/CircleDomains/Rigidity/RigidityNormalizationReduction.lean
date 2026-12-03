@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.RemovabilityMobiusTransport
-import analysis.circle_domains.modulus.PrincipalNormalization
+import Analysis.CircleDomains.Rigidity.RemovabilityMobiusTransport
+import Analysis.CircleDomains.Modulus.PrincipalNormalization
 
 namespace OAI
 

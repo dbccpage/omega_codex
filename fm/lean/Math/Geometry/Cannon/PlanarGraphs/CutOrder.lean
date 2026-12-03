@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.planar_graphs.Next
+import Geometry.Cannon.PlanarGraphs.Next
 
 namespace OAI
 

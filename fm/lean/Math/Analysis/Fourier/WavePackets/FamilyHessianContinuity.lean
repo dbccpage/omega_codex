@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.TransportRegular
-import analysis.pde.dirichlet.C2HolderQuaternion
-import analysis.pde.dirichlet.ComparisonLocal
+import Analysis.Fourier.WavePackets.TransportRegular
+import Analysis.PDE.Dirichlet.C2HolderQuaternion
+import Analysis.PDE.Dirichlet.ComparisonLocal
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

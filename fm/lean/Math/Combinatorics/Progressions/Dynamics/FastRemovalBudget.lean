@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialDensityBudget
+import Combinatorics.Progressions.Polynomial.PolynomialDensityBudget
 
 namespace OAI
 

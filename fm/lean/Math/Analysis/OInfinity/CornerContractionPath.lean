@@ -1,4 +1,4 @@
-import analysis.o_infinity.CornerContraction
+import Analysis.OInfinity.CornerContraction
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.JointCompatibilityScaling
-import linear_algebra.matrix_fields.construction.PairMarginals
-import linear_algebra.matrix_fields.parameters.ParametersHalfComplement
+import LinearAlgebra.MatrixFields.Construction.JointCompatibilityScaling
+import LinearAlgebra.MatrixFields.Construction.PairMarginals
+import LinearAlgebra.MatrixFields.Parameters.ParametersHalfComplement
 
 namespace OAI
 

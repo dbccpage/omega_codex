@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.CommRingStalkForget
-import algebraic_geometry.comparison.betti.module.RingedStalkPushforward
-import algebraic_geometry.comparison.betti.ConcreteHolomorphicStalkFlatness
+import AlgebraicGeometry.Comparison.Betti.CommRingStalkForget
+import AlgebraicGeometry.Comparison.Betti.Module.RingedStalkPushforward
+import AlgebraicGeometry.Comparison.Betti.ConcreteHolomorphicStalkFlatness
 
 /-! # Ringed Stalk -/
 

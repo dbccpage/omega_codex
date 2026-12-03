@@ -1,4 +1,4 @@
-import number_theory.siegel_zeros.structure.EventuallyInputs
+import NumberTheory.SiegelZeros.Structure.EventuallyInputs
 
 namespace OAI
 

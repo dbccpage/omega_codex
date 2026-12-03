@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.hard_sphere.geometry.KilledEigenvector
-import analysis.hard_sphere.geometry.SmoothSiteWeight
-import analysis.hard_sphere.comparison.DensityForcesTwoParticles
-import analysis.hard_sphere.geometry.BoxWeight
+import Analysis.HardSphere.Geometry.KilledEigenvector
+import Analysis.HardSphere.Geometry.SmoothSiteWeight
+import Analysis.HardSphere.Comparison.DensityForcesTwoParticles
+import Analysis.HardSphere.Geometry.BoxWeight
 
 namespace OAI
 

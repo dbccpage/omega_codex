@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedProfileErrorSampledMass
+import Combinatorics.Progressions.Probability.AllocatedProfileErrorSampledMass
 
 namespace OAI
 

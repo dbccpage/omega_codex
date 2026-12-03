@@ -1,6 +1,6 @@
-import geometry.rcd.heat.PrescribedHeatEndpoint
-import geometry.rcd.heat.ScaledHeatValueError
-import geometry.rcd.harmonic.VanishingScalarDefect
+import Geometry.RCD.Heat.PrescribedHeatEndpoint
+import Geometry.RCD.Heat.ScaledHeatValueError
+import Geometry.RCD.Harmonic.VanishingScalarDefect
 
 namespace OAI
 

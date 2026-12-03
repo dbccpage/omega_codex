@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.PriorGaussianMinimum
-import probability.invariant_ising.fields.PriorFiniteGG
-import probability.invariant_ising.fields.PriorMinimumFluctuations
+import Probability.InvariantIsing.Fields.PriorGaussianMinimum
+import Probability.InvariantIsing.Fields.PriorFiniteGG
+import Probability.InvariantIsing.Fields.PriorMinimumFluctuations
 
 namespace OAI
 

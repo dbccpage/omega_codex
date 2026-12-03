@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.AngularCompact
+import Analysis.Fourier.WavePackets.AngularCompact
 
 open OAI.Analysis.Fourier.Wave
 

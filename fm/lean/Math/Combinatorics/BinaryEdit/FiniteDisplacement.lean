@@ -1,7 +1,7 @@
-import combinatorics.binary_edit.FiniteFourierAssembly
-import combinatorics.binary_edit.FiniteFourier
-import combinatorics.binary_edit.ScalarCutsBool
-import combinatorics.binary_edit.CutAggregation
+import Combinatorics.BinaryEdit.FiniteFourierAssembly
+import Combinatorics.BinaryEdit.FiniteFourier
+import Combinatorics.BinaryEdit.ScalarCutsBool
+import Combinatorics.BinaryEdit.CutAggregation
 
 namespace OAI
 

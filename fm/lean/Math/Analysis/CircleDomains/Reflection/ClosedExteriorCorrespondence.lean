@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.SphereClosedExteriorHomeomorph
+import Analysis.CircleDomains.Reflection.SphereClosedExteriorHomeomorph
 
 namespace OAI
 

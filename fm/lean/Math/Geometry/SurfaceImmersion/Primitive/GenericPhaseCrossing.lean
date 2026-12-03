@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.PhaseCrossingTransversality
-import geometry.surface_immersion.atlas.PhaseOrdinaryCoordinates
-import geometry.surface_immersion.atlas.GenericAtlasPhases
+import Geometry.SurfaceImmersion.Primitive.PhaseCrossingTransversality
+import Geometry.SurfaceImmersion.Atlas.PhaseOrdinaryCoordinates
+import Geometry.SurfaceImmersion.Atlas.GenericAtlasPhases
 
 namespace OAI
 

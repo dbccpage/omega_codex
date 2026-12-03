@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.geometry.BoundFreeCompression
-import combinatorics.k_median.sparse.SparseIntegerLaw
-import combinatorics.k_median.geometry.IntegerBranching
+import Combinatorics.KMedian.Geometry.BoundFreeCompression
+import Combinatorics.KMedian.Sparse.SparseIntegerLaw
+import Combinatorics.KMedian.Geometry.IntegerBranching
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.LatticeTranslationTransport
-import group_theory.simple_amenable.central_covers.GenerationUpstairs
+import GroupTheory.SimpleAmenable.CentralCovers.LatticeTranslationTransport
+import GroupTheory.SimpleAmenable.CentralCovers.GenerationUpstairs
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.modular_theory.CovariantKernel
-import analysis.operator_algebra.IntegratedModularField
+import Analysis.ModularTheory.CovariantKernel
+import Analysis.OperatorAlgebra.IntegratedModularField
 
 namespace OAI
 

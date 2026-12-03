@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.BoundedLocalCoordinates
-import geometry.rcd.sobolev.SobolevLevelChain
-import geometry.rcd.coordinates.LocalPoissonRegularExtension
+import Geometry.RCD.Coordinates.BoundedLocalCoordinates
+import Geometry.RCD.Sobolev.SobolevLevelChain
+import Geometry.RCD.Coordinates.LocalPoissonRegularExtension
 
 namespace OAI
 

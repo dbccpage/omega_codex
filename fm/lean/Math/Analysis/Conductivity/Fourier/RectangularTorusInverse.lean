@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.fourier.RectangularTorusAtlas
+import Analysis.Conductivity.Fourier.RectangularTorusAtlas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.HaarTransfer
-import analysis.laughlin.four_body.HighestFock
+import Analysis.Laughlin.FourBody.HaarTransfer
+import Analysis.Laughlin.FourBody.HighestFock
 
 namespace OAI
 

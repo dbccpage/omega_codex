@@ -1,5 +1,5 @@
-import probability.posterior_replicas.measures.EuclideanLabels
-import probability.posterior_replicas.measures.GaussianConstant
+import Probability.PosteriorReplicas.Measures.EuclideanLabels
+import Probability.PosteriorReplicas.Measures.GaussianConstant
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.triangular.construction.Normalization
-import analysis.triangular.lattice.LatticeGeometry
+import Analysis.Triangular.Construction.Normalization
+import Analysis.Triangular.Lattice.LatticeGeometry
 
 namespace OAI
 

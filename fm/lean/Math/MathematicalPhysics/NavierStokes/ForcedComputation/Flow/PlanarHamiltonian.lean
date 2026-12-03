@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.shear_flows.Profiles
-import mathematical_physics.navier_stokes.shear_flows.Affine
+import MathematicalPhysics.NavierStokes.ShearFlows.Profiles
+import MathematicalPhysics.NavierStokes.ShearFlows.Affine
 
 namespace OAI
 

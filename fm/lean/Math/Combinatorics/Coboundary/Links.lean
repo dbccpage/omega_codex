@@ -1,6 +1,6 @@
-import group_theory.congruence.Basic
-import group_theory.congruence.Patterns
-import combinatorics.coboundary.Joins
+import GroupTheory.Congruence.Basic
+import GroupTheory.Congruence.Patterns
+import Combinatorics.Coboundary.Joins
 
 namespace OAI
 

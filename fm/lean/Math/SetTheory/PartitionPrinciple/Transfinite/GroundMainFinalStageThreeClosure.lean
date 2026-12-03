@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundStageThreeClosureData
+import SetTheory.PartitionPrinciple.Transfinite.GroundStageThreeClosureData
 
 namespace OAI
 

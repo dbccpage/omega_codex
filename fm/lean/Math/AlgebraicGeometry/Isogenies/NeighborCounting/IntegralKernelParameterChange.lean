@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.IntegralCanonicalNeighbors
+import AlgebraicGeometry.Isogenies.NeighborCounting.IntegralCanonicalNeighbors
 
 /-! # Integral Kernel Parameter Change -/
 

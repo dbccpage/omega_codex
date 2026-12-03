@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.Tables
-import computability.multitape_weak_eth.Relations
+import Computability.MultitapeWeakETH.Tables
+import Computability.MultitapeWeakETH.Relations
 
 namespace OAI.Computability.MultitapeWeakETH.Network
 

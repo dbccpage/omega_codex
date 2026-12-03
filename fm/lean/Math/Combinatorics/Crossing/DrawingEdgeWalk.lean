@@ -1,5 +1,5 @@
-import combinatorics.crossing.DrawingSubdivisionGraph
-import combinatorics.crossing.GraphSequenceWalk
+import Combinatorics.Crossing.DrawingSubdivisionGraph
+import Combinatorics.Crossing.GraphSequenceWalk
 
 namespace OAI
 

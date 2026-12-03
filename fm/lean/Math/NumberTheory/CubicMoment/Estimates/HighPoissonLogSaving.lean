@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.LogPoissonTail
-import number_theory.cubic_moment.estimates.PoissonTailPower
-import number_theory.cubic_moment.estimates.UniformCoreBlockMoment
+import NumberTheory.CubicMoment.Estimates.LogPoissonTail
+import NumberTheory.CubicMoment.Estimates.PoissonTailPower
+import NumberTheory.CubicMoment.Estimates.UniformCoreBlockMoment
 
 namespace OAI
 

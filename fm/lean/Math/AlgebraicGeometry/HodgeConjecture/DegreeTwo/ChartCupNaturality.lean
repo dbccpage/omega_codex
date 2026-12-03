@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ChartTangentPullback
-import algebraic_geometry.hodge_conjecture.degree_two.ExteriorCupNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ChartTangentPullback
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExteriorCupNaturality
 
 /-! # Chart Cup Naturality -/
 

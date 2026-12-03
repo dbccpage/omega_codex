@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.affine.SheafLocalLifts
-import number_theory.padic_hodge.geometric_comparison.cech.DegreeZero
-import number_theory.padic_hodge.geometric_comparison.cech.CechSheaf
-import number_theory.padic_hodge.geometric_comparison.cech.CechLift
+import NumberTheory.PadicHodge.GeometricComparison.Affine.SheafLocalLifts
+import NumberTheory.PadicHodge.GeometricComparison.Cech.DegreeZero
+import NumberTheory.PadicHodge.GeometricComparison.Cech.CechSheaf
+import NumberTheory.PadicHodge.GeometricComparison.Cech.CechLift
 
 /-! # Section Lifting -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.witt.MultivariableThickening
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.Tower
+import AlgebraicGeometry.Crystalline.Cohomology.Witt.MultivariableThickening
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.Tower
 
 /-! # Multivariable Tower -/
 

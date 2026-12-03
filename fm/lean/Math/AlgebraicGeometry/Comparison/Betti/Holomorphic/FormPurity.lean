@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.HolomorphicSections
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HolomorphicSections
 
 /-! # Form Purity -/
 

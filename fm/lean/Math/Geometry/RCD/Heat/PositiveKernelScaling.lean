@@ -1,5 +1,5 @@
-import geometry.rcd.heat.KernelLogMarginals
-import geometry.rcd.heat.ContinuousKernelMarginalMass
+import Geometry.RCD.Heat.KernelLogMarginals
+import Geometry.RCD.Heat.ContinuousKernelMarginalMass
 
 namespace OAI
 

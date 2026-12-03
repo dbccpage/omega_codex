@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ImageCharacterBounds
+import Combinatorics.HadwigerCounterexample.ImageCharacterBounds
 
 namespace OAI
 

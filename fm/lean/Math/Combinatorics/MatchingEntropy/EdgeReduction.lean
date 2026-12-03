@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.SeparableCovariance
+import Combinatorics.MatchingEntropy.SeparableCovariance
 
 namespace OAI
 

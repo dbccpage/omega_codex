@@ -1,10 +1,10 @@
-import category_theory.isomorphisms.TransportedIsoSquare
-import algebraic_topology.cohomology.ModuleCarrier
-import algebra.modules.ScalarModuleUnderlyingGroup
-import algebraic_geometry.sheaves.ModuleSheafRestrictionCarrier
-import algebraic_geometry.abelian_moduli.hilbert_construction.NaturalCohomologyExcision
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ScalarRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.CohomologyFunctor
+import CategoryTheory.Isomorphisms.TransportedIsoSquare
+import AlgebraicTopology.Cohomology.ModuleCarrier
+import Algebra.Modules.ScalarModuleUnderlyingGroup
+import AlgebraicGeometry.Sheaves.ModuleSheafRestrictionCarrier
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NaturalCohomologyExcision
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ScalarRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.CohomologyFunctor
 
 /-! # Cohomology Excision -/
 

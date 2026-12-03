@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.EnergyCutoff
+import RepresentationTheory.VertexAlgebra.EnergyCutoff
 
 namespace OAI
 

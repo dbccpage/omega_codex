@@ -1,4 +1,4 @@
-import analysis.pde.nonlinear.LocalTransport
+import Analysis.PDE.Nonlinear.LocalTransport
 
 /-! The actual local C³ linear theorem in arbitrary finite Euclidean coordinates. -/
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.PhysicalEntry
-import number_theory.dirichlet_l.moments.AllocatedNaturalRadial
-import number_theory.dirichlet_l.moments.ReflectionRetainedLength
+import NumberTheory.DirichletL.Energy.PhysicalEntry
+import NumberTheory.DirichletL.Moments.AllocatedNaturalRadial
+import NumberTheory.DirichletL.Moments.ReflectionRetainedLength
 
 namespace OAI
 

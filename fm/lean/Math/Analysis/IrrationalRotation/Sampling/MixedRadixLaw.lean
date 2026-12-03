@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.model.MixedRadixProbability
-import analysis.irrational_rotation.sampling.MixedRadix
-import analysis.irrational_rotation.sampling.FinitePrefixLaw
-import analysis.irrational_rotation.analysis.UniformQuantization
-import analysis.irrational_rotation.analysis.LimitLaw
+import Analysis.IrrationalRotation.Model.MixedRadixProbability
+import Analysis.IrrationalRotation.Sampling.MixedRadix
+import Analysis.IrrationalRotation.Sampling.FinitePrefixLaw
+import Analysis.IrrationalRotation.Analysis.UniformQuantization
+import Analysis.IrrationalRotation.Analysis.LimitLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.mixed_targets.ReductionMergeSound59
-import analysis.mutually_unbiased.mixed_targets.ReductionFinalArithmetic
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionMergeSound59
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionFinalArithmetic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.three_state_clauses.DiscreteLaw
+import Probability.ThreeStateClauses.DiscreteLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityOrientationLog
+import Probability.InvariantIsing.Cavity.CavityOrientationLog
 
 namespace OAI
 

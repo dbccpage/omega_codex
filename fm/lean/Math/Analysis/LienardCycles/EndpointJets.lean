@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.EndpointScaling
+import Analysis.LienardCycles.EndpointScaling
 
 namespace OAI
 

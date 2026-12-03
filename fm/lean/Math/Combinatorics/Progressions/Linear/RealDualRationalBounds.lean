@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Basis.Prod
-import combinatorics.progressions.linear.DualIdealSteps
-import combinatorics.progressions.nilpotent.RationalBCHProducts
+import Combinatorics.Progressions.Linear.DualIdealSteps
+import Combinatorics.Progressions.Nilpotent.RationalBCHProducts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.CeilingBandUniform
-import probability.benjamini_schramm.LayerFirstMomentRate
+import Probability.BenjaminiSchramm.CeilingBandUniform
+import Probability.BenjaminiSchramm.LayerFirstMomentRate
 
 namespace OAI
 

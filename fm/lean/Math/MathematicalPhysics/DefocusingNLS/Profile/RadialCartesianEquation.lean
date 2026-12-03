@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialCartesianCalculus
-import mathematical_physics.defocusing_nls.nonlinear.CutoffTransport
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCartesianCalculus
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffTransport
 import Mathlib.Analysis.Calculus.IteratedDeriv.FaaDiBruno
 
 namespace OAI

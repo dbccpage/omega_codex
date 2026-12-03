@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_bundle.ChowPointClass
-import algebraic_geometry.divisors.line_bundles.TrivializedAffineSpaceChow
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.TrivializedAffineSpaceChow
 
 /-! # Trivial Chow -/
 

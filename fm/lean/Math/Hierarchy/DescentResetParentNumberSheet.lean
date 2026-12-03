@@ -1,5 +1,5 @@
-import hierarchy.DescentResetCandidateSheet
-import hierarchy.DescentResetActualSourcePull
+import Hierarchy.DescentResetCandidateSheet
+import Hierarchy.DescentResetActualSourcePull
 
 namespace OAI
 /-! # Shared sparse parent-number columns for the next stage’s parallel-wire rank and signed ports -/

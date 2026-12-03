@@ -1,6 +1,6 @@
-import geometry.relativity.cks.CKSCollarCoordinates
-import geometry.relativity.cks.BendingProfiles
-import geometry.relativity.cks.CovariantHeat
+import Geometry.Relativity.CKS.CKSCollarCoordinates
+import Geometry.Relativity.CKS.BendingProfiles
+import Geometry.Relativity.CKS.CovariantHeat
 
 namespace OAI
 

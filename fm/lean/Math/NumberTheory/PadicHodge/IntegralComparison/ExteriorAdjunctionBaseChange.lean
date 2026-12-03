@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.SplitExteriorAdjunction
-import number_theory.padic_hodge.integral_comparison.TopExteriorBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.SplitExteriorAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.TopExteriorBaseChange
 import Mathlib.LinearAlgebra.TensorProduct.Prod
 
 /-! # Exterior Adjunction Base Change -/

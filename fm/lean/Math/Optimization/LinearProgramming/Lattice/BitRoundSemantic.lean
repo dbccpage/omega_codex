@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitRoundSemanticCore
-import optimization.linear_programming.lattice.BitRoundingKernels
+import Optimization.LinearProgramming.Lattice.BitRoundSemanticCore
+import Optimization.LinearProgramming.Lattice.BitRoundingKernels
 
 /-! The verified repeated-direction controller specialized to the actual Gram projection,
 closed integral LLL selector and integer Horner arithmetic. -/

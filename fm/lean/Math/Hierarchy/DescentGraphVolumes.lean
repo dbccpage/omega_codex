@@ -1,6 +1,6 @@
-import hierarchy.DescentPackLabels
-import hierarchy.DescentOccurrenceColors
-import hierarchy.DescentBlockGroup
+import Hierarchy.DescentPackLabels
+import Hierarchy.DescentOccurrenceColors
+import Hierarchy.DescentBlockGroup
 
 namespace OAI
 /-! # Actual old wire count, block load and the immutable affine-color stream -/

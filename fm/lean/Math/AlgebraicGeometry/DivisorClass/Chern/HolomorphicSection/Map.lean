@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_section.SchemeDifferentiable
-import geometry.complex_torus.riemann_projectivity.HolomorphicAlgebraizationGraph
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSection.SchemeDifferentiable
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicAlgebraizationGraph
 
 /-! # Map -/
 

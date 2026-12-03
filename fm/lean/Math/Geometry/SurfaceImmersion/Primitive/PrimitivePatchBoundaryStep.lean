@@ -1,8 +1,8 @@
-import geometry.surface_immersion.primitive.SupportedPrimitivePatch
-import geometry.surface_immersion.primitive.IndependentCircularBoundaryStep
-import geometry.surface_immersion.primitive.PrimitivePatchBoundary
-import geometry.surface_immersion.geometry.FiniteBoundaryStepGeometry
-import geometry.surface_immersion.primitive.PreparedPhaseCrossingSlopes
+import Geometry.SurfaceImmersion.Primitive.SupportedPrimitivePatch
+import Geometry.SurfaceImmersion.Primitive.IndependentCircularBoundaryStep
+import Geometry.SurfaceImmersion.Primitive.PrimitivePatchBoundary
+import Geometry.SurfaceImmersion.Geometry.FiniteBoundaryStepGeometry
+import Geometry.SurfaceImmersion.Primitive.PreparedPhaseCrossingSlopes
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.geometry.DiskQuarterGeometry
+import Probability.SLE.Geometry.DiskQuarterGeometry
 
 namespace OAI
 

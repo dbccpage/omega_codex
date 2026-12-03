@@ -6,7 +6,7 @@ import Mathlib.Data.List.Basic
 import Mathlib.Data.List.FinRange
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Logic.Function.Basic
-import computability.bin_packing.cook_levin.BoundedExecution
+import Computability.BinPacking.CookLevin.BoundedExecution
 
 namespace OAI
 

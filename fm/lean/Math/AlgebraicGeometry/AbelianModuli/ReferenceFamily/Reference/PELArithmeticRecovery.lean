@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PELFieldRecovery
-import algebraic_geometry.abelian_moduli.reference_family.DeterminantCongruence
-import representation_theory.theta.geometric.LatticeDeterminantCongruence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PELFieldRecovery
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DeterminantCongruence
+import RepresentationTheory.Theta.Geometric.LatticeDeterminantCongruence
 
 /-! # PEL Arithmetic Recovery -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryListIndices
-import combinatorics.k_median.binary.BinaryListIndex
-import combinatorics.k_median.optimization.TruncatedListOperations
-import combinatorics.k_median.optimization.DualListCompiler
+import Combinatorics.KMedian.Binary.BinaryListIndices
+import Combinatorics.KMedian.Binary.BinaryListIndex
+import Combinatorics.KMedian.Optimization.TruncatedListOperations
+import Combinatorics.KMedian.Optimization.DualListCompiler
 
 namespace OAI
 

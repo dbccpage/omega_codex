@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.CommonCenterFromFactors
-import analysis.kadison_kastler.TypeIFactorStability
-import analysis.kadison_kastler.FiniteFactorApplication
-import analysis.kadison_kastler.PublishedInfiniteType
+import Analysis.KadisonKastler.CommonCenterFromFactors
+import Analysis.KadisonKastler.TypeIFactorStability
+import Analysis.KadisonKastler.FiniteFactorApplication
+import Analysis.KadisonKastler.PublishedInfiniteType
 
 namespace OAI
 

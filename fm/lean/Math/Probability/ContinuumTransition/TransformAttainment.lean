@@ -1,4 +1,4 @@
-import probability.continuum_transition.QuadraticTransform
+import Probability.ContinuumTransition.QuadraticTransform
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceResidualPropagation
-import analysis.lipschitz_hilbert.trees.SourceMaskTail
+import Analysis.LipschitzHilbert.Trees.SourceResidualPropagation
+import Analysis.LipschitzHilbert.Trees.SourceMaskTail
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.WeightedInverse
-import geometry.rcd.coordinates.WeightedConvolution
+import Geometry.RCD.Coordinates.WeightedInverse
+import Geometry.RCD.Coordinates.WeightedConvolution
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FactorCorner
-import analysis.commutator.PartialIsometryMaximal
+import Analysis.Commutator.FactorCorner
+import Analysis.Commutator.PartialIsometryMaximal
 
 namespace OAI
 

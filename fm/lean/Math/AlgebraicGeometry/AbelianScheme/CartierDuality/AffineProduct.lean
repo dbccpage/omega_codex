@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.AffinePullback
+import AlgebraicGeometry.AbelianScheme.CartierDuality.AffinePullback
 
 /-! # Affine Product -/
 

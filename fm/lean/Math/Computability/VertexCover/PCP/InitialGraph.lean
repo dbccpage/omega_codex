@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.ConstraintGraph
-import computability.vertex_cover.pcp.NameCompaction
+import Computability.VertexCover.PCP.ConstraintGraph
+import Computability.VertexCover.PCP.NameCompaction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.modular_theory.TracialRightAction
-import analysis.operator_algebra.AntiunitaryOperatorIdentities
+import Analysis.ModularTheory.TracialRightAction
+import Analysis.OperatorAlgebra.AntiunitaryOperatorIdentities
 
 namespace OAI
 

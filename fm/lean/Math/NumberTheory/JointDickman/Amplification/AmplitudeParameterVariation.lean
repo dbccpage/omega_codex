@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CoarseCoefficientVariation
+import NumberTheory.JointDickman.Counting.CoarseCoefficientVariation
 
 namespace OAI
 

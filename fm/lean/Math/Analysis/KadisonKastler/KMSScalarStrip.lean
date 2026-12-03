@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PeriodicStripExtension
+import Analysis.KadisonKastler.PeriodicStripExtension
 import Mathlib.Analysis.SpecialFunctions.Complex.Log
 
 namespace OAI

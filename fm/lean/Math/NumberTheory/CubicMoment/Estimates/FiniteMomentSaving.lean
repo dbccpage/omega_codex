@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PartitionMoment
+import NumberTheory.CubicMoment.Estimates.PartitionMoment
 
 namespace OAI
 

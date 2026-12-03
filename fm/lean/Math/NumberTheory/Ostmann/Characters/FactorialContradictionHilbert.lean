@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.FactorialContradiction
-import number_theory.ostmann.characters.PermutationComparison
+import NumberTheory.Ostmann.Characters.FactorialContradiction
+import NumberTheory.Ostmann.Characters.PermutationComparison
 
 namespace OAI
 

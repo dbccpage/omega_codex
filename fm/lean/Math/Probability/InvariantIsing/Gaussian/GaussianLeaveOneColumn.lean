@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.GaussianGramColumns
-import probability.invariant_ising.spectral.PositiveRankOneQuadratic
+import Probability.InvariantIsing.Gaussian.GaussianGramColumns
+import Probability.InvariantIsing.Spectral.PositiveRankOneQuadratic
 
 namespace OAI
 

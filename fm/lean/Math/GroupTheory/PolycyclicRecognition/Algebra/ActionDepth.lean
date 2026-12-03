@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.LinearActionFiltration
+import GroupTheory.PolycyclicRecognition.Algebra.LinearActionFiltration
 import Mathlib.GroupTheory.Nilpotent
 import Mathlib.Tactic.NoncommRing
 

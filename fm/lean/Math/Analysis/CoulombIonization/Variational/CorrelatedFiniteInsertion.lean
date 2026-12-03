@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.Slater
-import analysis.coulomb_ionization.form_domain.FiniteFermionEnsemble
+import Analysis.CoulombIonization.FormDomain.Slater
+import Analysis.CoulombIonization.FormDomain.FiniteFermionEnsemble
 
 namespace OAI
 

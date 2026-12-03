@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PrimeFieldPoints
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReductionPoints
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.Frobenius
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PrimeFieldPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReductionPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.Frobenius
 
 /-! # Point Frobenius -/
 

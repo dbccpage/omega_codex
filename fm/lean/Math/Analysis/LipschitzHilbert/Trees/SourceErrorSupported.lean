@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.ErrorLineConcentration
+import Analysis.LipschitzHilbert.Fourier.ErrorLineConcentration
 
 namespace OAI
 

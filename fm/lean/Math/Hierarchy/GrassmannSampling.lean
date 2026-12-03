@@ -1,6 +1,6 @@
-import hierarchy.GrassmannSamplingPairs
-import hierarchy.GrassmannCube
-import hierarchy.MatchedFiberKernel
+import Hierarchy.GrassmannSamplingPairs
+import Hierarchy.GrassmannCube
+import Hierarchy.MatchedFiberKernel
 
 namespace OAI
 /-! # Grassmann mean bounds on random linear observations

@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityDetectorIntegral
-import number_theory.ostmann.zero_density.RectangleAnalyticPole
+import NumberTheory.Ostmann.ZeroDensity.DensityDetectorIntegral
+import NumberTheory.Ostmann.ZeroDensity.RectangleAnalyticPole
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.projection_volume.PolytopeFaceGeometry
+import Geometry.ProjectionVolume.PolytopeFaceGeometry
 
 namespace OAI
 

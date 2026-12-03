@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalRefinementInvariants
-import combinatorics.edit_approximation.refinement.PhysicalSpatial
-import combinatorics.edit_approximation.numerics.RationalWideSpatial
+import Combinatorics.EditApproximation.Refinement.PhysicalRefinementInvariants
+import Combinatorics.EditApproximation.Refinement.PhysicalSpatial
+import Combinatorics.EditApproximation.Numerics.RationalWideSpatial
 
 namespace OAI
 

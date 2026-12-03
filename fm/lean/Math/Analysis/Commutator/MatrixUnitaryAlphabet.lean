@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.MatrixCutEmbedding
+import Analysis.Commutator.MatrixCutEmbedding
 
 namespace OAI
 

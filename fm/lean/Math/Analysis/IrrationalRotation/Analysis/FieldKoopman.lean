@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.ShiftedPullback
+import Analysis.IrrationalRotation.Model.ShiftedPullback
 import Mathlib
 
 namespace OAI

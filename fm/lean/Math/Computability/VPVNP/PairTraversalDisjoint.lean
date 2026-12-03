@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTraversalRows
+import Computability.VPVNP.PairTraversalRows
 import Mathlib.Data.List.Nodup
 import Mathlib.Data.List.OfFn
 

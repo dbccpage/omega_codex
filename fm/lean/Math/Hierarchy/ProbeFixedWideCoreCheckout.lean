@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideSignedCore
-import hierarchy.ProbeFixedWideRowBoards
+import Hierarchy.ProbeFixedWideSignedCore
+import Hierarchy.ProbeFixedWideRowBoards
 
 namespace OAI
 /-! # The real core rows and their word bounds on the pre-settlement signed checkout -/

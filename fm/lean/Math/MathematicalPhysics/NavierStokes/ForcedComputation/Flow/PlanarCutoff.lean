@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarHamiltonian
-import mathematical_physics.navier_stokes.shear_flows.Extension
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarHamiltonian
+import MathematicalPhysics.NavierStokes.ShearFlows.Extension
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.StructuredCalls
-import algorithms.subexponential_sat.CounterPrograms
-import algorithms.subexponential_sat.SubexpPackingParameters
-import algorithms.subexponential_sat.ModularDivisionPrograms
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.StructuredCalls
+import Algorithms.SubexponentialSAT.CounterPrograms
+import Algorithms.SubexponentialSAT.SubexpPackingParameters
+import Algorithms.SubexponentialSAT.ModularDivisionPrograms
 
 namespace OAI.Algorithms
 

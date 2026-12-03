@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.DimensionalEntropy
+import Analysis.RCDHeat.DimensionalEntropy
 
 namespace OAI
 

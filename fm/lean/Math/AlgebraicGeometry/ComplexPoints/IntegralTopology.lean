@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.FiniteTypeAffineTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.FiniteTypeAffineTopology
 import Mathlib.Analysis.Polynomial.CauchyBound
 import Mathlib.Topology.Order.Lattice
 import Mathlib.Topology.Maps.Proper.Basic

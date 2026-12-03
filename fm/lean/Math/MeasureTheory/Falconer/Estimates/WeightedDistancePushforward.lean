@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.PositiveDistanceWeight
+import MeasureTheory.Falconer.Estimates.PositiveDistanceWeight
 import Mathlib.MeasureTheory.Measure.WithDensity
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 

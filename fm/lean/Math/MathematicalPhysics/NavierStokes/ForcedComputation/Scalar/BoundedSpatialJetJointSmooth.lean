@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.BoundedSpatialJetLinear
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneHeatDataEquation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.BoundedSpatialJetLinear
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneHeatDataEquation
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 import Mathlib.Analysis.Calculus.FDeriv.Partial
 import Mathlib.Analysis.Calculus.FDeriv.Extend

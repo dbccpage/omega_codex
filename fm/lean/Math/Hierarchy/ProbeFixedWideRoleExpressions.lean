@@ -1,9 +1,9 @@
-import hierarchy.ProbeFixedWidePrefixLayouts
-import hierarchy.ProbeFixedWideEventCode
-import hierarchy.ProbeFixedDatedRoleInput
-import hierarchy.TaggedWideDatedMask
-import hierarchy.TaggedWideAddressShape
-import hierarchy.TaggedWireRoleRoomShape
+import Hierarchy.ProbeFixedWidePrefixLayouts
+import Hierarchy.ProbeFixedWideEventCode
+import Hierarchy.ProbeFixedDatedRoleInput
+import Hierarchy.TaggedWideDatedMask
+import Hierarchy.TaggedWideAddressShape
+import Hierarchy.TaggedWireRoleRoomShape
 
 namespace OAI
 /-! # Physical role identifiers and date-indexed width operands -/

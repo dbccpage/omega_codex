@@ -1,6 +1,6 @@
 import Mathlib.Data.Fintype.EquivFin
-import analysis.factor_generation.FiniteComparison
-import analysis.factor_generation.MatrixUnits
+import Analysis.FactorGeneration.FiniteComparison
+import Analysis.FactorGeneration.MatrixUnits
 
 namespace OAI
 

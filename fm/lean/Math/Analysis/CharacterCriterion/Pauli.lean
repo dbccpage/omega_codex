@@ -1,4 +1,4 @@
-import analysis.character_criterion.Definitions
+import Analysis.CharacterCriterion.Definitions
 import Mathlib
 
 namespace OAI

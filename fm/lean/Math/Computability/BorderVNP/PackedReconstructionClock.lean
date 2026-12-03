@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryGeometryRate
-import computability.border_vnp.PackedDirectoryNative
-import computability.border_vnp.PrivatePlacementProof
+import Computability.BorderVNP.PackedHistoryGeometryRate
+import Computability.BorderVNP.PackedDirectoryNative
+import Computability.BorderVNP.PrivatePlacementProof
 
 /-! # A single public tick budget for geometry and the two delivery scans
 

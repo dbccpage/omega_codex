@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.etale.Pair
-import algebraic_geometry.intersection_theory.projection_formula.smooth.SectionCycles
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Etale.Pair
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.SectionCycles
 
 /-! # Cycles -/
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedActorGate
-import hierarchy.DescentDatedActorAperture
-import hierarchy.DescentResetAnyActorDirectory
-import hierarchy.DescentSharedBookScan
+import Hierarchy.DescentDatedActorGate
+import Hierarchy.DescentDatedActorAperture
+import Hierarchy.DescentResetAnyActorDirectory
+import Hierarchy.DescentSharedBookScan
 
 namespace OAI
 /-! Publish the shape-major actor plane, compact the new hosts and retain both true name directions. -/

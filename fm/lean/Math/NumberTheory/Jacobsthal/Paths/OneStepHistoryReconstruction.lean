@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.renewal.CompletedCycleFirstArrival
+import NumberTheory.Jacobsthal.Renewal.CompletedCycleFirstArrival
 
 namespace OAI
 

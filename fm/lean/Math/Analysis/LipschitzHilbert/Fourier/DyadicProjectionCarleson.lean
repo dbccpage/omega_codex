@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.LineSmoothCarleson
-import analysis.lipschitz_hilbert.fourier.DyadicSmoothCutoff
-import analysis.lipschitz_hilbert.fourier.DyadicLineNesting
+import Analysis.LipschitzHilbert.Fourier.LineSmoothCarleson
+import Analysis.LipschitzHilbert.Fourier.DyadicSmoothCutoff
+import Analysis.LipschitzHilbert.Fourier.DyadicLineNesting
 
 namespace OAI
 

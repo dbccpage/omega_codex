@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.frobenius.Infinitesimal
-import algebraic_geometry.formal_geometry.completion.Multiplication
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.Infinitesimal
+import AlgebraicGeometry.FormalGeometry.Completion.Multiplication
 
 /-! # Shift Unramified -/
 

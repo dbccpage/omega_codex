@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.AllocatedCanonicalBudget
-import combinatorics.progressions.fourier.AllocatedNormalizedTorusCutoff
+import Combinatorics.Progressions.Dynamics.AllocatedCanonicalBudget
+import Combinatorics.Progressions.Fourier.AllocatedNormalizedTorusCutoff
 
 namespace OAI
 

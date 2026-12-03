@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.search.RationalInner
-import computability.min_uncut.estimates.WeightedTestLaw
+import Computability.MinUncut.Search.RationalInner
+import Computability.MinUncut.Estimates.WeightedTestLaw
 
 namespace OAI
 

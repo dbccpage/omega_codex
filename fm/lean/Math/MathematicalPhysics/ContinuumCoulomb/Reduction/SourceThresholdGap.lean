@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.reduction.SourcePositiveCorrectness
-import mathematical_physics.continuum_coulomb.reduction.SourceGridGeometry
-import mathematical_physics.continuum_coulomb.one_particle.ScalarScaleBudgets
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourcePositiveCorrectness
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceGridGeometry
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ScalarScaleBudgets
 
 namespace OAI
 

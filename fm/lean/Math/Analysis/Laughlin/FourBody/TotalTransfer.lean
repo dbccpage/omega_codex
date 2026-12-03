@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.HaarTransfer
+import Analysis.Laughlin.FourBody.HaarTransfer
 
 namespace OAI
 

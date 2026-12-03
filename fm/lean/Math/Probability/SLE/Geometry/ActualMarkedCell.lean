@@ -1,4 +1,4 @@
-import probability.sle.mass.CellMassComparison
+import Probability.SLE.Mass.CellMassComparison
 
 namespace OAI
 

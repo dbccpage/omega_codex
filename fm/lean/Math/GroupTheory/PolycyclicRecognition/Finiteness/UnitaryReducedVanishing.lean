@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CentralCocycleSplitting
-import group_theory.polycyclic_recognition.algebra.BundledCentralAverage
+import GroupTheory.PolycyclicRecognition.Algebra.CentralCocycleSplitting
+import GroupTheory.PolycyclicRecognition.Algebra.BundledCentralAverage
 
 namespace OAI
 

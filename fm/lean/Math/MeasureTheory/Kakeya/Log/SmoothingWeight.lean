@@ -1,5 +1,5 @@
-import measure_theory.kakeya.log.SmoothingShell
-import measure_theory.kakeya.log.Kernel
+import MeasureTheory.Kakeya.Log.SmoothingShell
+import MeasureTheory.Kakeya.Log.Kernel
 
 open OAI.Analysis.Fourier.Wave
 

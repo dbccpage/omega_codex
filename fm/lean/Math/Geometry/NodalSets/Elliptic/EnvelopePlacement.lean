@@ -1,7 +1,7 @@
-import geometry.nodal_sets.elliptic.CorrugationFiniteGainLemmas
-import geometry.nodal_sets.elliptic.CorrugationLargeSlope
-import geometry.nodal_sets.elliptic.EnvelopeNestedDomainsLemmas
-import geometry.nodal_sets.elliptic.EnvelopeParameterAdmissibility
+import Geometry.NodalSets.Elliptic.CorrugationFiniteGainLemmas
+import Geometry.NodalSets.Elliptic.CorrugationLargeSlope
+import Geometry.NodalSets.Elliptic.EnvelopeNestedDomainsLemmas
+import Geometry.NodalSets.Elliptic.EnvelopeParameterAdmissibility
 
 namespace OAI
 

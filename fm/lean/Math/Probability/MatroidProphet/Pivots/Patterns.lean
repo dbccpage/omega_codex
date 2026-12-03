@@ -1,8 +1,8 @@
-import probability.matroid_prophet.pivots.Arbitrary
-import probability.matroid_prophet.pivots.Encoding
-import probability.matroid_prophet.pivots.OccurrenceSupport
-import probability.matroid_prophet.pivots.Scores
-import probability.matroid_prophet.pivots.Sign
+import Probability.MatroidProphet.Pivots.Arbitrary
+import Probability.MatroidProphet.Pivots.Encoding
+import Probability.MatroidProphet.Pivots.OccurrenceSupport
+import Probability.MatroidProphet.Pivots.Scores
+import Probability.MatroidProphet.Pivots.Sign
 import Mathlib.LinearAlgebra.Dimension.Constructions
 
 namespace OAI

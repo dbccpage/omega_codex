@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMBoundary
-import computability.vpvnp.RAMRecordIndex
-import computability.vpvnp.RAMSortedRecords
-import computability.vpvnp.RAMSortFieldEquiv
+import Computability.VPVNP.RAMBoundary
+import Computability.VPVNP.RAMRecordIndex
+import Computability.VPVNP.RAMSortedRecords
+import Computability.VPVNP.RAMSortFieldEquiv
 
 /-!
 # The memory checks in a single site's transcript

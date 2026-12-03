@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.RAM.Loops
 
 /-! Bootstrapping scratch registers when the incoming variable-length request occupies the
 low address registers. No unread address register is used as scratch. -/

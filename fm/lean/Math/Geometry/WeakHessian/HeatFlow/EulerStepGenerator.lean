@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.EulerStep
+import Geometry.WeakHessian.LocalBounds.EulerStep
 
 namespace OAI
 

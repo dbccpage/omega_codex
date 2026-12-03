@@ -1,4 +1,4 @@
-import representation_theory.saxl.DominatedQuotient
+import RepresentationTheory.Saxl.DominatedQuotient
 
 namespace OAI
 

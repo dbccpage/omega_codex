@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalCompiledPrefix
-import hierarchy.DescentTerminalRowPlanNames
-import hierarchy.DescentTerminalRowArenaSortNames
+import Hierarchy.DescentTerminalCompiledPrefix
+import Hierarchy.DescentTerminalRowPlanNames
+import Hierarchy.DescentTerminalRowArenaSortNames
 
 namespace OAI
 /-! # All native labels, registers and public slots before the terminal mask -/

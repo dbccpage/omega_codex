@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RegularDualPairing
-import group_theory.polycyclic_recognition.algebra.RegularDualFree
+import GroupTheory.PolycyclicRecognition.Algebra.RegularDualPairing
+import GroupTheory.PolycyclicRecognition.Algebra.RegularDualFree
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeISAPorts
-import computability.vpvnp.StructuredStackLoop
+import Computability.VPVNP.RAMTapeISAPorts
+import Computability.VPVNP.StructuredStackLoop
 
 /-! # Trimming an endpoint's allocated word
 

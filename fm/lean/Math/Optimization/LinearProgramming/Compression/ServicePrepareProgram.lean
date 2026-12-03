@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.ServiceParameters
-import optimization.linear_programming.compression.ServiceSave
-import optimization.linear_programming.compression.ServiceClean
-import optimization.linear_programming.compression.ProxyEvenInput
+import Optimization.LinearProgramming.Compression.ServiceParameters
+import Optimization.LinearProgramming.Compression.ServiceSave
+import Optimization.LinearProgramming.Compression.ServiceClean
+import Optimization.LinearProgramming.Compression.ProxyEvenInput
 
 /-! The fixed finite-window setup for a numerical minor request over an ordered field. -/
 namespace OAI

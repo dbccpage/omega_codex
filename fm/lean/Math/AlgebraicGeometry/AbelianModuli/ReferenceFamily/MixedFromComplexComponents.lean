@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.CMSelectedMixed
-import algebraic_geometry.abelian_moduli.reference_family.product.ScalarLinearComponents
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CMSelectedMixed
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.ScalarLinearComponents
 
 /-! # Mixed From Complex Components -/
 

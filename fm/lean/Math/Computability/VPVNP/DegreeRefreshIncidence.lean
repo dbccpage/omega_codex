@@ -1,4 +1,4 @@
-import computability.vpvnp.DegreeRefreshMotif
+import Computability.VPVNP.DegreeRefreshMotif
 
 /-!
 # Reading the incident external wires of a bundle matching

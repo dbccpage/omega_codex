@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.proper_image.LocalOrientation
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.LocalOrientation
 
 /-! # Open Fundamental -/
 

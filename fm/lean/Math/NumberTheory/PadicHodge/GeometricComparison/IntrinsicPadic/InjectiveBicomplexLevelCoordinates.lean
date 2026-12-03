@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.InjectiveGlobalLevel
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.GlobalHomologyFactors
-import number_theory.padic_hodge.geometric_comparison.FactorEquality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.InjectiveGlobalLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.GlobalHomologyFactors
+import NumberTheory.PadicHodge.GeometricComparison.FactorEquality
 
 /-! # Injective Bicomplex Level Coordinates -/
 

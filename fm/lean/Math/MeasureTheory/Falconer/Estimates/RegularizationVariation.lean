@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.ClassPairDistance
-import measure_theory.falconer.estimates.ScopedMaskVariation
+import MeasureTheory.Falconer.Shells.ClassPairDistance
+import MeasureTheory.Falconer.Estimates.ScopedMaskVariation
 
 namespace OAI
 

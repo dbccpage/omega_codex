@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.DiscreteFirstDerivative
+import NumberTheory.JointDickman.Amplification.DiscreteFirstDerivative
 
 namespace OAI
 

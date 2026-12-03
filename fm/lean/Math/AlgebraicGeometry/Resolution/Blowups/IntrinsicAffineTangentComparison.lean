@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.TwoTransverseTangentComparison
-import algebraic_geometry.resolution.blowups.affine.IdealSheafCongruence
+import AlgebraicGeometry.Resolution.Blowups.TwoTransverseTangentComparison
+import AlgebraicGeometry.Resolution.Blowups.Affine.IdealSheafCongruence
 
 /-! # Intrinsic Affine Tangent Comparison -/
 

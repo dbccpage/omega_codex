@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.Graph
-import arithmetic_geometry.models.spreading_out.LocalClosure
+import ArithmeticGeometry.Models.SpreadingOut.Graph
+import ArithmeticGeometry.Models.SpreadingOut.LocalClosure
 
 /-! # Graph Closure -/
 

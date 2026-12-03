@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorLiveGraph
-import three_flat.diagonal.CompressorUnionImage
+import ThreeFlat.Diagonal.CompressorLiveGraph
+import ThreeFlat.Diagonal.CompressorUnionImage
 
 namespace OAI
 /-! # Source and arrival rows of the actual, retained shrink graph -/

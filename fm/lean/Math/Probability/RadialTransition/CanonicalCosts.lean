@@ -1,4 +1,4 @@
-import probability.radial_transition.FinitePartition
+import Probability.RadialTransition.FinitePartition
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.classical_on.FamilyEstimate
+import Probability.ClassicalON.FamilyEstimate
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedZip
-import hierarchy.ProbeStageProgramSize
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentPackedZip
+import Hierarchy.ProbeStageProgramSize
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Gathering all operand pages onto one host axis for the packed overlap scan -/

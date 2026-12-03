@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.JumpChainEdges
-import analysis.circle_domains.selection.FiniteJumpPattern
-import analysis.circle_domains.selection.JumpTollLowerBound
+import Analysis.CircleDomains.Selection.JumpChainEdges
+import Analysis.CircleDomains.Selection.FiniteJumpPattern
+import Analysis.CircleDomains.Selection.JumpTollLowerBound
 
 namespace OAI
 

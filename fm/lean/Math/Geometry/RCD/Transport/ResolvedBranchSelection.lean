@@ -1,5 +1,5 @@
-import geometry.rcd.transport.ResolvedBranchWindow
-import geometry.rcd.metric.RealSliceSelection
+import Geometry.RCD.Transport.ResolvedBranchWindow
+import Geometry.RCD.Metric.RealSliceSelection
 
 namespace OAI
 

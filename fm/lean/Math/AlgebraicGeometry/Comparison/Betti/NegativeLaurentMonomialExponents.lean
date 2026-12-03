@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.NegativeLaurentTop
-import algebraic_geometry.comparison.betti.NormalizedPolynomialSupports
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeLaurentTop
+import AlgebraicGeometry.Comparison.Betti.NormalizedPolynomialSupports
 
 /-! # Negative Laurent Monomial Exponents -/
 

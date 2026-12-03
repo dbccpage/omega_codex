@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicForms
-import algebraic_geometry.hodge_conjecture.cm_variety.TorusRealManifold
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicPurePrimitive
-import algebraic_geometry.complex_multiplication.hodge_comparison.Conjugation
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicForms
+import AlgebraicGeometry.HodgeConjecture.CMVariety.TorusRealManifold
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicPurePrimitive
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Conjugation
 
 /-! # Algebraic Conjugation -/
 

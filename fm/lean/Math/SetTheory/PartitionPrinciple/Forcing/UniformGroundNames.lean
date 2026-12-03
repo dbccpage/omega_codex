@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.UniformAtomicEquality
+import SetTheory.PartitionPrinciple.Geometry.UniformAtomicEquality
 
 namespace OAI
 

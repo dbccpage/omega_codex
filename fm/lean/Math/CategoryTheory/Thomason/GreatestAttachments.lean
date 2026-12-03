@@ -1,7 +1,7 @@
 import Mathlib
-import category_theory.thomason.DimensionOne
-import category_theory.thomason.FiniteChains
-import category_theory.thomason.IntervalExtension
+import CategoryTheory.Thomason.DimensionOne
+import CategoryTheory.Thomason.FiniteChains
+import CategoryTheory.Thomason.IntervalExtension
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationTerminalBlocks
-import computability.vpvnp.PairSimulationTerminalPhaseBuild
-import computability.vpvnp.PairSimulationTerminalTraceEquiv
-import computability.vpvnp.CompressorOnlineWorkerInversion
+import Computability.VPVNP.PairSimulationTerminalBlocks
+import Computability.VPVNP.PairSimulationTerminalPhaseBuild
+import Computability.VPVNP.PairSimulationTerminalTraceEquiv
+import Computability.VPVNP.CompressorOnlineWorkerInversion
 
 /-!
 # Relocating all accepted source worker paths to their terminal phase

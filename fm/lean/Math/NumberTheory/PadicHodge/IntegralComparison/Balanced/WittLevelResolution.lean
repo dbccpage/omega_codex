@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.balanced.SmoothProperWittCup
-import number_theory.padic_hodge.integral_comparison.balanced.ResolutionFunctorNaturality
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittResolutionLevelCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.SmoothProperWittCup
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.ResolutionFunctorNaturality
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittResolutionLevelCohomology
 
 /-! # Witt Level Resolution -/
 

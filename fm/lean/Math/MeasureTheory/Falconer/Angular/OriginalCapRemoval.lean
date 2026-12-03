@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.OriginalFiberCaps
+import MeasureTheory.Falconer.Angular.OriginalFiberCaps
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CutoffInversion
+import NumberTheory.CubicMoment.Estimates.CutoffInversion
 
 namespace OAI
 

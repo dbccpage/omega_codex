@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.JointNormalChart
-import analysis.biholder_transport.geodesics.EndpointIdentity
+import Analysis.BiholderTransport.Coordinates.JointNormalChart
+import Analysis.BiholderTransport.Geodesics.EndpointIdentity
 
 namespace OAI
 

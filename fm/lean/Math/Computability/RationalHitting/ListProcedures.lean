@@ -1,4 +1,4 @@
-import computability.rational_hitting.Tabulation
+import Computability.RationalHitting.Tabulation
 
 namespace OAI
 

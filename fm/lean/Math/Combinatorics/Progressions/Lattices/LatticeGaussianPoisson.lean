@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.LatticeTorusFourierCoefficient
+import Combinatorics.Progressions.Fourier.LatticeTorusFourierCoefficient
 
 namespace OAI
 

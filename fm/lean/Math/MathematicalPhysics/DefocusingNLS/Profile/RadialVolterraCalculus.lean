@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialVolterraWeight
+import MathematicalPhysics.DefocusingNLS.Profile.RadialVolterraWeight
 
 namespace OAI
 

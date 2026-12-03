@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundMainFinalPersistentAssignmentLabels
+import SetTheory.PartitionPrinciple.Geometry.GroundMainFinalPersistentAssignmentLabels
 
 namespace OAI
 

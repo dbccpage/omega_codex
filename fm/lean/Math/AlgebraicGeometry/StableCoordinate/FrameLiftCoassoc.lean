@@ -1,7 +1,7 @@
-import algebraic_geometry.stable_coordinate.CoactionBaseNaturality
-import algebraic_geometry.stable_coordinate.FrameCoassociativity
-import algebraic_geometry.stable_coordinate.ObstructionDefinitions
-import algebraic_geometry.stable_coordinate.BundleCharts
+import AlgebraicGeometry.StableCoordinate.CoactionBaseNaturality
+import AlgebraicGeometry.StableCoordinate.FrameCoassociativity
+import AlgebraicGeometry.StableCoordinate.ObstructionDefinitions
+import AlgebraicGeometry.StableCoordinate.BundleCharts
 
 namespace OAI
 

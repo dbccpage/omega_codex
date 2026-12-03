@@ -1,6 +1,6 @@
-import hierarchy.DescentContactCurrentRank
-import hierarchy.DescentResetPeerJointPacked
-import hierarchy.DescentResetPeerCorrectionRoom
+import Hierarchy.DescentContactCurrentRank
+import Hierarchy.DescentResetPeerJointPacked
+import Hierarchy.DescentResetPeerCorrectionRoom
 
 namespace OAI
 /-! # A compact receiver reads all four packed menu entries on one reached memory -/

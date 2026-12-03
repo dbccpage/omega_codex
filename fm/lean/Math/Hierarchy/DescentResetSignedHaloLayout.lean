@@ -1,4 +1,4 @@
-import hierarchy.DescentResetSignedHaloTariff
+import Hierarchy.DescentResetSignedHaloTariff
 
 namespace OAI
 /-! # Contiguous allocation of the signed halo date from a single public offset -/

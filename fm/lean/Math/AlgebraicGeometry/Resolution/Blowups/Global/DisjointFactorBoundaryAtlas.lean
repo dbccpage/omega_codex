@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.AtlasFromAffineCover
-import algebraic_geometry.resolution.blowups.ComaximalFactorBoundaryCenter
-import algebraic_geometry.resolution.blowups.disjoint.BlowupBoundaryCenter
+import AlgebraicGeometry.Resolution.Blowups.Global.AtlasFromAffineCover
+import AlgebraicGeometry.Resolution.Blowups.ComaximalFactorBoundaryCenter
+import AlgebraicGeometry.Resolution.Blowups.Disjoint.BlowupBoundaryCenter
 
 /-! # Disjoint Factor Boundary Atlas -/
 

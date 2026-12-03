@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.SmoothCechComparison
-import algebraic_topology.de_rham.comparison.RelativeSmoothCech
-import algebraic_topology.de_rham.comparison.SmoothCechTotalRefinement
+import AlgebraicTopology.DeRham.Comparison.SmoothCechComparison
+import AlgebraicTopology.DeRham.Comparison.RelativeSmoothCech
+import AlgebraicTopology.DeRham.Comparison.SmoothCechTotalRefinement
 
 /-! # Relative Smooth Cech Comparison -/
 

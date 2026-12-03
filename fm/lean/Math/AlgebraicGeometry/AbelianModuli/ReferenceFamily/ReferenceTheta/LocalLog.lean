@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.Connection
-import geometry.complex_torus.riemann_projectivity.HolomorphicContourF
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.Connection
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicContourF
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 
 /-! # Local Log -/

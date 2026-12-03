@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.DistinctLargestEncoding
+import NumberTheory.TotientAsymptotic.DistinctLargestEncoding
 
 namespace OAI
 

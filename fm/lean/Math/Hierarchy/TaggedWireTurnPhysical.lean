@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireTurnHeader
-import hierarchy.TaggedWideHost
+import Hierarchy.TaggedWireTurnHeader
+import Hierarchy.TaggedWideHost
 
 namespace OAI
 /-! # Fixed sparse-turn comparator wired to shared physical pins -/

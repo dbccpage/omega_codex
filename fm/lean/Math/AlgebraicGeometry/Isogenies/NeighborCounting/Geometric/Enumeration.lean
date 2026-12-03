@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.geometric.ActiveChoices
-import algebraic_geometry.isogenies.neighbor_counting.geometric.CompactChoices
-import algebraic_geometry.isogenies.neighbor_counting.ChoiceTypeTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.Choices
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.ActiveChoices
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.CompactChoices
+import AlgebraicGeometry.Isogenies.NeighborCounting.ChoiceTypeTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.Choices
 
 /-! # Enumeration -/
 

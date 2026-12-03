@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.operators.ConjugationDefect
-import analysis.irrational_rotation.operators.CommutantAlgebra
+import Analysis.IrrationalRotation.Operators.ConjugationDefect
+import Analysis.IrrationalRotation.Operators.CommutantAlgebra
 
 namespace OAI
 

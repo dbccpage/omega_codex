@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ScalarRegionRange
-import analysis.circle_domains.sobolev.ComplementWeakGradient
+import Analysis.CircleDomains.Selection.ScalarRegionRange
+import Analysis.CircleDomains.Sobolev.ComplementWeakGradient
 
 namespace OAI
 

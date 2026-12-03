@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.projective_twist.TopResidue
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.TopResidue
 
 /-! # Top Representatives -/
 

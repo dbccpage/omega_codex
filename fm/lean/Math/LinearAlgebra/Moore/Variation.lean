@@ -1,4 +1,4 @@
-import linear_algebra.moore.Schur
+import LinearAlgebra.Moore.Schur
 
 /-! Cofactor restriction at singular spatial endpoints and exact path integrals. -/
 

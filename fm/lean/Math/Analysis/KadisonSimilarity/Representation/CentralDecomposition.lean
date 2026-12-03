@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.representation.FactorAssembly
-import analysis.kadison_similarity.representation.CentralSymmetrization
-import analysis.kadison_similarity.representation.CountableFiberTests
+import Analysis.KadisonSimilarity.Representation.FactorAssembly
+import Analysis.KadisonSimilarity.Representation.CentralSymmetrization
+import Analysis.KadisonSimilarity.Representation.CountableFiberTests
 
 namespace OAI
 

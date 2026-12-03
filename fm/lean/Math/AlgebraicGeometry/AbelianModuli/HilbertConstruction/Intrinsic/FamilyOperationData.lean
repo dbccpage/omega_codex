@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.PointSectionEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.PointSectionEquivalence
 
 /-! # Family Operation Data -/
 

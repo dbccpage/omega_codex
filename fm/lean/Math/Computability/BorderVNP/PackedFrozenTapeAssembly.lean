@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFrozenTapeRows
+import Computability.BorderVNP.PackedFrozenTapeRows
 
 /-! # Parallel child rectangles and chronological appends on the actual pins -/
 

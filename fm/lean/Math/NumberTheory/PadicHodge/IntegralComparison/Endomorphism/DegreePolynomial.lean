@@ -1,10 +1,10 @@
-import number_theory.padic_hodge.integral_comparison.endomorphism.EulerPolynomial
-import number_theory.padic_hodge.integral_comparison.coherent.HilbertLeadingDifference
-import number_theory.padic_hodge.integral_comparison.finite.PullbackHilbert
-import number_theory.padic_hodge.integral_comparison.finite.PushforwardHilbert
-import number_theory.padic_hodge.integral_comparison.SymmetricProjectiveEmbedding
-import number_theory.padic_hodge.integral_comparison.frobenius.ShiftIsogeny
-import algebraic_geometry.sheaf_cohomology.projective.DominantResidueDegree
+import NumberTheory.PadicHodge.IntegralComparison.Endomorphism.EulerPolynomial
+import NumberTheory.PadicHodge.IntegralComparison.Coherent.HilbertLeadingDifference
+import NumberTheory.PadicHodge.IntegralComparison.Finite.PullbackHilbert
+import NumberTheory.PadicHodge.IntegralComparison.Finite.PushforwardHilbert
+import NumberTheory.PadicHodge.IntegralComparison.SymmetricProjectiveEmbedding
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.ShiftIsogeny
+import AlgebraicGeometry.SheafCohomology.Projective.DominantResidueDegree
 
 /-! # Degree Polynomial -/
 

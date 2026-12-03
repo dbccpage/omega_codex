@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.analysis.OddAtom
-import computability.min_uncut.estimates.IntegralExpect
+import Computability.MinUncut.Analysis.OddAtom
+import Computability.MinUncut.Estimates.IntegralExpect
 
 namespace OAI
 

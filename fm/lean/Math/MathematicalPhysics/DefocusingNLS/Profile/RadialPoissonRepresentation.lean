@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialLinearOperator
-import mathematical_physics.defocusing_nls.profile.RadialDirichletLinearity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialLinearOperator
+import MathematicalPhysics.DefocusingNLS.Profile.RadialDirichletLinearity
 import Mathlib.Analysis.Calculus.TangentCone.Real
 
 namespace OAI

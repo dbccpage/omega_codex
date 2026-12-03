@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.CompactProbeSequence
+import GroupTheory.PolycyclicRecognition.Analysis.CompactProbeSequence
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

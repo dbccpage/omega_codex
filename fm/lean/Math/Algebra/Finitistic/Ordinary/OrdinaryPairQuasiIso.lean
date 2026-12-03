@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryPairComplex
+import Algebra.Finitistic.Ordinary.OrdinaryPairComplex
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 

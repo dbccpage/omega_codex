@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.incidence.Affine
-import combinatorics.balanced_ryser.incidence.StabilityRootDivisibility
+import Combinatorics.BalancedRyser.Incidence.Affine
+import Combinatorics.BalancedRyser.Incidence.StabilityRootDivisibility
 
 namespace OAI
 

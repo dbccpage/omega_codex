@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.KernelPairing
-import analysis.lipschitz_hilbert.estimates.SharpTimeMoment
+import Analysis.LipschitzHilbert.Fourier.KernelPairing
+import Analysis.LipschitzHilbert.Estimates.SharpTimeMoment
 
 namespace OAI
 

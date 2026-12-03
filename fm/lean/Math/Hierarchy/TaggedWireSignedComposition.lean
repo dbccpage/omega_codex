@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireWidthRebase
+import Hierarchy.TaggedWireWidthRebase
 
 namespace OAI
 /-! # A pair of physical site matrices with matching interior widths -/

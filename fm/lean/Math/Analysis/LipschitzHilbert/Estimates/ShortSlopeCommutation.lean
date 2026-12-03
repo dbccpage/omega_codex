@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.ShortSlopeOperator
-import analysis.lipschitz_hilbert.fourier.VerticalSlopeCommutation
-import analysis.lipschitz_hilbert.estimates.FiniteBinCommutator
+import Analysis.LipschitzHilbert.Estimates.ShortSlopeOperator
+import Analysis.LipschitzHilbert.Fourier.VerticalSlopeCommutation
+import Analysis.LipschitzHilbert.Estimates.FiniteBinCommutator
 
 namespace OAI
 

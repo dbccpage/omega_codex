@@ -1,6 +1,6 @@
 import Mathlib.AlgebraicGeometry.Modules.Tilde
-import algebraic_geometry.picard.poincare_bundle.line.Bundles
-import algebraic_geometry.picard.poincare_bundle.affine.Descent
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Bundles
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.Descent
 
 /-! # Tilde Pullback -/
 

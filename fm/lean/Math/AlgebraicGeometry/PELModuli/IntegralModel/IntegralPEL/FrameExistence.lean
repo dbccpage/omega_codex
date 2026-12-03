@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_added.Reconstruction
-import algebraic_geometry.pel_moduli.integral_model.pel.RelativePullback
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.RelativeFrame
-import algebraic_geometry.pel_moduli.integral_model.integral.PureAddedLevel
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.Reconstruction
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.RelativePullback
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.RelativeFrame
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.PureAddedLevel
 
 /-! # Frame Existence -/
 

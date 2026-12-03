@@ -1,4 +1,4 @@
-import analysis.ancient_flat.regularity.PointInterpolation
+import Analysis.AncientFlat.Regularity.PointInterpolation
 
 namespace OAI
 noncomputable section

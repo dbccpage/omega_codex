@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.ChargedQueryAsymptotics
-import combinatorics.edit_approximation.refinement.ComputedCoarseWidthCost
+import Combinatorics.EditApproximation.Geometry.ChargedQueryAsymptotics
+import Combinatorics.EditApproximation.Refinement.ComputedCoarseWidthCost
 
 namespace OAI
 

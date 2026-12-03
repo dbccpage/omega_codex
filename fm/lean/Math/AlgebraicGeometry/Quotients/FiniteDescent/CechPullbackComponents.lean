@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CechPullbackHomology
+import AlgebraicGeometry.Quotients.FiniteDescent.CechPullbackHomology
 
 /-! # Cech Pullback Components -/
 

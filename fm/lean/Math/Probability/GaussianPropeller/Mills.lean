@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.OneCell
+import Probability.GaussianPropeller.OneCell
 
 namespace OAI
 

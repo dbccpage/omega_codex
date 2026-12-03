@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.BoundedMassLimit
-import geometry.taming_compatibility.differential_forms.EuclideanAngularRadial
-import geometry.taming_compatibility.differential_forms.UnitTransversePair
+import Geometry.TamingCompatibility.DifferentialForms.BoundedMassLimit
+import Geometry.TamingCompatibility.DifferentialForms.EuclideanAngularRadial
+import Geometry.TamingCompatibility.DifferentialForms.UnitTransversePair
 
 namespace OAI
 

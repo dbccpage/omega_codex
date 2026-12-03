@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.exterior.ModuleSheaf
+import AlgebraicGeometry.Comparison.Betti.Exterior.ModuleSheaf
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Standard Smooth Opens -/

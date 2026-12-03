@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarTiltedExpectation
+import Probability.SKBarriers.Scalar.ScalarTiltedExpectation
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentSeedOperandStamp
-import hierarchy.DescentSeedRegisterLayout
-import hierarchy.DescentOperandSeedPublication
-import hierarchy.DescentOperandColumnProgram
-import hierarchy.DescentSeedSignedBroadcast
+import Hierarchy.DescentSeedOperandStamp
+import Hierarchy.DescentSeedRegisterLayout
+import Hierarchy.DescentOperandSeedPublication
+import Hierarchy.DescentOperandColumnProgram
+import Hierarchy.DescentSeedSignedBroadcast
 
 namespace OAI
 /-! # Physically issuing all seven fields of the original stamped seed operand -/

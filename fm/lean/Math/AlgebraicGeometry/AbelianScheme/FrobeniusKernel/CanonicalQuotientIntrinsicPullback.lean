@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalQuotientTypedIsogeny
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BundleIntrinsicDualMap
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalQuotientTypedIsogeny
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BundleIntrinsicDualMap
 
 /-! # Canonical Quotient Intrinsic Pullback -/
 

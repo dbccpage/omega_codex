@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.CurvedQuadratic
-import analysis.biholder_transport.regularity.TrialBlowup
+import Analysis.BiholderTransport.CostGeometry.CurvedQuadratic
+import Analysis.BiholderTransport.Regularity.TrialBlowup
 
 namespace OAI
 

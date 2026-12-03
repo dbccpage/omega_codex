@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.BandStability
-import analysis.circle_domains.sobolev.CircleBranchEnergy
-import analysis.circle_domains.uniformization.Conformal
+import Analysis.CircleDomains.Selection.BandStability
+import Analysis.CircleDomains.Sobolev.CircleBranchEnergy
+import Analysis.CircleDomains.Uniformization.Conformal
 
 namespace OAI
 

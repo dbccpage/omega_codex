@@ -1,4 +1,4 @@
-import algebra.determinantal.SliceCertificates
+import Algebra.Determinantal.SliceCertificates
 
 namespace OAI
 namespace PermanentBorder.Polar

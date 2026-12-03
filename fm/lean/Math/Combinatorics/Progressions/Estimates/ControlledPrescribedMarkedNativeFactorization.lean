@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.FastSymbolCorrectionBudget
-import combinatorics.progressions.estimates.CommonRefilteredMappedOrbitFactors
-import combinatorics.progressions.estimates.ControlledFixedMarkedNativeFactorization
-import combinatorics.progressions.estimates.ReducedNativeFactorization
+import Combinatorics.Progressions.Dynamics.FastSymbolCorrectionBudget
+import Combinatorics.Progressions.Estimates.CommonRefilteredMappedOrbitFactors
+import Combinatorics.Progressions.Estimates.ControlledFixedMarkedNativeFactorization
+import Combinatorics.Progressions.Estimates.ReducedNativeFactorization
 
 namespace OAI
 

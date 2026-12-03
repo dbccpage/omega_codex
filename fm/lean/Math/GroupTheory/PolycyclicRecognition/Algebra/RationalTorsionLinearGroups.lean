@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RationalTorsionEigenvalues
-import group_theory.polycyclic_recognition.algebra.TorsionMatrixExponent
+import GroupTheory.PolycyclicRecognition.Algebra.RationalTorsionEigenvalues
+import GroupTheory.PolycyclicRecognition.Algebra.TorsionMatrixExponent
 
 namespace OAI
 

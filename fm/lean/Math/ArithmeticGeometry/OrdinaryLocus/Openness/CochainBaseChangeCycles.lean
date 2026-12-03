@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CochainZero
+import AlgebraicGeometry.Quotients.FiniteDescent.CochainZero
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-! # Cochain Base Change Cycles -/

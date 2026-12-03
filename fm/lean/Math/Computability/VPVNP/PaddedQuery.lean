@@ -1,4 +1,4 @@
-import computability.vpvnp.HardnessQuery
+import Computability.VPVNP.HardnessQuery
 
 /-! # Projections at every length above the table size
 

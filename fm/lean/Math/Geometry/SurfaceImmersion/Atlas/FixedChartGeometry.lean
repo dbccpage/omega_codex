@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.NonlinearPhaseFrameMargins
-import geometry.surface_immersion.atlas.NoncriticalPhaseCover
+import Geometry.SurfaceImmersion.Atlas.NonlinearPhaseFrameMargins
+import Geometry.SurfaceImmersion.Atlas.NoncriticalPhaseCover
 
 namespace OAI
 

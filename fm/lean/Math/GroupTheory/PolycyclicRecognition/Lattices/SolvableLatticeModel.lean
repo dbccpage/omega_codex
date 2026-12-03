@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.UniformLatticeQuotient
-import group_theory.polycyclic_recognition.algebra.Polycyclic
+import GroupTheory.PolycyclicRecognition.Lattices.UniformLatticeQuotient
+import GroupTheory.PolycyclicRecognition.Algebra.Polycyclic
 import Mathlib.Geometry.Manifold.GroupLieAlgebra
 import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 import Mathlib.GroupTheory.Solvable

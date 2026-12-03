@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.MonotoneGermExtension
+import Geometry.SurfaceImmersion.Geometry.MonotoneGermExtension
 
 namespace OAI
 

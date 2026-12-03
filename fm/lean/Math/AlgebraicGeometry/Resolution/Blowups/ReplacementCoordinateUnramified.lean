@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.etale.ModuleDerivations
+import AlgebraicGeometry.Resolution.Blowups.Etale.ModuleDerivations
 import Mathlib.Algebra.GroupWithZero.Action.Units
 
 /-! # Replacement Coordinate Unramified -/

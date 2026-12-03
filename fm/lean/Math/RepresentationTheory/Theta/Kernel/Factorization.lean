@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.Analysis
-import representation_theory.theta.kernel.Calculus
+import RepresentationTheory.Theta.Kernel.Analysis
+import RepresentationTheory.Theta.Kernel.Calculus
 
 /-! # Factorization -/
 

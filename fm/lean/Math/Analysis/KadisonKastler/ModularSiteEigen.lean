@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.KMSScalarStrip
-import analysis.kadison_kastler.PointedSiteBalance
-import analysis.kadison_kastler.PublishedModularSpectral
+import Analysis.KadisonKastler.KMSScalarStrip
+import Analysis.KadisonKastler.PointedSiteBalance
+import Analysis.KadisonKastler.PublishedModularSpectral
 
 namespace OAI
 

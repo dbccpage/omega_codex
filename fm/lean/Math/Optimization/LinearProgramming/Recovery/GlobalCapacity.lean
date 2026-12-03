@@ -1,7 +1,7 @@
-import optimization.linear_programming.recovery.BundleSelect
-import optimization.linear_programming.recovery.SupportBundle
-import optimization.linear_programming.recovery.WitnessCallCode
-import optimization.linear_programming.ram.RAMPolynomial
+import Optimization.LinearProgramming.Recovery.BundleSelect
+import Optimization.LinearProgramming.Recovery.SupportBundle
+import Optimization.LinearProgramming.Recovery.WitnessCallCode
+import Optimization.LinearProgramming.RAM.RAMPolynomial
 
 /-! One dimension-only reset capacity for all support queries, the final normalized
 solve, and the actual primal input. Reentrant calls never depend on a previous rational

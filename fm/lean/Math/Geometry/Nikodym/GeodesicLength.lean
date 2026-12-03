@@ -1,6 +1,6 @@
-import geometry.nikodym.GeodesicParameter
-import geometry.nikodym.abstract.Geodesic
-import geometry.nikodym.abstract.EndpointLength
+import Geometry.Nikodym.GeodesicParameter
+import Geometry.Nikodym.Abstract.Geodesic
+import Geometry.Nikodym.Abstract.EndpointLength
 
 noncomputable section
 open Set Bundle Manifold Filter _root_.MeasureTheory

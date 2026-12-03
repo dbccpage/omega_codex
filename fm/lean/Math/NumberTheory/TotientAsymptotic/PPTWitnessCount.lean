@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PPTLabeledResidualCount
-import number_theory.totient_asymptotic.PPTSelectedGrid
+import NumberTheory.TotientAsymptotic.PPTLabeledResidualCount
+import NumberTheory.TotientAsymptotic.PPTSelectedGrid
 
 namespace OAI
 

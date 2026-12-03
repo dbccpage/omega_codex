@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ScaleFirstTailHeightPrefix
-import number_theory.cubic_moment.angular.AngularStoppedAggregation
+import NumberTheory.CubicMoment.Estimates.ScaleFirstTailHeightPrefix
+import NumberTheory.CubicMoment.Angular.AngularStoppedAggregation
 
 namespace OAI
 

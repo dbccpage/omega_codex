@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryBufferedOutput
-import computability.border_vnp.CellPacketGeometryHistoryFeeds
+import Computability.BorderVNP.CellPacketGeometryBufferedOutput
+import Computability.BorderVNP.CellPacketGeometryHistoryFeeds
 
 /-! # Site-major typed buffers in a combined native geometry output -/
 

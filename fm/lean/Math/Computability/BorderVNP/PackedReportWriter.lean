@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISATableState
-import computability.border_vnp.RoutingISARegisterFrame
-import computability.border_vnp.PackedBottomReportSources
-import computability.border_vnp.CellDirectoryWire
+import Computability.BorderVNP.RoutingISATableState
+import Computability.BorderVNP.RoutingISARegisterFrame
+import Computability.BorderVNP.PackedBottomReportSources
+import Computability.BorderVNP.CellDirectoryWire
 
 /-! # Native writer for a bottom box's report bindings
 

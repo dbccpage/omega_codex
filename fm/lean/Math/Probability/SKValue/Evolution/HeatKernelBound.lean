@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.equations.ShiftedPairing
-import probability.sk_value.evolution.BoundedSmooth
+import Probability.SKValue.Equations.ShiftedPairing
+import Probability.SKValue.Evolution.BoundedSmooth
 
 namespace OAI
 

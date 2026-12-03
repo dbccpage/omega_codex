@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.LowAlternativeBound
-import number_theory.joint_dickman.amplification.LargeHighVanishing
+import NumberTheory.JointDickman.Amplification.LowAlternativeBound
+import NumberTheory.JointDickman.Amplification.LargeHighVanishing
 
 namespace OAI
 

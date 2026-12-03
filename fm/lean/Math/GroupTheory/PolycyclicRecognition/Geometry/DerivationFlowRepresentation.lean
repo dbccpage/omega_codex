@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.NilpotentDerivationFlow
-import group_theory.polycyclic_recognition.geometry.AnalyticNilpotentExponential
-import group_theory.polycyclic_recognition.geometry.AlgebraExponential
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentDerivationFlow
+import GroupTheory.PolycyclicRecognition.Geometry.AnalyticNilpotentExponential
+import GroupTheory.PolycyclicRecognition.Geometry.AlgebraExponential
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 namespace OAI

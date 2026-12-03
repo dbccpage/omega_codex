@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityFiniteLabeledLog
-import probability.invariant_ising.cavity.CavityPreliminaryLower
-import probability.invariant_ising.cavity.CavityStrictFiniteSpin
+import Probability.InvariantIsing.Cavity.CavityFiniteLabeledLog
+import Probability.InvariantIsing.Cavity.CavityPreliminaryLower
+import Probability.InvariantIsing.Cavity.CavityStrictFiniteSpin
 
 namespace OAI
 

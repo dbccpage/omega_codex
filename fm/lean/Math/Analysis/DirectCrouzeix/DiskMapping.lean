@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.ExtremalEmbedding
+import Analysis.DirectCrouzeix.ExtremalEmbedding
 
 namespace OAI
 

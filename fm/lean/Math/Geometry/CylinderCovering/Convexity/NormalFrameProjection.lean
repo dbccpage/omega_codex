@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.convexity.NormalFrame
-import geometry.triangular_covering.Main
+import Geometry.CylinderCovering.Convexity.NormalFrame
+import Geometry.TriangularCovering.Main
 
 namespace OAI
 

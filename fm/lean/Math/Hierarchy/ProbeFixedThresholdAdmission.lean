@@ -1,9 +1,9 @@
-import hierarchy.ProbeFixedAffirmativeRows
-import hierarchy.ProbeFixedRawFunding
-import hierarchy.ProbeFixedFundingShape
-import hierarchy.ProbeFixedNativeStrips
-import hierarchy.ProbeFixedPayloadPopulation
-import hierarchy.ProbeFixedRowTiles
+import Hierarchy.ProbeFixedAffirmativeRows
+import Hierarchy.ProbeFixedRawFunding
+import Hierarchy.ProbeFixedFundingShape
+import Hierarchy.ProbeFixedNativeStrips
+import Hierarchy.ProbeFixedPayloadPopulation
+import Hierarchy.ProbeFixedRowTiles
 
 namespace OAI
 /-! # Every true high-score row of the physical two-branch audit can pay its debit -/

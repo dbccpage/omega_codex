@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimaryHeckeCharacter
+import NumberTheory.CubicMoment.Estimates.PrimaryHeckeCharacter
 
 namespace OAI
 

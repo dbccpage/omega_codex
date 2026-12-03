@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.ChartPeriodLattice
+import ArithmeticGeometry.Descent.CMVariety.ChartPeriodLattice
 
 /-! # Chart Quotient -/
 

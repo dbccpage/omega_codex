@@ -1,5 +1,5 @@
-import probability.cube_shuffle.ModifiedDensity
-import probability.cube_shuffle.FiniteKernel
+import Probability.CubeShuffle.ModifiedDensity
+import Probability.CubeShuffle.FiniteKernel
 
 namespace OAI
 

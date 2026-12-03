@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.ConstructedSynthesisNeighborhood
-import analysis.lipschitz_hilbert.estimates.TopCovariantData
-import analysis.lipschitz_hilbert.estimates.SlopeTopNeighborhood
+import Analysis.LipschitzHilbert.Estimates.ConstructedSynthesisNeighborhood
+import Analysis.LipschitzHilbert.Estimates.TopCovariantData
+import Analysis.LipschitzHilbert.Estimates.SlopeTopNeighborhood
 
 namespace OAI
 

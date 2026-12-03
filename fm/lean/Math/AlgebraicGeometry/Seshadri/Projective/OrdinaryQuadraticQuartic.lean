@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.jets.CenteredRationalJet
+import AlgebraicGeometry.Seshadri.Jets.CenteredRationalJet
 
 namespace OAI
 

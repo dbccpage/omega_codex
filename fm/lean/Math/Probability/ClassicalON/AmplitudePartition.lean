@@ -1,4 +1,4 @@
-import probability.classical_on.ProductFKG
+import Probability.ClassicalON.ProductFKG
 
 namespace OAI
 

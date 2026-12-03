@@ -1,5 +1,5 @@
-import probability.cube_shuffle.Generation
-import representation_theory.finite_unitary.Sampling
+import Probability.CubeShuffle.Generation
+import RepresentationTheory.FiniteUnitary.Sampling
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.Circuit
+import LinearAlgebra.FiniteFourier.Circuit
 
 /-! # Clearing rational coefficients in binary linear circuits
 

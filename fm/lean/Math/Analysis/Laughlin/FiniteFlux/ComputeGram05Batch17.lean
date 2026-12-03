@@ -1,4 +1,4 @@
-import analysis.laughlin.finite_flux.ComputeQuadruples17
+import Analysis.Laughlin.FiniteFlux.ComputeQuadruples17
 
 namespace OAI
 

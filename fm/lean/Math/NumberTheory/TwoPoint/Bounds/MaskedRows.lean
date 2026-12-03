@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.WeightedRows
+import NumberTheory.TwoPoint.Bounds.WeightedRows
 
 namespace OAI
 

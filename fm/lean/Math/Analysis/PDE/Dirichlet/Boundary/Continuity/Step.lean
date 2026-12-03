@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.boundary.continuity.Base
-import analysis.pde.dirichlet.boundary.continuity.Density
+import Analysis.PDE.Dirichlet.Boundary.Continuity.Base
+import Analysis.PDE.Dirichlet.Boundary.Continuity.Density
 
 noncomputable section
 open Set Filter Module

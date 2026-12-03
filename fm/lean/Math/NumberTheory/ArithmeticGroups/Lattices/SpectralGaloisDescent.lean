@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.PolynomialSpectralFunctions
-import number_theory.arithmetic_groups.lattices.SemisimpleMatrixDiagonalization
+import NumberTheory.ArithmeticGroups.Lattices.PolynomialSpectralFunctions
+import NumberTheory.ArithmeticGroups.Lattices.SemisimpleMatrixDiagonalization
 import Mathlib.FieldTheory.Galois.Infinite
 
 /-! # Spectral Galois Descent -/

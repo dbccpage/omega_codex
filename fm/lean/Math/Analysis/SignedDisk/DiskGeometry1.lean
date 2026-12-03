@@ -1,4 +1,4 @@
-import analysis.signed_disk.Model
+import Analysis.SignedDisk.Model
 
 namespace OAI
 

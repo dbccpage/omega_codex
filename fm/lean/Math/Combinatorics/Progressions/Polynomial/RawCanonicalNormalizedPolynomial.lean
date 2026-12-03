@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ScaledJointFrozenSource
+import Combinatorics.Progressions.Estimates.ScaledJointFrozenSource
 
 namespace OAI
 

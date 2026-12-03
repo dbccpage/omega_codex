@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.LocalDolbeaultPoincare
-import algebraic_geometry.divisor_class.chern.manifold.DolbeaultCharts
+import AlgebraicGeometry.Comparison.Betti.LocalDolbeaultPoincare
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.DolbeaultCharts
 
 /-! # Manifold Dolbeault Poincare -/
 

@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.angular.GeneralGeometryDefinitions
-import geometry.cylinder_covering.angular.Geometry
-import geometry.cylinder_covering.angular.Caps
+import Geometry.CylinderCovering.Angular.GeneralGeometryDefinitions
+import Geometry.CylinderCovering.Angular.Geometry
+import Geometry.CylinderCovering.Angular.Caps
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionPlacedProtection
-import computability.border_vnp.TransmissionHistoryReadback
+import Computability.BorderVNP.TransmissionPlacedProtection
+import Computability.BorderVNP.TransmissionHistoryReadback
 
 /-! # Actual destination and source columns at one team's return -/
 

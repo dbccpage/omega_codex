@@ -1,5 +1,5 @@
-import analysis.calculus.smooth_extension.periodic.Extension
-import analysis.pde.dirichlet.periodic.Calculus
+import Analysis.Calculus.SmoothExtension.Periodic.Extension
+import Analysis.PDE.Dirichlet.Periodic.Calculus
 
 open Set Filter Module
 open scoped Topology ContDiff

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.AmplifiedAlgebra
-import analysis.kadison_kastler.TypeIInjectivity
+import Analysis.KadisonKastler.AmplifiedAlgebra
+import Analysis.KadisonKastler.TypeIInjectivity
 
 namespace OAI
 

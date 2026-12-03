@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.QuotientFiber
-import algebraic_geometry.divisors.line_bundles.CycleSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.QuotientFiber
+import AlgebraicGeometry.Divisors.LineBundles.CycleSpecialization
 
 /-! # Cone Naturality -/
 

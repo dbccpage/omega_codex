@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.ProjectiveFlatFactorization
-import algebraic_geometry.hilbert_scheme.presentations.projective.BaseChange
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.NoetherianModel
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.ProjectiveFlatFactorization
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.BaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.NoetherianModel
 
 /-! # Model Cartesian Recovery -/
 

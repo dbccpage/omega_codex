@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.CountablePathConcatenation
-import analysis.circle_domains.topology.AffineBoundaryTolls
-import analysis.circle_domains.selection.ConcatenatedResidualPieces
+import Analysis.CircleDomains.Topology.CountablePathConcatenation
+import Analysis.CircleDomains.Topology.AffineBoundaryTolls
+import Analysis.CircleDomains.Selection.ConcatenatedResidualPieces
 
 namespace OAI
 

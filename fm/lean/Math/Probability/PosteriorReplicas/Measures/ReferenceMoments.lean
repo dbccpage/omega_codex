@@ -1,6 +1,6 @@
-import probability.posterior_replicas.geometry.LabelEllipsoids
-import probability.posterior_replicas.information.LikelihoodIntegrability
-import probability.posterior_replicas.kernels.ReplicaMeasure
+import Probability.PosteriorReplicas.Geometry.LabelEllipsoids
+import Probability.PosteriorReplicas.Information.LikelihoodIntegrability
+import Probability.PosteriorReplicas.Kernels.ReplicaMeasure
 
 namespace OAI
 

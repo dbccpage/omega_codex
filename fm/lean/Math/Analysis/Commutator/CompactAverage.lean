@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.StrongContinuity
-import analysis.commutator.WeakOperatorIntegral
+import Analysis.Commutator.StrongContinuity
+import Analysis.Commutator.WeakOperatorIntegral
 
 namespace OAI
 

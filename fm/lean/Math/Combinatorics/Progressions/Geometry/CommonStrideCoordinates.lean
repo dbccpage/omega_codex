@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.DenseProgressionInnerFamily
-import combinatorics.progressions.lattices.IntegerAffineSubstitution
+import Combinatorics.Progressions.Estimates.DenseProgressionInnerFamily
+import Combinatorics.Progressions.Lattices.IntegerAffineSubstitution
 
 namespace OAI
 

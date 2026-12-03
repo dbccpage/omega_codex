@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.LocalFlatBallTransfer
-import analysis.riesz_rectifiability.limits.CompactSupportApproximants
+import Analysis.RieszRectifiability.Flatness.LocalFlatBallTransfer
+import Analysis.RieszRectifiability.Limits.CompactSupportApproximants
 
 namespace OAI
 

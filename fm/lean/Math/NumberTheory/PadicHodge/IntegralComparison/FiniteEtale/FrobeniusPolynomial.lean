@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.WittPolynomial
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.WittPolynomial
 
 /-! # Frobenius Polynomial -/
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralDeficitDerivative
+import Probability.InvariantIsing.Spectral.SpectralDeficitDerivative
 
 namespace OAI
 

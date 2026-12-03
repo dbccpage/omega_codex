@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.VaryingPatchCoefficients
-import geometry.smooth_yau.smoothness.ChartDerivativeNeZeroTransfer
+import Geometry.SmoothYau.Estimates.VaryingPatchCoefficients
+import Geometry.SmoothYau.Smoothness.ChartDerivativeNeZeroTransfer
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.classification.FaithfulOrbitalModel
-import probability.critical_percolation.criticality.MainSparseBoundary
-import probability.critical_percolation.graph_geometry.FullOrbitalStructureTransfer
-import probability.critical_percolation.graph_topology.GraphGeneratingNeighborhood
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.Classification.FaithfulOrbitalModel
+import Probability.CriticalPercolation.Criticality.MainSparseBoundary
+import Probability.CriticalPercolation.GraphGeometry.FullOrbitalStructureTransfer
+import Probability.CriticalPercolation.GraphTopology.GraphGeneratingNeighborhood
 
 namespace OAI
 

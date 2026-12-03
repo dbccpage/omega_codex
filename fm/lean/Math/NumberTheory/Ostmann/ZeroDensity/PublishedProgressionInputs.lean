@@ -1,6 +1,6 @@
 import Mathlib.NumberTheory.DirichletCharacter.Bounds
 import Mathlib.NumberTheory.LSeries.DirichletContinuation
-import number_theory.ostmann.zero_density.PrimeLogDensity
+import NumberTheory.Ostmann.ZeroDensity.PrimeLogDensity
 
 namespace OAI
 

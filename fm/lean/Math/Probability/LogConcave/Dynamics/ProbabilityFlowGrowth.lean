@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.PairGauge
+import Probability.LogConcave.Sampling.PairGauge
 
 namespace OAI
 

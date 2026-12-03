@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatParabolicDecay
+import Geometry.RCD.Heat.HeatParabolicDecay
 
 namespace OAI
 

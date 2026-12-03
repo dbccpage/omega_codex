@@ -1,4 +1,4 @@
-import analysis.planar_packing.Nodes
+import Analysis.PlanarPacking.Nodes
 import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
 import Mathlib.Analysis.Calculus.ParametricIntervalIntegral
 import Mathlib.Analysis.Distribution.SchwartzSpace.Basic

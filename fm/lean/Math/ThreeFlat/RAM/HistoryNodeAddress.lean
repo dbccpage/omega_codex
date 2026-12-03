@@ -1,4 +1,4 @@
-import three_flat.diagonal.TickScratchRegion
+import ThreeFlat.Diagonal.TickScratchRegion
 import Mathlib.Tactic.Linarith
 
 namespace OAI

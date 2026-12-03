@@ -1,5 +1,5 @@
-import probability.sle.stochastic.PlanarHarmonicSampling
-import probability.sle.geometry.ComplexHarmonicGenerator
+import Probability.SLE.Stochastic.PlanarHarmonicSampling
+import Probability.SLE.Geometry.ComplexHarmonicGenerator
 
 namespace OAI
 

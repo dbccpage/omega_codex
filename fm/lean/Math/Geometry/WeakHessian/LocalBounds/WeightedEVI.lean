@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.ResolventEVI
+import Geometry.WeakHessian.HeatFlow.ResolventEVI
 
 namespace OAI
 

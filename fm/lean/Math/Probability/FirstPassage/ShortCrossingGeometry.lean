@@ -1,4 +1,4 @@
-import probability.first_passage.SourceTilt
+import Probability.FirstPassage.SourceTilt
 
 namespace OAI
 

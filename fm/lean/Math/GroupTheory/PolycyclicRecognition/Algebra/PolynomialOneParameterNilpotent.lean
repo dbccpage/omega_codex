@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.AlgebraOneParameter
+import GroupTheory.PolycyclicRecognition.Algebra.AlgebraOneParameter
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.Analysis.Matrix.Normed
 import Mathlib.RingTheory.Nilpotent.Basic

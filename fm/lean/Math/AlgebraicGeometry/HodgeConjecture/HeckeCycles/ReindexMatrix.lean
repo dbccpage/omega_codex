@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.MatrixUnitsMap
-import representation_theory.hecke.radial_dilation.PositionReindex
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.MatrixUnitsMap
+import RepresentationTheory.Hecke.RadialDilation.PositionReindex
 
 /-! # Reindex Matrix -/
 

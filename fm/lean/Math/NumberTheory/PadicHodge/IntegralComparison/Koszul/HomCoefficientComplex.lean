@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.HomCoefficientFunctor
-import number_theory.padic_hodge.integral_comparison.koszul.HomPresheaf
-import number_theory.padic_hodge.integral_comparison.exterior.KoszulHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.HomCoefficientFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.HomPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.KoszulHomotopy
 
 /-! # Hom Coefficient Complex -/
 

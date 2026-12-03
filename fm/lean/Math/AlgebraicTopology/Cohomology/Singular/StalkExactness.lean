@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.LocalPrimitives
-import algebraic_topology.cohomology.singular.StalkExactnessAt
-import algebraic_topology.de_rham.comparison.SingularPresheaf
+import AlgebraicTopology.Cohomology.Singular.LocalPrimitives
+import AlgebraicTopology.Cohomology.Singular.StalkExactnessAt
+import AlgebraicTopology.DeRham.Comparison.SingularPresheaf
 
 /-! # Stalk Exactness -/
 

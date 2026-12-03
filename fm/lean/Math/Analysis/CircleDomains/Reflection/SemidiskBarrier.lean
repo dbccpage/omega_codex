@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.RealPartBoundaryMaximum
+import Analysis.CircleDomains.Topology.RealPartBoundaryMaximum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.VaryingSequence
-import analysis.kadison_kastler.TracialProducts
+import Analysis.KadisonKastler.VaryingSequence
+import Analysis.KadisonKastler.TracialProducts
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 namespace OAI

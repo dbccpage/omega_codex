@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.ChainRule
+import Computability.DirectedFeedback.Games.ChainRule
 
 namespace OAI
 

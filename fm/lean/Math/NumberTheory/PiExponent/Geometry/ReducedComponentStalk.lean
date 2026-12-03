@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.CurveComponentMultiplicity
-import number_theory.pi_exponent.geometry.CurveComponentStalks
+import NumberTheory.PiExponent.Geometry.CurveComponentMultiplicity
+import NumberTheory.PiExponent.Geometry.CurveComponentStalks
 
 namespace OAI
 

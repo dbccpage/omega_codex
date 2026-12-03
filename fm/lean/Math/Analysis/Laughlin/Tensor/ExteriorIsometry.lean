@@ -1,5 +1,5 @@
-import analysis.laughlin.fock.Bidegree
-import analysis.laughlin.tensor.ExteriorContraction
+import Analysis.Laughlin.Fock.Bidegree
+import Analysis.Laughlin.Tensor.ExteriorContraction
 
 namespace OAI
 

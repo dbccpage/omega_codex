@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.FiniteCoefficientFst
-import representation_theory.theta.geometric.affine.TestMaps
+import ArithmeticGeometry.Descent.CMVariety.FiniteCoefficientFst
+import RepresentationTheory.Theta.Geometric.Affine.TestMaps
 
 /-! # Parameter Limit -/
 

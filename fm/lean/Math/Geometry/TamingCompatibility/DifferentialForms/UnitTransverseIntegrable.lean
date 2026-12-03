@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.charts.UnitTransverseLocal
-import geometry.taming_compatibility.differential_forms.UnitTransverseCut
-import geometry.taming_compatibility.concentration.RadialDefectCombination
+import Geometry.TamingCompatibility.Charts.UnitTransverseLocal
+import Geometry.TamingCompatibility.DifferentialForms.UnitTransverseCut
+import Geometry.TamingCompatibility.Concentration.RadialDefectCombination
 
 namespace OAI
 

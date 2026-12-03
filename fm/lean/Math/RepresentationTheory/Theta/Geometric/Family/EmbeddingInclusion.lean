@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.family.ComplexCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.EmbeddingSigns
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddedLinearGroup
+import RepresentationTheory.Theta.Geometric.Family.ComplexCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.EmbeddingSigns
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddedLinearGroup
 
 /-! # Embedding Inclusion -/
 

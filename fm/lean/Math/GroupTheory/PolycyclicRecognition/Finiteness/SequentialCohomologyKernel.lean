@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SequentialRepresentationColimit
-import group_theory.polycyclic_recognition.algebra.NormalizedIdentityClass
+import GroupTheory.PolycyclicRecognition.Algebra.SequentialRepresentationColimit
+import GroupTheory.PolycyclicRecognition.Algebra.NormalizedIdentityClass
 
 namespace OAI
 

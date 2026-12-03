@@ -1,4 +1,4 @@
-import dynamics.standard_map.RealCancellation
+import Dynamics.StandardMap.RealCancellation
 
 namespace OAI
 

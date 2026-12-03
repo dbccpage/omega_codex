@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SharpCutoff
-import number_theory.cubic_gram.Reciprocity
-import number_theory.cubic_gram.LatticeCounts
+import NumberTheory.CubicMoment.Estimates.SharpCutoff
+import NumberTheory.CubicGram.Reciprocity
+import NumberTheory.CubicGram.LatticeCounts
 
 namespace OAI
 

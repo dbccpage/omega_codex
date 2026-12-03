@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.PrefixTimeExchange
-import number_theory.duke_prime_degree.geometry.PhysicalRootEmbeddings
-import number_theory.duke_prime_degree.geometry.OpenRegionEmbedding
+import NumberTheory.DukePrimeDegree.Geometry.PrefixTimeExchange
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalRootEmbeddings
+import NumberTheory.DukePrimeDegree.Geometry.OpenRegionEmbedding
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Analysis.InnerProductSpace.Laplacian
-import geometry.nodal_sets.charts.CenteredSphereDensity
-import geometry.nodal_sets.elliptic.WeightedLift
+import Geometry.NodalSets.Charts.CenteredSphereDensity
+import Geometry.NodalSets.Elliptic.WeightedLift
 
 namespace OAI
 

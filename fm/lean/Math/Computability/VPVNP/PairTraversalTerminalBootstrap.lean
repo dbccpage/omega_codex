@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorHistoryArenaBase
-import computability.vpvnp.CompressorDescriptorTableFits
+import Computability.VPVNP.CompressorHistoryArenaBase
+import Computability.VPVNP.CompressorDescriptorTableFits
 
 /-!
 # Terminal pair bootstrap after the descriptor calendar

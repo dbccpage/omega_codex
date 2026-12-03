@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.tensor_graphs.Inside
-import probability.log_concave.jet_estimates.PolySmooth
+import Probability.LogConcave.TensorGraphs.Inside
+import Probability.LogConcave.JetEstimates.PolySmooth
 
 namespace OAI
 

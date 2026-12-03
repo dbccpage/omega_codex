@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.number_field.FiniteSymplectic
-import representation_theory.theta.adelic.RationalSU
-import representation_theory.weil.adelic_splitting.BaseChange
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NumberField.FiniteSymplectic
+import RepresentationTheory.Theta.Adelic.RationalSU
+import RepresentationTheory.Weil.AdelicSplitting.BaseChange
 
 /-! # Unitary Symplectic -/
 

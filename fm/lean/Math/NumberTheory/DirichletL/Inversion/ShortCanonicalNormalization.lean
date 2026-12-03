@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.ShortReflectedPower
-import number_theory.dirichlet_l.descent.SecondNormalizedEnergy
+import NumberTheory.DirichletL.Descent.ShortReflectedPower
+import NumberTheory.DirichletL.Descent.SecondNormalizedEnergy
 
 namespace OAI
 

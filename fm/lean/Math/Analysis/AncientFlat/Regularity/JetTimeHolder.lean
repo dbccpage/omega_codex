@@ -1,4 +1,4 @@
-import analysis.ancient_flat.regularity.InterpolationAlgebra
+import Analysis.AncientFlat.Regularity.InterpolationAlgebra
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceTreeForestIntegral
+import Analysis.LipschitzHilbert.Trees.SourceTreeForestIntegral
 
 namespace OAI
 

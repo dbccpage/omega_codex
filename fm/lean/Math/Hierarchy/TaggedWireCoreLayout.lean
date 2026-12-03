@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireRowGraph
-import hierarchy.TaggedWireSettledLayout
-import hierarchy.TaggedWireCommodityGraphs
+import Hierarchy.TaggedWireRowGraph
+import Hierarchy.TaggedWireSettledLayout
+import Hierarchy.TaggedWireCommodityGraphs
 
 namespace OAI
 /-! # The ordered physical walks of the mounted core board -/

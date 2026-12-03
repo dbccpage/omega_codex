@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.CircleIntegralNaturality
-import algebraic_geometry.comparison.betti.holomorphic.DiscApproximation
+import AlgebraicGeometry.Comparison.Betti.CircleIntegralNaturality
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.DiscApproximation
 import Mathlib.Topology.ContinuousMap.Compact
 import Mathlib.Topology.ContinuousMap.Algebra
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.relative.BaseChangeMap
-import algebraic_geometry.divisors.line_bundles.relative.CartierBaseChange
-import algebraic_geometry.divisors.line_bundles.cartier.IdealPullbackIso
+import AlgebraicGeometry.Divisors.LineBundles.Relative.BaseChangeMap
+import AlgebraicGeometry.Divisors.LineBundles.Relative.CartierBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealPullbackIso
 
 /-! # Cartier Base Change Ideal -/
 

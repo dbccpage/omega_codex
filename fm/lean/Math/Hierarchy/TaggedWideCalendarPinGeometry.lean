@@ -1,10 +1,10 @@
-import hierarchy.TaggedWideCalendarRows
-import hierarchy.TaggedWideCalendarShelf
-import hierarchy.TaggedWideMountedControlFields
-import hierarchy.TaggedWideDatedLayout
-import hierarchy.TaggedWidePassiveGate
-import hierarchy.TaggedWideChordConsumer
-import hierarchy.TaggedWideTimeOccupancy
+import Hierarchy.TaggedWideCalendarRows
+import Hierarchy.TaggedWideCalendarShelf
+import Hierarchy.TaggedWideMountedControlFields
+import Hierarchy.TaggedWideDatedLayout
+import Hierarchy.TaggedWidePassiveGate
+import Hierarchy.TaggedWideChordConsumer
+import Hierarchy.TaggedWideTimeOccupancy
 
 namespace OAI
 /-! # Literal operand wires for the real dated role, packet and passive-control pages -/

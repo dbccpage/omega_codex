@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.stability.PlantedFieldArray
+import Probability.SKGap.Stability.PlantedFieldArray
 
 namespace OAI
 

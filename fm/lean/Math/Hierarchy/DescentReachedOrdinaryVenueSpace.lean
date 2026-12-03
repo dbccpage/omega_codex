@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOrdinaryVenueModel
-import hierarchy.DescentDyadicSheetEnd
+import Hierarchy.DescentDatedOrdinaryVenueModel
+import Hierarchy.DescentDyadicSheetEnd
 
 namespace OAI
 /-! # The real peer, hub, actor, funded, and signed pages fit into their successor date -/

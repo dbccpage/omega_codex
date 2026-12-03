@@ -1,4 +1,4 @@
-import analysis.pureness.operators.OrthogonalOperatorSums
+import Analysis.Pureness.Operators.OrthogonalOperatorSums
 
 namespace OAI
 noncomputable section

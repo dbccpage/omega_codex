@@ -1,4 +1,4 @@
-import analysis.mahler.CoordinateAnnulus
+import Analysis.Mahler.CoordinateAnnulus
 
 namespace OAI
 

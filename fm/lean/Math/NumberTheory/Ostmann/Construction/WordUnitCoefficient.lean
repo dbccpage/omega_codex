@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.WordUnitPeriod
+import NumberTheory.Ostmann.Construction.WordUnitPeriod
 
 namespace OAI
 

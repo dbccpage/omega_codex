@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PolarAnnulusEnergy
+import Analysis.CircleDomains.Sobolev.PolarAnnulusEnergy
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap

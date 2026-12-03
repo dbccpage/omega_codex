@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.LogSeriesCauchyDerivative
-import number_theory.ordinary_correlations.absolute_defect.RieszCoeffNorm
-import number_theory.ordinary_correlations.absolute_defect.MovingSquareCompactUnweightedSmall
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.LogSeriesCauchyDerivative
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.RieszCoeffNorm
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.MovingSquareCompactUnweightedSmall
 
 namespace OAI
 

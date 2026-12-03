@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.Foundation
-import number_theory.dirichlet_l.hecke.Family
-import number_theory.dirichlet_l.detector.Completed
+import NumberTheory.DirichletL.Foundation
+import NumberTheory.DirichletL.Hecke.Family
+import NumberTheory.DirichletL.Detector.Completed
 
 namespace OAI
 

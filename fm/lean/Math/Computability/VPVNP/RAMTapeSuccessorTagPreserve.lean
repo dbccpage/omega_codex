@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeSuccessorTags
+import Computability.VPVNP.RAMTapeSuccessorTags
 
 /-!
 # Reading a successor tag and restoring the input word

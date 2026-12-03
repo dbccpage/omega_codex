@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorFragmentReportWords
-import computability.border_vnp.FiniteEvaluatorReportPublishedWidths
-import computability.border_vnp.FragmentRowsSparseLaunch
+import Computability.BorderVNP.FiniteEvaluatorFragmentReportWords
+import Computability.BorderVNP.FiniteEvaluatorReportPublishedWidths
+import Computability.BorderVNP.FragmentRowsSparseLaunch
 
 /-! # The actual fragment directory on a finite report matrix return -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.PhysicalModeRateBound
-import mathematical_physics.defocusing_nls.linear.ExpandingEnergyScaling
+import MathematicalPhysics.DefocusingNLS.Nonlinear.PhysicalModeRateBound
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingEnergyScaling
 
 namespace OAI
 

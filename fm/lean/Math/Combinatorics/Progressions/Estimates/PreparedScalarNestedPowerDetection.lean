@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedFiniteNestedForwardCanonicalFixedCenterSource
+import Combinatorics.Progressions.Estimates.PreparedFiniteNestedForwardCanonicalFixedCenterSource
 
 namespace OAI
 

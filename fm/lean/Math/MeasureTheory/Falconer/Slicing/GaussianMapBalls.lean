@@ -1,6 +1,6 @@
-import measure_theory.falconer.slicing.SliceMapBalls
-import measure_theory.falconer.slicing.GaussianKernelCoordinates
-import measure_theory.falconer.slicing.GaussianPrunedMass
+import MeasureTheory.Falconer.Slicing.SliceMapBalls
+import MeasureTheory.Falconer.Slicing.GaussianKernelCoordinates
+import MeasureTheory.Falconer.Slicing.GaussianPrunedMass
 
 namespace OAI
 

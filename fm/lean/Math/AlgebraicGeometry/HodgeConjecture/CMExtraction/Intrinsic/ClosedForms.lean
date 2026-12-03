@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.IntrinsicForms
-import algebraic_geometry.hodge_conjecture.cm_extraction.TwoEnergy
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.IntrinsicForms
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.TwoEnergy
 
 /-! # Closed Forms -/
 

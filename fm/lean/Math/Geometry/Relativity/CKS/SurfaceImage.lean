@@ -1,5 +1,5 @@
-import geometry.relativity.cks.SurfaceLocalImage
-import geometry.relativity.cks.SurfaceImageMeasure
+import Geometry.Relativity.CKS.SurfaceLocalImage
+import Geometry.Relativity.CKS.SurfaceImageMeasure
 
 namespace OAI
 

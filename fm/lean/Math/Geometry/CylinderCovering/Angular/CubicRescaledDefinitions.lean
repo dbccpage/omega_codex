@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.cubic.RescalingDefinitions
-import geometry.cylinder_covering.angular.ConstructionDefinitions
+import Geometry.CylinderCovering.Cubic.RescalingDefinitions
+import Geometry.CylinderCovering.Angular.ConstructionDefinitions
 
 namespace OAI
 

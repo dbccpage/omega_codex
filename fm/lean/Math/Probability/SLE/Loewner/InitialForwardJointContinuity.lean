@@ -1,4 +1,4 @@
-import probability.sle.loewner.InitialForwardTimeContinuity
+import Probability.SLE.Loewner.InitialForwardTimeContinuity
 
 namespace OAI
 

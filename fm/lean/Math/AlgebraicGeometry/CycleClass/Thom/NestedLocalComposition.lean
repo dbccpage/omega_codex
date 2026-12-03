@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.NestedNormalNeighborhood
-import algebraic_geometry.cycle_class.thom.NestedNormalSource
+import AlgebraicGeometry.CycleClass.Thom.NestedNormalNeighborhood
+import AlgebraicGeometry.CycleClass.Thom.NestedNormalSource
 
 /-! # Nested Local Composition -/
 

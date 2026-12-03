@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSiteTerminal
-import computability.vpvnp.RAMTapeSortStages
+import Computability.VPVNP.RAMTapeSiteTerminal
+import Computability.VPVNP.RAMTapeSortStages
 
 /-! # The shared bank for sorting and checking the predecessor records -/
 

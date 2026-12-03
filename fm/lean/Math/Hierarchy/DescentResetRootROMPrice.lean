@@ -1,6 +1,6 @@
-import hierarchy.DescentPreparedPageTariff
-import hierarchy.DescentResetRootLookupKey
-import hierarchy.DescentRotorReservationSources
+import Hierarchy.DescentPreparedPageTariff
+import Hierarchy.DescentResetRootLookupKey
+import Hierarchy.DescentRotorReservationSources
 
 namespace OAI
 /-! Cost of the repeated physical catalog and all of its installed public root pages. -/

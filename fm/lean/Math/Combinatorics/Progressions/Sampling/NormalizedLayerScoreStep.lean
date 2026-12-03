@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedLayerFreezing
+import Combinatorics.Progressions.Estimates.PreparedLayerFreezing
 
 namespace OAI
 

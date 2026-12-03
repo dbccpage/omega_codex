@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPositiveFinishTeam
-import computability.border_vnp.DiagonalPositiveReportChoices
-import computability.border_vnp.CubePhysicalFinishReceipt
+import Computability.BorderVNP.DiagonalPositiveFinishTeam
+import Computability.BorderVNP.DiagonalPositiveReportChoices
+import Computability.BorderVNP.CubePhysicalFinishReceipt
 
 /-! # The joint native fiber of report choices and the common subtotal field -/
 

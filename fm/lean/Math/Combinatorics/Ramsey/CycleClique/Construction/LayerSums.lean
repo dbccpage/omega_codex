@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.DistanceLayers
-import combinatorics.ramsey.cycle_clique.construction.LayerArithmetic
+import Combinatorics.Ramsey.CycleClique.Construction.DistanceLayers
+import Combinatorics.Ramsey.CycleClique.Construction.LayerArithmetic
 
 namespace OAI
 

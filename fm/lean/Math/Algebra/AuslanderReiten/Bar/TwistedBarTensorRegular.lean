@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.bar.BarTensorRegular
-import algebra.auslander_reiten.bar.TwistedBar
-import algebra.auslander_reiten.modules.BimoduleEnveloping
+import Algebra.AuslanderReiten.Bar.BarTensorRegular
+import Algebra.AuslanderReiten.Bar.TwistedBar
+import Algebra.AuslanderReiten.Modules.BimoduleEnveloping
 
 namespace OAI
 

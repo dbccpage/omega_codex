@@ -1,4 +1,4 @@
-import probability.classical_on.IsingPositive
+import Probability.ClassicalON.IsingPositive
 
 namespace OAI
 

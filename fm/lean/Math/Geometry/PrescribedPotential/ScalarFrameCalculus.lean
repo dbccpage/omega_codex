@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.InverseTraceFunction
-import geometry.prescribed_potential.LinearFrameCalculus
+import Geometry.PrescribedPotential.InverseTraceFunction
+import Geometry.PrescribedPotential.LinearFrameCalculus
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Lean.Elab.Tactic.Omega
-import computability.perfect_completeness.foundations.StoppedProjectedExperiment
+import Computability.PerfectCompleteness.Foundations.StoppedProjectedExperiment
 
 namespace OAI
 

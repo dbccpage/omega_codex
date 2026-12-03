@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.inverse.GramVolume
+import Probability.GaussianInformation.Inverse.GramVolume
 
 namespace OAI
 open MeasureTheory Metric

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCascadeSpectralLimit
-import probability.invariant_ising.cavity.CavityGroupCovariancePositive
+import Probability.InvariantIsing.Cavity.CavityCascadeSpectralLimit
+import Probability.InvariantIsing.Cavity.CavityGroupCovariancePositive
 
 namespace OAI
 

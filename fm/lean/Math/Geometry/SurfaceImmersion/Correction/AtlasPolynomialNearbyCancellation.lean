@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.UniformPolynomialNearbyCancellation
-import geometry.surface_immersion.correction.AtlasPolynomialCancellation
+import Geometry.SurfaceImmersion.Correction.UniformPolynomialNearbyCancellation
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialCancellation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueEntryInput
+import Computability.BorderVNP.ResidueEntryInput
 
 /-! # Widths and multiplicity of the residue query and guess tapes -/
 

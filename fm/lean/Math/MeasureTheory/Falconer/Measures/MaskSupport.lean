@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.SmoothMask
+import MeasureTheory.Falconer.Fourier.SmoothMask
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.NetworkEmissionCombinators
-import computability.quantum_factoring.ExpressionTemplateEmission
-import computability.quantum_factoring.EmissionLists
+import Computability.QuantumFactoring.NetworkEmissionCombinators
+import Computability.QuantumFactoring.ExpressionTemplateEmission
+import Computability.QuantumFactoring.EmissionLists
 
 namespace OAI
 

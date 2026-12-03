@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.affine.Classification
-import algebraic_geometry.picard.poincare_bundle.line.Comparison
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.Classification
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Comparison
 import Mathlib.RingTheory.PicardGroup
 
 /-! # Line Bundle Frames -/

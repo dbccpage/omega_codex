@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.approximation.PositiveComparisonBound
+import MathematicalPhysics.Boltzmann.Approximation.PositiveComparisonBound
 
 namespace OAI
 

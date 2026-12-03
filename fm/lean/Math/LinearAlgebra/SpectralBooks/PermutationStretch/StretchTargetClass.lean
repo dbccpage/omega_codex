@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.site_price_eval.StretchPriceModel
-import linear_algebra.spectral_books.PrivateProducts
-import linear_algebra.spectral_books.BookDiagonalRaw
-import linear_algebra.spectral_books.SubsetPriceOrdinary
+import LinearAlgebra.SpectralBooks.SitePriceEval.StretchPriceModel
+import LinearAlgebra.SpectralBooks.PrivateProducts
+import LinearAlgebra.SpectralBooks.BookDiagonalRaw
+import LinearAlgebra.SpectralBooks.SubsetPriceOrdinary
 
 /-! # The class of a stretch target
 

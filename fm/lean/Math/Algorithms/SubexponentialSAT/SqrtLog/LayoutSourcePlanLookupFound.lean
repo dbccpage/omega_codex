@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutSourcePlanLookup
-import algorithms.subexponential_sat.sqrt_log.LayoutSourcePlanLookupFoundCore
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutSourcePlanLookup
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutSourcePlanLookupFoundCore
 
 namespace OAI.Algorithms
 

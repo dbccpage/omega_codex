@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMRoute
+import Computability.NearSquareRoot.InterchangeROMRoute
 
 /-! # A literal interchange stage program on packed physical rows -/
 

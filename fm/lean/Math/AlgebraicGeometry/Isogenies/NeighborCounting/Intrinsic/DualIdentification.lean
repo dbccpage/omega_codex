@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.PoincareDescent
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardAdjoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IsogenyPolarizationUniqueness
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareDescent
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardAdjoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IsogenyPolarizationUniqueness
 
 /-! # Dual Identification -/
 

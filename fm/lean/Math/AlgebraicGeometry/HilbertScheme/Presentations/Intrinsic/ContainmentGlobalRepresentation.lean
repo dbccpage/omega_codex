@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.ContainmentGlobalFactorization
-import algebraic_geometry.hilbert_scheme.presentations.SubfunctorRepresentations
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.ContainmentGlobalFactorization
+import AlgebraicGeometry.HilbertScheme.Presentations.SubfunctorRepresentations
 
 /-! # Containment Global Representation -/
 

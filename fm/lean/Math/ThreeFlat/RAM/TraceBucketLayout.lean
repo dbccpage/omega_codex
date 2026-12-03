@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceSourceDigits
+import ThreeFlat.Diagonal.TraceSourceDigits
 
 namespace OAI
 /-! # Public dimensions and native row addresses of the first history atom -/

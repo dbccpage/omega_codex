@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.TriangularWordBounds
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularWordBounds
 
 namespace OAI
 

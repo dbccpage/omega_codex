@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.LineBundleSectionDimension
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.ProjectiveEmbeddings
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.Euler
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.LineBundleSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.LineBundleSectionDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.ProjectiveEmbeddings
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.Euler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.LineBundleSections
 
 /-! # Embedding Euler Positive -/
 

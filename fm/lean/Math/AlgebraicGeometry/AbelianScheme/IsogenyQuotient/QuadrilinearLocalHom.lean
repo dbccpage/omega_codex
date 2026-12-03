@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.QuadrilinearProducts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.QuadrilinearProducts
 
 /-! # Quadrilinear Local Hom -/
 

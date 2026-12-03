@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.open.FlasqueComparison
-import algebraic_geometry.divisor_class.chern.WindingComparison
+import AlgebraicGeometry.DivisorClass.Chern.Open.FlasqueComparison
+import AlgebraicGeometry.DivisorClass.Chern.WindingComparison
 
 /-! # Local Equations -/
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularFullPrimeConvolution
-import number_theory.cubic_moment.estimates.GramSliceRows
+import NumberTheory.CubicMoment.Angular.AngularFullPrimeConvolution
+import NumberTheory.CubicMoment.Estimates.GramSliceRows
 
 namespace OAI
 

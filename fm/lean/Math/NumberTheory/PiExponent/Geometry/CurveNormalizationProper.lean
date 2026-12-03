@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.CurveNormalizationOverlap
-import number_theory.pi_exponent.geometry.ProjectiveLineReciprocal
+import NumberTheory.PiExponent.Geometry.CurveNormalizationOverlap
+import NumberTheory.PiExponent.Geometry.ProjectiveLineReciprocal
 
 namespace OAI
 

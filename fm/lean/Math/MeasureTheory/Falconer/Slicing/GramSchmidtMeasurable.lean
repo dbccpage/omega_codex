@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.GeneralColumns
+import MeasureTheory.Falconer.Estimates.GeneralColumns
 import Mathlib.Analysis.InnerProductSpace.GramSchmidtOrtho
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Inner
 

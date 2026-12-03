@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ConcreteTraceUniqueness
-import analysis.kadison_kastler.ConcreteTraceComplete
-import analysis.kadison_kastler.MatrixVonNeumann
+import Analysis.KadisonKastler.ConcreteTraceUniqueness
+import Analysis.KadisonKastler.ConcreteTraceComplete
+import Analysis.KadisonKastler.MatrixVonNeumann
 import Mathlib.Order.Bounds.OrderIso
 
 namespace OAI

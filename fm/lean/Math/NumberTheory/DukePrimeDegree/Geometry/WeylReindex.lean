@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.DiagonalConditionalEntropy
+import NumberTheory.DukePrimeDegree.Entropy.DiagonalConditionalEntropy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.Increment
+import LinearAlgebra.SpectralBooks.Increment
 import Mathlib.Analysis.Convex.Hull
 
 /-! # Bounding the price of an insertion by its price on an inner patch -/

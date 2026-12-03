@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.Stage
+import Combinatorics.ListHadwiger.Stage
 
 namespace OAI
 

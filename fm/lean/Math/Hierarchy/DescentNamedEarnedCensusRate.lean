@@ -1,6 +1,6 @@
-import hierarchy.DescentEarnedCensusPrefix
-import hierarchy.DescentNamedEarnedLastRate
-import hierarchy.DescentTerminalPaidCensusRoom
+import Hierarchy.DescentEarnedCensusPrefix
+import Hierarchy.DescentNamedEarnedLastRate
+import Hierarchy.DescentTerminalPaidCensusRoom
 
 namespace OAI
 /-! # A single word width for the complete post-date readout and final verdict -/

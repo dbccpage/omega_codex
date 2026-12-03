@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealEllipticLinearity
+import Geometry.NodalSets.Elliptic.RealEllipticLinearity
 
 namespace OAI
 

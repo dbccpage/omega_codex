@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.SurfaceVelocityFamily
-import geometry.surface_immersion.primitive.GeometricJetVelocity
+import Geometry.SurfaceImmersion.Primitive.SurfaceVelocityFamily
+import Geometry.SurfaceImmersion.Primitive.GeometricJetVelocity
 
 namespace OAI
 

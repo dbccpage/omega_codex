@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.crouzeix.Amplification
-import analysis.crouzeix.ContourExistence
-import analysis.crouzeix.ConvexNeighborhood
-import analysis.crouzeix.RationalContours
+import Analysis.Crouzeix.Amplification
+import Analysis.Crouzeix.ContourExistence
+import Analysis.Crouzeix.ConvexNeighborhood
+import Analysis.Crouzeix.RationalContours
 
 namespace OAI
 

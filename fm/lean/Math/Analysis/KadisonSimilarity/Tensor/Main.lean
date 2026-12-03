@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tensor.DenseEndpointIdentification
-import analysis.kadison_similarity.tensor.OrthogonalConstantPairing
-import analysis.kadison_similarity.tensor.SubalgebraCentralPairing
-import analysis.kadison_similarity.tensor.TensorHeadSlices
-import analysis.kadison_similarity.tensor.TensorPacketDensity
-import analysis.kadison_similarity.tensor.TensorStableSpanning
+import Analysis.KadisonSimilarity.Tensor.DenseEndpointIdentification
+import Analysis.KadisonSimilarity.Tensor.OrthogonalConstantPairing
+import Analysis.KadisonSimilarity.Tensor.SubalgebraCentralPairing
+import Analysis.KadisonSimilarity.Tensor.TensorHeadSlices
+import Analysis.KadisonSimilarity.Tensor.TensorPacketDensity
+import Analysis.KadisonSimilarity.Tensor.TensorStableSpanning

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.complexity.Envelope
+import Probability.LogConcave.Complexity.Envelope
 
 namespace OAI
 

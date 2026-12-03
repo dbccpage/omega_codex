@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.Energy
-import analysis.matrix_signing.matrices.InnerMonoRightPsd
+import Analysis.MatrixSigning.Potential.Energy
+import Analysis.MatrixSigning.Matrices.InnerMonoRightPsd
 
 namespace OAI
 

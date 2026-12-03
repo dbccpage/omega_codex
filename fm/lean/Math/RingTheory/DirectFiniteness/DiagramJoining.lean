@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.WordWheels
+import RingTheory.DirectFiniteness.WordWheels
 
 namespace OAI
 

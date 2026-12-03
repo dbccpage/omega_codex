@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.batch_descent.Transform
-import linear_algebra.matrix_exponent.batch_descent.Dictionary
-import linear_algebra.matrix_exponent.diagram.Replacement
-import linear_algebra.matrix_exponent.batch_descent.Encoded
-import linear_algebra.matrix_exponent.batch_descent.exterior.Strips
-import linear_algebra.matrix_exponent.batch_descent.exterior.Fields
-import linear_algebra.matrix_exponent.batch_descent.Sweep
-import linear_algebra.matrix_exponent.batch_descent.Encoding
-import linear_algebra.matrix_exponent.batch_descent.restore.Elect
-import linear_algebra.matrix_exponent.batch_descent.restore.Rule
+import LinearAlgebra.MatrixExponent.BatchDescent.Transform
+import LinearAlgebra.MatrixExponent.BatchDescent.Dictionary
+import LinearAlgebra.MatrixExponent.Diagram.Replacement
+import LinearAlgebra.MatrixExponent.BatchDescent.Encoded
+import LinearAlgebra.MatrixExponent.BatchDescent.Exterior.Strips
+import LinearAlgebra.MatrixExponent.BatchDescent.Exterior.Fields
+import LinearAlgebra.MatrixExponent.BatchDescent.Sweep
+import LinearAlgebra.MatrixExponent.BatchDescent.Encoding
+import LinearAlgebra.MatrixExponent.BatchDescent.Restore.Elect
+import LinearAlgebra.MatrixExponent.BatchDescent.Restore.Rule
 
 /-!
 # Batching all small labels in a network

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.NormalCoreIsomorphism
-import analysis.kadison_kastler.TypeIII1Isomorphism
-import analysis.kadison_kastler.NormalEquivOnto
+import Analysis.KadisonKastler.NormalCoreIsomorphism
+import Analysis.KadisonKastler.TypeIII1Isomorphism
+import Analysis.KadisonKastler.NormalEquivOnto
 
 namespace OAI
 

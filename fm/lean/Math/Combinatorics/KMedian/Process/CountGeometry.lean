@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.process.QuadraticCount
+import Combinatorics.KMedian.Process.QuadraticCount
 
 namespace OAI
 

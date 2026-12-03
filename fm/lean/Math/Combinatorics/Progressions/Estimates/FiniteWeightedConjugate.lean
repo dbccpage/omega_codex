@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FiniteSectionPermutation
+import Combinatorics.Progressions.Estimates.FiniteSectionPermutation
 
 namespace OAI
 

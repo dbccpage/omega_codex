@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.spectral.GraphStarApproximation
-import combinatorics.triangle_removal.process.LinkSimpleGraph
+import Combinatorics.TriangleRemoval.Spectral.GraphStarApproximation
+import Combinatorics.TriangleRemoval.Process.LinkSimpleGraph
 
 namespace OAI
 

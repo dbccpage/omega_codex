@@ -1,4 +1,4 @@
-import probability.signed_sweeps.MixedNetworks
+import Probability.SignedSweeps.MixedNetworks
 
 namespace OAI
 

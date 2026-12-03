@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteLogDet
-import probability.invariant_ising.cavity.CavityNormalizerIntegral
+import Probability.InvariantIsing.Cavity.CavityFiniteLogDet
+import Probability.InvariantIsing.Cavity.CavityNormalizerIntegral
 
 namespace OAI
 

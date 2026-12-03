@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.Signal
-import number_theory.dirichlet_l.ContinuationPolynomialContour
+import NumberTheory.DirichletL.Hecke.Signal
+import NumberTheory.DirichletL.ContinuationPolynomialContour
 
 namespace OAI
 

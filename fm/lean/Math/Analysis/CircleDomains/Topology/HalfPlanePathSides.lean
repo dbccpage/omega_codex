@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.CrosscutPathSides
-import analysis.circle_domains.selection.RayIndexCrossings
-import analysis.circle_domains.topology.HalfPlaneDiskInverse
+import Analysis.CircleDomains.Topology.CrosscutPathSides
+import Analysis.CircleDomains.Selection.RayIndexCrossings
+import Analysis.CircleDomains.Topology.HalfPlaneDiskInverse
 
 namespace OAI
 

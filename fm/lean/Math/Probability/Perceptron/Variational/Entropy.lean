@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.StepEntropy
+import Probability.Perceptron.Variational.StepEntropy
 
 namespace OAI
 

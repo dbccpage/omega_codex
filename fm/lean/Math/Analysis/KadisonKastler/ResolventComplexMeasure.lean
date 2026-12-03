@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ResolventVectorMeasure
+import Analysis.KadisonKastler.ResolventVectorMeasure
 
 namespace OAI
 

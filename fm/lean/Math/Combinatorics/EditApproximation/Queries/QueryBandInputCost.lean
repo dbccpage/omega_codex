@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryRepresentativeCost
-import combinatorics.edit_approximation.queries.QueryRepresentativeScales
-import combinatorics.edit_approximation.queries.QueryWideBounds
+import Combinatorics.EditApproximation.Queries.QueryRepresentativeCost
+import Combinatorics.EditApproximation.Queries.QueryRepresentativeScales
+import Combinatorics.EditApproximation.Queries.QueryWideBounds
 
 namespace OAI
 

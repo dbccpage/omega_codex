@@ -4,7 +4,7 @@ import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.Length
 import Mathlib.RingTheory.Localization.LocalizationLocalization
 import Mathlib.RingTheory.Polynomial.Basic
-import number_theory.pi_exponent.local_algebra.FlatLocalLength
+import NumberTheory.PiExponent.LocalAlgebra.FlatLocalLength
 
 namespace OAI
 

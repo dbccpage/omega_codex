@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.trees.TreeExposure
-import combinatorics.ramsey_five.entropy.EvictionDrift
+import Combinatorics.RamseyFive.Trees.TreeExposure
+import Combinatorics.RamseyFive.Entropy.EvictionDrift
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.machines.RawInitialMachineBudget
-import computability.min_uncut.machines.MachineInitialHeaders
+import Computability.MinUncut.Machines.RawInitialMachineBudget
+import Computability.MinUncut.Machines.MachineInitialHeaders
 
 namespace OAI
 

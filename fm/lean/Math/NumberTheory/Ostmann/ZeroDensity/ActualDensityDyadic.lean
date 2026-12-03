@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.OccurrenceCount
-import number_theory.ostmann.zero_density.SelectedDensity
-import number_theory.ostmann.zero_density.SeparatedSelection
+import NumberTheory.Ostmann.ZeroDensity.OccurrenceCount
+import NumberTheory.Ostmann.ZeroDensity.SelectedDensity
+import NumberTheory.Ostmann.ZeroDensity.SeparatedSelection
 
 namespace OAI
 

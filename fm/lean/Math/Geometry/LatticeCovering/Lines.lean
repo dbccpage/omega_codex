@@ -1,4 +1,4 @@
-import geometry.lattice_covering.Bits
+import Geometry.LatticeCovering.Bits
 
 namespace OAI
 

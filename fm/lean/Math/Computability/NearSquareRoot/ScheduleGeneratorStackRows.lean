@@ -1,6 +1,6 @@
-import computability.near_square_root.CommonAlphabetPublicNumbering
-import computability.near_square_root.ScheduleGeneratorStackFormula
-import computability.integer_multiplication.sm.Stack
+import Computability.NearSquareRoot.CommonAlphabetPublicNumbering
+import Computability.NearSquareRoot.ScheduleGeneratorStackFormula
+import Computability.IntegerMultiplication.SM.Stack
 
 /-! # Numeric transition rows of the physical stack-machine compiler -/
 

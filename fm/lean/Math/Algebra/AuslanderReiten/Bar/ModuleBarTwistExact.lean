@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.bar.ModuleBarNativeTransport
-import algebra.auslander_reiten.resolutions.MapResolutionExtConjugate
+import Algebra.AuslanderReiten.Bar.ModuleBarNativeTransport
+import Algebra.AuslanderReiten.Resolutions.MapResolutionExtConjugate
 
 namespace OAI
 

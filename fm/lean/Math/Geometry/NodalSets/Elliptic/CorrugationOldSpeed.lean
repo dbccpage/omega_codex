@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.MetricNormalizationStabilityLemmas
-import geometry.nodal_sets.elliptic.CorrugationOldData
+import Geometry.NodalSets.Charts.MetricNormalizationStabilityLemmas
+import Geometry.NodalSets.Elliptic.CorrugationOldData
 
 namespace OAI
 

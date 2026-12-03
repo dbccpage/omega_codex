@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.QuadraticFieldForms
-import representation_theory.weil.adelic_splitting.SchrodingerPairing
+import RepresentationTheory.Theta.Adelic.QuadraticFieldForms
+import RepresentationTheory.Weil.AdelicSplitting.SchrodingerPairing
 
 /-! # Quadratic Field Frame -/
 

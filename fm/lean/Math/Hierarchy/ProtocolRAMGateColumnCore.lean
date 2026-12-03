@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageColumnScan
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProbeStageColumnScan
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Native scans writing the three operand columns of a mark-gate interpreter -/

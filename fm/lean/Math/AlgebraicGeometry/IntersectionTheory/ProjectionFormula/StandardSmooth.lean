@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projection.ChartSmooth
-import algebraic_geometry.intersection_theory.projection_formula.projective.BasicOpen
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.ChartSmooth
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.BasicOpen
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Standard Smooth -/

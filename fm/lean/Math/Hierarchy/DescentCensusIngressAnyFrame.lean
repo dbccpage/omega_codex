@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedCensusAny
+import Hierarchy.DescentPackedCensusAny
 
 namespace OAI
 /-! # The census ingress preserves words outside its arena on every input -/

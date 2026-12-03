@@ -1,5 +1,5 @@
 import Mathlib.FieldTheory.Finite.Basic
-import computability.border_vnp.ResidueBox
+import Computability.BorderVNP.ResidueBox
 
 /-!
 # Coefficient extraction for the residue matrices

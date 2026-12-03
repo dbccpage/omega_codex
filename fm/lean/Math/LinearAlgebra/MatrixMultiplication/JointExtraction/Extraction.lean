@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.tensor.ComplexTensor
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensor
 
 namespace OAI
 

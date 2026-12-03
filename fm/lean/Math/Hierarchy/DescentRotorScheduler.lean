@@ -1,5 +1,5 @@
-import hierarchy.DescentRotorReset
-import hierarchy.DescentIrreducibleSearch
+import Hierarchy.DescentRotorReset
+import Hierarchy.DescentIrreducibleSearch
 
 namespace OAI
 /-! # An executable good-base rotor controller on finite packet IDs

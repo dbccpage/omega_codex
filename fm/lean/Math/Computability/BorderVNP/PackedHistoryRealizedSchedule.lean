@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryMeasuredMachine
-import computability.border_vnp.PackedHistoryNormalizedSelected
-import computability.border_vnp.ShortenEnrichedSiteEpoch
+import Computability.BorderVNP.PackedHistoryMeasuredMachine
+import Computability.BorderVNP.PackedHistoryNormalizedSelected
+import Computability.BorderVNP.ShortenEnrichedSiteEpoch
 
 /-! # The full realized Boolean history on the calibrated site schedule -/
 

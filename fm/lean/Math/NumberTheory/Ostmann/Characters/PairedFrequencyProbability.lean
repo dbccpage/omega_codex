@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PairedSquareProbability
-import number_theory.ostmann.characters.ReducedSquare
+import NumberTheory.Ostmann.Characters.PairedSquareProbability
+import NumberTheory.Ostmann.Characters.ReducedSquare
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
-import number_theory.jacobsthal.partitions.CompactTestGeometry
+import NumberTheory.Jacobsthal.Partitions.CompactTestGeometry
 
 namespace OAI
 

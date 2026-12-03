@@ -1,4 +1,4 @@
-import analysis.markov_type.MarkedLetters
+import Analysis.MarkovType.MarkedLetters
 
 namespace OAI
 

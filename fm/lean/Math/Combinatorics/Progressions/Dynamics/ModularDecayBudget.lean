@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import combinatorics.progressions.estimates.ModularTagGap
+import Combinatorics.Progressions.Estimates.ModularTagGap
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkReadbackTransfer
-import computability.vpvnp.CompressorSlotCoreAccess
+import Computability.VPVNP.CompressorShrinkReadbackTransfer
+import Computability.VPVNP.CompressorSlotCoreAccess
 
 /-! # Shrinking tables survive writes to the descriptor header
 

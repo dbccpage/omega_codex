@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.NonnegativeQuadraticMk
-import algebraic_geometry.formal_geometry.completion.CubicalBilinear
+import AlgebraicGeometry.FormalGeometry.Completion.NonnegativeQuadraticMk
+import AlgebraicGeometry.FormalGeometry.Completion.CubicalBilinear
 import Mathlib.LinearAlgebra.QuadraticForm.Basic
 
 /-! # Nonnegative Quadratic Bilinear -/

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.flows.GoodCandidates
-import geometry.cannon.modulus.AnnularNet
-import geometry.cannon.circle_packing.Radius
+import Geometry.Cannon.Flows.GoodCandidates
+import Geometry.Cannon.Modulus.AnnularNet
+import Geometry.Cannon.CirclePacking.Radius
 
 namespace OAI
 

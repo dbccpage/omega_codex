@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_intrinsic.CurvatureInvariant
-import algebraic_geometry.abelian_moduli.reference_family.reference_intrinsic.PeriodDifferential
-import algebraic_geometry.abelian_moduli.reference_family.reference_intrinsic.Marking
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernPeriod
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceIntrinsic.CurvatureInvariant
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceIntrinsic.PeriodDifferential
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceIntrinsic.Marking
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernPeriod
 
 /-! # Chern Pairing -/
 

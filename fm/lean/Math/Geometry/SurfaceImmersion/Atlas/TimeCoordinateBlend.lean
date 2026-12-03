@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.PositiveTimeLinearBlend
+import Geometry.SurfaceImmersion.Geometry.PositiveTimeLinearBlend
 
 namespace OAI
 

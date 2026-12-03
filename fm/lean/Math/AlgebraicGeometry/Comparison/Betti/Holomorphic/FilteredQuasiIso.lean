@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.filtered.Above
-import algebraic_geometry.comparison.betti.filtered.Boundary
+import AlgebraicGeometry.Comparison.Betti.Filtered.Above
+import AlgebraicGeometry.Comparison.Betti.Filtered.Boundary
 
 /-! # Filtered Quasi Iso -/
 

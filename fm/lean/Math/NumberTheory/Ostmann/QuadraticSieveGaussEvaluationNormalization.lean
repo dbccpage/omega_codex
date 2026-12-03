@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveGaussEvaluationPhases
-import number_theory.ostmann.QuadraticSieveGaussEvaluationRoots
+import NumberTheory.Ostmann.QuadraticSieveGaussEvaluationPhases
+import NumberTheory.Ostmann.QuadraticSieveGaussEvaluationRoots
 
 namespace OAI
 

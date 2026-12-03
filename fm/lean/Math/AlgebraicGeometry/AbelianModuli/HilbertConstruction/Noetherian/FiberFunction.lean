@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.flat.FamilyCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.QuotientRankBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.IdealTower
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.FamilyCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.QuotientRankBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.IdealTower
 
 /-! # Fiber Function -/
 

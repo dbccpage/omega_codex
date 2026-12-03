@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticBlockPath
-import probability.invariant_ising.magnetic.MagneticVariational
+import Probability.InvariantIsing.Magnetic.MagneticBlockPath
+import Probability.InvariantIsing.Magnetic.MagneticVariational
 
 namespace OAI
 

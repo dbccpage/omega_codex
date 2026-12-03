@@ -1,5 +1,5 @@
-import geometry.einstein_four.BianchiHessian
-import geometry.einstein_four.GradientPairing
+import Geometry.EinsteinFour.BianchiHessian
+import Geometry.EinsteinFour.GradientPairing
 
 namespace OAI
 

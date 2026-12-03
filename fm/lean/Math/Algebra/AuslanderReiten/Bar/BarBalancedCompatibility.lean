@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.bar.BarBalancedEquiv
-import algebra.auslander_reiten.bar.BarBalancedSuffix
-import algebra.auslander_reiten.tensor.EnvelopingBalancedMap
+import Algebra.AuslanderReiten.Bar.BarBalancedEquiv
+import Algebra.AuslanderReiten.Bar.BarBalancedSuffix
+import Algebra.AuslanderReiten.Tensor.EnvelopingBalancedMap
 
 namespace OAI
 

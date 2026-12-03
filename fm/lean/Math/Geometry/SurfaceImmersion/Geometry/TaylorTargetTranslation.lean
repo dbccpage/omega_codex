@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.CenteredTaylorJets
+import Geometry.SurfaceImmersion.Geometry.CenteredTaylorJets
 
 namespace OAI
 

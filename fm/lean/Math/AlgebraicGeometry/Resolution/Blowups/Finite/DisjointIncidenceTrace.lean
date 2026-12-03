@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.boundary.IncidenceTrace
-import algebraic_geometry.resolution.blowups.disjoint.IncidencePersistence
-import algebraic_geometry.resolution.blowups.finite.DisjointControlPrefix
+import AlgebraicGeometry.Resolution.Blowups.Boundary.IncidenceTrace
+import AlgebraicGeometry.Resolution.Blowups.Disjoint.IncidencePersistence
+import AlgebraicGeometry.Resolution.Blowups.Finite.DisjointControlPrefix
 
 /-! # Disjoint Incidence Trace -/
 

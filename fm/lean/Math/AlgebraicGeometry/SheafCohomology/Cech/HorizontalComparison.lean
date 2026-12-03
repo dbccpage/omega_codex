@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.cech.FlasqueExact
-import algebraic_geometry.sheaf_cohomology.cech.InjectiveComparison
-import algebraic_geometry.sheaf_cohomology.cech.ComplexUpNatComparison
+import AlgebraicGeometry.SheafCohomology.Cech.FlasqueExact
+import AlgebraicGeometry.SheafCohomology.Cech.InjectiveComparison
+import AlgebraicGeometry.SheafCohomology.Cech.ComplexUpNatComparison
 
 /-! # Horizontal Comparison -/
 

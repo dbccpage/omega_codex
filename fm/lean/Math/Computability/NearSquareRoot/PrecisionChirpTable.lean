@@ -1,4 +1,4 @@
-import computability.near_square_root.PrecisionChirpRoots
+import Computability.NearSquareRoot.PrecisionChirpRoots
 import Mathlib.Analysis.Complex.Norm
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Data.Nat.Log

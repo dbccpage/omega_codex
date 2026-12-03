@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarStripArena
-import hierarchy.ProtocolRAMPurchaseDensity
-import hierarchy.ProtocolRAMThresholdExponent
+import Hierarchy.ProtocolRAMCalendarStripArena
+import Hierarchy.ProtocolRAMPurchaseDensity
+import Hierarchy.ProtocolRAMThresholdExponent
 
 namespace OAI
 /-! # Native signed threshold reads from capped physical stock -/

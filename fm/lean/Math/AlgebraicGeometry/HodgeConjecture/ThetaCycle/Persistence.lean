@@ -1,4 +1,4 @@
-import analysis.hodge_theory.PairingContinuity
+import Analysis.HodgeTheory.PairingContinuity
 
 /-! # Persistence -/
 

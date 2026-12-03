@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.caps.CapL2Basics
-import geometry.isometric_immersion.energy.FixedMetricMixedL2
-import geometry.isometric_immersion.metrics.FixedMetricRemainder
+import Geometry.IsometricImmersion.Caps.CapL2Basics
+import Geometry.IsometricImmersion.Energy.FixedMetricMixedL2
+import Geometry.IsometricImmersion.Metrics.FixedMetricRemainder
 
 namespace OAI
 

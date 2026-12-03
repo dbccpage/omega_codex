@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.SetModelArithmeticDischarge
-import computability.degree_rigidity.set_models.CountableSetReal
+import Computability.DegreeRigidity.SetModels.SetModelArithmeticDischarge
+import Computability.DegreeRigidity.SetModels.CountableSetReal
 
 namespace OAI
 

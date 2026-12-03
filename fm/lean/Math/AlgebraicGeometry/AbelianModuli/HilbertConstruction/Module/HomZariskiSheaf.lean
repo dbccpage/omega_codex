@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.HomOpenCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.ZariskiOpenCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.HomOpenCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.ZariskiOpenCover
 
 /-! # Hom Zariski Sheaf -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.LabelOrder
+import Combinatorics.KMedianRecovery.Encoding.LabelOrder
 
 namespace OAI
 

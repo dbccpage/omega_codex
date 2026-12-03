@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedDeckCandidateBounds
-import computability.border_vnp.PackedDeckScoreCost
+import Computability.BorderVNP.PackedDeckCandidateBounds
+import Computability.BorderVNP.PackedDeckScoreCost
 
 /-! # Linear-in-volume gate bound for the initial finite motion comparison -/
 

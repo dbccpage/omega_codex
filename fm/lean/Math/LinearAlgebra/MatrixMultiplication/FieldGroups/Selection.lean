@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.field_groups.SelectionCore
-import linear_algebra.matrix_multiplication.joint_extraction.MaskedGoodSelection
-import linear_algebra.matrix_multiplication.field_groups.DegreeEnvelope
-import linear_algebra.matrix_multiplication.field_groups.NativeDegreeBound
+import LinearAlgebra.MatrixMultiplication.FieldGroups.SelectionCore
+import LinearAlgebra.MatrixMultiplication.JointExtraction.MaskedGoodSelection
+import LinearAlgebra.MatrixMultiplication.FieldGroups.DegreeEnvelope
+import LinearAlgebra.MatrixMultiplication.FieldGroups.NativeDegreeBound
 
 namespace OAI
 

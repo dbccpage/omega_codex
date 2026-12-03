@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ClockRetainTwo
+import Probability.SKFluctuations.ClockRetainTwo
 
 namespace OAI
 

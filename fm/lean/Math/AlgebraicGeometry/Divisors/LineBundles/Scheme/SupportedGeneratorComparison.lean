@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.scheme.OpenSupportedCycle
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.OpenSupportedCycle
 
 /-! # Supported Generator Comparison -/
 

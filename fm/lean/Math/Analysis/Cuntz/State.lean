@@ -1,5 +1,5 @@
-import algebra.ordered_states.Semigroup
-import analysis.cuntz.Monoid
+import Algebra.OrderedStates.Semigroup
+import Analysis.Cuntz.Monoid
 
 namespace OAI
 

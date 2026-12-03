@@ -1,8 +1,8 @@
 import Mathlib.Analysis.Convex.Hull
 import Mathlib.Analysis.InnerProductSpace.Projection.Minimal
 import Mathlib.Topology.Sequences
-import analysis.factor_generation.OperatorLimits
-import analysis.factor_generation.Ultrapower
+import Analysis.FactorGeneration.OperatorLimits
+import Analysis.FactorGeneration.Ultrapower
 
 namespace OAI
 

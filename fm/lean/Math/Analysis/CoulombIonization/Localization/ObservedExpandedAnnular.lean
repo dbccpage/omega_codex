@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.MasterExpandedAnnularQuery
+import Analysis.CoulombIonization.Localization.MasterExpandedAnnularQuery
 
 namespace OAI
 

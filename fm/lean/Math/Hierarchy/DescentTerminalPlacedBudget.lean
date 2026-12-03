@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPlacedTariff
-import hierarchy.DescentTerminalChipBootExtent
-import hierarchy.DescentTerminalBankCalibration
+import Hierarchy.DescentTerminalPlacedTariff
+import Hierarchy.DescentTerminalChipBootExtent
+import Hierarchy.DescentTerminalBankCalibration
 
 namespace OAI
 /-! # A single integral invoice at the selected stage's original exterior scale -/

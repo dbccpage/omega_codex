@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.TildePullback
-import algebraic_geometry.picard.poincare_bundle.QuasiCoherent
-import algebraic_geometry.picard.poincare_bundle.LocalInvertibility
+import AlgebraicGeometry.Picard.PoincareBundle.TildePullback
+import AlgebraicGeometry.Picard.PoincareBundle.QuasiCoherent
+import AlgebraicGeometry.Picard.PoincareBundle.LocalInvertibility
 
 /-! # Classification -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.machines.MachineDrain
+import Computability.MinUncut.Machines.MachineDrain
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticTemplateFullLower
-import probability.invariant_ising.magnetic.RationalMagnetizationCounts
+import Probability.InvariantIsing.Magnetic.MagneticTemplateFullLower
+import Probability.InvariantIsing.Magnetic.RationalMagnetizationCounts
 
 namespace OAI
 

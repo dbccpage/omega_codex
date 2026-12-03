@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalIssuedScale
+import Hierarchy.DescentTerminalIssuedScale
 
 namespace OAI
 /-! # Size of all possible raw role cells at the actual joint terminal age -/

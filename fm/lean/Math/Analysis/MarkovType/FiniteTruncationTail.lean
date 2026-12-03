@@ -1,6 +1,6 @@
-import analysis.markov_type.FinitePredictableTransform
-import analysis.markov_type.FiniteMartingaleMaximal
-import analysis.markov_type.TailMoment
+import Analysis.MarkovType.FinitePredictableTransform
+import Analysis.MarkovType.FiniteMartingaleMaximal
+import Analysis.MarkovType.TailMoment
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.NormNum
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.BorderBatchInput
+import Optimization.LinearProgramming.Geometry.BorderBatchInput
 
 /-! Dimension and entry-size bounds of the concrete determinant-and-reply batch. -/
 

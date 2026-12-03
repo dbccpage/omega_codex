@@ -1,5 +1,5 @@
-import analysis.rcd_heat.ExistingAnalytic
-import analysis.rcd_heat.WeightedGradientConvex
+import Analysis.RCDHeat.ExistingAnalytic
+import Analysis.RCDHeat.WeightedGradientConvex
 
 namespace OAI
 

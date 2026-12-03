@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.support.LocalFraction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.LocalFraction
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Support Fractions -/

@@ -1,5 +1,5 @@
-import probability.sle.gauge.RandomBadGrid
-import probability.sle.mass.GridMassOverlap
+import Probability.SLE.Gauge.RandomBadGrid
+import Probability.SLE.Mass.GridMassOverlap
 
 namespace OAI
 

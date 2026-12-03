@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISACallInversion
-import computability.border_vnp.RoutingISACallSetup
+import Computability.BorderVNP.RoutingISACallInversion
+import Computability.BorderVNP.RoutingISACallSetup
 
 /-!
 # Exact private paths at one assigned cell

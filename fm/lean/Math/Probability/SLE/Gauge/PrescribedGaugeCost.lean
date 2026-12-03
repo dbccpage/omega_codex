@@ -1,5 +1,5 @@
-import probability.sle.MomentGauge
-import probability.sle.gauge.DenseCandidateCover
+import Probability.SLE.MomentGauge
+import Probability.SLE.Gauge.DenseCandidateCover
 
 namespace OAI
 

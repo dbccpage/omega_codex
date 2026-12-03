@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.integral.upper.Coefficients
-import linear_algebra.matrix_exponent.integral.upper.character.ChargedSeparation
-import linear_algebra.matrix_exponent.integral.upper.character.DotsPower
-import linear_algebra.matrix_exponent.integral.upper.TagTensorWords
+import LinearAlgebra.MatrixExponent.Integral.Upper.Coefficients
+import LinearAlgebra.MatrixExponent.Integral.Upper.Character.ChargedSeparation
+import LinearAlgebra.MatrixExponent.Integral.Upper.Character.DotsPower
+import LinearAlgebra.MatrixExponent.Integral.Upper.TagTensorWords
 
 open OAI.LinearAlgebra.MatrixExponent.Integral OAI.LinearAlgebra.TensorSpectrum
 

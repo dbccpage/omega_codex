@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedMassTupleComparison
+import Combinatorics.Progressions.Probability.AllocatedMassTupleComparison
 
 namespace OAI
 

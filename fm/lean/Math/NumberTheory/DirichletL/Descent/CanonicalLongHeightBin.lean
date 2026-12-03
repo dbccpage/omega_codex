@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.CanonicalLongUniformTestBin
-import number_theory.dirichlet_l.descent.CanonicalReopeningHeight
+import NumberTheory.DirichletL.Descent.CanonicalLongUniformTestBin
+import NumberTheory.DirichletL.Descent.CanonicalReopeningHeight
 
 namespace OAI
 

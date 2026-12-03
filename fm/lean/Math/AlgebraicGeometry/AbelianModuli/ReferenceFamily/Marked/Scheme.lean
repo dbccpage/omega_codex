@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.IntrinsicPolarization
-import representation_theory.theta.geometric.AbelianScheme
-import algebraic_geometry.abelian_moduli.reference_family.ActionData
+import AlgebraicGeometry.Picard.ThetaConstruction.IntrinsicPolarization
+import RepresentationTheory.Theta.Geometric.AbelianScheme
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ActionData
 
 /-! # Scheme -/
 

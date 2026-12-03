@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.diagram.Replacement
+import LinearAlgebra.MatrixExponent.Diagram.Replacement
 import Mathlib.Algebra.BigOperators.Ring.Finset
 
 section

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.DivisorBoundary
+import NumberTheory.DirichletL.Moments.DivisorBoundary
 
 namespace OAI
 

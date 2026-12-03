@@ -1,6 +1,6 @@
-import hierarchy.TaggedPassFormatCore
-import hierarchy.TaggedPassGeometry
-import hierarchy.TaggedRadixPrice
+import Hierarchy.TaggedPassFormatCore
+import Hierarchy.TaggedPassGeometry
+import Hierarchy.TaggedRadixPrice
 
 namespace OAI
 /-! # The fixed integer schedule for all tagged radix passes -/

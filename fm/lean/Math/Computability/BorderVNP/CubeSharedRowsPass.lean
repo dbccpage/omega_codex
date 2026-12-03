@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeSharedRowsStore
+import Computability.BorderVNP.CubeSharedRowsStore
 
 /-! # Sparse native enumeration of all and only distinct symbol-pair lists -/
 

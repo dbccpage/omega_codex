@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedAxisProduct
+import Computability.NearSquareRoot.SynchronizedAxisProduct
 
 /-! # Relocating each physical batch to explicit spectator-fiber numbers -/
 

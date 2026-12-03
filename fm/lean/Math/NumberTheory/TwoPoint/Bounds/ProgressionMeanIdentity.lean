@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.QuantitativeCenteringAssembly
-import number_theory.two_point.bounds.DivisibilityPrefix
+import NumberTheory.TwoPoint.Bounds.QuantitativeCenteringAssembly
+import NumberTheory.TwoPoint.Bounds.DivisibilityPrefix
 
 namespace OAI
 

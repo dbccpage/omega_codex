@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.SupportedDuality
+import Analysis.LipschitzEquivalence.SupportedDuality
 
 namespace OAI
 

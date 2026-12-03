@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CountingPositiveSemantics
-import combinatorics.contingency_tables.transport.FiniteObservableTransport
+import Combinatorics.ContingencyTables.Counting.CountingPositiveSemantics
+import Combinatorics.ContingencyTables.Transport.FiniteObservableTransport
 
 namespace OAI
 

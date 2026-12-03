@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.BlowupBaseChange
-import algebraic_geometry.resolution.blowups.smooth.CoordinateFrame
+import AlgebraicGeometry.Resolution.Blowups.Smooth.BlowupBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CoordinateFrame
 
 /-! # Dual Frame Blowup Smooth -/
 

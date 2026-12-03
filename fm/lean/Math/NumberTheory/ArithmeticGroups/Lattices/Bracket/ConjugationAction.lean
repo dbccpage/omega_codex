@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.ambient.IntegralDiscrete
-import number_theory.arithmetic_groups.lattices.finite.KernelDiscrete
-import number_theory.arithmetic_groups.lattices.VolumeBracketActionOrbit
+import NumberTheory.ArithmeticGroups.Lattices.Ambient.IntegralDiscrete
+import NumberTheory.ArithmeticGroups.Lattices.Finite.KernelDiscrete
+import NumberTheory.ArithmeticGroups.Lattices.VolumeBracketActionOrbit
 
 /-! # Conjugation Action -/
 

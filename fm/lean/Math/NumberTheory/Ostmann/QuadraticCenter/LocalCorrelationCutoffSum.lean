@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.LocalCorrelationCutoff
-import number_theory.ostmann.quadratic_center.LocalCorrelationInterval
-import number_theory.ostmann.quadratic_center.LocalCorrelationSmoothing
+import NumberTheory.Ostmann.QuadraticCenter.LocalCorrelationCutoff
+import NumberTheory.Ostmann.QuadraticCenter.LocalCorrelationInterval
+import NumberTheory.Ostmann.QuadraticCenter.LocalCorrelationSmoothing
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.SignWireInitialResident
-import optimization.linear_programming.compression.SignWireNumericFootprint
-import optimization.linear_programming.compression.SignWireTagProgram
-import optimization.linear_programming.compression.CachedSign
+import Optimization.LinearProgramming.Compression.SignWireInitialResident
+import Optimization.LinearProgramming.Compression.SignWireNumericFootprint
+import Optimization.LinearProgramming.Compression.SignWireTagProgram
+import Optimization.LinearProgramming.Compression.CachedSign
 
 /-! Initialize the full resident numerical state from its ordinary request. All
 scalar and address cells, including scratch left by the native log computation,

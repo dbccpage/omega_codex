@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourceAngularFrozenIntegration
-import analysis.lipschitz_hilbert.packets.SourceSupportedTreeMaximal
+import Analysis.LipschitzHilbert.Phase.SourceAngularFrozenIntegration
+import Analysis.LipschitzHilbert.Packets.SourceSupportedTreeMaximal
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.PointedSmoothCenter
-import algebraic_geometry.resolution.blowups.global_blowup.PointedBounds
-import algebraic_geometry.resolution.blowups.affine.BlowupSmoothOpenDescent
+import AlgebraicGeometry.Resolution.Blowups.Global.PointedSmoothCenter
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.PointedBounds
+import AlgebraicGeometry.Resolution.Blowups.Affine.BlowupSmoothOpenDescent
 
 /-! # Pointed Center Smooth -/
 

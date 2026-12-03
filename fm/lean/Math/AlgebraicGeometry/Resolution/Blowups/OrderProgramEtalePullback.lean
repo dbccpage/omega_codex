@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.surface.HistoryProgramEtalePullback
-import algebraic_geometry.resolution.blowups.PositiveSurface
+import AlgebraicGeometry.Resolution.Blowups.Surface.HistoryProgramEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.PositiveSurface
 
 /-! # Order Program Etale Pullback -/
 

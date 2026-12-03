@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.LowerTaylor
-import analysis.biholder_transport.regularity.SecondFderivAdd
-import analysis.biholder_transport.regularity.CenteredQuadratic
+import Analysis.BiholderTransport.LinearAlgebra.LowerTaylor
+import Analysis.BiholderTransport.Regularity.SecondFderivAdd
+import Analysis.BiholderTransport.Regularity.CenteredQuadratic
 
 namespace OAI
 

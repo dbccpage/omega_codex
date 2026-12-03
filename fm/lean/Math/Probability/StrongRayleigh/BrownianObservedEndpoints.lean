@@ -1,4 +1,4 @@
-import probability.strong_rayleigh.BrownianBridgeSignal
+import Probability.StrongRayleigh.BrownianBridgeSignal
 
 namespace OAI
 

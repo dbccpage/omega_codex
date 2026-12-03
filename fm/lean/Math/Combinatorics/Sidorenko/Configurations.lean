@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.SubspaceCounts
+import Combinatorics.Sidorenko.SubspaceCounts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialChartedFree
-import geometry.surface_immersion.correction.ChartedFreeFamily
+import Geometry.SurfaceImmersion.Correction.PolynomialChartedFree
+import Geometry.SurfaceImmersion.Correction.ChartedFreeFamily
 
 namespace OAI
 

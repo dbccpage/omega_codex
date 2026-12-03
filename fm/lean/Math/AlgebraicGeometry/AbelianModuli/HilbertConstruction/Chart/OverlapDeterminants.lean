@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.chart.OverlapMatrices
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chart.OverlapMatrices
 
 /-! # Overlap Determinants -/
 

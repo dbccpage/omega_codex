@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.queries.ContinuationCollisionRemainderTendsto
+import Combinatorics.TriangleRemoval.Queries.ContinuationCollisionRemainderTendsto
 
 namespace OAI
 

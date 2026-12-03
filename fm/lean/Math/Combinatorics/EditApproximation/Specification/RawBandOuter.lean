@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.specification.RawBandConsumers
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Specification.RawBandConsumers
+import Combinatorics.EditApproximation.Definitions
 
 namespace OAI.EditApproximation.BinaryFraction
 

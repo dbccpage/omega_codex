@@ -1,5 +1,5 @@
-import geometry.rcd.transport.DiagonalHopfRecoverySlope
-import geometry.rcd.transport.CompactHopfDirichlet
+import Geometry.RCD.Transport.DiagonalHopfRecoverySlope
+import Geometry.RCD.Transport.CompactHopfDirichlet
 
 namespace OAI
 

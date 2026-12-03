@@ -1,6 +1,6 @@
 import Mathlib
-import category_theory.thomason.FiniteChains
-import category_theory.thomason.GlobularGeneration
+import CategoryTheory.Thomason.FiniteChains
+import CategoryTheory.Thomason.GlobularGeneration
 
 namespace OAI
 

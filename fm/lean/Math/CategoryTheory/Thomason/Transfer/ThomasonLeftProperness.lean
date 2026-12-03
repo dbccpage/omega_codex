@@ -1,10 +1,10 @@
-import category_theory.thomason.simplicial.CobaseChangeCellularClosure
-import category_theory.thomason.simplicial.TruncatedLocalPresentability
-import category_theory.thomason.transfer.FiniteCosieveAttachmentComparison
-import category_theory.thomason.transfer.SimplicialRangeGluing
-import category_theory.thomason.transfer.StreetLocalizationFromModel
-import category_theory.thomason.transfer.ThomasonQuillenBridge
-import category_theory.thomason.transfer.ThomasonSmallObject
+import CategoryTheory.Thomason.Simplicial.CobaseChangeCellularClosure
+import CategoryTheory.Thomason.Simplicial.TruncatedLocalPresentability
+import CategoryTheory.Thomason.Transfer.FiniteCosieveAttachmentComparison
+import CategoryTheory.Thomason.Transfer.SimplicialRangeGluing
+import CategoryTheory.Thomason.Transfer.StreetLocalizationFromModel
+import CategoryTheory.Thomason.Transfer.ThomasonQuillenBridge
+import CategoryTheory.Thomason.Transfer.ThomasonSmallObject
 
 namespace OAI
 

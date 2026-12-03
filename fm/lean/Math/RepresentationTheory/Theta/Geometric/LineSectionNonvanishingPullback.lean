@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.NonvanishingScalarPullback
+import RepresentationTheory.Theta.Geometric.NonvanishingScalarPullback
 
 /-! # Line Section Nonvanishing Pullback -/
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkRoleCanonicalScanUpdate
-import computability.vpvnp.PairShrinkRoleCanonicalExterior
-import computability.vpvnp.PairShrinkRoleMapHistogramNative
+import Computability.VPVNP.PairShrinkRoleCanonicalScanUpdate
+import Computability.VPVNP.PairShrinkRoleCanonicalExterior
+import Computability.VPVNP.PairShrinkRoleMapHistogramNative
 
 /-!
 # The actual child, frame and counter effects of the selected shrinking parser

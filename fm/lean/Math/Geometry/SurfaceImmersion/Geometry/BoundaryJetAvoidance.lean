@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.BoundaryJetSecondForm
-import geometry.surface_immersion.geometry.SecondFormNormalFields
+import Geometry.SurfaceImmersion.Geometry.BoundaryJetSecondForm
+import Geometry.SurfaceImmersion.Geometry.SecondFormNormalFields
 
 namespace OAI
 

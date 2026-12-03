@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPauliSingle
-import mathematical_physics.continuum_coulomb.quantum.QubitSubdivisionLocalFamily
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPauliSingle
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitSubdivisionLocalFamily
 
 namespace OAI
 

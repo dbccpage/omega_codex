@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.NormalPrincipalAssociated
-import algebraic_geometry.intersection_theory.projection_formula.PrimeQuotientLocalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NormalPrincipalAssociated
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PrimeQuotientLocalization
 import Mathlib.RingTheory.Regular.IsSMulRegular
 
 /-! # Normal Principal Regular -/

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.parisi_finite.ParisiConjugateTransport
-import probability.parisi_finite.ParisiCanonicalTransport
+import Probability.ParisiFinite.ParisiConjugateTransport
+import Probability.ParisiFinite.ParisiCanonicalTransport
 
 namespace OAI
 

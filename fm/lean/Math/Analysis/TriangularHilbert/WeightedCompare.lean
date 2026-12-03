@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.WeightedStar
+import Analysis.TriangularHilbert.WeightedStar
 
 namespace OAI
 

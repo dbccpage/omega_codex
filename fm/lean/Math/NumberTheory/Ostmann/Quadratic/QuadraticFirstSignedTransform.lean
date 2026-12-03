@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticSignedInfiniteSum
-import number_theory.ostmann.quadratic.QuadraticFirstMomentTransform
+import NumberTheory.Ostmann.Quadratic.QuadraticSignedInfiniteSum
+import NumberTheory.Ostmann.Quadratic.QuadraticFirstMomentTransform
 
 namespace OAI
 

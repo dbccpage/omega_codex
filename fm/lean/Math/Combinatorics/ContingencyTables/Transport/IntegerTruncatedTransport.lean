@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.IntegerTransportLimit
-import combinatorics.contingency_tables.transport.IntegerBoxTruncation
+import Combinatorics.ContingencyTables.Transport.IntegerTransportLimit
+import Combinatorics.ContingencyTables.Transport.IntegerBoxTruncation
 
 namespace OAI
 

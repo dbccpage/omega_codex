@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.DirectionH1
-import geometry.taming_compatibility.hodge.HodgeCutoffIntegral
+import Geometry.TamingCompatibility.Elliptic.DirectionH1
+import Geometry.TamingCompatibility.Hodge.HodgeCutoffIntegral
 
 namespace OAI
 

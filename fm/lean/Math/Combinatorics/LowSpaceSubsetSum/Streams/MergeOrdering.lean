@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.streams.MergeCorrectness
+import Combinatorics.LowSpaceSubsetSum.Streams.MergeCorrectness
 
 namespace OAI
 

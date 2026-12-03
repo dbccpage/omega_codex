@@ -1,4 +1,4 @@
-import computability.perfect_completeness.reduction.PreliminaryAveraging
+import Computability.PerfectCompleteness.Reduction.PreliminaryAveraging
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.PrimedInputRAMOpcodeLoad
-import computability.vpvnp.PrimedInputRAMOpcodeDispatch
-import computability.vpvnp.LiveHeaderBits
-import computability.vpvnp.CursorBounds
+import Computability.VPVNP.PrimedInputRAMOpcodeLoad
+import Computability.VPVNP.PrimedInputRAMOpcodeDispatch
+import Computability.VPVNP.LiveHeaderBits
+import Computability.VPVNP.CursorBounds
 
 /-!
 # Public words and the register state on entry to the input dispatcher

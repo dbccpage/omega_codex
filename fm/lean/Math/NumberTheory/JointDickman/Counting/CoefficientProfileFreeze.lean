@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.CoefficientDensityRegularity
-import number_theory.joint_dickman.counting.CoefficientFourierContinuity
-import number_theory.joint_dickman.amplification.MajorArcErrorSum
+import NumberTheory.JointDickman.Counting.CoefficientDensityRegularity
+import NumberTheory.JointDickman.Counting.CoefficientFourierContinuity
+import NumberTheory.JointDickman.Amplification.MajorArcErrorSum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentFallbackFlatAddress
-import hierarchy.DescentResetParentOriginHosts
+import Hierarchy.DescentFallbackFlatAddress
+import Hierarchy.DescentResetParentOriginHosts
 
 namespace OAI
 /-! # The actual signed incidences occupied by an original fallback grain -/

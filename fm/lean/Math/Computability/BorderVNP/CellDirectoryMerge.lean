@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketInputSize
+import Computability.BorderVNP.CellPacketInputSize
 
 /-! # Quantitative assembly of the site descriptions in a cell packet
 

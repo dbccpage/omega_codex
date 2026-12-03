@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.PeakOrbitComparison
+import Probability.BenjaminiSchramm.PeakOrbitComparison
 
 namespace OAI
 

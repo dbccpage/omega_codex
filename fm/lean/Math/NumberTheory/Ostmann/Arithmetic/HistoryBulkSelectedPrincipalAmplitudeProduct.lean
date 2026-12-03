@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedPrincipalAmplitudeRoot
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedPrincipalAmplitudeRoot
 
 namespace OAI
 

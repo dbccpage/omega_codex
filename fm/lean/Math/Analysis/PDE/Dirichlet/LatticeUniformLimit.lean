@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.LatticeCauchy
+import Analysis.PDE.Dirichlet.LatticeCauchy
 
 open Set Module Filter
 open scoped Topology BoundedContinuousFunction

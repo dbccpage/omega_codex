@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryInletFrames
+import Hierarchy.DescentOrdinaryInletFrames
 
 namespace OAI
 /-! # Actual donor chip and primitive labels at the ordinary argument entrance -/

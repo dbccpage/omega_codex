@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.L2ProductConvergence
+import Analysis.CircleDomains.Sobolev.L2ProductConvergence
 import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 
 namespace OAI

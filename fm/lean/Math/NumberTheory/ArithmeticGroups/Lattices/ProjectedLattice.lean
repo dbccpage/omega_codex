@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.ShortestVector
+import NumberTheory.ArithmeticGroups.Lattices.ShortestVector
 
 /-! # Projected Lattice -/
 

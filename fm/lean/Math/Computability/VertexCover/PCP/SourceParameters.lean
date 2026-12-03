@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.repetition.Holenstein
-import computability.vertex_cover.pcp.RepetitionUpper
+import Computability.VertexCover.Repetition.Holenstein
+import Computability.VertexCover.PCP.RepetitionUpper
 
 namespace OAI
 

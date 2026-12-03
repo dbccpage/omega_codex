@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.FixedCompactSolverFamily
-import geometry.surface_immersion.correction.PolynomialSplitBudgets
+import Geometry.SurfaceImmersion.Geometry.FixedCompactSolverFamily
+import Geometry.SurfaceImmersion.Correction.PolynomialSplitBudgets
 
 namespace OAI
 

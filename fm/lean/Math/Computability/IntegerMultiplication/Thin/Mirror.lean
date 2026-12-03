@@ -1,4 +1,4 @@
-import computability.integer_multiplication.thin.Flight
+import Computability.IntegerMultiplication.Thin.Flight
 
 namespace OAI
 namespace Computability

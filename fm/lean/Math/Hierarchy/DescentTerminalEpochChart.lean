@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalEpochBits
+import Hierarchy.DescentTerminalEpochBits
 
 namespace OAI
 /-! # Encoding a dependent sequence of reached selector decks without duplicating branches -/

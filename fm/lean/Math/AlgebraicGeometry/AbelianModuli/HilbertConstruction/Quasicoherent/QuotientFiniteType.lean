@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.Cokernels
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_open.QuasicoherentEpimorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.TypeFromAffineSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuasicoherentFiniteTypeSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.Cokernels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineOpen.QuasicoherentEpimorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.TypeFromAffineSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuasicoherentFiniteTypeSections
 
 /-! # Quotient Finite Type -/
 

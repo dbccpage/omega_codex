@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.cone.SupportBound
-import algebraic_geometry.intersection_theory.projection_formula.ResidualCoordinateStep
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Cone.SupportBound
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ResidualCoordinateStep
 
 /-! # Cone Residual Step -/
 

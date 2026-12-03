@@ -1,10 +1,10 @@
-import representation_theory.foulkes_howe.PermanentPairing
-import representation_theory.foulkes_howe.SymmetricLift
-import representation_theory.foulkes_howe.SymmetricDual
-import representation_theory.foulkes_howe.FiniteDimension
-import representation_theory.foulkes_howe.Functoriality
-import representation_theory.foulkes_howe.Spanning
-import representation_theory.foulkes_howe.PlethysmDual
+import RepresentationTheory.FoulkesHowe.PermanentPairing
+import RepresentationTheory.FoulkesHowe.SymmetricLift
+import RepresentationTheory.FoulkesHowe.SymmetricDual
+import RepresentationTheory.FoulkesHowe.FiniteDimension
+import RepresentationTheory.FoulkesHowe.Functoriality
+import RepresentationTheory.FoulkesHowe.Spanning
+import RepresentationTheory.FoulkesHowe.PlethysmDual
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.FasterTrace
+import Analysis.LaughlinFock.FasterTrace
 
 namespace OAI
 

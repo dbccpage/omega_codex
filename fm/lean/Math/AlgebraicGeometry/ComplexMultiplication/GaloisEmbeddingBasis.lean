@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.GaloisSigns
-import algebraic_geometry.complex_multiplication.EmbeddingCoefficientField
+import AlgebraicGeometry.ComplexMultiplication.GaloisSigns
+import AlgebraicGeometry.ComplexMultiplication.EmbeddingCoefficientField
 
 /-! # Galois Embedding Basis -/
 

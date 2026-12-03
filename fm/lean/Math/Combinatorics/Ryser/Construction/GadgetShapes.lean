@@ -1,6 +1,6 @@
-import combinatorics.ryser.construction.GadgetDefinitions
-import combinatorics.ryser.line_cover.DeletionDefinitions
-import combinatorics.ryser.line_cover.Definitions
+import Combinatorics.Ryser.Construction.GadgetDefinitions
+import Combinatorics.Ryser.LineCover.DeletionDefinitions
+import Combinatorics.Ryser.LineCover.Definitions
 
 namespace OAI
 

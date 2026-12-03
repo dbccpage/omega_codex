@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.EnergyCoercivity
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.EnergyCoercivity
 
 /-! # Energy Metric -/
 

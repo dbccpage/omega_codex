@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.ShrinkSiteArguments
-import computability.multitape_weak_eth.DemandCoordinates
+import Computability.MultitapeWeakETH.ShrinkSiteArguments
+import Computability.MultitapeWeakETH.DemandCoordinates
 
 /-! # All incident demand bits of a selected shrinking map on tape -/
 

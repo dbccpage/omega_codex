@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundSemanticStructuralCutActions
-import set_theory.partition_principle.geometry.GroundStructuralFinitePowerTerms
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticStructuralCutActions
+import SetTheory.PartitionPrinciple.Geometry.GroundStructuralFinitePowerTerms
 
 namespace OAI
 

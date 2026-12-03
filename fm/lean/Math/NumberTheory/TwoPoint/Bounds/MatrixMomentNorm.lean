@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.MatrixClosedWords
-import number_theory.two_point.bounds.MatrixAction
-import number_theory.two_point.bounds.WeightedRows
+import NumberTheory.TwoPoint.Bounds.MatrixClosedWords
+import NumberTheory.TwoPoint.Bounds.MatrixAction
+import NumberTheory.TwoPoint.Bounds.WeightedRows
 
 namespace OAI
 

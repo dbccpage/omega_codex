@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.ClopenLocusGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ClopenLocusGluing
 
 /-! # Clopen Locus Intersection -/
 

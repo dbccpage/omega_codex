@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.minimal.ModelTopCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.DualResolution
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Minimal.ModelTopCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.DualResolution
 
 /-! # Top Residue -/
 

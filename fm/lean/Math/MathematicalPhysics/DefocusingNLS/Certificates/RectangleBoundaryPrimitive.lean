@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.RectangleBoundaryIntegral
-import mathematical_physics.defocusing_nls.certificates.SegmentInversePrimitive
+import MathematicalPhysics.DefocusingNLS.Certificates.RectangleBoundaryIntegral
+import MathematicalPhysics.DefocusingNLS.Certificates.SegmentInversePrimitive
 
 namespace OAI
 

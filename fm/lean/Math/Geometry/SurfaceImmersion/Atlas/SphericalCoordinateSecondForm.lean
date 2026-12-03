@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.RealNormalProjectionBridge
+import Geometry.SurfaceImmersion.Geometry.RealNormalProjectionBridge
 
 namespace OAI
 

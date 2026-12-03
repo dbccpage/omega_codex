@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.CoefficientElliptic
-import geometry.smooth_yau.estimates.QuadraticInnerSpace
+import Geometry.SmoothYau.Estimates.CoefficientElliptic
+import Geometry.SmoothYau.Estimates.QuadraticInnerSpace
 
 namespace OAI
 

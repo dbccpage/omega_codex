@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarseArrayStorage
-import combinatorics.edit_approximation.refinement.ComputedCoarsePolynomial
+import Combinatorics.EditApproximation.Coarse.CoarseArrayStorage
+import Combinatorics.EditApproximation.Refinement.ComputedCoarsePolynomial
 
 namespace OAI
 

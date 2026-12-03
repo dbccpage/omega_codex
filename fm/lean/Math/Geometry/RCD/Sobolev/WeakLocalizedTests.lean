@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.BoundedTestCutoffError
+import Geometry.RCD.Sobolev.BoundedTestCutoffError
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

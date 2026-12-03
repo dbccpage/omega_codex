@@ -1,4 +1,4 @@
-import optimization.linear_programming.recovery.OddEpochModel
+import Optimization.LinearProgramming.Recovery.OddEpochModel
 
 namespace OAI
 namespace Optimization

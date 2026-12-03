@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.PairCurveSmoothParameter
-import geometry.surface_immersion.geometry.LocalParameterTransition
-import geometry.surface_immersion.whitney.SmoothCompactArc
-import geometry.surface_immersion.whitney.ArcJoinOrientation
+import Geometry.SurfaceImmersion.Correction.PairCurveSmoothParameter
+import Geometry.SurfaceImmersion.Geometry.LocalParameterTransition
+import Geometry.SurfaceImmersion.Whitney.SmoothCompactArc
+import Geometry.SurfaceImmersion.Whitney.ArcJoinOrientation
 
 namespace OAI
 

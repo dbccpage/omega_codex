@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedExponentProgram
-import hierarchy.ProtocolRAMStaticSlotCheap
-import hierarchy.ProtocolRAMEndpointPrefixCheap
+import Hierarchy.DescentPackedExponentProgram
+import Hierarchy.ProtocolRAMStaticSlotCheap
+import Hierarchy.ProtocolRAMEndpointPrefixCheap
 
 namespace OAI
 namespace Hierarchy.DescentPackedTerminalExponent

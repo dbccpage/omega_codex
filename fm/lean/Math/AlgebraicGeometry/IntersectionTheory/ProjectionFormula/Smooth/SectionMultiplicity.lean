@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.PullbackEuler
-import algebraic_geometry.intersection_theory.projection_formula.SectionSupportModule
-import algebraic_geometry.intersection_theory.projection_formula.Truncation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.PullbackEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SectionSupportModule
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Truncation
 
 /-! # Section Multiplicity -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedNodeMetadataRate
+import Hierarchy.DescentDatedNodeMetadataRate
 
 namespace OAI
 /-! # Occupancy and arity read both the current funded count and the retained argument spans -/

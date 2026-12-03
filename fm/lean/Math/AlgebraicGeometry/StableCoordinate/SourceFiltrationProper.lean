@@ -1,6 +1,6 @@
-import algebraic_geometry.stable_coordinate.ObstructionDefinitions
-import algebraic_geometry.stable_coordinate.FiltrationSeparation
-import algebraic_geometry.stable_coordinate.IntegerFiltrationDegree
+import AlgebraicGeometry.StableCoordinate.ObstructionDefinitions
+import AlgebraicGeometry.StableCoordinate.FiltrationSeparation
+import AlgebraicGeometry.StableCoordinate.IntegerFiltrationDegree
 
 namespace OAI
 

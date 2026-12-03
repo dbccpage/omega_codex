@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.NaturalIterationTrace
-import computability.degree_rigidity.ordinal_codes.NaturalAdditionTrace
+import Computability.DegreeRigidity.OrdinalCodes.NaturalIterationTrace
+import Computability.DegreeRigidity.OrdinalCodes.NaturalAdditionTrace
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.games.Rational
+import Optimization.LinearProgramming.Games.Rational
 
 /-! An executable extraction of the rational stochastic-game value from the
 computed rational approximation. The list length is logarithmic in the binary

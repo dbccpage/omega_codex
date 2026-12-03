@@ -4,7 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech_tuple.SectionHomotopyDegrees
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CechTuple.SectionHomotopyDegrees
 import Mathlib.Algebra.Homology.Homotopy
 
 /-! # Alternating Null Homotopy -/

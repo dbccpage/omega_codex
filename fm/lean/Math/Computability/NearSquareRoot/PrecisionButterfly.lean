@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionRecordArithmetic
-import computability.near_square_root.SynchronizedPair
+import Computability.NearSquareRoot.PrecisionRecordArithmetic
+import Computability.NearSquareRoot.SynchronizedPair
 
 /-! # Finite-precision direct Walsh butterfly
 

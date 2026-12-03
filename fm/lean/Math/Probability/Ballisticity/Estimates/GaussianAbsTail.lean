@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.geometry.SignedHeightSub
-import probability.ballisticity.walk.VaryingHeightPathGaussianEval
+import Probability.Ballisticity.Geometry.SignedHeightSub
+import Probability.Ballisticity.Walk.VaryingHeightPathGaussianEval
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.InformationTelescope
+import NumberTheory.GaussianMoat.InformationTelescope
 
 namespace OAI
 

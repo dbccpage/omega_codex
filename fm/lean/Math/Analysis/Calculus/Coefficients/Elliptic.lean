@@ -1,5 +1,5 @@
-import analysis.calculus.coefficients.Composition
-import analysis.pde.dirichlet.LatticeHolder
+import Analysis.Calculus.Coefficients.Composition
+import Analysis.PDE.Dirichlet.LatticeHolder
 
 open Set Filter Metric Module InnerProductSpace
 open scoped Topology ContDiff

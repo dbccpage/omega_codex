@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISADeterministic
-import computability.border_vnp.RoutingISANatural
+import Computability.BorderVNP.RoutingISADeterministic
+import Computability.BorderVNP.RoutingISANatural
 
 /-! # Tick counts of deterministic ordinary assembly -/
 

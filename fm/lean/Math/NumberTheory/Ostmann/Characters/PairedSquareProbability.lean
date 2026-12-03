@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.CompositeSquareRootsDensity
-import number_theory.ostmann.characters.HaarCounting
+import NumberTheory.Ostmann.Arithmetic.CompositeSquareRootsDensity
+import NumberTheory.Ostmann.Characters.HaarCounting
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.DisjointConcreteProduct
-import algebraic_geometry.comparison.betti.complex.UnitProduct
-import algebraic_geometry.comparison.betti.ExactDerivedAdjunction
-import algebraic_geometry.comparison.betti.derived.ConstantPullback
+import AlgebraicGeometry.Comparison.Betti.DisjointConcreteProduct
+import AlgebraicGeometry.Comparison.Betti.Complex.UnitProduct
+import AlgebraicGeometry.Comparison.Betti.ExactDerivedAdjunction
+import AlgebraicGeometry.Comparison.Betti.Derived.ConstantPullback
 
 /-! # Disjoint Derived Product -/
 

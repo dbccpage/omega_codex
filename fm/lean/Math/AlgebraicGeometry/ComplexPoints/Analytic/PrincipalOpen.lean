@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.AffinePointMaps
-import algebraic_geometry.complex_points.analytic.PolynomialZeroLocus
+import AlgebraicGeometry.ComplexPoints.Analytic.AffinePointMaps
+import AlgebraicGeometry.ComplexPoints.Analytic.PolynomialZeroLocus
 import Mathlib.Topology.ContinuousOn
 
 /-! # Principal Open -/

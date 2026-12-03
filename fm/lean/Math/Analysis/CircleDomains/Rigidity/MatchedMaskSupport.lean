@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.PlaneComponentRelation
-import analysis.circle_domains.rigidity.TraceMaskPrimitive
+import Analysis.CircleDomains.Topology.PlaneComponentRelation
+import Analysis.CircleDomains.Rigidity.TraceMaskPrimitive
 
 namespace OAI
 

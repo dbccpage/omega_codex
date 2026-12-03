@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.TernaryDescent
-import linear_algebra.finite_fourier.PrimeShearDescent
+import LinearAlgebra.FiniteFourier.TernaryDescent
+import LinearAlgebra.FiniteFourier.PrimeShearDescent
 
 /-! # Uniform prime Fourier bounds imply uniform shear bounds over fields -/
 

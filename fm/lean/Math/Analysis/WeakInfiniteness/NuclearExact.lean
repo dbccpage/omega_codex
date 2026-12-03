@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.ExactInfiniteness
-import analysis.weak_infiniteness.MatrixTensorExact
-import analysis.weak_infiniteness.NuclearApproximation
+import Analysis.WeakInfiniteness.ExactInfiniteness
+import Analysis.WeakInfiniteness.MatrixTensorExact
+import Analysis.WeakInfiniteness.NuclearApproximation
 
 namespace OAI
 

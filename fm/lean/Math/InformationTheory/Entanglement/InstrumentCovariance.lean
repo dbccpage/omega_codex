@@ -1,4 +1,4 @@
-import information_theory.entanglement.InstrumentLaw
+import InformationTheory.Entanglement.InstrumentLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveProgramCompressedPair
-import computability.vpvnp.CompressorTransferredStartup
-import computability.vpvnp.LiveStageSegments
+import Computability.VPVNP.LiveProgramCompressedPair
+import Computability.VPVNP.CompressorTransferredStartup
+import Computability.VPVNP.LiveStageSegments
 
 /-!
 # Executing the compressed pair's native startup stages

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideRankedCuts
-import hierarchy.TaggedWideRankedPrivateCells
-import hierarchy.TaggedWideFundedReceiptCuts
+import Hierarchy.TaggedWideRankedCuts
+import Hierarchy.TaggedWideRankedPrivateCells
+import Hierarchy.TaggedWideFundedReceiptCuts
 
 namespace OAI
 /-! # Purchased cuts and their masks at the actual signed-site rank -/

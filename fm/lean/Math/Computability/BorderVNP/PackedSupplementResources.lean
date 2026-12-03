@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBottomReportFields
+import Computability.BorderVNP.PackedBottomReportFields
 
 /-! # Transport of complete cell resources through the weighted-source append -/
 

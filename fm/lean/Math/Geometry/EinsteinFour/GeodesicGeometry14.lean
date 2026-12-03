@@ -1,9 +1,9 @@
-import geometry.einstein_four.GeodesicGeometry05
-import geometry.einstein_four.GeodesicGeometry12
-import geometry.einstein_four.GeodesicGeometry13
-import geometry.einstein_four.LocalIncrementMeanValue
-import geometry.einstein_four.MetricChartDistance
-import geometry.einstein_four.WeylEstimates14
+import Geometry.EinsteinFour.GeodesicGeometry05
+import Geometry.EinsteinFour.GeodesicGeometry12
+import Geometry.EinsteinFour.GeodesicGeometry13
+import Geometry.EinsteinFour.LocalIncrementMeanValue
+import Geometry.EinsteinFour.MetricChartDistance
+import Geometry.EinsteinFour.WeylEstimates14
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.GroupedGoodWords
-import group_theory.polycyclic_recognition.geometry.SemidirectPrefixTuples
+import GroupTheory.PolycyclicRecognition.Algebra.GroupedGoodWords
+import GroupTheory.PolycyclicRecognition.Geometry.SemidirectPrefixTuples
 
 namespace OAI
 

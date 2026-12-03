@@ -1,9 +1,9 @@
-import hierarchy.DescentResetTrunkPaddedShape
-import hierarchy.DescentResetTrunkScalarBanks
-import hierarchy.DescentResetTrunkCompactScalar
-import hierarchy.DescentResetActorPlanes
-import hierarchy.DescentResetTrunkScalar
-import hierarchy.DescentResetStemHeaderAlias
+import Hierarchy.DescentResetTrunkPaddedShape
+import Hierarchy.DescentResetTrunkScalarBanks
+import Hierarchy.DescentResetTrunkCompactScalar
+import Hierarchy.DescentResetActorPlanes
+import Hierarchy.DescentResetTrunkScalar
+import Hierarchy.DescentResetStemHeaderAlias
 
 namespace OAI
 /-! # The original compact inverse, geometric palette, and measured adjacency issue trunk headers -/

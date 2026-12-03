@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.NegativeLine
-import geometry.complex_ball.PrescribedSignsB
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NegativeLine
+import Geometry.ComplexBall.PrescribedSignsB
 
 /-! # Prescribed Subspace Transport -/
 

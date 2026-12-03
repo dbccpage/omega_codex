@@ -1,4 +1,4 @@
-import analysis.product_spaces.MidpointModulus
+import Analysis.ProductSpaces.MidpointModulus
 
 namespace OAI
 

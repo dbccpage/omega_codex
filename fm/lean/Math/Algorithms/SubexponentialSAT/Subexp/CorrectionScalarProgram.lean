@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.CorrectionScalarNegation
-import algorithms.subexponential_sat.subexp.CorrectionScalarEmbedding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.CorrectionScalarNegation
+import Algorithms.SubexponentialSAT.Subexp.CorrectionScalarEmbedding
 
 namespace OAI.Algorithms
 

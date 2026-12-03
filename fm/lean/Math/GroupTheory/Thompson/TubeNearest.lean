@@ -1,4 +1,4 @@
-import group_theory.thompson.TubeRegularCurve
+import GroupTheory.Thompson.TubeRegularCurve
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import Mathlib.Topology.Order.Compact
 

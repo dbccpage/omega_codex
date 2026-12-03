@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.cutoffs.PathLift
-import analysis.hard_sphere.bridges.EndpointTail
+import Analysis.HardSphere.Cutoffs.PathLift
+import Analysis.HardSphere.Bridges.EndpointTail
 
 namespace OAI
 

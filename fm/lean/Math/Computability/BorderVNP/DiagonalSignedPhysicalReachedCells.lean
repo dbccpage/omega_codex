@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedPhysicalMergeTable
-import computability.border_vnp.DiagonalReachedReportCells
-import computability.border_vnp.DiagonalProducedArgumentWindows
+import Computability.BorderVNP.DiagonalSignedPhysicalMergeTable
+import Computability.BorderVNP.DiagonalReachedReportCells
+import Computability.BorderVNP.DiagonalProducedArgumentWindows
 
 /-! # Actual reached signed cells from the selected geometric row table -/
 

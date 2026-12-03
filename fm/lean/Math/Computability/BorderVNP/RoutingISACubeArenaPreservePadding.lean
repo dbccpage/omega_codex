@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISACubeArenaPreserveGroups
-import computability.border_vnp.FiniteEvaluatorCubeTripleNative
-import computability.border_vnp.CubeScatterArenaAllocation
+import Computability.BorderVNP.RoutingISACubeArenaPreserveGroups
+import Computability.BorderVNP.FiniteEvaluatorCubeTripleNative
+import Computability.BorderVNP.CubeScatterArenaAllocation
 
 /-! # The actual padding verifier's field and table reads after native owned-group execution -/
 

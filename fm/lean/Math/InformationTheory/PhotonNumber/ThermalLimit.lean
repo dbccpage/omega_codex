@@ -1,4 +1,4 @@
-import information_theory.photon_number.Minimum
+import InformationTheory.PhotonNumber.Minimum
 
 namespace OAI
 

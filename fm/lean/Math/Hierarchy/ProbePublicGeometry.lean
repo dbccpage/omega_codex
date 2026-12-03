@@ -1,7 +1,7 @@
-import hierarchy.ProbeAdvisedCost
-import hierarchy.ProbeSortedPayload
-import hierarchy.ProbeNamedChainReads
-import hierarchy.ProbePublicTimes
+import Hierarchy.ProbeAdvisedCost
+import Hierarchy.ProbeSortedPayload
+import Hierarchy.ProbeNamedChainReads
+import Hierarchy.ProbePublicTimes
 
 namespace OAI
 /-! # One public finite strip calibration before any input size, matching or selector -/

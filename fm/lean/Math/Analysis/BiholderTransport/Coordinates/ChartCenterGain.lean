@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.regularity.TrueCenterGain
-import analysis.biholder_transport.coordinates.ChartTrueCenter
+import Analysis.BiholderTransport.Regularity.TrueCenterGain
+import Analysis.BiholderTransport.Coordinates.ChartTrueCenter
 
 namespace OAI
 

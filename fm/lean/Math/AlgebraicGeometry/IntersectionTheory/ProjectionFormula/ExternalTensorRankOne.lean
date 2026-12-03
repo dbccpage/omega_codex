@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.ExternalTensorFunctor
-import algebraic_geometry.intersection_theory.projection_formula.OneSidedTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ExternalTensorFunctor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.OneSidedTor
 
 /-! # External Tensor Rank One -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.RichShellSelectionFinite
+import NumberTheory.Ostmann.Characters.RichShellSelectionFinite
 
 namespace OAI
 

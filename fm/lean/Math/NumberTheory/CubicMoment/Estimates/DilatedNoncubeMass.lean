@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.DilatedNoncubeSieve
-import number_theory.cubic_moment.estimates.QuantitativeNoncube
-import number_theory.cubic_moment.estimates.EnlargedNoncubeGap
+import NumberTheory.CubicMoment.Estimates.DilatedNoncubeSieve
+import NumberTheory.CubicMoment.Estimates.QuantitativeNoncube
+import NumberTheory.CubicMoment.Estimates.EnlargedNoncubeGap
 
 namespace OAI
 

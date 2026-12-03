@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedPermutationNative
-import computability.near_square_root.SynchronizedPermutationSeed
-import computability.near_square_root.SynchronizedPermutationDirectoryRow
+import Computability.NearSquareRoot.SynchronizedPermutationNative
+import Computability.NearSquareRoot.SynchronizedPermutationSeed
+import Computability.NearSquareRoot.SynchronizedPermutationDirectoryRow
 
 /-! # Native bit-address realization of the actual Fourier permutation row directory -/
 

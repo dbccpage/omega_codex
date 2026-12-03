@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanSamplingParameters
-import group_theory.polycyclic_recognition.geometry.FixedWeightContact
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSamplingParameters
+import GroupTheory.PolycyclicRecognition.Geometry.FixedWeightContact
 
 namespace OAI
 

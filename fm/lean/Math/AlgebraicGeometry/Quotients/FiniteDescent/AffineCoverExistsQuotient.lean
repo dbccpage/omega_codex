@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.Chart
-import algebraic_geometry.quotients.finite_descent.AffineQuotientOf
-import algebraic_geometry.quotients.finite_descent.RelationRestrictionOn
+import AlgebraicGeometry.Quotients.FiniteDescent.Chart
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineQuotientOf
+import AlgebraicGeometry.Quotients.FiniteDescent.RelationRestrictionOn
 
 /-! # Affine Cover Exists Quotient -/
 

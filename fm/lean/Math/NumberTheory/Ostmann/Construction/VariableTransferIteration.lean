@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import number_theory.ostmann.construction.TransferIteration
+import NumberTheory.Ostmann.Construction.TransferIteration
 
 namespace OAI
 

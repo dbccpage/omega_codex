@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.LogCellPartitionIntegers
+import NumberTheory.Ostmann.Arithmetic.LogCellPartitionIntegers
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.LLLNative
-import optimization.linear_programming.lattice.NativeNearestPublic
+import Optimization.LinearProgramming.Lattice.LLLNative
+import Optimization.LinearProgramming.Lattice.NativeNearestPublic
 
 /-! The exact integer nearest quotient returned by the native LLL size reduction. -/
 

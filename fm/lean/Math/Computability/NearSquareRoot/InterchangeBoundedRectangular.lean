@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeBoundedBeadRadix
-import computability.near_square_root.InterchangeBoundedCharge
-import computability.near_square_root.InterchangeBinaryBridge
+import Computability.NearSquareRoot.InterchangeBoundedBeadRadix
+import Computability.NearSquareRoot.InterchangeBoundedCharge
+import Computability.NearSquareRoot.InterchangeBinaryBridge
 
 /-! # Rectangular interchange with separate time and space bounds -/
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.JetLoopPullback
+import Geometry.SurfaceImmersion.Primitive.JetLoopPullback
 
 namespace OAI
 

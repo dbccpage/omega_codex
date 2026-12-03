@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.PrismBasis
+import CategoryTheory.Thomason.PrismBasis
 
 namespace OAI
 

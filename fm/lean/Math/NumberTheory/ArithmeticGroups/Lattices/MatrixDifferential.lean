@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.DifferentialDerivationCore
-import number_theory.arithmetic_groups.lattices.infinitesimal.CoefficientMap
+import NumberTheory.ArithmeticGroups.Lattices.DifferentialDerivationCore
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.CoefficientMap
 
 /-! # Matrix Differential -/
 

@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.SourceEvolves
-import analysis.ancient_flat.evolution.SourceResponse
+import Analysis.AncientFlat.Evolution.SourceEvolves
+import Analysis.AncientFlat.Evolution.SourceResponse
 
 namespace OAI
 noncomputable section

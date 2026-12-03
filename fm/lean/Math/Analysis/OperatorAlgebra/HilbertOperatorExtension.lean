@@ -1,5 +1,5 @@
-import analysis.nuclearity.CPWeakOperatorUltralimit
-import analysis.operator_algebra.FiniteOperatorExtension
+import Analysis.Nuclearity.CPWeakOperatorUltralimit
+import Analysis.OperatorAlgebra.FiniteOperatorExtension
 
 namespace OAI
 

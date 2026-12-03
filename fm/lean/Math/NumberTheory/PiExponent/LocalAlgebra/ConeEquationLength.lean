@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.polynomials.ConeHomogeneousEquations
+import NumberTheory.PiExponent.Polynomials.ConeHomogeneousEquations
 
 namespace OAI
 

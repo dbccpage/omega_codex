@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMAddressAffineNative
-import computability.near_square_root.InterchangeROMAddressAffineNativeRows
-import computability.near_square_root.InterchangeROMAddressBank
+import Computability.NearSquareRoot.InterchangeROMAddressAffineNative
+import Computability.NearSquareRoot.InterchangeROMAddressAffineNativeRows
+import Computability.NearSquareRoot.InterchangeROMAddressBank
 
 /-! # The affine address tests produce the physical masks of each opcode -/
 

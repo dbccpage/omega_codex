@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeDirectedIntervalPrepare
-import computability.border_vnp.RoutingISARegisterFrame
+import Computability.BorderVNP.CubeDirectedIntervalPrepare
+import Computability.BorderVNP.RoutingISARegisterFrame
 
 /-! # Actual public pointers for restoring each cell's external cable inputs
 

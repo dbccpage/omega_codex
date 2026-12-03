@@ -1,9 +1,9 @@
 import Mathlib
-import algebraic_geometry.relative_triviality.FreeCech
-import algebraic_geometry.relative_triviality.BaseChange
-import algebraic_geometry.relative_triviality.AffineSquare
-import algebraic_geometry.relative_triviality.LocallyFree
-import algebraic_geometry.relative_triviality.LaurentCech
+import AlgebraicGeometry.RelativeTriviality.FreeCech
+import AlgebraicGeometry.RelativeTriviality.BaseChange
+import AlgebraicGeometry.RelativeTriviality.AffineSquare
+import AlgebraicGeometry.RelativeTriviality.LocallyFree
+import AlgebraicGeometry.RelativeTriviality.LaurentCech
 
 namespace OAI
 

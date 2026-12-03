@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularNearSum
-import measure_theory.falconer.angular.AngularTransformSplitting
+import MeasureTheory.Falconer.Angular.AngularNearSum
+import MeasureTheory.Falconer.Angular.AngularTransformSplitting
 
 namespace OAI
 

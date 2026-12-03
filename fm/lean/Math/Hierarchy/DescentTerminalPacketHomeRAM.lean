@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMCheapCode
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

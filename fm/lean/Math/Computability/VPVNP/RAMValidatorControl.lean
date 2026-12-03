@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMSiteWork
+import Computability.VPVNP.RAMSiteWork
 
 /-!
 # The local post-call control check of Lemma 10.1

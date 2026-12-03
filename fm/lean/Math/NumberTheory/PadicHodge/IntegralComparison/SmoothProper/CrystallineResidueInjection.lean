@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.zero_level.GlobalFunctionLinear
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CechInverseLimit
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CechFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.ZeroLevel.GlobalFunctionLinear
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CechInverseLimit
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CechFiniteness
 
 /-! # Crystalline Residue Injection -/
 

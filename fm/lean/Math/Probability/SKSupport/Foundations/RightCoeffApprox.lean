@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.diffusion.FiniteFeedback
+import Probability.SKSupport.Diffusion.FiniteFeedback
 
 namespace OAI
 

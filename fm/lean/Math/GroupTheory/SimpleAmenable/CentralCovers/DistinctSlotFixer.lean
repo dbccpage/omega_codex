@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.PrivateBankWord
-import group_theory.simple_amenable.polygon_geometry.PrivateBankReserve
-import group_theory.simple_amenable.central_covers.PrivateBankFixer
+import GroupTheory.SimpleAmenable.PolygonGeometry.PrivateBankWord
+import GroupTheory.SimpleAmenable.PolygonGeometry.PrivateBankReserve
+import GroupTheory.SimpleAmenable.CentralCovers.PrivateBankFixer
 
 namespace OAI
 

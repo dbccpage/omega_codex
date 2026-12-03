@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.BilinearDiagonalBound
+import Geometry.RCD.Coordinates.BilinearDiagonalBound
 
 namespace OAI
 

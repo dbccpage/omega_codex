@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ClosedWeightedOrder
-import algebraic_geometry.resolution.blowups.ResidualCoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.ClosedWeightedOrder
+import AlgebraicGeometry.Resolution.Blowups.ResidualCoefficientTransform
 
 /-! # Marked Ideal Intersection -/
 

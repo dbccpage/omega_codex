@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ExceptionalStructuredMoment
-import number_theory.cubic_moment.estimates.FullPrimeConvolution
+import NumberTheory.CubicMoment.Estimates.ExceptionalStructuredMoment
+import NumberTheory.CubicMoment.Estimates.FullPrimeConvolution
 
 namespace OAI
 

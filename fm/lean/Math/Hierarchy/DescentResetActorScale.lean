@@ -1,5 +1,5 @@
-import hierarchy.DescentResetActorInvoice
-import hierarchy.DescentResetActorCalendar
+import Hierarchy.DescentResetActorInvoice
+import Hierarchy.DescentResetActorCalendar
 
 namespace OAI
 /-! Only the local actor-arity polynomial and the numerical program roster multiply

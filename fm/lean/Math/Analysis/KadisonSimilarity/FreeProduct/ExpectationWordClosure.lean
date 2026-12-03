@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.TracialExpectations
+import Analysis.KadisonSimilarity.Tracial.TracialExpectations
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.vpvnp.MacaulayAppendedPower
+import Computability.VPVNP.MacaulayAppendedPower
 
 /-! # Complete physical Macaulay read for a coordinate-pin row
 

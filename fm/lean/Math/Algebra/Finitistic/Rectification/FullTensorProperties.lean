@@ -1,6 +1,6 @@
-import algebra.finitistic.bimodule.BimoduleTensorUnderlying
-import algebra.finitistic.rectification.TotalFinite
-import algebra.finitistic.rectification.InducedRectification
+import Algebra.Finitistic.Bimodule.BimoduleTensorUnderlying
+import Algebra.Finitistic.Rectification.TotalFinite
+import Algebra.Finitistic.Rectification.InducedRectification
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticGrowthDivisorBudget
-import number_theory.ostmann.quadratic.QuadraticTransformedComparison
-import number_theory.ostmann.quadratic.QuadraticSieveWeight
+import NumberTheory.Ostmann.Quadratic.QuadraticGrowthDivisorBudget
+import NumberTheory.Ostmann.Quadratic.QuadraticTransformedComparison
+import NumberTheory.Ostmann.Quadratic.QuadraticSieveWeight
 
 namespace OAI
 

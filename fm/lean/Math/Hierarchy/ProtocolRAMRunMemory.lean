@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalExactRun
+import ThreeFlat.RAM.PhysicalExactRun
 
 namespace OAI
 /-! # Reading the deterministic memory image of an executable procedure -/

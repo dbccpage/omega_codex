@@ -1,8 +1,8 @@
-import computability.unique_games.reduction.ActualCompleteness
-import computability.unique_games.reduction.FinalParametersLemmas
-import computability.unique_games.reduction.GapSemanticsLemmas
-import computability.unique_games.reduction.IncidenceProbabilityLemmas
-import computability.unique_games.reduction.TableReduction
+import Computability.UniqueGames.Reduction.ActualCompleteness
+import Computability.UniqueGames.Reduction.FinalParametersLemmas
+import Computability.UniqueGames.Reduction.GapSemanticsLemmas
+import Computability.UniqueGames.Reduction.IncidenceProbabilityLemmas
+import Computability.UniqueGames.Reduction.TableReduction
 
 namespace OAI
 

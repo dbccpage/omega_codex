@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSeedOriginalNode
-import hierarchy.DescentTerminalSeedRoleWords
+import Hierarchy.DescentDatedSeedOriginalNode
+import Hierarchy.DescentTerminalSeedRoleWords
 
 namespace OAI
 /-! # The affine range at each original word after the initial site permutation -/

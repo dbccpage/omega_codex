@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.LocalPrefixCover
-import measure_theory.falconer.incidence.BlockChordRegularity
+import MeasureTheory.Falconer.Geometry.LocalPrefixCover
+import MeasureTheory.Falconer.Incidence.BlockChordRegularity
 
 namespace OAI
 

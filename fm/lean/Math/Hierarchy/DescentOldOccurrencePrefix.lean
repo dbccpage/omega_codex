@@ -1,6 +1,6 @@
-import hierarchy.DescentMatchedPairGraph
-import hierarchy.DescentOldOccurrenceRank
-import hierarchy.DescentOrderedOffsetTable
+import Hierarchy.DescentMatchedPairGraph
+import Hierarchy.DescentOldOccurrenceRank
+import Hierarchy.DescentOrderedOffsetTable
 
 namespace OAI
 /-! # Locating each source site in a real thin pack and each thick destination -/

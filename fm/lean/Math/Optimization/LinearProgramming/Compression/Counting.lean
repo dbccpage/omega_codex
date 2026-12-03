@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.Determinants
+import Optimization.LinearProgramming.Compression.Determinants
 import Mathlib.Algebra.MvPolynomial.Degrees
 import Mathlib.Algebra.MvPolynomial.Eval
 import Mathlib.Data.Fintype.Powerset

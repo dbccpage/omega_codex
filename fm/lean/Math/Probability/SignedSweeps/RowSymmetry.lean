@@ -1,5 +1,5 @@
-import probability.signed_sweeps.BudgetAbsorption
-import probability.signed_sweeps.ColumnSubgroup
+import Probability.SignedSweeps.BudgetAbsorption
+import Probability.SignedSweeps.ColumnSubgroup
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.bounded.LevelPresheafNaturality
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
-import number_theory.padic_hodge.integral_comparison.bounded_level.FrameSheaves
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.LevelPresheafNaturality
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.FrameSheaves
 
 /-! # Level Sheaf Naturality -/
 

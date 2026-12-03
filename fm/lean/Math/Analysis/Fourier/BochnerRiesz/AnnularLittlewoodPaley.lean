@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.AnnularKernel
-import analysis.fourier.square_function.LittlewoodPaley
+import Analysis.Fourier.BochnerRiesz.AnnularKernel
+import Analysis.Fourier.SquareFunction.LittlewoodPaley
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.numerics.BaseVariation
+import Probability.LogConcave.Numerics.BaseVariation
 
 namespace OAI
 

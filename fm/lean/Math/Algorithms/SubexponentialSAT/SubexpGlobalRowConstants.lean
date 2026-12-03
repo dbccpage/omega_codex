@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpGlobalRowPacking
-import algorithms.subexponential_sat.SubexpGlobalRowEvaluation
-import algorithms.subexponential_sat.SubexpRowExpression
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpGlobalRowPacking
+import Algorithms.SubexponentialSAT.SubexpGlobalRowEvaluation
+import Algorithms.SubexponentialSAT.SubexpRowExpression
 
 namespace OAI.Algorithms
 

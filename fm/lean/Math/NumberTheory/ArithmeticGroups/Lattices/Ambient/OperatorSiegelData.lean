@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.VolumeMatrixOperatorLift
-import number_theory.arithmetic_groups.lattices.compact.TriangularConjugates
+import NumberTheory.ArithmeticGroups.Lattices.VolumeMatrixOperatorLift
+import NumberTheory.ArithmeticGroups.Lattices.Compact.TriangularConjugates
 
 /-! # Operator Siegel Data -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.Model
+import Computability.BorderVNP.Model
 import Mathlib.Algebra.MvPolynomial.Funext
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 

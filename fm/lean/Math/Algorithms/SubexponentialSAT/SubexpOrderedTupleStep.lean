@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpOrderedTupleData
-import algorithms.subexponential_sat.SubexpNormalizeProgram
-import algorithms.subexponential_sat.subexp.BlockSearchPreparation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpOrderedTupleData
+import Algorithms.SubexponentialSAT.SubexpNormalizeProgram
+import Algorithms.SubexponentialSAT.Subexp.BlockSearchPreparation
 
 namespace OAI.Algorithms
 

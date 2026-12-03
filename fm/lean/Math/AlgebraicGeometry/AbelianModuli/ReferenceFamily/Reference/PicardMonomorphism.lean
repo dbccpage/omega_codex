@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.DualPicardInjectivity
-import algebraic_geometry.abelian_moduli.reference_family.reference_intrinsic.ChernPairing
-import representation_theory.theta.geometric.ArbitraryTestPicardInjectivity
-import representation_theory.theta.geometric.ParameterizedHomogeneousPicard
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.DualPicardInjectivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceIntrinsic.ChernPairing
+import RepresentationTheory.Theta.Geometric.ArbitraryTestPicardInjectivity
+import RepresentationTheory.Theta.Geometric.ParameterizedHomogeneousPicard
 
 /-! # Picard Monomorphism -/
 

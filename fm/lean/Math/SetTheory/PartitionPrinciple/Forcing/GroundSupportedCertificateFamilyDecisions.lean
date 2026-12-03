@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundMainFinalSupportedCertificateFamilies
+import SetTheory.PartitionPrinciple.Forcing.GroundMainFinalSupportedCertificateFamilies
 
 namespace OAI
 

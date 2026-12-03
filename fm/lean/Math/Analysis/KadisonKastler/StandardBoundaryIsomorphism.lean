@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ProductBoundaryIntertwiner
-import analysis.kadison_kastler.AEBoundaryDiagonal
-import analysis.kadison_kastler.StandardTraceInvariants
+import Analysis.KadisonKastler.ProductBoundaryIntertwiner
+import Analysis.KadisonKastler.AEBoundaryDiagonal
+import Analysis.KadisonKastler.StandardTraceInvariants
 
 namespace OAI
 

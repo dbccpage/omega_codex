@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.NeutralSubordinateObservation
-import number_theory.duke_prime_degree.entropy.NeutralNameCovers
+import NumberTheory.DukePrimeDegree.Entropy.NeutralSubordinateObservation
+import NumberTheory.DukePrimeDegree.Entropy.NeutralNameCovers
 
 namespace OAI
 

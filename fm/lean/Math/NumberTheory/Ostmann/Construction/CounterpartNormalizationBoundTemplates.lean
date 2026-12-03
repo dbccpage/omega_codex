@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryProductWindowsTemplates
+import NumberTheory.Ostmann.Arithmetic.HistoryProductWindowsTemplates
 
 namespace OAI
 

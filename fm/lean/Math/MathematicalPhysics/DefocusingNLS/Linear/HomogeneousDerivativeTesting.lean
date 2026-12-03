@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalDerivative
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalDerivative
 import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
 import Mathlib.Data.Fin.Rev
 

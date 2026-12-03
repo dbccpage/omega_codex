@@ -1,4 +1,4 @@
-import geometry.rcd.transport.FirstOrderDistanceDistortion
+import Geometry.RCD.Transport.FirstOrderDistanceDistortion
 
 namespace OAI
 

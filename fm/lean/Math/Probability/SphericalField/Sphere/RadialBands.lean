@@ -1,7 +1,7 @@
 import Mathlib
-import probability.spherical_field.perceptron.TimeLaw
-import probability.spherical_field.sphere.Invariance
-import probability.spherical_field.sphere.RadialDensity
+import Probability.SphericalField.Perceptron.TimeLaw
+import Probability.SphericalField.Sphere.Invariance
+import Probability.SphericalField.Sphere.RadialDensity
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.calculus.smooth_extension.ExtensionInfinityChart
-import analysis.calculus.smooth_extension.ExtensionInfinityLocal
-import analysis.pde.elliptic.calculus.SmoothCoordinateChart
-import analysis.pde.elliptic.PeriodicChartCoverage
+import Analysis.Calculus.SmoothExtension.ExtensionInfinityChart
+import Analysis.Calculus.SmoothExtension.ExtensionInfinityLocal
+import Analysis.PDE.Elliptic.Calculus.SmoothCoordinateChart
+import Analysis.PDE.Elliptic.PeriodicChartCoverage
 
 /-! A genuine global C∞ extension from a smooth regular closed sublevel. -/
 noncomputable section

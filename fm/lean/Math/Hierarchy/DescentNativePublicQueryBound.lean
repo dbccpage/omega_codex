@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateTreeEdgeBudget
-import hierarchy.DescentFallbackMixedQueryBound
-import hierarchy.DescentResetRosterFunctions
+import Hierarchy.DescentPrivateTreeEdgeBudget
+import Hierarchy.DescentFallbackMixedQueryBound
+import Hierarchy.DescentResetRosterFunctions
 
 namespace OAI
 /-! # Signed public query room for the physical fallback and rotor menu -/

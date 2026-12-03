@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.process.PhysicalBatchLaw
-import combinatorics.k_median.sparse.SparseFiltered
-import combinatorics.k_median.sparse.SparseMixture
+import Combinatorics.KMedian.Process.PhysicalBatchLaw
+import Combinatorics.KMedian.Sparse.SparseFiltered
+import Combinatorics.KMedian.Sparse.SparseMixture
 
 namespace OAI
 

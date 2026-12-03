@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.SpinPriorRestrictedEntropyLimit
-import probability.invariant_ising.fields.SpinPriorPhysicalPressure
+import Probability.InvariantIsing.Fields.SpinPriorRestrictedEntropyLimit
+import Probability.InvariantIsing.Fields.SpinPriorPhysicalPressure
 
 namespace OAI
 

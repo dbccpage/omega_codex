@@ -1,8 +1,8 @@
-import algebra.auslander_reiten.fibers.ExplicitBimoduleProjective
-import algebra.auslander_reiten.tensor.TwistedEnvelopingProjective
-import algebra.auslander_reiten.coordinates.FiniteTensorComparisonEquiv
-import algebra.auslander_reiten.hom_complex.FullHomCompositionLinear
-import algebra.auslander_reiten.fibers.FiberFullHomCoordinates
+import Algebra.AuslanderReiten.Fibers.ExplicitBimoduleProjective
+import Algebra.AuslanderReiten.Tensor.TwistedEnvelopingProjective
+import Algebra.AuslanderReiten.Coordinates.FiniteTensorComparisonEquiv
+import Algebra.AuslanderReiten.HomComplex.FullHomCompositionLinear
+import Algebra.AuslanderReiten.Fibers.FiberFullHomCoordinates
 
 namespace OAI
 

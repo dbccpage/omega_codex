@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.dynamics.WeightedBathDefinitions
+import Probability.LatticeSurface.Dynamics.WeightedBathDefinitions
 
 namespace OAI
 

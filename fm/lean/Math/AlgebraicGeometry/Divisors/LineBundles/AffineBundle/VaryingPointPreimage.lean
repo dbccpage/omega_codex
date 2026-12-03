@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_bundle.ClopenPointPreimage
-import algebraic_geometry.divisors.line_bundles.affine_bundle.FiberRankOpen
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.ClopenPointPreimage
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.FiberRankOpen
 
 /-! # Varying Point Preimage -/
 

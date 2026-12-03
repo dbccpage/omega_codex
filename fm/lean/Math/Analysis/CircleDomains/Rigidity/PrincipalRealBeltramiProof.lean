@@ -1,9 +1,9 @@
-import analysis.circle_domains.rigidity.RealBeltramiL2Reduction
-import analysis.circle_domains.sobolev.PrincipalSmoothLimit
-import analysis.circle_domains.rigidity.PrincipalPhysicalWitness
-import analysis.circle_domains.sobolev.ExteriorCoefficientAreaProof
-import analysis.circle_domains.topology.PlanarSchoenfliesProof
-import analysis.circle_domains.topology.FiniteCircleGreenProof
+import Analysis.CircleDomains.Rigidity.RealBeltramiL2Reduction
+import Analysis.CircleDomains.Sobolev.PrincipalSmoothLimit
+import Analysis.CircleDomains.Rigidity.PrincipalPhysicalWitness
+import Analysis.CircleDomains.Sobolev.ExteriorCoefficientAreaProof
+import Analysis.CircleDomains.Topology.PlanarSchoenfliesProof
+import Analysis.CircleDomains.Topology.FiniteCircleGreenProof
 
 namespace OAI
 

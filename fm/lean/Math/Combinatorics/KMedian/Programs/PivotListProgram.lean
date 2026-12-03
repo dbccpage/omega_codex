@@ -1,10 +1,10 @@
 import Mathlib
-import combinatorics.k_median.compression.ComputedPivot
-import combinatorics.k_median.binary.BinaryListIndex
-import combinatorics.k_median.binary.BinaryListZip
-import combinatorics.k_median.compression.GaussianListOperations
-import combinatorics.k_median.compression.IntegerListProgram
-import combinatorics.k_median.optimization.LPMinimumSelection
+import Combinatorics.KMedian.Compression.ComputedPivot
+import Combinatorics.KMedian.Binary.BinaryListIndex
+import Combinatorics.KMedian.Binary.BinaryListZip
+import Combinatorics.KMedian.Compression.GaussianListOperations
+import Combinatorics.KMedian.Compression.IntegerListProgram
+import Combinatorics.KMedian.Optimization.LPMinimumSelection
 
 namespace OAI
 

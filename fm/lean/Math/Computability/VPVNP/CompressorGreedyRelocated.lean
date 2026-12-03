@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordGreedyDirectory
-import computability.vpvnp.CompressorRecordsSchedule
-import computability.vpvnp.PrimedCounterRename
+import Computability.VPVNP.CompressorRecordGreedyDirectory
+import Computability.VPVNP.CompressorRecordsSchedule
+import Computability.VPVNP.PrimedCounterRename
 
 /-!
 # Greedy preparation from an active scheduler frame

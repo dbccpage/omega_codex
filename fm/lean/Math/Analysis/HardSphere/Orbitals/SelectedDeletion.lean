@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.FreePathExpectation
-import analysis.hard_sphere.geometry.PathPermutation
+import Analysis.HardSphere.Geometry.FreePathExpectation
+import Analysis.HardSphere.Geometry.PathPermutation
 
 namespace OAI
 

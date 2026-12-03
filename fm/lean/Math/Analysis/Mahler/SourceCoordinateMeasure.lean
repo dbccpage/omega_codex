@@ -1,1 +1,1 @@
-import analysis.mahler.ComplexCoordinates
+import Analysis.Mahler.ComplexCoordinates

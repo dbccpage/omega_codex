@@ -1,9 +1,9 @@
-import algebraic_geometry.hilbert_scheme.presentations.ValuationClosureFunction
-import algebraic_geometry.hilbert_scheme.presentations.ValuationClosureRelations
-import algebraic_geometry.hilbert_scheme.presentations.ContractedIdealSaturation
-import algebraic_geometry.hilbert_scheme.presentations.flat.DegreeFieldGeneration
-import algebraic_geometry.hilbert_scheme.presentations.finite.DegreeGeneratedIdeal
-import algebraic_geometry.hilbert_scheme.presentations.SaturatedTailReconstruction
+import AlgebraicGeometry.HilbertScheme.Presentations.ValuationClosureFunction
+import AlgebraicGeometry.HilbertScheme.Presentations.ValuationClosureRelations
+import AlgebraicGeometry.HilbertScheme.Presentations.ContractedIdealSaturation
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.DegreeFieldGeneration
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.DegreeGeneratedIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.SaturatedTailReconstruction
 
 /-! # Valuation Closure Generation -/
 

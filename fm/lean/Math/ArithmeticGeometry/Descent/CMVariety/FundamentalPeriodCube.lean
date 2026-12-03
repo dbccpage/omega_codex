@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.ContinuousPeriodBasis
+import ArithmeticGeometry.Descent.CMVariety.ContinuousPeriodBasis
 import Mathlib.Topology.Compactness.Compact
 
 /-! # Fundamental Period Cube -/

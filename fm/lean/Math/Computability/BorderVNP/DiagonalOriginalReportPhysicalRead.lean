@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalAttainedReportOperands
-import computability.border_vnp.DiagonalOriginalOwnersAtEmission
-import computability.border_vnp.DiagonalRegisteredDeclaredOwnerRead
-import computability.border_vnp.DiagonalRegisteredFundedRead
+import Computability.BorderVNP.DiagonalAttainedReportOperands
+import Computability.BorderVNP.DiagonalOriginalOwnersAtEmission
+import Computability.BorderVNP.DiagonalRegisteredDeclaredOwnerRead
+import Computability.BorderVNP.DiagonalRegisteredFundedRead
 
 /-! # Funding a cell report with its returned allocation and owner -/
 

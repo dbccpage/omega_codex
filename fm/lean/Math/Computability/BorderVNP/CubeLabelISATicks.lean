@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeLabelISAProgram
-import computability.border_vnp.CubeMeanClock
+import Computability.BorderVNP.CubeLabelISAProgram
+import Computability.BorderVNP.CubeMeanClock
 
 /-! # Closed sparse tick count for the public label pass
 

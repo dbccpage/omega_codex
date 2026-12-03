@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.SynchronizedCorrectionBudget
-import combinatorics.progressions.polynomial.RealReducedSquarePolynomial
+import Combinatorics.Progressions.Dynamics.SynchronizedCorrectionBudget
+import Combinatorics.Progressions.Polynomial.RealReducedSquarePolynomial
 
 namespace OAI
 

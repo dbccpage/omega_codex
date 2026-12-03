@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.sqrt_log_space.FactorArithmeticProgram
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorBoundsPolynomial
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorValue
-import algorithms.subexponential_sat.sqrt_log_space.FactorEnvironment
-import algorithms.subexponential_sat.sqrt_log_space.FactorProductSpace
-import algorithms.subexponential_sat.BitProgramSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorArithmeticProgram
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorBoundsPolynomial
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorValue
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorEnvironment
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorProductSpace
+import Algorithms.SubexponentialSAT.BitProgramSpace
 
 /-! Immediate correction specialization keeps every factor dictionary over the
 empty formal-variable support. The retained key capacity is polynomial u*J.

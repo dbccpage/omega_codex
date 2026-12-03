@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.FixedChartBounds
-import measure_theory.falconer.estimates.QuadraticBudget
+import MeasureTheory.Falconer.Geometry.FixedChartBounds
+import MeasureTheory.Falconer.Estimates.QuadraticBudget
 
 namespace OAI
 

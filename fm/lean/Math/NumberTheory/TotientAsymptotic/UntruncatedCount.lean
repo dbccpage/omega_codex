@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.UntruncatedRemainder
-import number_theory.totient_asymptotic.LargestPrimeCount
+import NumberTheory.TotientAsymptotic.UntruncatedRemainder
+import NumberTheory.TotientAsymptotic.LargestPrimeCount
 
 namespace OAI
 

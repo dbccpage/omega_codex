@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.IntrinsicGroupDynkin
-import group_theory.polycyclic_recognition.algebra.NilpotentPublishedInputs
+import GroupTheory.PolycyclicRecognition.Algebra.IntrinsicGroupDynkin
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentPublishedInputs
 
 namespace OAI
 

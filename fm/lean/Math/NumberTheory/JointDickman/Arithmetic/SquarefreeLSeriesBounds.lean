@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.SquarefreeEulerFactorization
-import number_theory.joint_dickman.arithmetic.SquarefreeEulerBound
-import number_theory.joint_dickman.analysis.ZetaContourBounds
+import NumberTheory.JointDickman.Arithmetic.SquarefreeEulerFactorization
+import NumberTheory.JointDickman.Arithmetic.SquarefreeEulerBound
+import NumberTheory.JointDickman.Analysis.ZetaContourBounds
 
 namespace OAI
 

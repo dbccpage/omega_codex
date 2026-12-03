@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalDecodedGuardedPackets
+import Computability.BorderVNP.DiagonalDecodedGuardedPackets
 
 /-! # Completed packets on an already installed history decoder -/
 

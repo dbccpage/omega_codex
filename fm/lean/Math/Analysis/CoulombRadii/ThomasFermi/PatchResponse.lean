@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.thomas_fermi.TFOscillation
+import Analysis.CoulombRadii.ThomasFermi.TFOscillation
 
 namespace OAI
 

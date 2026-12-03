@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.finite.CoefficientLimit
-import algebraic_geometry.abelian_moduli.reference_family.inverse_limit.FrameCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.CoefficientLimit
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.InverseLimit.FrameCover
 import Mathlib.AlgebraicGeometry.Noetherian
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Over

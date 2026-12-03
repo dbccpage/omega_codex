@@ -1,4 +1,4 @@
-import computability.integer_multiplication.fourier.Line
+import Computability.IntegerMultiplication.Fourier.Line
 
 /-! Pointwise ("max") norms, often without the need to pack together maxima. -/
 

@@ -1,6 +1,6 @@
-import geometry.rcd.metric.LocalizedLimitNorm
-import geometry.rcd.metric.BallL2Exhaustion
-import geometry.rcd.sobolev.NestedBallCutoff
+import Geometry.RCD.Metric.LocalizedLimitNorm
+import Geometry.RCD.Metric.BallL2Exhaustion
+import Geometry.RCD.Sobolev.NestedBallCutoff
 
 namespace OAI
 

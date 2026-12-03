@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.Packing
+import GroupTheory.PolycyclicRecognition.Analysis.Packing
 import Mathlib.GroupTheory.Nilpotent
 import Mathlib.GroupTheory.Index
 import Mathlib.GroupTheory.Finiteness

@@ -1,7 +1,7 @@
-import computability.perfect_completeness.construction.OriginalChildBlockProducts
-import computability.perfect_completeness.construction.SourceQuestionOrderLemmas
-import computability.perfect_completeness.sampling.BucketUniformLemmas
-import computability.perfect_completeness.sampling.WholeArraySampler
+import Computability.PerfectCompleteness.Construction.OriginalChildBlockProducts
+import Computability.PerfectCompleteness.Construction.SourceQuestionOrderLemmas
+import Computability.PerfectCompleteness.Sampling.BucketUniformLemmas
+import Computability.PerfectCompleteness.Sampling.WholeArraySampler
 
 namespace OAI
 

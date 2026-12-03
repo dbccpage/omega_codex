@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.MotifArguments
-import computability.multitape_weak_eth.TerminalProgram
+import Computability.MultitapeWeakETH.MotifArguments
+import Computability.MultitapeWeakETH.TerminalProgram
 
 /-! # A fixed polynomial-time tape program for the grouped motif lookup -/
 

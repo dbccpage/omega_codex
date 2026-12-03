@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.dictionary.InverseRawGeometry
-import number_theory.dirichlet_l.dictionary.InverseRawRadial
-import number_theory.dirichlet_l.inversion.InitialExcludedElement
-import number_theory.dirichlet_l.inversion.InitialExcludedOverlap
+import NumberTheory.DirichletL.Dictionary.InverseRawGeometry
+import NumberTheory.DirichletL.Dictionary.InverseRawRadial
+import NumberTheory.DirichletL.Inversion.InitialExcludedElement
+import NumberTheory.DirichletL.Inversion.InitialExcludedOverlap
 
 namespace OAI
 

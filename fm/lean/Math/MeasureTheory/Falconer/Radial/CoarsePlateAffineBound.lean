@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.TruncatedDyadicBound
-import measure_theory.falconer.radial.CoarsePlateFilter
+import MeasureTheory.Falconer.Estimates.TruncatedDyadicBound
+import MeasureTheory.Falconer.Radial.CoarsePlateFilter
 
 namespace OAI
 

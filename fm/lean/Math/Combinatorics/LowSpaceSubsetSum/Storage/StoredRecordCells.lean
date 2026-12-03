@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.storage.StoredMaskCells
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredMaskCells
 
 namespace OAI
 

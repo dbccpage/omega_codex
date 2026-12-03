@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.prime_rows.MarkedCoordinates
-import number_theory.dirichlet_l.prime_rows.Agreement
-import number_theory.dirichlet_l.detector.HighRowsSelectedActual
-import number_theory.dirichlet_l.detector.HighRowsSelectedRamified
+import NumberTheory.DirichletL.PrimeRows.MarkedCoordinates
+import NumberTheory.DirichletL.PrimeRows.Agreement
+import NumberTheory.DirichletL.Detector.HighRowsSelectedActual
+import NumberTheory.DirichletL.Detector.HighRowsSelectedRamified
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.quotient.NullIdeal
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Quotient.NullIdeal
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.PrincipalFiberDensity
+import ArithmeticGeometry.Models.SpreadingOut.PrincipalFiberDensity
 
 /-! # Principal Density Shrink -/
 

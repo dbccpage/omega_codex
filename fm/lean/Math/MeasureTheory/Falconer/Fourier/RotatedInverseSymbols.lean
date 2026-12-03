@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.MaskJetIsometry
-import measure_theory.falconer.angular.InverseAngularSymbol
-import measure_theory.falconer.fourier.BaseJetAmplitude
+import MeasureTheory.Falconer.Fourier.MaskJetIsometry
+import MeasureTheory.Falconer.Angular.InverseAngularSymbol
+import MeasureTheory.Falconer.Fourier.BaseJetAmplitude
 
 namespace OAI
 

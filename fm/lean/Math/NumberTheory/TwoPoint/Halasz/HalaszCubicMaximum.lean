@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszCubicLaplace
+import NumberTheory.TwoPoint.Halasz.HalaszCubicLaplace
 
 namespace OAI
 

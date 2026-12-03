@@ -1,4 +1,4 @@
-import geometry.hirsch.CutMass
+import Geometry.Hirsch.CutMass
 
 noncomputable section
 

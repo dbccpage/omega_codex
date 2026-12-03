@@ -1,6 +1,6 @@
-import hierarchy.DescentSignedStageFormat
-import hierarchy.DescentSignedFeedPolynomial
-import hierarchy.DescentDonorExponentBounds
+import Hierarchy.DescentSignedStageFormat
+import Hierarchy.DescentSignedFeedPolynomial
+import Hierarchy.DescentDonorExponentBounds
 
 namespace OAI
 /-! # Uniform packing and signed instruction rates at every ordinary date -/

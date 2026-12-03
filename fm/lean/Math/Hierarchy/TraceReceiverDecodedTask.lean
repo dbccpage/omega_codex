@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverIssuedCommands
-import three_flat.ram.HistoryJoinWords
+import Hierarchy.TraceReceiverIssuedCommands
+import ThreeFlat.RAM.HistoryJoinWords
 
 namespace OAI
 /-! # Numerical child/parent records identify every field of the emitted terminal command -/

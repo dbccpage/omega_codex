@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.FiniteLieNorm
-import group_theory.polycyclic_recognition.algebra.DynkinWords
+import GroupTheory.PolycyclicRecognition.Geometry.FiniteLieNorm
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinWords
 import Mathlib.Algebra.MvPolynomial.Eval
 
 namespace OAI

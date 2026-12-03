@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.divided_power.PushoutLift
+import NumberTheory.PadicHodge.IntegralComparison.DividedPower.PushoutLift
 
 /-! # Pushout Ext -/
 

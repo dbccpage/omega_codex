@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedSixBirths
-import hierarchy.DescentPackedMatchPhysicalOrder
-import hierarchy.DescentLayoutRows
+import Hierarchy.DescentPackedSixBirths
+import Hierarchy.DescentPackedMatchPhysicalOrder
+import Hierarchy.DescentLayoutRows
 
 namespace OAI
 /-! # The two layout totals in the actual packed birth shelf -/

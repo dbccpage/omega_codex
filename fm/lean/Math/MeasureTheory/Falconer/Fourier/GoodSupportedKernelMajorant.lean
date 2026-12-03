@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.PositiveDistanceOriginalSpatial
+import MeasureTheory.Falconer.Estimates.PositiveDistanceOriginalSpatial
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 namespace OAI

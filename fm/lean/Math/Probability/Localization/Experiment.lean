@@ -1,4 +1,4 @@
-import probability.localization.Model
+import Probability.Localization.Model
 
 namespace OAI
 

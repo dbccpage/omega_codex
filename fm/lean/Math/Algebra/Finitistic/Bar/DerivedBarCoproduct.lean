@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.DerivedCountCoproduct
-import algebra.finitistic.bar.TensorModel
+import Algebra.Finitistic.Bar.DerivedCountCoproduct
+import Algebra.Finitistic.Bar.TensorModel
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits TensorProduct TrivSqZeroExt

@@ -1,4 +1,4 @@
-import analysis.operator_algebra.StandardMinimalMultiplication
+import Analysis.OperatorAlgebra.StandardMinimalMultiplication
 
 namespace OAI
 

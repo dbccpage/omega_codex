@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.CalabiConnection
-import geometry.prescribed_potential.MetricQuasilinearEquation
-import geometry.prescribed_potential.PrincipalComponents
-import geometry.prescribed_potential.QuasilinearJetBasics
+import Geometry.PrescribedPotential.CalabiConnection
+import Geometry.PrescribedPotential.MetricQuasilinearEquation
+import Geometry.PrescribedPotential.PrincipalComponents
+import Geometry.PrescribedPotential.QuasilinearJetBasics
 
 namespace OAI
 

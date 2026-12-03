@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.ScalarPsi
+import Analysis.MatrixSigning.Arithmetic.ScalarPsi
 
 namespace OAI
 

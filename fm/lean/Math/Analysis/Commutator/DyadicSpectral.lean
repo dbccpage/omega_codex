@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.SpectralCutoff
+import Analysis.Commutator.SpectralCutoff
 
 namespace OAI
 

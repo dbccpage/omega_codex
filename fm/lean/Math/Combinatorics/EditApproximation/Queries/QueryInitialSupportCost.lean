@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryCellStateCost
-import combinatorics.edit_approximation.queries.QueryOnlineKeyCost
+import Combinatorics.EditApproximation.Queries.QueryCellStateCost
+import Combinatorics.EditApproximation.Queries.QueryOnlineKeyCost
 
 namespace OAI
 

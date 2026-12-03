@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeGroupChargeRoom
-import computability.border_vnp.CubePhysicalPaddingPublic
+import Computability.BorderVNP.CubeGroupChargeRoom
+import Computability.BorderVNP.CubePhysicalPaddingPublic
 
 /-! # One physical packet reservation for every terminal history -/
 

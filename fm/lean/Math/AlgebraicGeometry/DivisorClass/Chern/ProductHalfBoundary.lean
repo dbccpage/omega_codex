@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.axis.ProductCycle
-import algebraic_geometry.divisor_class.chern.HalfProductChain
-import algebraic_topology.duality.poincare.RationalHomologyMayerVietoris
+import AlgebraicGeometry.DivisorClass.Chern.Axis.ProductCycle
+import AlgebraicGeometry.DivisorClass.Chern.HalfProductChain
+import AlgebraicTopology.Duality.Poincare.RationalHomologyMayerVietoris
 
 /-! # Product Half Boundary -/
 

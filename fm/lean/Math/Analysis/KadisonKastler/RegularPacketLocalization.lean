@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularPacketCoefficients
-import analysis.kadison_kastler.DiagonalLocality
+import Analysis.KadisonKastler.RegularPacketCoefficients
+import Analysis.KadisonKastler.DiagonalLocality
 import Mathlib.MeasureTheory.Group.Prod
 import Mathlib.MeasureTheory.Group.Integral
 

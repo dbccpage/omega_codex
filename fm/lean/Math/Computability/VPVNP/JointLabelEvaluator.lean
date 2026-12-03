@@ -1,5 +1,5 @@
-import computability.vpvnp.JointLabelBounds
-import computability.vpvnp.LabelEvaluator
+import Computability.VPVNP.JointLabelBounds
+import Computability.VPVNP.LabelEvaluator
 
 /-!
 # Applying the finite-algebra evaluator to the small-circuit label equations

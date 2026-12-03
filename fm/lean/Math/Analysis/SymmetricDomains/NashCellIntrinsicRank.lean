@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.ComplexTangentRankAlternative
-import analysis.symmetric_domains.NashCellLowRank
-import analysis.symmetric_domains.ChartDimensionLeCoordinate
+import Analysis.SymmetricDomains.ComplexTangentRankAlternative
+import Analysis.SymmetricDomains.NashCellLowRank
+import Analysis.SymmetricDomains.ChartDimensionLeCoordinate
 
 namespace OAI
 

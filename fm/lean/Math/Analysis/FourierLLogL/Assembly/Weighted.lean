@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.assembly.Verdict
-import analysis.fourier_l_log_l.procedure.Rare
+import Analysis.FourierLLogL.Assembly.Verdict
+import Analysis.FourierLLogL.Procedure.Rare
 /-! # The uniform output path -/
 
 open Function Set Filter

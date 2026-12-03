@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteOutputStack
-import computability.border_vnp.TeamContractionReplay
+import Computability.BorderVNP.FiniteOutputStack
+import Computability.BorderVNP.TeamContractionReplay
 
 /-! # Exact field-valued replay leaves
 

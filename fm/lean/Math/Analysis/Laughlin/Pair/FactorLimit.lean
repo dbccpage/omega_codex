@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.Data.Nat.Factorial.BigOperators
-import analysis.laughlin.pair.Conjugation
+import Analysis.Laughlin.Pair.Conjugation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.AffineCoefficientObjects
+import ArithmeticGeometry.Descent.CMVariety.AffineCoefficientObjects
 
 /-! # Coefficient Object Base Change -/
 

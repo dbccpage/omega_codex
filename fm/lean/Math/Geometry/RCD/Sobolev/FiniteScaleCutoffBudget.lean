@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CutoffErrorLocalization
-import geometry.rcd.coordinates.FiniteNormalizerGrowth
+import Geometry.RCD.Sobolev.CutoffErrorLocalization
+import Geometry.RCD.Coordinates.FiniteNormalizerGrowth
 
 namespace OAI
 

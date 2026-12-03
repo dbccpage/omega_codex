@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.Parameters
-import algebraic_geometry.pel_moduli.cm_points.LocalPadic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.QadicModelMap
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Parameters
+import AlgebraicGeometry.PELModuli.CMPoints.LocalPadic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.QadicModelMap
 
 /-! # Compatible Qadic Choice -/
 

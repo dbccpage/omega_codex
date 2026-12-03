@@ -1,5 +1,5 @@
-import category_theory.thomason.simplicial.FaceSimplexLift
-import category_theory.thomason.simplicial.FiniteRelativeRealizationLifting
+import CategoryTheory.Thomason.Simplicial.FaceSimplexLift
+import CategoryTheory.Thomason.Simplicial.FiniteRelativeRealizationLifting
 
 namespace OAI
 

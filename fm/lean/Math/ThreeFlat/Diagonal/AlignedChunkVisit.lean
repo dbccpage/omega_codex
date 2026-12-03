@@ -1,5 +1,5 @@
-import three_flat.diagonal.AlignedChunks
-import three_flat.diagonal.TickChronology
+import ThreeFlat.Diagonal.AlignedChunks
+import ThreeFlat.Diagonal.TickChronology
 
 namespace OAI
 /-! # The alternating half and low chunk of the native chronological clock -/

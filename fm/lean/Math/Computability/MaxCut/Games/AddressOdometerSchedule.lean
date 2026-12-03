@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.MachineTupleOdometer
-import computability.max_cut.machines.CanonicalBodyMachine
+import Computability.MaxCut.Machines.MachineTupleOdometer
+import Computability.MaxCut.Machines.CanonicalBodyMachine
 
 namespace OAI
 

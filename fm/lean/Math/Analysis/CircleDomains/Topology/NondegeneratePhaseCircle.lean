@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.UnitCircleIdentityGerm
-import analysis.circle_domains.uniformization.MarkedJointPhaseLimit
+import Analysis.CircleDomains.Reflection.UnitCircleIdentityGerm
+import Analysis.CircleDomains.Uniformization.MarkedJointPhaseLimit
 
 namespace OAI
 

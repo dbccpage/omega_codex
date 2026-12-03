@@ -1,5 +1,5 @@
-import analysis.operator_algebra.IntertwinerCommutantCP
-import analysis.nuclearity.MinimalRightCPMap
+import Analysis.OperatorAlgebra.IntertwinerCommutantCP
+import Analysis.Nuclearity.MinimalRightCPMap
 
 namespace OAI
 

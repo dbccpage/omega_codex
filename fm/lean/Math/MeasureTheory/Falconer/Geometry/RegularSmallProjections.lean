@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.PlanarGraphBudgetApplication
-import measure_theory.falconer.estimates.PlanarWeakParameters
-import measure_theory.falconer.geometry.CommonProjectionLosses
+import MeasureTheory.Falconer.Graphs.PlanarGraphBudgetApplication
+import MeasureTheory.Falconer.Estimates.PlanarWeakParameters
+import MeasureTheory.Falconer.Geometry.CommonProjectionLosses
 
 namespace OAI
 

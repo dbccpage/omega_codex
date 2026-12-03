@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.RowCount
+import NumberTheory.DirichletL.PrimeRows.RowCount
 
 namespace OAI
 

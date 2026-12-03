@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideRankedRows
-import hierarchy.TaggedWideFundedPrivateCells
-import hierarchy.TaggedWideFundedHardware
+import Hierarchy.TaggedWideRankedRows
+import Hierarchy.TaggedWideFundedPrivateCells
+import Hierarchy.TaggedWideFundedHardware
 
 namespace OAI
 /-! # The private and decoded observations at the selected signed-site rank -/

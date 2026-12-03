@@ -1,10 +1,10 @@
-import algebraic_geometry.picard.poincare_bundle.DescentRestriction
-import algebraic_geometry.picard.poincare_bundle.open.BaseChange
-import algebraic_geometry.picard.poincare_bundle.BeckDescent
-import algebraic_geometry.picard.poincare_bundle.line.Bundles
-import algebraic_geometry.picard.poincare_bundle.open.Adjunction
-import algebraic_geometry.picard.poincare_bundle.InvariantRestriction
-import algebraic_geometry.picard.poincare_bundle.ModuleLocality
+import AlgebraicGeometry.Picard.PoincareBundle.DescentRestriction
+import AlgebraicGeometry.Picard.PoincareBundle.Open.BaseChange
+import AlgebraicGeometry.Picard.PoincareBundle.BeckDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Bundles
+import AlgebraicGeometry.Picard.PoincareBundle.Open.Adjunction
+import AlgebraicGeometry.Picard.PoincareBundle.InvariantRestriction
+import AlgebraicGeometry.Picard.PoincareBundle.ModuleLocality
 
 /-! # Descent -/
 

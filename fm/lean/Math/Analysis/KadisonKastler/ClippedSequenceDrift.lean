@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BoundedSequence
-import analysis.kadison_kastler.ClippedCoefficients
+import Analysis.KadisonKastler.BoundedSequence
+import Analysis.KadisonKastler.ClippedCoefficients
 
 namespace OAI
 

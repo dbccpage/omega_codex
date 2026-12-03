@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.AnchorCodes
-import number_theory.ostmann.characters.TemplateSchedule
-import number_theory.ostmann.characters.TransferAlgebra
+import NumberTheory.Ostmann.Characters.AnchorCodes
+import NumberTheory.Ostmann.Characters.TemplateSchedule
+import NumberTheory.Ostmann.Characters.TransferAlgebra
 
 namespace OAI
 

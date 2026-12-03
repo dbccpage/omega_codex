@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticCorrectionCutoffGeometry
+import NumberTheory.Ostmann.Quadratic.QuadraticCorrectionCutoffGeometry
 
 namespace OAI
 

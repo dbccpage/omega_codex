@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredFreshHeaders
-import hierarchy.DescentNamedRelayObservation
-import hierarchy.DescentNamedFallbackObservation
-import hierarchy.DescentNamedGoodObservation
+import Hierarchy.DescentRegisteredFreshHeaders
+import Hierarchy.DescentNamedRelayObservation
+import Hierarchy.DescentNamedFallbackObservation
+import Hierarchy.DescentNamedGoodObservation
 
 namespace OAI
 /-! # Fresh original operand headers on the acquired registered reset date -/

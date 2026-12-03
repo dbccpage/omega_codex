@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.windows.IntegerRealization
+import Combinatorics.SharpRamsey.Windows.IntegerRealization
 
 namespace OAI
 

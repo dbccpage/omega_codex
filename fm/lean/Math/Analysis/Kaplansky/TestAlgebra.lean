@@ -1,7 +1,7 @@
-import analysis.kaplansky.BundleWords
-import analysis.kaplansky.Polynomials
-import analysis.kaplansky.ShiftAlgebra
-import geometry.bundle_tests.Sequence
+import Analysis.Kaplansky.BundleWords
+import Analysis.Kaplansky.Polynomials
+import Analysis.Kaplansky.ShiftAlgebra
+import Geometry.BundleTests.Sequence
 import Mathlib.Data.PNat.Basic
 
 namespace OAI

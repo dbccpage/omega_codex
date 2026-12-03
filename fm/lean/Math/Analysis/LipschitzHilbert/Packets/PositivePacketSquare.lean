@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.LinePacketFamily
-import analysis.lipschitz_hilbert.estimates.LocalizedEnvelope
-import analysis.lipschitz_hilbert.estimates.ShortPositiveBoxes
+import Analysis.LipschitzHilbert.Packets.LinePacketFamily
+import Analysis.LipschitzHilbert.Estimates.LocalizedEnvelope
+import Analysis.LipschitzHilbert.Estimates.ShortPositiveBoxes
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicSectionChart
-import algebraic_geometry.hodge_conjecture.degree_two.SupportedNormalPair
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicSectionChart
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportedNormalPair
 
 /-! # Intrinsic Section Normal Pair -/
 

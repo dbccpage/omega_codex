@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.WeakApproximation
+import MeasureTheory.Falconer.Measures.WeakApproximation
 import Mathlib.Topology.Semicontinuity.Basic
 import Mathlib.Topology.Order.LiminfLimsup
 

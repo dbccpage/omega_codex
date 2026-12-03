@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.CallableOddSingle
-import optimization.linear_programming.ram.CallableOddCounter
-import optimization.linear_programming.ram.CallableFallthrough
+import Optimization.LinearProgramming.RAM.CallableOddSingle
+import Optimization.LinearProgramming.RAM.CallableOddCounter
+import Optimization.LinearProgramming.RAM.CallableFallthrough
 
 namespace OAI
 namespace Optimization

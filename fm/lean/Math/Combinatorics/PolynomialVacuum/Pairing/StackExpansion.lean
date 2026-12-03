@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.pairing.TransferPowers
-import combinatorics.polynomial_vacuum.cylinder.StackProperties
+import Combinatorics.PolynomialVacuum.Pairing.TransferPowers
+import Combinatorics.PolynomialVacuum.Cylinder.StackProperties
 
 namespace OAI
 

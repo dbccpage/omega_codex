@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalScanFacts
-import hierarchy.DescentTerminalSpanMarkers
+import Hierarchy.DescentTerminalScanFacts
+import Hierarchy.DescentTerminalSpanMarkers
 
 namespace OAI
 /-! # Cumulative site ordinal and local offset on each actual paid row -/

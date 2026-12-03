@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.UnitSelectionLaurent
-import combinatorics.chromatic.walls.CompleteUnitRecursion
+import Combinatorics.Chromatic.GradedAlgebra.UnitSelectionLaurent
+import Combinatorics.Chromatic.Walls.CompleteUnitRecursion
 
 namespace OAI
 

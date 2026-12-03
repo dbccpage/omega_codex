@@ -1,4 +1,4 @@
-import geometry.hirsch.Samples
+import Geometry.Hirsch.Samples
 
 noncomputable section
 

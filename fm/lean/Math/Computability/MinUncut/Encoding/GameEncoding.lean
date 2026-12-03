@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.encoding.Serialization
+import Computability.MinUncut.Encoding.Serialization
 
 namespace OAI
 

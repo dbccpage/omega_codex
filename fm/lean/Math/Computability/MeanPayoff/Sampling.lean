@@ -1,4 +1,4 @@
-import computability.mean_payoff.Budgets
+import Computability.MeanPayoff.Budgets
 
 namespace OAI
 

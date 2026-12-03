@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.principal.AdicModules
+import NumberTheory.PadicHodge.IntegralComparison.Principal.AdicModules
 import Mathlib.RingTheory.Finiteness.Basic
 
 /-! # Adic Finiteness -/

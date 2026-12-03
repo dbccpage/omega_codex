@@ -1,10 +1,10 @@
-import number_theory.egyptian_fractions.UniformSecondMoment
-import number_theory.egyptian_fractions.RandomExposure
-import number_theory.egyptian_fractions.ExposedCorrelation
-import number_theory.egyptian_fractions.RandomProductParameters
-import number_theory.egyptian_fractions.RandomCorrelation
-import number_theory.egyptian_fractions.RandomGcdMarginal
-import number_theory.egyptian_fractions.FiniteGoodExposure
+import NumberTheory.EgyptianFractions.UniformSecondMoment
+import NumberTheory.EgyptianFractions.RandomExposure
+import NumberTheory.EgyptianFractions.ExposedCorrelation
+import NumberTheory.EgyptianFractions.RandomProductParameters
+import NumberTheory.EgyptianFractions.RandomCorrelation
+import NumberTheory.EgyptianFractions.RandomGcdMarginal
+import NumberTheory.EgyptianFractions.FiniteGoodExposure
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.UnconditionalMain
+import NumberTheory.JointDickman.UnconditionalMain
 
 namespace OAI
 

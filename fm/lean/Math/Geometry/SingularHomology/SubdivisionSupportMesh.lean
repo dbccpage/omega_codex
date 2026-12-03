@@ -1,5 +1,5 @@
-import geometry.singular_homology.SingularSubdivision
-import geometry.singular_homology.RecursiveSubdivisionMesh
+import Geometry.SingularHomology.SingularSubdivision
+import Geometry.SingularHomology.RecursiveSubdivisionMesh
 
 namespace OAI
 

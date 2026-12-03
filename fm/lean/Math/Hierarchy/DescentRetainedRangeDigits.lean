@@ -1,9 +1,9 @@
-import hierarchy.DescentOriginalRangeSlots
-import hierarchy.DescentRangePage
-import hierarchy.DescentMetadataInputCore
-import hierarchy.DescentSliceFields
-import hierarchy.DescentTerminalSliceRuns
-import hierarchy.DescentOperandStateCodec
+import Hierarchy.DescentOriginalRangeSlots
+import Hierarchy.DescentRangePage
+import Hierarchy.DescentMetadataInputCore
+import Hierarchy.DescentSliceFields
+import Hierarchy.DescentTerminalSliceRuns
+import Hierarchy.DescentOperandStateCodec
 
 namespace OAI
 /-! # The three affine-range words at each flattened operand of a typed gate -/

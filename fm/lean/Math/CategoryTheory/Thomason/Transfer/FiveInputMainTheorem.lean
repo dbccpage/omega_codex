@@ -1,5 +1,5 @@
-import category_theory.thomason.simplicial.ConstructedExtensionLocalizer
-import category_theory.thomason.transfer.SemanticMainTheorem
+import CategoryTheory.Thomason.Simplicial.ConstructedExtensionLocalizer
+import CategoryTheory.Thomason.Transfer.SemanticMainTheorem
 
 namespace OAI
 

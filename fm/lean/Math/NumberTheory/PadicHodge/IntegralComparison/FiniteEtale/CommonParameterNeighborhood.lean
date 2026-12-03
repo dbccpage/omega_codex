@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.PointParameterKernel
-import number_theory.padic_hodge.integral_comparison.affine_open.ParameterRestriction
-import number_theory.padic_hodge.integral_comparison.CommonSectionPrincipalNeighborhood
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.PointParameterKernel
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.ParameterRestriction
+import NumberTheory.PadicHodge.IntegralComparison.CommonSectionPrincipalNeighborhood
 
 /-! # Common Parameter Neighborhood -/
 

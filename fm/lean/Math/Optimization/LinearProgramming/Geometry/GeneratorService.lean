@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.OracleSimulation
-import optimization.linear_programming.compression.Restart
+import Optimization.LinearProgramming.Geometry.OracleSimulation
+import Optimization.LinearProgramming.Compression.Restart
 
 /-! The minor request routine supplies the restartable geometric service of Section 2. -/
 namespace OAI

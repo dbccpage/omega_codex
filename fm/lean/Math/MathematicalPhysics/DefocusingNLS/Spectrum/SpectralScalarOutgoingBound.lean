@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralShellGreenBounds
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralShellGreenBounds
 
 namespace OAI
 

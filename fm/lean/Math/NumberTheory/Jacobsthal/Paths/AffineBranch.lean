@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.RegularImplicitArc
+import NumberTheory.Jacobsthal.Estimates.RegularImplicitArc
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.ProjectionCellPartition
-import measure_theory.falconer.measures.FiniteMeasureProducts
-import measure_theory.falconer.estimates.PositiveDistancePushforward
+import MeasureTheory.Falconer.Radial.ProjectionCellPartition
+import MeasureTheory.Falconer.Measures.FiniteMeasureProducts
+import MeasureTheory.Falconer.Estimates.PositiveDistancePushforward
 
 namespace OAI
 

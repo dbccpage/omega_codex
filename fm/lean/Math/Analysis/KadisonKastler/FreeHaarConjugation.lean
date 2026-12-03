@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RelativeHaarBlocks
+import Analysis.KadisonKastler.RelativeHaarBlocks
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.sensitivity.TournamentCounts
+import Combinatorics.Sensitivity.TournamentCounts
 
 namespace OAI
 

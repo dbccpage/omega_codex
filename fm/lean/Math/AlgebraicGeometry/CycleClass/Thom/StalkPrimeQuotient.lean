@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.SupportStalkModule
+import AlgebraicGeometry.CycleClass.Thom.SupportStalkModule
 
 /-! # Stalk Prime Quotient -/
 

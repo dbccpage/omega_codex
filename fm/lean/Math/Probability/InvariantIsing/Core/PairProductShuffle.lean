@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.MarkForestRootLaw
+import Probability.InvariantIsing.Fields.MarkForestRootLaw
 
 namespace OAI
 

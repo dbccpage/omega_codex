@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalJet
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalJet
 
 namespace OAI
 

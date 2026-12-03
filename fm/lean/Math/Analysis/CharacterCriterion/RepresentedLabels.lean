@@ -1,4 +1,4 @@
-import analysis.character_criterion.DetectingSpaces
+import Analysis.CharacterCriterion.DetectingSpaces
 
 namespace OAI
 

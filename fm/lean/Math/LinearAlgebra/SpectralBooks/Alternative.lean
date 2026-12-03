@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.Selector
+import LinearAlgebra.SpectralBooks.Selector
 import Mathlib.Topology.Compactness.Compact
 import Mathlib.Topology.Order.OrderClosed
 import Mathlib.Data.Finset.Max

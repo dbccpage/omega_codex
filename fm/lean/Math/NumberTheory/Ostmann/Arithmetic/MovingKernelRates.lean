@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingKernelSlices
+import NumberTheory.Ostmann.Arithmetic.MovingKernelSlices
 
 namespace OAI
 

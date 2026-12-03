@@ -1,4 +1,4 @@
-import probability.sle.loewner.InitialForwardLimit
+import Probability.SLE.Loewner.InitialForwardLimit
 
 namespace OAI
 

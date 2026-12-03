@@ -1,6 +1,6 @@
-import geometry.periodic_tiling.LatticeDimensions
-import geometry.periodic_tiling.OneDimensional
-import geometry.periodic_tiling.TilingTransport
+import Geometry.PeriodicTiling.LatticeDimensions
+import Geometry.PeriodicTiling.OneDimensional
+import Geometry.PeriodicTiling.TilingTransport
 
 namespace OAI
 

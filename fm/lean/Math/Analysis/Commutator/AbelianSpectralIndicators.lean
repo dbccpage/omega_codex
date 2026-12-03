@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.AbelianGNSMaximal
-import analysis.commutator.AbelianGNSSpectral
-import analysis.commutator.MaximalAbelianTransport
-import analysis.commutator.ScalarIndicator
+import Analysis.Commutator.AbelianGNSMaximal
+import Analysis.Commutator.AbelianGNSSpectral
+import Analysis.Commutator.MaximalAbelianTransport
+import Analysis.Commutator.ScalarIndicator
 
 namespace OAI
 

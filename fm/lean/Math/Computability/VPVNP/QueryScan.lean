@@ -1,4 +1,4 @@
-import computability.vpvnp.QueryControl
+import Computability.VPVNP.QueryControl
 
 /-!
 # Traversal time for a payload query

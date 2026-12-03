@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.IidDifferenceCenteredHalf
+import Probability.Ballisticity.Estimates.IidDifferenceCenteredHalf
 
 namespace OAI
 

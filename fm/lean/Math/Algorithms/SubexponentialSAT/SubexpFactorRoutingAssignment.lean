@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpFactorRouting
-import algorithms.subexponential_sat.subexp.AssignmentSerialization
-import algorithms.subexponential_sat.subexp.FactorBlueprint
-import algorithms.subexponential_sat.subexp.ComputedLayoutChoices
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpFactorRouting
+import Algorithms.SubexponentialSAT.Subexp.AssignmentSerialization
+import Algorithms.SubexponentialSAT.Subexp.FactorBlueprint
+import Algorithms.SubexponentialSAT.Subexp.ComputedLayoutChoices
 
 namespace OAI.Algorithms
 

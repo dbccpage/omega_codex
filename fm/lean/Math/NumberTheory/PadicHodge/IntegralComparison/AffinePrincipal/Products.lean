@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine_principal.Diagram
-import number_theory.padic_hodge.geometric_comparison.affine.OpenProductPreservation
-import number_theory.padic_hodge.integral_comparison.FlasqueCechSubfamily
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Diagram
+import NumberTheory.PadicHodge.GeometricComparison.Affine.OpenProductPreservation
+import NumberTheory.PadicHodge.IntegralComparison.FlasqueCechSubfamily
 
 /-! # Products -/
 

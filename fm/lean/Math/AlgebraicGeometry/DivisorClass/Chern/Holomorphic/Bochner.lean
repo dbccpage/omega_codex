@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective.Rough
-import algebraic_geometry.divisor_class.chern.holomorphic.BochnerDecomposition
+import AlgebraicGeometry.DivisorClass.Chern.Projective.Rough
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.BochnerDecomposition
 
 /-! # Bochner -/
 

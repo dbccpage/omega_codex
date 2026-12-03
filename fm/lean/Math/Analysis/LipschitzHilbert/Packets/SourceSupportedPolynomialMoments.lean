@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.PolynomialMomentBound
-import analysis.lipschitz_hilbert.packets.SourceSupportedMoments
+import Analysis.LipschitzHilbert.Estimates.PolynomialMomentBound
+import Analysis.LipschitzHilbert.Packets.SourceSupportedMoments
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.StableSummandTails
+import NumberTheory.Ostmann.Preliminaries.StableSummandTails
 
 namespace OAI
 

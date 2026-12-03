@@ -1,7 +1,7 @@
-import hierarchy.DescentCalibratedResetChart
-import hierarchy.DescentDatedCandidateFrontRate
-import hierarchy.DescentPrivateMaskRate
-import hierarchy.DescentDatedSmallAddress
+import Hierarchy.DescentCalibratedResetChart
+import Hierarchy.DescentDatedCandidateFrontRate
+import Hierarchy.DescentPrivateMaskRate
+import Hierarchy.DescentDatedSmallAddress
 
 namespace OAI
 /-! # Reusing the selected reset word size for peer queries and private operands -/

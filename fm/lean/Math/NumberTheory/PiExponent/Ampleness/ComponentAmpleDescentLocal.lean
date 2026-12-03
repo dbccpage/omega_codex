@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.ComponentAmpleDescentIdeal
-import number_theory.pi_exponent.local_algebra.IdealPowerRestriction
+import NumberTheory.PiExponent.Ampleness.ComponentAmpleDescentIdeal
+import NumberTheory.PiExponent.LocalAlgebra.IdealPowerRestriction
 
 namespace OAI
 

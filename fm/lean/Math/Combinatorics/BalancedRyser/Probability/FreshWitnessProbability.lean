@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.Candidates
-import combinatorics.balanced_ryser.probability.ConditionalRestriction
+import Combinatorics.BalancedRyser.Candidates.Candidates
+import Combinatorics.BalancedRyser.Probability.ConditionalRestriction
 
 namespace OAI
 

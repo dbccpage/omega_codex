@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.ScalarRieszTestLimit
-import analysis.riesz_rectifiability.rigidity.FractionalDilationDerivative
+import Analysis.RieszRectifiability.Limits.ScalarRieszTestLimit
+import Analysis.RieszRectifiability.Rigidity.FractionalDilationDerivative
 
 namespace OAI
 

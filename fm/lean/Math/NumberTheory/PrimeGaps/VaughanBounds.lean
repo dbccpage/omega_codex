@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.VaughanIdentity
+import NumberTheory.PrimeGaps.VaughanIdentity
 
 namespace OAI
 

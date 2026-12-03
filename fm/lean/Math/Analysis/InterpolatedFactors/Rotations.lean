@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.CornerGaussian
+import Analysis.InterpolatedFactors.CornerGaussian
 
 namespace OAI
 

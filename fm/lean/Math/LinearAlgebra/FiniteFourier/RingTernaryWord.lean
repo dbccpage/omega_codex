@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.TernaryFourierWord
+import LinearAlgebra.FiniteFourier.TernaryFourierWord
 
 /-! # Ternary Fourier words over a protected coefficient ring
 

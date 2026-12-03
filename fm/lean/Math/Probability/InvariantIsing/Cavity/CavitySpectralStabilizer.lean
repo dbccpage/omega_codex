@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityBaseSpecialHaar
+import Probability.InvariantIsing.Cavity.CavityBaseSpecialHaar
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.ramsey.cycle_clique.construction.BfsColouredCycle
-import combinatorics.ramsey.cycle_clique.construction.BfsOneBranch
-import combinatorics.ramsey.cycle_clique.construction.DenseSubgraph
-import combinatorics.ramsey.cycle_clique.construction.LargeClique
+import Combinatorics.Ramsey.CycleClique.Construction.BfsColouredCycle
+import Combinatorics.Ramsey.CycleClique.Construction.BfsOneBranch
+import Combinatorics.Ramsey.CycleClique.Construction.DenseSubgraph
+import Combinatorics.Ramsey.CycleClique.Construction.LargeClique
 
 namespace OAI
 

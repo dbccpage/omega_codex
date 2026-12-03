@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.HermitianShell
-import geometry.taming_compatibility.functional.QuadraticShellLimit
+import Geometry.TamingCompatibility.DifferentialForms.HermitianShell
+import Geometry.TamingCompatibility.Functional.QuadraticShellLimit
 
 namespace OAI
 

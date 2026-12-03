@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.MonoidalLine
-import algebraic_geometry.quotients.finite_descent.InvertibleProjectionTensor
+import AlgebraicGeometry.Quotients.FiniteDescent.MonoidalLine
+import AlgebraicGeometry.Quotients.FiniteDescent.InvertibleProjectionTensor
 
 /-! # Line Bundle Projection -/
 

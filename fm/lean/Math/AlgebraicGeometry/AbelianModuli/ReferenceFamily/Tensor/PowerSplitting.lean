@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Presheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ProductSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Presheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ProductSheaf
 
 /-! # Power Splitting -/
 

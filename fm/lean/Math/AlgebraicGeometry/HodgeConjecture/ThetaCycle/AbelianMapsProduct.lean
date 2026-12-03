@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.Constructions
-import representation_theory.theta.adelic.UnitaryThetaCongruence
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Structure
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicWeight
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProjectiveGraph
-import algebraic_geometry.albanese.construction.Mon
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Constructions
+import RepresentationTheory.Theta.Adelic.UnitaryThetaCongruence
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Structure
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicWeight
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProjectiveGraph
+import AlgebraicGeometry.Albanese.Construction.Mon
 
 /-! # Abelian Maps Product -/
 

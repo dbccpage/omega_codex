@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalPositiveCoreReceived
-import computability.border_vnp.DiagonalPositiveCoreReports
-import computability.border_vnp.DiagonalNativeCoreDirectory
-import computability.border_vnp.DiagonalGuardedOwnerCongr
+import Computability.BorderVNP.DiagonalPositiveCoreReceived
+import Computability.BorderVNP.DiagonalPositiveCoreReports
+import Computability.BorderVNP.DiagonalNativeCoreDirectory
+import Computability.BorderVNP.DiagonalGuardedOwnerCongr
 
 /-! # Soundness on every physically assigned row before the private call -/
 

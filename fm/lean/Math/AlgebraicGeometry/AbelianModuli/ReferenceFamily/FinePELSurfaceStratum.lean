@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.FinePELCountableImages
-import algebraic_geometry.abelian_moduli.reference_family.FinePELDimension
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.SmoothStrata
-import representation_theory.theta.geometric.holomorphic.ImageMeasure
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FinePELCountableImages
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FinePELDimension
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.SmoothStrata
+import RepresentationTheory.Theta.Geometric.Holomorphic.ImageMeasure
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 
 /-! # Fine PEL Surface Stratum -/

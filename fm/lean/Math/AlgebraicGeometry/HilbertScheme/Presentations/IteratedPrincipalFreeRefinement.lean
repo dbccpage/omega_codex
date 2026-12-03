@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.principal.LocalizationFreeRefinement
+import AlgebraicGeometry.HilbertScheme.Presentations.Principal.LocalizationFreeRefinement
 import Mathlib.RingTheory.Nilpotent.Basic
 
 /-! # Iterated Principal Free Refinement -/

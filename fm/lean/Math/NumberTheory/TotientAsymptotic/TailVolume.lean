@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.SimplexVolume
-import number_theory.totient_asymptotic.TailBounds
+import NumberTheory.TotientAsymptotic.SimplexVolume
+import NumberTheory.TotientAsymptotic.TailBounds
 
 namespace OAI
 

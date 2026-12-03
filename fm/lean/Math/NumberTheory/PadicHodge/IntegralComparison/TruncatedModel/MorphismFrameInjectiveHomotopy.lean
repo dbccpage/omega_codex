@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismDiagonalInjectiveHomotopy
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismFrameDiagonal
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameInjective
-import number_theory.padic_hodge.geometric_comparison.HomotopyPrecomposition
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismDiagonalInjectiveHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismFrameDiagonal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameInjective
+import NumberTheory.PadicHodge.GeometricComparison.HomotopyPrecomposition
 
 /-! # Morphism Frame Injective Homotopy -/
 

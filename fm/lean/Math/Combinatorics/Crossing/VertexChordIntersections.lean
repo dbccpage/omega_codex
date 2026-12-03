@@ -1,5 +1,5 @@
-import combinatorics.crossing.StraightChainTransversality
-import combinatorics.crossing.UniformCrossTypeGeometry
+import Combinatorics.Crossing.StraightChainTransversality
+import Combinatorics.Crossing.UniformCrossTypeGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.einstein_four.HighestConstraints
+import Geometry.EinsteinFour.HighestConstraints
 
 namespace OAI
 

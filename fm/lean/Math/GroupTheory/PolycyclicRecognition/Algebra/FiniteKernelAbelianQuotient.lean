@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.PolycyclicTorsionFree
-import group_theory.polycyclic_recognition.algebra.SolvableFiniteExtension
-import group_theory.polycyclic_recognition.algebra.TorsionFreeAbelianRank
+import GroupTheory.PolycyclicRecognition.Algebra.PolycyclicTorsionFree
+import GroupTheory.PolycyclicRecognition.Algebra.SolvableFiniteExtension
+import GroupTheory.PolycyclicRecognition.Algebra.TorsionFreeAbelianRank
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.UniformIndex
-import optimization.linear_programming.compression.Elimination
+import Optimization.LinearProgramming.Compression.UniformIndex
+import Optimization.LinearProgramming.Compression.Elimination
 
 /-! Hoare proof for the two row-major loops of one uniform Bird determinant stage. -/
 

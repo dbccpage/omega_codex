@@ -1,4 +1,4 @@
-import dynamics.multiple_mixing.Foundations
+import Dynamics.MultipleMixing.Foundations
 
 namespace OAI
 

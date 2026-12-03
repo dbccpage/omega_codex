@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankPrivateReplay
-import computability.border_vnp.PackedHistoryFlatPrivateSites
+import Computability.BorderVNP.PackedBankPrivateReplay
+import Computability.BorderVNP.PackedHistoryFlatPrivateSites
 
 /-! # Initial hypotheses in the original flat copy order
 

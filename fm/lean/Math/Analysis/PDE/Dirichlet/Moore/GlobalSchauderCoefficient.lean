@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.periodic.CoefficientMooreSmooth
-import analysis.normed.function.holder.C2HolderEquationLimit
+import Analysis.PDE.Dirichlet.Periodic.CoefficientMooreSmooth
+import Analysis.Normed.Function.Holder.C2HolderEquationLimit
 
 /-! The concrete Moore coefficients and the actual C²-jet equation satisfy
 the coefficient and equation hypotheses of the global Schauder estimate. -/

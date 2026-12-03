@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.BlocksProjectors
-import algebraic_geometry.pel_moduli.cm_points.BlockTower
+import AlgebraicGeometry.PELModuli.CMPoints.BlocksProjectors
+import AlgebraicGeometry.PELModuli.CMPoints.BlockTower
 
 /-! # Block Scheme Tower -/
 

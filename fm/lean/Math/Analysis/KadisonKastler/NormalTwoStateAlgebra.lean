@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.NormalMatrixRepresentation
-import analysis.kadison_kastler.TwoStateMatrixCyclicity
+import Analysis.KadisonKastler.NormalMatrixRepresentation
+import Analysis.KadisonKastler.TwoStateMatrixCyclicity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalEmitterSpace
-import hierarchy.DescentDatedTerminalArea
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentTerminalEmitterSpace
+import Hierarchy.DescentDatedTerminalArea
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # End of the actual emitter columns, ten phases and final five checked chip scans -/

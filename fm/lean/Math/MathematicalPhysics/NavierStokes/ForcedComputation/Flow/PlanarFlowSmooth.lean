@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.FlowNonautonomous
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarTransition
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.FlowNonautonomous
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarTransition
 
 namespace OAI
 

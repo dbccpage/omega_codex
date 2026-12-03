@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.PointedInitialStabilizer
-import topology.artin_groups.parabolic_intersections.RelativeFamily
+import Topology.ArtinGroups.ParabolicIntersections.PointedInitialStabilizer
+import Topology.ArtinGroups.ParabolicIntersections.RelativeFamily
 
 namespace OAI
 

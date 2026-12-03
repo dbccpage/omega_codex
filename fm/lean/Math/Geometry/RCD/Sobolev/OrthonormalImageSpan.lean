@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.OrthonormalHarmonicLipschitz
+import Geometry.RCD.Sobolev.OrthonormalHarmonicLipschitz
 import Mathlib.Analysis.Normed.Affine.AddTorsorBases
 import Mathlib.Analysis.InnerProductSpace.Projection.Submodule
 

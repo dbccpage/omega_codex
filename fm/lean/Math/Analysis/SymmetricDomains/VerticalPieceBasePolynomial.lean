@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.SortedFiberSelection
+import Analysis.SymmetricDomains.SortedFiberSelection
 
 namespace OAI
 

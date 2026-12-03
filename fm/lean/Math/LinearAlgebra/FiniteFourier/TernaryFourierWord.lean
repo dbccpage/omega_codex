@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeSectors
+import LinearAlgebra.FiniteFourier.PrimeSectors
 import Mathlib.LinearAlgebra.Matrix.Transvection
 
 /-! # Lift a ternary Fourier word to a four-coordinate sector -/

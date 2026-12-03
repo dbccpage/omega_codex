@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryCompensationMomentSources
-import number_theory.ostmann.construction.CounterpartNormalizationBoundPriors
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationMomentSources
+import NumberTheory.Ostmann.Construction.CounterpartNormalizationBoundPriors
 
 namespace OAI
 

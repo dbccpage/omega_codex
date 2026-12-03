@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.AnalyticInverseImage
-import algebraic_geometry.complex_multiplication.reference.DeRhamSheafPullback
+import AlgebraicGeometry.ComplexMultiplication.Reference.AnalyticInverseImage
+import AlgebraicGeometry.ComplexMultiplication.Reference.DeRhamSheafPullback
 
 /-! # Inverse Image Map -/
 

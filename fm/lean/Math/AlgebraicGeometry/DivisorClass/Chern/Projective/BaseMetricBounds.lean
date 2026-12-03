@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective.BaseActionBounds
-import algebraic_geometry.divisor_class.chern.OneCovectorMetricBound
+import AlgebraicGeometry.DivisorClass.Chern.Projective.BaseActionBounds
+import AlgebraicGeometry.DivisorClass.Chern.OneCovectorMetricBound
 
 /-! # Base Metric Bounds -/
 

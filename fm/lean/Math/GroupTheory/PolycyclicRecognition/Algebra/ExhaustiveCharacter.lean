@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RankOneCharacter
+import GroupTheory.PolycyclicRecognition.Algebra.RankOneCharacter
 
 namespace OAI
 

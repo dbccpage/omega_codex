@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalResetScene
-import hierarchy.DescentResetStemProjectedTariff
-import hierarchy.DescentResetPeerTariff
+import Hierarchy.DescentPhysicalResetScene
+import Hierarchy.DescentResetStemProjectedTariff
+import Hierarchy.DescentResetPeerTariff
 
 namespace OAI
 /-! Charges for the original evidence, peer detection, and compacted parent publishers. -/

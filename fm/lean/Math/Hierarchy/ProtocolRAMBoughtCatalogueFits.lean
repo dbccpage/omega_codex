@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMColumnSelectFits
-import hierarchy.ProtocolRAMRowChoiceFits
-import hierarchy.ProtocolRAMBoughtCatalogue
-import hierarchy.ProtocolRAMCatalogueRowBounds
+import Hierarchy.ProtocolRAMColumnSelectFits
+import Hierarchy.ProtocolRAMRowChoiceFits
+import Hierarchy.ProtocolRAMBoughtCatalogue
+import Hierarchy.ProtocolRAMCatalogueRowBounds
 
 namespace OAI
 /-! # Public read limits for native bought candidate and archival words -/

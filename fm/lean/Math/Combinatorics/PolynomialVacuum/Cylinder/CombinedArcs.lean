@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.ArcSystems
-import combinatorics.polynomial_vacuum.cylinder.ClosedDomain
+import Combinatorics.PolynomialVacuum.Cylinder.ArcSystems
+import Combinatorics.PolynomialVacuum.Cylinder.ClosedDomain
 
 namespace OAI
 

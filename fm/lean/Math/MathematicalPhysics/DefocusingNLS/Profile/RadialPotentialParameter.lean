@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialPotentialDifference
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPotentialDifference
 
 namespace OAI
 

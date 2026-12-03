@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.VectorEllipticEstimate
-import analysis.hodge_theory.decomposition.VectorDifferenceCriterion
+import Analysis.HodgeTheory.Decomposition.VectorEllipticEstimate
+import Analysis.HodgeTheory.Decomposition.VectorDifferenceCriterion
 
 /-! # Vector Elliptic -/
 

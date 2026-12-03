@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.BorderDetRAM
-import optimization.linear_programming.geometry.PivotPrefixContract
-import optimization.linear_programming.compression.RationalMinorSize
+import Optimization.LinearProgramming.Geometry.BorderDetRAM
+import Optimization.LinearProgramming.Geometry.PivotPrefixContract
+import Optimization.LinearProgramming.Compression.RationalMinorSize
 
 /-! Shared inputs, persistent arrays, and explicit bit envelopes of the actual border batch. -/
 namespace OAI

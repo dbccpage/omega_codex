@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.Isotropy
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafCharacterComparison
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafTranspose
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.Isotropy
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafCharacterComparison
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafTranspose
 
 /-! # Sheaf Pairing -/
 

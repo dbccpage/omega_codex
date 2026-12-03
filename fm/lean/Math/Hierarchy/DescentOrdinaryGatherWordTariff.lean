@@ -1,5 +1,5 @@
-import hierarchy.DescentGatheredVectorReshape
-import hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentGatheredVectorReshape
+import Hierarchy.DescentPackedChunkWork
 
 namespace OAI
 /-! # The operand gather and vector permutation on the two true row shapes -/

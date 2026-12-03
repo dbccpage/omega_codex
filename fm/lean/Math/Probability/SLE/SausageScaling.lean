@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.TracePosCombined
+import Probability.SLE.TracePosCombined
 
 namespace OAI
 

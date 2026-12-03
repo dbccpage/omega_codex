@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalSliceExecution
-import hierarchy.DescentTerminalSlicePanel
-import hierarchy.DescentTerminalRoleTableMount
-import hierarchy.DescentTerminalRoleNumerals
+import Hierarchy.DescentTerminalSliceExecution
+import Hierarchy.DescentTerminalSlicePanel
+import Hierarchy.DescentTerminalRoleTableMount
+import Hierarchy.DescentTerminalRoleNumerals
 
 namespace OAI
 /-! Reading the six native role fields at one acquired chronological node. -/

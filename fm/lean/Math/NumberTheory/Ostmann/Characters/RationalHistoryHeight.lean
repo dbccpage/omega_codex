@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.RationalHistory
+import NumberTheory.Ostmann.Characters.RationalHistory
 
 namespace OAI
 

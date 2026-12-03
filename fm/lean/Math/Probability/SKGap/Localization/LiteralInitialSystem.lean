@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.matrix.NormalizedPrimaryRecipe
-import probability.sk_gap.stability.ImplicitPerturb
-import probability.sk_gap.localization.LiteralInitialRecipe
+import Probability.SKGap.Matrix.NormalizedPrimaryRecipe
+import Probability.SKGap.Stability.ImplicitPerturb
+import Probability.SKGap.Localization.LiteralInitialRecipe
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentDonorSelection
-import hierarchy.DescentDonorWalkRead
-import hierarchy.DescentOrdinaryDonorRows
+import Hierarchy.DescentDonorSelection
+import Hierarchy.DescentDonorWalkRead
+import Hierarchy.DescentOrdinaryDonorRows
 
 namespace OAI
 /-! # A genuine packed previous donor reconstructs the five native venue observations -/

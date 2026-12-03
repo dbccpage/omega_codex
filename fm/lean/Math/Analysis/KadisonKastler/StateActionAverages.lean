@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.GaussianStateAverage
-import analysis.kadison_kastler.NormContinuousStateAverage
-import analysis.kadison_kastler.ModularStateAction
+import Analysis.KadisonKastler.GaussianStateAverage
+import Analysis.KadisonKastler.NormContinuousStateAverage
+import Analysis.KadisonKastler.ModularStateAction
 
 namespace OAI
 

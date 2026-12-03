@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateRootROM
-import hierarchy.DescentSharedLeafImage
-import hierarchy.DescentRootOrderCast
+import Hierarchy.DescentPrivateRootROM
+import Hierarchy.DescentSharedLeafImage
+import Hierarchy.DescentRootOrderCast
 
 namespace OAI
 /-! # The common lexical directory and all private-root literal tables in one fixed RAM interval -/

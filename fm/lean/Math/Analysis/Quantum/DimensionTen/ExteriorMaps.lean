@@ -1,6 +1,6 @@
-import analysis.quantum.dimension_ten.PencilKraus
-import analysis.quantum.dimension_ten.TensorKraus
-import analysis.quantum.dimension_ten.TensorSymmetry
+import Analysis.Quantum.DimensionTen.PencilKraus
+import Analysis.Quantum.DimensionTen.TensorKraus
+import Analysis.Quantum.DimensionTen.TensorSymmetry
 
 namespace OAI
 

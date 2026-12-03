@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ModelCellOccupation
+import GroupTheory.PolycyclicRecognition.Analysis.ModelCellOccupation
 
 namespace OAI
 

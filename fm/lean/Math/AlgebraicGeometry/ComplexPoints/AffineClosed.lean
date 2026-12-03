@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.AffineDensity
+import AlgebraicGeometry.ComplexPoints.AffineDensity
 import Mathlib.RingTheory.Spectrum.Prime.ConstructibleSet
 import Mathlib.RingTheory.Spectrum.Prime.Noetherian
 

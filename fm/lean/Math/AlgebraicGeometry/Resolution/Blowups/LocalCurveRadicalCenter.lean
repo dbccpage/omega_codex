@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.curve.CoordinateLocalParameter
-import algebraic_geometry.resolution.blowups.curve.DifferentialCenter
+import AlgebraicGeometry.Resolution.Blowups.Curve.CoordinateLocalParameter
+import AlgebraicGeometry.Resolution.Blowups.Curve.DifferentialCenter
 
 /-! # Local Curve Radical Center -/
 

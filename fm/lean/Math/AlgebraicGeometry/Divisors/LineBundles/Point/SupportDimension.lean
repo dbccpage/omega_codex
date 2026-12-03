@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine.SpecializationGrading
-import algebraic_geometry.divisor_class.chern.SupportCodimension
+import AlgebraicGeometry.Divisors.LineBundles.Affine.SpecializationGrading
+import AlgebraicGeometry.DivisorClass.Chern.SupportCodimension
 
 /-! # Support Dimension -/
 

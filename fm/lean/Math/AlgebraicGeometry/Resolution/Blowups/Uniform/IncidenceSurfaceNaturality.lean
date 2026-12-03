@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.uniform.IncidenceSurfaceProgram
-import algebraic_geometry.resolution.blowups.control_prefix.CenterComparison
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonBoundary
+import AlgebraicGeometry.Resolution.Blowups.Uniform.IncidenceSurfaceProgram
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.CenterComparison
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonBoundary
 
 /-! # Incidence Surface Naturality -/
 

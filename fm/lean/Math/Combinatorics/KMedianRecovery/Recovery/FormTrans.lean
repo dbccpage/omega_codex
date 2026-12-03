@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.RationalInflatedShape
+import Combinatorics.KMedianRecovery.Encoding.RationalInflatedShape
 
 namespace OAI
 

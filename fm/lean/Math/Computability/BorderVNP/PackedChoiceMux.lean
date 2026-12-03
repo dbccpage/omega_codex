@@ -1,4 +1,4 @@
-import computability.vpvnp.VerifierMachineNetwork
+import Computability.VPVNP.VerifierMachineNetwork
 import Mathlib.Data.List.FinRange
 
 /-! # Reading dynamically selected words from finite candidate banks -/

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.TestProduct
-import geometry.weak_hessian.heat_flow.DriftResolvent
+import Geometry.WeakHessian.LocalBounds.TestProduct
+import Geometry.WeakHessian.HeatFlow.DriftResolvent
 
 namespace OAI
 

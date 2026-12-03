@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeMultilinearQuadruples
+import Combinatorics.Progressions.Estimates.NativeMultilinearQuadruples
 
 namespace OAI
 

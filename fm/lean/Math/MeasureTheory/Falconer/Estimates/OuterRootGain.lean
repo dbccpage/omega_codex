@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.FlexibleGraphChild
-import measure_theory.falconer.graphs.OuterGraphStep
-import measure_theory.falconer.recursion.TwoRootGain
+import MeasureTheory.Falconer.Graphs.FlexibleGraphChild
+import MeasureTheory.Falconer.Graphs.OuterGraphStep
+import MeasureTheory.Falconer.Recursion.TwoRootGain
 
 namespace OAI
 

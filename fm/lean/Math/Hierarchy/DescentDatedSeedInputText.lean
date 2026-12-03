@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedSeedPublicCode
+import Hierarchy.DescentDatedSeedPublicCode
 
 namespace OAI
 /-! # Size and time of the original seed validator followed by the native seed producer -/

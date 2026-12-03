@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.laurent.Smooth
-import algebraic_geometry.divisors.line_bundles.smooth.LocalizationLocus
+import AlgebraicGeometry.Divisors.LineBundles.Laurent.Smooth
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.LocalizationLocus
 
 /-! # Punctured Smooth -/
 

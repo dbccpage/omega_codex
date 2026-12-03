@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.CauchyProjection
+import Analysis.Crouzeix.CauchyProjection
 
 namespace OAI
 

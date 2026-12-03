@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.DerivativeVerticalCoordinates
+import Combinatorics.Progressions.Geometry.DerivativeVerticalCoordinates
 
 namespace OAI
 

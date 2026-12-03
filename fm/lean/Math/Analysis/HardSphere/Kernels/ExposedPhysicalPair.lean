@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.kernels.ParameterPair
-import analysis.hard_sphere.kernels.ExposedTrials
-import analysis.hard_sphere.bridges.LocalReference
+import Analysis.HardSphere.Kernels.ParameterPair
+import Analysis.HardSphere.Kernels.ExposedTrials
+import Analysis.HardSphere.Bridges.LocalReference
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.PiOneOneSatisfaction
+import Computability.DegreeRigidity.Syntax.PiOneOneSatisfaction
 
 namespace OAI
 

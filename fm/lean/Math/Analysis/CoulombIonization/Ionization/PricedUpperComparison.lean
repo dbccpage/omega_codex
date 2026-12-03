@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.PacketScale
-import analysis.coulomb_ionization.field_analysis.CoreFieldPairing
+import Analysis.CoulombIonization.Localization.PacketScale
+import Analysis.CoulombIonization.FieldAnalysis.CoreFieldPairing
 
 namespace OAI
 

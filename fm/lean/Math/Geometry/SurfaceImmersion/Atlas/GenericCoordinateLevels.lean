@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.IndependentRadiusProjections
+import Geometry.SurfaceImmersion.Geometry.IndependentRadiusProjections
 
 namespace OAI
 

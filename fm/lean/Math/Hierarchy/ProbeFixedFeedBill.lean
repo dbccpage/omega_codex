@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedPostings
+import Hierarchy.ProbeFixedPostings
 
 namespace OAI
 /-! # Billing the physical commodity overflow at each scheduled feed -/

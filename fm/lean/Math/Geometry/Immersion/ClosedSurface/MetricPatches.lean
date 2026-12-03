@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.PhasePatches
-import geometry.immersion.closed_surface.MetricPullback
+import Geometry.Immersion.ClosedSurface.PhasePatches
+import Geometry.Immersion.ClosedSurface.MetricPullback
 
 namespace OAI
 

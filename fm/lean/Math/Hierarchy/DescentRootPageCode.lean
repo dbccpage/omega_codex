@@ -1,4 +1,4 @@
-import hierarchy.DescentHostDirectory
+import Hierarchy.DescentHostDirectory
 
 namespace OAI
 /-! # Finite public interval codes of a reset root page -/

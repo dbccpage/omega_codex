@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.period.ChartGerm
-import algebraic_geometry.abelian_scheme.tate_comparison.AlbaneseProjectivity
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.IntrinsicForms
+import RepresentationTheory.Theta.Geometric.Period.ChartGerm
+import AlgebraicGeometry.AbelianScheme.TateComparison.AlbaneseProjectivity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.IntrinsicForms
 
 /-! # Canonical Period Germs -/
 

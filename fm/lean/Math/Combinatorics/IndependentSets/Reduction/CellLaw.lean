@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.Mix
+import Combinatorics.IndependentSets.Reduction.Mix
 
 namespace OAI
 

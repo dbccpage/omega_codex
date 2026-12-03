@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.FinitePartitionMask
-import measure_theory.falconer.shells.PartitionEndpointDistance
+import MeasureTheory.Falconer.Estimates.FinitePartitionMask
+import MeasureTheory.Falconer.Shells.PartitionEndpointDistance
 
 namespace OAI
 

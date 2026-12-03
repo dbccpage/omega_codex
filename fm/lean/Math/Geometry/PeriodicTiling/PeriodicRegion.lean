@@ -1,6 +1,6 @@
-import geometry.periodic_tiling.TilesRegion
-import geometry.periodic_tiling.FiniteCylinder
-import geometry.periodic_tiling.PlaneLattices
+import Geometry.PeriodicTiling.TilesRegion
+import Geometry.PeriodicTiling.FiniteCylinder
+import Geometry.PeriodicTiling.PlaneLattices
 import Mathlib.Tactic.NormNum
 
 namespace OAI

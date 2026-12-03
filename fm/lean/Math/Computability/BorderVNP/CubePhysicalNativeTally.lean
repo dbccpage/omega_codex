@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalOperandLedger
-import computability.border_vnp.DiagonalTallyRAMAllocatedRun
+import Computability.BorderVNP.CubePhysicalOperandLedger
+import Computability.BorderVNP.DiagonalTallyRAMAllocatedRun
 
 /-! # The native allocated subtotal program serializes the physical path's monomial data
 

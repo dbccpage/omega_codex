@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.HolomorphicIntervalIntegral
+import AlgebraicGeometry.PELModuli.CMPoints.HolomorphicIntervalIntegral
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 
 /-! # Holomorphic Parameter Integral -/

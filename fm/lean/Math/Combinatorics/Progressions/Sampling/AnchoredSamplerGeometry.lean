@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AnchoredSelectedNormalization
-import combinatorics.progressions.estimates.ConstantCenterUniformLifts
-import combinatorics.progressions.estimates.RelativeWidthProfileScale
+import Combinatorics.Progressions.Estimates.AnchoredSelectedNormalization
+import Combinatorics.Progressions.Estimates.ConstantCenterUniformLifts
+import Combinatorics.Progressions.Estimates.RelativeWidthProfileScale
 
 namespace OAI
 

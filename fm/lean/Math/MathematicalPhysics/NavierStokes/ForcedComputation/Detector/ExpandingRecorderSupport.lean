@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingFiniteGraph
-import mathematical_physics.navier_stokes.forced_computation.programs.RecorderInputEncoding
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingFiniteGraph
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RecorderInputEncoding
 
 namespace OAI
 

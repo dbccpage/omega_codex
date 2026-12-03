@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.probability.FiniteUniformConcentration
-import combinatorics.balanced_ryser.probability.UniformRestriction
-import combinatorics.balanced_ryser.selection.LineOccupancy
-import combinatorics.balanced_ryser.selection.LineOccupancyAsymptotics
+import Combinatorics.BalancedRyser.Probability.FiniteUniformConcentration
+import Combinatorics.BalancedRyser.Probability.UniformRestriction
+import Combinatorics.BalancedRyser.Selection.LineOccupancy
+import Combinatorics.BalancedRyser.Selection.LineOccupancyAsymptotics
 
 namespace OAI
 

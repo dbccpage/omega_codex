@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_variety.InvariantClosed
+import AlgebraicGeometry.AbelianVariety.InvariantClosed
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Function.LocallyIntegrable

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.InfinitesimalDifferenceIso
-import representation_theory.theta.geometric.normalized.ParameterClassEquality
+import RepresentationTheory.Theta.Geometric.InfinitesimalDifferenceIso
+import RepresentationTheory.Theta.Geometric.Normalized.ParameterClassEquality
 
 /-! # Descended Infinitesimal Comparison -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.FirstExclusionMass
+import MeasureTheory.Falconer.Measures.FirstExclusionMass
 
 namespace OAI
 

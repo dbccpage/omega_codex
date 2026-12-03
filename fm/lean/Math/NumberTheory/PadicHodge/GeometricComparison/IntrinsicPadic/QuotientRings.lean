@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameDiagram
-import number_theory.padic_hodge.geometric_comparison.crystalline.FrameRingPullback
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PrincipalComplex
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameDiagram
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.FrameRingPullback
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PrincipalComplex
 
 /-! # Quotient Rings -/
 

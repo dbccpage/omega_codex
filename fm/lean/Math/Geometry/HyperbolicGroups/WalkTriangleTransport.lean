@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkFacePosition
-import geometry.hyperbolic_groups.WalkInstanceAt
-import geometry.hyperbolic_groups.FrozenSideExists
-import geometry.hyperbolic_groups.WalkRadialBoundary
+import Geometry.HyperbolicGroups.WalkFacePosition
+import Geometry.HyperbolicGroups.WalkInstanceAt
+import Geometry.HyperbolicGroups.FrozenSideExists
+import Geometry.HyperbolicGroups.WalkRadialBoundary
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import hierarchy.DescentAffineCanonical
-import hierarchy.DescentChosenOccupied
-import hierarchy.DescentChosenShrink
-import hierarchy.DescentIntegralSiteLoad
-import hierarchy.DescentStageHistory
-import hierarchy.DescentHostDegree
+import Hierarchy.DescentAffineCanonical
+import Hierarchy.DescentChosenOccupied
+import Hierarchy.DescentChosenShrink
+import Hierarchy.DescentIntegralSiteLoad
+import Hierarchy.DescentStageHistory
+import Hierarchy.DescentHostDegree
 
 namespace OAI
 /-! # One measured shrink stage from the old graph and the scanned addresses -/

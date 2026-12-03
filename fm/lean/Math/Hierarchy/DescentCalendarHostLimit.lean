@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedSmallAddress
-import hierarchy.DescentCalendarNumbers
-import hierarchy.DescentResetDigits
-import hierarchy.DescentGlobalControlRoom
+import Hierarchy.DescentDatedSmallAddress
+import Hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentResetDigits
+import Hierarchy.DescentGlobalControlRoom
 
 namespace OAI
 /-! # Address sizes of the true chronological group and host arrays -/

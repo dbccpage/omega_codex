@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.NormalizedCentral
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ParameterValuations
-import algebraic_geometry.hodge_conjecture.cm_extraction.ConjugateOccurrence
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.NormalizedCentral
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ParameterValuations
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ConjugateOccurrence
 
 /-! # Parameter Arithmetic -/
 

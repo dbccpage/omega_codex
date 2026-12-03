@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_moduli.reference_family.ComponentUniformization
-import representation_theory.theta.adelic.UnitaryConnected
-import geometry.complex_ball.IntegralLattice
-import geometry.complex_ball.RealPlaces
-import representation_theory.weil.adelic_splitting.TensorSpace
-import algebraic_geometry.abelian_moduli.reference_family.AnisotropicCocharacters
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ComponentUniformization
+import RepresentationTheory.Theta.Adelic.UnitaryConnected
+import Geometry.ComplexBall.IntegralLattice
+import Geometry.ComplexBall.RealPlaces
+import RepresentationTheory.Weil.AdelicSplitting.TensorSpace
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AnisotropicCocharacters
 
 /-! # Arithmetic Model -/
 

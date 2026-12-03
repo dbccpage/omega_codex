@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.LocalSolutionLimit
+import Analysis.PDE.Dirichlet.LocalSolutionLimit
 
 open Set Filter
 open scoped Topology

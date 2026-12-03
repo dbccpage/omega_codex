@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryDiagonalSmallGiantTransportExtension
-import number_theory.ostmann.arithmetic.HistorySignedResidueFactorizationCRT
-import number_theory.ostmann.arithmetic.HistorySignedResiduesLift
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalSmallGiantTransportExtension
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueFactorizationCRT
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesLift
 
 namespace OAI
 

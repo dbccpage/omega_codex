@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.Template
-import geometry.hyperbolic_groups.Budget
+import Geometry.HyperbolicGroups.Template
+import Geometry.HyperbolicGroups.Budget
 
 namespace OAI
 

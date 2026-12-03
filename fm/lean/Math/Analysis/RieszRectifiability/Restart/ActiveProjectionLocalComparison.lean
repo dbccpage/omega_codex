@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveLevelProjectionMaps
-import analysis.riesz_rectifiability.restart.ActiveLevelCenterPartition
-import analysis.riesz_rectifiability.projections.ProjectionAverageIncrement
-import analysis.riesz_rectifiability.projections.NeighborProjectionEstimates
+import Analysis.RieszRectifiability.Restart.ActiveLevelProjectionMaps
+import Analysis.RieszRectifiability.Restart.ActiveLevelCenterPartition
+import Analysis.RieszRectifiability.Projections.ProjectionAverageIncrement
+import Analysis.RieszRectifiability.Projections.NeighborProjectionEstimates
 
 namespace OAI
 

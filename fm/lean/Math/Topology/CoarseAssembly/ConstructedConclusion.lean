@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.ConstructedBoundaryAssembly
-import topology.coarse_assembly.ExplicitBoundaryConclusion
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.ConstructedBoundaryAssembly
+import Topology.CoarseAssembly.ExplicitBoundaryConclusion
 
 namespace OAI
 

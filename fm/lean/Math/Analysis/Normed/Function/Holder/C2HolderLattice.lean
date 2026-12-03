@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.C2HolderDirichlet
-import analysis.pde.dirichlet.periodic.Calculus
+import Analysis.Normed.Function.Holder.C2HolderDirichlet
+import Analysis.PDE.Dirichlet.Periodic.Calculus
 
 open Set Module
 open scoped Topology BoundedContinuousFunction

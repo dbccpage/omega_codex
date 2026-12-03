@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_history.Regrouping
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Regrouping
 
 namespace OAI
 

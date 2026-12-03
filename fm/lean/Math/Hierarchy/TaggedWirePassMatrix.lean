@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireSiteMatrix
+import Hierarchy.TaggedWireSiteMatrix
 
 namespace OAI
 /-! # The explicit sites of a simultaneous physical repair and its pass-through stock -/

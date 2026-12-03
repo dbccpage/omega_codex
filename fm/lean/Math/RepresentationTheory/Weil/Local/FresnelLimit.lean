@@ -1,4 +1,4 @@
-import representation_theory.weil.local.GaussianNonarchimedean
+import RepresentationTheory.Weil.Local.GaussianNonarchimedean
 
 /-! # Fresnel Limit -/
 

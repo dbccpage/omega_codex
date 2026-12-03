@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanUniformNeighborLabels
-import group_theory.polycyclic_recognition.geometry.CartanSampledProbeFrames
-import group_theory.polycyclic_recognition.geometry.CartanNeighborRowProfile
+import GroupTheory.PolycyclicRecognition.Geometry.CartanUniformNeighborLabels
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSampledProbeFrames
+import GroupTheory.PolycyclicRecognition.Geometry.CartanNeighborRowProfile
 
 namespace OAI
 

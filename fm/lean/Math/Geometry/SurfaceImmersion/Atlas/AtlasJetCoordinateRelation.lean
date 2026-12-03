@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.SmoothingTransition
-import geometry.surface_immersion.atlas.AtlasFiniteCancellation
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Correction.SmoothingTransition
+import Geometry.SurfaceImmersion.Atlas.AtlasFiniteCancellation
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
 
 namespace OAI
 

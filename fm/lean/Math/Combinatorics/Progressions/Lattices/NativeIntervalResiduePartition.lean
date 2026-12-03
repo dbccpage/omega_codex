@@ -1,5 +1,5 @@
-import combinatorics.progressions.nilpotent.NativeResidueNiltests
-import combinatorics.progressions.sampling.FixedObservationRefinement
+import Combinatorics.Progressions.Nilpotent.NativeResidueNiltests
+import Combinatorics.Progressions.Sampling.FixedObservationRefinement
 
 namespace OAI
 

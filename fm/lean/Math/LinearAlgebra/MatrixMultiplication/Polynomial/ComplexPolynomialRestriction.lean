@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialApproximation
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialApproximation
 
 namespace OAI
 

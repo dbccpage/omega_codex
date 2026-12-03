@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.scalarization.EndingJoinConstitution
-import analysis.conductivity.flux.AEFluxWeak
+import Analysis.Conductivity.Scalarization.EndingJoinConstitution
+import Analysis.Conductivity.Flux.AEFluxWeak
 
 namespace OAI
 

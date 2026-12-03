@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.FinitePolynomialTail
+import NumberTheory.Ostmann.Preliminaries.FinitePolynomialTail
 
 namespace OAI
 

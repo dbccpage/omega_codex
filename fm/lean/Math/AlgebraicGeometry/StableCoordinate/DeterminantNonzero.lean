@@ -1,4 +1,4 @@
-import algebraic_geometry.stable_coordinate.DeterminantGradings
+import AlgebraicGeometry.StableCoordinate.DeterminantGradings
 
 namespace OAI
 

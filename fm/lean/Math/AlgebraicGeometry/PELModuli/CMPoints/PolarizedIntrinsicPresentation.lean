@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicCoefficientRealization
-import arithmetic_geometry.descent.cm_variety.StandardModuli
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicCoefficientRealization
+import ArithmeticGeometry.Descent.CMVariety.StandardModuli
 
 /-! # Polarized Intrinsic Presentation -/
 

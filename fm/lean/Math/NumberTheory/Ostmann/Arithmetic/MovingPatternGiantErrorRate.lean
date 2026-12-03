@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingPatternCostRate
+import NumberTheory.Ostmann.Arithmetic.MovingPatternCostRate
 
 namespace OAI
 

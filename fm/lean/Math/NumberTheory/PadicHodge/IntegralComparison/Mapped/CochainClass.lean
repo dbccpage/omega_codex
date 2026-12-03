@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.mapped.ModuleClass
-import number_theory.padic_hodge.integral_comparison.module.CochainClasses
-import algebraic_geometry.crystalline.cohomology.mapped.ComplexHomology
+import NumberTheory.PadicHodge.IntegralComparison.Mapped.ModuleClass
+import NumberTheory.PadicHodge.IntegralComparison.Module.CochainClasses
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.ComplexHomology
 
 /-! # Cochain Class -/
 

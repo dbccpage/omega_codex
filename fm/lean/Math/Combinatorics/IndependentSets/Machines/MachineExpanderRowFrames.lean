@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineExpanderRowDivision
-import combinatorics.independent_sets.machines.MachineExpanderRowEmit
-import combinatorics.independent_sets.machines.Reverse
+import Combinatorics.IndependentSets.Machines.MachineExpanderRowDivision
+import Combinatorics.IndependentSets.Machines.MachineExpanderRowEmit
+import Combinatorics.IndependentSets.Machines.Reverse
 
 namespace OAI
 

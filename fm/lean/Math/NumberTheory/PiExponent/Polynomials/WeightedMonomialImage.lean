@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.polynomials.GradedSubring
-import number_theory.pi_exponent.polynomials.WeightedMonomialMap
+import NumberTheory.PiExponent.Polynomials.GradedSubring
+import NumberTheory.PiExponent.Polynomials.WeightedMonomialMap
 
 namespace OAI
 

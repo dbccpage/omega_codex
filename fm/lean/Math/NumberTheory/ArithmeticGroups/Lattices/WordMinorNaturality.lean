@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.finite.WordMinors
+import NumberTheory.ArithmeticGroups.Lattices.Finite.WordMinors
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-! # Word Minor Naturality -/

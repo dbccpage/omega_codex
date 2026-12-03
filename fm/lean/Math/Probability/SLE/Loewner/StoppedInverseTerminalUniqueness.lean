@@ -1,5 +1,5 @@
-import probability.sle.loewner.StoppedInverseTestUniqueness
-import probability.sle.loewner.StoppedInverseExhaustion
+import Probability.SLE.Loewner.StoppedInverseTestUniqueness
+import Probability.SLE.Loewner.StoppedInverseExhaustion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.representation.NativePersistenceSyntax
+import Computability.DegreeRigidity.Representation.NativePersistenceSyntax
 
 namespace OAI
 

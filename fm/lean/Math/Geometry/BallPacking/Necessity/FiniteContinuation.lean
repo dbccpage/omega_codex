@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.cauchy.GreenFormula
+import Geometry.BallPacking.Cauchy.GreenFormula
 
 namespace OAI
 

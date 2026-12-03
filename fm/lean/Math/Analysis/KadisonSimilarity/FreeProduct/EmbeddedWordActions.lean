@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.EmbeddedWordClassification
-import analysis.kadison_similarity.tracial.TracialMatrixCovariance
+import Analysis.KadisonSimilarity.FreeProduct.EmbeddedWordClassification
+import Analysis.KadisonSimilarity.Tracial.TracialMatrixCovariance
 
 namespace OAI
 

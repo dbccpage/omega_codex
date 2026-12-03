@@ -1,4 +1,4 @@
-import measure_theory.self_similar.TypedSumset
+import MeasureTheory.SelfSimilar.TypedSumset
 
 namespace OAI
 

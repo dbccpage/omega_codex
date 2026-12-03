@@ -1,7 +1,7 @@
-import analysis.laughlin.four_body.CopyFormAllowance
-import analysis.laughlin.four_body.GlobalFock
-import analysis.laughlin.four_body.MiddleForm
-import analysis.laughlin.four_body.TotalTransfer
+import Analysis.Laughlin.FourBody.CopyFormAllowance
+import Analysis.Laughlin.FourBody.GlobalFock
+import Analysis.Laughlin.FourBody.MiddleForm
+import Analysis.Laughlin.FourBody.TotalTransfer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.TranslatedConormal
-import algebraic_geometry.abelian_moduli.reference_family.SchemeDualAddition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.TranslatedConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SchemeDualAddition
 
 /-! # Conormal Cocycle -/
 

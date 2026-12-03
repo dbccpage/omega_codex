@@ -1,5 +1,5 @@
-import analysis.allen_cahn.BernsteinGradient
-import analysis.allen_cahn.StrongMaximum
+import Analysis.AllenCahn.BernsteinGradient
+import Analysis.AllenCahn.StrongMaximum
 
 namespace OAI
 

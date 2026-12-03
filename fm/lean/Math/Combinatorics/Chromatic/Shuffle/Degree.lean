@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.DegreeIdeals
-import combinatorics.chromatic.graded_algebra.IntegerHomogeneous
+import Combinatorics.Chromatic.Shuffle.DegreeIdeals
+import Combinatorics.Chromatic.GradedAlgebra.IntegerHomogeneous
 
 namespace OAI
 

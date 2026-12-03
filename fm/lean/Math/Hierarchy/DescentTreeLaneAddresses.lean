@@ -1,5 +1,5 @@
-import hierarchy.DescentTreeLaneProgram
-import hierarchy.DescentOrderedOffsetTable
+import Hierarchy.DescentTreeLaneProgram
+import Hierarchy.DescentOrderedOffsetTable
 
 namespace OAI
 /-! # Physical addresses of the two operands of an ordered fallback tree -/

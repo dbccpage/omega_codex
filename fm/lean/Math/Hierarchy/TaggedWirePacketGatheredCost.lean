@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePacketGatheredOpcode
-import hierarchy.TaggedWirePacketFieldCost
+import Hierarchy.TaggedWirePacketGatheredOpcode
+import Hierarchy.TaggedWirePacketFieldCost
 
 namespace OAI
 /-! # Work of real finite alias-prefix, degree lookup, and shifted header emission -/

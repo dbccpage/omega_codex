@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittTupleReductionCoordinates
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittFrameTransitionComposition
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittTupleReductionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittFrameTransitionComposition
 
 /-! # Witt Tuple Transition Composition -/
 

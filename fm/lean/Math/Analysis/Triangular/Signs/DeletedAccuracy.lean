@@ -1,6 +1,6 @@
-import analysis.triangular.construction.CurvatureEnvelope
-import analysis.triangular.construction.CoefficientAddition
-import analysis.triangular.taylor.FiniteTaylorError
+import Analysis.Triangular.Construction.CurvatureEnvelope
+import Analysis.Triangular.Construction.CoefficientAddition
+import Analysis.Triangular.Taylor.FiniteTaylorError
 
 namespace OAI
 

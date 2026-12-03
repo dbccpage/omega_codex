@@ -1,4 +1,4 @@
-import probability.entangled_games.HilbertSchmidt
+import Probability.EntangledGames.HilbertSchmidt
 
 namespace OAI
 

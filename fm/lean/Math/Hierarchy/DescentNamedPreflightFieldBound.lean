@@ -1,4 +1,4 @@
-import hierarchy.DescentNamedPreflightFormat
+import Hierarchy.DescentNamedPreflightFormat
 
 namespace OAI
 /-! # Field widths of the reached pointer, scalar, socket, and directory RAM -/

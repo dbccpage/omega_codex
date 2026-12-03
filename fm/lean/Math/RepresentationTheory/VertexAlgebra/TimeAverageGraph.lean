@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.PrimaryStressWeak
+import RepresentationTheory.VertexAlgebra.PrimaryStressWeak
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.EnhancedParameterComplex
-import arithmetic_geometry.descent.cm_variety.BaseChangeMaps
-import arithmetic_geometry.descent.cm_variety.CountableNeighborhoodIsolation
+import ArithmeticGeometry.Descent.CMVariety.EnhancedParameterComplex
+import ArithmeticGeometry.Descent.CMVariety.BaseChangeMaps
+import ArithmeticGeometry.Descent.CMVariety.CountableNeighborhoodIsolation
 
 /-! # Enhanced Parameter -/
 

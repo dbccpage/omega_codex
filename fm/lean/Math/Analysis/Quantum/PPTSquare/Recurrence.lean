@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.Multiplication
+import Analysis.Quantum.PPTSquare.Multiplication
 
 namespace OAI
 

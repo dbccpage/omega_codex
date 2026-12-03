@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeMarkedDiagramOrbitLift
+import Combinatorics.Progressions.Estimates.NativeMarkedDiagramOrbitLift
 
 namespace OAI
 

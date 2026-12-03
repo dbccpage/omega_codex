@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PairApproximation
-import group_theory.polycyclic_recognition.analysis.PairMeanControl
+import GroupTheory.PolycyclicRecognition.Algebra.PairApproximation
+import GroupTheory.PolycyclicRecognition.Analysis.PairMeanControl
 
 namespace OAI
 

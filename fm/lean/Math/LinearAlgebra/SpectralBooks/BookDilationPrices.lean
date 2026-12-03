@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.BookDilation
-import linear_algebra.spectral_books.PriceBlowup
+import LinearAlgebra.SpectralBooks.BookDilation
+import LinearAlgebra.SpectralBooks.PriceBlowup
 
 /-! # Spectral prices on the whole three-page book
 

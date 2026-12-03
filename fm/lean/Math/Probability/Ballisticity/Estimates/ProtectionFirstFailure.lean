@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.coupling.FreshBudgetEvent
-import probability.ballisticity.estimates.RadixBudget
+import Probability.Ballisticity.Coupling.FreshBudgetEvent
+import Probability.Ballisticity.Estimates.RadixBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.RefreshWordSource
+import ThreeFlat.Diagonal.RefreshWordSource
 
 namespace OAI
 /-! # Concrete pointers for every demand and supply field at a refresh port -/

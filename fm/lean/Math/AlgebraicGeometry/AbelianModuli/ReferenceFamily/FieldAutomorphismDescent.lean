@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.FieldEndomorphismDescent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FieldEndomorphismDescent
 import Mathlib.AlgebraicGeometry.Morphisms.FlatDescent
 
 /-! # Field Automorphism Descent -/

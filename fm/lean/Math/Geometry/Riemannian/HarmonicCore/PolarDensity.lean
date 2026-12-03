@@ -1,4 +1,4 @@
-import geometry.riemannian.harmonic_core.RadialDistance
+import Geometry.Riemannian.HarmonicCore.RadialDistance
 
 namespace OAI
 

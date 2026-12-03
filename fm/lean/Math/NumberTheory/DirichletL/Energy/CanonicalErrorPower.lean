@@ -1,18 +1,18 @@
-import number_theory.dirichlet_l.energy.CanonicalErrorAdmitted
-import number_theory.dirichlet_l.energy.FirstGaussianCoefficients
-import number_theory.dirichlet_l.energy.OriginalProfileControl
-import number_theory.dirichlet_l.energy.CanonicalErrorGaussian
-import number_theory.dirichlet_l.energy.AmplifiedChildWidth
-import number_theory.dirichlet_l.energy.CanonicalErrorUniform
-import number_theory.dirichlet_l.moments.FirstNestedSeededGaussianPower
-import number_theory.dirichlet_l.moments.FirstSecondInputGates
-import number_theory.dirichlet_l.moments.SecondInputCapacitySource
-import number_theory.dirichlet_l.energy.CanonicalErrorPaid
-import number_theory.dirichlet_l.energy.ChildEnvelopeFitting
-import number_theory.dirichlet_l.moments.FirstAmplifiedPaidReserve
-import number_theory.dirichlet_l.energy.CanonicalUniformReference
-import number_theory.dirichlet_l.moments.FirstAmplifiedPaidAdmission
-import number_theory.dirichlet_l.energy.AmplifiedRayDictionary
+import NumberTheory.DirichletL.Energy.CanonicalErrorAdmitted
+import NumberTheory.DirichletL.Energy.FirstGaussianCoefficients
+import NumberTheory.DirichletL.Energy.OriginalProfileControl
+import NumberTheory.DirichletL.Energy.CanonicalErrorGaussian
+import NumberTheory.DirichletL.Energy.AmplifiedChildWidth
+import NumberTheory.DirichletL.Energy.CanonicalErrorUniform
+import NumberTheory.DirichletL.Moments.FirstNestedSeededGaussianPower
+import NumberTheory.DirichletL.Moments.FirstSecondInputGates
+import NumberTheory.DirichletL.Moments.SecondInputCapacitySource
+import NumberTheory.DirichletL.Energy.CanonicalErrorPaid
+import NumberTheory.DirichletL.Energy.ChildEnvelopeFitting
+import NumberTheory.DirichletL.Moments.FirstAmplifiedPaidReserve
+import NumberTheory.DirichletL.Energy.CanonicalUniformReference
+import NumberTheory.DirichletL.Moments.FirstAmplifiedPaidAdmission
+import NumberTheory.DirichletL.Energy.AmplifiedRayDictionary
 
 namespace OAI
 

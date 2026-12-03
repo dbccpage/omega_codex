@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedBranchEvents
-import hierarchy.DescentRegisterTimelineCore
+import Hierarchy.DescentDatedBranchEvents
+import Hierarchy.DescentRegisterTimelineCore
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology

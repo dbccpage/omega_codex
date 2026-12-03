@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.BatchEstimate
-import combinatorics.k_median.sparse.SparseEnumeratedBatch
+import Combinatorics.KMedian.Process.BatchEstimate
+import Combinatorics.KMedian.Sparse.SparseEnumeratedBatch
 
 namespace OAI
 

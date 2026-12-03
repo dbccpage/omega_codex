@@ -1,4 +1,4 @@
-import analysis.strict_means.ReciprocalMoments
+import Analysis.StrictMeans.ReciprocalMoments
 
 namespace OAI
 

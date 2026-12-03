@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedDyads
-import number_theory.cubic_moment.decomposition.StoppingCoefficientShift
-import number_theory.cubic_moment.decomposition.DistinguishedStoppingWeights
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedDyads
+import NumberTheory.CubicMoment.Decomposition.StoppingCoefficientShift
+import NumberTheory.CubicMoment.Decomposition.DistinguishedStoppingWeights
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_filters.ContourEnergy
+import MathematicalPhysics.PEPSFilters.ContourEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.gauge.PrescribedCostConvergence
-import probability.sle.gauge.PrescribedVisitBound
+import Probability.SLE.Gauge.PrescribedCostConvergence
+import Probability.SLE.Gauge.PrescribedVisitBound
 
 namespace OAI
 

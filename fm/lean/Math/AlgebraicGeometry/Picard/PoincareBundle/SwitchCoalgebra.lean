@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.DescentSwitch
-import algebraic_geometry.picard.poincare_bundle.affine.Descent
+import AlgebraicGeometry.Picard.PoincareBundle.DescentSwitch
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.Descent
 
 /-! # Switch Coalgebra -/
 

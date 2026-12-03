@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PerturbedMeanDifference
-import geometry.immersion.closed_surface.RealBounds
+import Geometry.SurfaceImmersion.Correction.PerturbedMeanDifference
+import Geometry.Immersion.ClosedSurface.RealBounds
 
 namespace OAI
 

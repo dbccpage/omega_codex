@@ -1,4 +1,4 @@
-import computability.vpvnp.PairVertexStagePrefix
+import Computability.VPVNP.PairVertexStagePrefix
 
 /-!
 # The complete child prefix in the hosted shrink and refresh images

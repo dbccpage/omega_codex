@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.CutoffPoissonLaplacian
+import Geometry.RCD.Sobolev.CutoffPoissonLaplacian
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaMetricScale
-import number_theory.cubic_moment.theta.CubicThetaMobiusSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaMetricScale
+import NumberTheory.CubicMoment.Theta.CubicThetaMobiusSmooth
 import Mathlib.Analysis.Calculus.Deriv.Slope
 
 namespace OAI

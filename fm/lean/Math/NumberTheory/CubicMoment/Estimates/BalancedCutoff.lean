@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.NaturalDualCutoff
+import NumberTheory.CubicMoment.Estimates.NaturalDualCutoff
 
 namespace OAI
 

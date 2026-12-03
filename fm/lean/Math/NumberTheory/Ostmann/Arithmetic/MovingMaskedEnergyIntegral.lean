@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingMaskedTemplateEnergy
-import number_theory.ostmann.construction.SmoothGiantMixedInterval
+import NumberTheory.Ostmann.Arithmetic.MovingMaskedTemplateEnergy
+import NumberTheory.Ostmann.Construction.SmoothGiantMixedInterval
 
 namespace OAI
 

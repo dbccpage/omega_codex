@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanFactorRepresentation
-import group_theory.polycyclic_recognition.geometry.TriangularAdjointSolvable
-import group_theory.polycyclic_recognition.geometry.TriangularRepresentationKernel
-import group_theory.polycyclic_recognition.algebra.IntrinsicIdealNormality
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorRepresentation
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularAdjointSolvable
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularRepresentationKernel
+import GroupTheory.PolycyclicRecognition.Algebra.IntrinsicIdealNormality
 
 namespace OAI
 

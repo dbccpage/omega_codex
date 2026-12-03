@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SplitModuleCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SplitModuleCoordinates
 
 /-! # Module Coordinate Base Change -/
 

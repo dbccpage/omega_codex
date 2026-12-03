@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 import Mathlib.MeasureTheory.Function.JacobianOneDim
-import number_theory.jacobsthal.analysis.WeightFutureIntegrals
+import NumberTheory.Jacobsthal.Analysis.WeightFutureIntegrals
 
 namespace OAI
 

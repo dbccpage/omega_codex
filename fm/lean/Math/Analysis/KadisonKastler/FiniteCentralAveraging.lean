@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CentralSpectralContraction
-import analysis.kadison_kastler.SelfAdjointAveraging
+import Analysis.KadisonKastler.CentralSpectralContraction
+import Analysis.KadisonKastler.SelfAdjointAveraging
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalRationalWarmup
-import combinatorics.edit_approximation.geometry.LocalInitialCones
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalRationalWarmup
+import Combinatorics.EditApproximation.Geometry.LocalInitialCones
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

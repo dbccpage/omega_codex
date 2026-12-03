@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.CoefficientModuleCech
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.Retraction
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.CechBoundaries
+import AlgebraicGeometry.HilbertScheme.Presentations.CoefficientModuleCech
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.Retraction
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.CechBoundaries
 
 /-! # Coefficient Cech Retraction -/
 

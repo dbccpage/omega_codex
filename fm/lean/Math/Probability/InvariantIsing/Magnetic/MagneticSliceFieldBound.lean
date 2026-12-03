@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.ConstrainedBlockMagneticEstimate
-import probability.invariant_ising.magnetic.MagneticVariational
+import Probability.InvariantIsing.Magnetic.ConstrainedBlockMagneticEstimate
+import Probability.InvariantIsing.Magnetic.MagneticVariational
 
 namespace OAI
 

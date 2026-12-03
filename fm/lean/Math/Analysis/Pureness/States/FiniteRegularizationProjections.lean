@@ -1,5 +1,5 @@
-import analysis.pureness.states.FiniteRegularizationContinuity
-import analysis.pureness.cuntz.CuntzRescaling
+import Analysis.Pureness.States.FiniteRegularizationContinuity
+import Analysis.Pureness.Cuntz.CuntzRescaling
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Projection
 
 namespace OAI

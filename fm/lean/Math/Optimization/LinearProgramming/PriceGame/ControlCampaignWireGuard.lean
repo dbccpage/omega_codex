@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlCampaignWireHistory
-import optimization.linear_programming.price_game.ControlCampaignMarkedSource
-import optimization.linear_programming.price_game.ControlTrialRoundWidth
-import optimization.linear_programming.price_game.FixedShareCombinedWire
+import Optimization.LinearProgramming.PriceGame.ControlCampaignWireHistory
+import Optimization.LinearProgramming.PriceGame.ControlCampaignMarkedSource
+import Optimization.LinearProgramming.PriceGame.ControlTrialRoundWidth
+import Optimization.LinearProgramming.PriceGame.FixedShareCombinedWire
 
 /-! One polynomial bounds the complete first-order control state at every step,
 on every public campaign transcript, including all nested adaptive market trials. -/

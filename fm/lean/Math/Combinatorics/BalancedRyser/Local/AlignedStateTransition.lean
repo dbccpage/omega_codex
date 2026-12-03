@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.AlignmentStepLaw
+import Combinatorics.BalancedRyser.Local.AlignmentStepLaw
 
 namespace OAI
 

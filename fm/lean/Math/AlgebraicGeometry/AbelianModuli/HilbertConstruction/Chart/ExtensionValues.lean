@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.ImageSectionMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.CoordinateValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.common.DegreeChartExtensions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.ImageSectionMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.CoordinateValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Common.DegreeChartExtensions
 
 /-! # Extension Values -/
 

@@ -1,6 +1,6 @@
 import Mathlib.Data.List.FinRange
-import computability.unique_games.pcp.AlphabetGraphLemmas
-import computability.unique_games.pcp.AlphabetTableBoundsLemmas
+import Computability.UniqueGames.PCP.AlphabetGraphLemmas
+import Computability.UniqueGames.PCP.AlphabetTableBoundsLemmas
 
 namespace OAI
 

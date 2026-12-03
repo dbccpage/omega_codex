@@ -1,5 +1,5 @@
-import hierarchy.DescentBitGadget
-import hierarchy.DescentMergedSiteLoad
+import Hierarchy.DescentBitGadget
+import Hierarchy.DescentMergedSiteLoad
 
 namespace OAI
 /-! # Local bit width before the selected six-party contraction -/

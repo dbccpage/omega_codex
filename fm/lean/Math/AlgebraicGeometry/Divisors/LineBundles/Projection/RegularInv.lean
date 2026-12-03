@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.projection.SupportProjections
-import algebraic_geometry.divisors.line_bundles.smooth.StratumIso
+import AlgebraicGeometry.Divisors.LineBundles.Projection.SupportProjections
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.StratumIso
 
 /-! # Regular Inv -/
 

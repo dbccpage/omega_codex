@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorDigitCallbacks
-import computability.vpvnp.RankQueryStackEngineSpec
+import Computability.VPVNP.EvaluatorDigitCallbacks
+import Computability.VPVNP.RankQueryStackEngineSpec
 
 /-!
 # The product-loop counter test in the Schur controller

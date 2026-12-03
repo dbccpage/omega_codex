@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.MetricInterpolation
+import Analysis.CircleDomains.Sobolev.MetricInterpolation
 
 namespace OAI
 

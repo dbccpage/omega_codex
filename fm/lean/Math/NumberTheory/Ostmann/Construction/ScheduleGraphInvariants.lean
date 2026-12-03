@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.CopyScheduleSupport
-import number_theory.ostmann.construction.ScheduledAnchorGraph
+import NumberTheory.Ostmann.Construction.CopyScheduleSupport
+import NumberTheory.Ostmann.Construction.ScheduledAnchorGraph
 
 namespace OAI
 

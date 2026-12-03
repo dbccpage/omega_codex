@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.formal_group.Order
+import RingTheory.FormalGroup.Order
 
 namespace OAI
 

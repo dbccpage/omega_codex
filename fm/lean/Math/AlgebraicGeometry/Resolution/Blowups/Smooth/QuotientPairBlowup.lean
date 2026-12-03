@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.NormalQuotientDualPair
-import algebraic_geometry.resolution.blowups.affine.BlowupSmoothOpenDescent
-import algebraic_geometry.resolution.blowups.etale.RefinementHelpers
-import algebraic_geometry.resolution.blowups.PrincipalBlowup
-import algebraic_geometry.resolution.blowups.IdempotentQuotientCenter
+import AlgebraicGeometry.Resolution.Blowups.NormalQuotientDualPair
+import AlgebraicGeometry.Resolution.Blowups.Affine.BlowupSmoothOpenDescent
+import AlgebraicGeometry.Resolution.Blowups.Etale.RefinementHelpers
+import AlgebraicGeometry.Resolution.Blowups.PrincipalBlowup
+import AlgebraicGeometry.Resolution.Blowups.IdempotentQuotientCenter
 
 /-! # Quotient Pair Blowup -/
 

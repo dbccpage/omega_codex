@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.ClosedJordanCore
-import analysis.circle_domains.topology.NestedEndComponents
+import Analysis.CircleDomains.Topology.ClosedJordanCore
+import Analysis.CircleDomains.Topology.NestedEndComponents
 
 namespace OAI
 

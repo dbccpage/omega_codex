@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondWholeTail
+import NumberTheory.DirichletL.Descent.SecondWholeTail
 
 namespace OAI
 

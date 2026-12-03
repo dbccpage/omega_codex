@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.ContactEdgeNumberProgram
-import mathematical_physics.continuum_coulomb.one_particle.ContactRationalLocal
+import MathematicalPhysics.ContinuumCoulomb.Programs.ContactEdgeNumberProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactRationalLocal
 
 namespace OAI
 

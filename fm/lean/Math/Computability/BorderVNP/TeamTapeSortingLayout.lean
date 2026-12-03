@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamTapeSorting
-import computability.border_vnp.TeamSorting
+import Computability.BorderVNP.TeamTapeSorting
+import Computability.BorderVNP.TeamSorting
 
 /-! # Per-processor layout of the physical team sorter
 

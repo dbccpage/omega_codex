@@ -1,4 +1,4 @@
-import representation_theory.restricted_tilting.GeneratedStableKernel
+import RepresentationTheory.RestrictedTilting.GeneratedStableKernel
 
 namespace OAI
 

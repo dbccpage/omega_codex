@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOrdinaryFinal
-import hierarchy.DescentOrdinaryDonorDateCode
-import hierarchy.DescentDatedOrdinaryProfileIssue
+import Hierarchy.DescentDatedOrdinaryFinal
+import Hierarchy.DescentOrdinaryDonorDateCode
+import Hierarchy.DescentDatedOrdinaryProfileIssue
 
 namespace OAI
 /-! # An ordinary date in causal order on the physical stage address plan -/

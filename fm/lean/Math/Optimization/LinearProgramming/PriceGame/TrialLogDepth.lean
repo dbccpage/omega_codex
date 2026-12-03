@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.TrialExecutionSize
+import Optimization.LinearProgramming.PriceGame.TrialExecutionSize
 
 /-! Levels of every price observation found in the output of an arbitrary branch. -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralConvolution
-import algebraic_geometry.abelian_scheme.tate_comparison.BlockCosetLatticeAction
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralConvolution
+import AlgebraicGeometry.AbelianScheme.TateComparison.BlockCosetLatticeAction
 
 /-! # Split Coset Components -/
 

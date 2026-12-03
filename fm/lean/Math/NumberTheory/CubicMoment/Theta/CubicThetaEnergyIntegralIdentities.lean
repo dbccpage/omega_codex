@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCoreRestriction
-import number_theory.cubic_moment.theta.CubicThetaCuspScalarIntegrals
+import NumberTheory.CubicMoment.Theta.CubicThetaCoreRestriction
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspScalarIntegrals
 
 namespace OAI
 

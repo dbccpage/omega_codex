@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.RankIntervalFactorization
+import Combinatorics.Progressions.Linear.RankIntervalFactorization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.Normalization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.Normalization
 
 /-! # Second Axis -/
 

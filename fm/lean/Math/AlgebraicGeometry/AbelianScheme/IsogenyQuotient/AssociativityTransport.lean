@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.AlgebraTransport
-import algebraic_geometry.picard.poincare_bundle.bilinear.TransportComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.AlgebraTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.TransportComposition
 
 /-! # Associativity Transport -/
 

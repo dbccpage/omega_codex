@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.PrincipalComplexBeltrami
-import analysis.circle_domains.rigidity.PrincipalPhysicalWitness
+import Analysis.CircleDomains.Reflection.PrincipalComplexBeltrami
+import Analysis.CircleDomains.Rigidity.PrincipalPhysicalWitness
 
 namespace OAI
 

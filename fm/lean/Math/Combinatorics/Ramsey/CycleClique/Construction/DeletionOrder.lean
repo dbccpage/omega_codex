@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.ComponentVertices
-import combinatorics.ramsey.cycle_clique.construction.EndpointAttachment
+import Combinatorics.Ramsey.CycleClique.Construction.ComponentVertices
+import Combinatorics.Ramsey.CycleClique.Construction.EndpointAttachment
 
 namespace OAI
 

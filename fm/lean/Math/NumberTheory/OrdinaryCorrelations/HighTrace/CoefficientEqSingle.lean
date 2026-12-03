@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.VertexAt
+import NumberTheory.OrdinaryCorrelations.HighTrace.VertexAt
 
 namespace OAI
 

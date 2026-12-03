@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.NormalMultiplication
+import Analysis.BoundedHochschild.NormalMultiplication
 
 namespace OAI
 

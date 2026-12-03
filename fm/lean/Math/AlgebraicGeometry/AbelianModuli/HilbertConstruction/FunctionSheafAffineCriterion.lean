@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.FunctionsBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.FunctionsBaseChange
 import Mathlib.Topology.Sheaves.Functors
 
 /-! # Function Sheaf Affine Criterion -/

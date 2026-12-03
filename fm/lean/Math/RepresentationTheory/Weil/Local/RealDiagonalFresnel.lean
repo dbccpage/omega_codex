@@ -1,5 +1,5 @@
-import representation_theory.weil.local.RealDiagonalGaussian
-import representation_theory.weil.local.FourierPairingLimit
+import RepresentationTheory.Weil.Local.RealDiagonalGaussian
+import RepresentationTheory.Weil.Local.FourierPairingLimit
 
 /-! # Real Diagonal Fresnel -/
 

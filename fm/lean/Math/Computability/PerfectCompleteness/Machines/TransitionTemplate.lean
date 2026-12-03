@@ -1,7 +1,7 @@
-import computability.perfect_completeness.machines.CircuitBatchLemmas
-import computability.perfect_completeness.machines.MachineCircuit
-import computability.perfect_completeness.machines.PositionLemmas
-import computability.perfect_completeness.machines.PostfixAlignment
+import Computability.PerfectCompleteness.Machines.CircuitBatchLemmas
+import Computability.PerfectCompleteness.Machines.MachineCircuit
+import Computability.PerfectCompleteness.Machines.PositionLemmas
+import Computability.PerfectCompleteness.Machines.PostfixAlignment
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ModelAmbientBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubalgebraBaseInclusion
-import algebraic_geometry.abelian_moduli.hilbert_construction.TripleOverPullbackIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.TripleSpectrumComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ModelAmbientBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubalgebraBaseInclusion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TripleOverPullbackIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TripleSpectrumComposition
 
 /-! # Model Flattened Ambient Iso -/
 

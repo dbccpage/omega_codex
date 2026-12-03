@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFTerminalStability
-import probability.sk_barriers.scalar.ScalarSusceptibilitySum
-import probability.sk_barriers.scalar.ScalarAverageCalculus
+import Probability.SKBarriers.Parisi.CDFTerminalStability
+import Probability.SKBarriers.Scalar.ScalarSusceptibilitySum
+import Probability.SKBarriers.Scalar.ScalarAverageCalculus
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.radial_transition.FreeGeometry
+import Probability.RadialTransition.FreeGeometry
 
 namespace OAI
 

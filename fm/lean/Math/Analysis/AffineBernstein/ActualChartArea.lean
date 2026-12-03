@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.ParametricBasis
+import Analysis.AffineBernstein.ParametricBasis
 
 namespace OAI
 

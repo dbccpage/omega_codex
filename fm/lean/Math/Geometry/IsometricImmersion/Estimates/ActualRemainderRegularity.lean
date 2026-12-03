@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.flows.ActualFlowHighEquation
-import geometry.isometric_immersion.immersions.HeightCoefficientRegularity
+import Geometry.IsometricImmersion.Flows.ActualFlowHighEquation
+import Geometry.IsometricImmersion.Immersions.HeightCoefficientRegularity
 
 namespace OAI
 

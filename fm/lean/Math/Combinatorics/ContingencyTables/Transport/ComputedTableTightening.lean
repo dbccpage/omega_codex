@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.CellMinimumProgram
-import combinatorics.contingency_tables.transport.TableTightening
+import Combinatorics.ContingencyTables.Machines.CellMinimumProgram
+import Combinatorics.ContingencyTables.Transport.TableTightening
 
 namespace OAI
 

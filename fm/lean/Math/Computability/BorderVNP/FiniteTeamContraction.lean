@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteContraction
-import computability.border_vnp.TeamContractionLayout
-import computability.border_vnp.TeamContractionHistory
+import Computability.BorderVNP.FiniteContraction
+import Computability.BorderVNP.TeamContractionLayout
+import Computability.BorderVNP.TeamContractionHistory
 
 /-! # Field-valued processor teams with the physical diagonal wiring
 

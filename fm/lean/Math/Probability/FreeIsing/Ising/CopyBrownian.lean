@@ -1,6 +1,6 @@
-import probability.free_ising.conditioning.ContinuousCopyIndependence
-import probability.free_ising.ising.ObservationComparison
-import probability.free_ising.ising.ObservationIndependence
+import Probability.FreeIsing.Conditioning.ContinuousCopyIndependence
+import Probability.FreeIsing.Ising.ObservationComparison
+import Probability.FreeIsing.Ising.ObservationIndependence
 
 namespace OAI
 

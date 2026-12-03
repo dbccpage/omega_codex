@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.PointRieszPotential
+import MeasureTheory.Falconer.Recursion.PointRieszPotential
 
 namespace OAI
 

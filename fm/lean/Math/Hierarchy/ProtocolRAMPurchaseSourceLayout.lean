@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPurchaseCTShape
-import hierarchy.ProtocolRAMPurchaseSampler
-import hierarchy.ProtocolRAMPurchaseTape
+import Hierarchy.ProtocolRAMPurchaseCTShape
+import Hierarchy.ProtocolRAMPurchaseSampler
+import Hierarchy.ProtocolRAMPurchaseTape
 
 namespace OAI
 /-! # Storage of the sampler trajectory and its per-tile capacity -/

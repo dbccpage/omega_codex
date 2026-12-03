@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Group
-import combinatorics.progressions.linear.DualLieAlgebra
+import Combinatorics.Progressions.Linear.DualLieAlgebra
 
 namespace OAI
 

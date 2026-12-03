@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.ColouredPathStart
+import Combinatorics.Ramsey.CycleClique.Construction.ColouredPathStart
 import Mathlib.Algebra.Group.Fin.Basic
 
 namespace OAI

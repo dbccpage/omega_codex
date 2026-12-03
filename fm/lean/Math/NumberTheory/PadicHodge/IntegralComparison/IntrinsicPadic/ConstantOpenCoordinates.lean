@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.constant_section.OpenTotal
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.FrameSourceCoordinates
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameDiagonalMap
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.OpenTotal
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.FrameSourceCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameDiagonalMap
 
 /-! # Constant Open Coordinates -/
 

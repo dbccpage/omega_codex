@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.PushforwardComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.TensorComparisonNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.PushforwardComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.TensorComparisonNaturality
 
 /-! # Pushforward Sheaf Naturality -/
 

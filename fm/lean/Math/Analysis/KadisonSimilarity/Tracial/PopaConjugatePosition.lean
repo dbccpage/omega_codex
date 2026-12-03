@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tracial.TracialUltrapowerHom
-import analysis.kadison_similarity.free_product.FreeDihedral
-import analysis.kadison_similarity.tracial.TracialEmbeddingTransport
+import Analysis.KadisonSimilarity.Tracial.TracialUltrapowerHom
+import Analysis.KadisonSimilarity.FreeProduct.FreeDihedral
+import Analysis.KadisonSimilarity.Tracial.TracialEmbeddingTransport
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 
 namespace OAI

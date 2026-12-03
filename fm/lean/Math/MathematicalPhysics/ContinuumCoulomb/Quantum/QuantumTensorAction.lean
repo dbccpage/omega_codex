@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorGap
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorGap
 
 namespace OAI
 

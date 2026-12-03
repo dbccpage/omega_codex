@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.coordinate.SubspaceIdeal
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.SubspaceIdeal
 
 /-! # Subspace Translation -/
 

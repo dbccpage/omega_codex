@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.CountableSmallRealTests
-import analysis.circle_domains.selection.SelectedRealSmallness
+import Analysis.CircleDomains.Selection.CountableSmallRealTests
+import Analysis.CircleDomains.Selection.SelectedRealSmallness
 
 namespace OAI
 

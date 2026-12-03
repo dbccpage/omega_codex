@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideWindowWords
-import hierarchy.TaggedWideOriginalCutFields
+import Hierarchy.TaggedWideWindowWords
+import Hierarchy.TaggedWideOriginalCutFields
 
 namespace OAI
 /-! # The original packed group and scaled socket at the actual frozen-format input -/

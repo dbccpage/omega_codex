@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.BinarySerialization
-import optimization.linear_programming.compression.PowerTapeEncoder
+import Optimization.LinearProgramming.Compression.BinarySerialization
+import Optimization.LinearProgramming.Compression.PowerTapeEncoder
 import Mathlib.Data.Nat.Bitwise
 
 /-! Compute the canonical binary length of an already constructed integer scalar.

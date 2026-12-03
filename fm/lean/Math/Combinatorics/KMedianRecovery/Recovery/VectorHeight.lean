@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Height
-import combinatorics.k_median_recovery.recovery.Grid
+import Combinatorics.KMedianRecovery.Recovery.Height
+import Combinatorics.KMedianRecovery.Recovery.Grid
 
 namespace OAI
 

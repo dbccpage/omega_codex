@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.BucketProgramControllerResources
-import algorithms.subexponential_sat.sqrt_log.BucketProgramCostPolynomial
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramControllerResources
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramCostPolynomial
 
 namespace OAI.Algorithms
 

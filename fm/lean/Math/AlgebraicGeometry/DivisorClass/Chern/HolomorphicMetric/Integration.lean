@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Cocycle
-import algebraic_geometry.divisor_class.chern.holomorphic.CurvatureIntegration
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Cocycle
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CurvatureIntegration
 
 /-! # Integration -/
 

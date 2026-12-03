@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ScaledKernel
-import algebraic_geometry.abelian_scheme.tate_comparison.PolarizedReverse
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricDivision
+import AlgebraicGeometry.AbelianScheme.TateComparison.ScaledKernel
+import AlgebraicGeometry.AbelianScheme.TateComparison.PolarizedReverse
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricDivision
 
 /-! # Lattice Determination -/
 

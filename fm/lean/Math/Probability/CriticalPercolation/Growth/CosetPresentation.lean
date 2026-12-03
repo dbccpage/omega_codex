@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.growth.CosetGeometry
-import probability.critical_percolation.growth.CosetBounded
+import Probability.CriticalPercolation.Growth.CosetGeometry
+import Probability.CriticalPercolation.Growth.CosetBounded
 
 namespace OAI
 

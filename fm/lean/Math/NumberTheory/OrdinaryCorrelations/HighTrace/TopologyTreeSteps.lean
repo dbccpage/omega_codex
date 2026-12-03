@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.BitWeight
-import number_theory.ordinary_correlations.high_trace.Topology
+import NumberTheory.OrdinaryCorrelations.HighTrace.BitWeight
+import NumberTheory.OrdinaryCorrelations.HighTrace.Topology
 
 namespace OAI
 

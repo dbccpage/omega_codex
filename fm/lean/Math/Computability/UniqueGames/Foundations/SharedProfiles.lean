@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Data.Fintype.Sum
-import computability.unique_games.foundations.LabelBound
+import Computability.UniqueGames.Foundations.LabelBound
 
 namespace OAI
 

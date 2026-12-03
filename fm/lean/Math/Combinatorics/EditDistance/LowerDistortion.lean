@@ -1,6 +1,6 @@
-import combinatorics.edit_distance.BinaryEmbedding
-import combinatorics.edit_distance.Distortion
-import combinatorics.edit_distance.Families
+import Combinatorics.EditDistance.BinaryEmbedding
+import Combinatorics.EditDistance.Distortion
+import Combinatorics.EditDistance.Families
 
 namespace OAI
 

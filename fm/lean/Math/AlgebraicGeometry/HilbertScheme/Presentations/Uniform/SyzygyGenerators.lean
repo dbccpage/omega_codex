@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.SyzygySubstitutionComparison
-import algebraic_geometry.hilbert_scheme.presentations.IteratedPolynomialCoefficients
+import AlgebraicGeometry.HilbertScheme.Presentations.SyzygySubstitutionComparison
+import AlgebraicGeometry.HilbertScheme.Presentations.IteratedPolynomialCoefficients
 
 /-! # Syzygy Generators -/
 

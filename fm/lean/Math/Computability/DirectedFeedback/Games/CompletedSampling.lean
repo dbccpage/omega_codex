@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.games.Game
-import computability.directed_feedback.games.SelectedLikelihood
+import Computability.DirectedFeedback.Games.Game
+import Computability.DirectedFeedback.Games.SelectedLikelihood
 
 namespace OAI
 

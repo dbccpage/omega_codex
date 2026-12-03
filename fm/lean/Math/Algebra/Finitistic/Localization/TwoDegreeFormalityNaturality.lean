@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.TruncationSplitNaturality
-import algebra.finitistic.localization.TruncationStalkNaturality
+import Algebra.Finitistic.Localization.TruncationSplitNaturality
+import Algebra.Finitistic.Localization.TruncationStalkNaturality
 
 namespace OAI
 noncomputable section

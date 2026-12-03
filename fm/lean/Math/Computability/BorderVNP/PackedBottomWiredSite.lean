@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBottomPhysicalReads
-import computability.border_vnp.PackedGridSeedNativeNames
-import computability.border_vnp.PackedBottomReportWindows
+import Computability.BorderVNP.PackedBottomPhysicalReads
+import Computability.BorderVNP.PackedGridSeedNativeNames
+import Computability.BorderVNP.PackedBottomReportWindows
 
 /-! # The real weighted query seed's pass condition on the padded work slab
 

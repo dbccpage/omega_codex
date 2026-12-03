@@ -1,5 +1,5 @@
 import Mathlib
-import probability.three_state_clauses.CompactLimits
+import Probability.ThreeStateClauses.CompactLimits
 
 namespace OAI
 

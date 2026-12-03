@@ -1,5 +1,5 @@
-import computability.quantum_factoring.BooleanAlgebra
-import computability.vpvnp.VerifierMachineNetwork
+import Computability.QuantumFactoring.BooleanAlgebra
+import Computability.VPVNP.VerifierMachineNetwork
 
 /-! # Compiling a shared verifier frame into a Boolean network
 

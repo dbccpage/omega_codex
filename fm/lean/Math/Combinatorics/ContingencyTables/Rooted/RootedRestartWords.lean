@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedRestartPrefix
-import combinatorics.contingency_tables.machines.FiniteVaryingWordWalk
+import Combinatorics.ContingencyTables.Rooted.RootedRestartPrefix
+import Combinatorics.ContingencyTables.Machines.FiniteVaryingWordWalk
 
 namespace OAI
 

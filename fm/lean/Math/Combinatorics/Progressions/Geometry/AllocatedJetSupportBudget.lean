@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedDensityParameterBounds
+import Combinatorics.Progressions.Probability.AllocatedDensityParameterBounds
 
 namespace OAI
 

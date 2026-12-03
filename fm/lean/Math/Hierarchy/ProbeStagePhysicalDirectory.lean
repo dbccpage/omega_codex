@@ -1,4 +1,4 @@
-import hierarchy.ProbeStagePhysicalEndpoint
+import Hierarchy.ProbeStagePhysicalEndpoint
 
 namespace OAI
 /-! # Frozen input words and the concrete destination of a candidate-list update -/

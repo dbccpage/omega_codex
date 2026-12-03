@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.FixedObservableCorrelation
-import combinatorics.progressions.estimates.NativeEquivalenceTransitivity
-import combinatorics.progressions.nilpotent.LocalMajorDenseSliceNiltest
+import Combinatorics.Progressions.Estimates.FixedObservableCorrelation
+import Combinatorics.Progressions.Estimates.NativeEquivalenceTransitivity
+import Combinatorics.Progressions.Nilpotent.LocalMajorDenseSliceNiltest
 
 namespace OAI
 

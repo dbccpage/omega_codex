@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.RegularJordanNormalOrientation
-import analysis.circle_domains.modulus.LocalizedNormalGreenLower
+import Analysis.CircleDomains.Modulus.RegularJordanNormalOrientation
+import Analysis.CircleDomains.Modulus.LocalizedNormalGreenLower
 
 namespace OAI
 

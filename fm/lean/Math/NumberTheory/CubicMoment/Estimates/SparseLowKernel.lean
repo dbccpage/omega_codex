@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SparseKernelTwists
-import number_theory.cubic_moment.estimates.CenteredProductHeight
-import number_theory.cubic_moment.decomposition.PrimeProductEnvelope
+import NumberTheory.CubicMoment.Estimates.SparseKernelTwists
+import NumberTheory.CubicMoment.Estimates.CenteredProductHeight
+import NumberTheory.CubicMoment.Decomposition.PrimeProductEnvelope
 
 namespace OAI
 

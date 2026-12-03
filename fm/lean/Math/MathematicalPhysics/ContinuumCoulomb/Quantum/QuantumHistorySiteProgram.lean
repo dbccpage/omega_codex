@@ -1,8 +1,8 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumGateCode
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedSupport
-import computability.quantum_factoring.BitStackListIndex
-import computability.quantum_factoring.BitStackListMapWith
-import computability.quantum_factoring.BitStackListLength
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGateCode
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedSupport
+import Computability.QuantumFactoring.BitStackListIndex
+import Computability.QuantumFactoring.BitStackListMapWith
+import Computability.QuantumFactoring.BitStackListLength
 
 namespace OAI
 

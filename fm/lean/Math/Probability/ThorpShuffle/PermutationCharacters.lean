@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.VectorOrbits
+import Probability.ThorpShuffle.VectorOrbits
 
 namespace OAI
 

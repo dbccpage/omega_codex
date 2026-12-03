@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticEntropyMaximum
-import probability.invariant_ising.magnetic.MagneticGroupConsistency
+import Probability.InvariantIsing.Magnetic.MagneticEntropyMaximum
+import Probability.InvariantIsing.Magnetic.MagneticGroupConsistency
 
 namespace OAI
 

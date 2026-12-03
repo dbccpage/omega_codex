@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CompactRelativeExteriorCup
-import algebraic_geometry.hodge_conjecture.degree_two.OpenEmbeddingExtension
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactRelativeExteriorCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.OpenEmbeddingExtension
 
 /-! # Exterior Cup Open Extension -/
 

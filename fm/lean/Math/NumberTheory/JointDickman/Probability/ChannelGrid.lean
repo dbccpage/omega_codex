@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.ResidueChannelDecay
+import NumberTheory.JointDickman.Probability.ResidueChannelDecay
 
 namespace OAI
 

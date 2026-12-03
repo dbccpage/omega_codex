@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.RieszDecay
+import NumberTheory.PrimeGaps.RieszDecay
 
 namespace OAI
 

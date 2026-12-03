@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideSelectedPreclipReads
-import hierarchy.TaggedWideCalendarDayOuterBits
-import hierarchy.TaggedWideSelectedSignedWidths
+import Hierarchy.TaggedWideSelectedPreclipReads
+import Hierarchy.TaggedWideCalendarDayOuterBits
+import Hierarchy.TaggedWideSelectedSignedWidths
 
 namespace OAI
 /-! # The two bit readings of the selected signed calendar entry -/

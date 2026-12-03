@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.RieszPoleRectangle
-import number_theory.ostmann.characters.CharacterLogDerivativePole
+import NumberTheory.Ostmann.ZeroDensity.RieszPoleRectangle
+import NumberTheory.Ostmann.Characters.CharacterLogDerivativePole
 
 namespace OAI
 

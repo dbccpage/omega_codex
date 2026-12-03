@@ -1,7 +1,7 @@
-import representation_theory.weil.local.ComplexFieldNormalization
-import representation_theory.weil.local.ComplexFieldGaussian
-import representation_theory.weil.local.ComplexCover
-import representation_theory.weil.local.FieldFourier
+import RepresentationTheory.Weil.Local.ComplexFieldNormalization
+import RepresentationTheory.Weil.Local.ComplexFieldGaussian
+import RepresentationTheory.Weil.Local.ComplexCover
+import RepresentationTheory.Weil.Local.FieldFourier
 
 /-! # Complex Field Analytic -/
 

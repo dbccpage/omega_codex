@@ -1,4 +1,4 @@
-import computability.fourier_circuit.MatrixRelabel
+import Computability.FourierCircuit.MatrixRelabel
 
 namespace OAI
 

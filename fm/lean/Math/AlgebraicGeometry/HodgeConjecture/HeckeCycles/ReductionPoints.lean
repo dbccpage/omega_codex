@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.ResiduePoint
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ModuliPoint
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.ResiduePoint
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ModuliPoint
 
 /-! # Reduction Points -/
 

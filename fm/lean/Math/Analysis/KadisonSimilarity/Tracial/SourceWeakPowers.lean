@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.MatrixExpectationIdentification
-import analysis.bounded_hochschild.IncrementalPatching
+import Analysis.KadisonSimilarity.Tracial.MatrixExpectationIdentification
+import Analysis.BoundedHochschild.IncrementalPatching
 
 namespace OAI
 

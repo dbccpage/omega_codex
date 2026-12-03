@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.probability.BernoulliStepProgram
-import combinatorics.k_median.programs.GraphStepProgram
-import combinatorics.k_median.process.RoundingRunProgram
+import Combinatorics.KMedian.Probability.BernoulliStepProgram
+import Combinatorics.KMedian.Programs.GraphStepProgram
+import Combinatorics.KMedian.Process.RoundingRunProgram
 
 namespace OAI
 

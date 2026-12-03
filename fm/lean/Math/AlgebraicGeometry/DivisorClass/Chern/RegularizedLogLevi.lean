@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.RegularizedLogHessian
-import algebraic_geometry.divisor_class.chern.complex.RealInnerSquare
+import AlgebraicGeometry.DivisorClass.Chern.RegularizedLogHessian
+import AlgebraicGeometry.DivisorClass.Chern.Complex.RealInnerSquare
 
 /-! # Regularized Log Levi -/
 

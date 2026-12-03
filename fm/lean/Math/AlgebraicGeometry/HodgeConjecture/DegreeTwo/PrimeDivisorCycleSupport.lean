@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.SupportCodimension
-import algebraic_geometry.hodge_conjecture.degree_two.SectionPrimeSupport
-import algebraic_geometry.complex_points.analytic.SupportRegularBoundary
+import AlgebraicGeometry.DivisorClass.Chern.SupportCodimension
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SectionPrimeSupport
+import AlgebraicGeometry.ComplexPoints.Analytic.SupportRegularBoundary
 
 /-! # Prime Divisor Cycle Support -/
 

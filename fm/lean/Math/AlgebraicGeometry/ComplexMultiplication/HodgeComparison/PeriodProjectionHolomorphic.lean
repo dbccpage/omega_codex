@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicPeriodPrimitives
-import algebraic_geometry.complex_multiplication.hodge_comparison.PeriodLattice
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicPeriodPrimitives
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PeriodLattice
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-! # Period Projection Holomorphic -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.mixed.CenterUnitOperations
-import algebraic_geometry.resolution.blowups.mixed.CenterEtaleBaseChange
-import algebraic_geometry.resolution.blowups.mixed.UnitDenominatorBoundary
+import AlgebraicGeometry.Resolution.Blowups.Mixed.CenterUnitOperations
+import AlgebraicGeometry.Resolution.Blowups.Mixed.CenterEtaleBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Mixed.UnitDenominatorBoundary
 
 /-! # Unit Blowup Other Center -/
 

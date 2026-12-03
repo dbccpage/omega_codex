@@ -1,4 +1,4 @@
-import analysis.lp_dimension.DyadicRamps
+import Analysis.LpDimension.DyadicRamps
 
 namespace OAI
 

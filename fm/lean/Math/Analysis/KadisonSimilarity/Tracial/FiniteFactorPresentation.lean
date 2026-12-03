@@ -1,7 +1,7 @@
-import analysis.kadison_similarity.tracial.GeneratedFiniteFactorModel
-import analysis.kadison_similarity.representation.ConcreteIrreducibleSubfactor
-import analysis.kadison_similarity.representation.FiniteTypeIStructure
-import analysis.kadison_similarity.tracial.DiffuseProjectionStructure
+import Analysis.KadisonSimilarity.Tracial.GeneratedFiniteFactorModel
+import Analysis.KadisonSimilarity.Representation.ConcreteIrreducibleSubfactor
+import Analysis.KadisonSimilarity.Representation.FiniteTypeIStructure
+import Analysis.KadisonSimilarity.Tracial.DiffuseProjectionStructure
 
 namespace OAI
 

@@ -1,11 +1,11 @@
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalCalendarOpeningBankAddresses
-import computability.border_vnp.DiagonalCalendarControlWords
-import computability.border_vnp.DiagonalCalendarPlacementExtents
-import computability.border_vnp.DiagonalFrozenExecutionRange
-import computability.border_vnp.DiagonalCalendarSourceRoom
-import computability.border_vnp.DiagonalCalendarReportGeometryRep
-import computability.border_vnp.DiagonalIssuedNetworkParameters
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalCalendarOpeningBankAddresses
+import Computability.BorderVNP.DiagonalCalendarControlWords
+import Computability.BorderVNP.DiagonalCalendarPlacementExtents
+import Computability.BorderVNP.DiagonalFrozenExecutionRange
+import Computability.BorderVNP.DiagonalCalendarSourceRoom
+import Computability.BorderVNP.DiagonalCalendarReportGeometryRep
+import Computability.BorderVNP.DiagonalIssuedNetworkParameters
 
 /-! # Static controls, payload and per-cell capacity of the actual issued planner -/
 

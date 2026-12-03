@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingRecorderDynamics
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingStageTimes
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneFiniteDivergence
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingRecorderDynamics
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingStageTimes
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneFiniteDivergence
 
 namespace OAI
 

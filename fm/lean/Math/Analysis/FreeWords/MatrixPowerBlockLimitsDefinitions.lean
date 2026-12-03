@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.HaarEndpointsDefinitions
-import analysis.free_words.MatrixConditionalExpectation
+import Analysis.FreeWords.HaarEndpointsDefinitions
+import Analysis.FreeWords.MatrixConditionalExpectation
 
 namespace OAI
 

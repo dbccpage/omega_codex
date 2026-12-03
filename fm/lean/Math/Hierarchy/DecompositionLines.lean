@@ -1,4 +1,4 @@
-import hierarchy.DecompositionSubtree
+import Hierarchy.DecompositionSubtree
 import Mathlib.Data.Finset.Max
 
 namespace OAI

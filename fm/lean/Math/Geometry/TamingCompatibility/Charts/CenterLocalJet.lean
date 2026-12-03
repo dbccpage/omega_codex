@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.CenterUniformJet
-import geometry.taming_compatibility.charts.LocalizedHnat
+import Geometry.TamingCompatibility.DifferentialForms.CenterUniformJet
+import Geometry.TamingCompatibility.Charts.LocalizedHnat
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.HigherBiasSourceCellsMass
+import NumberTheory.Ostmann.Characters.HigherBiasSourceCellsMass
 
 namespace OAI
 

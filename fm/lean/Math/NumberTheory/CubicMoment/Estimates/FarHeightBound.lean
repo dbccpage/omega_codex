@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.FarMellinKernel
-import number_theory.cubic_moment.estimates.UniformHeightMellin
+import NumberTheory.CubicMoment.Estimates.FarMellinKernel
+import NumberTheory.CubicMoment.Estimates.UniformHeightMellin
 
 namespace OAI
 

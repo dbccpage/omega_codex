@@ -1,4 +1,4 @@
-import dynamics.standard_map.CriticalScales
+import Dynamics.StandardMap.CriticalScales
 
 namespace OAI
 

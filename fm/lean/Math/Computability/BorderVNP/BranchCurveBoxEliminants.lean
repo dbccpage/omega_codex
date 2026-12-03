@@ -1,6 +1,6 @@
-import computability.border_vnp.BranchCurveBoxRatio
-import computability.border_vnp.BranchCurveParameterCoefficients
-import computability.border_vnp.BranchPoleRatioEliminant
+import Computability.BorderVNP.BranchCurveBoxRatio
+import Computability.BorderVNP.BranchCurveParameterCoefficients
+import Computability.BorderVNP.BranchPoleRatioEliminant
 
 /-! # Bounded eliminants for all the coordinate functions and box tests
 

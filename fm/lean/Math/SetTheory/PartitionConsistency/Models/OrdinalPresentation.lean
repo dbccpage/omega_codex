@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.models.UniformNames
+import SetTheory.PartitionConsistency.Models.UniformNames
 
 namespace OAI
 

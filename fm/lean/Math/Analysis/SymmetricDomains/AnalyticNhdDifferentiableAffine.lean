@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ContinuityPrinciple
+import Analysis.SymmetricDomains.ContinuityPrinciple
 
 namespace OAI
 

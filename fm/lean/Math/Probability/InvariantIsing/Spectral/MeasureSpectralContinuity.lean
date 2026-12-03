@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.MeasureWeakResolvent
+import Probability.InvariantIsing.Spectral.MeasureWeakResolvent
 
 namespace OAI
 

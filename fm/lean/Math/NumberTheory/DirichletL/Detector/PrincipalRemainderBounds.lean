@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.PrincipalTransport
-import number_theory.dirichlet_l.PrincipalSignalComparison
+import NumberTheory.DirichletL.Detector.PrincipalTransport
+import NumberTheory.DirichletL.PrincipalSignalComparison
 
 namespace OAI
 

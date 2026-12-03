@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCommonAdvice
-import computability.border_vnp.DiagonalAdvice
-import computability.border_vnp.DiagonalSubstitution
-import computability.border_vnp.ResidueAdviceBudget
+import Computability.BorderVNP.DiagonalCommonAdvice
+import Computability.BorderVNP.DiagonalAdvice
+import Computability.BorderVNP.DiagonalSubstitution
+import Computability.BorderVNP.ResidueAdviceBudget
 
 /-! # The selected arithmetic data fit the signed diagonal at the paper's scales -/
 

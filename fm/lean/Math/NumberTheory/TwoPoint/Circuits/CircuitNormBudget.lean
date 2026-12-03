@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitExceptionBudget
+import NumberTheory.TwoPoint.Circuits.CircuitExceptionBudget
 
 namespace OAI
 

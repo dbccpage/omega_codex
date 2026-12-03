@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.ScalarExtensionPeriodic
-import analysis.pde.schauder.calculus.schauder.MollificationDerivatives
+import Analysis.Normed.Function.Holder.ScalarExtensionPeriodic
+import Analysis.PDE.Schauder.Calculus.Schauder.MollificationDerivatives
 
 open Set Filter _root_.MeasureTheory Module
 open scoped Topology ContDiff

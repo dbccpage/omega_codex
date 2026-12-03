@@ -1,6 +1,6 @@
-import hierarchy.TaggedSortRelation
-import hierarchy.TaggedSliceData
-import hierarchy.DescentTerminalTagGroups
+import Hierarchy.TaggedSortRelation
+import Hierarchy.TaggedSliceData
+import Hierarchy.DescentTerminalTagGroups
 
 namespace OAI
 /-! # Physical short-sort shells closed by a single homogeneous tag format -/

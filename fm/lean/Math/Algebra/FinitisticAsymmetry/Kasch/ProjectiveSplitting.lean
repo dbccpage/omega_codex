@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finitistic_asymmetry.kasch.Radical
+import Algebra.FinitisticAsymmetry.Kasch.Radical
 
 namespace OAI
 

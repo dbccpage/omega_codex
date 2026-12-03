@@ -1,4 +1,4 @@
-import analysis.lp_dimension.RampRetraction
+import Analysis.LpDimension.RampRetraction
 
 namespace OAI
 

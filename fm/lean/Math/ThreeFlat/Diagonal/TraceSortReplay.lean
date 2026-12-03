@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceRecordSort
-import computability.vpvnp.RAMMessageBounds
-import computability.vpvnp.RAMSerialization
+import ThreeFlat.Diagonal.TraceRecordSort
+import Computability.VPVNP.RAMMessageBounds
+import Computability.VPVNP.RAMSerialization
 
 namespace OAI
 /-! # The two-track distributed sort of a single RAM trace

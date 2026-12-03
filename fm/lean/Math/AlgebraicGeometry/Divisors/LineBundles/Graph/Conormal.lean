@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.graph.Chow
-import algebraic_geometry.divisors.line_bundles.global_conormal.TopDegree
-import algebraic_geometry.betti.Scheme
+import AlgebraicGeometry.Divisors.LineBundles.Graph.Chow
+import AlgebraicGeometry.Divisors.LineBundles.GlobalConormal.TopDegree
+import AlgebraicGeometry.Betti.Scheme
 
 /-! # Conormal -/
 

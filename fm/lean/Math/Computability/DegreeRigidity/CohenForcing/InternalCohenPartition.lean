@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.InternalCohenRestriction
+import Computability.DegreeRigidity.CohenForcing.InternalCohenRestriction
 
 namespace OAI
 

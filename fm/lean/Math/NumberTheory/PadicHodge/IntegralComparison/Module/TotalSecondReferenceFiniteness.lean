@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.module.TotalSecondFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.Module.TotalSecondFiniteness
 import Mathlib.Algebra.Homology.TotalComplexSymmetry
 
 /-! # Total Second Reference Finiteness -/

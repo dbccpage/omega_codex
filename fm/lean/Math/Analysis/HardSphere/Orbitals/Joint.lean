@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.orbitals.Profile
-import analysis.hard_sphere.geometry.FinsetProd
+import Analysis.HardSphere.Orbitals.Profile
+import Analysis.HardSphere.Geometry.FinsetProd
 
 namespace OAI
 

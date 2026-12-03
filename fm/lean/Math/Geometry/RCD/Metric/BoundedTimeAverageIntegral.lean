@@ -1,4 +1,4 @@
-import geometry.rcd.metric.TimeAverageApproximation
+import Geometry.RCD.Metric.TimeAverageApproximation
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

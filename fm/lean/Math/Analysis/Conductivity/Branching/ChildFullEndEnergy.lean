@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sobolev.ChildFullEndH1
+import Analysis.Conductivity.Sobolev.ChildFullEndH1
 
 namespace OAI
 

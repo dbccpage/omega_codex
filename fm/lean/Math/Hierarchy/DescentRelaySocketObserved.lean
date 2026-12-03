@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedRelayDigits
-import hierarchy.DescentCalendarRelaySockets
+import Hierarchy.DescentReachedRelayDigits
+import Hierarchy.DescentCalendarRelaySockets
 
 namespace OAI
 /-! The original measured signed row and coordinates determine the fallback relay socket. -/

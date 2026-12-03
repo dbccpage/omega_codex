@@ -1,5 +1,5 @@
-import set_theory.partition_principle.transfinite.GroundFlatLimitAdequacy
-import set_theory.partition_principle.transfinite.GroundStructuralHistoryTestUnions
+import SetTheory.PartitionPrinciple.Transfinite.GroundFlatLimitAdequacy
+import SetTheory.PartitionPrinciple.Transfinite.GroundStructuralHistoryTestUnions
 
 namespace OAI
 

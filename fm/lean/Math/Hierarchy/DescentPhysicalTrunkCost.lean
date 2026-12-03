@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalResetTrunkScene
+import Hierarchy.DescentPhysicalResetTrunkScene
 
 namespace OAI
 /-! # The actual clock and text of the reset trunk date -/

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.GaussianCoefficientTail
-import geometry.nodal_sets.elliptic.CompactSignEvents
+import Geometry.NodalSets.Coefficients.GaussianCoefficientTail
+import Geometry.NodalSets.Elliptic.CompactSignEvents
 
 namespace OAI
 

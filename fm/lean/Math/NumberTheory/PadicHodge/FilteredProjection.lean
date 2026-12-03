@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.WeakAdmissibilitySplit
+import NumberTheory.PadicHodge.GeometricComparison.WeakAdmissibilitySplit
 
 /-! # Filtered Projection -/
 

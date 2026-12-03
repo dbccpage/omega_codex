@@ -1,4 +1,4 @@
-import analysis.calculus.current.Crude
+import Analysis.Calculus.Current.Crude
 
 /-! Logarithmic fiber scales produce arbitrary-power lateral decay. -/
 

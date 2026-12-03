@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.algebraic.Sheaves
-import algebraic_geometry.complex_points.analytic.SmoothSchemeManifold
+import AlgebraicGeometry.Comparison.Betti.Algebraic.Sheaves
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothSchemeManifold
 
 /-! # Regular Functions -/
 

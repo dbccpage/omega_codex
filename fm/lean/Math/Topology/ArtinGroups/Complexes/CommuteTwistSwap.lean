@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.Identity
-import topology.artin_groups.quivers.OrthogonalVertices
+import Topology.ArtinGroups.Complexes.Identity
+import Topology.ArtinGroups.Quivers.OrthogonalVertices
 
 namespace OAI
 

@@ -14,9 +14,9 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import computability.bin_packing.expanders.ZigzagSpectral
-import computability.bin_packing.pcp.GraphTransport
-import computability.bin_packing.pcp.Queries
+import Computability.BinPacking.Expanders.ZigzagSpectral
+import Computability.BinPacking.PCP.GraphTransport
+import Computability.BinPacking.PCP.Queries
 
 namespace OAI
 

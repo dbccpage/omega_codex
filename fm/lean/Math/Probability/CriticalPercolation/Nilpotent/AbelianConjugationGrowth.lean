@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.linear_groups.ConjugationMatrixGrowth
-import probability.critical_percolation.linear_groups.MatrixPeriodicDirection
+import Probability.CriticalPercolation.LinearGroups.ConjugationMatrixGrowth
+import Probability.CriticalPercolation.LinearGroups.MatrixPeriodicDirection
 
 namespace OAI
 

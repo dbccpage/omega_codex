@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedStackRAMCode
-import computability.vpvnp.RAMChain
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.PrimedStackRAMCode
+import Computability.VPVNP.RAMChain
+import Computability.VPVNP.RAMRecords
 
 /-!
 # Native initialization of cursor incidence records

@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.AffineSlices
+import MathematicalPhysics.Boltzmann.Branching.AffineSlices
 
 namespace OAI
 

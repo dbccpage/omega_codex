@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SecondPhysicalWindow
-import number_theory.dirichlet_l.moments.SecondCanonicalScalar
-import number_theory.dirichlet_l.moments.SecondNonexceptional
+import NumberTheory.DirichletL.Moments.SecondPhysicalWindow
+import NumberTheory.DirichletL.Moments.SecondCanonicalScalar
+import NumberTheory.DirichletL.Moments.SecondNonexceptional
 
 namespace OAI
 

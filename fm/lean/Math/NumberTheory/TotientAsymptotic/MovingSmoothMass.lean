@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.MovingSmoothDyadic
-import number_theory.totient_asymptotic.FiniteDyadicLogTail
+import NumberTheory.TotientAsymptotic.MovingSmoothDyadic
+import NumberTheory.TotientAsymptotic.FiniteDyadicLogTail
 
 namespace OAI
 

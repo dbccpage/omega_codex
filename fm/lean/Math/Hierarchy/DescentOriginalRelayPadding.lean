@@ -1,6 +1,6 @@
-import hierarchy.DescentReachedRelayPadding
-import hierarchy.DescentSlotAbsentRange
-import hierarchy.DescentResetFundedNodeCard
+import Hierarchy.DescentReachedRelayPadding
+import Hierarchy.DescentSlotAbsentRange
+import Hierarchy.DescentResetFundedNodeCard
 
 namespace OAI
 /-! # Empty rectangular relay nodes on the original selected physical rack -/

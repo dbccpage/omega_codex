@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.scheme.GradedAbsoluteClass
-import algebraic_geometry.divisors.line_bundles.scheme.PrimeClassComparison
-import algebraic_geometry.divisors.line_bundles.graded.RationalPointDivisor
-import algebraic_geometry.cycle_class.thom.scheme.PrincipalPointSum
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.GradedAbsoluteClass
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.PrimeClassComparison
+import AlgebraicGeometry.Divisors.LineBundles.Graded.RationalPointDivisor
+import AlgebraicGeometry.CycleClass.Thom.Scheme.PrincipalPointSum
 
 /-! # Graded Principal Class -/
 

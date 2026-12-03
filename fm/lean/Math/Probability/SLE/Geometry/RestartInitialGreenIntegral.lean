@@ -1,5 +1,5 @@
-import probability.sle.geometry.RestartGreenIntegral
-import probability.sle.mass.LevelMeanMeasure
+import Probability.SLE.Geometry.RestartGreenIntegral
+import Probability.SLE.Mass.LevelMeanMeasure
 
 namespace OAI
 

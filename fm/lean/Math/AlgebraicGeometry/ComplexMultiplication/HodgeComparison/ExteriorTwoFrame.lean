@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ExteriorMetricLowDegree
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ExteriorMetricLowDegree
 
 /-! # Exterior Two Frame -/
 

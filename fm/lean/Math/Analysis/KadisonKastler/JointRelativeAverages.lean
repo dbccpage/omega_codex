@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FiniteRelativeAverages
-import analysis.kadison_kastler.TracialProducts
+import Analysis.KadisonKastler.FiniteRelativeAverages
+import Analysis.KadisonKastler.TracialProducts
 
 namespace OAI
 

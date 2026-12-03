@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialCommonTuples
+import NumberTheory.DirichletL.Inversion.InitialCommonTuples
 
 namespace OAI
 

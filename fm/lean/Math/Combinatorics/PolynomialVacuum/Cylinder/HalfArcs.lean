@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.ArcLength
+import Combinatorics.PolynomialVacuum.Cylinder.ArcLength
 
 namespace OAI
 

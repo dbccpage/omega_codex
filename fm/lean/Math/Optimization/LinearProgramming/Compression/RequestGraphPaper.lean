@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.RequestGraphExecution
-import optimization.linear_programming.compression.RequestGraphInputSize
-import optimization.linear_programming.compression.ProxyHomogeneousFuel
+import Optimization.LinearProgramming.Compression.RequestGraphExecution
+import Optimization.LinearProgramming.Compression.RequestGraphInputSize
+import Optimization.LinearProgramming.Compression.ProxyHomogeneousFuel
 
 /-! On a real paper request the initial bit tape, every internal word, and the
 complete graph-dialogue time are polynomial in the original combinatorial

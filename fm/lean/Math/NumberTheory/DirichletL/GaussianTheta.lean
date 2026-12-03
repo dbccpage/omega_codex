@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.TraceConductor
+import NumberTheory.DirichletL.TraceConductor
 import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 
 namespace OAI

@@ -1,4 +1,4 @@
-import dynamics.standard_map.CurveIterate
+import Dynamics.StandardMap.CurveIterate
 
 namespace OAI
 

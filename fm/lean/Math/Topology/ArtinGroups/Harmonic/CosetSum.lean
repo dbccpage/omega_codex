@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.Harmonic
-import topology.artin_groups.harmonic.MultiplicitySum
+import Topology.ArtinGroups.Harmonic.Harmonic
+import Topology.ArtinGroups.Harmonic.MultiplicitySum
 
 namespace OAI
 

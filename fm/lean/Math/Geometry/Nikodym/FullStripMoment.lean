@@ -1,6 +1,6 @@
-import geometry.nikodym.FullStrip
-import geometry.nikodym.StripMoment
-import geometry.nikodym.Averaging
+import Geometry.Nikodym.FullStrip
+import Geometry.Nikodym.StripMoment
+import Geometry.Nikodym.Averaging
 
 open OAI.Analysis.Fourier.Wave
 

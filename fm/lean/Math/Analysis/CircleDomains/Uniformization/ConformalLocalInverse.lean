@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SmoothSphereCharts
+import Analysis.CircleDomains.Sobolev.SmoothSphereCharts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.depth_five.LocalOccupationAverage
-import algebra.depth_five.FactorialGeometricValue
+import Algebra.DepthFive.LocalOccupationAverage
+import Algebra.DepthFive.FactorialGeometricValue
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.o_infinity.ProjectionCorner
+import Analysis.OInfinity.ProjectionCorner
 
 namespace OAI
 

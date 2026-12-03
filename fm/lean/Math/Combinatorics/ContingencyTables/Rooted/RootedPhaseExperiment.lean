@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedPhaseAccuracy
-import combinatorics.contingency_tables.rooted.RootedSlowConcentration
-import combinatorics.contingency_tables.rooted.RootedTraceWords
+import Combinatorics.ContingencyTables.Rooted.RootedPhaseAccuracy
+import Combinatorics.ContingencyTables.Rooted.RootedSlowConcentration
+import Combinatorics.ContingencyTables.Rooted.RootedTraceWords
 
 namespace OAI
 

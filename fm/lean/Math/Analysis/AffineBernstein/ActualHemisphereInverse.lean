@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ActualProjectiveInverse
-import analysis.affine_bernstein.ProjectiveNormalized
+import Analysis.AffineBernstein.ActualProjectiveInverse
+import Analysis.AffineBernstein.ProjectiveNormalized
 
 namespace OAI
 

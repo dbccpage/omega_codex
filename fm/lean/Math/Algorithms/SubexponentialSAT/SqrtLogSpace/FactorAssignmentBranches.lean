@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.FactorAssignmentProgram
-import algorithms.subexponential_sat.sqrt_log_space.FactorEvaluationSpace
-import algorithms.subexponential_sat.sqrt_log_space.FactorTableNative
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorInput
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorAssignmentProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorEvaluationSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorTableNative
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorInput
 
 /-! Actual ordinary and marked factor branches. The physical factor ID is
 converted to the unary source counter, then the specialized table is produced

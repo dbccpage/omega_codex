@@ -1,7 +1,7 @@
-import computability.unique_games.pcp.AlphabetGraphLemmas
-import computability.unique_games.pcp.AlphabetReductionLemmas
-import computability.unique_games.pcp.FinalBooleanVerifier
-import computability.unique_games.pcp.GraphTables
+import Computability.UniqueGames.PCP.AlphabetGraphLemmas
+import Computability.UniqueGames.PCP.AlphabetReductionLemmas
+import Computability.UniqueGames.PCP.FinalBooleanVerifier
+import Computability.UniqueGames.PCP.GraphTables
 
 namespace OAI
 

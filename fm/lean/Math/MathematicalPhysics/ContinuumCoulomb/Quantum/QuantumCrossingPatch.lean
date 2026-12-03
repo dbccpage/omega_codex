@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumManhattanRoute
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingGraph
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumManhattanRoute
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingGraph
 
 namespace OAI
 

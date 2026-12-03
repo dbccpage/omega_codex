@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.Posterior
+import Probability.GaussianReplacement.Posterior
 
 namespace OAI
 

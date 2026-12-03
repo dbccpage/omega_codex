@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedResetPrefix
-import hierarchy.DescentNamedResetRootPagesFit
-import hierarchy.DescentResetAtlasRoom
+import Hierarchy.DescentNamedResetPrefix
+import Hierarchy.DescentNamedResetRootPagesFit
+import Hierarchy.DescentResetAtlasRoom
 
 namespace OAI
 /-! # Support for the literal chosen reset root program from its incoming registered venue -/

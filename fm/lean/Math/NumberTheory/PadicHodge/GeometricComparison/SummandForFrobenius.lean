@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.FilteredHeckeRank
-import number_theory.padic_hodge.geometric_comparison.intrinsic.SummandAdmissibilityFromComparisons
-import number_theory.padic_hodge.geometric_comparison.intrinsic.HeckeCoefficientField
-import number_theory.padic_hodge.geometric_comparison.HeckeScalar
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.FilteredHeckeRank
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.SummandAdmissibilityFromComparisons
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.HeckeCoefficientField
+import NumberTheory.PadicHodge.GeometricComparison.HeckeScalar
 
 /-! # Summand For Frobenius -/
 

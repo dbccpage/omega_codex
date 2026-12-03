@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWeakRobin
-import mathematical_physics.defocusing_nls.spectrum.SpectralPencilComplexEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWeakRobin
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPencilComplexEquation
 
 namespace OAI
 

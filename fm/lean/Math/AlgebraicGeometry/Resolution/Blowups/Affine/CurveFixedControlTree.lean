@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.affine.CurveFixedControlStep
-import algebraic_geometry.resolution.blowups.affine.CurveChart
-import algebraic_geometry.resolution.blowups.NoetherianCoordinateTransform
-import algebraic_geometry.resolution.blowups.coefficient.UnitCriterion
+import AlgebraicGeometry.Resolution.Blowups.Affine.CurveFixedControlStep
+import AlgebraicGeometry.Resolution.Blowups.Affine.CurveChart
+import AlgebraicGeometry.Resolution.Blowups.NoetherianCoordinateTransform
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.UnitCriterion
 
 /-! # Curve Fixed Control Tree -/
 

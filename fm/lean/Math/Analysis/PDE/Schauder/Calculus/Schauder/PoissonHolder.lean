@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.HolderSolution
-import analysis.pde.schauder.calculus.schauder.PoissonSharp
+import Analysis.PDE.Schauder.Calculus.Schauder.HolderSolution
+import Analysis.PDE.Schauder.Calculus.Schauder.PoissonSharp
 
 /-! An actual C²,α right inverse of the Laplacian on compact C^α data. -/
 

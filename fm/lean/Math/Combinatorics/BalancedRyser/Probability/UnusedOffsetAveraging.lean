@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.incidence.UnusedOffsetIncidence
-import combinatorics.balanced_ryser.probability.UniformConditionalProduct
+import Combinatorics.BalancedRyser.Incidence.UnusedOffsetIncidence
+import Combinatorics.BalancedRyser.Probability.UniformConditionalProduct
 
 namespace OAI
 

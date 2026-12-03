@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-import analysis.laughlin.four_body.Support
+import Analysis.Laughlin.FourBody.Support
 
 namespace OAI
 

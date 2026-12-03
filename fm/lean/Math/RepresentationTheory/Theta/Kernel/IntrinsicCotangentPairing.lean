@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicCotangentAction
-import representation_theory.theta.kernel.IntrinsicDualMomentum
+import RepresentationTheory.Theta.Kernel.IntrinsicCotangentAction
+import RepresentationTheory.Theta.Kernel.IntrinsicDualMomentum
 
 /-! # Intrinsic Cotangent Pairing -/
 

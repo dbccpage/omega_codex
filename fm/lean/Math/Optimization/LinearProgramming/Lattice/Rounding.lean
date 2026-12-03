@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.Dirichlet
-import optimization.linear_programming.lattice.Projection
-import optimization.linear_programming.lattice.Induction
+import Optimization.LinearProgramming.Lattice.Dirichlet
+import Optimization.LinearProgramming.Lattice.Projection
+import Optimization.LinearProgramming.Lattice.Induction
 
 /-! Bounded integer representatives for all short homogeneous comparisons, including ties. -/
 

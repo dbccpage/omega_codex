@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.RingProperties
+import AlgebraicGeometry.SurfaceCones.RingProperties
 
 namespace OAI
 

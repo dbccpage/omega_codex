@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairKernelProductReplacementFamily
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagExpectationBasic
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagExpectationMatchedReference
+import NumberTheory.Ostmann.Arithmetic.HistoryPairKernelProductReplacementFamily
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagExpectationBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagExpectationMatchedReference
 
 namespace OAI
 

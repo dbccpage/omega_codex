@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalPeerCounterRead
-import hierarchy.DescentTerminalNeighborSlots
-import hierarchy.DescentMountedSortedRoster
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentTerminalPeerCounterRead
+import Hierarchy.DescentTerminalNeighborSlots
+import Hierarchy.DescentMountedSortedRoster
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Ticket and source expressions on the attained sorted host-neighbor table -/

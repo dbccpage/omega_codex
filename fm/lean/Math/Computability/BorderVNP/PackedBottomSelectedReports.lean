@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomGridSite
-import computability.border_vnp.PackedGridAlive
+import Computability.BorderVNP.PackedBottomGridSite
+import Computability.BorderVNP.PackedGridAlive
 
 /-! # Forced use choices before the external use links are added
 

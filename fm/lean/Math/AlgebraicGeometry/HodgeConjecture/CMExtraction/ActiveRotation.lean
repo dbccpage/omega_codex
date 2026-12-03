@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.QuadraticUnitary
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.QuadraticUnitary
 
 /-! # Active Rotation -/
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProjectionCramer
-import optimization.linear_programming.compression.ProjectionVertex
+import Optimization.LinearProgramming.Compression.ProjectionCramer
+import Optimization.LinearProgramming.Compression.ProjectionVertex
 
 /-! Small rational witnesses for finite rational systems over ordered fields. -/
 

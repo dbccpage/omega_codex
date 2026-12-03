@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryVenueMachine
-import hierarchy.DescentStageVenuePeers
+import Hierarchy.DescentOrdinaryVenueMachine
+import Hierarchy.DescentStageVenuePeers
 
 namespace OAI
 /-! # True old and new measured directories in the same ordinary handover -/

@@ -1,4 +1,4 @@
-import analysis.mahler.TailIntegral
+import Analysis.Mahler.TailIntegral
 
 namespace OAI
 

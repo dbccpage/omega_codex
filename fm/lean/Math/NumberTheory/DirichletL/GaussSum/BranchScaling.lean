@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.mean_square.ReflectedDyadicSeries
+import NumberTheory.DirichletL.MeanSquare.ReflectedDyadicSeries
 
 namespace OAI
 

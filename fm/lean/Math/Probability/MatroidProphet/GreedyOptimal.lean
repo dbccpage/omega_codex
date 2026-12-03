@@ -1,5 +1,5 @@
-import probability.matroid_prophet.Candidates
-import probability.matroid_prophet.density.Basic
+import Probability.MatroidProphet.Candidates
+import Probability.MatroidProphet.Density.Basic
 import Mathlib.Algebra.BigOperators.Module
 
 namespace OAI

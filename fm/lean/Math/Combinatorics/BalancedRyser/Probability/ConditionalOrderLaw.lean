@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.ConditionalOrderVariance
+import Combinatorics.BalancedRyser.Probability.ConditionalOrderVariance
 
 namespace OAI
 

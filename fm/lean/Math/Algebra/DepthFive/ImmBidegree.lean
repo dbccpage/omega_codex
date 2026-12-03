@@ -1,5 +1,5 @@
-import algebra.depth_five.ImmDegree
-import algebra.depth_five.OperatorRank
+import Algebra.DepthFive.ImmDegree
+import Algebra.DepthFive.OperatorRank
 
 namespace OAI
 

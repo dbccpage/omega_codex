@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryStackAlias
-import computability.vpvnp.RankQueryStackCodec
+import Computability.VPVNP.RankQueryStackAlias
+import Computability.VPVNP.RankQueryStackCodec
 
 /-!
 # Installed Schur descriptor and child routines

@@ -1,13 +1,13 @@
-import hierarchy.DescentContactDonorShape
-import hierarchy.DescentResetTrunkCompactProgram
-import hierarchy.DescentContactPreROMBounds
-import hierarchy.DescentDatedCandidateOrigin
-import hierarchy.DescentResetParentAperture
-import hierarchy.DescentResetPrivatePeerChip
-import hierarchy.DescentResetStemPeerChip
-import hierarchy.DescentResetStemArenaPlan
-import hierarchy.DescentResetStemProjectRate
-import hierarchy.DescentResetTrunkIssue
+import Hierarchy.DescentContactDonorShape
+import Hierarchy.DescentResetTrunkCompactProgram
+import Hierarchy.DescentContactPreROMBounds
+import Hierarchy.DescentDatedCandidateOrigin
+import Hierarchy.DescentResetParentAperture
+import Hierarchy.DescentResetPrivatePeerChip
+import Hierarchy.DescentResetStemPeerChip
+import Hierarchy.DescentResetStemArenaPlan
+import Hierarchy.DescentResetStemProjectRate
+import Hierarchy.DescentResetTrunkIssue
 
 namespace OAI
 /-! # The measured predecessor bank and both stages of stem reception in a reset date -/

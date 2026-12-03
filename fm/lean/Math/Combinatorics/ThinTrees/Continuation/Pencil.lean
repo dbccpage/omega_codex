@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.continuation.Coordinates
-import combinatorics.thin_trees.pencil.AffinePencil
+import Combinatorics.ThinTrees.Continuation.Coordinates
+import Combinatorics.ThinTrees.Pencil.AffinePencil
 
 namespace OAI
 

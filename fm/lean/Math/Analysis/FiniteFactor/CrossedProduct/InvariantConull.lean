@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.UncappedPairIdentity
+import Analysis.FiniteFactor.CrossedProduct.UncappedPairIdentity
 
 namespace OAI
 

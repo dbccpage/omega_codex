@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.FirstBiextensionFactor
-import algebraic_geometry.picard.poincare_bundle.line.Comparison
-import algebraic_geometry.picard.homomorphisms.UnbundledDualData
+import AlgebraicGeometry.Picard.PoincareBundle.FirstBiextensionFactor
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Comparison
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualData
 
 /-! # Family Normalization -/
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianKernelCoordinates
-import measure_theory.falconer.slicing.SliceTubeGeometry
+import MeasureTheory.Falconer.Slicing.GaussianKernelCoordinates
+import MeasureTheory.Falconer.Slicing.SliceTubeGeometry
 
 namespace OAI
 

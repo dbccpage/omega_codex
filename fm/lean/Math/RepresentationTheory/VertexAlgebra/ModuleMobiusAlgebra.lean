@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.ModuleGrading
+import RepresentationTheory.VertexAlgebra.ModuleGrading
 
 namespace OAI
 

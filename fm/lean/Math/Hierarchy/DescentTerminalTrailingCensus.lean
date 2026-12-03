@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalLastProgram
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentTerminalLastProgram
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Trailing addresses for the final cutoff, key histogram, and failure word -/

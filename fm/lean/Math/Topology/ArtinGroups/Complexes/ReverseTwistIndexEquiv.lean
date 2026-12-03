@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.InverseTwistPlacement
+import Topology.ArtinGroups.Complexes.InverseTwistPlacement
 
 namespace OAI
 

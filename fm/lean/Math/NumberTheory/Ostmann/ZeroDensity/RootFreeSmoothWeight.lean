@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.SmoothPrimeComparison
+import NumberTheory.Ostmann.Arithmetic.SmoothPrimeComparison
 
 namespace OAI
 

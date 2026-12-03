@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.OuterSlope
+import Analysis.BernoulliCone.OuterSlope
 
 namespace OAI
 

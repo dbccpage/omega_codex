@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereC1IntrinsicLimit
-import geometry.nodal_sets.charts.SphereFiniteNormIndexedCompactness
-import geometry.nodal_sets.coefficients.SphereCoefficientAtlasInclusionLemmas
+import Geometry.NodalSets.Charts.SphereC1IntrinsicLimit
+import Geometry.NodalSets.Charts.SphereFiniteNormIndexedCompactness
+import Geometry.NodalSets.Coefficients.SphereCoefficientAtlasInclusionLemmas
 
 namespace OAI
 

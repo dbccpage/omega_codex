@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.WordTransferGuardFamily
+import NumberTheory.Ostmann.Construction.WordTransferGuardFamily
 
 namespace OAI
 

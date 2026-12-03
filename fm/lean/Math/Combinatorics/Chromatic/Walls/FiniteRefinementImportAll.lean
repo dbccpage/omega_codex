@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.MutationSimpleIncoming
-import combinatorics.chromatic.walls.ComparisonLine
-import combinatorics.chromatic.graded_algebra.LaurentBiTruncation
+import Combinatorics.Chromatic.Walls.MutationSimpleIncoming
+import Combinatorics.Chromatic.Walls.ComparisonLine
+import Combinatorics.Chromatic.GradedAlgebra.LaurentBiTruncation
 
 namespace OAI
 

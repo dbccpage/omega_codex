@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.relative.DifferentialProducts
-import algebraic_geometry.resolution.blowups.curve.IntrinsicStep
-import algebraic_geometry.resolution.blowups.smooth.DifferentialMap
-import algebraic_geometry.resolution.blowups.smooth.DifferentialOrderBound
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialProducts
+import AlgebraicGeometry.Resolution.Blowups.Curve.IntrinsicStep
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialMap
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialOrderBound
 
 /-! # Differential Saturation -/
 

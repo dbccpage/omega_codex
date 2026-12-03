@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.ProtectedRationals
+import LinearAlgebra.FiniteFourier.ProtectedRationals
 import Mathlib.RingTheory.PrincipalIdealDomain
 import Mathlib.RingTheory.Ideal.Operations
 import Mathlib.Data.Matrix.Basic

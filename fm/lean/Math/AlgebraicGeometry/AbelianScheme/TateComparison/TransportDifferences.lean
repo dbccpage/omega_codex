@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FieldPointTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.FieldPointTransport
 
 /-! # Transport Differences -/
 

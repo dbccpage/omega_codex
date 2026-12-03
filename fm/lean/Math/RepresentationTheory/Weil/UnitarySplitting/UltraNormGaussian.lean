@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.NormCutoffScaling
-import representation_theory.weil.unitary_splitting.NormAdditiveMeasure
-import representation_theory.weil.unitary_splitting.CharacterTailCancellation
+import RepresentationTheory.Weil.UnitarySplitting.NormCutoffScaling
+import RepresentationTheory.Weil.UnitarySplitting.NormAdditiveMeasure
+import RepresentationTheory.Weil.UnitarySplitting.CharacterTailCancellation
 
 /-! # Ultra Norm Gaussian -/
 

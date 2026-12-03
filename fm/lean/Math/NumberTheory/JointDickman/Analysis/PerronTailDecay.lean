@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.PerronLeftDecay
+import NumberTheory.JointDickman.Analysis.PerronLeftDecay
 
 namespace OAI
 

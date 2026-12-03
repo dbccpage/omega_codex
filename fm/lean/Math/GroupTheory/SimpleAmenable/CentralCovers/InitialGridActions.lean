@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.FormalLaws
-import group_theory.simple_amenable.central_covers.CoordinateTemplateControl
-import group_theory.simple_amenable.polygon_geometry.FinePatchAtlas
+import GroupTheory.SimpleAmenable.CentralCovers.FormalLaws
+import GroupTheory.SimpleAmenable.CentralCovers.CoordinateTemplateControl
+import GroupTheory.SimpleAmenable.PolygonGeometry.FinePatchAtlas
 
 namespace OAI
 

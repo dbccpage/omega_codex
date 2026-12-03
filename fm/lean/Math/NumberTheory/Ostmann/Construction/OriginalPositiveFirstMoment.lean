@@ -1,8 +1,8 @@
-import number_theory.ostmann.characters.PhysicalTuplePoisson
-import number_theory.ostmann.construction.DistinctMomentAverage
-import number_theory.ostmann.construction.PrimeTupleAverages
-import number_theory.ostmann.construction.OriginalAmplifiedMoment
-import number_theory.ostmann.construction.PrimeProductTranslations
+import NumberTheory.Ostmann.Characters.PhysicalTuplePoisson
+import NumberTheory.Ostmann.Construction.DistinctMomentAverage
+import NumberTheory.Ostmann.Construction.PrimeTupleAverages
+import NumberTheory.Ostmann.Construction.OriginalAmplifiedMoment
+import NumberTheory.Ostmann.Construction.PrimeProductTranslations
 
 namespace OAI
 

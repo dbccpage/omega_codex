@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.RelativePartitionVariation
-import analysis.lipschitz_hilbert.estimates.FiniteVariation
+import Analysis.LipschitzHilbert.Estimates.RelativePartitionVariation
+import Analysis.LipschitzHilbert.Estimates.FiniteVariation
 
 namespace OAI
 

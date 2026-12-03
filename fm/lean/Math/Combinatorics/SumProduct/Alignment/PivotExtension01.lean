@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.HarmonicTranslation01
-import combinatorics.sum_product.alignment.ProductExposure04
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.HarmonicTranslation01
+import Combinatorics.SumProduct.Alignment.ProductExposure04
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

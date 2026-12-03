@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.DelayedTupleMeasure
+import Analysis.CircleDomains.Probability.DelayedTupleMeasure
 
 namespace OAI
 

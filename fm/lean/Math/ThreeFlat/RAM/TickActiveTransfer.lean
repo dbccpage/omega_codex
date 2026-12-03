@@ -1,7 +1,7 @@
-import three_flat.ram.TickActiveROM
-import three_flat.ram.TickHistoryRun
-import three_flat.ram.TickGroupScanBank
-import three_flat.ram.TickEvaluationRun
+import ThreeFlat.RAM.TickActiveROM
+import ThreeFlat.RAM.TickHistoryRun
+import ThreeFlat.RAM.TickGroupScanBank
+import ThreeFlat.RAM.TickEvaluationRun
 
 namespace OAI
 /-! # Exact transfer weight of every active physical branch after admission -/

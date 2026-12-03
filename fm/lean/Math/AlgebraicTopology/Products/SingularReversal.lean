@@ -1,7 +1,7 @@
-import algebraic_topology.products.SimplexReversal
-import algebraic_topology.products.ReversalSigns
-import algebraic_geometry.cycle_class.geometric.SubdivisionHomotopy
-import algebraic_topology.cohomology.singular.EvaluationNaturality
+import AlgebraicTopology.Products.SimplexReversal
+import AlgebraicTopology.Products.ReversalSigns
+import AlgebraicGeometry.CycleClass.Geometric.SubdivisionHomotopy
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
 
 /-! # Singular Reversal -/
 

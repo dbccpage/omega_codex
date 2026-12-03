@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.FrozenNorms
+import NumberTheory.DirichletL.Reflection.FrozenNorms
 
 namespace OAI
 

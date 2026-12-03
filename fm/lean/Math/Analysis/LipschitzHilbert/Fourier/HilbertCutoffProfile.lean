@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.VerticalBinPlateau
+import Analysis.LipschitzHilbert.Fourier.VerticalBinPlateau
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier

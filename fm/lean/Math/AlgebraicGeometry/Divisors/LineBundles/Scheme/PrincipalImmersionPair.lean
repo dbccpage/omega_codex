@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme.SectionImmersionPair
-import algebraic_geometry.divisors.line_bundles.smooth.ClosedEquationQuotient
-import algebraic_geometry.cycle_class.thom.ThomOpenRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SectionImmersionPair
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.ClosedEquationQuotient
+import AlgebraicGeometry.CycleClass.Thom.ThomOpenRestriction
 
 /-! # Principal Immersion Pair -/
 

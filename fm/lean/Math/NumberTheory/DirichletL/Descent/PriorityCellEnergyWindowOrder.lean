@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondBlockEnergyWindowOrder
-import number_theory.dirichlet_l.descent.SecondCellPhysical
+import NumberTheory.DirichletL.Descent.SecondBlockEnergyWindowOrder
+import NumberTheory.DirichletL.Descent.SecondCellPhysical
 
 namespace OAI
 

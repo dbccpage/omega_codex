@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutFiberSumProgramInterface
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramEntryBankCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutFiberSumProgramInterface
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramEntryBankCost
 
 namespace OAI.Algorithms
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.ProductPhysicalInput
+import Computability.NearSquareRoot.ProductPhysicalInput
 
 /-! # The physical record arrays before and after the rounded transforms -/
 

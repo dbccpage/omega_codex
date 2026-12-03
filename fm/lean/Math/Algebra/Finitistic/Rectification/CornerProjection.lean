@@ -1,5 +1,5 @@
-import algebra.finitistic.rectification.CornerSpaces
-import algebra.finitistic.rectification.InducedColumns
+import Algebra.Finitistic.Rectification.CornerSpaces
+import Algebra.Finitistic.Rectification.InducedColumns
 
 namespace OAI
 noncomputable section

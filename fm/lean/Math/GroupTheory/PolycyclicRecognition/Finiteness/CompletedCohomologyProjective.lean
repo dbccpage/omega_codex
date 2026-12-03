@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.CompletedCohomology
+import GroupTheory.PolycyclicRecognition.Finiteness.CompletedCohomology
 
 namespace OAI
 

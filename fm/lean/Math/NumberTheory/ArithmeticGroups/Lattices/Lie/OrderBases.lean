@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.integral.BasisRational
-import number_theory.arithmetic_groups.lattices.minkowski.AdjointOperator
+import NumberTheory.ArithmeticGroups.Lattices.Integral.BasisRational
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.AdjointOperator
 
 /-! # Order Bases -/
 

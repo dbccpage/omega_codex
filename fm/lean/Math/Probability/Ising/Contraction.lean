@@ -1,4 +1,4 @@
-import probability.ising.Covariance
+import Probability.Ising.Covariance
 
 namespace OAI
 

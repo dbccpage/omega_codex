@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedMellinRows
+import NumberTheory.CubicMoment.Decomposition.StoppedMellinRows
 
 namespace OAI
 

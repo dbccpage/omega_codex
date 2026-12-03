@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.HeightBoundaryCount
-import number_theory.duke_prime_degree.entropy.RareTernaryEntropy
+import NumberTheory.DukePrimeDegree.Geometry.HeightBoundaryCount
+import NumberTheory.DukePrimeDegree.Entropy.RareTernaryEntropy
 
 namespace OAI
 

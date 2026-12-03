@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedTicketOccurrence
-import hierarchy.DescentTicketFragment
+import Hierarchy.DescentDatedTicketOccurrence
+import Hierarchy.DescentTicketFragment
 
 namespace OAI
 /-! # Reading the previous operand and the eight current numeric fields at one occurrence -/

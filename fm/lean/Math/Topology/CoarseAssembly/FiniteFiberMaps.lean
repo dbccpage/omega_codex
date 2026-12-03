@@ -1,4 +1,4 @@
-import topology.coarse_assembly.FiberEmbedding
+import Topology.CoarseAssembly.FiberEmbedding
 
 namespace OAI
 

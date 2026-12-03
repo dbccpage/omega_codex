@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.AtlasMargins
-import geometry.immersion.closed_surface.AtlasPartition
+import Geometry.Immersion.ClosedSurface.AtlasMargins
+import Geometry.Immersion.ClosedSurface.AtlasPartition
 
 namespace OAI
 

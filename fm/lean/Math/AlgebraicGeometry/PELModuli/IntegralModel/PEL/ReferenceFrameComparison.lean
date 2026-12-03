@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.pel.CharacteristicZeroFamilyRigidity
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.FrameRigidity
-import algebraic_geometry.pel_moduli.integral_model.integral_added.FineComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.CharacteristicZeroFamilyRigidity
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.FrameRigidity
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.FineComparison
 
 /-! # Reference Frame Comparison -/
 

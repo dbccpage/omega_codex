@@ -1,4 +1,4 @@
-import hierarchy.DescentWordProduct
+import Hierarchy.DescentWordProduct
 
 namespace OAI
 /-! # Scaling native row expressions by public constants -/

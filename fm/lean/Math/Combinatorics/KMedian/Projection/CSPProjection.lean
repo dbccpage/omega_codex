@@ -1,10 +1,10 @@
 import Mathlib
-import combinatorics.k_median.amplification.PoweringObjects
-import combinatorics.k_median.pcp.BinaryReduction
-import combinatorics.k_median.projection.IncidenceOperator
-import combinatorics.k_median.projection.Rounding
-import combinatorics.k_median.projection.Repeat
-import combinatorics.k_median.projection.IncidenceExpansion
+import Combinatorics.KMedian.Amplification.PoweringObjects
+import Combinatorics.KMedian.PCP.BinaryReduction
+import Combinatorics.KMedian.Projection.IncidenceOperator
+import Combinatorics.KMedian.Projection.Rounding
+import Combinatorics.KMedian.Projection.Repeat
+import Combinatorics.KMedian.Projection.IncidenceExpansion
 
 namespace OAI
 

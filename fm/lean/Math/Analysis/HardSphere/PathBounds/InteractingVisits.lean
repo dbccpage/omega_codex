@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.geometry.SmoothSpatialCountMgf
-import analysis.hard_sphere.path_bounds.SingleVisitDefect
-import analysis.hard_sphere.orbitals.SelectedDeletion
+import Analysis.HardSphere.Geometry.SmoothSpatialCountMgf
+import Analysis.HardSphere.PathBounds.SingleVisitDefect
+import Analysis.HardSphere.Orbitals.SelectedDeletion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.EtaleResidue
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.EtaleResidue
 
 /-! # Etale Lift -/
 

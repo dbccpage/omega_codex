@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.AuxiliaryRadialPower
-import algebraic_geometry.hodge_conjecture.cm_extraction.CoordinateDualHecke
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AuxiliaryRadialPower
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CoordinateDualHecke
 
 /-! # Auxiliary Coordinate -/
 

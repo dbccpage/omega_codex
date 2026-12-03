@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryVenueMachine
+import Hierarchy.DescentOrdinaryVenueMachine
 
 namespace OAI
 /-! # The full native ordinary peer, host-count and hub publication invoice -/

@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.PreparedProductiveGoodForecastSource
+import Combinatorics.Progressions.Sampling.PreparedProductiveGoodForecastSource
 
 namespace OAI
 

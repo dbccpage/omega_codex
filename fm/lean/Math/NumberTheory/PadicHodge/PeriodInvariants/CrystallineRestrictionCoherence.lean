@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.BigCrystallineCohomology
-import number_theory.padic_hodge.period_invariants.SheafificationCoherence
-import number_theory.padic_hodge.period_invariants.ExtTransport
+import NumberTheory.PadicHodge.IntegralComparison.BigCrystallineCohomology
+import NumberTheory.PadicHodge.PeriodInvariants.SheafificationCoherence
+import NumberTheory.PadicHodge.PeriodInvariants.ExtTransport
 
 /-! # Crystalline Restriction Coherence -/
 

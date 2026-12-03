@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AveragedModeledPatchTransfer
+import Combinatorics.Progressions.Estimates.AveragedModeledPatchTransfer
 
 namespace OAI
 

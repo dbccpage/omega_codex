@@ -1,9 +1,9 @@
-import geometry.isometric_immersion.caps.FixedRadiusOffPulseCauchy
-import geometry.isometric_immersion.pulses.ReferencePulseEdgeInitial
-import geometry.isometric_immersion.taylor.TaylorInitialStateBound
-import geometry.isometric_immersion.taylor.UniformTaylorPolynomial
-import geometry.isometric_immersion.caps.QPointwiseCauchyJets
-import geometry.isometric_immersion.pulses.PulseMomentGeometry
+import Geometry.IsometricImmersion.Caps.FixedRadiusOffPulseCauchy
+import Geometry.IsometricImmersion.Pulses.ReferencePulseEdgeInitial
+import Geometry.IsometricImmersion.Taylor.TaylorInitialStateBound
+import Geometry.IsometricImmersion.Taylor.UniformTaylorPolynomial
+import Geometry.IsometricImmersion.Caps.QPointwiseCauchyJets
+import Geometry.IsometricImmersion.Pulses.PulseMomentGeometry
 
 namespace OAI
 

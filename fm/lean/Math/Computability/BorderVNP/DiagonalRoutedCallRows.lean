@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSourceReceivedRows
-import computability.border_vnp.DiagonalNativeJoinedRows
-import computability.border_vnp.DiagonalNativeCellRoster
+import Computability.BorderVNP.DiagonalSourceReceivedRows
+import Computability.BorderVNP.DiagonalNativeJoinedRows
+import Computability.BorderVNP.DiagonalNativeCellRoster
 
 namespace OAI
 namespace Computability

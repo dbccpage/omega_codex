@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedLocatedFrozenTable
-import computability.border_vnp.PackedFrozenEmitterWiring
+import Computability.BorderVNP.PackedLocatedFrozenTable
+import Computability.BorderVNP.PackedFrozenEmitterWiring
 
 /-! # The actual signed emitter and addresses of the located public gate table -/
 

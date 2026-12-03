@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.IterationBounds
-import combinatorics.thin_trees.sparsification.ShortcutExtraction
+import Combinatorics.ThinTrees.IterationBounds
+import Combinatorics.ThinTrees.Sparsification.ShortcutExtraction
 
 namespace OAI
 

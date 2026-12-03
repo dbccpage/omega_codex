@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.MapDetection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.DualMaps
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard.Rosati
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DualMapBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.MapDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.DualMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Picard.Rosati
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DualMapBaseChange
 
 /-! # Rosati -/
 

@@ -1,4 +1,4 @@
-import geometry.hirsch.Refinement
+import Geometry.Hirsch.Refinement
 
 noncomputable section
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeROMFrame
-import computability.near_square_root.KernelEffectiveFamilyProduct
-import computability.near_square_root.PhysicalWalshCompileBank
-import computability.near_square_root.BoundedBranch
+import Computability.NearSquareRoot.InterchangeROMFrame
+import Computability.NearSquareRoot.KernelEffectiveFamilyProduct
+import Computability.NearSquareRoot.PhysicalWalshCompileBank
+import Computability.NearSquareRoot.BoundedBranch
 
 /-! # The effective outer command of the recursive interchange -/
 

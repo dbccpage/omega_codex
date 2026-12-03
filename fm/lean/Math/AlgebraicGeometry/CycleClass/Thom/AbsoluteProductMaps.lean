@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.ExteriorCupForget
-import algebraic_topology.kunneth.CupPullbackSingular
+import AlgebraicGeometry.CycleClass.Thom.ExteriorCupForget
+import AlgebraicTopology.Kunneth.CupPullbackSingular
 
 /-! # Absolute Product Maps -/
 

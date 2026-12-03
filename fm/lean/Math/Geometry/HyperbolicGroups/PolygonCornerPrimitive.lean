@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.FinitePolygonModel
-import geometry.hyperbolic_groups.CyclicTriangleCochains
+import Geometry.HyperbolicGroups.FinitePolygonModel
+import Geometry.HyperbolicGroups.CyclicTriangleCochains
 
 namespace OAI
 

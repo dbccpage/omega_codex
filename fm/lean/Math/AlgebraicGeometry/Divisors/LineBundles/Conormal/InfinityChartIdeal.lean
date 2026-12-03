@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.global_conormal.InfinityBundle
-import algebraic_geometry.divisors.line_bundles.cartier.IdealPullbackIso
+import AlgebraicGeometry.Divisors.LineBundles.GlobalConormal.InfinityBundle
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealPullbackIso
 
 /-! # Infinity Chart Ideal -/
 

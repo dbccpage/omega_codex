@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.prime_packets.CosetMeromorphic
-import number_theory.prime_packets.MonomialArtin
+import NumberTheory.PrimePackets.CosetMeromorphic
+import NumberTheory.PrimePackets.MonomialArtin
 
 namespace OAI
 

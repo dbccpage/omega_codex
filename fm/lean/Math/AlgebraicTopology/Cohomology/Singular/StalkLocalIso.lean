@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.StalkExactnessAt
+import AlgebraicTopology.Cohomology.Singular.StalkExactnessAt
 import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
 
 /-! # Stalk Local Iso -/

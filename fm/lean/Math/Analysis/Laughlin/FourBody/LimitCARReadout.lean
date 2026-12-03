@@ -1,5 +1,5 @@
-import analysis.laughlin.exterior.FourConjugation
-import analysis.laughlin.four_body.CARReadout
+import Analysis.Laughlin.Exterior.FourConjugation
+import Analysis.Laughlin.FourBody.CARReadout
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.CalibrationTraces
+import Analysis.BernoulliCone.CalibrationTraces
 
 namespace OAI
 

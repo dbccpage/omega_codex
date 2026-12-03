@@ -1,6 +1,6 @@
-import computability.vpvnp.CATZeroEquality
-import computability.vpvnp.FlatTriangleVariation
-import computability.vpvnp.GrassmannGeometry
+import Computability.VPVNP.CATZeroEquality
+import Computability.VPVNP.FlatTriangleVariation
+import Computability.VPVNP.GrassmannGeometry
 
 /-!
 # Interpolating the sides of a flat rectangle

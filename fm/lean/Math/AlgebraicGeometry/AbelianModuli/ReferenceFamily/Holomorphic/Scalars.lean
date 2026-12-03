@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.holomorphic.PicardPeriodQuotient
-import algebraic_geometry.abelian_moduli.reference_family.cech.Add
+import RepresentationTheory.Theta.Geometric.Holomorphic.PicardPeriodQuotient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.Add
 
 /-! # Scalars -/
 

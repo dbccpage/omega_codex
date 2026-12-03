@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.ConnectionOperator
-import analysis.hodge_theory.decomposition.MetricDensityDerivative
+import AlgebraicGeometry.DivisorClass.Chern.Line.ConnectionOperator
+import Analysis.HodgeTheory.Decomposition.MetricDensityDerivative
 
 /-! # Weighted Metric Derivative -/
 

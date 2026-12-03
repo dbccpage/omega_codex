@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.FiniteSupportTwist
+import AlgebraicGeometry.Seshadri.Geometry.FiniteSupportTwist
 
 namespace OAI
 

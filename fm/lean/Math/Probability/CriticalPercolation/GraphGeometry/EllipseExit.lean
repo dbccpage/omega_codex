@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.gluing.MoveExit
-import probability.critical_percolation.gluing.RelayMoves
-import probability.critical_percolation.product_measure.FiniteOpenWitness
+import Probability.CriticalPercolation.Gluing.MoveExit
+import Probability.CriticalPercolation.Gluing.RelayMoves
+import Probability.CriticalPercolation.ProductMeasure.FiniteOpenWitness
 
 namespace OAI
 

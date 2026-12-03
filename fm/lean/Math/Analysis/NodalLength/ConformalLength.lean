@@ -1,4 +1,4 @@
-import analysis.nodal_length.FrequencyGap
+import Analysis.NodalLength.FrequencyGap
 
 namespace OAI
 

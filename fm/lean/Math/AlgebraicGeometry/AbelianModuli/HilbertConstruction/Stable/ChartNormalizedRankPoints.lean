@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced_chart.PolynomialRankInvariance
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.BalancedFrameIndex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BalancedChart.PolynomialRankInvariance
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.BalancedFrameIndex
 
 /-! # Chart Normalized Rank Points -/
 

@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.diagram.Replacement
-import linear_algebra.matrix_exponent.assembly.Boundary
-import linear_algebra.matrix_exponent.assembly.history.FaceNames
-import linear_algebra.matrix_exponent.rounds.Costs
+import LinearAlgebra.MatrixExponent.Diagram.Replacement
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
+import LinearAlgebra.MatrixExponent.Assembly.History.FaceNames
+import LinearAlgebra.MatrixExponent.Rounds.Costs
 
 /-!
 # Replacing directed wires by chains of equality tests

@@ -1,8 +1,8 @@
 import Mathlib.Algebra.Module.ZLattice.Basic
-import combinatorics.progressions.estimates.OrthogonalSection
-import combinatorics.progressions.estimates.ScaledSectionGram
-import combinatorics.progressions.lattices.LatticeCoordinateLifts
-import combinatorics.progressions.lattices.LatticeSheetHaar
+import Combinatorics.Progressions.Estimates.OrthogonalSection
+import Combinatorics.Progressions.Estimates.ScaledSectionGram
+import Combinatorics.Progressions.Lattices.LatticeCoordinateLifts
+import Combinatorics.Progressions.Lattices.LatticeSheetHaar
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.IdealDivisorPower
-import number_theory.cubic_moment.estimates.PrimeConvolutionMoments
-import number_theory.cubic_moment.estimates.OrdinaryMixedSieve
+import NumberTheory.CubicMoment.Estimates.IdealDivisorPower
+import NumberTheory.CubicMoment.Estimates.PrimeConvolutionMoments
+import NumberTheory.CubicMoment.Estimates.OrdinaryMixedSieve
 
 namespace OAI
 

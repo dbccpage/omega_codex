@@ -1,6 +1,6 @@
-import computability.vpvnp.QueryMachine
-import computability.vpvnp.QueryClock
-import computability.vpvnp.ProgramLength
+import Computability.VPVNP.QueryMachine
+import Computability.VPVNP.QueryClock
+import Computability.VPVNP.ProgramLength
 
 /-!
 # Query predicates as coefficients of the explicit family

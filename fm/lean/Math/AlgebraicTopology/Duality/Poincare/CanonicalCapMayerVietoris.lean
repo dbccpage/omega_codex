@@ -1,7 +1,7 @@
-import algebraic_topology.duality.poincare.SupportedCapMayerVietoris
-import algebraic_topology.duality.poincare.SupportConnectingAmbient
-import algebraic_topology.duality.poincare.CanonicalSupportCapEndpoints
-import algebraic_topology.duality.poincare.CanonicalSmallSupportRepresentative
+import AlgebraicTopology.Duality.Poincare.SupportedCapMayerVietoris
+import AlgebraicTopology.Duality.Poincare.SupportConnectingAmbient
+import AlgebraicTopology.Duality.Poincare.CanonicalSupportCapEndpoints
+import AlgebraicTopology.Duality.Poincare.CanonicalSmallSupportRepresentative
 
 /-! # Canonical Cap Mayer Vietoris -/
 

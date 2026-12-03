@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalProfileCodes
-import three_flat.diagonal.TraceWordTests
+import Hierarchy.DescentTerminalProfileCodes
+import ThreeFlat.Diagonal.TraceWordTests
 
 namespace OAI
 /-! # Canonical raw Boolean bank for one dense matched profile deck -/

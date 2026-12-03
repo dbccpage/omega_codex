@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.KernelDegree
-import number_theory.padic_hodge.integral_comparison.TateFiniteKernelNorm
-import algebraic_geometry.quotients.finite_descent.PowerOrbitEq
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.KernelDegree
+import NumberTheory.PadicHodge.IntegralComparison.TateFiniteKernelNorm
+import AlgebraicGeometry.Quotients.FiniteDescent.PowerOrbitEq
 
 /-! # Tate Degree -/
 

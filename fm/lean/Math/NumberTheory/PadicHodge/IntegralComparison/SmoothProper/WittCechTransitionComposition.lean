@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittTupleTransitionComposition
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechTransition
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittTupleTransitionComposition
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechTransition
 
 /-! # Witt Cech Transition Composition -/
 

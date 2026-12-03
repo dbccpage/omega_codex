@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProjectiveBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProjectiveBaseChange
 
 /-! # Projective Precomposition -/
 

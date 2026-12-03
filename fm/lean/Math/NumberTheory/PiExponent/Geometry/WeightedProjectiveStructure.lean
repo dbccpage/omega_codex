@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.WeightedCompactificationImmersion
-import number_theory.pi_exponent.geometry.PolynomialProjectiveStructure
+import NumberTheory.PiExponent.Approximation.WeightedCompactificationImmersion
+import NumberTheory.PiExponent.Geometry.PolynomialProjectiveStructure
 
 namespace OAI
 

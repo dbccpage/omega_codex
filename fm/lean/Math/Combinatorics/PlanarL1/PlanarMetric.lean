@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.Layout
+import Combinatorics.PlanarL1.Layout
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.SmoothTransitionDerivativeBound
+import Geometry.SurfaceImmersion.Correction.SmoothTransitionDerivativeBound
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 
 namespace OAI

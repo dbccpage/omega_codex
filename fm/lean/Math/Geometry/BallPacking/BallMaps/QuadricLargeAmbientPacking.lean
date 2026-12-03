@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.normal.QuadricMovingCone
+import Geometry.BallPacking.Normal.QuadricMovingCone
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.period_invariants.ConstantTransport
-import number_theory.padic_hodge.period_invariants.CoefficientCoherence
-import number_theory.padic_hodge.period_invariants.ExtTransport
+import NumberTheory.PadicHodge.PeriodInvariants.ConstantTransport
+import NumberTheory.PadicHodge.PeriodInvariants.CoefficientCoherence
+import NumberTheory.PadicHodge.PeriodInvariants.ExtTransport
 
 /-! # Cohomology Coherence -/
 

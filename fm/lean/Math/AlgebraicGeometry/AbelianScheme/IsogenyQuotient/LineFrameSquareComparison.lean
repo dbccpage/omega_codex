@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.DescentSquare
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LineFramePullbackSquare
-import algebraic_geometry.picard.poincare_bundle.SquareRecoveryFormula
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.DescentSquare
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LineFramePullbackSquare
+import AlgebraicGeometry.Picard.PoincareBundle.SquareRecoveryFormula
 
 /-! # Line Frame Square Comparison -/
 

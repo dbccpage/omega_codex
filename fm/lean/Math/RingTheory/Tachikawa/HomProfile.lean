@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.StableLift
+import RingTheory.Tachikawa.StableLift
 
 namespace OAI
 

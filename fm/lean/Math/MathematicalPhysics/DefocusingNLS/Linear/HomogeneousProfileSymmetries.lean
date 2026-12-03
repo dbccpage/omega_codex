@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousProfileDerivative
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearization
-import mathematical_physics.defocusing_nls.profile.RadialTimeMode
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousProfileDerivative
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearization
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTimeMode
 
 namespace OAI
 

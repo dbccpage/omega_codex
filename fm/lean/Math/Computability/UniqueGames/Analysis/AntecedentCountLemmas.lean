@@ -4,12 +4,12 @@ import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
-import computability.unique_games.analysis.CompressionCountLemmas
-import computability.unique_games.analysis.DerivativeInduction
-import computability.unique_games.analysis.FiberEnergyLemmas
-import computability.unique_games.analysis.Identities
-import computability.unique_games.analysis.SubspaceCountingLemmas
-import computability.unique_games.reduction.BinaryLinear
+import Computability.UniqueGames.Analysis.CompressionCountLemmas
+import Computability.UniqueGames.Analysis.DerivativeInduction
+import Computability.UniqueGames.Analysis.FiberEnergyLemmas
+import Computability.UniqueGames.Analysis.Identities
+import Computability.UniqueGames.Analysis.SubspaceCountingLemmas
+import Computability.UniqueGames.Reduction.BinaryLinear
 
 namespace OAI
 

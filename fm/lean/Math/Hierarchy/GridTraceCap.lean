@@ -1,5 +1,5 @@
-import hierarchy.GridDyadicScale
-import hierarchy.UniversalTick
+import Hierarchy.GridDyadicScale
+import Hierarchy.UniversalTick
 
 namespace OAI
 /-! # The rounded evaluator clock and block count for the programmed grid -/

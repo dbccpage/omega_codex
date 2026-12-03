@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.LocalWeakBarrierBound
+import Analysis.CircleDomains.Sobolev.LocalWeakBarrierBound
 
 namespace OAI
 

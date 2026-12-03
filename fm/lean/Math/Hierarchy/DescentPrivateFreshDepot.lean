@@ -1,6 +1,6 @@
-import hierarchy.DescentDonorLaneNumbers
-import hierarchy.DescentPrivateDepotPort
-import hierarchy.DescentDonorFreshRAM
+import Hierarchy.DescentDonorLaneNumbers
+import Hierarchy.DescentPrivateDepotPort
+import Hierarchy.DescentDonorFreshRAM
 
 namespace OAI
 /-! # Per-lane charge of the physically read topology and eight new widths -/

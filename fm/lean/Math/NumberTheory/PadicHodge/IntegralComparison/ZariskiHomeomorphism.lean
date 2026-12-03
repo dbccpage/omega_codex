@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.padic_hodge.integral_comparison.independent.ExtIsomorphism
+import NumberTheory.PadicHodge.IntegralComparison.Independent.ExtIsomorphism
 
 /-! # Zariski Homeomorphism -/
 

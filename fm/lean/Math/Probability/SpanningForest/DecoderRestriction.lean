@@ -1,4 +1,4 @@
-import probability.spanning_forest.Picard
+import Probability.SpanningForest.Picard
 
 namespace OAI
 

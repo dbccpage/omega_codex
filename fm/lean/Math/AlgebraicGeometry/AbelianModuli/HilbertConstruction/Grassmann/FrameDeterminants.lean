@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.PolynomialCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.PolynomialCoordinates
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-! # Frame Determinants -/

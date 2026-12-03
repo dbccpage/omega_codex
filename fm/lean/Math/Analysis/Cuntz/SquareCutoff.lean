@@ -1,5 +1,5 @@
-import analysis.cuntz.Regularization
-import analysis.cuntz.Squares
+import Analysis.Cuntz.Regularization
+import Analysis.Cuntz.Squares
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 
 namespace OAI

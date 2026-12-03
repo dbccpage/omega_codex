@@ -1,4 +1,4 @@
-import geometry.einstein_four.JacobiRatioLimit
+import Geometry.EinsteinFour.JacobiRatioLimit
 
 namespace OAI
 

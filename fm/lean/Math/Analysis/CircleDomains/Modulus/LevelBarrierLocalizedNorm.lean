@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.CompatibleLevelBarrier
-import analysis.circle_domains.modulus.BandBudgetNorm
-import analysis.circle_domains.selection.RealCoordinateFamily
+import Analysis.CircleDomains.Modulus.CompatibleLevelBarrier
+import Analysis.CircleDomains.Modulus.BandBudgetNorm
+import Analysis.CircleDomains.Selection.RealCoordinateFamily
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedFixedSchedule
-import computability.near_square_root.SynchronizedFixedSemantics
-import computability.near_square_root.SynchronizedScheduleStages
+import Computability.NearSquareRoot.SynchronizedFixedSchedule
+import Computability.NearSquareRoot.SynchronizedFixedSemantics
+import Computability.NearSquareRoot.SynchronizedScheduleStages
 
 /-! # Fourier action of the synchronized physical instruction stream
 

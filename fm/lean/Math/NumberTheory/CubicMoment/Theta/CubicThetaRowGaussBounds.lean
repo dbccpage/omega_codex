@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRowPoisson
+import NumberTheory.CubicMoment.Theta.CubicThetaRowPoisson
 
 namespace OAI
 

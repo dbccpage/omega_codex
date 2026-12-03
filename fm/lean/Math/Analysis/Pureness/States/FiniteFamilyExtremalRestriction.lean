@@ -1,4 +1,4 @@
-import analysis.pureness.states.FiniteFamilyPullback
+import Analysis.Pureness.States.FiniteFamilyPullback
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.IncidenceTraceEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.IncidenceTraceEtalePullback
 
 /-! # Etale Data Pullback -/
 

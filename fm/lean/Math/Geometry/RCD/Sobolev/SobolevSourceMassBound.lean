@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.SobolevTestFunctional
-import analysis.rcd_heat.ExistingAnalytic
+import Geometry.RCD.Sobolev.SobolevTestFunctional
+import Analysis.RCDHeat.ExistingAnalytic
 
 namespace OAI
 

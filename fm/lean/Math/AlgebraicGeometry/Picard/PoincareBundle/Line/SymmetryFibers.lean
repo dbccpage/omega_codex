@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.GlobalFrameNaturality
-import algebraic_geometry.picard.poincare_bundle.line.FiberIsomorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.GlobalFrameNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.Line.FiberIsomorphisms
 
 /-! # Symmetry Fibers -/
 

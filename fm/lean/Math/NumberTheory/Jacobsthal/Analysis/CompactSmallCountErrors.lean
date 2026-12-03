@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.LargeGapCountErrors
+import NumberTheory.Jacobsthal.Estimates.LargeGapCountErrors
 
 namespace OAI
 

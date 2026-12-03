@@ -1,5 +1,5 @@
-import analysis.operator_algebra.VectorLpProjection
-import analysis.modular_theory.CoreTracial
+import Analysis.OperatorAlgebra.VectorLpProjection
+import Analysis.ModularTheory.CoreTracial
 
 namespace OAI
 

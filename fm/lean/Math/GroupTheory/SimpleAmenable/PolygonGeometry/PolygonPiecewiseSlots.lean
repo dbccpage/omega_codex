@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.PolygonPlacementArea
+import GroupTheory.SimpleAmenable.Configurations.PolygonPlacementArea
 
 namespace OAI
 

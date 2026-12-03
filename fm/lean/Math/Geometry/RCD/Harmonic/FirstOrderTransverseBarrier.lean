@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.BoundedFrameBarrier
-import geometry.rcd.harmonic.CenteredBoundedGram
-import geometry.rcd.coordinates.SplittingCoordinateLipschitz
-import geometry.rcd.sobolev.GoodCutoffFromResolvent
+import Geometry.RCD.Coordinates.BoundedFrameBarrier
+import Geometry.RCD.Harmonic.CenteredBoundedGram
+import Geometry.RCD.Coordinates.SplittingCoordinateLipschitz
+import Geometry.RCD.Sobolev.GoodCutoffFromResolvent
 
 namespace OAI
 

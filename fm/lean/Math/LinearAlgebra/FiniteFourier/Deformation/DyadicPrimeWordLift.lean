@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.OccupiedWord
+import LinearAlgebra.FiniteFourier.OccupiedWord
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-! # Extending a prime-orbit word by the scalar address -/

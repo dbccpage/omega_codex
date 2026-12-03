@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedOriginIdentity
-import hierarchy.DescentSeedEarnedLink
+import Hierarchy.DescentSeedOriginIdentity
+import Hierarchy.DescentSeedEarnedLink
 
 namespace OAI
 /-! # The original reached source used by the named epoch history -/

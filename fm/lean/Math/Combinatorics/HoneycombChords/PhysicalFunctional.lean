@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.ConfluentInterpolation
-import combinatorics.honeycomb_chords.FunctionalTransforms
+import Combinatorics.HoneycombChords.ConfluentInterpolation
+import Combinatorics.HoneycombChords.FunctionalTransforms
 
 namespace OAI
 

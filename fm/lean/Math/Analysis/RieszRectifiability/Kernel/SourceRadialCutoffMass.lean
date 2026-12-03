@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.BoundedRegionTests
+import Analysis.RieszRectifiability.Kernel.BoundedRegionTests
 
 namespace OAI
 

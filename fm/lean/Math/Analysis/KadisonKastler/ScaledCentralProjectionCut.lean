@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CentralDefectProjectionCut
+import Analysis.KadisonKastler.CentralDefectProjectionCut
 
 namespace OAI
 

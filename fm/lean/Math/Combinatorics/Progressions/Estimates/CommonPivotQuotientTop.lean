@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.JoinedFrequencyRefilteredTop
+import Combinatorics.Progressions.Fourier.JoinedFrequencyRefilteredTop
 
 namespace OAI
 

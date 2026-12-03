@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.FourierSectors
+import LinearAlgebra.FiniteFourier.FourierSectors
 import Mathlib.LinearAlgebra.Matrix.Transvection
 
 /-! # Synchronizing local words over a coefficient ring

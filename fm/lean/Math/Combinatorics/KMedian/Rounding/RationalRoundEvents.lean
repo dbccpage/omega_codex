@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalBatchFacts
-import combinatorics.k_median.rounding.RationalBatchEnumeration
+import Combinatorics.KMedian.Rounding.RationalBatchFacts
+import Combinatorics.KMedian.Rounding.RationalBatchEnumeration
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RegularPairingNaturality
-import group_theory.polycyclic_recognition.finiteness.CohomologicalFiniteness
+import GroupTheory.PolycyclicRecognition.Algebra.RegularPairingNaturality
+import GroupTheory.PolycyclicRecognition.Finiteness.CohomologicalFiniteness
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Kernels
 
 namespace OAI

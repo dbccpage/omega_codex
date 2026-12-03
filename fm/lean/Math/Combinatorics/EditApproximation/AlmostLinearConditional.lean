@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.IntegerBinaryAccuracy
-import combinatorics.edit_approximation.binary.IntegerBinarySpace
+import Combinatorics.EditApproximation.Binary.IntegerBinaryAccuracy
+import Combinatorics.EditApproximation.Binary.IntegerBinarySpace
 
 namespace OAI
 

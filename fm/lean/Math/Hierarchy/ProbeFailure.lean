@@ -1,5 +1,5 @@
-import hierarchy.ProbeIntegerBatch
-import hierarchy.ProtocolConflictPack
+import Hierarchy.ProbeIntegerBatch
+import Hierarchy.ProtocolConflictPack
 
 namespace OAI
 /-! # A positive density of usable, disjoint failed tests

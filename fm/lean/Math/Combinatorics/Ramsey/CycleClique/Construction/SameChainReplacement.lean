@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.RawReplacement
+import Combinatorics.Ramsey.CycleClique.Construction.RawReplacement
 
 namespace OAI
 

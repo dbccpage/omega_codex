@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.CovariantInsertion
-import analysis.hodge_theory.decomposition.BivectorContraction
+import Analysis.HodgeTheory.Decomposition.CovariantInsertion
+import Analysis.HodgeTheory.Decomposition.BivectorContraction
 
 /-! # Bivector Covector Action -/
 

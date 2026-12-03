@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.cech_prism.DiagonalCone
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalFunctor
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalSourceNaturality
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.DiagonalCone
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalFunctor
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalSourceNaturality
 
 /-! # Local Augmentation -/
 

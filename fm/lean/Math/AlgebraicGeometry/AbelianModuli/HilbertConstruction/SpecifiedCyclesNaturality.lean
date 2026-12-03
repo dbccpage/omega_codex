@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.HomologySpecifiedCycles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HomologySpecifiedCycles
 
 /-! # Specified Cycles Naturality -/
 

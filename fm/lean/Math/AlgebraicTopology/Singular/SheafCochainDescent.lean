@@ -14,11 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_topology.singular.SheafCochainAt
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.Singular.SheafCochainAt
 import Mathlib.AlgebraicTopology.SimplicialSet.TopAdj
 import Mathlib.Topology.Sheaves.Flasque
-import algebraic_topology.singular.SheafCochainFlasque
+import AlgebraicTopology.Singular.SheafCochainFlasque
 import Mathlib.Topology.Sheaves.SheafOfFunctions
 
 /-! # Sheaf Cochain Descent -/

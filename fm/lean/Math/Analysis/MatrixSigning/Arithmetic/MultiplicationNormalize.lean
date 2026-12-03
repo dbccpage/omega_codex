@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.MultiplicationBody
-import analysis.matrix_signing.machines.BinaryTrimMachine
+import Analysis.MatrixSigning.Arithmetic.MultiplicationBody
+import Analysis.MatrixSigning.Machines.BinaryTrimMachine
 
 namespace OAI
 

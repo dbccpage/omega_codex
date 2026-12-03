@@ -1,4 +1,4 @@
-import information_theory.entanglement.HilbertTensor
+import InformationTheory.Entanglement.HilbertTensor
 
 namespace OAI
 

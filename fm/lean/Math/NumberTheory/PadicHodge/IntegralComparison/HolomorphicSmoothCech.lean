@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.smooth.SheafCohomology
-import number_theory.padic_hodge.integral_comparison.acyclic.CechQuasiIso
-import algebraic_geometry.comparison.betti.holomorphic.SheafQuasiIso
-import algebraic_geometry.comparison.betti.EmbeddedHolomorphicAcyclicity
-import algebraic_geometry.comparison.betti.analytic.CechCover
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.SheafCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.CechQuasiIso
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.SheafQuasiIso
+import AlgebraicGeometry.Comparison.Betti.EmbeddedHolomorphicAcyclicity
+import AlgebraicGeometry.Comparison.Betti.Analytic.CechCover
 
 /-! # Holomorphic Smooth Cech -/
 

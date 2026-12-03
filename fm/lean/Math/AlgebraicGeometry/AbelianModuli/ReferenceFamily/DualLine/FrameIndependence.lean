@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.DeformationClass
-import algebraic_geometry.abelian_moduli.reference_family.dual.UnitCechReindex
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.DeformationClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.UnitCechReindex
 
 /-! # Frame Independence -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.EnsembleCoveredCost
+import Analysis.CoulombRadii.RandomFields.EnsembleCoveredCost
 
 namespace OAI
 

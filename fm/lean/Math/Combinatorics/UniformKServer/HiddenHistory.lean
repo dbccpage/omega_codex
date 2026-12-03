@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.RawBlockCharge
-import combinatorics.uniform_k_server.HiddenFlow
-import combinatorics.uniform_k_server.ActualPublicFlow
+import Combinatorics.UniformKServer.RawBlockCharge
+import Combinatorics.UniformKServer.HiddenFlow
+import Combinatorics.UniformKServer.ActualPublicFlow
 
 namespace OAI
 

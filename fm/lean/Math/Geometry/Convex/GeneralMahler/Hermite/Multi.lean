@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.hermite.H
-import geometry.convex.general_mahler.HMatrix
+import Geometry.Convex.GeneralMahler.Hermite.H
+import Geometry.Convex.GeneralMahler.HMatrix
 
 namespace OAI
 /-! Tensor Hermite modes, Gaussian multivariate. -/

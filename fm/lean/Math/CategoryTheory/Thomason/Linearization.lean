@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.AlexanderWhitney
+import CategoryTheory.Thomason.AlexanderWhitney
 
 namespace OAI
 

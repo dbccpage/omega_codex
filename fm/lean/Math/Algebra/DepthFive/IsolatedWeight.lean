@@ -1,5 +1,5 @@
-import algebra.depth_five.IsolatedFlip
-import algebra.depth_five.SwitchRestoration
+import Algebra.DepthFive.IsolatedFlip
+import Algebra.DepthFive.SwitchRestoration
 
 namespace OAI
 

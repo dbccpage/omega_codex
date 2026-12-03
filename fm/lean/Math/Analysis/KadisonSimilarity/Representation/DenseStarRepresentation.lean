@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.SeparableRepresentationTests
+import Analysis.KadisonSimilarity.Representation.SeparableRepresentationTests
 import Mathlib.Topology.Algebra.UniformRing
 import Mathlib.Topology.Instances.RealVectorSpace
 

@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.valued.Restriction
-import linear_algebra.matrix_exponent.spectral.Semiring
-import linear_algebra.matrix_exponent.spectral.Rank
-import linear_algebra.matrix_exponent.prices.Padding
+import LinearAlgebra.MatrixExponent.Valued.Restriction
+import LinearAlgebra.MatrixExponent.Spectral.Semiring
+import LinearAlgebra.MatrixExponent.Spectral.Rank
+import LinearAlgebra.MatrixExponent.Prices.Padding
 import Mathlib.Logic.Equiv.Prod
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
-import linear_algebra.matrix_exponent.spectral.Path
-import linear_algebra.matrix_exponent.prices.Tensor
+import LinearAlgebra.MatrixExponent.Spectral.Path
+import LinearAlgebra.MatrixExponent.Prices.Tensor
 
 /-! # The integral restriction semiring -/
 

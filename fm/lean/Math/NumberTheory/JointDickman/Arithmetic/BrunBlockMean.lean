@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.BrunTruncationError
+import NumberTheory.JointDickman.Arithmetic.BrunTruncationError
 
 namespace OAI
 

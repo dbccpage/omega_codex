@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.lattices.TwoStepLatticeRealization
+import GroupTheory.PolycyclicRecognition.Lattices.TwoStepLatticeRealization
 
 namespace OAI
 

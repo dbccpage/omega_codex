@@ -1,5 +1,5 @@
-import probability.gamma_passage.LocalCenteredCGF
-import probability.gamma_passage.ConcentrationScale
+import Probability.GammaPassage.LocalCenteredCGF
+import Probability.GammaPassage.ConcentrationScale
 import Mathlib.Probability.Moments.Basic
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Tactic.FieldSimp

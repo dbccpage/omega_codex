@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.TopAreaAverage
+import Analysis.LipschitzHilbert.Estimates.TopAreaAverage
 import Mathlib.Data.Finset.Max
 import Mathlib.MeasureTheory.Measure.Real
 

@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.GoodWordHybrid
-import number_theory.two_point.walks.TupleColumnCover
-import number_theory.two_point.walks.TuplePrimeArithmetic
+import NumberTheory.TwoPoint.Walks.GoodWordHybrid
+import NumberTheory.TwoPoint.Walks.TupleColumnCover
+import NumberTheory.TwoPoint.Walks.TuplePrimeArithmetic
 
 namespace OAI
 

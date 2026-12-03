@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.CenteredAtlasPrimitives
-import geometry.immersion.closed_surface.Main
+import Geometry.SurfaceImmersion.Primitive.CenteredAtlasPrimitives
+import Geometry.Immersion.ClosedSurface.Main
 
 namespace OAI
 

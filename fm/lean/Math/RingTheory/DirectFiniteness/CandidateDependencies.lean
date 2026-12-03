@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.OneCandidateCounting
+import RingTheory.DirectFiniteness.OneCandidateCounting
 
 namespace OAI
 

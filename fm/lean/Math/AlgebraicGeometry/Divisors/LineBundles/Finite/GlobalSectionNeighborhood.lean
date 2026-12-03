@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.SectionNeighborhood
-import algebraic_geometry.divisors.line_bundles.finite.GlobalSectionClassRestriction
-import algebraic_geometry.divisors.line_bundles.finite.RegularSupportedClassRestriction
-import algebraic_geometry.divisors.line_bundles.finite.ParentSection
-import algebraic_geometry.divisors.line_bundles.scheme.OpenClassSupportTransport
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.SectionNeighborhood
+import AlgebraicGeometry.Divisors.LineBundles.Finite.GlobalSectionClassRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Finite.RegularSupportedClassRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ParentSection
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.OpenClassSupportTransport
 
 /-! # Global Section Neighborhood -/
 

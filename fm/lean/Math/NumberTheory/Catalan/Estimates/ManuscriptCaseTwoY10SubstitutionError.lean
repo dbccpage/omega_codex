@@ -1,7 +1,7 @@
-import number_theory.catalan.analysis.ManuscriptCaseTwoY10LogPrecisionGroup0
-import number_theory.catalan.analysis.ManuscriptCaseTwoY10LogPrecisionGroup1
-import number_theory.catalan.analysis.ManuscriptCaseTwoY10LogPrecisionGroup2
-import number_theory.catalan.estimates.ManuscriptCaseOneX4PointRounding
+import NumberTheory.Catalan.Analysis.ManuscriptCaseTwoY10LogPrecisionGroup0
+import NumberTheory.Catalan.Analysis.ManuscriptCaseTwoY10LogPrecisionGroup1
+import NumberTheory.Catalan.Analysis.ManuscriptCaseTwoY10LogPrecisionGroup2
+import NumberTheory.Catalan.Estimates.ManuscriptCaseOneX4PointRounding
 
 namespace OAI
 

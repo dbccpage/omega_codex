@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PerfectSplitPairing
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.DoubleAnnihilator
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ChoiceIsotropy
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.Construction
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Multiplication
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PerfectSplitPairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.DoubleAnnihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ChoiceIsotropy
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.Construction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Multiplication
 
 /-! # Perfect Choice Kernel -/
 

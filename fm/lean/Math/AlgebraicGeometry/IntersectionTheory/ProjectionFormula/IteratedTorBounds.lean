@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.IteratedTorPage
-import algebraic_geometry.intersection_theory.projection_formula.tensor.PageBounds
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IteratedTorPage
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.PageBounds
 
 /-! # Iterated Tor Bounds -/
 

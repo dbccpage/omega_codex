@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.WallRegrade
-import combinatorics.chromatic.walls.AllOrderSectionLine
-import combinatorics.chromatic.walls.ComparisonRefinement
+import Combinatorics.Chromatic.Walls.WallRegrade
+import Combinatorics.Chromatic.Walls.AllOrderSectionLine
+import Combinatorics.Chromatic.Walls.ComparisonRefinement
 
 namespace OAI
 

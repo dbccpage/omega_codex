@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.ChoiceTraceFormula
+import Computability.DegreeRigidity.SetModels.ChoiceTraceFormula
 
 namespace OAI
 

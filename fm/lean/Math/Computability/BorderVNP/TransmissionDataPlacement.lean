@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionDataAddresses
+import Computability.BorderVNP.TransmissionDataAddresses
 
 /-! # Concrete two-word private and live placement tables for cell data slots -/
 

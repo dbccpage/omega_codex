@@ -1,4 +1,4 @@
-import hierarchy.DescentBaseProfile
+import Hierarchy.DescentBaseProfile
 
 namespace OAI
 /-! # Rounding actual per-position mean loads to balanced dyadic bases -/

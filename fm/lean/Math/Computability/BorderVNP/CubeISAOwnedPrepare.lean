@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAOwnedAddress
-import computability.border_vnp.CubeISAOwnedEndpoints
-import computability.border_vnp.CubeISAOwnedFilter
+import Computability.BorderVNP.CubeISAOwnedAddress
+import Computability.BorderVNP.CubeISAOwnedEndpoints
+import Computability.BorderVNP.CubeISAOwnedFilter
 
 /-! # Preparing and classifying a physical row candidate
 

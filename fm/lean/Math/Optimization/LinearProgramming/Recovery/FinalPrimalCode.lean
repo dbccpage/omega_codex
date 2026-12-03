@@ -1,7 +1,7 @@
-import optimization.linear_programming.recovery.PrimalHeader
-import optimization.linear_programming.recovery.PrimalTableCode
-import optimization.linear_programming.recovery.WitnessSolveCode
-import optimization.linear_programming.recovery.PublishOdd
+import Optimization.LinearProgramming.Recovery.PrimalHeader
+import Optimization.LinearProgramming.Recovery.PrimalTableCode
+import Optimization.LinearProgramming.Recovery.WitnessSolveCode
+import Optimization.LinearProgramming.Recovery.PublishOdd
 
 namespace OAI
 namespace Optimization

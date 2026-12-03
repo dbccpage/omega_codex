@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.variational.UniformGap
-import probability.sk_ratio.entropy.Entropy
+import Probability.SKRatio.Variational.UniformGap
+import Probability.SKRatio.Entropy.Entropy
 
 namespace OAI
 

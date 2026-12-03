@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.reference.HolomorphicFormPullback
+import AlgebraicGeometry.ComplexMultiplication.Reference.HolomorphicFormPullback
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 
 /-! # Cotangent Evaluation -/

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateObservableRestriction
-import combinatorics.progressions.geometry.AllocatedExternalCandidateSpatialNativeReindex
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateObservableRestriction
+import Combinatorics.Progressions.Geometry.AllocatedExternalCandidateSpatialNativeReindex
 
 namespace OAI
 

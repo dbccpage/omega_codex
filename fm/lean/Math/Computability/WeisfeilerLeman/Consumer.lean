@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.TapePair
+import Computability.WeisfeilerLeman.TapePair
 
 namespace OAI
 

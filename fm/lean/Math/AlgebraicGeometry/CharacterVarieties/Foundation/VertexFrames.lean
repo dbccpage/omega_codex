@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.RoutedFamilies
+import AlgebraicGeometry.CharacterVarieties.Foundation.RoutedFamilies
 
 namespace OAI
 

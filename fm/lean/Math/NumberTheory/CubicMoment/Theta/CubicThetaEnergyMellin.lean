@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubicWhittakerEnergy
-import number_theory.cubic_moment.theta.CubicThetaMassResidue
+import NumberTheory.CubicMoment.Estimates.CubicWhittakerEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaMassResidue
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

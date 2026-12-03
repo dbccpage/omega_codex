@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.ProductSchurIntegral
+import MeasureTheory.Falconer.Measures.ProductSchurIntegral
 
 namespace OAI
 

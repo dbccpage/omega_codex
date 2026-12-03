@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.assembly.template.Presents
-import linear_algebra.matrix_exponent.assembly.restore.Spans
-import linear_algebra.matrix_exponent.assembly.prepare.Parcel
-import linear_algebra.matrix_exponent.assembly.group.ChildPaths
+import LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+import LinearAlgebra.MatrixExponent.Assembly.Restore.Spans
+import LinearAlgebra.MatrixExponent.Assembly.Prepare.Parcel
+import LinearAlgebra.MatrixExponent.Assembly.Group.ChildPaths
 
 /-! # Grouping a board using only the transmitted loads -/
 

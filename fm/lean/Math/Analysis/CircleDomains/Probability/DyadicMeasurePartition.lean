@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.DyadicPartition
-import analysis.circle_domains.modulus.PathLengthLocality
+import Analysis.CircleDomains.Selection.DyadicPartition
+import Analysis.CircleDomains.Modulus.PathLengthLocality
 
 namespace OAI
 

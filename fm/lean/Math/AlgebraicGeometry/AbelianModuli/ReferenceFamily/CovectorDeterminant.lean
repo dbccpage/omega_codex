@@ -1,4 +1,4 @@
-import algebraic_topology.kunneth.CovectorWedge
+import AlgebraicTopology.Kunneth.CovectorWedge
 
 /-! # Covector Determinant -/
 

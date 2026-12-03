@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.ReflectedDual
+import NumberTheory.DirichletL.Descent.ReflectedDual
 
 namespace OAI
 

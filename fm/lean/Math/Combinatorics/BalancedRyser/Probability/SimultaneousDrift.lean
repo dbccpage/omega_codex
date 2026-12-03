@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import combinatorics.balanced_ryser.probability.BoundedDrift
+import Combinatorics.BalancedRyser.Probability.BoundedDrift
 
 namespace OAI
 

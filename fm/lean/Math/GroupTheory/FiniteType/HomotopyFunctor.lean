@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.CubeDisk
+import GroupTheory.FiniteType.CubeDisk
 
 namespace OAI
 

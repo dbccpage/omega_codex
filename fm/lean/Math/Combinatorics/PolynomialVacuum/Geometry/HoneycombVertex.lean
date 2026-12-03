@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.Table
-import combinatorics.polynomial_vacuum.cylinder.ThreeSeams
+import Combinatorics.PolynomialVacuum.Algebra.Table
+import Combinatorics.PolynomialVacuum.Cylinder.ThreeSeams
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.periodic.Linearized
-import analysis.pde.dirichlet.SecondDerivative
+import Analysis.PDE.Dirichlet.Periodic.Linearized
+import Analysis.PDE.Dirichlet.SecondDerivative
 
 open Set Module
 open scoped Matrix ComplexOrder

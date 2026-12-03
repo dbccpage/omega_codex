@@ -1,4 +1,4 @@
-import number_theory.single_fold.Duplication
+import NumberTheory.SingleFold.Duplication
 
 namespace OAI
 

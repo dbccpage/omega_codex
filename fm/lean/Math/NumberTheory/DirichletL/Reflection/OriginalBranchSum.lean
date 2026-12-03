@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.reflection.OriginalExponent
-import number_theory.dirichlet_l.reflection.RetainedCaps
-import number_theory.dirichlet_l.reflection.BranchCount
+import NumberTheory.DirichletL.Reflection.OriginalExponent
+import NumberTheory.DirichletL.Reflection.RetainedCaps
+import NumberTheory.DirichletL.Reflection.BranchCount
 
 namespace OAI
 

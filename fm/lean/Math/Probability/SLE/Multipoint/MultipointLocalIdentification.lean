@@ -1,6 +1,6 @@
-import probability.sle.multipoint.MultipointClippedState
-import probability.sle.multipoint.MultipointStoppedCoordinates
-import probability.sle.FiniteRadiusStop
+import Probability.SLE.Multipoint.MultipointClippedState
+import Probability.SLE.Multipoint.MultipointStoppedCoordinates
+import Probability.SLE.FiniteRadiusStop
 
 namespace OAI
 

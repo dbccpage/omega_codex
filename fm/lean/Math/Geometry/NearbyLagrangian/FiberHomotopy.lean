@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.nearby_lagrangian.StandardNegative
-import geometry.nearby_lagrangian.VerticalChanges
-import geometry.nearby_lagrangian.NegativeEquivalence
+import Geometry.NearbyLagrangian.StandardNegative
+import Geometry.NearbyLagrangian.VerticalChanges
+import Geometry.NearbyLagrangian.NegativeEquivalence
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import hierarchy.DescentResetStemRaw
-import hierarchy.DescentPeerRankFits
-import hierarchy.DescentPeerRankWork
-import hierarchy.DescentResetFieldAssembler
-import hierarchy.DescentPackedSumWords
-import hierarchy.DescentStaticWordCheap
-import hierarchy.ProbeStageProgramSize
+import Hierarchy.DescentResetStemRaw
+import Hierarchy.DescentPeerRankFits
+import Hierarchy.DescentPeerRankWork
+import Hierarchy.DescentResetFieldAssembler
+import Hierarchy.DescentPackedSumWords
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.ProbeStageProgramSize
 
 namespace OAI
 /-! # Construct each actor's seven scalar stem digits before broadcast -/

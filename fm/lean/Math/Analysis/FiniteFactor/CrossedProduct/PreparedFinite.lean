@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.PreparedBase
-import analysis.finite_factor.crossed_product.TracialRepresentation
+import Analysis.FiniteFactor.CrossedProduct.PreparedBase
+import Analysis.FiniteFactor.CrossedProduct.TracialRepresentation
 
 namespace OAI
 

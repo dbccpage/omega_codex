@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTreeDecoder
+import Computability.VPVNP.PairTreeDecoder
 
 /-! # Local role-reader contracts for exact traversal of a selected term tree -/
 

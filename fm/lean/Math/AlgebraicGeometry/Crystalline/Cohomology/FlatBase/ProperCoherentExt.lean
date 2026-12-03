@@ -1,8 +1,8 @@
-import algebraic_geometry.crystalline.cohomology.flat_base.BaseSheafCohomology
-import algebraic_geometry.crystalline.cohomology.base.ModuleCoefficientPresheaf
-import algebraic_geometry.crystalline.cohomology.ProperCoherentCoefficient
-import algebraic_geometry.crystalline.cohomology.DeRhamGlobalId
-import number_theory.padic_hodge.integral_comparison.module.SheafUniverses
+import AlgebraicGeometry.Crystalline.Cohomology.FlatBase.BaseSheafCohomology
+import AlgebraicGeometry.Crystalline.Cohomology.Base.ModuleCoefficientPresheaf
+import AlgebraicGeometry.Crystalline.Cohomology.ProperCoherentCoefficient
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamGlobalId
+import NumberTheory.PadicHodge.IntegralComparison.Module.SheafUniverses
 
 /-! # Proper Coherent Ext -/
 

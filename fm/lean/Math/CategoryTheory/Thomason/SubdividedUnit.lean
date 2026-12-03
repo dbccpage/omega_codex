@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.HomotopyExtension
+import CategoryTheory.Thomason.HomotopyExtension
 
 namespace OAI
 

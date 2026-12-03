@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.NarrowWindowNeighborhood
+import Analysis.LipschitzHilbert.Estimates.NarrowWindowNeighborhood
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairIntrinsicTrace
-import algebraic_geometry.hodge_conjecture.degree_two.SectionSmoothFixedPair
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairIntrinsicTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SectionSmoothFixedPair
 
 /-! # Pair Intrinsic Trace Dimension -/
 

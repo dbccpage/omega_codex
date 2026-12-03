@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.BaireMeasurableBranch
+import Analysis.KadisonKastler.BaireMeasurableBranch
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

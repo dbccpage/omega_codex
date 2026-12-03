@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.analysis.AnalyticLogUniqueness
-import number_theory.joint_dickman.analysis.ZetaRectangleLog
-import number_theory.joint_dickman.analysis.SquarefreeRieszSingularFactor
-import number_theory.joint_dickman.analysis.SquarefreeRieszKernel
+import NumberTheory.JointDickman.Analysis.AnalyticLogUniqueness
+import NumberTheory.JointDickman.Analysis.ZetaRectangleLog
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszSingularFactor
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszKernel
 
 namespace OAI
 

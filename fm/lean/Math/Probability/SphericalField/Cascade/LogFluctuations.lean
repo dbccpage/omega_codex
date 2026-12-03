@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.cascade.Decorated
+import Probability.SphericalField.Cascade.Decorated
 
 namespace OAI
 

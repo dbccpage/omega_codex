@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.CounterpartNormalization
-import number_theory.ostmann.construction.DiagonalExternalMeasure
-import number_theory.ostmann.construction.DiagonalRegroupingRootCorrection
-import number_theory.ostmann.construction.SourceAssignmentSupport
+import NumberTheory.Ostmann.Construction.CounterpartNormalization
+import NumberTheory.Ostmann.Construction.DiagonalExternalMeasure
+import NumberTheory.Ostmann.Construction.DiagonalRegroupingRootCorrection
+import NumberTheory.Ostmann.Construction.SourceAssignmentSupport
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import representation_theory.theta.geometric.torus.SmoothProjectiveModel
-import representation_theory.theta.geometric.torus.IntrinsicPeriodComparison
-import representation_theory.theta.geometric.torus.RealManifold
-import representation_theory.theta.geometric.torus.AlgebraicOperations
-import geometry.complex_torus.riemann_projectivity.GroupFrom
-import geometry.complex_torus.riemann_projectivity.HolomorphicManifold
+import RepresentationTheory.Theta.Geometric.Torus.SmoothProjectiveModel
+import RepresentationTheory.Theta.Geometric.Torus.IntrinsicPeriodComparison
+import RepresentationTheory.Theta.Geometric.Torus.RealManifold
+import RepresentationTheory.Theta.Geometric.Torus.AlgebraicOperations
+import Geometry.ComplexTorus.RiemannProjectivity.GroupFrom
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicManifold
 
 /-! # Abelian Model -/
 

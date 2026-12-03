@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.convolution_grid.PackedAssemblyProduct
-import linear_algebra.finite_fourier.convolution_grid.DyadicPrimeGrid
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.PackedAssemblyProduct
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.DyadicPrimeGrid
 
 /-! # Packed grid multiplication at the dyadic primes -/
 

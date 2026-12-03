@@ -1,4 +1,4 @@
-import computability.integer_multiplication.phase.Layout
+import Computability.IntegerMultiplication.Phase.Layout
 
 namespace OAI
 namespace Computability

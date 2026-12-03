@@ -1,4 +1,4 @@
-import computability.fourier_circuit.PackedSchedule
+import Computability.FourierCircuit.PackedSchedule
 
 namespace OAI
 

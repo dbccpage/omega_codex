@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.cubic.CubicSymmetric
+import Analysis.MutuallyUnbiased.Cubic.CubicSymmetric
 
 namespace OAI
 

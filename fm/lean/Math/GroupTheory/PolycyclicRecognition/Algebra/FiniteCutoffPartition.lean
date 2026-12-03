@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NormalizePositiveMass
+import GroupTheory.PolycyclicRecognition.Algebra.NormalizePositiveMass
 import Mathlib.Analysis.Normed.Lp.PiLp
 
 namespace OAI

@@ -1,8 +1,8 @@
-import three_flat.diagonal.InitialMetadataSpace
-import three_flat.diagonal.PhysicalNodeArena
-import three_flat.diagonal.PublicationLayerBounds
-import three_flat.diagonal.PhysicalNodeArchiveRun
-import three_flat.diagonal.NavigationResources
+import ThreeFlat.Diagonal.InitialMetadataSpace
+import ThreeFlat.Diagonal.PhysicalNodeArena
+import ThreeFlat.Diagonal.PublicationLayerBounds
+import ThreeFlat.Diagonal.PhysicalNodeArchiveRun
+import ThreeFlat.Diagonal.NavigationResources
 
 namespace OAI
 /-! # Word bounds for publishing the actual chronological cursor-node archive -/

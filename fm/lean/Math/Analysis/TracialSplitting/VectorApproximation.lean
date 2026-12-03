@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.Hypertraces
+import Analysis.TracialSplitting.Hypertraces
 
 namespace OAI
 

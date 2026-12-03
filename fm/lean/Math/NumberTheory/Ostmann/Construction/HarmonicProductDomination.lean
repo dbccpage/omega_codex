@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.HarmonicUnitPriors
-import number_theory.ostmann.characters.TreeLeafIndex
+import NumberTheory.Ostmann.Construction.HarmonicUnitPriors
+import NumberTheory.Ostmann.Characters.TreeLeafIndex
 
 namespace OAI
 

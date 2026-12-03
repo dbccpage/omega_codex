@@ -1,6 +1,6 @@
-import geometry.projection_body.GraphJacobian
-import geometry.projection_body.HyperplaneJacobian
-import geometry.projection_body.Definitions
+import Geometry.ProjectionBody.GraphJacobian
+import Geometry.ProjectionBody.HyperplaneJacobian
+import Geometry.ProjectionBody.Definitions
 import Mathlib.Tactic.FieldSimp
 
 namespace OAI

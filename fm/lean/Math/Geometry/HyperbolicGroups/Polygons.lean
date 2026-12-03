@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.IntegralCellularBoundary
+import Geometry.HyperbolicGroups.IntegralCellularBoundary
 
 namespace OAI
 

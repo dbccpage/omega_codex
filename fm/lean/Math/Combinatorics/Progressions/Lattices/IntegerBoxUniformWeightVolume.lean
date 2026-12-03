@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.BoxPairDivisibility
+import Combinatorics.Progressions.Geometry.BoxPairDivisibility
 
 namespace OAI
 

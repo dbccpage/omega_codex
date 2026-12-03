@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.HighWeightMass
-import number_theory.ostmann.quadratic_center.HighWeightRankin
-import number_theory.ostmann.reuse.Mertens
+import NumberTheory.Ostmann.QuadraticCenter.HighWeightMass
+import NumberTheory.Ostmann.QuadraticCenter.HighWeightRankin
+import NumberTheory.Ostmann.Reuse.Mertens
 
 namespace OAI
 

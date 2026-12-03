@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.ConvexInnerBall
-import analysis.matrix_signing.optimization.Level
+import Analysis.MatrixSigning.Arithmetic.ConvexInnerBall
+import Analysis.MatrixSigning.Optimization.Level
 
 namespace OAI
 

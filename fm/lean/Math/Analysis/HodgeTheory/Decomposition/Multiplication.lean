@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.AdjointLocality
+import Analysis.HodgeTheory.Decomposition.AdjointLocality
 
 /-! # Multiplication -/
 

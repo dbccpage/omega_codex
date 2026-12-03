@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.FiniteFlowSpace
+import Combinatorics.UniformKServer.FiniteFlowSpace
 
 namespace OAI
 

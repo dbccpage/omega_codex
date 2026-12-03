@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeLabels
+import Computability.BorderVNP.CubeLabels
 
 /-!
 # Conditional scores of cable and data counts

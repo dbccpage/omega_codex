@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.WeylAnalysis
-import representation_theory.weil.unitary_splitting.WeylSynthesisCovariance
-import representation_theory.weil.unitary_splitting.UltraMultiplier
+import RepresentationTheory.Weil.UnitarySplitting.WeylAnalysis
+import RepresentationTheory.Weil.UnitarySplitting.WeylSynthesisCovariance
+import RepresentationTheory.Weil.UnitarySplitting.UltraMultiplier
 
 /-! # Weyl Resolution Operator -/
 

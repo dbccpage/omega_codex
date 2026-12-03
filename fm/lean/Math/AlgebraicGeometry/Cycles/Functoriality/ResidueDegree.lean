@@ -1,5 +1,5 @@
-import algebraic_geometry.cycles.functoriality.SupportFields
-import algebraic_geometry.foundations.scheme.ImmersionComplexPoints
+import AlgebraicGeometry.Cycles.Functoriality.SupportFields
+import AlgebraicGeometry.Foundations.Scheme.ImmersionComplexPoints
 
 /-! # Residue Degree -/
 

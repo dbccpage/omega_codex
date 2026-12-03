@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.encoding.FrameWireCodec
-import analysis.matrix_signing.encoding.WireAppend
+import Analysis.MatrixSigning.Encoding.FrameWireCodec
+import Analysis.MatrixSigning.Encoding.WireAppend
 
 namespace OAI
 

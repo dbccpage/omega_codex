@@ -1,6 +1,6 @@
-import three_flat.routing.SpillBoardCheck
-import three_flat.routing.SpillBankSemantics
-import three_flat.routing.SpillBankStage
+import ThreeFlat.Routing.SpillBoardCheck
+import ThreeFlat.Routing.SpillBankSemantics
+import ThreeFlat.Routing.SpillBankStage
 
 namespace OAI
 /-! # Deterministic sparse compaction through the two-pass public banks -/

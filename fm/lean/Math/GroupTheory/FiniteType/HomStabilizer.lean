@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.AscendingHNNInnerTwist
+import GroupTheory.FiniteType.AscendingHNNInnerTwist
 
 namespace OAI
 

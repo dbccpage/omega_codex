@@ -1,7 +1,7 @@
-import algebraic_topology.integral_homology.Compactification
-import algebraic_topology.integral_homology.MayerVietoris
-import algebraic_topology.integral_homology.Product
-import algebraic_topology.integral_homology.ProjectiveClass
+import AlgebraicTopology.IntegralHomology.Compactification
+import AlgebraicTopology.IntegralHomology.MayerVietoris
+import AlgebraicTopology.IntegralHomology.Product
+import AlgebraicTopology.IntegralHomology.ProjectiveClass
 
 namespace OAI
 

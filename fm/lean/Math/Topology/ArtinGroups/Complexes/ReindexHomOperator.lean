@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.PositiveHomTransform
-import topology.artin_groups.complexes.HomOperator
+import Topology.ArtinGroups.Complexes.PositiveHomTransform
+import Topology.ArtinGroups.Complexes.HomOperator
 
 namespace OAI
 

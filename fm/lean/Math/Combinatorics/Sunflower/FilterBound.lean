@@ -1,7 +1,7 @@
-import combinatorics.sunflower.Filter
-import combinatorics.sunflower.Prices
-import combinatorics.sunflower.Summability
-import combinatorics.sunflower.Alphabet
+import Combinatorics.Sunflower.Filter
+import Combinatorics.Sunflower.Prices
+import Combinatorics.Sunflower.Summability
+import Combinatorics.Sunflower.Alphabet
 
 /-! # A uniform price for testing equality
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.sm.Stack
+import Computability.IntegerMultiplication.SM.Stack
 
 /-!
 # Positions of compiled stack-machine heads

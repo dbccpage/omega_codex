@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.oracle_programs.MeanCorrect
-import probability.log_concave.sampling.PairGauge
+import Probability.LogConcave.OraclePrograms.MeanCorrect
+import Probability.LogConcave.Sampling.PairGauge
 
 namespace OAI
 

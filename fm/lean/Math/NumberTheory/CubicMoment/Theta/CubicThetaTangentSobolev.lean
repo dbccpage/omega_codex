@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaCutoffEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaCutoffEnergy
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 import RellichKondrachov.Analysis.FunctionalSpaces.Sobolev.Euclidean.H1
 

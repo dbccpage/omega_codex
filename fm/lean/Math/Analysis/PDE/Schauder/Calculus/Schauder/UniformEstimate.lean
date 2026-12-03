@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.UniformCutoff
-import analysis.pde.schauder.calculus.schauder.UniformInverse
+import Analysis.PDE.Schauder.Calculus.Schauder.UniformCutoff
+import Analysis.PDE.Schauder.Calculus.Schauder.UniformInverse
 
 /-! Uniform cutoff Schauder estimates on a small coefficient ball. -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.machines.BinaryReindex
-import combinatorics.k_median.machines.Hardcoded
+import Combinatorics.KMedian.Machines.BinaryReindex
+import Combinatorics.KMedian.Machines.Hardcoded
 
 namespace OAI
 

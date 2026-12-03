@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedUniformBatch
-import hierarchy.ProbeFixedUniformPostLinks
-import hierarchy.ProbeFixedUniformTestWork
+import Hierarchy.ProbeFixedUniformBatch
+import Hierarchy.ProbeFixedUniformPostLinks
+import Hierarchy.ProbeFixedUniformTestWork
 
 namespace OAI
 /-! # Native instruction time and text for the real fixed chronological ballot -/

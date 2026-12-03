@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PreprocessingTableSpectral
-import combinatorics.independent_sets.expansion.PoweringTableSemantics
-import combinatorics.independent_sets.pcp.AlphabetGraphBounds
-import combinatorics.independent_sets.pcp.RawInitialTables
+import Combinatorics.IndependentSets.Expansion.PreprocessingTableSpectral
+import Combinatorics.IndependentSets.Expansion.PoweringTableSemantics
+import Combinatorics.IndependentSets.PCP.AlphabetGraphBounds
+import Combinatorics.IndependentSets.PCP.RawInitialTables
 
 namespace OAI
 

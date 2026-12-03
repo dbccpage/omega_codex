@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.UnramifiedParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.UnramifiedParameters
 
 /-! # Rational Retraction Parameters -/
 

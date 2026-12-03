@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.IntegralGeometry
-import number_theory.padic_hodge.integral_comparison.frobenius.Geometry
+import NumberTheory.PadicHodge.PeriodInvariants.IntegralGeometry
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.Geometry
 
 /-! # Geometric Generic Fiber -/
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Complex.ExponentialBounds
-import number_theory.ostmann.construction.FillerTargetScale
+import NumberTheory.Ostmann.Construction.FillerTargetScale
 
 namespace OAI
 

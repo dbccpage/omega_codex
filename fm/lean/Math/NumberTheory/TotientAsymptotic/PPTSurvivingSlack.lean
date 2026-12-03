@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PPTRowMargin
-import number_theory.totient_asymptotic.CollisionSlack
+import NumberTheory.TotientAsymptotic.PPTRowMargin
+import NumberTheory.TotientAsymptotic.CollisionSlack
 
 namespace OAI
 

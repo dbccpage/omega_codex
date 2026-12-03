@@ -1,4 +1,4 @@
-import computability.border_vnp.FragmentTaskDirectoryRoom
+import Computability.BorderVNP.FragmentTaskDirectoryRoom
 
 /-! # Address and marker bounds from the signed geometry output reservation -/
 

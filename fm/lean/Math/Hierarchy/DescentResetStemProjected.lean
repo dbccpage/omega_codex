@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStemBlindIssue
-import hierarchy.DescentResetStemArenaPlan
-import hierarchy.DescentResetStemProjectExpr
+import Hierarchy.DescentResetStemBlindIssue
+import Hierarchy.DescentResetStemArenaPlan
+import Hierarchy.DescentResetStemProjectExpr
 
 namespace OAI
 /-! # Closed native reset-stem issue from the previous high rail to every next block -/

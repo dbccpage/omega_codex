@@ -1,4 +1,4 @@
-import hierarchy.DescentBundleTagKeys
+import Hierarchy.DescentBundleTagKeys
 
 namespace OAI
 /-! # Constructing the scalar name from the primitive role and its active rectangular slice fields -/

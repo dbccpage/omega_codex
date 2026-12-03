@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMCatalystPurchasedBirth
-import hierarchy.ProtocolRAMCatalystStripDateEntry
-import hierarchy.ProtocolRAMCatalystStripLedgerReads
-import hierarchy.ProtocolRAMCatalystStripOwners
-import hierarchy.ProtocolRAMCatalystDateLive
+import Hierarchy.ProtocolRAMCatalystPurchasedBirth
+import Hierarchy.ProtocolRAMCatalystStripDateEntry
+import Hierarchy.ProtocolRAMCatalystStripLedgerReads
+import Hierarchy.ProtocolRAMCatalystStripOwners
+import Hierarchy.ProtocolRAMCatalystDateLive
 
 namespace OAI
 /-! # Dated signed cash and owner words on an actual purchased strip -/

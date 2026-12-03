@@ -1,4 +1,4 @@
-import computability.vpvnp.PairVertexGeometryRun
+import Computability.VPVNP.PairVertexGeometryRun
 
 /-! # The DFS stack and immutable leaf inputs after vertex initialization -/
 

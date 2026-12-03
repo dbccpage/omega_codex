@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.IndependentWeightCorrelation
+import Combinatorics.HadwigerCounterexample.IndependentWeightCorrelation
 
 namespace OAI
 

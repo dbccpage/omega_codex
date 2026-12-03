@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.fourth.FieldPeriodic
-import analysis.pde.elliptic.boundary.FieldRemainder
-import analysis.pde.schauder.calculus.schauder.Stability
-import analysis.pde.dirichlet.HolderApproxSpace
+import Analysis.PDE.Dirichlet.Fourth.FieldPeriodic
+import Analysis.PDE.Elliptic.Boundary.FieldRemainder
+import Analysis.PDE.Schauder.Calculus.Schauder.Stability
+import Analysis.PDE.Dirichlet.HolderApproxSpace
 
 /-! Removing the prescribed boundary value in the second tangent equation. -/
 

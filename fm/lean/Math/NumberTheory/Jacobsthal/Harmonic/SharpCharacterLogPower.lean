@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.RecoveryScale
+import NumberTheory.Jacobsthal.Estimates.RecoveryScale
 
 namespace OAI
 

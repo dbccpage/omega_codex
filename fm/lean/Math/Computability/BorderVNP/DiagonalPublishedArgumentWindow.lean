@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPublishedSourceWindows
-import computability.border_vnp.PackedTerminalSignedGridEmitterCost
+import Computability.BorderVNP.DiagonalPublishedSourceWindows
+import Computability.BorderVNP.PackedTerminalSignedGridEmitterCost
 
 /-! # Paying for the argument phase of the selected signed evaluator -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.WireContraction
+import Combinatorics.StripMass.WireContraction
 
 namespace OAI
 

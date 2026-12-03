@@ -1,5 +1,5 @@
-import hierarchy.GridNativeShape
-import hierarchy.GridEvaluatorHardware
+import Hierarchy.GridNativeShape
+import Hierarchy.GridEvaluatorHardware
 
 namespace OAI
 /-! # The selected evaluator layout, self-installation text, and measured clock -/

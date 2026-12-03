@@ -1,4 +1,4 @@
-import analysis.nuclearity.MatrixCPAmplification
+import Analysis.Nuclearity.MatrixCPAmplification
 
 namespace OAI
 

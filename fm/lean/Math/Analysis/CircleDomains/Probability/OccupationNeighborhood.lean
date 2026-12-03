@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ShrinkingOccupationEnergy
+import Analysis.CircleDomains.Sobolev.ShrinkingOccupationEnergy
 import Mathlib.MeasureTheory.Measure.Regular
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Metric
 

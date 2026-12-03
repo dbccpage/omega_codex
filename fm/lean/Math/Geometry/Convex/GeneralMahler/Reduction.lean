@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Polar
+import Geometry.Convex.GeneralMahler.Polar
 
 namespace OAI
 /-! Cone-volume identities. -/

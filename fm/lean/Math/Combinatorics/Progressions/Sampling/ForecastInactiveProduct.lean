@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedMixedFixedSupport
+import Combinatorics.Progressions.Geometry.AllocatedMixedFixedSupport
 
 namespace OAI
 

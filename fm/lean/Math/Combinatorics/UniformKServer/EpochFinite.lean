@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.EpochControl
+import Combinatorics.UniformKServer.EpochControl
 
 namespace OAI
 

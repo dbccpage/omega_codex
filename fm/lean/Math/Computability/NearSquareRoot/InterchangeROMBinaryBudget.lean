@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMBinaryHeader
+import Computability.NearSquareRoot.InterchangeROMBinaryHeader
 
 /-! # Charges of the padded native rectangle in the binary geometry
 

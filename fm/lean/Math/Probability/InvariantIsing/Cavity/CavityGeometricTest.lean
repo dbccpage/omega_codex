@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityGeometricIncrement
-import probability.invariant_ising.cavity.CavityDisorderTestComparison
+import Probability.InvariantIsing.Cavity.CavityGeometricIncrement
+import Probability.InvariantIsing.Cavity.CavityDisorderTestComparison
 
 namespace OAI
 

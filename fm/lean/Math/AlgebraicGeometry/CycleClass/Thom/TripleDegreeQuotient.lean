@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.TripleCross
-import algebraic_geometry.cycle_class.thom.TripleQuotient
+import AlgebraicGeometry.CycleClass.Thom.TripleCross
+import AlgebraicGeometry.CycleClass.Thom.TripleQuotient
 
 /-! # Triple Degree Quotient -/
 

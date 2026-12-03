@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.IrreducibleDominantFreePair
+import GroupTheory.PolycyclicRecognition.Algebra.IrreducibleDominantFreePair
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourcePolynomialReferenceArea
-import analysis.lipschitz_hilbert.trees.SourceLabeledUniformGoodTail
+import Analysis.LipschitzHilbert.Trees.SourcePolynomialReferenceArea
+import Analysis.LipschitzHilbert.Trees.SourceLabeledUniformGoodTail
 
 namespace OAI
 

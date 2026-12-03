@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapePrivateISAKernels
-import computability.vpvnp.RAMTapeISAOperand
+import Computability.VPVNP.RAMTapePrivateISAKernels
+import Computability.VPVNP.RAMTapeISAOperand
 
 /-!
 # A private store on the architectural stack bank

@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.ShortRelators
+import RingTheory.DirectFiniteness.ShortRelators
 
 namespace OAI
 

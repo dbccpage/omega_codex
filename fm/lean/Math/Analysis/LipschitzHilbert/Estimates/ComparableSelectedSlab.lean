@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.geometry.FarSlabExclusion
-import analysis.lipschitz_hilbert.geometry.RectangleLastSelected
-import analysis.lipschitz_hilbert.estimates.LocalSelectedWidths
+import Analysis.LipschitzHilbert.Geometry.FarSlabExclusion
+import Analysis.LipschitzHilbert.Geometry.RectangleLastSelected
+import Analysis.LipschitzHilbert.Estimates.LocalSelectedWidths
 
 namespace OAI
 

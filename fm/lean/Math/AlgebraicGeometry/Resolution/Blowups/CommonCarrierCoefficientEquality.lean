@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.GlobalCoefficientEtalePullback
-import algebraic_geometry.resolution.blowups.global.SequenceCoefficientPersistence
-import algebraic_geometry.resolution.blowups.ideal_sheaf.CarrierBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Smooth.GlobalCoefficientEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.Global.SequenceCoefficientPersistence
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.CarrierBaseChange
 
 /-! # Common Carrier Coefficient Equality -/
 

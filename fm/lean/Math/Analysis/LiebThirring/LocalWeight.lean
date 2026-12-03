@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.WeightedCutoff
+import Analysis.LiebThirring.WeightedCutoff
 
 namespace OAI
 

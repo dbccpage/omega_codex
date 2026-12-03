@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.transform.MetaplecticActualInverse
-import number_theory.cubic_moment.estimates.DispersionAlgebra
-import number_theory.cubic_moment.estimates.ShortFactorMoments
+import NumberTheory.CubicMoment.Transform.MetaplecticActualInverse
+import NumberTheory.CubicMoment.Estimates.DispersionAlgebra
+import NumberTheory.CubicMoment.Estimates.ShortFactorMoments
 
 namespace OAI
 

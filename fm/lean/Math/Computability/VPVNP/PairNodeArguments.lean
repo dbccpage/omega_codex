@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationPrivateFields
-import computability.vpvnp.PairSimulationHistoryBounds
-import computability.vpvnp.CompressorRecordIncidenceLayout
+import Computability.VPVNP.PairSimulationPrivateFields
+import Computability.VPVNP.PairSimulationHistoryBounds
+import Computability.VPVNP.CompressorRecordIncidenceLayout
 
 /-!
 # The private argument buffer for a descriptor node

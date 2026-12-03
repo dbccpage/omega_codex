@@ -1,4 +1,4 @@
-import analysis.pde.green.Cutoff
+import Analysis.PDE.Green.Cutoff
 
 /-! Dominated-convergence statements for the defining-function cutoffs. -/
 

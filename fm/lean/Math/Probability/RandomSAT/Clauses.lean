@@ -1,4 +1,4 @@
-import probability.random_sat.Model
+import Probability.RandomSAT.Model
 
 namespace OAI
 

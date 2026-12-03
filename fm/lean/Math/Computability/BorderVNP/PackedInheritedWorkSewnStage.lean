@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedExtent
-import computability.border_vnp.FiniteSewnFieldStaging
-import computability.border_vnp.PackedInheritedWorkPrepCost
+import Computability.BorderVNP.PackedInheritedExtent
+import Computability.BorderVNP.FiniteSewnFieldStaging
+import Computability.BorderVNP.PackedInheritedWorkPrepCost
 
 /-! # Recomputing the site extent after sewing and grouping the external ports
 

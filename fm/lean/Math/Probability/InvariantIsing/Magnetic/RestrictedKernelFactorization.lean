@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedPairRootEntropy
-import probability.invariant_ising.fields.FieldPairProductLaw
+import Probability.InvariantIsing.Magnetic.RestrictedPairRootEntropy
+import Probability.InvariantIsing.Fields.FieldPairProductLaw
 
 namespace OAI
 

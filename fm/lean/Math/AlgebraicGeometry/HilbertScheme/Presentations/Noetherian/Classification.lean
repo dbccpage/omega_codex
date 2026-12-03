@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.PolynomialParameterUniqueness
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.FamilyDescentUniqueness
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.PolynomialParameterUniqueness
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.FamilyDescentUniqueness
 
 /-! # Classification -/
 

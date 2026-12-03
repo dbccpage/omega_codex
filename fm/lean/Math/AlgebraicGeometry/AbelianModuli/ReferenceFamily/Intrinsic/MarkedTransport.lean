@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicMatrices
-import representation_theory.theta.geometric.FrameTangentComparison
-import representation_theory.theta.geometric.intrinsic.FrameRationalEquiv
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicMatrices
+import RepresentationTheory.Theta.Geometric.FrameTangentComparison
+import RepresentationTheory.Theta.Geometric.Intrinsic.FrameRationalEquiv
 
 /-! # Marked Transport -/
 

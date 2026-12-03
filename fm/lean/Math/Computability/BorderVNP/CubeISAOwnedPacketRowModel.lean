@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeISAOwnedScatterRealization
-import computability.border_vnp.CubeISAOwnedRows
-import computability.border_vnp.CubeISAOwnedVertexFold
-import computability.border_vnp.CubeISAOwnedPacketFrame
+import Computability.BorderVNP.CubeISAOwnedScatterRealization
+import Computability.BorderVNP.CubeISAOwnedRows
+import Computability.BorderVNP.CubeISAOwnedVertexFold
+import Computability.BorderVNP.CubeISAOwnedPacketFrame
 
 /-! # Exact images and routed streams of an owned cube-packet row -/
 

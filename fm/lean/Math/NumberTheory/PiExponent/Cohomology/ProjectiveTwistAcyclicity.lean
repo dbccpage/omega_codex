@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.cohomology.CechOne
-import number_theory.pi_exponent.cohomology.FreeCechSections
-import number_theory.pi_exponent.cohomology.ProjectiveMonomialCech
-import number_theory.pi_exponent.cohomology.ProjectiveTwistCech
+import NumberTheory.PiExponent.Cohomology.CechOne
+import NumberTheory.PiExponent.Cohomology.FreeCechSections
+import NumberTheory.PiExponent.Cohomology.ProjectiveMonomialCech
+import NumberTheory.PiExponent.Cohomology.ProjectiveTwistCech
 
 namespace OAI
 

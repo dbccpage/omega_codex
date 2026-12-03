@@ -1,18 +1,18 @@
 import Mathlib
-import probability.lattice_surface.convexity.BoundedBase
-import probability.lattice_surface.convexity.BrunnMinkowski
-import probability.lattice_surface.convexity.CubePrekopa
-import probability.lattice_surface.convexity.QuantileTransport
-import probability.lattice_surface.convexity.WeightedPrekopa
-import probability.lattice_surface.dynamics.DisplacementInequality
-import probability.lattice_surface.geometry.CapCentral
-import probability.lattice_surface.geometry.CapCompact
-import probability.lattice_surface.geometry.CapContract
-import probability.lattice_surface.geometry.CapCoordinates
-import probability.lattice_surface.geometry.CapReflection
-import probability.lattice_surface.geometry.CapSplit
-import probability.lattice_surface.geometry.CapUnpin
-import probability.lattice_surface.geometry.CapWeld
+import Probability.LatticeSurface.Convexity.BoundedBase
+import Probability.LatticeSurface.Convexity.BrunnMinkowski
+import Probability.LatticeSurface.Convexity.CubePrekopa
+import Probability.LatticeSurface.Convexity.QuantileTransport
+import Probability.LatticeSurface.Convexity.WeightedPrekopa
+import Probability.LatticeSurface.Dynamics.DisplacementInequality
+import Probability.LatticeSurface.Geometry.CapCentral
+import Probability.LatticeSurface.Geometry.CapCompact
+import Probability.LatticeSurface.Geometry.CapContract
+import Probability.LatticeSurface.Geometry.CapCoordinates
+import Probability.LatticeSurface.Geometry.CapReflection
+import Probability.LatticeSurface.Geometry.CapSplit
+import Probability.LatticeSurface.Geometry.CapUnpin
+import Probability.LatticeSurface.Geometry.CapWeld
 
 namespace OAI
 

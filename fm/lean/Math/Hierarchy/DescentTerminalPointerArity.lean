@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPointerArchive
-import hierarchy.DescentTerminalFrozenLength
+import Hierarchy.DescentTerminalPointerArchive
+import Hierarchy.DescentTerminalFrozenLength
 
 namespace OAI
 /-! # Reading every public boundary block from the real signed and frozen tables -/

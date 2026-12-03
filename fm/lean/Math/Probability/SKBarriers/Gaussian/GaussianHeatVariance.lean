@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.gaussian.GaussianCramer
+import Probability.SKBarriers.Gaussian.GaussianCramer
 
 namespace OAI
 

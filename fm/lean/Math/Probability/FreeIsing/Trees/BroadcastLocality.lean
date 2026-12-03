@@ -1,4 +1,4 @@
-import probability.free_ising.trees.RootedBroadcastLaw
+import Probability.FreeIsing.Trees.RootedBroadcastLaw
 
 namespace OAI
 

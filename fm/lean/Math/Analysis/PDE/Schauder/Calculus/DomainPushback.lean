@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.PushbackEquation
-import analysis.pde.schauder.calculus.PushbackComparison
+import Analysis.PDE.Schauder.Calculus.PushbackEquation
+import Analysis.PDE.Schauder.Calculus.PushbackComparison
 
 open Set Metric Module
 open scoped ContDiff ComplexOrder Matrix.Norms.Elementwise

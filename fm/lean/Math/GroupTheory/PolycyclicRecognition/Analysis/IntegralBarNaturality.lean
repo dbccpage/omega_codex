@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.FirstHomologyAbelianizationNaturality
+import GroupTheory.PolycyclicRecognition.Finiteness.FirstHomologyAbelianizationNaturality
 
 namespace OAI
 

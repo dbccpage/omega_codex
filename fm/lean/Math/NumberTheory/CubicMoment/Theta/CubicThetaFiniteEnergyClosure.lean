@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspExhaustionBounds
-import number_theory.cubic_moment.theta.CubicThetaL2Dominated
-import number_theory.cubic_moment.theta.CubicThetaCompactC1Energy
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspExhaustionBounds
+import NumberTheory.CubicMoment.Theta.CubicThetaL2Dominated
+import NumberTheory.CubicMoment.Theta.CubicThetaCompactC1Energy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.MellinWeights
+import NumberTheory.CubicMoment.Estimates.MellinWeights
 import Mathlib.Analysis.SpecialFunctions.Gamma.Beta
 
 namespace OAI

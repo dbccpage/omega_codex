@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power_embedding.GroupGraph
-import algebraic_geometry.abelian_moduli.hilbert_construction.SectionDataBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GeometricGraphEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PowerEmbedding.GroupGraph
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SectionDataBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GeometricGraphEmbedding
 
 /-! # Changed Group Graph -/
 

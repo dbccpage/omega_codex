@@ -1,10 +1,10 @@
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Tactic.Linarith
-import computability.unique_games.inverse.KMSAnalyticBlockFrequenciesLemmas
-import computability.unique_games.inverse.KMSAnalyticHybridCoordinatesRankLemmas
-import computability.unique_games.inverse.KMSFourthMomentMixedEnergyLemmas
-import computability.unique_games.inverse.KMSFourthMomentZoomInAlgebraLemmas
-import computability.unique_games.inverse.KMSKernelOrbitsFourierLemmas
+import Computability.UniqueGames.Inverse.KMSAnalyticBlockFrequenciesLemmas
+import Computability.UniqueGames.Inverse.KMSAnalyticHybridCoordinatesRankLemmas
+import Computability.UniqueGames.Inverse.KMSFourthMomentMixedEnergyLemmas
+import Computability.UniqueGames.Inverse.KMSFourthMomentZoomInAlgebraLemmas
+import Computability.UniqueGames.Inverse.KMSKernelOrbitsFourierLemmas
 
 namespace OAI
 

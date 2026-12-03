@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedMinimalResolutionStep
+import AlgebraicGeometry.SheafCohomology.Projective.GradedMinimalResolutionStep
 
 /-! # Graded Resolution Termination -/
 

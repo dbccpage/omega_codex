@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SmoothNormPartition
-import number_theory.cubic_moment.angular.AngularShortTupleMellin
-import number_theory.cubic_moment.estimates.ShortTupleScales
+import NumberTheory.CubicMoment.Estimates.SmoothNormPartition
+import NumberTheory.CubicMoment.Angular.AngularShortTupleMellin
+import NumberTheory.CubicMoment.Estimates.ShortTupleScales
 
 namespace OAI
 

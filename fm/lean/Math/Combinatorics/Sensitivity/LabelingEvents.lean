@@ -1,5 +1,5 @@
-import combinatorics.sensitivity.LabelingConstraints
-import combinatorics.sensitivity.FixedCoordinates
+import Combinatorics.Sensitivity.LabelingConstraints
+import Combinatorics.Sensitivity.FixedCoordinates
 import Mathlib.Data.Fintype.EquivFin
 
 namespace OAI

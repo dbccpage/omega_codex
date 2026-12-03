@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.AtlasSupportedPolynomialVariation
-import geometry.surface_immersion.correction.PolynomialMeanSupport
-import geometry.surface_immersion.correction.AtlasRestoredPolynomialDirection
+import Geometry.SurfaceImmersion.Correction.AtlasSupportedPolynomialVariation
+import Geometry.SurfaceImmersion.Correction.PolynomialMeanSupport
+import Geometry.SurfaceImmersion.Correction.AtlasRestoredPolynomialDirection
 
 namespace OAI
 

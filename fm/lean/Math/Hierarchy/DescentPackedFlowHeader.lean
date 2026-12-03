@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedFlowStage
-import hierarchy.DescentMeasuredPortTapes
-import hierarchy.DescentIssuedNativeReset
+import Hierarchy.DescentPackedFlowStage
+import Hierarchy.DescentMeasuredPortTapes
+import Hierarchy.DescentIssuedNativeReset
 
 namespace OAI
 /-! # The previous signed flow columns and the numbered reset header have the same physical socket order -/

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.UniformQuantileCells
+import Probability.Perceptron.Variational.UniformQuantileCells
 
 namespace OAI
 

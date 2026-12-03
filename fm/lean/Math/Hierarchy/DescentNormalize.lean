@@ -1,5 +1,5 @@
-import hierarchy.DescentHubCoalescence
-import hierarchy.DescentNetworkReindex
+import Hierarchy.DescentHubCoalescence
+import Hierarchy.DescentNetworkReindex
 
 namespace OAI
 /-! # Coalescing actual hub sites and restoring the common cable unit -/

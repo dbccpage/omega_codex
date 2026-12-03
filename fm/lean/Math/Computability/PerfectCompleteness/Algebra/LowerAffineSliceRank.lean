@@ -1,10 +1,10 @@
 import Mathlib.Algebra.BigOperators.Pi
 import Mathlib.Data.Fintype.EquivFin
-import computability.perfect_completeness.algebra.BilinearGramCompressionLemmas
-import computability.perfect_completeness.algebra.LowerCrossRank
-import computability.perfect_completeness.algebra.MatrixErasure
-import computability.perfect_completeness.foundations.PartialTableInverse
-import computability.perfect_completeness.sampling.RestrictionCrossLaw
+import Computability.PerfectCompleteness.Algebra.BilinearGramCompressionLemmas
+import Computability.PerfectCompleteness.Algebra.LowerCrossRank
+import Computability.PerfectCompleteness.Algebra.MatrixErasure
+import Computability.PerfectCompleteness.Foundations.PartialTableInverse
+import Computability.PerfectCompleteness.Sampling.RestrictionCrossLaw
 
 namespace OAI
 

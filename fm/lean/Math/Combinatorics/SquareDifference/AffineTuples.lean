@@ -1,4 +1,4 @@
-import combinatorics.square_difference.WordReflection
+import Combinatorics.SquareDifference.WordReflection
 
 namespace OAI
 

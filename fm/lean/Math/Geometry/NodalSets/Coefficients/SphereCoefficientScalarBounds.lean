@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereEnergyCompletion
-import geometry.nodal_sets.coefficients.SphereCoefficientFormComparison
+import Geometry.NodalSets.Charts.SphereEnergyCompletion
+import Geometry.NodalSets.Coefficients.SphereCoefficientFormComparison
 
 namespace OAI
 

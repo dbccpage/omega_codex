@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.StageNoiseRecurrence
-import computability.max_cut.games.SeparationCertificate
+import Computability.MaxCut.Games.StageNoiseRecurrence
+import Computability.MaxCut.Games.SeparationCertificate
 
 namespace OAI
 

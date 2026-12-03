@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.open.SupportedLift
-import algebraic_geometry.cycle_class.thom.cycle.MeetingOpen
+import AlgebraicGeometry.CycleClass.Thom.Open.SupportedLift
+import AlgebraicGeometry.CycleClass.Thom.Cycle.MeetingOpen
 
 /-! # At Point -/
 

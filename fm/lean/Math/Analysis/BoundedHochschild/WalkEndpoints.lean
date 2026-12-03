@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.Martingales
+import Analysis.BoundedHochschild.Martingales
 
 namespace OAI
 

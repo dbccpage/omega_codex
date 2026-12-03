@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalRootBook
-import hierarchy.DescentPreparedWindowRead
-import hierarchy.DescentRotorReservationSources
+import Hierarchy.DescentPhysicalRootBook
+import Hierarchy.DescentPreparedWindowRead
+import Hierarchy.DescentRotorReservationSources
 
 namespace OAI
 /-! # Padded donor board read from the same prior signed, geometry and reservation banks -/

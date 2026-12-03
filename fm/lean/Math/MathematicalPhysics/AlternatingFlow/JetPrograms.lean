@@ -1,6 +1,6 @@
-import mathematical_physics.alternating_flow.CertifiedBounds
-import mathematical_physics.alternating_flow.TypedPrograms
-import mathematical_physics.alternating_flow.JetNames
+import MathematicalPhysics.AlternatingFlow.CertifiedBounds
+import MathematicalPhysics.AlternatingFlow.TypedPrograms
+import MathematicalPhysics.AlternatingFlow.JetNames
 
 namespace OAI
 

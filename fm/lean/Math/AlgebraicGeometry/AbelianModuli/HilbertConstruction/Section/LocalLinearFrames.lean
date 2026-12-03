@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_pullback.FrameEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.EndRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Frames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenPullback.FrameEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.EndRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Frames
 
 /-! # Local Linear Frames -/
 

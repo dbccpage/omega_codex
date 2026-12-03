@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CohomologyPullbackIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.AllDegreeComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CohomologyPullbackIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.AllDegreeComparison
 
 /-! # Coefficient Pullback Iso -/
 

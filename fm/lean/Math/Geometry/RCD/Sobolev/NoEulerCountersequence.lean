@@ -1,8 +1,8 @@
-import geometry.rcd.harmonic.RadialCompactnessSequence
-import geometry.rcd.sobolev.ActualEulerLimit
-import geometry.rcd.sobolev.PoissonHarmonicLimitSubsequence
-import geometry.rcd.sobolev.EulerCoefficientSubsequence
-import geometry.rcd.harmonic.ProjectionLimitContradiction
+import Geometry.RCD.Harmonic.RadialCompactnessSequence
+import Geometry.RCD.Sobolev.ActualEulerLimit
+import Geometry.RCD.Sobolev.PoissonHarmonicLimitSubsequence
+import Geometry.RCD.Sobolev.EulerCoefficientSubsequence
+import Geometry.RCD.Harmonic.ProjectionLimitContradiction
 
 namespace OAI
 

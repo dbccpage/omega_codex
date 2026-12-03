@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.SpectralContinuity
-import analysis.hyperbolic_cones.InverseOrder
+import Analysis.HyperbolicCones.SpectralContinuity
+import Analysis.HyperbolicCones.InverseOrder
 
 namespace OAI
 

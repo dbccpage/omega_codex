@@ -1,4 +1,4 @@
-import analysis.free_entropy.GUESelection
+import Analysis.FreeEntropy.GUESelection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSourcePitch
-import computability.vpvnp.CompressorSourceBankFrame
-import computability.vpvnp.CompressorOnlineBranchCut
+import Computability.VPVNP.CompressorSourcePitch
+import Computability.VPVNP.CompressorSourceBankFrame
+import Computability.VPVNP.CompressorOnlineBranchCut
 
 /-!
 # Executing a complete chronological sequence of native descriptor visits

@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshElementarySweep
-import computability.near_square_root.PhysicalWalshElementaryStages
-import computability.near_square_root.PhysicalWalshNodeConjugate
+import Computability.NearSquareRoot.PhysicalWalshElementarySweep
+import Computability.NearSquareRoot.PhysicalWalshElementaryStages
+import Computability.NearSquareRoot.PhysicalWalshNodeConjugate
 
 /-! # A computably truncated aligned XOR
 

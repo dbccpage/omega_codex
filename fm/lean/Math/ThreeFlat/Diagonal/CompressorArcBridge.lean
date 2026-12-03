@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorPlacementBridge
-import three_flat.diagonal.CompressorNativeArc
-import three_flat.diagonal.CompressorLocalIncidence
+import ThreeFlat.Diagonal.CompressorPlacementBridge
+import ThreeFlat.Diagonal.CompressorNativeArc
+import ThreeFlat.Diagonal.CompressorLocalIncidence
 
 namespace OAI
 /-! # Physical incidence traversal and the three surviving roles -/

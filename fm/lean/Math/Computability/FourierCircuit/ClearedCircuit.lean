@@ -1,4 +1,4 @@
-import computability.fourier_circuit.CircuitExtensions
+import Computability.FourierCircuit.CircuitExtensions
 
 namespace OAI
 

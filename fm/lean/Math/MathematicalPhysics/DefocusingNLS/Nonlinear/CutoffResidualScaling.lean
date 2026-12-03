@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzSamplingSum
-import mathematical_physics.defocusing_nls.nonlinear.OddPowerNonlinearity
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzSamplingSum
+import MathematicalPhysics.DefocusingNLS.Nonlinear.OddPowerNonlinearity
 import Mathlib.Analysis.InnerProductSpace.Laplacian
 
 namespace OAI

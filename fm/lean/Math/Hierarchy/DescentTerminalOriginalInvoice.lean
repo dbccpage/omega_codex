@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalEndgameInvoice
-import hierarchy.DescentTerminalPublicIdentity
+import Hierarchy.DescentTerminalEndgameInvoice
+import Hierarchy.DescentTerminalPublicIdentity
 
 namespace OAI
 /-! # Actual terminal RAM and all sixteen original input columns -/

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.ContinuousPrimeComparison
-import number_theory.ostmann.zero_density.ProgressionErrorRates
+import NumberTheory.Ostmann.Arithmetic.ContinuousPrimeComparison
+import NumberTheory.Ostmann.ZeroDensity.ProgressionErrorRates
 
 namespace OAI
 

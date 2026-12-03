@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.PreparedComparisonPrecisionLogBudget
-import combinatorics.progressions.dynamics.PreparedRelativeEndpointComparisonBudget
-import combinatorics.progressions.linear.PreparedDeterminingMatrixBudget
+import Combinatorics.Progressions.Dynamics.PreparedComparisonPrecisionLogBudget
+import Combinatorics.Progressions.Dynamics.PreparedRelativeEndpointComparisonBudget
+import Combinatorics.Progressions.Linear.PreparedDeterminingMatrixBudget
 
 namespace OAI
 

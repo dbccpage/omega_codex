@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MatchedDiskNeighborhood
-import analysis.circle_domains.rigidity.QuadrantFlux
+import Analysis.CircleDomains.Rigidity.MatchedDiskNeighborhood
+import Analysis.CircleDomains.Rigidity.QuadrantFlux
 
 namespace OAI
 

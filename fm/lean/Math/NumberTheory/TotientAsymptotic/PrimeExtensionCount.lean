@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.QuarterPrimeCount
+import NumberTheory.TotientAsymptotic.QuarterPrimeCount
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.branching.CentralRetainedLimit
-import mathematical_physics.boltzmann.branching.DilatedTwoCoreLimit
-import mathematical_physics.boltzmann.branching.RetainedWindowDeletion
-import mathematical_physics.boltzmann.compactness.SelectedOriginDeletion
-import mathematical_physics.boltzmann.jets.CoreDensityTranslation
-import mathematical_physics.boltzmann.jets.OriginMeshLimit
+import MathematicalPhysics.Boltzmann.Branching.CentralRetainedLimit
+import MathematicalPhysics.Boltzmann.Branching.DilatedTwoCoreLimit
+import MathematicalPhysics.Boltzmann.Branching.RetainedWindowDeletion
+import MathematicalPhysics.Boltzmann.Compactness.SelectedOriginDeletion
+import MathematicalPhysics.Boltzmann.Jets.CoreDensityTranslation
+import MathematicalPhysics.Boltzmann.Jets.OriginMeshLimit
 
 namespace OAI
 

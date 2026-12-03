@@ -1,5 +1,5 @@
-import computability.near_square_root.BoundedProgramCompile
-import computability.near_square_root.ScheduleSchoolIO
+import Computability.NearSquareRoot.BoundedProgramCompile
+import Computability.NearSquareRoot.ScheduleSchoolIO
 
 /-!
 # Calling a space-bounded compiled program in a larger register bank

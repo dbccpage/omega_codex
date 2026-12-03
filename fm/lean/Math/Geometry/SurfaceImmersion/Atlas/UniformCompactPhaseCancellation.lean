@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.CompactPhaseSolverFamily
-import geometry.surface_immersion.geometry.FiniteSplitCancellation
+import Geometry.SurfaceImmersion.Atlas.CompactPhaseSolverFamily
+import Geometry.SurfaceImmersion.Geometry.FiniteSplitCancellation
 
 namespace OAI
 

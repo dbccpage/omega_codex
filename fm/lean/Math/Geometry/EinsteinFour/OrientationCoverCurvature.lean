@@ -1,4 +1,4 @@
-import geometry.einstein_four.OrientationCoverLocalIsometry
+import Geometry.EinsteinFour.OrientationCoverLocalIsometry
 
 namespace OAI
 

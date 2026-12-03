@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.GenericSmoothNeighborhood
+import ArithmeticGeometry.Descent.CMVariety.GenericSmoothNeighborhood
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 import Mathlib.Algebra.Algebra.Rat

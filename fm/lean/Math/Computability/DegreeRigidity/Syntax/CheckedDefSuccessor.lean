@@ -1,6 +1,6 @@
-import computability.degree_rigidity.syntax.VariableCertificateBounds
-import computability.degree_rigidity.constructibility.DomainParameterizedSyntax
-import computability.degree_rigidity.constructibility.ContextDefinablePower
+import Computability.DegreeRigidity.Syntax.VariableCertificateBounds
+import Computability.DegreeRigidity.Constructibility.DomainParameterizedSyntax
+import Computability.DegreeRigidity.Constructibility.ContextDefinablePower
 
 namespace OAI
 

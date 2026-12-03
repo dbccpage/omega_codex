@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.LineBundleEulerPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.FieldProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.LineBundleEulerPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.FieldProjectivity
 
 /-! # Field Euler Polynomial -/
 

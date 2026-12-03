@@ -1,6 +1,6 @@
-import probability.invariant_ising.core.LevyMapDistance
-import probability.invariant_ising.spectral.CompactSpectralClipping
-import probability.invariant_ising.spectral.SpectralExcess
+import Probability.InvariantIsing.Core.LevyMapDistance
+import Probability.InvariantIsing.Spectral.CompactSpectralClipping
+import Probability.InvariantIsing.Spectral.SpectralExcess
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.WeightedSliceIntegerImage
+import Combinatorics.Progressions.Lattices.WeightedSliceIntegerImage
 
 namespace OAI
 

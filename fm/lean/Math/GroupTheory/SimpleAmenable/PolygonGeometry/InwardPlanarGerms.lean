@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.ConcurrentGeometry
-import group_theory.simple_amenable.polygon_geometry.FiniteArrangementGerms
-import group_theory.simple_amenable.polygon_geometry.SupportedCellPatching
+import GroupTheory.SimpleAmenable.PolygonGeometry.ConcurrentGeometry
+import GroupTheory.SimpleAmenable.PolygonGeometry.FiniteArrangementGerms
+import GroupTheory.SimpleAmenable.PolygonGeometry.SupportedCellPatching
 
 namespace OAI
 

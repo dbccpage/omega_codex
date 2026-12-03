@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationComplexComponents
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationGeometricFrame
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicIndexedGraphs
-import algebraic_geometry.hodge_conjecture.theta_cycle.MovingTotalPeriod
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationComplexComponents
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationGeometricFrame
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicIndexedGraphs
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.MovingTotalPeriod
 
 /-! # Concrete Approximation Period Graph -/
 

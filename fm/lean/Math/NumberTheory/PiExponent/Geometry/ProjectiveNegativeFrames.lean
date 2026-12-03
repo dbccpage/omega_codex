@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.InverseFrameRestriction
-import number_theory.pi_exponent.geometry.ProjectiveCoordinateRatios
+import NumberTheory.PiExponent.Approximation.InverseFrameRestriction
+import NumberTheory.PiExponent.Geometry.ProjectiveCoordinateRatios
 
 namespace OAI
 

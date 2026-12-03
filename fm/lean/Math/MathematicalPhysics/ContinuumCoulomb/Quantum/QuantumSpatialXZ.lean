@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialGadgets
-import mathematical_physics.continuum_coulomb.quantum.QuantumXZSupported
-import mathematical_physics.continuum_coulomb.quantum.QuantumXZFamily
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialGadgets
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumXZSupported
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumXZFamily
 
 namespace OAI
 

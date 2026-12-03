@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CubicPrimitiveGowers
+import Combinatorics.Progressions.Estimates.CubicPrimitiveGowers
 
 namespace OAI
 

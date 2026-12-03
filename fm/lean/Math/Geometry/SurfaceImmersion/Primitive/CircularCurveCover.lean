@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.CircularFamilyThreshold
-import geometry.surface_immersion.primitive.ActualProfileCurveCover
+import Geometry.SurfaceImmersion.Primitive.CircularFamilyThreshold
+import Geometry.SurfaceImmersion.Primitive.ActualProfileCurveCover
 
 namespace OAI
 

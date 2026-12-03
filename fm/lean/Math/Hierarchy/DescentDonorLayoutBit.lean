@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorShape
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentDonorShape
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # Broadcast the actual best-layout choice into the old source registers -/

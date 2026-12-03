@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.finite_laws.SumDite
-import probability.binary_sweep.trajectories.PathExtension
-import probability.binary_sweep.conditional.PlacementBlocks
+import Probability.BinarySweep.FiniteLaws.SumDite
+import Probability.BinarySweep.Trajectories.PathExtension
+import Probability.BinarySweep.Conditional.PlacementBlocks
 
 namespace OAI
 

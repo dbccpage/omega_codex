@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.AdaptivePivotSupport
-import number_theory.ostmann.arithmetic.HarmonicHistorySupport
-import number_theory.ostmann.arithmetic.RecursiveFrequencySupport
+import NumberTheory.Ostmann.Construction.AdaptivePivotSupport
+import NumberTheory.Ostmann.Arithmetic.HarmonicHistorySupport
+import NumberTheory.Ostmann.Arithmetic.RecursiveFrequencySupport
 
 namespace OAI
 

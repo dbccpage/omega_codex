@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.ProperlyInfiniteColumns
-import analysis.bounded_hochschild.TypeICentralPieces
+import Analysis.BoundedHochschild.ProperlyInfiniteColumns
+import Analysis.BoundedHochschild.TypeICentralPieces
 
 namespace OAI
 

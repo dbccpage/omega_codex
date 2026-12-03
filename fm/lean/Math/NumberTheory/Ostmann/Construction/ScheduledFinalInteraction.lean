@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledMatchedEdges
-import number_theory.ostmann.construction.SignedAtomSchedule
+import NumberTheory.Ostmann.Construction.ScheduledMatchedEdges
+import NumberTheory.Ostmann.Construction.SignedAtomSchedule
 
 namespace OAI
 

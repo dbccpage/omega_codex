@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.routing.algorithm.Code
-import linear_algebra.matrix_exponent.coloring.Vector
-import linear_algebra.matrix_exponent.routing.algorithm.Computability
-import linear_algebra.matrix_exponent.coloring.Matching
-import linear_algebra.matrix_exponent.routing.algorithm.Sort
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Code
+import LinearAlgebra.MatrixExponent.Coloring.Vector
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Computability
+import LinearAlgebra.MatrixExponent.Coloring.Matching
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Sort
 import Batteries.Tactic.OpenPrivate
-import linear_algebra.matrix_exponent.coloring.Edges
+import LinearAlgebra.MatrixExponent.Coloring.Edges
 
 universe u v
 

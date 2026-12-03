@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryObservedOutput
-import hierarchy.DescentDatedObservedProfile
-import hierarchy.DescentPhysicalDateHistory
+import Hierarchy.DescentOrdinaryObservedOutput
+import Hierarchy.DescentDatedObservedProfile
+import Hierarchy.DescentPhysicalDateHistory
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology.PhysicalOrdinary

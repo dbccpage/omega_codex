@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Field.ZMod
-import number_theory.ostmann.preliminaries.OccupiedResidueCollision
-import number_theory.ostmann.preliminaries.Residues
+import NumberTheory.Ostmann.Preliminaries.OccupiedResidueCollision
+import NumberTheory.Ostmann.Preliminaries.Residues
 
 namespace OAI
 

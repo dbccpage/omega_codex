@@ -1,5 +1,5 @@
-import hierarchy.CheapISABanks
-import hierarchy.DescentTerminalSimulatedClock
+import Hierarchy.CheapISABanks
+import Hierarchy.DescentTerminalSimulatedClock
 
 namespace OAI
 /-! # Halting observations of the physically translated constant-ISA machine -/

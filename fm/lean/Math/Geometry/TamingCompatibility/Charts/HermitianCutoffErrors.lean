@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.charts.RadialCutoffErrors
-import geometry.taming_compatibility.functional.HermitianRadialProfiles
+import Geometry.TamingCompatibility.Charts.RadialCutoffErrors
+import Geometry.TamingCompatibility.Functional.HermitianRadialProfiles
 
 namespace OAI
 

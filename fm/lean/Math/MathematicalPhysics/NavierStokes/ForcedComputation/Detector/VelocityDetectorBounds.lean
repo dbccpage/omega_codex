@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.VelocityDetectorScales
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.VelocityDetectorScales
 import Mathlib.Analysis.Complex.ExponentialBounds
 
 namespace OAI

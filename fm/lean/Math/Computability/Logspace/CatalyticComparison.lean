@@ -1,4 +1,4 @@
-import computability.logspace.RecursivePrograms
+import Computability.Logspace.RecursivePrograms
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.balanced_bounded.GeometricCup
-import number_theory.padic_hodge.integral_comparison.balanced_bounded.CupRefinement
-import number_theory.padic_hodge.integral_comparison.balanced.SmoothProperWittCup
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittGeometricCup
+import NumberTheory.PadicHodge.IntegralComparison.BalancedBounded.GeometricCup
+import NumberTheory.PadicHodge.IntegralComparison.BalancedBounded.CupRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.SmoothProperWittCup
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittGeometricCup
 
 /-! # Witt Geometric Cup -/
 

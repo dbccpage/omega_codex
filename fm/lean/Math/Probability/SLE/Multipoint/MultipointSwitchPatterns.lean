@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointSwitches
+import Probability.SLE.Multipoint.MultipointSwitches
 
 namespace OAI
 

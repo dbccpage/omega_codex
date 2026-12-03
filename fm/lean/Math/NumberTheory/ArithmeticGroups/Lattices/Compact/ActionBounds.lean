@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.ClosedOrbitBoundedRepresentatives
+import NumberTheory.ArithmeticGroups.Lattices.ClosedOrbitBoundedRepresentatives
 
 /-! # Action Bounds -/
 

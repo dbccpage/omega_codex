@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileElementaryRaw
-import computability.near_square_root.PhysicalWalshCompileGrade
+import Computability.NearSquareRoot.PhysicalWalshCompileElementaryRaw
+import Computability.NearSquareRoot.PhysicalWalshCompileGrade
 
 /-! # Effective prefix XOR at a descriptor-dependent squared-logarithm reserve -/
 

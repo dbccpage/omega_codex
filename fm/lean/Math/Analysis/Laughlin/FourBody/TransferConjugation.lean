@@ -1,6 +1,6 @@
-import analysis.laughlin.exterior.FourConjugation
-import analysis.laughlin.four_body.CoefficientLimit
-import analysis.laughlin.pair.FactorLimit
+import Analysis.Laughlin.Exterior.FourConjugation
+import Analysis.Laughlin.FourBody.CoefficientLimit
+import Analysis.Laughlin.Pair.FactorLimit
 
 namespace OAI
 

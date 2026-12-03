@@ -1,4 +1,4 @@
-import computability.perfect_completeness.sampling.StoppedSharedSampler
+import Computability.PerfectCompleteness.Sampling.StoppedSharedSampler
 
 namespace OAI
 

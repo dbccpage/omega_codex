@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.ActualWeightedAngular
+import Analysis.AffineBernstein.ActualWeightedAngular
 
 namespace OAI
 

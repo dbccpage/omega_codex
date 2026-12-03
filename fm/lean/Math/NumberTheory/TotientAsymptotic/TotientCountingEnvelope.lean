@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FiniteDyadicHarmonic
-import number_theory.totient_asymptotic.TupleTotients
+import NumberTheory.TotientAsymptotic.FiniteDyadicHarmonic
+import NumberTheory.TotientAsymptotic.TupleTotients
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.calculus.current.physical.Hessian
+import Analysis.Calculus.Current.Physical.Hessian
 
 /-! Uniform nondegeneracy of the background on physical spatial fibers. -/
 

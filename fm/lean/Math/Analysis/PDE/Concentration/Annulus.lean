@@ -1,4 +1,4 @@
-import analysis.pde.concentration.LocalSupermean
+import Analysis.PDE.Concentration.LocalSupermean
 
 namespace OAI.Analysis.PDE.Concentration
 

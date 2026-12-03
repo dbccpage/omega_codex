@@ -1,4 +1,4 @@
-import dynamics.standard_map.WeightBridge
+import Dynamics.StandardMap.WeightBridge
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.geometry.DimensionFourLowProcedure
-import combinatorics.ramsey_five.entropy.UniformCutoff
-import combinatorics.ramsey_five.geometry.DimensionTwoPublic
-import combinatorics.ramsey_five.decoding.PeelMessage
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Geometry.DimensionFourLowProcedure
+import Combinatorics.RamseyFive.Entropy.UniformCutoff
+import Combinatorics.RamseyFive.Geometry.DimensionTwoPublic
+import Combinatorics.RamseyFive.Decoding.PeelMessage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.EquivFin
-import number_theory.ostmann.construction.CopyScheduleSupport
+import NumberTheory.Ostmann.Construction.CopyScheduleSupport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.pureness.completion.CompletedSpatialBridge
-import analysis.pureness.completion.CompletedSharedTrace
-import analysis.pureness.comparison.SpatialTrace
+import Analysis.Pureness.Completion.CompletedSpatialBridge
+import Analysis.Pureness.Completion.CompletedSharedTrace
+import Analysis.Pureness.Comparison.SpatialTrace
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetHeadReaders
-import hierarchy.DescentResetPortTotal
+import Hierarchy.DescentResetHeadReaders
+import Hierarchy.DescentResetPortTotal
 
 namespace OAI
 /-! # Executing the cut and depth reader on every real or missing signed slot -/

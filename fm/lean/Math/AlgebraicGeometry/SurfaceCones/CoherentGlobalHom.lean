@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.CoherentGlobalDual
+import AlgebraicGeometry.SurfaceCones.CoherentGlobalDual
 
 namespace OAI
 

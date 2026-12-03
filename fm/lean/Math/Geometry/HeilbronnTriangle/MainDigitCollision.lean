@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.MainDigitLaw
-import geometry.heilbronn_triangle.DigitBadTripleAverage
+import Geometry.HeilbronnTriangle.MainDigitLaw
+import Geometry.HeilbronnTriangle.DigitBadTripleAverage
 
 namespace OAI
 

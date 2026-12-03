@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.AdjointCoefficients
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricBounds
+import Analysis.HodgeTheory.Decomposition.AdjointCoefficients
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricBounds
 
 /-! # Coordinate Estimates -/
 

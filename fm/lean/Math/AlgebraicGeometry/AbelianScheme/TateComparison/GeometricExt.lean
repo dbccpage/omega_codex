@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Neighbors
+import AlgebraicGeometry.AbelianScheme.TateComparison.Neighbors
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure

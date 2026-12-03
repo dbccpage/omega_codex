@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterizedCharacterProducts
-import algebraic_geometry.abelian_scheme.cartier_duality.MultiplicationCovers
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterizedCharacterProducts
+import AlgebraicGeometry.AbelianScheme.CartierDuality.MultiplicationCovers
 
 /-! # Character Torsion Factor -/
 

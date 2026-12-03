@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.ActionFamilyComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActionFamilyComparison
 
 /-! # Iterated Action Family Iso -/
 

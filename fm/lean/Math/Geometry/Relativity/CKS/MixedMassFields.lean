@@ -1,6 +1,6 @@
-import geometry.relativity.cks.CKSMassFields
-import geometry.relativity.cks.MixedMassRealization
-import geometry.relativity.cks.MixedFieldJets
+import Geometry.Relativity.CKS.CKSMassFields
+import Geometry.Relativity.CKS.MixedMassRealization
+import Geometry.Relativity.CKS.MixedFieldJets
 
 namespace OAI
 

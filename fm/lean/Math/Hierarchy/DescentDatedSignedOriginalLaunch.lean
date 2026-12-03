@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSignedParentRun
-import hierarchy.DescentDatedSignedReturnRecords
+import Hierarchy.DescentDatedSignedParentRun
+import Hierarchy.DescentDatedSignedReturnRecords
 
 namespace OAI
 /-! The original two launch words measured in the narrow radix of the signed source-return query. -/

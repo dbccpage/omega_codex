@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.ChartNormComparison
+import Geometry.NodalSets.Charts.ChartNormComparison
 
 namespace OAI
 

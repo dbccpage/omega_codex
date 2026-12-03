@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticWeightedBilinear
+import NumberTheory.Ostmann.Quadratic.QuadraticWeightedBilinear
 
 namespace OAI
 

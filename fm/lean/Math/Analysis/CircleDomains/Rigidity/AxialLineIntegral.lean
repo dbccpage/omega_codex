@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.RealCoordinateLines
+import Analysis.CircleDomains.Sobolev.RealCoordinateLines
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

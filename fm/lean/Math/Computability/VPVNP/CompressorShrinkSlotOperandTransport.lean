@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkSlotFixedOperands
-import computability.vpvnp.CompressorWindowPrepared
+import Computability.VPVNP.CompressorShrinkSlotFixedOperands
+import Computability.VPVNP.CompressorWindowPrepared
 
 /-!
 # Replaying shrinking slot operands after earlier workers

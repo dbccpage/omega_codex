@@ -1,4 +1,4 @@
-import computability.wl_identification.AcceptingBroadcast
+import Computability.WLIdentification.AcceptingBroadcast
 
 namespace OAI
 

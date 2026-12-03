@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.SurfaceImmersionLocalInjective
-import geometry.surface_immersion.whitney.CrosscapFiberIsolation
+import Geometry.SurfaceImmersion.Geometry.SurfaceImmersionLocalInjective
+import Geometry.SurfaceImmersion.Whitney.CrosscapFiberIsolation
 
 namespace OAI
 

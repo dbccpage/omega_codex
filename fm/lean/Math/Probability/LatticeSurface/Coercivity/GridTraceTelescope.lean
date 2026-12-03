@@ -1,7 +1,7 @@
 import Mathlib
-import probability.lattice_surface.coercivity.GridTrace
-import probability.lattice_surface.coercivity.GridTraceGeometry
-import probability.lattice_surface.coercivity.GridTraceKernel
+import Probability.LatticeSurface.Coercivity.GridTrace
+import Probability.LatticeSurface.Coercivity.GridTraceGeometry
+import Probability.LatticeSurface.Coercivity.GridTraceKernel
 
 namespace OAI
 

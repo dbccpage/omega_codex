@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalDeclaration
-import computability.border_vnp.CubeCableChoice
+import Computability.BorderVNP.CubePhysicalDeclaration
+import Computability.BorderVNP.CubeCableChoice
 
 /-! # Communication and delivery widths at a grouping symbol -/
 

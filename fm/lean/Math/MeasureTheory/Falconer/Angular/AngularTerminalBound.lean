@@ -1,7 +1,7 @@
-import measure_theory.falconer.measures.ProductSchurIntegral
-import measure_theory.falconer.estimates.ProfileMassError
-import measure_theory.falconer.fourier.GraphKernelBounds
-import measure_theory.falconer.fourier.InheritedSymbolMeasurability
+import MeasureTheory.Falconer.Measures.ProductSchurIntegral
+import MeasureTheory.Falconer.Estimates.ProfileMassError
+import MeasureTheory.Falconer.Fourier.GraphKernelBounds
+import MeasureTheory.Falconer.Fourier.InheritedSymbolMeasurability
 
 namespace OAI
 

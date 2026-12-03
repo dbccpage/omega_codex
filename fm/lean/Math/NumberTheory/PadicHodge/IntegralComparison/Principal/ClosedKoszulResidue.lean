@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.principal.ClosedQuotient
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ClosedQuotient
 
 /-! # Closed Koszul Residue -/
 

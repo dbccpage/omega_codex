@@ -1,5 +1,5 @@
-import probability.gamma_passage.Environment
-import probability.gamma_passage.MGF
+import Probability.GammaPassage.Environment
+import Probability.GammaPassage.MGF
 import Mathlib.Probability.Independence.Integration
 import Mathlib.MeasureTheory.Integral.Pi
 import Mathlib.Basic.ENNReal.BigOperators

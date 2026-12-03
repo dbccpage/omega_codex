@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPositiveGuardedReports
-import computability.border_vnp.PackedScheduledSparseCell
+import Computability.BorderVNP.DiagonalPositiveGuardedReports
+import Computability.BorderVNP.PackedScheduledSparseCell
 
 /-! # The true sparse-call size on an arbitrary report spelling -/
 

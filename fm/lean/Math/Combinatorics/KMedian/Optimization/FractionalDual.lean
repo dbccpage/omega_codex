@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.geometry.NearestFractional
+import Combinatorics.KMedian.Geometry.NearestFractional
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.CartesianTransportCalculus
-import mathematical_physics.defocusing_nls.profile.RadialTranslationMode
+import MathematicalPhysics.DefocusingNLS.Profile.CartesianTransportCalculus
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTranslationMode
 
 namespace OAI
 

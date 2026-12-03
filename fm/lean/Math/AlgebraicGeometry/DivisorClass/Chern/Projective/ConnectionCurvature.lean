@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective_line.AdjointCoefficients
-import algebraic_geometry.divisor_class.chern.ScalarOneFormDerivative
-import analysis.hodge_theory.decomposition.ProjectiveConnectionSmooth
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.AdjointCoefficients
+import AlgebraicGeometry.DivisorClass.Chern.ScalarOneFormDerivative
+import Analysis.HodgeTheory.Decomposition.ProjectiveConnectionSmooth
 
 /-! # Connection Curvature -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairZeroDatumFrame
-import algebraic_geometry.pel_moduli.integral_model.FramedLineRecovery
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairZeroDatumFrame
+import AlgebraicGeometry.PELModuli.IntegralModel.FramedLineRecovery
 
 /-! # Pair Zero Unit Recovery -/
 

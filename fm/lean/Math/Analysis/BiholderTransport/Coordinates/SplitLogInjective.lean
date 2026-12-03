@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.KernelRadial
-import analysis.biholder_transport.calculus.SecondTaylorComposition
+import Analysis.BiholderTransport.Coordinates.KernelRadial
+import Analysis.BiholderTransport.Calculus.SecondTaylorComposition
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.BaseChange
+import AlgebraicGeometry.AbelianScheme.TateComparison.BaseChange
 
 /-! # Albanese Base Change Comp -/
 

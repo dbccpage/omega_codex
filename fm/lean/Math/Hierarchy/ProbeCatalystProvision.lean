@@ -1,4 +1,4 @@
-import hierarchy.ProbeIntegerBatch
+import Hierarchy.ProbeIntegerBatch
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 
 namespace OAI

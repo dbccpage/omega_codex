@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundRefinementPairClassGraphs
-import set_theory.partition_principle.forcing.ActiveNameImageSymmetry
-import set_theory.partition_principle.geometry.GroundIndexedClassInclusions
+import SetTheory.PartitionPrinciple.Definability.GroundRefinementPairClassGraphs
+import SetTheory.PartitionPrinciple.Forcing.ActiveNameImageSymmetry
+import SetTheory.PartitionPrinciple.Geometry.GroundIndexedClassInclusions
 
 namespace OAI
 

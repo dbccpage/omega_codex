@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.supported.DolbeaultCutoff
-import algebraic_geometry.divisor_class.chern.holomorphic_line.DolbeaultZero
+import AlgebraicGeometry.DivisorClass.Chern.Supported.DolbeaultCutoff
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.DolbeaultZero
 
 /-! # Tests -/
 

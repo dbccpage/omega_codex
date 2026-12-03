@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationMapResidentRows
-import computability.vpvnp.CompressorShrinkScheduledRetention
+import Computability.VPVNP.PairSimulationMapResidentRows
+import Computability.VPVNP.CompressorShrinkScheduledRetention
 
 /-!
 # Agreement of the selected and retained shrinking grid words

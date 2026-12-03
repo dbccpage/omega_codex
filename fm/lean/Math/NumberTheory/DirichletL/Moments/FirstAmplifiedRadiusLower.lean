@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.AmplifiedRetainedRadius
-import number_theory.dirichlet_l.moments.FirstPhysicalDyadicRows
+import NumberTheory.DirichletL.Moments.AmplifiedRetainedRadius
+import NumberTheory.DirichletL.Moments.FirstPhysicalDyadicRows
 
 namespace OAI
 

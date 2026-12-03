@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.ProjectiveTransport
-import combinatorics.sharp_ramsey.validation.ValidationFraction
+import Combinatorics.SharpRamsey.Geometry.ProjectiveTransport
+import Combinatorics.SharpRamsey.Validation.ValidationFraction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.VerifiedTreeBounds
-import computability.quantum_factoring.TreeFinalResources
+import Computability.QuantumFactoring.VerifiedTreeBounds
+import Computability.QuantumFactoring.TreeFinalResources
 
 namespace OAI
 

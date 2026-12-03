@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.HessianBounds
-import analysis.pde.dirichlet.QuaternionCoordinates
+import Analysis.PDE.Dirichlet.HessianBounds
+import Analysis.PDE.Dirichlet.QuaternionCoordinates
 
 open scoped InnerProductSpace
 

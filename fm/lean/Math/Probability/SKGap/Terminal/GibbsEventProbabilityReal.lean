@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.terminal.SpinCovarianceMeasure
+import Probability.SKGap.Terminal.SpinCovarianceMeasure
 
 namespace OAI
 

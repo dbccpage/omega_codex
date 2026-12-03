@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_fluctuations.RootSquareConvex
-import probability.sk_fluctuations.ScalarIntervalPenalty
+import Probability.SKFluctuations.RootSquareConvex
+import Probability.SKFluctuations.ScalarIntervalPenalty
 
 namespace OAI
 

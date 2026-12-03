@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedIdealComparisonAssembly
+import Combinatorics.Progressions.Estimates.AllocatedIdealComparisonAssembly
 
 namespace OAI
 

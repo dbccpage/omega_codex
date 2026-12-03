@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Group.Integral
-import geometry.nodal_sets.elliptic.RealCompactMultiplierLemmas
+import Geometry.NodalSets.Elliptic.RealCompactMultiplierLemmas
 
 namespace OAI
 

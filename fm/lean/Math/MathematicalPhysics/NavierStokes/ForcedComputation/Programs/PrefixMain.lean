@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.LoadedMachine
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.LoadedMachine
 
 namespace OAI
 

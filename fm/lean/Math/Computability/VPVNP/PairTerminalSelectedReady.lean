@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorSelectedDirectoryHistory
-import computability.vpvnp.PairTerminalSelectedHeaders
-import computability.vpvnp.PairTerminalPrefixLinked
-import computability.vpvnp.PairTerminalPrefixBudget
-import computability.vpvnp.PairSimulationTerminalProgram
+import Computability.VPVNP.CompressorSelectedDirectoryHistory
+import Computability.VPVNP.PairTerminalSelectedHeaders
+import Computability.VPVNP.PairTerminalPrefixLinked
+import Computability.VPVNP.PairTerminalPrefixBudget
+import Computability.VPVNP.PairSimulationTerminalProgram
 
 /-!
 # Entering the terminal program after a selected compression schedule

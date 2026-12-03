@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AlbaneseModel
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EndTransport
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GroupBaseChange
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AlbaneseModel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EndTransport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GroupBaseChange
 
 /-! # Comparison Polynomial -/
 

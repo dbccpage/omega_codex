@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PivotSquareSplit
+import NumberTheory.Ostmann.Characters.PivotSquareSplit
 
 namespace OAI
 

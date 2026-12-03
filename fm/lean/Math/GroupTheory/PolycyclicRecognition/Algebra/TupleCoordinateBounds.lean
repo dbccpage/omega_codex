@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialTupleCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialTupleCoordinates
 
 namespace OAI
 

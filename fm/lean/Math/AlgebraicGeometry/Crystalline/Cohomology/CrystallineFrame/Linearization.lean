@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.DeRhamMap
-import algebraic_geometry.crystalline.cohomology.polynomial.FrameLinearization
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.DeRhamMap
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.FrameLinearization
 
 /-! # Linearization -/
 

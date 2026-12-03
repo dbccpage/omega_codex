@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.NonvanishingScalarPullback
-import representation_theory.theta.geometric.PowerGaugeCover
+import RepresentationTheory.Theta.Geometric.NonvanishingScalarPullback
+import RepresentationTheory.Theta.Geometric.PowerGaugeCover
 
 /-! # Transition Units -/
 

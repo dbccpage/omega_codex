@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.BandRegret
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.BandRegret
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

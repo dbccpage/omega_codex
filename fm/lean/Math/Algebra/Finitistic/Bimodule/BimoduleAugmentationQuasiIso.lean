@@ -1,6 +1,6 @@
-import algebra.finitistic.bimodule.BimoduleAugmentationEpi
-import algebra.finitistic.bimodule.BimoduleTotalShortExact
-import algebra.finitistic.bimodule.BimoduleFiniteRowsAcyclic
+import Algebra.Finitistic.Bimodule.BimoduleAugmentationEpi
+import Algebra.Finitistic.Bimodule.BimoduleTotalShortExact
+import Algebra.Finitistic.Bimodule.BimoduleFiniteRowsAcyclic
 import Mathlib.Algebra.Homology.HomologySequenceLemmas
 
 namespace OAI

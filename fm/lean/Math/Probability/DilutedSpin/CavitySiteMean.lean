@@ -1,5 +1,5 @@
-import probability.diluted_spin.RootProductLaw
-import probability.diluted_spin.UpperRealEndpoint
+import Probability.DilutedSpin.RootProductLaw
+import Probability.DilutedSpin.UpperRealEndpoint
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.RestrictionComparison
+import AlgebraicGeometry.Seshadri.Cohomology.RestrictionComparison
 
 namespace OAI
 

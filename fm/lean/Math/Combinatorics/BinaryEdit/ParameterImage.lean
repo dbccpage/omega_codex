@@ -1,5 +1,5 @@
-import combinatorics.binary_edit.Distortion
-import combinatorics.binary_edit.EditMetric
+import Combinatorics.BinaryEdit.Distortion
+import Combinatorics.BinaryEdit.EditMetric
 
 namespace OAI
 

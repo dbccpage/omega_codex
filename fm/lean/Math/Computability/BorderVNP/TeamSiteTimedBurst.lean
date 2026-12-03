@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteTimedRegular
-import computability.border_vnp.TeamSiteWorkBurst
+import Computability.BorderVNP.TeamSiteTimedRegular
+import Computability.BorderVNP.TeamSiteWorkBurst
 
 /-! # Reading the real burst argument before a trusted native private call -/
 

@@ -1,7 +1,7 @@
-import algebraic_topology.cohomology.singular.Contractible
-import algebraic_topology.cohomology.singular.Augmentation
-import analysis.differential_forms.manifold.CochainAugmentation
-import algebraic_topology.de_rham.comparison.SmoothCech
+import AlgebraicTopology.Cohomology.Singular.Contractible
+import AlgebraicTopology.Cohomology.Singular.Augmentation
+import Analysis.DifferentialForms.Manifold.CochainAugmentation
+import AlgebraicTopology.DeRham.Comparison.SmoothCech
 import Mathlib.Topology.Algebra.Module.LocallyConvex
 
 /-! # Convex Resolution -/

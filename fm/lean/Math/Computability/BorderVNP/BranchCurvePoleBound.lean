@@ -1,6 +1,6 @@
-import computability.border_vnp.BranchCurveRamification
-import computability.border_vnp.BranchCurveDegreeBound
-import computability.border_vnp.ResidueLaurentDerivative
+import Computability.BorderVNP.BranchCurveRamification
+import Computability.BorderVNP.BranchCurveDegreeBound
+import Computability.BorderVNP.ResidueLaurentDerivative
 
 /-!
 # The uniform pole bound for residue tests

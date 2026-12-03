@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.FormalCircuit
-import computability.vpvnp.CircuitComposition
+import LinearAlgebra.SpectralBooks.FormalCircuit
+import Computability.VPVNP.CircuitComposition
 
 /-! # Preserving arithmetic gate counts in the companion circuit model
 

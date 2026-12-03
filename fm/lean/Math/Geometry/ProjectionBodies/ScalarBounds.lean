@@ -1,4 +1,4 @@
-import geometry.projection_bodies.NormCurvature
+import Geometry.ProjectionBodies.NormCurvature
 
 namespace OAI
 

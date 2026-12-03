@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticGrowthCorrectionBands
+import NumberTheory.Ostmann.Quadratic.QuadraticGrowthCorrectionBands
 
 namespace OAI
 

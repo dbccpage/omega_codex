@@ -1,9 +1,9 @@
-import computability.perfect_completeness.construction.HiddenChildMixture
-import computability.perfect_completeness.foundations.FiniteProduct
-import computability.perfect_completeness.repetition.RepetitionRateLemmas
-import computability.perfect_completeness.sampling.DensityVariation
-import computability.unique_games.foundations.SamplingLemmas
-import computability.unique_games.games.FinishBoundsLemmas
+import Computability.PerfectCompleteness.Construction.HiddenChildMixture
+import Computability.PerfectCompleteness.Foundations.FiniteProduct
+import Computability.PerfectCompleteness.Repetition.RepetitionRateLemmas
+import Computability.PerfectCompleteness.Sampling.DensityVariation
+import Computability.UniqueGames.Foundations.SamplingLemmas
+import Computability.UniqueGames.Games.FinishBoundsLemmas
 
 namespace OAI
 

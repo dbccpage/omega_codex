@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.RawAccepted
-import combinatorics.uniform_k_server.RuntimeExistence
-import combinatorics.uniform_k_server.RawExistence
+import Combinatorics.UniformKServer.RawAccepted
+import Combinatorics.UniformKServer.RuntimeExistence
+import Combinatorics.UniformKServer.RawExistence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.MidpointHeads
+import Analysis.DiamondDistortion.MidpointHeads
 
 namespace OAI
 

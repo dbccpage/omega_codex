@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.WeightedScalarTests
-import analysis.circle_domains.uniformization.ActualScalarJumpLimit
-import analysis.circle_domains.uniformization.ActualVerticalJumpLimit
+import Analysis.CircleDomains.Modulus.WeightedScalarTests
+import Analysis.CircleDomains.Uniformization.ActualScalarJumpLimit
+import Analysis.CircleDomains.Uniformization.ActualVerticalJumpLimit
 
 namespace OAI
 

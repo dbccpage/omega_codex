@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCubeOwnedOpen
-import computability.border_vnp.FiniteEvaluatorPrepareReportsAllocation
+import Computability.BorderVNP.FiniteEvaluatorCubeOwnedOpen
+import Computability.BorderVNP.FiniteEvaluatorPrepareReportsAllocation
 
 /-! # The finite report seed on the actual opening image
 

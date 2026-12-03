@@ -2,7 +2,7 @@
 Copyright (c) 2026 OpenAI. All rights reserved.
 Authors: OpenAI
 -/
-import combinatorics.sparsest_cut.FiniteWeights
+import Combinatorics.SparsestCut.FiniteWeights
 import Mathlib.Algebra.BigOperators.Field
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Data
-import algebraic_geometry.abelian_moduli.reference_family.integral.ActionExtension
+import AlgebraicGeometry.AbelianScheme.TateComparison.Data
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.ActionExtension
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 

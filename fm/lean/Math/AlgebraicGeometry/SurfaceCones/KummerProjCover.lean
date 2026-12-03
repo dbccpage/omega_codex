@@ -1,5 +1,5 @@
-import algebraic_geometry.surface_cones.KummerSymmetry
-import algebraic_geometry.surface_cones.KummerProjChart
+import AlgebraicGeometry.SurfaceCones.KummerSymmetry
+import AlgebraicGeometry.SurfaceCones.KummerProjChart
 
 namespace OAI
 

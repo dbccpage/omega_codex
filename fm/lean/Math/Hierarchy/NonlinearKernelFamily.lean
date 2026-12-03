@@ -1,6 +1,6 @@
-import hierarchy.NonlinearAmplification
-import hierarchy.NonlinearLoopless
-import hierarchy.GrassmannKernelRecursion
+import Hierarchy.NonlinearAmplification
+import Hierarchy.NonlinearLoopless
+import Hierarchy.GrassmannKernelRecursion
 
 namespace OAI
 /-! # Common loopless expanders from the paired-fiber comparison -/

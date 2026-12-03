@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.BoundedQuotientGenerators
-import algebra.finitistic.localization.EvaluationFromAlgebra
+import Algebra.Finitistic.Localization.BoundedQuotientGenerators
+import Algebra.Finitistic.Localization.EvaluationFromAlgebra
 import Mathlib.Algebra.Homology.HomotopyCategory.SingleFunctors
 import Mathlib.Algebra.Category.ModuleCat.Algebra
 import Mathlib.CategoryTheory.Localization.Linear

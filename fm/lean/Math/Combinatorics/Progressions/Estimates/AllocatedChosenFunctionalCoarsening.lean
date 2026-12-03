@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedChosenOriginalIdealAt
-import combinatorics.progressions.probability.AllocatedAccuracyReferenceMass
+import Combinatorics.Progressions.Estimates.AllocatedChosenOriginalIdealAt
+import Combinatorics.Progressions.Probability.AllocatedAccuracyReferenceMass
 
 namespace OAI
 

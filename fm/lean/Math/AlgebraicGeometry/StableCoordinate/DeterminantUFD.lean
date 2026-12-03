@@ -1,5 +1,5 @@
-import algebraic_geometry.stable_coordinate.DeterminantPrimeA
-import algebraic_geometry.stable_coordinate.DeterminantCharts
+import AlgebraicGeometry.StableCoordinate.DeterminantPrimeA
+import AlgebraicGeometry.StableCoordinate.DeterminantCharts
 import Mathlib.RingTheory.Ideal.UFD
 
 namespace OAI

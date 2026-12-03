@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.RectangleQuadrature
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RectangleQuadrature
 
 namespace OAI
 

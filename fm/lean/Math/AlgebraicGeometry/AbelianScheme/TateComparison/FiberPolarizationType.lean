@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PolarizationTypeTransport
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricFlags
+import AlgebraicGeometry.AbelianScheme.TateComparison.PolarizationTypeTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricFlags
 
 /-! # Fiber Polarization Type -/
 

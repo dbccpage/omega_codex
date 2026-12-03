@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.Local
-import combinatorics.balanced_ryser.local.ReusePatternCounting
+import Combinatorics.BalancedRyser.Local.Local
+import Combinatorics.BalancedRyser.Local.ReusePatternCounting
 
 namespace OAI
 

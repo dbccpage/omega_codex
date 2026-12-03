@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.equations.IntegralAbsSqrtSecond
-import probability.sk_value.processes.StripPaths
+import Probability.SKValue.Equations.IntegralAbsSqrtSecond
+import Probability.SKValue.Processes.StripPaths
 
 namespace OAI
 

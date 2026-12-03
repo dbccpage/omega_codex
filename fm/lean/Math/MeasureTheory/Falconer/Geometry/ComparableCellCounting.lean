@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ComparablePositiveRebin
-import measure_theory.falconer.geometry.ScaledDyadicPacking
+import MeasureTheory.Falconer.Estimates.ComparablePositiveRebin
+import MeasureTheory.Falconer.Geometry.ScaledDyadicPacking
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.coboundary.Chains
+import Combinatorics.Coboundary.Chains
 
 namespace OAI
 

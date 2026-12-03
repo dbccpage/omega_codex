@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.OperatorAmplification
-import analysis.commutator.TracialConjugation
-import analysis.commutator.TracialSequenceTrace
+import Analysis.Commutator.OperatorAmplification
+import Analysis.Commutator.TracialConjugation
+import Analysis.Commutator.TracialSequenceTrace
 
 namespace OAI
 

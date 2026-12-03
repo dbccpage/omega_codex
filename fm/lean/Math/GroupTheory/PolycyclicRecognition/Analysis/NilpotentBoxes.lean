@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.DynkinInput
-import group_theory.polycyclic_recognition.algebra.NormalizedWordBrackets
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinInput
+import GroupTheory.PolycyclicRecognition.Algebra.NormalizedWordBrackets
 
 namespace OAI
 

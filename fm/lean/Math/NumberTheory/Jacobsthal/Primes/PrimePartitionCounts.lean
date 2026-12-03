@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.NonstructuredCounts
+import NumberTheory.Jacobsthal.Estimates.NonstructuredCounts
 
 namespace OAI
 

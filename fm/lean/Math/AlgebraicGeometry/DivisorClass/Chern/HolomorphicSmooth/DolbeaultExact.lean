@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.DolbeaultSolve
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.DolbeaultSolve
 
 /-! # Dolbeault Exact -/
 

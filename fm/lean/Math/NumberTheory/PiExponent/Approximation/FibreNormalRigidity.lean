@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.local_algebra.PrimeNormalRigidity
+import NumberTheory.PiExponent.LocalAlgebra.PrimeNormalRigidity
 
 namespace OAI
 

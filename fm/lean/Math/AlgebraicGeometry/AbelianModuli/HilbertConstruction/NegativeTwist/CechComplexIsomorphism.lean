@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.negative_twist.CechDifferentialCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.Head
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.CechComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NegativeTwist.CechDifferentialCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.Head
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.CechComplex
 
 /-! # Cech Complex Isomorphism -/
 

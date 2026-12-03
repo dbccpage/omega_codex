@@ -1,5 +1,5 @@
-import combinatorics.progressions.nilpotent.CubicPairNiltest
-import combinatorics.progressions.polynomial.AntisymmetricPairPolynomial
+import Combinatorics.Progressions.Nilpotent.CubicPairNiltest
+import Combinatorics.Progressions.Polynomial.AntisymmetricPairPolynomial
 
 namespace OAI
 

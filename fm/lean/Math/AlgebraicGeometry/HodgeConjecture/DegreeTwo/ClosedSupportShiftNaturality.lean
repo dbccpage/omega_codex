@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.GoodShiftFunctorNaturality
-import algebraic_geometry.hodge_conjecture.degree_two.SupportSectionChanges
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.GoodShiftFunctorNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportSectionChanges
 
 /-! # Closed Support Shift Naturality -/
 

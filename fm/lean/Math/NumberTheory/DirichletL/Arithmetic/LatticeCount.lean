@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.gauss_sum.RamifiedTracePhase
+import NumberTheory.DirichletL.GaussSum.RamifiedTracePhase
 
 namespace OAI
 

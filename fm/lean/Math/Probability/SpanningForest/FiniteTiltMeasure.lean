@@ -1,4 +1,4 @@
-import probability.spanning_forest.FiniteTiltLimit
+import Probability.SpanningForest.FiniteTiltLimit
 
 namespace OAI
 

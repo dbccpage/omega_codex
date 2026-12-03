@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorNativeExpr
-import three_flat.diagonal.CompressorWordEncoding
-import three_flat.diagonal.CompressorTagScan
+import ThreeFlat.Diagonal.CompressorNativeExpr
+import ThreeFlat.Diagonal.CompressorWordEncoding
+import ThreeFlat.Diagonal.CompressorTagScan
 
 namespace OAI
 /-! # The tag-offset row reads the old graph and mutable preceding offsets -/

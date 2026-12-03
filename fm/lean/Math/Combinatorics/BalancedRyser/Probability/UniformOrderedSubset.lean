@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.InjectionExposureLaw
-import combinatorics.balanced_ryser.probability.CountingExposurePosterior
+import Combinatorics.BalancedRyser.Local.InjectionExposureLaw
+import Combinatorics.BalancedRyser.Probability.CountingExposurePosterior
 
 namespace OAI
 

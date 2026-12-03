@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.AmpleCommonDegree
-import number_theory.pi_exponent.ampleness.AmpleIso
-import number_theory.pi_exponent.approximation.TensorSectionOpen
+import NumberTheory.PiExponent.Ampleness.AmpleCommonDegree
+import NumberTheory.PiExponent.Ampleness.AmpleIso
+import NumberTheory.PiExponent.Approximation.TensorSectionOpen
 
 namespace OAI
 

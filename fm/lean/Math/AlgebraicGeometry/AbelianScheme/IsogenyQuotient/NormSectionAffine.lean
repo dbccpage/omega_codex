@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GlobalNormSection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SectionInvariantAffine
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SectionAffine
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GlobalNormSection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SectionInvariantAffine
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SectionAffine
 
 /-! # Norm Section Affine -/
 

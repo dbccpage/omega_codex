@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.TotalProjector
-import algebraic_geometry.hodge_conjecture.theta_cycle.CompactComplex
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.TotalProjector
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CompactComplex
 
 /-! # Intertwining Basis -/
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTMovingStrip
+import NumberTheory.TwoPoint.ShortIntervals.MRTMovingStrip
 
 namespace OAI
 

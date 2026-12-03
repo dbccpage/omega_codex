@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryRepeat
-import combinatorics.k_median.probability.BernoulliStepProgram
-import combinatorics.k_median.probability.BernoulliRunHeight
+import Combinatorics.KMedian.Binary.BinaryRepeat
+import Combinatorics.KMedian.Probability.BernoulliStepProgram
+import Combinatorics.KMedian.Probability.BernoulliRunHeight
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.RadialSourceDictionary
-import number_theory.dirichlet_l.moments.ActiveCanonicalSource
+import NumberTheory.DirichletL.Moments.RadialSourceDictionary
+import NumberTheory.DirichletL.Moments.ActiveCanonicalSource
 
 namespace OAI
 

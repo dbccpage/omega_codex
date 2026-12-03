@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.DirectionalJet
+import Geometry.NodalSets.Elliptic.DirectionalJet
 
 namespace OAI
 

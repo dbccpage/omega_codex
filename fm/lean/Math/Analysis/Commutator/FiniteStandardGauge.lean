@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CyclicSpatialImplementation
-import analysis.commutator.FiniteRectangularBound
+import Analysis.Commutator.CyclicSpatialImplementation
+import Analysis.Commutator.FiniteRectangularBound
 
 namespace OAI
 

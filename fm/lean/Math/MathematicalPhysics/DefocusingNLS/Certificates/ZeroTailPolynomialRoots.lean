@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.ZeroTailDeterminantPolynomial
-import mathematical_physics.defocusing_nls.certificates.SeparatorScaling
+import MathematicalPhysics.DefocusingNLS.Certificates.ZeroTailDeterminantPolynomial
+import MathematicalPhysics.DefocusingNLS.Certificates.SeparatorScaling
 
 namespace OAI
 

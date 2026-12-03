@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.EndpointSigns
+import Analysis.LienardCycles.EndpointSigns
 
 namespace OAI
 

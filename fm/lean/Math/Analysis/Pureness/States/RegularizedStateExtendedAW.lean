@@ -1,7 +1,7 @@
-import analysis.pureness.states.RegularizedStateSpatialTransport
-import analysis.pureness.states.QuotientAWStar
-import analysis.pureness.projections.QuotientProjectionNormality
-import analysis.pureness.quasitrace.QuasitraceQuotientFinite
+import Analysis.Pureness.States.RegularizedStateSpatialTransport
+import Analysis.Pureness.States.QuotientAWStar
+import Analysis.Pureness.Projections.QuotientProjectionNormality
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientFinite
 
 namespace OAI
 noncomputable section

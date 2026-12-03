@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConePresentationGroup
-import geometry.hyperbolic_groups.LiftedClosedPicture
+import Geometry.HyperbolicGroups.ConePresentationGroup
+import Geometry.HyperbolicGroups.LiftedClosedPicture
 
 namespace OAI
 

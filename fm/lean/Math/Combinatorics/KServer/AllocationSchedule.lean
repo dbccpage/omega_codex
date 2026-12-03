@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_server.Coarse
-import combinatorics.k_server.OutputDynamics
+import Combinatorics.KServer.Coarse
+import Combinatorics.KServer.OutputDynamics
 
 namespace OAI
 

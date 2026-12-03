@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ResolventVectorMeasure
-import analysis.kadison_kastler.ResolventCutMeasurable
+import Analysis.KadisonKastler.ResolventVectorMeasure
+import Analysis.KadisonKastler.ResolventCutMeasurable
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

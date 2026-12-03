@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavitySelectedCappedSpin
+import Probability.InvariantIsing.Cavity.CavitySelectedCappedSpin
 
 namespace OAI
 

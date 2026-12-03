@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.ImageChartsIn
-import geometry.complex_torus.riemann_projectivity.RegularProjectionIs
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ConeCharts
+import Geometry.ComplexTorus.RiemannProjectivity.ImageChartsIn
+import Geometry.ComplexTorus.RiemannProjectivity.RegularProjectionIs
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ConeCharts
 
 /-! # Cone Tangent F -/
 

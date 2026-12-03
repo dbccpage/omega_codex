@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CentralCommutatorPowers
+import GroupTheory.PolycyclicRecognition.Algebra.CentralCommutatorPowers
 
 namespace OAI
 

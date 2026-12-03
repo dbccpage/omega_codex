@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.SchemeDiagramRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AffineDiagramDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AffineSchemeModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.SchemeDiagramRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AffineDiagramDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AffineSchemeModels
 
 /-! # Scheme Diagram Descent -/
 

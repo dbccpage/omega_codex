@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedResidualScale
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedResidualScale
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarPlannerMeanOwner
-import computability.border_vnp.DiagonalCalendarWriterPacketLabel
+import Computability.BorderVNP.DiagonalCalendarPlannerMeanOwner
+import Computability.BorderVNP.DiagonalCalendarWriterPacketLabel
 
 /-! # The planner's registered owner acts on the actual funded packet's coordinates -/
 

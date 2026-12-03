@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.pure.Fine
-import algebraic_geometry.abelian_moduli.reference_family.frame.Factorization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.Fine
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.Factorization
 
 /-! # Added Level Model -/
 

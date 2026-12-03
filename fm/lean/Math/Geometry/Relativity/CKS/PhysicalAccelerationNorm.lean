@@ -1,4 +1,4 @@
-import geometry.relativity.cks.PhysicalMomentumNorm
+import Geometry.Relativity.CKS.PhysicalMomentumNorm
 
 namespace OAI
 

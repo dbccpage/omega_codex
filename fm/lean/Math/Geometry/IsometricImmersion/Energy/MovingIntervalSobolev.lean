@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.energy.MovingEnergyGradient
-import geometry.isometric_immersion.energy.RectangleSobolevOne
+import Geometry.IsometricImmersion.Energy.MovingEnergyGradient
+import Geometry.IsometricImmersion.Energy.RectangleSobolevOne
 
 namespace OAI
 

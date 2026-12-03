@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.ContinuousConstruction
+import Analysis.IrrationalRotation.Model.ContinuousConstruction
 
 namespace OAI
 

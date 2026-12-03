@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.OrderedPrimeBoundary
+import NumberTheory.JointDickman.Arithmetic.OrderedPrimeBoundary
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.Order.Fin.Tuple
 

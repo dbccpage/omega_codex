@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.DescentHeight
-import number_theory.dirichlet_l.descent.CanonicalLongSource
+import NumberTheory.DirichletL.Descent.DescentHeight
+import NumberTheory.DirichletL.Descent.CanonicalLongSource
 
 namespace OAI
 

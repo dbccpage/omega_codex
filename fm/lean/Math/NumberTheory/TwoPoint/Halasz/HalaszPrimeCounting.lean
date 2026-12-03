@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.RealProgressionCoordinates
+import NumberTheory.Jacobsthal.Partitions.RealProgressionCoordinates
 
 namespace OAI
 

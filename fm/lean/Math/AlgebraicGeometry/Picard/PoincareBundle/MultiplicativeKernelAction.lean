@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.MultiplicativeLineData
-import algebraic_geometry.picard.poincare_bundle.kernel.Linearization
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicativeLineData
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Linearization
 
 /-! # Multiplicative Kernel Action -/
 

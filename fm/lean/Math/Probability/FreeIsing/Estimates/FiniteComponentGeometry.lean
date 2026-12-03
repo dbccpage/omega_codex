@@ -1,5 +1,5 @@
-import probability.free_ising.trees.ConnectedExhaustion
-import probability.free_ising.trees.Parents
+import Probability.FreeIsing.Trees.ConnectedExhaustion
+import Probability.FreeIsing.Trees.Parents
 
 namespace OAI
 

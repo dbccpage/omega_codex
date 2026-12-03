@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedSampledOperandValues
-import hierarchy.DescentDatedOperandPhysicalRead
-import hierarchy.DescentDatedNativeTicketRead
+import Hierarchy.DescentDatedSampledOperandValues
+import Hierarchy.DescentDatedOperandPhysicalRead
+import Hierarchy.DescentDatedNativeTicketRead
 
 namespace OAI
 /-! # Original signed and private operands through the complete mixed-width ticket return -/

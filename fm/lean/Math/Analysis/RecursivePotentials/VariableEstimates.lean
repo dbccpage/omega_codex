@@ -1,4 +1,4 @@
-import analysis.recursive_potentials.JoinedGeometry
+import Analysis.RecursivePotentials.JoinedGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.EuclideanBoundedHessian
+import Geometry.RCD.Sobolev.EuclideanBoundedHessian
 
 namespace OAI
 

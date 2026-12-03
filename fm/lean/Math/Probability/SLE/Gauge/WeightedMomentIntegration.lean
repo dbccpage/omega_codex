@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointMomentIntegration
+import Probability.SLE.Multipoint.MultipointMomentIntegration
 
 namespace OAI
 

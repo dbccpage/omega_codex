@@ -1,5 +1,5 @@
-import computability.border_vnp.GeometryAdvicePrepareGather
-import computability.border_vnp.DiagonalResidueRAMReplay
+import Computability.BorderVNP.GeometryAdvicePrepareGather
+import Computability.BorderVNP.DiagonalResidueRAMReplay
 
 /-! # Full geometry-advice staging and gate valuation on physical RAM
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedPrimitiveUpdate
+import Hierarchy.DescentDatedPrimitiveUpdate
 
 namespace OAI
 /-! The primitive update is a function of the public dated shape and earlier physical bank addresses. -/

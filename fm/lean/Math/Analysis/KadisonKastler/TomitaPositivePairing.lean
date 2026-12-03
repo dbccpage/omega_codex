@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TomitaPolarCorePairing
-import analysis.kadison_kastler.TomitaVectorFixed
-import analysis.kadison_kastler.ModularPositiveOperator
+import Analysis.KadisonKastler.TomitaPolarCorePairing
+import Analysis.KadisonKastler.TomitaVectorFixed
+import Analysis.KadisonKastler.ModularPositiveOperator
 
 namespace OAI
 

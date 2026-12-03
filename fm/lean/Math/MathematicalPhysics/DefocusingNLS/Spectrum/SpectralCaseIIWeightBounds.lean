@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCaseIIShellFrequency
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleFrequencyJet
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCaseIIShellFrequency
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleFrequencyJet
 
 namespace OAI
 

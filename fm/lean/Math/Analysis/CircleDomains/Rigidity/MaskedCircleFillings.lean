@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.CircleCutoffFillings
-import analysis.circle_domains.rigidity.MaskedCircleEnergy
-import analysis.circle_domains.rigidity.MaskedWedgeCost
+import Analysis.CircleDomains.Topology.CircleCutoffFillings
+import Analysis.CircleDomains.Rigidity.MaskedCircleEnergy
+import Analysis.CircleDomains.Rigidity.MaskedWedgeCost
 
 namespace OAI
 

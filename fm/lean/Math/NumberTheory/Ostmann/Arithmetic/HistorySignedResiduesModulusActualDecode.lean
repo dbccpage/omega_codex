@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistorySignedResiduesModulusActualSources
-import number_theory.ostmann.arithmetic.HistorySignedResiduesModulusBoundBasic
-import number_theory.ostmann.arithmetic.HistorySmoothWeightCounts
-import number_theory.ostmann.arithmetic.HistorySupportReductionSources
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesModulusActualSources
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesModulusBoundBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightCounts
+import NumberTheory.Ostmann.Arithmetic.HistorySupportReductionSources
 
 namespace OAI
 

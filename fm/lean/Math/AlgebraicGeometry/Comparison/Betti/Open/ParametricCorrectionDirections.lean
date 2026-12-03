@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.ParametricCauchyCorrections
-import algebraic_geometry.comparison.betti.CauchyPolynomialDirections
+import AlgebraicGeometry.Comparison.Betti.Open.ParametricCauchyCorrections
+import AlgebraicGeometry.Comparison.Betti.CauchyPolynomialDirections
 
 /-! # Parametric Correction Directions -/
 

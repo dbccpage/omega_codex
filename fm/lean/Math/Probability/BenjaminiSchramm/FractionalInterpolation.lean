@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.FractionalHolder
+import Probability.BenjaminiSchramm.FractionalHolder
 
 namespace OAI
 

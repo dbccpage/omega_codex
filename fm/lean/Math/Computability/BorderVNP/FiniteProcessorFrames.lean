@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteProcessorRowValue
-import computability.border_vnp.TeamSiteConsistencyEndpoints
+import Computability.BorderVNP.FiniteProcessorRowValue
+import Computability.BorderVNP.TeamSiteConsistencyEndpoints
 
 /-! # Joining adaptive field products at the actual handoff frames -/
 

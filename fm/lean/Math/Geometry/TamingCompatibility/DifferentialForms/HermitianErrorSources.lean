@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.charts.HermitianCutoffErrors
-import geometry.taming_compatibility.charts.HermitianBundleSources
+import Geometry.TamingCompatibility.Charts.HermitianCutoffErrors
+import Geometry.TamingCompatibility.Charts.HermitianBundleSources
 
 namespace OAI
 

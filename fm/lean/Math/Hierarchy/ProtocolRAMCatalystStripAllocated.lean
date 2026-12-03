@@ -1,9 +1,9 @@
-import hierarchy.ProtocolRAMCalendarBoot
-import hierarchy.ProtocolRAMCalendarDatedSeparation
-import hierarchy.ProtocolRAMCatalystArchiveMachine
-import hierarchy.ProtocolRAMCatalystStripRunLocal
-import hierarchy.ProtocolRAMCatalystTerminalLayout
-import hierarchy.ProtocolRAMCatalystStripOwnerCost
+import Hierarchy.ProtocolRAMCalendarBoot
+import Hierarchy.ProtocolRAMCalendarDatedSeparation
+import Hierarchy.ProtocolRAMCatalystArchiveMachine
+import Hierarchy.ProtocolRAMCatalystStripRunLocal
+import Hierarchy.ProtocolRAMCatalystTerminalLayout
+import Hierarchy.ProtocolRAMCatalystStripOwnerCost
 
 namespace OAI
 /-! # Actual strip settlement on the canonical terminal banks -/

@@ -1,4 +1,4 @@
-import analysis.free_entropy.MixedGaussianSeries
+import Analysis.FreeEntropy.MixedGaussianSeries
 
 namespace OAI
 

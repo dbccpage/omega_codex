@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.CechTensorComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_open.TensorBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CechIntersections
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.Frames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.CechTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineOpen.TensorBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CechIntersections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.Frames
 
 /-! # Affine Cech Tensor Isomorphism -/
 

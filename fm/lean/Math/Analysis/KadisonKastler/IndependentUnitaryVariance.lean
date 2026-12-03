@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CountableUnitaryL2
-import analysis.kadison_kastler.IndependentL2Variance
+import Analysis.KadisonKastler.CountableUnitaryL2
+import Analysis.KadisonKastler.IndependentL2Variance
 
 namespace OAI
 

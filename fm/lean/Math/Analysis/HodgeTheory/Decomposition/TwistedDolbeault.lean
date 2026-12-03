@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.CovectorSymbolAction
-import analysis.differential_forms.manifold.DolbeaultLocal
+import Analysis.HodgeTheory.Decomposition.CovectorSymbolAction
+import Analysis.DifferentialForms.Manifold.DolbeaultLocal
 
 /-! # Twisted Dolbeault -/
 

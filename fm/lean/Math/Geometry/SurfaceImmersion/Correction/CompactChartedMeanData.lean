@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CompactLocalBounds
-import geometry.surface_immersion.correction.ChartedMeanData
+import Geometry.SurfaceImmersion.Geometry.CompactLocalBounds
+import Geometry.SurfaceImmersion.Correction.ChartedMeanData
 
 namespace OAI
 

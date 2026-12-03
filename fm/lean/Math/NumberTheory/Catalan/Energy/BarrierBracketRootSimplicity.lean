@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Polynomial.RuleOfSigns
 import Mathlib.Data.Finset.Card
 import Mathlib.Data.Multiset.Filter
-import number_theory.catalan.first_barrier.BarrierCaseOneDescartesX0
+import NumberTheory.Catalan.FirstBarrier.BarrierCaseOneDescartesX0
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityGaussianMarkedLaw
-import probability.invariant_ising.cavity.CavityGroupBlockGaussian
-import probability.invariant_ising.cavity.CavityMarkedTopology
+import Probability.InvariantIsing.Cavity.CavityGaussianMarkedLaw
+import Probability.InvariantIsing.Cavity.CavityGroupBlockGaussian
+import Probability.InvariantIsing.Cavity.CavityMarkedTopology
 
 namespace OAI
 

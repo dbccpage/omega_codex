@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpDenseOperandWrappers
-import algorithms.subexponential_sat.SubexpDenseProjection
-import algorithms.subexponential_sat.SubexpProjectedEvaluation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpDenseOperandWrappers
+import Algorithms.SubexponentialSAT.SubexpDenseProjection
+import Algorithms.SubexponentialSAT.SubexpProjectedEvaluation
 
 namespace OAI.Algorithms
 

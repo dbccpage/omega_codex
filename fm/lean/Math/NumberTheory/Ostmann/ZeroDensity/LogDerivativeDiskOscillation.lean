@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.MeanValue
-import number_theory.ostmann.zero_density.LogDerivativeInnerSecondBound
+import NumberTheory.Ostmann.ZeroDensity.LogDerivativeInnerSecondBound
 
 namespace OAI
 

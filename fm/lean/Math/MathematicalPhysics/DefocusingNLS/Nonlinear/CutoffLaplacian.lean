@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffResidualScaling
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffResidualScaling
 import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 
 namespace OAI

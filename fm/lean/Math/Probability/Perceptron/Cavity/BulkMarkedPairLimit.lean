@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.BulkLimitGeometry
-import probability.perceptron.variational.RoundedMarkedReference
+import Probability.Perceptron.Cavity.BulkLimitGeometry
+import Probability.Perceptron.Variational.RoundedMarkedReference
 
 namespace OAI
 

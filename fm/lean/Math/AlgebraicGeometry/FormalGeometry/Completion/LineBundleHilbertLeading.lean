@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.ClosedHilbertNumerics
-import algebraic_geometry.formal_geometry.completion.projective.LineBundleInjections
-import algebraic_geometry.formal_geometry.completion.PolynomialComparison
+import AlgebraicGeometry.FormalGeometry.Completion.ClosedHilbertNumerics
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.LineBundleInjections
+import AlgebraicGeometry.FormalGeometry.Completion.PolynomialComparison
 
 /-! # Line Bundle Hilbert Leading -/
 

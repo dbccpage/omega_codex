@@ -1,6 +1,6 @@
-import combinatorics.edit_distance.AlphabetLower
-import combinatorics.edit_distance.AlphabetSupremum
-import combinatorics.edit_distance.WholeMaps
+import Combinatorics.EditDistance.AlphabetLower
+import Combinatorics.EditDistance.AlphabetSupremum
+import Combinatorics.EditDistance.WholeMaps
 
 namespace OAI
 

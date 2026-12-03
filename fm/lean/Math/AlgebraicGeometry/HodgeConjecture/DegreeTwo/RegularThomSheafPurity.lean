@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.RegularThom
+import AlgebraicGeometry.CycleClass.Geometric.RegularThom
 
 /-! # Regular Thom Sheaf Purity -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.forms.CoefficientIdentity
-import number_theory.padic_hodge.geometric_comparison.ScalarRestriction
+import NumberTheory.PadicHodge.GeometricComparison.Forms.CoefficientIdentity
+import NumberTheory.PadicHodge.GeometricComparison.ScalarRestriction
 
 /-! # Coefficient Restriction -/
 

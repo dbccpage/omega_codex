@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityOriginalRestrictedFamily
-import probability.invariant_ising.cavity.CavityUniformTreeLimit
-import probability.invariant_ising.cavity.CavityOriginalTreeRegular
-import probability.invariant_ising.cavity.CavityTreeRestrictedRegular
+import Probability.InvariantIsing.Cavity.CavityOriginalRestrictedFamily
+import Probability.InvariantIsing.Cavity.CavityUniformTreeLimit
+import Probability.InvariantIsing.Cavity.CavityOriginalTreeRegular
+import Probability.InvariantIsing.Cavity.CavityTreeRestrictedRegular
 
 namespace OAI
 

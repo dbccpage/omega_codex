@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.deformation.ConvolutionCyclotomicNodes
-import linear_algebra.finite_fourier.deformation.ConvolutionQuadraticIso
-import linear_algebra.finite_fourier.QuadraticPeriods
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionCyclotomicNodes
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionQuadraticIso
+import LinearAlgebra.FiniteFourier.QuadraticPeriods
 
 /-! # Quadratic deformation on the prime axes at two
 

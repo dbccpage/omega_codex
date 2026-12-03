@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.CapInformationBarrier
-import analysis.coulomb_ionization.thomas_fermi.InverseNetPropagationBarrier
-import analysis.coulomb_ionization.localization.InverseNetEventsBarrier
+import Analysis.CoulombIonization.RadialBounds.CapInformationBarrier
+import Analysis.CoulombIonization.ThomasFermi.InverseNetPropagationBarrier
+import Analysis.CoulombIonization.Localization.InverseNetEventsBarrier
 
 namespace OAI
 

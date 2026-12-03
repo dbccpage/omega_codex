@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.Embedding
+import Dynamics.EntropyCounterexample.Embedding
 
 namespace OAI
 

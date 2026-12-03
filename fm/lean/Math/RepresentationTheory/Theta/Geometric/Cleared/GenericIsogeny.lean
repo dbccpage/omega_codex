@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.cleared.FiberMarking
-import representation_theory.theta.geometric.cleared.ReferencePELIsogeny
+import RepresentationTheory.Theta.Geometric.Cleared.FiberMarking
+import RepresentationTheory.Theta.Geometric.Cleared.ReferencePELIsogeny
 
 /-! # Generic Isogeny -/
 

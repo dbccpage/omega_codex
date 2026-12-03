@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.rational_matrix.Inverse
-import combinatorics.thin_trees.rational_matrix.SchurHistory
+import Combinatorics.ThinTrees.RationalMatrix.Inverse
+import Combinatorics.ThinTrees.RationalMatrix.SchurHistory
 
 namespace OAI
 

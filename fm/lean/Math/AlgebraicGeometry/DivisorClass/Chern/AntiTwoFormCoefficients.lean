@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.AntiOneFormCoordinates
-import algebraic_topology.de_rham.comparison.DolbeaultProjection
+import AlgebraicGeometry.DivisorClass.Chern.AntiOneFormCoordinates
+import AlgebraicTopology.DeRham.Comparison.DolbeaultProjection
 
 /-! # Anti Two Form Coefficients -/
 

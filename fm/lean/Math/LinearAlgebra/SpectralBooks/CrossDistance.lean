@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Book
-import linear_algebra.spectral_books.FacetChart
+import LinearAlgebra.SpectralBooks.Book
+import LinearAlgebra.SpectralBooks.FacetChart
 
 /-! # Distances across the two outward slabs
 

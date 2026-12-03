@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAOwnedProgram
-import computability.border_vnp.CubeISAOwnedStageInverse
-import computability.border_vnp.CubeISAOwnedVertexStage
+import Computability.BorderVNP.CubeISAOwnedProgram
+import Computability.BorderVNP.CubeISAOwnedStageInverse
+import Computability.BorderVNP.CubeISAOwnedVertexStage
 
 /-! # Full execution of an incident strict symbol row
 

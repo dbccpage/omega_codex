@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.coxeter.AltListPairDescent
+import Topology.ArtinGroups.Coxeter.AltListPairDescent
 
 namespace OAI
 

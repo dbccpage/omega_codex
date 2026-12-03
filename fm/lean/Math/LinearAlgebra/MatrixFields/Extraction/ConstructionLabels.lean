@@ -1,7 +1,7 @@
 import Mathlib
-import linear_algebra.matrix_fields.entropy.FloorExponentialRates
-import linear_algebra.matrix_fields.entropy.TerminalRates
-import linear_algebra.matrix_fields.histories.ScheduledPositivity
+import LinearAlgebra.MatrixFields.Entropy.FloorExponentialRates
+import LinearAlgebra.MatrixFields.Entropy.TerminalRates
+import LinearAlgebra.MatrixFields.Histories.ScheduledPositivity
 
 namespace OAI
 

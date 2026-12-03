@@ -1,4 +1,4 @@
-import computability.fourier_circuit.PortMatrices
+import Computability.FourierCircuit.PortMatrices
 
 namespace OAI
 

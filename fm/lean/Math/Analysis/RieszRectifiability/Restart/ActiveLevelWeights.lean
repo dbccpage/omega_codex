@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveLevelPacking
-import analysis.riesz_rectifiability.nets.FiniteCoverCutoff
-import analysis.riesz_rectifiability.foundations.FiniteNormalizedWeights
+import Analysis.RieszRectifiability.Restart.ActiveLevelPacking
+import Analysis.RieszRectifiability.Nets.FiniteCoverCutoff
+import Analysis.RieszRectifiability.Foundations.FiniteNormalizedWeights
 
 namespace OAI
 

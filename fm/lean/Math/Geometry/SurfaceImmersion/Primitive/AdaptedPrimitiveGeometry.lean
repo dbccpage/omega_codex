@@ -1,8 +1,8 @@
-import geometry.surface_immersion.primitive.AdaptedPhasePrimitiveAtlas
-import geometry.surface_immersion.primitive.PrimitiveOuterGeometry
-import geometry.surface_immersion.whitney.PrimitiveBoundaryCollar
-import geometry.surface_immersion.atlas.CrossAtlasOuterGeometry
-import geometry.surface_immersion.atlas.PhaseExteriorDomain
+import Geometry.SurfaceImmersion.Primitive.AdaptedPhasePrimitiveAtlas
+import Geometry.SurfaceImmersion.Primitive.PrimitiveOuterGeometry
+import Geometry.SurfaceImmersion.Whitney.PrimitiveBoundaryCollar
+import Geometry.SurfaceImmersion.Atlas.CrossAtlasOuterGeometry
+import Geometry.SurfaceImmersion.Atlas.PhaseExteriorDomain
 
 namespace OAI
 

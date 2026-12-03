@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.GeometricCostLaws
+import NumberTheory.Jacobsthal.Probability.GeometricCostLaws
 
 namespace OAI
 

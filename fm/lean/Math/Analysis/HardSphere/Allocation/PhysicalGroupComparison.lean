@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalObservedMass
-import analysis.hard_sphere.comparison.SumMoment
+import Analysis.HardSphere.Allocation.PhysicalObservedMass
+import Analysis.HardSphere.Comparison.SumMoment
 
 namespace OAI
 

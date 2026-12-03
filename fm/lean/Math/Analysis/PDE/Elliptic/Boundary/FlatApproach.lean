@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.NormalJet
-import analysis.pde.elliptic.boundary.TangentRows
+import Analysis.PDE.Elliptic.Boundary.NormalJet
+import Analysis.PDE.Elliptic.Boundary.TangentRows
 
 /-! The actual tangential expansion and interior Hessian oscillation imply
 an interior-to-boundary estimate for all but the normal-normal Hessian

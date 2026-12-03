@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.CompactGeometryPolynomialIncrement
-import geometry.surface_immersion.atlas.MetricGoodPhaseData
+import Geometry.SurfaceImmersion.Correction.CompactGeometryPolynomialIncrement
+import Geometry.SurfaceImmersion.Atlas.MetricGoodPhaseData
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.fourth.FieldBackground
-import analysis.pde.dirichlet.ClassicalLinearUpgrade
+import Analysis.PDE.Dirichlet.Fourth.FieldBackground
+import Analysis.PDE.Dirichlet.ClassicalLinearUpgrade
 
 /-! Noncircular boundary regularity of second tangent derivatives. The
 classical derivative is only C² a priori; the actual Dirichlet inverse and

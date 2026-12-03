@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPrivateDonors
-import hierarchy.DescentChronologicalBundle
+import Hierarchy.DescentResetPrivateDonors
+import Hierarchy.DescentChronologicalBundle
 
 namespace OAI
 /-! # Chronological live private reads through real cable cuts and readdressing -/

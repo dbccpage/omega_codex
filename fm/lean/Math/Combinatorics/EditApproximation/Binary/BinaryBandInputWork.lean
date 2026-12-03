@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BinaryBandInputs
+import Combinatorics.EditApproximation.Binary.BinaryBandInputs
 
 namespace OAI
 

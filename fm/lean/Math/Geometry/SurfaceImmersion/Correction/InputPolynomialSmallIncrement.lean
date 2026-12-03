@@ -1,9 +1,9 @@
-import geometry.surface_immersion.correction.InputPolynomialFreeCorrection
-import geometry.surface_immersion.correction.AtlasPolynomialFreeResidual
-import geometry.surface_immersion.correction.AtlasPolynomialIncrementBound
-import geometry.surface_immersion.correction.AtlasPolynomialNonlinearProfiles
-import geometry.surface_immersion.geometry.PerturbedIncrementEstimate
-import geometry.surface_immersion.atlas.AtlasLinearMapBounds
+import Geometry.SurfaceImmersion.Correction.InputPolynomialFreeCorrection
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialFreeResidual
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialIncrementBound
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialNonlinearProfiles
+import Geometry.SurfaceImmersion.Geometry.PerturbedIncrementEstimate
+import Geometry.SurfaceImmersion.Atlas.AtlasLinearMapBounds
 
 namespace OAI
 

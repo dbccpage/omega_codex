@@ -1,6 +1,6 @@
-import computability.near_square_root.KernelEffectiveFamily
-import computability.near_square_root.PhysicalWalshCompileBank
-import computability.near_square_root.ScheduleRegisterLoom
+import Computability.NearSquareRoot.KernelEffectiveFamily
+import Computability.NearSquareRoot.PhysicalWalshCompileBank
+import Computability.NearSquareRoot.ScheduleRegisterLoom
 
 /-! # Emitting a parameter-dependent unary literal -/
 

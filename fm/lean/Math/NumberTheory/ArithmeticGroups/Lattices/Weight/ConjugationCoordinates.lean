@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.SpectralOperatorExponential
-import number_theory.arithmetic_groups.lattices.CommutingSymmetricWeights
+import NumberTheory.ArithmeticGroups.Lattices.SpectralOperatorExponential
+import NumberTheory.ArithmeticGroups.Lattices.CommutingSymmetricWeights
 
 /-! # Conjugation Coordinates -/
 

@@ -1,7 +1,7 @@
-import probability.free_ising.estimates.ContinuousHorizonGluing
-import probability.free_ising.martingales.L2Closure
-import probability.free_ising.martingales.PredictableL2Completion
-import probability.free_ising.martingales.StrongMaximal
+import Probability.FreeIsing.Estimates.ContinuousHorizonGluing
+import Probability.FreeIsing.Martingales.L2Closure
+import Probability.FreeIsing.Martingales.PredictableL2Completion
+import Probability.FreeIsing.Martingales.StrongMaximal
 
 namespace OAI
 

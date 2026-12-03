@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.LocalizedJordanIntegral
+import Analysis.CircleDomains.Sobolev.LocalizedJordanIntegral
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.relativity.cks.PhysicalMomentumCoordinate
-import geometry.relativity.cks.PhysicalMomentumNorm
+import Geometry.Relativity.CKS.PhysicalMomentumCoordinate
+import Geometry.Relativity.CKS.PhysicalMomentumNorm
 
 namespace OAI
 

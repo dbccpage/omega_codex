@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth.ClosedCodimension
-import number_theory.padic_hodge.integral_comparison.projective.PointedPurity
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ClosedCodimension
+import NumberTheory.PadicHodge.IntegralComparison.Projective.PointedPurity
 
 /-! # Smooth Dual Purity -/
 

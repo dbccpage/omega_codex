@@ -1,4 +1,4 @@
-import analysis.o_infinity.EvenShiftModes
+import Analysis.OInfinity.EvenShiftModes
 
 namespace OAI
 

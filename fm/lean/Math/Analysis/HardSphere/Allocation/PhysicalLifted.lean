@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.geometry.SharedIdentities
-import analysis.hard_sphere.allocation.PhysicalSupported
-import analysis.hard_sphere.geometry.SharedFixed
+import Analysis.HardSphere.Geometry.SharedIdentities
+import Analysis.HardSphere.Allocation.PhysicalSupported
+import Analysis.HardSphere.Geometry.SharedFixed
 
 namespace OAI
 

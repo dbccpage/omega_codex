@@ -1,4 +1,4 @@
-import computability.integer_multiplication.carry.Accum
+import Computability.IntegerMultiplication.Carry.Accum
 
 namespace OAI
 namespace Computability

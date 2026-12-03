@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalLocalOnlineKeys
-import combinatorics.edit_approximation.refinement.PhysicalLocalProgramEquality
+import Combinatorics.EditApproximation.Refinement.PhysicalLocalOnlineKeys
+import Combinatorics.EditApproximation.Refinement.PhysicalLocalProgramEquality
 
 namespace OAI
 

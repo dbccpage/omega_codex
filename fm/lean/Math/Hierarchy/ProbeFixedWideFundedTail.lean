@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedWidePrefixHigh
+import Hierarchy.ProbeFixedWidePrefixHigh
 
 namespace OAI
 /-! # The original paid terminal starting at the full certified post-subdivision memory -/

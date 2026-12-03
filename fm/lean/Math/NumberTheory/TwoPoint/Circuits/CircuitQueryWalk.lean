@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitAssignmentUpdates
+import NumberTheory.TwoPoint.Circuits.CircuitAssignmentUpdates
 
 namespace OAI
 

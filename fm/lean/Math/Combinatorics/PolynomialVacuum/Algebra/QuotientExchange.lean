@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.CupProductSwap
-import combinatorics.polynomial_vacuum.algebra.VectorBilinear
+import Combinatorics.PolynomialVacuum.Algebra.CupProductSwap
+import Combinatorics.PolynomialVacuum.Algebra.VectorBilinear
 
 namespace OAI
 

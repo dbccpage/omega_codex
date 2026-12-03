@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedLeafOrder
-import hierarchy.DescentTerminalOriginalExterior
+import Hierarchy.DescentNamedLeafOrder
+import Hierarchy.DescentTerminalOriginalExterior
 
 namespace OAI
 /-! # Reading the original independently copied input from the final named exterior flight -/

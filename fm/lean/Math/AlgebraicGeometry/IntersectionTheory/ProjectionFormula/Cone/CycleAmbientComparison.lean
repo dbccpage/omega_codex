@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.cone.SupportBound
-import algebraic_geometry.intersection_theory.projection_formula.EmbeddedFundamentalSupport
-import algebraic_geometry.intersection_theory.projection_formula.cone.Proper
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Cone.SupportBound
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.EmbeddedFundamentalSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Cone.Proper
 
 /-! # Cycle Ambient Comparison -/
 

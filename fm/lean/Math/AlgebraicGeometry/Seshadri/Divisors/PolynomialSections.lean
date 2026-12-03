@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.AffineLocalizing
-import algebraic_geometry.seshadri.divisors.BaseSections
+import AlgebraicGeometry.Seshadri.Sheaves.AffineLocalizing
+import AlgebraicGeometry.Seshadri.Divisors.BaseSections
 
 namespace OAI
 

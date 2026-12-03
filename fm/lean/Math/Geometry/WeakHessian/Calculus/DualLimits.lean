@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.calculus.CompactCost
-import geometry.weak_hessian.calculus.PotentialCompactness
+import Geometry.WeakHessian.Calculus.CompactCost
+import Geometry.WeakHessian.Calculus.PotentialCompactness
 
 namespace OAI
 

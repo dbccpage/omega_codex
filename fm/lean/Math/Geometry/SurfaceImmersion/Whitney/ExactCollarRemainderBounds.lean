@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.ExactCollarInterpolation
-import geometry.surface_immersion.geometry.SlowFlatRemainder
+import Geometry.SurfaceImmersion.Whitney.ExactCollarInterpolation
+import Geometry.SurfaceImmersion.Geometry.SlowFlatRemainder
 
 namespace OAI
 

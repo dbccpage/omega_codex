@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialCanonicalParameterL2
-import mathematical_physics.defocusing_nls.spectrum.SpectralCanonicalParameterSmooth
-import mathematical_physics.defocusing_nls.spectrum.SpectralTailEnergyLinear
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCanonicalParameterL2
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCanonicalParameterSmooth
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTailEnergyLinear
 
 namespace OAI
 

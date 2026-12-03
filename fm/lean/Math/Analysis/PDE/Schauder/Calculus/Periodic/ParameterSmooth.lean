@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.periodic.ParameterFamily
+import Analysis.PDE.Schauder.Calculus.Periodic.ParameterFamily
 
 open Set Filter Module
 open scoped Topology ContDiff

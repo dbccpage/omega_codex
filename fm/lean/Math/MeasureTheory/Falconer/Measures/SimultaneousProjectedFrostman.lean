@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.BoundedPotentialCompact
-import measure_theory.falconer.recursion.PotentialBallBound
+import MeasureTheory.Falconer.Recursion.BoundedPotentialCompact
+import MeasureTheory.Falconer.Recursion.PotentialBallBound
 
 namespace OAI
 

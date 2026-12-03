@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.MertensLogMass
+import NumberTheory.TotientAsymptotic.MertensLogMass
 
 namespace OAI
 

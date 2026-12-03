@@ -1,8 +1,8 @@
-import computability.vpvnp.PairShrinkScanCoefficient
-import computability.vpvnp.PairShrinkNodeRates
-import computability.vpvnp.PairShrinkPrologueBudget
-import computability.vpvnp.PairRefreshHookBudget
-import computability.vpvnp.PairSelectedLevelChecks
+import Computability.VPVNP.PairShrinkScanCoefficient
+import Computability.VPVNP.PairShrinkNodeRates
+import Computability.VPVNP.PairShrinkPrologueBudget
+import Computability.VPVNP.PairRefreshHookBudget
+import Computability.VPVNP.PairSelectedLevelChecks
 
 /-! # A single probe coefficient for the installed terminal role programs -/
 

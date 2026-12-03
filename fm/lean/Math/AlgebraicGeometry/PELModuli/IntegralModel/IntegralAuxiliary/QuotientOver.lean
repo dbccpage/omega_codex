@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.Quotient
-import algebraic_geometry.pel_moduli.integral_model.finite.CoverType
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.Quotient
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.CoverType
 
 /-! # Quotient Over -/
 

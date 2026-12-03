@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.PopularSquareMass
-import measure_theory.falconer.graphs.BipartitePivot
+import MeasureTheory.Falconer.Measures.PopularSquareMass
+import MeasureTheory.Falconer.Graphs.BipartitePivot
 import Mathlib.Combinatorics.Additive.Energy
 
 namespace OAI

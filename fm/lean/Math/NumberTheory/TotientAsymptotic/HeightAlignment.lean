@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.ActualSurvivingGeometry
-import number_theory.totient_asymptotic.ResidualAlignment
-import number_theory.totient_asymptotic.SurvivingBands
+import NumberTheory.TotientAsymptotic.ActualSurvivingGeometry
+import NumberTheory.TotientAsymptotic.ResidualAlignment
+import NumberTheory.TotientAsymptotic.SurvivingBands
 
 namespace OAI
 

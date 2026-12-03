@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AdaptiveRatioNormalization
-import combinatorics.progressions.estimates.GlobalCutoffAtomComparison
+import Combinatorics.Progressions.Estimates.AdaptiveRatioNormalization
+import Combinatorics.Progressions.Estimates.GlobalCutoffAtomComparison
 
 namespace OAI
 

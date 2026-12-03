@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.ContractibleRetract
+import RingTheory.Multiplicity.ContractibleRetract
 
 namespace OAI
 

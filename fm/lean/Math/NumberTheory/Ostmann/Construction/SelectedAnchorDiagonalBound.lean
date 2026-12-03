@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentFamilyEnergy
-import number_theory.ostmann.construction.SelectedAnchorHarmonicBudget
+import NumberTheory.Ostmann.Construction.ConstituentFamilyEnergy
+import NumberTheory.Ostmann.Construction.SelectedAnchorHarmonicBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeISAPorts
+import Computability.VPVNP.RAMTapeISAPorts
 
 /-!
 # Linking burst-processor stages with named exits

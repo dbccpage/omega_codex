@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralGlobalOne
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.GlobalHomologyFactors
-import number_theory.padic_hodge.geometric_comparison.MappedFactor
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralGlobalOne
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.GlobalHomologyFactors
+import NumberTheory.PadicHodge.GeometricComparison.MappedFactor
 
 /-! # Integral Finite Map Data -/
 

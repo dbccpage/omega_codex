@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.NilpotentLogarithm
+import Combinatorics.Chromatic.GradedAlgebra.NilpotentLogarithm
 
 namespace OAI
 

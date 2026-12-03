@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.AdelicTensorCoordinates
-import representation_theory.theta.adelic.SpecialUnitary
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AdelicTensorCoordinates
+import RepresentationTheory.Theta.Adelic.SpecialUnitary
 
 /-! # Adelic Tensor Density -/
 

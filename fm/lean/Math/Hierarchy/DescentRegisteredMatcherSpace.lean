@@ -1,7 +1,7 @@
-import hierarchy.DescentDatePortWireRoom
-import hierarchy.DescentDatePortPortRoom
-import hierarchy.DescentDatePortPaidRoom
-import hierarchy.DescentDonorMatcherSpace
+import Hierarchy.DescentDatePortWireRoom
+import Hierarchy.DescentDatePortPortRoom
+import Hierarchy.DescentDatePortPaidRoom
+import Hierarchy.DescentDonorMatcherSpace
 
 namespace OAI
 /-! The actual registered finite banks suffice for the ordinary matcher on arbitrary memory. -/

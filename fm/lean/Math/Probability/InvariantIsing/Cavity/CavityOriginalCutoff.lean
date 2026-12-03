@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityCutoffMap
-import probability.invariant_ising.cavity.CavityCutoffZero
-import probability.invariant_ising.cavity.CavityOriginalFactor
-import probability.invariant_ising.cavity.CavityDisorderTestComparison
+import Probability.InvariantIsing.Cavity.CavityCutoffMap
+import Probability.InvariantIsing.Cavity.CavityCutoffZero
+import Probability.InvariantIsing.Cavity.CavityOriginalFactor
+import Probability.InvariantIsing.Cavity.CavityDisorderTestComparison
 
 namespace OAI
 

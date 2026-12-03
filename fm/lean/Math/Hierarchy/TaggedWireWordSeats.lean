@@ -1,4 +1,4 @@
-import hierarchy.ProbeCoreWalks
+import Hierarchy.ProbeCoreWalks
 
 namespace OAI
 /-! # Fixed site-local seats of the forward payload, altimeter and reserve word paths -/

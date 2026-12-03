@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFinalCellSupplement
-import computability.border_vnp.CellSparseExteriorBudget
+import Computability.BorderVNP.PackedFinalCellSupplement
+import Computability.BorderVNP.CellSparseExteriorBudget
 
 /-! # The private RLE clock on the final owned, sorted cell and its real wiring -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CyclicAbelianExpectation
-import analysis.kadison_kastler.SpatialDerivationClosure
+import Analysis.KadisonKastler.CyclicAbelianExpectation
+import Analysis.KadisonKastler.SpatialDerivationClosure
 
 namespace OAI
 

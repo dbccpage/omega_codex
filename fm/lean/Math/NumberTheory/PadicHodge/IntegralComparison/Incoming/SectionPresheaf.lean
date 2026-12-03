@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.incoming.SectionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.SectionRestriction
 import Mathlib.CategoryTheory.Category.Preorder
 
 /-! # Section Presheaf -/

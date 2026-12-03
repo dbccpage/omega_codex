@@ -1,7 +1,7 @@
-import hierarchy.TaggedWirePacketCodes
-import hierarchy.TaggedWidePacketHidden
-import hierarchy.TaggedWireTransportAt
-import hierarchy.TaggedWirePacketPriorPort
+import Hierarchy.TaggedWirePacketCodes
+import Hierarchy.TaggedWidePacketHidden
+import Hierarchy.TaggedWireTransportAt
+import Hierarchy.TaggedWirePacketPriorPort
 
 namespace OAI
 /-! # The one fixed intermediate bit ordering shared by both packet factors -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.PeriodCoordinates
+import AlgebraicGeometry.PELModuli.CMPoints.PeriodCoordinates
 
 /-! # Zero Period -/
 

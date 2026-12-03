@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.local_algebra.FiniteGlobalPresentation
+import NumberTheory.PiExponent.LocalAlgebra.FiniteGlobalPresentation
 
 namespace OAI
 

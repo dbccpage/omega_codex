@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.reduction.GridBudget
-import computability.vertex_cover.analysis.OwnGradientMeasurable
-import computability.vertex_cover.analysis.ThresholdListEnergy
+import Computability.VertexCover.Reduction.GridBudget
+import Computability.VertexCover.Analysis.OwnGradientMeasurable
+import Computability.VertexCover.Analysis.ThresholdListEnergy
 
 namespace OAI
 

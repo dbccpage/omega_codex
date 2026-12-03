@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.reference.BettiDeRhamNaturality
-import algebraic_geometry.complex_multiplication.reference.DeRhamPullbackLinear
-import algebraic_geometry.complex_multiplication.hodge.Endomorphisms
+import AlgebraicGeometry.ComplexMultiplication.Reference.BettiDeRhamNaturality
+import AlgebraicGeometry.ComplexMultiplication.Reference.DeRhamPullbackLinear
+import AlgebraicGeometry.ComplexMultiplication.Hodge.Endomorphisms
 
 /-! # Filtration Pullback -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ControlledSingleRefilteredReconstruction
+import Combinatorics.Progressions.Estimates.ControlledSingleRefilteredReconstruction
 
 namespace OAI
 

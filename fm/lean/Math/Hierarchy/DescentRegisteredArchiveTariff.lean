@@ -1,5 +1,5 @@
-import hierarchy.DescentPaddedResetCharges
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentPaddedResetCharges
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! The two prior archive rectangles, including newly initialized host rows,

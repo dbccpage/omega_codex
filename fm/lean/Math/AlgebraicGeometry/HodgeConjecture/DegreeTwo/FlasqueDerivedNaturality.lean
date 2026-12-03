@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.FlasqueDerivedComparison
-import algebraic_geometry.hodge_conjecture.degree_two.ResolutionHomotopy
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.FlasqueDerivedComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ResolutionHomotopy
 
 /-! # Flasque Derived Naturality -/
 

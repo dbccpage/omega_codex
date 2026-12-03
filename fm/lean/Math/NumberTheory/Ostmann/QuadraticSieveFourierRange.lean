@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveFourierRangeBasic
+import NumberTheory.Ostmann.QuadraticSieveFourierRangeBasic
 
 namespace OAI
 

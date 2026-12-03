@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.ChartFirstMatrix
-import analysis.biholder_transport.regularity.ActualOutward
+import Analysis.BiholderTransport.LinearAlgebra.ChartFirstMatrix
+import Analysis.BiholderTransport.Regularity.ActualOutward
 
 namespace OAI
 

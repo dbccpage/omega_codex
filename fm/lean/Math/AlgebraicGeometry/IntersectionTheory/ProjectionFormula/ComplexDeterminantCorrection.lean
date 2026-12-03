@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.ComplexDeterminantVanishing
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ComplexDeterminantVanishing
 
 /-! # Complex Determinant Correction -/
 

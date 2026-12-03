@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTControlledBenes
+import Computability.NearSquareRoot.CRTControlledBenes
 
 /-! # Word-table operations for one Beneš node -/
 

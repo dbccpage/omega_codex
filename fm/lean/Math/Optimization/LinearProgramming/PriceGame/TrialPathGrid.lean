@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.TrialQueryGrid
-import optimization.linear_programming.price_game.TrialExecution
-import optimization.linear_programming.price_game.TrialMarketDataBounds
-import optimization.linear_programming.price_game.Complexity
+import Optimization.LinearProgramming.PriceGame.TrialQueryGrid
+import Optimization.LinearProgramming.PriceGame.TrialExecution
+import Optimization.LinearProgramming.PriceGame.TrialMarketDataBounds
+import Optimization.LinearProgramming.PriceGame.Complexity
 
 /-! Bounds every emitted query, returned price, and recorded trial price/history in the
 actual recursive execution, allowing arbitrary replies at every designated query. -/

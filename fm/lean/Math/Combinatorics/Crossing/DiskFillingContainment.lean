@@ -1,5 +1,5 @@
-import combinatorics.crossing.CrossingDiskIncidence
-import combinatorics.crossing.DrawingVertexPlacement
+import Combinatorics.Crossing.CrossingDiskIncidence
+import Combinatorics.Crossing.DrawingVertexPlacement
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticLongDyads
-import number_theory.cubic_moment.transform.MetaplecticRetainedPowers
+import NumberTheory.CubicMoment.Transform.MetaplecticLongDyads
+import NumberTheory.CubicMoment.Transform.MetaplecticRetainedPowers
 
 namespace OAI
 

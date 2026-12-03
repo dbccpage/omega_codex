@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticRowNorm
+import NumberTheory.Ostmann.Quadratic.QuadraticRowNorm
 
 namespace OAI
 

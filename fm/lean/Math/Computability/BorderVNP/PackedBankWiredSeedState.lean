@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankFiniteSeedState
-import computability.border_vnp.PackedFieldBoundGrid
-import computability.border_vnp.PackedSeedCoreChoices
+import Computability.BorderVNP.PackedBankFiniteSeedState
+import Computability.BorderVNP.PackedFieldBoundGrid
+import Computability.BorderVNP.PackedSeedCoreChoices
 
 /-! # The actual signed verifier birth programs on the named bottom state -/
 

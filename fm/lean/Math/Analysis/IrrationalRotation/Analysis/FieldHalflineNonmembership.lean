@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.FieldWeightedShiftHalfline
-import analysis.irrational_rotation.model.ShiftedPullback
+import Analysis.IrrationalRotation.Rotation.FieldWeightedShiftHalfline
+import Analysis.IrrationalRotation.Model.ShiftedPullback
 
 namespace OAI
 

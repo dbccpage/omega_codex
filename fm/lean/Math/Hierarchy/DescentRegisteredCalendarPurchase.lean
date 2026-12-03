@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredResetDatePrice
-import hierarchy.DescentRegisteredStageCalibration
+import Hierarchy.DescentRegisteredResetDatePrice
+import Hierarchy.DescentRegisteredStageCalibration
 
 namespace OAI
 /-! Choose the complete dated host/group budget from the true reset and

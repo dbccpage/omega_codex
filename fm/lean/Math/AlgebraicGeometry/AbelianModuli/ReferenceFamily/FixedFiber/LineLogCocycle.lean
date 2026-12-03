@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.ConstantDerivations
-import algebraic_geometry.abelian_moduli.reference_family.family.FrameCoordinateUnits
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.ConstantDerivations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.FrameCoordinateUnits
 
 /-! # Line Log Cocycle -/
 

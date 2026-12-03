@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.CompactMeasureContinuity
-import analysis.circle_domains.modulus.ModulusFiniteMesh
+import Analysis.CircleDomains.Probability.CompactMeasureContinuity
+import Analysis.CircleDomains.Modulus.ModulusFiniteMesh
 
 namespace OAI
 

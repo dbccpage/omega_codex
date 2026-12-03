@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.OriginalADActiveRegionEmbeddedAreaModel
-import analysis.riesz_rectifiability.restart.ActiveRegionAllScaleContraction
+import Analysis.RieszRectifiability.Restart.OriginalADActiveRegionEmbeddedAreaModel
+import Analysis.RieszRectifiability.Restart.ActiveRegionAllScaleContraction
 
 namespace OAI
 

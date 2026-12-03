@@ -1,4 +1,4 @@
-import analysis.character_criterion.WeightedUnits
+import Analysis.CharacterCriterion.WeightedUnits
 
 namespace OAI
 

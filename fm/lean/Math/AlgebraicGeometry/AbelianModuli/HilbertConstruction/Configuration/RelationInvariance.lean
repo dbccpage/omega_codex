@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SaturatedCoordinateChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.CoordinateRelations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SaturatedCoordinateChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.CoordinateRelations
 
 /-! # Relation Invariance -/
 

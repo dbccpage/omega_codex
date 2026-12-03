@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CrosscapChartTransition
-import geometry.surface_immersion.geometry.NormalDefectDomain
+import Geometry.SurfaceImmersion.Whitney.CrosscapChartTransition
+import Geometry.SurfaceImmersion.Geometry.NormalDefectDomain
 
 namespace OAI
 

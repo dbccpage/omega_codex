@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.TransportedCoulombDerivative
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.TransportedCoulombDerivative
 
 namespace OAI
 

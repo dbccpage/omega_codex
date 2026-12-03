@@ -1,11 +1,11 @@
 import Mathlib
-import computability.quantum_factoring.RetainedTable
-import computability.quantum_factoring.RetainedFavorableCount
-import computability.quantum_factoring.RetainedCanonical
-import computability.quantum_factoring.RetainedComponentOrder
-import computability.quantum_factoring.RetainedTotient
-import computability.quantum_factoring.NetworkAt
-import computability.quantum_factoring.RetainedNetworkPolynomial
+import Computability.QuantumFactoring.RetainedTable
+import Computability.QuantumFactoring.RetainedFavorableCount
+import Computability.QuantumFactoring.RetainedCanonical
+import Computability.QuantumFactoring.RetainedComponentOrder
+import Computability.QuantumFactoring.RetainedTotient
+import Computability.QuantumFactoring.NetworkAt
+import Computability.QuantumFactoring.RetainedNetworkPolynomial
 
 namespace OAI
 

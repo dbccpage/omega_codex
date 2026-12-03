@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.GluedWords
+import RingTheory.DirectFiniteness.GluedWords
 
 namespace OAI
 

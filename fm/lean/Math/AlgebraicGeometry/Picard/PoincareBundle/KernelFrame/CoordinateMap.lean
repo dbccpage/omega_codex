@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.PreimageQuotient
-import algebraic_geometry.picard.poincare_bundle.MultiplicationCoordinateMap
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.PreimageQuotient
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicationCoordinateMap
 
 /-! # Coordinate Map -/
 

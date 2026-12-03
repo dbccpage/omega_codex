@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CompactnessWeightIntegrals
+import Analysis.RieszRectifiability.Limits.CompactnessWeightIntegrals
 
 namespace OAI
 

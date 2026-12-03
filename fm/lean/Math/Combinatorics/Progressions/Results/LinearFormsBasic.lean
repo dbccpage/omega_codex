@@ -1,5 +1,5 @@
 import Mathlib.Data.ZMod.Basic
-import combinatorics.progressions.fixed_density.Energy
+import Combinatorics.Progressions.FixedDensity.Energy
 
 namespace OAI
 

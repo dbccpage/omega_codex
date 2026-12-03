@@ -1,4 +1,4 @@
-import analysis.normed.function.sobolev.reflection.Coefficients
+import Analysis.Normed.Function.Sobolev.Reflection.Coefficients
 import Mathlib.Analysis.SpecificLimits.Basic
 
 /-! Finite triangular moment blocks for a smooth halfspace extension.

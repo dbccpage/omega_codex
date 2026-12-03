@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.SelectorSubrank
-import linear_algebra.spectral_books.StrassenRank
-import linear_algebra.spectral_books.RawPriceTransport
-import linear_algebra.spectral_books.site_tensor.ExtensionPower
+import LinearAlgebra.SpectralBooks.SelectorSubrank
+import LinearAlgebra.SpectralBooks.StrassenRank
+import LinearAlgebra.SpectralBooks.RawPriceTransport
+import LinearAlgebra.SpectralBooks.SiteTensor.ExtensionPower
 
 namespace OAI
 /-! # Ordinary restrictions of weighted port graphs from strict spectral comparison -/

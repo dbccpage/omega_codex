@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.CharacterBandGeometry
-import number_theory.ostmann.construction.RichGridShell
-import number_theory.ostmann.construction.TargetPrimeWords
+import NumberTheory.Ostmann.Characters.CharacterBandGeometry
+import NumberTheory.Ostmann.Construction.RichGridShell
+import NumberTheory.Ostmann.Construction.TargetPrimeWords
 
 namespace OAI
 

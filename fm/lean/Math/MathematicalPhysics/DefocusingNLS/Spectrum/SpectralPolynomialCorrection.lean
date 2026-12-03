@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPolynomialJet
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularUnweight
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPolynomialJet
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularUnweight
 
 namespace OAI
 

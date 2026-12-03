@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.LogTubeMeasure
+import Analysis.AffineBernstein.LogTubeMeasure
 
 namespace OAI
 

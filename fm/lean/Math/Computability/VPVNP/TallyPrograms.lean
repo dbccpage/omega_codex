@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeInputParametersMultiply
-import computability.vpvnp.RAMTapeInputParametersTriangle
+import Computability.VPVNP.RAMTapeInputParametersMultiply
+import Computability.VPVNP.RAMTapeInputParametersTriangle
 import Mathlib.Data.Fintype.Sum
 
 /-!

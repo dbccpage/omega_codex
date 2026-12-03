@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.forcing.NameActions
+import SetTheory.PartitionConsistency.Forcing.NameActions
 
 namespace OAI
 

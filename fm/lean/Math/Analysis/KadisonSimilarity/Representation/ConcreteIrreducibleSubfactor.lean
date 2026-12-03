@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tracial.PredualGNSSeparable
-import analysis.kadison_similarity.tracial.NormalTracialGeometry
-import analysis.factor_generation.MatrixSequence
+import Analysis.KadisonSimilarity.Tracial.PredualGNSSeparable
+import Analysis.KadisonSimilarity.Tracial.NormalTracialGeometry
+import Analysis.FactorGeneration.MatrixSequence
 
 namespace OAI
 

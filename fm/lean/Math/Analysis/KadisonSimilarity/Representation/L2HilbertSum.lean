@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.LocalizedL2Bound
+import Analysis.KadisonSimilarity.Representation.LocalizedL2Bound
 import Mathlib.Analysis.InnerProductSpace.l2Space
 
 namespace OAI

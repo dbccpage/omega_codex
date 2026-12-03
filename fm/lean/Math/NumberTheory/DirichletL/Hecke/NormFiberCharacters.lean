@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.arithmetic.NormFiberMellin
+import NumberTheory.DirichletL.Arithmetic.NormFiberMellin
 
 namespace OAI
 

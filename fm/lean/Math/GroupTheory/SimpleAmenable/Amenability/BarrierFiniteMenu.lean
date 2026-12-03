@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.random_fields.JointBitField
-import group_theory.simple_amenable.amenability.BarrierSignalSystem
-import group_theory.simple_amenable.polygon_geometry.ChartBoundaryEndpoints
+import GroupTheory.SimpleAmenable.RandomFields.JointBitField
+import GroupTheory.SimpleAmenable.Amenability.BarrierSignalSystem
+import GroupTheory.SimpleAmenable.PolygonGeometry.ChartBoundaryEndpoints
 
 namespace OAI
 

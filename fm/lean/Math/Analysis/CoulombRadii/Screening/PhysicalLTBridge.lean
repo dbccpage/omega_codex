@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.FlatBodyDensity
-import analysis.coulomb_radii.field_analysis.SpinConfigurationIntegral
-import analysis.coulomb_radii.variational.PhysicalBridge
+import Analysis.CoulombRadii.FieldAnalysis.FlatBodyDensity
+import Analysis.CoulombRadii.FieldAnalysis.SpinConfigurationIntegral
+import Analysis.CoulombRadii.Variational.PhysicalBridge
 
 namespace OAI
 

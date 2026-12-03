@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.PointResidueProjectiveDimension
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.GeometricMinimalModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.PointResidueProjectiveDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.GeometricMinimalModel
 
 /-! # Regular Parameters -/
 

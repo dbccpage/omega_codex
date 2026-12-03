@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTPositionWindowRow
-import computability.near_square_root.FixedCandidateEffectiveTask
-import computability.near_square_root.ScheduleRegisterAlignEffectiveTask
-import computability.near_square_root.ScheduleRegisterLoomDeck
+import Computability.NearSquareRoot.CRTPositionWindowRow
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.ScheduleRegisterAlignEffectiveTask
+import Computability.NearSquareRoot.ScheduleRegisterLoomDeck
 
 /-! # Fixed commands for low packing around a generated middle permutation -/
 

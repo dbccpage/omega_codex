@@ -1,6 +1,6 @@
-import geometry.rcd.metric.RescaledBallVolume
-import geometry.rcd.harmonic.HarmonicMeanValueInput
-import geometry.rcd.sobolev.PoissonGradientInput
+import Geometry.RCD.Metric.RescaledBallVolume
+import Geometry.RCD.Harmonic.HarmonicMeanValueInput
+import Geometry.RCD.Sobolev.PoissonGradientInput
 import Mathlib.Topology.Compactness.Lindelof
 
 namespace OAI

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.CommonSmoothChart
-import geometry.nodal_sets.charts.UniformInverseChartBounds
+import Geometry.NodalSets.Charts.CommonSmoothChart
+import Geometry.NodalSets.Charts.UniformInverseChartBounds
 
 namespace OAI
 

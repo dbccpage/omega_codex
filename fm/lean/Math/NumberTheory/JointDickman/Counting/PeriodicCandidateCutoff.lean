@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.EndpointCountingCutoff
-import number_theory.joint_dickman.amplification.FiniteCutoffProfiles
+import NumberTheory.JointDickman.Counting.EndpointCountingCutoff
+import NumberTheory.JointDickman.Amplification.FiniteCutoffProfiles
 
 namespace OAI
 

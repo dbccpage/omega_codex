@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterRawFrame
-import computability.border_vnp.CubeScatterSingleton
-import computability.border_vnp.RoutingISACallInversion
+import Computability.BorderVNP.CubeScatterRawFrame
+import Computability.BorderVNP.CubeScatterSingleton
+import Computability.BorderVNP.RoutingISACallInversion
 
 /-! # Write confinement for singleton scatters on arbitrary routed words -/
 

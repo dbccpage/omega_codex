@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.coxeter.PositiveBraidRel
+import Topology.ArtinGroups.Coxeter.PositiveBraidRel
 
 namespace OAI
 

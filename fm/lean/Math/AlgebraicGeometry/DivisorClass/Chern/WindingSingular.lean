@@ -1,7 +1,7 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.divisor_class.chern.SimplexLogarithms
-import algebraic_topology.cohomology.singular.Augmentation
-import algebraic_topology.cohomology.singular.RepresentativesNaturality
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.DivisorClass.Chern.SimplexLogarithms
+import AlgebraicTopology.Cohomology.Singular.Augmentation
+import AlgebraicTopology.Cohomology.Singular.RepresentativesNaturality
 
 /-! # Winding Singular -/
 

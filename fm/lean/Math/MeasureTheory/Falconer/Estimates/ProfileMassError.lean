@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ActualRegularizedClasses
-import measure_theory.falconer.radial.RadialDistanceError
+import MeasureTheory.Falconer.Estimates.ActualRegularizedClasses
+import MeasureTheory.Falconer.Radial.RadialDistanceError
 
 namespace OAI
 

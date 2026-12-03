@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.configurations.AffinePointParameters
-import algebraic_geometry.seshadri.jets.JetOpenness
+import AlgebraicGeometry.Seshadri.Configurations.AffinePointParameters
+import AlgebraicGeometry.Seshadri.Jets.JetOpenness
 
 namespace OAI
 

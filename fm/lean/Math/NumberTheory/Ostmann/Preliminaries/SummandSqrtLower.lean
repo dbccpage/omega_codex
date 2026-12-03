@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.SummandSqrtUpper
+import NumberTheory.Ostmann.Preliminaries.SummandSqrtUpper
 
 namespace OAI
 

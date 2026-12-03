@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.AnalyticSecondJetCoordinates
-import analysis.symmetric_domains.ImagPartLieReal
+import Analysis.SymmetricDomains.AnalyticSecondJetCoordinates
+import Analysis.SymmetricDomains.ImagPartLieReal
 
 namespace OAI
 

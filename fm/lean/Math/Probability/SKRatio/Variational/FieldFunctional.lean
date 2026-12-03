@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_ratio.quantization.BinStability
-import probability.sk_ratio.variational.FieldRadical
-import probability.sk_ratio.variational.ScalarVariance
+import Probability.SKRatio.Quantization.BinStability
+import Probability.SKRatio.Variational.FieldRadical
+import Probability.SKRatio.Variational.ScalarVariance
 
 namespace OAI
 

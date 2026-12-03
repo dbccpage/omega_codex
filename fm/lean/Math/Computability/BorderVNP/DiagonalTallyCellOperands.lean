@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallyMaterializeLoop
-import computability.border_vnp.DiagonalTallyRAMRecords
-import computability.border_vnp.CellSparseSemantics
+import Computability.BorderVNP.DiagonalTallyMaterializeLoop
+import Computability.BorderVNP.DiagonalTallyRAMRecords
+import Computability.BorderVNP.CellSparseSemantics
 
 /-! # Connecting actual cell reports to native tally operands
 

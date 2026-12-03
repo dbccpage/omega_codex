@@ -1,13 +1,13 @@
 import Mathlib
-import geometry.integral_fillings.charts.Quadratic
-import geometry.integral_fillings.differentiation.LocalBounds
-import geometry.integral_fillings.charts.JacobianBound
-import geometry.integral_fillings.charts.CurrentContinuity
-import geometry.integral_fillings.charts.ScalarPieces
-import geometry.integral_fillings.slicing.CycleCoarea
-import geometry.integral_fillings.slicing.GeneralCoarea
-import geometry.integral_fillings.optimality.GoodRadius
-import geometry.integral_fillings.optimality.BallBoundary
+import Geometry.IntegralFillings.Charts.Quadratic
+import Geometry.IntegralFillings.Differentiation.LocalBounds
+import Geometry.IntegralFillings.Charts.JacobianBound
+import Geometry.IntegralFillings.Charts.CurrentContinuity
+import Geometry.IntegralFillings.Charts.ScalarPieces
+import Geometry.IntegralFillings.Slicing.CycleCoarea
+import Geometry.IntegralFillings.Slicing.GeneralCoarea
+import Geometry.IntegralFillings.Optimality.GoodRadius
+import Geometry.IntegralFillings.Optimality.BallBoundary
 
 namespace OAI
 

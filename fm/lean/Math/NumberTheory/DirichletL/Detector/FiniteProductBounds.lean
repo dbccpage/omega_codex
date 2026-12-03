@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.CompensationActual
-import number_theory.dirichlet_l.PrincipalMellinGrowth
-import number_theory.dirichlet_l.PrincipalSlotEstimate
+import NumberTheory.DirichletL.Detector.CompensationActual
+import NumberTheory.DirichletL.PrincipalMellinGrowth
+import NumberTheory.DirichletL.PrincipalSlotEstimate
 
 namespace OAI
 

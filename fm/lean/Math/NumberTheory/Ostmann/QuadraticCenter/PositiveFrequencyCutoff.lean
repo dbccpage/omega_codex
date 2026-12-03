@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.FrequencySymmetry
-import number_theory.ostmann.quadratic_center.PositiveFrequency
-import number_theory.ostmann.quadratic_center.QuadraticCorrelationExpansion
+import NumberTheory.Ostmann.QuadraticCenter.FrequencySymmetry
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequency
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticCorrelationExpansion
 
 namespace OAI
 

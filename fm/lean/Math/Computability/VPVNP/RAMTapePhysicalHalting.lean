@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeSpaceNamed
+import Computability.VPVNP.RAMTapeSpaceNamed
 
 /-!
 # All-branch stopping of the literal stack interpreter

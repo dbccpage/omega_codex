@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.ChartDerivativeNeZeroTransfer
+import Geometry.SmoothYau.Smoothness.ChartDerivativeNeZeroTransfer
 
 namespace OAI
 

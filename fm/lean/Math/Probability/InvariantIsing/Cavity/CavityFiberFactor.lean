@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.OverlapPathCompact
+import Probability.InvariantIsing.Arrays.OverlapPathCompact
 
 namespace OAI
 

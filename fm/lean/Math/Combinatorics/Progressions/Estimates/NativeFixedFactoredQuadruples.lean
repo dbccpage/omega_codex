@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.NativeQuadrupleCoordinates
+import Combinatorics.Progressions.Geometry.NativeQuadrupleCoordinates
 
 namespace OAI
 

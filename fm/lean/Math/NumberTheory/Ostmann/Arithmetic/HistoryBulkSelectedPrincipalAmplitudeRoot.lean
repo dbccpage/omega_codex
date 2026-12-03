@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkResidueRootAverage
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedIntegralReplacementTests
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkResidueRootAverage
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedIntegralReplacementTests
 
 namespace OAI
 

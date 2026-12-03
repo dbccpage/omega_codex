@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.DifferentialMemSpanTranscendence
+import Analysis.SymmetricDomains.DifferentialMemSpanTranscendence
 
 namespace OAI
 

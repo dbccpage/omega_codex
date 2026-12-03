@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.FiniteCoordinateEnergy
-import number_theory.ostmann.characters.SparseTruncatedWeight
+import NumberTheory.Ostmann.Supply.FiniteCoordinateEnergy
+import NumberTheory.Ostmann.Characters.SparseTruncatedWeight
 
 namespace OAI
 

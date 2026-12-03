@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.rectangle.verification.Gaps
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Gaps
 
 
 /-!

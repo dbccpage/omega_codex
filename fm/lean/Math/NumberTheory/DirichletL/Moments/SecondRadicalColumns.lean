@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SecondRadicalFamily
+import NumberTheory.DirichletL.Moments.SecondRadicalFamily
 
 namespace OAI
 

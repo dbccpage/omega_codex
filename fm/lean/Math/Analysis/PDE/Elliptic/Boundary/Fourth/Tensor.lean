@@ -1,5 +1,5 @@
-import analysis.pde.nonlinear.HolderComponents
-import analysis.normed.function.holder.banach.Construct
+import Analysis.PDE.Nonlinear.HolderComponents
+import Analysis.Normed.Function.Holder.Banach.Construct
 
 open Set
 open scoped BoundedContinuousFunction

@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorDiagonalMinimum
-import probability.invariant_ising.arrays.TensorObservableAverageLaw
-import probability.invariant_ising.arrays.PerturbationMinimumRates
+import Probability.InvariantIsing.Arrays.TensorDiagonalMinimum
+import Probability.InvariantIsing.Arrays.TensorObservableAverageLaw
+import Probability.InvariantIsing.Arrays.PerturbationMinimumRates
 
 namespace OAI
 

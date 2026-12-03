@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.CompactContinuousImageModulus
-import analysis.circle_domains.probability.PositiveMassCompactLocalization
+import Analysis.CircleDomains.Modulus.CompactContinuousImageModulus
+import Analysis.CircleDomains.Probability.PositiveMassCompactLocalization
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 namespace OAI

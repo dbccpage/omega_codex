@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.TwistResidueCoordinates
-import algebraic_geometry.sheaf_cohomology.projective.LaurentZeroNegative
-import algebraic_geometry.sheaf_cohomology.projective.NegativeLaurentVanishing
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.TwistResidueCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentZeroNegative
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeLaurentVanishing
 
 /-! # Negative Twist Vanishing -/
 

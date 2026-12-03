@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.NonpositiveProjectiveResolution
+import NumberTheory.PadicHodge.IntegralComparison.NonpositiveProjectiveResolution
 import Mathlib.Algebra.Homology.Embedding.ExtendHomotopy
 import Mathlib.Algebra.Homology.HomotopyCategory.MappingCone
 

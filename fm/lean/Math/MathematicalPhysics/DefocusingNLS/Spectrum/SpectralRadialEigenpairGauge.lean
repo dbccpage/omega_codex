@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialGaugeCalculus
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicEigenmode
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialGaugeCalculus
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicEigenmode
 import Mathlib.Analysis.Calculus.Deriv.Star
 
 namespace OAI

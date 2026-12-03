@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.PairPicardBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.PairPicardBaseChange
 
 /-! # Pair Poincare Class -/
 

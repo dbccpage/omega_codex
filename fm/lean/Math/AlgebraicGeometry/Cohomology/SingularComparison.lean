@@ -14,13 +14,13 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_geometry.complex_point.BasicNe
-import algebraic_topology.singular.SheafCochainAt
+import AlgebraicGeometry.ComplexPoint.BasicNe
+import AlgebraicTopology.Singular.SheafCochainAt
 import Mathlib.Algebra.Homology.Embedding.CochainComplex
 import Mathlib.Algebra.Homology.Embedding.Extend
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
-import category_theory.concrete_category.Notation
-import algebraic_geometry.complex_point.Manifold
+import CategoryTheory.ConcreteCategory.Notation
+import AlgebraicGeometry.ComplexPoint.Manifold
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 
 /-! # Singular Comparison -/

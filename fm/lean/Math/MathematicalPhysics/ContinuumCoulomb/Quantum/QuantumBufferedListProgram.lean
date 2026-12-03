@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpacedListProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumWalkErasureProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpacedListProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumWalkErasureProgram
 
 namespace OAI
 

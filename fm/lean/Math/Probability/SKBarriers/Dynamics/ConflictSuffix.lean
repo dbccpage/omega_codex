@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.locking.SignedLocking
-import probability.sk_barriers.locking.OverlapPacking
-import probability.sk_barriers.dynamics.ProtectedBlock
+import Probability.SKBarriers.Locking.SignedLocking
+import Probability.SKBarriers.Locking.OverlapPacking
+import Probability.SKBarriers.Dynamics.ProtectedBlock
 
 namespace OAI
 

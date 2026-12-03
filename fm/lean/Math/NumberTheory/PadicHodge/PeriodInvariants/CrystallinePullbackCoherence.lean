@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.CrystallineSheafCoherence
-import number_theory.padic_hodge.period_invariants.CrystallinePullback
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallineSheafCoherence
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallinePullback
 
 /-! # Crystalline Pullback Coherence -/
 

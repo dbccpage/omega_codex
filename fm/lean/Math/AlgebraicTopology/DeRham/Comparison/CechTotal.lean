@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.CechColumns
-import algebraic_topology.de_rham.comparison.CechTotalFunctor
-import algebraic_topology.de_rham.comparison.DoubleComplexMap
+import AlgebraicTopology.DeRham.Comparison.CechColumns
+import AlgebraicTopology.DeRham.Comparison.CechTotalFunctor
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexMap
 
 /-! # Cech Total -/
 

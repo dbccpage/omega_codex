@@ -1,5 +1,5 @@
 import Mathlib.CategoryTheory.Abelian.Monomorphisms
-import algebraic_geometry.hodge_conjecture.MainSolution
+import AlgebraicGeometry.HodgeConjecture.MainSolution
 
 /-! # Main Submission -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisterTypes
-import hierarchy.DescentOriginalPaddedNodes
-import hierarchy.DescentDatedPriorOperand
+import Hierarchy.DescentRegisterTypes
+import Hierarchy.DescentOriginalPaddedNodes
+import Hierarchy.DescentDatedPriorOperand
 
 namespace OAI
 /-! # The physical bounds and row shape of an archived register -/

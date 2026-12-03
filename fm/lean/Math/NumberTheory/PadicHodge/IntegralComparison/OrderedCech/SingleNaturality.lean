@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.CechSingle
-import number_theory.padic_hodge.integral_comparison.single.RowTotalNaturality
-import number_theory.padic_hodge.integral_comparison.cech.ConcentrationNaturality
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.CechSingle
+import NumberTheory.PadicHodge.IntegralComparison.Single.RowTotalNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ConcentrationNaturality
 
 /-! # Single Naturality -/
 

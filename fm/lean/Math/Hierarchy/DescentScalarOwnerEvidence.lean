@@ -1,7 +1,7 @@
-import hierarchy.DescentScalarVenueEvidence
-import hierarchy.DescentScalarActorPublisher
-import hierarchy.DescentPackedParentIncidence
-import hierarchy.DescentPackedMatchPrepareIssued
+import Hierarchy.DescentScalarVenueEvidence
+import Hierarchy.DescentScalarActorPublisher
+import Hierarchy.DescentPackedParentIncidence
+import Hierarchy.DescentPackedMatchPrepareIssued
 
 namespace OAI
 /-! # A source ticket decoded from its actual mask and its two owner arrays -/

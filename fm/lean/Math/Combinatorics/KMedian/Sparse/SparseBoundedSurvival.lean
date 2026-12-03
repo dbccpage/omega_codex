@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseHistories
+import Combinatorics.KMedian.Sparse.SparseHistories
 
 namespace OAI
 

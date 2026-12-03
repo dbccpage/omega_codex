@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedEnormousProfiles
-import combinatorics.progressions.estimates.ComplexTestScaling
+import Combinatorics.Progressions.Estimates.AllocatedEnormousProfiles
+import Combinatorics.Progressions.Estimates.ComplexTestScaling
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeRoutePinnedSchedule
-import computability.border_vnp.CubeRouteCommonDemands
-import computability.border_vnp.CubeRouteCommonOwners
+import Computability.BorderVNP.CubeRoutePinnedSchedule
+import Computability.BorderVNP.CubeRouteCommonDemands
+import Computability.BorderVNP.CubeRouteCommonOwners
 
 /-! # Identifying native writer receipts across the physical teams -/
 

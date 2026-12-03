@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.A5ForwardIndex
+import Computability.DirectedFeedback.Games.A5ForwardIndex
 
 namespace OAI
 

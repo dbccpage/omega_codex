@@ -1,5 +1,5 @@
-import geometry.einstein_four.OrientationCoverSmoothLift
-import geometry.einstein_four.OrientationCoverDistanceDown
+import Geometry.EinsteinFour.OrientationCoverSmoothLift
+import Geometry.EinsteinFour.OrientationCoverDistanceDown
 import Mathlib.Topology.Homotopy.Lifting
 
 namespace OAI

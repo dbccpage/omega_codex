@@ -1,4 +1,4 @@
-import probability.radial_transition.CellStability
+import Probability.RadialTransition.CellStability
 
 namespace OAI
 

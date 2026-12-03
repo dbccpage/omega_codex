@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanFactorHeight
-import group_theory.polycyclic_recognition.geometry.GradedHeight
-import group_theory.polycyclic_recognition.analysis.RescaledProfiles
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorHeight
+import GroupTheory.PolycyclicRecognition.Geometry.GradedHeight
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledProfiles
 
 namespace OAI
 

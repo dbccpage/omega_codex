@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.LoopDensityLinear
+import Geometry.SurfaceImmersion.Primitive.LoopDensityLinear
 
 namespace OAI
 

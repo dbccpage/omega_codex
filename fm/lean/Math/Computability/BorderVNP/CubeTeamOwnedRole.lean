@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTeamOwnedSelectorRows
-import computability.border_vnp.CubeTeamOwnedGroups
-import computability.border_vnp.CubeISALocalRowChecked
+import Computability.BorderVNP.CubeTeamOwnedSelectorRows
+import Computability.BorderVNP.CubeTeamOwnedGroups
+import Computability.BorderVNP.CubeISALocalRowChecked
 
 /-! # Executing and verifying one actual strict endpoint role -/
 

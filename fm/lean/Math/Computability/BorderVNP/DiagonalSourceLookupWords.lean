@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSignedReferenceFrame
-import computability.border_vnp.DiagonalNativeBootPinStart
-import computability.border_vnp.CubeRouteProfileInputs
-import computability.border_vnp.FiniteEvaluatorSignedLookupWriter
+import Computability.BorderVNP.DiagonalSignedReferenceFrame
+import Computability.BorderVNP.DiagonalNativeBootPinStart
+import Computability.BorderVNP.CubeRouteProfileInputs
+import Computability.BorderVNP.FiniteEvaluatorSignedLookupWriter
 
 /-! # Signed table pointers on the actual reference-writer source -/
 

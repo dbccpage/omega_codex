@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.fourth.ComposeTensor
-import analysis.pde.elliptic.boundary.InverseThirdHolder
+import Analysis.PDE.Elliptic.Boundary.Fourth.ComposeTensor
+import Analysis.PDE.Elliptic.Boundary.InverseThirdHolder
 
 noncomputable section
 open Set

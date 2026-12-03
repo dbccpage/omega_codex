@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.PicardFunctions
-import algebraic_geometry.pel_moduli.integral_model.NormalizedPicardLocal
-import algebraic_geometry.pel_moduli.integral_model.CechHomCompatibility
-import algebraic_geometry.pel_moduli.integral_model.picard.ProductPullbacks
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.PicardFunctions
+import AlgebraicGeometry.PELModuli.IntegralModel.NormalizedPicardLocal
+import AlgebraicGeometry.PELModuli.IntegralModel.CechHomCompatibility
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.ProductPullbacks
 
 /-! # Normalized Picard Overlap -/
 

@@ -1,5 +1,5 @@
-import algebra.depth_five.BetaRefinements
-import algebra.depth_five.RunWeights
+import Algebra.DepthFive.BetaRefinements
+import Algebra.DepthFive.RunWeights
 
 namespace OAI
 

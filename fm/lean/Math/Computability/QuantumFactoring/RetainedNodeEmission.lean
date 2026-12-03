@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.DescendingPrefixAutomatic
-import computability.quantum_factoring.RetainedSplitFilterEmission
+import Computability.QuantumFactoring.DescendingPrefixAutomatic
+import Computability.QuantumFactoring.RetainedSplitFilterEmission
 
 namespace OAI
 

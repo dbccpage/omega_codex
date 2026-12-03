@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.FiberPoint
+import Geometry.CubicTorus.Regularity.FiberPoint
 
 namespace OAI
 

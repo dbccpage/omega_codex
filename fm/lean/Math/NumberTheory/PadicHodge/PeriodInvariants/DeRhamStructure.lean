@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.AdicSeparation
+import NumberTheory.PadicHodge.PeriodInvariants.AdicSeparation
 
 /-! # De Rham Structure -/
 

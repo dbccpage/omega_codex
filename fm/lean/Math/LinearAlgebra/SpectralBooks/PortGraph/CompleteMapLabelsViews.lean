@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.CompleteMapLabelsEncoding
+import LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsEncoding
 
 /-! # Uniform type and edge tables for port-walk certificates
 

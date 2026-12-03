@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.SupportedFormalImmersion
-import geometry.surface_immersion.atlas.CoordinateRegularReplacement
+import Geometry.SurfaceImmersion.Whitney.SupportedFormalImmersion
+import Geometry.SurfaceImmersion.Atlas.CoordinateRegularReplacement
 
 namespace OAI
 

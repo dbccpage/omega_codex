@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.HighShellNormalization
-import measure_theory.falconer.shells.ShellMultipliers
+import MeasureTheory.Falconer.Shells.HighShellNormalization
+import MeasureTheory.Falconer.Shells.ShellMultipliers
 
 namespace OAI
 

@@ -20,8 +20,8 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import computability.unique_games.inverse.KMSAffineRestrictionComplementLemmas
-import computability.unique_games.inverse.KMSAnalyticHybridCoordinatesConditions
+import Computability.UniqueGames.Inverse.KMSAffineRestrictionComplementLemmas
+import Computability.UniqueGames.Inverse.KMSAnalyticHybridCoordinatesConditions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.GlobalMixedDerivative
-import representation_theory.theta.geometric.AntiholomorphicClosedRepresentative
+import AlgebraicGeometry.DivisorClass.Chern.GlobalMixedDerivative
+import RepresentationTheory.Theta.Geometric.AntiholomorphicClosedRepresentative
 
 /-! # Scalar Potential -/
 

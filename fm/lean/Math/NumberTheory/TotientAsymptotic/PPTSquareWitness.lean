@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PPTTotientSquare
-import number_theory.totient_asymptotic.LargeSquareCount
+import NumberTheory.TotientAsymptotic.PPTTotientSquare
+import NumberTheory.TotientAsymptotic.LargeSquareCount
 
 namespace OAI
 

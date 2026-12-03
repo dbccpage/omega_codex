@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.parabolic.VarianceTilted
+import Probability.SKSupport.Parabolic.VarianceTilted
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.TrialExecution
+import Optimization.LinearProgramming.PriceGame.TrialExecution
 
 /-! Decomposing a public execution recovers each recursive computation at the actual
 weights and each designated feedback query at the actual returned child price. -/

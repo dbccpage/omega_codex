@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.DyadicGrid
+import Analysis.FreeWords.DyadicGrid
 
 namespace OAI
 

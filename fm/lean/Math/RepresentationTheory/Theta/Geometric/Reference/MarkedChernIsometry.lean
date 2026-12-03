@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.reference.PoincareDetection
-import representation_theory.theta.geometric.reference.PELFamily
-import algebraic_geometry.abelian_moduli.reference_family.dual.PoincareIso
-import algebraic_geometry.abelian_scheme.tate_comparison.PELModuli
+import RepresentationTheory.Theta.Geometric.Reference.PoincareDetection
+import RepresentationTheory.Theta.Geometric.Reference.PELFamily
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.PoincareIso
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELModuli
 
 /-! # Marked Chern Isometry -/
 

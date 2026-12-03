@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CorrugationLeadingVector
+import Geometry.NodalSets.Elliptic.CorrugationLeadingVector
 
 namespace OAI
 

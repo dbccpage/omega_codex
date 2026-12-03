@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalSourceReindexBackground
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalSourceReindexBackground
 
 namespace OAI
 

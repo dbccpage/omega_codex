@@ -1,6 +1,6 @@
-import analysis.modular_theory.RightTranslation
-import analysis.modular_recovery.TomitaResolvent
-import analysis.operator_algebra.FiniteHilbertCompression
+import Analysis.ModularTheory.RightTranslation
+import Analysis.ModularRecovery.TomitaResolvent
+import Analysis.OperatorAlgebra.FiniteHilbertCompression
 
 namespace OAI
 

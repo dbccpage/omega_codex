@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProxyRegisterBits
-import optimization.linear_programming.compression.ProxyRelocation
+import Optimization.LinearProgramming.Compression.ProxyRegisterBits
+import Optimization.LinearProgramming.Compression.ProxyRelocation
 
 /-! Transfer a bound for a small scalar bank to a caller with arbitrarily large cached
 scalars. Indirect stores may target any scalar. Only the sources of reads are restricted. -/

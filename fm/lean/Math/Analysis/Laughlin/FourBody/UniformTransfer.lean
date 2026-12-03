@@ -1,8 +1,8 @@
-import analysis.laughlin.asymptotics.LimitFourLocalSum
-import analysis.laughlin.four_body.LimitPositive
-import analysis.laughlin.four_body.TransferCoefficients
-import analysis.laughlin.operators.TruncatedFourCopy
-import analysis.laughlin.operators.TruncatedPairReturn
+import Analysis.Laughlin.Asymptotics.LimitFourLocalSum
+import Analysis.Laughlin.FourBody.LimitPositive
+import Analysis.Laughlin.FourBody.TransferCoefficients
+import Analysis.Laughlin.Operators.TruncatedFourCopy
+import Analysis.Laughlin.Operators.TruncatedPairReturn
 
 namespace OAI
 

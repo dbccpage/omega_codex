@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicIndexedGraphs
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicIndexedGraphs
 
 /-! # Comparison Indexed Graphs -/
 

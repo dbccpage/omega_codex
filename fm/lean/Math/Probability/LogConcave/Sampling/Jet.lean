@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.analysis.PoincareVectorVariance
-import probability.log_concave.jet_estimates.ArrayMatrix
+import Probability.LogConcave.Analysis.PoincareVectorVariance
+import Probability.LogConcave.JetEstimates.ArrayMatrix
 
 namespace OAI
 

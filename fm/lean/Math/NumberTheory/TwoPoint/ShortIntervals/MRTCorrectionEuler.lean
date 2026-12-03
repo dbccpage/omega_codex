@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTMultiplicativeReduction
+import NumberTheory.TwoPoint.ShortIntervals.MRTMultiplicativeReduction
 import Mathlib.NumberTheory.EulerProduct.Basic
 import Mathlib.Analysis.PSeries
 import Mathlib.Topology.Algebra.InfiniteSum.Real

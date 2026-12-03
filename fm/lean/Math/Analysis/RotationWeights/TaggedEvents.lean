@@ -1,4 +1,4 @@
-import analysis.rotation_weights.ActualDigits
+import Analysis.RotationWeights.ActualDigits
 
 namespace OAI
 

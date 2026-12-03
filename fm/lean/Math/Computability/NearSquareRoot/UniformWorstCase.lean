@@ -1,6 +1,6 @@
-import computability.near_square_root.Specification
-import computability.near_square_root.Asymptotic
-import computability.near_square_root.VisitedCells
+import Computability.NearSquareRoot.Specification
+import Computability.NearSquareRoot.Asymptotic
+import Computability.NearSquareRoot.VisitedCells
 
 /-! # Literal worst-case formulation of the uniform multiplication theorem
 

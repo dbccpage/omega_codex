@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.FiniteBallBounds
+import MeasureTheory.Falconer.Incidence.FiniteBallBounds
 import Mathlib.Combinatorics.Pigeonhole
 import Mathlib.Data.Nat.Log
 

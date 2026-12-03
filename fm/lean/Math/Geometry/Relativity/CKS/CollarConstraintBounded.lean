@@ -1,6 +1,6 @@
-import geometry.relativity.cks.CollarMomentumBounded
-import geometry.relativity.cks.CollarRatioBounded
-import geometry.relativity.cks.CollarConeErrors
+import Geometry.Relativity.CKS.CollarMomentumBounded
+import Geometry.Relativity.CKS.CollarRatioBounded
+import Geometry.Relativity.CKS.CollarConeErrors
 
 namespace OAI
 

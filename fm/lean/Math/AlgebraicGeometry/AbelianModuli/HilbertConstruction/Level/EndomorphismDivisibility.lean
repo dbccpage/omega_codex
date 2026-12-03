@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.GroupDivision
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.TorsionDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.GroupDivision
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.TorsionDetection
 
 /-! # Endomorphism Divisibility -/
 

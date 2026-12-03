@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedPhaseTrial
-import combinatorics.contingency_tables.machines.FinitePlainLift
+import Combinatorics.ContingencyTables.Rooted.RootedPhaseTrial
+import Combinatorics.ContingencyTables.Machines.FinitePlainLift
 
 namespace OAI
 

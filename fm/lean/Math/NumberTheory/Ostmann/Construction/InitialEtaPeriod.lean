@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.InitialEtaCoordinates
-import number_theory.ostmann.construction.InitialEtaPrior
-import number_theory.ostmann.construction.InitialNominalGeometry
-import number_theory.ostmann.construction.SelectedSourceSupport
+import NumberTheory.Ostmann.Construction.InitialEtaCoordinates
+import NumberTheory.Ostmann.Construction.InitialEtaPrior
+import NumberTheory.Ostmann.Construction.InitialNominalGeometry
+import NumberTheory.Ostmann.Construction.SelectedSourceSupport
 
 namespace OAI
 

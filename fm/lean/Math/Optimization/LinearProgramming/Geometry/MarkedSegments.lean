@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.MarkedRun
+import Optimization.LinearProgramming.Geometry.MarkedRun
 
 /-! Composition of per-query ABI certificates through relocatable arithmetic-oracle code. -/
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RealGaussianCovariance
-import representation_theory.weil.local.RealStandardBareKernel
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RealGaussianCovariance
+import RepresentationTheory.Weil.Local.RealStandardBareKernel
 
 /-! # Metaplectic Gaussian Coefficient -/
 

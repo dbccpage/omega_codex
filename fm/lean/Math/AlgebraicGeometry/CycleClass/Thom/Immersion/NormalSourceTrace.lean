@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.cycle_class.thom.NormalizedLocalTrace
-import algebraic_geometry.hodge_conjecture.degree_two.SourceCompactGysin
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.NormalizedLocalTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SourceCompactGysin
 
 /-! # Normal Source Trace -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalCohortRun
+import Hierarchy.DescentTerminalCohortRun
 
 namespace OAI
 /-! # The stable cohort census preserves memory on both sides of its allocated tables -/

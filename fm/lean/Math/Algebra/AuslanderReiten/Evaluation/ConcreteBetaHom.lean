@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.evaluation.TensorBeta
-import algebra.auslander_reiten.cones.ConcreteTwoConeEvaluation
-import algebra.auslander_reiten.duality.FiniteStableResolutionIso
+import Algebra.AuslanderReiten.Evaluation.TensorBeta
+import Algebra.AuslanderReiten.Cones.ConcreteTwoConeEvaluation
+import Algebra.AuslanderReiten.Duality.FiniteStableResolutionIso
 
 namespace OAI
 

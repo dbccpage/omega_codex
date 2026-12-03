@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.local.MeasureLocalLemma
-import combinatorics.balanced_ryser.probability.SlotEdges
-import combinatorics.balanced_ryser.probability.SlotProbability2
+import Combinatorics.BalancedRyser.Local.MeasureLocalLemma
+import Combinatorics.BalancedRyser.Probability.SlotEdges
+import Combinatorics.BalancedRyser.Probability.SlotProbability2
 
 namespace OAI
 

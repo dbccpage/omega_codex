@@ -1,5 +1,5 @@
-import representation_theory.weil.local.RealOscillator
-import representation_theory.weil.local.SiegelGaussian
+import RepresentationTheory.Weil.Local.RealOscillator
+import RepresentationTheory.Weil.Local.SiegelGaussian
 
 /-! # Real Generators -/
 

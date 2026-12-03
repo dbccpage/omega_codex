@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.DataTheta
-import representation_theory.theta.PoissonAutomorphyNormalizationData
+import RepresentationTheory.Theta.Adelic.DataTheta
+import RepresentationTheory.Theta.PoissonAutomorphyNormalizationData
 
 /-! # Bilinear Coordinates -/
 

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.UniformExteriorVector
-import number_theory.arithmetic_groups.lattices.finite.UniformExteriorLine
+import NumberTheory.ArithmeticGroups.Lattices.UniformExteriorVector
+import NumberTheory.ArithmeticGroups.Lattices.Finite.UniformExteriorLine
 
 /-! # Polynomial -/
 

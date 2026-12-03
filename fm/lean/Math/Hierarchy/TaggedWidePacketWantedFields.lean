@@ -1,5 +1,5 @@
-import hierarchy.ProbeSignedWantedRelease
-import hierarchy.TaggedWidePacketMenuControls
+import Hierarchy.ProbeSignedWantedRelease
+import Hierarchy.TaggedWidePacketMenuControls
 
 namespace OAI
 /-! # Native pre-release widths for the elected atom of the original fixed packet menu -/

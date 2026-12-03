@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPackMotionMean
+import Computability.BorderVNP.ShortenPackMotionMean
 import Mathlib.MeasureTheory.Measure.Real
 
 /-!

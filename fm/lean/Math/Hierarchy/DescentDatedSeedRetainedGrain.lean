@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedSeedCompleteCode
-import hierarchy.DescentDatedSeedWideGrain
-import hierarchy.DescentWideSeedTokenInput
+import Hierarchy.DescentDatedSeedCompleteCode
+import Hierarchy.DescentDatedSeedWideGrain
+import Hierarchy.DescentWideSeedTokenInput
 
 namespace OAI
 /-! # Original profile grains after the complete native seed loader -/

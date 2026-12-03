@@ -1,4 +1,4 @@
-import hierarchy.DescentSelectorWordBudget
+import Hierarchy.DescentSelectorWordBudget
 
 namespace OAI
 /-! The public layout and word volume of the original five selector passes. -/

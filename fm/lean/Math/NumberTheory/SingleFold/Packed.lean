@@ -1,4 +1,4 @@
-import number_theory.single_fold.Binary
+import NumberTheory.SingleFold.Binary
 
 namespace OAI
 

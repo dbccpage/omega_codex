@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.PairPushFilterFamilies
-import set_theory.partition_principle.geometry.SeparationTileCodes
+import SetTheory.PartitionPrinciple.Definability.PairPushFilterFamilies
+import SetTheory.PartitionPrinciple.Geometry.SeparationTileCodes
 
 namespace OAI
 

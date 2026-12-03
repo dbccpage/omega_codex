@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedColonyRun
-import hierarchy.DescentColonyCandidateHardware
+import Hierarchy.DescentPackedColonyRun
+import Hierarchy.DescentColonyCandidateHardware
 
 namespace OAI
 /-! # Running every packed multiplier trial and retaining all candidate panels -/

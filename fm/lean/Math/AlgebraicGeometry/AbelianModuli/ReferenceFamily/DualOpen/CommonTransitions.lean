@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.OpenChart
-import algebraic_geometry.abelian_moduli.reference_family.SelectedDualAffineProducts
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.OpenProductRestriction
-import algebraic_geometry.abelian_moduli.reference_family.normalized_product.Transitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.OpenChart
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SelectedDualAffineProducts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.OpenProductRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedProduct.Transitions
 
 /-! # Common Transitions -/
 

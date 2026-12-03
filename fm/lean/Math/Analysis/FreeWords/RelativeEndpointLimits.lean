@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.MatrixLeftEndpoint
-import analysis.free_words.RelativeEndpointLimitsDefinitions
+import Analysis.FreeWords.MatrixLeftEndpoint
+import Analysis.FreeWords.RelativeEndpointLimitsDefinitions
 
 namespace OAI
 

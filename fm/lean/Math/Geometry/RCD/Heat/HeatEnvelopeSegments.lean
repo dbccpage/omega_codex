@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatEnvelope
-import geometry.rcd.heat.CompactHeatScalingCoupling
-import geometry.rcd.harmonic.DualSegmentEnvelope
+import Geometry.RCD.Heat.CompactHeatEnvelope
+import Geometry.RCD.Heat.CompactHeatScalingCoupling
+import Geometry.RCD.Harmonic.DualSegmentEnvelope
 
 namespace OAI
 

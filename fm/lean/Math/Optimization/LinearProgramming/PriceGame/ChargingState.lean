@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ChargingDeep
-import optimization.linear_programming.price_game.ChargingSkeleton
+import Optimization.LinearProgramming.PriceGame.ChargingDeep
+import Optimization.LinearProgramming.PriceGame.ChargingSkeleton
 
 /-! # The failed-node induction step on an actual finite price-game state -/
 namespace OAI

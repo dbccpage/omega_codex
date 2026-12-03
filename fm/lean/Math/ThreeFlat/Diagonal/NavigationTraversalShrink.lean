@@ -1,4 +1,4 @@
-import three_flat.diagonal.NavigationTraversalCore
+import ThreeFlat.Diagonal.NavigationTraversalCore
 
 namespace OAI
 namespace ThreeFlat.Diagonal.NavigationPass

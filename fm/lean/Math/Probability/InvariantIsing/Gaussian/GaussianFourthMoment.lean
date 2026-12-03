@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.GaussianCoordinateNorm
-import probability.ising_perceptron.GaussianIntegration
+import Probability.InvariantIsing.Gaussian.GaussianCoordinateNorm
+import Probability.IsingPerceptron.GaussianIntegration
 
 namespace OAI
 

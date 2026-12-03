@@ -1,6 +1,6 @@
-import probability.sle.geometry.StoppedBoundaryMeasurability
-import probability.sle.geometry.RandomRestartEvents
-import probability.sle.geometry.GeometricTubeSupport
+import Probability.SLE.Geometry.StoppedBoundaryMeasurability
+import Probability.SLE.Geometry.RandomRestartEvents
+import Probability.SLE.Geometry.GeometricTubeSupport
 
 namespace OAI
 

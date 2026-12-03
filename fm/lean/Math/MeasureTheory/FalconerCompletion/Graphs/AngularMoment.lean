@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.GraphChildSquare
-import measure_theory.falconer_completion.graphs.ProfileChildCard
-import measure_theory.falconer_completion.sphere.SphereShift
+import MeasureTheory.FalconerCompletion.Graphs.GraphChildSquare
+import MeasureTheory.FalconerCompletion.Graphs.ProfileChildCard
+import MeasureTheory.FalconerCompletion.Sphere.SphereShift
 
 namespace OAI
 

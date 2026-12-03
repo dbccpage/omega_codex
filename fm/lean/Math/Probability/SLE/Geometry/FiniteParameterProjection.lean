@@ -1,4 +1,4 @@
-import probability.sle.geometry.ContinuousRangeCompletion
+import Probability.SLE.Geometry.ContinuousRangeCompletion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointCoordinateProjectiveAction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointCoordinateProjectiveAction
 
 /-! # Projective Transport -/
 

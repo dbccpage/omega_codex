@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.execution.VariableRetention
-import combinatorics.sharp_ramsey.selection.HistoryLaw
+import Combinatorics.SharpRamsey.Execution.VariableRetention
+import Combinatorics.SharpRamsey.Selection.HistoryLaw
 
 namespace OAI
 

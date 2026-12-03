@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.PicardPullbackId
+import AlgebraicGeometry.Quotients.FiniteDescent.PicardPullbackId
 
 /-! # Picard Normalization Eq -/
 

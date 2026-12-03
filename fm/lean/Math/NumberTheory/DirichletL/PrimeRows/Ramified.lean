@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.prime_rows.Ideal
-import number_theory.dirichlet_l.detector.HighRowsRamified
-import number_theory.dirichlet_l.hecke.DeletionBounds
+import NumberTheory.DirichletL.PrimeRows.Ideal
+import NumberTheory.DirichletL.Detector.HighRowsRamified
+import NumberTheory.DirichletL.Hecke.DeletionBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.RecursiveRecovery
-import optimization.linear_programming.price_game.ControlExchanges
+import Optimization.LinearProgramming.PriceGame.RecursiveRecovery
+import Optimization.LinearProgramming.PriceGame.ControlExchanges
 
 /-! The exact first-order dispatch specification uses the same campaign, costs, and anchor
 as the source proof. The bound here charges designated exchanges. The compiled stack step

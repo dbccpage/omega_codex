@@ -1,5 +1,5 @@
-import analysis.finite_factor.biased_pairs.PrefixDomination
-import analysis.finite_factor.crossed_product.UncappedPairIdentity
+import Analysis.FiniteFactor.BiasedPairs.PrefixDomination
+import Analysis.FiniteFactor.CrossedProduct.UncappedPairIdentity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentCodimensionOneModel
-import group_theory.polycyclic_recognition.geometry.AbelianLieModel
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentCodimensionOneModel
+import GroupTheory.PolycyclicRecognition.Geometry.AbelianLieModel
 
 namespace OAI
 

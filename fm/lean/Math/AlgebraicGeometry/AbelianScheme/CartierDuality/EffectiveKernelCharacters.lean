@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.OrdinaryGlobalLineDescent
-import algebraic_geometry.abelian_scheme.cartier_duality.KernelScalarRecovery
-import algebraic_geometry.abelian_scheme.cartier_duality.LineRecoveryUniqueness
+import AlgebraicGeometry.AbelianScheme.CartierDuality.OrdinaryGlobalLineDescent
+import AlgebraicGeometry.AbelianScheme.CartierDuality.KernelScalarRecovery
+import AlgebraicGeometry.AbelianScheme.CartierDuality.LineRecoveryUniqueness
 
 /-! # Effective Kernel Characters -/
 

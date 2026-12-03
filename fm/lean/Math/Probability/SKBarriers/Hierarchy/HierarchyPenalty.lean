@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.calculus.HessianConvexity
-import probability.sk_barriers.spin_glass.FinitePartition
-import probability.sk_barriers.gaussian.GaussianZeroMass
-import probability.sk_barriers.scalar.RegularAlgebra
+import Probability.SKBarriers.Calculus.HessianConvexity
+import Probability.SKBarriers.SpinGlass.FinitePartition
+import Probability.SKBarriers.Gaussian.GaussianZeroMass
+import Probability.SKBarriers.Scalar.RegularAlgebra
 
 namespace OAI
 

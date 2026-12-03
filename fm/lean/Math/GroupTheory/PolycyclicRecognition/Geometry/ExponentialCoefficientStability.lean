@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.WordCoefficientAgreement
-import group_theory.polycyclic_recognition.geometry.ExponentialProductCoefficients
+import GroupTheory.PolycyclicRecognition.Algebra.WordCoefficientAgreement
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialProductCoefficients
 
 namespace OAI
 

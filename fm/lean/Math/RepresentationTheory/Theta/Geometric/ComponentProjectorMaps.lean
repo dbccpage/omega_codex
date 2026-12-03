@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.Geometry
-import algebraic_geometry.pel_moduli.integral_model.Components
+import RepresentationTheory.Theta.Geometric.Geometry
+import AlgebraicGeometry.PELModuli.IntegralModel.Components
 
 /-! # Component Projector Maps -/
 

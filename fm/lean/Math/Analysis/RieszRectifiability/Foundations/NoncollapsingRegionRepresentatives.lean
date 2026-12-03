@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.RegionRepresentativeGeometry
-import analysis.riesz_rectifiability.projections.NoncollapsingPlaneProjection
+import Analysis.RieszRectifiability.Foundations.RegionRepresentativeGeometry
+import Analysis.RieszRectifiability.Projections.NoncollapsingPlaneProjection
 
 namespace OAI
 

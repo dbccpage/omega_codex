@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.nilpotent.Grid
-import geometry.ruled_covering.Main
+import Geometry.CylinderCovering.Nilpotent.Grid
+import Geometry.RuledCovering.Main
 
 namespace OAI
 

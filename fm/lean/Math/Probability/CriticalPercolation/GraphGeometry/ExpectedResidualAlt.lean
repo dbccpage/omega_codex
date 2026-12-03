@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.clusters.ExpectedCluster
-import probability.critical_percolation.clusters.ComponentSelf
-import probability.critical_percolation.product_measure.Distribution
+import Probability.CriticalPercolation.Clusters.ExpectedCluster
+import Probability.CriticalPercolation.Clusters.ComponentSelf
+import Probability.CriticalPercolation.ProductMeasure.Distribution
 
 namespace OAI
 

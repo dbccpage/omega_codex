@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.GraphRowApproximation
+import Analysis.KadisonKastler.GraphRowApproximation
 
 namespace OAI
 

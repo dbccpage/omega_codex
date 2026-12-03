@@ -1,5 +1,5 @@
-import analysis.laughlin.spin.Disjoint
-import analysis.laughlin.spin.Sandwich
+import Analysis.Laughlin.Spin.Disjoint
+import Analysis.Laughlin.Spin.Sandwich
 
 namespace OAI
 

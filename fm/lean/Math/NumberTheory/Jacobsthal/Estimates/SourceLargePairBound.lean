@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.sieve.OriginalPairSieve
+import NumberTheory.Jacobsthal.Sieve.OriginalPairSieve
 
 namespace OAI
 

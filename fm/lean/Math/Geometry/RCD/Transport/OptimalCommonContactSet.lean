@@ -1,4 +1,4 @@
-import geometry.rcd.transport.OptimalLengthLocalization
+import Geometry.RCD.Transport.OptimalLengthLocalization
 
 namespace OAI
 

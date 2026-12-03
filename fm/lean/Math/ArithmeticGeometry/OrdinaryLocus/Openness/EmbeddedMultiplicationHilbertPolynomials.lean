@@ -1,7 +1,7 @@
-import arithmetic_geometry.ordinary_locus.openness.AmpleUnitSectionDimension
-import arithmetic_geometry.ordinary_locus.openness.MultiplicationHilbertPolynomials
-import arithmetic_geometry.ordinary_locus.openness.GroupProjectiveHilbertDegree
-import arithmetic_geometry.ordinary_locus.openness.AmpleHilbertNonzero
+import ArithmeticGeometry.OrdinaryLocus.Openness.AmpleUnitSectionDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.MultiplicationHilbertPolynomials
+import ArithmeticGeometry.OrdinaryLocus.Openness.GroupProjectiveHilbertDegree
+import ArithmeticGeometry.OrdinaryLocus.Openness.AmpleHilbertNonzero
 
 /-! # Embedded Multiplication Hilbert Polynomials -/
 

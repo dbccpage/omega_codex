@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.DistinctRegularSplitWeights
+import NumberTheory.ArithmeticGroups.Lattices.DistinctRegularSplitWeights
 import Mathlib.Data.Fin.Tuple.Sort
 
 /-! # Ordered Split Weight Data -/

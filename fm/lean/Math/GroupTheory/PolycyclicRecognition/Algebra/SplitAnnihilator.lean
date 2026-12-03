@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RealEigenAnnihilator
+import GroupTheory.PolycyclicRecognition.Algebra.RealEigenAnnihilator
 import Mathlib.LinearAlgebra.Eigenspace.Triangularizable
 
 namespace OAI

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedFixedSpec
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedReadyConsumers
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedBranchMetadata
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedBranchInput
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedFixedSpec
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedReadyConsumers
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedBranchMetadata
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedBranchInput
 
 namespace OAI.Algorithms
 

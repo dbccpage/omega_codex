@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.holomorphic.DerivativeApproximation
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.DerivativeApproximation
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 
 /-! # Holomorphic Slice Derivatives -/

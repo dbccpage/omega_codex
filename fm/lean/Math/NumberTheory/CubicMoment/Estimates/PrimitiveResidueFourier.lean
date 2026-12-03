@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimitiveConductor
-import number_theory.cubic_gram.PeriodicPoisson
+import NumberTheory.CubicMoment.Estimates.PrimitiveConductor
+import NumberTheory.CubicGram.PeriodicPoisson
 import Mathlib.NumberTheory.GaussSum
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.HeckeScalar
-import number_theory.padic_hodge.FrobeniusSlopeComparisonNewton
+import NumberTheory.PadicHodge.GeometricComparison.HeckeScalar
+import NumberTheory.PadicHodge.FrobeniusSlopeComparisonNewton
 
 /-! # Geometric Comparison -/
 

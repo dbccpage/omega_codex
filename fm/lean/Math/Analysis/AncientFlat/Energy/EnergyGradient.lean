@@ -1,4 +1,4 @@
-import analysis.ancient_flat.energy.EnergyQuadratic
+import Analysis.AncientFlat.Energy.EnergyQuadratic
 
 namespace OAI
 noncomputable section

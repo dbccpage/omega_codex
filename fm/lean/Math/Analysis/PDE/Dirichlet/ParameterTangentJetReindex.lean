@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.ParameterTangentReindex
+import Analysis.PDE.Dirichlet.ParameterTangentReindex
 
 noncomputable section
 open Set Filter

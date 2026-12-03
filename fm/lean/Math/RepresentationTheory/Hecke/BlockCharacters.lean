@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.Arithmetic
-import representation_theory.hecke.OrdinaryCharacterDiagonalizableTangents
+import AlgebraicGeometry.PELModuli.CMPoints.Arithmetic
+import RepresentationTheory.Hecke.OrdinaryCharacterDiagonalizableTangents
 
 /-! # Block Characters -/
 

@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.EllipticHarmonicBounds
+import Geometry.Perimeter.Regularity.EllipticHarmonicBounds
 
 namespace OAI
 

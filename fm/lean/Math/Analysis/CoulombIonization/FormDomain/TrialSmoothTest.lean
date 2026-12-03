@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.Model
-import analysis.coulomb_ionization.form_domain.WeakDerivative
+import Analysis.CoulombIonization.Model
+import Analysis.CoulombIonization.FormDomain.WeakDerivative
 
 namespace OAI
 

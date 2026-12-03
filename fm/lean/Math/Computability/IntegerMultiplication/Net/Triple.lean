@@ -1,4 +1,4 @@
-import computability.integer_multiplication.net.Wiring
+import Computability.IntegerMultiplication.Net.Wiring
 
 namespace OAI
 namespace Computability

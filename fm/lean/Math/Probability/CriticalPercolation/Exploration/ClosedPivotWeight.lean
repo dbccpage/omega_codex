@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.exploration.QueryDelta
-import probability.critical_percolation.product_measure.ExpectClosedFlip
+import Probability.CriticalPercolation.Exploration.QueryDelta
+import Probability.CriticalPercolation.ProductMeasure.ExpectClosedFlip
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.AugmentedTail
+import Combinatorics.StripMass.AugmentedTail
 
 namespace OAI
 

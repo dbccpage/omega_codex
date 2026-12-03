@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ext.CoefficientNaturality
-import number_theory.padic_hodge.integral_comparison.contravariant.ResolutionShift
+import NumberTheory.PadicHodge.IntegralComparison.Ext.CoefficientNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ResolutionShift
 
 /-! # Coefficient Shift -/
 

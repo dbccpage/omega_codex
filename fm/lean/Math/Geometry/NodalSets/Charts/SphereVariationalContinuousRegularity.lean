@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereIndexedIntrinsic
-import geometry.nodal_sets.spectral.SphereVariationalResolvent
+import Geometry.NodalSets.Charts.SphereIndexedIntrinsic
+import Geometry.NodalSets.Spectral.SphereVariationalResolvent
 
 namespace OAI
 

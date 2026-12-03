@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.CrossAtlasPolynomialRepresentation
-import geometry.surface_immersion.atlas.TensorReadReconstruction
+import Geometry.SurfaceImmersion.Correction.CrossAtlasPolynomialRepresentation
+import Geometry.SurfaceImmersion.Atlas.TensorReadReconstruction
 
 namespace OAI
 

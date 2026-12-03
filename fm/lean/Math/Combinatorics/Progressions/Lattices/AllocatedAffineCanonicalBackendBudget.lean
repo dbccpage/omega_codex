@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateThresholdSuccessor
-import combinatorics.progressions.lattices.AllocatedAffinePhysicalTerminalReset
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateThresholdSuccessor
+import Combinatorics.Progressions.Lattices.AllocatedAffinePhysicalTerminalReset
 
 namespace OAI
 

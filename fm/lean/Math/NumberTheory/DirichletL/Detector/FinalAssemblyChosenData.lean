@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.FinalAssembly
-import number_theory.dirichlet_l.ParametersHighDataFine
+import NumberTheory.DirichletL.Detector.FinalAssembly
+import NumberTheory.DirichletL.ParametersHighDataFine
 
 namespace OAI
 

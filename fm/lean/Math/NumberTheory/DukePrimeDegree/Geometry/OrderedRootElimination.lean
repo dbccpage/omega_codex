@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.EliminationRootChart
+import NumberTheory.DukePrimeDegree.Geometry.EliminationRootChart
 
 namespace OAI
 

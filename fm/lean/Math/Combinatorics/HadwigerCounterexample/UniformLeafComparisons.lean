@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.LeafSurrogateExperiments
+import Combinatorics.HadwigerCounterexample.LeafSurrogateExperiments
 
 namespace OAI
 

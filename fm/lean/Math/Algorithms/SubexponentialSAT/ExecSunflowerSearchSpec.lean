@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecSunflowerCandidateBounds
-import algorithms.subexponential_sat.CandidatePrepareProgram
-import algorithms.subexponential_sat.ExecSelectedFamilyCompleteness
-import algorithms.subexponential_sat.ExecCNFTupleEnumeration
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecSunflowerCandidateBounds
+import Algorithms.SubexponentialSAT.CandidatePrepareProgram
+import Algorithms.SubexponentialSAT.ExecSelectedFamilyCompleteness
+import Algorithms.SubexponentialSAT.ExecCNFTupleEnumeration
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOperandHeadTransfer
-import hierarchy.DescentDatedOperandEarlyUniform
+import Hierarchy.DescentDatedOperandHeadTransfer
+import Hierarchy.DescentDatedOperandEarlyUniform
 
 namespace OAI
 /-! # One measured ordinary source-head program on every original history -/

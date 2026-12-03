@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanBoxSchemes
-import group_theory.polycyclic_recognition.algebra.RescaledTwoImageLimit
-import group_theory.polycyclic_recognition.analysis.ReflectedSegmentSupport
-import group_theory.polycyclic_recognition.algebra.AlternatingPolynomialCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxSchemes
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledTwoImageLimit
+import GroupTheory.PolycyclicRecognition.Analysis.ReflectedSegmentSupport
+import GroupTheory.PolycyclicRecognition.Algebra.AlternatingPolynomialCoordinates
 
 namespace OAI
 

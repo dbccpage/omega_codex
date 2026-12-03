@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.modules.FiniteModuleEvaluation
-import algebra.auslander_reiten.fibers.BimoduleFiber
-import algebra.auslander_reiten.tensor.BalancedTensorEquiv
-import algebra.auslander_reiten.tensor.TwistedTensor
+import Algebra.AuslanderReiten.Modules.FiniteModuleEvaluation
+import Algebra.AuslanderReiten.Fibers.BimoduleFiber
+import Algebra.AuslanderReiten.Tensor.BalancedTensorEquiv
+import Algebra.AuslanderReiten.Tensor.TwistedTensor
 
 namespace OAI
 

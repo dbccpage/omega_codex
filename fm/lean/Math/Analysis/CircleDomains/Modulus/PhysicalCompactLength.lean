@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.DyadicPhysicalOccupation
-import analysis.circle_domains.selection.DyadicPartition
+import Analysis.CircleDomains.Probability.DyadicPhysicalOccupation
+import Analysis.CircleDomains.Selection.DyadicPartition
 
 namespace OAI
 

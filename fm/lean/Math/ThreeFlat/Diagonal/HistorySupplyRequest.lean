@@ -1,6 +1,6 @@
-import three_flat.diagonal.HistoryCrossPort
-import three_flat.diagonal.HistoryScopeOffsets
-import three_flat.diagonal.HistoryMaskOrder
+import ThreeFlat.Diagonal.HistoryCrossPort
+import ThreeFlat.Diagonal.HistoryScopeOffsets
+import ThreeFlat.Diagonal.HistoryMaskOrder
 
 namespace OAI
 /-! # The precise hidden or fresh callback of an occupied party's supply port -/

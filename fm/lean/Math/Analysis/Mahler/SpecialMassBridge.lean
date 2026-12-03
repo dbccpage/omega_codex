@@ -1,5 +1,5 @@
-import analysis.mahler.SpecialJacobian
-import analysis.mahler.FiniteStripReduction
+import Analysis.Mahler.SpecialJacobian
+import Analysis.Mahler.FiniteStripReduction
 
 namespace OAI
 

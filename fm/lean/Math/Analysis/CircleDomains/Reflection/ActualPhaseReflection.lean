@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.ActualPhaseCollar
-import analysis.circle_domains.reflection.MovingCircleReflectionInjection
+import Analysis.CircleDomains.Uniformization.ActualPhaseCollar
+import Analysis.CircleDomains.Reflection.MovingCircleReflectionInjection
 
 namespace OAI
 

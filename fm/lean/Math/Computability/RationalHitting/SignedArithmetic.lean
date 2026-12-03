@@ -1,4 +1,4 @@
-import computability.rational_hitting.ListProcedures
+import Computability.RationalHitting.ListProcedures
 
 namespace OAI
 

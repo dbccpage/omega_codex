@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCompletion
-import probability.invariant_ising.cavity.CavityCompressionLimitGeometry
+import Probability.InvariantIsing.Cavity.CavityCompletion
+import Probability.InvariantIsing.Cavity.CavityCompressionLimitGeometry
 
 namespace OAI
 

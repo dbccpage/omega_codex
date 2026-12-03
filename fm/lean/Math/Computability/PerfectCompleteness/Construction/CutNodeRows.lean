@@ -1,7 +1,7 @@
-import computability.perfect_completeness.algebra.BucketMatrixResampling
-import computability.perfect_completeness.algebra.HierarchicalMatrixTable
-import computability.perfect_completeness.foundations.WholeArrayInteriorExteriorLemmas
-import computability.perfect_completeness.machines.OriginalWholeCutTape
+import Computability.PerfectCompleteness.Algebra.BucketMatrixResampling
+import Computability.PerfectCompleteness.Algebra.HierarchicalMatrixTable
+import Computability.PerfectCompleteness.Foundations.WholeArrayInteriorExteriorLemmas
+import Computability.PerfectCompleteness.Machines.OriginalWholeCutTape
 
 namespace OAI
 

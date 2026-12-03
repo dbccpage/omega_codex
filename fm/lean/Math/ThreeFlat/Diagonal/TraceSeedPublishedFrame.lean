@@ -1,5 +1,5 @@
-import three_flat.diagonal.NativeWarmSources
-import three_flat.diagonal.TraceSeedEntryBounds
+import ThreeFlat.Diagonal.NativeWarmSources
+import ThreeFlat.Diagonal.TraceSeedEntryBounds
 
 namespace OAI
 /-! # Source of the selected physical S44 directory and S49 seed kernel -/

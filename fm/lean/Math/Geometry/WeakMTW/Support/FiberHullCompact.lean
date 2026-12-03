@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.support.ConvexRepresentation
+import Geometry.WeakMTW.Support.ConvexRepresentation
 
 namespace OAI
 

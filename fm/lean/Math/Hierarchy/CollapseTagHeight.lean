@@ -1,4 +1,4 @@
-import hierarchy.TaggedGapScale
+import Hierarchy.TaggedGapScale
 
 namespace OAI
 /-! # Heights available after reserving a polynomial number of groups

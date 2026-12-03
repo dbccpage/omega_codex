@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.sparse.Counting
+import Analysis.Fourier.Restriction.Sparse.Counting
 import Mathlib.Data.Nat.Find
 
 noncomputable section

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.pointed.BoundaryCenterReplacement
-import algebraic_geometry.resolution.blowups.etale.DerivationHom
+import AlgebraicGeometry.Resolution.Blowups.Pointed.BoundaryCenterReplacement
+import AlgebraicGeometry.Resolution.Blowups.Etale.DerivationHom
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! # Adapted Center Chart -/

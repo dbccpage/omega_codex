@@ -1,5 +1,5 @@
-import three_flat.ram.FixedTraceImage
-import three_flat.ram.PackWordBoot
+import ThreeFlat.RAM.FixedTraceImage
+import ThreeFlat.RAM.PackWordBoot
 
 namespace OAI
 /-! # Native construction of the physical gate and port tables from public bits -/

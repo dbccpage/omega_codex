@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.module.AnalytificationCechMap
-import algebraic_geometry.comparison.betti.module.AnalytificationUnitNaturality
-import algebraic_geometry.comparison.betti.AdditiveCechImage
+import AlgebraicGeometry.Comparison.Betti.Module.AnalytificationCechMap
+import AlgebraicGeometry.Comparison.Betti.Module.AnalytificationUnitNaturality
+import AlgebraicGeometry.Comparison.Betti.AdditiveCechImage
 
 /-! # Analytification Cech Naturality -/
 

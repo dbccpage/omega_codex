@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.HilbertTensors2
-import analysis.commutator.TensorPermutations2
+import Analysis.Commutator.HilbertTensors2
+import Analysis.Commutator.TensorPermutations2
 
 namespace OAI
 

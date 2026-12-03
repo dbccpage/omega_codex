@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.TransverseCoordinatesAtPoint
-import algebraic_geometry.resolution.blowups.etale.DifferentialEquation
+import AlgebraicGeometry.Resolution.Blowups.TransverseCoordinatesAtPoint
+import AlgebraicGeometry.Resolution.Blowups.Etale.DifferentialEquation
 
 /-! # Transverse Hypersurface Coordinates -/
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.SampleWitnessAverage
+import NumberTheory.Jacobsthal.Paths.SampleWitnessAverage
 
 namespace OAI
 

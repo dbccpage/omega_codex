@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.ProjectiveCoordinates
+import AlgebraicGeometry.NumericalDimension.ProjectiveCoordinates
 
 namespace OAI
 

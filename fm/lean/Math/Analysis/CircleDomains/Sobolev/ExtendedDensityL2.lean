@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.L2PositiveTests
-import analysis.circle_domains.probability.MeasureFamilyModulusBasic
+import Analysis.CircleDomains.Sobolev.L2PositiveTests
+import Analysis.CircleDomains.Probability.MeasureFamilyModulusBasic
 
 namespace OAI
 

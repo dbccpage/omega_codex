@@ -1,5 +1,5 @@
-import combinatorics.crossing.RankDetector
-import combinatorics.crossing.MatrixRankBounds
+import Combinatorics.Crossing.RankDetector
+import Combinatorics.Crossing.MatrixRankBounds
 import Mathlib.Data.Matrix.Basis
 
 namespace OAI

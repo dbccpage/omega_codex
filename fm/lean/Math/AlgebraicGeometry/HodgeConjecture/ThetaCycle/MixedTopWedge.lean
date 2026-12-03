@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.TwoFormWedge
-import algebraic_geometry.hodge_conjecture.theta_cycle.RealCoordinateMeasure
-import analysis.hodge_theory.Wedge
-import algebraic_topology.kunneth.WedgeAlgebra
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.TwoFormWedge
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RealCoordinateMeasure
+import Analysis.HodgeTheory.Wedge
+import AlgebraicTopology.Kunneth.WedgeAlgebra
 
 /-! # Mixed Top Wedge -/
 

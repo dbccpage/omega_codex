@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryCellCenters
-import combinatorics.edit_approximation.binary.BinaryLocalGridWork
-import combinatorics.edit_approximation.binary.BinaryAffineGuard
+import Combinatorics.EditApproximation.Binary.BinaryCellCenters
+import Combinatorics.EditApproximation.Binary.BinaryLocalGridWork
+import Combinatorics.EditApproximation.Binary.BinaryAffineGuard
 
 namespace OAI
 

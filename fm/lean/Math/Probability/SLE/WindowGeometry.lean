@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle.ChartMeasurability
-import probability.sle.SpatialMeans
-import probability.sle.StoppedMeasures
+import Probability.SLE.ChartMeasurability
+import Probability.SLE.SpatialMeans
+import Probability.SLE.StoppedMeasures
 
 namespace OAI
 

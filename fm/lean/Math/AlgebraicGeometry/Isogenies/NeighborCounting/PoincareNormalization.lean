@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.PoincareLocal
-import algebraic_geometry.isogenies.neighbor_counting.RigidifiedIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareLocal
+import AlgebraicGeometry.Isogenies.NeighborCounting.RigidifiedIso
 
 /-! # Poincare Normalization -/
 

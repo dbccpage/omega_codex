@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideDatedDimensions
-import hierarchy.TaggedWideDatedExpressions
-import hierarchy.ProbeFixedWidePacketCost
-import hierarchy.TaggedWideControlFieldCost
+import Hierarchy.TaggedWideDatedDimensions
+import Hierarchy.TaggedWideDatedExpressions
+import Hierarchy.ProbeFixedWidePacketCost
+import Hierarchy.TaggedWideControlFieldCost
 
 namespace OAI
 /-! # One coefficient for the native dated program and both of its address regions -/

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.LocalOriginalExceptions
-import number_theory.totient_asymptotic.CandidateProperties
+import NumberTheory.TotientAsymptotic.LocalOriginalExceptions
+import NumberTheory.TotientAsymptotic.CandidateProperties
 
 namespace OAI
 

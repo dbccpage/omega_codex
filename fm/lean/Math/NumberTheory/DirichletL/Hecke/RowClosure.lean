@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.IdealOperations
+import NumberTheory.DirichletL.Hecke.IdealOperations
 
 namespace OAI
 

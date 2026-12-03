@@ -1,4 +1,4 @@
-import probability.sle.geometry.PublishedPlanarDiskOpenness
+import Probability.SLE.Geometry.PublishedPlanarDiskOpenness
 import Mathlib.Analysis.Complex.CoveringMap
 import Mathlib.Topology.Homotopy.Lifting
 

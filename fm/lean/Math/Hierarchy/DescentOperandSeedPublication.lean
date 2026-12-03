@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedOperandStamp
-import hierarchy.DescentSeedRegisterLayout
-import hierarchy.DescentOperandSeedState
-import hierarchy.DescentPackedSeedCopyOrdinal
+import Hierarchy.DescentSeedOperandStamp
+import Hierarchy.DescentSeedRegisterLayout
+import Hierarchy.DescentOperandSeedState
+import Hierarchy.DescentPackedSeedCopyOrdinal
 
 namespace OAI
 /-! # Cables and stamped exterior references on the same installed native seed image -/

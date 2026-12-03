@@ -1,4 +1,4 @@
-import probability.sle.geometry.CanonicalBoundaryLimit
+import Probability.SLE.Geometry.CanonicalBoundaryLimit
 
 namespace OAI
 

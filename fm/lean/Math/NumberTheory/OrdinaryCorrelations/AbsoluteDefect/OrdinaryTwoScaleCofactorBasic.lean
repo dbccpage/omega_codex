@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.BadFrequencies
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BadFrequencies
 
 namespace OAI
 

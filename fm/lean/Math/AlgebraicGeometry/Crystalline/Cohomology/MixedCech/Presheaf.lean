@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.cech.Contraction
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.Contraction
 import Mathlib.Topology.Sheaves.Abelian
 import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.FiniteChartUnionBounds
-import analysis.riesz_rectifiability.surfaces.ImmediateChildChartRescaling
+import Analysis.RieszRectifiability.Surfaces.FiniteChartUnionBounds
+import Analysis.RieszRectifiability.Surfaces.ImmediateChildChartRescaling
 
 namespace OAI
 

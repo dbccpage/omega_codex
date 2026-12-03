@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingOriginalPrimeExpansion
-import number_theory.ostmann.arithmetic.IntegerIntervalVariation
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalPrimeExpansion
+import NumberTheory.Ostmann.Arithmetic.IntegerIntervalVariation
 
 namespace OAI
 

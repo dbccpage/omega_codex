@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingCutoffTransport
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingGateCollars
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingCutoffTransport
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingGateCollars
 
 namespace OAI
 

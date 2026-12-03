@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.InnerVectors
-import optimization.linear_programming.lattice.BitDriverWire
-import optimization.linear_programming.contraction.Dyadic
+import Optimization.LinearProgramming.Compression.InnerVectors
+import Optimization.LinearProgramming.Lattice.BitDriverWire
+import Optimization.LinearProgramming.Contraction.Dyadic
 
 /-! Exact inverses and short length bounds for the finite words shared across the three
 arithmetic phases. The physical dispatcher pads an already typed row before serialization. -/

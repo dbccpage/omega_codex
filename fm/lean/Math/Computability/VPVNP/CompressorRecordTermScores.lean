@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordScores
-import computability.vpvnp.PrimedScheduleRAM
+import Computability.VPVNP.CompressorRecordScores
+import Computability.VPVNP.PrimedScheduleRAM
 import Mathlib.Algebra.BigOperators.Fin
 
 /-!

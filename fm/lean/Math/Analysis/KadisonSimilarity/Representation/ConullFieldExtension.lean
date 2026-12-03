@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.FieldWeakClosure
+import Analysis.KadisonSimilarity.Representation.FieldWeakClosure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.RenewalConcavity
-import number_theory.totient_asymptotic.RenewalSeparation
+import NumberTheory.TotientAsymptotic.RenewalConcavity
+import NumberTheory.TotientAsymptotic.RenewalSeparation
 
 namespace OAI
 

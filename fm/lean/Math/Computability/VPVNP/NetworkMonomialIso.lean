@@ -1,5 +1,5 @@
-import computability.vpvnp.NetworkMonomials
-import computability.vpvnp.NetworkHalfIso
+import Computability.VPVNP.NetworkMonomials
+import Computability.VPVNP.NetworkHalfIso
 
 /-!
 # Reindexing local kernel witnesses

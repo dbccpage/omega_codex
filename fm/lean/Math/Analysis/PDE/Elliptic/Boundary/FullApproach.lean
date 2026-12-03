@@ -1,7 +1,7 @@
-import analysis.pde.elliptic.boundary.NonNormalPDE
-import analysis.pde.elliptic.boundary.chart.Approach
-import analysis.pde.elliptic.boundary.Density
-import analysis.pde.elliptic.boundary.chart.Constants
+import Analysis.PDE.Elliptic.Boundary.NonNormalPDE
+import Analysis.PDE.Elliptic.Boundary.Chart.Approach
+import Analysis.PDE.Elliptic.Boundary.Density
+import Analysis.PDE.Elliptic.Boundary.Chart.Constants
 
 /-! Actual nonlinear PDE estimates imply quantitative approach of the full
 physical Hessian to the boundary along flattened normal segments. -/

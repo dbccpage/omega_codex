@@ -1,7 +1,7 @@
-import geometry.rcd.harmonic.HarmonicLinearSharp
-import geometry.rcd.harmonic.WeightedUnitDefect
-import geometry.rcd.sobolev.WeightedBallEnergyLiminf
-import geometry.rcd.sobolev.PhysicalBallMeasuredTests
+import Geometry.RCD.Harmonic.HarmonicLinearSharp
+import Geometry.RCD.Harmonic.WeightedUnitDefect
+import Geometry.RCD.Sobolev.WeightedBallEnergyLiminf
+import Geometry.RCD.Sobolev.PhysicalBallMeasuredTests
 
 namespace OAI
 

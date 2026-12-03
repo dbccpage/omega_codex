@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.DiscreteManyProduct
-import geometry.prescribed_ricci.JetTameProduct
+import Geometry.PrescribedRicci.DiscreteManyProduct
+import Geometry.PrescribedRicci.JetTameProduct
 
 namespace OAI
 

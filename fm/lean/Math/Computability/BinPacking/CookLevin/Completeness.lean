@@ -1,5 +1,5 @@
-import computability.bin_packing.cook_levin.CircuitProducer
-import computability.bin_packing.cook_levin.TransitionIterationTime
+import Computability.BinPacking.CookLevin.CircuitProducer
+import Computability.BinPacking.CookLevin.TransitionIterationTime
 
 namespace OAI
 

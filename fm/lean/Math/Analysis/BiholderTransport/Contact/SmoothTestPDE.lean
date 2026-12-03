@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.biholder_transport.oscillation.SectionOscillation
-import analysis.biholder_transport.contact.ContactDerivative
-import analysis.biholder_transport.geodesics.ChartLipschitz
-import analysis.biholder_transport.contact.TestMountains
-import analysis.biholder_transport.coordinates.ActualLowerTestBound
+import Analysis.BiholderTransport.Oscillation.SectionOscillation
+import Analysis.BiholderTransport.Contact.ContactDerivative
+import Analysis.BiholderTransport.Geodesics.ChartLipschitz
+import Analysis.BiholderTransport.Contact.TestMountains
+import Analysis.BiholderTransport.Coordinates.ActualLowerTestBound
 
 namespace OAI
 

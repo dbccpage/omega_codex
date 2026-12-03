@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.fibers.FiniteEvaluatedFiber
+import Algebra.AuslanderReiten.Fibers.FiniteEvaluatedFiber
 
 namespace OAI
 

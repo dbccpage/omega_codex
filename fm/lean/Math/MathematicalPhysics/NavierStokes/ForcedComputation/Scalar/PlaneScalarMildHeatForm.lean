@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneScalarMildDerivatives
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneScalarMildData
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneScalarMildDerivatives
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneScalarMildData
 
 namespace OAI
 

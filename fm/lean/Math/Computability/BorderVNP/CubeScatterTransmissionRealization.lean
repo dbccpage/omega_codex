@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterTransmissionAssigned
-import computability.border_vnp.TransmissionAssignedProgram
+import Computability.BorderVNP.CubeScatterTransmissionAssigned
+import Computability.BorderVNP.TransmissionAssignedProgram
 
 /-! # Complete native route histories realizing prescribed cube row words
 

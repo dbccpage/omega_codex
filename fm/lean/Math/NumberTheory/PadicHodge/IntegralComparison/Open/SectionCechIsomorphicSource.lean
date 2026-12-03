@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.open.SectionCechSource
+import NumberTheory.PadicHodge.IntegralComparison.Open.SectionCechSource
 
 /-! # Section Cech Isomorphic Source -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryNodeOrder
-import hierarchy.DescentSeedRootRows
-import hierarchy.DescentBoundedWorldHistory
+import Hierarchy.DescentOrdinaryNodeOrder
+import Hierarchy.DescentSeedRootRows
+import Hierarchy.DescentBoundedWorldHistory
 
 namespace OAI
 /-! # Immutable public seed-table row of every actual original coefficient node -/

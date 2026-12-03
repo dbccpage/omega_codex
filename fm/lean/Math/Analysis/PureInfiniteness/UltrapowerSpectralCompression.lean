@@ -1,6 +1,6 @@
-import analysis.pure_infiniteness.NonunitalFiniteCompression
-import analysis.pure_infiniteness.NonunitalSampledRow
-import analysis.pure_infiniteness.NonunitalJointPartition
+import Analysis.PureInfiniteness.NonunitalFiniteCompression
+import Analysis.PureInfiniteness.NonunitalSampledRow
+import Analysis.PureInfiniteness.NonunitalJointPartition
 
 namespace OAI
 

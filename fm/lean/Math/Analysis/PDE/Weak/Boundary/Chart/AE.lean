@@ -1,4 +1,4 @@
-import analysis.pde.weak.boundary.chart.Measure
+import Analysis.PDE.Weak.Boundary.Chart.Measure
 
 noncomputable section
 open Set Filter _root_.MeasureTheory

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.coverage.CoverageAsymptotic
-import probability.sk_barriers.coverage.CoverageAngle
+import Probability.SKBarriers.Coverage.CoverageAsymptotic
+import Probability.SKBarriers.Coverage.CoverageAngle
 
 namespace OAI
 

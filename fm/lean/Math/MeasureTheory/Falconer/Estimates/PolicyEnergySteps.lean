@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PolicyEnergy
-import measure_theory.falconer.recursion.PolicyRecursionBounds
+import MeasureTheory.Falconer.Estimates.PolicyEnergy
+import MeasureTheory.Falconer.Recursion.PolicyRecursionBounds
 
 namespace OAI
 

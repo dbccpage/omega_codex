@@ -1,7 +1,7 @@
-import hierarchy.GridThroughPlacement
-import hierarchy.GridIdentity
-import hierarchy.GridSum
-import hierarchy.CatalystSubstitutionPinned
+import Hierarchy.GridThroughPlacement
+import Hierarchy.GridIdentity
+import Hierarchy.GridSum
+import Hierarchy.CatalystSubstitutionPinned
 
 namespace OAI
 /-! # Cell-dependent pinned tensors in the reuse grid

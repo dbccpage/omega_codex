@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.Floor.Ring
-import number_theory.ostmann.characters.TreeComparisonError
+import NumberTheory.Ostmann.Characters.TreeComparisonError
 
 namespace OAI
 

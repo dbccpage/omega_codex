@@ -1,4 +1,4 @@
-import computability.integer_multiplication.phase.Estate
+import Computability.IntegerMultiplication.Phase.Estate
 
 namespace OAI
 namespace Computability

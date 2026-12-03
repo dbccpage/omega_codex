@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightTreeDerivBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightTreeDerivBasic
 
 namespace OAI
 

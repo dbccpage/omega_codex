@@ -1,4 +1,4 @@
-import geometry.rcd.metric.EuclideanPairCompactness
+import Geometry.RCD.Metric.EuclideanPairCompactness
 
 namespace OAI
 

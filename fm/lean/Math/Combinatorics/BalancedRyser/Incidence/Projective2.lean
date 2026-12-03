@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.balanced_ryser.incidence.Projective
+import Combinatorics.BalancedRyser.Incidence.Projective
 
 namespace OAI
 

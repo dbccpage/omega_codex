@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataMaskedBand
-import analysis.lipschitz_hilbert.trees.SourcePhysicalOffchildGrouping
+import Analysis.LipschitzHilbert.Packets.PacketDataMaskedBand
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalOffchildGrouping
 
 namespace OAI
 

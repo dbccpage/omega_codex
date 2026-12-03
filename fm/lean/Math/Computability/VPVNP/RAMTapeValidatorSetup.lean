@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapePhysicalInput
-import computability.vpvnp.RAMTapeSiteSizes
-import computability.vpvnp.RAMTapeMapWord
+import Computability.VPVNP.RAMTapePhysicalInput
+import Computability.VPVNP.RAMTapeSiteSizes
+import Computability.VPVNP.RAMTapeMapWord
 
 /-! # Starting the local validator on its physical tape
 

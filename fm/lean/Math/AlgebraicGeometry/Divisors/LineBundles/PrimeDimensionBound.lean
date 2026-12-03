@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.FiniteTypeDimension
+import AlgebraicGeometry.DivisorClass.Chern.FiniteTypeDimension
 import Mathlib.RingTheory.Ideal.Height
 
 /-! # Prime Dimension Bound -/

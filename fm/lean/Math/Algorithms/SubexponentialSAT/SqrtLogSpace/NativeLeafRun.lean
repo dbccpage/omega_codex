@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeafPreparation
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeafSemantics
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyRunSpace
-import algorithms.subexponential_sat.sqrt_log_space.HashQueryInputBounds
-import algorithms.subexponential_sat.sqrt_log_space.AcceptedQueryStage
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeafPreparation
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeafSemantics
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyRunSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashQueryInputBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.AcceptedQueryStage
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyBudgets
 
 /-! Concrete leaf control: prepared code history, all physically staged greedy
 rounds, and a separate history-only exact count. The query execution proofs

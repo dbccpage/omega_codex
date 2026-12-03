@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.UniformPhaseChartSolver
-import geometry.surface_immersion.geometry.RealJetPrefixBounds
+import Geometry.SurfaceImmersion.Atlas.UniformPhaseChartSolver
+import Geometry.SurfaceImmersion.Geometry.RealJetPrefixBounds
 
 namespace OAI
 

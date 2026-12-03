@@ -1,7 +1,7 @@
-import probability.invariant_ising.gaussian.GaussianPatternGroundFinite
-import probability.invariant_ising.core.CubeOperatorNorm
-import probability.invariant_ising.core.FiniteSquareExtrema
-import probability.invariant_ising.core.FiniteOperatorDuality
+import Probability.InvariantIsing.Gaussian.GaussianPatternGroundFinite
+import Probability.InvariantIsing.Core.CubeOperatorNorm
+import Probability.InvariantIsing.Core.FiniteSquareExtrema
+import Probability.InvariantIsing.Core.FiniteOperatorDuality
 
 namespace OAI
 

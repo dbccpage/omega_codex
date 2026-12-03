@@ -1,4 +1,4 @@
-import computability.border_vnp.CellTermCost
+import Computability.BorderVNP.CellTermCost
 import Mathlib.Data.Nat.Size
 
 /-! # Binary descriptor length for the private bounded-loop language

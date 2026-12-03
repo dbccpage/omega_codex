@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.RowCaps
+import NumberTheory.DirichletL.CubicSieve.RowCaps
 
 namespace OAI
 

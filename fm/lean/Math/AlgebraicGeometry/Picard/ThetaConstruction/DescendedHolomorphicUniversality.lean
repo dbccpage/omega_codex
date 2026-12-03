@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.DescendedHolomorphicClass
-import algebraic_geometry.picard.theta_construction.HolomorphicZero
+import AlgebraicGeometry.Picard.ThetaConstruction.DescendedHolomorphicClass
+import AlgebraicGeometry.Picard.ThetaConstruction.HolomorphicZero
 
 /-! # Descended Holomorphic Universality -/
 

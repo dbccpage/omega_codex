@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMProcessorState
-import computability.vpvnp.RAMProcessorReset
-import computability.vpvnp.RAMProcessorProbeStages
-import computability.vpvnp.RAMProcessorSiteTestsFlow
+import Computability.VPVNP.RAMProcessorState
+import Computability.VPVNP.RAMProcessorReset
+import Computability.VPVNP.RAMProcessorProbeStages
+import Computability.VPVNP.RAMProcessorSiteTestsFlow
 
 /-!
 # The fixed stack table for a complete burst site

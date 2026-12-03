@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.machines.Preprocess
-import computability.vertex_cover.machines.Power
-import computability.vertex_cover.machines.Alphabet
+import Computability.VertexCover.Machines.Preprocess
+import Computability.VertexCover.Machines.Power
+import Computability.VertexCover.Machines.Alphabet
 
 namespace OAI
 

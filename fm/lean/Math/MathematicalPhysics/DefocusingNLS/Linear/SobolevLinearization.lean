@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevTaylorRemainder
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevTaylorRemainder
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedCounterAdminExec
-import computability.vpvnp.PrimedInputRAMOnce
+import Computability.VPVNP.PrimedCounterAdminExec
+import Computability.VPVNP.PrimedInputRAMOnce
 import Mathlib.Data.ZMod.Defs
 import Mathlib.Algebra.Order.Floor.Div
 import Mathlib.Tactic.Ring

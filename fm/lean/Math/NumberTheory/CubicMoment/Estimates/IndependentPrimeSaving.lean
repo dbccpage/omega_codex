@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ExcludedLogarithmicPrimeSaving
+import NumberTheory.CubicMoment.Estimates.ExcludedLogarithmicPrimeSaving
 
 namespace OAI
 

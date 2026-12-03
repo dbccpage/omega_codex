@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSubdivisionOriginal
-import computability.border_vnp.PackedSubdivisionRelay
+import Computability.BorderVNP.PackedSubdivisionOriginal
+import Computability.BorderVNP.PackedSubdivisionRelay
 
 /-! # Installing every physical private program of an equality-subdivided pack -/
 

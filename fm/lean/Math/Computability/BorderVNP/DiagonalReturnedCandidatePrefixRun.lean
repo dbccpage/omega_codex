@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCandidateOwnedScalars
-import computability.border_vnp.DiagonalCandidatePrefixRun
+import Computability.BorderVNP.DiagonalCandidateOwnedScalars
+import Computability.BorderVNP.DiagonalCandidatePrefixRun
 
 /-! # A complete signed finish from the actual recovered candidate family -/
 

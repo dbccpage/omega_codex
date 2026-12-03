@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProductEndomorphisms
-import number_theory.padic_hodge.geometric_comparison.Geometry
-import algebraic_geometry.pel_moduli.cm_points.AbelianProducts
-import algebraic_geometry.albanese.construction.SegreClosed
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProductEndomorphisms
+import NumberTheory.PadicHodge.GeometricComparison.Geometry
+import AlgebraicGeometry.PELModuli.CMPoints.AbelianProducts
+import AlgebraicGeometry.Albanese.Construction.SegreClosed
 
 /-! # Product Comparison Model -/
 

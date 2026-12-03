@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.CoefficientFrobenius
-import algebraic_geometry.crystalline.cohomology.polynomial.Frobenius
-import number_theory.padic_hodge.geometric_comparison.SemilinearTensor
-import number_theory.padic_hodge.period_invariants.SemilinearComplexComposition
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.CoefficientFrobenius
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.Frobenius
+import NumberTheory.PadicHodge.GeometricComparison.SemilinearTensor
+import NumberTheory.PadicHodge.PeriodInvariants.SemilinearComplexComposition
 
 /-! # Rational Polynomial -/
 

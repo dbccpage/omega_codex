@@ -1,4 +1,4 @@
-import probability.sle.gauge.SerpentineFittedShadow
+import Probability.SLE.Gauge.SerpentineFittedShadow
 
 namespace OAI
 

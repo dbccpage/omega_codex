@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.fourier.CharacterDerivativeFactor
-import analysis.hard_sphere.operators.CompactFormCutoff
+import Analysis.HardSphere.Fourier.CharacterDerivativeFactor
+import Analysis.HardSphere.Operators.CompactFormCutoff
 
 namespace OAI
 

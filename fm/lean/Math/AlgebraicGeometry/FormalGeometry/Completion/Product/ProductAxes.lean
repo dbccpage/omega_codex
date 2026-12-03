@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.product.TorsorAxesLift
-import algebraic_geometry.formal_geometry.completion.finite.CoefficientDetection
+import AlgebraicGeometry.FormalGeometry.Completion.Product.TorsorAxesLift
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CoefficientDetection
 
 /-! # Product Axes -/
 

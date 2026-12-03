@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.RationalComparePrimitives
+import Analysis.MatrixSigning.Arithmetic.RationalComparePrimitives
 
 namespace OAI
 

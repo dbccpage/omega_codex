@@ -1,9 +1,9 @@
-import computability.vpvnp.LiveProgramSchedule
-import computability.vpvnp.LiveHeaderProtected
-import computability.vpvnp.LiveHeaderOutputFrame
-import computability.vpvnp.LiveHeaderModeReject
-import computability.vpvnp.LiveHeaderPaddingReject
-import computability.vpvnp.LiveDeterministicPaths
+import Computability.VPVNP.LiveProgramSchedule
+import Computability.VPVNP.LiveHeaderProtected
+import Computability.VPVNP.LiveHeaderOutputFrame
+import Computability.VPVNP.LiveHeaderModeReject
+import Computability.VPVNP.LiveHeaderPaddingReject
+import Computability.VPVNP.LiveDeterministicPaths
 
 /-!
 # Entering and leaving the header stage of the full live program

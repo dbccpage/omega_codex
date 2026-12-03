@@ -10,8 +10,8 @@ import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
-import number_theory.catalan.determinants.RealColumnDeterminant
-import number_theory.catalan.polynomial.PalindromicCoefficientMatrices
+import NumberTheory.Catalan.Determinants.RealColumnDeterminant
+import NumberTheory.Catalan.Polynomial.PalindromicCoefficientMatrices
 
 namespace OAI
 

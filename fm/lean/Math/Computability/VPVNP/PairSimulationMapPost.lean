@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationMapInline
+import Computability.VPVNP.PairSimulationMapInline
 
 /-!
 # Private memory after an inlined motif map call

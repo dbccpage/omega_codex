@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.VerticalSelfAdjoint
+import Analysis.LipschitzHilbert.Fourier.VerticalSelfAdjoint
 
 namespace OAI
 

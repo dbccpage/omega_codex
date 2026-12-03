@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarOriginalGeometry
+import Computability.BorderVNP.DiagonalCalendarOriginalGeometry
 
 /-! # Terminal cells of the original embedded rows -/
 

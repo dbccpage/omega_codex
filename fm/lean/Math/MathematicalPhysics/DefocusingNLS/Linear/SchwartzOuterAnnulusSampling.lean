@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzDilationJets
-import mathematical_physics.defocusing_nls.linear.SchwartzCutoffAnnulusSampling
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzDilationJets
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzCutoffAnnulusSampling
 
 namespace OAI
 

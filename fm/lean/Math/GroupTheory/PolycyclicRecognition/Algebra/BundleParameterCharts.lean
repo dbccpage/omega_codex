@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.BundleWordCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.BundleWordCoordinates
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

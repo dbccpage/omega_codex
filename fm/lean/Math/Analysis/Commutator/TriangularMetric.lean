@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.RectangularColumn
-import analysis.commutator.HilbertPair
-import analysis.commutator.GramBounds
-import analysis.commutator.FactorMetric
+import Analysis.Commutator.RectangularColumn
+import Analysis.Commutator.HilbertPair
+import Analysis.Commutator.GramBounds
+import Analysis.Commutator.FactorMetric
 
 namespace OAI
 

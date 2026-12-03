@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryNodeValue
-import three_flat.ram.HistoryNodeAddress
+import ThreeFlat.RAM.HistoryNodeValue
+import ThreeFlat.RAM.HistoryNodeAddress
 
 namespace OAI
 /-! # Preserving every used word of a physically stored node -/

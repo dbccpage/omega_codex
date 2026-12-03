@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.StrongDegreeBudget
+import Combinatorics.SharpRamsey.Entropy.StrongDegreeBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.BoundedLocalBochner
+import Geometry.RCD.Sobolev.BoundedLocalBochner
 
 namespace OAI
 

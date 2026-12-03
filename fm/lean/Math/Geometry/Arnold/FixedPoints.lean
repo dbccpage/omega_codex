@@ -1,4 +1,4 @@
-import geometry.arnold.Hamiltonian
+import Geometry.Arnold.Hamiltonian
 
 namespace OAI
 

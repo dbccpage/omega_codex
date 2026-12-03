@@ -1,5 +1,5 @@
-import hierarchy.DescentReentryCommonBlocks
-import hierarchy.DescentResetRecipeCount
+import Hierarchy.DescentReentryCommonBlocks
+import Hierarchy.DescentResetRecipeCount
 
 namespace OAI
 /-! # Weighted birth census of the installed reset bank and its actual trunk relays -/

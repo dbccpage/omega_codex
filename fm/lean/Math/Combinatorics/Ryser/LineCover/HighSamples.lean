@@ -1,5 +1,5 @@
-import combinatorics.ryser.line_cover.Definitions
-import combinatorics.ryser.geometry.ProjectiveJoins
+import Combinatorics.Ryser.LineCover.Definitions
+import Combinatorics.Ryser.Geometry.ProjectiveJoins
 import Mathlib.Data.Fintype.CardEmbedding
 
 namespace OAI

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.MultiplicationCovers
+import AlgebraicGeometry.AbelianScheme.CartierDuality.MultiplicationCovers
 
 /-! # Positive Multiple -/
 

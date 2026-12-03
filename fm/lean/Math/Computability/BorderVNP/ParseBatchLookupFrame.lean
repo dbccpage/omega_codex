@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchLookupSort
-import computability.border_vnp.ParseBatchVerifierAdjacent
+import Computability.BorderVNP.ParseBatchLookupSort
+import Computability.BorderVNP.ParseBatchVerifierAdjacent
 
 /-! # Shared Boolean circuit for simultaneous reads
 

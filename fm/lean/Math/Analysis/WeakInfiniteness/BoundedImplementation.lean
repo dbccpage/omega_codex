@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.LocalConnection
+import Analysis.WeakInfiniteness.LocalConnection
 
 namespace OAI
 

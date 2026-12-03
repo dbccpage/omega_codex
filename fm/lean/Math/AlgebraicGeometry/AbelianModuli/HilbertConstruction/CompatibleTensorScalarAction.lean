@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompatibleScalarTensorMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompatibleScalarTensorMap
 
 /-! # Compatible Tensor Scalar Action -/
 

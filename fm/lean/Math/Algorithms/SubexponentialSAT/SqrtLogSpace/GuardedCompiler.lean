@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.BitProgram
-import algorithms.subexponential_sat.sqrt_log_space.VisitedTape
+import Algorithms.SubexponentialSAT.BitProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.VisitedTape
 
 /-! A width-one compilation of Boolean programs, with empty pop guarded before
 the primitive stack compiler. The output contract reads the entire tape. -/

@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.Prod
-import number_theory.ostmann.arithmetic.MovingRealSmooth
+import NumberTheory.Ostmann.Arithmetic.MovingRealSmooth
 
 namespace OAI
 

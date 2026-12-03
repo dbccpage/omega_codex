@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.minkowski.ArchimedeanAdjointExponential
-import number_theory.arithmetic_groups.lattices.ContinuousFrameOperator
-import number_theory.arithmetic_groups.lattices.lie.BracketStabilizer
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.ArchimedeanAdjointExponential
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousFrameOperator
+import NumberTheory.ArithmeticGroups.Lattices.Lie.BracketStabilizer
 import Mathlib.Topology.Algebra.OpenSubgroup
 
 /-! # Adjoint Open Image -/

@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.ActualRealZeroIndices
-import number_theory.ostmann.zero_density.RealCharacterPairZeroBound
+import NumberTheory.Ostmann.ZeroDensity.ActualRealZeroIndices
+import NumberTheory.Ostmann.ZeroDensity.RealCharacterPairZeroBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.EvaluatorChronologicalLoop
-import computability.vpvnp.EvaluatorTallySafety
-import computability.vpvnp.EvaluatorDigitRepeat
+import Computability.VPVNP.EvaluatorChronologicalLoop
+import Computability.VPVNP.EvaluatorTallySafety
+import Computability.VPVNP.EvaluatorDigitRepeat
 
 /-! # Storage and stopping bounds for both evaluator cursors
 

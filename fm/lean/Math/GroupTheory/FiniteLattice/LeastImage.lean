@@ -1,4 +1,4 @@
-import group_theory.finite_lattice.PerfectPreimage
+import GroupTheory.FiniteLattice.PerfectPreimage
 import Mathlib.GroupTheory.QuotientGroup.Basic
 
 namespace OAI

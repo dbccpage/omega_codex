@@ -1,4 +1,4 @@
-import analysis.mahler.ConvexApproximation
+import Analysis.Mahler.ConvexApproximation
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 namespace OAI

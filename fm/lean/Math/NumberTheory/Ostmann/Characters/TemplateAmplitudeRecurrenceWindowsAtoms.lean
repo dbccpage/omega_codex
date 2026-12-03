@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWindowsCells
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWindowsCells
 
 namespace OAI
 

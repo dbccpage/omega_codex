@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.NaturalCovariance
-import combinatorics.polynomial_vacuum.algebra.Ring
+import Combinatorics.PolynomialVacuum.Algebra.NaturalCovariance
+import Combinatorics.PolynomialVacuum.Algebra.Ring
 
 namespace OAI
 

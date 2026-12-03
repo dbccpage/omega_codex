@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.LowerCutBucketLocality
-import computability.perfect_completeness.decoding.LowerCutFiberDisintegrationLemmas
-import computability.perfect_completeness.decoding.LowerProjectedFiberAverage
+import Computability.PerfectCompleteness.Decoding.LowerCutBucketLocality
+import Computability.PerfectCompleteness.Decoding.LowerCutFiberDisintegrationLemmas
+import Computability.PerfectCompleteness.Decoding.LowerProjectedFiberAverage
 
 namespace OAI
 

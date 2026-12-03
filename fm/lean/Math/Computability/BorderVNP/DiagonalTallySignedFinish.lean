@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallySelectedOperands
-import computability.border_vnp.CubePhysicalAlignedClaims
-import computability.border_vnp.RoutingISASignedAssembly
+import Computability.BorderVNP.DiagonalTallySelectedOperands
+import Computability.BorderVNP.CubePhysicalAlignedClaims
+import Computability.BorderVNP.RoutingISASignedAssembly
 
 /-! # The linked signed evaluator's actual post-cell execution and subtotal check -/
 

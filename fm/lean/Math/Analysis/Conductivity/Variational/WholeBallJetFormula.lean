@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.LocalJoinedH1
-import analysis.conductivity.variational.WholeBallJet
+import Analysis.Conductivity.Sobolev.LocalJoinedH1
+import Analysis.Conductivity.Variational.WholeBallJet
 
 namespace OAI
 

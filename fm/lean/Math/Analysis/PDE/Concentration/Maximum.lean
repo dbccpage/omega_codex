@@ -1,5 +1,5 @@
-import analysis.pde.concentration.cylinder.Coordinates
-import analysis.pde.concentration.SmoothExtension
+import Analysis.PDE.Concentration.Cylinder.Coordinates
+import Analysis.PDE.Concentration.SmoothExtension
 
 namespace OAI.Analysis.PDE.Concentration
 

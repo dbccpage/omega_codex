@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyRAMCode
+import Computability.BorderVNP.DiagonalTallyRAMCode
 
 /-! # Ordinary ticks in the tally stage
 

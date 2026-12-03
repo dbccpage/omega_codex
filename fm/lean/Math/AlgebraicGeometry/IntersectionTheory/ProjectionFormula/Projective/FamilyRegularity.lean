@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.parameter.Polynomial
-import algebraic_geometry.intersection_theory.projection_formula.flat.ClosedSupport
-import algebraic_geometry.intersection_theory.projection_formula.smooth.StalkDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.Polynomial
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.ClosedSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.StalkDimension
 
 /-! # Family Regularity -/
 

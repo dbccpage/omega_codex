@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.CRTCharacters
+import NumberTheory.Ostmann.Construction.CRTCharacters
 
 namespace OAI
 

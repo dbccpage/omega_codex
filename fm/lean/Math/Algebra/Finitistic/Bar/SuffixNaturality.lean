@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.LeadingSuffixFaces
-import algebra.finitistic.bar.BarFunctor
+import Algebra.Finitistic.Bar.LeadingSuffixFaces
+import Algebra.Finitistic.Bar.BarFunctor
 
 namespace OAI
 open CategoryTheory TensorProduct TrivSqZeroExt

@@ -1,4 +1,4 @@
-import linear_algebra.moore.Cofactor
+import LinearAlgebra.Moore.Cofactor
 
 noncomputable section
 

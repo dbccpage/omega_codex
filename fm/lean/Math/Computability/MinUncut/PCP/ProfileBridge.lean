@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.pcp.ContextLoad
-import computability.min_uncut.pcp.Bounds
-import computability.min_uncut.machines.MachineCompare
+import Computability.MinUncut.PCP.ContextLoad
+import Computability.MinUncut.PCP.Bounds
+import Computability.MinUncut.Machines.MachineCompare
 
 namespace OAI
 

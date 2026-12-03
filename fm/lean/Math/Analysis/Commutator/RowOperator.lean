@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.MatrixEntryWOT
+import Analysis.Commutator.MatrixEntryWOT
 
 namespace OAI
 

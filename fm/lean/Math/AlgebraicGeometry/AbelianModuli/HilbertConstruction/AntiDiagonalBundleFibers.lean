@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.AntiDiagonal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.AntiDiagonal
 
 /-! # Anti Diagonal Bundle Fibers -/
 

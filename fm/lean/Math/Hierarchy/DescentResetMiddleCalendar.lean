@@ -1,7 +1,7 @@
-import hierarchy.DescentIssuedRootWidths
-import hierarchy.DescentFallbackPacketAllowance
-import hierarchy.DescentPhysicalResetReceipt
-import hierarchy.DescentPhysicalResetRoots
+import Hierarchy.DescentIssuedRootWidths
+import Hierarchy.DescentFallbackPacketAllowance
+import Hierarchy.DescentPhysicalResetReceipt
+import Hierarchy.DescentPhysicalResetRoots
 
 namespace OAI
 /-! # Public reset middle addresses from the cap calendar and the actual root instructions -/

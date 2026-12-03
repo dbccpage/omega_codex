@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.principal_point.FrameScalar
-import number_theory.padic_hodge.integral_comparison.projective_point.ScalarFraction
-import number_theory.padic_hodge.integral_comparison.SectionIdealQuotient
-import number_theory.padic_hodge.integral_comparison.projective_point.LocalCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.FrameScalar
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ScalarFraction
+import NumberTheory.PadicHodge.IntegralComparison.SectionIdealQuotient
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.LocalCoordinates
 
 /-! # Scalar Coordinates -/
 

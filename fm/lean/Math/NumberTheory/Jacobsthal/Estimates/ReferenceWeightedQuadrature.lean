@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.primes.ActualPrimeQuadrature
-import number_theory.jacobsthal.primes.PrimeRatioBins
+import NumberTheory.Jacobsthal.Primes.ActualPrimeQuadrature
+import NumberTheory.Jacobsthal.Primes.PrimeRatioBins
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.ResidueCountingBound
-import number_theory.ostmann.zero_density.CanonicalThetaSize
-import number_theory.ostmann.zero_density.RieszExponentialParameters
+import NumberTheory.Ostmann.ZeroDensity.ResidueCountingBound
+import NumberTheory.Ostmann.ZeroDensity.CanonicalThetaSize
+import NumberTheory.Ostmann.ZeroDensity.RieszExponentialParameters
 
 namespace OAI
 

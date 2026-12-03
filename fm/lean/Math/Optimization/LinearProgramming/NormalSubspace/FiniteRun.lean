@@ -1,8 +1,8 @@
-import optimization.linear_programming.normal_subspace.OuterStage
-import optimization.linear_programming.normal_subspace.OuterBank
-import optimization.linear_programming.normal_subspace.Window
-import optimization.linear_programming.ram.CallablePublicDecision
-import optimization.linear_programming.ram.RAMPolynomial
+import Optimization.LinearProgramming.NormalSubspace.OuterStage
+import Optimization.LinearProgramming.NormalSubspace.OuterBank
+import Optimization.LinearProgramming.NormalSubspace.Window
+import Optimization.LinearProgramming.RAM.CallablePublicDecision
+import Optimization.LinearProgramming.RAM.RAMPolynomial
 
 /-! Pass from the two mathematical register banks of the subspace program to
 finite inputs on an ordinary RAM. Both floors depend only on the fixed program

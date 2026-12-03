@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSewnFragmentPairSpec
+import Computability.BorderVNP.PackedSewnFragmentPairSpec
 
 /-! # Canonical zero source word for a clamped physical interval -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalAdmittedPinnedFrames
-import computability.border_vnp.DiagonalRoutedReportCutPinned
+import Computability.BorderVNP.DiagonalAdmittedPinnedFrames
+import Computability.BorderVNP.DiagonalRoutedReportCutPinned
 
 /-! # Reading report inputs on an admitted joint preparation -/
 

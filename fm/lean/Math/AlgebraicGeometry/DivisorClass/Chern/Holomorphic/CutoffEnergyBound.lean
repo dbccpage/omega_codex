@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.CutoffIntegralBounds
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.EnergyMetric
-import algebraic_geometry.divisor_class.chern.ThreeEnergyBound
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CutoffIntegralBounds
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.EnergyMetric
+import AlgebraicGeometry.DivisorClass.Chern.ThreeEnergyBound
 
 /-! # Cutoff Energy Bound -/
 

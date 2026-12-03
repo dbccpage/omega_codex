@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.VoltagePoincare
+import Analysis.Conductivity.Variational.VoltagePoincare
 
 namespace OAI
 

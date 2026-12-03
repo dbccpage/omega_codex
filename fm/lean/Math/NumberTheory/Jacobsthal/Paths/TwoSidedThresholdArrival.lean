@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.TwoSidedThresholdHazard
+import NumberTheory.Jacobsthal.Estimates.TwoSidedThresholdHazard
 
 namespace OAI
 

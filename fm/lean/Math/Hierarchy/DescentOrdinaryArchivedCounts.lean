@@ -1,5 +1,5 @@
-import hierarchy.DescentReturnedMetadataFromSpans
-import hierarchy.DescentDatedOrdinaryRegisteredOperand
+import Hierarchy.DescentReturnedMetadataFromSpans
+import Hierarchy.DescentDatedOrdinaryRegisteredOperand
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle_localization.AngularClock
-import probability.sle.ClippedCoordinates
+import Probability.SLELocalization.AngularClock
+import Probability.SLE.ClippedCoordinates
 
 namespace OAI
 

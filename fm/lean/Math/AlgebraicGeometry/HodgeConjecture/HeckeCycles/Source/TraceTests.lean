@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.TraceFrame
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.TensorRepresentatives
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.ReindexHeisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.TraceFrame
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.TensorRepresentatives
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.ReindexHeisenberg
 
 /-! # Trace Tests -/
 

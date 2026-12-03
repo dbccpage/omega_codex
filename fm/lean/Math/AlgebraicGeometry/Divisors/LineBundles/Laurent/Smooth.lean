@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.GenericFiber
+import AlgebraicGeometry.Divisors.LineBundles.GenericFiber
 import Mathlib.RingTheory.Smooth.Basic
 
 /-! # Smooth -/

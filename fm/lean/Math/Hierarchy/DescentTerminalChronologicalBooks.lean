@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalScalarHeader
-import hierarchy.DescentTerminalBirthOrdinal
+import Hierarchy.DescentTerminalScalarHeader
+import Hierarchy.DescentTerminalBirthOrdinal
 
 namespace OAI
 /-! # Terminal control words printed in actual old/birth/local vertex order -/

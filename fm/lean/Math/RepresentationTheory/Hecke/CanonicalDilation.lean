@@ -1,7 +1,7 @@
-import representation_theory.hecke.IntrinsicDatum
-import representation_theory.hecke.CanonicalRelations
-import representation_theory.hecke.RadialComparison
-import algebraic_geometry.hodge_conjecture.cm_extraction.AuxiliaryCoordinate
+import RepresentationTheory.Hecke.IntrinsicDatum
+import RepresentationTheory.Hecke.CanonicalRelations
+import RepresentationTheory.Hecke.RadialComparison
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AuxiliaryCoordinate
 
 /-! # Canonical Dilation -/
 

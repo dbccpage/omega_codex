@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TraceSeparability
-import analysis.kadison_kastler.TraceSeparableAdjoin
-import analysis.kadison_kastler.UltrapowerExpectation
+import Analysis.KadisonKastler.TraceSeparability
+import Analysis.KadisonKastler.TraceSeparableAdjoin
+import Analysis.KadisonKastler.UltrapowerExpectation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.local.Perfect
-import algebraic_geometry.hodge_conjecture.cm_extraction.EigenlineCharacter
-import representation_theory.theta.geometric.SphericalGU
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Local.Perfect
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.EigenlineCharacter
+import RepresentationTheory.Theta.Geometric.SphericalGU
 
 /-! # Integral Scalar -/
 

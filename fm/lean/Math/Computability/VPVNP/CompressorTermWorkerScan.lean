@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorTermWorkerRun
-import computability.vpvnp.CompressorTermRecordScan
+import Computability.VPVNP.CompressorTermWorkerRun
+import Computability.VPVNP.CompressorTermRecordScan
 
 /-!
 # A complete motif pass of the fixed native program

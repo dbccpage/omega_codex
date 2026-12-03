@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.rotation.FloorCocycle
+import Analysis.IrrationalRotation.Rotation.FloorCocycle
 import Mathlib.Algebra.FiniteSupport.Basic
 import Mathlib.Topology.Algebra.InfiniteSum.Order
 import Mathlib.Topology.Algebra.InfiniteSum.Ring

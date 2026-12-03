@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.PullbackTransport
-import algebraic_geometry.quotients.finite_descent.ProperAmple
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.PullbackTransport
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperAmple
 
 /-! # Ample Pullback Finite -/
 

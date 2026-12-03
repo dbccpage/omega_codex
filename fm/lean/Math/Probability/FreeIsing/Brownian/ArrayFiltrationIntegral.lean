@@ -1,4 +1,4 @@
-import probability.free_ising.brownian.ArrayIntegralCompletion
+import Probability.FreeIsing.Brownian.ArrayIntegralCompletion
 
 namespace OAI
 

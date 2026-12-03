@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeStarNormalGauge
-import geometry.taming_compatibility.hodge.HodgeParametrixPatch
+import Geometry.TamingCompatibility.Hodge.HodgeStarNormalGauge
+import Geometry.TamingCompatibility.Hodge.HodgeParametrixPatch
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.spherical_ramsey.AffineCopyCore
+import Combinatorics.SphericalRamsey.AffineCopyCore
 
 namespace OAI
 

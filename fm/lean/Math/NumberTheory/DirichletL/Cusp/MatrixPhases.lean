@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.chinese_remainder.AdditiveCharacters
-import number_theory.dirichlet_l.arithmetic.EisensteinIdeals
+import NumberTheory.DirichletL.ChineseRemainder.AdditiveCharacters
+import NumberTheory.DirichletL.Arithmetic.EisensteinIdeals
 
 namespace OAI
 

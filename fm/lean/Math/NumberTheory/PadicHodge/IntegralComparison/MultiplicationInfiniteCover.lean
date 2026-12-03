@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.IteratedAffineCover
-import number_theory.padic_hodge.integral_comparison.ProperAffineCover
-import number_theory.padic_hodge.integral_comparison.MultiplicationCoverRefinement
+import NumberTheory.PadicHodge.IntegralComparison.IteratedAffineCover
+import NumberTheory.PadicHodge.IntegralComparison.ProperAffineCover
+import NumberTheory.PadicHodge.IntegralComparison.MultiplicationCoverRefinement
 
 /-! # Multiplication Infinite Cover -/
 

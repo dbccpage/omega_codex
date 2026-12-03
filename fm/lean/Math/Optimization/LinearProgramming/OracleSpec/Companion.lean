@@ -1,5 +1,5 @@
-import optimization.linear_programming.oracle_spec.Compression
-import optimization.linear_programming.compression.Offline
+import Optimization.LinearProgramming.OracleSpec.Compression
+import Optimization.LinearProgramming.Compression.Offline
 
 /-! The simultaneous, offline assertion of minor-log compression in the public specification. -/
 

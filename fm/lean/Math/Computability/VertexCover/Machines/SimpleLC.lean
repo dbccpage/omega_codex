@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.reduction.SimpleParallel
-import computability.vertex_cover.machines.InitialCorrect
-import computability.vertex_cover.machines.FiniteFunction
+import Computability.VertexCover.Reduction.SimpleParallel
+import Computability.VertexCover.Machines.InitialCorrect
+import Computability.VertexCover.Machines.FiniteFunction
 
 namespace OAI
 

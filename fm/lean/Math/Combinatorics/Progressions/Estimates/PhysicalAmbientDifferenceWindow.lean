@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedTranslatedCutoffSampling
+import Combinatorics.Progressions.Sampling.AllocatedTranslatedCutoffSampling
 
 namespace OAI
 

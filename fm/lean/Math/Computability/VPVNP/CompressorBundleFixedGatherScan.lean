@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorBundleFixedGather
+import Computability.VPVNP.CompressorBundleFixedGather
 
 /-!
 # A complete fixed-program scan of the two bundle key tables

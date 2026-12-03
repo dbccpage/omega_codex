@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.crossings.LowerObservedCut
-import probability.ballisticity.estimates.RestartLyapunov
-import probability.ballisticity.crossings.CommonCutObserver
+import Probability.Ballisticity.Crossings.LowerObservedCut
+import Probability.Ballisticity.Estimates.RestartLyapunov
+import Probability.Ballisticity.Crossings.CommonCutObserver
 
 namespace OAI
 

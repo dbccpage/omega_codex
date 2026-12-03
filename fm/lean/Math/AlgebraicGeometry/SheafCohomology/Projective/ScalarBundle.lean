@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.CoordinateBundlePullback
-import algebraic_geometry.intersection_theory.projection_formula.relative.ProjectiveI
+import AlgebraicGeometry.SheafCohomology.Projective.CoordinateBundlePullback
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.ProjectiveI
 
 /-! # Scalar Bundle -/
 

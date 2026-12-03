@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.ScalarGraphCoding
+import MeasureTheory.Falconer.Graphs.ScalarGraphCoding
 
 namespace OAI
 

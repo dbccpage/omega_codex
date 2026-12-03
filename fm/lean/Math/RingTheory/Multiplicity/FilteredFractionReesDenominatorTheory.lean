@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.FilteredFractionReesDenominator
+import RingTheory.Multiplicity.FilteredFractionReesDenominator
 
 namespace OAI
 

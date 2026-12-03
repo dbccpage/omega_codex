@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.TopOrientationAutomorphisms
-import group_theory.polycyclic_recognition.algebra.RationalRankOneAction
+import GroupTheory.PolycyclicRecognition.Algebra.TopOrientationAutomorphisms
+import GroupTheory.PolycyclicRecognition.Algebra.RationalRankOneAction
 import Mathlib.GroupTheory.GroupAction.ConjAct
 
 namespace OAI

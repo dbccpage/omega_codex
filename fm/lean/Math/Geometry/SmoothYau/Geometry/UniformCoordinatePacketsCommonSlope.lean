@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.estimates.RealImagCovector
+import Geometry.SmoothYau.Estimates.RealImagCovector
 
 namespace OAI
 

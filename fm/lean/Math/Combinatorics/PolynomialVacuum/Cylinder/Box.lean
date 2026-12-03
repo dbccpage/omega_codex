@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.Repeat
-import combinatorics.honeycomb_corridor.StripWindows
+import Combinatorics.PolynomialVacuum.Cylinder.Repeat
+import Combinatorics.HoneycombCorridor.StripWindows
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedTerminalEmitterCost
-import computability.border_vnp.CellPacketGeometryVolume
-import computability.border_vnp.PackedTerminalRetainedEmitter
+import Computability.BorderVNP.PackedTerminalEmitterCost
+import Computability.BorderVNP.CellPacketGeometryVolume
+import Computability.BorderVNP.PackedTerminalRetainedEmitter
 
 /-! # One Boolean emitter for routing and the ordered sparse cell packet -/
 

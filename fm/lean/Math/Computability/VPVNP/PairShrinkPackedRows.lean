@@ -1,8 +1,8 @@
-import computability.vpvnp.PairShrinkSelectedCapacity
-import computability.vpvnp.CompressorSelectedDirectoryHistory
-import computability.vpvnp.CompressorShrinkHistoryDirectory
-import computability.vpvnp.PairTerminalPackedBudget
-import computability.vpvnp.PairTraversalPreorderBounds
+import Computability.VPVNP.PairShrinkSelectedCapacity
+import Computability.VPVNP.CompressorSelectedDirectoryHistory
+import Computability.VPVNP.CompressorShrinkHistoryDirectory
+import Computability.VPVNP.PairTerminalPackedBudget
+import Computability.VPVNP.PairTraversalPreorderBounds
 
 /-!
 # Child addresses in the selected packed DFS rows

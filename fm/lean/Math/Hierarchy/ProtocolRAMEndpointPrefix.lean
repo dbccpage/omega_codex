@@ -1,6 +1,6 @@
-import three_flat.ram.OrdinalOpLoop
-import three_flat.ram.PhysicalInputPhases
-import three_flat.ram.PhysicalExactRun
+import ThreeFlat.RAM.OrdinalOpLoop
+import ThreeFlat.RAM.PhysicalInputPhases
+import ThreeFlat.RAM.PhysicalExactRun
 
 namespace OAI
 /-! # Addition-only native exclusive prefixes of site-bin counts -/

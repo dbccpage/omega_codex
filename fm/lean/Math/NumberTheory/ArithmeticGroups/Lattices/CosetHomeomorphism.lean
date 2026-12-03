@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.QuotientMeasure
-import number_theory.arithmetic_groups.lattices.ClosedOrbitQuotient
+import NumberTheory.ArithmeticGroups.Lattices.QuotientMeasure
+import NumberTheory.ArithmeticGroups.Lattices.ClosedOrbitQuotient
 
 /-! # Coset Homeomorphism -/
 

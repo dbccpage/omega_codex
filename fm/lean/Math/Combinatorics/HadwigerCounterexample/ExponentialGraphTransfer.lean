@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.FiniteGraphTransfer
-import combinatorics.hadwiger_counterexample.ExponentialRates
+import Combinatorics.HadwigerCounterexample.FiniteGraphTransfer
+import Combinatorics.HadwigerCounterexample.ExponentialRates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaForcingBoundary
+import NumberTheory.CubicMoment.Theta.CubicThetaForcingBoundary
 import Mathlib.Topology.ContinuousMap.Compact
 import Mathlib.Analysis.SpecialFunctions.Exponential
 

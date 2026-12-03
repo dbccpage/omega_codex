@@ -1,7 +1,7 @@
-import number_theory.ostmann.supply.FavorableTailPrimeMass
-import number_theory.ostmann.construction.FavorableBlockSelection
-import number_theory.ostmann.construction.FavorableGiantCutoff
-import number_theory.ostmann.construction.EventualTailGiant
+import NumberTheory.Ostmann.Supply.FavorableTailPrimeMass
+import NumberTheory.Ostmann.Construction.FavorableBlockSelection
+import NumberTheory.Ostmann.Construction.FavorableGiantCutoff
+import NumberTheory.Ostmann.Construction.EventualTailGiant
 
 namespace OAI
 

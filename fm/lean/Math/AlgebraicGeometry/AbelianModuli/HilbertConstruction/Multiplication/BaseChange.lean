@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionScheme
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.BaseChange
 
 /-! # Base Change -/
 

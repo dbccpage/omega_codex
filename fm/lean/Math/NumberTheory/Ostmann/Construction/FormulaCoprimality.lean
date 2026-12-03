@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.HistoryFormula
+import NumberTheory.Ostmann.Construction.HistoryFormula
 
 namespace OAI
 

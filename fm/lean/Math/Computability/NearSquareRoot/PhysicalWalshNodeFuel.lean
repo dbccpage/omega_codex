@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshNodeSpec
-import computability.near_square_root.PhysicalWalshContext
+import Computability.NearSquareRoot.PhysicalWalshNodeSpec
+import Computability.NearSquareRoot.PhysicalWalshContext
 
 /-! # Uniform arena bounds for the descriptor-carrying recursive template
 

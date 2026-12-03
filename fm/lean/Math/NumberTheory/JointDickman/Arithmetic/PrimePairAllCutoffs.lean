@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimePairUpperBound
+import NumberTheory.JointDickman.Arithmetic.PrimePairUpperBound
 
 namespace OAI
 

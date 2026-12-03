@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.planar_surgery.PlanarFirstReturn
-import geometry.hyperbolic_groups.BoundaryRotation
+import LinearAlgebra.SpectralBooks.PlanarSurgery.PlanarFirstReturn
+import Geometry.HyperbolicGroups.BoundaryRotation
 
 /-! # The boundary word of a first-return permutation
 

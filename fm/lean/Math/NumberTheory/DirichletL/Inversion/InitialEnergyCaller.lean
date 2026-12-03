@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialQuotientGeometry
-import number_theory.dirichlet_l.inversion.InitialClippedColumns
+import NumberTheory.DirichletL.Inversion.InitialQuotientGeometry
+import NumberTheory.DirichletL.Inversion.InitialClippedColumns
 
 namespace OAI
 

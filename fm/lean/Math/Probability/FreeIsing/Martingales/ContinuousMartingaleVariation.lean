@@ -1,6 +1,6 @@
-import probability.free_ising.martingales.BoundedMartingaleVariation
-import probability.free_ising.martingales.QuadraticVariation
-import probability.free_ising.stochastic.CompensatorVariation
+import Probability.FreeIsing.Martingales.BoundedMartingaleVariation
+import Probability.FreeIsing.Martingales.QuadraticVariation
+import Probability.FreeIsing.Stochastic.CompensatorVariation
 
 namespace OAI
 

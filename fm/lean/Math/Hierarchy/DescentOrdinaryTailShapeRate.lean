@@ -1,7 +1,7 @@
-import hierarchy.DescentSelectedMaterialRates
-import hierarchy.DescentResetRetainedCalendarWidths
-import hierarchy.DescentReturnTailRate
-import hierarchy.DescentPublicDegreeNumbers
+import Hierarchy.DescentSelectedMaterialRates
+import Hierarchy.DescentResetRetainedCalendarWidths
+import Hierarchy.DescentReturnTailRate
+import Hierarchy.DescentPublicDegreeNumbers
 
 namespace OAI
 /-! # Residual-date rate of the actual host growth, degree, capacity, node count, and arity -/

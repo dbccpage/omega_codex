@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.RestrictedEquiv
-import algebraic_geometry.divisors.line_bundles.free.InfinityCharts
-import algebraic_geometry.divisors.line_bundles.symmetric.BasisHyperplane
-import algebraic_geometry.divisors.line_bundles.free.SymmetricProjectiveChowInjective
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.RestrictedEquiv
+import AlgebraicGeometry.Divisors.LineBundles.Free.InfinityCharts
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.BasisHyperplane
+import AlgebraicGeometry.Divisors.LineBundles.Free.SymmetricProjectiveChowInjective
 
 /-! # Restricted Chart -/
 

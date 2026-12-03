@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPublicSortBook
-import hierarchy.DescentTerminalOriginalExterior
-import hierarchy.DescentTerminalPlaneArena
+import Hierarchy.DescentTerminalPublicSortBook
+import Hierarchy.DescentTerminalOriginalExterior
+import Hierarchy.DescentTerminalPlaneArena
 
 namespace OAI
 /-! # Whole public output words from the executed third flight and the stable order -/

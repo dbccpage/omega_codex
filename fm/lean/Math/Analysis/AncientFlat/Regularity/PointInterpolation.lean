@@ -1,4 +1,4 @@
-import analysis.ancient_flat.evolution.FiniteDifference
+import Analysis.AncientFlat.Evolution.FiniteDifference
 
 namespace OAI
 noncomputable section

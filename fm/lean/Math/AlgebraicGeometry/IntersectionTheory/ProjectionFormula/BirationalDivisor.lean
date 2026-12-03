@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.BirationalLocalSection
-import algebraic_geometry.intersection_theory.projection_formula.PushforwardFiber
-import algebraic_geometry.intersection_theory.projection_formula.divisor.StalkIso
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BirationalLocalSection
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PushforwardFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.StalkIso
 
 /-! # Birational Divisor -/
 

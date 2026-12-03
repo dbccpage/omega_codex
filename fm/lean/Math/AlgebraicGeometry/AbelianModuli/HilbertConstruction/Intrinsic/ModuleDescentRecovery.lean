@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.geometric.DescentEquations
-import algebraic_geometry.picard.poincare_bundle.PullbackFiberComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.IsoSlicePullback
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.DescentEquations
+import AlgebraicGeometry.Picard.PoincareBundle.PullbackFiberComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.IsoSlicePullback
 
 /-! # Module Descent Recovery -/
 

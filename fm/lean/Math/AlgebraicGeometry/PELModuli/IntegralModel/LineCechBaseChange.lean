@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.FieldLineLocalSections
-import arithmetic_geometry.ordinary_locus.openness.TensorCechComplex
-import arithmetic_geometry.ordinary_locus.openness.TensorCechTmul
-import arithmetic_geometry.ordinary_locus.openness.ShortComplexFirstCycles
-import arithmetic_geometry.ordinary_locus.openness.FlatBaseChangeKernel
+import AlgebraicGeometry.PELModuli.IntegralModel.FieldLineLocalSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorCechComplex
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorCechTmul
+import ArithmeticGeometry.OrdinaryLocus.Openness.ShortComplexFirstCycles
+import ArithmeticGeometry.OrdinaryLocus.Openness.FlatBaseChangeKernel
 
 /-! # Line Cech Base Change -/
 

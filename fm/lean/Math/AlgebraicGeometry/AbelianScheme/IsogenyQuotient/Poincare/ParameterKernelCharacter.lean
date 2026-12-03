@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.TorsionParameterLine
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.ScalarUnitCharacter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ProperGroupParameterFunctions
-import algebraic_geometry.picard.homomorphisms.LineKernelCocycle
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.TorsionParameterLine
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.ScalarUnitCharacter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProperGroupParameterFunctions
+import AlgebraicGeometry.Picard.Homomorphisms.LineKernelCocycle
 
 /-! # Parameter Kernel Character -/
 

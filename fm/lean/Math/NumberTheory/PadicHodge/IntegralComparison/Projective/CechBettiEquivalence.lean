@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective.AlgebraicSmoothCech
-import number_theory.padic_hodge.integral_comparison.cech.BettiProduct
-import algebraic_geometry.comparison.betti.PositiveProjectiveAmbient
+import NumberTheory.PadicHodge.IntegralComparison.Projective.AlgebraicSmoothCech
+import NumberTheory.PadicHodge.IntegralComparison.Cech.BettiProduct
+import AlgebraicGeometry.Comparison.Betti.PositiveProjectiveAmbient
 
 /-! # Cech Betti Equivalence -/
 

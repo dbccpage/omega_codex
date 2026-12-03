@@ -1,6 +1,6 @@
-import hierarchy.DescentResetSelectedStencilWriter
-import hierarchy.DescentSelectedRepackTariff
-import hierarchy.DescentResetDateStencil
+import Hierarchy.DescentResetSelectedStencilWriter
+import Hierarchy.DescentSelectedRepackTariff
+import Hierarchy.DescentResetDateStencil
 
 namespace OAI
 /-! One actual selected Walsh phase. Its front retains its original radix and

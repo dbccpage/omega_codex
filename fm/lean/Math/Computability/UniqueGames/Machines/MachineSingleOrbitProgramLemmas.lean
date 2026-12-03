@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.pcp.SourceLoopInitLemmas
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.PCP.SourceLoopInitLemmas
 
 namespace OAI
 

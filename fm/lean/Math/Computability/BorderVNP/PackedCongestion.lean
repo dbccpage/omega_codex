@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedRoutes
+import Computability.BorderVNP.PackedRoutes
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Combinatorics.Pigeonhole
 

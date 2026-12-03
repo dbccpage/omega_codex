@@ -1,6 +1,6 @@
-import hierarchy.DescentOperandPriorIncidence
-import hierarchy.DescentStaticTablePages
-import hierarchy.DescentPackedSumWords
+import Hierarchy.DescentOperandPriorIncidence
+import Hierarchy.DescentStaticTablePages
+import Hierarchy.DescentPackedSumWords
 
 namespace OAI
 /-! # A bounded parallel search for the previous signed incidence of a packed operand -/

@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarOriginalFieldGeometry
-import computability.border_vnp.DiagonalCalendarPacketHostEntry
-import computability.border_vnp.DiagonalIssuedHostProgramTerm
-import computability.border_vnp.DiagonalSelectedLookupProjections
+import Computability.BorderVNP.DiagonalCalendarOriginalFieldGeometry
+import Computability.BorderVNP.DiagonalCalendarPacketHostEntry
+import Computability.BorderVNP.DiagonalIssuedHostProgramTerm
+import Computability.BorderVNP.DiagonalSelectedLookupProjections
 
 /-! # The registered host directory on an original issued field -/
 

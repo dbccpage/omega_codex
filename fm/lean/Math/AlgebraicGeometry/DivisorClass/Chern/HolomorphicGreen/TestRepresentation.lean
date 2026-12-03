@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.TestRepresentation
-import algebraic_geometry.divisor_class.chern.holomorphic_green.Mem
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.TestRepresentation
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicGreen.Mem
 
 /-! # Test Representation -/
 

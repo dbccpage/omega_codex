@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedOrdinaryPublishedPointers
-import hierarchy.DescentDatedRegisteredTagRows
+import Hierarchy.DescentNamedOrdinaryPublishedPointers
+import Hierarchy.DescentDatedRegisteredTagRows
 
 namespace OAI
 /-! The occupied W roster and its native tag page after a reset or an ordinary predecessor. -/

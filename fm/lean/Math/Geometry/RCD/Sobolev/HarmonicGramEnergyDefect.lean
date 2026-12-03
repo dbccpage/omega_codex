@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.LocalHarmonicFrameDefect
-import geometry.rcd.harmonic.BoundedGramTraceDefect
+import Geometry.RCD.Coordinates.LocalHarmonicFrameDefect
+import Geometry.RCD.Harmonic.BoundedGramTraceDefect
 
 namespace OAI
 

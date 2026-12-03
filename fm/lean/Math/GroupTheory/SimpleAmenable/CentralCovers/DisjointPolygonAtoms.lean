@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.AxisCutSequences
-import group_theory.simple_amenable.configurations.ConditionalIntervalDifference
+import GroupTheory.SimpleAmenable.PolygonGeometry.AxisCutSequences
+import GroupTheory.SimpleAmenable.Configurations.ConditionalIntervalDifference
 
 namespace OAI
 

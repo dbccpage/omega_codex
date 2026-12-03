@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite.ParentGraph
-import algebraic_geometry.divisors.line_bundles.finite_affine.DivisorGysinThom
-import algebraic_geometry.cycle_class.thom.open.AmbientImage
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ParentGraph
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.DivisorGysinThom
+import AlgebraicGeometry.CycleClass.Thom.Open.AmbientImage
 
 /-! # Parent Thom Coordinates -/
 

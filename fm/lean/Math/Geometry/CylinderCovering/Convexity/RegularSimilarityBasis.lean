@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.convexity.GlobalDefinitions
-import geometry.triangular_covering.Main
+import Geometry.CylinderCovering.Convexity.GlobalDefinitions
+import Geometry.TriangularCovering.Main
 
 namespace OAI
 

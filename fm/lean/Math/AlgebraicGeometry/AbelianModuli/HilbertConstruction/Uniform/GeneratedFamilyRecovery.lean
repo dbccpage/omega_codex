@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GeneratedParameterPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.ProjectiveFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GeneratedParameterPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.ProjectiveFamilies
 
 /-! # Generated Family Recovery -/
 

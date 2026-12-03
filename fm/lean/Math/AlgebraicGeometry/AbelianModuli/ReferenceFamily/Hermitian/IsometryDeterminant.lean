@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.Matrices
-import algebraic_geometry.abelian_moduli.reference_family.TraceIsometries
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.Matrices
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TraceIsometries
 
 /-! # Isometry Determinant -/
 

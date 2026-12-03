@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.CutSpectrum
-import linear_algebra.spectral_books.RawLogPrice
+import LinearAlgebra.SpectralBooks.CutSpectrum
+import LinearAlgebra.SpectralBooks.RawLogPrice
 
 /-! # Matrix rank of a wire across a cut -/
 

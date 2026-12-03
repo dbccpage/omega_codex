@@ -1,6 +1,6 @@
 import Mathlib.Data.Fintype.Sum
 import Std
-import computability.unique_games.reduction.RealTargetLemmas
+import Computability.UniqueGames.Reduction.RealTargetLemmas
 
 namespace OAI
 

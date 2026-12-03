@@ -1,4 +1,4 @@
-import computability.vpvnp.NormRigidity
+import Computability.VPVNP.NormRigidity
 import Mathlib.Topology.Algebra.SeparationQuotient.Basic
 
 /-!

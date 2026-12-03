@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.UniformFiniteAtlasCancellation
-import geometry.surface_immersion.geometry.QuadraticOverlapSupports
+import Geometry.SurfaceImmersion.Atlas.UniformFiniteAtlasCancellation
+import Geometry.SurfaceImmersion.Geometry.QuadraticOverlapSupports
 
 namespace OAI
 

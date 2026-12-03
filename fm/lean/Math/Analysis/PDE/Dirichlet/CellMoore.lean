@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.CellTransport
+import Analysis.PDE.Dirichlet.CellTransport
 
 open Set Filter
 open scoped ContDiff Topology Matrix.Norms.Elementwise

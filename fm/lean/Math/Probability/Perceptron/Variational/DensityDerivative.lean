@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.interpolation.PerturbationContact
-import probability.perceptron.cascade.PoissonDensityDerivative
+import Probability.Perceptron.Interpolation.PerturbationContact
+import Probability.Perceptron.Cascade.PoissonDensityDerivative
 
 namespace OAI
 

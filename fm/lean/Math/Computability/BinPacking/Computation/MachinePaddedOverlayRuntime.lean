@@ -1,6 +1,6 @@
-import computability.bin_packing.computation.MachineCanonicalOutput
-import computability.bin_packing.computation.MachineOverlayTable
-import computability.bin_packing.computation.MachinePaddedExpanderFamily
+import Computability.BinPacking.Computation.MachineCanonicalOutput
+import Computability.BinPacking.Computation.MachineOverlayTable
+import Computability.BinPacking.Computation.MachinePaddedExpanderFamily
 
 namespace OAI
 

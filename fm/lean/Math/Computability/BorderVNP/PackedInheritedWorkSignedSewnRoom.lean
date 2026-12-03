@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedWorkSewnCapacity
-import computability.border_vnp.DiagonalEnrichedSewnTagModels
-import computability.border_vnp.PackedBankPublicHistory
+import Computability.BorderVNP.PackedInheritedWorkSewnCapacity
+import Computability.BorderVNP.DiagonalEnrichedSewnTagModels
+import Computability.BorderVNP.PackedBankPublicHistory
 
 /-! # Final address space of the signed sewn site programs -/
 

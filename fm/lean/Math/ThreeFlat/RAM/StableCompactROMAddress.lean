@@ -1,6 +1,6 @@
-import three_flat.ram.StableCompactROMEntries
-import three_flat.ram.StableCompactROMProgram
-import three_flat.ram.StableCompactPadSources
+import ThreeFlat.RAM.StableCompactROMEntries
+import ThreeFlat.RAM.StableCompactROMProgram
+import ThreeFlat.RAM.StableCompactPadSources
 
 namespace OAI
 /-! # A fixed ROM decoder for the physical rows of any shortened compaction template -/

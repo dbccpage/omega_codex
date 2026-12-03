@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NormalProductRepresentation
+import GroupTheory.PolycyclicRecognition.Algebra.NormalProductRepresentation
 import Mathlib.Topology.Algebra.Group.Basic
 import Mathlib.Topology.Maps.Basic
 

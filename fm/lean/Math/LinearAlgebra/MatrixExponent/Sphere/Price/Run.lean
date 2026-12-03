@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.sphere.print.Shows
-import linear_algebra.matrix_exponent.sphere.payload.Price
-import linear_algebra.matrix_exponent.assembly.prepare.Status
-import linear_algebra.matrix_exponent.batch_descent.trail.Compact
-import linear_algebra.matrix_exponent.sphere.general.Scales
-import linear_algebra.matrix_exponent.sphere.print.Work
-import linear_algebra.matrix_exponent.sphere.price.Allowance
+import LinearAlgebra.MatrixExponent.Sphere.Print.Shows
+import LinearAlgebra.MatrixExponent.Sphere.Payload.Price
+import LinearAlgebra.MatrixExponent.Assembly.Prepare.Status
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.Compact
+import LinearAlgebra.MatrixExponent.Sphere.General.Scales
+import LinearAlgebra.MatrixExponent.Sphere.Print.Work
+import LinearAlgebra.MatrixExponent.Sphere.Price.Allowance
 
 /-! # Publishing a term of the printed expansion -/
 

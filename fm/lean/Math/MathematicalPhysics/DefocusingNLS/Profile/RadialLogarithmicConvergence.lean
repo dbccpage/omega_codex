@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialComplexBoundaryConvergence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialComplexBoundaryConvergence
 
 namespace OAI
 

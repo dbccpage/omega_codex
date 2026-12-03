@@ -1,6 +1,6 @@
-import computability.degree_rigidity.constructibility.UniformSigmaHierarchy
-import computability.degree_rigidity.constructibility.UniformSigmaUniqueName
-import computability.degree_rigidity.constructibility.UniformOwnRealsName
+import Computability.DegreeRigidity.Constructibility.UniformSigmaHierarchy
+import Computability.DegreeRigidity.Constructibility.UniformSigmaUniqueName
+import Computability.DegreeRigidity.Constructibility.UniformOwnRealsName
 
 namespace OAI
 

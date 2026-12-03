@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.equations.ShortStripClose
+import Probability.SKValue.Equations.ShortStripClose
 
 namespace OAI
 

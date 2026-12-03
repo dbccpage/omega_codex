@@ -1,5 +1,5 @@
-import probability.diluted_spin.MeasurableShapeEnergy
-import probability.diluted_spin.ParameterRate
+import Probability.DilutedSpin.MeasurableShapeEnergy
+import Probability.DilutedSpin.ParameterRate
 
 namespace OAI
 

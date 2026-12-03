@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.TerminalLayout
+import Computability.MultitapeWeakETH.TerminalLayout
 
 /-! # Recovering both terminal graph columns from the descriptor's actual write log -/
 

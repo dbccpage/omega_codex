@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.arithmetic.ArtinOrders
-import number_theory.prime_packets.RayRealization
-import number_theory.prime_packets.CosetMeromorphic
+import NumberTheory.DukePrimeDegree.Arithmetic.ArtinOrders
+import NumberTheory.PrimePackets.RayRealization
+import NumberTheory.PrimePackets.CosetMeromorphic
 
 namespace OAI
 

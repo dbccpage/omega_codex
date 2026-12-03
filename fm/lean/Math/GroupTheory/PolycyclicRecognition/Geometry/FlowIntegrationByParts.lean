@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CompactFlowTest
+import GroupTheory.PolycyclicRecognition.Geometry.CompactFlowTest
 
 namespace OAI
 

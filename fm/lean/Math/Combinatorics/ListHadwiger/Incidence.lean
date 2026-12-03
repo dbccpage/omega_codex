@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.CoarseDensity
+import Combinatorics.ListHadwiger.CoarseDensity
 
 namespace OAI
 

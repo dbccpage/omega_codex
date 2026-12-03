@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalCellCoordinates
-import hierarchy.DescentTerminalClippedFields
+import Hierarchy.DescentTerminalCellCoordinates
+import Hierarchy.DescentTerminalClippedFields
 
 namespace OAI
 /-! # Count distinct live private references in the genuine sparse terminal home -/

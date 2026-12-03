@@ -1,4 +1,4 @@
-import geometry.rcd.heat.ACDerivativeL2Endpoint
+import Geometry.RCD.Heat.ACDerivativeL2Endpoint
 
 namespace OAI
 

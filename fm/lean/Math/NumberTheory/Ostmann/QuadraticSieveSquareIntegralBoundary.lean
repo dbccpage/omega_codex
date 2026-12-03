@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveSquareIntegralDamping
+import NumberTheory.Ostmann.QuadraticSieveSquareIntegralDamping
 
 namespace OAI
 

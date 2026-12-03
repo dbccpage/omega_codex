@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.joint_extraction.CoarseAssignment
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CoarseAssignment
 
 namespace OAI
 

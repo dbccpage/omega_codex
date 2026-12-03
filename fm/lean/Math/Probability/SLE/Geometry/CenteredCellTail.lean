@@ -1,7 +1,7 @@
-import probability.sle.geometry.RadiusCellTail
-import probability.sle.geometry.FinitePastCellTail
-import probability.sle.angle.RadiusAngleBounds
-import probability.sle.geometry.ArbitraryDiskTail
+import Probability.SLE.Geometry.RadiusCellTail
+import Probability.SLE.Geometry.FinitePastCellTail
+import Probability.SLE.Angle.RadiusAngleBounds
+import Probability.SLE.Geometry.ArbitraryDiskTail
 
 namespace OAI
 

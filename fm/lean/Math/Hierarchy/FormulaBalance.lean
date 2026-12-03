@@ -1,5 +1,5 @@
-import hierarchy.FormulaDepth
-import hierarchy.FormulaSeparator
+import Hierarchy.FormulaDepth
+import Hierarchy.FormulaSeparator
 import Mathlib.Data.Nat.Log
 
 namespace OAI

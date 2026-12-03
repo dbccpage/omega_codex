@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.DerivativeBanach
+import Analysis.Normed.Function.Holder.DerivativeBanach
 import Mathlib.Analysis.Calculus.FDeriv.Partial
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 

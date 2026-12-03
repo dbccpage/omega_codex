@@ -1,6 +1,6 @@
-import three_flat.ram.PhysicalInputPhases
-import three_flat.ram.HistoryCommandTable
-import three_flat.ram.CountedProcedure
+import ThreeFlat.RAM.PhysicalInputPhases
+import ThreeFlat.RAM.HistoryCommandTable
+import ThreeFlat.RAM.CountedProcedure
 
 namespace OAI
 /-! # Native destination and length for a selected pin-map copy -/

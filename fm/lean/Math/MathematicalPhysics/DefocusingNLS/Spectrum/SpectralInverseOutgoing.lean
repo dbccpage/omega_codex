@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCorrectionEquation
-import mathematical_physics.defocusing_nls.spectrum.SpectralPolynomialCorrection
-import mathematical_physics.defocusing_nls.spectrum.SpectralOutgoingJetLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCorrectionEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPolynomialCorrection
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralOutgoingJetLimit
 
 namespace OAI
 

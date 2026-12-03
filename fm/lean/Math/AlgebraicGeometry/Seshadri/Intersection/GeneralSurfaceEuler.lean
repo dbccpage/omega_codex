@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.TensorPowerDistribution
-import algebraic_geometry.seshadri.intersection.MixedIntersection
-import algebraic_geometry.seshadri.geometry.AmpleFromCover
-import algebraic_geometry.seshadri.geometry.GeneralQuadraticNumerics
+import AlgebraicGeometry.Seshadri.Sheaves.TensorPowerDistribution
+import AlgebraicGeometry.Seshadri.Intersection.MixedIntersection
+import AlgebraicGeometry.Seshadri.Geometry.AmpleFromCover
+import AlgebraicGeometry.Seshadri.Geometry.GeneralQuadraticNumerics
 
 namespace OAI
 

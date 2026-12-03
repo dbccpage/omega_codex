@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphAmplitudeSupport
+import MeasureTheory.Falconer.Graphs.GraphAmplitudeSupport
 
 namespace OAI
 

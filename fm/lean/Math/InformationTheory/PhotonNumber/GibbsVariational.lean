@@ -1,4 +1,4 @@
-import information_theory.photon_number.Entropy
+import InformationTheory.PhotonNumber.Entropy
 
 namespace OAI
 

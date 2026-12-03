@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.NullConeFlux
-import analysis.vlasov_maxwell.population.DyadicCut
+import Analysis.VlasovMaxwell.Population.NullConeFlux
+import Analysis.VlasovMaxwell.Population.DyadicCut
 
 namespace OAI
 

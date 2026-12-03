@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.Scalars
-import representation_theory.theta.geometric.DolbeaultQuotient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.Scalars
+import RepresentationTheory.Theta.Geometric.DolbeaultQuotient
 
 /-! # Dolbeault Class Scalars -/
 

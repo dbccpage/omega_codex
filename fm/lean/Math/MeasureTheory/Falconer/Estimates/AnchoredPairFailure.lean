@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.BadTripleRelation
+import MeasureTheory.Falconer.Estimates.BadTripleRelation
 
 namespace OAI
 

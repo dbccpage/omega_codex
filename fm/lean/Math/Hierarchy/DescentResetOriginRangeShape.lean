@@ -1,6 +1,6 @@
-import hierarchy.DescentResetOriginClass
-import hierarchy.DescentResetRecordedPrimary
-import hierarchy.DescentResetSpanDispatch
+import Hierarchy.DescentResetOriginClass
+import Hierarchy.DescentResetRecordedPrimary
+import Hierarchy.DescentResetSpanDispatch
 
 namespace OAI
 /-! # The source classification of the physically retained primary at a reached node -/

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.calculus.MovingFirstJetBase
-import geometry.isometric_immersion.calculus.VerticalSliceJets
+import Geometry.IsometricImmersion.Calculus.MovingFirstJetBase
+import Geometry.IsometricImmersion.Calculus.VerticalSliceJets
 
 namespace OAI
 

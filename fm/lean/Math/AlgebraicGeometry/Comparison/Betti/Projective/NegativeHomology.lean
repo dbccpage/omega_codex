@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective.PositiveVanishing
-import algebraic_geometry.comparison.betti.projective.TopHomologyCycles
-import algebraic_geometry.comparison.betti.projective.NegativeTopCoefficients
+import AlgebraicGeometry.Comparison.Betti.Projective.PositiveVanishing
+import AlgebraicGeometry.Comparison.Betti.Projective.TopHomologyCycles
+import AlgebraicGeometry.Comparison.Betti.Projective.NegativeTopCoefficients
 
 /-! # Negative Homology -/
 

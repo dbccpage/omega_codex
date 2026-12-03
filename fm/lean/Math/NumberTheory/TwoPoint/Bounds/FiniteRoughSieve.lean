@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.SieveIntersections
-import number_theory.two_point.bounds.SieveBoundary
-import number_theory.two_point.bounds.SieveProducts
+import NumberTheory.TwoPoint.Bounds.SieveIntersections
+import NumberTheory.TwoPoint.Bounds.SieveBoundary
+import NumberTheory.TwoPoint.Bounds.SieveProducts
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EmptyProjectiveFamilies
-import algebraic_geometry.abelian_moduli.hilbert_construction.EmptyProjectiveParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.RankObstructions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EmptyProjectiveFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EmptyProjectiveParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.RankObstructions
 
 /-! # Empty Points -/
 

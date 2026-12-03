@@ -1,4 +1,4 @@
-import dynamics.standard_map.MiddlePrefixBridge
+import Dynamics.StandardMap.MiddlePrefixBridge
 
 namespace OAI
 

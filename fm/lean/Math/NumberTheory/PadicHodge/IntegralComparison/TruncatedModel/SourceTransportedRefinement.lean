@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.principal_source.TransportedRefinement
-import number_theory.padic_hodge.integral_comparison.truncated_model.CanonicalRefinement
-import number_theory.padic_hodge.integral_comparison.truncated_model.TopCover
-import number_theory.padic_hodge.integral_comparison.cech.ComplexCoefficientIso
-import number_theory.padic_hodge.integral_comparison.principal.RelativeSupportedClass
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.TransportedRefinement
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CanonicalRefinement
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.TopCover
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ComplexCoefficientIso
+import NumberTheory.PadicHodge.IntegralComparison.Principal.RelativeSupportedClass
 
 /-! # Source Transported Refinement -/
 

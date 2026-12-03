@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.GroupEmbedding
+import RingTheory.DirectFiniteness.GroupEmbedding
 
 namespace OAI
 

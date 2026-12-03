@@ -1,5 +1,5 @@
-import geometry.einstein_four.GeodesicGeometry05
-import geometry.einstein_four.ScalarRegularity06
+import Geometry.EinsteinFour.GeodesicGeometry05
+import Geometry.EinsteinFour.ScalarRegularity06
 import Mathlib.MeasureTheory.Function.Jacobian
 
 namespace OAI

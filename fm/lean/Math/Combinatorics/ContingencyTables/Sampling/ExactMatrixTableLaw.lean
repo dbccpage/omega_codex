@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.sampling.ExactMatrixLimits
-import combinatorics.contingency_tables.sampling.ExactMatrixLookup
-import combinatorics.contingency_tables.transport.IntegerLawEmbedding
-import combinatorics.contingency_tables.machines.MatrixCodeEquality
+import Combinatorics.ContingencyTables.Sampling.ExactMatrixLimits
+import Combinatorics.ContingencyTables.Sampling.ExactMatrixLookup
+import Combinatorics.ContingencyTables.Transport.IntegerLawEmbedding
+import Combinatorics.ContingencyTables.Machines.MatrixCodeEquality
 
 namespace OAI
 

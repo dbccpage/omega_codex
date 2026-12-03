@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.slicing.Superlevels
-import geometry.cat0_fillings.currents.WeakMeasures
-import geometry.cat0_fillings.currents.AtomCompactness
+import Geometry.CAT0Fillings.Slicing.Superlevels
+import Geometry.CAT0Fillings.Currents.WeakMeasures
+import Geometry.CAT0Fillings.Currents.AtomCompactness
 
 namespace OAI
 

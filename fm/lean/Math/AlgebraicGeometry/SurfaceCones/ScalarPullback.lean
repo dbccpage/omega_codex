@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.AffineLineEpiIso
+import AlgebraicGeometry.SurfaceCones.AffineLineEpiIso
 
 namespace OAI
 

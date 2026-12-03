@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderAuxiliaryArrays
-import computability.vpvnp.LiveHeaderOutputFrame
+import Computability.VPVNP.LiveHeaderAuxiliaryArrays
+import Computability.VPVNP.LiveHeaderOutputFrame
 
 /-!
 # Auxiliary source arrays after the nomination handoff

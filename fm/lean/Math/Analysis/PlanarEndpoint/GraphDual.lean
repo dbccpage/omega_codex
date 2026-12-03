@@ -1,5 +1,5 @@
-import analysis.planar_endpoint.Fourier
-import analysis.planar_endpoint.Oscillation
+import Analysis.PlanarEndpoint.Fourier
+import Analysis.PlanarEndpoint.Oscillation
 
 namespace OAI
 

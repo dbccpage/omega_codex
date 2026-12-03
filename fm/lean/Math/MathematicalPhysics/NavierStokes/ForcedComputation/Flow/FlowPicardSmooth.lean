@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.FlowSuperposition
-import mathematical_physics.navier_stokes.forced_computation.flow.FlowPathIntegral
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.FlowSuperposition
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.FlowPathIntegral
 import Mathlib.Analysis.Calculus.ImplicitContDiff
 import Mathlib.Analysis.Normed.Operator.Banach
 import Mathlib.Analysis.SpecificLimits.Normed

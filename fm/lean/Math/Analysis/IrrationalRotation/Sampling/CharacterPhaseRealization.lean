@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.PrescribedPhaseRealization
-import analysis.irrational_rotation.sampling.CharacterLawConvergence
+import Analysis.IrrationalRotation.Sampling.PrescribedPhaseRealization
+import Analysis.IrrationalRotation.Sampling.CharacterLawConvergence
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

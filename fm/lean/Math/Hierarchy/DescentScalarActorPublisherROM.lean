@@ -1,5 +1,5 @@
-import hierarchy.DescentScalarActorPublisher
-import hierarchy.DescentZipBook
+import Hierarchy.DescentScalarActorPublisher
+import Hierarchy.DescentZipBook
 
 namespace OAI
 /-! # Literal shape tables project original owner registers and six-party head fields -/

@@ -1,4 +1,4 @@
-import computability.fourier_transform.DirectionalWords
+import Computability.FourierTransform.DirectionalWords
 
 namespace OAI
 

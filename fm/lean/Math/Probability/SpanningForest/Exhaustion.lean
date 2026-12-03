@@ -1,4 +1,4 @@
-import probability.spanning_forest.Definitions
+import Probability.SpanningForest.Definitions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.RelativeConstruction
-import computability.degree_rigidity.constructibility.ConstructibleSuccessorCode
+import Computability.DegreeRigidity.Constructibility.RelativeConstruction
+import Computability.DegreeRigidity.Constructibility.ConstructibleSuccessorCode
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxPackInput
-import computability.near_square_root.ScheduleGeneratorStackRows
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxPackInput
+import Computability.NearSquareRoot.ScheduleGeneratorStackRows
 
 /-! # Packed destinations and action tuples for the structured stack compiler -/
 

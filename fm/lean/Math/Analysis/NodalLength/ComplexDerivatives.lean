@@ -1,4 +1,4 @@
-import analysis.nodal_length.Multipliers
+import Analysis.NodalLength.Multipliers
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorCandidateList
-import three_flat.diagonal.CompressorArcBridge
-import three_flat.diagonal.CompressorEdgeKey
+import ThreeFlat.Diagonal.CompressorCandidateList
+import ThreeFlat.Diagonal.CompressorArcBridge
+import ThreeFlat.Diagonal.CompressorEdgeKey
 
 namespace OAI
 /-! # Native mixed-radix keys on normalized old motifs -/

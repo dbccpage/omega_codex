@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousNonlinearity
-import mathematical_physics.defocusing_nls.linear.HomogeneousPotentialPicard
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousNonlinearity
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPotentialPicard
 
 namespace OAI
 

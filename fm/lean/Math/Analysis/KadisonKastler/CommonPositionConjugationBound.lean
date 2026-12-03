@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CommonRightProjection
-import analysis.factor_generation.TracialInclusion
+import Analysis.KadisonKastler.CommonRightProjection
+import Analysis.FactorGeneration.TracialInclusion
 
 namespace OAI
 

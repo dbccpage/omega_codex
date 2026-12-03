@@ -1,4 +1,4 @@
-import geometry.einstein_four.JacobiKernelPowers
+import Geometry.EinsteinFour.JacobiKernelPowers
 
 namespace OAI
 

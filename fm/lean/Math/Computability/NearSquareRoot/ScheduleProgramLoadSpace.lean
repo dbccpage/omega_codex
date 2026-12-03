@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleProgramLoad
-import computability.near_square_root.ScheduleUniversalRun
-import computability.near_square_root.ShortWordSpace
+import Computability.NearSquareRoot.ScheduleProgramLoad
+import Computability.NearSquareRoot.ScheduleUniversalRun
+import Computability.NearSquareRoot.ShortWordSpace
 
 /-!
 # Space of a finite ROM interpretation

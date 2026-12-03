@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagsTransportActual
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagsTransportMetadata
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagsTransportActual
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagsTransportMetadata
 
 

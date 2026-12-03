@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.ExposedWitnessProbability
+import Combinatorics.BalancedRyser.Probability.ExposedWitnessProbability
 
 namespace OAI
 

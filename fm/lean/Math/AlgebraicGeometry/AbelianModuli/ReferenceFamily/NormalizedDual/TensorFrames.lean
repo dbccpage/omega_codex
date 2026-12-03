@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.PullbackTensorFrame
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.FrameRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PullbackTensorFrame
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.FrameRestriction
 
 /-! # Tensor Frames -/
 

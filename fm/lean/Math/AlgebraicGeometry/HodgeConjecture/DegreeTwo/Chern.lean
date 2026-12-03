@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ChernGeometric
-import algebraic_geometry.hodge_conjecture.degree_two.Presentation
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ChernGeometric
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.Presentation
 
 /-! # Chern -/
 

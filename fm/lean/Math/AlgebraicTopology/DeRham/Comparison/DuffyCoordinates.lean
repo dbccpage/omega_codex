@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.StokesF
-import geometry.foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.DeRham.Comparison.StokesF
+import Geometry.Foundations.ConvexStdSimplexMetric
 import Mathlib.Algebra.BigOperators.Fin
 
 /-! # Duffy Coordinates -/

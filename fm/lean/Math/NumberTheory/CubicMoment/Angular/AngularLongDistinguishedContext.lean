@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularKummerAlgebra
-import number_theory.cubic_moment.angular.AngularLongDistinguishedSaving
-import number_theory.cubic_moment.estimates.LongDistinguishedSaving
-import number_theory.cubic_moment.estimates.LargestPrimeCancellation
+import NumberTheory.CubicMoment.Angular.AngularKummerAlgebra
+import NumberTheory.CubicMoment.Angular.AngularLongDistinguishedSaving
+import NumberTheory.CubicMoment.Estimates.LongDistinguishedSaving
+import NumberTheory.CubicMoment.Estimates.LargestPrimeCancellation
 
 namespace OAI
 

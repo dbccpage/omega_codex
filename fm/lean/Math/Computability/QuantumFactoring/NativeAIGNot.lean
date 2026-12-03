@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.NativeAIGAddBounded
+import Computability.QuantumFactoring.NativeAIGAddBounded
 
 namespace OAI
 

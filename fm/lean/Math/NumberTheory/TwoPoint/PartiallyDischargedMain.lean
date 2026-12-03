@@ -1,6 +1,6 @@
-import number_theory.two_point.ConditionalMain
-import number_theory.two_point.bounds.PrimeReciprocalTheorem
-import number_theory.two_point.fourier.ModFivePrimeNumberTheorem
+import NumberTheory.TwoPoint.ConditionalMain
+import NumberTheory.TwoPoint.Bounds.PrimeReciprocalTheorem
+import NumberTheory.TwoPoint.Fourier.ModFivePrimeNumberTheorem
 
 namespace OAI
 

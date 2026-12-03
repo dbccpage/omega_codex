@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.bounded.SectionConeRefinement
-import number_theory.padic_hodge.geometric_comparison.bounded.CechConeGlobal
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.SectionConeRefinement
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.CechConeGlobal
 
 /-! # Section Global Coordinates -/
 

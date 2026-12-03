@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISACompactFrame
+import Computability.BorderVNP.RoutingISACompactFrame
 
 /-! # Individual bits of the packed cell descriptor
 

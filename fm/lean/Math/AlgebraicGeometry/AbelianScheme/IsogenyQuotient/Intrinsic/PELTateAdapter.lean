@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.PELBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.DualPoincare
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.DualMaps
-import algebraic_geometry.abelian_scheme.tate_comparison.PELAdapters
-import algebraic_geometry.abelian_scheme.tate_comparison.PELIsogenies
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.PELBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.DualPoincare
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.DualMaps
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELAdapters
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELIsogenies
 
 /-! # PEL Tate Adapter -/
 

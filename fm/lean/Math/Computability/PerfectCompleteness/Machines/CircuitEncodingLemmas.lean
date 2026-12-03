@@ -1,4 +1,4 @@
-import computability.perfect_completeness.machines.CircuitLemmas
+import Computability.PerfectCompleteness.Machines.CircuitLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.fourier.dispersion.Dyadic
-import analysis.fourier.local_smoothing.interpolation.LocalSmoothingLowFrequencyWeights
+import Analysis.Fourier.Dispersion.Dyadic
+import Analysis.Fourier.LocalSmoothing.Interpolation.LocalSmoothingLowFrequencyWeights
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.LaplacianDilation
+import Analysis.BernoulliCone.LaplacianDilation
 
 namespace OAI
 

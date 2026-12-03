@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.global_blowup.EtaleMap
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.EtaleMap
 
 /-! # Etale Pullback -/
 

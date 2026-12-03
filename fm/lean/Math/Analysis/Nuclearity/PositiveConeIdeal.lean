@@ -1,5 +1,5 @@
-import analysis.nuclearity.PositiveConeSeparation
-import analysis.nuclearity.PositiveFunctionalKernel
+import Analysis.Nuclearity.PositiveConeSeparation
+import Analysis.Nuclearity.PositiveFunctionalKernel
 
 namespace OAI
 

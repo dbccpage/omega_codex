@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTerminalSiteDirectories
+import Computability.VPVNP.PairTerminalSiteDirectories
 
 /-!
 # Selected payloads and DFS layer bases in a physical site memory

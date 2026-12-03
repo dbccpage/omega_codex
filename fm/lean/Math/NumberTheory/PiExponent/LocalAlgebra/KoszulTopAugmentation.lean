@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.jets.KoszulTopDifferential
-import number_theory.pi_exponent.local_algebra.RegularSequenceAugmentation
+import NumberTheory.PiExponent.Jets.KoszulTopDifferential
+import NumberTheory.PiExponent.LocalAlgebra.RegularSequenceAugmentation
 
 namespace OAI
 

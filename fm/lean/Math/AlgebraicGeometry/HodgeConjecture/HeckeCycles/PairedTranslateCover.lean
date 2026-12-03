@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.GroupIrreducibleOf
+import AlgebraicGeometry.Quotients.FiniteDescent.GroupIrreducibleOf
 
 /-! # Paired Translate Cover -/
 

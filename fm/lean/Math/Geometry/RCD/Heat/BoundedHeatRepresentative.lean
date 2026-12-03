@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatBoundedSmoothing
+import Geometry.RCD.Heat.HeatBoundedSmoothing
 
 namespace OAI
 

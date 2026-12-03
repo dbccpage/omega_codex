@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.NormalizedJetCorrection
+import Geometry.SurfaceImmersion.Correction.NormalizedJetCorrection
 
 namespace OAI
 

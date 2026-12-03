@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.PositiveRootPattern
-import number_theory.duke_prime_degree.dynamics.GenericLatticeStabilizer
+import NumberTheory.DukePrimeDegree.Geometry.PositiveRootPattern
+import NumberTheory.DukePrimeDegree.Dynamics.GenericLatticeStabilizer
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.closed.PointLinearSeparation
-import algebraic_geometry.intersection_theory.projection_formula.FormStalkComparison
-import algebraic_geometry.intersection_theory.projection_formula.PointJetCoordinates
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.PointLinearSeparation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.FormStalkComparison
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PointJetCoordinates
 
 /-! # Point Fiber Linear Forms -/
 

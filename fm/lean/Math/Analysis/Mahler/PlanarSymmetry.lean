@@ -1,4 +1,4 @@
-import analysis.mahler.PlanarDensity
+import Analysis.Mahler.PlanarDensity
 import Mathlib.Analysis.Calculus.Deriv.Star
 
 namespace OAI

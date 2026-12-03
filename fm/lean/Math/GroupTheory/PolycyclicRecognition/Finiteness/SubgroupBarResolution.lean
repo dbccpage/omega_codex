@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.ResolutionHomologyNaturality
+import GroupTheory.PolycyclicRecognition.Finiteness.ResolutionHomologyNaturality
 import Mathlib.RepresentationTheory.Homological.GroupHomology.Shapiro
 
 namespace OAI

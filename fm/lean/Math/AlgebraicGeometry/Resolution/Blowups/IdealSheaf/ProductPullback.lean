@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.ideal_sheaf.ProductRestriction
-import algebraic_geometry.resolution.blowups.affine.IdealSheafIdentification
-import algebraic_geometry.resolution.blowups.finite.OpenIdealSheafUniqueness
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.ProductRestriction
+import AlgebraicGeometry.Resolution.Blowups.Affine.IdealSheafIdentification
+import AlgebraicGeometry.Resolution.Blowups.Finite.OpenIdealSheafUniqueness
 
 /-! # Product Pullback -/
 

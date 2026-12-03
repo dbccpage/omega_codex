@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HistoryFrequencyLabels
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWeight
+import NumberTheory.Ostmann.Characters.HistoryFrequencyLabels
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWeight
 
 namespace OAI
 

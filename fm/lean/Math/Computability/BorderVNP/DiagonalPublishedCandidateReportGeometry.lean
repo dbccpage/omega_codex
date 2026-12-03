@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPublishedCandidateFragment
-import computability.border_vnp.DiagonalReturnedFragmentGeometry
+import Computability.BorderVNP.DiagonalPublishedCandidateFragment
+import Computability.BorderVNP.DiagonalReturnedFragmentGeometry
 
 /-! # Original wire and cell records at a candidate's returned report -/
 

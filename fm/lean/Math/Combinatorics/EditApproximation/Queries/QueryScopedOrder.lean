@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.queries.QueryOrderBounds
+import Combinatorics.EditApproximation.Queries.QueryOrderBounds
 
 namespace OAI
 

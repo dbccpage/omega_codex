@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.DyadicCovectorGrowth
+import Geometry.RCD.Coordinates.DyadicCovectorGrowth
 
 namespace OAI
 

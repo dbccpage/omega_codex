@@ -1,10 +1,10 @@
-import analysis.triangular.signs.RemainderSums0
-import analysis.triangular.signs.RemainderSums1
-import analysis.triangular.signs.RemainderSums2
-import analysis.triangular.signs.RemainderSums3
-import analysis.triangular.signs.RemainderSums4
-import analysis.triangular.signs.RemainderSums5
-import analysis.triangular.signs.RemainderSums6
+import Analysis.Triangular.Signs.RemainderSums0
+import Analysis.Triangular.Signs.RemainderSums1
+import Analysis.Triangular.Signs.RemainderSums2
+import Analysis.Triangular.Signs.RemainderSums3
+import Analysis.Triangular.Signs.RemainderSums4
+import Analysis.Triangular.Signs.RemainderSums5
+import Analysis.Triangular.Signs.RemainderSums6
 
 namespace OAI
 

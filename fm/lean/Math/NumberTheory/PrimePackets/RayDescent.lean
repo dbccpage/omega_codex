@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.RayEuler
+import NumberTheory.PrimePackets.RayEuler
 
 namespace OAI
 

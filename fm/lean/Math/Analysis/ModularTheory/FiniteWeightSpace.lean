@@ -1,4 +1,4 @@
-import analysis.modular_theory.CoreTracial
+import Analysis.ModularTheory.CoreTracial
 
 namespace OAI
 

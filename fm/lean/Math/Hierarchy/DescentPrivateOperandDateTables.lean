@@ -1,4 +1,4 @@
-import hierarchy.DescentPublicOperandDateTables
+import Hierarchy.DescentPublicOperandDateTables
 
 namespace OAI
 /-! The private operand and all seven private price columns of the actual retained operand program. -/

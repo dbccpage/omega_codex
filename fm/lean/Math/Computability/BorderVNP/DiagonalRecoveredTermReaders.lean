@@ -1,8 +1,8 @@
-import computability.border_vnp.CubePhysicalReceivedReportReaders
-import computability.border_vnp.DiagonalEnrichedReturnedReaders
-import computability.border_vnp.DiagonalBottomChoices
-import computability.border_vnp.DiagonalReceivedScalarReaders
-import computability.border_vnp.DiagonalNativeCoreDirectory
+import Computability.BorderVNP.CubePhysicalReceivedReportReaders
+import Computability.BorderVNP.DiagonalEnrichedReturnedReaders
+import Computability.BorderVNP.DiagonalBottomChoices
+import Computability.BorderVNP.DiagonalReceivedScalarReaders
+import Computability.BorderVNP.DiagonalNativeCoreDirectory
 
 /-! # The complete operand ledger on a decoded, supported physical core -/
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.Evaluation
+import RepresentationTheory.Theta.Adelic.Evaluation
 
 /-! # Place Positions -/
 

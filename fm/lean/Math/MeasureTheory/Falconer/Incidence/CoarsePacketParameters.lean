@@ -1,7 +1,7 @@
-import measure_theory.falconer.estimates.FiberRegularityBudget
-import measure_theory.falconer.estimates.PacketSamplingBudget
-import measure_theory.falconer.estimates.PacketPolynomialLoss
-import measure_theory.falconer.estimates.PacketCardinalityScales
+import MeasureTheory.Falconer.Estimates.FiberRegularityBudget
+import MeasureTheory.Falconer.Estimates.PacketSamplingBudget
+import MeasureTheory.Falconer.Estimates.PacketPolynomialLoss
+import MeasureTheory.Falconer.Estimates.PacketCardinalityScales
 
 namespace OAI
 

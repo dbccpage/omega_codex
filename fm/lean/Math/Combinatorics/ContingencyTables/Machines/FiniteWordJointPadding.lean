@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CompanionRestartPadding
+import Combinatorics.ContingencyTables.Counting.CompanionRestartPadding
 
 namespace OAI
 

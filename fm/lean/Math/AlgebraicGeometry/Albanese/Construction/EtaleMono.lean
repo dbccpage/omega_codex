@@ -1,4 +1,4 @@
-import algebraic_geometry.albanese.construction.EtaleGeneric
+import AlgebraicGeometry.Albanese.Construction.EtaleGeneric
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 
 /-! # Etale Mono -/

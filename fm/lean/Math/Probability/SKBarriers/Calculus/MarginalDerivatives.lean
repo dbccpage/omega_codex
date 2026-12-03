@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.Basic
-import probability.sk_barriers.gaussian.GaussianDomination
-import probability.sk_barriers.scalar.RawDerivatives
+import Probability.SKBarriers.SpinGlass.Basic
+import Probability.SKBarriers.Gaussian.GaussianDomination
+import Probability.SKBarriers.Scalar.RawDerivatives
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.BoundedRun
+import Computability.WeisfeilerLeman.BoundedRun
 
 namespace OAI
 

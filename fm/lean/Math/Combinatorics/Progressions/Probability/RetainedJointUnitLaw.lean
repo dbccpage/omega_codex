@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.JointAffineUnitSource
-import combinatorics.progressions.probability.SourceOrderImageLaw
+import Combinatorics.Progressions.Lattices.JointAffineUnitSource
+import Combinatorics.Progressions.Probability.SourceOrderImageLaw
 
 namespace OAI
 

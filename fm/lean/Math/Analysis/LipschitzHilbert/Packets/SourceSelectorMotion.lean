@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorDerivative
-import analysis.lipschitz_hilbert.phase.SourcePredictablePacketMotion
+import Analysis.LipschitzHilbert.Packets.SourceSelectorDerivative
+import Analysis.LipschitzHilbert.Phase.SourcePredictablePacketMotion
 
 namespace OAI
 

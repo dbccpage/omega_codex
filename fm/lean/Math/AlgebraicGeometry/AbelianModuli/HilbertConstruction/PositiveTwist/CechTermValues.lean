@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.positive_twist.CechTermEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PositiveTwist.CechTermEquivalence
 
 /-! # Cech Term Values -/
 

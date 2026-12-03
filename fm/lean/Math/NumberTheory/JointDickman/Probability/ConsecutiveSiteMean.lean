@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.ConsecutiveCRT
-import number_theory.joint_dickman.probability.PairHitSites
+import NumberTheory.JointDickman.Amplification.ConsecutiveCRT
+import NumberTheory.JointDickman.Probability.PairHitSites
 
 namespace OAI
 

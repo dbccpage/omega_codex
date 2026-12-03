@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialGroupLaws
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialGroupLaws
 import Mathlib.Topology.UniformSpace.HeineCantor
 import Mathlib.Topology.UniformSpace.CompactConvergence
 import Mathlib.MeasureTheory.Measure.ContinuousPreimage

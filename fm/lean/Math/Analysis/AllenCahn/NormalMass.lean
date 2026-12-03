@@ -1,4 +1,4 @@
-import analysis.allen_cahn.PositiveWindows
+import Analysis.AllenCahn.PositiveWindows
 
 namespace OAI
 

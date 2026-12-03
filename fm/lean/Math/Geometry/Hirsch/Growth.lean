@@ -1,4 +1,4 @@
-import geometry.hirsch.Stages
+import Geometry.Hirsch.Stages
 
 noncomputable section
 

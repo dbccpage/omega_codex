@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.PartitionFormOperators
-import analysis.differential_forms.manifold.OpenLocallyFiniteSum
+import AlgebraicTopology.DeRham.Comparison.PartitionFormOperators
+import Analysis.DifferentialForms.Manifold.OpenLocallyFiniteSum
 
 /-! # Relative Partition Form Operators -/
 

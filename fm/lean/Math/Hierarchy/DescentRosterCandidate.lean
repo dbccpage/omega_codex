@@ -1,4 +1,4 @@
-import hierarchy.DescentRosterLayers
+import Hierarchy.DescentRosterLayers
 
 namespace OAI
 /-! # Running one multiplier candidate against the physical adjacency table -/

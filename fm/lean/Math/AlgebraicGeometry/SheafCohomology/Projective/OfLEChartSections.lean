@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.TwistShiftChartSections
+import AlgebraicGeometry.SheafCohomology.Projective.TwistShiftChartSections
 
 /-! # Of LE Chart Sections -/
 

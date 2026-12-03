@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.profile.RadialDilationPairingLimit
-import mathematical_physics.defocusing_nls.profile.RadialDilationBoundaryLimit
-import mathematical_physics.defocusing_nls.profile.RadialDilationBulkBound
-import mathematical_physics.defocusing_nls.profile.RadialComplexEnergy
+import MathematicalPhysics.DefocusingNLS.Profile.RadialDilationPairingLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialDilationBoundaryLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialDilationBulkBound
+import MathematicalPhysics.DefocusingNLS.Profile.RadialComplexEnergy
 
 namespace OAI
 

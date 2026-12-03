@@ -1,8 +1,8 @@
-import hierarchy.DescentChronologicalGrains
-import hierarchy.DescentChosenRotorMenu
-import hierarchy.DescentRecipeClosedReset
-import hierarchy.DescentPeriodClose
-import hierarchy.DescentIssuedChronology
+import Hierarchy.DescentChronologicalGrains
+import Hierarchy.DescentChosenRotorMenu
+import Hierarchy.DescentRecipeClosedReset
+import Hierarchy.DescentPeriodClose
+import Hierarchy.DescentIssuedChronology
 
 namespace OAI
 /-! # A period of actually recorded scalar recipes -/

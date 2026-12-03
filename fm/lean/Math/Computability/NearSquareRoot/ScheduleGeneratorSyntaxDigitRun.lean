@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxDigit
-import computability.near_square_root.ScheduleGeneratorSyntaxMultiplication
-import computability.near_square_root.ScheduleStagingCall
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxDigit
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxMultiplication
+import Computability.NearSquareRoot.ScheduleStagingCall
 import Batteries.Tactic.OpenPrivate
 
 /-! # Resource bounds for a literal multiplication digit call -/

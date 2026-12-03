@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalBootLookupOwnership
+import Computability.BorderVNP.DiagonalBootLookupOwnership
 
 /-! # The exact exterior and publication frame indexed by a returned owner -/
 

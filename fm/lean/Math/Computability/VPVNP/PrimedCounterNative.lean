@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedCounterInputPrefix
-import computability.vpvnp.PrimedCounterLength
-import computability.vpvnp.PrimedCounterPostHistory
+import Computability.VPVNP.PrimedCounterInputPrefix
+import Computability.VPVNP.PrimedCounterLength
+import Computability.VPVNP.PrimedCounterPostHistory
 
 /-!
 # The exact native path count of the auxiliary RAM

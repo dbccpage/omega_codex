@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.CentralSlots
-import number_theory.dirichlet_l.detector.HighRowsCentralQuotient
+import NumberTheory.DirichletL.PrimeRows.CentralSlots
+import NumberTheory.DirichletL.Detector.HighRowsCentralQuotient
 
 namespace OAI
 

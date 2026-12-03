@@ -1,8 +1,8 @@
-import hierarchy.TaggedRadixSockets
-import hierarchy.TaggedNativeRouting
-import hierarchy.TaggedWideSockets
-import hierarchy.TaggedWideHostPrune
-import hierarchy.TaggedWideStack
+import Hierarchy.TaggedRadixSockets
+import Hierarchy.TaggedNativeRouting
+import Hierarchy.TaggedWideSockets
+import Hierarchy.TaggedWideHostPrune
+import Hierarchy.TaggedWideStack
 
 namespace OAI
 /-! # Fixed circuitry and exact selector contraction of the wide tagged host -/

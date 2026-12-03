@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.chinese_remainder.FrequencyLifts
+import NumberTheory.DirichletL.ChineseRemainder.FrequencyLifts
 
 namespace OAI
 

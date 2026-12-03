@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.evaluation.ConcreteFreePure
-import algebra.auslander_reiten.evaluation.ConcreteFreeExtension
+import Algebra.AuslanderReiten.Evaluation.ConcreteFreePure
+import Algebra.AuslanderReiten.Evaluation.ConcreteFreeExtension
 
 namespace OAI
 

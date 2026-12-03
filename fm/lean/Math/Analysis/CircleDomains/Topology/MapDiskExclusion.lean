@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.AssignedCollarExclusion
+import Analysis.CircleDomains.Topology.AssignedCollarExclusion
 import Mathlib.Topology.ContinuousMap.SecondCountableSpace
 
 namespace OAI

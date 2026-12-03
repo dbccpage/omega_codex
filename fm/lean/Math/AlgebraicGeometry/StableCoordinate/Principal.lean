@@ -1,9 +1,9 @@
-import algebraic_geometry.stable_coordinate.Degree
-import algebraic_geometry.stable_coordinate.GeometricInterpretation
-import algebraic_geometry.stable_coordinate.Stabilization
-import algebraic_geometry.stable_coordinate.StabilizationEmbedding
-import algebraic_geometry.stable_coordinate.AllFibers
-import algebraic_geometry.stable_coordinate.NonCoordinate
+import AlgebraicGeometry.StableCoordinate.Degree
+import AlgebraicGeometry.StableCoordinate.GeometricInterpretation
+import AlgebraicGeometry.StableCoordinate.Stabilization
+import AlgebraicGeometry.StableCoordinate.StabilizationEmbedding
+import AlgebraicGeometry.StableCoordinate.AllFibers
+import AlgebraicGeometry.StableCoordinate.NonCoordinate
 
 namespace OAI
 

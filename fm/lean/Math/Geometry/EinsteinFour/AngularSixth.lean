@@ -1,4 +1,4 @@
-import geometry.einstein_four.AngularGradient
+import Geometry.EinsteinFour.AngularGradient
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.WeightedApproximationCaps
-import combinatorics.progressions.probability.WeightedModeratePointMass
+import Combinatorics.Progressions.Estimates.WeightedApproximationCaps
+import Combinatorics.Progressions.Probability.WeightedModeratePointMass
 
 namespace OAI
 

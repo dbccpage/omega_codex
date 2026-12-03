@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.DyadicLaws
+import Probability.Contingency.DyadicLaws
 
 namespace OAI
 

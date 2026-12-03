@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.DetectorFixedAmplitudeCount
-import number_theory.dirichlet_l.hecke.DetectorHighBatchCount
-import number_theory.dirichlet_l.detector.CentralMixedMargins
+import NumberTheory.DirichletL.Hecke.DetectorFixedAmplitudeCount
+import NumberTheory.DirichletL.Hecke.DetectorHighBatchCount
+import NumberTheory.DirichletL.Detector.CentralMixedMargins
 
 namespace OAI
 

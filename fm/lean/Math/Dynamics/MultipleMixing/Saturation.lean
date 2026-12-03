@@ -1,4 +1,4 @@
-import dynamics.multiple_mixing.Arrays
+import Dynamics.MultipleMixing.Arrays
 
 namespace OAI
 

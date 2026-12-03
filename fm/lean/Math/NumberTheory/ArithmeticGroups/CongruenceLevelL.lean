@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.CongruenceLevelTrace
-import geometry.complex_ball.PrescribedSignsOn
-import geometry.complex_torus.riemann_projectivity.ProjectivityCriterion
+import NumberTheory.ArithmeticGroups.CongruenceLevelTrace
+import Geometry.ComplexBall.PrescribedSignsOn
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectivityCriterion
 
 /-! # Congruence Level L -/
 

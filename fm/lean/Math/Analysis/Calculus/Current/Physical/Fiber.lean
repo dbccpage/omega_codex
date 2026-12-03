@@ -1,4 +1,4 @@
-import analysis.calculus.current.RadialBounds
+import Analysis.Calculus.Current.RadialBounds
 
 /-! The fixed physical imaginary-time fiber, with `Z=(Y+S₁)/√2`. -/
 

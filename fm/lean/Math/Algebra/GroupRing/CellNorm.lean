@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.CellModule
-import algebra.group_ring.FreeActionNorm
+import Algebra.GroupRing.CellModule
+import Algebra.GroupRing.FreeActionNorm
 
 namespace OAI
 

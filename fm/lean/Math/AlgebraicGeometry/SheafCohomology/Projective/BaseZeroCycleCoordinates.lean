@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.BaseZeroCyclesSections
+import AlgebraicGeometry.SheafCohomology.Projective.BaseZeroCyclesSections
 
 /-! # Base Zero Cycle Coordinates -/
 

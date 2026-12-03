@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.DominantOpenSquare
-import algebraic_geometry.divisors.line_bundles.line_bundle.SectionCycleTransport
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.DominantOpenSquare
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.SectionCycleTransport
 
 /-! # Dominant Open Cycle -/
 

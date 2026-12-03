@@ -1,4 +1,4 @@
-import probability.sle.loewner.ReverseBoundaryCone
+import Probability.SLE.Loewner.ReverseBoundaryCone
 
 namespace OAI
 

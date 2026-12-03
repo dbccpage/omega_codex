@@ -1,6 +1,6 @@
-import measure_theory.falconer.incidence.FiniteBallPruning
-import measure_theory.falconer.slicing.GaussianRestrictedMass
-import measure_theory.falconer.slicing.GaussianPointTruncation
+import MeasureTheory.Falconer.Incidence.FiniteBallPruning
+import MeasureTheory.Falconer.Slicing.GaussianRestrictedMass
+import MeasureTheory.Falconer.Slicing.GaussianPointTruncation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.cone.Banner
+import Computability.IntegerMultiplication.Cone.Banner
 
 namespace OAI
 namespace Computability

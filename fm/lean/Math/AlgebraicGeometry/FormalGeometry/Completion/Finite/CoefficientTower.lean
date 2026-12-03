@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.CoefficientSheafLimit
-import algebraic_geometry.formal_geometry.completion.finite.CoefficientCohomology
+import AlgebraicGeometry.FormalGeometry.Completion.CoefficientSheafLimit
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CoefficientCohomology
 import Mathlib.CategoryTheory.Functor.OfSequence
 import Mathlib.CategoryTheory.Limits.Types.Limits
 

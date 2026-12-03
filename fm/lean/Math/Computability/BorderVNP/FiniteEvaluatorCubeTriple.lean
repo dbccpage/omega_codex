@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCubeVisits
-import computability.border_vnp.CubeTeamOwnedRole
-import computability.border_vnp.DiagonalTallyPacketEvidence
+import Computability.BorderVNP.FiniteEvaluatorCubeVisits
+import Computability.BorderVNP.CubeTeamOwnedRole
+import Computability.BorderVNP.DiagonalTallyPacketEvidence
 
 /-! # The selected cube lookup triple produced by the actual strict-side emitter
 

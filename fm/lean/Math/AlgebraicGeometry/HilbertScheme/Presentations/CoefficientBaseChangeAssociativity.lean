@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.CoefficientDescentCompatibility
+import AlgebraicGeometry.HilbertScheme.Presentations.CoefficientDescentCompatibility
 
 /-! # Coefficient Base Change Associativity -/
 

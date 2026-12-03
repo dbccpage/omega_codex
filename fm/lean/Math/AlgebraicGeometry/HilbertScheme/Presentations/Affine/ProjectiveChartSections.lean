@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.ChartSectionPullback
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.ChartSectionPullback
 
 /-! # Projective Chart Sections -/
 

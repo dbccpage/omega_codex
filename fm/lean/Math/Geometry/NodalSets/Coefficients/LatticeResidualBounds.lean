@@ -1,6 +1,6 @@
-import geometry.nodal_sets.coefficients.FiniteResidualBound
-import geometry.nodal_sets.coefficients.LocalResidualRegularity
-import geometry.nodal_sets.waves.LatticeFieldBounds
+import Geometry.NodalSets.Coefficients.FiniteResidualBound
+import Geometry.NodalSets.Coefficients.LocalResidualRegularity
+import Geometry.NodalSets.Waves.LatticeFieldBounds
 
 namespace OAI
 

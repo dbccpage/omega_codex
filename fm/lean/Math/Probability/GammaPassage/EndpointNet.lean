@@ -1,4 +1,4 @@
-import probability.gamma_passage.TubeTravel
+import Probability.GammaPassage.TubeTravel
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

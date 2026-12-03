@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.ProxyCost
+import Optimization.LinearProgramming.Compression.ProxyCost
 
 /-! The rational powers that actually occur in the bounded range search have small encodings,
 including the first upper bound and the rejected trials in the downward binary search. -/

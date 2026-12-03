@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.Intrinsic
-import number_theory.padic_hodge.ThetaParameters
-import number_theory.padic_hodge.ThetaArithmetic
-import algebraic_geometry.hodge_conjecture.cm_extraction.CompatibleQadicChoice
+import NumberTheory.PadicHodge.Intrinsic
+import NumberTheory.PadicHodge.ThetaParameters
+import NumberTheory.PadicHodge.ThetaArithmetic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CompatibleQadicChoice
 
 /-! # Frobenius Slope Theta Root -/
 

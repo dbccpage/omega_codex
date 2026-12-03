@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PositiveAnnihilatorCriterion
+import GroupTheory.PolycyclicRecognition.Algebra.PositiveAnnihilatorCriterion
 
 namespace OAI
 

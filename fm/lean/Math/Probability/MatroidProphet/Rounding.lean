@@ -1,5 +1,5 @@
-import probability.matroid_prophet.Information
-import probability.matroid_prophet.Constants
+import Probability.MatroidProphet.Information
+import Probability.MatroidProphet.Constants
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.MeasureTheory.Function.Floor
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialBoxCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialBoxCoordinates
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 

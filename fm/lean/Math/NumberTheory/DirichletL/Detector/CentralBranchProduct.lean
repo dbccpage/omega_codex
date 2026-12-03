@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.CentralExpansion
+import NumberTheory.DirichletL.PrimeRows.CentralExpansion
 
 namespace OAI
 

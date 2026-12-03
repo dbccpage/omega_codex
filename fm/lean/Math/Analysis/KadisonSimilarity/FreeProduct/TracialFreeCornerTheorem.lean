@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.TracialFreeCornerEstimate
-import analysis.kadison_similarity.tracial.TracialMatrixSymmetrization
-import analysis.kadison_similarity.tracial.TracialSpectralTest
+import Analysis.KadisonSimilarity.FreeProduct.TracialFreeCornerEstimate
+import Analysis.KadisonSimilarity.Tracial.TracialMatrixSymmetrization
+import Analysis.KadisonSimilarity.Tracial.TracialSpectralTest
 
 namespace OAI
 

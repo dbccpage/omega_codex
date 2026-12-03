@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.AmenableEmbedding
-import analysis.kadison_kastler.StrongCommutantTests
-import analysis.kadison_kastler.UnitBallClosure
-import analysis.kadison_kastler.WeakCPLimits
+import Analysis.KadisonKastler.AmenableEmbedding
+import Analysis.KadisonKastler.StrongCommutantTests
+import Analysis.KadisonKastler.UnitBallClosure
+import Analysis.KadisonKastler.WeakCPLimits
 
 namespace OAI
 

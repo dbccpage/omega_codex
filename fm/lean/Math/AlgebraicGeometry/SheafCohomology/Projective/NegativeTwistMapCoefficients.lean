@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.NegativeTwistCoefficients
-import arithmetic_geometry.ordinary_locus.openness.BaseOpenSections
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeTwistCoefficients
+import ArithmeticGeometry.OrdinaryLocus.Openness.BaseOpenSections
 
 /-! # Negative Twist Map Coefficients -/
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideProgramSyntax
-import hierarchy.TaggedWideControlDense
-import hierarchy.TaggedWideControlHeight
+import Hierarchy.TaggedWideProgramSyntax
+import Hierarchy.TaggedWideControlDense
+import Hierarchy.TaggedWideControlHeight
 
 namespace OAI
 /-! # The actual first admission and paid trace gates of a fixed installed calendar -/

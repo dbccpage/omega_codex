@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.SurfaceRationalOrderIntersection
-import algebraic_geometry.divisors.line_bundles.affine.LocalDivisor
+import AlgebraicGeometry.Divisors.LineBundles.SurfaceRationalOrderIntersection
+import AlgebraicGeometry.Divisors.LineBundles.Affine.LocalDivisor
 
 /-! # Surface Prime Curve -/
 

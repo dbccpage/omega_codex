@@ -1,5 +1,5 @@
-import analysis.o_infinity.NegativeBinary
-import analysis.o_infinity.JointRohlinWitness
+import Analysis.OInfinity.NegativeBinary
+import Analysis.OInfinity.JointRohlinWitness
 
 namespace OAI
 

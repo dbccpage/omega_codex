@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.holder.SchauderSplit
+import Geometry.BallPacking.Holder.SchauderSplit
 
 namespace OAI
 

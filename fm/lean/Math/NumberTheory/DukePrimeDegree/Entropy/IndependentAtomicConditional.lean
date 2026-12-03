@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.IndependentCoordinateKernel
-import number_theory.duke_prime_degree.geometry.DiracFiberGraph
+import NumberTheory.DukePrimeDegree.Geometry.IndependentCoordinateKernel
+import NumberTheory.DukePrimeDegree.Geometry.DiracFiberGraph
 
 namespace OAI
 

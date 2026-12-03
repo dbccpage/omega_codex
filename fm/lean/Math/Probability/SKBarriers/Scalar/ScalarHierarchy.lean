@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.interpolation.ZeroFieldEndpoint
+import Probability.SKBarriers.Interpolation.ZeroFieldEndpoint
 
 namespace OAI
 

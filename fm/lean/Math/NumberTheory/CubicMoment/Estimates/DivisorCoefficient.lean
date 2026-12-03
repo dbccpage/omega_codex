@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DivisorPoissonRadial
-import number_theory.cubic_moment.estimates.PoissonAbsoluteDyad
+import NumberTheory.CubicMoment.Estimates.DivisorPoissonRadial
+import NumberTheory.CubicMoment.Estimates.PoissonAbsoluteDyad
 
 namespace OAI
 

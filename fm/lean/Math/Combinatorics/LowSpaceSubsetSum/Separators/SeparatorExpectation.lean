@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationResourceMoments
-import combinatorics.low_space_subset_sum.separators.SeparatorBlocks
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationResourceMoments
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorBlocks
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Logic.Equiv.Prod
 

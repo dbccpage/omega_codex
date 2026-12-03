@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicFiber
-import algebraic_geometry.pel_moduli.cm_points.PeriodRealization
-import algebraic_geometry.pel_moduli.integral_model.pel.Has
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicFiber
+import AlgebraicGeometry.PELModuli.CMPoints.PeriodRealization
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Has
 
 /-! # Period Comparison -/
 

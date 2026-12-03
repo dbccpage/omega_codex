@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourcePathValues
-import analysis.lipschitz_hilbert.trees.SourceInsignificantShrink
+import Analysis.LipschitzHilbert.Trees.SourcePathValues
+import Analysis.LipschitzHilbert.Trees.SourceInsignificantShrink
 
 namespace OAI
 

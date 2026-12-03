@@ -1,5 +1,5 @@
-import geometry.relativity.cks.MassJetRealization
-import geometry.relativity.cks.MixedMassCoefficient
+import Geometry.Relativity.CKS.MassJetRealization
+import Geometry.Relativity.CKS.MixedMassCoefficient
 
 namespace OAI
 

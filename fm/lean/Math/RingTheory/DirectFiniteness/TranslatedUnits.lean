@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.FiniteBlock
+import RingTheory.DirectFiniteness.FiniteBlock
 
 namespace OAI
 

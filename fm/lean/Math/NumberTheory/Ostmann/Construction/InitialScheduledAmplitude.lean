@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialAmplitudePermutation
-import number_theory.ostmann.construction.InitialScheduledPrior
+import NumberTheory.Ostmann.Construction.InitialAmplitudePermutation
+import NumberTheory.Ostmann.Construction.InitialScheduledPrior
 
 namespace OAI
 

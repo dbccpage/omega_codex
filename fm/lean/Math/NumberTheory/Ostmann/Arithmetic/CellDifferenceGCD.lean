@@ -1,7 +1,7 @@
 import Mathlib.Algebra.GCDMonoid.Finset
 import Mathlib.Algebra.GCDMonoid.Nat
 import Mathlib.Data.Int.GCD
-import number_theory.ostmann.preliminaries.CyclicSumsetCover
+import NumberTheory.Ostmann.Preliminaries.CyclicSumsetCover
 
 namespace OAI
 

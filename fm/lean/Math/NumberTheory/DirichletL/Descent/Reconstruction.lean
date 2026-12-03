@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.Decomposition
-import number_theory.dirichlet_l.descent.Hybrid
+import NumberTheory.DirichletL.Descent.Decomposition
+import NumberTheory.DirichletL.Descent.Hybrid
 
 namespace OAI
 

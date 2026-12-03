@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ConjugateRightIrreducibility
+import Analysis.KadisonKastler.ConjugateRightIrreducibility
 
 namespace OAI
 

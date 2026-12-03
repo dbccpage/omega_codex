@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.section_fields.ScalarCharts
+import AlgebraicGeometry.SectionFields.ScalarCharts
 
 namespace OAI
 

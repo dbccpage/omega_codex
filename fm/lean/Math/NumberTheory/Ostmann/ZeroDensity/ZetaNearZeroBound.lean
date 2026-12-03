@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.ZetaLocalFactorBound
+import NumberTheory.Ostmann.ZeroDensity.ZetaLocalFactorBound
 
 namespace OAI
 

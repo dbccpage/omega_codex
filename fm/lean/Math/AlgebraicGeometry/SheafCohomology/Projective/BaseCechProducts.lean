@@ -5,7 +5,7 @@ Authors: Chris Birkbeck
 This file has been modified.
 -/
 import Mathlib.Algebra.Category.ModuleCat.Products
-import algebraic_geometry.sheaf_cohomology.cech.SchemeModuleBaseBasic
+import AlgebraicGeometry.SheafCohomology.Cech.SchemeModuleBaseBasic
 
 /-! # Base Cech Products -/
 

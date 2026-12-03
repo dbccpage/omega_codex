@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.LevelBarrierOpenExclusion
-import analysis.circle_domains.selection.SlackRealExclusion
+import Analysis.CircleDomains.Modulus.LevelBarrierOpenExclusion
+import Analysis.CircleDomains.Selection.SlackRealExclusion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.witnessed_choice.SupportedForms
+import Computability.WitnessedChoice.SupportedForms
 
 namespace OAI
 

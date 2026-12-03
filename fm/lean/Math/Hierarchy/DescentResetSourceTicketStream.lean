@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSourceFields
-import hierarchy.DescentResetSignedScan
+import Hierarchy.DescentResetSourceFields
+import Hierarchy.DescentResetSignedScan
 
 namespace OAI
 /-! # One short immutable comparison page for all incident-parent tickets -/

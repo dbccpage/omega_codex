@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingSpectrum
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingSpectrum
 
 namespace OAI
 

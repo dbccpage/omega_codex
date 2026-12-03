@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.WeightBasisTrace
+import GroupTheory.PolycyclicRecognition.Geometry.WeightBasisTrace
 
 namespace OAI
 

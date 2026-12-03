@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.NormalLocalDenominator
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NormalLocalDenominator
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 import Mathlib.RingTheory.Localization.Ideal
 

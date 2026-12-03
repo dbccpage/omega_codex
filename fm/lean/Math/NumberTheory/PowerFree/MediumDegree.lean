@@ -1,4 +1,4 @@
-import number_theory.power_free.EmbeddingCharts
+import NumberTheory.PowerFree.EmbeddingCharts
 
 namespace OAI
 

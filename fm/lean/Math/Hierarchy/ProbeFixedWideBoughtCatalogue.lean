@@ -1,9 +1,9 @@
-import hierarchy.ProbeFixedBoughtFlagRead
-import hierarchy.ProbeFixedWidePaidReadout
-import hierarchy.ProbeFixedStripCounts
-import hierarchy.ProbeFixedWideStockRun
-import hierarchy.ProbeFixedModeLifetimes
-import hierarchy.ProtocolRAMBoughtCatalogueSupport
+import Hierarchy.ProbeFixedBoughtFlagRead
+import Hierarchy.ProbeFixedWidePaidReadout
+import Hierarchy.ProbeFixedStripCounts
+import Hierarchy.ProbeFixedWideStockRun
+import Hierarchy.ProbeFixedModeLifetimes
+import Hierarchy.ProtocolRAMBoughtCatalogueSupport
 
 namespace OAI
 /-! # Original acquired edges and their literal endpoint records at signed checkout -/

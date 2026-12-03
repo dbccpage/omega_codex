@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.Coordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.Coordinates
 
 /-! # Sections -/
 

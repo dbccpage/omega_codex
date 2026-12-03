@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricOppositeLattices
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricWeilIntegralFrame
-import algebraic_geometry.abelian_scheme.tate_comparison.ScalarLattices
-import algebraic_geometry.abelian_scheme.tate_comparison.DualScalarLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricOppositeLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricWeilIntegralFrame
+import AlgebraicGeometry.AbelianScheme.TateComparison.ScalarLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.DualScalarLattices
 
 /-! # Central Lattices -/
 

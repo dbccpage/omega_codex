@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddedLocalizedVectors
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddedLocalizedVectors
 import Mathlib.NumberTheory.NumberField.CMField
 
 /-! # CM Integral Dense Coefficients -/

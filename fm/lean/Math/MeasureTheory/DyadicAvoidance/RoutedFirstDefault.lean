@@ -1,5 +1,5 @@
-import measure_theory.dyadic_avoidance.CenterFirstDefault
-import measure_theory.dyadic_avoidance.FirstDefaultSelection
+import MeasureTheory.DyadicAvoidance.CenterFirstDefault
+import MeasureTheory.DyadicAvoidance.FirstDefaultSelection
 
 namespace OAI
 

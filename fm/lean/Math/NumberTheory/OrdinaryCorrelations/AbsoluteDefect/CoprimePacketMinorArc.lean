@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.CofactorNormLeOne
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CofactorNormLeOne
 
 namespace OAI
 

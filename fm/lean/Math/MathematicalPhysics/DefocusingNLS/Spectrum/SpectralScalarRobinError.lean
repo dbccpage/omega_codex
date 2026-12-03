@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarGreenBoundary
-import mathematical_physics.defocusing_nls.spectrum.SpectralGreenSmallness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarGreenBoundary
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGreenSmallness
 
 namespace OAI
 

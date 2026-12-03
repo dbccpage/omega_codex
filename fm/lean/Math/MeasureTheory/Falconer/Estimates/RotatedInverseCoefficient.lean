@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.RotatedInverseExpansion
-import measure_theory.falconer.shells.NormalizedShellCoefficients
-import measure_theory.falconer.fourier.MaskJetCount
+import MeasureTheory.Falconer.Estimates.RotatedInverseExpansion
+import MeasureTheory.Falconer.Shells.NormalizedShellCoefficients
+import MeasureTheory.Falconer.Fourier.MaskJetCount
 
 namespace OAI
 

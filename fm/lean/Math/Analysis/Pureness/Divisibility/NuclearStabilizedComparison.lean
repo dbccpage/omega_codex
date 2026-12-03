@@ -1,5 +1,5 @@
-import analysis.pureness.divisibility.NuclearCompletedFiniteComparison
-import analysis.pureness.completion.CompletedFiniteEnvelope
+import Analysis.Pureness.Divisibility.NuclearCompletedFiniteComparison
+import Analysis.Pureness.Completion.CompletedFiniteEnvelope
 
 namespace OAI
 noncomputable section

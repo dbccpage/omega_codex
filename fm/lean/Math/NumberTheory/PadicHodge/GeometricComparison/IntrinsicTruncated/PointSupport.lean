@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.ClosedPoint
-import number_theory.padic_hodge.integral_comparison.truncated.SectionPuncture
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedSection
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.ClosedPoint
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.SectionPuncture
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedSection
 
 /-! # Point Support -/
 

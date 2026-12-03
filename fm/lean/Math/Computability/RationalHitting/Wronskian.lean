@@ -1,4 +1,4 @@
-import computability.rational_hitting.Affine
+import Computability.RationalHitting.Affine
 
 namespace OAI
 

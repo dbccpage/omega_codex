@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_support.diffusion.ProgressiveBrownian
-import probability.sk_support.diffusion.FiniteFeedback
-import probability.sk_support.parabolic.TiltedTransition
+import Probability.SKSupport.Diffusion.ProgressiveBrownian
+import Probability.SKSupport.Diffusion.FiniteFeedback
+import Probability.SKSupport.Parabolic.TiltedTransition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.picard.OpenCoverEquality
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.BaseChange
+import RepresentationTheory.Theta.Geometric.Picard.OpenCoverEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.BaseChange
 
 /-! # Fppf Picard Locality -/
 

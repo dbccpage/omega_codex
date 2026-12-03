@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.CircleMarginalBudget
-import analysis.irrational_rotation.rotation.CircleMarginalDensity
+import Analysis.IrrationalRotation.Rotation.CircleMarginalBudget
+import Analysis.IrrationalRotation.Rotation.CircleMarginalDensity
 
 namespace OAI
 

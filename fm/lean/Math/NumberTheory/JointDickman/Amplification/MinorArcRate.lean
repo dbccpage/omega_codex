@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CoefficientMinorArc
+import NumberTheory.JointDickman.Counting.CoefficientMinorArc
 
 namespace OAI
 

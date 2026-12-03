@@ -1,6 +1,6 @@
-import hierarchy.DescentSelectedBoardPaletteBirth
-import hierarchy.DescentRegisteredFreshSpan
-import hierarchy.DescentOrdinaryBornDonor
+import Hierarchy.DescentSelectedBoardPaletteBirth
+import Hierarchy.DescentRegisteredFreshSpan
+import Hierarchy.DescentOrdinaryBornDonor
 
 namespace OAI
 /-! The fresh operand span of a matched node in the registered ordinary book. -/

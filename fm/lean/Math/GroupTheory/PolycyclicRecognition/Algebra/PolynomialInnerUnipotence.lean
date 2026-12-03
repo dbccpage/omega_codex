@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.PolynomialInnerAdjoint
-import group_theory.polycyclic_recognition.algebra.PolynomialGroupDifference
-import group_theory.polycyclic_recognition.algebra.FilteredNilpotentPerturbation
+import GroupTheory.PolycyclicRecognition.Geometry.PolynomialInnerAdjoint
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialGroupDifference
+import GroupTheory.PolycyclicRecognition.Algebra.FilteredNilpotentPerturbation
 
 namespace OAI
 

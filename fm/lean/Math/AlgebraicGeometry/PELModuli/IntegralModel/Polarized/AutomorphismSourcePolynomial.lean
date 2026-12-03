@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.PolarizedAutomorphismGraphBounds
-import algebraic_geometry.pel_moduli.integral_model.relative.SourcePolynomial
-import algebraic_geometry.pel_moduli.integral_model.ScaledTwistHilbertPolynomial
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.PolarizedAutomorphismGraphBounds
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.SourcePolynomial
+import AlgebraicGeometry.PELModuli.IntegralModel.ScaledTwistHilbertPolynomial
 
 /-! # Automorphism Source Polynomial -/
 

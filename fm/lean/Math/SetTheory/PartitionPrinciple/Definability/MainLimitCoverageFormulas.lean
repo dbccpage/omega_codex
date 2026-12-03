@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.ForcingHistoryOutputFormulas
-import set_theory.partition_principle.forcing.GreedyAntichainTraces
-import set_theory.partition_principle.transfinite.GroundMainPrefixLimitCoverageGraph
+import SetTheory.PartitionPrinciple.Definability.ForcingHistoryOutputFormulas
+import SetTheory.PartitionPrinciple.Forcing.GreedyAntichainTraces
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixLimitCoverageGraph
 
 namespace OAI
 

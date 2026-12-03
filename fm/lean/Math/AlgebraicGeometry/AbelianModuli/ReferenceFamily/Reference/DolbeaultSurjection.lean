@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.DolbeaultInjection
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HomogeneousCovector
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.DolbeaultInjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HomogeneousCovector
 
 /-! # Dolbeault Surjection -/
 

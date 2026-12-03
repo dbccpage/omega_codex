@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.supported.OrderedCechEdge
+import NumberTheory.PadicHodge.IntegralComparison.Supported.OrderedCechEdge
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 

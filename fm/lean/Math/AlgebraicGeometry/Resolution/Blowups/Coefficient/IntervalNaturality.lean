@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.WeightedFamilyNaturality
-import algebraic_geometry.resolution.blowups.relative.CoefficientFamilyInterval
-import algebraic_geometry.resolution.blowups.etale.QuotientNaturality
+import AlgebraicGeometry.Resolution.Blowups.WeightedFamilyNaturality
+import AlgebraicGeometry.Resolution.Blowups.Relative.CoefficientFamilyInterval
+import AlgebraicGeometry.Resolution.Blowups.Etale.QuotientNaturality
 
 /-! # Interval Naturality -/
 

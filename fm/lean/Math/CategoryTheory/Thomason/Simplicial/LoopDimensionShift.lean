@@ -1,6 +1,6 @@
-import category_theory.thomason.Presentations
-import category_theory.thomason.simplicial.CanonicalExtensionCartesian
-import category_theory.thomason.strict.StrictCompositeListReplacement
+import CategoryTheory.Thomason.Presentations
+import CategoryTheory.Thomason.Simplicial.CanonicalExtensionCartesian
+import CategoryTheory.Thomason.Strict.StrictCompositeListReplacement
 import Mathlib.AlgebraicTopology.SingularSet
 import Mathlib.CategoryTheory.Comma.Over.Basic
 import Mathlib.CategoryTheory.MorphismProperty.Composition

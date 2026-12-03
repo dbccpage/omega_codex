@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.coloring.Pad
-import linear_algebra.matrix_exponent.install.Weight
+import LinearAlgebra.MatrixExponent.Coloring.Pad
+import LinearAlgebra.MatrixExponent.Install.Weight
 
 /-!
 # Local realization of a permutation

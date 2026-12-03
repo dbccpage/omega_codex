@@ -1,5 +1,5 @@
-import hierarchy.DescentSignedFallbackGather
-import hierarchy.DescentPackedLeafSelector
+import Hierarchy.DescentSignedFallbackGather
+import Hierarchy.DescentPackedLeafSelector
 
 namespace OAI
 /-! # True signed slots and shared measured book tables feed the finite SIMD leaf function -/

@@ -1,6 +1,6 @@
-import probability.sle.loewner.InverseBoundaryShrink
-import probability.sle.geometry.HalfPlaneBoundaryExtension
-import probability.sle.geometry.PublishedFiniteBoundaryExtension
+import Probability.SLE.Loewner.InverseBoundaryShrink
+import Probability.SLE.Geometry.HalfPlaneBoundaryExtension
+import Probability.SLE.Geometry.PublishedFiniteBoundaryExtension
 
 namespace OAI
 

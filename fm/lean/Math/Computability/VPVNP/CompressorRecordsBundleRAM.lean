@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsShrinkRAM
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.CompressorRecordsShrinkRAM
+import Computability.VPVNP.RAMRecords
 
 /-!
 # Native classification of old segments in a shrinking pass

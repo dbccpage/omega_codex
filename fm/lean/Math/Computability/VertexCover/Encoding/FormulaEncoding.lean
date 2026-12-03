@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.encoding.Serialization
+import Computability.VertexCover.Encoding.Serialization
 
 namespace OAI
 

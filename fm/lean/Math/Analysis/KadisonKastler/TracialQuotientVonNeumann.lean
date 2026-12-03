@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TracialQuotientCompleteness
-import analysis.kadison_kastler.KaplanskyDensity
+import Analysis.KadisonKastler.TracialQuotientCompleteness
+import Analysis.KadisonKastler.KaplanskyDensity
 
 namespace OAI
 

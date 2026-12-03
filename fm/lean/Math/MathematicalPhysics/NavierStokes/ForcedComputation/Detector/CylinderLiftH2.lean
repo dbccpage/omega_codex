@@ -1,7 +1,7 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderSolution
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneCompactH2
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneCylinderL2
-import mathematical_physics.navier_stokes.forced_computation.detector.TriangularLift
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderSolution
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneCompactH2
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneCylinderL2
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.TriangularLift
 
 namespace OAI
 

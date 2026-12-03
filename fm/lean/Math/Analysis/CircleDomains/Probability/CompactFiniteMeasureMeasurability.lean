@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.WeakProbabilityMeasurability
+import Analysis.CircleDomains.Sobolev.WeakProbabilityMeasurability
 import Mathlib.MeasureTheory.Integral.BoundedContinuousFunction
 
 namespace OAI

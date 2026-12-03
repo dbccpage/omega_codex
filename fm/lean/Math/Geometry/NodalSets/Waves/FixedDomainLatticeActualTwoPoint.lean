@@ -1,6 +1,6 @@
-import geometry.nodal_sets.coefficients.TwoPointCoefficientEnergy
-import geometry.nodal_sets.waves.FixedDomainLatticeTwoPointGap
-import geometry.nodal_sets.waves.LatticeActualTwoPoint
+import Geometry.NodalSets.Coefficients.TwoPointCoefficientEnergy
+import Geometry.NodalSets.Waves.FixedDomainLatticeTwoPointGap
+import Geometry.NodalSets.Waves.LatticeActualTwoPoint
 
 namespace OAI
 

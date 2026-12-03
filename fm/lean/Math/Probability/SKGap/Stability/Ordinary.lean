@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.Map
-import probability.sk_gap.terminal.Map
+import Probability.SKGap.Localization.Map
+import Probability.SKGap.Terminal.Map
 
 namespace OAI
 

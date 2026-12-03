@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ScheduledSampledValidity
-import number_theory.ostmann.construction.ScheduledFourierEnergy
-import number_theory.ostmann.arithmetic.SampledHistoryRate
+import NumberTheory.Ostmann.Construction.ScheduledSampledValidity
+import NumberTheory.Ostmann.Construction.ScheduledFourierEnergy
+import NumberTheory.Ostmann.Arithmetic.SampledHistoryRate
 
 namespace OAI
 

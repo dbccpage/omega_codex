@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.NoetherianHeckeSource
-import algebraic_geometry.abelian_moduli.reference_family.relative.PELQuotientKernelType
-import algebraic_geometry.abelian_moduli.reference_family.TypedPairedPEL
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NoetherianHeckeSource
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.PELQuotientKernelType
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TypedPairedPEL
 
 /-! # Noetherian Paired Hecke Source -/
 

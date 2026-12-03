@@ -1,4 +1,4 @@
-import number_theory.single_fold.PolynomialCompiler
+import NumberTheory.SingleFold.PolynomialCompiler
 
 namespace OAI
 

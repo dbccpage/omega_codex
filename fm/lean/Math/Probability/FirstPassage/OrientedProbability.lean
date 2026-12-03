@@ -1,5 +1,5 @@
-import probability.first_passage.EnclosingContour
-import probability.first_passage.ContourEnumeration
+import Probability.FirstPassage.EnclosingContour
+import Probability.FirstPassage.ContourEnumeration
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

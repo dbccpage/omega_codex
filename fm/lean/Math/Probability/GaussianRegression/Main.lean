@@ -1,4 +1,4 @@
-import probability.gaussian_regression.Precision
+import Probability.GaussianRegression.Precision
 
 namespace OAI
 

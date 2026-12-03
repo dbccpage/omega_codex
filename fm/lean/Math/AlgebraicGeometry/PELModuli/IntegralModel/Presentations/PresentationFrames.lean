@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.projective.FrameRatios
-import algebraic_geometry.sheaf_cohomology.projective.StandardCech
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.FrameRatios
+import AlgebraicGeometry.SheafCohomology.Projective.StandardCech
 
 /-! # Presentation Frames -/
 

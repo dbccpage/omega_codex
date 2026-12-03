@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveProgram
-import computability.vpvnp.LiveStageOperands
+import Computability.VPVNP.LiveProgram
+import Computability.VPVNP.LiveStageOperands
 
 /-!
 # The fixed eleven-operand terminal controller for compressed pairs

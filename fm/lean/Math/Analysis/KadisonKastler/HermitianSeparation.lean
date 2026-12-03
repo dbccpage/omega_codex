@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.HermitianAnnihilatorBall
+import Analysis.KadisonKastler.HermitianAnnihilatorBall
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import Mathlib.Analysis.Normed.Group.Quotient
 

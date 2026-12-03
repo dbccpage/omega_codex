@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationMapBank
-import computability.vpvnp.PairSimulationMapSelectors
-import computability.vpvnp.PairSimulationMapFinish
+import Computability.VPVNP.PairSimulationMapBank
+import Computability.VPVNP.PairSimulationMapSelectors
+import Computability.VPVNP.PairSimulationMapFinish
 
 /-!
 # The linked instruction blocks of one grouped map entry

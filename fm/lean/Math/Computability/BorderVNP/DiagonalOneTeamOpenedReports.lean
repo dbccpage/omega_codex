@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSignedFrozenReportRows
+import Computability.BorderVNP.DiagonalSignedFrozenReportRows
 
 /-! # A single local opened report and the original source state it represents -/
 

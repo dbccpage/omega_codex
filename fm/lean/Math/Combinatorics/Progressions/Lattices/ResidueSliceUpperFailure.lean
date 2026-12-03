@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.SlicedSourceAccuracy
-import combinatorics.progressions.geometry.CoordinateTreeOutside
-import combinatorics.progressions.lattices.ResiduePrimeDensityError
+import Combinatorics.Progressions.Estimates.SlicedSourceAccuracy
+import Combinatorics.Progressions.Geometry.CoordinateTreeOutside
+import Combinatorics.Progressions.Lattices.ResiduePrimeDensityError
 
 namespace OAI
 

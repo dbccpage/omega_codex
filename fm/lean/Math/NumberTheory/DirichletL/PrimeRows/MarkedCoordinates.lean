@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.MarkedCompensation
-import number_theory.dirichlet_l.prime_rows.Continuation
+import NumberTheory.DirichletL.PrimeRows.MarkedCompensation
+import NumberTheory.DirichletL.PrimeRows.Continuation
 
 namespace OAI
 

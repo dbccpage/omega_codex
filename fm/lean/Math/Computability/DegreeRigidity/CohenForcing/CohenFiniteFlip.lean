@@ -1,6 +1,6 @@
-import computability.degree_rigidity.cohen_forcing.InternalCohenBitFlip
-import computability.degree_rigidity.set_models.InternalOrderIsoTransport
-import computability.degree_rigidity.cohen_forcing.CohenColumnRealValue
+import Computability.DegreeRigidity.CohenForcing.InternalCohenBitFlip
+import Computability.DegreeRigidity.SetModels.InternalOrderIsoTransport
+import Computability.DegreeRigidity.CohenForcing.CohenColumnRealValue
 
 namespace OAI
 

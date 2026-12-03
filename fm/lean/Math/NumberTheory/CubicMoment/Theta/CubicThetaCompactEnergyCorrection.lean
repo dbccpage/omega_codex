@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaExteriorEnergy
-import number_theory.cubic_moment.theta.CubicThetaGlobalGreen
+import NumberTheory.CubicMoment.Theta.CubicThetaExteriorEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaGlobalGreen
 
 namespace OAI
 

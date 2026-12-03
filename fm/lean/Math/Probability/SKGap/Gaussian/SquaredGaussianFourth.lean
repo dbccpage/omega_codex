@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.gaussian.ReplicaTailWeight
+import Probability.SKGap.Gaussian.ReplicaTailWeight
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.harmonic_growth.InsertedWord
+import Geometry.HarmonicGrowth.InsertedWord
 
 namespace OAI
 

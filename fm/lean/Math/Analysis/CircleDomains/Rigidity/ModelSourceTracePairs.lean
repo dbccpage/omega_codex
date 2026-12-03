@@ -1,6 +1,6 @@
-import analysis.circle_domains.transfer.ModelHeightDescent
-import analysis.circle_domains.rigidity.ModelHeightTracePairs
-import analysis.circle_domains.probability.HeightHorizontalNullPair
+import Analysis.CircleDomains.Transfer.ModelHeightDescent
+import Analysis.CircleDomains.Rigidity.ModelHeightTracePairs
+import Analysis.CircleDomains.Probability.HeightHorizontalNullPair
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.boone_higman.MonoidAlgebras
-import group_theory.boone_higman.Enveloping
+import GroupTheory.BooneHigman.MonoidAlgebras
+import GroupTheory.BooneHigman.Enveloping
 
 namespace OAI
 

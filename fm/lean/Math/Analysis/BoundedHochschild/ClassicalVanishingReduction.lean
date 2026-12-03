@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.InfiniteCentralReduction
+import Analysis.BoundedHochschild.InfiniteCentralReduction
 
 namespace OAI
 

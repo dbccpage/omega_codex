@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.caps.FixedRadiusOffPulseCauchy
-import geometry.isometric_immersion.caps.ReflectedActualCapFlow
-import geometry.isometric_immersion.caps.CauchyReflection
+import Geometry.IsometricImmersion.Caps.FixedRadiusOffPulseCauchy
+import Geometry.IsometricImmersion.Caps.ReflectedActualCapFlow
+import Geometry.IsometricImmersion.Caps.CauchyReflection
 
 namespace OAI
 

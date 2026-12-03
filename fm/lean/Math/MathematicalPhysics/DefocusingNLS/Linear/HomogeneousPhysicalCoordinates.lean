@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRealPhysicalContour
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRealPhysicalContour
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.NilpotentChainPacking
-import group_theory.polycyclic_recognition.algebra.PolynomialGrowth
-import group_theory.polycyclic_recognition.geometry.TriangularHeight
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentChainPacking
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialGrowth
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularHeight
 
 namespace OAI
 

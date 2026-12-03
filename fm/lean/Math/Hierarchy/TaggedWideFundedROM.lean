@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideInstalledFloors
-import hierarchy.TaggedWideTerminalROM
-import hierarchy.TaggedWideInverseAccepted
+import Hierarchy.TaggedWideInstalledFloors
+import Hierarchy.TaggedWideTerminalROM
+import Hierarchy.TaggedWideInverseAccepted
 
 namespace OAI
 /-! # Purchased-window ROM reads from the original signed tape -/

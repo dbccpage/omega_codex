@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.PrimitiveTwoLower
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimitiveTwoLower
 
 namespace OAI
 

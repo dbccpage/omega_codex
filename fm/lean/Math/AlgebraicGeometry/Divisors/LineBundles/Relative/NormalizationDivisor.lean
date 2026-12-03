@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.relative.NormalizationStalkFields
-import algebraic_geometry.divisors.line_bundles.affine.SpecifiedNorm
-import algebraic_geometry.intersection_theory.projection_formula.PushforwardFiber
-import algebraic_geometry.divisors.line_bundles.MorphismOrderStalk
-import algebraic_geometry.divisors.line_bundles.relative.NormalizationNorm
+import AlgebraicGeometry.Divisors.LineBundles.Relative.NormalizationStalkFields
+import AlgebraicGeometry.Divisors.LineBundles.Affine.SpecifiedNorm
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PushforwardFiber
+import AlgebraicGeometry.Divisors.LineBundles.MorphismOrderStalk
+import AlgebraicGeometry.Divisors.LineBundles.Relative.NormalizationNorm
 
 /-! # Normalization Divisor -/
 

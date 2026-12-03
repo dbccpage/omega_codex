@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.product.ProductProjectionFields
-import analysis.irrational_rotation.product.ProductBaseDynamics
-import analysis.irrational_rotation.product.ProductWeightBridge
-import analysis.irrational_rotation.rotation.RealWeightedPositiveDiagonal
+import Analysis.IrrationalRotation.Product.ProductProjectionFields
+import Analysis.IrrationalRotation.Product.ProductBaseDynamics
+import Analysis.IrrationalRotation.Product.ProductWeightBridge
+import Analysis.IrrationalRotation.Rotation.RealWeightedPositiveDiagonal
 
 namespace OAI
 

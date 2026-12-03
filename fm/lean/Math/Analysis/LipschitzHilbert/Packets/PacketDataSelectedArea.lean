@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataSelectedDuality
+import Analysis.LipschitzHilbert.Packets.PacketDataSelectedDuality
 
 namespace OAI
 

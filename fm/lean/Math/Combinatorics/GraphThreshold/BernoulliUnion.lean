@@ -1,6 +1,6 @@
-import combinatorics.graph_threshold.BernoulliCoupling
-import combinatorics.graph_threshold.AdaptiveTrials
-import combinatorics.graph_threshold.GraphProbability
+import Combinatorics.GraphThreshold.BernoulliCoupling
+import Combinatorics.GraphThreshold.AdaptiveTrials
+import Combinatorics.GraphThreshold.GraphProbability
 
 namespace OAI
 

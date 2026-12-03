@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.PolarBall
+import Analysis.PDE.Schauder.Calculus.Schauder.PolarBall
 
 /-! Exact one-dimensional flux integral for a smooth radial power. -/
 

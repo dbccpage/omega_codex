@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.UniformHeightDescent
+import Probability.BenjaminiSchramm.UniformHeightDescent
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pureness.operators.UniversalStateGNS
+import Analysis.Pureness.Operators.UniversalStateGNS
 
 namespace OAI
 noncomputable section

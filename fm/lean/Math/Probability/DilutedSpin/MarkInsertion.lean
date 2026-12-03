@@ -1,4 +1,4 @@
-import probability.diluted_spin.CountableReservoir
+import Probability.DilutedSpin.CountableReservoir
 
 namespace OAI
 

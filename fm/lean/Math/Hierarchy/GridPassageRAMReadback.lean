@@ -1,6 +1,6 @@
-import hierarchy.GridPassageRAMExec
-import hierarchy.GridPassageScanLink
-import hierarchy.GridPassageRank
+import Hierarchy.GridPassageRAMExec
+import Hierarchy.GridPassageScanLink
+import Hierarchy.GridPassageRank
 
 namespace OAI
 /-! # Reading actual chosen rails and their marks from the native scan -/

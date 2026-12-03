@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.reconstruction.Localization
-import geometry.cat0_fillings.reconstruction.ScalarCharts
-import geometry.cat0_fillings.reconstruction.ScalarKernel
+import Geometry.CAT0Fillings.Reconstruction.Localization
+import Geometry.CAT0Fillings.Reconstruction.ScalarCharts
+import Geometry.CAT0Fillings.Reconstruction.ScalarKernel
 
 namespace OAI
 

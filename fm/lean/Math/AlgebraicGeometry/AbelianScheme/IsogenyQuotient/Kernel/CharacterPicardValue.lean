@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterizedCharacterProducts
-import algebraic_geometry.picard.homomorphisms.UnbundledPoincareDetection
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterizedCharacterProducts
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledPoincareDetection
 
 /-! # Character Picard Value -/
 

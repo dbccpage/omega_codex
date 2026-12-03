@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.TreeGeneratedMarked
-import combinatorics.matching_count.algorithm.TreeReweightTable
-import combinatorics.matching_count.algorithm.TreeNumericStage
-import combinatorics.matching_count.algorithm.TreeStatistics
+import Combinatorics.MatchingCount.Algorithm.TreeGeneratedMarked
+import Combinatorics.MatchingCount.Algorithm.TreeReweightTable
+import Combinatorics.MatchingCount.Algorithm.TreeNumericStage
+import Combinatorics.MatchingCount.Algorithm.TreeStatistics
 
 namespace OAI
 

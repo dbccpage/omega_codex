@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.FactoredMultiplierPackets
+import Analysis.LipschitzHilbert.Packets.FactoredMultiplierPackets
 
 namespace OAI
 

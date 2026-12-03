@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FramedBlockLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.FramedBlockLattices
 
 /-! # Framed Preimage Decomposition -/
 

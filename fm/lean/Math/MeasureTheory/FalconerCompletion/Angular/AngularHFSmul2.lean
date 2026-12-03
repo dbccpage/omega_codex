@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.AngularHFSmul
-import measure_theory.falconer_completion.graphs.AngularMoment
+import MeasureTheory.FalconerCompletion.Angular.AngularHFSmul
+import MeasureTheory.FalconerCompletion.Graphs.AngularMoment
 
 namespace OAI
 

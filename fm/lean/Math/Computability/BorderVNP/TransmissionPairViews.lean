@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionNativeDelivery
+import Computability.BorderVNP.TransmissionNativeDelivery
 
 /-! # Both physical views of a shared pair in the native cell banks -/
 

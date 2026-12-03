@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.InvariantJetMonomial
-import number_theory.jacobsthal.siegel.PolynomialLinearCoefficients
+import NumberTheory.Jacobsthal.Siegel.InvariantJetMonomial
+import NumberTheory.Jacobsthal.Siegel.PolynomialLinearCoefficients
 
 namespace OAI
 

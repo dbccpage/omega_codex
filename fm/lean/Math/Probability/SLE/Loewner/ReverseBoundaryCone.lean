@@ -1,4 +1,4 @@
-import probability.sle.loewner.ReverseBoundarySquare
+import Probability.SLE.Loewner.ReverseBoundarySquare
 
 namespace OAI
 

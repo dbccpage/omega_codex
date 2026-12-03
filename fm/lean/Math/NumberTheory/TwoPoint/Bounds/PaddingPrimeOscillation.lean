@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.CosineLogIntegral
-import number_theory.two_point.bounds.PrimeSupplyGeometry
-import number_theory.two_point.bounds.PowerSmallBall
+import NumberTheory.TwoPoint.Bounds.CosineLogIntegral
+import NumberTheory.TwoPoint.Bounds.PrimeSupplyGeometry
+import NumberTheory.TwoPoint.Bounds.PowerSmallBall
 
 namespace OAI
 

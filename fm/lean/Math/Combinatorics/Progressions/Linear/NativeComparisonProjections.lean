@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ComparisonLattice
+import Combinatorics.Progressions.Lattices.ComparisonLattice
 
 namespace OAI
 

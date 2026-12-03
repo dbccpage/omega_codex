@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.dynamics.HaarFromHomogeneousComponent
-import number_theory.duke_prime_degree.dynamics.NormalizerOrbitReduction
-import number_theory.duke_prime_degree.dynamics.InvariantMeasureGroup
+import NumberTheory.DukePrimeDegree.Dynamics.HaarFromHomogeneousComponent
+import NumberTheory.DukePrimeDegree.Dynamics.NormalizerOrbitReduction
+import NumberTheory.DukePrimeDegree.Dynamics.InvariantMeasureGroup
 
 namespace OAI
 

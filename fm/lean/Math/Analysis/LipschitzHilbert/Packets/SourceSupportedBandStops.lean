@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceAssignedTopEnvelope
+import Analysis.LipschitzHilbert.Trees.SourceAssignedTopEnvelope
 
 namespace OAI
 

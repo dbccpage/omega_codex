@@ -1,5 +1,5 @@
-import hierarchy.ProbeCoreBoard
-import hierarchy.ProbeExcess
+import Hierarchy.ProbeCoreBoard
+import Hierarchy.ProbeExcess
 
 namespace OAI
 /-! # Ordinals of the original circuit rows and their public operands -/

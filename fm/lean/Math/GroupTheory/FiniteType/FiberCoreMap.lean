@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.RegularCoverGeometry
+import GroupTheory.FiniteType.RegularCoverGeometry
 
 namespace OAI
 

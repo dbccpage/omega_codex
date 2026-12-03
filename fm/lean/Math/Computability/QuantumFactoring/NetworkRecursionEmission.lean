@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.EmissionBoundedRecursion
-import computability.quantum_factoring.NetworkCanonicalEmission
+import Computability.QuantumFactoring.EmissionBoundedRecursion
+import Computability.QuantumFactoring.NetworkCanonicalEmission
 
 namespace OAI
 

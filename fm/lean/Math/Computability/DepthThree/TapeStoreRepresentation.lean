@@ -1,6 +1,6 @@
-import computability.depth_three.TapeErase
-import computability.depth_three.TapeFill
-import computability.depth_three.TapeProductTerm
+import Computability.DepthThree.TapeErase
+import Computability.DepthThree.TapeFill
+import Computability.DepthThree.TapeProductTerm
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.RetainedJordanConvergence
+import Analysis.CircleDomains.Topology.RetainedJordanConvergence
 
 namespace OAI
 

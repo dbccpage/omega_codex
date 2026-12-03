@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.SymbolOrder
-import measure_theory.falconer.geometry.AmbientChartBudget
-import measure_theory.falconer.fourier.ChartSymbolControl
+import MeasureTheory.Falconer.Fourier.SymbolOrder
+import MeasureTheory.Falconer.Geometry.AmbientChartBudget
+import MeasureTheory.Falconer.Fourier.ChartSymbolControl
 
 namespace OAI
 

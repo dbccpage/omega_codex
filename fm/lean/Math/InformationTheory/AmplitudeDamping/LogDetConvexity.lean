@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.MatrixDifferentiation
+import InformationTheory.AmplitudeDamping.MatrixDifferentiation
 
 namespace OAI
 

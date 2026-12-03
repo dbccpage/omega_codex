@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.matrix_bounds.SymmetricDensity
+import Probability.BinarySweep.MatrixBounds.SymmetricDensity
 
 namespace OAI
 

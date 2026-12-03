@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.MainClauseOne
+import RepresentationTheory.VertexAlgebra.MainClauseOne
 
 noncomputable section
 universe u v w

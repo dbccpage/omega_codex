@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.PolynomialFilteredAlgebra
+import ArithmeticGeometry.OrdinaryLocus.Openness.PolynomialFilteredAlgebra
 import Mathlib.Algebra.Algebra.Operations
 import Mathlib.LinearAlgebra.TensorProduct.Submodule
 import Mathlib.LinearAlgebra.Basis.VectorSpace

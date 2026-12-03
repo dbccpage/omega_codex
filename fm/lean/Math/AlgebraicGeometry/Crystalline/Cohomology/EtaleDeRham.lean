@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.FormsTensorBaseChange
-import number_theory.padic_hodge.geometric_comparison.FlatScalar
+import AlgebraicGeometry.Crystalline.Cohomology.FormsTensorBaseChange
+import NumberTheory.PadicHodge.GeometricComparison.FlatScalar
 
 /-! # Etale De Rham -/
 

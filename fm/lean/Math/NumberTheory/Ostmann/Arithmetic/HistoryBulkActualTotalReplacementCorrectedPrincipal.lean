@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualGoodPrincipalCorrected
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementCorrectedDefs
-import number_theory.ostmann.construction.DiagonalPermutationCount
-import number_theory.ostmann.tree.Fourier
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualGoodPrincipalCorrected
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementCorrectedDefs
+import NumberTheory.Ostmann.Construction.DiagonalPermutationCount
+import NumberTheory.Ostmann.Tree.Fourier
 
 namespace OAI
 

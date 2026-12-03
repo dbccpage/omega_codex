@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallInvariantDescent
-import algebraic_geometry.hodge_conjecture.theta_cycle.HolomorphicOneDerivative
-import algebraic_geometry.hodge_conjecture.theta_cycle.SurfaceProjectivePairing
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallInvariantDescent
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.HolomorphicOneDerivative
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SurfaceProjectivePairing
 
 /-! # Source Descent -/
 

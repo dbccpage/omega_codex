@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.SparseTailMassBound
-import number_theory.ostmann.construction.TailBandCollision
-import number_theory.ostmann.construction.TailFourierMass
-import number_theory.ostmann.zero_density.ExceptionalPrimeDeletion
+import NumberTheory.Ostmann.Characters.SparseTailMassBound
+import NumberTheory.Ostmann.Construction.TailBandCollision
+import NumberTheory.Ostmann.Construction.TailFourierMass
+import NumberTheory.Ostmann.ZeroDensity.ExceptionalPrimeDeletion
 
 namespace OAI
 

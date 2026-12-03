@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.InitialOrientationCostAddress
-import optimization.linear_programming.recovery.InitialPairCost
-import optimization.linear_programming.recovery.PairAccess
+import Optimization.LinearProgramming.Recovery.InitialOrientationCostAddress
+import Optimization.LinearProgramming.Recovery.InitialPairCost
+import Optimization.LinearProgramming.Recovery.PairAccess
 
 namespace OAI
 namespace Optimization

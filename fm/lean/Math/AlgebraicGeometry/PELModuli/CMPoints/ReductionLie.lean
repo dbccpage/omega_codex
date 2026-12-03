@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.Models
-import algebraic_geometry.abelian_moduli.reference_family.LieBaseChange
+import AlgebraicGeometry.PELModuli.CMPoints.Models
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LieBaseChange
 
 /-! # Reduction Lie -/
 

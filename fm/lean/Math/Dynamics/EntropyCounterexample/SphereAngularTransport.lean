@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.SphereAngularInput
-import dynamics.entropy_counterexample.SphereCutoffTransport
+import Dynamics.EntropyCounterexample.SphereAngularInput
+import Dynamics.EntropyCounterexample.SphereCutoffTransport
 
 namespace OAI
 

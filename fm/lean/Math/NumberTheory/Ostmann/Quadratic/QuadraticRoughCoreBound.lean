@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticOffDiagonalError
+import NumberTheory.Ostmann.Quadratic.QuadraticOffDiagonalError
 
 namespace OAI
 

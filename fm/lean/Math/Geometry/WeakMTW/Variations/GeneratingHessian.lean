@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.variations.GeneratingNeighborhood
-import geometry.weak_mtw.variations.GeneratingFocalCalculus
+import Geometry.WeakMTW.Variations.GeneratingNeighborhood
+import Geometry.WeakMTW.Variations.GeneratingFocalCalculus
 
 namespace OAI
 

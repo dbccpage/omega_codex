@@ -1,5 +1,5 @@
-import three_flat.ram.EffectStream
-import three_flat.ram.DeterministicBlock
+import ThreeFlat.RAM.EffectStream
+import ThreeFlat.RAM.DeterministicBlock
 
 namespace OAI
 /-! # Deterministic register and memory image of a chronological native scatter -/

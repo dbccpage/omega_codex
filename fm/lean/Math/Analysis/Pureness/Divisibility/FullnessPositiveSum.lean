@@ -1,4 +1,4 @@
-import analysis.pureness.divisibility.FullnessNormalization
+import Analysis.Pureness.Divisibility.FullnessNormalization
 import Mathlib.Analysis.CStarAlgebra.Module.Constructions
 
 namespace OAI

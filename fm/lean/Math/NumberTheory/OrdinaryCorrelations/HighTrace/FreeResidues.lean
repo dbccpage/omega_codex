@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.MemSupport
-import number_theory.ordinary_correlations.high_trace.TestVacuous
+import NumberTheory.OrdinaryCorrelations.HighTrace.MemSupport
+import NumberTheory.OrdinaryCorrelations.HighTrace.TestVacuous
 
 namespace OAI
 

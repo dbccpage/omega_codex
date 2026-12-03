@@ -1,5 +1,5 @@
-import algebra.affine_cancellation.ReplicaLift
-import algebra.affine_cancellation.GradedCommutation
+import Algebra.AffineCancellation.ReplicaLift
+import Algebra.AffineCancellation.GradedCommutation
 
 namespace OAI
 

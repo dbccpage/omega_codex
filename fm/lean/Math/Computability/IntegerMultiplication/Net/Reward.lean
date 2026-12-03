@@ -1,5 +1,5 @@
-import computability.integer_multiplication.net.Pins
-import computability.integer_multiplication.net.Triple
+import Computability.IntegerMultiplication.Net.Pins
+import Computability.IntegerMultiplication.Net.Triple
 
 namespace OAI
 namespace Computability

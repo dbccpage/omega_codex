@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.NeronSpecialization
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EndTransportCM
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EndomorphismComparison
-import number_theory.padic_hodge.geometric_comparison.Geometry
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NeronSpecialization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EndTransportCM
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EndomorphismComparison
+import NumberTheory.PadicHodge.GeometricComparison.Geometry
 
 /-! # Comparison Specialization -/
 

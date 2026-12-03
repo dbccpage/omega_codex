@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.RadialPhaseIntegral
+import MeasureTheory.FalconerCompletion.Angular.RadialPhaseIntegral
 
 namespace OAI
 

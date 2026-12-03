@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointOrdinaryProbability
-import probability.sle.FiniteStoppedLaw
+import Probability.SLE.Multipoint.MultipointOrdinaryProbability
+import Probability.SLE.FiniteStoppedLaw
 
 namespace OAI
 

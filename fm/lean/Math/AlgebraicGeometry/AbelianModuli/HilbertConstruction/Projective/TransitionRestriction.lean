@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SectionCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SectionCover
 
 /-! # Transition Restriction -/
 

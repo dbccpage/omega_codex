@@ -1,8 +1,8 @@
-import number_theory.ordinary_correlations.high_trace.Topology
-import number_theory.ordinary_correlations.high_trace.EdgeAt
-import number_theory.ordinary_correlations.high_trace.FirstSlot
-import number_theory.ordinary_correlations.high_trace.ExtFields
-import number_theory.ordinary_correlations.high_trace.RowFactors
+import NumberTheory.OrdinaryCorrelations.HighTrace.Topology
+import NumberTheory.OrdinaryCorrelations.HighTrace.EdgeAt
+import NumberTheory.OrdinaryCorrelations.HighTrace.FirstSlot
+import NumberTheory.OrdinaryCorrelations.HighTrace.ExtFields
+import NumberTheory.OrdinaryCorrelations.HighTrace.RowFactors
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.BoundedHeavyPlateCover
-import measure_theory.falconer.measures.MeanProbability
+import MeasureTheory.Falconer.Radial.BoundedHeavyPlateCover
+import MeasureTheory.Falconer.Measures.MeanProbability
 
 namespace OAI
 

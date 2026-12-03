@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.TailHighCollection
-import number_theory.cubic_moment.estimates.UpperLowTail
-import number_theory.cubic_moment.estimates.ScaleFirstOrdinaryTail
+import NumberTheory.CubicMoment.Estimates.TailHighCollection
+import NumberTheory.CubicMoment.Estimates.UpperLowTail
+import NumberTheory.CubicMoment.Estimates.ScaleFirstOrdinaryTail
 
 namespace OAI
 

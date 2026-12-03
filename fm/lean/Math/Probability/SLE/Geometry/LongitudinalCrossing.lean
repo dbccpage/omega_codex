@@ -1,5 +1,5 @@
-import probability.sle.geometry.RectangleCrossing
-import probability.sle.gauge.PassageRetention
+import Probability.SLE.Geometry.RectangleCrossing
+import Probability.SLE.Gauge.PassageRetention
 
 namespace OAI
 

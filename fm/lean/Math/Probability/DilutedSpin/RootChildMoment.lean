@@ -1,4 +1,4 @@
-import probability.diluted_spin.RootChildSumIntegrability
+import Probability.DilutedSpin.RootChildSumIntegrability
 
 namespace OAI
 

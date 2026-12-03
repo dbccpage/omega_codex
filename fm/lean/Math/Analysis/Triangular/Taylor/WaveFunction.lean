@@ -1,7 +1,7 @@
-import analysis.triangular.schwartz.InputCLM
-import analysis.triangular.schwartz.FourierCLM
-import analysis.triangular.construction.CurvatureBoxes
-import analysis.triangular.taylor.FiniteTaylorIdentity
+import Analysis.Triangular.Schwartz.InputCLM
+import Analysis.Triangular.Schwartz.FourierCLM
+import Analysis.Triangular.Construction.CurvatureBoxes
+import Analysis.Triangular.Taylor.FiniteTaylorIdentity
 
 namespace OAI
 

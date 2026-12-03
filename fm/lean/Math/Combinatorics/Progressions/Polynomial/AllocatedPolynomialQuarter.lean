@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedLongMixedCoefficientBound
+import Combinatorics.Progressions.Estimates.AllocatedLongMixedCoefficientBound
 
 namespace OAI
 

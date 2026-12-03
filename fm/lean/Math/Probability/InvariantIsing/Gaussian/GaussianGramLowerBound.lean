@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianTranspose
+import Probability.InvariantIsing.Gaussian.GaussianTranspose
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.GradedExteriorCup
+import NumberTheory.PadicHodge.IntegralComparison.GradedExteriorCup
 
 /-! # Graded Positive Product -/
 

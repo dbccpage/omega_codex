@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.BicentralizerScalarHulls
-import analysis.kadison_kastler.UnitaryResidualGap
-import analysis.kadison_kastler.ScaledCentralProjectionCut
+import Analysis.KadisonKastler.BicentralizerScalarHulls
+import Analysis.KadisonKastler.UnitaryResidualGap
+import Analysis.KadisonKastler.ScaledCentralProjectionCut
 
 namespace OAI
 

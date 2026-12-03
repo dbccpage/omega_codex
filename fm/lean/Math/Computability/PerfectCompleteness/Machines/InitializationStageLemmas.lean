@@ -1,9 +1,9 @@
-import computability.perfect_completeness.machines.CellsTokensAlignmentLemmas
-import computability.perfect_completeness.machines.ClashMachine
-import computability.perfect_completeness.machines.ForestStage
-import computability.perfect_completeness.machines.InitializationTemplateLemmas
-import computability.perfect_completeness.machines.ProducerInvariant
-import computability.perfect_completeness.machines.TermMachine
+import Computability.PerfectCompleteness.Machines.CellsTokensAlignmentLemmas
+import Computability.PerfectCompleteness.Machines.ClashMachine
+import Computability.PerfectCompleteness.Machines.ForestStage
+import Computability.PerfectCompleteness.Machines.InitializationTemplateLemmas
+import Computability.PerfectCompleteness.Machines.ProducerInvariant
+import Computability.PerfectCompleteness.Machines.TermMachine
 
 namespace OAI
 

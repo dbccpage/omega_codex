@@ -1,5 +1,5 @@
-import probability.strong_rayleigh.GaussianObservation
-import probability.strong_rayleigh.IndependentAtomLaw
+import Probability.StrongRayleigh.GaussianObservation
+import Probability.StrongRayleigh.IndependentAtomLaw
 
 namespace OAI
 

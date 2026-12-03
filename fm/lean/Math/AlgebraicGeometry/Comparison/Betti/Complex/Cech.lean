@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.complex.SheafCohomology
-import algebraic_geometry.sheaf_cohomology.cech.ComparisonNaturality
+import AlgebraicGeometry.Comparison.Betti.Complex.SheafCohomology
+import AlgebraicGeometry.SheafCohomology.Cech.ComparisonNaturality
 
 /-! # Cech -/
 

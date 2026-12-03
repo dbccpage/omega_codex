@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.SparseCodeSearch
-import algorithms.subexponential_sat.sqrt_log.CodeSetupCostPolynomial
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SparseCodeSearch
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSetupCostPolynomial
 
 /-! Fixed-degree bounds for the actual streamed sparse-code search commands.
 The time comparison uses the original complete numerical search envelope;

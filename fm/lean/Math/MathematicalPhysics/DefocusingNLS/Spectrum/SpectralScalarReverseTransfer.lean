@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarLocalExistence
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarInitialBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarLocalExistence
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarInitialBound
 
 namespace OAI
 

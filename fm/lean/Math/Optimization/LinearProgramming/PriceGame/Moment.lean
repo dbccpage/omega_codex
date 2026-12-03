@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.MomentTrial
-import optimization.linear_programming.price_game.MomentGroups
+import Optimization.LinearProgramming.PriceGame.MomentTrial
+import Optimization.LinearProgramming.PriceGame.MomentGroups
 
 /-! ## Section 5, the exponential moment of a recursive trial -/
 

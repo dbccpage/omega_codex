@@ -1,6 +1,6 @@
-import computability.near_square_root.KernelComputableTemplateSearch
-import computability.near_square_root.KernelPassComputableComposite
-import computability.near_square_root.KernelPassLiteralProgram
+import Computability.NearSquareRoot.KernelComputableTemplateSearch
+import Computability.NearSquareRoot.KernelPassComputableComposite
+import Computability.NearSquareRoot.KernelPassLiteralProgram
 
 /-! # A Turing-computable family of normalized, strictly saving templates
 

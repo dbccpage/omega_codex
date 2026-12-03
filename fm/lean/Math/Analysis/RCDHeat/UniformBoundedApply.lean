@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.HeatEnergy
+import Analysis.RCDHeat.HeatEnergy
 
 namespace OAI
 

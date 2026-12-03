@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceBucketReverse
-import three_flat.ram.HistoryCompiledRows
+import ThreeFlat.Diagonal.TraceBucketReverse
+import ThreeFlat.RAM.HistoryCompiledRows
 
 namespace OAI
 /-! # One public ternary-table identifier per cell slot, shared by every lane -/

@@ -1,5 +1,5 @@
-import algebra.finitistic.rectification.VertexHomology
-import algebra.finitistic.rectification.VertexDecomposition
+import Algebra.Finitistic.Rectification.VertexHomology
+import Algebra.Finitistic.Rectification.VertexDecomposition
 
 namespace OAI
 noncomputable section

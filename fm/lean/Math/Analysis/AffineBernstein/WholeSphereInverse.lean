@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.FlatProductCoordinates
-import analysis.affine_bernstein.WholeSphereProjective
+import Analysis.AffineBernstein.FlatProductCoordinates
+import Analysis.AffineBernstein.WholeSphereProjective
 
 namespace OAI
 

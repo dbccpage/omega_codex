@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.ExchangeIndex
+import Combinatorics.KMedianRecovery.Encoding.ExchangeIndex
 
 namespace OAI
 

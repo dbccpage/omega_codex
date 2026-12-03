@@ -1,5 +1,5 @@
-import analysis.pureness.traces.DimensionContentRecovery
-import analysis.pureness.cuntz.FiniteCuntzOrthogonal
+import Analysis.Pureness.Traces.DimensionContentRecovery
+import Analysis.Pureness.Cuntz.FiniteCuntzOrthogonal
 
 namespace OAI
 noncomputable section

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_ratio.dynamics.Median
-import probability.sk_ratio.dynamics.PoissonBinomial
-import probability.sk_ratio.dynamics.ClockBridge
+import Probability.SKRatio.Dynamics.Median
+import Probability.SKRatio.Dynamics.PoissonBinomial
+import Probability.SKRatio.Dynamics.ClockBridge
 
 namespace OAI
 

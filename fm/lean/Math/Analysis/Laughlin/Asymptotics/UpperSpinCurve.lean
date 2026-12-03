@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Polynomial.Derivative
 import Mathlib.LinearAlgebra.Matrix.Transvection
-import analysis.laughlin.spin.BinomialWeights
+import Analysis.Laughlin.Spin.BinomialWeights
 
 namespace OAI
 

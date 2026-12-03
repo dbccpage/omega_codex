@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.Bisection
+import Optimization.LinearProgramming.Lattice.Bisection
 
 /-! Integer sign queries for the sup-normalized image of a rational matrix (Appendix A). -/
 

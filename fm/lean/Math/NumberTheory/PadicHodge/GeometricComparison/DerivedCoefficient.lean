@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.DerivedResolution
+import NumberTheory.PadicHodge.GeometricComparison.DerivedResolution
 
 /-! # Derived Coefficient -/
 

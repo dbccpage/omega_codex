@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.NetworkVertexCode
-import combinatorics.contingency_tables.machines.FlowLoopProgram
+import Combinatorics.ContingencyTables.Transport.NetworkVertexCode
+import Combinatorics.ContingencyTables.Machines.FlowLoopProgram
 
 namespace OAI
 

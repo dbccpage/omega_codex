@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.GraphGridCells
+import Analysis.CircleDomains.Transfer.GraphGridCells
 import Mathlib.MeasureTheory.Measure.Hausdorff
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.fourier_transform.BinaryFrames
+import Computability.FourierTransform.BinaryFrames
 
 namespace OAI
 

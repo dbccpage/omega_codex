@@ -1,4 +1,4 @@
-import combinatorics.tree_edit.WordOperations
+import Combinatorics.TreeEdit.WordOperations
 
 namespace OAI
 

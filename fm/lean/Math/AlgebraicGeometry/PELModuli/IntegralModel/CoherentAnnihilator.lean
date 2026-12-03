@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.affine.ModuleVanishing
-import algebraic_geometry.pel_moduli.integral_model.AnnihilatorLocalization
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.ModuleVanishing
+import AlgebraicGeometry.PELModuli.IntegralModel.AnnihilatorLocalization
 import Mathlib.AlgebraicGeometry.IdealSheaf.Basic
 
 /-! # Coherent Annihilator -/

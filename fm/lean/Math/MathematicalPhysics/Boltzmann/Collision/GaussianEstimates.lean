@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.branching.Moments
-import mathematical_physics.boltzmann.collision.TransverseAverage
-import mathematical_physics.boltzmann.compactness.KineticDensityMeasurable
-import mathematical_physics.boltzmann.jets.JetProfiles
-import mathematical_physics.boltzmann.Model
+import MathematicalPhysics.Boltzmann.Branching.Moments
+import MathematicalPhysics.Boltzmann.Collision.TransverseAverage
+import MathematicalPhysics.Boltzmann.Compactness.KineticDensityMeasurable
+import MathematicalPhysics.Boltzmann.Jets.JetProfiles
+import MathematicalPhysics.Boltzmann.Model
 import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 import Mathlib.Probability.Distributions.Gaussian.Real
 

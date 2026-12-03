@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.CutSupport
-import analysis.weak_infiniteness.MatrixCutToolkit
+import Analysis.PureInfiniteness.CutSupport
+import Analysis.WeakInfiniteness.MatrixCutToolkit
 
 namespace OAI
 

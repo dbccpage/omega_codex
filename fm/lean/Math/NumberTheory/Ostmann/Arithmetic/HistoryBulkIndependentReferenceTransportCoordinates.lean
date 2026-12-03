@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceScalarCoordinatesLeft
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceScalarCoordinatesLeft
 
 namespace OAI
 

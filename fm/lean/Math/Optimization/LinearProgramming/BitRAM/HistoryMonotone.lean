@@ -1,4 +1,4 @@
-import optimization.linear_programming.bit_ram.DispatchSource
+import Optimization.LinearProgramming.BitRAM.DispatchSource
 import Lean.Elab.Tactic.Omega
 
 /-! Every reached request of a completed deterministic run belongs to its final raw

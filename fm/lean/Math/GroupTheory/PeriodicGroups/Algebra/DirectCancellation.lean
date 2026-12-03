@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.algebra.PacketIntervals
+import GroupTheory.PeriodicGroups.Algebra.PacketIntervals
 
 namespace OAI
 

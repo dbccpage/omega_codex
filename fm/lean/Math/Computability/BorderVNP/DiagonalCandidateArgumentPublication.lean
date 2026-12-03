@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCandidateOriginalPublication
-import computability.border_vnp.DiagonalSignedCommonPlacement
-import computability.border_vnp.PackedNativeDemandRows
+import Computability.BorderVNP.DiagonalCandidateOriginalPublication
+import Computability.BorderVNP.DiagonalSignedCommonPlacement
+import Computability.BorderVNP.PackedNativeDemandRows
 
 /-! # The actual directory publication underlying a candidate's argument window -/
 

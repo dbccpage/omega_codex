@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.PhaseSelection
-import analysis.lipschitz_hilbert.fourier.HilbertFourierGain
+import Analysis.LipschitzHilbert.Phase.PhaseSelection
+import Analysis.LipschitzHilbert.Fourier.HilbertFourierGain
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

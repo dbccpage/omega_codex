@@ -1,5 +1,5 @@
-import algebraic_geometry.abhyankar_sathaye.Lifting
-import algebraic_geometry.abhyankar_sathaye.Plane
+import AlgebraicGeometry.AbhyankarSathaye.Lifting
+import AlgebraicGeometry.AbhyankarSathaye.Plane
 import Mathlib.Algebra.Algebra.Tower
 
 namespace OAI

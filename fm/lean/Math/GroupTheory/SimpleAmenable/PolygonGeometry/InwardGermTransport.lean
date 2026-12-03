@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.IndividualGridSplits
-import group_theory.simple_amenable.polygon_geometry.InactiveNeighborhoodActions
+import GroupTheory.SimpleAmenable.CentralCovers.IndividualGridSplits
+import GroupTheory.SimpleAmenable.PolygonGeometry.InactiveNeighborhoodActions
 
 namespace OAI
 

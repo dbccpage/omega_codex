@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.SpectralMoments
-import number_theory.duke_prime_degree.dynamics.SubgroupInduction
+import NumberTheory.DukePrimeDegree.Geometry.SpectralMoments
+import NumberTheory.DukePrimeDegree.Dynamics.SubgroupInduction
 
 namespace OAI
 

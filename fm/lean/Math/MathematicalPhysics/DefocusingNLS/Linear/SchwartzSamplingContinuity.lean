@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzSamplingSum
-import mathematical_physics.defocusing_nls.linear.ExpandingWeightIdentification
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzSamplingSum
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingWeightIdentification
 
 namespace OAI
 

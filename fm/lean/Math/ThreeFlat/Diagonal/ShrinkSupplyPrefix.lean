@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalShrinkAssembly
-import three_flat.diagonal.ShrinkSupplySend
-import three_flat.diagonal.HistoryScopeOffsets
+import ThreeFlat.Diagonal.PhysicalShrinkAssembly
+import ThreeFlat.Diagonal.ShrinkSupplySend
+import ThreeFlat.Diagonal.HistoryScopeOffsets
 
 namespace OAI
 /-! # The retained port prefix in the native successor half table -/

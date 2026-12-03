@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.JetForcing
+import Analysis.PDE.Schauder.Calculus.Schauder.JetForcing
 
 /-! The cutoff operators depend bounded-linearly on the coefficient field. -/
 

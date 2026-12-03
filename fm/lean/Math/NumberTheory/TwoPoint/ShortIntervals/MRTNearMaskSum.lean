@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszNearScales
-import number_theory.two_point.halasz.HalaszBandPowerCost
-import number_theory.two_point.short_intervals.MRTTypicalWindow
+import NumberTheory.TwoPoint.Halasz.HalaszNearScales
+import NumberTheory.TwoPoint.Halasz.HalaszBandPowerCost
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalWindow
 
 namespace OAI
 

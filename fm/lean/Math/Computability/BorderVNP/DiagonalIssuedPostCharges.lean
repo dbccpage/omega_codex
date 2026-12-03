@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalIssuedPrefixEarly
-import computability.border_vnp.DiagonalChargedPostProjection
+import Computability.BorderVNP.DiagonalIssuedPrefixEarly
+import Computability.BorderVNP.DiagonalChargedPostProjection
 
 /-! # Joining the front and post-call charges on issued returns -/
 

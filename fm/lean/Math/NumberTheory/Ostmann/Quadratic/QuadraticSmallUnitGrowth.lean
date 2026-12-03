@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticUnitMiddleGrowth
-import number_theory.ostmann.quadratic.QuadraticSmallCorrectionGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticUnitMiddleGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallCorrectionGrowth
 
 namespace OAI
 

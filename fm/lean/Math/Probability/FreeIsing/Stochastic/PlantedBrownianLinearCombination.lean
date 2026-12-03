@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.ArrayMoments
-import probability.free_ising.brownian.LinearCombination
+import Probability.FreeIsing.Brownian.ArrayMoments
+import Probability.FreeIsing.Brownian.LinearCombination
 
 namespace OAI
 

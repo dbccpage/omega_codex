@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.EqualProjectionPartition
-import analysis.commutator.EqualPartitionSums
-import analysis.commutator.PartitionRank
-import analysis.commutator.ProjectionComplements
+import Analysis.Commutator.EqualProjectionPartition
+import Analysis.Commutator.EqualPartitionSums
+import Analysis.Commutator.PartitionRank
+import Analysis.Commutator.ProjectionComplements
 
 namespace OAI
 

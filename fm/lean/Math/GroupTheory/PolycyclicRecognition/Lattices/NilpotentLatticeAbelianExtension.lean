@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.NilpotentLatticeVectorAction
-import group_theory.polycyclic_recognition.lattices.SmoothVectorActionLattice
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentLatticeVectorAction
+import GroupTheory.PolycyclicRecognition.Lattices.SmoothVectorActionLattice
 
 namespace OAI
 

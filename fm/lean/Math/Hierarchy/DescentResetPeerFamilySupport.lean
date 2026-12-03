@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPeerUnionRAM
-import hierarchy.DescentResetNativeClass
-import hierarchy.DescentClosedLocalRoster
+import Hierarchy.DescentResetPeerUnionRAM
+import Hierarchy.DescentResetNativeClass
+import Hierarchy.DescentClosedLocalRoster
 
 namespace OAI
 /-! # Complete raw incidence of reset stems, trunks, contacts and installed device edges -/

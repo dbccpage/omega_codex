@@ -1,4 +1,4 @@
-import geometry.arnold.Symplectic
+import Geometry.Arnold.Symplectic
 
 namespace OAI
 

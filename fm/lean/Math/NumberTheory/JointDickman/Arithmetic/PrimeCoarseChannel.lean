@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeResidueChannel
-import number_theory.joint_dickman.probability.CoarseChannel
+import NumberTheory.JointDickman.Arithmetic.PrimeResidueChannel
+import NumberTheory.JointDickman.Probability.CoarseChannel
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.rigidity.CorrectedInfinity
-import geometry.ball_packing.holder.MarkedFrame
+import Geometry.BallPacking.Rigidity.CorrectedInfinity
+import Geometry.BallPacking.Holder.MarkedFrame
 
 namespace OAI
 

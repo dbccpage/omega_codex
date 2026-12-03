@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.IsomorphicBlowupChartEtale
-import algebraic_geometry.resolution.blowups.smooth.TransformedCoordinateHypersurface
-import algebraic_geometry.resolution.blowups.smooth.AlgebraReduced
-import algebraic_geometry.resolution.blowups.relative.DifferentialBlowup
+import AlgebraicGeometry.Resolution.Blowups.IsomorphicBlowupChartEtale
+import AlgebraicGeometry.Resolution.Blowups.Smooth.TransformedCoordinateHypersurface
+import AlgebraicGeometry.Resolution.Blowups.Smooth.AlgebraReduced
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialBlowup
 
 /-! # Isomorphic Blowup Center Reduced -/
 

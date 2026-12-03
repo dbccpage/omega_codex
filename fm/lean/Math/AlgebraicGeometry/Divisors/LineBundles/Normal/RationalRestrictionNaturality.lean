@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.RationalNormalUnitRestriction
-import algebraic_geometry.divisors.line_bundles.point.SupportMap
-import algebraic_geometry.divisors.line_bundles.RationalDivisorRestriction
+import AlgebraicGeometry.Divisors.LineBundles.RationalNormalUnitRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportMap
+import AlgebraicGeometry.Divisors.LineBundles.RationalDivisorRestriction
 
 /-! # Rational Restriction Naturality -/
 

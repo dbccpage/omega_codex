@@ -1,6 +1,6 @@
-import analysis.circle_domains.reflection.PrincipalReflectionSourceError
-import analysis.circle_domains.modulus.VariableWeightedPullback
-import analysis.circle_domains.topology.CompactMapContainment
+import Analysis.CircleDomains.Reflection.PrincipalReflectionSourceError
+import Analysis.CircleDomains.Modulus.VariableWeightedPullback
+import Analysis.CircleDomains.Topology.CompactMapContainment
 
 namespace OAI
 

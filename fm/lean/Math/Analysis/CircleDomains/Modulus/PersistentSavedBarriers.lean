@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.TrackedTailGradient
-import analysis.circle_domains.modulus.RecursiveTailBudget
+import Analysis.CircleDomains.Sobolev.TrackedTailGradient
+import Analysis.CircleDomains.Modulus.RecursiveTailBudget
 
 namespace OAI
 

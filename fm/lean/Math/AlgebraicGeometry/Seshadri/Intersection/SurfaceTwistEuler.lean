@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.SurfaceQuadraticEuler
-import algebraic_geometry.seshadri.intersection.TwistNumerics
+import AlgebraicGeometry.Seshadri.Intersection.SurfaceQuadraticEuler
+import AlgebraicGeometry.Seshadri.Intersection.TwistNumerics
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightLogBins
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightLogBins
 
 namespace OAI
 

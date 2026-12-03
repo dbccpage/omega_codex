@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.UltraRealLimit
+import Analysis.SphereIsometry.UltraRealLimit
 import Mathlib.Algebra.Module.TransferInstance
 import Mathlib.Analysis.Normed.Module.Seminorm.Basic
 import Mathlib.Analysis.Normed.Module.Completion

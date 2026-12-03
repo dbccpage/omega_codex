@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.mumford_shah.HarmonicAnalysis
-import analysis.mumford_shah.HarmonicProjection
+import Analysis.MumfordShah.HarmonicAnalysis
+import Analysis.MumfordShah.HarmonicProjection
 
 namespace OAI
 

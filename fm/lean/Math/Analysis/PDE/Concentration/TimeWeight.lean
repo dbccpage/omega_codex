@@ -1,4 +1,4 @@
-import analysis.pde.concentration.cylinder.Calculus
+import Analysis.PDE.Concentration.Cylinder.Calculus
 
 namespace OAI.Analysis.PDE.Concentration
 

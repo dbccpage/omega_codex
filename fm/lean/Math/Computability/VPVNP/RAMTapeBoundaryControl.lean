@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeBoundaryField
-import computability.vpvnp.RAMTapeBoundaryBits
-import computability.vpvnp.RAMTapeStackLift
+import Computability.VPVNP.RAMTapeBoundaryField
+import Computability.VPVNP.RAMTapeBoundaryBits
+import Computability.VPVNP.RAMTapeStackLift
 
 /-!
 # The finite control for scanning sorted records and both endpoint fields

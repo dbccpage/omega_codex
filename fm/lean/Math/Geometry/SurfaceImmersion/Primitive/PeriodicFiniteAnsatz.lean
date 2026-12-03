@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.PeriodicFastEvaluation
+import Geometry.SurfaceImmersion.Primitive.PeriodicFastEvaluation
 
 namespace OAI
 

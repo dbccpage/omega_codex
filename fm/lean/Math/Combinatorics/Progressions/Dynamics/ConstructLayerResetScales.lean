@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.MonotoneWeightLayer
-import combinatorics.progressions.geometry.UniformCoordinatePartition
-import combinatorics.progressions.sampling.NormalizedLayerScoreStep
+import Combinatorics.Progressions.Estimates.MonotoneWeightLayer
+import Combinatorics.Progressions.Geometry.UniformCoordinatePartition
+import Combinatorics.Progressions.Sampling.NormalizedLayerScoreStep
 
 namespace OAI
 

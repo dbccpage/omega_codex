@@ -1,6 +1,6 @@
-import three_flat.diagonal.RefreshSplitNative
-import three_flat.diagonal.RefreshDenseAddress
-import three_flat.diagonal.RefreshWidthPhysical
+import ThreeFlat.Diagonal.RefreshSplitNative
+import ThreeFlat.Diagonal.RefreshDenseAddress
+import ThreeFlat.Diagonal.RefreshWidthPhysical
 
 namespace OAI
 /-! # Canonical block-major sparse output words after a refresh -/

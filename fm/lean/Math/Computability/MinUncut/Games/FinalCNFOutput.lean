@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.PoweringFinalConstants
-import computability.min_uncut.games.FinalCNFStream
+import Computability.MinUncut.PCP.PoweringFinalConstants
+import Computability.MinUncut.Games.FinalCNFStream
 
 namespace OAI
 

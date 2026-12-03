@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FreeCoefficientCorrectionControl
-import combinatorics.progressions.estimates.SharedFreeComparisonLift
+import Combinatorics.Progressions.Estimates.FreeCoefficientCorrectionControl
+import Combinatorics.Progressions.Estimates.SharedFreeComparisonLift
 
 namespace OAI
 

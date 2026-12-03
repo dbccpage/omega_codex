@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.RecursiveSuffixFaces
+import Algebra.Finitistic.Bar.RecursiveSuffixFaces
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits TensorProduct TrivSqZeroExt

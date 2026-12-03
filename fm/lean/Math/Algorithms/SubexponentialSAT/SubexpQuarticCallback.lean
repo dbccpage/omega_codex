@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpQuarticProducerControl
-import algorithms.subexponential_sat.subexp.BlockSearchPreparation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpQuarticProducerControl
+import Algorithms.SubexponentialSAT.Subexp.BlockSearchPreparation
 
 namespace OAI.Algorithms
 

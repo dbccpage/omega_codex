@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.analysis.SourceCompactErrorMass
-import number_theory.jacobsthal.paths.StoppedErrorReduction
+import NumberTheory.Jacobsthal.Analysis.SourceCompactErrorMass
+import NumberTheory.Jacobsthal.Paths.StoppedErrorReduction
 
 namespace OAI
 

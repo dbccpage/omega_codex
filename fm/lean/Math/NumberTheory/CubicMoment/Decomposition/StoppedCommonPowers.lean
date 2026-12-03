@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.LargeCommonSaving
-import number_theory.cubic_moment.decomposition.StoppedBoundedTail
-import number_theory.cubic_moment.estimates.CommonVarianceSum
+import NumberTheory.CubicMoment.Estimates.LargeCommonSaving
+import NumberTheory.CubicMoment.Decomposition.StoppedBoundedTail
+import NumberTheory.CubicMoment.Estimates.CommonVarianceSum
 
 namespace OAI
 

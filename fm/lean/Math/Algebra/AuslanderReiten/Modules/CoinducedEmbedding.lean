@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.algebras.FrobeniusTrace
+import Algebra.AuslanderReiten.Algebras.FrobeniusTrace
 
 namespace OAI
 

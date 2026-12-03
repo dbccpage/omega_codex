@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.rcd_heat.HeatMoments
-import analysis.rcd_heat.SignedEntropySupport
-import analysis.rcd_heat.WeightedRenyi
+import Analysis.RCDHeat.HeatMoments
+import Analysis.RCDHeat.SignedEntropySupport
+import Analysis.RCDHeat.WeightedRenyi
 
 namespace OAI
 

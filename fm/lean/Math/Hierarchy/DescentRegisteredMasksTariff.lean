@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredResetCharges
-import hierarchy.DescentResetSelectedPeerPrice
-import hierarchy.DescentResetPrivateMaskInvoice
-import hierarchy.DescentResetReceiptControls
+import Hierarchy.DescentRegisteredResetCharges
+import Hierarchy.DescentResetSelectedPeerPrice
+import Hierarchy.DescentResetPrivateMaskInvoice
+import Hierarchy.DescentResetReceiptControls
 
 namespace OAI
 /-! Price the three programs of the mask entry on the very same entered reset. -/

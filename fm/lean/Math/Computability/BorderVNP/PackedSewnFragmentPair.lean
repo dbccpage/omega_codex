@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSewnFragmentPairTest
-import computability.border_vnp.PackedSewnFragmentPairSize
+import Computability.BorderVNP.PackedSewnFragmentPairTest
+import Computability.BorderVNP.PackedSewnFragmentPairSize
 
 /-! # Observable correctness of the two-fragment coalescing circuit -/
 

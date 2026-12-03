@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.ResidueHomology
-import number_theory.padic_hodge.integral_comparison.koszul_partial.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.ResidueHomology
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.Resolution
 
 /-! # Normal Purity -/
 

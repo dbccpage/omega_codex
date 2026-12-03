@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalFiniteSubsets
+import Computability.DegreeRigidity.SetModels.InternalFiniteSubsets
 
 namespace OAI
 

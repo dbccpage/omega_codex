@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference.ModuliChart
-import representation_theory.theta.geometric.ArithmeticAmbientProjection
+import RepresentationTheory.Theta.Geometric.Reference.ModuliChart
+import RepresentationTheory.Theta.Geometric.ArithmeticAmbientProjection
 
 /-! # Quotient Local -/
 

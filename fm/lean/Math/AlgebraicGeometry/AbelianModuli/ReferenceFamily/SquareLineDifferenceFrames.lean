@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.SquareFrameTransitionRecovery
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.DualFrameTransitions
-import algebraic_geometry.abelian_moduli.reference_family.open.UnitPullbackReduction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SquareFrameTransitionRecovery
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.DualFrameTransitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.UnitPullbackReduction
 
 /-! # Square Line Difference Frames -/
 

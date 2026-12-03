@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.GridCover
+import Combinatorics.ContingencyTables.Dense.GridCover
 
 namespace OAI
 

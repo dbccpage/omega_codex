@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.WordResampling
-import number_theory.two_point.walks.WordRelations
-import number_theory.two_point.bounds.OrderedPrimeSystems
+import NumberTheory.TwoPoint.Walks.WordResampling
+import NumberTheory.TwoPoint.Walks.WordRelations
+import NumberTheory.TwoPoint.Bounds.OrderedPrimeSystems
 
 namespace OAI
 

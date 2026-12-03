@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalGraphHeaderIssue
+import Hierarchy.DescentTerminalGraphHeaderIssue
 
 namespace OAI
 /-! # Both physical header bank reads, including public origin translation, from the native width scans -/

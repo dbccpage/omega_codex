@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.interior.Perturbation
-import analysis.pde.schauder.calculus.boundary.CutoffEquation
-import analysis.pde.schauder.calculus.schauder.Compact
+import Analysis.PDE.Schauder.Calculus.Interior.Perturbation
+import Analysis.PDE.Schauder.Calculus.Boundary.CutoffEquation
+import Analysis.PDE.Schauder.Calculus.Schauder.Compact
 
 /-! A full-space localized estimate matching the boundary perturbation API. -/
 

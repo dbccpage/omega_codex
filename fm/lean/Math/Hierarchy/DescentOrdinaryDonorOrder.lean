@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryDonorHalo
-import hierarchy.DescentSharedCableNames
-import hierarchy.DescentSiteNameRead
+import Hierarchy.DescentOrdinaryDonorHalo
+import Hierarchy.DescentSharedCableNames
+import Hierarchy.DescentSiteNameRead
 
 namespace OAI
 /-! # Positive normalized cable comparisons are read from four short fields -/

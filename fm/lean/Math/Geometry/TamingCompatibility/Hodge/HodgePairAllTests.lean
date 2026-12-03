@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.heat_flow.HodgeResolventDifferential
-import geometry.taming_compatibility.hodge.HodgeSmoothPatch
+import Geometry.TamingCompatibility.HeatFlow.HodgeResolventDifferential
+import Geometry.TamingCompatibility.Hodge.HodgeSmoothPatch
 
 namespace OAI
 

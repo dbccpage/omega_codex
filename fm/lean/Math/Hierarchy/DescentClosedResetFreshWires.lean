@@ -1,6 +1,6 @@
-import hierarchy.DescentResetWireNames
-import hierarchy.DescentResetPrimitiveWords
-import hierarchy.DescentArchiveSliceLayout
+import Hierarchy.DescentResetWireNames
+import Hierarchy.DescentResetPrimitiveWords
+import Hierarchy.DescentArchiveSliceLayout
 
 namespace OAI
 /-! # New reset nodes have only incident cable operands in the reached physical archive -/

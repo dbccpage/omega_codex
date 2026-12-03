@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.modeled.LogarithmicNaturality
-import algebraic_geometry.resolution.blowups.global_coefficient.ComponentGluing
+import AlgebraicGeometry.Resolution.Blowups.Modeled.LogarithmicNaturality
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.ComponentGluing
 
 /-! # Logarithmic Overlap -/
 

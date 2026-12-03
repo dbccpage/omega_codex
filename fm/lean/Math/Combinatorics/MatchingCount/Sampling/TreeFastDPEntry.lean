@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.matching_count.complexity.TreePolyTactic
-import combinatorics.matching_count.machines.TreeFastLookup
-import combinatorics.matching_count.complexity.TreePolynomialSums
-import combinatorics.matching_count.machines.TreeFastChoose
+import Combinatorics.MatchingCount.Complexity.TreePolyTactic
+import Combinatorics.MatchingCount.Machines.TreeFastLookup
+import Combinatorics.MatchingCount.Complexity.TreePolynomialSums
+import Combinatorics.MatchingCount.Machines.TreeFastChoose
 
 namespace OAI
 

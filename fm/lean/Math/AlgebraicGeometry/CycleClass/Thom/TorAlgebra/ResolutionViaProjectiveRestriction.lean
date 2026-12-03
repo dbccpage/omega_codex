@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.DerivedBaseChange
-import algebraic_geometry.cycle_class.thom.tor_algebra.AcyclicResolution
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.DerivedBaseChange
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.AcyclicResolution
 
 /-! # Resolution Via Projective Restriction -/
 

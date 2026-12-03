@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.BasisPullbackSectionSurjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.ScalarSectionGlobalValue
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BasisPullbackSectionSurjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.ScalarSectionGlobalValue
 
 /-! # Basis Section Ratio Subring -/
 

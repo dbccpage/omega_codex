@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.FlatEulerCore
-import analysis.affine_bernstein.FlatBlockCalculus
+import Analysis.AffineBernstein.FlatEulerCore
+import Analysis.AffineBernstein.FlatBlockCalculus
 
 namespace OAI
 

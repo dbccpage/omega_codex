@@ -1,4 +1,4 @@
-import computability.star_height.PeriodicSplicing
+import Computability.StarHeight.PeriodicSplicing
 
 namespace OAI
 

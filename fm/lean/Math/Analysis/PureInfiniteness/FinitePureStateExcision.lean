@@ -1,4 +1,4 @@
-import analysis.jiang_su.excision.ExcisionSoftCompression
+import Analysis.JiangSu.Excision.ExcisionSoftCompression
 
 namespace OAI
 

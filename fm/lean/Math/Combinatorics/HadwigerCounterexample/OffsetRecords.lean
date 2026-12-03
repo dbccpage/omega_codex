@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.OffsetLifting
+import Combinatorics.HadwigerCounterexample.OffsetLifting
 
 namespace OAI
 

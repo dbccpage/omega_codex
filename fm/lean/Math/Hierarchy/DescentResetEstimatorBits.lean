@@ -1,4 +1,4 @@
-import hierarchy.DescentIssuedEmittedReset
+import Hierarchy.DescentIssuedEmittedReset
 
 namespace OAI
 /-! # Word widths for all occupied and vacant rows of the reset estimator -/

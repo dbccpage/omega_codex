@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.CreationZeroExtension
+import RepresentationTheory.VertexAlgebra.CreationZeroExtension
 
 namespace OAI
 

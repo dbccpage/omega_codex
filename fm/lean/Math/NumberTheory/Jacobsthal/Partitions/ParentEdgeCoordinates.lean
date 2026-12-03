@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.estimates.ParentProgression
-import number_theory.jacobsthal.estimates.SourceEdgeClasses
-import number_theory.jacobsthal.sieve.AlignedPrimeCongruence
+import NumberTheory.Jacobsthal.Estimates.ParentProgression
+import NumberTheory.Jacobsthal.Estimates.SourceEdgeClasses
+import NumberTheory.Jacobsthal.Sieve.AlignedPrimeCongruence
 
 namespace OAI
 

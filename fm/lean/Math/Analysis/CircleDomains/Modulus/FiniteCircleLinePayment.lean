@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PlanarGradientDensity
-import analysis.circle_domains.selection.ParallelLineIntegration
+import Analysis.CircleDomains.Sobolev.PlanarGradientDensity
+import Analysis.CircleDomains.Selection.ParallelLineIntegration
 
 namespace OAI
 

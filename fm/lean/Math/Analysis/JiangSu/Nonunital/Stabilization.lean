@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.nonunital.TraceRays
-import analysis.jiang_su.traces.CompletedSharedTrace
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Nonunital.TraceRays
+import Analysis.JiangSu.Traces.CompletedSharedTrace
 
 namespace OAI
 

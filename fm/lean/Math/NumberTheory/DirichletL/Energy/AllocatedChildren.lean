@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.energy.ChildState
-import number_theory.dirichlet_l.moments.AllocatedNaturalRadial
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceFiber
-import number_theory.dirichlet_l.moments.DetectorDictionaryUniformTests
-import number_theory.dirichlet_l.moments.RayMaskedFloorSlots
+import NumberTheory.DirichletL.Energy.ChildState
+import NumberTheory.DirichletL.Moments.AllocatedNaturalRadial
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceFiber
+import NumberTheory.DirichletL.Moments.DetectorDictionaryUniformTests
+import NumberTheory.DirichletL.Moments.RayMaskedFloorSlots
 
 namespace OAI
 

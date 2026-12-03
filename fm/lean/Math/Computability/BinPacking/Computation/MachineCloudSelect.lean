@@ -1,4 +1,4 @@
-import computability.bin_packing.computation.MachineCloudRank
+import Computability.BinPacking.Computation.MachineCloudRank
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.SectionCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.SingletonCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.SectionCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.SingletonCoordinates
 
 /-! # Cover -/
 

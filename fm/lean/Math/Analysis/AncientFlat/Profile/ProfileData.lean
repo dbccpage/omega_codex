@@ -1,4 +1,4 @@
-import analysis.ancient_flat.profile.OriginalPotential
+import Analysis.AncientFlat.Profile.OriginalPotential
 
 namespace OAI
 noncomputable section

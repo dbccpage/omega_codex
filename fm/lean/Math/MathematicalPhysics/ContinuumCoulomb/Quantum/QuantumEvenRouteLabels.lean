@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumEvenListPieces
-import mathematical_physics.continuum_coulomb.quantum.QuantumEvenTapeOrder
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumEvenListPieces
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumEvenTapeOrder
 
 namespace OAI
 

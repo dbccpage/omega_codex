@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.ExceptionalWholeWindow
-import number_theory.dirichlet_l.moments.CommonPairedSource
-import number_theory.dirichlet_l.moments.CommonHeightEnvelope
+import NumberTheory.DirichletL.Moments.ExceptionalWholeWindow
+import NumberTheory.DirichletL.Moments.CommonPairedSource
+import NumberTheory.DirichletL.Moments.CommonHeightEnvelope
 
 namespace OAI
 

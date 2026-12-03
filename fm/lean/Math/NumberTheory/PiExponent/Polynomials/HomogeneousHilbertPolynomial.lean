@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.PositiveDimensionalHilbert
-import number_theory.pi_exponent.polynomials.HomogeneousHilbertExistence
+import NumberTheory.PiExponent.LocalAlgebra.PositiveDimensionalHilbert
+import NumberTheory.PiExponent.Polynomials.HomogeneousHilbertExistence
 
 namespace OAI
 

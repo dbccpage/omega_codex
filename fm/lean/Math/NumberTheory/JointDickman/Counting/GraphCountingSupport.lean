@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.probability.NormalizedGraphKernel
-import number_theory.joint_dickman.amplification.GraphEdgeMajorant
-import number_theory.joint_dickman.amplification.GraphTripleSupport
+import NumberTheory.JointDickman.Probability.NormalizedGraphKernel
+import NumberTheory.JointDickman.Amplification.GraphEdgeMajorant
+import NumberTheory.JointDickman.Amplification.GraphTripleSupport
 
 namespace OAI
 

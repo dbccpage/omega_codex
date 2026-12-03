@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.HarmonicEnergyIdentification
-import geometry.rcd.sobolev.ContinuousDensityTestRigidity
-import geometry.rcd.sobolev.EuclideanLocalEnergyRigidity
+import Geometry.RCD.Sobolev.HarmonicEnergyIdentification
+import Geometry.RCD.Sobolev.ContinuousDensityTestRigidity
+import Geometry.RCD.Sobolev.EuclideanLocalEnergyRigidity
 
 namespace OAI
 

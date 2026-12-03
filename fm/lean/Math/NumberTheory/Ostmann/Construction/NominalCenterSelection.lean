@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.NominalCenterSelectionBasic
+import NumberTheory.Ostmann.Construction.NominalCenterSelectionBasic
 
 namespace OAI
 

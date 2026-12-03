@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.LieExponential
-import group_theory.polycyclic_recognition.geometry.ExponentialEmbedding
+import GroupTheory.PolycyclicRecognition.Geometry.LieExponential
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialEmbedding
 import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 import Mathlib.Algebra.Lie.Nilpotent
 

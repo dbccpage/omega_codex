@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.packets.PacketWindowed
+import Analysis.CoulombRadii.Packets.PacketWindowed
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.MellinSquare
+import NumberTheory.Ostmann.Tree.MellinSquare
 
 namespace OAI
 

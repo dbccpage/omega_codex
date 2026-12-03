@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.supported.PDComplex
+import NumberTheory.PadicHodge.IntegralComparison.Supported.PDComplex
 
 /-! # PD Lift Independence -/
 

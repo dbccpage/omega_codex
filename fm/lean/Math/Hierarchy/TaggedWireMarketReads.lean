@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarFrozen
-import hierarchy.ProtocolRAMPurchaseMarketCausality
-import hierarchy.TaggedWireCalendarReads
+import Hierarchy.ProtocolRAMCalendarFrozen
+import Hierarchy.ProtocolRAMPurchaseMarketCausality
+import Hierarchy.TaggedWireCalendarReads
 
 namespace OAI
 /-! # Causality of the native price and all-sign purchase prefix -/

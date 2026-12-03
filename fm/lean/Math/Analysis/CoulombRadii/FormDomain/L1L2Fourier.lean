@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.WeakFourierDerivative
+import Analysis.CoulombRadii.FormDomain.WeakFourierDerivative
 
 namespace OAI
 

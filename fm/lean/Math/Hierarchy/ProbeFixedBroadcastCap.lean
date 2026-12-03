@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedCalendarParameters
+import Hierarchy.ProbeFixedCalendarParameters
 
 namespace OAI
 /-! # The fixed maximum number of selector bits across the two actual packet menus -/

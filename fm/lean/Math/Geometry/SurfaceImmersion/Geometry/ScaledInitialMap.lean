@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.GlobalMetricStep
-import geometry.surface_immersion.geometry.GlobalMetricStepBound
+import Geometry.SurfaceImmersion.Geometry.GlobalMetricStep
+import Geometry.SurfaceImmersion.Geometry.GlobalMetricStepBound
 
 namespace OAI
 

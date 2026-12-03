@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.clopen.Embedding
-import algebraic_geometry.intersection_theory.projection_formula.divisor.ChowMap
-import algebraic_geometry.intersection_theory.projection_formula.ChowPushforwardMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Clopen.Embedding
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.ChowMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ChowPushforwardMap
 
 /-! # Chow -/
 

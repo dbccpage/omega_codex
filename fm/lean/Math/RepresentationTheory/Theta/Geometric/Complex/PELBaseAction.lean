@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference.LieSignature
-import algebraic_geometry.abelian_scheme.tate_comparison.Data
+import RepresentationTheory.Theta.Geometric.Reference.LieSignature
+import AlgebraicGeometry.AbelianScheme.TateComparison.Data
 
 /-! # PEL Base Action -/
 

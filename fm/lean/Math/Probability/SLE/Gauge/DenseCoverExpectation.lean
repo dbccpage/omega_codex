@@ -1,5 +1,5 @@
-import probability.sle.gauge.DenseCandidateCover
-import probability.sle.gauge.MissedCellCleanup
+import Probability.SLE.Gauge.DenseCandidateCover
+import Probability.SLE.Gauge.MissedCellCleanup
 
 namespace OAI
 

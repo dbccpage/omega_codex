@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteTimedRowModel
-import computability.border_vnp.TeamSiteProcessorRowClock
+import Computability.BorderVNP.TeamSiteTimedRowModel
+import Computability.BorderVNP.TeamSiteProcessorRowClock
 
 /-! # Uniform clock for the installed timed endpoint and sorter row -/
 

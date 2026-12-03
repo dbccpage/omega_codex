@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaShiftedCoefficientPointwise
-import number_theory.cubic_moment.theta.CubicThetaResidueWhittaker
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedCoefficientPointwise
+import NumberTheory.CubicMoment.Theta.CubicThetaResidueWhittaker
 
 namespace OAI
 

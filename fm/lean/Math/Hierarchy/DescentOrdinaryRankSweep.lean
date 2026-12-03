@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryDonorSources
-import hierarchy.DescentPackedColumnBatch
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentOrdinaryDonorSources
+import Hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! One shared ROM for all five rank gathers and every public source slot.

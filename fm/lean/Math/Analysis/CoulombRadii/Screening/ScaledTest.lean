@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.localization.RadialCut
-import analysis.coulomb_radii.field_analysis.CoulombTest
+import Analysis.CoulombRadii.Localization.RadialCut
+import Analysis.CoulombRadii.FieldAnalysis.CoulombTest
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.NilpotentLatticeInduction
-import group_theory.polycyclic_recognition.algebra.PolycyclicTorsionFree
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentLatticeInduction
+import GroupTheory.PolycyclicRecognition.Algebra.PolycyclicTorsionFree
 
 namespace OAI
 

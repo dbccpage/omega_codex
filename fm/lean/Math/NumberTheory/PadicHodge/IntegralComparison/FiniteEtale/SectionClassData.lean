@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.SectionUnit
-import number_theory.padic_hodge.integral_comparison.projective.UnitPureClass
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.SectionUnit
+import NumberTheory.PadicHodge.IntegralComparison.Projective.UnitPureClass
 
 /-! # Section Class Data -/
 

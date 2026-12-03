@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.Ledger
+import MeasureTheory.Falconer.Recursion.Ledger
 import Mathlib.Data.Finset.Max
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Positivity

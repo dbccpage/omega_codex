@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.encoding.ActualEvents
-import computability.max_cut.games.RowErasureSelectionNormalization
+import Computability.MaxCut.Encoding.ActualEvents
+import Computability.MaxCut.Games.RowErasureSelectionNormalization
 
 namespace OAI
 

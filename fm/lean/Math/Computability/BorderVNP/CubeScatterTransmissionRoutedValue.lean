@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterTransmissionRoutedDispatch
-import computability.border_vnp.FiniteDiagonalCubeRawGrid
+import Computability.BorderVNP.CubeScatterTransmissionRoutedDispatch
+import Computability.BorderVNP.FiniteDiagonalCubeRawGrid
 
 /-! # Field contraction over the full selector-bearing transmission and private tapes
 

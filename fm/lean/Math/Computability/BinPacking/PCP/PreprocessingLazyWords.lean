@@ -1,9 +1,9 @@
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.List.OfFn
 import Mathlib.Tactic.FieldSimp
-import computability.bin_packing.expanders.ExpanderTableEnumeration
-import computability.bin_packing.pcp.PoweringMomentBound
-import computability.bin_packing.pcp.RawInitialPredicate
+import Computability.BinPacking.Expanders.ExpanderTableEnumeration
+import Computability.BinPacking.PCP.PoweringMomentBound
+import Computability.BinPacking.PCP.RawInitialPredicate
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPaidMask
-import hierarchy.DescentTerminalPackedHost
+import Hierarchy.DescentTerminalPaidMask
+import Hierarchy.DescentTerminalPackedHost
 
 namespace OAI
 /-! # Paid terminal padding and frequency-selected field coefficients on a single graph -/

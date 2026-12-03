@@ -1,8 +1,8 @@
-import combinatorics.balanced_ryser.incidence.ProjectiveNormalization
-import combinatorics.balanced_ryser.incidence.SmallProjectiveArithmetic
-import combinatorics.balanced_ryser.incidence.SmallProjectiveStabilityReduction
-import combinatorics.balanced_ryser.incidence.StabilityAlgebraAssembly
-import combinatorics.balanced_ryser.incidence.StabilityTangents
+import Combinatorics.BalancedRyser.Incidence.ProjectiveNormalization
+import Combinatorics.BalancedRyser.Incidence.SmallProjectiveArithmetic
+import Combinatorics.BalancedRyser.Incidence.SmallProjectiveStabilityReduction
+import Combinatorics.BalancedRyser.Incidence.StabilityAlgebraAssembly
+import Combinatorics.BalancedRyser.Incidence.StabilityTangents
 
 namespace OAI
 

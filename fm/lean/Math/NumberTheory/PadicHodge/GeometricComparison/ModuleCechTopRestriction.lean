@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.LargeCech
-import number_theory.padic_hodge.geometric_comparison.cech.TopRestrictionCoefficients
-import number_theory.padic_hodge.geometric_comparison.LargeModuleAt
+import NumberTheory.PadicHodge.GeometricComparison.LargeCech
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TopRestrictionCoefficients
+import NumberTheory.PadicHodge.GeometricComparison.LargeModuleAt
 
 /-! # Module Cech Top Restriction -/
 

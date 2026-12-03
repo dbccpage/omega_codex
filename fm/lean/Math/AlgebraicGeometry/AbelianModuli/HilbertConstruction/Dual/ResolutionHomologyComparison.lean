@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FreeDoubleDualComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.ShortComplexHomotopy
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ResolutionComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FreeDoubleDualComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.ShortComplexHomotopy
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ResolutionComparison
 
 /-! # Resolution Homology Comparison -/
 

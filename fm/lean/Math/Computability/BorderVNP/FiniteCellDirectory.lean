@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteCellEntries
-import computability.border_vnp.CellReportedWord
-import computability.border_vnp.CrossingNetwork
+import Computability.BorderVNP.FiniteCellEntries
+import Computability.BorderVNP.CellReportedWord
+import Computability.BorderVNP.CrossingNetwork
 
 /-! # Physical sparse entries for a finite-field bit network
 

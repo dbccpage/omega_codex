@@ -1,5 +1,5 @@
-import probability.sle.geometry.CompactCellTail
-import probability.sle.geometry.CanonicalLowerSegments
+import Probability.SLE.Geometry.CompactCellTail
+import Probability.SLE.Geometry.CanonicalLowerSegments
 
 namespace OAI
 

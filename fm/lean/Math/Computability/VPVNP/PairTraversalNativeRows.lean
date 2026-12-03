@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTraversalRows
-import computability.vpvnp.CompressorRecordPlacement
-import computability.vpvnp.PairTraversalRowExecution
+import Computability.VPVNP.PairTraversalRows
+import Computability.VPVNP.CompressorRecordPlacement
+import Computability.VPVNP.PairTraversalRowExecution
 
 /-!
 # From the native placement scan to the ordered children of a site

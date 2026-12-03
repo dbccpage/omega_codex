@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityDetectorKernel
+import NumberTheory.Ostmann.ZeroDensity.DensityDetectorKernel
 
 namespace OAI
 

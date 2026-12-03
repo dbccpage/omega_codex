@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.UnaryEnergy
-import analysis.lipschitz_hilbert.trees.BoundaryTelescoping
+import Analysis.LipschitzHilbert.Trees.UnaryEnergy
+import Analysis.LipschitzHilbert.Trees.BoundaryTelescoping
 
 namespace OAI
 

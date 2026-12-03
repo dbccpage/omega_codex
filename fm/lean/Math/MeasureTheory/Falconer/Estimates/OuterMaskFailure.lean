@@ -1,6 +1,6 @@
-import measure_theory.falconer.recursion.DescriptorMaskFailure
-import measure_theory.falconer.estimates.ActualOuterMasks
-import measure_theory.falconer.recursion.RetainedPairMasks
+import MeasureTheory.Falconer.Recursion.DescriptorMaskFailure
+import MeasureTheory.Falconer.Estimates.ActualOuterMasks
+import MeasureTheory.Falconer.Recursion.RetainedPairMasks
 
 namespace OAI
 

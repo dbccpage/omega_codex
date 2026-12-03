@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.CubicalTheta
-import algebraic_geometry.abelian_moduli.reference_family.reference.KernelLifts
-import representation_theory.theta.geometric.DescendedDifferenceAxis
-import representation_theory.theta.geometric.cubical.DifferenceHomogeneity
-import representation_theory.theta.geometric.HomogeneousParameterDescent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.CubicalTheta
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.KernelLifts
+import RepresentationTheory.Theta.Geometric.DescendedDifferenceAxis
+import RepresentationTheory.Theta.Geometric.Cubical.DifferenceHomogeneity
+import RepresentationTheory.Theta.Geometric.HomogeneousParameterDescent
 
 /-! # Difference Descent -/
 

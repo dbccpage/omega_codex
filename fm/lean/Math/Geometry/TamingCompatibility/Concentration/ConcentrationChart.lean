@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeAtlasPatches
-import geometry.taming_compatibility.concentration.ConcentrationCutoff
-import geometry.taming_compatibility.differential_forms.PlaneConvolution
-import geometry.taming_compatibility.functional.NormalInverseCompact
+import Geometry.TamingCompatibility.Hodge.HodgeAtlasPatches
+import Geometry.TamingCompatibility.Concentration.ConcentrationCutoff
+import Geometry.TamingCompatibility.DifferentialForms.PlaneConvolution
+import Geometry.TamingCompatibility.Functional.NormalInverseCompact
 
 namespace OAI
 

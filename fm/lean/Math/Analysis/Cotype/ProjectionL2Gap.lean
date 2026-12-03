@@ -1,5 +1,5 @@
-import analysis.cotype.ProjectionSemigroup
-import analysis.cotype.TypeL2Amplification
+import Analysis.Cotype.ProjectionSemigroup
+import Analysis.Cotype.TypeL2Amplification
 
 namespace OAI
 

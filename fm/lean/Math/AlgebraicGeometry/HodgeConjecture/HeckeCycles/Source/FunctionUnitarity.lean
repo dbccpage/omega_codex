@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.number_field.FunctionUnitarity
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TraceTestUnitarity
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.TraceAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NumberField.FunctionUnitarity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TraceTestUnitarity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.TraceAction
 
 /-! # Function Unitarity -/
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteBlockExtension
+import Analysis.KadisonKastler.FiniteBlockExtension
 
 namespace OAI
 

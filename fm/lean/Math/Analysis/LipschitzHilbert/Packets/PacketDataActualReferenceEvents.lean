@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataRecenteredSelector
-import analysis.lipschitz_hilbert.trees.SourceAssignedParentCentralGain
+import Analysis.LipschitzHilbert.Packets.PacketDataRecenteredSelector
+import Analysis.LipschitzHilbert.Trees.SourceAssignedParentCentralGain
 
 namespace OAI
 

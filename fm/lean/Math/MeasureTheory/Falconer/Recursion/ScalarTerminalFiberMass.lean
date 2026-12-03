@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarGroupedPaths
+import MeasureTheory.Falconer.Estimates.ScalarGroupedPaths
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PhysicalRoundIntegrals
-import analysis.circle_domains.sobolev.SobolevScalarCoarea
+import Analysis.CircleDomains.Sobolev.PhysicalRoundIntegrals
+import Analysis.CircleDomains.Sobolev.SobolevScalarCoarea
 
 namespace OAI
 

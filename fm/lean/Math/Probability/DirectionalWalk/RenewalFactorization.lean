@@ -1,4 +1,4 @@
-import probability.directional_walk.DyadicBounds
+import Probability.DirectionalWalk.DyadicBounds
 
 namespace OAI
 

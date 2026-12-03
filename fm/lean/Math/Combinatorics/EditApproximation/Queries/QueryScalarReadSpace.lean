@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.queries.QueryScalarGuardSpace
-import combinatorics.edit_approximation.queries.QueryPhysicalReaderSpace
-import combinatorics.edit_approximation.queries.QueryFamilyScalarReads
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryScalarGuardSpace
+import Combinatorics.EditApproximation.Queries.QueryPhysicalReaderSpace
+import Combinatorics.EditApproximation.Queries.QueryFamilyScalarReads
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

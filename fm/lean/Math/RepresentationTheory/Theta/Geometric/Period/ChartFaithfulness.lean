@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.rational.ThetaPullback
+import RepresentationTheory.Theta.Geometric.Rational.ThetaPullback
 
 /-! # Chart Faithfulness -/
 

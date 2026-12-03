@@ -1,7 +1,7 @@
 import Mathlib
-import algebra.frobenius_obstruction.MixedForms
-import algebra.frobenius_obstruction.ExteriorSplit
-import algebra.frobenius_obstruction.Derivations
+import Algebra.FrobeniusObstruction.MixedForms
+import Algebra.FrobeniusObstruction.ExteriorSplit
+import Algebra.FrobeniusObstruction.Derivations
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourcePhysicalPacketAssembly
-import analysis.lipschitz_hilbert.trees.SourcePathAmplitudeCongr
+import Analysis.LipschitzHilbert.Packets.SourcePhysicalPacketAssembly
+import Analysis.LipschitzHilbert.Trees.SourcePathAmplitudeCongr
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaSquarefreeResidue
-import number_theory.cubic_moment.theta.CubicThetaPrimaryCoefficients
+import NumberTheory.CubicMoment.Theta.CubicThetaSquarefreeResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimaryCoefficients
 
 namespace OAI
 

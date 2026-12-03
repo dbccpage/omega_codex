@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.LabelSize
-import combinatorics.k_median_recovery.sampling.SamplingPotential
+import Combinatorics.KMedianRecovery.Encoding.LabelSize
+import Combinatorics.KMedianRecovery.Sampling.SamplingPotential
 
 namespace OAI
 

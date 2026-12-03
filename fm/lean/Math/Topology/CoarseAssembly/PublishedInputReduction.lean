@@ -1,6 +1,6 @@
-import topology.coarse_assembly.BoundaryConclusion
-import topology.coarse_assembly.CompactHomotopy
-import topology.coarse_assembly.PointCoefficient
+import Topology.CoarseAssembly.BoundaryConclusion
+import Topology.CoarseAssembly.CompactHomotopy
+import Topology.CoarseAssembly.PointCoefficient
 
 namespace OAI
 

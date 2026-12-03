@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.ContinuousFderivLocallyUniform
-import analysis.symmetric_domains.HurwitzZeroFreeOr
-import analysis.symmetric_domains.AnalyticNhdDifferentiableAffine
+import Analysis.SymmetricDomains.ContinuousFderivLocallyUniform
+import Analysis.SymmetricDomains.HurwitzZeroFreeOr
+import Analysis.SymmetricDomains.AnalyticNhdDifferentiableAffine
 
 namespace OAI
 

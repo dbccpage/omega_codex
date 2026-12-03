@@ -1,4 +1,4 @@
-import probability.radial_transition.IdealAttainment
+import Probability.RadialTransition.IdealAttainment
 
 namespace OAI
 

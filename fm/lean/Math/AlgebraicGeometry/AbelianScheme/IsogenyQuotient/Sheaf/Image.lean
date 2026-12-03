@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.FppfPairLift
+import AlgebraicGeometry.FormalGeometry.Completion.FppfPairLift
 
 /-! # Image -/
 

@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.LastPolynomial
-import combinatorics.polynomial_vacuum.algebra.ExchangeDegrees
+import Combinatorics.PolynomialVacuum.Algebra.LastPolynomial
+import Combinatorics.PolynomialVacuum.Algebra.ExchangeDegrees
 
 namespace OAI
 

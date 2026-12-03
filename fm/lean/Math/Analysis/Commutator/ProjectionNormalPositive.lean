@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.SpectralCompression
-import analysis.commutator.SpectralExhaustion
-import analysis.commutator.VonNeumannCStar
+import Analysis.Commutator.SpectralCompression
+import Analysis.Commutator.SpectralExhaustion
+import Analysis.Commutator.VonNeumannCStar
 
 namespace OAI
 

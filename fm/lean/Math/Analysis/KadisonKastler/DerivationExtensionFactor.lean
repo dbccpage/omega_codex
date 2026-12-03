@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.SpatialDerivationClosure
-import analysis.kadison_kastler.CenterAlgebra
-import analysis.kadison_kastler.PureExtensionRepresentation
-import analysis.kadison_kastler.PublishedCentralDecomposition
+import Analysis.KadisonKastler.SpatialDerivationClosure
+import Analysis.KadisonKastler.CenterAlgebra
+import Analysis.KadisonKastler.PureExtensionRepresentation
+import Analysis.KadisonKastler.PublishedCentralDecomposition
 
 namespace OAI
 

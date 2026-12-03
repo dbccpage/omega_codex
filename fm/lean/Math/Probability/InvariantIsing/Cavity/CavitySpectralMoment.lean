@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySpectralCovariance
-import probability.invariant_ising.cavity.CavitySpinLinearMoment
+import Probability.InvariantIsing.Cavity.CavitySpectralCovariance
+import Probability.InvariantIsing.Cavity.CavitySpinLinearMoment
 
 namespace OAI
 

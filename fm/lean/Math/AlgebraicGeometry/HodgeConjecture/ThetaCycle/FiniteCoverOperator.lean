@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RationalOscillator
-import representation_theory.theta.adelic.ThetaEvaluation
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RationalOscillator
+import RepresentationTheory.Theta.Adelic.ThetaEvaluation
 
 /-! # Finite Cover Operator -/
 

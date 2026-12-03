@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.ionization.ActualPricedParticleBound
+import Analysis.CoulombIonization.Ionization.ActualPricedParticleBound
 
 namespace OAI
 

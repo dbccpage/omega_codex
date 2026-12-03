@@ -1,13 +1,13 @@
-import combinatorics.low_space_subset_sum.search.BudgetDecisionRound
-import combinatorics.low_space_subset_sum.search.BudgetedParentFill
-import combinatorics.low_space_subset_sum.search.BudgetedParentReplay
-import combinatorics.low_space_subset_sum.Main
-import combinatorics.low_space_subset_sum.streams.PrefixAccounting
-import combinatorics.low_space_subset_sum.streams.PrefixMachineRun
-import combinatorics.low_space_subset_sum.representation.RepresentationLifetime
-import combinatorics.low_space_subset_sum.counting.SignRandomization
-import combinatorics.low_space_subset_sum.search.StoppedGuardedDecision
-import combinatorics.low_space_subset_sum.storage.StoredNodeCells
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetDecisionRound
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedParentFill
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedParentReplay
+import Combinatorics.LowSpaceSubsetSum.Main
+import Combinatorics.LowSpaceSubsetSum.Streams.PrefixAccounting
+import Combinatorics.LowSpaceSubsetSum.Streams.PrefixMachineRun
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationLifetime
+import Combinatorics.LowSpaceSubsetSum.Counting.SignRandomization
+import Combinatorics.LowSpaceSubsetSum.Search.StoppedGuardedDecision
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredNodeCells
 
 /-! # Low-space worst-case Subset Sum
 

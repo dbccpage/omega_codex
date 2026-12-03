@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.programs.SourceNuclearProgram
-import mathematical_physics.continuum_coulomb.one_particle.GridNodePrecision
-import mathematical_physics.continuum_coulomb.programs.EnumeratedGridNuclei
+import MathematicalPhysics.ContinuumCoulomb.Programs.SourceNuclearProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.GridNodePrecision
+import MathematicalPhysics.ContinuumCoulomb.Programs.EnumeratedGridNuclei
 
 namespace OAI
 

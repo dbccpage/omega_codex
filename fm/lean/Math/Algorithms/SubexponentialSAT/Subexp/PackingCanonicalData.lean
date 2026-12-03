@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.AssignmentLabelSerialization
-import algorithms.subexponential_sat.subexp.IncidencePlanSpec
-import algorithms.subexponential_sat.subexp.TypeEnumeration
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.AssignmentLabelSerialization
+import Algorithms.SubexponentialSAT.Subexp.IncidencePlanSpec
+import Algorithms.SubexponentialSAT.Subexp.TypeEnumeration
 
 namespace OAI.Algorithms
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.BlockBaseChangeChoices
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.Construction
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.Assembly
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.BlockBaseChangeChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.Construction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.Assembly
 
 /-! # Choices From Torsion -/
 

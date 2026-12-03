@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPublicPopulationNamed
+import Computability.BorderVNP.ShortenPublicPopulationNamed
 
 /-! # Descriptor-linear population work in the paper's size parameters
 

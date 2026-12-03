@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderMeasure
-import mathematical_physics.navier_stokes.shear_flows.Model
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderMeasure
+import MathematicalPhysics.NavierStokes.ShearFlows.Model
 
 namespace OAI
 

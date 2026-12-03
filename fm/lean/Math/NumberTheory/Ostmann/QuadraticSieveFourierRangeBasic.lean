@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveDualCorrectionRowsFourier
-import number_theory.ostmann.QuadraticSieveRootGaussMellinScale
+import NumberTheory.Ostmann.QuadraticSieveDualCorrectionRowsFourier
+import NumberTheory.Ostmann.QuadraticSieveRootGaussMellinScale
 
 namespace OAI
 

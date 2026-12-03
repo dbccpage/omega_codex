@@ -3,8 +3,8 @@ import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Finset.Prod
 import Mathlib.Order.Interval.Finset.Nat
 import Mathlib.Tactic.SplitIfs
-import computability.bin_packing.trees.TreeAttachment
-import computability.bin_packing.trees.TreePruning
+import Computability.BinPacking.Trees.TreeAttachment
+import Computability.BinPacking.Trees.TreePruning
 
 namespace OAI
 

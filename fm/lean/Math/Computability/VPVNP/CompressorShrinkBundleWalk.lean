@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkBundlePlan
-import computability.vpvnp.CompressorShrinkSlotPlan
-import computability.vpvnp.CompressorSourceWalk
+import Computability.VPVNP.CompressorShrinkBundlePlan
+import Computability.VPVNP.CompressorShrinkSlotPlan
+import Computability.VPVNP.CompressorSourceWalk
 
 /-!
 # Native sources for dense shrinking visits

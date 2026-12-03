@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.IdealLogDerivative
+import NumberTheory.CubicMoment.Estimates.IdealLogDerivative
 
 namespace OAI
 

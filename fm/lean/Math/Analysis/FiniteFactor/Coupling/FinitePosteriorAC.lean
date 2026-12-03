@@ -1,5 +1,5 @@
-import analysis.finite_factor.FiniteProductAbsoluteContinuity
-import analysis.finite_factor.coupling.VectorBayes
+import Analysis.FiniteFactor.FiniteProductAbsoluteContinuity
+import Analysis.FiniteFactor.Coupling.VectorBayes
 
 namespace OAI
 

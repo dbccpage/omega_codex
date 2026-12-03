@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.ResidueFold
-import computability.multitape_weak_eth.HistoryEvaluator
+import Computability.MultitapeWeakETH.ResidueFold
+import Computability.MultitapeWeakETH.HistoryEvaluator
 
 /-! # Modular numerators of monomials from chronological coefficient labels -/
 

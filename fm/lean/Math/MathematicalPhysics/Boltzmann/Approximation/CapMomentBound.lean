@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.RebuiltHotCapBound
-import mathematical_physics.boltzmann.branching.RebuiltHotInitial
-import mathematical_physics.boltzmann.compactness.PeriodicMildApproximation
-import mathematical_physics.boltzmann.jets.JetContinuation
+import MathematicalPhysics.Boltzmann.Branching.RebuiltHotCapBound
+import MathematicalPhysics.Boltzmann.Branching.RebuiltHotInitial
+import MathematicalPhysics.Boltzmann.Compactness.PeriodicMildApproximation
+import MathematicalPhysics.Boltzmann.Jets.JetContinuation
 
 namespace OAI
 

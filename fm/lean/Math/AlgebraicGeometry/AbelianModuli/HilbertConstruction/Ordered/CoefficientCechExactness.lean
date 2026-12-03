@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CoefficientSectionExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered.CoefficientCechFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CechIntersections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CoefficientSectionExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ordered.CoefficientCechFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CechIntersections
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 
 /-! # Coefficient Cech Exactness -/

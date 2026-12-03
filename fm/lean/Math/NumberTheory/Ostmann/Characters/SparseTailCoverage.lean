@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ActualSmallEndpointBudget
-import number_theory.ostmann.characters.SparsePrimeFamilyCard
-import number_theory.ostmann.characters.SparsePrimeLowerBound
+import NumberTheory.Ostmann.Construction.ActualSmallEndpointBudget
+import NumberTheory.Ostmann.Characters.SparsePrimeFamilyCard
+import NumberTheory.Ostmann.Characters.SparsePrimeLowerBound
 
 namespace OAI
 

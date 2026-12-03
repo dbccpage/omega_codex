@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreePullback
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreePullback
 
 /-! # Identity Forms -/
 

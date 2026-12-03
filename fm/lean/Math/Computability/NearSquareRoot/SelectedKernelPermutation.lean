@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidatePermutationMeasurements
-import computability.near_square_root.FixedLayerPermutationRunProfile
+import Computability.NearSquareRoot.FixedCandidatePermutationMeasurements
+import Computability.NearSquareRoot.FixedLayerPermutationRunProfile
 
 /-! # The generated Fourier permutation procedure on the common arithmetic tuple -/
 

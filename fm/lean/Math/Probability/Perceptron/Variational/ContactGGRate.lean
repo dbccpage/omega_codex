@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.QuantitativeGG
+import Probability.Perceptron.Variational.QuantitativeGG
 
 namespace OAI
 

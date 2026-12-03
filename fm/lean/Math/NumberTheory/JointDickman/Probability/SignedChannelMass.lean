@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.SignedSplitProduct
-import number_theory.joint_dickman.probability.ChannelNorm
+import NumberTheory.JointDickman.Probability.SignedSplitProduct
+import NumberTheory.JointDickman.Probability.ChannelNorm
 
 namespace OAI
 

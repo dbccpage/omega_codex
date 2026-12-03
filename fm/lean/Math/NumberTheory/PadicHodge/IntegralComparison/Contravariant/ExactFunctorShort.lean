@@ -1,7 +1,7 @@
 import Mathlib.CategoryTheory.Limits.Preserves.Opposites
-import number_theory.padic_hodge.integral_comparison.contravariant.ExactFunctorHomology
-import number_theory.padic_hodge.integral_comparison.contravariant.ExactFunctorShift
-import number_theory.padic_hodge.integral_comparison.contravariant.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ExactFunctorHomology
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ExactFunctorShift
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.Resolution
 
 /-! # Exact Functor Short -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.TransferLocalPhases
+import NumberTheory.Ostmann.Construction.TransferLocalPhases
 
 namespace OAI
 

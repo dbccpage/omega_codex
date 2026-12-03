@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.PairingAdjoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.PairingAlternation
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.Isotropic
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.PairingAdjoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.PairingAlternation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.Isotropic
 
 /-! # Kernel -/
 

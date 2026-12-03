@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.HolomorphicScalarEnergy
-import analysis.circle_domains.rigidity.ModelPointTrace
+import Analysis.CircleDomains.Sobolev.HolomorphicScalarEnergy
+import Analysis.CircleDomains.Rigidity.ModelPointTrace
 
 namespace OAI
 

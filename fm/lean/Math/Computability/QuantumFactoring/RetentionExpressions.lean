@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.DynamicMajorantExpressions
+import Computability.QuantumFactoring.DynamicMajorantExpressions
 
 namespace OAI
 

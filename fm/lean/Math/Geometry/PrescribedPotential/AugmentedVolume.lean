@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.KaehlerClosedDerivatives
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.RealVolume
-import geometry.prescribed_potential.RealPoisson
-import geometry.prescribed_potential.RealPoissonEquivalence
+import Geometry.PrescribedPotential.KaehlerClosedDerivatives
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.RealVolume
+import Geometry.PrescribedPotential.RealPoisson
+import Geometry.PrescribedPotential.RealPoissonEquivalence
 
 namespace OAI
 

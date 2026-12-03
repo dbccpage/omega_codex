@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.streams.DictionaryStream
-import combinatorics.low_space_subset_sum.streams.StreamJoinCorrectness
+import Combinatorics.LowSpaceSubsetSum.Streams.DictionaryStream
+import Combinatorics.LowSpaceSubsetSum.Streams.StreamJoinCorrectness
 
 namespace OAI
 

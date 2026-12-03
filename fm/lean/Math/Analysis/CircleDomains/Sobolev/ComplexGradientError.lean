@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ComplexScalarEnergy
+import Analysis.CircleDomains.Sobolev.ComplexScalarEnergy
 
 namespace OAI
 

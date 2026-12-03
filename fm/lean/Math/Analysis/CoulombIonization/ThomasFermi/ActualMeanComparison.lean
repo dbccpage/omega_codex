@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.PatchCenterObservable
+import Analysis.CoulombIonization.Localization.PatchCenterObservable
 
 namespace OAI
 

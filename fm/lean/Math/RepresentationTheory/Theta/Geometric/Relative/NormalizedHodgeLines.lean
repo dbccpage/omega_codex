@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.relative.FieldTransport
-import representation_theory.theta.geometric.family.NormalizedHodgeLines
-import representation_theory.theta.geometric.normalized.SubmoduleTransport
+import RepresentationTheory.Theta.Geometric.Relative.FieldTransport
+import RepresentationTheory.Theta.Geometric.Family.NormalizedHodgeLines
+import RepresentationTheory.Theta.Geometric.Normalized.SubmoduleTransport
 
 /-! # Normalized Hodge Lines -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCompiledGuardedHistory
-import computability.border_vnp.DiagonalExternalFreeCanonical
-import computability.border_vnp.DiagonalEnrichedRealization
+import Computability.BorderVNP.DiagonalCompiledGuardedHistory
+import Computability.BorderVNP.DiagonalExternalFreeCanonical
+import Computability.BorderVNP.DiagonalEnrichedRealization
 
 /-! # Equation (11.2) on the same chart-specific terms decoded by the signed processor -/
 

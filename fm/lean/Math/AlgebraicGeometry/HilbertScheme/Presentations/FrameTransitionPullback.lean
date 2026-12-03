@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.FrameTransitionCocycles
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.BaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.FrameTransitionCocycles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.BaseChange
 
 /-! # Frame Transition Pullback -/
 

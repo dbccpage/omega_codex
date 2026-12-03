@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TwistedConductor
-import number_theory.cubic_moment.angular.AngularHeckeCharacter
+import NumberTheory.CubicMoment.Estimates.TwistedConductor
+import NumberTheory.CubicMoment.Angular.AngularHeckeCharacter
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.LayerEnergyMoments
-import analysis.lipschitz_hilbert.fourier.BoundedConvolutionL2
-import analysis.lipschitz_hilbert.fourier.BoundedConvolutionL4
+import Analysis.LipschitzHilbert.Estimates.LayerEnergyMoments
+import Analysis.LipschitzHilbert.Fourier.BoundedConvolutionL2
+import Analysis.LipschitzHilbert.Fourier.BoundedConvolutionL4
 
 namespace OAI
 

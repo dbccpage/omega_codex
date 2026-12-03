@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.open.SmoothProducts
-import number_theory.padic_hodge.integral_comparison.rational_de_rham.CechCup
-import number_theory.padic_hodge.geometric_comparison.SheafFormsAdapter
-import algebraic_geometry.comparison.betti.smooth.SheafMap
+import NumberTheory.PadicHodge.IntegralComparison.Open.SmoothProducts
+import NumberTheory.PadicHodge.IntegralComparison.RationalDeRham.CechCup
+import NumberTheory.PadicHodge.GeometricComparison.SheafFormsAdapter
+import AlgebraicGeometry.Comparison.Betti.Smooth.SheafMap
 
 /-! # Algebraic Smooth Presheaf Product -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketEncodeModel
+import Computability.BorderVNP.CellPacketEncodeModel
 
 /-! # Physical execution of the sparse integer digit writer -/
 

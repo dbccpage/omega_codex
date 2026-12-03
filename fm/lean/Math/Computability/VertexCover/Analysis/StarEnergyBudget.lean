@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.analysis.BatchFunctionOwnLipschitz
-import computability.vertex_cover.analysis.StarMeanContinuous
+import Computability.VertexCover.Analysis.BatchFunctionOwnLipschitz
+import Computability.VertexCover.Analysis.StarMeanContinuous
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.HistoryCursorVisits
-import three_flat.diagonal.TraceSeedPublishedFrame
-import three_flat.ram.HistoryWordStepRanges
+import ThreeFlat.Diagonal.HistoryCursorVisits
+import ThreeFlat.Diagonal.TraceSeedPublishedFrame
+import ThreeFlat.RAM.HistoryWordStepRanges
 
 namespace OAI
 /-! # Replaying an admitted stage from its chronological S43, S44 and child cache rows -/

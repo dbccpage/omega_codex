@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.CechIso
-import number_theory.padic_hodge.integral_comparison.truncated_model.AdditiveTop
-import number_theory.padic_hodge.integral_comparison.FlasqueOrderedGlobal
-import number_theory.padic_hodge.integral_comparison.ordered.EdgeCoefficientHomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CechIso
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.AdditiveTop
+import NumberTheory.PadicHodge.IntegralComparison.FlasqueOrderedGlobal
+import NumberTheory.PadicHodge.IntegralComparison.Ordered.EdgeCoefficientHomology
 
 /-! # Additive Global -/
 

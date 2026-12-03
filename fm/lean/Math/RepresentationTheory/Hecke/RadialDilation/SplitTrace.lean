@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.SplitScalarCoordinates
-import representation_theory.hecke.radial_dilation.SymplecticBasis
+import RepresentationTheory.Hecke.RadialDilation.SplitScalarCoordinates
+import RepresentationTheory.Hecke.RadialDilation.SymplecticBasis
 import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-! # Split Trace -/

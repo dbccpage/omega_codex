@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.plucker.ChartAlgebra
-import algebraic_geometry.hilbert_scheme.presentations.normalized.Chart
-import algebraic_geometry.hilbert_scheme.presentations.relative.AffinePoints
+import AlgebraicGeometry.HilbertScheme.Presentations.Plucker.ChartAlgebra
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.Chart
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.AffinePoints
 
 /-! # Chart -/
 

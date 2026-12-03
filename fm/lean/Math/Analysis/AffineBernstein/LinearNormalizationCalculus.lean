@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ModelCenteringFurther
-import analysis.affine_bernstein.EntireGraphComplete
+import Analysis.AffineBernstein.ModelCenteringFurther
+import Analysis.AffineBernstein.EntireGraphComplete
 
 namespace OAI
 

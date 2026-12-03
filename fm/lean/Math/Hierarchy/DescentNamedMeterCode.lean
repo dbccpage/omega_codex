@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedMeter
-import hierarchy.DescentNamedDonorCode
+import Hierarchy.DescentDatedMeter
+import Hierarchy.DescentNamedDonorCode
 
 namespace OAI
 /-! # The actual private-counter program at the public date of the named history -/

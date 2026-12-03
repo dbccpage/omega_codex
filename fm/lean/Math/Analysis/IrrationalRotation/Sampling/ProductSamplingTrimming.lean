@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.product.ProductTailTrimming
-import analysis.irrational_rotation.analysis.DominatedL2Density
-import analysis.irrational_rotation.analysis.TrimmingWeakLimits
+import Analysis.IrrationalRotation.Product.ProductTailTrimming
+import Analysis.IrrationalRotation.Analysis.DominatedL2Density
+import Analysis.IrrationalRotation.Analysis.TrimmingWeakLimits
 
 namespace OAI
 

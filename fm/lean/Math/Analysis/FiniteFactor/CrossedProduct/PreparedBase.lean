@@ -1,9 +1,9 @@
-import analysis.finite_factor.crossed_product.OrderedTorusSampling
-import analysis.finite_factor.crossed_product.FreeRotation
-import analysis.finite_factor.crossed_product.PhaseCoverage
-import analysis.finite_factor.crossed_product.GeneratedAlgebra
-import analysis.finite_factor.crossed_product.HilbertSeparable
-import analysis.finite_factor.crossed_product.VacuumFunctional
+import Analysis.FiniteFactor.CrossedProduct.OrderedTorusSampling
+import Analysis.FiniteFactor.CrossedProduct.FreeRotation
+import Analysis.FiniteFactor.CrossedProduct.PhaseCoverage
+import Analysis.FiniteFactor.CrossedProduct.GeneratedAlgebra
+import Analysis.FiniteFactor.CrossedProduct.HilbertSeparable
+import Analysis.FiniteFactor.CrossedProduct.VacuumFunctional
 
 namespace OAI
 

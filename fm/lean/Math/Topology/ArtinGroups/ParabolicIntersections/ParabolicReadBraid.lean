@@ -1,7 +1,7 @@
-import topology.artin_groups.parabolic_intersections.ParabolicReadReduced
-import topology.artin_groups.harmonic.RestrictedArtinHom
-import topology.artin_groups.coxeter.AltListReduced
-import topology.artin_groups.coxeter.PositiveBraidRelations
+import Topology.ArtinGroups.ParabolicIntersections.ParabolicReadReduced
+import Topology.ArtinGroups.Harmonic.RestrictedArtinHom
+import Topology.ArtinGroups.Coxeter.AltListReduced
+import Topology.ArtinGroups.Coxeter.PositiveBraidRelations
 
 namespace OAI
 

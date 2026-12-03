@@ -1,6 +1,6 @@
-import hierarchy.DescentOperandReindex
-import hierarchy.DescentRetainedSevenRead
-import hierarchy.DescentResetOperandSetupChart
+import Hierarchy.DescentOperandReindex
+import Hierarchy.DescentRetainedSevenRead
+import Hierarchy.DescentResetOperandSetupChart
 
 namespace OAI
 namespace Hierarchy.DescentResetOperandSetup.Chart

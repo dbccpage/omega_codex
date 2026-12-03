@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ComplexFormSplit
-import mathematical_physics.continuum_coulomb.one_particle.H1FiniteProjection
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ComplexFormSplit
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.H1FiniteProjection
 
 namespace OAI
 

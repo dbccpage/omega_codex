@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.TotalVector
+import Topology.ArtinGroups.Complexes.TotalVector
 
 namespace OAI
 

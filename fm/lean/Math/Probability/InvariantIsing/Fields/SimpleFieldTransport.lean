@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldWasserstein
+import Probability.InvariantIsing.Fields.FieldWasserstein
 
 namespace OAI
 

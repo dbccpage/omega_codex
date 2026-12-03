@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldSpinVariance
-import probability.invariant_ising.magnetic.MagneticCurvatureLower
+import Probability.InvariantIsing.Fields.FieldSpinVariance
+import Probability.InvariantIsing.Magnetic.MagneticCurvatureLower
 
 namespace OAI
 

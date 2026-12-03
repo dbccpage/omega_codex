@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.LevelSet
+import Analysis.PDE.Dirichlet.LevelSet
 
 open Filter Set
 open scoped Topology

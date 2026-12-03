@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.GeneratedAlgebra
+import Analysis.FiniteFactor.CrossedProduct.GeneratedAlgebra
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 namespace OAI

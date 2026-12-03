@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourceTypeUniformInterpolation
-import analysis.lipschitz_hilbert.trees.SourceCentralPathGain
+import Analysis.LipschitzHilbert.Phase.SourceTypeUniformInterpolation
+import Analysis.LipschitzHilbert.Trees.SourceCentralPathGain
 
 namespace OAI
 

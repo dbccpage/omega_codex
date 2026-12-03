@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PlanarQuarter
-import measure_theory.falconer.geometry.GridProjectionTransfer
+import MeasureTheory.Falconer.Estimates.PlanarQuarter
+import MeasureTheory.Falconer.Geometry.GridProjectionTransfer
 
 namespace OAI
 

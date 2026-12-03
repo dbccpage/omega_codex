@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.PropagationTheorem
-import analysis.kadison_similarity.tracial.ConcreteFullColumn
-import analysis.kadison_similarity.Constants
+import Analysis.KadisonSimilarity.FreeProduct.PropagationTheorem
+import Analysis.KadisonSimilarity.Tracial.ConcreteFullColumn
+import Analysis.KadisonSimilarity.Constants
 
 namespace OAI
 

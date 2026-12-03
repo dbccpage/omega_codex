@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRoundExpose
-import computability.near_square_root.InterchangeSplitCompose
+import Computability.NearSquareRoot.ScheduleRoundExpose
+import Computability.NearSquareRoot.InterchangeSplitCompose
 
 /-! # Exposing both the candidate index and budget exponent in one physical call -/
 

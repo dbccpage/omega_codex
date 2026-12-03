@@ -1,4 +1,4 @@
-import dynamics.standard_map.CriticalLaws
+import Dynamics.StandardMap.CriticalLaws
 
 namespace OAI
 

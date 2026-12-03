@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.GlobalPrimitiveBracket
+import Combinatorics.Chromatic.Shuffle.GlobalPrimitiveBracket
 
 namespace OAI
 

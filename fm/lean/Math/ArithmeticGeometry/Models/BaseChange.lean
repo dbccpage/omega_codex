@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.ModelMorphisms
+import ArithmeticGeometry.Models.ModelMorphisms
 
 /-! # Base Change -/
 

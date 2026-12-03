@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.LipschitzProfileFTC
+import GroupTheory.PolycyclicRecognition.Analysis.LipschitzProfileFTC
 
 namespace OAI
 

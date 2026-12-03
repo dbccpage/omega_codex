@@ -1,9 +1,9 @@
-import geometry.surface_immersion.primitive.PhaseProfileStability
-import geometry.surface_immersion.geometry.SecondFormNormalFields
-import geometry.surface_immersion.primitive.PhaseBoundaryProfile
-import geometry.surface_immersion.correction.AtlasPolynomialSupport
-import geometry.surface_immersion.primitive.AtlasLeadingProfileStability
-import geometry.surface_immersion.geometry.MetricGaussInvariance
+import Geometry.SurfaceImmersion.Primitive.PhaseProfileStability
+import Geometry.SurfaceImmersion.Geometry.SecondFormNormalFields
+import Geometry.SurfaceImmersion.Primitive.PhaseBoundaryProfile
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialSupport
+import Geometry.SurfaceImmersion.Primitive.AtlasLeadingProfileStability
+import Geometry.SurfaceImmersion.Geometry.MetricGaussInvariance
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarNativeOpeningHandler
+import Computability.BorderVNP.DiagonalCalendarNativeOpeningHandler
 
 /-! # The opening test of the actual selected original report bank -/
 

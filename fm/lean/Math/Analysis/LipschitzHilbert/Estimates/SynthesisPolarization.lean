@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.CoefficientPolarization
+import Analysis.LipschitzHilbert.Estimates.CoefficientPolarization
 
 namespace OAI
 

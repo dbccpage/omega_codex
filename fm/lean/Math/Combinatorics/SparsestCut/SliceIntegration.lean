@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.LatticeDensity
+import Combinatorics.SparsestCut.LatticeDensity
 
 namespace OAI
 

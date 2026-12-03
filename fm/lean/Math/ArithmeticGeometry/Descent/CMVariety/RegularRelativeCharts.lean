@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.SmoothRelativeNeighborhoods
-import algebraic_geometry.complex_points.analytic.SmoothSchemeManifold
+import ArithmeticGeometry.Descent.CMVariety.SmoothRelativeNeighborhoods
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothSchemeManifold
 
 /-! # Regular Relative Charts -/
 

@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.CellDecoder
+import Combinatorics.MatchingPSD.CellDecoder
 
 namespace OAI
 

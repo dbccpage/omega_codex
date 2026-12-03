@@ -1,4 +1,4 @@
-import probability.sat_variance.WeightedRewards
+import Probability.SATVariance.WeightedRewards
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.ExtensionTransition
+import AlgebraicGeometry.FormalGeometry.Completion.ExtensionTransition
 import Mathlib.CategoryTheory.Functor.OfSequence
 
 /-! # Ext Inverse Limit -/

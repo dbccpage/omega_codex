@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.moments.PlainPositiveEnergy
-import number_theory.dirichlet_l.moments.CommonMaskRadialEnergy
-import number_theory.dirichlet_l.moments.NaturalCoreFloor
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalControl
-import number_theory.dirichlet_l.moments.AllocatedNaturalSource
+import NumberTheory.DirichletL.Moments.PlainPositiveEnergy
+import NumberTheory.DirichletL.Moments.CommonMaskRadialEnergy
+import NumberTheory.DirichletL.Moments.NaturalCoreFloor
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalControl
+import NumberTheory.DirichletL.Moments.AllocatedNaturalSource
 
 namespace OAI
 

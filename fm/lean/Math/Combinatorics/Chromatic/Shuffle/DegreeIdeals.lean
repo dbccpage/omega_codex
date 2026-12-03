@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.ManyBlockPolynomiality
+import Combinatorics.Chromatic.Shuffle.ManyBlockPolynomiality
 
 namespace OAI
 

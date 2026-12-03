@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.streams.ModularFilters
+import Combinatorics.LowSpaceSubsetSum.Streams.ModularFilters
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.Fintype.Prod
 

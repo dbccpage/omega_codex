@@ -1,5 +1,5 @@
-import computability.border_vnp.CellEmitBoxCounts
-import computability.border_vnp.CellCQFMeasured
+import Computability.BorderVNP.CellEmitBoxCounts
+import Computability.BorderVNP.CellCQFMeasured
 
 /-! # Actual charges for binary arithmetic on resolved block sizes -/
 

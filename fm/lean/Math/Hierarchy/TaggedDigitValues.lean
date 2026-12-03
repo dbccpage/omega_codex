@@ -1,6 +1,6 @@
-import hierarchy.TaggedRadixRecords
-import computability.vpvnp.LiveHeaderBits
-import three_flat.routing.CompareWord
+import Hierarchy.TaggedRadixRecords
+import Computability.VPVNP.LiveHeaderBits
+import ThreeFlat.Routing.CompareWord
 import Mathlib.Tactic
 
 namespace OAI

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.matrices.PivotControllerCorrectness
-import analysis.matrix_signing.machines.ControllerTerminalBound
-import analysis.matrix_signing.matrices.PivotReachableBounds
+import Analysis.MatrixSigning.Matrices.PivotControllerCorrectness
+import Analysis.MatrixSigning.Machines.ControllerTerminalBound
+import Analysis.MatrixSigning.Matrices.PivotReachableBounds
 
 namespace OAI
 

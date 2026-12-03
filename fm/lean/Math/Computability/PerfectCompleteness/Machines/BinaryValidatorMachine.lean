@@ -1,6 +1,6 @@
 import Mathlib.Tactic.DeriveFintype
-import computability.perfect_completeness.machines.BinaryParsingLemmas
-import computability.unique_games.machines.MachineCompositionLemmas
+import Computability.PerfectCompleteness.Machines.BinaryParsingLemmas
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
 
 namespace OAI
 

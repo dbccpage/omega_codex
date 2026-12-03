@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataDensityPopularRecovery
+import Analysis.LipschitzHilbert.Packets.PacketDataDensityPopularRecovery
 
 namespace OAI
 

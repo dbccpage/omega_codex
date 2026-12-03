@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.EnergyLaurentSeries
-import combinatorics.chromatic.shuffle.InputTorusEnergy
+import Combinatorics.Chromatic.GradedAlgebra.EnergyLaurentSeries
+import Combinatorics.Chromatic.Shuffle.InputTorusEnergy
 
 namespace OAI
 

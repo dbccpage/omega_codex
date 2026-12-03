@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.Refinement
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.Refinement
 import Mathlib.Algebra.Homology.QuasiIso
 
 /-! # Refinement Family Equality -/

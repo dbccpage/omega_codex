@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.AllDegreeGlobalLevel
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SmallCoefficientLevel
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.Coefficient
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.AllDegreeGlobalLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SmallCoefficientLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.Coefficient
 
 /-! # Small Cohomology -/
 

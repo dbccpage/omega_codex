@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.rotation.CircleTruncationIntegral
-import analysis.irrational_rotation.rotation.CircleTailExceptionalFamilies
-import analysis.irrational_rotation.rotation.CircleOrderedTransfer
-import analysis.irrational_rotation.analysis.ParameterConvolutionIdentity
-import analysis.irrational_rotation.rotation.CircleObstruction
+import Analysis.IrrationalRotation.Rotation.CircleTruncationIntegral
+import Analysis.IrrationalRotation.Rotation.CircleTailExceptionalFamilies
+import Analysis.IrrationalRotation.Rotation.CircleOrderedTransfer
+import Analysis.IrrationalRotation.Analysis.ParameterConvolutionIdentity
+import Analysis.IrrationalRotation.Rotation.CircleObstruction
 
 namespace OAI
 

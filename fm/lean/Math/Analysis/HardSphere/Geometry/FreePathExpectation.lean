@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.operators.FormResolventNormEnergy
-import analysis.hard_sphere.orbitals.FreePathLawFiniteDeletion
+import Analysis.HardSphere.Operators.FormResolventNormEnergy
+import Analysis.HardSphere.Orbitals.FreePathLawFiniteDeletion
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.matroid_prophet.Seed
-import probability.matroid_prophet.algorithm.Worst
-import probability.matroid_prophet.maximum.Mask
+import Probability.MatroidProphet.Seed
+import Probability.MatroidProphet.Algorithm.Worst
+import Probability.MatroidProphet.Maximum.Mask
 
 namespace OAI
 

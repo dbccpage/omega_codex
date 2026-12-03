@@ -1,5 +1,5 @@
-import computability.vpvnp.PairVirtualOrdinalCalls
-import computability.vpvnp.PairSelectedNativeRoles
+import Computability.VPVNP.PairVirtualOrdinalCalls
+import Computability.VPVNP.PairSelectedNativeRoles
 
 /-!
 # Transport of the installed vertex contracts to the virtual pair

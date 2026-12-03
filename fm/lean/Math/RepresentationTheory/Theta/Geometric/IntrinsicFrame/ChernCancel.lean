@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic_frame.ChernMaps
-import representation_theory.theta.geometric.CohomologyHomeomorphCancellation
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.ChernMaps
+import RepresentationTheory.Theta.Geometric.CohomologyHomeomorphCancellation
 
 /-! # Chern Cancel -/
 

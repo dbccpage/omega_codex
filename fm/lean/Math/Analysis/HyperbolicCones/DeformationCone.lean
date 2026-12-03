@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.DeformationRoots
+import Analysis.HyperbolicCones.DeformationRoots
 
 namespace OAI
 

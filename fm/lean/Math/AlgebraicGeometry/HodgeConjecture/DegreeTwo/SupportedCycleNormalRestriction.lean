@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.DivisorRegular
-import algebraic_geometry.cycle_class.geometric.Span
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.DivisorRegular
+import AlgebraicGeometry.CycleClass.Geometric.Span
 
 /-! # Supported Cycle Normal Restriction -/
 

@@ -1,4 +1,4 @@
-import geometry.hirsch.Footprint
+import Geometry.Hirsch.Footprint
 
 noncomputable section
 

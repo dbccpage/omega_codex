@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalCableSlots
+import Hierarchy.DescentTerminalCableSlots
 
 namespace OAI
 /-! # Physical exterior slot addresses for the actual public port order -/

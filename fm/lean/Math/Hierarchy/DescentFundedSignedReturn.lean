@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedReturnFunding
-import hierarchy.DescentFundedClipChoice
+import Hierarchy.DescentNamedReturnFunding
+import Hierarchy.DescentFundedClipChoice
 
 namespace OAI
 /-! # The complete signed prefix in the installed twelve-entry argument date -/

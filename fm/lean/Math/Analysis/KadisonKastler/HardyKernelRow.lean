@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.HardyKernelVectors
-import analysis.kadison_kastler.SpectralCommutant
+import Analysis.KadisonKastler.HardyKernelVectors
+import Analysis.KadisonKastler.SpectralCommutant
 
 namespace OAI
 

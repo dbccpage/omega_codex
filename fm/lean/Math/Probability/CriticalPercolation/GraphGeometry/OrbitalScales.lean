@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.graph_geometry.OrbitalAction
-import probability.critical_percolation.graph_geometry.OrbitalPower
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.GraphGeometry.OrbitalAction
+import Probability.CriticalPercolation.GraphGeometry.OrbitalPower
 
 namespace OAI
 

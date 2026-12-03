@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.UniformProjectionSums
-import analysis.bounded_hochschild.NormalOrderIntervals
+import Analysis.BoundedHochschild.UniformProjectionSums
+import Analysis.BoundedHochschild.NormalOrderIntervals
 
 namespace OAI
 

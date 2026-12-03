@@ -1,6 +1,6 @@
-import probability.sle.geometry.ActualWaypointStraightening
-import probability.sle.mass.WaypointHarmonicMeasure
-import probability.sle.geometry.NormalizedLoewnerCharts
+import Probability.SLE.Geometry.ActualWaypointStraightening
+import Probability.SLE.Mass.WaypointHarmonicMeasure
+import Probability.SLE.Geometry.NormalizedLoewnerCharts
 
 namespace OAI
 

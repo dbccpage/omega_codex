@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SelectedWindowIndicator
+import Combinatorics.Progressions.Estimates.SelectedWindowIndicator
 
 namespace OAI
 

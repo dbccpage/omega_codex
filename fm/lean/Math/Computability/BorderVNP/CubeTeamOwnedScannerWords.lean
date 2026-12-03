@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeTeamOwnedArenaSetup
-import computability.border_vnp.CubeScatterTransmissionInventory
+import Computability.BorderVNP.CubeTeamOwnedArenaSetup
+import Computability.BorderVNP.CubeScatterTransmissionInventory
 
 /-! # Retaining the actual scanner inputs through shared transmission and lookup installation -/
 

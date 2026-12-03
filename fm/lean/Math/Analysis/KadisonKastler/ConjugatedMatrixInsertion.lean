@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PositiveUnitaryTransport
-import analysis.kadison_kastler.RelativeMatrixExtension
+import Analysis.KadisonKastler.PositiveUnitaryTransport
+import Analysis.KadisonKastler.RelativeMatrixExtension
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.SchurIdentity
+import Combinatorics.StripMass.SchurIdentity
 
 namespace OAI
 

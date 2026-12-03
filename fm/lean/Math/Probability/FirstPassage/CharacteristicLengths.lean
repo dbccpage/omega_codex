@@ -1,5 +1,5 @@
-import probability.first_passage.ShortCrossingProbability
-import probability.first_passage.RecordScales
+import Probability.FirstPassage.ShortCrossingProbability
+import Probability.FirstPassage.RecordScales
 
 namespace OAI
 

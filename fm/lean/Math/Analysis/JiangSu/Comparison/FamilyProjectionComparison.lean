@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.comparison.FamilyDyadicApproximation
-import analysis.jiang_su.comparison.FiniteMatrixModels
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Comparison.FamilyDyadicApproximation
+import Analysis.JiangSu.Comparison.FiniteMatrixModels
 
 namespace OAI
 

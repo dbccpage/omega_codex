@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.FiniteRayGeometry
-import combinatorics.chromatic.walls.FiniteElementaryAdjoint
-import combinatorics.chromatic.quantum_torus.SectionCharts
+import Combinatorics.Chromatic.Walls.FiniteRayGeometry
+import Combinatorics.Chromatic.Walls.FiniteElementaryAdjoint
+import Combinatorics.Chromatic.QuantumTorus.SectionCharts
 
 namespace OAI
 

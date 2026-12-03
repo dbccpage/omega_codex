@@ -1,7 +1,7 @@
-import computability.perfect_completeness.foundations.SignedTupleLayout
-import computability.perfect_completeness.machines.SignedDescriptorStageMachine
-import computability.perfect_completeness.machines.SignedTupleCleanupMachineLemmas
-import computability.unique_games.machines.MachineCompositionLemmas
+import Computability.PerfectCompleteness.Foundations.SignedTupleLayout
+import Computability.PerfectCompleteness.Machines.SignedDescriptorStageMachine
+import Computability.PerfectCompleteness.Machines.SignedTupleCleanupMachineLemmas
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
 
 namespace OAI
 

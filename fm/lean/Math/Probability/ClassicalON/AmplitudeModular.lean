@@ -1,4 +1,4 @@
-import probability.classical_on.AmplitudePartition
+import Probability.ClassicalON.AmplitudePartition
 
 namespace OAI
 

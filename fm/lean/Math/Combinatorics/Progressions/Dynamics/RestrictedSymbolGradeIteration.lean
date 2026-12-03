@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RealSymbolGradeQuotientSplitting
+import Combinatorics.Progressions.Estimates.RealSymbolGradeQuotientSplitting
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentFallbackOperandBranch
-import hierarchy.DescentResetContactShapePayload
+import Hierarchy.DescentFallbackOperandBranch
+import Hierarchy.DescentResetContactShapePayload
 
 namespace OAI
 /-! # The receiver's installed palette tag determines the fallback operand and contact side -/

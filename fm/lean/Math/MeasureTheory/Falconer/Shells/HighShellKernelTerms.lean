@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.HighShellEndpointTerms
-import measure_theory.falconer.fourier.DistanceKernelSplitting
+import MeasureTheory.Falconer.Shells.HighShellEndpointTerms
+import MeasureTheory.Falconer.Fourier.DistanceKernelSplitting
 
 namespace OAI
 

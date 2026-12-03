@@ -1,4 +1,4 @@
-import geometry.rcd.transport.OrthonormalHarmonicGeodesic
+import Geometry.RCD.Transport.OrthonormalHarmonicGeodesic
 
 namespace OAI
 

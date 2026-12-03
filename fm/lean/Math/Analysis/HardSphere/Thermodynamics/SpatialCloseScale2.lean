@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.SpatialGridCloseProbability
+import Analysis.HardSphere.Geometry.SpatialGridCloseProbability
 
 namespace OAI
 

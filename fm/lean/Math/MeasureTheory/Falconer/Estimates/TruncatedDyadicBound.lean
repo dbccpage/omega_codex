@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.PlateScales
-import measure_theory.falconer.radial.RadialDyadicBracket
+import MeasureTheory.Falconer.Radial.PlateScales
+import MeasureTheory.Falconer.Radial.RadialDyadicBracket
 
 namespace OAI
 

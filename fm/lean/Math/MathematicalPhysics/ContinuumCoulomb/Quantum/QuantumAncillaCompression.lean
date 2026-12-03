@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitMediatorAncilla
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitMediatorAncilla
 
 namespace OAI
 

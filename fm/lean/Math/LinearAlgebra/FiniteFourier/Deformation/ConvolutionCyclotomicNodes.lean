@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ProtectedRationals
-import linear_algebra.finite_fourier.SemilocalPivot
+import LinearAlgebra.FiniteFourier.ProtectedRationals
+import LinearAlgebra.FiniteFourier.SemilocalPivot
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Roots
 
 /-! # Cyclotomic evaluation nodes over the two-local coefficient ring

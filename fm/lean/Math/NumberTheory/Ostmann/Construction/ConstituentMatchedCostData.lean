@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentFinalCostData
-import number_theory.ostmann.construction.ScheduledFullMatchingGraph
+import NumberTheory.Ostmann.Construction.ConstituentFinalCostData
+import NumberTheory.Ostmann.Construction.ScheduledFullMatchingGraph
 
 namespace OAI
 

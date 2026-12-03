@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberHomEquality
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Fiberwise
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberHomEquality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Fiberwise
 
 /-! # Polarization Isogeny -/
 

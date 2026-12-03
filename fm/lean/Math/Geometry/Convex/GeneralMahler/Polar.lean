@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Lift
+import Geometry.Convex.GeneralMahler.Lift
 
 namespace OAI
 /-! Polar bodies, translations, and slices. -/

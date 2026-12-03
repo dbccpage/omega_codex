@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.RectangleDivisorGeometry
+import MathematicalPhysics.DefocusingNLS.Certificates.RectangleDivisorGeometry
 
 namespace OAI
 

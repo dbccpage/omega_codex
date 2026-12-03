@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.cleared.PELType
-import representation_theory.theta.geometric.TypedIsogenyBranch
-import representation_theory.theta.geometric.active.RationalClearing
-import algebraic_geometry.hodge_conjecture.cm_extraction.Lattices
+import RepresentationTheory.Theta.Geometric.Cleared.PELType
+import RepresentationTheory.Theta.Geometric.TypedIsogenyBranch
+import RepresentationTheory.Theta.Geometric.Active.RationalClearing
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Lattices
 
 /-! # Coset Fiber Branch -/
 

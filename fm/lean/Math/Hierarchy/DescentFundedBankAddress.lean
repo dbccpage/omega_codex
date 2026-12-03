@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedOperandHeader
+import Hierarchy.DescentDatedOperandHeader
 
 namespace OAI
 /-! # Native funded bank from the previous stage's operand descriptor -/

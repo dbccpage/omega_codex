@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.estimates.L2Conjugation
-import analysis.lipschitz_hilbert.fourier.ReflectedBandProjection
-import analysis.lipschitz_hilbert.fourier.VerticalL2Projection
-import analysis.lipschitz_hilbert.estimates.L2Indicator
+import Analysis.LipschitzHilbert.Estimates.L2Conjugation
+import Analysis.LipschitzHilbert.Fourier.ReflectedBandProjection
+import Analysis.LipschitzHilbert.Fourier.VerticalL2Projection
+import Analysis.LipschitzHilbert.Estimates.L2Indicator
 
 namespace OAI
 

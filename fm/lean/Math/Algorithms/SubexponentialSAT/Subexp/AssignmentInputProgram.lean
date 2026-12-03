@@ -1,12 +1,12 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.OneHotAlphabetProgram
-import algorithms.subexponential_sat.subexp.AssignmentAlphabetSemantics
-import algorithms.subexponential_sat.subexp.AssignmentRecordViews
-import algorithms.subexponential_sat.subexp.AssignmentSeedRange
-import algorithms.subexponential_sat.subexp.AssignmentInputCall
-import algorithms.subexponential_sat.subexp.AssignmentInputState
-import algorithms.subexponential_sat.subexp.AssignmentInitProgram
-import algorithms.subexponential_sat.subexp.PairScoreBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.OneHotAlphabetProgram
+import Algorithms.SubexponentialSAT.Subexp.AssignmentAlphabetSemantics
+import Algorithms.SubexponentialSAT.Subexp.AssignmentRecordViews
+import Algorithms.SubexponentialSAT.Subexp.AssignmentSeedRange
+import Algorithms.SubexponentialSAT.Subexp.AssignmentInputCall
+import Algorithms.SubexponentialSAT.Subexp.AssignmentInputState
+import Algorithms.SubexponentialSAT.Subexp.AssignmentInitProgram
+import Algorithms.SubexponentialSAT.Subexp.PairScoreBounds
 
 namespace OAI.Algorithms
 

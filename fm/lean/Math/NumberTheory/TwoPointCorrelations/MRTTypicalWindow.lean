@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTCountWindows
-import number_theory.two_point_correlations.MRTTypicalCoarse
+import NumberTheory.TwoPointCorrelations.MRTCountWindows
+import NumberTheory.TwoPointCorrelations.MRTTypicalCoarse
 
 namespace OAI
 

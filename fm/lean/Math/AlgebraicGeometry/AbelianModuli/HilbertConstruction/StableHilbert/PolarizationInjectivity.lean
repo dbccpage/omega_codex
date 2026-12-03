@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PolarizationChartInjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.GluedPolarizedFamily
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CommonChartPointEquality
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.CommonChartIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PolarizationChartInjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.GluedPolarizedFamily
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CommonChartPointEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.CommonChartIso
 
 /-! # Polarization Injectivity -/
 

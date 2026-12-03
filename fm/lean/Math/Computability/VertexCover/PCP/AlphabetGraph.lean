@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.pcp.QueryIncidence
-import computability.vertex_cover.pcp.AlphabetReduction
-import computability.vertex_cover.pcp.UniformRestriction
+import Computability.VertexCover.PCP.QueryIncidence
+import Computability.VertexCover.PCP.AlphabetReduction
+import Computability.VertexCover.PCP.UniformRestriction
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.CellEmitRange
-import computability.border_vnp.CellCQFMeterPair
-import computability.border_vnp.CellCQFListMapCost
-import computability.border_vnp.CellCQFListFlattenCost
+import Computability.BorderVNP.CellEmitRange
+import Computability.BorderVNP.CellCQFMeterPair
+import Computability.BorderVNP.CellCQFListMapCost
+import Computability.BorderVNP.CellCQFListFlattenCost
 
 /-! # Native costs of compact record-list emitters
 

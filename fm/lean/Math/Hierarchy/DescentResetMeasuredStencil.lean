@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPreparedOperands
+import Hierarchy.DescentResetPreparedOperands
 
 namespace OAI
 /-! # Native reset stencil on every genuine source cell, including empty source cells -/

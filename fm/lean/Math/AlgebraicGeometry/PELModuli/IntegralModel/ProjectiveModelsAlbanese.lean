@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.ConcreteArithmeticPrimeModels
-import algebraic_geometry.pel_moduli.integral_model.ReferenceFamilyConstructed
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ModelsTheorem
+import AlgebraicGeometry.PELModuli.IntegralModel.ConcreteArithmeticPrimeModels
+import AlgebraicGeometry.PELModuli.IntegralModel.ReferenceFamilyConstructed
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ModelsTheorem
 
 /-! # Projective Models Albanese -/
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapePublicGeometry
-import computability.vpvnp.RAMTapeProcessorStartup
-import computability.vpvnp.RAMProcessorReset
+import Computability.VPVNP.RAMTapePublicGeometry
+import Computability.VPVNP.RAMTapeProcessorStartup
+import Computability.VPVNP.RAMProcessorReset
 
 /-!
 # Loading parsed public geometry into the arithmetic interpreter

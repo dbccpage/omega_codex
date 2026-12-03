@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.FiniteRegularFibers
+import Geometry.SurfaceImmersion.Geometry.FiniteRegularFibers
 
 namespace OAI
 

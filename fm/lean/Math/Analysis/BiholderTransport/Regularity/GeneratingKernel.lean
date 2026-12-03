@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.Hessian
+import Analysis.BiholderTransport.LinearAlgebra.Hessian
 
 namespace OAI
 

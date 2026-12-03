@@ -1,5 +1,5 @@
-import geometry.nodal_sets.hausdorff.FixedDomainLatticeCoordinateNodalCertificate
-import geometry.nodal_sets.hausdorff.PlacedNodalCertificate
+import Geometry.NodalSets.Hausdorff.FixedDomainLatticeCoordinateNodalCertificate
+import Geometry.NodalSets.Hausdorff.PlacedNodalCertificate
 
 namespace OAI
 

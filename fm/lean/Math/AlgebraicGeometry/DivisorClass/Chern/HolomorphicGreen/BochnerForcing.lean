@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_green.BochnerTest
-import algebraic_geometry.divisor_class.chern.holomorphic.AntiOneSourcePair
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicGreen.BochnerTest
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AntiOneSourcePair
 
 /-! # Bochner Forcing -/
 

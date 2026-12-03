@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.SupportedAtlasRestore
+import Geometry.SurfaceImmersion.Atlas.SupportedAtlasRestore
 
 namespace OAI
 

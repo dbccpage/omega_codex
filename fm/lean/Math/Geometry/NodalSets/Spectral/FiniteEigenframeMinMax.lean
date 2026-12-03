@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-import geometry.nodal_sets.spectral.FiniteVariationalEigenframe
+import Geometry.NodalSets.Spectral.FiniteVariationalEigenframe
 
 namespace OAI
 

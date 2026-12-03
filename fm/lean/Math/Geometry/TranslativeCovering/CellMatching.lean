@@ -1,4 +1,4 @@
-import geometry.translative_covering.SphericalBlocks
+import Geometry.TranslativeCovering.SphericalBlocks
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentResetStemIssuedGroups
+import Hierarchy.DescentResetStemIssuedGroups
 
 namespace OAI
 /-! # The recorded group and fine cells of an actual old stem -/

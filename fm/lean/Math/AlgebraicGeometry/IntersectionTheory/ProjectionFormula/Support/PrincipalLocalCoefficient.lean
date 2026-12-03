@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.local.SupportMultiplicity
-import algebraic_geometry.intersection_theory.projection_formula.stalk.PrimeRatioOrder
-import algebraic_geometry.intersection_theory.projection_formula.local.PrincipalLeft
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.SupportMultiplicity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.PrimeRatioOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.PrincipalLeft
 
 /-! # Principal Local Coefficient -/
 

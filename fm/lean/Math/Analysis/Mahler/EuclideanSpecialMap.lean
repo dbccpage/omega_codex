@@ -1,5 +1,5 @@
-import analysis.mahler.SpecialMassHypotheses
-import analysis.mahler.OpenHessian
+import Analysis.Mahler.SpecialMassHypotheses
+import Analysis.Mahler.OpenHessian
 
 namespace OAI
 

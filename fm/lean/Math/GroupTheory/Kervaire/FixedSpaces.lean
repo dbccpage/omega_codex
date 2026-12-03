@@ -1,4 +1,4 @@
-import group_theory.kervaire.SignedIncidence
+import GroupTheory.Kervaire.SignedIncidence
 
 namespace OAI
 

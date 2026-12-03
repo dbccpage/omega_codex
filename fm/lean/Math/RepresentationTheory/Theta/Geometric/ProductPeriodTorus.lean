@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ProductPeriodData
-import representation_theory.theta.geometric.torus.Manifold
+import RepresentationTheory.Theta.Geometric.ProductPeriodData
+import RepresentationTheory.Theta.Geometric.Torus.Manifold
 
 /-! # Product Period Torus -/
 

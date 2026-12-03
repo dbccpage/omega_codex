@@ -1,5 +1,5 @@
-import analysis.pde.concentration.IntegrableEnergy
-import analysis.pde.concentration.packet.Compact
+import Analysis.PDE.Concentration.IntegrableEnergy
+import Analysis.PDE.Concentration.Packet.Compact
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

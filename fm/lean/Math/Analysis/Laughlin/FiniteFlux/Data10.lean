@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.MatrixCompute
+import Analysis.Laughlin.FourBody.MatrixCompute
 
 namespace OAI
 

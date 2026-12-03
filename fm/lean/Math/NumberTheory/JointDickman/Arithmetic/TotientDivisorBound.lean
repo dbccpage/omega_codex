@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.LogProductBounds
-import number_theory.joint_dickman.arithmetic.TotientLogBound
+import NumberTheory.JointDickman.Amplification.LogProductBounds
+import NumberTheory.JointDickman.Arithmetic.TotientLogBound
 
 namespace OAI
 

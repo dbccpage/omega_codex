@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceFrequencySupport
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceFrequencySupport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.module_cech.PushforwardCoordinateIso
-import number_theory.padic_hodge.integral_comparison.principal_reference.Source
-import number_theory.padic_hodge.integral_comparison.IdentityPushforwardModule
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.PushforwardCoordinateIso
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.Source
+import NumberTheory.PadicHodge.IntegralComparison.IdentityPushforwardModule
 
 /-! # Identity Source Coordinates -/
 

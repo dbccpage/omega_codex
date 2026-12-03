@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedOperandActorGeometry
-import hierarchy.DescentNamedResetDateInputs
+import Hierarchy.DescentNamedOperandActorGeometry
+import Hierarchy.DescentNamedResetDateInputs
 
 namespace OAI
 /-! Numerical rooms for a captured actor event on the original named reset. -/

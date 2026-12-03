@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedSeedOriginalCoordinates
-import hierarchy.DescentNamedSeedInitialShape
-import hierarchy.DescentDatedNodeMetadataSeedRole
-import hierarchy.DescentRetainedRangeDigits
-import hierarchy.DescentStableAtomFields
+import Hierarchy.DescentDatedSeedOriginalCoordinates
+import Hierarchy.DescentNamedSeedInitialShape
+import Hierarchy.DescentDatedNodeMetadataSeedRole
+import Hierarchy.DescentRetainedRangeDigits
+import Hierarchy.DescentStableAtomFields
 
 namespace OAI
 /-! # Recovering the original copy, gate and operand count of a named seed node -/

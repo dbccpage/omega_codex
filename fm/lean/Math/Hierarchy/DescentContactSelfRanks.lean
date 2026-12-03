@@ -1,5 +1,5 @@
-import hierarchy.DescentContactPeerAgreement
-import hierarchy.DescentResetPeerJointAuxValues
+import Hierarchy.DescentContactPeerAgreement
+import Hierarchy.DescentResetPeerJointAuxValues
 
 namespace OAI
 /-! Both auxiliary predecessor-relative self digits on the dense reset directory. -/

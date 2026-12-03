@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.harmonic.ParallelFollow
+import Probability.ThorpRouting.Harmonic.ParallelFollow
 
 namespace OAI
 

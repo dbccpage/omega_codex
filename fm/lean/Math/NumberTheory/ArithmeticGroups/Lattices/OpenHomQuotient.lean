@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.CosetMapInclusion
+import NumberTheory.ArithmeticGroups.Lattices.CosetMapInclusion
 
 /-! # Open Hom Quotient -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumUntouchedInput
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumUntouchedInput
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.CompactPhaseFamily
-import geometry.surface_immersion.atlas.UniformPhaseSolverPrefix
-import geometry.immersion.closed_surface.AtlasPartition
+import Geometry.SurfaceImmersion.Atlas.CompactPhaseFamily
+import Geometry.SurfaceImmersion.Atlas.UniformPhaseSolverPrefix
+import Geometry.Immersion.ClosedSurface.AtlasPartition
 
 namespace OAI
 

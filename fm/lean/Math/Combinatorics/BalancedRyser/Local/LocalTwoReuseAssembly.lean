@@ -1,6 +1,6 @@
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.local.LocalDirectionAssignments
-import combinatorics.balanced_ryser.local.LocalNoninjectiveContribution
+import Combinatorics.BalancedRyser.Local.LocalDirectionAssignments
+import Combinatorics.BalancedRyser.Local.LocalNoninjectiveContribution
 
 namespace OAI
 

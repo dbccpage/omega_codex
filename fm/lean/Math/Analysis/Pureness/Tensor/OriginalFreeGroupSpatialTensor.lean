@@ -1,5 +1,5 @@
-import analysis.pureness.group_algebra.ReducedFreeGroupAWEmbedding
-import analysis.pureness.tensor.NuclearSpatialTensor
+import Analysis.Pureness.GroupAlgebra.ReducedFreeGroupAWEmbedding
+import Analysis.Pureness.Tensor.NuclearSpatialTensor
 
 namespace OAI
 noncomputable section

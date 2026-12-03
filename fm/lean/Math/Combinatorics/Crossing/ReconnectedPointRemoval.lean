@@ -1,5 +1,5 @@
-import combinatorics.crossing.ReconnectedPaths
-import combinatorics.crossing.ReconnectionAvoidance
+import Combinatorics.Crossing.ReconnectedPaths
+import Combinatorics.Crossing.ReconnectionAvoidance
 
 namespace OAI
 

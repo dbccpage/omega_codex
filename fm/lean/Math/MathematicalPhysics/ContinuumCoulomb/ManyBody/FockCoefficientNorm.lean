@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.FockNorm
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockNorm
 
 namespace OAI
 

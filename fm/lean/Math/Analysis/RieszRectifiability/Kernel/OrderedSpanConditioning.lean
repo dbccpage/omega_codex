@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.SpanCoefficientControl
+import Analysis.RieszRectifiability.Kernel.SpanCoefficientControl
 
 namespace OAI
 

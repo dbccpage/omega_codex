@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Tactic.Ring
-import number_theory.catalan.estimates.DistinctIndexSums
-import number_theory.catalan.estimates.TwoAdicQuadratic
+import NumberTheory.Catalan.Estimates.DistinctIndexSums
+import NumberTheory.Catalan.Estimates.TwoAdicQuadratic
 
 namespace OAI
 

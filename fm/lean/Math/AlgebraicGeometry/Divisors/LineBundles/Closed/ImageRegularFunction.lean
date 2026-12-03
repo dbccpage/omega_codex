@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.integral.ClosedImage
-import algebraic_geometry.divisors.line_bundles.principal.CartierCycle
+import AlgebraicGeometry.Divisors.LineBundles.Integral.ClosedImage
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierCycle
 
 /-! # Image Regular Function -/
 

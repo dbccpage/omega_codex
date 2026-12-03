@@ -1,5 +1,5 @@
-import combinatorics.crossing.AdmissibleAdjacentSurgery
-import combinatorics.crossing.RowCrossingCount
+import Combinatorics.Crossing.AdmissibleAdjacentSurgery
+import Combinatorics.Crossing.RowCrossingCount
 
 namespace OAI
 

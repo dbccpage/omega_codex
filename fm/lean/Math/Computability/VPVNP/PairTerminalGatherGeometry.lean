@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTerminalPrefix
-import computability.vpvnp.PairNodeArguments
-import computability.vpvnp.PairSimulationTerminalRootGatherLayout
+import Computability.VPVNP.PairTerminalPrefix
+import Computability.VPVNP.PairNodeArguments
+import Computability.VPVNP.PairSimulationTerminalRootGatherLayout
 
 /-!
 # Terminal site arguments from the shared final-arc array

@@ -1,4 +1,4 @@
-import probability.matroid_prophet.residual.Statistics
+import Probability.MatroidProphet.Residual.Statistics
 import Mathlib.Data.Set.Card.Arithmetic
 
 namespace OAI

@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.ComputedQueryRegisters
-import combinatorics.edit_approximation.refinement.ComputedQueryConstants
-import combinatorics.edit_approximation.refinement.ComputedQueryTableBudget
-import combinatorics.edit_approximation.queries.QueryTableSemanticCost
+import Combinatorics.EditApproximation.Refinement.ComputedQueryRegisters
+import Combinatorics.EditApproximation.Refinement.ComputedQueryConstants
+import Combinatorics.EditApproximation.Refinement.ComputedQueryTableBudget
+import Combinatorics.EditApproximation.Queries.QueryTableSemanticCost
 
 namespace OAI
 

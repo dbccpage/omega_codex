@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SmoothPairErrorLogBounds
+import Combinatorics.Progressions.Estimates.SmoothPairErrorLogBounds
 
 namespace OAI
 

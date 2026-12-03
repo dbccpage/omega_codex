@@ -1,7 +1,7 @@
-import computability.multitape_weak_eth.Price
-import computability.vpvnp.WireCATZero
-import computability.vpvnp.ExpanderOrders
-import computability.vpvnp.CubeExclusion
+import Computability.MultitapeWeakETH.Price
+import Computability.VPVNP.WireCATZero
+import Computability.VPVNP.ExpanderOrders
+import Computability.VPVNP.CubeExclusion
 
 /-! # One-cloud amplification in characteristic zero -/
 

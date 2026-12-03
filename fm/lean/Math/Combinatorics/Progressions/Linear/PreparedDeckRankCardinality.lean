@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.CommonCoveredSiteCharacter
+import Combinatorics.Progressions.Fourier.CommonCoveredSiteCharacter
 
 namespace OAI
 

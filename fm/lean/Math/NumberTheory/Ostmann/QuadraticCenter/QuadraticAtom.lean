@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.ScaleBounds
+import NumberTheory.Ostmann.QuadraticCenter.ScaleBounds
 
 namespace OAI
 

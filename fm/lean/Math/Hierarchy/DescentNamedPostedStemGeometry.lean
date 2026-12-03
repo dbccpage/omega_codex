@@ -1,6 +1,6 @@
-import hierarchy.DescentDateStemRegisterRead
-import hierarchy.DescentOriginalBoardGeometry
-import hierarchy.DescentNamedScalarLayout
+import Hierarchy.DescentDateStemRegisterRead
+import Hierarchy.DescentOriginalBoardGeometry
+import Hierarchy.DescentNamedScalarLayout
 
 namespace OAI
 /-! # Register dimensions of the scheduled stem passes -/

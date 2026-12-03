@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ProjectiveSphericalBound
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.ReferenceFrame
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PrimeThreshold
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ProjectiveSphericalBound
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.ReferenceFrame
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PrimeThreshold
 
 /-! # Projective Prime Preparation -/
 

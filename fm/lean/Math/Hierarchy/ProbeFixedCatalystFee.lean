@@ -1,10 +1,10 @@
-import hierarchy.ProbeFixedFailureWords
-import hierarchy.ProbeFixedPrintedRole
-import hierarchy.ProbeFixedReceipts
-import hierarchy.ProbeFixedOriginalPrice
-import hierarchy.ProbeFixedCatalystHeaders
-import hierarchy.ProbeFixedMountedForest
-import hierarchy.ProtocolRAMStripRadiusFees
+import Hierarchy.ProbeFixedFailureWords
+import Hierarchy.ProbeFixedPrintedRole
+import Hierarchy.ProbeFixedReceipts
+import Hierarchy.ProbeFixedOriginalPrice
+import Hierarchy.ProbeFixedCatalystHeaders
+import Hierarchy.ProbeFixedMountedForest
+import Hierarchy.ProtocolRAMStripRadiusFees
 
 namespace OAI
 /-! # Both terminal positive catalyst contributions use the one recorded charge -/

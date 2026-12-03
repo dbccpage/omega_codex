@@ -1,4 +1,4 @@
-import algebra.affine_cancellation.Degeneration
+import Algebra.AffineCancellation.Degeneration
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.posterior_replicas.gaussian.ConstrainedNoise
-import probability.posterior_replicas.measures.EqualApproximation
+import Probability.PosteriorReplicas.Gaussian.ConstrainedNoise
+import Probability.PosteriorReplicas.Measures.EqualApproximation
 
 namespace OAI
 

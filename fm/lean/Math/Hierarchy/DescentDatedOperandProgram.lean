@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedOperandBankSlots
-import hierarchy.DescentDatedPriorOperand
-import hierarchy.DescentPriorOperandResolve
-import hierarchy.DescentPriorOperandHardware
+import Hierarchy.DescentDatedOperandBankSlots
+import Hierarchy.DescentDatedPriorOperand
+import Hierarchy.DescentPriorOperandResolve
+import Hierarchy.DescentPriorOperandHardware
 
 namespace OAI
 /-! # Fixed all-slot native code for an ordinary receiver's retained operand columns -/

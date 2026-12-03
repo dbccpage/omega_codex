@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.NormalizedIncident
-import combinatorics.ramsey.cycle_clique.construction.OptimalRepresentatives
+import Combinatorics.Ramsey.CycleClique.Construction.NormalizedIncident
+import Combinatorics.Ramsey.CycleClique.Construction.OptimalRepresentatives
 
 namespace OAI
 
